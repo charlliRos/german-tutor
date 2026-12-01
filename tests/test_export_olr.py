@@ -62,7 +62,7 @@ class ExportContent(unittest.TestCase):
 
     def test_every_book_says_why_it_is_public_domain(self):
         classics = [b for b in self.books if b["rights"].get("basis") != "written for this app"]
-        self.assertEqual(len(classics), 10)
+        self.assertEqual(len(classics), 12)
         for book in classics:
             rights = book["rights"]
             self.assertTrue(rights["source_edition"], book["id"])

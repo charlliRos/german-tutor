@@ -80,7 +80,7 @@ class ShippedReaders(unittest.TestCase):
         content = load_content()
         readers = [b for b in content.books if b.original]
         self.assertEqual([(b.id, b.level, b.parts) for b in readers],
-                         [("reader-a1", "A1", 30), ("reader-a2", "A2", 30), ("reader-b1", "B1", 30)])
+                         [("reader-a1", "A1", 60), ("reader-a2", "A2", 60), ("reader-b1", "B1", 60)])
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         ctx = make_ctx(tmp.name)

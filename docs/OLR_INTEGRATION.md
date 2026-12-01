@@ -103,7 +103,7 @@ These are open or unbuilt on OLR's side. Building one side of them now would be 
 ## Rights of the texts (checked by the exporter)
 
 Which rule applies depends on **where a package is distributed**, not where the author lived; each book's
-`rights.computed_for` says which countries were checked. All 10 books are public domain under "author's life + 70 years" (Germany, Austria, Switzerland, the EU and
+`rights.computed_for` says which countries were checked. All 12 books are public domain under "author's life + 70 years" (Germany, Austria, Switzerland, the EU and
 Indonesia). Four are still protected in the **United States** (95 years after publication): Borchert (until
 2043), Horváth (2033), Tucholsky (2027) and Zweig (2038). That matters only if a package is distributed there.
 `validate_content.py` refuses a book whose author died less than 70 years ago.
