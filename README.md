@@ -143,7 +143,8 @@ The checker is forgiving (typos, umlauts, British/American spelling, "don't" = "
 
 - **Pasting doesn't work.** A terminal can't switch paste off, but pasted text arrives all at once and typing doesn't, so the app throws it away (with a buzz). In the classic Windows console, mouse select and right-click paste are also switched off while the app runs.
 - **Random or copied answers are caught** in translations and listen-and-type: random keys, a word or two for a whole text, or the given text typed back. Typing `?` (don't know) is always fine.
-- **Caught = redo + extra repetition.** A new paragraph is done again from the start (all 3 rounds), a look back is done again at once, and the paragraph comes back in 2 extra sessions. A pasted word or verb counts as wrong and comes back until it's typed right. "My answer was right too" still counts, but the word comes back once more.
+- **Caught = redo + extra repetition.** A new paragraph is done again from the start (all 3 rounds), a look back is done again at once, and the paragraph comes back in 2 extra sessions. A pasted word or verb counts as wrong and comes back in the "again until it sticks" rounds. "My answer was right too" still counts, but the word comes back once more.
+- **The repeat rounds end.** Missed words, verbs, genders and grammar come back in rounds, at most 5 rounds each and about 10 minutes of repeating in one run of the app. From round 3 the answer is shown first, and a small slip counts as right. When a limit is reached, what is still missed is listed once with its answers and comes back in a later session (the schedule was saved when it was first answered). The rest of the session has no time limit.
 
 `data/` is not uploaded to GitHub. To move a kid to another computer, copy `data/profiles/` across.
 

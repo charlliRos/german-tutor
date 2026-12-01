@@ -36,6 +36,7 @@ class Context:
     today: date
     step: str = ""  # e.g. "Today 1/2 · " in front of screen titles during the full lesson
     presence: presence.Presence | None = None  # the others on the same Wi-Fi (None: sharing is off)
+    repeat_seconds: float = 0.0  # time spent so far in "again until it sticks" rounds (see repeats.py)
 
 
 def share(ctx: Context, status: str | None = None) -> None:

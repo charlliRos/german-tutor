@@ -8,7 +8,7 @@ from __future__ import annotations
 from rich.panel import Panel
 from rich.text import Text
 
-from . import attempts, resume, sfx, srs, ui
+from . import attempts, repeats, resume, sfx, srs, ui
 from .answers import CORRECT, WRONG, normalize
 from .speaking import hear
 from .ui import console, icon
@@ -156,14 +156,13 @@ def run_genders(ctx, first_today: bool) -> VerbResult:
 
 
 def repeat_genders(ctx, not_yet: list[str]) -> None:
-    """Missed genders again, round after round, until each is right (practice only, no score)."""
-    not_yet = list(not_yet)
-    round_no = 0
-    while not_yet:
-        round_no += 1
-        ctx.rng.shuffle(not_yet)
-        not_yet = [wid for i, wid in enumerate(not_yet, 1)
-                   if log(ctx, ctx.content.words[wid], "genders.repeat",
-                          card(ctx, ctx.content.words[wid],
-                               f"der, die, das again until they stick · round {round_no} · {i} of {len(not_yet)}",
-                               repeat=True)) != CORRECT]
+    """Missed genders again until each is right (practice only, no score; limits in repeats.py)."""
+    def ask(wid: str, round_no: int, i: int, n: int) -> bool:
+        word = ctx.content.words[wid]
+        title = f"der, die, das again until they stick · round {round_no} · {i} of {n}"
+        if round_no >= repeats.SHOW_FROM_ROUND:
+            repeats.show_first(ctx, ctx.step + title, Panel(Text(word.de, style="de.word"), border_style="green",
+                                                            padding=(1, 2)), word.de)
+        return log(ctx, word, "genders.repeat", card(ctx, word, title, repeat=True)) == CORRECT
+
+    repeats.run(ctx, list(not_yet), ask, lambda wid: ctx.content.words[wid].de)

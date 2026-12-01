@@ -11,7 +11,7 @@ from dataclasses import dataclass, field
 from rich.panel import Panel
 from rich.text import Text
 
-from . import attempts, resume, sfx, srs, ui
+from . import attempts, repeats, resume, sfx, srs, ui
 from .answers import ALMOST, CORRECT, WRONG, Check, _distance, normalize
 from .content import Verb, VerbHit, bare_word, person_forms, trim_around
 from .speaking import hear
@@ -245,13 +245,20 @@ def run_verbs(ctx, first_today: bool) -> VerbResult:
 
 
 def repeat_verbs(ctx, not_yet: list[str]) -> None:
-    """Missed verb cards again, round after round, until each is right (practice only, no score)."""
-    not_yet = list(not_yet)
-    round_no = 0
-    while not_yet:
-        round_no += 1
-        ctx.rng.shuffle(not_yet)
-        not_yet = [key for i, key in enumerate(not_yet, 1)
-                   if log(ctx, key, "verbs.repeat",
-                          card(ctx, key, f"Verbs again until they stick · round {round_no} · {i} of {len(not_yet)}",
-                               repeat=True)) not in (CORRECT, ONCE_MORE)]  # a claim counts here too
+    """Missed verb cards again until each sticks (practice only, no score; limits in repeats.py)."""
+    def ask(key: str, round_no: int, i: int, n: int) -> bool:
+        title = f"Verbs again until they stick · round {round_no} · {i} of {n}"
+        if round_no >= repeats.SHOW_FROM_ROUND:
+            verb = ctx.content.verbs[key.split("|")[0]]
+            forms = Text.assemble((verb.inf, "de.word"), "  –  ", (verb.past, "de.word"), "  –  ",
+                                  (verb.perfect, "de.word"), ("  ·  " + verb.en, "en"))
+            repeats.show_first(ctx, ctx.step + title, Panel(forms, border_style="green", padding=(1, 2)),
+                               f"{verb.inf}. {verb.past}. {verb.perfect}.")
+        # a small slip (almost) and a claim count here too
+        return log(ctx, key, "verbs.repeat", card(ctx, key, title, repeat=True)) in (CORRECT, ALMOST, ONCE_MORE)
+
+    def describe(key: str) -> str:
+        verb = ctx.content.verbs[key.split("|")[0]]
+        return f"{verb.inf} – {verb.past} – {verb.perfect}"
+
+    repeats.run(ctx, list(not_yet), ask, describe)

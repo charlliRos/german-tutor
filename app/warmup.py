@@ -11,7 +11,7 @@ from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
 
-from . import attempts, genders, goals, grammar, resume, sentences, sfx, srs, ui, verbs
+from . import attempts, genders, goals, grammar, repeats, resume, sentences, sfx, srs, ui, verbs
 from .answers import (ALMOST, CORRECT, WRONG, Check, capital_message, capital_slip, check_english, check_german,
                       looks_random, normalize)
 from .config import DEFAULTS
@@ -548,33 +548,22 @@ def finish_extras(ctx) -> None:
     grammar.repeat_grammar(ctx, result.grammar.missed)
 
 
-SHOW_FROM_ROUND = 3  # "again until it sticks": from this round a still-missed word shows its answer first
-
-
 def repeat_until_right(ctx, words: list[Word]) -> None:
-    """Missed words come back, shuffled, round after round until each one sticks. Kind to the kid: almost
-    right (a small slip) counts as stuck, and from round SHOW_FROM_ROUND a word still missed shows its answer
-    first, so the rounds always end. Just for practice: the score and the schedule were already saved."""
-    round_no = 0
-    while words:
-        round_no += 1
-        ctx.rng.shuffle(words)
-        missed = []
-        for i, word in enumerate(words, 1):
-            title = f"{ctx.step}Again until it sticks · round {round_no} · {i} of {len(words)}"
-            if round_no >= SHOW_FROM_ROUND:
-                ui.clear()
-                ui.title(title, "look at it once more, then type it")
-                console.print(word_details(word, hook_for(ctx, word)))
-                hear(ctx, word.de)
-                ui.keys({"": "I've got it"})
-            ui.clear()
-            ui.title(title, "just for practice, no score")
-            outcome = quiz(ctx, word, ctx.rng.choice(("en2de", "de2en")), second_chance=True)
-            log_word(ctx, word, "warmup.repeat", CORRECT if outcome in (AUTO_NEXT, ONCE_MORE) else outcome,
-                     claimed=outcome == ONCE_MORE)
-            if outcome == AUTO_NEXT:
-                ui.pause(auto_seconds(ctx, "right"), skippable=True)
-            elif outcome not in (CORRECT, ALMOST, ONCE_MORE):  # a claim counts here too (it's logged for review)
-                missed.append(word)
-        words = missed
+    """Missed words come back, shuffled, round after round until each one sticks (repeats.py has the limits:
+    5 rounds, about 10 minutes in all). Kind to the kid: almost right (a small slip) counts as stuck, and from
+    round SHOW_FROM_ROUND a word still missed shows its answer first. Just for practice: the score and the
+    schedule were already saved."""
+    def ask(word: Word, round_no: int, i: int, n: int) -> bool:
+        title = f"{ctx.step}Again until it sticks · round {round_no} · {i} of {n}"
+        if round_no >= repeats.SHOW_FROM_ROUND:
+            repeats.show_first(ctx, title, word_details(word, hook_for(ctx, word)), word.de)
+        ui.clear()
+        ui.title(title, "just for practice, no score")
+        outcome = quiz(ctx, word, ctx.rng.choice(("en2de", "de2en")), second_chance=True)
+        log_word(ctx, word, "warmup.repeat", CORRECT if outcome in (AUTO_NEXT, ONCE_MORE) else outcome,
+                 claimed=outcome == ONCE_MORE)
+        if outcome == AUTO_NEXT:
+            ui.pause(auto_seconds(ctx, "right"), skippable=True)
+        return outcome in (AUTO_NEXT, CORRECT, ALMOST, ONCE_MORE)  # a claim counts here too (it's logged for review)
+
+    repeats.run(ctx, list(words), ask, lambda w: f"{w.de} = {', '.join(w.en[:2])}")

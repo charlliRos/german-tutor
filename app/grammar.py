@@ -13,7 +13,7 @@ from dataclasses import asdict, dataclass
 from rich.panel import Panel
 from rich.text import Text
 
-from . import attempts, resume, sfx, ui
+from . import attempts, repeats, resume, sfx, ui
 from .answers import CORRECT, WRONG, normalize
 from .content import bare_word
 from .speaking import hear
@@ -285,12 +285,12 @@ def run_grammar(ctx, first_today: bool) -> VerbResult:
 
 
 def repeat_grammar(ctx, not_yet: list[Item]) -> None:
-    not_yet = list(not_yet)
-    round_no = 0
-    while not_yet:
-        round_no += 1
-        ctx.rng.shuffle(not_yet)
-        not_yet = [item for i, item in enumerate(not_yet, 1)
-                   if log(ctx, item, "grammar.repeat",
-                          question(ctx, item, f"Grammar again until it sticks · round {round_no} · {i} of {len(not_yet)}",
-                                   repeat=True)) != CORRECT]
+    """Missed grammar questions again until each is right (practice only, no score; limits in repeats.py)."""
+    def ask(item: Item, round_no: int, i: int, n: int) -> bool:
+        title = f"Grammar again until it sticks · round {round_no} · {i} of {n}"
+        if round_no >= repeats.SHOW_FROM_ROUND:
+            repeats.show_first(ctx, ctx.step + title, Panel(Text(item.sentence, style="de"), border_style="green",
+                                                            padding=(1, 2)), item.sentence)
+        return log(ctx, item, "grammar.repeat", question(ctx, item, title, repeat=True)) == CORRECT
+
+    repeats.run(ctx, list(not_yet), ask, lambda item: item.sentence)
