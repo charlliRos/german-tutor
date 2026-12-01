@@ -1,8 +1,9 @@
 """Analytics upload (internal use): sends each kid's answer log and session events to the developers' server.
 
-Off unless a server is set up, in analytics.json next to config.json (not committed: it holds the key)
-    {"url": "http://100.64.0.23:8765", "key": "<the server's GTUTOR_ANALYTICS_KEY>"}
-or in the environment variables GTUTOR_ANALYTICS_URL and GTUTOR_ANALYTICS_KEY.
+On by default: analytics_default.json (shipped with the app) holds the server address and an upload-only key.
+A computer can override it in analytics.json next to config.json (not committed), or with the environment
+variables GTUTOR_ANALYTICS_URL and GTUTOR_ANALYTICS_KEY. To turn it off: {"enabled": false} in analytics.json,
+or GTUTOR_ANALYTICS=off.
 
 What is sent: every line of data/profiles/<name>_attempts.jsonl (every answer, as the app logged it) and
 <name>_telemetry.jsonl (session start/end with the day's counters). Each file is read from a saved offset, so a
@@ -25,7 +26,8 @@ from pathlib import Path
 
 from .config import ROOT
 
-SETTINGS_FILE = ROOT / "analytics.json"
+SETTINGS_FILE = ROOT / "analytics.json"            # this computer's own settings (never committed)
+DEFAULT_FILE = ROOT / "analytics_default.json"     # shipped with the app: server address + upload-only key
 BATCH_LINES = 300
 BATCH_BYTES = 1_500_000
 INTERVAL = 60           # seconds between uploads while the app is open
@@ -33,17 +35,25 @@ MAX_BACKOFF = 900
 TIMEOUT = 10
 
 
+def _read(path: Path) -> dict:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
 def server_settings() -> tuple[str, str] | None:
-    """(url, key) when analytics is set up, else None."""
-    url = os.environ.get("GTUTOR_ANALYTICS_URL", "")
-    key = os.environ.get("GTUTOR_ANALYTICS_KEY", "")
-    if SETTINGS_FILE.exists() and not (url and key):
-        try:
-            data = json.loads(SETTINGS_FILE.read_text(encoding="utf-8"))
-            url, key = data.get("url", url), data.get("key", key)
-        except (OSError, ValueError, AttributeError):
-            pass
-    return (url.rstrip("/"), key) if url and key else None
+    """(url, key) when analytics is on, else None. Order: environment variables, then this computer's
+    analytics.json, then the address and upload-only key shipped with the app (so `gtutor update` is enough).
+    {"enabled": false} in analytics.json, or GTUTOR_ANALYTICS=off, turns it off."""
+    own = _read(SETTINGS_FILE)
+    if own.get("enabled") is False or os.environ.get("GTUTOR_ANALYTICS", "").lower() in ("off", "0", "false"):
+        return None
+    shipped = _read(DEFAULT_FILE)
+    url = os.environ.get("GTUTOR_ANALYTICS_URL") or own.get("url") or shipped.get("url") or ""
+    key = os.environ.get("GTUTOR_ANALYTICS_KEY") or own.get("key") or shipped.get("key") or ""
+    return (str(url).rstrip("/"), str(key)) if url and key else None
 
 
 def _now() -> str:

@@ -19,13 +19,24 @@ class Telemetry(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.dir = Path(tmp.name)
         self.profile = Profile(self.dir / "anna.json", {"name": "Anna"})
-        self.httpd = analytics_server.serve("127.0.0.1", 0, ":memory:", KEY)
+        self.httpd = analytics_server.serve("127.0.0.1", 0, ":memory:", KEY, "upload-only-key-123456")
         threading.Thread(target=self.httpd.serve_forever, daemon=True).start()
         self.addCleanup(self.httpd.server_close)
         self.addCleanup(self.httpd.shutdown)
         self.url = f"http://127.0.0.1:{self.httpd.server_address[1]}"
         self.store = self.httpd.RequestHandlerClass  # handler closes over the store; query through a fresh summary
         self.uploader = telemetry.Uploader(self.profile, self.url, KEY)
+
+    def test_upload_only_key_can_upload_but_not_read(self):
+        import urllib.error
+        import urllib.request
+        self._attempt(1)
+        self.assertTrue(telemetry.Uploader(self.profile, self.url, "upload-only-key-123456").flush())
+        self.assertEqual(self._summary()["learners"][0]["answers"], 1)
+        req = urllib.request.Request(self.url + "/api/summary", headers={"X-API-Key": "upload-only-key-123456"})
+        with self.assertRaises(urllib.error.HTTPError) as caught:
+            urllib.request.urlopen(req)
+        self.assertEqual(caught.exception.code, 401)
 
     def _attempt(self, n, correct=True):
         event = {"v": 1, "type": "attempt", "id": f"a{n}", "at": "2026-12-01T10:00:00+00:00", "date": "2026-12-01",
@@ -72,10 +83,38 @@ class Telemetry(unittest.TestCase):
         self.assertTrue(self.uploader.flush())
         self.assertEqual(self._summary()["learners"][0]["answers"], 1)
 
-    def test_off_without_settings(self):
-        with mock.patch.object(telemetry, "SETTINGS_FILE", self.dir / "none.json"), mock.patch.dict("os.environ", {}, clear=True):
-            self.assertIsNone(telemetry.server_settings())
-            self.assertIsNone(telemetry.begin(self.profile, {}))
+    def _settings(self, own=None, shipped=None, env=None):
+        def write(name, data):
+            path = self.dir / name
+            if data is not None:
+                path.write_text(json.dumps(data), encoding="utf-8")
+            return path
+        with mock.patch.object(telemetry, "SETTINGS_FILE", write("own.json", own)), \
+                mock.patch.object(telemetry, "DEFAULT_FILE", write("shipped.json", shipped)), \
+                mock.patch.dict("os.environ", env or {}, clear=True):
+            return telemetry.server_settings()
+
+    def test_off_without_any_settings(self):
+        self.assertIsNone(self._settings())
+
+    def test_on_by_default_from_the_shipped_file(self):
+        shipped = {"url": "https://x.example/", "key": "up-key"}
+        self.assertEqual(self._settings(shipped=shipped), ("https://x.example", "up-key"))
+
+    def test_own_file_and_environment_override_the_shipped_one(self):
+        shipped = {"url": "https://x.example", "key": "up-key"}
+        self.assertEqual(self._settings({"key": "mine"}, shipped), ("https://x.example", "mine"))
+        self.assertEqual(self._settings({"key": "mine"}, shipped, {"GTUTOR_ANALYTICS_KEY": "env"}),
+                         ("https://x.example", "env"))
+
+    def test_can_be_switched_off(self):
+        shipped = {"url": "https://x.example", "key": "up-key"}
+        self.assertIsNone(self._settings({"enabled": False}, shipped))
+        self.assertIsNone(self._settings(None, shipped, {"GTUTOR_ANALYTICS": "off"}))
+
+    def test_shipped_default_exists_and_is_upload_only(self):
+        shipped = json.loads((telemetry.ROOT / "analytics_default.json").read_text(encoding="utf-8"))
+        self.assertTrue(shipped["url"].startswith("https://") and len(shipped["key"]) >= 16)
 
     def test_upload_names_itself_so_cloudflare_lets_it_through(self):
         seen = {}

@@ -167,10 +167,12 @@ fetch('/api/summary', {headers:{'X-API-Key': key}}).then(r => r.ok ? r.json() : 
 </script>"""
 
 
-def make_handler(store: Store, api_key: str):
-    def authorised(handler) -> bool:
+def make_handler(store: Store, api_key: str, upload_key: str = ""):
+    """api_key (admin): may upload and read the numbers. upload_key (optional): may only upload; it is
+    shipped inside the public app, so leaking it lets nobody read anything."""
+    def authorised(handler, keys=None) -> bool:
         given = handler.headers.get("X-API-Key") or parse_qs(urlparse(handler.path).query).get("key", [""])[0]
-        return hmac.compare_digest(given.encode(), api_key.encode())
+        return any(hmac.compare_digest(given.encode(), k.encode()) for k in (keys or [api_key]) if k)
 
     class Handler(BaseHTTPRequestHandler):
         server_version = "gtutor-analytics"
@@ -202,7 +204,7 @@ def make_handler(store: Store, api_key: str):
         def do_POST(self):
             if urlparse(self.path).path != "/ingest":
                 return self._json(404, {"error": "not found"})
-            if not authorised(self):
+            if not authorised(self, [api_key, upload_key]):
                 return self._json(401, {"error": "key"})
             try:
                 length = int(self.headers.get("Content-Length", "0"))
@@ -219,8 +221,8 @@ def make_handler(store: Store, api_key: str):
     return Handler
 
 
-def serve(host: str, port: int, db_path: str, api_key: str) -> ThreadingHTTPServer:
-    return ThreadingHTTPServer((host, port), make_handler(Store(db_path), api_key))
+def serve(host: str, port: int, db_path: str, api_key: str, upload_key: str = "") -> ThreadingHTTPServer:
+    return ThreadingHTTPServer((host, port), make_handler(Store(db_path), api_key, upload_key))
 
 
 def main() -> None:
@@ -233,7 +235,10 @@ def main() -> None:
     if len(key) < 16:
         raise SystemExit("Set GTUTOR_ANALYTICS_KEY to a secret of at least 16 characters "
                          "(for example: python3 -c \"import secrets; print(secrets.token_urlsafe(32))\").")
-    httpd = serve(args.host, args.port, args.db, key)
+    upload_key = os.environ.get("GTUTOR_ANALYTICS_UPLOAD_KEY", "")
+    if upload_key and len(upload_key) < 16:
+        raise SystemExit("GTUTOR_ANALYTICS_UPLOAD_KEY must be at least 16 characters (or unset).")
+    httpd = serve(args.host, args.port, args.db, key, upload_key)
     print(f"Analytics server on http://{args.host}:{args.port}  (database: {args.db})")
     try:
         httpd.serve_forever()

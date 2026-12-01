@@ -25,11 +25,13 @@ No AI at runtime. After setup it needs no internet. Speech is generated offline 
 ## Analytics (internal use)
 
 For the developers only: the app can send each kid's answer log and session times to a server, to see how the kids
-are doing. It is **off** unless `analytics.json` (next to `config.json`, never committed) holds
-`{"url": "http://<server>:8765", "key": "<secret>"}` (or the environment variables `GTUTOR_ANALYTICS_URL` and
-`GTUTOR_ANALYTICS_KEY`). Uploads run in the background, resume where they stopped after being offline, and never
-slow the app down. The server (`server/analytics_server.py`, standard library only) stores every event once in
-SQLite and shows a dashboard at `/?key=<secret>`. Set it up with `GTUTOR_ANALYTICS_KEY=<secret> python3
+are doing. It is **on by default**: `analytics_default.json` (shipped with the app) holds the server address and an
+upload-only key, so `gtutor update` is all a tester needs. That key can only send data, never read the dashboard (the
+admin key stays on the server and with the developers). A computer can use other settings in `analytics.json` (next
+to `config.json`, never committed) or the environment variables `GTUTOR_ANALYTICS_URL` / `GTUTOR_ANALYTICS_KEY`;
+`{"enabled": false}` in `analytics.json` (or `GTUTOR_ANALYTICS=off`) turns it off. Uploads run in the background,
+resume where they stopped after being offline, and never slow the app down. The server (`server/analytics_server.py`, standard library only) stores every event once in
+SQLite and shows a dashboard at `/?key=<secret>`. Set it up with `GTUTOR_ANALYTICS_KEY=<admin secret> [GTUTOR_ANALYTICS_UPLOAD_KEY=<upload secret>] python3
 server/analytics_server.py --host <address> --port 8765`.
 
 ## Install
