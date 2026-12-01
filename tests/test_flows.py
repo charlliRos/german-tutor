@@ -22,6 +22,7 @@ TODAY = date(2026, 9, 17)
 def make_ctx(tmp: str, **settings) -> SimpleNamespace:
     # The der/die/das, grammar and sentence questions are off unless a test turns them on.
     settings = {"genders_per_day": 0, "grammar_per_day": 0, "sentence_tasks": {"gap": 0, "dictation": 0},
+                "units_per_day": 1,  # these tests check one paragraph's flow; the shipped default is tested below
                 **settings}
     words = {f"w{i}": Word(id=f"w{i}", bank="daily", de=f"das Wort{i}", en=[f"word {i}"], pos="noun", rank=i)
              for i in range(12)}
@@ -626,5 +627,13 @@ class NoCheating(unittest.TestCase):
         self.assertEqual(result.correct, result.graded)  # it still counts as right
 
 
+class ReadingAmount(unittest.TestCase):
+    def test_a_session_reads_three_new_paragraphs(self):
+        from app.config import DEFAULTS
+        self.assertEqual(DEFAULTS["units_per_day"], 3)
+        self.assertEqual(load_settings()["units_per_day"], 3)
+
+
 if __name__ == "__main__":
     unittest.main()
+
