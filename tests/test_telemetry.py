@@ -77,6 +77,16 @@ class Telemetry(unittest.TestCase):
             self.assertIsNone(telemetry.server_settings())
             self.assertIsNone(telemetry.begin(self.profile, {}))
 
+    def test_upload_names_itself_so_cloudflare_lets_it_through(self):
+        seen = {}
+
+        def fake(request, timeout=0):
+            seen.update(request.headers)
+            raise OSError("stop here")
+        with mock.patch("urllib.request.urlopen", fake):
+            self.uploader._post("attempts", [b"{}"])
+        self.assertTrue(seen.get("User-agent", "").startswith("gtutor-analytics"))
+
 
 if __name__ == "__main__":
     unittest.main()

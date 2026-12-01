@@ -118,7 +118,8 @@ class Uploader:
         body = json.dumps({"learner": self.profile.name, "source": source, "install": self.install,
                            "events": events}, ensure_ascii=False).encode("utf-8")
         request = urllib.request.Request(self.url + "/ingest", data=body, method="POST", headers={
-            "Content-Type": "application/json", "X-API-Key": self.key})
+            "Content-Type": "application/json", "X-API-Key": self.key,
+            "User-Agent": "gtutor-analytics/1"})  # Cloudflare refuses Python's default user agent (403)
         try:
             with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
                 return response.status == 200
