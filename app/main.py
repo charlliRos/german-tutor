@@ -11,7 +11,7 @@ from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
 
-from . import duel, exam_practice, goals, lan, placement, presence, resume, sfx, srs, ui
+from . import duel, exam_practice, goals, lan, placement, presence, resume, sfx, srs, telemetry, ui
 from .audio import Audio
 from .config import load_settings
 from .content import Content, load_content, words_in_reach
@@ -491,10 +491,11 @@ def main(argv: list[str] | None = None) -> int:
     if content.problems:
         console.print(f"[warn]{len(content.problems)} content problem(s). "
                       "Run tools/validate_content.py for details.[/]")
-    profile = ctx = None
+    profile = ctx = analytics = None
     unlock = ui.lock_console()
     try:
         profile = choose_profile(args.profile)
+        analytics = telemetry.begin(profile, settings)
         with console.status("Waking up Fritz (loading the German voice)…"):
             audio = Audio(settings, enabled=not args.no_audio)
         ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
@@ -529,5 +530,7 @@ def main(argv: list[str] | None = None) -> int:
             ctx.presence.stop()
         if profile:
             profile.save()
+        if analytics:
+            analytics.end()
     console.print("\n[bold cyan]Tschüss![/] [green]Bye![/]")
     return 0

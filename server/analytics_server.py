@@ -1,0 +1,245 @@
+"""The analytics server for the German tutor: takes the apps' answer logs and shows how the kids are doing.
+
+Standard library only (Python 3.9+). Run it with:
+
+    GTUTOR_ANALYTICS_KEY=<a long random secret> python3 server/analytics_server.py --host 0.0.0.0 --port 8765
+
+  POST /ingest     the app uploads a batch of events (header X-API-Key)
+  GET  /health     "ok" (no key), for monitoring
+  GET  /           the dashboard (open /?key=<secret> once; the page keeps it for its own requests)
+  GET  /api/summary  the numbers behind the dashboard (header X-API-Key, or ?key=)
+
+Events are stored once each (a repeated upload is ignored), together with the full original JSON, so any
+question can be answered later with plain SQL on the database file.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import hmac
+import json
+import os
+import sqlite3
+import threading
+from datetime import datetime, timedelta, timezone
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, urlparse
+
+MAX_BODY = 8_000_000      # bytes in one upload
+MAX_EVENTS = 2000         # events in one upload
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS events (
+    uid        TEXT PRIMARY KEY,   -- the event's own id, or a hash of it (baselines have none)
+    learner    TEXT NOT NULL,
+    source     TEXT NOT NULL,      -- "attempts" or "telemetry"
+    type       TEXT NOT NULL,      -- attempt, baseline, seed, nudge, session_start, session_end, ...
+    at         TEXT,               -- when it happened (UTC, from the app)
+    day        TEXT,               -- the learner's local date
+    context    TEXT,               -- e.g. warmup.vocab
+    competency TEXT,
+    task       TEXT,
+    item       TEXT,
+    fraction   REAL,               -- score between 0 and 1; NULL when there was no machine/own grade
+    seconds    REAL,               -- session events: length
+    install    TEXT,
+    payload    TEXT NOT NULL,      -- the whole event as sent
+    received   TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS events_learner_day ON events (learner, day);
+CREATE INDEX IF NOT EXISTS events_item ON events (item);
+"""
+
+
+def fraction(score: dict | None) -> float | None:
+    """0..1 from any of the app's score kinds (dichotomous, polytomous, estimated); None for no_response."""
+    if not isinstance(score, dict):
+        return None
+    kind = score.get("kind")
+    try:
+        if kind == "dichotomous":
+            return 1.0 if score.get("correct") else 0.0
+        if kind in ("polytomous", "estimated"):
+            top = float(score.get("max") or 0)
+            raw = float(score.get("points", score.get("raw", 0)))
+            return max(0.0, min(1.0, raw / top)) if top > 0 else None
+    except (TypeError, ValueError):
+        return None
+    return None
+
+
+def uid_of(event: dict) -> str:
+    if isinstance(event.get("id"), str) and event["id"]:
+        return event["id"]
+    return "h-" + hashlib.sha256(json.dumps(event, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:32]
+
+
+def row_of(event: dict, source: str, learner: str, install: str, received: str) -> tuple:
+    text = lambda key: (str(event[key])[:200] if event.get(key) not in (None, "") else None)
+    seconds = event.get("seconds")
+    return (uid_of(event), learner, source, str(event.get("type", "?"))[:40], text("at"), text("date") or text("day"),
+            text("context"), text("competency"), text("task"), text("item"), fraction(event.get("score")),
+            float(seconds) if isinstance(seconds, (int, float)) and not isinstance(seconds, bool) else None,
+            install, json.dumps(event, ensure_ascii=False), received)
+
+
+class Store:
+    def __init__(self, path: str):
+        if path != ":memory:":
+            Path(path).parent.mkdir(parents=True, exist_ok=True)
+        self.db = sqlite3.connect(path, check_same_thread=False)
+        self.db.executescript(SCHEMA)
+        self.lock = threading.Lock()
+
+    def ingest(self, body: dict) -> int:
+        learner = str(body.get("learner", "")).strip()[:80]
+        source = str(body.get("source", "attempts"))[:20]
+        install = str(body.get("install", ""))[:64]
+        events = body.get("events")
+        if not learner or not isinstance(events, list) or len(events) > MAX_EVENTS:
+            raise ValueError("learner and a list of events (at most %d) are needed" % MAX_EVENTS)
+        received = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        rows = [row_of(e, source, learner, install, received) for e in events if isinstance(e, dict)]
+        with self.lock, self.db:
+            before = self.db.total_changes
+            self.db.executemany("INSERT OR IGNORE INTO events VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", rows)
+            return self.db.total_changes - before
+
+    def query(self, sql: str, args: tuple = ()) -> list[dict]:
+        with self.lock:
+            cur = self.db.execute(sql, args)
+            names = [c[0] for c in cur.description]
+            return [dict(zip(names, row)) for row in cur.fetchall()]
+
+    def summary(self, days: int = 30) -> dict:
+        since = (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
+        attempts = "type = 'attempt' AND fraction IS NOT NULL"
+        return {
+            "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "learners": self.query(
+                f"""SELECT learner,
+                       COUNT(*) FILTER (WHERE type = 'attempt') AS answers,
+                       ROUND(100.0 * AVG(fraction) FILTER (WHERE {attempts}), 1) AS accuracy,
+                       COUNT(DISTINCT day) FILTER (WHERE type = 'attempt') AS days_practised,
+                       COUNT(*) FILTER (WHERE type = 'session_start') AS sessions,
+                       ROUND(SUM(seconds) FILTER (WHERE type = 'session_end') / 60.0, 0) AS minutes_in_app,
+                       MAX(at) AS last_seen
+                    FROM events GROUP BY learner ORDER BY learner"""),
+            "daily": self.query(
+                f"""SELECT learner, day, COUNT(*) AS answers, ROUND(100.0 * AVG(fraction), 1) AS accuracy
+                    FROM events WHERE {attempts} AND day >= ? GROUP BY learner, day ORDER BY day""", (since,)),
+            "competencies": self.query(
+                f"""SELECT learner, competency, COUNT(*) AS answers, ROUND(100.0 * AVG(fraction), 1) AS accuracy
+                    FROM events WHERE {attempts} AND competency IS NOT NULL
+                    GROUP BY learner, competency ORDER BY learner, accuracy"""),
+            "hardest_items": self.query(
+                f"""SELECT learner, item, COUNT(*) AS answers, ROUND(100.0 * AVG(fraction), 1) AS accuracy
+                    FROM events WHERE {attempts} AND item IS NOT NULL
+                    GROUP BY learner, item HAVING COUNT(*) >= 5 ORDER BY accuracy, answers DESC LIMIT 25"""),
+            "sessions": self.query(
+                """SELECT learner, day, ROUND(seconds / 60.0, 1) AS minutes, at
+                   FROM events WHERE type = 'session_end' ORDER BY at DESC LIMIT 30"""),
+        }
+
+
+DASHBOARD = """<!doctype html><meta charset="utf-8"><title>Deutsch mit Fritz &amp; Pip: analytics</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font:15px system-ui,sans-serif;margin:1.5rem auto;max-width:60rem;padding:0 1rem;color:#222}
+table{border-collapse:collapse;margin:.5rem 0 1.5rem;width:100%}th,td{border-bottom:1px solid #ddd;padding:.3rem .6rem;text-align:left}
+th{background:#f4f4f4}td.n{text-align:right}h2{margin-top:2rem}.bar{background:#4a8;height:.7rem;display:inline-block}</style>
+<h1>Deutsch mit Fritz &amp; Pip</h1><div id=out>Loading…</div>
+<script>
+const key = new URLSearchParams(location.search).get('key') || '';
+const esc = s => String(s ?? '').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function table(rows, cols){ if(!rows.length) return '<p>No data yet.</p>';
+  return '<table><tr>'+cols.map(c=>'<th>'+esc(c)+'</th>').join('')+'</tr>'+
+    rows.map(r=>'<tr>'+cols.map(c=>'<td class="'+(typeof r[c]==='number'?'n':'')+'">'+esc(r[c])+'</td>').join('')+'</tr>').join('')+'</table>'; }
+fetch('/api/summary', {headers:{'X-API-Key': key}}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => {
+  document.getElementById('out').innerHTML =
+    '<h2>Learners</h2>'+table(d.learners,['learner','answers','accuracy','days_practised','sessions','minutes_in_app','last_seen'])+
+    '<h2>Last 30 days</h2>'+table(d.daily.slice().reverse(),['learner','day','answers','accuracy'])+
+    '<h2>Skills, weakest first (accuracy %)</h2>'+table(d.competencies,['learner','competency','answers','accuracy'])+
+    '<h2>Hardest items (5+ answers)</h2>'+table(d.hardest_items,['learner','item','answers','accuracy'])+
+    '<h2>Recent sessions</h2>'+table(d.sessions,['learner','day','minutes','at'])+
+    '<p style="color:#777">Updated '+esc(d.generated)+'</p>';
+}).catch(e => document.getElementById('out').textContent = 'Could not load (' + e + '). Open this page as /?key=YOUR_KEY');
+</script>"""
+
+
+def make_handler(store: Store, api_key: str):
+    def authorised(handler) -> bool:
+        given = handler.headers.get("X-API-Key") or parse_qs(urlparse(handler.path).query).get("key", [""])[0]
+        return hmac.compare_digest(given.encode(), api_key.encode())
+
+    class Handler(BaseHTTPRequestHandler):
+        server_version = "gtutor-analytics"
+
+        def log_message(self, fmt, *args):  # quiet: no learner data in the logs
+            pass
+
+        def _send(self, code: int, body: bytes, kind: str = "application/json") -> None:
+            self.send_response(code)
+            self.send_header("Content-Type", kind + "; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(body)
+
+        def _json(self, code: int, value) -> None:
+            self._send(code, json.dumps(value, ensure_ascii=False).encode())
+
+        def do_GET(self):
+            path = urlparse(self.path).path
+            if path == "/health":
+                return self._send(200, b"ok", "text/plain")
+            if path == "/":
+                return self._send(200, DASHBOARD.encode(), "text/html")
+            if path == "/api/summary":
+                return self._json(200, store.summary()) if authorised(self) else self._json(401, {"error": "key"})
+            self._json(404, {"error": "not found"})
+
+        def do_POST(self):
+            if urlparse(self.path).path != "/ingest":
+                return self._json(404, {"error": "not found"})
+            if not authorised(self):
+                return self._json(401, {"error": "key"})
+            try:
+                length = int(self.headers.get("Content-Length", "0"))
+                if not 0 < length <= MAX_BODY:
+                    return self._json(413, {"error": "body size"})
+                body = json.loads(self.rfile.read(length))
+                if not isinstance(body, dict):
+                    raise ValueError("object expected")
+                new = store.ingest(body)
+            except (ValueError, UnicodeDecodeError) as e:
+                return self._json(400, {"error": str(e)})
+            self._json(200, {"ok": True, "new": new})
+
+    return Handler
+
+
+def serve(host: str, port: int, db_path: str, api_key: str) -> ThreadingHTTPServer:
+    return ThreadingHTTPServer((host, port), make_handler(Store(db_path), api_key))
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument("--host", default="127.0.0.1", help="address to listen on (default: this computer only)")
+    parser.add_argument("--port", type=int, default=8765)
+    parser.add_argument("--db", default=str(Path(__file__).resolve().parent / "data" / "analytics.db"))
+    args = parser.parse_args()
+    key = os.environ.get("GTUTOR_ANALYTICS_KEY", "")
+    if len(key) < 16:
+        raise SystemExit("Set GTUTOR_ANALYTICS_KEY to a secret of at least 16 characters "
+                         "(for example: python3 -c \"import secrets; print(secrets.token_urlsafe(32))\").")
+    httpd = serve(args.host, args.port, args.db, key)
+    print(f"Analytics server on http://{args.host}:{args.port}  (database: {args.db})")
+    try:
+        httpd.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
+if __name__ == "__main__":
+    main()

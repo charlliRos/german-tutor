@@ -156,6 +156,9 @@ class SpacedRepetition(unittest.TestCase):
         budget = {"session_minutes": {"weekday": 25, "weekend": 40}}
         self.assertEqual((srs.session_minutes(budget, {}, monday), srs.session_minutes(budget, {}, saturday)), (25, 40))
         self.assertEqual(srs.session_minutes(budget, {"session_minutes": 15}, saturday), 15)
+        from app.config import DEFAULTS
+        self.assertEqual((srs.session_minutes(DEFAULTS, {}, monday), srs.session_minutes(DEFAULTS, {}, saturday)), (40, 40))
+        self.assertEqual((srs.session_minutes({}, {}, monday), srs.session_minutes({}, {}, saturday)), (40, 40))
 
     def test_due_words_that_dont_fit_wait_and_are_counted(self):
         words = {f"d{i}": Word(f"d{i}", "daily", f"w{i}", ["x"], "verb", rank=i) for i in range(100)}

@@ -85,10 +85,10 @@ def session_minutes(settings: dict, data: dict, today: date) -> int:
     own = data.get("session_minutes")
     if isinstance(own, (int, float)) and not isinstance(own, bool) and own > 0:
         return int(own)
-    budget = settings.get("session_minutes", {"weekday": 25, "weekend": 40})
+    budget = settings.get("session_minutes", {"weekday": 40, "weekend": 40})
     if isinstance(budget, (int, float)):
         return int(budget)
-    return int(budget.get("weekend" if today.weekday() >= 5 else "weekday", 25))
+    return int(budget.get("weekend" if today.weekday() >= 5 else "weekday", 40))
 
 
 def warmup_size(settings: dict, minutes: int, seconds_per_item: float = DEFAULT_SECONDS,

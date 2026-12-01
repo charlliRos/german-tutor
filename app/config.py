@@ -17,7 +17,7 @@ CONFIG_FILE = ROOT / "config.json"
 DEFAULTS = {
     # Minutes a day (warm-up + reading): the warm-up holds as many questions as fit at the kid's own pace,
     # due words first; the rest waits for tomorrow. A kid's profile can have its own "session_minutes".
-    "session_minutes": {"weekday": 25, "weekend": 40},
+    "session_minutes": {"weekday": 40, "weekend": 40},
     "warmup_start": 45,          # questions in the first warm-up (and never fewer)
     "warmup_max": 200,           # most questions in a warm-up
     "warmup_growth": 0.52,       # more questions per day practised (45 -> 200 in about 10 months of daily practice)
@@ -25,7 +25,7 @@ DEFAULTS = {
     "min_new_words": 3,          # at least this many new words per day, when the due reviews leave room
     "new_word_max": 15,          # at most this many new words per day (more are forgotten before they stick)
     "bank_shares": {"daily": 0.6, "stem": 0.25, "admin": 0.15},  # mix of new words per word list
-    "units_per_day": 1,          # book paragraphs per day before asking "another one?"
+    "units_per_day": 3,          # new book paragraphs per day before asking "another one?"
     "speak_chance": 0.25,        # how often a word must be said into the microphone
     # Exercises for looking back (0 = never): read out loud, translate either way, listen and type a sentence,
     # shadow (hear a sentence, say it straight after).

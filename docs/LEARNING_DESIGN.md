@@ -45,7 +45,7 @@ knows ~1,000–1,500 words and the nearest text needs ~3,000. That gap is the bi
 
 ## 2. The learning loop
 
-### 2.1 A day (school day: 20–25 minutes; weekend: up to 40)
+### 2.1 A day (40 minutes, every day)
 
 ```
  check-in    reviews due      new words        input           output        wrap-up
@@ -72,7 +72,7 @@ knows ~1,000–1,500 words and the nearest text needs ~3,000. That gap is the bi
 
 Budget rules (replaces "size grows by date"):
 
-- `session_minutes` per profile (default 25 school days, 40 weekends), estimated from the log's own per-item
+- `session_minutes` per profile (default 40 minutes, school days and weekends), estimated from the log's own per-item
   seconds (median of the last 200 attempts by task kind). The plan fills the budget: due reviews (most
   overdue, lowest box first) → new words (adaptive count, 3.2) → strengthen → text → output.
 - Reviews that do not fit are **not dropped and not doubled tomorrow**; they stay due and keep first place.
@@ -121,7 +121,7 @@ Self-grades stay `estimated` (confidence 0.5). What changes is what follows one:
 
 | Day | Session | Purpose |
 |---|---|---|
-| Mon–Fri | Daily loop, 20–25 min | Habit: same time, same length |
+| Mon–Fri | Daily loop, 40 min | Habit: same time, same length |
 | Sat | "Mixed bag" 30–40 min: reviews + interleaved grammar set + one exam **part** (10 min) + a duel or async challenge | Retrieval under mild pressure; relatedness |
 | Sun | Off, or free choice (extra practice, choose a book, listen to a reader) | Rest days are part of spacing; streak has one free "freeze" a week |
 | Every 4–6 weeks | Progress check: 20 items across all open nodes (5.4), readiness shown against A2/B1 | Competence feedback; recalibration of the plan |
