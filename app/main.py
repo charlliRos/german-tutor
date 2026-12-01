@@ -15,7 +15,7 @@ from . import duel, exam_practice, goals, lan, placement, presence, resume, sfx,
 from .audio import Audio
 from .config import load_settings
 from .content import Content, load_content, words_in_reach
-from .mascot import banner
+from .mascot import banner, celebration
 from .profile import Profile
 from .report import goal_level, print_translation, run_report, skill_lines
 from .reading import choose_book, run_reading
@@ -189,6 +189,16 @@ def welcome(ctx: Context) -> None:
         audio_check(ctx)
     elif not ctx.audio.can_speak:
         ui.keys({"": "let's go"})
+
+
+def celebrate(ctx: Context) -> None:
+    """The party page after the whole daily lesson (warm-up, reading and exam practice) is done."""
+    ui.clear()
+    streak = ctx.profile.streak(ctx.today)
+    facts = [f"{icon('fire')} {ui.plural(streak, 'day')} in a row"] if streak else []
+    console.print(celebration(ctx.profile.name, facts, width=console.width))
+    sfx.play(ctx.audio, "right")
+    ui.keys({"": "see today's results"})
 
 
 def finish_screen(ctx: Context, warm: WarmupResult | None, paragraphs: int | None, exam: str | None = None) -> None:
@@ -427,6 +437,7 @@ def menu(ctx: Context) -> None:
                 exam = exam_practice.run_daily(ctx)
                 resume.clear(ctx, "lesson")
                 ctx.profile.save()
+                celebrate(ctx)
                 finish_screen(ctx, warm, paragraphs, exam)
             elif choice == "2":
                 warm = run_warmup(ctx)

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import random
 
+from rich.align import Align
 from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
@@ -62,3 +63,54 @@ def banner(name: str | None = None, facts: list[str] | None = None, width: int =
     grid.add_column()
     grid.add_row(art, side)
     return Panel(grid, border_style=DOG, padding=(1, 2), expand=False)
+
+
+CHEERS = [
+    ("Geschafft!", "You finished today's grind!"),
+    ("Super gemacht!", "Great work today!"),
+    ("Fantastisch!", "Today's lesson is done!"),
+    ("Das war stark!", "That was strong!"),
+    ("Toll, toll, toll!", "Wonderful, wonderful, wonderful!"),
+]
+CONFETTI = "*✦·.+˚'"
+CONFETTI_STYLES = ["bold #ff6b3d", "bold #ffce00", "bold cyan", "bold magenta", "bold green", "bold #dd0000"]
+CONFETTI_PLAIN = "*+.·'"
+HAT = [("                   ", ""), ("/\\", "bold magenta")]
+
+
+def _confetti(rng: random.Random, width: int, plain: bool = False) -> Text:
+    line = Text()
+    for _ in range(width):
+        if rng.random() < 0.22:
+            line.append(rng.choice(CONFETTI_PLAIN if plain else CONFETTI), style=rng.choice(CONFETTI_STYLES))
+        else:
+            line.append(" ")
+    return line
+
+
+def celebration(name: str, facts: list[str] | None = None, width: int = 100,
+                rng: random.Random | None = None) -> Panel:
+    """The page for finishing the whole daily lesson: Fritz and Pip (Pip in a party hat) in the confetti."""
+    rng = rng or random.Random()
+    de, en = rng.choice(CHEERS)
+    inner = min(max(width - 8, 30), 60)
+    message = Text(justify="center")
+    message.append(f"{de}\n", style="bold cyan")
+    message.append(f"{en}\n", style="green")
+    message.append(f"{name}, ", style="bold")
+    message.append("Fritz & Pip are proud of you!\n", style="bold")
+    for fact in facts or []:
+        message.append("\n")
+        message.append_text(Text.from_markup(fact))
+    rows = [_confetti(rng, inner)]
+    if width >= 75:
+        art = [Text.assemble(*HAT)] + [Text.assemble(*line) for line in ART]
+        drawing = Text("\n", justify="left").join(art)
+        rows += [Align.center(drawing), _confetti(rng, inner)]  # centred as one block, so it keeps its shape
+    rows += [message, _confetti(rng, inner)]
+    grid = Table.grid()
+    grid.add_column(justify="center", width=inner)
+    for row in rows:
+        grid.add_row(row)
+    return Panel(grid, border_style="#ffce00", padding=(1, 2), expand=False,
+                 title="[bold #ffce00]★ ★ ★[/]")
