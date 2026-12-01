@@ -74,7 +74,15 @@ def telemetry_path(profile) -> Path:
 
 
 def _offsets_path(profile) -> Path:
-    return profile.path.with_name(profile.path.stem + "_upload.json")
+    """Where the upload bookmark is kept. Not .json: the profile list reads every *.json in the folder."""
+    path = profile.path.with_name(profile.path.stem + "_upload.offsets")
+    old = profile.path.with_name(profile.path.stem + "_upload.json")  # the first version used this name
+    if old.exists() and not path.exists():
+        try:
+            os.replace(old, path)
+        except OSError:
+            pass
+    return path
 
 
 def log_event(profile, type_: str, **fields) -> None:

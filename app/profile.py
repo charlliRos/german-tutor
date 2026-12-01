@@ -38,6 +38,12 @@ class Profile:
         """All profiles. A damaged file is skipped (and added to `unreadable`) so the other kids still work."""
         profiles = []
         for path in sorted(PROFILES_DIR.glob("*.json")):
+            if path.stem.endswith("_upload"):  # an old analytics bookmark, not a kid (it has no "name")
+                try:
+                    if "name" not in json.loads(path.read_text(encoding="utf-8")):
+                        continue
+                except (OSError, ValueError):
+                    continue
             try:
                 profiles.append(cls.load(path))
             except (OSError, ValueError, AttributeError):

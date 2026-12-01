@@ -38,6 +38,20 @@ class Telemetry(unittest.TestCase):
             urllib.request.urlopen(req)
         self.assertEqual(caught.exception.code, 401)
 
+    def test_the_upload_bookmark_is_not_listed_as_a_kid(self):
+        from app import profile as profile_module
+        self.profile.save()
+        self._attempt(1)
+        self.uploader.flush()
+        names = sorted(p.name for p in self.dir.iterdir())
+        self.assertNotIn("anna_upload.json", names)
+        (self.dir / "tim_upload.json").write_text('{"attempts": 5}', encoding="utf-8")  # left by the first version
+        with mock.patch.object(profile_module, "PROFILES_DIR", self.dir):
+            self.assertEqual([p.name for p in profile_module.Profile.list_all()], ["Anna"])
+        old = Profile(self.dir / "tim.json", {"name": "Tim"})
+        self.assertTrue(str(telemetry._offsets_path(old)).endswith("tim_upload.offsets"))
+        self.assertFalse((self.dir / "tim_upload.json").exists())  # moved to the new name
+
     def _attempt(self, n, correct=True):
         event = {"v": 1, "type": "attempt", "id": f"a{n}", "at": "2026-12-01T10:00:00+00:00", "date": "2026-12-01",
                  "learner": "Anna", "item": f"d-noun-{n:04d}", "competency": "vocabulary.production",
