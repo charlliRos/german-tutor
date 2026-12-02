@@ -206,7 +206,19 @@ def card(ctx, key: str, heading: str, repeat: bool = False) -> str:
     return check.outcome
 
 
-def log(ctx, key: str, context: str, outcome: str, scheduled: bool = False, claimed: bool = False) -> str:
+def teach(ctx, key: str, heading: str) -> None:
+    """A card the kid has never seen: show the forms (and say them) before asking, so the first question is a
+    "type what you just saw", not a guess at an irregular form nobody has shown them."""
+    verb = ctx.content.verbs[key.split("|")[0]]
+    forms = Text.assemble((verb.inf, "de.word"), "  –  ", (verb.past, "de.word"), "  –  ", (verb.perfect, "de.word"),
+                          ("  ·  " + verb.en, "en"))
+    repeats.show_first(ctx, ctx.step + heading + " · new", Panel(forms, title="A new irregular verb",
+                                                              border_style="green", padding=(1, 2)),
+                       f"{verb.inf}. {verb.past}. {verb.perfect}.")
+
+
+def log(ctx, key: str, context: str, outcome: str, scheduled: bool = False, claimed: bool = False,
+        counted: str | None = None) -> str:
     """Keep the answer in the answer log (attempts.py); returns the outcome."""
     inf, kind = key.split("|")
     verb = ctx.content.verbs[inf]
@@ -215,7 +227,7 @@ def log(ctx, key: str, context: str, outcome: str, scheduled: bool = False, clai
                     competency="grammar.irregular_verbs", subcompetency=kind, context=context,
                     score=attempts.graded(outcome if outcome != ONCE_MORE else CORRECT), grader=attempts.GRADER,
                     schedule="result" if scheduled else None, store="verbs" if scheduled else None,
-                    counted=outcome if scheduled else None, claimed_correct=claimed or None)
+                    counted=(counted or outcome) if scheduled else None, claimed_correct=claimed or None)
     return outcome
 
 
@@ -228,12 +240,19 @@ def run_verbs(ctx, first_today: bool) -> VerbResult:
     ctx.rng.shuffle(keys)
     keys = [k for k in resume.extras_todo(ctx, "verbs", keys) if k.split("|")[0] in ctx.content.verbs]
     for i, key in enumerate(keys, 1):
+        is_new = states.get(key, {}).get("seen", 0) == 0
+        if is_new:
+            teach(ctx, key, f"Verb forms {i} of {len(keys)}")
         outcome = card(ctx, key, f"Verb forms {i} of {len(keys)}")
         if outcome == ONCE_MORE:
             result.missed.append(key)  # an answer the app didn't know: one more go, so it can't skip a card
             outcome = CORRECT
-        srs.apply_result(states.setdefault(key, srs.new_state()), outcome, ctx.today)
-        log(ctx, key, "verbs.due", outcome, scheduled=True, claimed=key in result.missed)
+        # A first-ever card that was missed even after being shown isn't a failure of memory yet: it comes back
+        # tomorrow without a miss on its record (so it doesn't drift towards "leech" on day one).
+        counted = ALMOST if is_new and outcome == WRONG else outcome
+        srs.apply_result(states.setdefault(key, srs.new_state()), counted, ctx.today)
+        log(ctx, key, "verbs.new" if is_new else "verbs.due", outcome, scheduled=True, claimed=key in result.missed,
+            counted=counted)
         result.total += 1
         result.right += outcome == CORRECT
         if outcome != CORRECT:

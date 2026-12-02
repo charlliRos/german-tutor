@@ -369,6 +369,9 @@ class IrregularVerbs(unittest.TestCase):
             self.assertEqual(next(typed, "all used"), "all used")  # the missed card came back once more
             self.assertIn("Er _____ nach Hause.", cap.get())
             self.assertEqual(ctx.profile.data["verbs"]["gehen|perfect"]["box"], 1)
+            self.assertIn("A new irregular verb", cap.get())  # the forms were shown before the first question
+            past = ctx.profile.data["verbs"]["gehen|past"]
+            self.assertEqual((past["box"], past.get("wrong", 0)), (1, 0))  # a first-ever miss isn't a miss
             self.assertEqual(verbs.plan(ctx, False), [])  # nothing due today any more
 
     def test_a_verb_left_halfway_gets_its_missing_card(self):
