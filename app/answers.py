@@ -44,7 +44,8 @@ def normalize(text: str, keep_case: bool = False) -> str:
 def english_forms(text: str) -> set[str]:
     """All accepted spellings of one English answer, e.g. 'to go' -> {'to go', 'go'}."""
     forms = set()
-    for alt in re.split(r"[/;]", text):
+    # "in the end, at the end" lists two meanings: each one alone is right, and so is the whole entry
+    for alt in [text, *re.split(r"[/;,]", text)]:
         n = normalize(alt)
         if not n:
             continue

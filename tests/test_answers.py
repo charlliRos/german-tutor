@@ -365,5 +365,14 @@ class ReviewFixes(unittest.TestCase):
         self.assertEqual(book.total_parts, 3)
 
 
+class CommaMeanings(unittest.TestCase):
+    def test_each_listed_meaning_alone_is_right(self):
+        from app.answers import english_forms
+        forms = english_forms("in the end, at the end")
+        for answer in ("in the end", "at the end", "in the end, at the end"):
+            self.assertIn(normalize(answer), forms)
+        self.assertNotIn(normalize("the end"), english_forms("in the end, at the end") - {normalize("the end")})
+
+
 if __name__ == "__main__":
     unittest.main()
