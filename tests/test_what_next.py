@@ -37,7 +37,7 @@ class ExamFeedback(unittest.TestCase):
         out = self.run_part(["a", "r"])  # both wrong
         self.assertIn("come back in your next warm-up", out)
         tag = self.ctx.profile.data["vocab"]["tag"]
-        self.assertEqual((tag["box"], tag["due"]), (1, "2026-09-18"))       # known word: tomorrow, box 1
+        self.assertEqual((tag["box"], tag["due"]), (2, "2026-09-18"))       # known word (box 4): down two boxes, back tomorrow
         self.assertEqual(self.ctx.profile.data["reading_words"][:2], ["frei", "fest"])  # new words first in line
         self.assertEqual(attempts.rebuild(attempts.read(self.ctx.profile))["vocab"], self.ctx.profile.data["vocab"])
 

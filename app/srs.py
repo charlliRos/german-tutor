@@ -13,6 +13,7 @@ MAX_BOX = 7
 # ten times a year for ever: at a few thousand learned words, that is what makes a 25-minute day possible.
 INTERVALS = {1: 1, 2: 3, 3: 7, 4: 16, 5: 35, 6: 75, 7: 150}
 LEARNED_BOX = 3
+SLIP_FROM_BOX = 4   # a miss from this box up drops the word two boxes instead of back to 1
 LEECH_WRONGS = 4    # missed this often since the last right answer: a leech (a different cue, and asked more often)
 
 
@@ -34,7 +35,8 @@ def apply_result(state: dict, outcome: str, today: date) -> None:
         state["box"] = max(state["box"], 1)
         days = 1
     else:
-        state["box"] = 1
+        # A slip on a word known for a while costs two boxes, not everything; a weak word starts over.
+        state["box"] = max(state["box"] - 2, 1) if state["box"] >= SLIP_FROM_BOX else 1
         state["wrong"] += 1
         state["misses"] = state.get("misses", state["wrong"] - 1) + 1  # misses since the last right answer
         days = 1

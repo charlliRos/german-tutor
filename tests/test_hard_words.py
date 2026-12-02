@@ -32,6 +32,12 @@ class Parking(unittest.TestCase):
         srs.apply_result(state, WRONG, day)
         self.assertTrue(srs.is_leech(state))
 
+    def test_a_slip_on_a_well_known_word_drops_two_boxes(self):
+        for box, expected in ((7, 5), (4, 2), (3, 1), (1, 1)):
+            state = {"box": box, "wrong": 0, "right": 9, "seen": 9, "last": None, "due": None}
+            srs.apply_result(state, WRONG, date(2026, 1, 1))
+            self.assertEqual((state["box"], state["due"]), (expected, "2026-01-02"), box)
+
     def test_leech(self):
         self.assertTrue(srs.is_leech({"wrong": 4, "box": 1}))  # older profiles: lifetime misses
         self.assertFalse(srs.is_leech({"wrong": 3, "box": 1}))
