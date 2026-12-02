@@ -154,3 +154,33 @@ class ProveIt(unittest.TestCase):
     def test_a_miss_on_a_new_paragraph_adds_a_session_later(self):
         self.assertFalse(self.prove("Die Katze isst."))
         self.assertTrue(self.ctx.profile.book_state("b")["prove_missed"])
+
+
+class ProfileBackup(unittest.TestCase):
+    def test_a_damaged_profile_comes_back_from_the_daily_backup(self):
+        from app.profile import Profile
+        with tempfile.TemporaryDirectory() as tmp:
+            from pathlib import Path
+            path = Path(tmp) / "kid.json"
+            p = Profile(path, {"name": "Kid"})
+            p.save()  # first file
+            p.data["marker"] = 1
+            p.save()  # backs up the first file (no .bak yet)
+            self.assertTrue(path.with_suffix(".bak").exists())
+            path.write_text('{"name": "Ki', encoding="utf-8")  # a power cut in the middle of a write
+            with mock.patch("builtins.print"):
+                back = Profile.load(path)
+            self.assertEqual(back.data["name"], "Kid")
+            self.assertTrue(back.restored)
+            self.assertTrue(path.with_suffix(".damaged").exists())
+            self.assertEqual(Profile.load(path).data["name"], "Kid")  # and the file is healthy again
+
+    def test_without_a_backup_the_error_stays(self):
+        import json
+        from pathlib import Path
+        from app.profile import Profile
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "kid.json"
+            path.write_text("{", encoding="utf-8")
+            with self.assertRaises(json.JSONDecodeError):
+                Profile.load(path)

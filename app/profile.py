@@ -2,8 +2,10 @@
 from __future__ import annotations
 
 import json
+import shutil
 import os
 import re
+import shutil
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -15,6 +17,7 @@ class Profile:
     def __init__(self, path: Path, data: dict):
         self.path = path
         self.data = data
+        self.restored = False  # loaded from the daily backup because the file was damaged
         self.is_new = False  # created in this run (shows the first-time welcome)
         for key, default in (("vocab", {}), ("books", {}), ("days", {}), ("current_book", None),
                              ("paragraph_reviews", {}), ("reading_words", []), ("verbs", {}), ("genders", {})):
@@ -90,8 +93,21 @@ class Profile:
 
     @classmethod
     def load(cls, path: Path) -> "Profile":
-        with path.open(encoding="utf-8") as f:
-            return cls(path, json.load(f))
+        try:
+            with path.open(encoding="utf-8") as f:
+                return cls(path, json.load(f))
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            backup = path.with_suffix(".bak")
+            if not backup.exists():
+                raise
+            with backup.open(encoding="utf-8") as f:  # the last good copy (at most a day old)
+                data = json.load(f)
+            os.replace(path, path.with_suffix(".damaged"))  # kept, in case someone wants to look
+            profile = cls(path, data)
+            profile.restored = True
+            print(f"Note: {path.name} was damaged; restored yesterday's copy (the damaged file is kept as .damaged).")
+            profile.save()
+            return profile
 
     @classmethod
     def open_or_create(cls, name: str) -> "Profile":
@@ -116,12 +132,24 @@ class Profile:
 
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        tmp = self.path.with_suffix(".tmp")
+        self._daily_backup()
+        tmp = self.path.with_suffix(f".{os.getpid()}.tmp")  # two windows never write the same temp file
         with tmp.open("w", encoding="utf-8") as f:
             json.dump(self.data, f, ensure_ascii=False, indent=1)
             f.flush()
             os.fsync(f.fileno())  # on disk before it replaces the old file, so a power cut can't leave it empty
         os.replace(tmp, self.path)
+
+    def _daily_backup(self) -> None:
+        """Before the first save of a day replaces the file, keep the old one as <name>.bak (it was readable then)."""
+        backup = self.path.with_suffix(".bak")
+        try:
+            if self.path.exists() and (not backup.exists() or
+                                       date.fromtimestamp(backup.stat().st_mtime) < date.today()):
+                json.loads(self.path.read_text(encoding="utf-8"))  # never back up a damaged file
+                shutil.copyfile(self.path, backup)
+        except (OSError, ValueError):
+            pass
 
     def word_state(self, word_id: str) -> dict:
         return self.data["vocab"].setdefault(word_id, srs.new_state())
