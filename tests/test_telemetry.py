@@ -129,6 +129,27 @@ class Telemetry(unittest.TestCase):
         self.assertEqual(why, {"before diagnostics": 1, "mic too quiet": 1, "nothing recognised": 1,
                                "heard something else": 1})
 
+    def test_needs_attention_and_unchecked_answers(self):
+        from datetime import date, timedelta
+        day = lambda n: (date.today() - timedelta(days=n)).isoformat()  # noqa: E731
+
+        def answer(n, ago, correct, **extra):
+            event = {"type": "attempt", "id": f"n{n}", "date": day(ago), "item": "w", "competency": "vocabulary.production",
+                     "score": {"kind": "dichotomous", "correct": correct}, **extra}
+            with self.profile.attempts_path.open("a", encoding="utf-8") as f:
+                f.write(json.dumps(event) + "\n")
+        for n in range(5):
+            answer(n, 10, True)        # the week before: all right
+        for n in range(5, 10):
+            answer(n, 4, n == 5)       # this week: mostly wrong, and the last practice was 4 days ago
+        answer(20, 1, True, grader="unchecked")  # not graded by anyone: no practice, no accuracy
+        self.assertTrue(self.uploader.flush())
+        summary = self._summary()
+        (row,) = summary["needs_attention"]
+        self.assertIn("no practice for 4 days", row["why"])
+        self.assertIn("accuracy fell", row["why"])
+        self.assertEqual(summary["learners"][0]["accuracy"], round(100 * 6 / 10, 1))  # the unchecked one is left out
+
     def test_offline_keeps_the_queue_and_resumes(self):
         self._attempt(1)
         down = telemetry.Uploader(self.profile, "http://127.0.0.1:9", KEY)  # nothing listens there

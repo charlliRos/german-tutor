@@ -21,7 +21,7 @@ import json
 import os
 import sqlite3
 import threading
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -114,9 +114,32 @@ class Store:
             names = [c[0] for c in cur.description]
             return [dict(zip(names, row)) for row in cur.fetchall()]
 
+    def needs_attention(self, attempts: str) -> list[dict]:
+        """Learners who haven't practised for 3+ days, or whose accuracy this week is 10+ points under the week before."""
+        today = datetime.now(timezone.utc).date()
+        iso = lambda n: (today - timedelta(days=n)).isoformat()  # noqa: E731
+        rows = self.query(
+            f"""SELECT learner, MAX(day) AS last_day,
+                   ROUND(100.0 * AVG(fraction) FILTER (WHERE day > ?), 1) AS this_week,
+                   ROUND(100.0 * AVG(fraction) FILTER (WHERE day <= ? AND day > ?), 1) AS week_before
+                FROM events WHERE {attempts} GROUP BY learner""", (iso(7), iso(7), iso(14)))
+        out = []
+        for r in rows:
+            reasons = []
+            gone = (today - date.fromisoformat(r["last_day"])).days if r["last_day"] else None
+            if gone is not None and gone >= 3:
+                reasons.append(f"no practice for {gone} days")
+            if r["this_week"] is not None and r["week_before"] is not None and r["this_week"] <= r["week_before"] - 10:
+                reasons.append(f"accuracy fell from {r['week_before']}% to {r['this_week']}%")
+            if reasons:
+                out.append({"learner": r["learner"], "why": "; ".join(reasons), "last_day": r["last_day"]})
+        return out
+
     def summary(self, days: int = 30) -> dict:
         since = (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
-        attempts = "type = 'attempt' AND fraction IS NOT NULL"
+        # Answers nobody checked (a speaking turn without a speech checker) don't count towards accuracy.
+        attempts = ("type = 'attempt' AND fraction IS NOT NULL "
+                    "AND COALESCE(json_extract(payload, '$.grader'), '') != 'unchecked'")
         return {
             "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "learners": self.query(
@@ -150,6 +173,7 @@ class Store:
                        COUNT(*) AS answers
                    FROM events WHERE type = 'attempt' AND competency = 'speaking.pronunciation' AND fraction = 0
                    GROUP BY learner, why ORDER BY learner, answers DESC"""),
+            "needs_attention": self.needs_attention(attempts),
             "sessions": self.query(
                 """SELECT learner, day, ROUND(seconds / 60.0, 1) AS minutes, at
                    FROM events WHERE type = 'session_end' ORDER BY at DESC LIMIT 30"""),
@@ -170,6 +194,7 @@ function table(rows, cols){ if(!rows.length) return '<p>No data yet.</p>';
     rows.map(r=>'<tr>'+cols.map(c=>'<td class="'+(typeof r[c]==='number'?'n':'')+'">'+esc(r[c])+'</td>').join('')+'</tr>').join('')+'</table>'; }
 fetch('/api/summary', {headers:{'X-API-Key': key}}).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => {
   document.getElementById('out').innerHTML =
+    '<h2>Needs attention</h2>'+table(d.needs_attention,['learner','why','last_day'])+
     '<h2>Learners</h2>'+table(d.learners,['learner','answers','accuracy','days_practised','sessions','minutes_in_app','last_seen'])+
     '<h2>Last 30 days</h2>'+table(d.daily.slice().reverse(),['learner','day','answers','accuracy'])+
     '<h2>Skills, weakest first (accuracy %)</h2>'+table(d.competencies,['learner','competency','answers','accuracy'])+
