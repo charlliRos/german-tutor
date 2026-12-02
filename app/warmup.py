@@ -492,9 +492,6 @@ def run_warmup(ctx) -> WarmupResult | None:
             if outcome == WRONG and kind != "again":
                 if srs.is_leech(state):
                     ask_hook(ctx, word)
-                if srs.parked(state, ctx.today):
-                    console.print(f"[note]Parked {ui.escape(word.de)} for {srs.PARK_DAYS} days: a break helps. "
-                                  f"It comes back on {state['due']}.[/]")
             # Effort: right answers in a row make the warm-up shorter; guesses and many "?" make it longer.
             if streak and streak % STREAK == 0 and _drop_practice(queue):
                 queue_total -= 1

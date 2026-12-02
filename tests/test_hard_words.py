@@ -13,27 +13,30 @@ from tests.test_flows import TODAY, make_ctx
 
 
 class Parking(unittest.TestCase):
-    def test_eight_misses_park_a_word_for_30_days_then_four_more(self):
+    def test_misses_never_park_a_word(self):
         state = srs.new_state()
         day = date(2026, 1, 1)
         for n in range(1, 13):
             srs.apply_result(state, WRONG, day)
-            expected = srs.PARK_DAYS if n in (8, 12) else 1
-            self.assertEqual(date.fromisoformat(state["due"]) - day, timedelta(days=expected), f"miss {n}")
-        self.assertEqual(state["parks"], 2)
-        self.assertTrue(srs.parked(state, day + timedelta(days=5)))
-        self.assertFalse(srs.parked(state, day + timedelta(days=31)))
+            self.assertEqual(state["due"], (day + timedelta(days=1)).isoformat(), f"miss {n}")
+
+    def test_misses_count_since_the_last_right_answer(self):
+        state = srs.new_state()
+        day = date(2026, 1, 1)
+        for _ in range(3):
+            srs.apply_result(state, WRONG, day)
+        srs.apply_result(state, CORRECT, day)
+        for _ in range(3):
+            srs.apply_result(state, WRONG, day)
+        self.assertEqual((state["wrong"], state["misses"], srs.is_leech(state)), (6, 3, False))
+        srs.apply_result(state, WRONG, day)
+        self.assertTrue(srs.is_leech(state))
 
     def test_leech(self):
-        self.assertTrue(srs.is_leech({"wrong": 4, "box": 1}))
+        self.assertTrue(srs.is_leech({"wrong": 4, "box": 1}))  # older profiles: lifetime misses
         self.assertFalse(srs.is_leech({"wrong": 3, "box": 1}))
+        self.assertFalse(srs.is_leech({"wrong": 9, "misses": 2, "box": 1}))
         self.assertFalse(srs.is_leech({"wrong": 9, "box": 3}))  # learned in the end: not a leech any more
-
-    def test_parking_rebuilds_from_the_log(self):
-        """Parking is part of apply_result, so the answer log reproduces it."""
-        events = [{"type": "attempt", "schedule": "result", "store": "vocab", "item": "w", "counted": WRONG,
-                   "date": "2026-01-01"} for _ in range(8)]
-        self.assertEqual(attempts.rebuild(events)["vocab"]["w"]["due"], "2026-01-31")
 
 
 class Capitals(unittest.TestCase):

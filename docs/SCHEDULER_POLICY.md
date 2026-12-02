@@ -31,7 +31,7 @@ A spoken answer the speech check heard, on an item that was due (`practised`): b
 | Setting | Value |
 |---|---|
 | `leech_wrongs` | 4 wrongs in all while under the learned box → a leech |
-| `park_after` | 8 wrongs → parked (not asked) for `park_days` = 30; after that, every 4 more wrongs park it again |
+| `park_after` | (removed: weak words are asked more, not paused; leech = 4 misses since the last right answer) |
 
 A leech changes the **cue**, not the schedule: it's asked with its example sentence (a gap) instead of the bare
 word, and the learner is asked for a memory hook once. The scheduler needs to expose "is leech" and "is parked"

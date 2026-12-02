@@ -13,9 +13,7 @@ MAX_BOX = 7
 # ten times a year for ever: at a few thousand learned words, that is what makes a 25-minute day possible.
 INTERVALS = {1: 1, 2: 3, 3: 7, 4: 16, 5: 35, 6: 75, 7: 150}
 LEARNED_BOX = 3
-LEECH_WRONGS = 4    # missed this often in all: a leech (it needs a different cue, not more of the same)
-PARK_AFTER = 8      # missed this often: parked for PARK_DAYS (then 4 more misses park it again)
-PARK_DAYS = 30
+LEECH_WRONGS = 4    # missed this often since the last right answer: a leech (a different cue, and asked more often)
 
 
 def new_state() -> dict:
@@ -30,6 +28,7 @@ def apply_result(state: dict, outcome: str, today: date) -> None:
     if outcome == CORRECT:
         state["box"] = min(state["box"] + 1, MAX_BOX)
         state["right"] += 1
+        state["misses"] = 0
         days = INTERVALS[state["box"]]
     elif outcome == ALMOST:
         state["box"] = max(state["box"], 1)
@@ -37,20 +36,13 @@ def apply_result(state: dict, outcome: str, today: date) -> None:
     else:
         state["box"] = 1
         state["wrong"] += 1
+        state["misses"] = state.get("misses", state["wrong"] - 1) + 1  # misses since the last right answer
         days = 1
-        if state["wrong"] >= PARK_AFTER + 4 * state.get("parks", 0):
-            state["parks"] = state.get("parks", 0) + 1  # a break helps more than an eighth miss in a row
-            days = PARK_DAYS
     state["due"] = (today + timedelta(days=days)).isoformat()
 
 
 def is_leech(state: dict) -> bool:
-    return state.get("wrong", 0) >= LEECH_WRONGS and state.get("box", 0) < LEARNED_BOX
-
-
-def parked(state: dict, today: date) -> bool:
-    """Parked after too many misses, and not back yet."""
-    return bool(state.get("parks")) and state.get("box", 0) == 1 and (state.get("due") or "") > today.isoformat()
+    return state.get("misses", state.get("wrong", 0)) >= LEECH_WRONGS and state.get("box", 0) < LEARNED_BOX
 
 
 def mark_practised(state: dict, today: date) -> None:
@@ -131,7 +123,7 @@ def new_words_today(settings: dict, size: int, days: dict, states: dict, today: 
             cap, reason = cap - 2, "consolidating: fewer new words until the reviews go better"
         elif share > 0.9:
             cap, reason = cap + 2, "going well: a couple of extra new words"
-    slipping = sum(1 for s in states.values() if is_leech(s) and not parked(s, today))
+    slipping = sum(1 for s in states.values() if is_leech(s))
     if slipping > 10:
         cap, reason = cap - 3, f"{slipping} words keep slipping: fewer new ones until they stick"
     return max(bottom, min(cap, top)), reason
@@ -170,7 +162,7 @@ def plan_session(states: dict, words: dict, settings: dict, today: date, size: i
     reviews = due[: size - len(new)]
     taken = set(reviews)
     started = [wid for wid, s in states.items() if wid in words and s.get("box", 0) >= 1 and wid not in taken]
-    started.sort(key=lambda wid: (states[wid].get("last") == t, states[wid]["box"], states[wid].get("last") or ""))
+    started.sort(key=lambda wid: (states[wid].get("last") == t, not is_leech(states[wid]), states[wid]["box"], states[wid].get("last") or ""))
     practice = started[: size - len(new) - len(reviews)]
     return Plan(reviews, new, practice, waiting=len(due) - len(reviews))
 
