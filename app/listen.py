@@ -25,6 +25,19 @@ _SMALL = {"der", "die", "das", "den", "dem", "des", "ein", "eine", "einen", "ein
           "ich", "du", "er", "sie", "es", "wir", "ihr", "sich", "zu", "in", "an", "auf", "mit", "von", "ist"}
 
 
+_COMMON = ["der", "die", "das", "und", "ist", "ich", "du", "er", "sie", "es", "wir", "ja", "nein", "nicht",
+           "ein", "eine", "in", "zu", "mit", "ich bin", "hallo", "danke", "bitte"]
+MAX_GRAMMAR_WORDS = 60  # a long text isn't narrowed down: it's checked as free speech
+
+
+def expected_grammar(expect: str) -> str:
+    """The Vosk word list ('["a","b","[unk]"]') for a short text, or '' for none/too long."""
+    words = list(dict.fromkeys(normalize(expect).split()))
+    if not words or len(words) > MAX_GRAMMAR_WORDS:
+        return ""
+    return json.dumps(list(dict.fromkeys(words + _COMMON)) + ["[unk]"], ensure_ascii=False)
+
+
 class Listener:
     def __init__(self) -> None:
         import vosk
@@ -32,10 +45,21 @@ class Listener:
         self._vosk = vosk
         self._model = vosk.Model(str(MODEL_DIR))
 
-    def transcribe(self, audio: np.ndarray, rate: int) -> str:
-        """What the recognizer heard, lowercase ('' for silence)."""
+    def transcribe(self, audio: np.ndarray, rate: int, expect: str = "") -> str:
+        """What the recognizer heard, lowercase ('' for silence). With `expect` (the text the kid was asked to
+        repeat) it only listens for those words and a few common ones, so a learner's accent is less often
+        heard as some other word; if that fails, it listens for anything."""
         from .audio import _resample
         pcm = (np.clip(_resample(audio, rate, RATE), -1, 1) * 32767).astype(np.int16).tobytes()
+        grammar = expected_grammar(expect)
+        if grammar:
+            try:
+                rec = self._vosk.KaldiRecognizer(self._model, RATE, grammar)
+                rec.AcceptWaveform(pcm)
+                text = json.loads(rec.FinalResult()).get("text", "")
+                return " ".join(w for w in text.split() if w != "[unk]")
+            except Exception:
+                pass
         rec = self._vosk.KaldiRecognizer(self._model, RATE)
         rec.AcceptWaveform(pcm)
         return json.loads(rec.FinalResult()).get("text", "").strip()

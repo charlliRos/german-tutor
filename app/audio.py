@@ -100,10 +100,13 @@ class Audio:
     def can_check_speech(self) -> bool:
         return self.listener is not None
 
-    def heard(self, audio: np.ndarray, rate: int) -> str:
-        """What the speech checker heard in a recording ('' for nothing)."""
+    def heard(self, audio: np.ndarray, rate: int, expect: str = "") -> str:
+        """What the speech checker heard in a recording ('' for nothing). `expect`: the text the kid was
+        asked to repeat (a word or sentence), so the checker listens for those words."""
         try:
-            return self.listener.transcribe(audio, rate) if self.listener and audio.size else ""
+            if not (self.listener and audio.size):
+                return ""
+            return self.listener.transcribe(audio, rate, expect)
         except Exception:
             return ""
 

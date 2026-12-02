@@ -197,3 +197,37 @@ class SpeechCheck(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ExpectedWords(unittest.TestCase):
+    def test_grammar_has_the_target_words_a_few_common_ones_and_unknown(self):
+        import json
+        from app.listen import expected_grammar
+        words = json.loads(expected_grammar("Der Regenschirm ist gelb"))
+        self.assertIn("regenschirm", words)
+        self.assertIn("gelb", words)
+        self.assertIn("[unk]", words)
+        self.assertEqual(len(words), len(set(words)))
+        self.assertEqual(expected_grammar(""), "")
+        self.assertEqual(expected_grammar(" ".join(f"wort{i}" for i in range(80))), "")  # unique words over the limit: free listening
+
+    def test_a_failing_grammar_falls_back_to_free_listening(self):
+        import numpy as np
+        from app import listen
+
+        class Rec:
+            def __init__(self, model, rate, grammar=None):
+                if grammar:
+                    raise RuntimeError("bad grammar")
+
+            def AcceptWaveform(self, pcm):
+                return True
+
+            def FinalResult(self):
+                return '{"text": "hallo welt"}'
+        lis = listen.Listener.__new__(listen.Listener)
+        lis._vosk = SimpleNamespace(KaldiRecognizer=Rec)
+        lis._model = None
+        audio = np.zeros(16000, dtype=np.float32)
+        self.assertEqual(lis.transcribe(audio, 16000, expect="hallo"), "hallo welt")
+        self.assertEqual(lis.transcribe(audio, 16000), "hallo welt")

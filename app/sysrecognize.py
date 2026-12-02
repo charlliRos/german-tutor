@@ -65,7 +65,7 @@ class WindowsRecognizer:
         self._dir = Path(tempfile.mkdtemp(prefix="gtutor-listen-"))
         self._n = 0
 
-    def transcribe(self, audio: np.ndarray, rate: int) -> str:
+    def transcribe(self, audio: np.ndarray, rate: int, expect: str = "") -> str:
         from .audio import _resample
         self._n += 1
         path = self._dir / f"{self._n}.wav"

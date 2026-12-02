@@ -158,10 +158,10 @@ def _play_both(ctx, recording, text: str, slow: bool) -> None:
     hear(ctx, text, slow)
 
 
-def _check_speech(ctx, recording, text: str) -> bool:
+def _check_speech(ctx, recording, text: str, short: bool = False) -> bool:
     """Show what the speech checker heard. True if it sounds like `text`."""
     with console.status("[hint]Listening to your recording…[/]"):
-        heard = ctx.audio.heard(*recording)
+        heard = ctx.audio.heard(*recording, text) if short else ctx.audio.heard(*recording)
     _TURN.update(heard=heard[:40], peak=round(float(getattr(ctx.audio, "last_peak", 0.0) or 0.0), 2))
     if not heard:
         console.print(f"[warn]{icon('bad')} I didn't catch any words.[/] [hint]Speak clearly, close to the mic.[/]")
@@ -193,7 +193,7 @@ def speak_and_compare(ctx, text: str, long_text: bool = False, slow: bool | None
             recording = None
         heard_now = False
         if checking:
-            heard_now = recording is not None and _check_speech(ctx, recording, text)
+            heard_now = recording is not None and _check_speech(ctx, recording, text, short=not long_text)
             said = heard_now or said
         if recording is not None:
             _quiet_warning(ctx, heard_now)
