@@ -85,6 +85,11 @@ def _offsets_path(profile) -> Path:
     return path
 
 
+def _alive_path(profile) -> Path:
+    """One tiny file, overwritten every minute while the app is open (not .json: see _offsets_path)."""
+    return profile.path.with_name(profile.path.stem + "_alive.offsets")
+
+
 def log_event(profile, type_: str, **fields) -> None:
     """Append a session event to the profile's telemetry log (uploaded with the answers)."""
     event = {"v": 1, "type": type_, "id": uuid.uuid4().hex, "at": _now(), "learner": profile.name, **fields}
@@ -98,8 +103,8 @@ def log_event(profile, type_: str, **fields) -> None:
 
 
 class Uploader:
-    def __init__(self, profile, url: str, key: str):
-        self.profile, self.url, self.key = profile, url, key
+    def __init__(self, profile, url: str, key: str, beat=None):
+        self.profile, self.url, self.key, self.beat = profile, url, key, beat
         self.install = self._install_id()
         self.lock = threading.Lock()
         self.stop_event = threading.Event()
@@ -181,6 +186,8 @@ class Uploader:
     def _run(self) -> None:
         wait = INTERVAL
         while not self.stop_event.wait(wait):
+            if self.beat:
+                self.beat()
             wait = INTERVAL if self.flush() else min(wait * 2, MAX_BACKOFF)
 
     def start(self) -> None:
@@ -202,9 +209,11 @@ class Session:
         self.profile = profile
         self.began = time.monotonic()
         self.uploader: Uploader | None = None
+        self.id = uuid.uuid4().hex
+        self._recover_last_session()
         server = server_settings()
         if server:
-            self.uploader = Uploader(profile, *server)
+            self.uploader = Uploader(profile, *server, beat=self.beat)
         log_event(profile, "session_start", day=date.today().isoformat(), app=_app_version(),
                   os=platform.system(), python=platform.python_version(),
                   install=profile.data.get("install_id", ""),
@@ -212,12 +221,39 @@ class Session:
         if self.uploader:
             self.uploader.start()
 
+    def _recover_last_session(self) -> None:
+        """A window closed without a clean exit leaves no session_end: the alive file says how long it ran."""
+        path = _alive_path(self.profile)
+        try:
+            last = json.loads(path.read_text(encoding="utf-8"))
+            log_event(self.profile, "session_end", id="end-" + str(last["session"]), day=str(last["day"]),
+                      seconds=int(last["seconds"]), recovered=True)
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+        try:
+            path.unlink()
+        except OSError:
+            pass
+
+    def beat(self) -> None:
+        """Called every minute by the uploader: remember how long this run has lasted so far."""
+        try:
+            _alive_path(self.profile).write_text(json.dumps(
+                {"session": self.id, "day": date.today().isoformat(),
+                 "seconds": round(time.monotonic() - self.began)}), encoding="utf-8")
+        except OSError:
+            pass
+
     def end(self) -> None:
         today = date.today()
         log_event(self.profile, "session_end", day=today.isoformat(),
                   seconds=round(time.monotonic() - self.began),
                   today=self.profile.day(today), words_known=len(self.profile.data.get("vocab", {})),
                   streak=self.profile.streak(today))
+        try:
+            _alive_path(self.profile).unlink()  # a clean exit: nothing to recover
+        except OSError:
+            pass
         if self.uploader:
             self.uploader.finish()
 

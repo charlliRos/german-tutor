@@ -123,7 +123,7 @@ class Store:
                        ROUND(100.0 * AVG(fraction) FILTER (WHERE {attempts}), 1) AS accuracy,
                        COUNT(DISTINCT day) FILTER (WHERE type = 'attempt') AS days_practised,
                        COUNT(*) FILTER (WHERE type = 'session_start') AS sessions,
-                       ROUND(SUM(seconds) FILTER (WHERE type = 'session_end') / 60.0, 0) AS minutes_in_app,
+                       ROUND(SUM(seconds) FILTER (WHERE type = 'session_end') / 60.0, 1) AS minutes_in_app,
                        MAX(at) AS last_seen
                     FROM events GROUP BY learner ORDER BY learner"""),
             "daily": self.query(
@@ -137,6 +137,17 @@ class Store:
                 f"""SELECT learner, item, COUNT(*) AS answers, ROUND(100.0 * AVG(fraction), 1) AS accuracy
                     FROM events WHERE {attempts} AND item IS NOT NULL
                     GROUP BY learner, item HAVING COUNT(*) >= 5 ORDER BY accuracy, answers DESC LIMIT 25"""),
+            # Why speaking turns weren't heard (the app logs what the checker heard and the mic loudness for those).
+            "pronunciation_misses": self.query(
+                """SELECT learner,
+                       CASE WHEN json_extract(payload, '$.heard_as') IS NULL THEN 'before diagnostics'
+                            WHEN json_extract(payload, '$.heard_as') = '' AND json_extract(payload, '$.mic_peak') < 0.05
+                                 THEN 'mic too quiet'
+                            WHEN json_extract(payload, '$.heard_as') = '' THEN 'nothing recognised'
+                            ELSE 'heard something else' END AS why,
+                       COUNT(*) AS answers
+                   FROM events WHERE type = 'attempt' AND competency = 'speaking.pronunciation' AND fraction = 0
+                   GROUP BY learner, why ORDER BY learner, answers DESC"""),
             "sessions": self.query(
                 """SELECT learner, day, ROUND(seconds / 60.0, 1) AS minutes, at
                    FROM events WHERE type = 'session_end' ORDER BY at DESC LIMIT 30"""),
@@ -161,6 +172,7 @@ fetch('/api/summary', {headers:{'X-API-Key': key}}).then(r => r.ok ? r.json() : 
     '<h2>Last 30 days</h2>'+table(d.daily.slice().reverse(),['learner','day','answers','accuracy'])+
     '<h2>Skills, weakest first (accuracy %)</h2>'+table(d.competencies,['learner','competency','answers','accuracy'])+
     '<h2>Hardest items (5+ answers)</h2>'+table(d.hardest_items,['learner','item','answers','accuracy'])+
+    '<h2>Why speaking turns weren\\'t heard</h2>'+table(d.pronunciation_misses,['learner','why','answers'])+
     '<h2>Recent sessions</h2>'+table(d.sessions,['learner','day','minutes','at'])+
     '<p style="color:#777">Updated '+esc(d.generated)+'</p>';
 }).catch(e => document.getElementById('out').textContent = 'Could not load (' + e + '). Open this page as /?key=YOUR_KEY');
@@ -198,7 +210,13 @@ def make_handler(store: Store, api_key: str, upload_key: str = ""):
             if path == "/":
                 return self._send(200, DASHBOARD.encode(), "text/html")
             if path == "/api/summary":
-                return self._json(200, store.summary()) if authorised(self) else self._json(401, {"error": "key"})
+                if not authorised(self):
+                    return self._json(401, {"error": "key"})
+                try:  # ?days=N: how far back the daily table goes (default 30)
+                    days = max(1, min(3650, int(parse_qs(urlparse(self.path).query).get("days", ["30"])[0])))
+                except ValueError:
+                    days = 30
+                return self._json(200, store.summary(days))
             self._json(404, {"error": "not found"})
 
         def do_POST(self):

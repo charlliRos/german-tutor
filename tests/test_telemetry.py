@@ -75,6 +75,35 @@ class Telemetry(unittest.TestCase):
         self.assertEqual((row["learner"], row["answers"], row["accuracy"], row["sessions"], row["minutes_in_app"]),
                          ("Anna", 5, 80.0, 1, 10.0))
 
+    def test_a_window_closed_without_exit_still_gets_its_time(self):
+        with mock.patch.object(telemetry, "server_settings", return_value=None):
+            first = telemetry.Session(self.profile, {})
+            first.beat()  # the minute tick; then the window is closed: no end()
+            telemetry._alive_path(self.profile).write_text(
+                json.dumps({"session": first.id, "day": "2026-12-01", "seconds": 600}), encoding="utf-8")
+            second = telemetry.Session(self.profile, {})
+        ends = [json.loads(l) for l in telemetry.telemetry_path(self.profile).read_text().splitlines()
+                if '"session_end"' in l]
+        self.assertEqual([(e["seconds"], e["recovered"]) for e in ends], [(600, True)])
+        second.end()
+        self.assertFalse(telemetry._alive_path(self.profile).exists())  # a clean exit leaves nothing to recover
+
+    def test_why_speaking_turns_were_missed(self):
+        def miss(n, **extra):
+            event = {"type": "attempt", "id": f"s{n}", "date": "2026-12-01", "item": "w", "context": "warmup.review",
+                     "competency": "speaking.pronunciation", "score": {"kind": "dichotomous", "correct": False},
+                     **extra}
+            with self.profile.attempts_path.open("a", encoding="utf-8") as f:
+                f.write(json.dumps(event) + "\n")
+        miss(1)
+        miss(2, heard_as="", mic_peak=0.01)
+        miss(3, heard_as="", mic_peak=0.3)
+        miss(4, heard_as="bahn", mic_peak=0.3)
+        self.assertTrue(self.uploader.flush())
+        why = {r["why"]: r["answers"] for r in self._summary()["pronunciation_misses"]}
+        self.assertEqual(why, {"before diagnostics": 1, "mic too quiet": 1, "nothing recognised": 1,
+                               "heard something else": 1})
+
     def test_offline_keeps_the_queue_and_resumes(self):
         self._attempt(1)
         down = telemetry.Uploader(self.profile, "http://127.0.0.1:9", KEY)  # nothing listens there

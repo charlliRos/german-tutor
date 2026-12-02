@@ -18,7 +18,7 @@ from . import attempts, coverage, resume, sfx, ui
 from .answers import normalize, real_try
 from .config import DEFAULTS
 from .content import Book, Unit, balance_quotes, sentences
-from .speaking import hear, speak_and_compare
+from .speaking import hear, speak_and_compare, take_diagnostics
 from .ui import QuitSession, console, icon
 
 SELF_GRADES = {"1": "needs work", "2": "mostly right", "3": "nailed it"}
@@ -280,7 +280,8 @@ def _log_heard(ctx, book: Book, unit: Unit, task: str, heard: bool) -> None:
     attempts.note(task=task)
     attempts.record(ctx.profile, ctx.today, item=paragraph_id(book, unit), item_version=attempts.version(unit.de),
                     competency="speaking.pronunciation", subcompetency=book.id, context="reading.look_back",
-                    score=attempts.right_or_wrong(heard), grader=attempts.speech_grader(ctx))
+                    score=attempts.right_or_wrong(heard), grader=attempts.speech_grader(ctx),
+                    **take_diagnostics(heard))
 
 
 def _sentence_look_back(ctx, book: Book, unit: Unit, direction: str, heading: str) -> tuple[bool, str] | None:

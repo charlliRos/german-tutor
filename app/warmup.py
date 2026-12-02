@@ -18,7 +18,7 @@ from .config import DEFAULTS
 from .content import BANK_LABELS, Word, words_sharing_english
 from .sentences import Gap
 from .verbs import VerbResult
-from .speaking import hear, speak_and_compare
+from .speaking import hear, speak_and_compare, take_diagnostics
 from .ui import console, icon
 
 AUTO_NEXT = "auto_next"  # quiz(): correct, and no key press needed to continue
@@ -307,7 +307,7 @@ def log_speaking(ctx, word: Word, context: str, heard: bool, schedule: str | Non
     attempts.record(ctx.profile, ctx.today, item=word.id, item_version=attempts.word_version(word),
                     competency="speaking.pronunciation", subcompetency=attempts.word_subcompetency(word),
                     context=context, score=attempts.right_or_wrong(heard), grader=attempts.speech_grader(ctx),
-                    schedule=schedule, store="vocab" if schedule else None)
+                    schedule=schedule, store="vocab" if schedule else None, **take_diagnostics(heard))
 
 
 STREAK = 5            # right in a row (first try): one "strengthen" question less today

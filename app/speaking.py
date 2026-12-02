@@ -78,6 +78,18 @@ def record_seconds_for(ctx, text: str) -> float:
     return round(min(10.0, max(float(ctx.settings["word_record_seconds"]), 1.5 + 0.12 * len(text))), 1)
 
 
+# What the speech check heard on the latest speaking turn, for the answer log, but only when it was NOT heard:
+# that tells apart "mic too quiet / nothing heard" from "the checker heard something else". Kept tiny, no audio.
+_TURN: dict = {}
+
+
+def take_diagnostics(heard: bool) -> dict:
+    """{"heard": what the checker made of the last try, "peak": mic loudness} for a turn that wasn't heard."""
+    out = {} if heard or not _TURN else {"heard_as": _TURN.get("heard", ""), "mic_peak": _TURN.get("peak")}
+    _TURN.clear()
+    return out
+
+
 AUTO_NEXT_HEARD = 3    # seconds after a speaking turn the speech check heard, then on to the next
 COUNTDOWN = 3          # "3 · 2 · 1 · speak!" before recording starts by itself (no Enter needed)
 COUNTDOWN_STEP = 0.45  # seconds per number
@@ -149,6 +161,7 @@ def _check_speech(ctx, recording, text: str) -> bool:
     """Show what the speech checker heard. True if it sounds like `text`."""
     with console.status("[hint]Listening to your recording…[/]"):
         heard = ctx.audio.heard(*recording)
+    _TURN.update(heard=heard[:40], peak=round(float(getattr(ctx.audio, "last_peak", 0.0) or 0.0), 2))
     if not heard:
         console.print(f"[warn]{icon('bad')} I didn't catch any words.[/] [hint]Speak clearly, close to the mic.[/]")
         return False
@@ -168,6 +181,7 @@ def speak_and_compare(ctx, text: str, long_text: bool = False, slow: bool | None
     must_say: it counts (a look back, a speaking turn): say so if it wasn't heard, and count it for the report.
     reveal: the text wasn't on screen (said from memory): show it when the right pronunciation plays."""
     slow = not long_text if slow is None else slow
+    _TURN.clear()
     checking = ctx.audio.can_record and ctx.audio.can_check_speech
     said = not checking
     while True:
