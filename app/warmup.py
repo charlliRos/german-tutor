@@ -392,7 +392,10 @@ def run_warmup(ctx) -> WarmupResult | None:
                                              if first_today else 0)
         fresh = [wid for wid in from_reading if states.get(wid, {}).get("box", 0) == 0]
         again = [wid for wid in from_reading if wid not in fresh]
-        plan.new = fresh + [wid for wid in plan.new if wid not in fresh]
+        # The day's new-word limit holds for reading words too: the rest wait in the queue for another day.
+        fresh = fresh[:new_allowed]
+        from_reading = fresh + again
+        plan.new = (fresh + [wid for wid in plan.new if wid not in fresh])[:new_allowed]
         plan.reviews = [wid for wid in plan.reviews if wid not in again]
         plan.practice = [wid for wid in plan.practice if wid not in again]
         if plan.total + len(again) == 0:

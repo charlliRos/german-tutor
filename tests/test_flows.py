@@ -440,6 +440,21 @@ class ReadingWordsInWarmup(unittest.TestCase):
             self.assertEqual(seen[:2], ["w9", "w8"])
             self.assertTrue(ctx.profile.data["reading_words_filled"])
 
+    def test_reading_words_respect_the_daily_new_word_limit(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ctx = make_ctx(tmp)
+            ctx.settings["new_word_max"] = 2
+            ctx.settings["min_new_words"] = 2
+            ctx.settings["new_word_share"] = 0.0
+            ctx.profile.data["reading_words"] = ["w11", "w10", "w9", "w8"]
+            seen = []
+            with mock.patch("app.ui.clear", lambda: None), mock.patch("app.ui.keys", lambda options: ""), \
+                    mock.patch("app.warmup.show_card", lambda ctx, word, i, total: seen.append(word.id)), \
+                    mock.patch("app.warmup.quiz", lambda *a, **k: warmup.AUTO_NEXT), console.capture():
+                warmup.run_warmup(ctx)
+            self.assertEqual(seen, ["w11", "w10"])  # only two new words today, books included
+            self.assertEqual(ctx.profile.data["reading_words"], ["w9", "w8"])  # the rest wait for another day
+
     def test_known_key_words_come_back_too(self):
         with tempfile.TemporaryDirectory() as tmp:
             ctx = make_ctx(tmp)
