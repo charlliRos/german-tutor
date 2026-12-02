@@ -198,3 +198,33 @@ class BrokenConfig(unittest.TestCase):
             bad.write_text('{"session_minutes": 30}', encoding="utf-8")
             with mock.patch.object(config, "CONFIG_FILE", bad):
                 self.assertEqual(config.load_settings()["session_minutes"], 30)
+
+
+class HousekeepingFiles(unittest.TestCase):
+    def test_a_profile_file_is_private_to_the_user(self):
+        import os
+        import stat
+        from pathlib import Path
+        from app.profile import Profile
+        if os.name != "posix":
+            self.skipTest("file modes are a POSIX thing")
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Profile(Path(tmp) / "p" / "kid.json", {"name": "Kid"})
+            p.save()
+            self.assertEqual(stat.S_IMODE(p.path.stat().st_mode), 0o600)
+
+    def test_the_crash_log_keeps_one_older_copy_and_never_grows_for_ever(self):
+        from pathlib import Path
+        from app import main
+        with tempfile.TemporaryDirectory() as tmp:
+            log = Path(tmp) / "data" / "crash.log"
+            log.parent.mkdir()
+            log.write_text("x" * (main.CRASH_LOG_MAX + 1), encoding="utf-8")
+            with mock.patch("app.config.ROOT", Path(tmp)), console.capture():
+                try:
+                    raise ValueError("boom")
+                except ValueError:
+                    main.crash_note()
+            self.assertTrue(log.with_suffix(".log.1").exists())
+            self.assertIn("boom", log.read_text(encoding="utf-8"))
+            self.assertLess(log.stat().st_size, 5000)

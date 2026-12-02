@@ -1,6 +1,7 @@
-piper-tts>=1.3
-sounddevice>=0.4
-numpy>=1.24
-rich>=13
-resvg-py>=0.5   # draws the SVG pictures (small, no other libraries needed)
-vosk>=0.3.44  # 0.3.45 has no macOS or 32-bit wheel; pip picks the newest that fits
+# Upper bounds: a new major release of a library can't break an installed copy on its own.
+piper-tts>=1.3,<2
+sounddevice>=0.4,<1
+numpy>=1.24,<3
+rich>=13,<16
+resvg-py>=0.5,<1   # draws the SVG pictures (small, no other libraries needed)
+vosk>=0.3.44,<1  # 0.3.45 has no macOS or 32-bit wheel; pip picks the newest that fits

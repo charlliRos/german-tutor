@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import random
 import sys
 from dataclasses import dataclass
@@ -53,6 +54,9 @@ def share(ctx: Context, status: str | None = None) -> None:
             ctx.presence.set_status(status)
 
 
+CRASH_LOG_MAX = 200_000  # bytes
+
+
 def crash_note() -> None:
     """Something unexpected went wrong: write the details to data/crash.log for the parent, show a calm message.
     Progress is saved by the caller (every answer was saved already anyway)."""
@@ -62,6 +66,8 @@ def crash_note() -> None:
     log = ROOT / "data" / "crash.log"
     try:
         log.parent.mkdir(parents=True, exist_ok=True)
+        if log.exists() and log.stat().st_size > CRASH_LOG_MAX:  # one older copy is kept, so it never grows for ever
+            os.replace(log, log.with_suffix(".log.1"))
         with log.open("a", encoding="utf-8") as f:
             f.write(f"\n--- {datetime.now().isoformat(timespec='seconds')} ---\n{traceback.format_exc()}")
         where = str(log)

@@ -132,6 +132,11 @@ class Profile:
 
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
+        if os.name == "posix":
+            try:
+                os.chmod(self.path.parent, 0o700)
+            except OSError:
+                pass
         self._daily_backup()
         tmp = self.path.with_suffix(f".{os.getpid()}.tmp")  # two windows never write the same temp file
         with tmp.open("w", encoding="utf-8") as f:
@@ -139,6 +144,11 @@ class Profile:
             f.flush()
             os.fsync(f.fileno())  # on disk before it replaces the old file, so a power cut can't leave it empty
         os.replace(tmp, self.path)
+        if os.name == "posix":  # a kid's results are for the family, not for other users of the computer
+            try:
+                os.chmod(self.path, 0o600)
+            except OSError:
+                pass
 
     def _daily_backup(self) -> None:
         """Before the first save of a day replaces the file, keep the old one as <name>.bak (it was readable then)."""
