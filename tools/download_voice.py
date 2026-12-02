@@ -5,6 +5,7 @@ Browse other voices: https://huggingface.co/rhasspy/piper-voices/tree/main/de/de
 """
 from __future__ import annotations
 
+import hashlib
 import sys
 import urllib.request
 from pathlib import Path
@@ -15,17 +16,34 @@ from app.config import VOICES_DIR, load_settings  # noqa: E402
 BASE = "https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/{speaker}/{quality}/{name}{ext}?download=true"
 
 
+# SHA-256 of the files the app is tested with. A file listed here must match, or it isn't installed.
+# (Other voices still work: they only get the complete-download check.)
+CHECKSUMS = {
+    "de_DE-thorsten-medium.onnx": "fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f",
+    "de_DE-thorsten-medium.onnx.json": "e5bb7410dcbbcc0be6f4544f6bc66612b315ab5cb3099ec44bb46d860bc7cca9",
+    "vosk-model-small-de-0.15.zip": "b7e53c90b1f0a38456f4cd62b366ecd58803cd97cd42b06438e2c131713d5e43",
+}
+
+
 def download(url: str, target: Path) -> None:
+    """Download to name.part, check it is complete (and matches CHECKSUMS), only then move it into place."""
     tmp = target.with_suffix(target.suffix + ".part")
-    with urllib.request.urlopen(url) as response, tmp.open("wb") as out:
+    digest = hashlib.sha256()
+    with urllib.request.urlopen(url, timeout=60) as response, tmp.open("wb") as out:
         total = int(response.headers.get("Content-Length", 0))
         done = shown = 0
         while chunk := response.read(1 << 16):
             out.write(chunk)
+            digest.update(chunk)
             done += len(chunk)
             if total and done * 100 // total >= shown + 10:  # every 10%
                 shown = done * 100 // total
                 print(f"\r  {target.name}: {shown}%", end="", flush=True)
+    expected = CHECKSUMS.get(target.name)
+    if (total and done != total) or (expected and digest.hexdigest() != expected):
+        tmp.unlink(missing_ok=True)
+        raise OSError(f"{target.name}: the download is incomplete or not the expected file, so it was thrown away. "
+                      "Run the update again; if it keeps failing, tell whoever set up the app.")
     tmp.replace(target)
     print(f"\r  {target.name}: done      ")
 
@@ -48,4 +66,8 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except OSError as exc:  # no network, or a download that failed its check
+        print(f"Download failed: {exc}")
+        sys.exit(1)
