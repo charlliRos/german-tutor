@@ -146,6 +146,8 @@ class SpeechCheck(unittest.TestCase):
         self.assertFalse(said_it("", "der Regenschirm"))
         self.assertFalse(said_it("der", "der Regenschirm"))  # a small word alone doesn't count
         self.assertTrue(said_it("ich habe heute keine zeit", "Ich habe heute keine Zeit für Hausaufgaben."))
+        self.assertTrue(said_it("tak", "der Tag"))  # one wrong letter on a short word
+        self.assertFalse(said_it("nag", "der Tag"))  # but the start has to be right
         self.assertFalse(said_it("wir gehen ins kino", "Ich habe heute keine Zeit für Hausaufgaben."))
 
     def speak(self, heard, must_say=True):

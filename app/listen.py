@@ -18,6 +18,7 @@ MODEL_NAME = "vosk-model-small-de-0.15"
 MODEL_DIR = VOICES_DIR / MODEL_NAME
 RATE = 16000
 WORD_MATCH = 0.7    # a heard word this close to an expected one counts (Regenschirm ~ regenschirme)
+SHORT_MATCH = 0.66
 TEXT_SHARE = 0.4    # a sentence or paragraph counts when this share of its words was heard
 # Small words don't show that the right thing was said.
 _SMALL = {"der", "die", "das", "den", "dem", "des", "ein", "eine", "einen", "einem", "einer", "und", "oder",
@@ -67,7 +68,13 @@ def load() -> tuple[Listener | None, str]:
 def _close(word: str, heard: list[str]) -> bool:
     # Compound words are sometimes heard as two (Regen schirm): also try neighbours joined.
     options = heard + [a + b for a, b in zip(heard, heard[1:])]
-    return any(word == h or difflib.SequenceMatcher(a=word, b=h).ratio() >= WORD_MATCH for h in options)
+    # A short word has few letters to spare: one wrong letter after the right start (tag / tak) still counts.
+    short = len(word) <= 4
+
+    def near(h: str) -> bool:
+        ratio = difflib.SequenceMatcher(a=word, b=h).ratio()
+        return ratio >= WORD_MATCH or (short and h[:1] == word[:1] and ratio >= SHORT_MATCH)
+    return any(word == h or near(h) for h in options)
 
 
 def said_it(heard: str, expected: str) -> bool:

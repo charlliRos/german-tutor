@@ -127,6 +127,7 @@ def _record(ctx, text: str, long_text: bool):
         return None
     if recording[0].size == 0:
         console.print("[warn]I couldn't hear anything. Is the microphone muted or too far away?[/]")
+        _TURN.update(heard="", peak=0.0)  # a silent recording is a reason too (mic muted), not a mystery
         return None
     return recording
 
