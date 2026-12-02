@@ -99,6 +99,8 @@ class Store:
         events = body.get("events")
         if not learner or not isinstance(events, list) or len(events) > MAX_EVENTS:
             raise ValueError("learner and a list of events (at most %d) are needed" % MAX_EVENTS)
+        if learner.endswith("_upload"):
+            return 0  # a ghost profile of older apps (the upload bookmark listed as a kid): accepted, not stored
         received = datetime.now(timezone.utc).isoformat(timespec="seconds")
         rows = [row_of(e, source, learner, install, received) for e in events if isinstance(e, dict)]
         with self.lock, self.db:

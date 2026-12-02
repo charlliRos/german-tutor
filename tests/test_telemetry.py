@@ -88,6 +88,31 @@ class Telemetry(unittest.TestCase):
         second.end()
         self.assertFalse(telemetry._alive_path(self.profile).exists())  # a clean exit leaves nothing to recover
 
+    def test_ghost_upload_profiles_are_moved_aside(self):
+        d = self.dir / "profiles"
+        d.mkdir()
+        for name in ("tenzin", "tenzin_upload", "tenzin_upload_upload"):
+            (d / f"{name}.json").write_text(json.dumps({"name": name}), encoding="utf-8")
+            (d / f"{name}_attempts.jsonl").write_text("{}\n", encoding="utf-8")
+        (d / "tenzin_upload_upload_upload.json").write_text('{"attempts": 5}', encoding="utf-8")  # a bookmark
+        with mock.patch("app.profile.PROFILES_DIR", d):
+            names = [p.name for p in Profile.list_all()]
+        self.assertEqual(names, ["tenzin"])
+        self.assertTrue((d / "tenzin_attempts.jsonl").exists())
+        self.assertTrue((d / "ghosts" / "tenzin_upload_attempts.jsonl").exists())
+        self.assertTrue((d / "ghosts" / "tenzin_upload_upload.json").exists())
+
+    def test_ghost_learners_are_not_stored(self):
+        ghost = Profile(self.dir / "anna_upload.json", {"name": "anna_upload"})
+        self._attempt(1)
+        ghost_uploader = telemetry.Uploader(ghost, self.url, KEY)
+        with ghost.attempts_path.open("w", encoding="utf-8") as f:
+            f.write(json.dumps({"type": "attempt", "id": "g1", "date": "2026-12-01", "competency": "x",
+                                "score": {"kind": "dichotomous", "correct": True}}) + "\n")
+        self.assertTrue(ghost_uploader.flush())
+        self.uploader.flush()
+        self.assertEqual([r["learner"] for r in self._summary()["learners"]], ["Anna"])
+
     def test_why_speaking_turns_were_missed(self):
         def miss(n, **extra):
             event = {"type": "attempt", "id": f"s{n}", "date": "2026-12-01", "item": "w", "context": "warmup.review",

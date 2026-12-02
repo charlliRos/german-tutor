@@ -33,10 +33,42 @@ class Profile:
         """Every answer, only ever appended (see attempts.py)."""
         return self.path.with_name(self.path.stem + "_attempts.jsonl")
 
+    @staticmethod
+    def move_ghosts_aside() -> None:
+        """Older versions listed the analytics bookmark `anna_upload.json` as a kid; a click made it a profile
+        (and then `anna_upload_upload.json`, …) that uploaded under its own name. A profile whose name ends in
+        _upload and whose base profile exists is one of those: move it and its files to data/profiles/ghosts/
+        (kept, not deleted; the folder isn't read as profiles)."""
+        try:
+            stems = {p.stem for p in PROFILES_DIR.glob("*.json")}
+        except OSError:
+            return
+        ghosts = []
+        for path in sorted(PROFILES_DIR.glob("*.json")):
+            stem = path.stem
+            if stem.endswith("_upload") and stem[:-7] in stems:
+                try:
+                    named = "name" in json.loads(path.read_text(encoding="utf-8"))
+                except (OSError, ValueError):
+                    continue
+                if named:
+                    ghosts.append(stem)
+        for stem in ghosts:
+            for suffix in (".json", "_attempts.jsonl", "_telemetry.jsonl", "_upload.offsets", "_alive.offsets",
+                           "_upload.json"):
+                path = PROFILES_DIR / (stem + suffix)
+                if path.exists():
+                    try:
+                        (PROFILES_DIR / "ghosts").mkdir(exist_ok=True)
+                        path.replace(PROFILES_DIR / "ghosts" / path.name)
+                    except OSError:
+                        pass
+
     @classmethod
     def list_all(cls, unreadable: list[Path] | None = None) -> list["Profile"]:
         """All profiles. A damaged file is skipped (and added to `unreadable`) so the other kids still work."""
         profiles = []
+        cls.move_ghosts_aside()
         for path in sorted(PROFILES_DIR.glob("*.json")):
             if path.stem.endswith("_upload"):  # an old analytics bookmark, not a kid (it has no "name")
                 try:
