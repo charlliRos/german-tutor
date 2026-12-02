@@ -63,11 +63,14 @@ def _tidy(audio: np.ndarray, rate: int) -> np.ndarray:
     if n >= 3:
         rms = np.sqrt(np.mean(audio[: n * win].reshape(n, win) ** 2, axis=1))
         floor = float(np.percentile(rms, 10))
-        loud = np.flatnonzero(rms > max(floor * 3, float(rms.max()) * 0.2))
+        loud = np.flatnonzero(rms > max(floor * 3, float(rms.max()) * 0.1))  # low bar: soft f/s/h starts stay
         if loud.size:  # steady hum or noise has no clearly loud part: keep it all
-            pad = int(0.15 * rate)
+            pad = int(0.2 * rate)
             audio = audio[max(loud[0] * win - pad, 0): (loud[-1] + 1) * win + pad]
-    return (audio * (0.9 / peak)).astype(np.float32)
+    # Volume from the typical loud level, not the single highest sample: one click or bump on the mic
+    # (clipped below) would otherwise leave the voice itself too quiet.
+    level = float(np.percentile(np.abs(audio), 99)) or peak
+    return np.clip(audio * (0.9 / max(level, 1e-6)), -1.0, 1.0).astype(np.float32)
 
 
 class Audio:

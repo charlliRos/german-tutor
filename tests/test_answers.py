@@ -305,6 +305,23 @@ class ReviewFixes(unittest.TestCase):
         self.assertGreater(_tidy(hum, rate).size, 0)
         self.assertEqual(_tidy(np.zeros(rate, np.float32), rate).size, 0)
 
+    def test_a_click_does_not_squash_the_voice_and_soft_starts_stay(self):
+        import numpy as np
+        from app.audio import _tidy
+        rate = 16000
+        rng = np.random.default_rng(1)
+        audio = (0.001 * rng.standard_normal(3 * rate)).astype(np.float32)  # a quiet room
+        t = np.arange(rate) / rate
+        audio[rate: 2 * rate] += (0.05 * np.sin(2 * np.pi * 220 * t)).astype(np.float32)  # the voice
+        audio[int(0.5 * rate)] = 1.0  # one bump on the mic
+        # a soft "f" 0.3 s before the voice starts (about a tenth of the voice's level)
+        audio[int(0.7 * rate): rate] += (0.006 * rng.standard_normal(int(0.3 * rate))).astype(np.float32)
+        out = _tidy(audio, rate)
+        voice = out[len(out) // 2: len(out) // 2 + 2000]
+        self.assertGreater(float(np.percentile(np.abs(voice), 90)), 0.3)  # the voice is loud, not squashed by the click
+        self.assertLessEqual(float(np.max(np.abs(out))), 1.0)
+        self.assertGreater(len(out), int(1.3 * rate))  # the soft start was kept, not trimmed away
+
     def test_zero_share_bank_gets_nothing_while_others_have_words(self):
         words = {f"d{i}": Word(f"d{i}", "daily", f"w{i}", ["x"], "verb", rank=i) for i in range(30)}
         words |= {f"a{i}": Word(f"a{i}", "admin", f"a{i}", ["x"], "verb", rank=i) for i in range(30)}
