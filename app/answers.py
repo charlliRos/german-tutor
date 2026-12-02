@@ -57,13 +57,18 @@ def english_forms(text: str) -> set[str]:
 
 
 def _distance(a: str, b: str) -> int:
-    prev = list(range(len(b) + 1))
+    """Edits between two strings; two neighbouring letters swapped (ei/ie: ziegen for zeigen) count as one."""
+    rows = [list(range(len(b) + 1))]
     for i, ca in enumerate(a, 1):
         cur = [i]
         for j, cb in enumerate(b, 1):
-            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
-        prev = cur
-    return prev[-1]
+            best = min(rows[-1][j] + 1, cur[j - 1] + 1, rows[-1][j - 1] + (ca != cb))
+            if i > 1 and j > 1 and ca == b[j - 2] and a[i - 2] == cb:
+                best = min(best, rows[-2][j - 2] + 1)
+            cur.append(best)
+        rows.append(cur)
+        rows = rows[-2:]
+    return rows[-1][-1]
 
 
 def _is_typo(given: str, expected: str) -> bool:

@@ -365,6 +365,16 @@ class ReviewFixes(unittest.TestCase):
         self.assertEqual(book.total_parts, 3)
 
 
+class LetterSwap(unittest.TestCase):
+    def test_a_swap_is_one_edit(self):
+        from app.answers import _distance, _is_typo
+        self.assertEqual(_distance("ziegen", "zeigen"), 1)
+        self.assertEqual(_distance("kitten", "sitting"), 3)
+        self.assertEqual(_distance("", "abc"), 3)
+        self.assertEqual(_distance("abc", "abc"), 0)
+        self.assertTrue(_is_typo("ziegen", "zeigen"))
+
+
 class CommaMeanings(unittest.TestCase):
     def test_each_listed_meaning_alone_is_right(self):
         from app.answers import english_forms
