@@ -3,7 +3,7 @@ questions (docs/LEARNING_DESIGN.md 3.1). For a kid who already knows some German
 
 A band answered at least 80% right counts as known: its unstarted words go to box 2, due spread over the next
 two weeks, so each is checked once ("confirm" reviews). A wrong guess costs one review, never a false
-"learned". The seed is one event in the answer log, so rebuild() reproduces it.
+"learned". At most MAX_SEEDED words are seeded (the most common first), so the reviews never pile up. The seed is one event in the answer log, so rebuild() reproduces it.
 """
 from __future__ import annotations
 
@@ -19,7 +19,8 @@ from .ui import console, icon
 
 BUCKETS = [(1, 200), (201, 500), (501, 1000), (1001, 2000), (2001, 3500), (3501, 5000)]
 BANDS = ["A1", "A1", "A2", "A2", "B1", "B2"]   # the level if this band (and the ones before) is known
-PER_BUCKET = 6
+PER_BUCKET = 8     # 7 of 8 right to count a band as known: a lucky streak of guesses is less likely
+MAX_SEEDED = 400   # most words marked as 'probably known': ~30 confirm reviews a day over SPREAD_DAYS, not hundreds
 KNOWN = 0.8        # this share right: the band counts as known
 STOP_BELOW = 0.5   # two bands in a row under this: stop, it's too hard from here
 SEED_BOX = 2
@@ -67,7 +68,7 @@ def seed(ctx, lo: int, hi: int, start: int = 0) -> dict[str, dict]:
     seeded = {}
     fresh = sorted((w for w in ctx.content.words.values() if w.bank == "daily" and lo <= w.rank <= hi
                     and states.get(w.id, {}).get("box", 0) == 0), key=lambda w: w.rank)
-    for n, w in enumerate(fresh, start):
+    for n, w in enumerate(fresh[: max(MAX_SEEDED - start, 0)], start):
         due = ctx.today + timedelta(days=1 + n % SPREAD_DAYS)
         seeded[w.id] = {**srs.new_state(), "box": SEED_BOX, "due": due.isoformat(), "seeded": ctx.today.isoformat()}
     return seeded

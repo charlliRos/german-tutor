@@ -51,6 +51,13 @@ class Placement(unittest.TestCase):
         self.assertLessEqual(max(self.asked), 3500)
         self.assertEqual(self.ctx.profile.data["placement"]["band"], "A2")
 
+    def test_a_kid_who_seems_to_know_everything_seeds_only_the_most_common_words(self):
+        self.kid_who_knows(5000)
+        seeded = sorted(w.rank for wid, s in self.ctx.profile.data["vocab"].items() if s.get("seeded")
+                        for w in [self.ctx.content.words[wid]])
+        self.assertEqual(len(seeded), placement.MAX_SEEDED)
+        self.assertEqual(seeded, sorted(w.rank for w in self.ctx.content.words.values())[: placement.MAX_SEEDED])
+
     def test_the_answer_log_reproduces_the_seed(self):
         self.kid_who_knows(500)
         self.assertEqual(attempts.rebuild(attempts.read(self.ctx.profile))["vocab"], self.ctx.profile.data["vocab"])
