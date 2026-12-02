@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import sys
 import os
 from pathlib import Path
 
@@ -68,7 +69,14 @@ DEFAULTS = {
 def load_settings() -> dict:
     settings = json.loads(json.dumps(DEFAULTS))
     if CONFIG_FILE.exists():
-        with CONFIG_FILE.open(encoding="utf-8") as f:
-            user = json.load(f)
+        try:
+            with CONFIG_FILE.open(encoding="utf-8") as f:
+                user = json.load(f)
+            if not isinstance(user, dict):
+                raise ValueError("it must be a list of settings in { }")
+        except (ValueError, UnicodeDecodeError) as exc:  # a typo from hand-editing: don't lock the kid out
+            where = f" near line {exc.lineno}" if isinstance(exc, json.JSONDecodeError) else ""
+            print(f"config.json has a mistake{where} ({exc}). Using the standard settings for now.", file=sys.stderr)
+            user = {}
         settings.update({k: v for k, v in user.items() if not k.startswith("_")})
     return settings

@@ -184,3 +184,17 @@ class ProfileBackup(unittest.TestCase):
             path.write_text("{", encoding="utf-8")
             with self.assertRaises(json.JSONDecodeError):
                 Profile.load(path)
+
+
+class BrokenConfig(unittest.TestCase):
+    def test_a_typo_in_config_json_falls_back_to_the_standard_settings(self):
+        from pathlib import Path
+        from app import config
+        with tempfile.TemporaryDirectory() as tmp:
+            bad = Path(tmp) / "config.json"
+            bad.write_text('{\n "session_minutes": 30\n "voice": "x"\n}', encoding="utf-8")  # a comma is missing
+            with mock.patch.object(config, "CONFIG_FILE", bad), mock.patch("sys.stderr"):
+                self.assertEqual(config.load_settings()["session_minutes"], config.DEFAULTS["session_minutes"])
+            bad.write_text('{"session_minutes": 30}', encoding="utf-8")
+            with mock.patch.object(config, "CONFIG_FILE", bad):
+                self.assertEqual(config.load_settings()["session_minutes"], 30)
