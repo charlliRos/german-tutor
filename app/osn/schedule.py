@@ -41,12 +41,14 @@ def _box(atoms: dict, atom_id: str) -> int:
 
 
 def open_atoms(subj: Subject, atoms: dict) -> list[str]:
-    """Atoms that can start now: not started, every prereq at box >= 2, and no P atom while any K atom is
-    still not started. Heaviest first, then syllabus order."""
-    k_waiting = any(a.level == "K" and _box(atoms, a.id) == 0 for a in subj.atoms.values())
+    """Atoms that can start now: written (a card or a lesson item: topics go live one by one), not started,
+    every prereq at box >= 2, and no P atom while any written K atom is still not started. Heaviest first,
+    then syllabus order."""
+    written = set(subj.cards) | {a for it in subj.items.values() if not it.exam_only for a in it.atoms}
+    k_waiting = any(a.level == "K" and _box(atoms, a.id) == 0 and a.id in written for a in subj.atoms.values())
     order = {atom_id: n for n, atom_id in enumerate(subj.atoms)}
     ready = [a for a in subj.atoms.values()
-             if _box(atoms, a.id) == 0
+             if _box(atoms, a.id) == 0 and a.id in written
              and not (a.level == "P" and k_waiting)
              and all(_box(atoms, p) >= 2 for p in a.prereqs)]
     ready.sort(key=lambda a: (a.level != "K", -a.weight, order[a.id]))

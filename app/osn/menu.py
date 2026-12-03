@@ -5,6 +5,9 @@ No OSN-K date is asked (user decision 2026-12-03: the class is for long-term stu
 None and the new-atom cap uses its default.
 
 preview (teacher preview, `gtutor --osn-preview`): every screen works on a copy; nothing is saved or logged.
+
+Progressive release: outside the preview, a topic without an `ok` review on every card and item is held back
+(content.for_kids); topics with no material yet are left out of progress and the card list.
 """
 from __future__ import annotations
 
@@ -73,7 +76,8 @@ def show_progress(ctx) -> None:
     c.print()
     ui.title("Kemajuan saya", subj.title)
     total_started = total_learned = total = 0
-    for topic in subj.topics.values():
+    written = [t for t in subj.topics.values() if content.has_material(subj, t.id)]
+    for topic in written:
         ids = [a for a in topic.atoms if a in subj.atoms]
         started = sum(1 for a in ids if atoms.get(a, {}).get("box", 0) >= 1)
         learned = sum(1 for a in ids if atoms.get(a, {}).get("box", 0) >= srs.LEARNED_BOX)
@@ -81,6 +85,8 @@ def show_progress(ctx) -> None:
         c.print(f"  {escape(topic.title)}: mulai {started} · dikuasai {learned} · dari {len(ids)} materi")
     c.print(f"[bold]Semua topik: mulai {total_started} · dikuasai {total_learned} · dari {total} materi[/]")
     c.print("[hint]dikuasai = sudah benar beberapa kali berturut-turut (kotak 3 ke atas)[/]")
+    if len(written) < len(subj.topics):
+        c.print("[hint]Topik lain segera hadir.[/]")
     c.print()
     c.print("[bold]Latihan ujian[/]")
     if st["exams"]:
@@ -104,7 +110,7 @@ def show_progress(ctx) -> None:
 def browse_cards(ctx) -> None:
     """Topic list → that topic's cards → one card. Enter goes back a step."""
     subj = ctx.subject
-    topics = list(subj.topics.values())
+    topics = [t for t in subj.topics.values() if any(a in subj.cards for a in t.atoms)]
     while True:
         ui.clear()
         ui.title("Kartu belajar", subj.title)
@@ -185,7 +191,7 @@ def welcome(ctx) -> None:
 
 def run(subject: str, profile, settings: dict, preview: bool, today: date | None = None, rng=None) -> None:
     """The OSN menu for `subject` ("biologi" / "kimia") until the kid leaves (Enter or q)."""
-    subj = content.load_subject(subject, root=content.OSN_DIR)
+    subj = content.for_kids(content.load_subject(subject, root=content.OSN_DIR), content.OSN_DIR, preview)
     ctx = lesson.OsnContext(settings, subj, profile, rng or random.Random(), today or date.today(), preview)
     if not subj.atoms:
         ui.console.print(f"[warn]Materi {escape(subj.title or subject)} belum bisa dibuka. "

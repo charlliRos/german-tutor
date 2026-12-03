@@ -324,3 +324,59 @@ def load_subject(name: str, root: Path = OSN_DIR) -> Subject:
         exam.setdefault("id", path.stem)
         subj.exams.append(exam)
     return subj
+
+
+# ---- progressive release (spec 3: a class goes live topic by topic) --------------------------------------------
+
+def topic_ids(subj: Subject, tid: str) -> list[str]:
+    """The ids a topic's review must cover: its cards (by atom id), then its items."""
+    topic = subj.topics.get(tid)
+    cards = [a for a in topic.atoms if a in subj.cards] if topic else []
+    return cards + [iid for iid, item in subj.items.items() if item.topic == tid]
+
+
+def has_material(subj: Subject, tid: str) -> bool:
+    """The topic has at least one card or item (a topic not written yet has none)."""
+    return bool(topic_ids(subj, tid))
+
+
+def read_reviews(name: str, tid: str, root: Path = OSN_DIR) -> dict[str, list[dict]]:
+    """review/<topic>.json as {id: [its review entries]}; {} when the file is missing or broken."""
+    try:
+        data = _read(Path(root) / name / "review" / f"{tid}.json")
+    except (OSError, ValueError):
+        return {}
+    verdicts: dict[str, list[dict]] = {}
+    if isinstance(data, dict) and isinstance(data.get("reviews"), list):
+        for r in data["reviews"]:
+            if isinstance(r, dict) and isinstance(r.get("id"), str):
+                verdicts.setdefault(r["id"], []).append(r)
+    return verdicts
+
+
+def reviewed_topics(subj: Subject, root: Path = OSN_DIR) -> set[str]:
+    """Topics with material whose every card and item has a review, and every review of them says "ok"."""
+    done = set()
+    for tid in subj.topics:
+        ids = topic_ids(subj, tid)
+        if not ids:
+            continue
+        verdicts = read_reviews(subj.name, tid, root)
+        if all(verdicts.get(i) and all(r.get("verdict") == "ok" for r in verdicts[i]) for i in ids):
+            done.add(tid)
+    return done
+
+
+def for_kids(subj: Subject, root: Path = OSN_DIR, preview: bool = False) -> Subject:
+    """The subject as a kid may see it: the cards and items of a topic without an "ok" review on every one of
+    them are left out, and so is any practice exam using a left-out item. Topics and atoms all stay (coverage
+    counts every K atom of the syllabus map). preview (teacher preview): everything, unchanged."""
+    if preview:
+        return subj
+    ok = reviewed_topics(subj, root)
+    held = {tid for tid in subj.topics if tid not in ok}
+    held_atoms = {a for tid in held for a in subj.topics[tid].atoms}
+    subj.cards = {a: c for a, c in subj.cards.items() if a not in held_atoms}
+    subj.items = {iid: it for iid, it in subj.items.items() if it.topic not in held}
+    subj.exams = [e for e in subj.exams if all(i in subj.items for i in e.get("items", []))]
+    return subj

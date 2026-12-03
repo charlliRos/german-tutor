@@ -269,8 +269,18 @@ not count for a `K` atom. By kind:
   stems use no other curly brackets). `tolerance` is relative (default 0.01 = 1%). No range end may divide by zero.
 
 **`exams/k_NN.json`**: `{"id": "k_01", "title": "Latihan OSN-K 1", "items": ["<item id>", …]}` — exactly
-`exam_format.questions` ids, all `exam_only` items, of the kinds in `exam_format.kinds`. At least 3 exams
-per subject before release.
+`exam_format.questions` ids, all `exam_only` items, of the kinds in `exam_format.kinds`. Exams are optional for
+release (the menu says none is ready yet); the aim is at least 3 per subject.
 
 **`review/<topic>.json`**: `{"reviews": [{"id", "verdict": "ok"|"fix", "problem", "model", "date"}]}` — one
 entry per item (its id) and per card (its atom id). Only `ok` content counts as finished.
+
+**Progressive release.** A class goes live (`"released": true`) as soon as its first topic is written and
+fact-checked; later topics go live as each passes its check. A topic with no cards or items yet is allowed and
+never offered (lessons, placement, progress, cards skip it); coverage still counts every K atom of the map. A
+topic with material but without an `ok` review on every card and item is held back from students
+(`app/osn/content.for_kids`); `gtutor --osn-preview` shows everything.
+
+**Pipeline.** `tools/osn_prompts/` holds the prompts for the map, writer, fact-check and exam agents;
+`tools/osn_pipeline.py` merges their JSON replies (`todo`, `merge`, `merge-exam`, `review`, `eval`, `status`) and
+keeps `content/item_versions.json` up to date for OSN questions (kind `osn`).

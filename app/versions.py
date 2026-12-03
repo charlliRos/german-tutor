@@ -49,9 +49,43 @@ def _load(path: Path):
         return json.load(f)
 
 
+def _osn_fingerprint(it: dict) -> dict[str, str]:
+    """An OSN question's tiers: answer = what counts as right (kind, atoms, truths, answer letter, template);
+    wording = what the kid reads (stem, statement and option texts); presentation = the explanations."""
+    statements = [s for s in it.get("statements") or [] if isinstance(s, dict)]
+    options = [o for o in it.get("options") or [] if isinstance(o, dict)]
+    return {"kind": "osn",
+            "answer": _hash([it.get("kind"), it.get("atoms"), [s.get("truth") for s in statements], it.get("answer"),
+                             it.get("template")]),
+            "wording": _hash([it.get("stem"), [s.get("text") for s in statements], [o.get("text") for o in options]]),
+            "presentation": _hash([it.get("explanation"), it.get("exam_only"),
+                                   [[s.get(k) for k in ("atom", "why", "true_version", "misconception")]
+                                    for s in statements],
+                                   [o.get("misconception") for o in options]])}
+
+
+def osn_items(osn_dir: Path, subjects: list[str] | None = None) -> dict:
+    """{item id: {"kind": "osn", tier hashes…}} for the OSN questions under osn_dir/<subject>/items/ (all
+    subjects, or only `subjects`). A file that can't be read is skipped (tools/validate_osn.py reports it)."""
+    items = {}
+    names = subjects if subjects is not None else (
+        sorted(p.name for p in osn_dir.iterdir() if p.is_dir()) if osn_dir.is_dir() else [])
+    for name in names:
+        for path in sorted((osn_dir / name / "items").glob("*.json")):
+            try:
+                data = _load(path)
+            except (OSError, ValueError):
+                continue
+            for it in data.get("items", []) if isinstance(data, dict) else []:
+                if isinstance(it, dict) and isinstance(it.get("id"), str):
+                    items[it["id"]] = _osn_fingerprint(it)
+    return items
+
+
 def current_items(vocab_dir: Path = VOCAB_DIR, books_dir: Path = BOOKS_DIR, verbs_dir: Path = VERBS_DIR,
-                  exams_dir: Path = CONTENT_DIR / "exams") -> dict:
-    """{item id: {"kind", tier hashes…, "text"?}} for everything in content/ right now (from the raw files)."""
+                  exams_dir: Path = CONTENT_DIR / "exams", osn_dir: Path | None = None) -> dict:
+    """{item id: {"kind", tier hashes…, "text"?}} for everything in content/ right now (from the raw files).
+    OSN questions come from osn_dir (default: the osn/ folder next to vocab_dir)."""
     items = {}
     for path in vocab_files(vocab_dir):
         for w in _load(path).get("words", []):
@@ -90,6 +124,7 @@ def current_items(vocab_dir: Path = VOCAB_DIR, books_dir: Path = BOOKS_DIR, verb
                     "kind": "exam", "answer": _hash([it.get("answer"), it.get("options")]),
                     "wording": _hash([it.get("question"), texts.get(it.get("text")) or list(texts.values())]),
                     "presentation": _hash(it.get("explain_en"))}
+    items.update(osn_items(osn_dir if osn_dir is not None else Path(vocab_dir).parent / "osn"))
     return items
 
 

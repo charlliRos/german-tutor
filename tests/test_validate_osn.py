@@ -171,10 +171,38 @@ class MoreRules(BrokenCopy):
         self.write("review/mol.json", rev)
         self.one_error("demo/review/mol.json", "demo.mol.hilang.01")
 
-    def test_fewer_than_three_exams(self):
-        (self.tmp / "demo" / "exams" / "k_03.json").unlink()
-        self.one_error("demo/exams", "2", "3")
+    def test_exams_are_optional_for_release(self):
+        """Progressive release: a class goes live before its practice exams are written."""
+        shutil.rmtree(self.tmp / "demo" / "exams")
+        self.assertEqual(check_subject("demo", self.tmp), [])
+        (self.tmp / "demo" / "exams").mkdir()
+        self.assertEqual(check_subject("demo", self.tmp), [])
+
+    def test_topic_without_material_is_allowed(self):
+        """Progressive release: topics not written yet need no cards, items or review."""
+        shutil.rmtree(self.tmp / "demo" / "exams")  # they use mol items
+        for sub in ("cards", "items", "review"):
+            (self.tmp / "demo" / sub / "mol.json").unlink()
+        self.assertEqual(check_subject("demo", self.tmp), [])
         self.assertEqual(check_subject("demo", self.tmp, require_reviews=False), [])
+
+    def test_topic_with_material_still_needs_reviews(self):
+        shutil.rmtree(self.tmp / "demo" / "exams")
+        for sub in ("cards", "items", "review"):
+            (self.tmp / "demo" / sub / "mol.json").unlink()
+        (self.tmp / "demo" / "review" / "sel.json").unlink()
+        self.one_error("demo/review/sel.json", "missing")
+
+    def test_partly_written_topic_still_needs_every_card(self):
+        shutil.rmtree(self.tmp / "demo" / "exams")
+        for sub in ("items", "review"):
+            (self.tmp / "demo" / sub / "mol.json").unlink()
+        cards = self.read("cards/mol.json")
+        cards["cards"] = cards["cards"][:1]
+        self.write("cards/mol.json", cards)
+        errors = check_subject("demo", self.tmp, require_reviews=False)
+        self.assertTrue(any("demo.mol.konsep_mol has no study card" in e for e in errors), errors)
+        self.assertTrue(any("demo.mol.massa_molar: 0 lesson items" in e for e in errors), errors)
 
     def test_exam_id_not_text(self):
         exam = self.read("exams/k_01.json")

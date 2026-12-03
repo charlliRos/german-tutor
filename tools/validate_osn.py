@@ -3,8 +3,13 @@
     python tools/validate_osn.py [subject] [--no-reviews]
 
 With no subject, checks biologi and kimia. Prints one line per problem (file, id, what is wrong) and exits 1 if
-there are any. --no-reviews skips the release-only rules (fact-check verdicts and at least 3 practice exams), for
+there are any. --no-reviews skips the release-only rule (an `ok` fact-check verdict on every card and item), for
 content that is still being written.
+
+Progressive release (spec 3, user decision 2026-12-03): a class goes live with its first written and checked
+topic. A topic with no material yet (no card, no item) is allowed and needs nothing; a topic with any material
+needs all of it (every atom's card and lesson items, and with reviews every verdict `ok`). Practice exams are
+optional; any exam present must pass its checks.
 
 Two items are duplicates when their stem and their statements (bs) or options (mc) match after normalising
 (case, punctuation, spacing; statements/options in any order): generic bs stems are normal in OSN.
@@ -21,12 +26,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from app.config import OSN_DIR  # noqa: E402
-from app.osn.content import KINDS, LETTERS, Subject, load_subject  # noqa: E402
+from app.osn.content import KINDS, LETTERS, Subject, has_material, load_subject, topic_ids  # noqa: E402
 from app.osn.evaluate import instantiate  # noqa: E402
 
 SUBJECTS = ("biologi", "kimia")
 MIN_LESSON_ITEMS = 3
-MIN_EXAMS = 3  # checked only with require_reviews (the release check): exams are written last
 BS_STATEMENTS = 4
 MC_OPTIONS = 5
 DRAWS = 20
@@ -167,8 +171,9 @@ def _check_reviews(subj: Subject, base: Path, errors: list[str]):
     name = subj.name
     for tid, topic in subj.topics.items():
         file = f"{name}/review/{tid}.json"
-        expected = [a for a in topic.atoms if a in subj.cards]
-        expected += [iid for iid, item in subj.items.items() if item.topic == tid]
+        expected = topic_ids(subj, tid)
+        if not expected and not (base / "review" / f"{tid}.json").exists():
+            continue  # not written yet: nothing to review
         try:
             data = json.loads((base / "review" / f"{tid}.json").read_text(encoding="utf-8"))
         except FileNotFoundError:
@@ -203,14 +208,11 @@ def _check_reviews(subj: Subject, base: Path, errors: list[str]):
                     break
 
 
-def _check_exams(subj: Subject, base: Path, fmt_ok: bool, require_reviews: bool, errors: list[str]):
+def _check_exams(subj: Subject, base: Path, fmt_ok: bool, errors: list[str]):
     name, fmt = subj.name, subj.exam_format
     exam_dir = base / "exams"
     ids: dict[str, str] = {}
     paths = sorted(exam_dir.glob("*.json")) if exam_dir.is_dir() else []
-    if require_reviews and len(paths) < MIN_EXAMS:
-        errors.append(f"{name}/exams/: {len(paths)} practice exam{'' if len(paths) == 1 else 's'}, "
-                      f"needs at least {MIN_EXAMS}")
     for path in paths:
         file = f"{name}/exams/{path.name}"
         try:
@@ -290,11 +292,14 @@ def check_subject(name: str, root: Path = OSN_DIR, require_reviews: bool = True)
             if path.stem not in subj.topics:
                 errors.append(f"{name}/{sub}/{path.name}: there is no topic {path.stem} in syllabus.json, "
                               f"so this file is ignored")
+    written = {tid for tid in subj.topics if has_material(subj, tid)}
     for atom in subj.atoms.values():
-        if atom.id not in subj.cards:
+        if atom.topic in written and atom.id not in subj.cards:
             errors.append(f"{name}/cards/{atom.topic}.json: atom {atom.id} has no study card")
 
     for atom in subj.atoms.values():
+        if atom.topic not in written:
+            continue
         file = f"{name}/items/{atom.topic}.json"
         rank = LEVEL_RANK[atom.level]
         counted = [it for it in subj.items.values()
@@ -323,7 +328,7 @@ def check_subject(name: str, root: Path = OSN_DIR, require_reviews: bool = True)
         else:
             seen[key] = item.id
 
-    _check_exams(subj, base, fmt_ok, require_reviews, errors)
+    _check_exams(subj, base, fmt_ok, errors)
     if require_reviews:
         _check_reviews(subj, base, errors)
     return errors
