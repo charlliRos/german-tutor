@@ -236,11 +236,14 @@ class Session:
             pass
 
     def beat(self) -> None:
-        """Called every minute by the uploader: remember how long this run has lasted so far."""
+        """Called every minute by the uploader: remember how long this run has lasted so far, up to a few
+        minutes after the last key (a window left open overnight isn't counted as practice)."""
+        from .ui import IDLE_LIMIT, _last_key
+        until = min(time.monotonic(), max(_last_key[0], self.began) + IDLE_LIMIT)
         try:
             _alive_path(self.profile).write_text(json.dumps(
                 {"session": self.id, "day": date.today().isoformat(),
-                 "seconds": round(time.monotonic() - self.began)}), encoding="utf-8")
+                 "seconds": round(until - self.began)}), encoding="utf-8")
         except OSError:
             pass
 

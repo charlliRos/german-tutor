@@ -208,6 +208,8 @@ class ExpectedWords(unittest.TestCase):
         self.assertIn("gelb", words)
         self.assertIn("[unk]", words)
         self.assertEqual(len(words), len(set(words)))
+        self.assertIn("gehören", json.loads(expected_grammar("gehören!")))  # the model's spelling, not 'gehoeren'
+        self.assertIn("straße", json.loads(expected_grammar("die Straße")))
         self.assertEqual(expected_grammar(""), "")
         self.assertEqual(expected_grammar(" ".join(f"wort{i}" for i in range(80))), "")  # unique words over the limit: free listening
 

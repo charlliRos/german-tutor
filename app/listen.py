@@ -8,6 +8,7 @@ from __future__ import annotations
 import difflib
 import json
 import os
+import re
 
 import numpy as np
 
@@ -32,7 +33,8 @@ MAX_GRAMMAR_WORDS = 60  # a long text isn't narrowed down: it's checked as free 
 
 def expected_grammar(expect: str) -> str:
     """The Vosk word list ('["a","b","[unk]"]') for a short text, or '' for none/too long."""
-    words = list(dict.fromkeys(normalize(expect).split()))
+    # The model's own spelling (ö, ß): normalize() would give 'gehoeren', a word it doesn't know.
+    words = list(dict.fromkeys(re.sub(r"[^\w\s]", " ", expect.lower()).split()))
     if not words or len(words) > MAX_GRAMMAR_WORDS:
         return ""
     return json.dumps(list(dict.fromkeys(words + _COMMON)) + ["[unk]"], ensure_ascii=False)

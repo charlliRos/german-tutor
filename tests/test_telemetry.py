@@ -88,6 +88,16 @@ class Telemetry(unittest.TestCase):
         second.end()
         self.assertFalse(telemetry._alive_path(self.profile).exists())  # a clean exit leaves nothing to recover
 
+    def test_a_window_left_open_counts_only_until_a_few_minutes_after_the_last_key(self):
+        from app import ui
+        with mock.patch.object(telemetry, "server_settings", return_value=None):
+            session = telemetry.Session(self.profile, {})
+        session.began = 1000.0
+        with mock.patch.object(ui, "_last_key", [1000.0 + 3600]), mock.patch("time.monotonic", return_value=1000.0 + 3 * 3600):
+            session.beat()  # an hour of answers, then two hours untouched
+        seconds = json.loads(telemetry._alive_path(self.profile).read_text())["seconds"]
+        self.assertEqual(seconds, 3600 + ui.IDLE_LIMIT)
+
     def test_ghost_upload_profiles_are_moved_aside(self):
         d = self.dir / "profiles"
         d.mkdir()
