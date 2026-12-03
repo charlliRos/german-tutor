@@ -95,6 +95,36 @@ class InstantiateTests(unittest.TestCase):
         self.assertEqual(got["unit"], "")
         self.assertEqual(got["tolerance"], 0.01)
 
+    def test_rounded_values_stay_in_range(self):
+        for seed in range(200):
+            got = instantiate({"vars": {"x": [0.15, 0.2, 1], "y": [0.5, 1.4, 0]}, "answer": "x + y"},
+                              random.Random(seed))
+            self.assertEqual(got["values"]["x"], 0.2)
+            self.assertEqual(got["values"]["y"], 1)
+
+        class AtLow:  # always draws the low end: round(0.15, 1) is 0.1, below the range
+            def uniform(self, lo, hi):
+                return lo
+
+        got = instantiate({"vars": {"x": [0.15, 0.2, 1]}, "answer": "x"}, AtLow())
+        self.assertEqual(got["values"]["x"], 0.2)
+        for seed in range(200):
+            got = instantiate({"vars": {"lo": [0.12, 0.2, 1], "hi": [0.1, 0.16, 1]}, "answer": "lo + hi"},
+                              random.Random(seed))
+            self.assertEqual(got["values"]["lo"], 0.2)
+            self.assertEqual(got["values"]["hi"], 0.1)
+
+    def test_no_value_with_those_decimals_in_range(self):
+        with self.assertRaises(ValueError):
+            instantiate({"vars": {"x": [0.11, 0.19, 1]}, "answer": "x"}, random.Random(0))
+
+    def test_non_finite_tolerance_is_value_error(self):
+        for tolerance in [float("nan"), float("inf")]:
+            with self.subTest(tolerance=tolerance):
+                with self.assertRaises(ValueError):
+                    instantiate({"vars": {"x": [1, 2, 0]}, "answer": "x", "tolerance": tolerance},
+                                random.Random(0))
+
     def test_bad_templates_are_value_error(self):
         bad = [
             {"vars": {"x": [1, 2]}, "answer": "x"},
@@ -136,6 +166,16 @@ class ParseNumberTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertAlmostEqual(parse_number(text), want, delta=abs(want) * 1e-12)
 
+    def test_indonesian_thousands_dots(self):
+        cases = {
+            "1.000": 1000, "12.500": 12500, "1.234.567": 1234567, "1.500 g": 1500, "-2.000": -2000,
+            "1,5": 1.5, "1.000,5": 1000.5,
+            "0.25": 0.25, "1.5": 1.5, "1.25": 1.25, "0.125": 0.125, "1.2345": 1.2345, "0.500": 0.5,
+        }
+        for text, want in cases.items():
+            with self.subTest(text=text):
+                self.assertAlmostEqual(parse_number(text), want, delta=abs(want) * 1e-12)
+
     def test_unparseable_is_none(self):
         for text in ["", "   ", "abc", "M 0,25", "1 2", "1,2,3", "--1", "e5", "1e", "1×10^", None, 5,
                      "1e5000", "1,2×10^5000", "9" * 400, "1e" + "9" * 5000, "1" * 5000]:
@@ -165,6 +205,10 @@ class NormalizeFormulaTests(unittest.TestCase):
         self.assertEqual(normalize_formula("H₂SO₄"), normalize_formula("H2SO4"))
         self.assertEqual(normalize_formula("SO₄²⁻"), normalize_formula("SO4^2-"))
         self.assertEqual(normalize_formula("Fe³⁺"), "Fe3+")
+
+    def test_non_text_is_empty(self):
+        self.assertEqual(normalize_formula(None), "")
+        self.assertEqual(normalize_formula(5), "")
 
     def test_spaces_underscores_carets_removed_case_kept(self):
         self.assertEqual(normalize_formula(" H_2 O "), "H2O")

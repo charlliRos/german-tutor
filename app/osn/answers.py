@@ -1,6 +1,10 @@
 """Checking typed OSN answers: numbers (with Indonesian comma decimals), chemical formulas and B/S sets.
 
 Nothing here raises on what a student types: an answer that can't be read is None (or False).
+
+Numbers follow Indonesian style: the comma is the decimal point ("1,5" = 1.5) and dots group thousands
+("1.000" = 1000, "1.234.567", "1.000,5" = 1000.5). With no comma, a dot is still a decimal point when a 0
+comes before it or the digits after it aren't groups of exactly 3 ("0.25", "1.5", "0.125", "1.2345").
 """
 from __future__ import annotations
 
@@ -21,6 +25,9 @@ _NUMBER = re.compile(
 )
 
 
+_THOUSANDS = re.compile(r"[1-9]\d{0,2}(?:\.\d{3})+")
+
+
 def _mantissa(text: str) -> float | None:
     sign = ""
     if text[0] in "+-":
@@ -28,6 +35,8 @@ def _mantissa(text: str) -> float | None:
     if "," in text and "." in text:  # 1.234,5: dots group thousands, the comma is the decimal point
         if text.count(",") != 1 or text.rindex(".") > text.index(","):
             return None
+        text = text.replace(".", "")
+    elif _THOUSANDS.fullmatch(text):  # 1.000, 12.500, 1.234.567 (but 0.125 and 1.25 are decimals)
         text = text.replace(".", "")
     if text.count(",") + text.count(".") > 1:
         return None
@@ -76,8 +85,10 @@ def check_number(text: str, answer: float, tolerance: float) -> bool:
 
 
 def normalize_formula(text: str) -> str:
-    """A chemical formula in one spelling: H₂SO₄ -> H2SO4, SO₄²⁻ -> SO42-. Case is kept (Co is not CO)."""
-    text = text.translate(_SUBSCRIPTS).translate(_SUPERSCRIPTS).translate(_MINUSES)
+    """A chemical formula in one spelling: H₂SO₄ -> H2SO4, SO₄²⁻ -> SO42-. Case is kept (Co is not CO). "" for non-text."""
+    if not isinstance(text, str):
+        return ""
+    text =text.translate(_SUBSCRIPTS).translate(_SUPERSCRIPTS).translate(_MINUSES)
     return re.sub(r"[\s_^]", "", text)
 
 

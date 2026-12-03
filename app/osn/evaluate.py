@@ -109,8 +109,15 @@ def _draw(name: str, spec, rng: random.Random) -> float:
     lo, hi, decimals = spec
     if lo > hi or decimals != int(decimals) or decimals < 0:
         raise ValueError(f"var {name}: needs lo <= hi and whole decimals >= 0")
-    value = rng.uniform(lo, hi)
-    return round(value) if decimals == 0 else round(value, int(decimals))
+    decimals = int(decimals)
+    scale = 10 ** decimals
+    # the lowest and highest values with that many decimals inside [lo, hi] (round(.., 9) absorbs float noise)
+    first = math.ceil(round(lo * scale, 9)) / scale
+    last = math.floor(round(hi * scale, 9)) / scale
+    if first > last:
+        raise ValueError(f"var {name}: no value with {decimals} decimals between {lo} and {hi}")
+    value = min(max(round(rng.uniform(lo, hi), decimals), first), last)  # rounding never leaves the range
+    return int(round(value)) if decimals == 0 else round(value, decimals)
 
 
 def instantiate(template: dict, rng: random.Random) -> dict:
@@ -134,8 +141,9 @@ def instantiate(template: dict, rng: random.Random) -> dict:
             raise ValueError("each step needs text and expr")
         steps.append({"text": step["text"], "value": evaluate(step.get("expr"), values)})
     tolerance = template.get("tolerance", 0.01)
-    if isinstance(tolerance, bool) or not isinstance(tolerance, (int, float)) or tolerance < 0:
-        raise ValueError("tolerance must be a number >= 0")
+    if (isinstance(tolerance, bool) or not isinstance(tolerance, (int, float)) or not math.isfinite(tolerance)
+            or tolerance < 0):
+        raise ValueError("tolerance must be a finite number >= 0")
     unit = template.get("unit", "")
     return {"values": values, "answer": evaluate(template["answer"], values), "steps": steps,
             "unit": unit if isinstance(unit, str) else "", "tolerance": float(tolerance)}
