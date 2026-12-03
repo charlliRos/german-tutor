@@ -4,9 +4,9 @@
 
 **Goal:** Build OSN Biologi and OSN Kimia as real classes (engine + full OSN-K syllabus with OSN-P stretch, all fact-checked), hidden behind `released` until the design's completion checklist is true.
 
-**Architecture:** New package `app/osn/` reusing `ui`, `Profile`, `attempts`, `srs`, `telemetry`, `pictures`. Content is JSON under `content/osn/<subject>/`, produced by a four-stage agent pipeline (Opus maps, Sonnet writes, Opus fact-checks, `tools/validate_osn.py` checks format) run topic by topic.
+**Architecture:** New package `app/osn/` reusing `ui`, `Profile`, `attempts`, `srs`, `telemetry`, `pictures`. Content is JSON under `content/osn/<subject>/`, produced by a four-stage agent pipeline (Fable maps, Sonnet writes in chunks, Fable fact-checks blind, `tools/validate_osn.py` checks format) run topic by topic.
 
-**Tech Stack:** Python 3, rich, unittest + unittest.mock; Workflow/Agent tool for the content pipeline (models: `opus` for mapping and checking, `sonnet` for writing, `haiku` only for mechanical merging if useful).
+**Tech Stack:** Python 3, rich, unittest + unittest.mock; Workflow/Agent tool for the content pipeline (models: `fable` (the most capable model) for mapping and checking, `sonnet` for writing, `haiku` only for mechanical merging if useful).
 
 **Spec:** `docs/superpowers/specs/2026-12-03-osn-classes-design.md` (section numbers below refer to it).
 
@@ -48,11 +48,12 @@ Test fixtures: a tiny hand-written subject in `tests/fixtures/osn/demo/` (2 topi
 - `@dataclass Card(atom: str, title: str, body: str, picture: str | None)`
 - `@dataclass Statement(text, truth: bool, atom, why, true_version: str | None, misconception: str | None)`
 - `@dataclass Item(id, kind: "bs"|"mc"|"calc", topic, atoms: list[str], stem, statements: list[Statement], options: list[dict], answer, template: dict | None, explanation: str, exam_only: bool)`
-- `@dataclass ExamFormat(questions: int, minutes: int, kinds: list[str], source: str)`
+- `@dataclass ExamFormat(questions: int, minutes: int, kinds: list[str], source: str, scoring: dict)` — `scoring` holds the official rule, e.g. `{"bs": {"4": 1.0, "3": 0.6, "2": 0.2, "1": 0, "0": 0}, "mc": {"right": 1, "wrong": 0, "blank": 0}}` (statements right → points); filled from the Panduan in Task 11; demo fixture carries one.
+- `is_released(name: str, root: Path = OSN_DIR) -> bool` — reads only the `released` key of `syllabus.json`; missing/corrupt file → False; never raises (used on every start, must stay cheap).
 - `@dataclass Subject(name, title, released: bool, topics: dict[str, Topic], atoms: dict[str, Atom], cards: dict[str, Card], items: dict[str, Item], exams: list[dict], exam_format: ExamFormat, problems: list[str])`
 - `load_subject(name: str, root: Path = OSN_DIR) -> Subject` — bad files/items go to `problems`, never raise.
 
-- [ ] Step 1: tests `test_loads_demo` (counts match fixture), `test_bad_item_skipped_with_problem` (an item without explanation → not in `items`, one problem naming its id), `test_missing_subject_is_empty_unreleased`.
+- [ ] Step 1: tests `test_loads_demo` (counts match fixture), `test_bad_item_skipped_with_problem` (an item without explanation → not in `items`, one problem naming its id), `test_missing_subject_is_empty_unreleased`, `test_is_released_corrupt_file_false`, `test_exam_format_scoring_loaded`.
 - [ ] Step 2: run → FAIL (no module).
 - [ ] Step 3: implement.
 - [ ] Step 4: run module tests + full suite → PASS.
@@ -92,9 +93,9 @@ Rules (spec 6.3 stage 4 + 6.2): JSON schema per file; unique stable ids; prereqs
 - `new_cap(k_left: int, exam_date: date|None, today: date) -> int` — spec formula, clamp 4–12, default 8, past/<31 days → 12.
 - `adapt(cap: int, recent: list[str], overdue: int) -> int` — 0 while overdue > 2 days of reviews; −2 when recent right rate < 70%; +1 when > 92%.
 - `due_atoms(atoms: dict, today: date, rng) -> list[str]` — due ≤ today, most overdue first, then shuffled within the same day to interleave topics.
-- `record(profile, subj, item, atom_outcomes: dict[str, str], today, context: str, response: str)` — `srs.apply_result` per atom, `attempts.record(... competency=f"osn-{subj.name}", subcompetency=topic, schedule="result", store=f"osn-{subj.name}")`, and implicit credit: for a right answer, prereqs of the item's atoms that are due within 3 days get `due` moved as if answered right (box unchanged).
+- `record(profile, subj, item, atom_outcomes: dict[str, str], today, context: str, response: str)` — `srs.apply_result` per atom, `attempts.record(... competency=f"osn-{subj.name}", subcompetency=topic, schedule="result", store=f"osn-{subj.name}")` (`attempts.rebuild` only replays stores in `attempts.STORES`, so OSN lines are skipped there and German boxes stay untouched), and implicit credit: for a right answer, prereqs of the item's atoms that are due within 3 days get `due` moved as if answered right (box unchanged).
 
-- [ ] Step 1: tests per function, including: P atom never opens while a K atom is open; atom with prereq at box 1 not open; `new_cap(1000, today+150d, today) == 9`; past date → 12; implicit credit moves a due prereq; attempts file gets one line per call.
+- [ ] Step 1: tests per function, including: P atom never opens while a K atom is open; atom with prereq at box 1 not open; `new_cap(1000, today+150d, today) == 9`; past date → 12; implicit credit moves a due prereq; attempts file gets one line per call; `attempts.rebuild` over a log mixing German and OSN events gives the same German states as the German events alone.
 - [ ] Steps 2–5.
 
 ### Task 5: Asking a question and feedback
@@ -125,18 +126,18 @@ Flow (spec 5.4): review due (≈25% of `session_minutes`, by `attempts.seconds_p
 
 **Files:** Create `app/osn/exam.py`, `tests/test_osn_exam.py`.
 
-**Interfaces — Produces:** `run_exam(ctx: OsnContext, exam: dict) -> dict` (score, per-topic). Timer from `exam_format.minutes` shown in each question header; no feedback until the end; then a review list (`[n]` to open question n with full feedback and card); scoring: bs per correct statement (OSN-K), mc 1 per right; results appended to `state["exams"]`; misses fed to scheduling as WRONG on their atoms.
+**Interfaces — Produces:** `run_exam(ctx: OsnContext, exam: dict) -> dict` (score, per-topic). Timer from `exam_format.minutes` shown in each question header; no feedback until the end; then a review list (`[n]` to open question n with full feedback and card); scoring read from `exam_format.scoring` (bs: points by number of statements right; mc: right/wrong/blank), never hard-coded; results appended to `state["exams"]`; misses fed to scheduling as WRONG on their atoms.
 
-- [ ] Step 1: tests: no feedback printed during the exam; bs scoring counts statements; time up ends the exam and unanswered count as wrong; result stored.
+- [ ] Step 1: tests: no feedback printed during the exam; bs scoring follows `exam_format.scoring` (fixture rule, 3 of 4 right → 0.6); time up ends the exam and unanswered count as wrong; result stored.
 - [ ] Steps 2–5.
 
 ### Task 8: OSN menu, progress, placement, exam date, routing
 
 **Files:** Create `app/osn/menu.py`, `app/osn/placement.py`, `tests/test_osn_menu.py`. Modify `app/main.py` (`choose_class` shows "coming soon" only for unreleased subjects unless preview; returns `"gtutor" | "biologi" | "kimia"`; `main()` adds `--osn-preview`, routes OSN to `osn.menu.run(subject, profile, settings, preview)` without loading `Audio`), `tests/test_class_chooser.py`.
 
-**Interfaces — Produces:** `run(subject: str, profile, settings, preview: bool) -> None`; menu 1 Pelajaran hari ini, 2 Latihan ujian, 3 Kartu belajar, 4 Kemajuan saya (per topic started/learned/total, exam scores, weakest misconceptions, `t` set exam date), 5 Placement; first visit asks the OSN-K date (Enter = skip). `placement.run(ctx) -> list[str]` — per topic, 2 questions from its highest-weight atoms; both right → that topic's K atoms with no wrong answer seeded box 2, due within 14 days.
+**Interfaces — Produces:** `run(subject: str, profile, settings, preview: bool) -> None`; menu 1 Pelajaran hari ini, 2 Latihan ujian, 3 Kartu belajar, 4 Kemajuan saya (per topic started/learned/total, exam scores, weakest misconceptions, `t` set exam date), 5 Placement; first visit asks the OSN-K date (Enter = skip). The OSN path never runs GTutor's onboarding (German welcome, mic test, "Do you already know some German?" placement, goals); `choose_class` decides released-ness with `content.is_released` only. `placement.run(ctx) -> list[str]` — per topic, 2 questions from its highest-weight atoms; both right → that topic's K atoms with no wrong answer seeded box 2, due within 14 days.
 
-- [ ] Step 1: tests: unreleased + no preview → coming soon (existing test still passes); unreleased + preview → returns `"biologi"`; released → returns subject; `main(["--osn-preview"])` with chooser returning `"kimia"` calls `osn.menu.run` and never constructs `Audio`; first visit asks date and stores ISO date; placement seeds box 2.
+- [ ] Step 1: tests: unreleased + no preview → coming soon (existing test still passes); unreleased + preview → returns `"biologi"`; released → returns subject; `main(["--osn-preview"])` with chooser returning `"kimia"` calls `osn.menu.run` and never constructs `Audio`; first visit asks date and stores ISO date; placement seeds box 2; a corrupt `content/osn/*/syllabus.json` still shows the chooser and starts GTutor; a new profile created via the OSN path never calls `main.welcome`, `goals.choose` or German `placement.run`.
 - [ ] Steps 2–5.
 
 ### Task 9: Parent report
@@ -152,28 +153,30 @@ The pipeline is run with the Workflow tool (user opted in to agents). Prompts li
 ### Task 10: Prompts and merge helper
 
 **Files:** Create `tools/osn_prompts/map.md`, `map_check.md`, `write.md`, `check.md`, `exam.md`; `tools/osn_pipeline.py`; `tests/test_osn_pipeline.py`.
+- Writers get 5–8 atoms per call (never a whole topic) so replies are not truncated.
+- The checker is blind first: it answers every B/S statement, MC question and calc item itself without the key, then compares; any disagreement is a `fix`. Only after that does it review explanations, cards and misconceptions.
 - Prompts state: Indonesian; OSN-K level depth for K atoms; original text only (no copying past papers); exact JSON shapes from `CONTENT_FORMAT.md`; misconception-based false statements; `why` on everything; Kimia templates in evaluator grammar; checker returns `{"id", "verdict": "ok"|"fix", "problem"}` per item/card and recomputes every template answer with `python -I tools/osn_pipeline.py eval`.
 - `osn_pipeline.py` CLI: `todo <subject>` (topics lacking material or `ok` reviews, JSON list), `merge <subject> <topic> <file>` (write cards/items for a topic, bump `content/item_versions.json`), `review <subject> <topic> <file>` (write verdicts), `eval <template-json>` (instantiate + print), `status` (counts per subject vs. checklist 10–12).
 - [ ] Steps 1–5 (tests for `todo`, `merge` idempotence, `review`, `status` on the demo fixture).
 
-### Task 11: Syllabus maps (Opus)
+### Task 11: Syllabus maps (Fable)
 
-- [ ] For each subject: Opus agent fetches the newest official silabus + Panduan OSN (record edition/URL), writes `content/osn/<subject>/syllabus.json` (spec 5.1 fields, `released: false`, exam_format with source, every silabus line mapped in `silabus_map`). Target 1,000–1,200 K atoms + P stretch.
-- [ ] Second Opus agent checks coverage, prereq errors, atom size; fixes applied; `python tools/validate_osn.py <subject> --no-reviews` reports only "missing material" errors.
+- [ ] For each subject: Fable agent (general-purpose, has WebFetch/WebSearch) fetches the newest official silabus + Panduan OSN, starting from `https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Panduan%20OSN%20SMA%20Tahun%202025..pdf` (record edition/URL; the scoring rule goes into `exam_format.scoring`), writes `content/osn/<subject>/syllabus.json` (spec 5.1 fields, `released: false`, exam_format with source, every silabus line mapped in `silabus_map`). Target 1,000–1,200 K atoms + P stretch.
+- [ ] Second Fable agent checks coverage, prereq errors, atom size; fixes applied; `python tools/validate_osn.py <subject> --no-reviews` reports only "missing material" errors.
 - [ ] Commit + push.
 
 ### Task 12: The content loop (until `osn_pipeline.py status` shows every topic complete)
 
 Repeat, a batch of topics per Workflow run (both subjects interleaved), until `todo` is empty for both:
-- [ ] Writer (sonnet) per topic → JSON → `merge`.
+- [ ] Writer (sonnet) per chunk of 5–8 atoms → JSON → `merge`.
 - [ ] `validate_osn.py --no-reviews` on the topic; format errors back to the writer (max 2 tries).
-- [ ] Checker (opus) per topic → `review`. `fix` items back to the writer with the problem; recheck; after 3 failed rounds drop the item, flag the atom; flagged atoms get a fresh writer.
+- [ ] Blind checker (fable) per topic → `review`. `fix` items back to the writer with the problem; recheck; after 3 failed rounds drop the item, flag the atom; flagged atoms get a fresh writer.
 - [ ] After each batch: full suite + `validate_content.py` green; commit + push (`OSN content: <subject> <topics> written and checked`).
 - [ ] Ledger line per batch with `status` output.
 
 ### Task 13: Practice exams
 
-- [ ] Per subject, ≥3 exams in the recorded OSN-K format from new `exam_only` items (writer sonnet with `exam.md`, checker opus), merged, validated, committed + pushed.
+- [ ] Per subject, ≥3 exams in the recorded OSN-K format from new `exam_only` items (writer sonnet with `exam.md`, blind checker fable), merged, validated, committed + pushed.
 
 ## Part C — Release
 
