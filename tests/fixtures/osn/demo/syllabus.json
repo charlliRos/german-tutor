@@ -1,0 +1,40 @@
+{
+  "title": "OSN Demo",
+  "released": false,
+  "exam_format": {
+    "questions": 4,
+    "minutes": 20,
+    "kinds": ["bs", "mc"],
+    "source": "Contoh untuk tes (bukan aturan resmi); format nyata dari Panduan OSN-K.",
+    "scoring": {
+      "bs": {"4": 1.0, "3": 0.6, "2": 0.2, "1": 0, "0": 0},
+      "mc": {"right": 1, "wrong": 0, "blank": 0}
+    }
+  },
+  "topics": [
+    {
+      "id": "sel",
+      "title": "Sel dan membran",
+      "atoms": [
+        {"id": "demo.sel.membran", "title": "Membran sel bersifat semipermeabel",
+         "prereqs": [], "level": "K", "weight": 3, "kind": "fact"},
+        {"id": "demo.sel.osmosis", "title": "Osmosis: air bergerak ke larutan yang lebih pekat",
+         "prereqs": ["demo.sel.membran"], "level": "K", "weight": 2, "kind": "concept"},
+        {"id": "demo.sel.transport_aktif", "title": "Transpor aktif melawan gradien konsentrasi memerlukan ATP",
+         "prereqs": ["demo.sel.osmosis"], "level": "P", "weight": 1, "kind": "concept"}
+      ]
+    },
+    {
+      "id": "mol",
+      "title": "Konsep mol",
+      "atoms": [
+        {"id": "demo.mol.massa_molar", "title": "Massa molar (Mr) adalah jumlah Ar semua atom dalam rumus",
+         "prereqs": [], "level": "K", "weight": 3, "kind": "fact"},
+        {"id": "demo.mol.konsep_mol", "title": "Jumlah mol dari massa: n = m / Mr",
+         "prereqs": ["demo.mol.massa_molar"], "level": "K", "weight": 3, "kind": "skill"},
+        {"id": "demo.mol.konsentrasi", "title": "Molaritas: M = n / V (V dalam liter)",
+         "prereqs": ["demo.mol.konsep_mol"], "level": "K", "weight": 2, "kind": "skill"}
+      ]
+    }
+  ]
+}

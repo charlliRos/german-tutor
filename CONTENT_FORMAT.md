@@ -210,3 +210,62 @@ one-letter slip in a longer word still counts). A point that *is* the greeting a
 - `seconds`: recording time; `min_words`: how many words a good answer has at least.
 - `keywords`: groups of words the answer should contain; each group is met by any one of its words.
 - `model_de`: a model answer at the level (played and shown after the kid's try).
+
+## OSN classes — `content/osn/<subject>/`
+
+OSN Biologi and OSN Kimia (`<subject>` = `biologi` or `kimia`). All student-facing text is Indonesian. A small
+complete example lives in `tests/fixtures/osn/demo/`. The app loads a subject with `app/osn/content.py`
+(broken files or items are left out and listed as problems, never crash a lesson); `tools/validate_osn.py`
+checks the quality rules below.
+
+```
+syllabus.json          title, released, exam_format, topics with their atoms
+cards/<topic>.json     one study card per atom of the topic
+items/<topic>.json     the topic's questions (lesson and exam_only)
+exams/k_NN.json        full practice exams in the OSN-K format
+review/<topic>.json    the fact-check record for the topic's cards and items
+```
+
+**`syllabus.json`**
+```json
+{"title": "OSN Kimia", "released": false,
+ "exam_format": {"questions": 40, "minutes": 120, "kinds": ["bs", "mc"], "source": "Panduan OSN 2026, hlm. 12",
+                 "scoring": {"bs": {"4": 1.0, "3": 0.6, "2": 0.2, "1": 0, "0": 0},
+                             "mc": {"right": 1, "wrong": 0, "blank": 0}}},
+ "topics": [{"id": "stoikiometri", "title": "Stoikiometri",
+             "atoms": [{"id": "kim.stoikiometri.konsep_mol", "title": "Jumlah mol dari massa: n = m / Mr",
+                        "prereqs": ["kim.stoikiometri.massa_molar"], "level": "K", "weight": 3, "kind": "skill"}]}]}
+```
+- `released`: the class stays "coming soon" on the front page until this is `true`.
+- `exam_format`: the official OSN-K format. `kinds` are the item kinds the exam uses; `source` says where the
+  format comes from; `scoring` is the official rule: for `bs`, points by the number of statements answered right
+  (keys `"0"`–`"4"`); for `mc`, points for a right, wrong or blank answer.
+- Topics and atoms are in syllabus order (ties in the lesson order are broken by it). Topic ids are short
+  (`stoikiometri`) and name the topic's files. Atom ids are stable: `<bio|kim>.<topic>.<name>`.
+- Atom: `title`; `prereqs` (atom ids, no cycles); `level` `K` (OSN-K) or `P` (OSN-P stretch); `weight` 1–3
+  (how often OSN-K tests it); `kind` `fact`, `concept` or `skill`.
+
+**`cards/<topic>.json`**: `{"cards": [{"atom": "<atom id>", "title": "…", "body": "…", "picture": null}]}` —
+one screen; `picture` is an optional path under `content/images/`.
+
+**`items/<topic>.json`**: `{"items": [ … ]}`. Every item has `id` (stable: `<atom id>.NN`), `kind`, `atoms`
+(the atom ids it tests), `stem`, `explanation`, and `exam_only` (`true` = used only in practice exams, never in
+lessons). By kind:
+- `bs` (B/S set): `statements`, 4 of them:
+  `{"text", "truth": true|false, "atom", "why", "true_version", "misconception"}`. `atom` must be one of the item's
+  `atoms`; `why` on every statement; a false statement also needs `true_version` and `misconception`.
+  The answer (e.g. `BSSB`) comes from the `truth` values.
+- `mc`: `options`, 5 of them, lettered A–E by position: `{"text", "misconception"}` (every wrong option has a
+  `misconception`; the right one has none); `answer` is the right letter (`"C"`).
+- `calc` (Kimia): `template`:
+  `{"vars": {"m": [lo, hi, decimals]}, "answer": "m / 40", "steps": [{"text": "n = {m} / 40", "expr": "m / 40"}],
+  "unit": "mol", "tolerance": 0.01}`. Each variable is drawn from `[lo, hi]` rounded to `decimals`.
+  `answer` and `expr` are arithmetic on the variables (`+ - * / **`, brackets, numbers), evaluated by
+  `app/osn/evaluate.py`, never as code. `{name}` in the stem and step texts is replaced by the drawn value (so
+  stems use no other curly brackets). `tolerance` is relative (default 0.01 = 1%). No range end may divide by zero.
+
+**`exams/k_NN.json`**: `{"id": "k_01", "title": "Latihan OSN-K 1", "items": ["<item id>", …]}` — exactly
+`exam_format.questions` ids, all `exam_only` items, of the kinds in `exam_format.kinds`.
+
+**`review/<topic>.json`**: `{"reviews": [{"id", "verdict": "ok"|"fix", "problem", "model", "date"}]}` — one
+entry per item (its id) and per card (its atom id). Only `ok` content counts as finished.

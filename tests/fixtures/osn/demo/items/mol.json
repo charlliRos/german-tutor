@@ -1,0 +1,101 @@
+{
+  "items": [
+    {"id": "demo.mol.konsep_mol.01", "kind": "calc", "atoms": ["demo.mol.konsep_mol", "demo.mol.massa_molar"],
+     "stem": "Berapa mol NaOH yang terdapat dalam {m} g NaOH? (Mr NaOH = 40)",
+     "template": {
+       "vars": {"m": [2, 20, 1]},
+       "answer": "m / 40",
+       "steps": [{"text": "n = m / Mr = {m} / 40", "expr": "m / 40"}],
+       "unit": "mol",
+       "tolerance": 0.01
+     },
+     "explanation": "Jumlah mol didapat dengan membagi massa dengan massa molar: n = m / Mr.",
+     "exam_only": false},
+    {"id": "demo.mol.konsentrasi.01", "kind": "calc", "atoms": ["demo.mol.konsentrasi", "demo.mol.konsep_mol"],
+     "stem": "Sebanyak {m} g NaCl (Mr = 58,5) dilarutkan dalam air sampai volumenya {v} L. Berapa molaritas larutan?",
+     "template": {
+       "vars": {"m": [1, 30, 1], "v": [0.1, 2, 2]},
+       "answer": "m / 58.5 / v",
+       "steps": [
+         {"text": "n = m / Mr = {m} / 58,5", "expr": "m / 58.5"},
+         {"text": "M = n / V = n / {v}", "expr": "m / 58.5 / v"}
+       ],
+       "unit": "M",
+       "tolerance": 0.01
+     },
+     "explanation": "Hitung mol dari massa (n = m / Mr), lalu bagi dengan volume dalam liter (M = n / V).",
+     "exam_only": false},
+    {"id": "demo.mol.massa_molar.01", "kind": "mc", "atoms": ["demo.mol.massa_molar", "demo.mol.konsep_mol"],
+     "stem": "Ar H = 1, O = 16. Berapa gram massa 2 mol H2O?",
+     "options": [
+       {"text": "18 g", "misconception": "Lupa mengalikan Mr dengan jumlah mol."},
+       {"text": "9 g", "misconception": "Membagi Mr dengan jumlah mol, bukan mengalikan."},
+       {"text": "34 g", "misconception": "Mr dihitung dari 2 atom O dan 2 atom H (H2O2)."},
+       {"text": "36 g"},
+       {"text": "17 g", "misconception": "Mr dihitung dengan satu atom H saja."}
+     ],
+     "answer": "D",
+     "explanation": "Mr H2O = 2 x 1 + 16 = 18, jadi m = n x Mr = 2 x 18 = 36 g.",
+     "exam_only": false},
+    {"id": "demo.mol.konsentrasi.02", "kind": "bs", "atoms": ["demo.mol.massa_molar", "demo.mol.konsep_mol", "demo.mol.konsentrasi"],
+     "stem": "Sebanyak 4 g NaOH (Mr = 40) dilarutkan sampai 500 mL. Tentukan B atau S.",
+     "statements": [
+       {"text": "Mr NaOH adalah 40 karena 23 + 16 + 1 = 40.", "truth": true, "atom": "demo.mol.massa_molar",
+        "why": "Mr adalah jumlah Ar Na, O dan H."},
+       {"text": "Larutan mengandung 0,1 mol NaOH.", "truth": true, "atom": "demo.mol.konsep_mol",
+        "why": "n = 4 / 40 = 0,1 mol."},
+       {"text": "Molaritas larutan adalah 0,0002 M.", "truth": false, "atom": "demo.mol.konsentrasi",
+        "why": "Volume harus dalam liter: 500 mL = 0,5 L, jadi M = 0,1 / 0,5.",
+        "true_version": "Molaritas larutan adalah 0,2 M.",
+        "misconception": "Volume dipakai dalam mL, bukan liter."},
+       {"text": "Jika air ditambah sampai 1 L, molaritas menjadi 0,4 M.", "truth": false, "atom": "demo.mol.konsentrasi",
+        "why": "Pengenceran menambah volume tanpa menambah mol, jadi molaritas turun.",
+        "true_version": "Jika air ditambah sampai 1 L, molaritas menjadi 0,1 M.",
+        "misconception": "Menambah volume dikira menaikkan konsentrasi."}
+     ],
+     "explanation": "n = m / Mr = 0,1 mol; M = n / V = 0,1 / 0,5 L = 0,2 M; pengenceran menurunkan molaritas.",
+     "exam_only": false},
+    {"id": "demo.mol.konsentrasi.03", "kind": "mc", "atoms": ["demo.mol.konsentrasi"],
+     "stem": "Berapa mol HCl dalam 200 mL larutan HCl 0,5 M?",
+     "options": [
+       {"text": "100 mol", "misconception": "Volume dipakai dalam mL."},
+       {"text": "0,1 mol"},
+       {"text": "2,5 mol", "misconception": "Molaritas dibagi volume, bukan dikalikan."},
+       {"text": "0,4 mol", "misconception": "Volume dibagi molaritas."},
+       {"text": "0,5 mol", "misconception": "Molaritas disamakan dengan jumlah mol."}
+     ],
+     "answer": "B",
+     "explanation": "n = M x V = 0,5 mol/L x 0,2 L = 0,1 mol.",
+     "exam_only": false},
+    {"id": "demo.mol.massa_molar.02", "kind": "mc", "atoms": ["demo.mol.massa_molar"],
+     "stem": "Ar C = 12, O = 16. Berapa Mr CO2?",
+     "options": [
+       {"text": "28", "misconception": "Hanya satu atom O yang dihitung."},
+       {"text": "44"},
+       {"text": "40", "misconception": "Ar C dihitung dua kali, bukan Ar O."},
+       {"text": "56", "misconception": "Ar C ikut dikalikan dua."},
+       {"text": "22", "misconception": "Mr dibagi dua karena ada indeks 2."}
+     ],
+     "answer": "B",
+     "explanation": "Mr CO2 = 12 + 2 x 16 = 44.",
+     "exam_only": true},
+    {"id": "demo.mol.konsep_mol.02", "kind": "bs", "atoms": ["demo.mol.konsep_mol", "demo.mol.konsentrasi"],
+     "stem": "Sebanyak 11,7 g NaCl (Mr = 58,5) dilarutkan sampai 250 mL. Tentukan B atau S.",
+     "statements": [
+       {"text": "Jumlah NaCl adalah 0,2 mol.", "truth": true, "atom": "demo.mol.konsep_mol",
+        "why": "n = 11,7 / 58,5 = 0,2 mol."},
+       {"text": "Jumlah mol didapat dengan mengalikan massa dengan Mr.", "truth": false, "atom": "demo.mol.konsep_mol",
+        "why": "Mol adalah massa dibagi Mr.",
+        "true_version": "Jumlah mol didapat dengan membagi massa dengan Mr.",
+        "misconception": "Rumus n = m / Mr dibalik."},
+       {"text": "Molaritas larutan adalah 0,8 M.", "truth": true, "atom": "demo.mol.konsentrasi",
+        "why": "M = 0,2 mol / 0,25 L = 0,8 M."},
+       {"text": "Molaritas larutan adalah 0,05 M.", "truth": false, "atom": "demo.mol.konsentrasi",
+        "why": "Mol harus dibagi volume, bukan volume dikali mol.",
+        "true_version": "Molaritas larutan adalah 0,8 M.",
+        "misconception": "Mol dikalikan dengan volume dalam liter."}
+     ],
+     "explanation": "n = 11,7 / 58,5 = 0,2 mol; M = 0,2 / 0,25 = 0,8 M.",
+     "exam_only": true}
+  ]
+}

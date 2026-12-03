@@ -11,6 +11,7 @@ CONTENT_DIR = ROOT / "content"
 VOCAB_DIR = CONTENT_DIR / "vocab"
 BOOKS_DIR = CONTENT_DIR / "books"
 VERBS_DIR = CONTENT_DIR / "verbs"
+OSN_DIR = CONTENT_DIR / "osn"
 VOICES_DIR = ROOT / "voices"
 PROFILES_DIR = Path(os.environ.get("GTUTOR_PROFILES") or ROOT / "data" / "profiles")  # tests use their own folder
 CONFIG_FILE = ROOT / "config.json"
