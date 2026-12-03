@@ -19,6 +19,7 @@ MIN_NEW, MAX_NEW, DEFAULT_NEW = 4, 12, 8
 FINAL_DAYS = 30       # the last days before OSN-K are for practice exams and weak spots, not new atoms
 CATCH_UP_DAYS = 2     # more than this many days of reviews overdue: no new atoms
 LOW_RATE, HIGH_RATE = 0.7, 0.92
+MIN_RECENT = 20       # adapt only changes the cap with at least this many recent answers
 CREDIT_DAYS = 3       # implicit credit reaches prereqs due within this many days
 
 
@@ -61,11 +62,12 @@ def new_cap(k_left: int, exam_date: date | None, today: date) -> int:
 
 def adapt(cap: int, recent: list[str], overdue: int) -> int:
     """GTutor-style adjustment of today's cap. overdue is in days of reviews: more than 2 → none (catching
-    up). recent: recent review outcomes; right rate (almost = half) below 70 % → 2 fewer, above 92 % → 1
-    more, kept within 4-12. No recent answers: unchanged."""
+    up). recent: recent review outcomes; with at least 20 of them (as German new_words_today: fewer make
+    the rate noisy), right rate (almost = half) below 70 % → 2 fewer, above 92 % → 1 more, kept within 4-12.
+    Fewer than 20: unchanged."""
     if overdue > CATCH_UP_DAYS:
         return 0
-    if recent:
+    if len(recent) >= MIN_RECENT:
         rate = (sum(o == CORRECT for o in recent) + 0.5 * sum(o == ALMOST for o in recent)) / len(recent)
         if rate < LOW_RATE:
             cap -= 2
@@ -94,7 +96,11 @@ def due_atoms(atoms: dict, today: date, rng) -> list[str]:
 def record(profile, subj: Subject, item: Item, atom_outcomes: dict[str, str], today: date,
            context: str, response: str) -> dict:
     """Apply each atom's outcome to its box, log one attempt line, and give implicit credit: a prereq of an
-    atom answered right that is due within 3 days gets the due date a right answer would give (box kept)."""
+    atom answered right that is due within 3 days, or already overdue (using it correctly counts as a
+    review), gets the due date a right answer would give (box kept). Empty atom_outcomes: ValueError,
+    nothing changed or logged."""
+    if not atom_outcomes:
+        raise ValueError("record needs at least one atom outcome")
     atoms = state(profile, subj)["atoms"]
     for atom_id, outcome in atom_outcomes.items():
         srs.apply_result(atoms.setdefault(atom_id, srs.new_state()), outcome, today)
@@ -110,7 +116,7 @@ def record(profile, subj: Subject, item: Item, atom_outcomes: dict[str, str], to
             srs.apply_result(trial, CORRECT, today)
             s["due"] = trial["due"]
     primary = atom_outcomes.get(item.atoms[0]) if item.atoms else None
-    counted = primary or next(iter(atom_outcomes.values()), CORRECT)
+    counted = primary or next(iter(atom_outcomes.values()))
     return attempts.record(
         profile, today, item=item.id,
         item_version=attempts.version(item.kind, item.stem, item.atoms, item.answer, item.template),

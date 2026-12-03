@@ -107,22 +107,28 @@ class AdaptTest(unittest.TestCase):
         self.assertEqual(schedule.adapt(8, [CORRECT] * 10 + [WRONG] * 10, 2), 6)  # 2 days: not catching up
 
     def test_fewer_when_reviews_go_badly(self):
-        self.assertEqual(schedule.adapt(8, [CORRECT] * 6 + [WRONG] * 4, 0), 6)
+        self.assertEqual(schedule.adapt(8, [CORRECT] * 12 + [WRONG] * 8, 0), 6)
 
     def test_one_more_when_reviews_go_very_well(self):
         self.assertEqual(schedule.adapt(8, [CORRECT] * 24 + [WRONG], 0), 9)
 
     def test_unchanged_between(self):
-        self.assertEqual(schedule.adapt(8, [CORRECT] * 8 + [WRONG] * 2, 0), 8)
+        self.assertEqual(schedule.adapt(8, [CORRECT] * 16 + [WRONG] * 4, 0), 8)
         self.assertEqual(schedule.adapt(8, [], 0), 8)
 
     def test_almost_counts_half(self):
-        # 6 right + 2 almost of 10 = 0.7: not below 70 %
-        self.assertEqual(schedule.adapt(8, [CORRECT] * 6 + [ALMOST] * 2 + [WRONG] * 2, 0), 8)
+        # 12 right + 4 almost of 20 = 0.7: not below 70 %
+        self.assertEqual(schedule.adapt(8, [CORRECT] * 12 + [ALMOST] * 4 + [WRONG] * 4, 0), 8)
 
     def test_kept_within_4_to_12(self):
-        self.assertEqual(schedule.adapt(4, [WRONG] * 10, 0), 4)
-        self.assertEqual(schedule.adapt(12, [CORRECT] * 10, 0), 12)
+        self.assertEqual(schedule.adapt(4, [WRONG] * 20, 0), 4)
+        self.assertEqual(schedule.adapt(12, [CORRECT] * 20, 0), 12)
+
+    def test_fewer_than_20_answers_leave_the_cap_unchanged(self):
+        self.assertEqual(schedule.adapt(8, [WRONG] * 19, 0), 8)
+        self.assertEqual(schedule.adapt(8, [CORRECT] * 19, 0), 8)
+        self.assertEqual(schedule.adapt(8, [WRONG] * 19, 3), 0)  # catching up still applies
+        self.assertEqual(schedule.adapt(8, [WRONG] * 20, 0), 6)  # positive control at 20
 
 
 class DueAtomsTest(unittest.TestCase):
@@ -168,6 +174,12 @@ class RecordTest(ProfileCase):
         self.assertEqual(e["response"], "B")
         self.assertEqual(e["context"], "osn.review")
         self.assertEqual(e["atoms"], {OSMOSIS: CORRECT})
+
+    def test_empty_outcomes_raise_and_log_nothing(self):
+        item = self._item_with(OSMOSIS)
+        with self.assertRaises(ValueError):
+            schedule.record(self.profile, self.subj, item, {}, TODAY, "osn.review", "B")
+        self.assertEqual([e for e in attempts.read(self.profile) if e["type"] == "attempt"], [])
 
     def test_implicit_credit_moves_a_due_prereq(self):
         item = self._item_with(OSMOSIS)
