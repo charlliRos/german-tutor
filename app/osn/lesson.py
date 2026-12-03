@@ -126,6 +126,8 @@ class _Lesson:
         self.right += bool(result.right)
         self.day["answered"] += 1
         self.day["right"] += bool(result.right)
+        if not record:
+            self.log_only(item, result, context)
         outcomes = {a: o for a, o in result.per_atom.items() if self.known(a)} if record else {}
         if outcomes:  # empty: a broken calc template (or only atoms not started): nothing to schedule
             if self.ctx.preview:
@@ -135,6 +137,19 @@ class _Lesson:
                 schedule.record(self.ctx.profile, self.subj, item, outcomes, self.ctx.today, context, result.response)
         self.save()
         return result
+
+    def log_only(self, item: Item, result: ask.Result, context: str) -> None:
+        """An answer given with help (the faded step): in the attempt log, but no effect on the boxes."""
+        if self.ctx.preview or not result.per_atom:
+            return
+        primary = result.per_atom.get(item.atoms[0]) if item.atoms else None
+        outcome = primary or next(iter(result.per_atom.values()))
+        attempts.record(
+            self.ctx.profile, self.ctx.today, item=item.id,
+            item_version=attempts.version(item.kind, item.stem, item.atoms, item.answer, item.template),
+            competency=f"osn-{self.subj.name}", subcompetency=item.topic, context=context,
+            score=attempts.graded(outcome), grader=schedule.GRADER, response=result.response,
+            atoms=dict(result.per_atom))
 
     def missed(self, result: ask.Result, item: Item, atom_id: str) -> None:
         if result.per_atom.get(atom_id) == WRONG:
@@ -223,12 +238,13 @@ class _Lesson:
                 return
             todo.sort(key=lambda a: (self.atoms[a]["box"], -self.atoms[a].get("wrong", 0), self.atoms[a].get("due") or "", a))
             atom_id = todo[0]
-            self.day["exam"].append(atom_id)
             item = self.item_for(atom_id, set(), kinds) or self.item_for(atom_id, set())
             if item is None:
+                self.day["exam"].append(atom_id)
                 self.save()
                 continue
             result = self.ask(item, "osn.exam")
+            self.day["exam"].append(atom_id)  # only once answered: a quit on this question asks it again
             self.missed(result, item, atom_id)
             self.save()
 

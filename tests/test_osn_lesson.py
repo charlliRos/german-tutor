@@ -135,7 +135,10 @@ class NewAtomsTest(LessonCase):
         faded = [c for c in answerer.calls if c[1]]
         self.assertEqual(len(faded), 1)
         self.assertEqual(answerer.calls.index(faded[0]), 0)  # faded first, then the solo checks
-        self.assertEqual(len(self.logged("osn.new")), 2)  # the faded step isn't logged as a check
+        self.assertEqual(len(self.logged("osn.new")), 2)  # the faded step isn't one of the checks
+        faded_log = self.logged("osn.faded")
+        self.assertEqual(len(faded_log), 1)  # but it is in the attempt log, without touching the boxes
+        self.assertNotIn("schedule", faded_log[0])
 
     def test_card_is_shown(self):
         with mock.patch("app.osn.ask.show_card") as card:
@@ -235,6 +238,15 @@ class QuitTest(LessonCase):
 
 
 class ExamSetTest(LessonCase):
+    def test_quit_on_an_exam_question_asks_it_again_on_continue(self):
+        later = TODAY + timedelta(days=10)
+        self.seed(membran=(3, later), massa=(3, later))
+        with self.assertRaises(QuitSession):
+            self.run_lesson(Answerer(quit_at=1), cap=0)
+        self.profile = Profile.load(self.path)
+        self.run_lesson(Answerer(), cap=0)
+        self.assertEqual(len(self.logged("osn.exam")), 2)
+
     def test_exam_set_asks_started_atoms_weakest_first(self):
         later = TODAY + timedelta(days=10)
         self.seed(membran=(5, later), osmosis=(2, later), massa=(3, later))
