@@ -4,6 +4,7 @@ Only reads the profiles, never changes them.
 """
 from __future__ import annotations
 
+import json
 from datetime import date, datetime, timedelta
 
 from rich.panel import Panel
@@ -324,13 +325,113 @@ def skill_lines(profile: Profile, content: Content, today: date) -> list[str]:
     return lines + [""]
 
 
-def _report(profile: Profile, content: Content, today: date) -> None:
+OSN_SUBJECTS = ("biologi", "kimia")
+OSN_EXAMS_SHOWN = 3
+OSN_TARGET = 70  # % of the practice exam's points, unless settings["osn_target"] says otherwise
+OSN_DAYS = 7
+
+
+def osn_subjects(names=OSN_SUBJECTS) -> dict:
+    """The OSN classes whose content loads (a syllabus with atoms); a broken class is left out, never raised."""
+    from .osn import content as osn_content
+    subjects = {}
+    for name in names:
+        try:
+            subj = osn_content.load_subject(name, root=osn_content.OSN_DIR)
+        except Exception:  # noqa: BLE001 - a broken class must not stop the parent's report
+            continue
+        if subj.atoms:
+            subjects[name] = subj
+    return subjects
+
+
+def _has_osn(profile: Profile) -> bool:
+    return any(isinstance(st, dict) and (st.get("atoms") or st.get("exams"))
+               for st in (profile.data.get("osn") or {}).values())
+
+
+def osn_minutes(profile: Profile, subject: str, today: date) -> list[tuple[date, int]]:
+    """Minutes a day in this OSN class for the last 7 days (oldest first, today last), added up from the
+    osn_session records (lesson and practice exam) in the kid's local telemetry log; a damaged line is skipped."""
+    from .telemetry import telemetry_path
+    first = today - timedelta(days=OSN_DAYS - 1)
+    minutes = {first + timedelta(days=n): 0.0 for n in range(OSN_DAYS)}
+    try:
+        lines = telemetry_path(profile).read_text(encoding="utf-8").splitlines()
+    except (OSError, UnicodeDecodeError):
+        lines = []
+    for line in lines:
+        try:
+            event = json.loads(line)
+            if event.get("type") != "osn_session" or event.get("subject") != subject:
+                continue
+            day = datetime.fromisoformat(event["at"]).astimezone().date()
+            value = float(event.get("minutes", 0))
+        except (ValueError, TypeError, KeyError, AttributeError):
+            continue
+        if day in minutes:
+            minutes[day] += value
+    return [(day, round(value)) for day, value in minutes.items()]
+
+
+def osn_lines(profile: Profile, subjects: dict, today: date | None = None, settings: dict | None = None) -> list[str]:
+    """The OSN classes this kid has started: K atoms learned (box 3 or more) of all K atoms, the last 3
+    practice-exam scores against the target (settings["osn_target"], 70% by default), minutes a day for the
+    last 7 days. No OSN data: no lines."""
+    if not _has_osn(profile):
+        return []
+    today = today or date.today()
+    if settings is None:
+        from .config import load_settings
+        settings = load_settings()
+    target = settings.get("osn_target", OSN_TARGET)
+    lines = []
+    for name, st in sorted((profile.data.get("osn") or {}).items()):
+        if not isinstance(st, dict) or not (st.get("atoms") or st.get("exams")):
+            continue
+        subj = subjects.get(name)
+        title = subj.title if subj else name
+        lines.append(f"[bold]{ui.escape(title if title.upper().startswith('OSN') else 'OSN ' + title)}[/]")
+        atoms = st.get("atoms") or {}
+        if subj:
+            k_atoms = [a for a in subj.atoms.values() if a.level == "K"]
+            learned = sum(1 for a in k_atoms if atoms.get(a.id, {}).get("box", 0) >= srs.LEARNED_BOX)
+            lines.append(f"  Learned: [good]{learned} of {len(k_atoms)}[/] OSN-K atoms "
+                         f"[hint](small facts and skills; learned = box {srs.LEARNED_BOX} or more)[/]")
+        else:
+            lines.append("  Learned: [hint]the class content can't be read, so this is left out[/]")
+        exams = [e for e in st.get("exams") or [] if isinstance(e, dict)
+                 and isinstance(e.get("score"), (int, float)) and isinstance(e.get("max"), (int, float)) and e["max"] > 0
+                 ][-OSN_EXAMS_SHOWN:]
+        if exams:
+            parts = []
+            for e in exams:
+                pct = round(100 * e["score"] / e["max"])
+                mark = "[good]on target[/]" if pct >= target else "[almost]below[/]"
+                try:
+                    when = date.fromisoformat(e.get("date", "")).strftime("%d %b")
+                except (TypeError, ValueError):
+                    when = "?"
+                parts.append(f"{when} {e['score']:g}/{e['max']:g} = {pct}% {mark}")
+            lines.append(f"  Practice exams (target {target}%): " + " · ".join(parts))
+        else:
+            lines.append(f"  Practice exams (target {target}%): [hint]none yet[/]")
+        days = osn_minutes(profile, name, today)
+        lines.append(f"  Minutes a day, last {OSN_DAYS} days: "
+                     + " · ".join(f"{'today' if d == today else d.strftime('%a')} {m}" for d, m in days))
+    return lines + [""] if lines else []
+
+
+def _report(profile: Profile, content: Content, today: date, subjects: dict | None = None,
+            settings: dict | None = None) -> None:
     name = ui.escape(profile.name)
     console.print(Panel(Text(profile.name, style="bold", justify="center"), border_style="magenta"))
     console.print(_summary(profile, content, today))
     console.print()
     console.print(_repetition(profile, content, today))
     console.print()
+    for line in osn_lines(profile, subjects or {}, today, settings):
+        console.print(line)
     for line in skill_lines(profile, content, today):
         console.print(line)
     for line in claim_lines(profile, content):
@@ -372,6 +473,10 @@ def run_report(name: str | None = None) -> int:
     console.print(f"[bold]Progress report[/] · {today.strftime('%a %d %b %Y')}\n")
     console.print(_overview(profiles, content, today))
     console.print()
+    subjects, settings = {}, {}
+    if any(_has_osn(p) for p in profiles):  # German-only kids: no OSN content is read at all
+        from .config import load_settings
+        subjects, settings = osn_subjects(), load_settings()
     for profile in profiles:
-        _report(profile, content, today)
+        _report(profile, content, today, subjects, settings)
     return 0
