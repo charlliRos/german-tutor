@@ -113,15 +113,19 @@ OSN_CLASSES = {"2": "OSN Biologi", "3": "OSN Kimia"}
 
 def choose_class() -> str:
     """The front page: GTutor (German) or one of the OSN classes, which are coming soon."""
+    hint = "   ".join([f"[key]{ui.escape('[Enter/1]')}[/] GTutor"]
+                       + [f"[key]{ui.escape(f'[{k}]')}[/] {name}" for k, name in OSN_CLASSES.items()])
     while True:
+        ui.clear()
         console.print(Panel(
             "[bold]GTutor[/]\n[bold cyan]Pilih kelas[/] · [green]Choose your class[/]\n\n"
             "  [key]1[/] GTutor: German   [hint]← Enter[/]\n"
             + "\n".join(f"  [key]{k}[/] {name:<16} [hint]coming soon[/]" for k, name in OSN_CLASSES.items()),
             border_style="cyan", padding=(1, 2), expand=False))
-        choice = ui.keys({"": "GTutor", "1": "GTutor", **OSN_CLASSES})
+        choice = ui.keys({"": "GTutor", "1": "GTutor", **OSN_CLASSES}, hint=hint)
         if choice not in OSN_CLASSES:
             return "gtutor"
+        ui.clear()
         console.print(Panel(
             "[bold cyan]Segera hadir![/] · [green]Coming soon![/]\n\n"
             "We're building this class. For now,\npick GTutor to keep learning German.",

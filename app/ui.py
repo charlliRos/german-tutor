@@ -592,10 +592,10 @@ def timed_keys(options: dict[str, str], seconds: float) -> str:
     return keys(options)
 
 
-def keys(options: dict[str, str]) -> str:
-    """Show e.g. '[Enter] next  [r] hear again' and return the chosen key ('' is Enter)."""
-    hint = "   ".join(f"[key]{escape('[' + ('Enter' if k == '' else k) + ']')}[/] {escape(label)}"
-                      for k, label in options.items())
+def keys(options: dict[str, str], hint: str | None = None) -> str:
+    """Show e.g. '[Enter] next  [r] hear again' (or `hint`, as markup) and return the chosen key ('' is Enter)."""
+    hint = hint or "   ".join(f"[key]{escape('[' + ('Enter' if k == '' else k) + ']')}[/] {escape(label)}"
+                               for k, label in options.items())
     if "q" not in options:
         hint += "   " + QUIT_HINT
     while True:

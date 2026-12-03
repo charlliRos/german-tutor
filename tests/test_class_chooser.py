@@ -32,6 +32,17 @@ class ChooseClassTest(unittest.TestCase):
         self.assertIn("Coming soon", printed)
         self.assertEqual(pressed.call_count, 5)
 
+    def test_screen_cleared_before_each_screen(self):
+        with mock.patch.object(main.ui, "clear") as clear:
+            self.run_chooser(["2", "", "1"])
+        self.assertEqual(clear.call_count, 3)  # chooser, coming soon, chooser again
+
+    def test_hint_names_each_class_once(self):
+        _, _, pressed = self.run_chooser([""])
+        hint = pressed.call_args.kwargs["hint"]
+        self.assertEqual(hint.count("GTutor"), 1)
+        self.assertIn("Enter/1", hint)
+
     def test_quit_raises(self):
         with self.assertRaises(QuitSession):
             self.run_chooser(QuitSession)
