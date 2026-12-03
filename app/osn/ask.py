@@ -278,11 +278,12 @@ def _cards(item: Item, subj: Subject) -> list[Card]:
     return [subj.cards[a] for a in item.atoms if a in subj.cards]
 
 
-def show_feedback(item: Item, result: Result, subj: Subject, settings: dict | None = None) -> None:
+def show_feedback(item: Item, result: Result, subj: Subject, settings: dict | None = None,
+                  full: bool = False) -> None:
     """Spec 5.3: right + yakin -> one line, full explanation [p] and card [k] one key away; otherwise the
-    full explanation at once."""
+    full explanation at once. full=True (the practice exam's review): the full explanation always."""
     cards = _cards(item, subj)
-    if result.right and result.sure:
+    if result.right and result.sure and not full:
         ui.console.print(f"[good]{ui.icon('ok')} Benar![/]")
         options = {"": "lanjut", "p": "penjelasan"}
     else:
@@ -300,6 +301,16 @@ def show_feedback(item: Item, result: Result, subj: Subject, settings: dict | No
                 show_card(card, settings or {})
         else:
             return
+
+
+def review(item: Item, result: Result, subj: Subject, settings: dict | None = None) -> None:
+    """A question answered earlier (the practice exam's review): the stem as the kid saw it (a calc with its
+    drawn numbers), then the full feedback with the card one key away."""
+    stem = item.stem
+    if item.kind == "calc" and result.drawn and "values" in result.drawn:
+        stem = fill(item.stem, item.template, result.drawn["values"])
+    _show_stem(item, stem)
+    show_feedback(item, result, subj, settings, full=True)
 
 
 def show_card(card: Card, settings: dict) -> None:
