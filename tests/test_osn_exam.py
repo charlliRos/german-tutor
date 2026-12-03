@@ -157,8 +157,14 @@ class StoreTest(ExamCase):
         self.assertNotIn("exam_open", self.state())
         saved = json.loads(self.path.read_text())
         self.assertEqual(saved["osn"]["demo"]["exams"][0]["id"], "k_01")
-        self.assertEqual([t for t, _ in self.events], ["osn_exam"])
-        self.assertEqual(self.events[0][1]["score"], result["score"])
+        self.assertEqual([t for t, _ in self.events], ["osn_session"])
+        event = self.events[0][1]
+        self.assertEqual(event["mode"], "exam")
+        self.assertEqual(event["exam"], "k_01")
+        self.assertEqual(event["score"], result["score"])
+        self.assertEqual(event["max"], 4)
+        self.assertEqual(event["per_topic"], result["per_topic"])
+        self.assertEqual(event["minutes_used"], 4)
 
     def test_personal_best(self):
         first = self.run_exam(["BSBB", "A", "B", "BSBS"])

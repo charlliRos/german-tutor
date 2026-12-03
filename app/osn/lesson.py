@@ -336,7 +336,7 @@ class _Lesson:
     def log(self, done: bool) -> None:
         if self.ctx.preview or not self.answered:
             return
-        telemetry.log_event(self.ctx.profile, "osn_session", subject=self.subj.name,
+        telemetry.log_event(self.ctx.profile, "osn_session", subject=self.subj.name, mode="lesson",
                             minutes=round((time.monotonic() - self.started_at) / 60, 1),
                             answered=self.answered, right=self.right, done=done)
 

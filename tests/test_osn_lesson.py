@@ -394,6 +394,7 @@ class PreviewAndTelemetryTest(LessonCase):
         sessions = [f for t, f in self.events if t == "osn_session"]
         self.assertEqual(len(sessions), 1)
         self.assertEqual(sessions[0]["subject"], "demo")
+        self.assertEqual(sessions[0]["mode"], "lesson")
         self.assertEqual(sessions[0]["answered"], summary["answered"])
         self.assertEqual(sessions[0]["right"], summary["right"])
         self.assertIn("minutes", sessions[0])

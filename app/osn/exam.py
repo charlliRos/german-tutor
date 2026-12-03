@@ -225,9 +225,9 @@ def run_exam(ctx, exam: dict, clock=time.monotonic) -> dict:
     if not ctx.preview:
         _record(ctx, items, answers, st["atoms"])
         save()
-        telemetry.log_event(ctx.profile, "osn_exam", subject=subj.name, exam=exam.get("id"), score=total,
-                            max=most, answered=len(answers), questions=len(items), minutes=minutes,
-                            time_up=time_up)
+        telemetry.log_event(ctx.profile, "osn_session", subject=subj.name, mode="exam", exam=exam.get("id"),
+                            score=total, max=most, per_topic=per_topic, minutes_used=minutes, minutes=minutes,
+                            answered=len(answers), questions=len(items), time_up=time_up)
 
     _show_score(ctx, total, most, per_topic, best)
     _review(ctx, items, answers)
