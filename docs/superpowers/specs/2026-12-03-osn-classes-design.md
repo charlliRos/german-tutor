@@ -123,7 +123,7 @@ per atom. FSRS later is possible because the attempt log can rebuild every sched
 2. **New topic (~20 min):** the next open atoms. Students usually start **about 6 months** before their OSN-K, so the
    number of new atoms a day is paced to finish every `K` atom 30 days before the exam (those last 30 days are for
    practice exams and weak spots): `ceil(K atoms not yet started / (days to exam − 30))`, kept between 4 and 12,
-   default 8 when no exam date is set. The kid enters their OSN-K date at the start (changeable in progress).
+   default 8 when no exam date is set. No date is asked (user decision 2026-12-03: the drill is for long-term study), so the default 8 applies.
    Then it adapts like GTutor: fewer while reviews go badly, none while catching up after skipped days. For each: study card → (Kimia skills: worked example → faded) → 2 quick checks.
 3. **Exam-format set (~10 min):** questions in the OSN-K format from atoms already started, weakest first.
 - Misses come back at the end of the session until right (like GTutor).
