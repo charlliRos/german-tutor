@@ -60,6 +60,13 @@ class TodoTest(Case):
     def test_finished_demo_has_nothing_to_do(self):
         self.assertEqual(osn_pipeline.todo("demo", self.root), [])
 
+    def test_empty_exam_kinds_asks_for_no_exam_kind_item(self):
+        syl = self.read("syllabus.json")
+        syl["exam_format"]["kinds"] = []
+        self.write("syllabus.json", syl)
+        self.assertEqual(osn_pipeline.todo("demo", self.root), [])
+        self.assertNotIn("exam kind", "\n".join(osn_pipeline.status(["demo"], self.root)))
+
     def test_unwritten_topic_lists_its_atoms(self):
         self.unwrite_mol()
         todo = osn_pipeline.todo("demo", self.root)

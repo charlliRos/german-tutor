@@ -184,7 +184,7 @@ def atom_problems(subj: Subject, atom: Atom, check_kinds: bool = True) -> list[s
     if len(counted) < MIN_LESSON_ITEMS:
         problems.append(f"{file}: atom {atom.id}: {len(counted)} lesson items count for it, needs at least "
                         f"{MIN_LESSON_ITEMS} (items listing a P atom don't count for a K atom)")
-    elif check_kinds and not any(it.kind in fmt.kinds for it in counted):
+    elif check_kinds and fmt.kinds and not any(it.kind in fmt.kinds for it in counted):
         problems.append(f"{file}: atom {atom.id}: none of its lesson items is of an exam kind "
                         f"({', '.join(fmt.kinds)})")
     if name == "kimia" and atom.kind == "skill":
