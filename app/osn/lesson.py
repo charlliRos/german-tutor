@@ -1,0 +1,295 @@
+"""Today's OSN lesson (spec 5.4): reviews of due atoms, new atoms (card, worked example and faded step for
+skills, two solo checks), an exam-format set from atoms already started (weakest first), then the misses again
+until right (a different question on the same atom first). All text the kid sees is Indonesian.
+
+Break and continue: today's progress lives in state["days"][today] (the atoms introduced today and how far
+each got, the atoms reviewed, the exam-format set's atoms, the open misses, the parts finished). Starting the
+lesson again the same day carries on from there: no second batch of new atoms, no part done twice. The
+profile is saved after every answer; q (QuitSession) saves and stops.
+
+preview (teacher preview): the lesson runs on a copy of the state; nothing is saved, logged or uploaded.
+"""
+from __future__ import annotations
+
+import copy
+import time
+from dataclasses import dataclass
+from datetime import date
+
+from rich.markup import escape
+
+from .. import attempts, srs, telemetry, ui
+from ..answers import WRONG
+from . import ask, schedule
+from .content import Item, Subject
+
+PART_SHARE = 0.25   # of the day's minutes: reviews get this much, the exam-format set as much again
+CHECKS = 2          # solo questions per new atom, after the card (and worked example and faded step)
+MAX_TRIES = 5       # a missed atom comes back at most this often in one lesson (no endless loop)
+RECENT = 50         # recent OSN answers adapt() looks at
+PARTS = ("review", "new", "exam", "misses")
+
+
+@dataclass
+class OsnContext:
+    settings: dict
+    subject: Subject
+    profile: object
+    rng: object
+    today: date
+    preview: bool = False
+
+
+def _blank_day() -> dict:
+    return {"cap": None, "reviewed": [], "new": [], "taught": [], "checks": {}, "exam": [], "misses": [],
+            "finished": [], "answered": 0, "right": 0}
+
+
+class _Lesson:
+    def __init__(self, ctx: OsnContext):
+        self.ctx, self.subj = ctx, ctx.subject
+        if ctx.preview:
+            self.st = copy.deepcopy(ctx.profile.data.get("osn", {}).get(self.subj.name, {}))
+            for key, default in (("atoms", {}), ("exam_date", None), ("days", {}), ("exams", [])):
+                self.st.setdefault(key, default)
+        else:
+            self.st = schedule.state(ctx.profile, self.subj)
+        self.atoms = self.st["atoms"]
+        self.day = self.st["days"].setdefault(ctx.today.isoformat(), {})
+        for key, value in _blank_day().items():
+            self.day.setdefault(key, value)
+        minutes = srs.session_minutes(ctx.settings, ctx.profile.data, ctx.today)
+        self.per_part = max(1, int(minutes * 60 * PART_SHARE / attempts.seconds_per_item(ctx.profile)))
+        self.answered = self.right = 0
+        self.started_at = time.monotonic()
+
+    # ---- helpers ---------------------------------------------------------------------------------------
+
+    def box(self, atom_id: str) -> int:
+        return self.atoms.get(atom_id, {}).get("box", 0)
+
+    def known(self, atom_id: str) -> bool:
+        """Started, or being introduced today: an answer on it may be scheduled."""
+        return self.box(atom_id) >= 1 or atom_id in self.day["new"]
+
+    def save(self) -> None:
+        if not self.ctx.preview:
+            self.ctx.profile.save()
+
+    def plan_cap(self) -> int:
+        """Today's new-atom cap, worked out once a day (a second start the same day keeps it)."""
+        if self.day["cap"] is None:
+            k_left = sum(1 for a in self.subj.atoms.values() if a.level == "K" and self.box(a.id) == 0)
+            try:
+                exam_date = date.fromisoformat(self.st["exam_date"]) if self.st.get("exam_date") else None
+            except (TypeError, ValueError):
+                exam_date = None
+            today = self.ctx.today.isoformat()
+            overdue = sum(1 for s in self.atoms.values() if s.get("box", 0) >= 1 and s.get("due") and s["due"] < today)
+            recent = [e.get("counted") for e in attempts.tail(self.ctx.profile)
+                      if e.get("type") == "attempt" and e.get("competency") == f"osn-{self.subj.name}"
+                      and e.get("counted")][-RECENT:]
+            cap = schedule.new_cap(k_left, exam_date, self.ctx.today)
+            self.day["cap"] = schedule.adapt(cap, recent, overdue / self.per_part)
+        return self.day["cap"]
+
+    def item_for(self, atom_id: str, avoid: set[str], kinds=None) -> Item | None:
+        """A lesson question on this atom. Only items whose atoms are all at this atom's level or lower; best
+        those whose atoms are all started, introduced today or open, with this atom first, not asked yet."""
+        level = ask._level(self.subj, atom_id)
+        candidates = sorted((it for it in self.subj.items.values()
+                             if not it.exam_only and atom_id in it.atoms
+                             and all(ask._level(self.subj, a) <= level for a in it.atoms)
+                             and (kinds is None or it.kind in kinds)), key=lambda it: it.id)
+        if not candidates:
+            return None
+        ready = set(schedule.open_atoms(self.subj, self.atoms))
+
+        def rank(it: Item):
+            return (not all(self.known(a) or a in ready for a in it.atoms), it.atoms[0] != atom_id, it.id in avoid)
+        best = min(rank(it) for it in candidates)
+        return self.ctx.rng.choice([it for it in candidates if rank(it) == best])
+
+    def twin(self, item: Item, atom_id: str, used: set[str]) -> Item:
+        """A different question on the missed atom whose atoms are all known; else the same question again."""
+        skip = set(used)
+        while (other := ask.twin(item, self.subj, skip)) is not None:
+            if atom_id in other.atoms and all(self.known(a) for a in other.atoms):
+                return other
+            skip.add(other.id)
+        return item
+
+    def ask(self, item: Item, context: str, faded: int = 0, record: bool = True) -> ask.Result:
+        """Ask one question and schedule its known atoms (others are left unstarted). Saves the profile."""
+        result = ask.ask_item(item, self.subj, self.ctx.rng, faded=faded, settings=self.ctx.settings)
+        self.answered += 1
+        self.right += bool(result.right)
+        self.day["answered"] += 1
+        self.day["right"] += bool(result.right)
+        outcomes = {a: o for a, o in result.per_atom.items() if self.known(a)} if record else {}
+        if outcomes:  # empty: a broken calc template (or only atoms not started): nothing to schedule
+            if self.ctx.preview:
+                for atom_id, outcome in outcomes.items():
+                    srs.apply_result(self.atoms.setdefault(atom_id, srs.new_state()), outcome, self.ctx.today)
+            else:
+                schedule.record(self.ctx.profile, self.subj, item, outcomes, self.ctx.today, context, result.response)
+        self.save()
+        return result
+
+    def missed(self, result: ask.Result, item: Item, atom_id: str) -> None:
+        if result.per_atom.get(atom_id) == WRONG:
+            self.day["misses"].append({"atom": atom_id, "item": item.id, "used": [item.id], "tries": 0})
+
+    def finish(self, part: str) -> None:
+        self.day["finished"].append(part)
+        self.save()
+
+    # ---- parts -----------------------------------------------------------------------------------------
+
+    def reviews(self) -> None:
+        """Due atoms, most overdue first, one question each, as many as fit the review share of the day."""
+        skipped: set[str] = set()
+        while len(self.day["reviewed"]) < self.per_part:
+            due = [a for a in schedule.due_atoms(self.atoms, self.ctx.today, self.ctx.rng)
+                   if a in self.subj.atoms and a not in self.day["reviewed"] and a not in skipped]
+            if not due:
+                break
+            atom_id = due[0]
+            item = self.item_for(atom_id, set())
+            if item is None:
+                skipped.add(atom_id)
+                continue
+            result = self.ask(item, "osn.review")
+            self.day["reviewed"].append(atom_id)
+            self.missed(result, item, atom_id)
+            self.save()
+
+    def new_atoms(self) -> None:
+        """Atoms introduced earlier today finish their steps first; then new ones while the cap allows."""
+        cap = self.day["cap"]
+        while True:
+            pending = [a for a in self.day["new"] if self.day["checks"].get(a, 0) < CHECKS]
+            if not pending:
+                if len(self.day["new"]) >= cap:
+                    return
+                opened = [a for a in schedule.open_atoms(self.subj, self.atoms) if a not in self.day["new"]]
+                if not opened:
+                    return
+                self.day["new"].append(opened[0])
+                self.day["checks"][opened[0]] = 0
+                self.save()
+                continue
+            atom_id = pending[0]
+            if atom_id not in self.day["taught"]:
+                self.teach(atom_id)
+                self.day["taught"].append(atom_id)
+                self.save()
+            used: set[str] = set()
+            while self.day["checks"][atom_id] < CHECKS:
+                item = self.item_for(atom_id, used)
+                if item is None:  # no lesson question on this atom: nothing to check
+                    self.day["checks"][atom_id] = CHECKS
+                    break
+                used.add(item.id)
+                result = self.ask(item, "osn.new")
+                self.day["checks"][atom_id] += 1
+                self.missed(result, item, atom_id)
+                self.save()
+
+    def teach(self, atom_id: str) -> None:
+        """The study card; for a skill also a worked example, then the same template with the last step blank."""
+        atom = self.subj.atoms[atom_id]
+        ui.console.print()
+        ui.console.print(f"[note]Materi baru:[/] [bold]{escape(atom.title)}[/]")
+        card = self.subj.cards.get(atom_id)
+        if card:
+            ask.show_card(card, self.ctx.settings)
+            ask._keys({"": "lanjut"})
+        if atom.kind != "skill":
+            return
+        calc = self.item_for(atom_id, set(), kinds=("calc",))
+        if calc is None or ask.worked_example(calc, self.ctx.rng) is None:
+            return
+        self.ask(calc, "osn.faded", faded=1, record=False)
+
+    def exam_set(self) -> None:
+        """Questions in the OSN-K formats on atoms started before today and not asked yet today, weakest first."""
+        kinds = self.subj.exam_format.kinds or None
+        asked_today = set(self.day["reviewed"]) | set(self.day["new"])
+        while len(self.day["exam"]) < self.per_part:
+            todo = [a for a, s in self.atoms.items()
+                    if a in self.subj.atoms and s.get("box", 0) >= 1 and a not in asked_today and a not in self.day["exam"]]
+            if not todo:
+                return
+            todo.sort(key=lambda a: (self.atoms[a]["box"], -self.atoms[a].get("wrong", 0), self.atoms[a].get("due") or "", a))
+            atom_id = todo[0]
+            self.day["exam"].append(atom_id)
+            item = self.item_for(atom_id, set(), kinds) or self.item_for(atom_id, set())
+            if item is None:
+                self.save()
+                continue
+            result = self.ask(item, "osn.exam")
+            self.missed(result, item, atom_id)
+            self.save()
+
+    def misses(self) -> None:
+        """Each missed atom again, with a different question, until right (at most MAX_TRIES times)."""
+        if self.day["misses"]:
+            ui.console.print()
+            ui.console.print("[note]Sekali lagi: soal yang tadi belum benar.[/]")
+        while self.day["misses"]:
+            miss = self.day["misses"][0]
+            last = self.subj.items.get(miss["item"])
+            if last is None or miss["tries"] >= MAX_TRIES:
+                self.day["misses"].pop(0)
+                self.save()
+                continue
+            item = self.twin(last, miss["atom"], set(miss["used"]))
+            result = self.ask(item, "osn.miss")
+            miss["tries"] += 1
+            miss["item"] = item.id
+            if item.id not in miss["used"]:
+                miss["used"].append(item.id)
+            self.day["misses"].pop(0)
+            outcome = result.per_atom.get(miss["atom"])
+            if outcome is None or outcome == WRONG:  # a broken template counts as not yet right
+                self.day["misses"].append(miss)
+            self.save()
+
+    def run(self) -> dict:
+        steps = {"review": self.reviews, "new": self.new_atoms, "exam": self.exam_set, "misses": self.misses}
+        self.plan_cap()  # before the reviews: overdue counts what was behind when the day began
+        try:
+            for part in PARTS:
+                if part not in self.day["finished"]:
+                    steps[part]()
+                    self.finish(part)
+        except ui.QuitSession:
+            self.save()
+            self.log(done=False)
+            raise
+        if not self.day.get("done"):
+            self.day["done"] = True
+            self.save()
+            ui.console.print()
+            ui.console.print("[good]Pelajaran hari ini selesai. Hebat![/]")
+        self.log(done=True)
+        return self.summary()
+
+    def log(self, done: bool) -> None:
+        if self.ctx.preview or not self.answered:
+            return
+        telemetry.log_event(self.ctx.profile, "osn_session", subject=self.subj.name,
+                            minutes=round((time.monotonic() - self.started_at) / 60, 1),
+                            answered=self.answered, right=self.right, done=done)
+
+    def summary(self) -> dict:
+        return {"reviews": len(self.day["reviewed"]), "new": list(self.day["new"]), "exam": len(self.day["exam"]),
+                "misses_left": len(self.day["misses"]), "answered": self.answered, "right": self.right,
+                "done": bool(self.day.get("done"))}
+
+
+def run_lesson(ctx: OsnContext) -> dict:
+    """Today's lesson (or the rest of it). Returns counts: reviews, new (atom ids), exam, misses_left,
+    answered and right (this run), done. QuitSession is re-raised after saving."""
+    return _Lesson(ctx).run()
