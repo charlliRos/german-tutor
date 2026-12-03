@@ -181,11 +181,14 @@ def tail(profile, max_bytes: int = 300_000) -> list[dict]:
     return events
 
 
-def seconds_per_item(profile, recent: int = 200) -> float:
-    """This kid's usual seconds per warm-up question: the median gap between answers in a warm-up
-    (pauses over 2 minutes don't count), from the last `recent` answers. None known yet: the default."""
+def seconds_per_item(profile, recent: int = 200, context_prefix: str = "warmup.",
+                     default: float = srs.DEFAULT_SECONDS) -> float:
+    """This kid's usual seconds per question: the median gap between answers whose context starts with
+    `context_prefix` (German warm-up by default; "osn." for the OSN lesson), pauses over 2 minutes not
+    counted, from the last `recent` answers. Fewer than 20 gaps known: `default`."""
     from statistics import median
-    events = [e for e in tail(profile) if e.get("type") == "attempt" and str(e.get("context", "")).startswith("warmup.")]
+    events = [e for e in tail(profile)
+              if e.get("type") == "attempt" and str(e.get("context", "")).startswith(context_prefix)]
     gaps = []
     for before, after in zip(events, events[1:]):
         try:
@@ -195,7 +198,7 @@ def seconds_per_item(profile, recent: int = 200) -> float:
         if 2 <= gap <= 120:
             gaps.append(gap)
     gaps = gaps[-recent:]
-    return float(median(gaps)) if len(gaps) >= 20 else srs.DEFAULT_SECONDS
+    return float(median(gaps)) if len(gaps) >= 20 else default
 
 
 def rebuild(events: list[dict]) -> dict[str, dict]:

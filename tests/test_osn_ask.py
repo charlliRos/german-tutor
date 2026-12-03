@@ -100,6 +100,30 @@ class BsTest(AskCase):
         self.assertIn("Molaritas M = n / V", out)
 
 
+class OnResultTest(AskCase):
+    def test_on_result_is_called_before_the_feedback(self):
+        item = self.subj.items["demo.sel.membran.01"]
+        seen = []
+
+        def keys(options, hint=None, **_):
+            if "1" in options and "2" in options:
+                return "1"
+            raise ui.QuitSession  # q on the feedback screen
+        with mock.patch("app.ui.ask", lambda *a, **k: "BSBS"), mock.patch("app.ui.keys", keys), console.capture():
+            with self.assertRaises(ui.QuitSession):
+                ask.ask_item(item, self.subj, self.rng, on_result=seen.append)
+        self.assertEqual(len(seen), 1)
+        self.assertTrue(seen[0].right and seen[0].sure)
+
+    def test_on_result_called_for_a_broken_template(self):
+        item = calc_item(answer="m / 0")
+        seen = []
+        with mock.patch("app.ui.keys", fake_keys()), console.capture():
+            result = ask.ask_item(item, self.subj, self.rng, on_result=seen.append)
+        self.assertEqual(seen, [result])
+        self.assertEqual(result.per_atom, {})
+
+
 class McTest(AskCase):
     def test_wrong_shows_chosen_misconception_and_right_option(self):
         item = self.subj.items["demo.mol.massa_molar.01"]  # D right

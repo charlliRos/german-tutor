@@ -94,19 +94,21 @@ def due_atoms(atoms: dict, today: date, rng) -> list[str]:
 
 
 def record(profile, subj: Subject, item: Item, atom_outcomes: dict[str, str], today: date,
-           context: str, response: str) -> dict:
+           context: str, response: str, practice: bool = False) -> dict:
     """Apply each atom's outcome to its box, log one attempt line, and give implicit credit: a prereq of an
     atom answered right that is due within 3 days, or already overdue (using it correctly counts as a
-    review), gets the due date a right answer would give (box kept). Empty atom_outcomes: ValueError,
-    nothing changed or logged."""
+    review), gets the due date a right answer would give (box kept). practice=True (an atom already graded
+    today): srs.apply_practice instead (a miss drops the box, a hit doesn't lift it) and no implicit credit.
+    Empty atom_outcomes: ValueError, nothing changed or logged."""
     if not atom_outcomes:
         raise ValueError("record needs at least one atom outcome")
     atoms = state(profile, subj)["atoms"]
+    apply = srs.apply_practice if practice else srs.apply_result
     for atom_id, outcome in atom_outcomes.items():
-        srs.apply_result(atoms.setdefault(atom_id, srs.new_state()), outcome, today)
+        apply(atoms.setdefault(atom_id, srs.new_state()), outcome, today)
     horizon = (today + timedelta(days=CREDIT_DAYS)).isoformat()
     for atom_id, outcome in atom_outcomes.items():
-        if outcome != CORRECT or atom_id not in subj.atoms:
+        if practice or outcome != CORRECT or atom_id not in subj.atoms:
             continue
         for prereq in subj.atoms[atom_id].prereqs:
             s = atoms.get(prereq)
@@ -121,5 +123,5 @@ def record(profile, subj: Subject, item: Item, atom_outcomes: dict[str, str], to
         profile, today, item=item.id,
         item_version=attempts.version(item.kind, item.stem, item.atoms, item.answer, item.template),
         competency=f"osn-{subj.name}", subcompetency=item.topic, context=context,
-        score=attempts.graded(counted), grader=GRADER, schedule="result", store=f"osn-{subj.name}",
+        score=attempts.graded(counted), grader=GRADER, schedule="practice" if practice else "result", store=f"osn-{subj.name}",
         counted=counted, response=response, atoms=dict(atom_outcomes))

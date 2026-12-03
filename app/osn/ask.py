@@ -173,16 +173,20 @@ def _outcomes(item: Item, right: bool, sure: bool, marks: list[bool] | None) -> 
 
 
 def ask_item(item: Item, subj: Subject, rng, feedback: bool = True, faded: int = 0,
-             settings: dict | None = None) -> Result:
+             settings: dict | None = None, on_result=None) -> Result:
     """Ask one question. feedback=False is exam mode: no confidence question and no feedback (a right answer
     counts as sure, so CORRECT). A calc template that can't be worked out gives an apology and a Result with
-    an empty per_atom (nothing to schedule)."""
+    an empty per_atom (nothing to schedule). on_result(result) is called once the answer (and confidence) is
+    in, before the feedback: a q on the feedback screen can't lose the answer."""
     drawn, marks, stem = None, None, item.stem
     if item.kind == "calc":
         try:
             drawn = instantiate(item.template, rng)
         except ValueError:
-            return _apology(item)
+            result = _apology(item)
+            if on_result:
+                on_result(result)
+            return result
         stem = fill(item.stem, item.template, drawn["values"])
     _show_stem(item, stem)
     if item.kind == "bs":
@@ -201,6 +205,8 @@ def ask_item(item: Item, subj: Subject, rng, feedback: bool = True, faded: int =
     else:
         sure = _keys(CONFIDENCE, hint="[bold]Seberapa yakin?[/]   [key]\\[1][/] yakin   [key]\\[2][/] ragu") == "1"
     result = Result(item.id, right, sure, _outcomes(item, right, sure, marks), response, drawn)
+    if on_result:
+        on_result(result)
     if feedback:
         show_feedback(item, result, subj, settings)
     return result

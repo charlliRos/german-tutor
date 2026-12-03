@@ -28,6 +28,7 @@ CHECKS = 2          # solo questions per new atom, after the card (and worked ex
 MAX_TRIES = 5       # a missed atom comes back at most this often in one lesson (no endless loop)
 RECENT = 50         # recent OSN answers adapt() looks at
 PARTS = ("review", "new", "exam", "misses")
+OSN_SECONDS = 60    # seconds per OSN question (with its feedback) until the attempt log knows this kid's pace
 
 
 @dataclass
@@ -42,7 +43,7 @@ class OsnContext:
 
 def _blank_day() -> dict:
     return {"cap": None, "reviewed": [], "new": [], "taught": [], "checks": {}, "exam": [], "misses": [],
-            "finished": [], "answered": 0, "right": 0}
+            "graded": [], "finished": [], "answered": 0, "right": 0}
 
 
 class _Lesson:
@@ -59,7 +60,8 @@ class _Lesson:
         for key, value in _blank_day().items():
             self.day.setdefault(key, value)
         minutes = srs.session_minutes(ctx.settings, ctx.profile.data, ctx.today)
-        self.per_part = max(1, int(minutes * 60 * PART_SHARE / attempts.seconds_per_item(ctx.profile)))
+        pace = attempts.seconds_per_item(ctx.profile, context_prefix="osn.", default=OSN_SECONDS)
+        self.per_part = max(1, int(minutes * 60 * PART_SHARE / pace))
         self.answered = self.right = 0
         self.started_at = time.monotonic()
 
@@ -119,24 +121,51 @@ class _Lesson:
             skip.add(other.id)
         return item
 
-    def ask(self, item: Item, context: str, faded: int = 0, record: bool = True) -> ask.Result:
-        """Ask one question and schedule its known atoms (others are left unstarted). Saves the profile."""
-        result = ask.ask_item(item, self.subj, self.ctx.rng, faded=faded, settings=self.ctx.settings)
-        self.answered += 1
-        self.right += bool(result.right)
-        self.day["answered"] += 1
-        self.day["right"] += bool(result.right)
-        if not record:
-            self.log_only(item, result, context)
-        outcomes = {a: o for a, o in result.per_atom.items() if self.known(a)} if record else {}
-        if outcomes:  # empty: a broken calc template (or only atoms not started): nothing to schedule
-            if self.ctx.preview:
-                for atom_id, outcome in outcomes.items():
-                    srs.apply_result(self.atoms.setdefault(atom_id, srs.new_state()), outcome, self.ctx.today)
+    def ask(self, item: Item, context: str, atom_id: str | None = None, faded: int = 0, record: bool = True,
+            done=None) -> ask.Result:
+        """Ask one question about atom_id. The answer is handled as soon as it is in, before the feedback (so a
+        q on the feedback screen keeps it): scheduled, `done(result)` updates today's progress, profile saved."""
+        handled = []
+
+        def on_result(result: ask.Result) -> None:
+            if handled:
+                return
+            handled.append(result)
+            self.answered += 1
+            self.right += bool(result.right)
+            self.day["answered"] += 1
+            self.day["right"] += bool(result.right)
+            if record:
+                self.schedule(item, result, context, atom_id)
             else:
-                schedule.record(self.ctx.profile, self.subj, item, outcomes, self.ctx.today, context, result.response)
-        self.save()
+                self.log_only(item, result, context)
+            if done:
+                done(result)
+            self.save()
+
+        result = ask.ask_item(item, self.subj, self.ctx.rng, faded=faded, settings=self.ctx.settings,
+                              on_result=on_result)
+        on_result(result)  # in case ask_item returned without calling it
         return result
+
+    def schedule(self, item: Item, result: ask.Result, context: str, atom_id: str | None) -> None:
+        """Only atoms started or introduced today are scheduled (others stay unstarted). The first graded
+        answer on an atom today moves its box (srs.apply_result); later ones that day are practice
+        (srs.apply_practice: a miss drops it, a hit doesn't lift it), so boxes don't climb within one day."""
+        graded = self.day["graded"]
+        practice = atom_id in graded if atom_id else all(a in graded for a in result.per_atom)
+        outcomes = {a: o for a, o in result.per_atom.items()
+                    if self.known(a) and (practice or a == atom_id or a not in graded)}
+        if not outcomes:  # a broken calc template (or only atoms not started): nothing to schedule
+            return
+        if self.ctx.preview:
+            apply = srs.apply_practice if practice else srs.apply_result
+            for a, outcome in outcomes.items():
+                apply(self.atoms.setdefault(a, srs.new_state()), outcome, self.ctx.today)
+        else:
+            schedule.record(self.ctx.profile, self.subj, item, outcomes, self.ctx.today, context, result.response,
+                            practice=practice)
+        graded.extend(a for a in outcomes if a not in graded)
 
     def log_only(self, item: Item, result: ask.Result, context: str) -> None:
         """An answer given with help (the faded step): in the attempt log, but no effect on the boxes."""
@@ -174,10 +203,10 @@ class _Lesson:
             if item is None:
                 skipped.add(atom_id)
                 continue
-            result = self.ask(item, "osn.review")
-            self.day["reviewed"].append(atom_id)
-            self.missed(result, item, atom_id)
-            self.save()
+            def done(result, atom_id=atom_id, item=item):
+                self.day["reviewed"].append(atom_id)
+                self.missed(result, item, atom_id)
+            self.ask(item, "osn.review", atom_id, done=done)
 
     def new_atoms(self) -> None:
         """Atoms introduced earlier today finish their steps first; then new ones while the cap allows."""
@@ -206,10 +235,11 @@ class _Lesson:
                     self.day["checks"][atom_id] = CHECKS
                     break
                 used.add(item.id)
-                result = self.ask(item, "osn.new")
-                self.day["checks"][atom_id] += 1
-                self.missed(result, item, atom_id)
-                self.save()
+
+                def done(result, atom_id=atom_id, item=item):
+                    self.day["checks"][atom_id] += 1
+                    self.missed(result, item, atom_id)
+                self.ask(item, "osn.new", atom_id, done=done)
 
     def teach(self, atom_id: str) -> None:
         """The study card; for a skill also a worked example, then the same template with the last step blank."""
@@ -225,7 +255,7 @@ class _Lesson:
         calc = self.item_for(atom_id, set(), kinds=("calc",))
         if calc is None or ask.worked_example(calc, self.ctx.rng) is None:
             return
-        self.ask(calc, "osn.faded", faded=1, record=False)
+        self.ask(calc, "osn.faded", atom_id, faded=1, record=False)
 
     def exam_set(self) -> None:
         """Questions in the OSN-K formats on atoms started before today and not asked yet today, weakest first."""
@@ -243,10 +273,10 @@ class _Lesson:
                 self.day["exam"].append(atom_id)
                 self.save()
                 continue
-            result = self.ask(item, "osn.exam")
-            self.day["exam"].append(atom_id)  # only once answered: a quit on this question asks it again
-            self.missed(result, item, atom_id)
-            self.save()
+            def done(result, atom_id=atom_id, item=item):
+                self.day["exam"].append(atom_id)  # only once answered: a quit before the answer asks it again
+                self.missed(result, item, atom_id)
+            self.ask(item, "osn.exam", atom_id, done=done)
 
     def misses(self) -> None:
         """Each missed atom again, with a different question, until right (at most MAX_TRIES times)."""
@@ -261,16 +291,17 @@ class _Lesson:
                 self.save()
                 continue
             item = self.twin(last, miss["atom"], set(miss["used"]))
-            result = self.ask(item, "osn.miss")
-            miss["tries"] += 1
-            miss["item"] = item.id
-            if item.id not in miss["used"]:
-                miss["used"].append(item.id)
-            self.day["misses"].pop(0)
-            outcome = result.per_atom.get(miss["atom"])
-            if outcome is None or outcome == WRONG:  # a broken template counts as not yet right
-                self.day["misses"].append(miss)
-            self.save()
+
+            def done(result, miss=miss, item=item):
+                miss["tries"] += 1
+                miss["item"] = item.id
+                if item.id not in miss["used"]:
+                    miss["used"].append(item.id)
+                self.day["misses"].pop(0)
+                outcome = result.per_atom.get(miss["atom"])
+                if outcome is None or outcome == WRONG:  # a broken template counts as not yet right
+                    self.day["misses"].append(miss)
+            self.ask(item, "osn.miss", miss["atom"], done=done)
 
     def run(self) -> dict:
         steps = {"review": self.reviews, "new": self.new_atoms, "exam": self.exam_set, "misses": self.misses}

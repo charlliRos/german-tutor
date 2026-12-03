@@ -29,18 +29,24 @@ class Answerer:
     """Stands in for ask.ask_item. Every answer is right and sure, except the calls numbered in `wrong`
     (1-based). Raises QuitSession on call number `quit_at`. Records (item id, faded)."""
 
-    def __init__(self, wrong=(), quit_at=None):
+    def __init__(self, wrong=(), quit_at=None, quit_at_feedback=None):
         self.wrong = set(wrong)
         self.quit_at = quit_at
+        self.quit_at_feedback = quit_at_feedback  # q on the feedback screen: after on_result
         self.calls = []
 
-    def __call__(self, item, subj, rng, feedback=True, faded=0, settings=None):
+    def __call__(self, item, subj, rng, feedback=True, faded=0, settings=None, on_result=None):
         self.calls.append((item.id, faded))
         if self.quit_at is not None and len(self.calls) == self.quit_at:
             raise QuitSession
         right = len(self.calls) not in self.wrong
         outcome = CORRECT if right else WRONG
-        return Result(item.id, right, True, {a: outcome for a in item.atoms}, "X")
+        result = Result(item.id, right, True, {a: outcome for a in item.atoms}, "X")
+        if on_result:
+            on_result(result)
+        if self.quit_at_feedback is not None and len(self.calls) == self.quit_at_feedback:
+            raise QuitSession
+        return result
 
     def ids(self):
         return [i for i, _ in self.calls]
@@ -153,6 +159,41 @@ class NewAtomsTest(LessonCase):
         self.assertEqual(self.today()["new"], [])
 
 
+class SameDayPracticeTest(LessonCase):
+    def test_two_right_checks_leave_a_new_atom_at_box_1(self):
+        self.run_lesson(Answerer(), cap=4)
+        self.assertEqual(self.atoms()[MEMBRAN]["box"], 1)
+        self.assertEqual(self.atoms()[MASSA]["box"], 1)
+        self.assertNotIn(OSMOSIS, self.today()["new"])  # needs membran at box 2: not the same day
+        self.assertNotIn(MOL, self.today()["new"])
+        checks = [e for e in self.logged("osn.new") if MEMBRAN in e["atoms"]]
+        self.assertEqual([e["schedule"] for e in checks], ["result", "practice"])
+
+    def test_misses_and_exam_set_after_a_review_are_practice(self):
+        later = TODAY + timedelta(days=10)
+        self.seed(membran=(2, TODAY), osmosis=(2, later))
+        self.run_lesson(Answerer(wrong={1}), cap=0)
+        self.assertEqual(self.logged("osn.review")[0]["schedule"], "result")
+        self.assertEqual({e["schedule"] for e in self.logged("osn.miss")}, {"practice"})
+        self.assertEqual(self.atoms()[MEMBRAN]["box"], 1)  # the right re-ask doesn't lift it the same day
+
+
+class PaceAndContextTest(LessonCase):
+    def test_lesson_uses_the_osn_pace(self):
+        with mock.patch("app.osn.lesson.attempts.seconds_per_item", return_value=60.0) as pace:
+            self.run_lesson(Answerer(), cap=1)
+        pace.assert_called_once_with(self.profile, context_prefix="osn.", default=60)
+
+    def test_every_context_starts_with_osn(self):
+        later = TODAY + timedelta(days=10)
+        self.seed(membran=(2, TODAY), osmosis=(3, later), massa=(3, later))
+        with mock.patch("app.osn.ask.worked_example", return_value={"answer": 1}):
+            self.run_lesson(Answerer(wrong={1}), cap=4)
+        contexts = {e["context"] for e in self.logged()}
+        self.assertTrue({"osn.review", "osn.new", "osn.faded", "osn.exam", "osn.miss"} <= contexts, contexts)
+        self.assertTrue(all(c.startswith("osn.") for c in contexts))
+
+
 class ReviewTest(LessonCase):
     def test_time_budget_stops_reviews(self):
         self.seed(membran=(2, TODAY), osmosis=(2, TODAY), massa=(2, TODAY), mol=(2, TODAY))
@@ -202,6 +243,32 @@ class QuitTest(LessonCase):
         self.assertEqual(atoms[MEMBRAN]["box"], 3)
         self.assertEqual(atoms[MASSA]["box"], 3)
         self.assertEqual(len(self.logged()), 2)
+
+    def test_quit_on_the_feedback_screen_keeps_the_answer(self):
+        # the real ask_item: "?" (don't know) is wrong, then q on the feedback screen
+        self.seed(membran=(2, TODAY))
+
+        def keys(options, hint=None, **_):
+            if "lanjut" in options.values():
+                raise QuitSession
+            return ""
+        ctx = lesson.OsnContext(self.settings, self.subj, self.profile, random.Random(3), TODAY, False)
+        with mock.patch("app.ui.ask", lambda *a, **k: "?"), mock.patch("app.ui.keys", keys), console.capture():
+            with self.assertRaises(QuitSession):
+                lesson.run_lesson(ctx)
+        saved = Profile.load(self.path)
+        self.assertEqual(saved.data["osn"]["demo"]["atoms"][MEMBRAN]["box"], 1)
+        self.assertEqual(len(self.logged("osn.review")), 1)
+
+    def test_quit_on_feedback_is_not_asked_again_on_continue(self):
+        self.seed(membran=(2, TODAY), massa=(2, TODAY))
+        with self.assertRaises(QuitSession):
+            self.run_lesson(Answerer(quit_at_feedback=1), cap=0)
+        self.profile = Profile.load(self.path)
+        again = Answerer()
+        self.run_lesson(again, cap=0)
+        self.assertEqual(len(again.calls), 1)  # only the other review: the answered one isn't asked again
+        self.assertEqual(len(self.logged("osn.review")), 2)
 
     def test_break_and_continue_never_gives_extra_new_atoms(self):
         # quit during the first new atom's second check

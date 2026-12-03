@@ -202,6 +202,27 @@ class RecordTest(ProfileCase):
         schedule.record(self.profile, self.subj, item, {OSMOSIS: CORRECT}, TODAY, "osn.review", "")
         self.assertEqual(st["atoms"][MEMBRAN]["due"], (TODAY + timedelta(days=4)).isoformat())
 
+    def test_practice_keeps_the_box_on_a_right_answer(self):
+        item = self._item_with(OSMOSIS)
+        st = schedule.state(self.profile, "demo")
+        st["atoms"][OSMOSIS] = started(2, TODAY + timedelta(days=3))
+        st["atoms"][MEMBRAN] = started(2, TODAY + timedelta(days=1))
+        schedule.record(self.profile, self.subj, item, {OSMOSIS: CORRECT}, TODAY, "osn.exam", "", practice=True)
+        self.assertEqual(st["atoms"][OSMOSIS]["box"], 2)
+        self.assertEqual(st["atoms"][OSMOSIS]["due"], (TODAY + timedelta(days=3)).isoformat())
+        self.assertEqual(st["atoms"][OSMOSIS]["seen"], 2)  # started() has seen 1
+        self.assertEqual(st["atoms"][MEMBRAN]["due"], (TODAY + timedelta(days=1)).isoformat())  # no implicit credit
+        event = [e for e in attempts.read(self.profile) if e["type"] == "attempt"][-1]
+        self.assertEqual(event["schedule"], "practice")
+        self.assertEqual(event["counted"], CORRECT)
+
+    def test_practice_miss_still_drops_the_box(self):
+        item = self._item_with(OSMOSIS)
+        st = schedule.state(self.profile, "demo")
+        st["atoms"][OSMOSIS] = started(3, TODAY + timedelta(days=3))
+        schedule.record(self.profile, self.subj, item, {OSMOSIS: WRONG}, TODAY, "osn.miss", "", practice=True)
+        self.assertEqual(st["atoms"][OSMOSIS]["box"], 1)
+
     def test_rebuild_ignores_osn_lines(self):
         german_day = TODAY
         self.profile.data["vocab"]["w1"] = started(2)

@@ -115,3 +115,37 @@ class AnswerLog(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PaceTest(unittest.TestCase):
+    """seconds_per_item: the German warm-up pace by default; another context prefix and default for OSN."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        from pathlib import Path
+        from app.profile import Profile
+        self.profile = Profile(Path(tmp.name) / "anna.json", {"name": "anna"})
+
+    def _log(self, context, gap, count=25):
+        from datetime import datetime
+        start = datetime(2026, 12, 3, 9, 0, 0)
+        with self.profile.attempts_path.open("a", encoding="utf-8") as f:
+            for n in range(count):
+                at = (start + timedelta(seconds=gap * n)).isoformat()
+                f.write(json.dumps({"type": "attempt", "context": context, "at": at}) + "\n")
+
+    def test_german_default_unchanged(self):
+        from app import srs
+        self.assertEqual(attempts.seconds_per_item(self.profile), srs.DEFAULT_SECONDS)
+        self._log("osn.review", 45)
+        self.assertEqual(attempts.seconds_per_item(self.profile), srs.DEFAULT_SECONDS)  # OSN lines don't count
+        self._log("warmup.review", 30)
+        self.assertEqual(attempts.seconds_per_item(self.profile), 30.0)
+
+    def test_osn_prefix_and_default(self):
+        self.assertEqual(attempts.seconds_per_item(self.profile, context_prefix="osn.", default=60), 60)
+        self._log("warmup.review", 30)
+        self.assertEqual(attempts.seconds_per_item(self.profile, context_prefix="osn.", default=60), 60)
+        self._log("osn.review", 45)
+        self.assertEqual(attempts.seconds_per_item(self.profile, context_prefix="osn.", default=60), 45.0)
