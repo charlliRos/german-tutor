@@ -250,7 +250,11 @@ one screen; `picture` is an optional path under `content/images/`.
 
 **`items/<topic>.json`**: `{"items": [ … ]}`. Every item has `id` (stable: `<atom id>.NN`), `kind`, `atoms`
 (the atom ids it tests), `stem`, `explanation`, and `exam_only` (`true` = used only in practice exams, never in
-lessons). By kind:
+lessons). The first atom in `atoms` is the item's primary atom, the one its id names
+(`kim.stoikiometri.konsep_mol.02` lists `kim.stoikiometri.konsep_mol` first).
+Every atom needs at least 3 lesson items (not `exam_only`), at least one of a kind in `exam_format.kinds`. An item
+counts for an atom only if every atom it lists is at that atom's level or lower: an item that lists a `P` atom does
+not count for a `K` atom. By kind:
 - `bs` (B/S set): `statements`, 4 of them:
   `{"text", "truth": true|false, "atom", "why", "true_version", "misconception"}`. `atom` must be one of the item's
   `atoms`; `why` on every statement; a false statement also needs `true_version` and `misconception`.

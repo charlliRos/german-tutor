@@ -1,6 +1,6 @@
 {
   "items": [
-    {"id": "demo.sel.membran.01", "kind": "bs", "atoms": ["demo.sel.membran", "demo.sel.osmosis", "demo.sel.transport_aktif"],
+    {"id": "demo.sel.membran.01", "kind": "bs", "atoms": ["demo.sel.membran", "demo.sel.osmosis"],
      "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang membran sel.",
      "statements": [
        {"text": "Membran sel tersusun dari lapisan ganda fosfolipid.", "truth": true, "atom": "demo.sel.membran",
@@ -11,12 +11,12 @@
         "misconception": "Semua partikel kecil dapat menembus membran dengan bebas."},
        {"text": "Pada osmosis, air bergerak ke larutan yang lebih pekat.", "truth": true, "atom": "demo.sel.osmosis",
         "why": "Air berpindah dari tempat dengan zat terlarut sedikit ke tempat dengan zat terlarut banyak."},
-       {"text": "Transpor aktif memindahkan zat searah gradien konsentrasi tanpa energi.", "truth": false, "atom": "demo.sel.transport_aktif",
-        "why": "Yang searah gradien tanpa energi adalah transpor pasif.",
-        "true_version": "Transpor aktif memindahkan zat melawan gradien konsentrasi dengan energi dari ATP.",
-        "misconception": "Transpor aktif disamakan dengan difusi."}
+       {"text": "Sel harus memakai ATP agar air dapat masuk melalui osmosis.", "truth": false, "atom": "demo.sel.osmosis",
+        "why": "Osmosis digerakkan oleh perbedaan konsentrasi, bukan oleh energi sel.",
+        "true_version": "Osmosis berlangsung tanpa ATP.",
+        "misconception": "Osmosis dikira proses aktif yang memerlukan energi."}
      ],
-     "explanation": "Membran adalah lapisan ganda fosfolipid yang semipermeabel; osmosis pasif, transpor aktif butuh ATP.",
+     "explanation": "Membran adalah lapisan ganda fosfolipid yang semipermeabel; ion memerlukan protein; osmosis adalah proses pasif.",
      "exam_only": false},
     {"id": "demo.sel.osmosis.01", "kind": "mc", "atoms": ["demo.sel.osmosis", "demo.sel.membran"],
      "stem": "Sel darah merah dimasukkan ke dalam air suling. Apa yang terjadi?",
@@ -35,7 +35,7 @@
      "options": [
        {"text": "Difusi O2 melalui membran.", "misconception": "Semua perpindahan melalui membran dikira butuh energi."},
        {"text": "Osmosis air ke dalam sel akar.", "misconception": "Osmosis dikira transpor aktif."},
-       {"text": "Difusi terfasilitasi glukosa melalui protein kanal.", "misconception": "Adanya protein dikira selalu berarti transpor aktif."},
+       {"text": "Difusi terfasilitasi glukosa melalui protein pembawa.", "misconception": "Adanya protein dikira selalu berarti transpor aktif."},
        {"text": "Masuknya CO2 ke sel daun.", "misconception": "Gas dikira dipompa masuk ke sel."},
        {"text": "Pompa Na+/K+ yang mengeluarkan Na+ dari sel."}
      ],
@@ -59,6 +59,30 @@
         "misconception": "Ukuran partikel dikira menentukan perlu tidaknya energi."}
      ],
      "explanation": "Dalam larutan hipertonik sel tumbuhan kehilangan air (plasmolisis); pemindahan ion melawan gradien memerlukan ATP.",
+     "exam_only": false},
+    {"id": "demo.sel.membran.03", "kind": "mc", "atoms": ["demo.sel.membran", "demo.sel.osmosis"],
+     "stem": "Mengapa air dapat melewati membran sel, tetapi sukrosa tidak?",
+     "options": [
+       {"text": "Membran bersifat semipermeabel: molekul air kecil, sukrosa besar dan polar."},
+       {"text": "Air dipompa masuk dengan ATP, sukrosa tidak.", "misconception": "Perpindahan air dikira transpor aktif."},
+       {"text": "Membran hanya tersusun dari protein yang menyaring berdasarkan warna zat.", "misconception": "Struktur membran tidak dikenali sebagai lapisan fosfolipid."},
+       {"text": "Sukrosa lebih ringan daripada air sehingga terlempar keluar.", "misconception": "Ukuran molekul sukrosa dikira lebih kecil daripada air."},
+       {"text": "Membran dapat dilewati semua zat yang larut dalam air.", "misconception": "Semua zat terlarut dikira menembus membran dengan bebas."}
+     ],
+     "answer": "A",
+     "explanation": "Membran semipermeabel meloloskan molekul kecil seperti air, tetapi menahan molekul besar dan polar seperti sukrosa; karena itu terjadi osmosis.",
+     "exam_only": false},
+    {"id": "demo.sel.transport_aktif.02", "kind": "mc", "atoms": ["demo.sel.transport_aktif"],
+     "stem": "Konsentrasi K+ di dalam sel saraf jauh lebih tinggi daripada di luar sel. Bagaimana sel memasukkan lebih banyak K+?",
+     "options": [
+       {"text": "Melalui difusi sederhana lewat lapisan fosfolipid.", "misconception": "Ion dikira dapat menembus lapisan fosfolipid."},
+       {"text": "Melalui osmosis bersama air.", "misconception": "Osmosis dikira memindahkan ion."},
+       {"text": "Dengan pompa Na+/K+ yang memakai ATP."},
+       {"text": "Melalui protein kanal searah gradien konsentrasi.", "misconception": "Arah gradien diabaikan: ke dalam sel berarti melawan gradien."},
+       {"text": "K+ masuk sendiri karena sel bermuatan positif.", "misconception": "Muatan sel dikira cukup untuk melawan gradien tanpa energi."}
+     ],
+     "answer": "C",
+     "explanation": "Memasukkan K+ ke tempat yang konsentrasinya sudah tinggi berarti melawan gradien, jadi perlu transpor aktif: pompa Na+/K+ dengan energi ATP.",
      "exam_only": false},
     {"id": "demo.sel.membran.02", "kind": "bs", "atoms": ["demo.sel.membran", "demo.sel.osmosis"],
      "stem": "Tentang perpindahan zat melalui membran, tentukan B atau S.",

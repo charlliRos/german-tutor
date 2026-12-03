@@ -30,14 +30,14 @@
      "options": [
        {"text": "18 g", "misconception": "Lupa mengalikan Mr dengan jumlah mol."},
        {"text": "9 g", "misconception": "Membagi Mr dengan jumlah mol, bukan mengalikan."},
-       {"text": "34 g", "misconception": "Mr dihitung dari 2 atom O dan 2 atom H (H2O2)."},
+       {"text": "68 g", "misconception": "Mr dihitung untuk H2O2 (2 + 32 = 34), lalu dikali 2 mol."},
        {"text": "36 g"},
-       {"text": "17 g", "misconception": "Mr dihitung dengan satu atom H saja."}
+       {"text": "34 g", "misconception": "Mr dihitung dengan satu atom H saja (1 + 16 = 17), lalu dikali 2 mol."}
      ],
      "answer": "D",
-     "explanation": "Mr H2O = 2 x 1 + 16 = 18, jadi m = n x Mr = 2 x 18 = 36 g.",
+     "explanation": "Mr H2O = 2 x 1 + 16 = 18 (dua atom H, satu atom O), jadi m = n x Mr = 2 x 18 = 36 g.",
      "exam_only": false},
-    {"id": "demo.mol.konsentrasi.02", "kind": "bs", "atoms": ["demo.mol.massa_molar", "demo.mol.konsep_mol", "demo.mol.konsentrasi"],
+    {"id": "demo.mol.konsentrasi.02", "kind": "bs", "atoms": ["demo.mol.konsentrasi", "demo.mol.massa_molar", "demo.mol.konsep_mol"],
      "stem": "Sebanyak 4 g NaOH (Mr = 40) dilarutkan sampai 500 mL. Tentukan B atau S.",
      "statements": [
        {"text": "Mr NaOH adalah 40 karena 23 + 16 + 1 = 40.", "truth": true, "atom": "demo.mol.massa_molar",

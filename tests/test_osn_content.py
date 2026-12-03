@@ -43,7 +43,7 @@ class LoadDemoTest(unittest.TestCase):
         self.assertEqual(len(s.atoms), 6)
         self.assertEqual(len(s.cards), 6)
         self.assertEqual(set(s.cards), set(s.atoms))
-        self.assertEqual(len(s.items), 13)
+        self.assertEqual(len(s.items), 15)
         self.assertEqual(len(s.exams), 1)
         self.assertEqual(len(s.exams[0]["items"]), 4)
         self.assertEqual(sum(a.level == "P" for a in s.atoms.values()), 1)
@@ -87,7 +87,7 @@ class BrokenContentTest(OsnTempDir):
         self.write("items/sel.json", data)
         subj = load_subject("demo", root=self.tmp)
         self.assertNotIn(bad_id, subj.items)
-        self.assertEqual(len(subj.items), 12)
+        self.assertEqual(len(subj.items), 14)
         self.assertEqual(len(subj.problems), 1)
         self.assertIn(bad_id, subj.problems[0])
 
@@ -105,6 +105,9 @@ class BrokenContentTest(OsnTempDir):
         subj = load_subject("demo", root=self.tmp)
         self.assertNotIn("demo.sel.membran.01", subj.items)
         self.assertTrue(any("cards/mol.json" in p for p in subj.problems))
+        self.assertNotIn("demo.sel.osmosis", subj.atoms)       # prereqs not a list
+        self.assertNotIn("demo.mol.massa_molar", subj.atoms)   # weight not a number
+        self.assertEqual(len(subj.atoms), 4)
         self.assertGreaterEqual(len(subj.problems), 5)
 
     def test_unknown_atom_and_bad_answer_letter_skipped(self):
@@ -131,6 +134,17 @@ class BrokenContentTest(OsnTempDir):
         self.assertEqual(subj.items, {})
         self.assertFalse(subj.released)
         self.assertEqual(len(subj.problems), 1)
+
+
+    def test_deeply_nested_json_never_raises(self):
+        deep = "[" * 100000 + "]" * 100000
+        self.write("items/sel.json", deep)
+        subj = load_subject("demo", root=self.tmp)
+        self.assertTrue(any("items/sel.json" in p for p in subj.problems))
+        self.assertEqual(len(subj.items), 7)  # mol's items still load
+        self.write("syllabus.json", deep)
+        self.assertFalse(is_released("demo", root=self.tmp))
+        self.assertEqual(load_subject("demo", root=self.tmp).atoms, {})
 
 
 class IsReleasedTest(OsnTempDir):

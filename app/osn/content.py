@@ -98,7 +98,10 @@ class _Bad(ValueError):
 
 def _read(path: Path):
     with path.open(encoding="utf-8") as f:
-        return json.load(f)
+        try:
+            return json.load(f)
+        except RecursionError:  # absurdly deep nesting: treat like any other broken JSON
+            raise ValueError("nested too deeply") from None
 
 
 def is_released(name: str, root: Path = OSN_DIR) -> bool:
@@ -195,7 +198,7 @@ def _item(d: dict, topic: str, known_atoms: dict) -> Item:
     elif kind == "mc":
         options = _list_of(d, "options", dict)
         if len(options) < 2 or len(options) > len(LETTERS):
-            raise _Bad("mc needs 2 or more options")
+            raise _Bad("mc needs 2–10 options")
         for o in options:
             _text(o, "text")
         answer = d.get("answer")
