@@ -38,13 +38,13 @@ class LessonLineTest(ReachedCase):
     def test_finished_lesson_gives_the_line_once_per_day(self):
         milestones.finish_lesson(self.osn, TODAY)
         first = self.reached()
-        self.assertTrue(any("Pelajaran hari ini selesai" in line for line in first))
+        self.assertTrue(any(milestones.LESSON_LINE in line for line in first))
         self.assertIn(f"lesson:{TODAY.isoformat()}", self.osn["milestones"])
         milestones.finish_lesson(self.osn, TODAY)  # the lesson started again the same day
         self.assertEqual(self.reached(), [])
         tomorrow = TODAY + timedelta(days=1)
         milestones.finish_lesson(self.osn, tomorrow)
-        self.assertTrue(any("Pelajaran hari ini selesai" in line for line in self.reached(tomorrow)))
+        self.assertTrue(any(milestones.LESSON_LINE in line for line in self.reached(tomorrow)))
 
     def test_no_lesson_line_without_a_finished_lesson(self):
         self.assertEqual(self.reached(), [])
@@ -73,6 +73,7 @@ class TopicLineTest(ReachedCase):
         self.learn(AKTIF)
         lines = self.reached()
         self.assertEqual(sum("Sel dan membran" in line for line in lines), 1)
+        self.assertTrue(any("tuntas" in line and "dikuasai" not in line for line in lines))
         self.assertIn("topic:sel", self.osn["milestones"])
         self.assertFalse(any("Sel dan membran" in line for line in self.reached()))
         self.learn(MEMBRAN, box=1)  # dropped back, then learned again: never again
@@ -97,6 +98,7 @@ class CoverageLineTest(ReachedCase):
         self.assertIn("coverage:50", self.osn["milestones"])
         self.assertNotIn("coverage:75", self.osn["milestones"])
         self.assertTrue(any("25%" in line for line in lines))
+        self.assertTrue(any("materi OSN-K-mu untuk Demo sudah" in line for line in lines))  # not "OSN-K OSN Demo"
         self.assertTrue(any("50%" in line for line in lines))
         self.assertEqual(self.reached(), [])
 
@@ -197,8 +199,9 @@ class LessonCelebrationTest(LessonCase):
 
     def test_finished_lesson_celebrates_and_records_the_day(self):
         self.run_lesson(Answerer(), cap=1)
+        self.assertFalse(any("Pelajaran hari ini selesai" in line for line in self.pages[0]))  # printed just before
         self.assertEqual(len(self.pages), 1)
-        self.assertTrue(any("Pelajaran hari ini selesai" in line for line in self.pages[0]))
+        self.assertTrue(any(milestones.LESSON_LINE in line for line in self.pages[0]))
         self.assertEqual(self.osn()["lesson_days"], [TODAY.isoformat()])
         self.assertIn(f"lesson:{TODAY.isoformat()}", self.osn()["milestones"])
 
@@ -269,6 +272,8 @@ class WelcomeTest(MenuCase):
         self.assertIn("Selamat datang", first)
         self.assertIn("40", first)
         self.assertIn("menit", first)
+        self.assertIn("Mengulang materi", first)
+        self.assertNotIn("langan", first)  # "ulangan" means a test at school
         for label in ("Pelajaran hari ini", "Latihan ujian", "Kartu belajar", "Kemajuan saya", "Placement"):
             self.assertIn(label, first)
         self.assertTrue(self.state()["welcomed"])

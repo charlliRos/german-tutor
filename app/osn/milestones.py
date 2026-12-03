@@ -35,6 +35,7 @@ CHEERS = [
     ("Hore!", "Sedikit demi sedikit, lama-lama menjadi bukit!"),
 ]
 PROUD = "Fritz & Pip bangga padamu!"
+LESSON_LINE = "Semua bagian hari ini kamu kerjakan sampai akhir!"  # the lesson already printed "selesai"
 
 
 def finish_lesson(osn: dict, today: date) -> None:
@@ -51,6 +52,12 @@ def streak(osn: dict, today: date) -> int:
     while (today - timedelta(days=n)).isoformat() in days:
         n += 1
     return n
+
+
+def bare_name(subject: Subject) -> str:
+    """"OSN Biologi" → "Biologi" (the line already says OSN-K)."""
+    title = subject.title or subject.name
+    return title[4:] if title.upper().startswith("OSN ") else title
 
 
 def _learned(osn: dict, atom_id: str) -> bool:
@@ -79,18 +86,18 @@ def reached(subject: Subject, osn: dict, today: date, exam_result: dict | None =
             if exam_result.get("personal_best"):
                 lines.append("[good]Skor terbaikmu sejauh ini![/]")
     if today.isoformat() in (osn.get("lesson_days") or []):
-        new(today_key, "Pelajaran hari ini selesai!")
+        new(today_key, LESSON_LINE)
     for topic in subject.topics.values():
         ids = [a for a in topic.atoms if a in subject.atoms]
         if ids and all(_learned(osn, a) for a in ids):
-            new(f"topic:{topic.id}", f"Topik [bold]{escape(topic.title)}[/] dikuasai: semua materinya sudah kamu kuasai!")
+            new(f"topic:{topic.id}", f"Topik [bold]{escape(topic.title)}[/] tuntas: semua materinya sudah kamu kuasai!")
     k_atoms = [a.id for a in subject.atoms.values() if a.level == "K"]
     if k_atoms:
         learned = sum(1 for a in k_atoms if _learned(osn, a))
         for t in COVERAGE:
             if learned * 100 >= t * len(k_atoms):
                 what = "Semua" if t == 100 else f"{t}%"
-                new(f"coverage:{t}", f"{what} materi OSN-K {escape(subject.title)} sudah kamu kuasai!")
+                new(f"coverage:{t}", f"{what} materi OSN-K-mu untuk {escape(bare_name(subject))} sudah kamu kuasai!")
     days = streak(osn, today)
     for t in STREAKS:
         if days >= t:

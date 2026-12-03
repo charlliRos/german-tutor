@@ -24,10 +24,10 @@ from .content import LETTERS
 
 MENU = {"1": "Pelajaran hari ini", "2": "Latihan ujian", "3": "Kartu belajar", "4": "Kemajuan saya",
         "5": "Placement"}
-WELCOME_MENU = {"1": "ulangan, topik baru dan soal ujian untuk hari ini",
+WELCOME_MENU = {"1": "mengulang materi, topik baru dan soal ujian untuk hari ini",
                 "2": "ujian OSN-K lengkap dengan waktu, skornya per topik",
                 "3": "baca lagi kartu belajar per topik",
-                "4": "berapa materi yang sudah kamu kuasai",
+                "4": "seberapa banyak materi yang sudah kamu kuasai",
                 "5": "tes singkat: yang sudah kamu tahu tidak perlu diulang"}
 LAST_EXAMS = 5
 TOP_MISCONCEPTIONS = 3
@@ -160,7 +160,7 @@ def welcome(ctx) -> None:
     text.append("Kami Fritz si anjing dan Pip si burung. Kami menemanimu belajar untuk OSN.\n", style="green")
     body = Text.from_markup(
         f"\n[bold]Satu hari belajar kira-kira {minutes} menit:[/]\n"
-        "  • Ulangan: soal dari topik yang sudah kamu pelajari sebelumnya.\n"
+        "  • Mengulang materi: soal dari topik yang sudah kamu pelajari sebelumnya.\n"
         "  • Topik baru: kartu belajar dulu, lalu beberapa soal singkat.\n"
         "  • Soal seperti ujian OSN-K.\n"
         "Tekan [key]q[/] kapan saja untuk berhenti. Kemajuanmu disimpan, dan di hari yang sama "
