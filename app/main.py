@@ -17,6 +17,7 @@ from .audio import Audio
 from .config import load_settings
 from .content import Content, load_content, words_in_reach
 from .mascot import banner, celebration
+from .osn import content as osn_content, menu as osn_menu
 from .profile import Profile
 from .report import goal_level, print_translation, run_report, skill_lines
 from .reading import choose_book, run_reading
@@ -109,22 +110,30 @@ def open_profile(name: str) -> Profile | None:
 
 
 OSN_CLASSES = {"2": "OSN Biologi", "3": "OSN Kimia"}
+OSN_SUBJECTS = {"2": "biologi", "3": "kimia"}
 
 
-def choose_class() -> str:
-    """The front page: GTutor (German) or one of the OSN classes, which are coming soon."""
+def choose_class(preview: bool = False) -> str:
+    """The front page: "gtutor" (German), "biologi" or "kimia". An OSN class opens once its syllabus.json says
+    "released": true (osn.content.is_released, which never raises); until then it is "coming soon", unless
+    preview (gtutor --osn-preview) opens it anyway."""
     hint = "   ".join([f"[key]{ui.escape('[Enter/1]')}[/] GTutor"]
                        + [f"[key]{ui.escape(f'[{k}]')}[/] {name}" for k, name in OSN_CLASSES.items()])
     while True:
+        released = {k: osn_content.is_released(OSN_SUBJECTS[k], osn_content.OSN_DIR) for k in OSN_CLASSES}
         ui.clear()
         console.print(Panel(
             "[bold]GTutor[/]\n[bold cyan]Pilih kelas[/] · [green]Choose your class[/]\n\n"
             "  [key]1[/] GTutor: German   [hint]← Enter[/]\n"
-            + "\n".join(f"  [key]{k}[/] {name:<16} [hint]coming soon[/]" for k, name in OSN_CLASSES.items()),
+            + "\n".join(f"  [key]{k}[/] {name:<16}" + ("" if released[k] else
+                                                     " [hint]preview[/]" if preview else " [hint]coming soon[/]")
+                        for k, name in OSN_CLASSES.items()),
             border_style="cyan", padding=(1, 2), expand=False))
         choice = ui.keys({"": "GTutor", "1": "GTutor", **OSN_CLASSES}, hint=hint)
         if choice not in OSN_CLASSES:
             return "gtutor"
+        if released[choice] or preview:
+            return OSN_SUBJECTS[choice]
         ui.clear()
         console.print(Panel(
             "[bold cyan]Segera hadir![/] · [green]Coming soon![/]\n\n"
@@ -515,6 +524,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--port", type=int, default=lan.PORT, help=argparse.SUPPRESS)
     parser.add_argument("--latest", action="store_true",
                         help="update to the latest app, words and books first, then start")
+    parser.add_argument("--osn-preview", action="store_true",
+                        help="open the OSN classes even before they are released (for teachers; saves nothing)")
     args = parser.parse_args(argv)
     if args.command == "join" and not args.address:
         parser.error("join needs the host's address, e.g. gtutor join 192.168.1.23")
@@ -535,12 +546,16 @@ def main(argv: list[str] | None = None) -> int:
         console.print(f"[warn]{len(content.problems)} content problem(s). "
                       "Run tools/validate_content.py for details.[/]")
     profile = ctx = analytics = None
+    chosen = "gtutor"
     unlock = ui.lock_console()
     try:
         if not args.profile and not args.command:
-            choose_class()
+            chosen = choose_class(args.osn_preview)
         profile = choose_profile(args.profile)
         analytics = telemetry.begin(profile, settings)
+        if chosen != "gtutor":  # an OSN class: no German voice, welcome, placement, goals or Wi-Fi sharing
+            osn_menu.run(chosen, profile, settings, args.osn_preview)
+            return 0
         with console.status("Waking up Fritz (loading the German voice)…"):
             audio = Audio(settings, enabled=not args.no_audio)
         ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
@@ -573,9 +588,12 @@ def main(argv: list[str] | None = None) -> int:
             friends, addresses, challenges = ctx.presence.keep()
             ctx.profile.data.update(friends=friends, friend_addresses=addresses, challenges=challenges)
             ctx.presence.stop()
-        if profile:
+        if profile and not (chosen != "gtutor" and args.osn_preview):  # an OSN preview saves nothing
             profile.save()
         if analytics:
             analytics.end()
-    console.print("\n[bold cyan]Tschüss![/] [green]Bye![/]")
+        if chosen != "gtutor":
+            console.print("\n[bold cyan]Sampai jumpa![/]")
+    if chosen == "gtutor":
+        console.print("\n[bold cyan]Tschüss![/] [green]Bye![/]")
     return 0

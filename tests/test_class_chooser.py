@@ -1,4 +1,4 @@
-"""The front page: choose GTutor, OSN Biologi or OSN Kimia (the OSN classes are coming soon)."""
+"""The front page: choose GTutor, OSN Biologi or OSN Kimia (here unreleased: coming soon)."""
 import io
 import types
 import unittest
@@ -14,7 +14,8 @@ class ChooseClassTest(unittest.TestCase):
     def run_chooser(self, keys):
         out = io.StringIO()
         with mock.patch.object(main, "console", Console(file=out, width=100)), \
-                mock.patch.object(main.ui, "keys", side_effect=keys) as pressed:
+                mock.patch.object(main.ui, "keys", side_effect=keys) as pressed, \
+                mock.patch.object(main.osn_content, "is_released", return_value=False):
             result = main.choose_class()
         return result, out.getvalue(), pressed
 
