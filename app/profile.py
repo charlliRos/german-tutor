@@ -110,7 +110,7 @@ class Profile:
             return profile
 
     @classmethod
-    def open_or_create(cls, name: str) -> "Profile":
+    def open_or_create(cls, name: str, save: bool = True) -> "Profile":
         name = name.strip()
         legacy = PROFILES_DIR / f"{re.sub(r'[^A-Za-z0-9_-]+', '_', name).strip('_').lower() or 'student'}.json"
         if legacy.exists() and cls.load(legacy).name.casefold() == name.casefold():
@@ -127,7 +127,8 @@ class Profile:
             n += 1  # a different student already uses this file name
         profile = cls(path, {"name": name, "created": date.today().isoformat()})
         profile.is_new = True
-        profile.save()
+        if save:  # save=False (teacher preview): the new profile stays in memory only
+            profile.save()
         return profile
 
     def save(self) -> None:

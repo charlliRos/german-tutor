@@ -27,15 +27,6 @@ SPREAD_DAYS = 14
 CONTEXT = "osn.placement"
 
 
-def _state(ctx) -> dict:
-    if ctx.preview:
-        st = copy.deepcopy(ctx.profile.data.get("osn", {}).get(ctx.subject.name, {}))
-        for key, default in (("atoms", {}), ("exam_date", None), ("days", {}), ("exams", [])):
-            st.setdefault(key, default)
-        return st
-    return schedule.state(ctx.profile, ctx.subject)
-
-
 def _unstarted_k(ctx, topic: Topic, atoms: dict) -> list[str]:
     subj = ctx.subject
     return [a for a in topic.atoms if a in subj.atoms and subj.atoms[a].level == "K"
@@ -43,13 +34,16 @@ def _unstarted_k(ctx, topic: Topic, atoms: dict) -> list[str]:
 
 
 def questions(ctx, topic: Topic) -> list[Item]:
-    """Up to 2 lesson questions on the topic's K atoms, highest weight first: one per atom, then filled up."""
+    """Up to 2 lesson questions on the topic's K atoms, highest weight first: one per atom, then filled up. As in
+    the lesson, only questions whose atoms are all at that atom's level or lower (no P atom in a K question)."""
     subj = ctx.subject
     order = {a: n for n, a in enumerate(topic.atoms)}
     k_atoms = sorted((a for a in topic.atoms if a in subj.atoms and subj.atoms[a].level == "K"),
                      key=lambda a: (-subj.atoms[a].weight, order[a]))
     by_atom = {a: sorted((it for it in subj.items.values()
-                          if not it.exam_only and it.atoms and it.atoms[0] == a), key=lambda it: it.id)
+                          if not it.exam_only and it.atoms and it.atoms[0] == a
+                          and all(ask.level_rank(subj, b) <= ask.level_rank(subj, a) for b in it.atoms)),
+                         key=lambda it: it.id)
                for a in k_atoms}
     chosen: list[Item] = []
     for first_pass in (True, False):
@@ -80,7 +74,7 @@ def run(ctx) -> list[str]:
     """Placement for the topics not finished yet. Returns the atom ids seeded at box 2 in this run.
     QuitSession is re-raised; the topics finished before it are kept."""
     subj = ctx.subject
-    st = _state(ctx)
+    st = schedule.state(ctx.profile, ctx.subject, preview=ctx.preview)
     done = st.setdefault("placement", {})
     todo = [t for t in subj.topics.values()
             if t.id not in done and _unstarted_k(ctx, t, st["atoms"]) and questions(ctx, t)]

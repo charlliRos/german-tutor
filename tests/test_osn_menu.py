@@ -1,4 +1,4 @@
-"""OSN menu (app/osn/menu.py), placement (app/osn/placement.py), exam date and routing from app/main.py."""
+"""OSN menu (app/osn/menu.py), placement (app/osn/placement.py) and routing from app/main.py (no OSN-K date is asked)."""
 import copy
 import json
 import random
@@ -11,7 +11,7 @@ from unittest import mock
 
 from app import attempts, main
 from app.answers import CORRECT, WRONG
-from app.osn import content, lesson, menu, placement, schedule
+from app.osn import content, exam, lesson, menu, placement, schedule
 from app.osn.ask import Result
 from app.osn.content import load_subject
 from app.profile import Profile
@@ -360,6 +360,167 @@ class MainRoutingTest(unittest.TestCase):
         self.mocks.goals.assert_not_called()
         self.mocks.placement.assert_not_called()
         self.mocks.audio.assert_not_called()
+
+
+# ---- fix round 1 ----------------------------------------------------------------------------------------------
+
+class SharedStateTest(Case):
+    def test_preview_state_is_a_copy_with_defaults(self):
+        self.state()["atoms"][MEMBRAN] = {"box": 3}
+        before = copy.deepcopy(self.profile.data)
+        st = schedule.state(self.profile, self.subj, preview=True)
+        st["atoms"][MEMBRAN]["box"] = 7
+        st["placement"] = {"sel": "done"}
+        self.assertEqual(self.profile.data, before)
+        self.assertEqual(set(st) >= {"atoms", "exam_date", "days", "exams"}, True)
+
+    def test_preview_state_on_empty_profile_adds_nothing(self):
+        st = schedule.state(self.profile, self.subj, preview=True)
+        self.assertEqual(st["atoms"], {})
+        self.assertNotIn("osn", self.profile.data)
+
+    def test_no_private_copies_left(self):
+        for module in (menu, placement, exam):
+            self.assertFalse(hasattr(module, "_state"), module.__name__)
+
+
+class PlacementLevelRuleTest(Case):
+    def test_item_with_an_atom_above_the_level_is_not_used(self):
+        # leave only osmosis.02 (osmosis K + transport_aktif P) as a sel lesson question
+        for item_id in ("demo.sel.membran.01", "demo.sel.membran.03", "demo.sel.osmosis.01"):
+            self.subj.items[item_id].exam_only = True
+        self.assertEqual(placement.questions(self.ctx(), self.subj.topics["sel"]), [])
+
+    def test_k_only_items_still_used(self):
+        chosen = placement.questions(self.ctx(), self.subj.topics["sel"])
+        self.assertEqual([it.id for it in chosen], ["demo.sel.membran.01", "demo.sel.osmosis.01"])
+
+
+class FmtScoreTest(unittest.TestCase):
+    def test_public(self):
+        self.assertEqual(exam.fmt_score(3.6), "3,6")
+        self.assertEqual(exam.fmt_score(4), "4")
+
+
+class ProfileScreenTest(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.dir = Path(tmp.name)
+        Profile(self.dir / "anna.json", {"name": "Anna"}).save()
+        p = mock.patch("app.profile.PROFILES_DIR", self.dir)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def screen(self, answers, **kw):
+        answers = list(answers)
+        with mock.patch.object(main.ui, "ask", side_effect=lambda prompt, *a, **k: (prompts.append(prompt), answers.pop(0))[1]), \
+                console.capture() as out:
+            prompts = []
+            profile = main.choose_profile(None, **kw)
+        return profile, out.get() + "\n".join(prompts)
+
+    def test_german_screen_in_english(self):
+        _, text = self.screen(["9", "1"])
+        self.assertIn("Who's learning today?", text)
+        self.assertIn("Press Enter to continue as Anna, or pick a number / type a new name:", text)
+        self.assertIn("There's no number 9. Pick 1–1 or type a name.", text)
+
+    def test_osn_screen_in_indonesian(self):
+        _, text = self.screen(["9", "1"], texts=main.OSN_PROFILE_TEXTS)
+        self.assertIn("Siapa yang belajar hari ini?", text)
+        self.assertIn("Nomor 9 tidak ada", text)
+        for english in ("Press Enter", "There's no number", "Who's learning", "Deutsch mit"):
+            self.assertNotIn(english, text)
+
+    def test_new_name_without_saving_writes_no_file(self):
+        profile, _ = self.screen(["Budi"], texts=main.OSN_PROFILE_TEXTS, save_new=False)
+        self.assertEqual(profile.name, "Budi")
+        self.assertFalse(profile.path.exists())
+
+
+class OsnRouteTest(unittest.TestCase):
+    """main() with the real choose_profile on a temporary profiles folder."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.dir = Path(tmp.name)
+
+    def run_main(self, argv, chosen, typed, osn_run=None):
+        typed = list(typed)
+        with mock.patch("app.profile.PROFILES_DIR", self.dir), \
+                mock.patch("app.config.ROOT", self.dir), \
+                mock.patch.object(main, "choose_class", return_value=chosen), \
+                mock.patch.object(main.ui, "ask", side_effect=lambda *a, **k: typed.pop(0)), \
+                mock.patch.object(main, "load_settings", return_value={}), \
+                mock.patch.object(main, "load_content", return_value=types.SimpleNamespace(problems=[])), \
+                mock.patch.object(main.ui, "lock_console", return_value=lambda: None), \
+                mock.patch.object(main.telemetry, "begin", return_value=None) as begin, \
+                mock.patch.object(main, "Audio") as audio, \
+                mock.patch("app.osn.menu.run", osn_run or mock.Mock()) as run, console.capture() as out:
+            main.main(argv)
+        self.out = out.get()
+        return begin, run
+
+    def test_preview_new_name_writes_nothing_and_no_telemetry(self):
+        begin, run = self.run_main(["--osn-preview"], "kimia", ["Budi"])
+        run.assert_called_once()
+        begin.assert_not_called()
+        self.assertEqual(list(self.dir.glob("*.json")), [])
+
+    def test_not_preview_starts_telemetry(self):
+        begin, _ = self.run_main([], "kimia", ["Budi"])
+        begin.assert_called_once()
+
+    def test_new_profile_via_osn_marked_osn_first(self):
+        self.run_main([], "kimia", ["Budi"])
+        saved = json.loads((self.dir / "budi.json").read_text(encoding="utf-8"))
+        self.assertTrue(saved.get("osn_first"))
+
+    def test_existing_profile_via_osn_not_marked(self):
+        Profile(self.dir / "anna.json", {"name": "Anna"}).save()
+        self.run_main([], "kimia", ["Anna"])
+        saved = json.loads((self.dir / "anna.json").read_text(encoding="utf-8"))
+        self.assertNotIn("osn_first", saved)
+
+    def test_crash_note_in_indonesian(self):
+        self.run_main([], "kimia", ["Budi"], osn_run=mock.Mock(side_effect=ZeroDivisionError("bug")))
+        self.assertIn("Maaf", self.out)
+        self.assertNotIn("Oops", self.out)
+        self.assertIn("ZeroDivisionError", (self.dir / "data" / "crash.log").read_text(encoding="utf-8"))
+
+    def test_german_crash_note_unchanged(self):
+        with mock.patch("app.config.ROOT", self.dir), console.capture() as out:
+            try:
+                raise ZeroDivisionError("bug")
+            except ZeroDivisionError:
+                main.crash_note()
+        self.assertIn("Oops, something went wrong and the app has to stop. Your progress is saved.", out.get())
+
+
+class GermanAfterOsnTest(unittest.TestCase):
+    def ctx(self, data, is_new=False):
+        profile = Profile(Path(tempfile.gettempdir()) / "unused.json", data)
+        profile.is_new = is_new
+        return types.SimpleNamespace(profile=profile, settings={}, audio=None)
+
+    def test_osn_first_profile_gets_german_welcome_once(self):
+        ctx = self.ctx({"name": "Budi", "osn_first": True})
+        with mock.patch.object(main, "welcome", side_effect=RuntimeError("welcome")) as welcome, \
+                mock.patch.object(main.goals, "choose", side_effect=RuntimeError("goals")):
+            with self.assertRaises(RuntimeError):
+                main.menu(ctx)
+        welcome.assert_called_once()
+        self.assertNotIn("osn_first", ctx.profile.data)
+
+    def test_existing_profile_no_welcome(self):
+        ctx = self.ctx({"name": "Anna"})
+        with mock.patch.object(main, "welcome") as welcome, \
+                mock.patch.object(main.goals, "choose", side_effect=RuntimeError("goals")):
+            with self.assertRaises(RuntimeError):
+                main.menu(ctx)
+        welcome.assert_not_called()
 
 
 if __name__ == "__main__":

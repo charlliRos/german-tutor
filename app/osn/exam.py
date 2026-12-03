@@ -19,7 +19,6 @@ boxes. preview: works on a copy; nothing is saved, logged or scheduled.
 """
 from __future__ import annotations
 
-import copy
 import math
 import time
 
@@ -34,7 +33,7 @@ from .content import Item
 CONTEXT = "osn_exam"  # not "osn.": the lesson's pace (seconds per question) is measured on "osn." answers
 
 
-def _fmt(value: float) -> str:
+def fmt_score(value: float) -> str:
     """A score the Indonesian way: 3,6 · 4 · -0,25."""
     return f"{round(value, 2):g}".replace(".", ",")
 
@@ -42,15 +41,6 @@ def _fmt(value: float) -> str:
 def _clock_text(seconds: float) -> str:
     seconds = max(0, math.ceil(seconds))
     return f"{seconds // 60}:{seconds % 60:02d}"
-
-
-def _state(ctx) -> dict:
-    if ctx.preview:
-        st = copy.deepcopy(ctx.profile.data.get("osn", {}).get(ctx.subject.name, {}))
-        for key, default in (("atoms", {}), ("exam_date", None), ("days", {}), ("exams", [])):
-            st.setdefault(key, default)
-        return st
-    return schedule.state(ctx.profile, ctx.subject)
 
 
 def _items(ctx, exam: dict) -> list[Item]:
@@ -110,7 +100,7 @@ def choose_exam(ctx) -> dict | None:
     """The practice-exam menu: the subject's exams, numbered; an exam stopped earlier is offered first
     ([l] lanjutkan, with the time left). Enter = back (None)."""
     subj = ctx.subject
-    st = _state(ctx)
+    st = schedule.state(ctx.profile, ctx.subject, preview=ctx.preview)
     ui.console.print()
     ui.title("Latihan ujian", f"{subj.exam_format.questions} soal, {subj.exam_format.minutes} menit")
     if not subj.exams:
@@ -160,7 +150,7 @@ def run_exam(ctx, exam: dict, clock=time.monotonic) -> dict:
     personal_best (the best score/max of all practice exams so far, not the first), answered, time_up and
     minutes_used. QuitSession is re-raised after saving the answers so far and the time used."""
     subj, fmt = ctx.subject, ctx.subject.exam_format
-    st = _state(ctx)
+    st = schedule.state(ctx.profile, ctx.subject, preview=ctx.preview)
     items = _items(ctx, exam)
     limit = _limit(ctx)
 
@@ -275,11 +265,11 @@ def _show_score(ctx, total: float, most: float, per_topic: dict, best: bool) -> 
     c = ui.console
     c.print()
     ui.title("Hasil latihan ujian")
-    c.print(f"Skor: [bold]{_fmt(total)} dari {_fmt(most)}[/]")
+    c.print(f"Skor: [bold]{fmt_score(total)} dari {fmt_score(most)}[/]")
     for topic_id, part in per_topic.items():
         topic = ctx.subject.topics.get(topic_id)
         name = topic.title if topic else topic_id
-        c.print(f"  {escape(name)}: {_fmt(part['score'])} dari {_fmt(part['max'])}")
+        c.print(f"  {escape(name)}: {fmt_score(part['score'])} dari {fmt_score(part['max'])}")
     if best:
         c.print("[good]Skor terbaikmu sejauh ini![/]")
 
@@ -302,7 +292,7 @@ def _review(ctx, items: list[Item], answers: list[dict]) -> None:
                     mark = "[hint]kosong[/]"
                 else:
                     mark = f"[bad]{ui.icon('bad')}[/]"
-                ui.console.print(f"  [key]\\[{n + 1}][/] {mark}  {_fmt(got)} dari {_fmt(top)} poin")
+                ui.console.print(f"  [key]\\[{n + 1}][/] {mark}  {fmt_score(got)} dari {fmt_score(top)} poin")
             options = {str(n): "soal" for n in range(1, len(items) + 1)}
             options[""] = options["q"] = "selesai"
             choice = ask.keys(options, hint=f"[hint]Ketik nomor soal (1–{len(items)}) untuk pembahasannya, "

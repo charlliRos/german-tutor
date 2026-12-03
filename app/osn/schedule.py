@@ -23,10 +23,14 @@ MIN_RECENT = 20       # adapt only changes the cap with at least this many recen
 CREDIT_DAYS = 3       # implicit credit reaches prereqs due within this many days
 
 
-def state(profile, subject) -> dict:
-    """profile.data["osn"][subject] (a Subject or its name), created with its keys if missing."""
+def state(profile, subject, preview: bool = False) -> dict:
+    """profile.data["osn"][subject] (a Subject or its name), created with its keys if missing. preview (teacher
+    preview): a deep copy with the same keys instead; profile.data is not touched."""
     name = subject.name if isinstance(subject, Subject) else subject
-    st = profile.data.setdefault("osn", {}).setdefault(name, {})
+    if preview:
+        st = copy.deepcopy(profile.data.get("osn", {}).get(name, {}))
+    else:
+        st = profile.data.setdefault("osn", {}).setdefault(name, {})
     for key, default in (("atoms", {}), ("exam_date", None), ("days", {}), ("exams", [])):
         st.setdefault(key, default)
     return st

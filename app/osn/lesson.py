@@ -11,7 +11,6 @@ preview (teacher preview): the lesson runs on a copy of the state; nothing is sa
 """
 from __future__ import annotations
 
-import copy
 import time
 from dataclasses import dataclass
 from datetime import date, timedelta
@@ -50,12 +49,7 @@ def _blank_day() -> dict:
 class _Lesson:
     def __init__(self, ctx: OsnContext):
         self.ctx, self.subj = ctx, ctx.subject
-        if ctx.preview:
-            self.st = copy.deepcopy(ctx.profile.data.get("osn", {}).get(self.subj.name, {}))
-            for key, default in (("atoms", {}), ("exam_date", None), ("days", {}), ("exams", [])):
-                self.st.setdefault(key, default)
-        else:
-            self.st = schedule.state(ctx.profile, self.subj)
+        self.st = schedule.state(ctx.profile, self.subj, preview=ctx.preview)
         self.atoms = self.st["atoms"]
         oldest = (ctx.today - timedelta(days=KEEP_DAYS)).isoformat()
         for day in [d for d in self.st["days"] if d < oldest]:

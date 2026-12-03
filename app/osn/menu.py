@@ -8,7 +8,6 @@ preview (teacher preview, `gtutor --osn-preview`): every screen works on a copy;
 """
 from __future__ import annotations
 
-import copy
 import random
 from collections import Counter
 from datetime import date
@@ -23,15 +22,6 @@ MENU = {"1": "Pelajaran hari ini", "2": "Latihan ujian", "3": "Kartu belajar", "
         "5": "Placement"}
 LAST_EXAMS = 5
 TOP_MISCONCEPTIONS = 3
-
-
-def _state(ctx) -> dict:
-    if ctx.preview:
-        st = copy.deepcopy(ctx.profile.data.get("osn", {}).get(ctx.subject.name, {}))
-        for key, default in (("atoms", {}), ("exam_date", None), ("days", {}), ("exams", [])):
-            st.setdefault(key, default)
-        return st
-    return schedule.state(ctx.profile, ctx.subject)
 
 
 def _day(iso: str) -> str:
@@ -68,7 +58,7 @@ def misconceptions(ctx) -> list[tuple[str, int]]:
 
 
 def show_progress(ctx) -> None:
-    subj, st = ctx.subject, _state(ctx)
+    subj, st = ctx.subject, schedule.state(ctx.profile, ctx.subject, preview=ctx.preview)
     atoms = st["atoms"]
     c = ui.console
     c.print()
@@ -87,7 +77,7 @@ def show_progress(ctx) -> None:
     if st["exams"]:
         for e in st["exams"][-LAST_EXAMS:]:
             c.print(f"  {escape(str(e.get('id', '')))} ({_day(e.get('date'))}): "
-                    f"{exam._fmt(e.get('score', 0))} dari {exam._fmt(e.get('max', 0))}")
+                    f"{exam.fmt_score(e.get('score', 0))} dari {exam.fmt_score(e.get('max', 0))}")
     else:
         c.print("  [hint]Belum ada.[/]")
     weak = misconceptions(ctx)
@@ -139,7 +129,7 @@ def _show_menu(ctx) -> None:
     ui.title(ctx.subject.title, ctx.profile.name if hasattr(ctx.profile, "name") else "")
     if ctx.preview:
         ui.console.print("[warn]Pratinjau guru: tidak ada yang disimpan.[/]")
-    day = _state(ctx)["days"].get(ctx.today.isoformat(), {})
+    day = schedule.state(ctx.profile, ctx.subject, preview=ctx.preview)["days"].get(ctx.today.isoformat(), {})
     for key, label in MENU.items():
         mark = f"  [good]{ui.icon('ok')} selesai hari ini[/]" if key == "1" and day.get("done") else ""
         ui.console.print(f"  [key]{key}[/] {label}{mark}")

@@ -58,9 +58,9 @@ def share(ctx: Context, status: str | None = None) -> None:
 CRASH_LOG_MAX = 200_000  # bytes
 
 
-def crash_note() -> None:
-    """Something unexpected went wrong: write the details to data/crash.log for the parent, show a calm message.
-    Progress is saved by the caller (every answer was saved already anyway)."""
+def crash_note(indonesian: bool = False) -> None:
+    """Something unexpected went wrong: write the details to data/crash.log for the parent, show a calm message
+    (in Indonesian on the OSN route). Progress is saved by the caller (every answer was saved already anyway)."""
     import traceback
     from datetime import datetime
     from .config import ROOT
@@ -73,8 +73,13 @@ def crash_note() -> None:
             f.write(f"\n--- {datetime.now().isoformat(timespec='seconds')} ---\n{traceback.format_exc()}")
         where = str(log)
     except OSError:
-        where = "(couldn't write the log)"
+        where = "(tidak bisa menulis catatannya)" if indonesian else "(couldn't write the log)"
         traceback.print_exc()
+    if indonesian:
+        console.print(f"\n[warn]Maaf, ada yang tidak beres dan aplikasinya harus berhenti. Kemajuanmu sudah disimpan.[/]\n"
+                      f"[hint]Jalankan lagi dengan gtutor. Kalau terjadi lagi, tunjukkan file ini ke orang tua: "
+                      f"{ui.escape(where)}[/]")
+        return
     console.print(f"\n[warn]Oops, something went wrong and the app has to stop. Your progress is saved.[/]\n"
                   f"[hint]Start it again with gtutor. If it happens again, show a parent this file: "
                   f"{ui.escape(where)}[/]")
@@ -100,12 +105,39 @@ def sharing_allowed(ctx: Context) -> bool:
     return bool(ctx.profile.data["share_on_wifi"])
 
 
-def open_profile(name: str) -> Profile | None:
+PROFILE_TEXTS = {  # the name chooser (German route); OSN_PROFILE_TEXTS replaces them on the OSN route
+    "damaged_profile": "The progress file for {name} is damaged and can't be read. Ask a parent to look in data/profiles/.",
+    "damaged_file": "Can't read {path} (damaged file), so it's left out.",
+    "last_time": "← last time",
+    "continue": "Press Enter to continue as {name}, or pick a number / type a new name:",
+    "number_or_name": "Your number, or type a new name:",
+    "type_name": "Type your name:",
+    "no_number": "There's no number {n}. ",
+    "pick_range": "Pick 1–{last} or type a name.",
+    "type_name_again": "Type your name.",
+    "empty": "Type your name to start (or q to quit).",
+}
+OSN_PROFILE_TEXTS = {
+    "title": "Siapa yang belajar hari ini?",
+    "damaged_profile": "File kemajuan {name} rusak dan tidak bisa dibaca. Minta orang tua melihat data/profiles/.",
+    "damaged_file": "{path} tidak bisa dibaca (file rusak), jadi tidak ditampilkan.",
+    "last_time": "← terakhir kali",
+    "continue": "Tekan Enter untuk lanjut sebagai {name}, atau pilih nomor / ketik nama baru:",
+    "number_or_name": "Nomormu, atau ketik nama baru:",
+    "type_name": "Ketik namamu:",
+    "no_number": "Nomor {n} tidak ada. ",
+    "pick_range": "Pilih 1–{last} atau ketik nama.",
+    "type_name_again": "Ketik namamu.",
+    "empty": "Ketik namamu untuk mulai (atau q untuk berhenti).",
+}
+
+
+def open_profile(name: str, texts: dict | None = None, save_new: bool = True) -> Profile | None:
+    t = texts or PROFILE_TEXTS
     try:
-        return Profile.open_or_create(name)
+        return Profile.open_or_create(name, save=save_new)
     except (OSError, ValueError, AttributeError):
-        console.print(f"[warn]The progress file for {ui.escape(name)} is damaged and can't be read. "
-                      "Ask a parent to look in data/profiles/.[/]")
+        console.print(f"[warn]{t['damaged_profile'].format(name=ui.escape(name))}[/]")
         return None
 
 
@@ -142,24 +174,30 @@ def choose_class(preview: bool = False) -> str:
         ui.keys({"": "back to classes"})
 
 
-def choose_profile(name: str | None) -> Profile:
+def choose_profile(name: str | None, texts: dict | None = None, save_new: bool = True) -> Profile:
+    """The name chooser. texts (OSN_PROFILE_TEXTS on the OSN route) replace the English texts, and its "title"
+    replaces the German Fritz & Pip banner; save_new=False (teacher preview) keeps a new name's profile in memory."""
+    t = texts or PROFILE_TEXTS
     if name:
-        profile = open_profile(name)
+        profile = open_profile(name, texts, save_new)
         if profile is None:
             raise QuitSession
         return profile
     damaged: list = []
     profiles = Profile.list_all(damaged)
     last = Profile.last_used(profiles)
-    console.print(banner(width=console.width))
-    for path in damaged:
-        console.print(f"[warn]Can't read {ui.escape(str(path))} (damaged file), so it's left out.[/]")
-    for i, p in enumerate(profiles, 1):
-        console.print(f"  [key]{i}[/] {ui.escape(p.name)}" + ("  [hint]← last time[/]" if p is last else ""))
-    if last:
-        prompt = f"Press Enter to continue as {ui.escape(last.name)}, or pick a number / type a new name:"
+    if "title" in t:
+        ui.title(t["title"])
     else:
-        prompt = "Your number, or type a new name:" if profiles else "Type your name:"
+        console.print(banner(width=console.width))
+    for path in damaged:
+        console.print(f"[warn]{t['damaged_file'].format(path=ui.escape(str(path)))}[/]")
+    for i, p in enumerate(profiles, 1):
+        console.print(f"  [key]{i}[/] {ui.escape(p.name)}" + (f"  [hint]{t['last_time']}[/]" if p is last else ""))
+    if last:
+        prompt = t["continue"].format(name=ui.escape(last.name))
+    else:
+        prompt = t["number_or_name"] if profiles else t["type_name"]
     while True:
         answer = ui.ask(prompt)
         if not answer and last:
@@ -167,14 +205,14 @@ def choose_profile(name: str | None) -> Profile:
         if answer.isdigit():
             if 1 <= int(answer) <= len(profiles):
                 return profiles[int(answer) - 1]
-            console.print(f"[warn]There's no number {answer}. " +
-                          (f"Pick 1–{len(profiles)} or type a name.[/]" if profiles else "Type your name.[/]"))
+            console.print(f"[warn]{t['no_number'].format(n=answer)}" +
+                          (f"{t['pick_range'].format(last=len(profiles))}[/]" if profiles else f"{t['type_name_again']}[/]"))
         elif answer:
-            profile = open_profile(answer)
+            profile = open_profile(answer, texts, save_new)
             if profile:
                 return profile
         else:
-            console.print("[warn]Type your name to start (or q to quit).[/]")
+            console.print(f"[warn]{t['empty']}[/]")
 
 
 def warmup_size(ctx: Context) -> int:
@@ -414,7 +452,8 @@ ACTIVITIES = {"1": "doing today's lesson", "2": "doing a warm-up", "3": "reading
 
 
 def menu(ctx: Context) -> None:
-    if ctx.profile.is_new:
+    # osn_first: the profile was created on the OSN route, so the German welcome and placement come now, once
+    if ctx.profile.is_new or ctx.profile.data.pop("osn_first", False):
         try:
             welcome(ctx)
         except QuitSession:
@@ -551,11 +590,18 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if not args.profile and not args.command:
             chosen = choose_class(args.osn_preview)
+        if chosen != "gtutor":  # an OSN class: no German voice, welcome, placement, goals or Wi-Fi sharing
+            preview = args.osn_preview
+            profile = choose_profile(args.profile, texts=OSN_PROFILE_TEXTS, save_new=not preview)
+            if not preview:  # a teacher preview writes nothing: no analytics either
+                analytics = telemetry.begin(profile, settings)
+                if profile.is_new:
+                    profile.data["osn_first"] = True  # the German course still welcomes this kid later
+                    profile.save()
+            osn_menu.run(chosen, profile, settings, preview)
+            return 0
         profile = choose_profile(args.profile)
         analytics = telemetry.begin(profile, settings)
-        if chosen != "gtutor":  # an OSN class: no German voice, welcome, placement, goals or Wi-Fi sharing
-            osn_menu.run(chosen, profile, settings, args.osn_preview)
-            return 0
         with console.status("Waking up Fritz (loading the German voice)…"):
             audio = Audio(settings, enabled=not args.no_audio)
         ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
@@ -580,7 +626,7 @@ def main(argv: list[str] | None = None) -> int:
     except (KeyboardInterrupt, QuitSession):
         pass
     except Exception:  # a bug or a broken computer part: keep the progress, tell the kid calmly, log the details
-        crash_note()
+        crash_note(indonesian=chosen != "gtutor")
     finally:
         unlock()
         if ctx is not None and ctx.presence:
