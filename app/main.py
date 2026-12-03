@@ -108,6 +108,27 @@ def open_profile(name: str) -> Profile | None:
         return None
 
 
+OSN_CLASSES = {"2": "OSN Biologi", "3": "OSN Kimia"}
+
+
+def choose_class() -> str:
+    """The front page: GTutor (German) or one of the OSN classes, which are coming soon."""
+    while True:
+        console.print(Panel(
+            "[bold]GTutor[/]\n[bold cyan]Pilih kelas[/] · [green]Choose your class[/]\n\n"
+            "  [key]1[/] GTutor: German   [hint]← Enter[/]\n"
+            + "\n".join(f"  [key]{k}[/] {name:<16} [hint]coming soon[/]" for k, name in OSN_CLASSES.items()),
+            border_style="cyan", padding=(1, 2), expand=False))
+        choice = ui.keys({"": "GTutor", "1": "GTutor", **OSN_CLASSES})
+        if choice not in OSN_CLASSES:
+            return "gtutor"
+        console.print(Panel(
+            "[bold cyan]Segera hadir![/] · [green]Coming soon![/]\n\n"
+            "We're building this class. For now,\npick GTutor to keep learning German.",
+            title=OSN_CLASSES[choice], border_style="magenta", padding=(1, 2), expand=False))
+        ui.keys({"": "back to classes"})
+
+
 def choose_profile(name: str | None) -> Profile:
     if name:
         profile = open_profile(name)
@@ -512,6 +533,8 @@ def main(argv: list[str] | None = None) -> int:
     profile = ctx = analytics = None
     unlock = ui.lock_console()
     try:
+        if not args.profile and not args.command:
+            choose_class()
         profile = choose_profile(args.profile)
         analytics = telemetry.begin(profile, settings)
         with console.status("Waking up Fritz (loading the German voice)…"):
