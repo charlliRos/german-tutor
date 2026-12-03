@@ -3,8 +3,8 @@
     python tools/validate_osn.py [subject] [--no-reviews]
 
 With no subject, checks biologi and kimia. Prints one line per problem (file, id, what is wrong) and exits 1 if
-there are any. --no-reviews skips the release-only rule (an `ok` fact-check verdict on every card and item), for
-content that is still being written.
+there are any. --no-reviews skips the release-only rules (an `ok` fact-check verdict for the current content of
+every card and item; a released class has at least one such topic), for content that is still being written.
 
 Progressive release (spec 3, user decision 2026-12-03): a class goes live with its first written and checked
 topic. A topic with no material yet (no card, no item) is allowed and needs nothing; a topic with any material
@@ -26,7 +26,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from app.config import OSN_DIR  # noqa: E402
-from app.osn.content import KINDS, LETTERS, Subject, has_material, load_subject, topic_ids  # noqa: E402
+from app.osn.content import (KINDS, LETTERS, Atom, Subject, content_hash, has_material, load_subject,  # noqa: E402
+                             reviewed_topics, topic_ids, verdict)
 from app.osn.evaluate import instantiate  # noqa: E402
 
 SUBJECTS = ("biologi", "kimia")
@@ -167,6 +168,32 @@ def _check_item(item, file: str, subj: Subject, errors: list[str]):
             errors.append(f"{where}: {problem}")
 
 
+def atom_problems(subj: Subject, atom: Atom, check_kinds: bool = True) -> list[str]:
+    """What the atom lacks of its minimum material (spec 6.2), one line each naming the file: its study card,
+    3 lesson items that count for it (items listing a higher-level atom don't), one of them of an exam kind
+    (check_kinds), and for a Kimia skill a calc item with worked steps. [] when complete. Shared with
+    tools/osn_pipeline.py (todo, status)."""
+    name, fmt, problems = subj.name, subj.exam_format, []
+    if atom.id not in subj.cards:
+        problems.append(f"{name}/cards/{atom.topic}.json: atom {atom.id} has no study card")
+    file = f"{name}/items/{atom.topic}.json"
+    rank = LEVEL_RANK[atom.level]
+    counted = [it for it in subj.items.values()
+               if not it.exam_only and atom.id in it.atoms
+               and all(LEVEL_RANK[subj.atoms[a].level] <= rank for a in it.atoms)]
+    if len(counted) < MIN_LESSON_ITEMS:
+        problems.append(f"{file}: atom {atom.id}: {len(counted)} lesson items count for it, needs at least "
+                        f"{MIN_LESSON_ITEMS} (items listing a P atom don't count for a K atom)")
+    elif check_kinds and not any(it.kind in fmt.kinds for it in counted):
+        problems.append(f"{file}: atom {atom.id}: none of its lesson items is of an exam kind "
+                        f"({', '.join(fmt.kinds)})")
+    if name == "kimia" and atom.kind == "skill":
+        if not any(it.kind == "calc" and atom.id in it.atoms and it.template.get("steps")
+                   for it in subj.items.values()):
+            problems.append(f"{file}: skill atom {atom.id} has no calc item with worked steps")
+    return problems
+
+
 def _check_reviews(subj: Subject, base: Path, errors: list[str]):
     name = subj.name
     for tid, topic in subj.topics.items():
@@ -200,12 +227,15 @@ def _check_reviews(subj: Subject, base: Path, errors: list[str]):
                 what = "card" if rid in subj.cards and rid not in subj.items else "item"
                 errors.append(f"{file}: {what} {rid} has no review")
                 continue
-            for r in verdicts[rid]:
-                if r.get("verdict") != "ok":
-                    problem = r.get("problem") if isinstance(r.get("problem"), str) else ""
-                    errors.append(f"{file}: {rid}: verdict is {r.get('verdict')!r}, not \"ok\""
-                                  + (f" ({problem})" if problem.strip() else ""))
-                    break
+            state = verdict(subj, rid, verdicts[rid])
+            if state == "fix":
+                r = next(r for r in verdicts[rid] if r.get("verdict") != "ok")
+                problem = r.get("problem") if isinstance(r.get("problem"), str) else ""
+                errors.append(f"{file}: {rid}: verdict is {r.get('verdict')!r}, not \"ok\""
+                              + (f" ({problem})" if problem.strip() else ""))
+            elif state == "stale":
+                errors.append(f"{file}: {rid}: changed since its review (hash {content_hash(subj, rid)} not in "
+                              f"the review): check it again")
 
 
 def _check_exams(subj: Subject, base: Path, fmt_ok: bool, errors: list[str]):
@@ -294,27 +324,8 @@ def check_subject(name: str, root: Path = OSN_DIR, require_reviews: bool = True)
                               f"so this file is ignored")
     written = {tid for tid in subj.topics if has_material(subj, tid)}
     for atom in subj.atoms.values():
-        if atom.topic in written and atom.id not in subj.cards:
-            errors.append(f"{name}/cards/{atom.topic}.json: atom {atom.id} has no study card")
-
-    for atom in subj.atoms.values():
-        if atom.topic not in written:
-            continue
-        file = f"{name}/items/{atom.topic}.json"
-        rank = LEVEL_RANK[atom.level]
-        counted = [it for it in subj.items.values()
-                   if not it.exam_only and atom.id in it.atoms
-                   and all(LEVEL_RANK[subj.atoms[a].level] <= rank for a in it.atoms)]
-        if len(counted) < MIN_LESSON_ITEMS:
-            errors.append(f"{file}: atom {atom.id}: {len(counted)} lesson items count for it, needs at least "
-                          f"{MIN_LESSON_ITEMS} (items listing a P atom don't count for a K atom)")
-        elif fmt_ok and not any(it.kind in fmt.kinds for it in counted):
-            errors.append(f"{file}: atom {atom.id}: none of its lesson items is of an exam kind "
-                          f"({', '.join(fmt.kinds)})")
-        if name == "kimia" and atom.kind == "skill":
-            if not any(it.kind == "calc" and atom.id in it.atoms and it.template.get("steps")
-                       for it in subj.items.values()):
-                errors.append(f"{file}: skill atom {atom.id} has no calc item with worked steps")
+        if atom.topic in written:
+            errors += atom_problems(subj, atom, check_kinds=fmt_ok)
 
     seen: dict[tuple, str] = {}
     for item in subj.items.values():
@@ -331,6 +342,9 @@ def check_subject(name: str, root: Path = OSN_DIR, require_reviews: bool = True)
     _check_exams(subj, base, fmt_ok, errors)
     if require_reviews:
         _check_reviews(subj, base, errors)
+        if subj.released and not reviewed_topics(subj, root):
+            errors.append(f"{syllabus}: released, but no topic has material with an \"ok\" review on every card "
+                          f"and item: kids would get an empty class")
     return errors
 
 

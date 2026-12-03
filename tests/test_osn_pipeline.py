@@ -66,7 +66,7 @@ class TodoTest(Case):
         self.assertEqual([t["topic"] for t in todo], ["mol"])
         self.assertEqual([a["id"] for a in todo[0]["write"]], [MASSA, MOL, KONS])
         self.assertEqual(todo[0]["write"][0]["level"], "K")
-        self.assertIn("card", todo[0]["write"][0]["missing"])
+        self.assertTrue(any("no study card" in m for m in todo[0]["write"][0]["missing"]))
 
     def test_unreviewed_and_fix_listed(self):
         rev = self.read("review/sel.json")
@@ -231,6 +231,17 @@ class ReviewTest(Case):
         self.review({"reviews": [{"id": MASSA, "verdict": "ok", "problem": ""}]})
         self.assertEqual(self.entries()[MASSA]["verdict"], "ok")
         self.assertEqual(osn_pipeline.todo("demo", self.root), [])
+
+    def test_verdict_records_content_hash_and_edit_makes_it_unreviewed(self):
+        self.review([{"id": MASSA, "verdict": "ok", "problem": ""}])
+        subj = osn_pipeline.load_subject("demo", self.root)
+        self.assertEqual(self.entries()[MASSA]["hash"], osn_pipeline.content_hash(subj, MASSA))
+        cards = self.read("cards/mol.json")
+        cards["cards"][0]["body"] += " Diubah."
+        self.write("cards/mol.json", cards)
+        todo = osn_pipeline.todo("demo", self.root)
+        self.assertEqual(todo[0]["unreviewed"], [MASSA])
+        self.assertIn("1 not reviewed or changed since", "\n".join(osn_pipeline.status(["demo"], self.root)))
 
     def test_unknown_id_refused_nothing_written(self):
         before = self.path("review/mol.json").read_bytes()

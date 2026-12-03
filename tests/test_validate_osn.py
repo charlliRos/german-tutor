@@ -11,6 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import validate_osn  # noqa: E402
 from validate_osn import check_subject  # noqa: E402
+from app.osn.content import content_hash, load_subject  # noqa: E402
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures" / "osn"
 
@@ -36,8 +37,18 @@ class BrokenCopy(unittest.TestCase):
     def read(self, rel):
         return json.loads((self.tmp / self.name / rel).read_text(encoding="utf-8"))
 
-    def write(self, rel, data):
+    def write(self, rel, data, restamp=True):
+        """Write one file. A changed card or item would also make its ok review stale (an extra error); restamp
+        moves the review hashes to the new content, so each test sees only the rule it breaks."""
         (self.tmp / self.name / rel).write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        if restamp and rel.startswith(("cards/", "items/")):
+            subj = load_subject(self.name, self.tmp)
+            for path in (self.tmp / self.name / "review").glob("*.json"):
+                rev = json.loads(path.read_text(encoding="utf-8"))
+                for r in rev.get("reviews", []):
+                    if isinstance(r, dict) and "hash" in r:
+                        r["hash"] = content_hash(subj, r.get("id"))
+                path.write_text(json.dumps(rev, ensure_ascii=False), encoding="utf-8")
 
     def item(self, data, iid):
         return next(i for i in data["items"] if i["id"] == iid)
@@ -176,6 +187,27 @@ class MoreRules(BrokenCopy):
         shutil.rmtree(self.tmp / "demo" / "exams")
         self.assertEqual(check_subject("demo", self.tmp), [])
         (self.tmp / "demo" / "exams").mkdir()
+        self.assertEqual(check_subject("demo", self.tmp), [])
+
+    def test_edit_after_ok_review_fails(self):
+        items = self.read("items/mol.json")
+        items["items"][0]["explanation"] += " Diubah."
+        self.write("items/mol.json", items, restamp=False)
+        self.one_error("demo/review/mol.json", items["items"][0]["id"], "changed since its review")
+        self.assertEqual(check_subject("demo", self.tmp, require_reviews=False), [])
+
+    def test_released_needs_a_reviewed_topic(self):
+        syl = self.read("syllabus.json")
+        syl["released"] = True
+        self.write("syllabus.json", syl)
+        self.assertEqual(check_subject("demo", self.tmp), [])
+        shutil.rmtree(self.tmp / "demo" / "exams")
+        for topic in ("sel", "mol"):
+            for sub in ("cards", "items", "review"):
+                (self.tmp / "demo" / sub / f"{topic}.json").unlink()
+        self.one_error("demo/syllabus.json", "released", "no topic")
+        syl["released"] = False
+        self.write("syllabus.json", syl)
         self.assertEqual(check_subject("demo", self.tmp), [])
 
     def test_topic_without_material_is_allowed(self):

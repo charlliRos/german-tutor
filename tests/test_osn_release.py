@@ -97,6 +97,38 @@ class HasMaterialTest(DemoCopy):
         self.assertEqual(content.reviewed_topics(self.load(), self.tmp), {"sel"})
 
 
+class ReviewHashTest(DemoCopy):
+    """A verdict counts only for the content it judged: an edit after an ok review makes it unreviewed."""
+    def edit_mol_item(self):
+        items = self.read("items/mol.json")
+        items["items"][0]["explanation"] = items["items"][0].get("explanation", "") + " Diubah setelah dicek."
+        self.write("items/mol.json", items)
+
+    def test_hash_is_short_and_stable(self):
+        h = content.content_hash(self.load(), MEMBRAN)
+        self.assertEqual(len(h), 12)
+        self.assertEqual(h, content.content_hash(self.load(), MEMBRAN))
+        self.assertIsNone(content.content_hash(self.load(), "demo.sel.nothing"))
+
+    def test_edit_after_ok_review_holds_topic_back(self):
+        self.edit_mol_item()
+        self.assertEqual(content.reviewed_topics(self.load(), self.tmp), {"sel"})
+        subj = content.for_kids(self.load(), self.tmp, preview=False)
+        self.assertFalse(any(i.topic == "mol" for i in subj.items.values()))
+
+    def test_ok_without_hash_is_not_reviewed(self):
+        rev = self.read("review/sel.json")
+        del rev["reviews"][0]["hash"]
+        self.write("review/sel.json", rev)
+        self.assertEqual(content.reviewed_topics(self.load(), self.tmp), {"mol"})
+
+    def test_card_edit_counts_too(self):
+        cards = self.read("cards/sel.json")
+        cards["cards"][0]["body"] += " Tambahan."
+        self.write("cards/sel.json", cards)
+        self.assertEqual(content.reviewed_topics(self.load(), self.tmp), {"mol"})
+
+
 class ForKidsTest(DemoCopy):
     def test_unreviewed_topic_held_back_from_kids(self):
         self.fix_in_mol()
@@ -196,6 +228,17 @@ class NoMaterialTest(DemoCopy):
         self.assertEqual(len(calls), 2)
         self.assertTrue(all(c.startswith("demo.sel.") for c in calls))
         self.assertIn("1 topik", out.get())
+
+    def test_placement_with_nothing_to_check_says_so(self):
+        rev = self.read("review/sel.json")
+        rev["reviews"][0].update(verdict="fix", problem="Salah")
+        self.write("review/sel.json", rev)
+        subj = content.for_kids(self.load(), self.tmp, preview=False)
+        with mock.patch("app.osn.ask.ask_item", answer_right), mock.patch("app.ui.keys", lambda *a, **k: ""), \
+                console.capture() as out:
+            self.assertEqual(placement.run(self.ctx(subj)), [])
+        self.assertIn("Belum ada topik yang bisa dicek sekarang", out.get())
+        self.assertNotIn("selesai untuk semua topik", out.get())
 
     def test_progress_lists_only_written_topics(self):
         with mock.patch("app.ui.keys", lambda *a, **k: ""), console.capture() as out:

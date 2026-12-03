@@ -6,8 +6,9 @@ are checked by tools/validate_osn.py, not here.
 """
 from __future__ import annotations
 
+import hashlib
 import json
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 from ..config import OSN_DIR
@@ -354,15 +355,39 @@ def read_reviews(name: str, tid: str, root: Path = OSN_DIR) -> dict[str, list[di
     return verdicts
 
 
+def content_hash(subj: Subject, rid: str) -> str | None:
+    """A short hash of a card (by atom id) or item as loaded: a review verdict stores it, and the verdict counts
+    only while the content still has the same hash (an edit after the review makes it unreviewed). None when
+    there is no such card or item."""
+    obj = subj.items.get(rid) or subj.cards.get(rid)
+    if obj is None:
+        return None
+    raw = json.dumps(asdict(obj), ensure_ascii=False, sort_keys=True, default=str)
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:12]
+
+
+def verdict(subj: Subject, rid: str, entries: list[dict] | None) -> str:
+    """The review state of one card or item: "missing" (no review), "fix" (a verdict that is not ok), "stale"
+    (ok, but for other content: edited after the review, or no hash recorded) or "ok"."""
+    if not entries:
+        return "missing"
+    if any(r.get("verdict") != "ok" for r in entries):
+        return "fix"
+    current = content_hash(subj, rid)
+    if any(r.get("hash") != current for r in entries):
+        return "stale"
+    return "ok"
+
+
 def reviewed_topics(subj: Subject, root: Path = OSN_DIR) -> set[str]:
-    """Topics with material whose every card and item has a review, and every review of them says "ok"."""
+    """Topics with material whose every card and item has an "ok" review for its current content."""
     done = set()
     for tid in subj.topics:
         ids = topic_ids(subj, tid)
         if not ids:
             continue
         verdicts = read_reviews(subj.name, tid, root)
-        if all(verdicts.get(i) and all(r.get("verdict") == "ok" for r in verdicts[i]) for i in ids):
+        if all(verdict(subj, i, verdicts.get(i)) == "ok" for i in ids):
             done.add(tid)
     return done
 
@@ -370,7 +395,8 @@ def reviewed_topics(subj: Subject, root: Path = OSN_DIR) -> set[str]:
 def for_kids(subj: Subject, root: Path = OSN_DIR, preview: bool = False) -> Subject:
     """The subject as a kid may see it: the cards and items of a topic without an "ok" review on every one of
     them are left out, and so is any practice exam using a left-out item. Topics and atoms all stay (coverage
-    counts every K atom of the syllabus map). preview (teacher preview): everything, unchanged."""
+    counts every K atom of the syllabus map). preview (teacher preview): everything, unchanged.
+    Changes `subj` in place and returns it (callers load a fresh Subject for this)."""
     if preview:
         return subj
     ok = reviewed_topics(subj, root)

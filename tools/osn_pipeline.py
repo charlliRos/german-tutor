@@ -27,13 +27,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from app import versions  # noqa: E402
 from app.config import OSN_DIR  # noqa: E402
 from app.osn.ask import fill, fmt_number  # noqa: E402
-from app.osn.content import has_material, load_subject, read_reviews, topic_ids  # noqa: E402
+from app.osn.content import content_hash, has_material, load_subject, read_reviews, topic_ids, verdict  # noqa: E402
 from app.osn.evaluate import evaluate, instantiate  # noqa: E402
+from tools.validate_osn import atom_problems  # noqa: E402
 
 SUBJECTS = ("biologi", "kimia")
-MIN_LESSON_ITEMS = 3
-MIN_EXAMS = 3  # checklist 11 (spec 6.2); no longer needed for release (progressive release)
-LEVEL_RANK = {"K": 0, "P": 1}
 VERDICTS = ("ok", "fix")
 
 
@@ -78,23 +76,6 @@ def _subject(name: str, root: Path):
 
 # ---- todo --------------------------------------------------------------------------------------------------
 
-def _missing(subj, atom) -> list[str]:
-    missing = []
-    if atom.id not in subj.cards:
-        missing.append("card")
-    rank = LEVEL_RANK[atom.level]
-    lesson = [it for it in subj.items.values() if not it.exam_only and atom.id in it.atoms
-              and all(LEVEL_RANK[subj.atoms[a].level] <= rank for a in it.atoms)]
-    if len(lesson) < MIN_LESSON_ITEMS:
-        missing.append(f"{MIN_LESSON_ITEMS - len(lesson)} more lesson items")
-    elif subj.exam_format.kinds and not any(it.kind in subj.exam_format.kinds for it in lesson):
-        missing.append(f"a lesson item of an exam kind ({', '.join(subj.exam_format.kinds)})")
-    if subj.name == "kimia" and atom.kind == "skill" and not any(
-            it.kind == "calc" and atom.id in it.atoms and it.template.get("steps") for it in subj.items.values()):
-        missing.append("a calc item with worked steps")
-    return missing
-
-
 def todo(name: str, root: Path = OSN_DIR) -> list[dict]:
     """Topics (syllabus order) lacking material or `ok` reviews: {"topic", "title", "write": [atoms with what
     they lack], "unreviewed": [ids], "fix": [{"id", "problem"}]}. Finished topics are left out."""
@@ -104,7 +85,7 @@ def todo(name: str, root: Path = OSN_DIR) -> list[dict]:
         write = []
         for aid in topic.atoms:
             atom = subj.atoms[aid]
-            missing = _missing(subj, atom)
+            missing = atom_problems(subj, atom)
             if missing:
                 write.append({"id": aid, "title": atom.title, "level": atom.level, "kind": atom.kind,
                               "weight": atom.weight, "prereqs": atom.prereqs, "missing": missing})
@@ -112,11 +93,11 @@ def todo(name: str, root: Path = OSN_DIR) -> list[dict]:
         unreviewed, fix = [], []
         for rid in topic_ids(subj, tid):
             entries = verdicts.get(rid)
-            if not entries:
+            state = verdict(subj, rid, entries)
+            if state in ("missing", "stale"):  # stale: changed since its ok, check it again
                 unreviewed.append(rid)
-                continue
-            bad = next((r for r in entries if r.get("verdict") != "ok"), None)
-            if bad is not None:
+            elif state == "fix":
+                bad = next(r for r in entries if r.get("verdict") != "ok")
                 fix.append({"id": rid, "problem": bad.get("problem") if isinstance(bad.get("problem"), str) else ""})
         if write or unreviewed or fix:
             out.append({"topic": tid, "title": topic.title, "write": write, "unreviewed": unreviewed, "fix": fix})
@@ -267,7 +248,7 @@ def _topic_problems(name: str, tid: str, root: Path) -> list[str]:
 def review(name: str, tid: str, data, root: Path = OSN_DIR, model: str = "checker",
            today: date | None = None) -> dict:
     """Record the checker's verdicts [{"id", "verdict": "ok"|"fix", "problem"}] (or {"reviews": [...]}) in
-    review/<topic>.json, with model and date. A new verdict replaces the earlier one for that id. Returns
+    review/<topic>.json, with model, date and the content hash of what was judged (an edit later makes it unreviewed). A new verdict replaces the earlier one for that id. Returns
     {"ok": n, "fix": n}. PipelineError (nothing written) for an id that is not a card or item of the topic, a
     verdict other than ok/fix, or a fix without a problem."""
     root, today = Path(root), today or date.today()
@@ -290,8 +271,8 @@ def review(name: str, tid: str, data, root: Path = OSN_DIR, model: str = "checke
         if v["verdict"] == "fix" and not problem.strip():
             raise PipelineError(f"{v['id']}: a fix needs the problem")
         new = [n for n in new if n["id"] != v["id"]]
-        new.append({"id": v["id"], "verdict": v["verdict"], "problem": problem, "model": model,
-                    "date": today.isoformat()})
+        new.append({"id": v["id"], "verdict": v["verdict"], "problem": problem,
+                    "hash": content_hash(subj, v["id"]), "model": model, "date": today.isoformat()})
     path = root / name / "review" / f"{tid}.json"
     existing = [r for r in _entries(path, "reviews") if isinstance(r, dict)]
     ids = {n["id"] for n in new}
@@ -355,18 +336,17 @@ def status(names=SUBJECTS, root: Path = OSN_DIR) -> list[str]:
             verdicts = read_reviews(name, tid, root)
             all_ok = True
             for rid in topic_ids(subj, tid):
-                entries = verdicts.get(rid)
-                if not entries:
-                    unreviewed += 1
-                    all_ok = False
-                elif all(r.get("verdict") == "ok" for r in entries):
+                state = verdict(subj, rid, verdicts.get(rid))
+                if state == "ok":
                     ok += 1
-                else:
+                elif state == "fix":
                     fix += 1
-                    all_ok = False
+                else:  # missing, or stale (changed since its ok)
+                    unreviewed += 1
+                all_ok = all_ok and state == "ok"
             ok_topics += all_ok
         k = sum(1 for a in subj.atoms.values() if a.level == "K")
-        complete = sum(1 for a in subj.atoms.values() if not _missing(subj, a))
+        complete = sum(1 for a in subj.atoms.values() if not atom_problems(subj, a))
         source = subj.exam_format.source or "MISSING"
         lines += [
             f"{name}: released: {'yes' if subj.released else 'no'} · topics with material {len(written)}/{n_topics}"
@@ -374,8 +354,8 @@ def status(names=SUBJECTS, root: Path = OSN_DIR) -> list[str]:
             f"  10 map: {n_topics} topics, {len(subj.atoms)} atoms ({k} K, {len(subj.atoms) - k} P); "
             f"exam format source: {source}",
             f"  11 material: {complete}/{len(subj.atoms)} atoms with card and lesson items; "
-            f"practice exams {len(subj.exams)} (aim {MIN_EXAMS})",
-            f"  12 fact check: {ok} ok, {fix} fix, {unreviewed} not reviewed (cards and items)",
+            f"practice exams {len(subj.exams)} (optional for release)",
+            f"  12 fact check: {ok} ok, {fix} fix, {unreviewed} not reviewed or changed since (cards and items)",
         ]
         if subj.problems:
             lines.append(f"  loader problems: {len(subj.problems)} (run tools/validate_osn.py {name})")

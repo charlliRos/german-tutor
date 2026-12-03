@@ -272,8 +272,11 @@ not count for a `K` atom. By kind:
 `exam_format.questions` ids, all `exam_only` items, of the kinds in `exam_format.kinds`. Exams are optional for
 release (the menu says none is ready yet); the aim is at least 3 per subject.
 
-**`review/<topic>.json`**: `{"reviews": [{"id", "verdict": "ok"|"fix", "problem", "model", "date"}]}` — one
-entry per item (its id) and per card (its atom id). Only `ok` content counts as finished.
+**`review/<topic>.json`**: `{"reviews": [{"id", "verdict": "ok"|"fix", "problem", "hash", "model", "date"}]}` —
+one entry per item (its id) and per card (its atom id). `hash` is a short hash of the card or item as it was
+judged (`app/osn/content.content_hash`; `tools/osn_pipeline.py review` writes it). Only an `ok` whose hash matches
+the current content counts as finished: a card or item edited after its review is unreviewed again (held back from
+students, an error in the validator). A released class needs at least one topic that is finished this way.
 
 **Progressive release.** A class goes live (`"released": true`) as soon as its first topic is written and
 fact-checked; later topics go live as each passes its check. A topic with no cards or items yet is allowed and

@@ -81,7 +81,11 @@ def run(ctx) -> list[str]:
     ui.console.print()
     ui.title("Placement", subj.title)
     if not todo:
-        ui.console.print("Placement sudah selesai untuk semua topik. Lanjutkan dengan pelajaran hari ini.")
+        if not any(questions(ctx, t) for t in subj.topics.values()):  # nothing written and checked yet
+            ui.console.print("Belum ada topik yang bisa dicek sekarang.")
+        else:
+            ui.console.print("Placement sudah selesai untuk semua topik yang tersedia. "
+                             "Lanjutkan dengan pelajaran hari ini.")
         return []
     ui.console.print(f"Cek singkat: {QUESTIONS} soal per topik ({len(todo)} topik). Kalau dua-duanya benar, "
                      "materi dasar topik itu dianggap sudah kamu kuasai dan nanti dicek sekali dalam dua minggu.")

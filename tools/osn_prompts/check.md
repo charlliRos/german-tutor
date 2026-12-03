@@ -10,7 +10,8 @@ Work every question yourself **without** reading `truth`, `answer`, `why`, `expl
 - every B/S statement: decide B or S yourself;
 - every multiple choice question: pick the right letter yourself;
 - every calc item: work the answer out yourself, then recompute the template's numbers with
-  `python -I tools/osn_pipeline.py eval '<the item JSON>' --set <var>=<value> ...` for at least two value sets
+  `/tmp/gtenv/bin/python -I tools/osn_pipeline.py eval '<the item JSON>' --set <var>=<value> ...` (the app's venv
+  python; run it from the repo root) for at least two value sets
   (include both range ends) and compare with your own result. Also check the formula uses only the evaluator
   grammar (numbers, variables, `+ - * / **`, brackets, log ln exp sqrt abs round, pi e R F NA Kw).
 Then compare with the key. **Any disagreement is a `fix`**, with your answer and reasoning in `problem`.
