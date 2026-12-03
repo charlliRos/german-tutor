@@ -592,12 +592,15 @@ def timed_keys(options: dict[str, str], seconds: float) -> str:
     return keys(options)
 
 
-def keys(options: dict[str, str], hint: str | None = None) -> str:
-    """Show e.g. '[Enter] next  [r] hear again' (or `hint`, as markup) and return the chosen key ('' is Enter)."""
+def keys(options: dict[str, str], hint: str | None = None, quit_hint: str = QUIT_HINT,
+         not_option: str | None = None) -> str:
+    """Show e.g. '[Enter] next  [r] hear again' (or `hint`, as markup) and return the chosen key ('' is Enter).
+    quit_hint (markup) and not_option (plain text, shown for any key that isn't offered) let another language
+    replace the English texts."""
     hint = hint or "   ".join(f"[key]{escape('[' + ('Enter' if k == '' else k) + ']')}[/] {escape(label)}"
                                for k, label in options.items())
     if "q" not in options:
-        hint += "   " + QUIT_HINT
+        hint += "   " + quit_hint
     while True:
         console.print(hint)
         raw = _read(">").strip().lower()
@@ -605,7 +608,10 @@ def keys(options: dict[str, str], hint: str | None = None) -> str:
             return raw
         if raw in QUIT_WORDS:
             raise QuitSession
-        console.print(f"[warn]'{escape(raw)}' isn't an option here.[/]" if raw else "[warn]Pick one of the options above.[/]")
+        if not_option is not None:
+            console.print(f"[warn]{escape(not_option)}[/]")
+        else:
+            console.print(f"[warn]'{escape(raw)}' isn't an option here.[/]" if raw else "[warn]Pick one of the options above.[/]")
 
 
 CLAIM_KEY = "o"

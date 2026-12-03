@@ -7,6 +7,7 @@ from unittest import mock
 from app.answers import ALMOST, CORRECT, WRONG
 from app.osn import ask
 from app.osn.content import Item, load_subject
+from app import ui
 from app.ui import console
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures" / "osn"
@@ -18,7 +19,7 @@ def fake_keys(confidence="1", choices=()):
     queue = list(choices)
     shown = []
 
-    def keys(options, hint=None):
+    def keys(options, hint=None, **_):
         shown.append(dict(options))
         if "1" in options and "2" in options:
             return confidence
@@ -67,6 +68,7 @@ class BsTest(AskCase):
         item = self.subj.items["demo.sel.membran.01"]
         _, out = self.run_item(item, ["BSBS"], choices=["p"])
         self.assertIn(item.statements[1].true_version, out)
+        self.assertNotIn("ragu", out.replace("yakin 2 ragu", ""))  # sure: no "tapi kamu ragu"
 
     def test_one_wrong_shows_full_feedback_with_true_version(self):
         item = self.subj.items["demo.sel.membran.01"]
@@ -217,6 +219,63 @@ class TwinTest(AskCase):
         self.assertNotEqual(second.id, first.id)
         everything = set(self.subj.items)
         self.assertIsNone(ask.twin(item, self.subj, everything))
+
+    def test_k_atom_twin_never_has_a_p_atom(self):
+        levels = {a.id: a.level for a in self.subj.atoms.values()}
+        for item in self.subj.items.values():
+            if levels[item.atoms[0]] != "K":
+                continue
+            used = set()
+            while (other := ask.twin(item, self.subj, used)) is not None:
+                self.assertTrue(all(levels[a] == "K" for a in other.atoms), other.id)
+                used.add(other.id)
+
+    def test_only_exam_only_twin_gives_none(self):
+        items = dict(self.subj.items)
+        lone = Item("demo.mol.konsentrasi.90", "mc", "mol", ["demo.mol.konsentrasi"], "?", [],
+                    [{"text": "a"}, {"text": "b"}], "A", None, "x")
+        exam = Item("demo.mol.konsentrasi.91", "mc", "mol", ["demo.mol.konsentrasi"], "?", [],
+                    [{"text": "a"}, {"text": "b"}], "A", None, "x", exam_only=True)
+        self.subj.items = {lone.id: lone, exam.id: exam,
+                           **{k: v for k, v in items.items() if "demo.mol.konsentrasi" not in v.atoms}}
+        self.assertIsNone(ask.twin(lone, self.subj, set()))
+
+
+class FormatTest(unittest.TestCase):
+    def test_var_without_decimals_has_no_float_noise(self):
+        self.assertEqual(ask.fill("{v} L", {"vars": {"v": "x"}}, {"v": 0.1 + 0.2}), "0,3 L")
+        self.assertEqual(ask.fill("{v} L", {"vars": {}}, {"v": 2.0}), "2 L")
+        self.assertEqual(ask.fill("{v} L", {"vars": {"v": [0, 1, 2]}}, {"v": 0.5}), "0,50 L")
+
+
+class KeysTest(unittest.TestCase):
+    def run_keys(self, answers, **kw):
+        answers = iter(answers)
+        with mock.patch("app.ui._read", lambda *a, **k: next(answers)), console.capture() as cap:
+            choice = ui.keys({"": "lanjut"}, **kw)
+        return choice, cap.get()
+
+    def test_german_default_unchanged(self):
+        _, out = self.run_keys(["x", ""])
+        self.assertIn("(q = stop)", out)
+        self.assertIn("'x' isn't an option here.", out)
+
+    def test_indonesian_texts(self):
+        _, out = self.run_keys(["x", ""], quit_hint=ask.QUIT_HINT, not_option=ask.NOT_OPTION)
+        self.assertIn("(q = berhenti)", out)
+        self.assertIn("Pilihan itu tidak ada di sini.", out)
+        self.assertNotIn("stop", out)
+        self.assertNotIn("isn't", out)
+
+    def test_osn_feedback_keys_are_indonesian(self):
+        subj = load_subject("demo", root=FIXTURES)
+        reads = iter(["BSBS", "1", "x", ""])
+        with mock.patch("app.ui._read", lambda *a, **k: next(reads)), console.capture() as cap:
+            ask.ask_item(subj.items["demo.sel.membran.01"], subj, random.Random(1))
+        out = cap.get()
+        self.assertNotIn("(q = stop)", out)
+        self.assertNotIn("isn't an option", out)
+        self.assertIn("(q = berhenti)", out)
 
 
 class CardTest(unittest.TestCase):

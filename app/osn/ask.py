@@ -22,6 +22,13 @@ DONT_KNOW = "?"
 NUMBER_HINT = ("Ketik angkanya (satuan boleh ditulis). Desimal pakai koma atau titik (1,5 atau 1.5); "
                "pangkat sepuluh pakai ×10^ atau e (1,5×10^-3 atau 1.5e-3). ? = tidak tahu")
 CONFIDENCE = {"1": "yakin", "2": "ragu"}
+QUIT_HINT = "[hint](q = berhenti)[/]"
+NOT_OPTION = "Pilihan itu tidak ada di sini."
+
+
+def _keys(options: dict[str, str], hint: str | None = None) -> str:
+    """ui.keys with Indonesian stop hint and "not an option" text."""
+    return ui.keys(options, hint, quit_hint=QUIT_HINT, not_option=NOT_OPTION)
 
 
 @dataclass
@@ -49,9 +56,7 @@ def fmt_number(value: float) -> str:
 def _fmt_var(value, decimals) -> str:
     if isinstance(decimals, int) and decimals > 0:
         return f"{value:.{decimals}f}".replace(".", ",")
-    if value == int(value):
-        return str(int(value))
-    return str(value).replace(".", ",")
+    return f"{value:.10g}".replace(".", ",")  # no float noise: 0.1 + 0.2 shows as 0,3
 
 
 def fill(text: str, template: dict, values: dict) -> str:
@@ -194,7 +199,7 @@ def ask_item(item: Item, subj: Subject, rng, feedback: bool = True, faded: int =
     elif not feedback:
         sure = True
     else:
-        sure = ui.keys(CONFIDENCE, hint="[bold]Seberapa yakin?[/]   [key]\\[1][/] yakin   [key]\\[2][/] ragu") == "1"
+        sure = _keys(CONFIDENCE, hint="[bold]Seberapa yakin?[/]   [key]\\[1][/] yakin   [key]\\[2][/] ragu") == "1"
     result = Result(item.id, right, sure, _outcomes(item, right, sure, marks), response, drawn)
     if feedback:
         show_feedback(item, result, subj, settings)
@@ -205,7 +210,9 @@ def ask_item(item: Item, subj: Subject, rng, feedback: bool = True, faded: int =
 
 def _full(item: Item, result: Result) -> None:
     c = ui.console
-    if result.right:
+    if result.right and result.sure:
+        c.print(f"[good]{ui.icon('ok')} Benar.[/]")
+    elif result.right:
         c.print(f"[almost]{ui.icon('ok')} Benar[/] [hint](tapi kamu ragu: baca penjelasannya)[/]")
     elif not result.response:
         c.print(f"[bad]{ui.icon('bad')} Tidak dijawab.[/] Ini penjelasannya:")
@@ -278,7 +285,7 @@ def show_feedback(item: Item, result: Result, subj: Subject, settings: dict | No
     if cards:
         options["k"] = "kartu"
     while True:
-        choice = ui.keys(options)
+        choice = _keys(options)
         if choice == "p":
             _full(item, result)
             options.pop("p")
@@ -302,11 +309,19 @@ def show_card(card: Card, settings: dict) -> None:
 
 # ---- twins and worked examples -----------------------------------------------------------------------------
 
+def _level(subj: Subject, atom_id: str) -> str:
+    atom = subj.atoms.get(atom_id)
+    return atom.level if atom else "P"  # "K" < "P"
+
+
 def twin(item: Item, subj: Subject, used: set[str]) -> Item | None:
     """Another lesson question on the same atom: one sharing the primary atom first, else any shared atom.
-    Never the same item, an exam_only item or one in `used`."""
+    Never the same item, an exam_only item, one in `used`, or one with an atom above the primary (missed)
+    atom's level (a K atom's twin tests K atoms only)."""
+    level = _level(subj, item.atoms[0]) if item.atoms else "P"
     candidates = [o for o in subj.items.values()
-                  if o.id != item.id and not o.exam_only and o.id not in used and set(o.atoms) & set(item.atoms)]
+                  if o.id != item.id and not o.exam_only and o.id not in used and set(o.atoms) & set(item.atoms)
+                  and all(_level(subj, a) <= level for a in o.atoms)]
     for other in candidates:
         if item.atoms and item.atoms[0] in other.atoms:
             return other
@@ -330,5 +345,5 @@ def worked_example(item: Item, rng) -> dict | None:
     unit = f" {drawn['unit']}" if drawn["unit"] else ""
     ui.console.print(f"Jawaban: [bold]{fmt_number(drawn['answer'])}{escape(unit)}[/]")
     ui.console.print(escape(item.explanation))
-    ui.keys({"": "lanjut"})
+    _keys({"": "lanjut"})
     return drawn
