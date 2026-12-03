@@ -146,6 +146,15 @@ Flow (spec 5.4): review due (≈25% of `session_minutes`, by `attempts.seconds_p
 **Produces:** `osn_lines(profile, subjects: dict[str, Subject]) -> list[str]` added to each kid's report when they have OSN data: per subject coverage (K atoms learned/total), last 3 practice-exam scores vs `settings.get("osn_target", 70)`%, minutes per day last 7 days.
 - [ ] Steps 1–5 (test: profile with OSN state prints the lines; profile without prints none).
 
+### Task 9b: Fritz & Pip celebrations (spec 5.5)
+
+**Files:** Create `app/osn/milestones.py`, `tests/test_osn_milestones.py`. Modify `app/mascot.py` (`celebration` gains optional `cheers: list[tuple[str, str]] | None = None` and `proud: str | None = None`; defaults keep the German page byte-for-byte), `app/osn/lesson.py` and `app/osn/exam.py` (call at the end), `tests/test_celebration.py` (German page unchanged).
+
+**Interfaces — Produces:** `reached(subject: Subject, osn: dict, today: date, exam_result: dict | None = None) -> list[str]` returns Indonesian lines for milestones newly reached and records their keys in `osn["milestones"]` (list); keys: `lesson:<iso date>` (only lessons that ran to the end), `topic:<topic id>`, `exam:<n>` (+ `best` line when the score beats every earlier one), `coverage:25|50|75|100` (K atoms with box ≥ 3), `streak:7|30|100` (consecutive days with a finished lesson, from `osn["lesson_days"]`). `celebrate(console, name, lines, width)` prints one `mascot.celebration` page with Indonesian cheers (e.g. "Hebat!", "Luar biasa!") and "Fritz & Pip bangga padamu!".
+
+- [ ] Step 1: tests: German `celebration()` output unchanged for a fixed rng; finishing a lesson gives the lesson line once per day; a topic whose atoms all reach box 3 gives its line once, never again; 3 of 6 demo K atoms learned → `coverage:50` reached and 25 too if not yet shown, in one page; streak of 7 days → streak line; exam with a better score → personal-best line; quitting mid-lesson gives no lesson celebration.
+- [ ] Steps 2–5.
+
 ## Part B — Content pipeline
 
 The pipeline is run with the Workflow tool (user opted in to agents). Prompts live in `tools/osn_prompts/` so every batch uses the same instructions. Writers never see the checker's prompt; checkers get the item file + `syllabus.json` + the atom's card.

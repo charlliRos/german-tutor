@@ -136,6 +136,11 @@ per atom. FSRS later is possible because the attempt log can rebuild every sched
   exams and coverage; the weakest misconceptions.
 - **Parent report (`gtutor report`):** adds the OSN lines per kid: coverage, practice-exam scores vs. a target,
   minutes per day.
+- **Celebrations (user decision 2026-12-03):** Fritz & Pip, the GTutor mascots, cheer in Indonesian with the same
+  confetti page as the German class, at: today's OSN lesson done; a topic mastered (every atom in it learned, box ≥ 3);
+  a practice exam finished (score shown, extra cheer for a personal best); 25/50/75/100% of the subject's K atoms
+  learned; and lesson streaks of 7, 30 and 100 days. Each milestone is shown once per subject (remembered in the
+  profile), and several reached at once share one page.
 
 ### 5.6 Screens
 - Choosing OSN Biologi/Kimia on the class chooser → the existing name chooser (same profiles) → the OSN menu of that
@@ -193,7 +198,7 @@ The long run stops only when every line is true, each with evidence (a command a
 5. Scheduling per atom on the ladder, mastery gating, interleaving, implicit repetition, new-atom adaptation, misses
    until right; answers in the attempt log; a day stays near `session_minutes`.
 6. Practice exam: timed, OSN-K format, score per topic.
-7. Progress screen and the OSN lines in `gtutor report`.
+7. Progress screen and the OSN lines in `gtutor report`. Fritz & Pip celebrations at the milestones in 5.5.
 8. Telemetry events for OSN answers and sessions.
 9. Tests for each of the above; the whole suite passes (`python -m unittest discover tests`).
 
