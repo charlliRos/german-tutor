@@ -177,6 +177,27 @@ class Store:
             "sessions": self.query(
                 """SELECT learner, day, ROUND(seconds / 60.0, 1) AS minutes, at
                    FROM events WHERE type = 'session_end' ORDER BY at DESC LIMIT 30"""),
+            # OSN Biologi/Kimia: one osn_session event per lesson or practice exam (accuracy is in "competencies"
+            # under osn-biologi / osn-kimia). Days are UTC dates of the event.
+            "osn": self.query(
+                """SELECT learner, json_extract(payload, '$.subject') AS subject,
+                       COUNT(*) FILTER (WHERE json_extract(payload, '$.mode') = 'lesson') AS lessons,
+                       COUNT(*) FILTER (WHERE json_extract(payload, '$.mode') = 'exam') AS exams,
+                       ROUND(SUM(COALESCE(json_extract(payload, '$.minutes'), 0)), 1) AS minutes,
+                       COUNT(DISTINCT substr(at, 1, 10)) AS days,
+                       MAX(substr(at, 1, 10)) AS last_day
+                   FROM events WHERE type = 'osn_session'
+                   GROUP BY learner, subject ORDER BY learner, subject"""),
+            "osn_exams": self.query(
+                """SELECT learner, json_extract(payload, '$.subject') AS subject, substr(at, 1, 10) AS day,
+                       json_extract(payload, '$.exam') AS exam, json_extract(payload, '$.score') AS score,
+                       json_extract(payload, '$.max') AS max,
+                       ROUND(100.0 * json_extract(payload, '$.score') / NULLIF(json_extract(payload, '$.max'), 0), 1)
+                           AS percent,
+                       json_extract(payload, '$.minutes') AS minutes,
+                       CASE WHEN json_extract(payload, '$.time_up') THEN 'yes' ELSE '' END AS time_up
+                   FROM events WHERE type = 'osn_session' AND json_extract(payload, '$.mode') = 'exam'
+                   ORDER BY at DESC LIMIT 30"""),
         }
 
 
@@ -201,6 +222,10 @@ fetch('/api/summary', {headers:{'X-API-Key': key}}).then(r => r.ok ? r.json() : 
     '<h2>Hardest items (5+ answers)</h2>'+table(d.hardest_items,['learner','item','answers','accuracy'])+
     '<h2>Why speaking turns weren\\'t heard</h2>'+table(d.pronunciation_misses,['learner','why','answers'])+
     '<h2>Recent sessions</h2>'+table(d.sessions,['learner','day','minutes','at'])+
+    '<h2>OSN Biologi / Kimia</h2><p style="color:#777">Accuracy per subject is under Skills (osn-biologi, osn-kimia).</p>'+
+    table(d.osn||[],['learner','subject','lessons','exams','minutes','days','last_day'])+
+    '<h2>OSN practice exams (target 70%)</h2>'+
+    table(d.osn_exams||[],['learner','subject','day','exam','score','max','percent','minutes','time_up'])+
     '<p style="color:#777">Updated '+esc(d.generated)+'</p>';
 }).catch(e => document.getElementById('out').textContent = 'Could not load (' + e + '). Open this page as /?key=YOUR_KEY');
 </script>"""

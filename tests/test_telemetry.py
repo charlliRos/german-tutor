@@ -139,6 +139,24 @@ class Telemetry(unittest.TestCase):
         self.assertEqual(why, {"before diagnostics": 1, "mic too quiet": 1, "nothing recognised": 1,
                                "heard something else": 1})
 
+    def test_osn_section_shows_time_and_exam_scores_per_subject(self):
+        telemetry.log_event(self.profile, "osn_session", subject="biologi", mode="lesson", minutes=30.5,
+                            answered=20, right=15, done=True)
+        telemetry.log_event(self.profile, "osn_session", subject="biologi", mode="exam", exam="bio-k-1",
+                            score=14.4, max=24, minutes=50, answered=24, questions=24, time_up=False)
+        telemetry.log_event(self.profile, "osn_session", subject="kimia", mode="lesson", minutes=10)
+        telemetry.log_event(self.profile, "session_end", day="2026-12-01", seconds=600)  # German: not in OSN
+        self.assertTrue(self.uploader.flush())
+        summary = self._summary()
+        rows = {r["subject"]: r for r in summary["osn"]}
+        self.assertEqual(set(rows), {"biologi", "kimia"})
+        bio = rows["biologi"]
+        self.assertEqual((bio["learner"], bio["lessons"], bio["exams"], bio["minutes"]), ("Anna", 1, 1, 80.5))
+        self.assertEqual(rows["kimia"]["exams"], 0)
+        (exam,) = summary["osn_exams"]
+        self.assertEqual((exam["subject"], exam["exam"], exam["score"], exam["max"], exam["percent"]),
+                         ("biologi", "bio-k-1", 14.4, 24, 60.0))
+
     def test_needs_attention_and_unchecked_answers(self):
         from datetime import date, timedelta
         day = lambda n: (date.today() - timedelta(days=n)).isoformat()  # noqa: E731
