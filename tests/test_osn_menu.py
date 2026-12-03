@@ -45,6 +45,7 @@ class Case(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.profile = Profile(Path(tmp.name) / "anna.json", {"name": "anna"})
+        self.profile.data["osn"] = {"demo": {"welcomed": True}}  # the first-visit welcome page: tests/test_osn_milestones.py
         self.subj = load_subject("demo", root=FIXTURES)
         self.settings = {"session_minutes": 40}
         for target, value in (("app.ui.clear", lambda *a, **k: None),
@@ -375,6 +376,7 @@ class SharedStateTest(Case):
         self.assertEqual(set(st) >= {"atoms", "exam_date", "days", "exams"}, True)
 
     def test_preview_state_on_empty_profile_adds_nothing(self):
+        self.profile.data.pop("osn")
         st = schedule.state(self.profile, self.subj, preview=True)
         self.assertEqual(st["atoms"], {})
         self.assertNotIn("osn", self.profile.data)

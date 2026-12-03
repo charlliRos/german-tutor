@@ -26,7 +26,7 @@ from rich.markup import escape
 
 from .. import attempts, telemetry, ui
 from ..answers import WRONG
-from . import ask, schedule
+from . import ask, milestones, schedule
 from .answers import check_bs
 from .content import Item
 
@@ -234,8 +234,25 @@ def run_exam(ctx, exam: dict, clock=time.monotonic) -> dict:
 
     _show_score(ctx, total, most, per_topic, best)
     _review(ctx, items, answers)
-    return {"id": exam.get("id"), "score": total, "max": most, "per_topic": per_topic, "personal_best": best,
-            "answered": len(answers), "time_up": time_up, "minutes_used": minutes}
+    result = {"id": exam.get("id"), "score": total, "max": most, "per_topic": per_topic, "personal_best": best,
+              "answered": len(answers), "time_up": time_up, "minutes_used": minutes}
+    _celebrate(ctx, st, result, save)
+    return result
+
+
+def _celebrate(ctx, st: dict, result: dict, save) -> None:
+    """Fritz & Pip after the review list (the exam is scored and saved): the exam done, a personal best. Its own
+    key press, or the menu would clear the page at once; q there just goes back."""
+    lines = milestones.reached(ctx.subject, st, ctx.today, exam_result=result)
+    save()
+    if not lines:
+        return
+    ui.clear()
+    milestones.celebrate(ui.console, getattr(ctx.profile, "name", ""), lines, ui.console.width)
+    try:
+        ask.keys({"": "kembali ke menu"})
+    except ui.QuitSession:
+        pass
 
 
 def _record(ctx, items: list[Item], answers: list[dict], atoms: dict) -> None:

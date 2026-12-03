@@ -89,16 +89,18 @@ def _confetti(rng: random.Random, width: int, plain: bool = False) -> Text:
 
 
 def celebration(name: str, facts: list[str] | None = None, width: int = 100,
-                rng: random.Random | None = None) -> Panel:
-    """The page for finishing the whole daily lesson: Fritz and Pip (Pip in a party hat) in the confetti."""
+                rng: random.Random | None = None, cheers: list[tuple[str, str]] | None = None,
+                proud: str | None = None) -> Panel:
+    """The page for finishing the whole daily lesson: Fritz and Pip (Pip in a party hat) in the confetti.
+    cheers (pairs of lines, one picked) and proud replace the German/English ones (the OSN classes)."""
     rng = rng or random.Random()
-    de, en = rng.choice(CHEERS)
+    de, en = rng.choice(cheers or CHEERS)
     inner = min(max(width - 8, 30), 60)
     message = Text(justify="center")
     message.append(f"{de}\n", style="bold cyan")
     message.append(f"{en}\n", style="green")
     message.append(f"{name}, ", style="bold")
-    message.append("Fritz & Pip are proud of you!\n", style="bold")
+    message.append(f"{proud or 'Fritz & Pip are proud of you!'}\n", style="bold")
     for fact in facts or []:
         message.append("\n")
         message.append_text(Text.from_markup(fact))

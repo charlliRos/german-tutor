@@ -13,13 +13,22 @@ from collections import Counter
 from datetime import date
 
 from rich.markup import escape
+from rich.align import Align
+from rich.console import Group
+from rich.panel import Panel
+from rich.text import Text
 
-from .. import attempts, srs, ui
+from .. import attempts, mascot, srs, ui
 from . import ask, content, exam, lesson, placement, schedule
 from .content import LETTERS
 
 MENU = {"1": "Pelajaran hari ini", "2": "Latihan ujian", "3": "Kartu belajar", "4": "Kemajuan saya",
         "5": "Placement"}
+WELCOME_MENU = {"1": "ulangan, topik baru dan soal ujian untuk hari ini",
+                "2": "ujian OSN-K lengkap dengan waktu, skornya per topik",
+                "3": "baca lagi kartu belajar per topik",
+                "4": "berapa materi yang sudah kamu kuasai",
+                "5": "tes singkat: yang sudah kamu tahu tidak perlu diulang"}
 LAST_EXAMS = 5
 TOP_MISCONCEPTIONS = 3
 
@@ -136,6 +145,44 @@ def _show_menu(ctx) -> None:
     ui.console.print()
 
 
+def welcome(ctx) -> None:
+    """The first visit to this class: Fritz & Pip say hello and explain a day and the menu. Shown once per
+    subject (state["welcomed"]); q goes on to the menu too. Preview: shown every time, nothing saved. No
+    placement offer here: placement is menu option 5."""
+    st = schedule.state(ctx.profile, ctx.subject, preview=ctx.preview)
+    if st.get("welcomed"):
+        return
+    name = getattr(ctx.profile, "name", "") or ""
+    minutes = srs.session_minutes(ctx.settings, ctx.profile.data, ctx.today)
+    text = Text()
+    text.append(f"{ctx.subject.title} bersama Fritz & Pip\n\n", style="bold")
+    text.append(f"Halo{', ' + name if name else ''}! Selamat datang!\n", style="bold cyan")
+    text.append("Kami Fritz si anjing dan Pip si burung. Kami menemanimu belajar untuk OSN.\n", style="green")
+    body = Text.from_markup(
+        f"\n[bold]Satu hari belajar kira-kira {minutes} menit:[/]\n"
+        "  • Ulangan: soal dari topik yang sudah kamu pelajari sebelumnya.\n"
+        "  • Topik baru: kartu belajar dulu, lalu beberapa soal singkat.\n"
+        "  • Soal seperti ujian OSN-K.\n"
+        "Tekan [key]q[/] kapan saja untuk berhenti. Kemajuanmu disimpan, dan di hari yang sama "
+        "kamu bisa melanjutkan dari situ.\n\n"
+        "[bold]Di menu:[/]\n"
+        + "".join(f"  [key]{key}[/] {escape(label)}: {escape(WELCOME_MENU[key])}\n" for key, label in MENU.items()).rstrip("\n"))
+    text.append_text(body)
+    parts = [text]
+    if ui.console.width >= 75:  # the drawing above the text; left out in narrow windows
+        art = Text("\n", justify="left").join(Text.assemble(*line) for line in mascot.ART)
+        parts = [Align.center(art), Text(), text]
+    ui.clear()
+    ui.console.print(Panel(Group(*parts), border_style=mascot.DOG, padding=(1, 2), expand=False))
+    if not ctx.preview:
+        st["welcomed"] = True
+        ctx.profile.save()
+    try:
+        ask.keys({"": "ke menu"})
+    except ui.QuitSession:
+        pass
+
+
 def run(subject: str, profile, settings: dict, preview: bool, today: date | None = None, rng=None) -> None:
     """The OSN menu for `subject` ("biologi" / "kimia") until the kid leaves (Enter or q)."""
     subj = content.load_subject(subject, root=content.OSN_DIR)
@@ -145,6 +192,7 @@ def run(subject: str, profile, settings: dict, preview: bool, today: date | None
                          "Minta orang tua melihat content/osn/.[/]")
         ask.keys({"": "kembali"})
         return
+    welcome(ctx)
     while True:
         _show_menu(ctx)
         choice = ask.keys({**MENU, "": "keluar", "q": "keluar"},

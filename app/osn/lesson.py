@@ -19,7 +19,7 @@ from rich.markup import escape
 
 from .. import attempts, srs, telemetry, ui
 from ..answers import WRONG
-from . import ask, schedule
+from . import ask, milestones, schedule
 from .content import Item, Subject
 
 PART_SHARE = 0.25   # of the day's minutes: reviews get this much, the exam-format set as much again
@@ -325,7 +325,18 @@ class _Lesson:
             ui.console.print()
             ui.console.print("[good]Pelajaran hari ini selesai. Hebat![/]")
         self.log(done=True)
+        self.celebrate()
         return self.summary()
+
+    def celebrate(self) -> None:
+        """The lesson ran to the end: today counts for the streak; Fritz & Pip cheer for each milestone newly
+        reached (one page). Preview: shown, nothing saved (self.st is a copy)."""
+        milestones.finish_lesson(self.st, self.ctx.today)
+        lines = milestones.reached(self.subj, self.st, self.ctx.today)
+        self.save()
+        if lines:
+            ui.console.print()
+            milestones.celebrate(ui.console, getattr(self.ctx.profile, "name", ""), lines, ui.console.width)
 
     def log(self, done: bool) -> None:
         if self.ctx.preview or not self.answered:
