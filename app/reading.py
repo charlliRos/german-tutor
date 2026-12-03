@@ -521,7 +521,8 @@ def _three_rounds(ctx, book: Book, unit: Unit, header: str, rounds_done: int = 0
     """Listen, then translate it, read it out loud, translate it back. Returns both translations.
     rounds_done / first / last: carrying on with a paragraph left in the middle (the bookmark keeps them)."""
     if rounds_done < 1 or first is None:
-        first = _round_one(ctx, book, unit, header)
+        first = _until_real(ctx, book, _round_one(ctx, book, unit, header),
+                            lambda: _translate(ctx, book, unit, "de2en", "Round 1 of 3"))
         about = first.pop("prove", None)
         _mark_rounds(ctx, book, unit, 1, first)
         _prove_after(ctx, book, unit, about)
@@ -529,11 +530,23 @@ def _three_rounds(ctx, book: Book, unit: Unit, header: str, rounds_done: int = 0
         _round_two(ctx, book, unit, header)
         _mark_rounds(ctx, book, unit, 2, first)
     if rounds_done < 3 or last is None:
-        last = _translate(ctx, book, unit, "en2de", "Round 3 of 3")
+        last = _until_real(ctx, book, _translate(ctx, book, unit, "en2de", "Round 3 of 3"),
+                           lambda: _translate(ctx, book, unit, "en2de", "Round 3 of 3"))
         about = last.pop("prove", None)
         _mark_rounds(ctx, book, unit, 3, first, last)
         _prove_after(ctx, book, unit, about)
     return first, last
+
+
+def _until_real(ctx, book: Book, entry: dict, again) -> dict:
+    """Pasted or random: that round again now (the rounds before it stay done), and the paragraph comes back
+    more often afterwards. Stopping here: the bookmark still has the rounds before, so it carries on there."""
+    while entry.get("caught"):
+        ctx.profile.book_state(book.id)["caught"] = True
+        ctx.profile.save()
+        _do_it_again(ctx, "this round")
+        entry = again()
+    return entry
 
 
 def _round_one(ctx, book: Book, unit: Unit, header: str) -> dict:
@@ -563,8 +576,8 @@ def _round_two(ctx, book: Book, unit: Unit, header: str) -> None:
 
 def lesson(ctx, book: Book, learned_now: set[str] | None = None) -> bool:
     """One new paragraph in 3 rounds: translate it, read it out loud, translate it back.
-    Returns True if it counts as read. Stopping halfway keeps the typed translations (journal),
-    and the paragraph starts again next time."""
+    Returns True if it counts as read. Stopping halfway keeps the typed translations (journal) and
+    today's bookmark: the paragraph carries on at the round they stopped in."""
     state = ctx.profile.book_state(book.id)
     mark = resume.part(ctx, "reading") or {}
     next_unit = book.next_unit(state["next"])
@@ -592,17 +605,7 @@ def lesson(ctx, book: Book, learned_now: set[str] | None = None) -> bool:
         ui.keys({"": "carry on"})
     else:
         _words_you_need(ctx, book)
-    while True:
-        first, last = _three_rounds(ctx, book, unit, header, rounds_done, saved_first, saved_last)
-        rounds_done, saved_first, saved_last = 0, None, None
-        if not (first.get("caught") or last.get("caught")):
-            break
-        # Pasted or random: the paragraph isn't read. It starts again now (or next time, if they stop),
-        # and comes back more often afterwards.
-        state["caught"] = True
-        _mark_rounds(ctx, book, unit, 0, None)
-        _do_it_again(ctx, "this paragraph")
-
+    first, last = _three_rounds(ctx, book, unit, header, rounds_done, saved_first, saved_last)
     counted = not (first.get("skipped") and last.get("skipped"))
     state["next"] = unit.n + 1
     ctx.profile.data["current_book"] = book.id

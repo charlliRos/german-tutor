@@ -309,15 +309,15 @@ def check_german(answer: str, word, real: frozenset[str] = frozenset()) -> Check
 
 # Not a real try: random keys, a word or two for a whole text, or the given text copied back.
 # Kept loose on purpose: an honest weak translation still shares plenty of words with the reference.
-REAL_TRY_SHARE = 0.3    # at least this part of the typed words must be (close to) a word of the reference
-REAL_TRY_LENGTH = 0.2   # and at least this many different words, for each word of the reference
 COPIED_SOURCE = 0.85    # this similar to the text they were given = copied, not translated
+FITS_SIMILAR = 0.7      # a typed word this similar to a word of the text fits it (kuche/kueche, hort/hoert)
 
 
-def _close_to(word: str, words: set[str]) -> bool:
-    """The word, or a misspelling of it (only for longer words: like/life, much/such are different words)."""
-    return word in words or len(word) >= 6 and any(
-        difflib.SequenceMatcher(a=word, b=w).ratio() >= 0.75 for w in words)
+def _fits(word: str, words: set[str]) -> bool:
+    """The word, a misspelling of it, or part of it (kuechentisch/kuechen); words of 4+ letters only."""
+    return word in words or len(word) >= 4 and any(
+        len(w) >= 4 and (word in w or w in word or difflib.SequenceMatcher(a=word, b=w).ratio() >= FITS_SIMILAR)
+        for w in words)
 
 
 KEYBOARD_ROWS = ("qwertzuiop", "qwertyuiop", "asdfghjkl", "yxcvbnm", "zxcvbnm", "1234567890")
@@ -358,11 +358,12 @@ def real_try(answer: str, reference: str, source: str = "") -> str:
     if source and len(given) >= 3 and difflib.SequenceMatcher(
             a=normalize(answer), b=normalize(source), autojunk=False).ratio() >= COPIED_SOURCE:
         return "that's the text you were given, not a translation."
-    ref_words = set(ref)
+    # Only clear junk is caught (idk, sss, asdf, an unrelated sentence): a weak, short or misspelt try is
+    # still a try (testers' "sie hort auf dem kuche" was caught before, and sent them back to round 1).
+    # A word fits if it's close to a word of the answer or of the given text ("Es war still" → "it was still").
+    words = set(ref) | set(normalize(source).split())
     # Longer words only, when there are some: "the", "and", "is" fit any text.
     content = [w for w in given if len(w) >= 4] or given
-    if sum(_close_to(w, ref_words) for w in content) < REAL_TRY_SHARE * len(content):
+    if not any(_fits(w, words) for w in content):
         return "that doesn't match the text at all."
-    if len(ref) >= 5 and len(set(given)) < REAL_TRY_LENGTH * len(ref):
-        return "that's far too short for this text."
     return ""

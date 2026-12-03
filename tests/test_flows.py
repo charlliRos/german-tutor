@@ -557,9 +557,19 @@ class NoCheating(unittest.TestCase):
         self.assertEqual(real_try("The old man went into the village", en, de), "")  # half, honest
         self.assertEqual(real_try("the old man walkd slowly into the vilage", en, de), "")  # typos
         self.assertEqual(real_try("Der alte Mann geht in das Dorf", de, en), "")  # weak German
-        for junk in ("asdf jkl", "idk", "I like pizza and football very much", "man"):
+        for junk in ("asdf jkl", "idk", "I like pizza and football very much", "sss"):
             self.assertTrue(real_try(junk, en, de), junk)
         self.assertIn("given", real_try(de, en, de))  # the German typed back as "English"
+
+    def test_short_or_misspelt_honest_tries_are_real(self):
+        # Real answers from testers that were wrongly called random (2026-12-03): one sentence of four,
+        # misspelt short words (hore = gehört, kuche = Küche), a word kept from the text (still).
+        de = ("„Ich habe auch was gehört. Aber es war wohl nichts.“ Sie stellte den Teller vom Tisch und "
+              "schnippte die Krümel von der Decke.")
+        en = "\"I heard something too. But it was probably nothing.\" She took the plate off the table."
+        for honest in ("ich hore etwas da aber es war somezing", "sie hort auf dem kuche", "teller"):
+            self.assertEqual(real_try(honest, de, en), "", honest)
+        self.assertEqual(real_try("it was still", "It was quiet.", "Es war still."), "")
 
     def run_lesson(self, answers):
         tmp = tempfile.TemporaryDirectory()
@@ -571,14 +581,22 @@ class NoCheating(unittest.TestCase):
             reading.lesson(ctx, ctx.content.books[0])
         return ctx, asked.call_count
 
-    def test_random_answer_means_the_paragraph_again_and_extra_look_backs(self):
-        ctx, asked = self.run_lesson(["asdf", "Satz 1.", "Sentence one.", "Satz 1."])
-        self.assertEqual(asked, 4)  # all 3 rounds twice
+    def test_random_answer_means_that_round_again_and_extra_look_backs(self):
+        ctx, asked = self.run_lesson(["asdf", "Sentence one.", "Satz 1."])
+        self.assertEqual(asked, 3)  # round 1 twice, then round 3
         item = ctx.profile.data["paragraph_reviews"]["b:1"]
         self.assertEqual(item["sessions_left"], reading.REVIEW_SESSIONS + reading.CAUGHT_EXTRA_SESSIONS)
         self.assertEqual(ctx.profile.day(TODAY)["units"], 1)
         self.assertEqual(ctx.profile.day(TODAY)["caught"], 1)
         self.assertNotIn("caught", ctx.profile.book_state("b"))
+
+    def test_random_last_round_keeps_rounds_one_and_two(self):
+        # Tenzin, 2026-12-03: a rejected round 3 sent him back to round 1 of the paragraph.
+        ctx, asked = self.run_lesson(["Sentence one.", "asdf", "Satz 1."])
+        self.assertEqual(asked, 3)  # round 1 once, round 3 twice
+        item = ctx.profile.data["paragraph_reviews"]["b:1"]
+        self.assertEqual(item["sessions_left"], reading.REVIEW_SESSIONS + reading.CAUGHT_EXTRA_SESSIONS)
+        self.assertEqual(ctx.profile.day(TODAY)["units"], 1)
 
     def test_honest_lesson_is_not_punished(self):
         ctx, asked = self.run_lesson(["Sentence one.", "Satz 1."])
