@@ -10,20 +10,6 @@
    "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang zat tunggal dan campuran.",
    "statements": [
     {
-     "text": "Ozon (O₃) adalah senyawa karena tersusun atas lebih dari satu atom.",
-     "truth": false,
-     "atom": "kim.dasar.zat_tunggal_campuran",
-     "why": "O₃ hanya berisi satu jenis atom, yaitu oksigen, sehingga tetap unsur.",
-     "true_version": "Ozon (O₃) adalah unsur karena hanya tersusun atas satu jenis atom.",
-     "misconception": "Zat yang molekulnya terdiri atas beberapa atom pasti senyawa."
-    },
-    {
-     "text": "Udara bersih adalah campuran homogen.",
-     "truth": true,
-     "atom": "kim.dasar.zat_tunggal_campuran",
-     "why": "Udara berisi N₂, O₂, Ar, CO₂ dan gas lain yang bercampur merata tanpa batas fase."
-    },
-    {
      "text": "Komposisi suatu campuran dapat berubah-ubah, sedangkan komposisi senyawa tetap.",
      "truth": true,
      "atom": "kim.dasar.zat_tunggal_campuran",
@@ -36,6 +22,20 @@
      "why": "Kuningan adalah paduan logam dengan perbandingan Cu dan Zn yang bisa bervariasi, jadi campuran homogen.",
      "true_version": "Kuningan adalah campuran homogen (paduan logam).",
      "misconception": "Setiap zat yang tampak seragam pasti zat tunggal atau senyawa."
+    },
+    {
+     "text": "Udara bersih adalah campuran homogen.",
+     "truth": true,
+     "atom": "kim.dasar.zat_tunggal_campuran",
+     "why": "Udara berisi N₂, O₂, Ar, CO₂ dan gas lain yang bercampur merata tanpa batas fase."
+    },
+    {
+     "text": "Ozon (O₃) adalah senyawa karena tersusun atas lebih dari satu atom.",
+     "truth": false,
+     "atom": "kim.dasar.zat_tunggal_campuran",
+     "why": "O₃ hanya berisi satu jenis atom, yaitu oksigen, sehingga tetap unsur.",
+     "true_version": "Ozon (O₃) adalah unsur karena hanya tersusun atas satu jenis atom.",
+     "misconception": "Zat yang molekulnya terdiri atas beberapa atom pasti senyawa."
     }
    ],
    "explanation": "Unsur hanya berisi satu jenis atom, senyawa berisi beberapa jenis atom yang terikat dengan perbandingan tetap, dan campuran berisi zat-zat yang tidak terikat dengan komposisi yang bisa berubah. Tampak seragam berarti homogen, belum tentu zat tunggal."
@@ -146,12 +146,6 @@
    "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang hukum perbandingan tetap. (Ar H = 1, O = 16)",
    "statements": [
     {
-     "text": "Air dari mata air dan air hasil pembakaran hidrogen memiliki perbandingan massa H : O yang sama.",
-     "truth": true,
-     "atom": "kim.dasar.unsur_senyawa",
-     "why": "Senyawa yang sama selalu punya perbandingan massa unsur yang sama, dari mana pun asalnya."
-    },
-    {
      "text": "Dalam air, perbandingan massa H : O = 2 : 1 karena rumusnya H₂O.",
      "truth": false,
      "atom": "kim.dasar.unsur_senyawa",
@@ -160,10 +154,10 @@
      "misconception": "Perbandingan jumlah atom dalam rumus dikira sama dengan perbandingan massa."
     },
     {
-     "text": "18 g air mengandung 16 g oksigen.",
+     "text": "Air dari mata air dan air hasil pembakaran hidrogen memiliki perbandingan massa H : O yang sama.",
      "truth": true,
      "atom": "kim.dasar.unsur_senyawa",
-     "why": "Bagian O = 8/9 dari massa air: 8/9 × 18 g = 16 g."
+     "why": "Senyawa yang sama selalu punya perbandingan massa unsur yang sama, dari mana pun asalnya."
     },
     {
      "text": "Jika hidrogen yang direaksikan dengan oksigen dilebihkan, perbandingan massa H : O dalam air yang terbentuk ikut naik.",
@@ -172,6 +166,12 @@
      "why": "Kelebihan hidrogen tidak ikut bereaksi dan tersisa; air yang terbentuk tetap H : O = 1 : 8.",
      "true_version": "Kelebihan hidrogen tersisa, dan air yang terbentuk tetap memiliki perbandingan massa H : O = 1 : 8.",
      "misconception": "Komposisi senyawa dikira mengikuti banyaknya pereaksi yang dicampurkan, seperti pada campuran."
+    },
+    {
+     "text": "18 g air mengandung 16 g oksigen.",
+     "truth": true,
+     "atom": "kim.dasar.unsur_senyawa",
+     "why": "Bagian O = 8/9 dari massa air: 8/9 × 18 g = 16 g."
     }
    ],
    "explanation": "Hukum Proust: satu senyawa selalu punya perbandingan massa unsur yang tetap, yang bisa dihitung dari rumus (jumlah atom × Ar). Pereaksi yang berlebih tidak mengubah komposisi senyawa, melainkan tersisa."
@@ -218,18 +218,18 @@
    "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang perubahan zat.",
    "statements": [
     {
+     "text": "Besi berkarat adalah perubahan kimia karena terbentuk oksida besi.",
+     "truth": true,
+     "atom": "kim.dasar.perubahan_fisika_kimia",
+     "why": "Karat adalah zat baru (oksida besi terhidrasi) dengan sifat berbeda dari besi."
+    },
+    {
      "text": "Gelembung yang muncul saat air mendidih menunjukkan terjadinya perubahan kimia.",
      "truth": false,
      "atom": "kim.dasar.perubahan_fisika_kimia",
      "why": "Gelembung itu uap air, zat yang sama dalam wujud gas; tidak ada zat baru.",
      "true_version": "Air mendidih adalah perubahan fisika; gelembungnya uap air.",
      "misconception": "Setiap pembentukan gas dikira tanda pasti reaksi kimia."
-    },
-    {
-     "text": "Besi berkarat adalah perubahan kimia karena terbentuk oksida besi.",
-     "truth": true,
-     "atom": "kim.dasar.perubahan_fisika_kimia",
-     "why": "Karat adalah zat baru (oksida besi terhidrasi) dengan sifat berbeda dari besi."
     },
     {
      "text": "Pelarutan gula dalam air adalah perubahan kimia karena gulanya tidak terlihat lagi.",
@@ -240,13 +240,15 @@
      "misconception": "Zat yang menghilang dari pandangan dikira sudah berubah menjadi zat lain."
     },
     {
-     "text": "Pada lilin yang menyala terjadi perubahan fisika dan perubahan kimia sekaligus.",
-     "truth": true,
-     "atom": "kim.dasar.perubahan_fisika_kimia",
-     "why": "Lilin meleleh (fisika) dan uap lilin terbakar menjadi CO₂ dan H₂O (kimia)."
+     "text": "Pada lilin yang menyala hanya terjadi perubahan fisika, karena lilin hanya meleleh lalu membeku lagi.",
+     "truth": false,
+     "why": "Selain meleleh (fisika), uap lilin terbakar menjadi CO₂ dan H₂O, zat baru; itu perubahan kimia. Lilin yang menyala lama-lama habis karena terbakar.",
+     "true_version": "Pada lilin yang menyala terjadi perubahan fisika (meleleh) dan perubahan kimia (pembakaran) sekaligus.",
+     "misconception": "Lilin yang menyala dikira hanya meleleh, karena lelehan lilin yang terlihat sedangkan hasil pembakarannya berupa gas yang tidak terlihat.",
+     "atom": "kim.dasar.perubahan_fisika_kimia"
     }
    ],
-   "explanation": "Penentunya hanya satu: apakah terbentuk zat baru. Gas, warna atau zat yang tidak terlihat lagi bisa menjadi petunjuk, tetapi juga muncul pada perubahan fisika."
+   "explanation": "Penentunya hanya satu: apakah terbentuk zat baru. Gas, warna atau zat yang tidak terlihat lagi bisa menjadi petunjuk, tetapi juga muncul pada perubahan fisika; sebaliknya zat baru berupa gas sering tidak terlihat."
   },
   {
    "id": "kim.dasar.perubahan_fisika_kimia.02",
@@ -328,14 +330,6 @@
      "why": "Massa adalah sifat ekstensif, sebanding dengan jumlah zat."
     },
     {
-     "text": "Densitas tiap potongan setengah dari densitas batang semula.",
-     "truth": false,
-     "atom": "kim.dasar.sifat_intensif_ekstensif",
-     "why": "Massa dan volume sama-sama menjadi setengah, sehingga m/V tidak berubah.",
-     "true_version": "Densitas tiap potongan sama dengan densitas batang semula.",
-     "misconception": "Densitas dikira ikut berkurang ketika jumlah zat berkurang."
-    },
-    {
      "text": "Titik leleh tiap potongan sama dengan titik leleh batang semula.",
      "truth": true,
      "atom": "kim.dasar.sifat_intensif_ekstensif",
@@ -348,6 +342,14 @@
      "why": "Volume bergantung pada banyaknya zat; cara mengukurnya tidak menentukan jenis sifat.",
      "true_version": "Volume adalah sifat ekstensif karena bergantung pada jumlah zat.",
      "misconception": "Jenis sifat dikira ditentukan oleh alat atau cara mengukurnya, bukan oleh ketergantungannya pada jumlah zat."
+    },
+    {
+     "text": "Densitas tiap potongan setengah dari densitas batang semula.",
+     "truth": false,
+     "atom": "kim.dasar.sifat_intensif_ekstensif",
+     "why": "Massa dan volume sama-sama menjadi setengah, sehingga m/V tidak berubah.",
+     "true_version": "Densitas tiap potongan sama dengan densitas batang semula.",
+     "misconception": "Densitas dikira ikut berkurang ketika jumlah zat berkurang."
     }
    ],
    "explanation": "Sifat ekstensif (massa, volume) berubah sebanding dengan jumlah zat; sifat intensif (densitas, titik leleh, suhu) tetap. Densitas tetap karena merupakan hasil bagi dua sifat ekstensif."
@@ -426,10 +428,16 @@
    "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang satuan SI.",
    "statements": [
     {
-     "text": "Satuan dasar SI untuk jumlah zat adalah mol.",
+     "text": "1 μg sama dengan 10⁻⁶ g.",
      "truth": true,
      "atom": "kim.dasar.satuan_si",
-     "why": "Mol adalah salah satu dari tujuh satuan dasar SI."
+     "why": "Awalan mikro (μ) berarti 10⁻⁶."
+    },
+    {
+     "text": "Satuan SI untuk volume adalah m³, satuan turunan dari meter.",
+     "truth": true,
+     "why": "Volume bukan besaran pokok; satuannya diturunkan dari panjang (m × m × m). Liter (1 L = 10⁻³ m³) adalah satuan di luar SI yang boleh dipakai bersama SI.",
+     "atom": "kim.dasar.satuan_si"
     },
     {
      "text": "Satuan dasar SI untuk massa adalah gram.",
@@ -440,18 +448,10 @@
      "misconception": "Satuan dasar dikira selalu tanpa awalan, sehingga gram dianggap satuan dasar massa."
     },
     {
-     "text": "Liter adalah satuan dasar SI untuk volume.",
-     "truth": false,
-     "atom": "kim.dasar.satuan_si",
-     "why": "Volume bukan besaran pokok; satuan SI-nya m³ (turunan dari meter). Liter adalah satuan di luar SI yang boleh dipakai bersama SI.",
-     "true_version": "Satuan SI untuk volume adalah m³, satuan turunan dari meter.",
-     "misconception": "Satuan yang sering dipakai di laboratorium dikira satuan dasar SI."
-    },
-    {
-     "text": "1 μg sama dengan 10⁻⁶ g.",
+     "text": "Satuan dasar SI untuk jumlah zat adalah mol.",
      "truth": true,
      "atom": "kim.dasar.satuan_si",
-     "why": "Awalan mikro (μ) berarti 10⁻⁶."
+     "why": "Mol adalah salah satu dari tujuh satuan dasar SI."
     }
    ],
    "explanation": "Tujuh satuan dasar SI: m, kg, s, K, mol, A, cd. Satuan lain, termasuk m³ untuk volume, diturunkan dari ketujuhnya. Awalan mengalikan satuan dengan pangkat sepuluh."
@@ -688,18 +688,20 @@
      "why": "−196 + 273 = 77, jadi sekitar 77 K."
     },
     {
-     "text": "Suhu 300 K lebih rendah daripada 30 °C.",
-     "truth": true,
-     "atom": "kim.dasar.suhu_kelvin",
-     "why": "300 K = 300 − 273,15 = 26,85 °C, lebih rendah dari 30 °C."
-    },
-    {
      "text": "Suhu 40 °C dua kali lebih tinggi daripada 20 °C, jadi suhu mutlaknya juga dua kali lipat.",
      "truth": false,
      "atom": "kim.dasar.suhu_kelvin",
      "why": "Nol Celsius bukan nol mutlak. Dalam kelvin, 313,15 K dibanding 293,15 K hanya sekitar 1,07 kali.",
      "true_version": "Perbandingan suhu mutlak 40 °C dan 20 °C adalah 313,15 K : 293,15 K, sekitar 1,07.",
      "misconception": "Skala Celsius dikira berawal dari nol mutlak sehingga perbandingan nilainya bermakna."
+    },
+    {
+     "text": "Suhu 300 K lebih tinggi daripada 30 °C karena angka 300 jauh lebih besar dari 30.",
+     "truth": false,
+     "why": "300 K = 300 − 273,15 = 26,85 °C, jadi lebih rendah dari 30 °C.",
+     "true_version": "Suhu 300 K (26,85 °C) lebih rendah daripada 30 °C.",
+     "misconception": "Angka suhu pada skala berbeda dikira bisa dibandingkan langsung tanpa dikonversi.",
+     "atom": "kim.dasar.suhu_kelvin"
     },
     {
      "text": "Suhu dalam kelvin bisa bernilai negatif untuk zat yang sangat dingin.",
@@ -710,7 +712,7 @@
      "misconception": "Kelvin dikira skala biasa seperti Celsius yang bisa negatif."
     }
    ],
-   "explanation": "T(K) = t(°C) + 273,15. Skala kelvin berawal dari nol mutlak, jadi tidak ada nilai negatif, dan hanya suhu kelvin yang boleh dibandingkan dengan perbandingan (rasio)."
+   "explanation": "T(K) = t(°C) + 273,15. Suhu pada skala berbeda harus dikonversi dulu sebelum dibandingkan. Skala kelvin berawal dari nol mutlak, jadi tidak ada nilai negatif, dan hanya suhu kelvin yang boleh dibandingkan dengan perbandingan (rasio)."
   },
   {
    "id": "kim.dasar.diagram_fasa.01",
@@ -722,10 +724,10 @@
    "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang diagram fasa suatu zat murni.",
    "statements": [
     {
-     "text": "Pada setiap titik di garis cair-gas, wujud cair dan gas berada dalam kesetimbangan.",
+     "text": "Titik tripel adalah satu-satunya pasangan suhu dan tekanan tempat padat, cair dan gas setimbang bersama.",
      "truth": true,
      "atom": "kim.dasar.diagram_fasa",
-     "why": "Garis pada diagram fasa adalah kumpulan kondisi tempat dua fasa setimbang; garis cair-gas adalah kurva tekanan uap (titik didih)."
+     "why": "Ketiga garis kesetimbangan dua fasa bertemu di satu titik saja; di sana ketiga fasa setimbang."
     },
     {
      "text": "Di atas suhu kritisnya, gas dapat dicairkan asalkan tekanannya dinaikkan cukup tinggi.",
@@ -736,18 +738,16 @@
      "misconception": "Setiap gas pasti mencair bila ditekan cukup kuat, berapa pun suhunya."
     },
     {
-     "text": "Titik tripel adalah satu-satunya pasangan suhu dan tekanan tempat padat, cair dan gas setimbang bersama.",
+     "text": "Pada setiap titik di garis cair-gas, wujud cair dan gas berada dalam kesetimbangan.",
      "truth": true,
      "atom": "kim.dasar.diagram_fasa",
-     "why": "Ketiga garis kesetimbangan dua fasa bertemu di satu titik saja; di sana ketiga fasa setimbang."
+     "why": "Garis pada diagram fasa adalah kumpulan kondisi tempat dua fasa setimbang; garis cair-gas adalah kurva tekanan uap (titik didih)."
     },
     {
-     "text": "Titik tripel suatu zat selalu terletak pada tekanan 1 atm.",
-     "truth": false,
-     "atom": "kim.dasar.diagram_fasa",
-     "why": "Tekanan titik tripel adalah sifat khas zat: air sekitar 0,006 atm, CO2 sekitar 5,1 atm.",
-     "true_version": "Tekanan titik tripel berbeda-beda untuk tiap zat dan umumnya tidak sama dengan 1 atm.",
-     "misconception": "Titik tripel dikira sama dengan titik leleh normal yang diukur pada 1 atm."
+     "text": "Tekanan titik tripel berbeda-beda untuk tiap zat; untuk air sekitar 0,006 atm, untuk CO₂ sekitar 5,1 atm.",
+     "truth": true,
+     "why": "Titik tripel adalah sifat khas zat, bukan kondisi baku 1 atm. Karena tekanan titik tripel CO₂ di atas 1 atm, CO₂ padat menyublim pada tekanan udara biasa.",
+     "atom": "kim.dasar.diagram_fasa"
     }
    ],
    "explanation": "Garis pada diagram fasa menandai kesetimbangan dua fasa, titik tripel menandai kesetimbangan tiga fasa pada satu kondisi khas zat, dan garis cair-gas berhenti di titik kritis; di atas suhu kritis gas tidak dapat dicairkan dengan tekanan saja."
@@ -890,12 +890,10 @@
    "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang diagram fasa air.",
    "statements": [
     {
-     "text": "Makin tinggi tekanan, makin tinggi titik leleh es.",
-     "truth": false,
+     "text": "Pada tekanan di bawah tekanan titik tripel, es yang dipanaskan langsung menyublim menjadi uap air.",
+     "truth": true,
      "atom": "kim.dasar.diagram_fasa_air",
-     "why": "Garis padat-cair air berkemiringan negatif, jadi titik leleh es sedikit turun bila tekanan naik.",
-     "true_version": "Makin tinggi tekanan, titik leleh es sedikit makin rendah.",
-     "misconception": "Perilaku kebanyakan zat (titik leleh naik dengan tekanan) dikira berlaku juga untuk air."
+     "why": "Di bawah tekanan titik tripel tidak ada daerah cair; inilah dasar pengeringan beku (freeze drying)."
     },
     {
      "text": "Titik tripel air terletak pada 0,01 °C dan tekanan jauh di bawah 1 atm.",
@@ -904,18 +902,20 @@
      "why": "Titik tripel air berada pada 0,01 °C dan sekitar 0,006 atm."
     },
     {
-     "text": "Pada tekanan di bawah tekanan titik tripel, es yang dipanaskan langsung menyublim menjadi uap air.",
-     "truth": true,
-     "atom": "kim.dasar.diagram_fasa_air",
-     "why": "Di bawah tekanan titik tripel tidak ada daerah cair; inilah dasar pengeringan beku (freeze drying)."
-    },
-    {
      "text": "Air mendidih pada 100 °C pada tekanan berapa pun.",
      "truth": false,
      "atom": "kim.dasar.diagram_fasa_air",
      "why": "Garis cair-gas menunjukkan titik didih bergantung pada tekanan; 100 °C hanya berlaku pada 1 atm.",
      "true_version": "Air mendidih pada 100 °C hanya pada tekanan 1 atm; pada tekanan lebih rendah titik didihnya lebih rendah.",
      "misconception": "Titik didih dikira tetap, tidak bergantung pada tekanan."
+    },
+    {
+     "text": "Makin tinggi tekanan, makin tinggi titik leleh es.",
+     "truth": false,
+     "atom": "kim.dasar.diagram_fasa_air",
+     "why": "Garis padat-cair air berkemiringan negatif, jadi titik leleh es sedikit turun bila tekanan naik.",
+     "true_version": "Makin tinggi tekanan, titik leleh es sedikit makin rendah.",
+     "misconception": "Perilaku kebanyakan zat (titik leleh naik dengan tekanan) dikira berlaku juga untuk air."
     }
    ],
    "explanation": "Diagram fasa air punya garis padat-cair yang condong ke kiri (titik leleh turun bila tekanan naik), titik tripel pada 0,01 °C dan sekitar 0,006 atm, dan titik didih yang bergantung pada tekanan sesuai garis cair-gas."
@@ -1055,13 +1055,21 @@
     "kim.dasar.keselamatan_lab"
    ],
    "exam_only": false,
-   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang penanganan zat kimia di laboratorium.",
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang penanganan zat kimia di laboratorium (piktogram bahaya mengikuti sistem GHS).",
    "statements": [
     {
-     "text": "Pelarut mudah terbakar seperti etanol sebaiknya dipanaskan dengan penangas air, bukan dengan api terbuka.",
+     "text": "Piktogram nyala api di atas lingkaran berarti zat itu mudah terbakar.",
+     "truth": false,
+     "atom": "kim.dasar.keselamatan_lab",
+     "why": "Nyala api di atas lingkaran menandakan oksidator, zat yang dapat menyebabkan atau memperhebat kebakaran bahan lain.",
+     "true_version": "Piktogram nyala api di atas lingkaran berarti zat itu oksidator.",
+     "misconception": "Semua piktogram bergambar api dikira berarti mudah terbakar."
+    },
+    {
+     "text": "Piktogram tengkorak dan tulang bersilang menandakan zat dengan toksisitas akut tinggi.",
      "truth": true,
      "atom": "kim.dasar.keselamatan_lab",
-     "why": "Uap pelarut mudah terbakar dapat tersulut nyala api; penangas air atau mantel pemanas tidak memberi sumber api."
+     "why": "Dalam GHS, piktogram tengkorak dipakai untuk zat yang dalam jumlah kecil dapat menyebabkan keracunan berat atau kematian."
     },
     {
      "text": "Kulit yang terkena asam pekat sebaiknya segera dinetralkan dengan larutan NaOH pekat.",
@@ -1072,21 +1080,15 @@
      "misconception": "Asam pada kulit dikira paling baik diatasi dengan basa kuat."
     },
     {
-     "text": "Piktogram tengkorak dan tulang bersilang menandakan zat dengan toksisitas akut tinggi.",
-     "truth": true,
-     "atom": "kim.dasar.keselamatan_lab",
-     "why": "Dalam GHS, piktogram tengkorak dipakai untuk zat yang dalam jumlah kecil dapat menyebabkan keracunan berat atau kematian."
-    },
-    {
-     "text": "Piktogram nyala api di atas lingkaran berarti zat itu mudah terbakar.",
+     "text": "Etanol boleh dipanaskan langsung di atas api pembakar Bunsen asalkan wadahnya terbuka sehingga uapnya tidak menumpuk.",
      "truth": false,
-     "atom": "kim.dasar.keselamatan_lab",
-     "why": "Nyala api di atas lingkaran menandakan oksidator, zat yang dapat menyebabkan atau memperhebat kebakaran bahan lain.",
-     "true_version": "Piktogram nyala api di atas lingkaran berarti zat itu oksidator.",
-     "misconception": "Semua piktogram bergambar api dikira berarti mudah terbakar."
+     "why": "Justru dari wadah terbuka uap etanol keluar dan dapat tersulut oleh nyala api di dekatnya.",
+     "true_version": "Pelarut mudah terbakar seperti etanol dipanaskan dengan penangas air atau mantel pemanas, bukan dengan api terbuka.",
+     "misconception": "Wadah terbuka dikira membuat pemanasan pelarut mudah terbakar di atas api menjadi aman.",
+     "atom": "kim.dasar.keselamatan_lab"
     }
    ],
-   "explanation": "Pelarut mudah terbakar dijauhkan dari api terbuka, asam pada kulit dibilas dengan banyak air (bukan dinetralkan basa), tengkorak menandakan toksisitas akut, dan nyala api di atas lingkaran menandakan oksidator."
+   "explanation": "Pelarut mudah terbakar tidak dipanaskan di atas api terbuka, wadah terbuka atau tidak, asam pada kulit dibilas dengan banyak air (bukan dinetralkan basa), tengkorak menandakan toksisitas akut, dan nyala api di atas lingkaran menandakan oksidator."
   },
   {
    "id": "kim.dasar.keselamatan_lab.04",
@@ -1194,24 +1196,16 @@
    "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang penggunaan alat ukur volume.",
    "statements": [
     {
+     "text": "Sisa cairan di ujung pipet volume tidak perlu ditiup keluar; ujung pipet cukup disentuhkan ke dinding wadah.",
+     "truth": true,
+     "why": "Pipet volume biasa dikalibrasi dengan memperhitungkan sisa cairan di ujungnya; meniupnya justru menambah volume yang dikeluarkan.",
+     "atom": "kim.dasar.alat_ukur_volume"
+    },
+    {
      "text": "Pipet volume 25 mL dipakai untuk memindahkan tepat 25,00 mL larutan ke wadah lain.",
      "truth": true,
      "atom": "kim.dasar.alat_ukur_volume",
      "why": "Pipet volume punya satu garis tanda dan dikalibrasi untuk mengeluarkan satu volume tertentu dengan teliti."
-    },
-    {
-     "text": "Sisa cairan di ujung pipet volume harus ditiup keluar agar volumenya tepat.",
-     "truth": false,
-     "atom": "kim.dasar.alat_ukur_volume",
-     "why": "Pipet volume biasa dikalibrasi dengan memperhitungkan sisa cairan di ujungnya; meniupnya justru menambah volume.",
-     "true_version": "Sisa cairan di ujung pipet volume dibiarkan; ujung pipet cukup disentuhkan ke dinding wadah.",
-     "misconception": "Semua cairan di dalam pipet dikira harus dikeluarkan."
-    },
-    {
-     "text": "Meniskus larutan bening dalam buret dibaca pada bagian bawah lengkungnya dengan mata sejajar garis skala.",
-     "truth": true,
-     "atom": "kim.dasar.alat_ukur_volume",
-     "why": "Bagian bawah meniskus adalah acuan pembacaan untuk larutan bening; mata sejajar mencegah galat paralaks."
     },
     {
      "text": "Gelas ukur 100 mL sama telitinya dengan labu takar 100 mL.",
@@ -1220,6 +1214,12 @@
      "why": "Gelas ukur berdiameter lebar dan bergaris banyak, sehingga ketidakpastiannya jauh lebih besar daripada labu takar yang berleher sempit dengan satu garis tanda.",
      "true_version": "Labu takar 100 mL jauh lebih teliti daripada gelas ukur 100 mL.",
      "misconception": "Alat dengan kapasitas sama dikira sama telitinya."
+    },
+    {
+     "text": "Meniskus larutan bening dalam buret dibaca pada bagian bawah lengkungnya dengan mata sejajar garis skala.",
+     "truth": true,
+     "atom": "kim.dasar.alat_ukur_volume",
+     "why": "Bagian bawah meniskus adalah acuan pembacaan untuk larutan bening; mata sejajar mencegah galat paralaks."
     }
    ],
    "explanation": "Pipet volume memindahkan satu volume tetap tanpa meniup sisa di ujungnya, meniskus dibaca di bagian bawah dengan mata sejajar, dan labu takar jauh lebih teliti daripada gelas ukur."
@@ -1476,6 +1476,18 @@
    "stem": "Karbon dan oksigen membentuk dua senyawa, CO dan CO₂ (Ar C = 12, O = 16). Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
    "statements": [
     {
+     "text": "Perbandingan massa C : O dalam CO adalah 3 : 4, sedangkan dalam CO₂ adalah 3 : 8.",
+     "truth": true,
+     "why": "Dalam CO, 12 g C bergabung dengan 16 g O (3 : 4); dalam CO₂, 12 g C bergabung dengan 32 g O (3 : 8). Perbandingan tetap berlaku di dalam satu senyawa, dan antara dua senyawa massa O untuk massa C yang sama berbanding 4 : 8 = 1 : 2.",
+     "atom": "kim.dasar.hukum_perbandingan_berganda"
+    },
+    {
+     "text": "Hukum perbandingan berganda mendukung teori atom Dalton, karena atom-atom bergabung dalam jumlah bulat.",
+     "truth": true,
+     "atom": "kim.dasar.hukum_perbandingan_berganda",
+     "why": "Atom tidak terbagi saat bergabung: CO memiliki 1 atom O per atom C dan CO₂ memiliki 2 atom O per atom C. Karena atom O utuh, massa oksigen untuk massa karbon yang sama berbanding sebagai bilangan bulat sederhana, 1 : 2."
+    },
+    {
      "text": "Untuk 12 g karbon, massa oksigen dalam CO dan dalam CO₂ berbanding 1 : 2.",
      "truth": true,
      "atom": "kim.dasar.hukum_perbandingan_berganda",
@@ -1488,23 +1500,9 @@
      "why": "Yang disamakan adalah massa salah satu unsur (karbon), bukan massa senyawanya. Per 1 g senyawa, perbandingannya 0,571 : 0,727, bukan bilangan bulat sederhana.",
      "true_version": "Hukum perbandingan berganda membandingkan massa oksigen yang bergabung dengan massa karbon yang sama dalam CO dan CO₂.",
      "misconception": "Mengira hukum Dalton membandingkan komposisi per gram senyawa."
-    },
-    {
-     "text": "Menurut hukum ini, perbandingan massa C : O dalam CO sama dengan dalam CO₂.",
-     "truth": false,
-     "atom": "kim.dasar.hukum_perbandingan_berganda",
-     "why": "C : O dalam CO = 3 : 4, sedangkan dalam CO₂ = 3 : 8. Perbandingan tetap (hukum Proust) berlaku di dalam satu senyawa, bukan antara dua senyawa berbeda.",
-     "true_version": "Perbandingan massa C : O berbeda di CO dan CO₂; massa oksigen untuk massa karbon yang sama berbanding 1 : 2.",
-     "misconception": "Mencampuradukkan hukum perbandingan berganda dengan hukum perbandingan tetap (Proust)."
-    },
-    {
-     "text": "Hukum ini mendukung teori atom Dalton, karena atom-atom bergabung dalam jumlah bulat.",
-     "truth": true,
-     "atom": "kim.dasar.hukum_perbandingan_berganda",
-     "why": "CO memiliki 1 atom O per atom C dan CO₂ memiliki 2 atom O per atom C, sehingga massa oksigennya berbanding 1 : 2."
     }
    ],
-   "explanation": "Inti hukum perbandingan berganda: samakan massa satu unsur, lalu bandingkan massa unsur lain di senyawa-senyawa itu; hasilnya bilangan bulat sederhana karena atom tidak bisa dibagi. Jawaban: BSSB."
+   "explanation": "Inti hukum perbandingan berganda: samakan massa satu unsur, lalu bandingkan massa unsur lain di senyawa-senyawa itu; hasilnya bilangan bulat sederhana karena atom tidak bisa dibagi. Perbandingan per gram senyawa tidak memberi bilangan bulat sederhana."
   },
   {
    "id": "kim.dasar.hukum_perbandingan_berganda.03",
@@ -1580,10 +1578,20 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang gas pada suhu dan tekanan yang sama.",
    "statements": [
     {
-     "text": "1 L gas O₂ dan 1 L gas CO₂ mengandung jumlah molekul yang sama.",
-     "truth": true,
+     "text": "Dalam reaksi antargas, volume total gas sebelum dan sesudah reaksi selalu sama.",
+     "truth": false,
      "atom": "kim.dasar.hukum_gay_lussac_volume",
-     "why": "Ini hipotesis Avogadro: gas bervolume sama pada suhu dan tekanan sama mengandung jumlah molekul yang sama, apa pun jenis gasnya."
+     "why": "Volume mengikuti koefisien reaksi. Pada 2H₂(g) + O₂(g) → 2H₂O(g), 3 volume gas menjadi 2 volume.",
+     "true_version": "Dalam reaksi kimia yang kekal adalah massa; volume gas bisa bertambah, berkurang, atau tetap sesuai jumlah koefisien gas.",
+     "misconception": "Menganggap volume kekal seperti massa."
+    },
+    {
+     "text": "1 L gas CO₂ mengandung lebih sedikit molekul daripada 1 L gas O₂ karena molekul CO₂ lebih besar.",
+     "truth": false,
+     "why": "Pada gas, jarak antarmolekul jauh lebih besar daripada ukuran molekulnya, sehingga ukuran molekul tidak menentukan volume. Menurut hipotesis Avogadro, gas bervolume sama pada suhu dan tekanan sama mengandung jumlah molekul yang sama.",
+     "true_version": "1 L gas CO₂ dan 1 L gas O₂ pada suhu dan tekanan sama mengandung jumlah molekul yang sama.",
+     "misconception": "Molekul gas yang lebih besar dikira memakan lebih banyak ruang, sehingga volume yang sama berisi lebih sedikit molekul.",
+     "atom": "kim.dasar.hukum_gay_lussac_volume"
     },
     {
      "text": "1 L gas O₂ dan 1 L gas CO₂ mempunyai massa yang sama.",
@@ -1594,21 +1602,13 @@
      "misconception": "Mengira volume gas yang sama berarti massa yang sama."
     },
     {
-     "text": "Dalam reaksi antargas, volume total gas sebelum dan sesudah reaksi selalu sama.",
-     "truth": false,
-     "atom": "kim.dasar.hukum_gay_lussac_volume",
-     "why": "Volume mengikuti koefisien reaksi. Pada 2H₂(g) + O₂(g) → 2H₂O(g), 3 volume gas menjadi 2 volume.",
-     "true_version": "Dalam reaksi kimia yang kekal adalah massa; volume gas bisa bertambah, berkurang, atau tetap sesuai jumlah koefisien gas.",
-     "misconception": "Menganggap volume kekal seperti massa."
-    },
-    {
      "text": "Pada reaksi H₂(g) + Cl₂(g) → 2HCl(g), perbandingan volume H₂ : Cl₂ : HCl adalah 1 : 1 : 2.",
      "truth": true,
      "atom": "kim.dasar.hukum_gay_lussac_volume",
      "why": "Untuk gas pada suhu dan tekanan sama, perbandingan volume sama dengan perbandingan koefisien."
     }
    ],
-   "explanation": "Volume gas sebanding dengan jumlah molekul (Avogadro), sehingga perbandingan volume gas mengikuti koefisien reaksi; massa dan volume tidak boleh disamakan. Jawaban: BSSB."
+   "explanation": "Volume gas sebanding dengan jumlah molekul, bukan dengan ukuran atau massa molekulnya (hipotesis Avogadro), sehingga perbandingan volume gas mengikuti koefisien reaksi; volume gas tidak kekal seperti massa."
   },
   {
    "id": "kim.dasar.hukum_gay_lussac_volume.03",
@@ -1684,18 +1684,18 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang cara pemisahan campuran.",
    "statements": [
     {
-     "text": "Air murni dapat diperoleh dari air laut dengan distilasi.",
-     "truth": true,
-     "atom": "kim.dasar.pemisahan_filtrasi_distilasi",
-     "why": "Air menguap lalu diembunkan menjadi distilat, sedangkan garam yang titik didihnya sangat tinggi tertinggal di labu."
-    },
-    {
      "text": "Garam yang terlarut dalam air dapat dipisahkan dengan menyaring larutannya memakai kertas saring.",
      "truth": false,
      "atom": "kim.dasar.pemisahan_filtrasi_distilasi",
      "why": "Partikel zat terlarut sangat kecil dan ikut lolos bersama air melalui pori kertas saring.",
      "true_version": "Garam terlarut diperoleh dengan menguapkan pelarutnya (penguapan atau kristalisasi); filtrasi hanya memisahkan padatan yang tidak larut.",
      "misconception": "Mengira kertas saring dapat menahan zat yang sudah larut."
+    },
+    {
+     "text": "Air murni dapat diperoleh dari air laut dengan distilasi.",
+     "truth": true,
+     "atom": "kim.dasar.pemisahan_filtrasi_distilasi",
+     "why": "Air menguap lalu diembunkan menjadi distilat, sedangkan garam yang titik didihnya sangat tinggi tertinggal di labu."
     },
     {
      "text": "Distilasi bertingkat dipakai untuk memisahkan cairan yang saling bercampur dan titik didihnya berdekatan, misalnya pada pengolahan minyak bumi.",
@@ -1712,7 +1712,7 @@
      "misconception": "Membalik urutan: mengira zat yang lebih sulit mendidih keluar lebih dulu."
     }
    ],
-   "explanation": "Cara pemisahan dipilih dari sifat yang berbeda: ukuran partikel (filtrasi), titik didih (distilasi), kelarutan (kristalisasi), kemampuan menyublim (sublimasi). Jawaban: BSBS."
+   "explanation": "Cara pemisahan dipilih dari sifat yang berbeda: ukuran partikel (filtrasi), titik didih (distilasi), kelarutan (kristalisasi), kemampuan menyublim (sublimasi). Jawaban: SBBS."
   },
   {
    "id": "kim.dasar.pemisahan_filtrasi_distilasi.03",
@@ -1756,18 +1756,18 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ekstraksi pelarut dan kromatografi kertas.",
    "statements": [
     {
+     "text": "Garis awal tempat noda ditotolkan harus berada di bawah permukaan pelarut supaya noda cepat bergerak.",
+     "truth": false,
+     "atom": "kim.dasar.pemisahan_ekstraksi_kromatografi",
+     "why": "Jika garis awal terendam, noda larut ke dalam pelarut di wadah dan tidak naik bersama pelarut di kertas.",
+     "true_version": "Garis awal harus berada di atas permukaan pelarut, supaya pelarut naik melewati noda dan membawanya ke atas kertas.",
+     "misconception": "Mengira merendam noda dalam pelarut mempercepat pemisahan."
+    },
+    {
      "text": "Pada ekstraksi dengan corong pisah, kedua pelarut yang dipakai harus tidak saling bercampur.",
      "truth": true,
      "atom": "kim.dasar.pemisahan_ekstraksi_kromatografi",
      "why": "Hanya pelarut yang tidak bercampur yang membentuk dua lapisan yang dapat dipisahkan."
-    },
-    {
-     "text": "Pada ekstraksi iodin dari air dengan heksana, lapisan heksana berada di bawah karena heksana yang melarutkan iodin.",
-     "truth": false,
-     "atom": "kim.dasar.pemisahan_ekstraksi_kromatografi",
-     "why": "Letak lapisan ditentukan oleh massa jenis. Heksana (sekitar 0,66 g/mL) lebih ringan daripada air, jadi berada di atas.",
-     "true_version": "Lapisan heksana yang berisi iodin berada di atas karena massa jenis heksana lebih kecil daripada air.",
-     "misconception": "Mengira letak lapisan ditentukan oleh zat yang dilarutkannya, bukan oleh massa jenis pelarut."
     },
     {
      "text": "Pada kromatografi kertas, komponen yang lebih kuat tertarik pada fase diam bergerak lebih lambat.",
@@ -1776,15 +1776,13 @@
      "why": "Komponen itu lebih lama tertahan di kertas, sehingga tertinggal di belakang komponen yang lebih banyak terbawa pelarut."
     },
     {
-     "text": "Garis awal tempat noda ditotolkan harus berada di bawah permukaan pelarut supaya noda cepat bergerak.",
-     "truth": false,
-     "atom": "kim.dasar.pemisahan_ekstraksi_kromatografi",
-     "why": "Jika garis awal terendam, noda larut ke dalam pelarut di wadah dan tidak naik bersama pelarut di kertas.",
-     "true_version": "Garis awal harus berada di atas permukaan pelarut, supaya pelarut naik melewati noda dan membawanya ke atas kertas.",
-     "misconception": "Mengira merendam noda dalam pelarut mempercepat pemisahan."
+     "text": "Pada ekstraksi iodin dari air dengan heksana, lapisan heksana yang berisi iodin berada di atas.",
+     "truth": true,
+     "why": "Letak lapisan ditentukan oleh massa jenis pelarut. Heksana (sekitar 0,66 g/mL) lebih ringan daripada air, jadi berada di atas.",
+     "atom": "kim.dasar.pemisahan_ekstraksi_kromatografi"
     }
    ],
-   "explanation": "Ekstraksi memakai perbedaan kelarutan zat dalam dua pelarut yang tidak bercampur; kromatografi memakai perbedaan tarikan komponen pada fase diam dan fase gerak. Jawaban: BSBS."
+   "explanation": "Ekstraksi memakai perbedaan kelarutan zat dalam dua pelarut yang tidak bercampur, dan letak lapisan ditentukan oleh massa jenis; kromatografi memakai perbedaan tarikan komponen pada fase diam dan fase gerak, dengan garis awal di atas permukaan pelarut."
   },
   {
    "id": "kim.dasar.pemisahan_ekstraksi_kromatografi.02",
@@ -1971,18 +1969,18 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang nilai Rf.",
    "statements": [
     {
+     "text": "Nilai Rf tidak bersatuan karena merupakan perbandingan dua jarak.",
+     "truth": true,
+     "atom": "kim.dasar.nilai_rf",
+     "why": "cm dibagi cm; satuannya saling menghilangkan."
+    },
+    {
      "text": "Nilai Rf suatu zat bisa lebih dari 1 jika zat itu sangat mudah larut dalam pelarut.",
      "truth": false,
      "atom": "kim.dasar.nilai_rf",
      "why": "Noda dibawa oleh pelarut dan tidak dapat bergerak lebih jauh dari garis depan pelarut, jadi jarak noda paling besar sama dengan jarak pelarut.",
      "true_version": "Nilai Rf selalu antara 0 dan 1; zat yang sangat mudah terbawa pelarut mempunyai Rf mendekati 1.",
      "misconception": "Mengira noda dapat mendahului pelarut yang membawanya."
-    },
-    {
-     "text": "Nilai Rf tidak bersatuan karena merupakan perbandingan dua jarak.",
-     "truth": true,
-     "atom": "kim.dasar.nilai_rf",
-     "why": "cm dibagi cm; satuannya saling menghilangkan."
     },
     {
      "text": "Nilai Rf suatu zat tetap sama walaupun pelarut (fase gerak) diganti.",
@@ -1999,7 +1997,7 @@
      "why": "Jarak noda dan jarak pelarut bertambah bersama-sama, sehingga perbandingannya hampir tidak berubah."
     }
    ],
-   "explanation": "Rf adalah perbandingan jarak noda terhadap jarak pelarut: tanpa satuan, antara 0 dan 1, dan tetap untuk satu zat hanya bila kondisi percobaannya sama. Jawaban: SBSB."
+   "explanation": "Rf adalah perbandingan jarak noda terhadap jarak pelarut: tanpa satuan, antara 0 dan 1, dan tetap untuk satu zat hanya bila kondisi percobaannya sama. Jawaban: BSSB."
   },
   {
    "id": "kim.dasar.wujud_zat.01",
@@ -2011,18 +2009,18 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang partikel zat padat, cair, dan gas.",
    "statements": [
     {
+     "text": "Gas mudah dimampatkan karena jarak antarpartikelnya jauh lebih besar daripada ukuran partikelnya.",
+     "truth": true,
+     "atom": "kim.dasar.wujud_zat",
+     "why": "Sebagian besar volume gas adalah ruang kosong, sehingga partikel dapat didesak lebih rapat."
+    },
+    {
      "text": "Partikel dalam zat padat diam sama sekali.",
      "truth": false,
      "atom": "kim.dasar.wujud_zat",
      "why": "Partikel zat padat tetap bergerak, yaitu bergetar di sekitar kedudukannya yang tetap.",
      "true_version": "Partikel zat padat bergetar di tempatnya; mereka tidak berpindah tempat, tetapi tidak diam.",
      "misconception": "Mengira bentuk yang tetap berarti partikelnya tidak bergerak."
-    },
-    {
-     "text": "Gas mudah dimampatkan karena jarak antarpartikelnya jauh lebih besar daripada ukuran partikelnya.",
-     "truth": true,
-     "atom": "kim.dasar.wujud_zat",
-     "why": "Sebagian besar volume gas adalah ruang kosong, sehingga partikel dapat didesak lebih rapat."
     },
     {
      "text": "Ketika raksa dalam termometer memuai, ukuran setiap atom raksa bertambah besar.",
@@ -2039,7 +2037,7 @@
      "why": "Kerapatan partikel membuat volume tetap, sedangkan kebebasan bergeser membuat cairan mengalir dan mengikuti wadah."
     }
    ],
-   "explanation": "Sifat makroskopik tiap wujud berasal dari jarak, susunan, dan gerak partikelnya; partikelnya sendiri tidak berubah ukuran dan tidak pernah diam. Jawaban: SBSB."
+   "explanation": "Sifat makroskopik tiap wujud berasal dari jarak, susunan, dan gerak partikelnya; partikelnya sendiri tidak berubah ukuran dan tidak pernah diam. Jawaban: BSSB."
   },
   {
    "id": "kim.dasar.wujud_zat.02",
@@ -2147,10 +2145,12 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang perubahan wujud.",
    "statements": [
     {
-     "text": "Kapur barus (naftalena) di lemari yang lama-lama habis mengalami peristiwa menyublim.",
-     "truth": true,
+     "text": "Menguap hanya terjadi ketika cairan mencapai titik didihnya.",
+     "truth": false,
      "atom": "kim.dasar.perubahan_wujud",
-     "why": "Naftalena padat berubah langsung menjadi gas tanpa mencair lebih dulu: padat → gas."
+     "why": "Penguapan terjadi di permukaan cairan pada suhu berapa pun, misalnya pakaian basah mengering di bawah titik didih air.",
+     "true_version": "Menguap dapat terjadi di permukaan cairan pada suhu berapa pun; mendidih adalah penguapan di seluruh cairan pada titik didih.",
+     "misconception": "Menyamakan menguap dengan mendidih."
     },
     {
      "text": "Membeku adalah perubahan wujud yang menyerap kalor dari lingkungan.",
@@ -2167,15 +2167,13 @@
      "why": "Uap air berubah langsung menjadi padatan es tanpa melalui wujud cair: gas → padat."
     },
     {
-     "text": "Menguap hanya terjadi ketika cairan mencapai titik didihnya.",
-     "truth": false,
+     "text": "Kapur barus (naftalena) di lemari yang lama-lama habis mengalami peristiwa menyublim.",
+     "truth": true,
      "atom": "kim.dasar.perubahan_wujud",
-     "why": "Penguapan terjadi di permukaan cairan pada suhu berapa pun, misalnya pakaian basah mengering di bawah titik didih air.",
-     "true_version": "Menguap dapat terjadi di permukaan cairan pada suhu berapa pun; mendidih adalah penguapan di seluruh cairan pada titik didih.",
-     "misconception": "Menyamakan menguap dengan mendidih."
+     "why": "Naftalena padat berubah langsung menjadi gas tanpa mencair lebih dulu: padat → gas."
     }
    ],
-   "explanation": "Nama perubahan wujud mengikuti wujud awal dan akhir; melebur, menguap, menyublim menyerap kalor, sedangkan membeku, mengembun, mengkristal melepaskan kalor. Jawaban: BSBS."
+   "explanation": "Nama perubahan wujud mengikuti wujud awal dan akhir; melebur, menguap, menyublim menyerap kalor, sedangkan membeku, mengembun, mengkristal melepaskan kalor. Jawaban: SSBB."
   },
   {
    "id": "kim.dasar.perubahan_wujud.03",
@@ -2251,18 +2249,12 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang banyaknya angka penting berikut.",
    "statements": [
     {
-     "text": "0,000720 m memiliki 3 angka penting.",
-     "truth": true,
-     "atom": "kim.dasar.angka_penting",
-     "why": "Nol di depan hanya penunjuk letak koma; yang penting adalah 7, 2 dan 0 di ujung setelah koma."
-    },
-    {
-     "text": "100,0 g memiliki 1 angka penting karena angka nol tidak pernah penting.",
+     "text": "0,000720 m memiliki 6 angka penting karena semua angka setelah koma dihitung.",
      "truth": false,
-     "atom": "kim.dasar.angka_penting",
-     "why": "Dua nol di tengah diapit oleh 1 dan nol terakhir yang berada di belakang koma, sehingga semuanya penting.",
-     "true_version": "100,0 g memiliki 4 angka penting.",
-     "misconception": "Angka nol tidak pernah dihitung sebagai angka penting."
+     "why": "Nol di depan angka 7 hanya penunjuk letak koma dan tidak penting; yang penting hanya 7, 2 dan nol di ujung, jadi 3 angka penting.",
+     "true_version": "0,000720 m memiliki 3 angka penting.",
+     "misconception": "Semua angka nol di belakang koma dikira angka penting, termasuk nol di depan angka bukan nol.",
+     "atom": "kim.dasar.angka_penting"
     },
     {
      "text": "Menulis 340 g sebagai 3,40 × 10² g tidak mengubah apa pun, karena keduanya pasti 3 angka penting.",
@@ -2277,6 +2269,14 @@
      "truth": true,
      "atom": "kim.dasar.angka_penting",
      "why": "Hasil membilang tidak memiliki ketidakpastian ukur, jadi dianggap memiliki angka penting tak terbatas."
+    },
+    {
+     "text": "100,0 g memiliki 1 angka penting karena angka nol tidak pernah penting.",
+     "truth": false,
+     "atom": "kim.dasar.angka_penting",
+     "why": "Dua nol di tengah diapit oleh 1 dan nol terakhir yang berada di belakang koma, sehingga semuanya penting.",
+     "true_version": "100,0 g memiliki 4 angka penting.",
+     "misconception": "Angka nol tidak pernah dihitung sebagai angka penting."
     }
    ],
    "explanation": "Kuncinya: angka bukan nol dan nol yang diapit selalu penting, nol di depan tidak pernah penting, nol di ujung setelah koma penting, nol di ujung bilangan bulat tanpa koma meragukan, dan bilangan eksak tidak dihitung keterbatasannya."
@@ -2447,18 +2447,18 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang angka penting hasil perhitungan.",
    "statements": [
     {
-     "text": "12,52 g + 1,3 g ditulis 13,8 g.",
-     "truth": true,
-     "atom": "kim.dasar.angka_penting_operasi",
-     "why": "Hasil 13,82 mengikuti data dengan tempat desimal paling sedikit (1,3: satu angka di belakang koma), jadi 13,8 g."
-    },
-    {
      "text": "Pada perkalian, hasil ditulis dengan banyak angka di belakang koma paling sedikit di antara data.",
      "truth": false,
      "atom": "kim.dasar.angka_penting_operasi",
      "why": "Aturan tempat desimal hanya untuk penjumlahan dan pengurangan.",
      "true_version": "Pada perkalian dan pembagian, hasil ditulis dengan banyak angka penting paling sedikit di antara data.",
      "misconception": "Aturan tempat desimal dari penjumlahan berlaku juga untuk perkalian."
+    },
+    {
+     "text": "12,52 g + 1,3 g ditulis 13,8 g.",
+     "truth": true,
+     "atom": "kim.dasar.angka_penting_operasi",
+     "why": "Hasil 13,82 mengikuti data dengan tempat desimal paling sedikit (1,3: satu angka di belakang koma), jadi 13,8 g."
     },
     {
      "text": "Rata-rata dari 2,31 g; 2,33 g; dan 2,32 g harus ditulis dengan 1 angka penting karena jumlahnya dibagi 3.",
@@ -2848,12 +2848,6 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang massa dan volume cairan.",
    "statements": [
     {
-     "text": "Massa 25,0 mL etanol (ρ = 0,789 g/mL) adalah 19,7 g.",
-     "truth": true,
-     "atom": "kim.dasar.densitas_campuran",
-     "why": "m = ρ × V = 0,789 × 25,0 = 19,725 g, ditulis 19,7 g (3 angka penting)."
-    },
-    {
      "text": "H₂SO₄ 98% massa berarti tiap 100 mL larutan berisi 98 mL H₂SO₄.",
      "truth": false,
      "atom": "kim.dasar.densitas_campuran",
@@ -2862,18 +2856,24 @@
      "misconception": "Persen massa sama dengan persen volume."
     },
     {
-     "text": "Massa larutan sama dengan densitas larutan dikali volume larutan.",
-     "truth": true,
-     "atom": "kim.dasar.densitas_campuran",
-     "why": "Ini bentuk lain dari ρ = m / V, dengan densitas dan volume milik larutan yang sama."
-    },
-    {
      "text": "Mencampur 50 mL etanol dengan 50 mL air selalu menghasilkan tepat 100 mL larutan.",
      "truth": false,
      "atom": "kim.dasar.densitas_campuran",
      "why": "Molekul etanol dan air saling tarik-menarik kuat dan tersusun lebih rapat, sehingga volume campuran sedikit menyusut.",
      "true_version": "Campuran 50 mL etanol dan 50 mL air bervolume sedikit kurang dari 100 mL, walaupun massanya tetap jumlah kedua massa.",
      "misconception": "Volume dua cairan yang dicampur selalu dapat dijumlahkan seperti massa."
+    },
+    {
+     "text": "Massa 25,0 mL etanol (ρ = 0,789 g/mL) adalah 19,7 g.",
+     "truth": true,
+     "atom": "kim.dasar.densitas_campuran",
+     "why": "m = ρ × V = 0,789 × 25,0 = 19,725 g, ditulis 19,7 g (3 angka penting)."
+    },
+    {
+     "text": "Massa larutan sama dengan densitas larutan dikali volume larutan.",
+     "truth": true,
+     "atom": "kim.dasar.densitas_campuran",
+     "why": "Ini bentuk lain dari ρ = m / V, dengan densitas dan volume milik larutan yang sama."
     }
    ],
    "explanation": "m = ρ × V berlaku untuk zat atau larutan yang sama. Persen massa dihitung dari massa, dan yang selalu dapat dijumlahkan saat mencampur adalah massa, bukan volume."
@@ -3070,18 +3070,18 @@
      "misconception": "Gas yang terbentuk tidak memiliki massa atau hilang begitu saja."
     },
     {
-     "text": "Pada reaksi kimia, banyaknya atom tiap unsur sebelum dan sesudah reaksi sama.",
-     "truth": true,
-     "atom": "kim.dasar.hukum_kekekalan_massa",
-     "why": "Reaksi kimia hanya menyusun ulang atom; inilah alasan massa total kekal."
-    },
-    {
      "text": "Hukum kekekalan massa berarti massa setiap zat tidak berubah selama reaksi.",
      "truth": false,
      "atom": "kim.dasar.hukum_kekekalan_massa",
      "why": "Selama reaksi pereaksi berkurang dan produk bertambah; yang tetap hanya jumlah semuanya.",
      "true_version": "Hukum kekekalan massa berarti massa total semua zat sebelum dan sesudah reaksi sama.",
      "misconception": "Massa tiap zat tetap selama reaksi."
+    },
+    {
+     "text": "Pada reaksi kimia, banyaknya atom tiap unsur sebelum dan sesudah reaksi sama.",
+     "truth": true,
+     "atom": "kim.dasar.hukum_kekekalan_massa",
+     "why": "Reaksi kimia hanya menyusun ulang atom; inilah alasan massa total kekal."
     }
    ],
    "explanation": "Massa total kekal karena atom tidak hilang atau tercipta, hanya disusun ulang. Perubahan massa yang terlihat di udara terbuka berasal dari gas yang keluar atau masuk."

@@ -21,7 +21,11 @@ already written for neighbouring atoms (do not repeat them).
 ## Questions
 - `bs` (B/S set): a stem + exactly 4 statements. Every statement has `atom` (one of the item's atoms) and `why`
   (why it is B or S). False statements are built from a **real misconception** students have, carry
-  `misconception` (the wrong belief, stated plainly) and `true_version` (the corrected statement). Mix B and S.
+  `misconception` (the wrong belief, stated plainly) and `true_version` (the corrected statement). Vary how many
+  statements are true: across a topic's sets, about half have 2 true, the rest 1 or 3 (an occasional 0 or 4 is
+  fine), so the count is never a clue. Don't write the answer pattern ("Jawaban: B S B S") or statement numbers
+  into explanations or `why`; a tool reorders the statements after writing, so every statement must make sense
+  on its own (no "hukum ini" / "zat tersebut" pointing to another statement; name things in the stem or in full).
 - `mc`: stem + exactly 5 options A–E (by position), one right; `answer` is its letter. Every wrong option has a
   `misconception` (the wrong belief that leads to it); the right option has none. Vary the right letter.
 - `calc` (Kimia): `template` with `vars` `{"m": [lo, hi, decimals]}`, `answer` formula, `steps`

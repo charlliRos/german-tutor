@@ -10,18 +10,12 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Pada reaksi dehidrasi, satu molekul air dilepaskan untuk setiap ikatan baru antarmonomer.",
-     "truth": true,
-     "atom": "bio.biomolekul.dehidrasi_hidrolisis",
-     "why": "Satu monomer melepas –OH dan monomer lain melepas –H; keduanya menjadi H₂O setiap kali satu ikatan terbentuk."
-    },
-    {
-     "text": "Hidrolisis polimer menghasilkan molekul air sebagai produk sampingan.",
+     "text": "Reaksi dehidrasi hanya terjadi pada pembentukan karbohidrat, tidak pada pembentukan protein.",
      "truth": false,
      "atom": "bio.biomolekul.dehidrasi_hidrolisis",
-     "why": "Hidrolisis justru memakai air untuk memutus ikatan; air adalah pereaksi, bukan produk.",
-     "true_version": "Hidrolisis polimer memakai molekul air untuk memutus ikatan antarmonomer.",
-     "misconception": "Menganggap semua reaksi pemutusan atau penggabungan sama-sama melepaskan air."
+     "why": "Ikatan peptida antara asam amino juga terbentuk lewat dehidrasi, begitu pula ikatan pada asam nukleat dan lemak.",
+     "true_version": "Reaksi dehidrasi membentuk polimer karbohidrat, protein, dan asam nukleat.",
+     "misconception": "Mengira dehidrasi adalah reaksi khusus gula karena sering dicontohkan dengan glukosa."
     },
     {
      "text": "Pencernaan pati di usus menjadi glukosa adalah contoh reaksi hidrolisis.",
@@ -30,15 +24,23 @@
      "why": "Enzim pencernaan seperti amilase dan maltase memutus ikatan glikosidik dengan menambahkan air."
     },
     {
-     "text": "Reaksi dehidrasi hanya terjadi pada pembentukan karbohidrat, tidak pada pembentukan protein.",
+     "text": "Pembentukan satu tripeptida dari tiga asam amino melepaskan tiga molekul air.",
      "truth": false,
      "atom": "bio.biomolekul.dehidrasi_hidrolisis",
-     "why": "Ikatan peptida antara asam amino juga terbentuk lewat dehidrasi, begitu pula ikatan pada asam nukleat dan lemak.",
-     "true_version": "Reaksi dehidrasi membentuk polimer karbohidrat, protein, dan asam nukleat.",
-     "misconception": "Mengira dehidrasi adalah reaksi khusus gula karena sering dicontohkan dengan glukosa."
+     "why": "Tiga asam amino tersambung oleh dua ikatan peptida, dan setiap ikatan melepas satu H₂O, jadi hanya dua molekul air yang dilepas.",
+     "true_version": "Pembentukan satu tripeptida dari tiga asam amino melepaskan dua molekul air, satu untuk setiap ikatan peptida.",
+     "misconception": "Jumlah air yang dilepas dianggap sama dengan jumlah monomer, bukan jumlah ikatan yang terbentuk."
+    },
+    {
+     "text": "Hidrolisis polimer menghasilkan molekul air sebagai produk sampingan.",
+     "truth": false,
+     "atom": "bio.biomolekul.dehidrasi_hidrolisis",
+     "why": "Hidrolisis justru memakai air untuk memutus ikatan; air adalah pereaksi, bukan produk.",
+     "true_version": "Hidrolisis polimer memakai molekul air untuk memutus ikatan antarmonomer.",
+     "misconception": "Menganggap semua reaksi pemutusan atau penggabungan sama-sama melepaskan air."
     }
    ],
-   "explanation": "Dehidrasi (kondensasi) menyambung monomer sambil melepas air; hidrolisis memutus ikatan dengan memakai air. Pola ini berlaku untuk semua polimer biologis, bukan hanya karbohidrat."
+   "explanation": "Dehidrasi (kondensasi) menyambung monomer sambil melepas satu molekul air per ikatan, jadi n monomer melepas n − 1 molekul air. Hidrolisis memutus ikatan dengan memakai air. Pola ini berlaku untuk semua polimer biologis, bukan hanya karbohidrat."
   },
   {
    "id": "bio.biomolekul.dehidrasi_hidrolisis.02",
@@ -128,6 +130,14 @@
      "why": "Glukosa punya gugus aldehida di C-1; fruktosa punya gugus keton di C-2; keduanya memiliki 6 atom C."
     },
     {
+     "text": "Galaktosa adalah ketosa karena merupakan isomer glukosa yang berbeda.",
+     "truth": false,
+     "atom": "bio.biomolekul.monosakarida",
+     "why": "Galaktosa adalah aldoheksosa seperti glukosa; perbedaannya hanya pada arah –OH di C-4.",
+     "true_version": "Galaktosa adalah aldoheksosa yang berbeda dari glukosa pada posisi –OH di C-4.",
+     "misconception": "Mengira setiap isomer glukosa pasti punya gugus fungsi yang berbeda (ketosa)."
+    },
+    {
      "text": "Karena rumus molekulnya sama, C₆H₁₂O₆, glukosa dan fruktosa adalah senyawa yang sama.",
      "truth": false,
      "atom": "bio.biomolekul.monosakarida",
@@ -136,18 +146,12 @@
      "misconception": "Menganggap rumus molekul yang sama berarti senyawa yang sama."
     },
     {
-     "text": "Ribosa adalah monosakarida dengan lima atom karbon.",
-     "truth": true,
-     "atom": "bio.biomolekul.monosakarida",
-     "why": "Ribosa adalah aldopentosa, gula penyusun RNA dan ATP."
-    },
-    {
-     "text": "Galaktosa adalah ketosa karena merupakan isomer glukosa yang berbeda.",
+     "text": "Ribosa adalah heksosa, sama seperti glukosa.",
      "truth": false,
      "atom": "bio.biomolekul.monosakarida",
-     "why": "Galaktosa adalah aldoheksosa seperti glukosa; perbedaannya hanya pada arah –OH di C-4.",
-     "true_version": "Galaktosa adalah aldoheksosa yang berbeda dari glukosa pada posisi –OH di C-4.",
-     "misconception": "Mengira setiap isomer glukosa pasti punya gugus fungsi yang berbeda (ketosa)."
+     "why": "Ribosa hanya memiliki lima atom C (aldopentosa); ia gula penyusun RNA dan ATP.",
+     "true_version": "Ribosa adalah pentosa (aldopentosa) dengan lima atom karbon.",
+     "misconception": "Mengira semua monosakarida penting memiliki enam atom karbon seperti glukosa."
     }
    ],
    "explanation": "Monosakarida digolongkan menurut gugus karbonil (aldosa/ketosa) dan jumlah C (triosa, pentosa, heksosa). Glukosa, fruktosa, dan galaktosa sama-sama C₆H₁₂O₆ tetapi strukturnya berbeda."
@@ -162,6 +166,20 @@
    "exam_only": false,
    "statements": [
     {
+     "text": "Semua monosakarida memiliki enam atom karbon.",
+     "truth": false,
+     "atom": "bio.biomolekul.monosakarida",
+     "why": "Monosakarida umumnya memiliki 3–7 atom C; contohnya triosa ini dan pentosa seperti ribosa.",
+     "true_version": "Monosakarida umumnya memiliki 3 sampai 7 atom karbon.",
+     "misconception": "Menyamakan monosakarida dengan glukosa karena glukosa paling sering dibahas."
+    },
+    {
+     "text": "Monosakarida tidak dapat dihidrolisis menjadi gula yang lebih sederhana.",
+     "truth": true,
+     "atom": "bio.biomolekul.monosakarida",
+     "why": "Monosakarida adalah satuan gula terkecil; tidak ada ikatan glikosidik di dalamnya yang bisa diputus oleh hidrolisis."
+    },
+    {
      "text": "Kedua senyawa tersebut adalah triosa.",
      "truth": true,
      "atom": "bio.biomolekul.monosakarida",
@@ -172,22 +190,6 @@
      "truth": true,
      "atom": "bio.biomolekul.monosakarida",
      "why": "Golongan ditentukan oleh gugus karbonil: aldehida berarti aldosa, keton berarti ketosa."
-    },
-    {
-     "text": "Semua monosakarida memiliki enam atom karbon.",
-     "truth": false,
-     "atom": "bio.biomolekul.monosakarida",
-     "why": "Monosakarida umumnya memiliki 3–7 atom C; contohnya triosa ini dan pentosa seperti ribosa.",
-     "true_version": "Monosakarida umumnya memiliki 3 sampai 7 atom karbon.",
-     "misconception": "Menyamakan monosakarida dengan glukosa karena glukosa paling sering dibahas."
-    },
-    {
-     "text": "Monosakarida dapat dihidrolisis menjadi gula yang lebih sederhana.",
-     "truth": false,
-     "atom": "bio.biomolekul.monosakarida",
-     "why": "Monosakarida adalah satuan gula terkecil; tidak ada ikatan glikosidik yang bisa dihidrolisis.",
-     "true_version": "Monosakarida tidak dapat dihidrolisis menjadi gula yang lebih sederhana.",
-     "misconception": "Mengira semua karbohidrat bisa dipecah lagi oleh hidrolisis."
     }
    ],
    "explanation": "Rumus umum monosakarida (CH₂O)n dengan n = 3–7. Aldosa memiliki gugus aldehida, ketosa memiliki gugus keton. Monosakarida adalah satuan terkecil karbohidrat."
@@ -234,18 +236,18 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "α-glukosa dan β-glukosa hanya berbeda pada posisi gugus –OH di atom C-1.",
-     "truth": true,
-     "atom": "bio.biomolekul.isomer_glukosa",
-     "why": "Saat cincin menutup, C-1 menjadi pusat asimetris baru; –OH-nya bisa di bawah (α) atau di atas (β) bidang cincin pada proyeksi Haworth."
-    },
-    {
      "text": "α-glukosa dan β-glukosa memiliki rumus molekul yang berbeda.",
      "truth": false,
      "atom": "bio.biomolekul.isomer_glukosa",
      "why": "Keduanya C₆H₁₂O₆; hanya arah –OH pada C-1 yang berbeda.",
      "true_version": "α-glukosa dan β-glukosa memiliki rumus molekul yang sama, C₆H₁₂O₆.",
      "misconception": "Mengira bentuk α dan β adalah dua jenis gula yang komposisinya berbeda."
+    },
+    {
+     "text": "α-glukosa dan β-glukosa hanya berbeda pada posisi gugus –OH di atom C-1.",
+     "truth": true,
+     "atom": "bio.biomolekul.isomer_glukosa",
+     "why": "Saat cincin menutup, C-1 menjadi pusat asimetris baru; –OH-nya bisa di bawah (α) atau di atas (β) bidang cincin pada proyeksi Haworth."
     },
     {
      "text": "Di dalam larutan air, α-glukosa dapat berubah menjadi β-glukosa melalui bentuk rantai terbuka.",
@@ -274,10 +276,16 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Molekul ini adalah β-glukosa.",
+     "text": "Polimer yang disusun dari bentuk glukosa ini dengan ikatan 1,4 adalah selulosa.",
      "truth": true,
      "atom": "bio.biomolekul.isomer_glukosa",
-     "why": "Pada β-glukosa, –OH pada C-1 berada di sisi yang sama dengan CH₂OH pada C-5 (di atas bidang cincin)."
+     "why": "Selulosa adalah polimer β-glukosa dengan ikatan β-1,4."
+    },
+    {
+     "text": "Di dalam larutan air, bentuk ini berada dalam keseimbangan dengan α-glukosa dan merupakan bentuk yang lebih banyak (sekitar dua pertiga).",
+     "truth": true,
+     "atom": "bio.biomolekul.isomer_glukosa",
+     "why": "Cincin glukosa dapat membuka dan menutup kembali, sehingga α dan β saling berubah; pada keseimbangan β sekitar dua pertiga, α sekitar sepertiga."
     },
     {
      "text": "Jika –OH pada C-4 yang dibalik arahnya, molekul ini berubah menjadi α-glukosa.",
@@ -288,21 +296,13 @@
      "misconception": "Mengira α/β bisa ditentukan oleh posisi –OH di atom C mana saja."
     },
     {
-     "text": "Polimer yang disusun dari bentuk glukosa ini dengan ikatan 1,4 adalah selulosa.",
+     "text": "Molekul ini adalah β-glukosa.",
      "truth": true,
      "atom": "bio.biomolekul.isomer_glukosa",
-     "why": "Selulosa adalah polimer β-glukosa dengan ikatan β-1,4."
-    },
-    {
-     "text": "Bentuk ini tidak pernah ada di dalam larutan glukosa karena glukosa di air selalu berbentuk α.",
-     "truth": false,
-     "atom": "bio.biomolekul.isomer_glukosa",
-     "why": "Di dalam air, β-glukosa justru bentuk terbanyak (sekitar dua pertiga), α sekitar sepertiga.",
-     "true_version": "Di dalam larutan air, β-glukosa adalah bentuk terbanyak (sekitar dua pertiga) dan berada dalam keseimbangan dengan α-glukosa (sekitar sepertiga).",
-     "misconception": "Mengira α-glukosa adalah satu-satunya bentuk alami karena paling sering disebut (pada pati dan glikogen)."
+     "why": "Pada β-glukosa, –OH pada C-1 berada di sisi yang sama dengan CH₂OH pada C-5 (di atas bidang cincin)."
     }
    ],
-   "explanation": "Patokan Haworth: –OH C-1 sisi berlawanan dengan CH₂OH (di bawah) = α; sisi sama (di atas) = β. Hanya C-1 yang menentukan; di dalam air kedua bentuk ada dalam keseimbangan."
+   "explanation": "Patokan Haworth: –OH C-1 sisi berlawanan dengan CH₂OH (di bawah) = α; sisi sama (di atas) = β. Hanya C-1 yang menentukan; di dalam air kedua bentuk ada dalam keseimbangan dengan β lebih banyak. Selulosa disusun dari β-glukosa."
   },
   {
    "id": "bio.biomolekul.isomer_glukosa.03",
@@ -346,12 +346,6 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Hidrolisis maltosa hanya menghasilkan glukosa.",
-     "truth": true,
-     "atom": "bio.biomolekul.disakarida",
-     "why": "Maltosa tersusun dari dua glukosa yang dihubungkan ikatan α-1,4."
-    },
-    {
      "text": "Laktosa tersusun dari glukosa dan fruktosa.",
      "truth": false,
      "atom": "bio.biomolekul.disakarida",
@@ -360,10 +354,10 @@
      "misconception": "Tertukar antara komponen laktosa dan sukrosa."
     },
     {
-     "text": "Rumus molekul sukrosa adalah C₁₂H₂₂O₁₁.",
+     "text": "Hidrolisis maltosa hanya menghasilkan glukosa.",
      "truth": true,
      "atom": "bio.biomolekul.disakarida",
-     "why": "Dua heksosa C₆H₁₂O₆ bergabung dan melepas satu H₂O: C₁₂H₂₄O₁₂ – H₂O = C₁₂H₂₂O₁₁."
+     "why": "Maltosa tersusun dari dua glukosa yang dihubungkan ikatan α-1,4."
     },
     {
      "text": "Rumus molekul suatu disakarida sama dengan dua kali rumus monosakarida penyusunnya, yaitu C₁₂H₂₄O₁₂.",
@@ -372,6 +366,12 @@
      "why": "Pembentukan ikatan glikosidik melepas satu molekul air, jadi rumusnya C₁₂H₂₂O₁₁.",
      "true_version": "Rumus molekul disakarida dari dua heksosa adalah C₁₂H₂₂O₁₁ karena satu molekul air dilepas.",
      "misconception": "Lupa bahwa reaksi dehidrasi mengurangi satu H₂O dari jumlah kedua monomer."
+    },
+    {
+     "text": "Rumus molekul sukrosa adalah C₁₂H₂₂O₁₁.",
+     "truth": true,
+     "atom": "bio.biomolekul.disakarida",
+     "why": "Dua heksosa C₆H₁₂O₆ bergabung dan melepas satu H₂O: C₁₂H₂₄O₁₂ – H₂O = C₁₂H₂₂O₁₁."
     }
    ],
    "explanation": "Maltosa = glukosa + glukosa, sukrosa = glukosa + fruktosa, laktosa = galaktosa + glukosa. Semuanya C₁₂H₂₂O₁₁ karena satu air dilepas saat ikatan glikosidik terbentuk."
@@ -392,18 +392,18 @@
      "why": "Laktase menghidrolisis laktosa (gula susu); tanpa laktase, laktosa tidak tercerna."
     },
     {
+     "text": "Siswa ini masih dapat mencerna sukrosa karena enzim sukrase berbeda dari laktase.",
+     "truth": true,
+     "atom": "bio.biomolekul.disakarida",
+     "why": "Setiap disakarida punya enzim pemecahnya sendiri; kekurangan laktase tidak mengganggu sukrase."
+    },
+    {
      "text": "Laktosa yang tidak dicerna diserap utuh ke darah lalu menyebabkan diare.",
      "truth": false,
      "atom": "bio.biomolekul.disakarida",
      "why": "Disakarida tidak bisa diserap utuh; laktosa sampai ke usus besar dan difermentasi bakteri sehingga timbul gas dan diare.",
      "true_version": "Laktosa yang tidak dicerna tidak diserap; laktosa difermentasi bakteri di usus besar sehingga menimbulkan gas dan diare.",
      "misconception": "Mengira disakarida dapat diserap usus tanpa dihidrolisis lebih dulu."
-    },
-    {
-     "text": "Siswa ini masih dapat mencerna sukrosa karena enzim sukrase berbeda dari laktase.",
-     "truth": true,
-     "atom": "bio.biomolekul.disakarida",
-     "why": "Setiap disakarida punya enzim pemecahnya sendiri; kekurangan laktase tidak mengganggu sukrase."
     },
     {
      "text": "Hasil hidrolisis laktosa adalah dua molekul glukosa.",
@@ -458,12 +458,6 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Larutan glukosa membentuk endapan merah bata.",
-     "truth": true,
-     "atom": "bio.biomolekul.gula_pereduksi",
-     "why": "Glukosa punya gugus aldehida bebas pada bentuk terbukanya, yang mereduksi Cu²⁺ menjadi Cu₂O merah bata."
-    },
-    {
      "text": "Fruktosa tidak bereaksi karena gugus karbonilnya keton, bukan aldehida.",
      "truth": false,
      "atom": "bio.biomolekul.gula_pereduksi",
@@ -476,6 +470,12 @@
      "truth": true,
      "atom": "bio.biomolekul.gula_pereduksi",
      "why": "Ikatan α-1,4 maltosa hanya memakai C-1 dari glukosa pertama; C-1 glukosa kedua bebas dan bisa membuka cincin."
+    },
+    {
+     "text": "Larutan glukosa membentuk endapan merah bata.",
+     "truth": true,
+     "atom": "bio.biomolekul.gula_pereduksi",
+     "why": "Glukosa punya gugus aldehida bebas pada bentuk terbukanya, yang mereduksi Cu²⁺ menjadi Cu₂O merah bata."
     },
     {
      "text": "Sukrosa memberikan hasil positif karena tersusun dari dua gula pereduksi.",
@@ -498,18 +498,6 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "X mungkin adalah larutan sukrosa.",
-     "truth": true,
-     "atom": "bio.biomolekul.gula_pereduksi",
-     "why": "Sukrosa bukan gula pereduksi, tetapi hidrolisis asam memecahnya menjadi glukosa dan fruktosa yang pereduksi."
-    },
-    {
-     "text": "Hasil positif setelah pemanasan dengan asam muncul karena hidrolisis membebaskan karbon anomerik.",
-     "truth": true,
-     "atom": "bio.biomolekul.gula_pereduksi",
-     "why": "Memutus ikatan glikosidik menghasilkan monosakarida dengan karbon anomerik bebas."
-    },
-    {
      "text": "X mungkin adalah larutan maltosa.",
      "truth": false,
      "atom": "bio.biomolekul.gula_pereduksi",
@@ -524,6 +512,18 @@
      "why": "Reagen Benedict bersifat basa; asam berlebih harus dinetralkan agar reaksi reduksi Cu²⁺ dapat berjalan.",
      "true_version": "Penetralan penting karena reagen Benedict bekerja dalam suasana basa.",
      "misconception": "Mengira uji Benedict bekerja dalam suasana asam karena hidrolisisnya memakai asam."
+    },
+    {
+     "text": "X mungkin adalah larutan sukrosa.",
+     "truth": true,
+     "atom": "bio.biomolekul.gula_pereduksi",
+     "why": "Sukrosa bukan gula pereduksi, tetapi hidrolisis asam memecahnya menjadi glukosa dan fruktosa yang pereduksi."
+    },
+    {
+     "text": "Hasil positif setelah pemanasan dengan asam muncul karena hidrolisis membebaskan karbon anomerik.",
+     "truth": true,
+     "atom": "bio.biomolekul.gula_pereduksi",
+     "why": "Memutus ikatan glikosidik menghasilkan monosakarida dengan karbon anomerik bebas."
     }
    ],
    "explanation": "Pola negatif sebelum dan positif sesudah hidrolisis menunjukkan gula nonpereduksi (misalnya sukrosa) yang terpecah menjadi monosakarida pereduksi. Benedict bekerja dalam suasana basa, jadi asam harus dinetralkan dulu."
@@ -576,6 +576,14 @@
      "why": "Ikatan α-1,4 membuat rantai amilosa melengkung sehingga menggulung menjadi heliks."
     },
     {
+     "text": "Pada manusia, glikogen disimpan terutama di jaringan adiposa.",
+     "truth": false,
+     "atom": "bio.biomolekul.pati_glikogen",
+     "why": "Glikogen disimpan terutama di hati dan otot rangka; jaringan adiposa menyimpan lemak.",
+     "true_version": "Pada manusia, glikogen disimpan terutama di hati dan otot rangka.",
+     "misconception": "Menyamakan semua cadangan energi tubuh dengan jaringan lemak."
+    },
+    {
      "text": "Amilopektin dan glikogen sama-sama memiliki cabang dengan ikatan α-1,6.",
      "truth": true,
      "atom": "bio.biomolekul.pati_glikogen",
@@ -588,14 +596,6 @@
      "why": "Glikogen bercabang kira-kira tiap 8–12 unit, amilopektin tiap 24–30 unit, jadi glikogen yang lebih bercabang.",
      "true_version": "Glikogen lebih bercabang daripada amilopektin.",
      "misconception": "Mengira amilopektin, yang dikenal sebagai bentuk pati bercabang, adalah polisakarida paling bercabang."
-    },
-    {
-     "text": "Pada manusia, glikogen disimpan terutama di jaringan adiposa.",
-     "truth": false,
-     "atom": "bio.biomolekul.pati_glikogen",
-     "why": "Glikogen disimpan terutama di hati dan otot rangka; jaringan adiposa menyimpan lemak.",
-     "true_version": "Pada manusia, glikogen disimpan terutama di hati dan otot rangka.",
-     "misconception": "Menyamakan semua cadangan energi tubuh dengan jaringan lemak."
     }
    ],
    "explanation": "Pati = amilosa (α-1,4, tidak bercabang) + amilopektin (α-1,4 dengan cabang α-1,6). Glikogen paling bercabang dan disimpan di hati serta otot."
@@ -610,18 +610,6 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Menyimpan glukosa dalam bentuk polimer mencegah kenaikan besar tekanan osmotik di dalam sel.",
-     "truth": true,
-     "atom": "bio.biomolekul.pati_glikogen",
-     "why": "Tekanan osmotik bergantung pada jumlah partikel terlarut; ribuan glukosa dalam satu polimer hanya dihitung sebagai satu partikel."
-    },
-    {
-     "text": "Banyaknya cabang membuat glikogen memiliki banyak ujung rantai, sehingga banyak glukosa dapat dilepas sekaligus.",
-     "truth": true,
-     "atom": "bio.biomolekul.pati_glikogen",
-     "why": "Enzim pemecah glikogen bekerja dari ujung-ujung rantai; makin banyak cabang, makin banyak ujung yang dikerjakan bersamaan."
-    },
-    {
      "text": "Glikogen tersusun dari β-glukosa sehingga lebih kuat daripada pati.",
      "truth": false,
      "atom": "bio.biomolekul.pati_glikogen",
@@ -630,12 +618,24 @@
      "misconception": "Mengira polisakarida hewan dan tumbuhan pasti tersusun dari bentuk glukosa yang berbeda."
     },
     {
+     "text": "Menyimpan glukosa dalam bentuk polimer mencegah kenaikan besar tekanan osmotik di dalam sel.",
+     "truth": true,
+     "atom": "bio.biomolekul.pati_glikogen",
+     "why": "Tekanan osmotik bergantung pada jumlah partikel terlarut; ribuan glukosa dalam satu polimer hanya dihitung sebagai satu partikel."
+    },
+    {
      "text": "Jika diberi larutan iodin, glikogen menghasilkan warna biru-hitam yang sama pekatnya dengan amilosa.",
      "truth": false,
      "atom": "bio.biomolekul.pati_glikogen",
      "why": "Warna biru-hitam muncul karena iodin masuk ke heliks panjang amilosa; glikogen yang cabangnya pendek memberi warna merah-cokelat.",
      "true_version": "Jika diberi larutan iodin, glikogen menghasilkan warna merah-cokelat, berbeda dari biru-hitam amilosa.",
      "misconception": "Mengira semua polimer α-glukosa memberi warna yang sama pada uji iodin."
+    },
+    {
+     "text": "Banyaknya cabang membuat glikogen memiliki banyak ujung rantai, sehingga banyak glukosa dapat dilepas sekaligus.",
+     "truth": true,
+     "atom": "bio.biomolekul.pati_glikogen",
+     "why": "Enzim pemecah glikogen bekerja dari ujung-ujung rantai; makin banyak cabang, makin banyak ujung yang dikerjakan bersamaan."
     }
    ],
    "explanation": "Polimer cadangan hampir tidak menaikkan tekanan osmotik, dan cabang yang banyak mempercepat pelepasan glukosa. Glikogen dan pati sama-sama polimer α-glukosa, tetapi warnanya dengan iodin berbeda."
@@ -722,16 +722,16 @@
    "exam_only": false,
    "statements": [
     {
+     "text": "Walaupun tidak dicerna, selulosa tetap berguna dalam makanan manusia sebagai serat pangan.",
+     "truth": true,
+     "atom": "bio.biomolekul.selulosa",
+     "why": "Selulosa menambah massa feses dan membantu gerakan usus walaupun tidak diserap."
+    },
+    {
      "text": "Amilase manusia tidak dapat memutus ikatan β-1,4 pada selulosa.",
      "truth": true,
      "atom": "bio.biomolekul.selulosa",
      "why": "Amilase spesifik untuk ikatan α-glikosidik pada pati; bentuk ikatan β tidak cocok dengan sisi aktifnya."
-    },
-    {
-     "text": "Sapi mencerna selulosa dengan bantuan mikroorganisme di saluran cernanya yang menghasilkan selulase.",
-     "truth": true,
-     "atom": "bio.biomolekul.selulosa",
-     "why": "Bakteri dan protista di rumen menghasilkan selulase yang memecah selulosa."
     },
     {
      "text": "Selulosa tidak dapat dicerna manusia karena tersusun dari monomer selain glukosa.",
@@ -742,15 +742,13 @@
      "misconception": "Mengira perbedaan daya cerna pati dan selulosa disebabkan monomer yang berbeda."
     },
     {
-     "text": "Karena tidak dicerna, selulosa tidak berguna sama sekali dalam makanan manusia.",
-     "truth": false,
+     "text": "Sapi mencerna selulosa dengan bantuan mikroorganisme di saluran cernanya yang menghasilkan selulase.",
+     "truth": true,
      "atom": "bio.biomolekul.selulosa",
-     "why": "Selulosa adalah serat pangan yang menambah massa feses dan membantu gerakan usus.",
-     "true_version": "Selulosa tidak dicerna manusia, tetapi berguna sebagai serat yang membantu gerakan usus.",
-     "misconception": "Menganggap zat yang tidak diserap tidak punya fungsi bagi tubuh."
+     "why": "Bakteri dan protista di rumen menghasilkan selulase yang memecah selulosa."
     }
    ],
-   "explanation": "Pati dan selulosa sama-sama polimer glukosa; bedanya ikatan α atau β. Manusia tidak memiliki enzim pemutus ikatan β-1,4, sedangkan ruminansia mengandalkan mikroba penghasil selulase."
+   "explanation": "Pati dan selulosa sama-sama polimer glukosa; bedanya ikatan α atau β. Manusia tidak memiliki enzim pemutus ikatan β-1,4, sehingga selulosa menjadi serat pangan, sedangkan ruminansia mengandalkan mikroba penghasil selulase."
   },
   {
    "id": "bio.biomolekul.selulosa.03",
@@ -794,18 +792,18 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang vitamin berikut.",
    "statements": [
     {
-     "text": "Vitamin A, D, E, dan K tergolong vitamin larut lemak.",
-     "truth": true,
-     "atom": "bio.biomolekul.vitamin_kofaktor",
-     "why": "Keempat vitamin ini bersifat nonpolar sehingga larut dalam lemak dan diserap bersama lemak makanan."
-    },
-    {
      "text": "Vitamin C larut lemak sehingga dapat disimpan dalam jumlah besar di jaringan lemak.",
      "truth": false,
      "atom": "bio.biomolekul.vitamin_kofaktor",
      "why": "Vitamin C larut air; kelebihannya dibuang lewat urin, tidak ditimbun di jaringan lemak.",
      "true_version": "Vitamin C larut air, dan kelebihannya umumnya dibuang lewat urin.",
      "misconception": "Semua vitamin penting disimpan tubuh di jaringan lemak."
+    },
+    {
+     "text": "Vitamin A, D, E, dan K tergolong vitamin larut lemak.",
+     "truth": true,
+     "atom": "bio.biomolekul.vitamin_kofaktor",
+     "why": "Keempat vitamin ini bersifat nonpolar sehingga larut dalam lemak dan diserap bersama lemak makanan."
     },
     {
      "text": "Koenzim NAD⁺ dibentuk dari niasin (vitamin B3).",
@@ -822,7 +820,7 @@
      "misconception": "Semua bagian yang membantu enzim pasti juga protein."
     }
    ],
-   "explanation": "Vitamin dibagi menjadi larut air (B, C) dan larut lemak (A, D, E, K). Banyak vitamin B menjadi bahan koenzim, yaitu kofaktor organik nonprotein seperti NAD⁺ dari niasin. Jawaban: B S B S."
+   "explanation": "Vitamin dibagi menjadi larut air (B, C) dan larut lemak (A, D, E, K). Banyak vitamin B menjadi bahan koenzim, yaitu kofaktor organik nonprotein seperti NAD⁺ dari niasin. Jawaban: S B B S."
   },
   {
    "id": "bio.biomolekul.vitamin_kofaktor.02",
@@ -834,12 +832,6 @@
    "stem": "Enzim sering memerlukan kofaktor agar dapat bekerja. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
    "statements": [
     {
-     "text": "Ion logam seperti Mg²⁺ atau Zn²⁺ dapat berperan sebagai kofaktor enzim.",
-     "truth": true,
-     "atom": "bio.biomolekul.vitamin_kofaktor",
-     "why": "Kofaktor dapat berupa ion logam anorganik atau koenzim organik; banyak kinase memerlukan Mg²⁺."
-    },
-    {
      "text": "Vitamin dibutuhkan tubuh terutama sebagai sumber energi (kalori).",
      "truth": false,
      "atom": "bio.biomolekul.vitamin_kofaktor",
@@ -848,21 +840,27 @@
      "misconception": "Vitamin memberi tenaga seperti karbohidrat dan lemak."
     },
     {
-     "text": "FAD, pembawa elektron dalam siklus Krebs, dibentuk dari riboflavin (vitamin B2).",
-     "truth": true,
-     "atom": "bio.biomolekul.vitamin_kofaktor",
-     "why": "Riboflavin adalah bahan pembentuk FAD dan FMN."
-    },
-    {
      "text": "Kelebihan vitamin larut lemak lebih mudah dibuang lewat urin daripada kelebihan vitamin larut air.",
      "truth": false,
      "atom": "bio.biomolekul.vitamin_kofaktor",
      "why": "Urin berbahan dasar air, jadi vitamin larut air yang lebih mudah dibuang; vitamin larut lemak justru ditimbun di hati dan jaringan lemak.",
      "true_version": "Vitamin larut lemak cenderung ditimbun di tubuh, sehingga kelebihan dosisnya lebih berisiko menjadi racun.",
      "misconception": "Semua vitamin berlebih pasti terbuang begitu saja lewat urin."
+    },
+    {
+     "text": "Ion logam seperti Mg²⁺ atau Zn²⁺ dapat berperan sebagai kofaktor enzim.",
+     "truth": true,
+     "atom": "bio.biomolekul.vitamin_kofaktor",
+     "why": "Kofaktor dapat berupa ion logam anorganik atau koenzim organik; banyak kinase memerlukan Mg²⁺."
+    },
+    {
+     "text": "FAD, pembawa elektron dalam siklus Krebs, dibentuk dari riboflavin (vitamin B2).",
+     "truth": true,
+     "atom": "bio.biomolekul.vitamin_kofaktor",
+     "why": "Riboflavin adalah bahan pembentuk FAD dan FMN."
     }
    ],
-   "explanation": "Kofaktor bisa berupa ion logam atau koenzim organik; FAD berasal dari riboflavin. Vitamin bukan sumber kalori, dan vitamin larut lemak lebih mudah menumpuk di tubuh. Jawaban: B S B S."
+   "explanation": "Kofaktor bisa berupa ion logam atau koenzim organik; FAD berasal dari riboflavin. Vitamin bukan sumber kalori, dan vitamin larut lemak lebih mudah menumpuk di tubuh. Jawaban: S S B B."
   },
   {
    "id": "bio.biomolekul.vitamin_kofaktor.03",
@@ -906,18 +904,18 @@
    "stem": "Es mengapung di atas air cair. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
    "statements": [
     {
-     "text": "Dalam es, setiap molekul air berikatan hidrogen dengan empat molekul tetangga dalam kisi yang teratur.",
-     "truth": true,
-     "atom": "bio.biomolekul.air_es",
-     "why": "Susunan tetrahedral dengan empat ikatan hidrogen per molekul membentuk kisi heksagonal yang renggang."
-    },
-    {
      "text": "Es lebih ringan karena molekul air dalam es bergerak lebih cepat dan saling menjauh.",
      "truth": false,
      "atom": "bio.biomolekul.air_es",
      "why": "Dalam es molekul hampir tidak berpindah; kerenggangan berasal dari kisi ikatan hidrogen yang tetap, bukan gerak cepat.",
      "true_version": "Es lebih ringan karena ikatan hidrogennya mengunci molekul dalam kisi yang renggang.",
      "misconception": "Zat menjadi kurang rapat hanya karena molekulnya bergerak lebih cepat, seperti pada pemanasan."
+    },
+    {
+     "text": "Dalam es, setiap molekul air berikatan hidrogen dengan empat molekul tetangga dalam kisi yang teratur.",
+     "truth": true,
+     "atom": "bio.biomolekul.air_es",
+     "why": "Susunan tetrahedral dengan empat ikatan hidrogen per molekul membentuk kisi heksagonal yang renggang."
     },
     {
      "text": "Air cair mencapai kerapatan terbesarnya pada sekitar 4 °C.",
@@ -934,7 +932,7 @@
      "misconception": "Makin banyak ikatan antarmolekul selalu berarti molekul makin rapat."
     }
    ],
-   "explanation": "Kerapatan es lebih kecil karena ikatan hidrogennya menyusun molekul dalam kisi teratur yang banyak ruang kosongnya. Saat mencair, sebagian ikatan putus dan molekul mengisi ruang itu. Jawaban: B S B S."
+   "explanation": "Kerapatan es lebih kecil karena ikatan hidrogennya menyusun molekul dalam kisi teratur yang banyak ruang kosongnya. Saat mencair, sebagian ikatan putus dan molekul mengisi ruang itu. Jawaban: S B B S."
   },
   {
    "id": "bio.biomolekul.air_es.02",
@@ -952,18 +950,16 @@
      "why": "Es mengapung dan menghantarkan panas dengan buruk, sehingga air di bawahnya tetap cair dan organisme bertahan."
     },
     {
-     "text": "Pada kebanyakan zat, termasuk air, bentuk padat lebih rapat daripada bentuk cairnya.",
-     "truth": false,
-     "atom": "bio.biomolekul.air_es",
-     "why": "Kebanyakan zat memang begitu, tetapi air adalah pengecualian: es kurang rapat daripada air cair.",
-     "true_version": "Kebanyakan zat padatnya lebih rapat daripada cairnya, tetapi air adalah pengecualian karena kisi ikatan hidrogen es yang renggang.",
-     "misconception": "Air berperilaku sama seperti zat lain: padatnya selalu lebih rapat."
-    },
-    {
      "text": "Ketika es mencair, volume air berkurang karena sebagian ikatan hidrogen putus dan molekul dapat saling mendekat.",
      "truth": true,
      "atom": "bio.biomolekul.air_es",
      "why": "Runtuhnya kisi renggang membuat molekul air cair tersusun lebih rapat, sehingga massa yang sama menempati volume lebih kecil."
+    },
+    {
+     "text": "Pada kebanyakan zat, bentuk padat lebih rapat daripada bentuk cairnya, tetapi air adalah pengecualian.",
+     "truth": true,
+     "atom": "bio.biomolekul.air_es",
+     "why": "Pada kebanyakan zat, partikel padat tersusun lebih rapat; pada air, kisi ikatan hidrogen es justru renggang sehingga es kurang rapat daripada air cair."
     },
     {
      "text": "Es mengapung terutama karena mengandung gelembung udara yang terperangkap saat membeku.",
@@ -974,7 +970,7 @@
      "misconception": "Es mengapung karena udara yang terperangkap di dalamnya."
     }
    ],
-   "explanation": "Air adalah pengecualian: bentuk padatnya kurang rapat karena kisi ikatan hidrogen yang renggang, bukan karena gelembung udara. Akibatnya es mengapung dan melindungi kehidupan di bawahnya. Jawaban: B S B S."
+   "explanation": "Air adalah pengecualian: bentuk padatnya kurang rapat karena kisi ikatan hidrogen yang renggang, bukan karena gelembung udara. Saat es mencair kisi itu runtuh dan volumenya mengecil. Akibatnya es mengapung dan melindungi kehidupan di bawahnya."
   },
   {
    "id": "bio.biomolekul.air_es.03",
@@ -1018,12 +1014,6 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang protein chaperon berikut.",
    "statements": [
     {
-     "text": "Chaperon mencegah agregasi dengan mengikat daerah hidrofobik yang terbuka pada polipeptida yang belum terlipat sempurna.",
-     "truth": true,
-     "atom": "bio.biomolekul.chaperon",
-     "why": "Daerah hidrofobik yang terbuka mudah menempel ke polipeptida lain; chaperon menutupinya sementara."
-    },
-    {
      "text": "Chaperon menyimpan 'cetakan' bentuk tiga dimensi dan menentukan struktur akhir protein.",
      "truth": false,
      "atom": "bio.biomolekul.chaperon",
@@ -1032,21 +1022,25 @@
      "misconception": "Chaperon adalah cetakan yang membentuk protein menjadi bentuk tertentu."
     },
     {
+     "text": "Chaperon mencegah agregasi dengan mengikat daerah hidrofobik yang terbuka pada polipeptida yang belum terlipat sempurna.",
+     "truth": true,
+     "atom": "bio.biomolekul.chaperon",
+     "why": "Daerah hidrofobik yang terbuka mudah menempel ke polipeptida lain; chaperon menutupinya sementara."
+    },
+    {
      "text": "Banyak chaperon, seperti Hsp70 dan GroEL, memerlukan hidrolisis ATP untuk bekerja.",
      "truth": true,
      "atom": "bio.biomolekul.chaperon",
      "why": "Siklus pengikatan dan pelepasan polipeptida pada chaperon ini digerakkan oleh hidrolisis ATP."
     },
     {
-     "text": "Chaperon berikatan kovalen secara permanen dan menjadi bagian dari protein yang sudah jadi.",
-     "truth": false,
+     "text": "Chaperon berikatan sementara dan nonkovalen dengan polipeptida, lalu dilepas sehingga tidak menjadi bagian dari protein yang sudah jadi.",
+     "truth": true,
      "atom": "bio.biomolekul.chaperon",
-     "why": "Chaperon berikatan sementara dan nonkovalen, lalu dilepas dan dipakai lagi.",
-     "true_version": "Chaperon berikatan sementara dengan polipeptida dan dilepas setelah pelipatan, sehingga tidak termasuk dalam protein jadi.",
-     "misconception": "Penolong pelipatan pasti tetap menempel pada protein hasilnya."
+     "why": "Chaperon mengikat polipeptida hanya selama pelipatan, kemudian dilepas dan dapat dipakai lagi untuk polipeptida lain."
     }
    ],
-   "explanation": "Chaperon menutupi daerah hidrofobik yang terbuka agar polipeptida tidak menggumpal, sering dengan bantuan ATP, lalu dilepas. Bentuk akhir tetap ditentukan urutan asam amino. Jawaban: B S B S."
+   "explanation": "Chaperon menutupi daerah hidrofobik yang terbuka agar polipeptida tidak menggumpal, sering dengan bantuan ATP, lalu dilepas. Bentuk akhir tetap ditentukan urutan asam amino, bukan oleh chaperon."
   },
   {
    "id": "bio.biomolekul.chaperon.02",
@@ -1058,18 +1052,6 @@
    "stem": "Sel ragi dipindahkan dari 30 °C ke 42 °C. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
    "statements": [
     {
-     "text": "Sel meningkatkan produksi heat shock protein, yang banyak di antaranya adalah chaperon.",
-     "truth": true,
-     "atom": "bio.biomolekul.chaperon",
-     "why": "Suhu tinggi membuat protein mulai kehilangan lipatannya; chaperon tambahan membantu melipat ulang dan mencegah gumpalan."
-    },
-    {
-     "text": "Pada bakteri, chaperonin GroEL–GroES membentuk ruang tertutup tempat polipeptida dapat melipat tanpa terganggu protein lain.",
-     "truth": true,
-     "atom": "bio.biomolekul.chaperon",
-     "why": "GroEL–GroES adalah chaperonin bakteri (pada sel eukariot seperti ragi, padanannya adalah TRiC/CCT). GroEL berbentuk tong dan GroES menjadi tutupnya, sehingga polipeptida terlindung selama melipat."
-    },
-    {
      "text": "Chaperon hanya dapat bekerja setelah seluruh rantai polipeptida selesai disintesis.",
      "truth": false,
      "atom": "bio.biomolekul.chaperon",
@@ -1078,15 +1060,27 @@
      "misconception": "Pelipatan protein baru dimulai setelah translasi selesai."
     },
     {
+     "text": "Sel meningkatkan produksi heat shock protein, yang banyak di antaranya adalah chaperon.",
+     "truth": true,
+     "atom": "bio.biomolekul.chaperon",
+     "why": "Suhu tinggi membuat protein mulai kehilangan lipatannya; chaperon tambahan membantu melipat ulang dan mencegah gumpalan."
+    },
+    {
      "text": "Chaperon mengubah urutan asam amino protein yang rusak agar dapat melipat dengan benar.",
      "truth": false,
      "atom": "bio.biomolekul.chaperon",
      "why": "Chaperon tidak mengubah ikatan peptida atau urutan asam amino; ia hanya membantu proses pelipatan.",
      "true_version": "Chaperon membantu protein melipat ulang tanpa mengubah urutan asam aminonya.",
      "misconception": "Memperbaiki protein berarti mengganti asam amino yang salah."
+    },
+    {
+     "text": "Pada bakteri, chaperonin GroEL–GroES membentuk ruang tertutup tempat polipeptida dapat melipat tanpa terganggu protein lain.",
+     "truth": true,
+     "atom": "bio.biomolekul.chaperon",
+     "why": "GroEL–GroES adalah chaperonin bakteri (pada sel eukariot seperti ragi, padanannya adalah TRiC/CCT). GroEL berbentuk tong dan GroES menjadi tutupnya, sehingga polipeptida terlindung selama melipat."
     }
    ],
-   "explanation": "Stres panas memicu produksi chaperon (heat shock protein). Chaperon bekerja bahkan saat translasi masih berlangsung, menyediakan perlindungan, tetapi tidak mengubah urutan asam amino. Jawaban: B B S S."
+   "explanation": "Stres panas memicu produksi chaperon (heat shock protein). Chaperon bekerja bahkan saat translasi masih berlangsung, menyediakan perlindungan, tetapi tidak mengubah urutan asam amino. Jawaban: S B S B."
   },
   {
    "id": "bio.biomolekul.chaperon.03",
@@ -1130,12 +1124,6 @@
    "stem": "Sampel DNA untai ganda dipanaskan perlahan sampai untainya berpisah. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
    "statements": [
     {
-     "text": "Pada kondisi yang sama, DNA dengan kadar G–C lebih tinggi memiliki suhu leleh (Tm) lebih tinggi.",
-     "truth": true,
-     "atom": "bio.biomolekul.tm_dna",
-     "why": "Pasangan G–C lebih stabil (3 ikatan hidrogen dan tumpukan basa lebih kuat), sehingga butuh suhu lebih tinggi untuk dipisahkan."
-    },
-    {
      "text": "Pada suhu leleh, ikatan fosfodiester pada tulang punggung DNA putus.",
      "truth": false,
      "atom": "bio.biomolekul.tm_dna",
@@ -1144,21 +1132,27 @@
      "misconception": "Denaturasi DNA berarti molekul DNA terpotong-potong."
     },
     {
-     "text": "Pasangan G–C dihubungkan oleh 3 ikatan hidrogen, sedangkan pasangan A–T oleh 2 ikatan hidrogen.",
-     "truth": true,
-     "atom": "bio.biomolekul.tm_dna",
-     "why": "Ini adalah sifat pasangan basa Watson–Crick yang menjadi salah satu alasan G–C lebih stabil."
-    },
-    {
      "text": "Tm DNA hanya bergantung pada panjang molekul, bukan pada komposisi basanya.",
      "truth": false,
      "atom": "bio.biomolekul.tm_dna",
      "why": "Komposisi basa sangat berpengaruh: makin banyak G–C, makin tinggi Tm.",
      "true_version": "Tm DNA dipengaruhi komposisi basa (kadar G–C), selain panjang molekul dan kadar garam.",
      "misconception": "Semua DNA sepanjang sama pasti meleleh pada suhu yang sama."
+    },
+    {
+     "text": "Pada kondisi yang sama, DNA dengan kadar G–C lebih tinggi memiliki suhu leleh (Tm) lebih tinggi.",
+     "truth": true,
+     "atom": "bio.biomolekul.tm_dna",
+     "why": "Pasangan G–C lebih stabil (3 ikatan hidrogen dan tumpukan basa lebih kuat), sehingga butuh suhu lebih tinggi untuk dipisahkan."
+    },
+    {
+     "text": "Pasangan G–C dihubungkan oleh 3 ikatan hidrogen, sedangkan pasangan A–T oleh 2 ikatan hidrogen.",
+     "truth": true,
+     "atom": "bio.biomolekul.tm_dna",
+     "why": "Ini adalah sifat pasangan basa Watson–Crick yang menjadi salah satu alasan G–C lebih stabil."
     }
    ],
-   "explanation": "Pelelehan DNA memisahkan untai dengan memutus ikatan hidrogen, tanpa memutus tulang punggung. Karena pasangan G–C lebih stabil, kadar G–C menentukan Tm. Jawaban: B S B S."
+   "explanation": "Pelelehan DNA memisahkan untai dengan memutus ikatan hidrogen, tanpa memutus tulang punggung. Karena pasangan G–C lebih stabil, kadar G–C menentukan Tm. Jawaban: S S B B."
   },
   {
    "id": "bio.biomolekul.tm_dna.02",
@@ -1176,6 +1170,14 @@
      "why": "Basa pada untai tunggal tidak lagi tertumpuk rapat sehingga menyerap UV lebih kuat; kenaikan serapan dipakai untuk mengukur Tm."
     },
     {
+     "text": "Untai tunggal hasil pelelehan tidak dapat berpasangan kembali walaupun suhu diturunkan perlahan.",
+     "truth": false,
+     "atom": "bio.biomolekul.tm_dna",
+     "why": "Untai yang komplementer akan berpasangan kembali (renaturasi) bila didinginkan perlahan; prinsip ini dipakai pada PCR dan hibridisasi.",
+     "true_version": "Bila didinginkan perlahan, untai komplementer dapat berpasangan kembali (renaturasi).",
+     "misconception": "Denaturasi DNA selalu permanen seperti putih telur yang direbus."
+    },
+    {
      "text": "Menurunkan kadar garam (Na⁺) dalam larutan membuat Tm DNA naik.",
      "truth": false,
      "atom": "bio.biomolekul.tm_dna",
@@ -1188,17 +1190,9 @@
      "truth": true,
      "atom": "bio.biomolekul.tm_dna",
      "why": "Pasangan A–T kurang stabil, jadi lebih sedikit energi diperlukan untuk membuka untai di daerah itu."
-    },
-    {
-     "text": "Untai tunggal hasil pelelehan tidak dapat berpasangan kembali walaupun suhu diturunkan perlahan.",
-     "truth": false,
-     "atom": "bio.biomolekul.tm_dna",
-     "why": "Untai yang komplementer akan berpasangan kembali (renaturasi) bila didinginkan perlahan; prinsip ini dipakai pada PCR dan hibridisasi.",
-     "true_version": "Bila didinginkan perlahan, untai komplementer dapat berpasangan kembali (renaturasi).",
-     "misconception": "Denaturasi DNA selalu permanen seperti putih telur yang direbus."
     }
    ],
-   "explanation": "Pelelehan DNA dapat diikuti lewat kenaikan serapan UV 260 nm. Garam menstabilkan untai ganda, daerah kaya A–T lebih mudah dibuka, dan untai komplementer dapat menyatu kembali bila didinginkan. Jawaban: B S B S."
+   "explanation": "Pelelehan DNA dapat diikuti lewat kenaikan serapan UV 260 nm. Garam menstabilkan untai ganda, daerah kaya A–T lebih mudah dibuka, dan untai komplementer dapat menyatu kembali bila didinginkan. Jawaban: B S S B."
   },
   {
    "id": "bio.biomolekul.tm_dna.03",
@@ -1282,6 +1276,12 @@
    "stem": "Glisin memiliki pKa gugus karboksil 2,34 dan pKa gugus amino 9,60. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
    "statements": [
     {
+     "text": "Pada isoelectric focusing, protein bergerak dalam gradien pH lalu berhenti di posisi yang pH-nya sama dengan pI-nya.",
+     "truth": true,
+     "atom": "bio.biomolekul.titik_isoelektrik",
+     "why": "Di posisi itu muatan totalnya nol sehingga tidak lagi ditarik medan listrik."
+    },
+    {
      "text": "pI glisin sekitar 5,97, yaitu rata-rata kedua nilai pKa tersebut.",
      "truth": true,
      "atom": "bio.biomolekul.titik_isoelektrik",
@@ -1296,12 +1296,6 @@
      "misconception": "Molekul yang netral pasti paling stabil dan paling mudah larut."
     },
     {
-     "text": "Pada isoelectric focusing, protein bergerak dalam gradien pH lalu berhenti di posisi yang pH-nya sama dengan pI-nya.",
-     "truth": true,
-     "atom": "bio.biomolekul.titik_isoelektrik",
-     "why": "Di posisi itu muatan totalnya nol sehingga tidak lagi ditarik medan listrik."
-    },
-    {
      "text": "Semua asam amino memiliki pI 7 karena zwitter ion selalu netral.",
      "truth": false,
      "atom": "bio.biomolekul.titik_isoelektrik",
@@ -1310,7 +1304,7 @@
      "misconception": "Muatan nol selalu terjadi pada pH netral 7."
     }
    ],
-   "explanation": "Untuk asam amino tanpa gugus R terionisasi, pI adalah rata-rata dua pKa. Pada pI, molekul tidak bergerak dalam medan listrik dan paling sukar larut. Nilai pI berbeda-beda antarasam amino. Jawaban: B S B S."
+   "explanation": "Untuk asam amino tanpa gugus R terionisasi, pI adalah rata-rata dua pKa. Pada pI, molekul tidak bergerak dalam medan listrik dan paling sukar larut. Nilai pI berbeda-beda antarasam amino. Jawaban: B B S S."
   },
   {
    "id": "bio.biomolekul.titik_isoelektrik.03",
@@ -1354,12 +1348,6 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang karbohidrat pada membran plasma berikut.",
    "statements": [
     {
-     "text": "Rantai karbohidrat pada glikoprotein dan glikolipid membran plasma menghadap ke luar sel.",
-     "truth": true,
-     "atom": "bio.biomolekul.glikoprotein_glikolipid",
-     "why": "Rantai gula ditambahkan di lumen RE dan Golgi, yang setelah fusi vesikel menjadi sisi luar membran plasma."
-    },
-    {
      "text": "Antigen golongan darah ABO adalah fosfolipid biasa tanpa gugus gula.",
      "truth": false,
      "atom": "bio.biomolekul.glikoprotein_glikolipid",
@@ -1374,6 +1362,14 @@
      "why": "Rantai oligosakarida awal ditambahkan di RE, lalu dipangkas dan diubah di Golgi."
     },
     {
+     "text": "Rantai karbohidrat pada glikoprotein dan glikolipid membran plasma menghadap ke sitoplasma.",
+     "truth": false,
+     "atom": "bio.biomolekul.glikoprotein_glikolipid",
+     "why": "Rantai gula ditambahkan di lumen RE dan Golgi; setelah vesikel berfusi dengan membran plasma, sisi lumen itu menjadi sisi luar sel.",
+     "true_version": "Rantai karbohidrat pada glikoprotein dan glikolipid membran plasma menghadap ke luar sel.",
+     "misconception": "Karbohidrat membran dianggap berada di sisi dalam sel karena dibuat di dalam sel."
+    },
+    {
      "text": "Karbohidrat pada membran plasma berfungsi terutama sebagai cadangan energi sel.",
      "truth": false,
      "atom": "bio.biomolekul.glikoprotein_glikolipid",
@@ -1382,7 +1378,7 @@
      "misconception": "Setiap karbohidrat di tubuh pasti berfungsi sebagai sumber atau cadangan energi."
     }
    ],
-   "explanation": "Glikoprotein dan glikolipid membawa rantai gula di sisi luar membran yang berfungsi sebagai penanda sel, misalnya antigen ABO. Rantai gula ini dipasang di RE dan Golgi. Jawaban: B S B S."
+   "explanation": "Glikoprotein dan glikolipid membawa rantai gula di sisi luar membran yang berfungsi sebagai penanda sel, misalnya antigen ABO, bukan cadangan energi. Rantai gula ini dipasang di lumen RE dan Golgi, yang menjadi sisi luar setelah fusi vesikel."
   },
   {
    "id": "bio.biomolekul.glikoprotein_glikolipid.02",
@@ -1394,24 +1390,10 @@
    "stem": "Sel-sel dapat saling mengenali melalui permukaannya. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
    "statements": [
     {
-     "text": "Glikokaliks adalah lapisan di permukaan sel yang dibentuk oleh rantai gula glikoprotein dan glikolipid.",
+     "text": "Rantai oligosakarida terikat kovalen pada protein (glikoprotein) atau lipid (glikolipid).",
      "truth": true,
      "atom": "bio.biomolekul.glikoprotein_glikolipid",
-     "why": "Rantai oligosakarida yang menonjol keluar dari membran membentuk lapisan kaya gula di permukaan sel."
-    },
-    {
-     "text": "Pada eritrosit golongan O, antigen H tidak mendapat tambahan gula khas A maupun B.",
-     "truth": true,
-     "atom": "bio.biomolekul.glikoprotein_glikolipid",
-     "why": "Orang bergolongan O tidak memiliki enzim aktif yang menambahkan N-asetilgalaktosamin (A) atau galaktosa (B) pada antigen H."
-    },
-    {
-     "text": "Rantai oligosakarida terikat secara nonkovalen pada protein dan lipid membran sehingga mudah lepas.",
-     "truth": false,
-     "atom": "bio.biomolekul.glikoprotein_glikolipid",
-     "why": "Gula pada glikoprotein dan glikolipid terikat kovalen melalui ikatan glikosidik ke asam amino atau lipid.",
-     "true_version": "Rantai oligosakarida terikat kovalen pada protein (glikoprotein) atau lipid (glikolipid).",
-     "misconception": "Gula hanya menempel longgar di permukaan membran."
+     "why": "Gula pada glikoprotein dan glikolipid terikat lewat ikatan glikosidik kovalen ke asam amino atau lipid."
     },
     {
      "text": "Semua jenis sel dalam tubuh memiliki pola karbohidrat permukaan yang persis sama.",
@@ -1420,9 +1402,21 @@
      "why": "Pola rantai gula berbeda antarjenis sel dan antarindividu; keragaman inilah yang memungkinkan pengenalan sel.",
      "true_version": "Pola karbohidrat permukaan berbeda antarjenis sel dan antarindividu, sehingga dapat menjadi penanda.",
      "misconception": "Membran semua sel tersusun persis sama sehingga tidak dapat dibedakan."
+    },
+    {
+     "text": "Pada eritrosit golongan O, antigen H tidak mendapat tambahan gula khas A maupun B.",
+     "truth": true,
+     "atom": "bio.biomolekul.glikoprotein_glikolipid",
+     "why": "Orang bergolongan O tidak memiliki enzim aktif yang menambahkan N-asetilgalaktosamin (A) atau galaktosa (B) pada antigen H."
+    },
+    {
+     "text": "Glikokaliks adalah lapisan di permukaan sel yang dibentuk oleh rantai gula glikoprotein dan glikolipid.",
+     "truth": true,
+     "atom": "bio.biomolekul.glikoprotein_glikolipid",
+     "why": "Rantai oligosakarida yang menonjol keluar dari membran membentuk lapisan kaya gula di permukaan sel."
     }
    ],
-   "explanation": "Rantai gula yang terikat kovalen pada protein dan lipid membentuk glikokaliks. Keragaman polanya, misalnya pada antigen ABO, membuat sel dapat saling mengenali. Jawaban: B B S S."
+   "explanation": "Rantai gula yang terikat kovalen pada protein dan lipid membentuk glikokaliks. Keragaman polanya antarjenis sel dan antarindividu, misalnya pada antigen ABO, membuat sel dapat saling mengenali."
   },
   {
    "id": "bio.biomolekul.glikoprotein_glikolipid.03",
@@ -1466,12 +1460,6 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang prion berikut.",
    "statements": [
     {
-     "text": "PrPC dan PrPSc memiliki urutan asam amino yang sama tetapi konformasi berbeda.",
-     "truth": true,
-     "atom": "bio.biomolekul.prion",
-     "why": "Keduanya berasal dari gen yang sama; yang berbeda hanya cara rantainya melipat."
-    },
-    {
      "text": "Prion memperbanyak diri dengan menyalin genomnya memakai enzim sel inang.",
      "truth": false,
      "atom": "bio.biomolekul.prion",
@@ -1480,21 +1468,27 @@
      "misconception": "Setiap agen penular pasti memiliki DNA atau RNA seperti virus."
     },
     {
-     "text": "PrPSc kaya lembaran β dan cenderung membentuk agregat yang sukar diuraikan.",
-     "truth": true,
-     "atom": "bio.biomolekul.prion",
-     "why": "Lembaran β dari banyak molekul dapat saling menumpuk membentuk serat amiloid yang tahan protease."
-    },
-    {
      "text": "Prion mudah dinonaktifkan oleh perebusan biasa, seperti kebanyakan protein lain.",
      "truth": false,
      "atom": "bio.biomolekul.prion",
      "why": "Agregat prion sangat stabil; perebusan biasa tidak cukup untuk menonaktifkannya.",
      "true_version": "Prion tahan terhadap perebusan biasa, protease, dan sinar UV.",
      "misconception": "Semua protein pasti rusak dan tidak aktif bila direbus."
+    },
+    {
+     "text": "PrPSc kaya lembaran β dan cenderung membentuk agregat yang sukar diuraikan.",
+     "truth": true,
+     "atom": "bio.biomolekul.prion",
+     "why": "Lembaran β dari banyak molekul dapat saling menumpuk membentuk serat amiloid yang tahan protease."
+    },
+    {
+     "text": "PrPC dan PrPSc memiliki urutan asam amino yang sama tetapi konformasi berbeda.",
+     "truth": true,
+     "atom": "bio.biomolekul.prion",
+     "why": "Keduanya berasal dari gen yang sama; yang berbeda hanya cara rantainya melipat."
     }
    ],
-   "explanation": "Prion adalah protein salah lipat tanpa asam nukleat. Urutannya sama dengan protein normal, tetapi lipatannya kaya lembaran β sehingga stabil dan menular dengan mengubah lipatan protein normal. Jawaban: B S B S."
+   "explanation": "Prion adalah protein salah lipat tanpa asam nukleat. Urutannya sama dengan protein normal, tetapi lipatannya kaya lembaran β sehingga stabil dan menular dengan mengubah lipatan protein normal. Jawaban: S S B B."
   },
   {
    "id": "bio.biomolekul.prion.02",
@@ -1512,18 +1506,18 @@
      "why": "Gen PRNP pada inang menghasilkan PrPC; prion yang masuk hanya mengubah lipatan protein ini."
     },
     {
+     "text": "Scrapie pada domba dan penyakit Creutzfeldt–Jakob pada manusia juga merupakan penyakit prion.",
+     "truth": true,
+     "atom": "bio.biomolekul.prion",
+     "why": "Keduanya, seperti BSE, adalah ensefalopati spongiform akibat penumpukan PrPSc."
+    },
+    {
      "text": "Antibiotik efektif menyembuhkan penyakit prion karena prion adalah bakteri yang sangat kecil.",
      "truth": false,
      "atom": "bio.biomolekul.prion",
      "why": "Prion bukan bakteri; ia adalah protein, sehingga antibiotik yang menyerang struktur bakteri tidak berpengaruh.",
      "true_version": "Prion adalah protein, bukan bakteri, sehingga antibiotik tidak menyembuhkan penyakit prion.",
      "misconception": "Semua penyakit menular disebabkan bakteri dan dapat diobati dengan antibiotik."
-    },
-    {
-     "text": "Scrapie pada domba dan penyakit Creutzfeldt–Jakob pada manusia juga merupakan penyakit prion.",
-     "truth": true,
-     "atom": "bio.biomolekul.prion",
-     "why": "Keduanya, seperti BSE, adalah ensefalopati spongiform akibat penumpukan PrPSc."
     },
     {
      "text": "Penyakit prion terutama merusak otot jantung.",
@@ -1534,7 +1528,7 @@
      "misconception": "Penyakit sapi gila menyerang otot karena ditularkan lewat daging."
     }
    ],
-   "explanation": "BSE, scrapie, dan penyakit Creutzfeldt–Jakob adalah penyakit prion yang merusak otak. Prion mengubah lipatan PrPC milik inang dan tidak dapat diobati dengan antibiotik. Jawaban: B S B S."
+   "explanation": "BSE, scrapie, dan penyakit Creutzfeldt–Jakob adalah penyakit prion yang merusak otak. Prion mengubah lipatan PrPC milik inang dan tidak dapat diobati dengan antibiotik. Jawaban: B B S S."
   },
   {
    "id": "bio.biomolekul.prion.03",
@@ -1578,12 +1572,6 @@
    "stem": "Tentang unsur penyusun tubuh makhluk hidup, tentukan apakah setiap pernyataan berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Karbon, hidrogen, oksigen dan nitrogen bersama-sama menyusun sekitar 96% massa tubuh manusia.",
-     "truth": true,
-     "atom": "bio.biomolekul.unsur_utama",
-     "why": "Keempat unsur ini menyusun hampir semua biomolekul dan air, sekitar 96% massa tubuh."
-    },
-    {
      "text": "Belerang (S) adalah unsur khas asam nukleat (DNA dan RNA).",
      "truth": false,
      "atom": "bio.biomolekul.unsur_utama",
@@ -1592,10 +1580,12 @@
      "misconception": "Semua unsur CHONPS pasti terdapat di dalam DNA."
     },
     {
-     "text": "Fosfor (P) terdapat pada DNA, ATP dan fosfolipid membran.",
-     "truth": true,
+     "text": "Fosfor terdapat pada DNA dan ATP, tetapi tidak pada lipid mana pun karena lipid hanya tersusun atas C, H dan O.",
+     "truth": false,
      "atom": "bio.biomolekul.unsur_utama",
-     "why": "Ketiganya mengandung gugus fosfat, yang berisi atom fosfor."
+     "why": "Fosfolipid membran mengandung gugus fosfat, jadi ada lipid yang mengandung fosfor.",
+     "true_version": "Fosfor terdapat pada DNA, ATP dan juga fosfolipid membran.",
+     "misconception": "Semua lipid dianggap hanya tersusun atas C, H dan O seperti trigliserida."
     },
     {
      "text": "Karena tubuh banyak mengandung air, unsur dengan persentase massa terbesar dalam tubuh manusia adalah hidrogen.",
@@ -1604,6 +1594,12 @@
      "why": "Hidrogen terbanyak menurut jumlah atom, tetapi atomnya sangat ringan; menurut massa, oksigen terbesar (sekitar 65%).",
      "true_version": "Unsur dengan persentase massa terbesar dalam tubuh manusia adalah oksigen; hidrogen terbanyak menurut jumlah atom.",
      "misconception": "Unsur yang paling banyak jumlah atomnya juga paling besar massanya."
+    },
+    {
+     "text": "Karbon, hidrogen, oksigen dan nitrogen bersama-sama menyusun sekitar 96% massa tubuh manusia.",
+     "truth": true,
+     "atom": "bio.biomolekul.unsur_utama",
+     "why": "Keempat unsur ini menyusun hampir semua biomolekul dan air, sekitar 96% massa tubuh."
     }
    ],
    "explanation": "C, H, O, N menyusun sekitar 96% massa tubuh; oksigen terbesar menurut massa, hidrogen terbanyak menurut jumlah atom. Fosfor khas untuk asam nukleat, ATP dan fosfolipid; belerang khas untuk protein."
@@ -1618,24 +1614,16 @@
    "stem": "Tentang unsur penyusun berbagai kelompok biomolekul, tentukan apakah setiap pernyataan berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Glukosa hanya tersusun atas unsur C, H dan O.",
-     "truth": true,
-     "atom": "bio.biomolekul.unsur_utama",
-     "why": "Rumus glukosa C₆H₁₂O₆: karbohidrat sederhana hanya mengandung C, H dan O."
-    },
-    {
-     "text": "Setiap protein pasti mengandung fosfor sebagai unsur penyusun utamanya.",
-     "truth": false,
-     "atom": "bio.biomolekul.unsur_utama",
-     "why": "Asam amino tersusun atas C, H, O, N dan pada dua asam amino juga S; fosfor bukan penyusun tetap protein.",
-     "true_version": "Protein tersusun atas C, H, O, N dan sering S; fosfor hanya ada bila protein itu diberi gugus fosfat (difosforilasi).",
-     "misconception": "Protein mengandung semua unsur CHONPS."
-    },
-    {
      "text": "Nitrogen terdapat pada protein dan asam nukleat, tetapi tidak pada glukosa.",
      "truth": true,
      "atom": "bio.biomolekul.unsur_utama",
      "why": "Gugus amino asam amino dan basa nitrogen asam nukleat mengandung N; glukosa hanya C, H, O."
+    },
+    {
+     "text": "Protein tersusun atas C, H, O dan N, dan banyak protein juga mengandung S; fosfor bukan penyusun tetapnya.",
+     "truth": true,
+     "atom": "bio.biomolekul.unsur_utama",
+     "why": "Asam amino tersusun atas C, H, O, N dan pada sistein serta metionin juga S; fosfor hanya ada bila protein difosforilasi."
     },
     {
      "text": "Trigliserida (lemak) mengandung nitrogen karena tersusun atas asam lemak.",
@@ -1644,6 +1632,12 @@
      "why": "Gliserol dan asam lemak hanya tersusun atas C, H dan O, jadi trigliserida tidak mengandung N.",
      "true_version": "Trigliserida hanya tersusun atas C, H dan O.",
      "misconception": "Semua makromolekul hayati mengandung nitrogen."
+    },
+    {
+     "text": "Glukosa hanya tersusun atas unsur C, H dan O.",
+     "truth": true,
+     "atom": "bio.biomolekul.unsur_utama",
+     "why": "Rumus glukosa C₆H₁₂O₆: karbohidrat sederhana hanya mengandung C, H dan O."
     }
    ],
    "explanation": "Pola unsur: karbohidrat dan trigliserida C, H, O; protein C, H, O, N (sering S); asam nukleat C, H, O, N, P. Pola ini sering dipakai untuk menebak biomolekul dari unsur penyusunnya."
@@ -1730,10 +1724,20 @@
    "stem": "Perhatikan berbagai ikatan dan interaksi yang menjaga bentuk protein. Tentukan apakah setiap pernyataan berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Ikatan ionik terbentuk karena tarikan antara gugus yang bermuatan berlawanan, misalnya –COO⁻ dan –NH₃⁺.",
-     "truth": true,
+     "text": "Jembatan disulfida (–S–S–) antara dua sistein adalah ikatan hidrogen.",
+     "truth": false,
      "atom": "bio.biomolekul.ikatan_kimia",
-     "why": "Ikatan ionik adalah tarikan listrik antara muatan positif dan negatif penuh."
+     "why": "Jembatan disulfida terbentuk ketika dua atom S berbagi elektron, jadi ikatan kovalen.",
+     "true_version": "Jembatan disulfida adalah ikatan kovalen antara atom belerang dua sistein.",
+     "misconception": "Semua ikatan yang menghubungkan bagian-bagian rantai protein adalah ikatan lemah."
+    },
+    {
+     "text": "Ikatan ionik terbentuk karena dua gugus berbagi pasangan elektron, misalnya antara –COO⁻ dan –NH₃⁺.",
+     "truth": false,
+     "atom": "bio.biomolekul.ikatan_kimia",
+     "why": "Berbagi pasangan elektron adalah ciri ikatan kovalen; ikatan ionik adalah tarikan listrik antara gugus yang bermuatan berlawanan.",
+     "true_version": "Ikatan ionik terbentuk karena tarikan antara gugus yang bermuatan berlawanan, misalnya –COO⁻ dan –NH₃⁺.",
+     "misconception": "Ikatan ionik dan ikatan kovalen dianggap sama-sama terbentuk dengan berbagi elektron."
     },
     {
      "text": "Di dalam air, ikatan ionik lebih lemah daripada dalam keadaan kering.",
@@ -1748,17 +1752,9 @@
      "why": "Ikatan hidrogen terjadi di mana pun ada H yang terikat pada O atau N berhadapan dengan O atau N lain, misalnya pada heliks-α dan lembaran-β protein.",
      "true_version": "Ikatan hidrogen juga terjadi di dalam protein (misalnya menstabilkan heliks-α dan lembaran-β) dan antarbasa DNA.",
      "misconception": "Ikatan hidrogen adalah sifat khusus air saja."
-    },
-    {
-     "text": "Jembatan disulfida (–S–S–) antara dua sistein adalah ikatan hidrogen.",
-     "truth": false,
-     "atom": "bio.biomolekul.ikatan_kimia",
-     "why": "Jembatan disulfida terbentuk ketika dua atom S berbagi elektron, jadi ikatan kovalen.",
-     "true_version": "Jembatan disulfida adalah ikatan kovalen antara atom belerang dua sistein.",
-     "misconception": "Semua ikatan yang menghubungkan bagian-bagian rantai protein adalah ikatan lemah."
     }
    ],
-   "explanation": "Bentuk protein dijaga oleh ikatan hidrogen, ikatan ionik, interaksi hidrofobik (semuanya lemah) dan jembatan disulfida (kovalen, kuat). Air melemahkan ikatan ionik."
+   "explanation": "Bentuk protein dijaga oleh ikatan hidrogen, ikatan ionik (tarikan antarmuatan berlawanan), interaksi hidrofobik (semuanya lemah) dan jembatan disulfida (kovalen, kuat, terbentuk dengan berbagi elektron). Air melemahkan ikatan ionik."
   },
   {
    "id": "bio.biomolekul.ikatan_kimia.03",
@@ -1802,10 +1798,12 @@
    "stem": "Tentang struktur molekul air, tentukan apakah setiap pernyataan berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Oksigen lebih elektronegatif daripada hidrogen, sehingga O bermuatan parsial negatif (δ⁻) dan H bermuatan parsial positif (δ⁺).",
-     "truth": true,
+     "text": "Ikatan hidrogen pada air adalah ikatan antara atom O dan atom H di dalam satu molekul air yang sama.",
+     "truth": false,
      "atom": "bio.biomolekul.air_polar",
-     "why": "Elektron ikatan O–H lebih banyak berada di dekat oksigen yang lebih elektronegatif."
+     "why": "Ikatan O–H di dalam satu molekul adalah ikatan kovalen polar; ikatan hidrogen menghubungkan dua molekul yang berbeda.",
+     "true_version": "Ikatan hidrogen terjadi antara H (δ⁺) satu molekul air dan O (δ⁻) molekul air lain; ikatan O–H di dalam satu molekul adalah kovalen.",
+     "misconception": "Ikatan hidrogen adalah ikatan yang menyatukan atom H dengan O dalam molekul air."
     },
     {
      "text": "Seandainya molekul air berbentuk lurus (sudut H–O–H 180°), air tetap akan sangat polar.",
@@ -1816,21 +1814,21 @@
      "misconception": "Kepolaran molekul hanya ditentukan oleh jenis ikatannya, tidak oleh bentuk molekul."
     },
     {
-     "text": "Satu molekul air dapat membentuk ikatan hidrogen dengan paling banyak empat molekul air lain.",
+     "text": "Oksigen lebih elektronegatif daripada hidrogen, sehingga O bermuatan parsial negatif (δ⁻) dan H bermuatan parsial positif (δ⁺).",
      "truth": true,
      "atom": "bio.biomolekul.air_polar",
-     "why": "Dua H-nya masing-masing dapat ditarik O molekul lain, dan O-nya dapat menarik dua H dari molekul lain."
+     "why": "Elektron ikatan O–H lebih banyak berada di dekat oksigen yang lebih elektronegatif."
     },
     {
-     "text": "Ikatan hidrogen pada air adalah ikatan antara atom O dan atom H di dalam satu molekul air yang sama.",
+     "text": "Satu molekul air dapat membentuk ikatan hidrogen dengan paling banyak dua molekul air lain, karena hanya memiliki dua atom H.",
      "truth": false,
      "atom": "bio.biomolekul.air_polar",
-     "why": "Ikatan O–H di dalam satu molekul adalah ikatan kovalen polar; ikatan hidrogen menghubungkan dua molekul yang berbeda.",
-     "true_version": "Ikatan hidrogen terjadi antara H (δ⁺) satu molekul air dan O (δ⁻) molekul air lain; ikatan O–H di dalam satu molekul adalah kovalen.",
-     "misconception": "Ikatan hidrogen adalah ikatan yang menyatukan atom H dengan O dalam molekul air."
+     "why": "Selain dua H-nya yang dapat ditarik O molekul lain, atom O-nya (dengan dua pasangan elektron bebas) dapat menarik dua H dari molekul lain, sehingga maksimum empat.",
+     "true_version": "Satu molekul air dapat membentuk ikatan hidrogen dengan paling banyak empat molekul air lain: dua lewat atom H-nya dan dua lewat atom O-nya.",
+     "misconception": "Hanya atom H yang dihitung dalam ikatan hidrogen, padahal atom O juga ikut sebagai penerima H."
     }
    ],
-   "explanation": "Air polar karena dua hal: O jauh lebih elektronegatif daripada H, dan molekulnya bengkok. Kutub-kutub ini membuat molekul air saling menarik lewat ikatan hidrogen antarmolekul, sampai empat per molekul."
+   "explanation": "Air polar karena dua hal: O jauh lebih elektronegatif daripada H, dan molekulnya bengkok. Ikatan hidrogen menghubungkan H (δ⁺) satu molekul dengan O (δ⁻) molekul lain; setiap molekul dapat membentuk sampai empat ikatan hidrogen, dua lewat H-nya dan dua lewat O-nya."
   },
   {
    "id": "bio.biomolekul.air_polar.02",
@@ -1842,18 +1840,12 @@
    "stem": "Tentang kepolaran air dan ikatan hidrogen, tentukan apakah setiap pernyataan berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Pada air cair, ikatan hidrogen antarmolekul terus-menerus putus dan terbentuk kembali.",
-     "truth": true,
-     "atom": "bio.biomolekul.air_polar",
-     "why": "Ikatan hidrogen lemah, sehingga gerak molekul pada suhu biasa terus memutus dan membentuknya lagi dalam waktu sangat singkat."
-    },
-    {
-     "text": "Air polar karena setiap molekul air membawa muatan total (netto) negatif.",
+     "text": "Air dapat membentuk ikatan hidrogen dengan metana (CH₄) karena metana mengandung atom hidrogen.",
      "truth": false,
      "atom": "bio.biomolekul.air_polar",
-     "why": "Muatan total molekul air nol; yang ada hanya sebaran muatan tidak merata (muatan parsial).",
-     "true_version": "Muatan total molekul air nol; air polar karena muatannya tersebar tidak merata, O sedikit negatif dan H sedikit positif.",
-     "misconception": "Molekul polar sama dengan molekul yang bermuatan (ion)."
+     "why": "Ikatan C–H hampir nonpolar, jadi H pada metana hampir tidak bermuatan parsial dan metana tidak punya atom O atau N yang dapat menarik H air.",
+     "true_version": "Metana nonpolar dan tidak membentuk ikatan hidrogen dengan air; ikatan hidrogen membutuhkan H yang terikat pada O atau N dan atom O atau N di pihak lain.",
+     "misconception": "Setiap molekul yang mengandung hidrogen dapat membentuk ikatan hidrogen."
     },
     {
      "text": "Ikatan kovalen O–H di dalam molekul air bersifat polar.",
@@ -1862,15 +1854,19 @@
      "why": "Elektron ikatan dibagi tidak sama rata karena oksigen lebih elektronegatif."
     },
     {
-     "text": "Air dapat membentuk ikatan hidrogen dengan metana (CH₄) karena metana mengandung atom hidrogen.",
-     "truth": false,
+     "text": "Muatan total molekul air nol; air polar karena muatannya tersebar tidak merata, O sedikit negatif dan H sedikit positif.",
+     "truth": true,
      "atom": "bio.biomolekul.air_polar",
-     "why": "Ikatan C–H hampir nonpolar, jadi H pada metana hampir tidak bermuatan parsial dan metana tidak punya atom O atau N yang dapat menarik H air.",
-     "true_version": "Metana nonpolar dan tidak membentuk ikatan hidrogen dengan air; ikatan hidrogen membutuhkan H yang terikat pada O atau N dan atom O atau N di pihak lain.",
-     "misconception": "Setiap molekul yang mengandung hidrogen dapat membentuk ikatan hidrogen."
+     "why": "Jumlah proton dan elektron molekul air sama, tetapi elektron ikatan lebih dekat ke O, sehingga muncul muatan parsial δ⁻ pada O dan δ⁺ pada H."
+    },
+    {
+     "text": "Pada air cair, ikatan hidrogen antarmolekul terus-menerus putus dan terbentuk kembali.",
+     "truth": true,
+     "atom": "bio.biomolekul.air_polar",
+     "why": "Ikatan hidrogen lemah, sehingga gerak molekul pada suhu biasa terus memutus dan membentuknya lagi dalam waktu sangat singkat."
     }
    ],
-   "explanation": "Ikatan hidrogen hanya terbentuk bila ada H yang terikat pada atom sangat elektronegatif (O atau N) dan atom O atau N lain sebagai pasangannya. Air memenuhi keduanya; metana tidak."
+   "explanation": "Air netral secara keseluruhan tetapi polar karena muatannya tersebar tidak merata. Ikatan hidrogen hanya terbentuk bila ada H yang terikat pada atom sangat elektronegatif (O atau N) dan atom O atau N lain sebagai pasangannya; ikatan ini lemah sehingga terus putus dan terbentuk lagi. Air memenuhi syarat itu; metana tidak."
   },
   {
    "id": "bio.biomolekul.air_polar.03",
@@ -2024,20 +2020,6 @@
    "stem": "Diketahui pH = −log[H⁺]. Tentukan apakah setiap pernyataan berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Larutan dengan pH 3 memiliki [H⁺] 100 kali lebih besar daripada larutan dengan pH 5.",
-     "truth": true,
-     "atom": "bio.biomolekul.ph_buffer",
-     "why": "[H⁺] = 10⁻³ M dibanding 10⁻⁵ M; perbandingannya 10² = 100."
-    },
-    {
-     "text": "Larutan dengan [H⁺] = 10⁻⁹ M bersifat asam karena di dalamnya masih ada ion H⁺.",
-     "truth": false,
-     "atom": "bio.biomolekul.ph_buffer",
-     "why": "pH = −log 10⁻⁹ = 9, di atas 7, jadi larutan basa; semua larutan berair mengandung sedikit H⁺.",
-     "true_version": "Larutan dengan [H⁺] = 10⁻⁹ M memiliki pH 9 dan bersifat basa.",
-     "misconception": "Setiap larutan yang mengandung ion H⁺ pasti asam."
-    },
-    {
      "text": "Penambahan basa ke dalam larutan menaikkan pH larutan itu.",
      "truth": true,
      "atom": "bio.biomolekul.ph_buffer",
@@ -2050,6 +2032,18 @@
      "why": "pH naik berarti [H⁺] turun: dari 10⁻⁶ M menjadi 10⁻⁷ M, yaitu sepersepuluhnya.",
      "true_version": "Jika pH naik dari 6 menjadi 7, [H⁺] menjadi 10 kali lebih kecil.",
      "misconception": "Angka pH yang lebih besar berarti ion H⁺ lebih banyak."
+    },
+    {
+     "text": "Larutan dengan [H⁺] = 10⁻⁹ M memiliki pH 9 dan bersifat basa walaupun masih mengandung ion H⁺.",
+     "truth": true,
+     "atom": "bio.biomolekul.ph_buffer",
+     "why": "pH = −log 10⁻⁹ = 9, di atas 7, jadi larutan basa; semua larutan berair mengandung sedikit H⁺."
+    },
+    {
+     "text": "Larutan dengan pH 3 memiliki [H⁺] 100 kali lebih besar daripada larutan dengan pH 5.",
+     "truth": true,
+     "atom": "bio.biomolekul.ph_buffer",
+     "why": "[H⁺] = 10⁻³ M dibanding 10⁻⁵ M; perbandingannya 10² = 100."
     }
    ],
    "explanation": "Karena tanda minus pada pH = −log[H⁺], pH naik berarti [H⁺] turun. Tiap satu satuan pH sama dengan perubahan [H⁺] sepuluh kali. pH di atas 7 basa walaupun masih ada sedikit H⁺."
@@ -2070,14 +2064,6 @@
      "why": "Pasangan asam lemah–basa konjugasi dapat menetralkan baik H⁺ maupun OH⁻ yang masuk."
     },
     {
-     "text": "Larutan penyangga menjaga pH tetap sama persis, berapa pun banyaknya asam yang ditambahkan.",
-     "truth": false,
-     "atom": "bio.biomolekul.ph_buffer",
-     "why": "Buffer hanya mengurangi perubahan pH dan kapasitasnya terbatas; bila asam yang masuk melebihi kapasitasnya, pH turun tajam.",
-     "true_version": "Larutan penyangga hanya menahan perubahan pH bila asam atau basa yang ditambahkan sedikit; kapasitasnya terbatas.",
-     "misconception": "Buffer membuat pH tidak dapat berubah sama sekali."
-    },
-    {
      "text": "Bila H⁺ berlebih masuk ke darah, HCO₃⁻ mengikatnya menjadi H₂CO₃, sehingga pH darah hanya turun sedikit.",
      "truth": true,
      "atom": "bio.biomolekul.ph_buffer",
@@ -2090,6 +2076,14 @@
      "why": "Asam lemah dalam buffer (misalnya H₂CO₃) melepas H⁺ yang menetralkan OH⁻ dari basa.",
      "true_version": "Larutan penyangga menahan penambahan asam (oleh basa konjugasinya) maupun basa (oleh asam lemahnya).",
      "misconception": "Buffer hanya berfungsi menetralkan asam."
+    },
+    {
+     "text": "Larutan penyangga menjaga pH tetap sama persis, berapa pun banyaknya asam yang ditambahkan.",
+     "truth": false,
+     "atom": "bio.biomolekul.ph_buffer",
+     "why": "Buffer hanya mengurangi perubahan pH dan kapasitasnya terbatas; bila asam yang masuk melebihi kapasitasnya, pH turun tajam.",
+     "true_version": "Larutan penyangga hanya menahan perubahan pH bila asam atau basa yang ditambahkan sedikit; kapasitasnya terbatas.",
+     "misconception": "Buffer membuat pH tidak dapat berubah sama sekali."
     }
    ],
    "explanation": "Buffer bekerja dua arah: basa konjugasi mengikat H⁺ yang masuk, asam lemah melepas H⁺ bila basa masuk. Perubahan pH menjadi kecil, tetapi tidak nol, dan kapasitasnya terbatas."
@@ -2142,12 +2136,6 @@
      "why": "Gugus –OH polar, sehingga glukosa bersifat hidrofilik."
     },
     {
-     "text": "Fosfolipid bersifat amfipatik: kepala fosfatnya hidrofilik, sedangkan ekor asam lemaknya hidrofobik.",
-     "truth": true,
-     "atom": "bio.biomolekul.hidrofilik_hidrofobik",
-     "why": "Kepala fosfat bermuatan dan polar, ekor rantai hidrokarbon nonpolar; molekul dengan kedua bagian ini disebut amfipatik."
-    },
-    {
      "text": "Minyak memisah dari air karena molekul minyak ditolak oleh muatan listrik sejenis pada molekul air.",
      "truth": false,
      "atom": "bio.biomolekul.hidrofilik_hidrofobik",
@@ -2162,6 +2150,12 @@
      "why": "Ion bermuatan penuh dan dikelilingi kutub-kutub molekul air yang berlawanan muatan, jadi sangat hidrofilik.",
      "true_version": "Ion seperti K⁺ dan Cl⁻ bersifat hidrofilik karena dikelilingi dan dilarutkan oleh molekul air yang polar.",
      "misconception": "Hanya zat yang mengandung hidrogen yang dapat larut dalam air."
+    },
+    {
+     "text": "Fosfolipid bersifat amfipatik: kepala fosfatnya hidrofilik, sedangkan ekor asam lemaknya hidrofobik.",
+     "truth": true,
+     "atom": "bio.biomolekul.hidrofilik_hidrofobik",
+     "why": "Kepala fosfat bermuatan dan polar, ekor rantai hidrokarbon nonpolar; molekul dengan kedua bagian ini disebut amfipatik."
     }
    ],
    "explanation": "Hidrofilik = polar atau bermuatan (ion, gugus –OH, fosfat). Hidrofobik = nonpolar (rantai hidrokarbon). Zat nonpolar memisah dari air karena tidak bisa ikut dalam jaringan ikatan hidrogen, bukan karena ditolak muatan."
@@ -2176,10 +2170,12 @@
    "stem": "Sifat hidrofilik dan hidrofobik menentukan susunan protein dan membran. Tentukan apakah setiap pernyataan berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Pada protein globular yang larut dalam air, asam amino dengan gugus R nonpolar (misalnya valin dan leusin) cenderung berada di bagian dalam molekul.",
-     "truth": true,
+     "text": "Makin panjang rantai hidrokarbon suatu molekul, makin mudah molekul itu larut dalam air.",
+     "truth": false,
      "atom": "bio.biomolekul.hidrofilik_hidrofobik",
-     "why": "Gugus R nonpolar menjauhi air dan berkumpul di bagian dalam lipatan protein."
+     "why": "Rantai hidrokarbon nonpolar; makin panjang rantainya, makin besar bagian hidrofobik dan makin sulit molekul larut dalam air.",
+     "true_version": "Makin panjang rantai hidrokarbon suatu molekul, makin hidrofobik dan makin sulit molekul itu larut dalam air.",
+     "misconception": "Molekul yang lebih besar selalu lebih mudah larut."
     },
     {
      "text": "Asam amino dengan gugus R bermuatan (misalnya lisin dan aspartat) cenderung berada di permukaan protein yang bersentuhan dengan air.",
@@ -2188,20 +2184,18 @@
      "why": "Gugus bermuatan hidrofilik dan stabil bila berinteraksi dengan air."
     },
     {
+     "text": "Pada protein globular yang larut dalam air, asam amino dengan gugus R nonpolar (misalnya valin dan leusin) cenderung berada di bagian dalam molekul.",
+     "truth": true,
+     "atom": "bio.biomolekul.hidrofilik_hidrofobik",
+     "why": "Gugus R nonpolar menjauhi air dan berkumpul di bagian dalam lipatan protein."
+    },
+    {
      "text": "Bagian tengah lapisan ganda fosfolipid bersifat hidrofilik, sehingga ion mudah menembusnya tanpa bantuan protein.",
      "truth": false,
      "atom": "bio.biomolekul.hidrofilik_hidrofobik",
      "why": "Bagian tengah membran berisi ekor asam lemak yang nonpolar, sehingga ion yang bermuatan sulit melewatinya.",
      "true_version": "Bagian tengah lapisan ganda fosfolipid bersifat hidrofobik, sehingga ion sulit menembusnya tanpa protein saluran atau pengangkut.",
      "misconception": "Karena membran berada di lingkungan berair, seluruh bagian membran bersifat hidrofilik."
-    },
-    {
-     "text": "Makin panjang rantai hidrokarbon suatu molekul, makin mudah molekul itu larut dalam air.",
-     "truth": false,
-     "atom": "bio.biomolekul.hidrofilik_hidrofobik",
-     "why": "Rantai hidrokarbon nonpolar; makin panjang rantainya, makin besar bagian hidrofobik dan makin sulit molekul larut dalam air.",
-     "true_version": "Makin panjang rantai hidrokarbon suatu molekul, makin hidrofobik dan makin sulit molekul itu larut dalam air.",
-     "misconception": "Molekul yang lebih besar selalu lebih mudah larut."
     }
    ],
    "explanation": "Dalam air, bagian nonpolar berkumpul di dalam (inti protein, tengah membran) dan bagian polar atau bermuatan menghadap air. Karena itu bagian tengah membran menjadi penghalang bagi ion."
@@ -2248,12 +2242,6 @@
    "stem": "Tentang sifat gugus fungsi pada molekul hayati, tentukan apakah setiap pernyataan berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Gugus karboksil (–COOH) bersifat asam karena dapat melepas H⁺ menjadi –COO⁻.",
-     "truth": true,
-     "atom": "bio.biomolekul.gugus_fungsi",
-     "why": "Pelepasan H⁺ adalah ciri asam; pada pH sel, gugus karboksil umumnya berbentuk –COO⁻."
-    },
-    {
      "text": "Gugus amino (–NH₂) bersifat asam karena mengandung atom hidrogen.",
      "truth": false,
      "atom": "bio.biomolekul.gugus_fungsi",
@@ -2262,18 +2250,24 @@
      "misconception": "Setiap gugus yang mengandung hidrogen bersifat asam."
     },
     {
-     "text": "Gugus sulfhidril (–SH) pada dua sistein dapat membentuk jembatan disulfida yang menstabilkan struktur protein.",
-     "truth": true,
-     "atom": "bio.biomolekul.gugus_fungsi",
-     "why": "Dua gugus –SH dapat bergabung menjadi ikatan kovalen –S–S–."
-    },
-    {
      "text": "Pada pH sel, gugus fosfat bermuatan positif, sehingga tulang punggung DNA bermuatan positif.",
      "truth": false,
      "atom": "bio.biomolekul.gugus_fungsi",
      "why": "Gugus fosfat bersifat asam dan melepas H⁺, sehingga bermuatan negatif; karena itu DNA bermuatan negatif.",
      "true_version": "Pada pH sel, gugus fosfat bermuatan negatif, sehingga tulang punggung DNA bermuatan negatif.",
      "misconception": "Gugus fosfat bermuatan positif."
+    },
+    {
+     "text": "Gugus karboksil (–COOH) bersifat asam karena dapat melepas H⁺ menjadi –COO⁻.",
+     "truth": true,
+     "atom": "bio.biomolekul.gugus_fungsi",
+     "why": "Pelepasan H⁺ adalah ciri asam; pada pH sel, gugus karboksil umumnya berbentuk –COO⁻."
+    },
+    {
+     "text": "Gugus sulfhidril (–SH) pada dua sistein dapat membentuk jembatan disulfida yang menstabilkan struktur protein.",
+     "truth": true,
+     "atom": "bio.biomolekul.gugus_fungsi",
+     "why": "Dua gugus –SH dapat bergabung menjadi ikatan kovalen –S–S–."
     }
    ],
    "explanation": "Karboksil dan fosfat bersifat asam (melepas H⁺, menjadi negatif); amino bersifat basa (menerima H⁺, menjadi positif). Sulfhidril membentuk jembatan disulfida pada protein."
@@ -2288,12 +2282,6 @@
    "stem": "Tentang gugus hidroksil, karbonil, amino dan karboksil, tentukan apakah setiap pernyataan berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Glukosa memiliki gugus karbonil di ujung rantai karbon (aldehida), sedangkan fruktosa memiliki gugus karbonil di tengah rantai (keton).",
-     "truth": true,
-     "atom": "bio.biomolekul.gugus_fungsi",
-     "why": "Itulah sebabnya glukosa disebut aldosa dan fruktosa disebut ketosa."
-    },
-    {
      "text": "Gugus hidroksil (–OH) pada gula sama dengan ion hidroksida (OH⁻), sehingga larutan gula bersifat basa.",
      "truth": false,
      "atom": "bio.biomolekul.gugus_fungsi",
@@ -2302,16 +2290,22 @@
      "misconception": "Gugus –OH dalam molekul organik sama dengan ion OH⁻ pada basa."
     },
     {
-     "text": "Gugus karbonil terdiri atas atom karbon yang berikatan rangkap dengan atom oksigen (C=O).",
-     "truth": true,
-     "atom": "bio.biomolekul.gugus_fungsi",
-     "why": "Ikatan rangkap C=O adalah ciri gugus karbonil, baik pada aldehida maupun keton."
-    },
-    {
      "text": "Setiap asam amino memiliki gugus amino dan gugus karboksil sekaligus.",
      "truth": true,
      "atom": "bio.biomolekul.gugus_fungsi",
      "why": "Nama asam amino berasal dari dua gugus ini, yang terikat pada atom karbon alfa yang sama."
+    },
+    {
+     "text": "Glukosa memiliki gugus karbonil di ujung rantai karbon (aldehida), sedangkan fruktosa memiliki gugus karbonil di tengah rantai (keton).",
+     "truth": true,
+     "atom": "bio.biomolekul.gugus_fungsi",
+     "why": "Itulah sebabnya glukosa disebut aldosa dan fruktosa disebut ketosa."
+    },
+    {
+     "text": "Gugus karbonil terdiri atas atom karbon yang berikatan rangkap dengan atom oksigen (C=O).",
+     "truth": true,
+     "atom": "bio.biomolekul.gugus_fungsi",
+     "why": "Ikatan rangkap C=O adalah ciri gugus karbonil, baik pada aldehida maupun keton."
     }
    ],
    "explanation": "Hidroksil membuat molekul polar, bukan basa. Letak karbonil membedakan aldosa (glukosa) dan ketosa (fruktosa). Asam amino selalu punya gugus amino dan karboksil."
@@ -2364,6 +2358,12 @@
      "why": "C dari gugus –COOH berikatan dengan N dari gugus –NH₂ asam amino berikutnya membentuk ikatan C–N."
     },
     {
+     "text": "Ikatan C–N pada gugus peptida bersifat sebagian rangkap sehingga gugus peptida cenderung datar dan tidak bebas berputar.",
+     "truth": true,
+     "atom": "bio.biomolekul.ikatan_peptida",
+     "why": "Resonansi antara C=O dan C–N memberi ikatan C–N sifat sebagian rangkap, sehingga atom-atom gugus peptida berada pada satu bidang."
+    },
+    {
      "text": "Pembentukan satu ikatan peptida memerlukan penambahan satu molekul air.",
      "truth": false,
      "atom": "bio.biomolekul.ikatan_peptida",
@@ -2378,15 +2378,9 @@
      "why": "Ikatan berada di antara dua asam amino, jadi rantai lurus 10 asam amino hanya punya 9 ikatan peptida.",
      "true_version": "Polipeptida lurus dari 10 asam amino memiliki 9 ikatan peptida.",
      "misconception": "Jumlah ikatan peptida dianggap sama dengan jumlah asam amino."
-    },
-    {
-     "text": "Ikatan C–N pada gugus peptida bersifat sebagian rangkap sehingga gugus peptida cenderung datar dan tidak bebas berputar.",
-     "truth": true,
-     "atom": "bio.biomolekul.ikatan_peptida",
-     "why": "Resonansi antara C=O dan C–N memberi ikatan C–N sifat sebagian rangkap, sehingga atom-atom gugus peptida berada pada satu bidang."
     }
    ],
-   "explanation": "Jawaban: B S S B. Ikatan peptida menghubungkan –COOH dan –NH₂ melalui dehidrasi (melepas air). Rantai lurus n asam amino punya n − 1 ikatan peptida. Sifat sebagian rangkap membuat gugus peptida datar."
+   "explanation": "Jawaban: B B S S. Ikatan peptida menghubungkan –COOH dan –NH₂ melalui dehidrasi (melepas air). Rantai lurus n asam amino punya n − 1 ikatan peptida. Sifat sebagian rangkap membuat gugus peptida datar."
   },
   {
    "id": "bio.biomolekul.ikatan_peptida.02",
@@ -2484,21 +2478,21 @@
      "misconception": "Semua tingkat struktur protein dianggap dijaga oleh ikatan lemah yang sama."
     },
     {
-     "text": "Urutan asam amino suatu protein ditentukan oleh urutan basa pada gen yang mengkodenya.",
-     "truth": true,
-     "atom": "bio.biomolekul.struktur_primer",
-     "why": "Urutan basa DNA ditranskripsi menjadi mRNA, lalu setiap kodon diterjemahkan menjadi satu asam amino secara berurutan."
-    },
-    {
      "text": "Dua protein dengan jumlah setiap jenis asam amino yang sama pasti memiliki struktur primer yang sama.",
      "truth": false,
      "atom": "bio.biomolekul.struktur_primer",
      "why": "Komposisi yang sama dapat disusun dalam urutan berbeda; struktur primer ditentukan oleh urutan, bukan komposisi.",
      "true_version": "Dua protein dengan komposisi asam amino yang sama dapat memiliki struktur primer berbeda bila urutannya berbeda.",
      "misconception": "Komposisi asam amino disamakan dengan urutan asam amino."
+    },
+    {
+     "text": "Urutan asam amino suatu protein ditentukan oleh urutan basa pada gen yang mengkodenya.",
+     "truth": true,
+     "atom": "bio.biomolekul.struktur_primer",
+     "why": "Urutan basa DNA ditranskripsi menjadi mRNA, lalu setiap kodon diterjemahkan menjadi satu asam amino secara berurutan."
     }
    ],
-   "explanation": "Jawaban: B S B S. Struktur primer = urutan asam amino, dirangkai ikatan peptida dan ditentukan gen. Yang menentukan struktur primer adalah urutan, bukan sekadar jumlah tiap jenis asam amino."
+   "explanation": "Jawaban: B S S B. Struktur primer = urutan asam amino, dirangkai ikatan peptida dan ditentukan gen. Yang menentukan struktur primer adalah urutan, bukan sekadar jumlah tiap jenis asam amino."
   },
   {
    "id": "bio.biomolekul.struktur_primer.02",
@@ -2510,12 +2504,10 @@
    "stem": "Anemia sel sabit disebabkan perubahan satu asam amino pada hemoglobin. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
    "statements": [
     {
-     "text": "Tripeptida yang disusun dari 20 jenis asam amino dapat memiliki 60 macam urutan berbeda.",
-     "truth": false,
+     "text": "Tripeptida yang disusun dari 20 jenis asam amino dapat memiliki 20³ = 8.000 macam urutan berbeda.",
+     "truth": true,
      "atom": "bio.biomolekul.struktur_primer",
-     "why": "Setiap posisi dapat diisi 20 pilihan, jadi jumlah urutan 20 × 20 × 20 = 8.000.",
-     "true_version": "Tripeptida dari 20 jenis asam amino dapat memiliki 20³ = 8.000 macam urutan.",
-     "misconception": "Jumlah kemungkinan urutan dihitung dengan mengalikan jumlah jenis asam amino dengan panjang rantai (20 × 3)."
+     "why": "Setiap posisi dapat diisi 20 pilihan, jadi jumlah urutan 20 × 20 × 20 = 8.000."
     },
     {
      "text": "Pada hemoglobin sel sabit, satu asam glutamat pada rantai β diganti valin.",
@@ -2538,7 +2530,7 @@
      "misconception": "Perubahan kecil pada urutan dianggap selalu berdampak kecil."
     }
    ],
-   "explanation": "Jawaban: S B B S. Struktur primer menentukan pelipatan dan fungsi protein. Pada anemia sel sabit, satu Glu → Val pada rantai β cukup membuat hemoglobin menggumpal. Banyaknya kemungkinan urutan adalah 20 pangkat panjang rantai."
+   "explanation": "Struktur primer menentukan pelipatan dan fungsi protein. Pada anemia sel sabit, satu Glu → Val pada rantai β cukup membuat hemoglobin menggumpal. Banyaknya kemungkinan urutan adalah 20 pangkat panjang rantai."
   },
   {
    "id": "bio.biomolekul.struktur_primer.03",
@@ -2582,6 +2574,18 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang struktur sekunder protein berikut.",
    "statements": [
     {
+     "text": "Ikatan hidrogen pada heliks α terbentuk antara gugus C=O dan N–H dari tulang punggung rantai yang sama.",
+     "truth": true,
+     "atom": "bio.biomolekul.struktur_sekunder",
+     "why": "Pada heliks α, C=O satu residu berikatan hidrogen dengan N–H residu keempat sesudahnya pada rantai yang sama."
+    },
+    {
+     "text": "Pada heliks α, gugus R mengarah ke luar dari sumbu heliks.",
+     "truth": true,
+     "atom": "bio.biomolekul.struktur_sekunder",
+     "why": "Tulang punggung membentuk bagian dalam spiral, sedangkan gugus R menjulur ke luar sehingga dapat berinteraksi dengan lingkungan."
+    },
+    {
      "text": "Struktur sekunder terutama distabilkan oleh interaksi antar gugus R asam amino.",
      "truth": false,
      "atom": "bio.biomolekul.struktur_sekunder",
@@ -2590,27 +2594,15 @@
      "misconception": "Struktur sekunder dan tersier dianggap distabilkan oleh interaksi yang sama, yaitu antar gugus R."
     },
     {
-     "text": "Ikatan hidrogen pada heliks α terbentuk antara gugus C=O dan N–H dari tulang punggung rantai yang sama.",
-     "truth": true,
-     "atom": "bio.biomolekul.struktur_sekunder",
-     "why": "Pada heliks α, C=O satu residu berikatan hidrogen dengan N–H residu keempat sesudahnya pada rantai yang sama."
-    },
-    {
      "text": "Lembaran β hanya dapat terbentuk dari dua rantai polipeptida yang berbeda.",
      "truth": false,
      "atom": "bio.biomolekul.struktur_sekunder",
      "why": "Segmen-segmen dari satu rantai yang berbalik arah dapat berjajar dan membentuk lembaran β.",
      "true_version": "Lembaran β dapat terbentuk dari segmen-segmen satu rantai yang terlipat maupun dari rantai berbeda.",
      "misconception": "Lembaran β dianggap selalu memerlukan lebih dari satu rantai polipeptida."
-    },
-    {
-     "text": "Pada heliks α, gugus R mengarah ke luar dari sumbu heliks.",
-     "truth": true,
-     "atom": "bio.biomolekul.struktur_sekunder",
-     "why": "Tulang punggung membentuk bagian dalam spiral, sedangkan gugus R menjulur ke luar sehingga dapat berinteraksi dengan lingkungan."
     }
    ],
-   "explanation": "Jawaban: S B S B. Struktur sekunder adalah pola lokal (heliks α, lembaran β) yang distabilkan ikatan hidrogen tulang punggung, bukan gugus R. Lembaran β bisa dibentuk segmen-segmen satu rantai."
+   "explanation": "Jawaban: B B S S. Struktur sekunder adalah pola lokal (heliks α, lembaran β) yang distabilkan ikatan hidrogen tulang punggung, bukan gugus R. Lembaran β bisa dibentuk segmen-segmen satu rantai."
   },
   {
    "id": "bio.biomolekul.struktur_sekunder.02",
@@ -2621,6 +2613,14 @@
    "exam_only": false,
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang heliks α dan lembaran β berikut.",
    "statements": [
+    {
+     "text": "Prolin sering ditemukan di tengah heliks α karena paling menstabilkan heliks.",
+     "truth": false,
+     "atom": "bio.biomolekul.struktur_sekunder",
+     "why": "Cincin prolin kaku dan atom N-nya tidak memiliki H untuk ikatan hidrogen, sehingga prolin cenderung memutus heliks α.",
+     "true_version": "Prolin cenderung memutus heliks α karena cincinnya kaku dan N-nya tidak dapat menyumbang ikatan hidrogen.",
+     "misconception": "Semua asam amino dianggap sama baiknya membentuk heliks α."
+    },
     {
      "text": "Segmen-segmen pada lembaran β dapat tersusun paralel atau antiparalel.",
      "truth": true,
@@ -2634,14 +2634,6 @@
      "why": "Keduanya contoh klasik protein serat yang didominasi satu jenis struktur sekunder."
     },
     {
-     "text": "Prolin sering ditemukan di tengah heliks α karena paling menstabilkan heliks.",
-     "truth": false,
-     "atom": "bio.biomolekul.struktur_sekunder",
-     "why": "Cincin prolin kaku dan atom N-nya tidak memiliki H untuk ikatan hidrogen, sehingga prolin cenderung memutus heliks α.",
-     "true_version": "Prolin cenderung memutus heliks α karena cincinnya kaku dan N-nya tidak dapat menyumbang ikatan hidrogen.",
-     "misconception": "Semua asam amino dianggap sama baiknya membentuk heliks α."
-    },
-    {
      "text": "Satu protein hanya dapat memiliki satu jenis struktur sekunder, heliks α saja atau lembaran β saja.",
      "truth": false,
      "atom": "bio.biomolekul.struktur_sekunder",
@@ -2650,7 +2642,7 @@
      "misconception": "Struktur sekunder dianggap sifat seluruh protein, bukan sifat bagian-bagian lokal rantai."
     }
    ],
-   "explanation": "Jawaban: B B S S. Lembaran β bisa paralel atau antiparalel. Keratin dan fibroin adalah contoh protein kaya heliks α dan lembaran β. Prolin memutus heliks. Satu protein sering punya kedua jenis struktur sekunder."
+   "explanation": "Jawaban: S B B S. Lembaran β bisa paralel atau antiparalel. Keratin dan fibroin adalah contoh protein kaya heliks α dan lembaran β. Prolin memutus heliks. Satu protein sering punya kedua jenis struktur sekunder."
   },
   {
    "id": "bio.biomolekul.struktur_sekunder.03",
@@ -2694,12 +2686,6 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang struktur tersier protein berikut.",
    "statements": [
     {
-     "text": "Jembatan disulfida adalah ikatan kovalen antara gugus –SH dari dua residu sistein.",
-     "truth": true,
-     "atom": "bio.biomolekul.struktur_tersier",
-     "why": "Oksidasi dua gugus –SH sistein menghasilkan ikatan –S–S– yang kovalen."
-    },
-    {
      "text": "Pada protein globular yang larut dalam air, gugus R nonpolar umumnya berada di permukaan protein.",
      "truth": false,
      "atom": "bio.biomolekul.struktur_tersier",
@@ -2720,9 +2706,15 @@
      "truth": true,
      "atom": "bio.biomolekul.struktur_tersier",
      "why": "Pada pH fisiologis lisin bermuatan positif dan aspartat bermuatan negatif, sehingga keduanya dapat membentuk jembatan garam."
+    },
+    {
+     "text": "Jembatan disulfida adalah ikatan kovalen antara gugus –SH dari dua residu sistein.",
+     "truth": true,
+     "atom": "bio.biomolekul.struktur_tersier",
+     "why": "Oksidasi dua gugus –SH sistein menghasilkan ikatan –S–S– yang kovalen."
     }
    ],
-   "explanation": "Jawaban: B S S B. Struktur tersier dibentuk interaksi antar gugus R, termasuk yang berjauhan dalam urutan: interaksi hidrofobik (inti nonpolar), ikatan hidrogen, ikatan ionik, dan jembatan disulfida kovalen antar sistein."
+   "explanation": "Jawaban: S S B B. Struktur tersier dibentuk interaksi antar gugus R, termasuk yang berjauhan dalam urutan: interaksi hidrofobik (inti nonpolar), ikatan hidrogen, ikatan ionik, dan jembatan disulfida kovalen antar sistein."
   },
   {
    "id": "bio.biomolekul.struktur_tersier.02",
@@ -2748,21 +2740,21 @@
      "why": "Berkumpulnya gugus R nonpolar menjauhi air adalah salah satu pendorong utama pelipatan protein."
     },
     {
-     "text": "Mioglobin memiliki struktur tersier, tetapi tidak memiliki struktur kuarterner karena hanya terdiri atas satu rantai polipeptida.",
-     "truth": true,
-     "atom": "bio.biomolekul.struktur_tersier",
-     "why": "Satu rantai mioglobin terlipat menjadi bentuk 3D (tersier); struktur kuarterner baru ada bila ada dua rantai atau lebih."
-    },
-    {
      "text": "Satu ikatan hidrogen antar gugus R lebih kuat daripada satu jembatan disulfida.",
      "truth": false,
      "atom": "bio.biomolekul.struktur_tersier",
      "why": "Jembatan disulfida adalah ikatan kovalen, jauh lebih kuat daripada ikatan hidrogen yang termasuk interaksi lemah.",
      "true_version": "Satu jembatan disulfida (kovalen) jauh lebih kuat daripada satu ikatan hidrogen antar gugus R.",
      "misconception": "Kekuatan ikatan kovalen dan ikatan hidrogen dianggap setara atau terbalik."
+    },
+    {
+     "text": "Mioglobin memiliki struktur tersier, tetapi tidak memiliki struktur kuarterner karena hanya terdiri atas satu rantai polipeptida.",
+     "truth": true,
+     "atom": "bio.biomolekul.struktur_tersier",
+     "why": "Satu rantai mioglobin terlipat menjadi bentuk 3D (tersier); struktur kuarterner baru ada bila ada dua rantai atau lebih."
     }
    ],
-   "explanation": "Jawaban: S B B S. Struktur tersier dijaga terutama oleh banyak interaksi lemah (hidrofobik, hidrogen, ionik); jembatan disulfida kovalen jauh lebih kuat tetapi tidak dimiliki semua protein. Protein satu rantai seperti mioglobin berhenti di tingkat tersier."
+   "explanation": "Jawaban: S B S B. Struktur tersier dijaga terutama oleh banyak interaksi lemah (hidrofobik, hidrogen, ionik); jembatan disulfida kovalen jauh lebih kuat tetapi tidak dimiliki semua protein. Protein satu rantai seperti mioglobin berhenti di tingkat tersier."
   },
   {
    "id": "bio.biomolekul.struktur_tersier.03",
@@ -2820,21 +2812,21 @@
      "why": "Hemoglobin A adalah tetramer α₂β₂."
     },
     {
+     "text": "Satu molekul hemoglobin dapat mengikat paling banyak empat molekul O₂.",
+     "truth": true,
+     "atom": "bio.biomolekul.struktur_kuarterner",
+     "why": "Setiap subunit membawa satu gugus hem, dan setiap hem mengikat satu O₂."
+    },
+    {
      "text": "Subunit-subunit dalam struktur kuarterner dihubungkan oleh ikatan peptida.",
      "truth": false,
      "atom": "bio.biomolekul.struktur_kuarterner",
      "why": "Bila dihubungkan ikatan peptida, subunit itu akan menjadi satu rantai. Subunit diikat interaksi hidrofobik, ikatan hidrogen, ikatan ionik, dan kadang jembatan disulfida.",
      "true_version": "Subunit dalam struktur kuarterner diikat interaksi nonkovalen dan kadang jembatan disulfida, bukan ikatan peptida.",
      "misconception": "Penggabungan subunit dianggap sama dengan memperpanjang rantai melalui ikatan peptida."
-    },
-    {
-     "text": "Satu molekul hemoglobin dapat mengikat paling banyak empat molekul O₂.",
-     "truth": true,
-     "atom": "bio.biomolekul.struktur_kuarterner",
-     "why": "Setiap subunit membawa satu gugus hem, dan setiap hem mengikat satu O₂."
     }
    ],
-   "explanation": "Jawaban: S B S B. Struktur kuarterner adalah susunan beberapa subunit polipeptida yang diikat interaksi seperti pada struktur tersier, bukan ikatan peptida. Hemoglobin (α₂β₂) memiliki 4 hem sehingga mengikat hingga 4 O₂."
+   "explanation": "Jawaban: S B B S. Struktur kuarterner adalah susunan beberapa subunit polipeptida yang diikat interaksi seperti pada struktur tersier, bukan ikatan peptida. Hemoglobin (α₂β₂) memiliki 4 hem sehingga mengikat hingga 4 O₂."
   },
   {
    "id": "bio.biomolekul.struktur_kuarterner.02",
@@ -2845,18 +2837,6 @@
    "exam_only": false,
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang contoh protein dengan struktur kuarterner berikut.",
    "statements": [
-    {
-     "text": "Antibodi IgG terdiri atas dua rantai berat dan dua rantai ringan yang dihubungkan jembatan disulfida.",
-     "truth": true,
-     "atom": "bio.biomolekul.struktur_kuarterner",
-     "why": "IgG adalah gabungan empat rantai (2 berat + 2 ringan) yang diikat jembatan disulfida antarrantai dan interaksi nonkovalen."
-    },
-    {
-     "text": "Kolagen tersusun atas tiga rantai polipeptida yang saling melilit membentuk heliks rangkap tiga.",
-     "truth": true,
-     "atom": "bio.biomolekul.struktur_kuarterner",
-     "why": "Tiga rantai kolagen melilit satu sama lain; gabungan beberapa rantai ini adalah struktur kuarterner."
-    },
     {
      "text": "Mioglobin memiliki struktur kuarterner karena mengikat gugus hem.",
      "truth": false,
@@ -2872,9 +2852,21 @@
      "why": "Pengikatan O₂ pada satu subunit mengubah bentuk subunit lain sehingga afinitasnya terhadap O₂ naik (pengikatan kooperatif).",
      "true_version": "Pengikatan O₂ pada satu subunit hemoglobin memudahkan pengikatan O₂ pada subunit lainnya (kooperatif).",
      "misconception": "Subunit dalam protein kuarterner dianggap bekerja sendiri-sendiri tanpa saling memengaruhi."
+    },
+    {
+     "text": "Antibodi IgG terdiri atas dua rantai berat dan dua rantai ringan yang dihubungkan jembatan disulfida.",
+     "truth": true,
+     "atom": "bio.biomolekul.struktur_kuarterner",
+     "why": "IgG adalah gabungan empat rantai (2 berat + 2 ringan) yang diikat jembatan disulfida antarrantai dan interaksi nonkovalen."
+    },
+    {
+     "text": "Kolagen tersusun atas tiga rantai polipeptida yang saling melilit membentuk heliks rangkap tiga.",
+     "truth": true,
+     "atom": "bio.biomolekul.struktur_kuarterner",
+     "why": "Tiga rantai kolagen melilit satu sama lain; gabungan beberapa rantai ini adalah struktur kuarterner."
     }
    ],
-   "explanation": "Jawaban: B B S S. IgG (4 rantai) dan kolagen (3 rantai) memiliki struktur kuarterner; mioglobin (1 rantai) tidak, walau mengikat hem. Subunit hemoglobin saling memengaruhi sehingga pengikatan O₂ bersifat kooperatif."
+   "explanation": "Jawaban: S S B B. IgG (4 rantai) dan kolagen (3 rantai) memiliki struktur kuarterner; mioglobin (1 rantai) tidak, walau mengikat hem. Subunit hemoglobin saling memengaruhi sehingga pengikatan O₂ bersifat kooperatif."
   },
   {
    "id": "bio.biomolekul.struktur_kuarterner.03",
@@ -2958,18 +2950,10 @@
    "stem": "Anfinsen mendenaturasi enzim ribonuklease dengan urea dan zat pereduksi. Setelah kedua zat itu dihilangkan perlahan, enzim kembali aktif. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
    "statements": [
     {
-     "text": "Protein yang terdenaturasi tidak dapat dicerna oleh enzim protease.",
-     "truth": false,
-     "atom": "bio.biomolekul.denaturasi",
-     "why": "Rantai yang terbuka justru lebih mudah dijangkau protease; itu sebabnya protein yang dimasak atau terkena asam lambung lebih mudah dicerna.",
-     "true_version": "Protein yang terdenaturasi umumnya lebih mudah dicerna protease karena rantainya terbuka.",
-     "misconception": "Protein yang rusak bentuknya dianggap tidak bisa lagi diolah oleh enzim pencernaan."
-    },
-    {
-     "text": "Zat pereduksi dalam percobaan ini berfungsi memutus jembatan disulfida.",
+     "text": "Protein yang terdenaturasi umumnya lebih mudah dicerna protease karena rantainya terbuka.",
      "truth": true,
      "atom": "bio.biomolekul.denaturasi",
-     "why": "Zat pereduksi mengubah –S–S– kembali menjadi dua gugus –SH, sehingga ikatan kovalen penstabil lipatan terlepas."
+     "why": "Rantai yang terbuka lebih mudah dijangkau protease; itu sebabnya protein yang dimasak atau terkena asam lambung lebih mudah dicerna."
     },
     {
      "text": "Penyimpanan enzim manusia pada suhu sekitar 4 °C umumnya merusak strukturnya secara permanen.",
@@ -2980,13 +2964,19 @@
      "misconception": "Pengaruh suhu rendah dianggap sama dengan suhu tinggi, yaitu mendenaturasi enzim."
     },
     {
+     "text": "Zat pereduksi dalam percobaan ini berfungsi memutus jembatan disulfida.",
+     "truth": true,
+     "atom": "bio.biomolekul.denaturasi",
+     "why": "Zat pereduksi mengubah –S–S– kembali menjadi dua gugus –SH, sehingga ikatan kovalen penstabil lipatan terlepas."
+    },
+    {
      "text": "Hasil percobaan ini menunjukkan bahwa informasi untuk melipat ke bentuk aktif terdapat pada urutan asam amino.",
      "truth": true,
      "atom": "bio.biomolekul.denaturasi",
      "why": "Selama denaturasi struktur primer tetap utuh, dan hanya dengan urutan itu enzim dapat melipat kembali ke bentuk aktifnya."
     }
    ],
-   "explanation": "Jawaban: S B S B. Percobaan Anfinsen: urea merusak interaksi nonkovalen, zat pereduksi memutus jembatan disulfida; setelah keduanya dihilangkan enzim melipat kembali karena informasinya ada di struktur primer. Protein terdenaturasi lebih mudah dicerna; suhu dingin hanya memperlambat enzim."
+   "explanation": "Percobaan Anfinsen: urea merusak interaksi nonkovalen, zat pereduksi memutus jembatan disulfida; setelah keduanya dihilangkan enzim melipat kembali karena informasinya ada di struktur primer. Protein terdenaturasi lebih mudah dicerna; suhu dingin hanya memperlambat enzim, tidak mendenaturasinya."
   },
   {
    "id": "bio.biomolekul.denaturasi.03",
@@ -3030,6 +3020,12 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang fungsi protein berikut.",
    "statements": [
     {
+     "text": "Kolagen dan keratin adalah contoh protein struktural.",
+     "truth": true,
+     "atom": "bio.biomolekul.fungsi_protein",
+     "why": "Kolagen memberi kekuatan pada kulit, tendon, dan tulang; keratin menyusun rambut dan kuku."
+    },
+    {
      "text": "Semua hormon pada manusia adalah protein.",
      "truth": false,
      "atom": "bio.biomolekul.fungsi_protein",
@@ -3038,27 +3034,21 @@
      "misconception": "Semua hormon dianggap protein karena contoh yang paling dikenal (insulin) adalah protein."
     },
     {
-     "text": "Kolagen dan keratin adalah contoh protein struktural.",
-     "truth": true,
-     "atom": "bio.biomolekul.fungsi_protein",
-     "why": "Kolagen memberi kekuatan pada kulit, tendon, dan tulang; keratin menyusun rambut dan kuku."
-    },
-    {
-     "text": "Aktin dan miosin adalah protein yang berperan dalam kontraksi otot.",
-     "truth": true,
-     "atom": "bio.biomolekul.fungsi_protein",
-     "why": "Miosin menarik filamen aktin sehingga sarkomer memendek; keduanya protein kontraktil."
-    },
-    {
      "text": "Hemoglobin termasuk antibodi karena terdapat di dalam darah.",
      "truth": false,
      "atom": "bio.biomolekul.fungsi_protein",
      "why": "Hemoglobin adalah protein transpor O₂ di dalam sel darah merah; antibodi adalah imunoglobulin yang mengikat antigen.",
      "true_version": "Hemoglobin adalah protein transpor oksigen, bukan antibodi.",
      "misconception": "Fungsi protein ditebak dari tempatnya berada, bukan dari kerjanya."
+    },
+    {
+     "text": "Aktin dan miosin adalah protein yang berperan dalam kontraksi otot.",
+     "truth": true,
+     "atom": "bio.biomolekul.fungsi_protein",
+     "why": "Miosin menarik filamen aktin sehingga sarkomer memendek; keduanya protein kontraktil."
     }
    ],
-   "explanation": "Jawaban: S B B S. Kolagen dan keratin adalah protein struktural, aktin dan miosin protein kontraktil, hemoglobin protein transpor. Tidak semua hormon adalah protein: ada hormon steroid."
+   "explanation": "Jawaban: B S S B. Kolagen dan keratin adalah protein struktural, aktin dan miosin protein kontraktil, hemoglobin protein transpor. Tidak semua hormon adalah protein: ada hormon steroid."
   },
   {
    "id": "bio.biomolekul.fungsi_protein.02",
@@ -3070,6 +3060,12 @@
    "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang protein dan perannya berikut.",
    "statements": [
     {
+     "text": "Antibodi adalah protein yang mengikat antigen secara spesifik.",
+     "truth": true,
+     "atom": "bio.biomolekul.fungsi_protein",
+     "why": "Imunoglobulin memiliki bagian pengikat antigen yang bentuknya cocok dengan antigen tertentu."
+    },
+    {
      "text": "Semua katalis biologis (enzim) adalah protein, tanpa kecuali.",
      "truth": false,
      "atom": "bio.biomolekul.fungsi_protein",
@@ -3078,10 +3074,10 @@
      "misconception": "Kata enzim/katalis biologis disamakan sepenuhnya dengan protein."
     },
     {
-     "text": "Antibodi adalah protein yang mengikat antigen secara spesifik.",
+     "text": "Insulin adalah hormon protein yang bekerja dengan berikatan pada reseptor di membran sel target.",
      "truth": true,
      "atom": "bio.biomolekul.fungsi_protein",
-     "why": "Imunoglobulin memiliki bagian pengikat antigen yang bentuknya cocok dengan antigen tertentu."
+     "why": "Insulin tidak dapat menembus membran; ia berikatan dengan reseptor insulin (juga protein) di permukaan sel."
     },
     {
      "text": "Protein transpor hanya terdapat di dalam darah.",
@@ -3090,15 +3086,9 @@
      "why": "Membran sel juga memiliki protein transpor, misalnya protein kanal, protein pembawa, dan pompa Na⁺/K⁺.",
      "true_version": "Protein transpor terdapat di darah (misalnya hemoglobin) dan di membran sel (misalnya pompa Na⁺/K⁺).",
      "misconception": "Transpor dalam tubuh dianggap hanya pengangkutan zat oleh darah."
-    },
-    {
-     "text": "Insulin adalah hormon protein yang bekerja dengan berikatan pada reseptor di membran sel target.",
-     "truth": true,
-     "atom": "bio.biomolekul.fungsi_protein",
-     "why": "Insulin tidak dapat menembus membran; ia berikatan dengan reseptor insulin (juga protein) di permukaan sel."
     }
    ],
-   "explanation": "Jawaban: S B S B. Antibodi, hormon insulin, dan reseptornya adalah contoh protein dengan fungsi berbeda. Protein transpor ada di darah maupun di membran. Kebanyakan enzim adalah protein, tetapi ribozim adalah RNA."
+   "explanation": "Jawaban: B S B S. Antibodi, hormon insulin, dan reseptornya adalah contoh protein dengan fungsi berbeda. Protein transpor ada di darah maupun di membran. Kebanyakan enzim adalah protein, tetapi ribozim adalah RNA."
   },
   {
    "id": "bio.biomolekul.fungsi_protein.03",
@@ -3156,18 +3146,18 @@
      "misconception": "Nukleosida dianggap nukleotida dengan lebih banyak fosfat karena namanya mirip."
     },
     {
-     "text": "Basa nitrogen terikat pada atom C-1' gula pentosa.",
-     "truth": true,
-     "atom": "bio.biomolekul.nukleotida",
-     "why": "Basa melekat pada C-1', sedangkan fosfat melekat pada C-5'."
-    },
-    {
      "text": "Nukleotida-nukleotida dalam satu untai DNA dihubungkan oleh ikatan hidrogen antarbasa.",
      "truth": false,
      "atom": "bio.biomolekul.nukleotida",
      "why": "Dalam satu untai, nukleotida terikat kovalen lewat ikatan fosfodiester; ikatan hidrogen menghubungkan basa dari dua untai yang berbeda.",
      "true_version": "Nukleotida dalam satu untai dihubungkan oleh ikatan fosfodiester antara fosfat di C-5' dan gugus OH di C-3'.",
      "misconception": "Semua ikatan di dalam DNA dianggap ikatan hidrogen."
+    },
+    {
+     "text": "Basa nitrogen terikat pada atom C-1' gula pentosa.",
+     "truth": true,
+     "atom": "bio.biomolekul.nukleotida",
+     "why": "Basa melekat pada C-1', sedangkan fosfat melekat pada C-5'."
     }
    ],
    "explanation": "Nukleotida = gula pentosa + basa nitrogen (di C-1') + gugus fosfat (di C-5'). Tanpa fosfat disebut nukleosida. Dalam satu untai, nukleotida bersambung lewat ikatan fosfodiester yang kovalen."
@@ -3190,27 +3180,29 @@
      "misconception": "DNA dan RNA dianggap memakai gula yang sama."
     },
     {
-     "text": "Hasil hidrolisis mengandung fosfat, gula deoksiribosa dan empat jenis basa nitrogen.",
-     "truth": true,
-     "atom": "bio.biomolekul.nukleotida",
-     "why": "Nukleotida DNA tersusun dari fosfat, deoksiribosa dan salah satu basa A, G, C atau T."
-    },
-    {
-     "text": "Pada nukleotida DNA, gugus fosfat terikat pada atom C-5' gula.",
-     "truth": true,
-     "atom": "bio.biomolekul.nukleotida",
-     "why": "Fosfat nukleotida melekat pada C-5'; inilah asal penamaan ujung 5' pada untai."
-    },
-    {
      "text": "Ikatan fosfodiester menghubungkan gugus fosfat satu nukleotida dengan basa nitrogen nukleotida berikutnya.",
      "truth": false,
      "atom": "bio.biomolekul.nukleotida",
      "why": "Ikatan fosfodiester menghubungkan fosfat dengan gula, bukan dengan basa.",
      "true_version": "Ikatan fosfodiester menghubungkan fosfat pada C-5' satu nukleotida dengan gugus OH pada C-3' gula nukleotida berikutnya.",
      "misconception": "Tulang punggung DNA dianggap tersusun dari fosfat dan basa yang berselang-seling."
+    },
+    {
+     "text": "Hasil hidrolisis mengandung fosfat, gula deoksiribosa dan empat jenis basa nitrogen.",
+     "truth": true,
+     "atom": "bio.biomolekul.nukleotida",
+     "why": "Nukleotida DNA tersusun dari fosfat, deoksiribosa dan salah satu basa A, G, C atau T."
+    },
+    {
+     "text": "Pada nukleotida DNA, gugus fosfat terikat pada atom C-3' gula.",
+     "truth": false,
+     "atom": "bio.biomolekul.nukleotida",
+     "why": "Fosfat nukleotida melekat pada C-5'; C-3' membawa gugus OH yang menjadi tempat fosfat nukleotida berikutnya tersambung.",
+     "true_version": "Pada nukleotida DNA, gugus fosfat terikat pada atom C-5' gula, sedangkan C-3' membawa gugus OH bebas.",
+     "misconception": "Karena ikatan fosfodiester melibatkan C-3', fosfat nukleotida dianggap menempel pada C-3'."
     }
    ],
-   "explanation": "DNA tersusun dari nukleotida berisi fosfat, deoksiribosa dan basa A/G/C/T. Tulang punggungnya adalah gula-fosfat yang tersambung lewat ikatan fosfodiester C-5'–C-3'; basa menempel di samping pada C-1'."
+   "explanation": "DNA tersusun dari nukleotida berisi fosfat (pada C-5'), deoksiribosa dan basa A/G/C/T (pada C-1'). Tulang punggungnya adalah gula-fosfat yang tersambung lewat ikatan fosfodiester antara C-5' satu nukleotida dan C-3' nukleotida berikutnya."
   },
   {
    "id": "bio.biomolekul.nukleotida.03",
@@ -3254,18 +3246,18 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Guanin adalah purin yang memiliki dua cincin yang menyatu.",
-     "truth": true,
-     "atom": "bio.biomolekul.purin_pirimidin",
-     "why": "Purin (A dan G) tersusun dari cincin beranggota enam yang menyatu dengan cincin beranggota lima."
-    },
-    {
      "text": "Timin tergolong purin karena berpasangan dengan adenin.",
      "truth": false,
      "atom": "bio.biomolekul.purin_pirimidin",
      "why": "Timin adalah pirimidin bercincin tunggal; purin justru selalu berpasangan dengan pirimidin.",
      "true_version": "Timin tergolong pirimidin; adenin (purin) berpasangan dengan timin (pirimidin).",
      "misconception": "Dua basa yang berpasangan dianggap berasal dari golongan yang sama."
+    },
+    {
+     "text": "Guanin adalah purin yang memiliki dua cincin yang menyatu.",
+     "truth": true,
+     "atom": "bio.biomolekul.purin_pirimidin",
+     "why": "Purin (A dan G) tersusun dari cincin beranggota enam yang menyatu dengan cincin beranggota lima."
     },
     {
      "text": "Pirimidin berukuran lebih besar daripada purin karena memiliki lebih banyak cincin.",
@@ -3294,12 +3286,12 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Basa purin terikat pada gula pentosa, sedangkan basa pirimidin terikat pada gugus fosfat.",
+     "text": "Urasil adalah purin, satu golongan dengan adenin dan guanin.",
      "truth": false,
      "atom": "bio.biomolekul.purin_pirimidin",
-     "why": "Semua basa, purin maupun pirimidin, terikat pada C-1' gula.",
-     "true_version": "Purin dan pirimidin sama-sama terikat pada atom C-1' gula pentosa.",
-     "misconception": "Kedua golongan basa dianggap menempel pada bagian nukleotida yang berbeda."
+     "why": "Urasil bercincin tunggal, jadi termasuk pirimidin bersama sitosin dan timin.",
+     "true_version": "Urasil adalah pirimidin, satu golongan dengan sitosin dan timin.",
+     "misconception": "Mengira urasil termasuk purin karena ia basa khas RNA yang berbeda dari basa DNA."
     },
     {
      "text": "Lebar yang tetap ini terjadi karena setiap pasangan basa terdiri atas satu purin dan satu pirimidin.",
@@ -3316,13 +3308,15 @@
      "misconception": "Ukuran relatif purin dan pirimidin tertukar."
     },
     {
-     "text": "Urasil adalah pirimidin.",
-     "truth": true,
+     "text": "Basa purin terikat pada gula pentosa, sedangkan basa pirimidin terikat pada gugus fosfat.",
+     "truth": false,
      "atom": "bio.biomolekul.purin_pirimidin",
-     "why": "Urasil bercincin tunggal, satu golongan dengan sitosin dan timin."
+     "why": "Semua basa, purin maupun pirimidin, terikat pada C-1' gula.",
+     "true_version": "Purin dan pirimidin sama-sama terikat pada atom C-1' gula pentosa.",
+     "misconception": "Kedua golongan basa dianggap menempel pada bagian nukleotida yang berbeda."
     }
    ],
-   "explanation": "Purin (A, G) dua cincin dan pirimidin (C, T, U) satu cincin. Karena setiap pasangan basa berisi satu purin dan satu pirimidin, lebar heliks ganda tetap. Semua basa terikat pada C-1' gula."
+   "explanation": "Purin (A, G) bercincin dua dan pirimidin (C, T, U) bercincin satu. Karena setiap pasangan basa berisi satu purin dan satu pirimidin, lebar heliks ganda tetap; pasangan dua purin terlalu lebar. Semua basa terikat pada C-1' gula."
   },
   {
    "id": "bio.biomolekul.purin_pirimidin.03",
@@ -3366,10 +3360,12 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Untai pasangannya, ditulis dari 5' ke 3', adalah 5'-GAAGCT-3'.",
-     "truth": true,
+     "text": "Kedua untai DNA disatukan oleh ikatan fosfodiester antara basa-basa yang berpasangan.",
+     "truth": false,
      "atom": "bio.biomolekul.dna_struktur",
-     "why": "Komplemen basa demi basa adalah 3'-TCGAAG-5'; dibaca dari ujung 5' menjadi 5'-GAAGCT-3'."
+     "why": "Ikatan fosfodiester ada di tulang punggung satu untai; antaruntai yang bekerja adalah ikatan hidrogen.",
+     "true_version": "Kedua untai disatukan oleh ikatan hidrogen antarpasangan basa (dibantu penumpukan basa).",
+     "misconception": "Ikatan kovalen di tulang punggung dianggap juga menghubungkan kedua untai."
     },
     {
      "text": "Untai pasangannya, ditulis dari 5' ke 3', adalah 5'-TCGAAG-3'.",
@@ -3380,21 +3376,21 @@
      "misconception": "Untai pasangan dianggap sejajar (paralel), sehingga arah 5'→3' tidak dibalik."
     },
     {
-     "text": "Segmen untai ganda ini memiliki 15 ikatan hidrogen antarbasa.",
-     "truth": true,
-     "atom": "bio.biomolekul.dna_struktur",
-     "why": "Ada 3 pasang A–T (3 × 2 = 6) dan 3 pasang G–C (3 × 3 = 9); 6 + 9 = 15."
-    },
-    {
-     "text": "Kedua untai DNA disatukan oleh ikatan fosfodiester antara basa-basa yang berpasangan.",
+     "text": "Segmen untai ganda ini memiliki 12 ikatan hidrogen antarbasa.",
      "truth": false,
      "atom": "bio.biomolekul.dna_struktur",
-     "why": "Ikatan fosfodiester ada di tulang punggung satu untai; antaruntai yang bekerja adalah ikatan hidrogen.",
-     "true_version": "Kedua untai disatukan oleh ikatan hidrogen antarpasangan basa (dibantu penumpukan basa).",
-     "misconception": "Ikatan kovalen di tulang punggung dianggap juga menghubungkan kedua untai."
+     "why": "Ada 3 pasang A–T (3 × 2 = 6) dan 3 pasang G–C (3 × 3 = 9), jadi totalnya 15, bukan 12.",
+     "true_version": "Segmen untai ganda ini memiliki 15 ikatan hidrogen antarbasa: 3 pasang A–T × 2 + 3 pasang G–C × 3.",
+     "misconception": "Setiap pasangan basa dianggap selalu dihubungkan oleh dua ikatan hidrogen, termasuk G–C."
+    },
+    {
+     "text": "Untai pasangannya, ditulis dari 5' ke 3', adalah 5'-GAAGCT-3'.",
+     "truth": true,
+     "atom": "bio.biomolekul.dna_struktur",
+     "why": "Komplemen basa demi basa adalah 3'-TCGAAG-5'; dibaca dari ujung 5' menjadi 5'-GAAGCT-3'."
     }
    ],
-   "explanation": "Untai DNA antiparalel, jadi komplemen harus dibaca terbalik untuk ditulis 5'→3'. A–T punya 2 ikatan hidrogen, G–C 3. Kedua untai disatukan ikatan hidrogen, bukan ikatan kovalen."
+   "explanation": "Untai DNA antiparalel, jadi komplemen harus dibaca terbalik untuk ditulis 5'→3'. A–T punya 2 ikatan hidrogen, G–C 3; segmen ini (3 A–T, 3 G–C) memiliki 15. Kedua untai disatukan ikatan hidrogen, bukan ikatan kovalen."
   },
   {
    "id": "bio.biomolekul.dna_struktur.02",
@@ -3406,18 +3402,16 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Pasangan G–C dihubungkan oleh dua ikatan hidrogen, sedangkan A–T oleh tiga.",
-     "truth": false,
-     "atom": "bio.biomolekul.dna_struktur",
-     "why": "Jumlahnya terbalik: G–C tiga, A–T dua.",
-     "true_version": "Pasangan G–C dihubungkan oleh tiga ikatan hidrogen, sedangkan A–T oleh dua.",
-     "misconception": "Jumlah ikatan hidrogen pada pasangan A–T dan G–C tertukar."
-    },
-    {
-     "text": "Tulang punggung gula-fosfat berada di bagian luar heliks, sedangkan basa berada di bagian dalam.",
+     "text": "Kedua untai DNA berjalan antiparalel.",
      "truth": true,
      "atom": "bio.biomolekul.dna_struktur",
-     "why": "Gula-fosfat yang hidrofilik menghadap air, basa yang relatif hidrofobik bertumpuk di dalam."
+     "why": "Satu untai berarah 5'→3', pasangannya 3'→5'."
+    },
+    {
+     "text": "Pasangan G–C dihubungkan oleh tiga ikatan hidrogen, sedangkan A–T oleh dua.",
+     "truth": true,
+     "atom": "bio.biomolekul.dna_struktur",
+     "why": "Pola gugus donor dan penerima H pada G dan C memungkinkan tiga ikatan hidrogen, pada A dan T hanya dua."
     },
     {
      "text": "Dalam DNA heliks ganda normal, adenin dapat berpasangan dengan sitosin karena keduanya purin–pirimidin.",
@@ -3428,13 +3422,13 @@
      "misconception": "Purin mana pun dianggap bisa berpasangan dengan pirimidin mana pun."
     },
     {
-     "text": "Kedua untai DNA berjalan antiparalel.",
+     "text": "Tulang punggung gula-fosfat berada di bagian luar heliks, sedangkan basa berada di bagian dalam.",
      "truth": true,
      "atom": "bio.biomolekul.dna_struktur",
-     "why": "Satu untai berarah 5'→3', pasangannya 3'→5'."
+     "why": "Gula-fosfat yang hidrofilik menghadap air, basa yang relatif hidrofobik bertumpuk di dalam."
     }
    ],
-   "explanation": "Heliks ganda DNA: dua untai antiparalel, gula-fosfat di luar, basa di dalam. Pasangan komplementer hanya A–T (2 ikatan hidrogen) dan G–C (3 ikatan hidrogen)."
+   "explanation": "Heliks ganda DNA: dua untai antiparalel, gula-fosfat di luar, basa di dalam. Pasangan komplementer hanya A–T (2 ikatan hidrogen) dan G–C (3 ikatan hidrogen); syarat purin–pirimidin saja tidak cukup."
   },
   {
    "id": "bio.biomolekul.dna_struktur.03",
@@ -3484,12 +3478,6 @@
      "why": "Pada DNA untai ganda %G = %C."
     },
     {
-     "text": "Kadar adenin DNA itu 32%.",
-     "truth": true,
-     "atom": "bio.biomolekul.aturan_chargaff",
-     "why": "G + C = 36%, sisa 64% dibagi rata untuk A dan T: masing-masing 32%."
-    },
-    {
      "text": "Kadar timin DNA itu 82%.",
      "truth": false,
      "atom": "bio.biomolekul.aturan_chargaff",
@@ -3504,6 +3492,12 @@
      "why": "Aturan Chargaff menyamakan A dengan T dan G dengan C, bukan A + T dengan G + C.",
      "true_version": "Rasio (A + T)/(G + C) berbeda antarspesies; pada DNA ini 64/36 ≈ 1,78.",
      "misconception": "Aturan Chargaff dikira berarti kadar A + T sama dengan kadar G + C."
+    },
+    {
+     "text": "Kadar adenin DNA itu 32%.",
+     "truth": true,
+     "atom": "bio.biomolekul.aturan_chargaff",
+     "why": "G + C = 36%, sisa 64% dibagi rata untuk A dan T: masing-masing 32%."
     }
    ],
    "explanation": "C = 18% → G = 18%. Sisa 100% − 36% = 64% dibagi dua: A = T = 32%. Yang selalu 1 adalah A/T, G/C dan (A + G)/(T + C), bukan (A + T)/(G + C)."
@@ -3524,6 +3518,14 @@
      "why": "Setiap pasang basa berisi dua nukleotida: 500 × 2 = 1.000."
     },
     {
+     "text": "Menurut aturan Chargaff, masing-masing untai molekul itu juga mengandung tepat 30% adenin dan 30% timin.",
+     "truth": false,
+     "atom": "bio.biomolekul.aturan_chargaff",
+     "why": "Aturan Chargaff berlaku untuk DNA untai ganda secara keseluruhan; komposisi satu untai bisa berbeda.",
+     "true_version": "Kadar A satu untai sama dengan kadar T untai pasangannya, tetapi kadar A dan T dalam satu untai tidak harus sama atau 30%.",
+     "misconception": "Aturan Chargaff dianggap berlaku di dalam setiap untai tunggal."
+    },
+    {
      "text": "Jumlah nukleotida guanin pada molekul itu adalah 100.",
      "truth": false,
      "atom": "bio.biomolekul.aturan_chargaff",
@@ -3532,21 +3534,15 @@
      "misconception": "Persentase basa dihitung dari jumlah pasang basa, bukan dari jumlah nukleotida."
     },
     {
-     "text": "Jumlah ikatan hidrogen antarbasa pada molekul itu adalah 1.200.",
-     "truth": true,
-     "atom": "bio.biomolekul.aturan_chargaff",
-     "why": "Ada 300 pasang A–T dan 200 pasang G–C: 300 × 2 + 200 × 3 = 600 + 600 = 1.200."
-    },
-    {
-     "text": "Menurut aturan Chargaff, masing-masing untai molekul itu juga mengandung tepat 30% adenin dan 30% timin.",
+     "text": "Jumlah ikatan hidrogen antarbasa pada molekul itu adalah 1.300.",
      "truth": false,
      "atom": "bio.biomolekul.aturan_chargaff",
-     "why": "Aturan Chargaff berlaku untuk DNA untai ganda secara keseluruhan; komposisi satu untai bisa berbeda.",
-     "true_version": "Kadar A satu untai sama dengan kadar T untai pasangannya, tetapi kadar A dan T dalam satu untai tidak harus sama atau 30%.",
-     "misconception": "Aturan Chargaff dianggap berlaku di dalam setiap untai tunggal."
+     "why": "A–T dihubungkan 2 ikatan hidrogen dan G–C 3: 300 × 2 + 200 × 3 = 600 + 600 = 1.200, bukan 1.300.",
+     "true_version": "Jumlah ikatan hidrogen antarbasa adalah 300 × 2 + 200 × 3 = 1.200.",
+     "misconception": "Jumlah ikatan hidrogen A–T dan G–C tertukar (A–T dianggap 3, G–C 2), sehingga 300 × 3 + 200 × 2 = 1.300."
     }
    ],
-   "explanation": "500 pasang basa = 1.000 nukleotida. A = T = 30% (300 masing-masing), G = C = 20% (200 masing-masing). Pasangan A–T = 300, G–C = 200, sehingga ikatan hidrogen = 600 + 600 = 1.200. Aturan Chargaff menyangkut kedua untai bersama."
+   "explanation": "500 pasang basa = 1.000 nukleotida. A = T = 30% (300 masing-masing), G = C = 20% (200 masing-masing). Pasangan A–T (2 ikatan hidrogen) = 300, G–C (3 ikatan hidrogen) = 200, sehingga ikatan hidrogen = 600 + 600 = 1.200. Aturan Chargaff menyangkut kedua untai bersama, bukan tiap untai."
   },
   {
    "id": "bio.biomolekul.aturan_chargaff.03",
@@ -3590,10 +3586,22 @@
    "exam_only": false,
    "statements": [
     {
+     "text": "Walaupun berupa untai tunggal, RNA dapat membentuk pasangan basa di dalam molekulnya sendiri.",
+     "truth": true,
+     "atom": "bio.biomolekul.rna_struktur",
+     "why": "Untai RNA dapat melipat sehingga basa-basanya berpasangan, misalnya pada lengkung jepit rambut dan struktur daun semanggi tRNA."
+    },
+    {
      "text": "Gula pada RNA memiliki gugus OH pada C-2', sedangkan gula pada DNA tidak.",
      "truth": true,
      "atom": "bio.biomolekul.rna_struktur",
      "why": "Ribosa memiliki OH di C-2'; deoksiribosa kehilangan oksigen di posisi itu (deoksi = tanpa oksigen)."
+    },
+    {
+     "text": "Pada RNA, urasil berpasangan dengan adenin.",
+     "truth": true,
+     "atom": "bio.biomolekul.rna_struktur",
+     "why": "Urasil menggantikan timin, sehingga mengambil peran timin sebagai pasangan adenin."
     },
     {
      "text": "RNA lebih stabil secara kimia daripada DNA karena ribosa memiliki lebih banyak gugus OH.",
@@ -3602,20 +3610,6 @@
      "why": "Gugus OH pada C-2' justru dapat menyerang ikatan fosfodiester di dekatnya, sehingga RNA lebih mudah terhidrolisis.",
      "true_version": "RNA kurang stabil daripada DNA karena gugus OH pada C-2' ribosa memudahkan hidrolisis.",
      "misconception": "Lebih banyak gugus OH dianggap membuat molekul lebih kuat atau stabil."
-    },
-    {
-     "text": "Karena berupa untai tunggal, RNA tidak pernah membentuk pasangan basa.",
-     "truth": false,
-     "atom": "bio.biomolekul.rna_struktur",
-     "why": "Untai RNA dapat melipat dan basa-basanya berpasangan di dalam molekul yang sama.",
-     "true_version": "RNA untai tunggal dapat membentuk pasangan basa di dalam molekulnya sendiri, misalnya lengkung jepit rambut dan struktur daun semanggi tRNA.",
-     "misconception": "Pasangan basa dianggap hanya terjadi antara dua untai yang terpisah."
-    },
-    {
-     "text": "Pada RNA, urasil berpasangan dengan adenin.",
-     "truth": true,
-     "atom": "bio.biomolekul.rna_struktur",
-     "why": "Urasil menggantikan timin, sehingga mengambil peran timin sebagai pasangan adenin."
     }
    ],
    "explanation": "RNA memakai ribosa (OH di C-2') dan urasil sebagai pengganti timin. Walaupun untai tunggal, RNA dapat melipat dengan pasangan basa di dalam molekulnya. OH di C-2' membuat RNA kurang stabil daripada DNA."
@@ -3630,10 +3624,12 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "DNA dan RNA sama-sama mengandung adenin, guanin dan sitosin.",
-     "truth": true,
+     "text": "Pada satu molekul mRNA, kadar A selalu sama dengan kadar U dan kadar G selalu sama dengan kadar C.",
+     "truth": false,
      "atom": "bio.biomolekul.rna_struktur",
-     "why": "Hanya satu basa yang berbeda: timin pada DNA, urasil pada RNA."
+     "why": "mRNA untai tunggal; tidak ada untai pasangan yang memaksa kadar basa sama.",
+     "true_version": "Pada RNA untai tunggal seperti mRNA, kadar A tidak harus sama dengan U, dan G tidak harus sama dengan C.",
+     "misconception": "Aturan Chargaff untuk DNA untai ganda dianggap berlaku juga untuk RNA untai tunggal."
     },
     {
      "text": "Timin pada DNA digantikan oleh urasil pada RNA.",
@@ -3642,20 +3638,20 @@
      "why": "Urasil adalah pirimidin yang berpasangan dengan adenin, seperti timin."
     },
     {
+     "text": "DNA dan RNA sama-sama mengandung adenin, guanin, sitosin dan timin.",
+     "truth": false,
+     "atom": "bio.biomolekul.rna_struktur",
+     "why": "Timin hanya terdapat pada DNA; pada RNA posisinya digantikan urasil. Yang sama hanya A, G dan C.",
+     "true_version": "DNA dan RNA sama-sama mengandung adenin, guanin dan sitosin; timin hanya ada pada DNA.",
+     "misconception": "RNA dianggap memiliki keempat basa DNA, ditambah urasil."
+    },
+    {
      "text": "mRNA, tRNA dan rRNA tersusun dari nukleotida yang mengandung deoksiribosa.",
      "truth": false,
      "atom": "bio.biomolekul.rna_struktur",
      "why": "Semua jenis RNA memakai gula ribosa; deoksiribosa khas DNA.",
      "true_version": "mRNA, tRNA dan rRNA tersusun dari nukleotida yang mengandung ribosa.",
      "misconception": "Jenis-jenis RNA dianggap memakai gula yang sama dengan DNA."
-    },
-    {
-     "text": "Pada satu molekul mRNA, kadar A selalu sama dengan kadar U dan kadar G selalu sama dengan kadar C.",
-     "truth": false,
-     "atom": "bio.biomolekul.rna_struktur",
-     "why": "mRNA untai tunggal; tidak ada untai pasangan yang memaksa kadar basa sama.",
-     "true_version": "Pada RNA untai tunggal seperti mRNA, kadar A tidak harus sama dengan U, dan G tidak harus sama dengan C.",
-     "misconception": "Aturan Chargaff untuk DNA untai ganda dianggap berlaku juga untuk RNA untai tunggal."
     }
    ],
    "explanation": "DNA dan RNA berbagi A, G dan C; T pada DNA digantikan U pada RNA, dan semua RNA memakai ribosa. Karena untai tunggal, komposisi basa RNA tidak mengikuti aturan Chargaff."
@@ -3750,12 +3746,6 @@
      "misconception": "Fosfat yang paling dekat dengan gula dianggap yang dilepas lebih dulu."
     },
     {
-     "text": "Adenosin terdiri atas adenin dan ribosa.",
-     "truth": true,
-     "atom": "bio.biomolekul.atp",
-     "why": "Adenosin adalah nukleosida: basa adenin + gula ribosa, tanpa fosfat."
-    },
-    {
      "text": "Setelah ATP dihidrolisis menjadi ADP, sel tidak dapat membentuk ATP kembali dari ADP itu.",
      "truth": false,
      "atom": "bio.biomolekul.atp",
@@ -3768,6 +3758,12 @@
      "truth": true,
      "atom": "bio.biomolekul.atp",
      "why": "Tri-, di- dan mono- menunjukkan jumlah fosfat: 3, 2 dan 1."
+    },
+    {
+     "text": "Adenosin terdiri atas adenin dan ribosa.",
+     "truth": true,
+     "atom": "bio.biomolekul.atp",
+     "why": "Adenosin adalah nukleosida: basa adenin + gula ribosa, tanpa fosfat."
     }
    ],
    "explanation": "ATP melepas fosfat terminal (γ) menjadi ADP + Pi. Adenosin = adenin + ribosa; ADP punya dua fosfat, AMP satu. ADP dibentuk kembali menjadi ATP lewat respirasi atau fotosintesis."
@@ -3820,18 +3816,18 @@
      "why": "Sukrosa bukan gula pereduksi, jadi tidak mereduksi Cu²⁺ menjadi Cu₂O."
     },
     {
-     "text": "Jika sukrosa dididihkan dahulu dengan asam encer lalu dinetralkan, uji Benedict menjadi positif.",
-     "truth": true,
-     "atom": "bio.biomolekul.uji_biomolekul",
-     "why": "Asam menghidrolisis sukrosa menjadi glukosa dan fruktosa, yang keduanya gula pereduksi."
-    },
-    {
      "text": "Uji iodin pada larutan sukrosa memberi warna biru kehitaman karena sukrosa adalah karbohidrat.",
      "truth": false,
      "atom": "bio.biomolekul.uji_biomolekul",
      "why": "Warna biru kehitaman khas untuk pati (amilosa), bukan untuk semua karbohidrat.",
      "true_version": "Iodin tetap berwarna kuning-cokelat pada larutan sukrosa; biru kehitaman hanya muncul dengan pati.",
      "misconception": "Uji iodin dianggap mendeteksi semua karbohidrat."
+    },
+    {
+     "text": "Jika sukrosa dididihkan dahulu dengan asam encer lalu dinetralkan, uji Benedict menjadi positif.",
+     "truth": true,
+     "atom": "bio.biomolekul.uji_biomolekul",
+     "why": "Asam menghidrolisis sukrosa menjadi glukosa dan fruktosa, yang keduanya gula pereduksi."
     },
     {
      "text": "Uji Benedict dapat dibaca langsung tanpa pemanasan.",
@@ -3854,20 +3850,6 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Larutan asam amino bebas glisin memberi hasil biuret positif sekuat larutan protein.",
-     "truth": false,
-     "atom": "bio.biomolekul.uji_biomolekul",
-     "why": "Biuret mendeteksi ikatan peptida (minimal dua); asam amino bebas tidak memilikinya.",
-     "true_version": "Larutan glisin bebas memberi hasil biuret negatif (tetap biru) karena tidak memiliki ikatan peptida.",
-     "misconception": "Uji biuret dianggap mendeteksi asam amino, bukan ikatan peptida."
-    },
-    {
-     "text": "Minyak goreng yang dikocok dengan Sudan III membentuk lapisan minyak berwarna merah.",
-     "truth": true,
-     "atom": "bio.biomolekul.uji_biomolekul",
-     "why": "Sudan III larut dalam lemak dan mewarnai lapisan lipid menjadi merah."
-    },
-    {
      "text": "Putih telur yang ditetesi pereaksi biuret berubah dari biru menjadi ungu.",
      "truth": true,
      "atom": "bio.biomolekul.uji_biomolekul",
@@ -3880,6 +3862,18 @@
      "why": "Benedict mendeteksi gula pereduksi, bukan semua zat berenergi; minyak (trigliserida) bukan gula.",
      "true_version": "Minyak goreng memberi hasil Benedict negatif karena tidak mengandung gula pereduksi.",
      "misconception": "Uji Benedict dianggap mendeteksi semua bahan makanan sumber energi."
+    },
+    {
+     "text": "Minyak goreng yang dikocok dengan Sudan III membentuk lapisan minyak berwarna merah.",
+     "truth": true,
+     "atom": "bio.biomolekul.uji_biomolekul",
+     "why": "Sudan III larut dalam lemak dan mewarnai lapisan lipid menjadi merah."
+    },
+    {
+     "text": "Larutan glisin bebas memberi hasil biuret negatif (tetap biru).",
+     "truth": true,
+     "atom": "bio.biomolekul.uji_biomolekul",
+     "why": "Biuret mendeteksi ikatan peptida (minimal dua); asam amino bebas seperti glisin tidak memilikinya."
     }
    ],
    "explanation": "Biuret positif (ungu) untuk protein karena mendeteksi ikatan peptida, jadi asam amino bebas negatif. Sudan III mewarnai lemak menjadi merah. Benedict hanya mendeteksi gula pereduksi."
@@ -3926,12 +3920,6 @@
    "stem": "Tentukan apakah setiap pernyataan tentang kitin berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Monomer kitin adalah N-asetilglukosamin, turunan glukosa yang mengandung nitrogen.",
-     "truth": true,
-     "atom": "bio.biomolekul.kitin",
-     "why": "Kitin adalah polimer N-asetilglukosamin, yaitu glukosa yang gugus –OH pada C-2 diganti gugus asetilamino berisi N."
-    },
-    {
      "text": "Dinding sel tumbuhan dan dinding sel jamur sama-sama tersusun terutama dari kitin.",
      "truth": false,
      "atom": "bio.biomolekul.kitin",
@@ -3940,21 +3928,29 @@
      "misconception": "Semua dinding sel, baik tumbuhan maupun jamur, dibuat dari bahan yang sama."
     },
     {
-     "text": "Eksoskeleton serangga mengandung kitin.",
-     "truth": true,
-     "atom": "bio.biomolekul.kitin",
-     "why": "Kitin adalah bahan utama eksoskeleton artropoda, termasuk serangga."
-    },
-    {
      "text": "Kitin adalah polisakarida cadangan energi, sama seperti glikogen.",
      "truth": false,
      "atom": "bio.biomolekul.kitin",
      "why": "Kitin adalah polisakarida struktural yang memberi kekuatan, bukan cadangan energi.",
      "true_version": "Kitin adalah polisakarida struktural; cadangan energi polisakarida pada hewan adalah glikogen.",
      "misconception": "Semua polisakarida berfungsi menyimpan energi."
+    },
+    {
+     "text": "Eksoskeleton serangga tersusun terutama dari keratin.",
+     "truth": false,
+     "atom": "bio.biomolekul.kitin",
+     "why": "Keratin adalah protein penyusun rambut, kuku dan sisik vertebrata; bahan utama eksoskeleton serangga adalah kitin.",
+     "true_version": "Eksoskeleton serangga tersusun terutama dari kitin, sedangkan keratin adalah protein pada rambut dan kuku vertebrata.",
+     "misconception": "Semua bagian tubuh luar yang keras pada hewan dianggap dibuat dari keratin."
+    },
+    {
+     "text": "Monomer kitin adalah N-asetilglukosamin, turunan glukosa yang mengandung nitrogen.",
+     "truth": true,
+     "atom": "bio.biomolekul.kitin",
+     "why": "Kitin adalah polimer N-asetilglukosamin, yaitu glukosa yang gugus –OH pada C-2 diganti gugus asetilamino berisi N."
     }
    ],
-   "explanation": "Jawaban: B S B S. Kitin adalah polisakarida struktural dari N-asetilglukosamin yang menyusun dinding sel jamur dan eksoskeleton artropoda; dinding sel tumbuhan dari selulosa, dan kitin tidak berfungsi sebagai cadangan energi."
+   "explanation": "Kitin adalah polisakarida struktural dari N-asetilglukosamin yang menyusun dinding sel jamur dan eksoskeleton artropoda. Dinding sel tumbuhan tersusun dari selulosa, keratin adalah protein rambut dan kuku vertebrata, dan kitin tidak berfungsi sebagai cadangan energi."
   },
   {
    "id": "bio.biomolekul.kitin.02",
@@ -3973,29 +3969,27 @@
      "why": "Kitin memakai ikatan β(1→4) seperti selulosa, sehingga keduanya membentuk rantai lurus yang kuat."
     },
     {
-     "text": "Kitin dan selulosa sama-sama hanya tersusun dari unsur C, H dan O.",
-     "truth": false,
-     "atom": "bio.biomolekul.kitin",
-     "why": "Monomer kitin memiliki gugus asetilamino, jadi kitin juga mengandung N.",
-     "true_version": "Selulosa hanya tersusun dari C, H dan O, tetapi kitin juga mengandung N pada gugus asetilaminonya.",
-     "misconception": "Karena sama-sama polisakarida, kitin pasti hanya berisi C, H dan O seperti gula biasa."
-    },
-    {
      "text": "Rantai lurus selulosa saling berikatan hidrogen membentuk mikrofibril.",
      "truth": true,
      "atom": "bio.biomolekul.selulosa",
      "why": "Rantai β-glukosa yang lurus dan sejajar saling berikatan hidrogen menjadi mikrofibril yang kuat."
     },
     {
-     "text": "Dinding sel bakteri tersusun dari kitin.",
+     "text": "Dinding sel jamur tersusun dari kitin, sedangkan dinding sel bakteri tersusun dari peptidoglikan.",
+     "truth": true,
+     "atom": "bio.biomolekul.kitin",
+     "why": "Kitin khas dinding sel jamur (dan eksoskeleton artropoda); bakteri memakai peptidoglikan, polimer gula yang dihubungkan rantai peptida pendek."
+    },
+    {
+     "text": "Kitin dan selulosa sama-sama hanya tersusun dari unsur C, H dan O.",
      "truth": false,
      "atom": "bio.biomolekul.kitin",
-     "why": "Dinding sel bakteri tersusun dari peptidoglikan, bukan kitin.",
-     "true_version": "Dinding sel bakteri tersusun dari peptidoglikan; kitin terdapat pada dinding sel jamur.",
-     "misconception": "Semua mikroorganisme berdinding sel kitin, seperti jamur."
+     "why": "Monomer kitin memiliki gugus asetilamino, jadi kitin juga mengandung N.",
+     "true_version": "Selulosa hanya tersusun dari C, H dan O, tetapi kitin juga mengandung N pada gugus asetilaminonya.",
+     "misconception": "Karena sama-sama polisakarida, kitin pasti hanya berisi C, H dan O seperti gula biasa."
     }
    ],
-   "explanation": "Jawaban: B S B S. Kitin dan selulosa sama-sama polisakarida struktural berikatan β(1→4) dengan rantai lurus, tetapi kitin mengandung nitrogen. Kitin ada pada jamur dan artropoda, bukan bakteri."
+   "explanation": "Kitin dan selulosa sama-sama polisakarida struktural berikatan β(1→4) dengan rantai lurus, tetapi kitin mengandung nitrogen. Kitin ada pada jamur dan artropoda, sedangkan dinding sel bakteri tersusun dari peptidoglikan."
   },
   {
    "id": "bio.biomolekul.kitin.03",
@@ -4093,21 +4087,21 @@
      "misconception": "Wujud lemak ditentukan terutama oleh panjang rantai, bukan oleh ada tidaknya ikatan rangkap."
     },
     {
-     "text": "Margarin lebih padat karena lebih banyak rantai asam lemaknya yang lurus sehingga dapat tersusun lebih rapat.",
-     "truth": true,
-     "atom": "bio.biomolekul.asam_lemak",
-     "why": "Berkurangnya tekukan cis membuat rantai lebih lurus dan rapat, sehingga titik leleh naik."
-    },
-    {
      "text": "Asam lemak trans adalah bentuk ikatan rangkap yang paling umum pada minyak nabati alami.",
      "truth": false,
      "atom": "bio.biomolekul.asam_lemak",
      "why": "Ikatan rangkap pada minyak nabati alami umumnya berbentuk cis; lemak trans terutama terbentuk dari hidrogenasi sebagian.",
      "true_version": "Ikatan rangkap pada minyak nabati alami umumnya berbentuk cis; lemak trans banyak terbentuk saat hidrogenasi sebagian.",
      "misconception": "Lemak trans adalah bentuk alami yang banyak terdapat di minyak tumbuhan."
+    },
+    {
+     "text": "Margarin lebih padat karena lebih banyak rantai asam lemaknya yang lurus sehingga dapat tersusun lebih rapat.",
+     "truth": true,
+     "atom": "bio.biomolekul.asam_lemak",
+     "why": "Berkurangnya tekukan cis membuat rantai lebih lurus dan rapat, sehingga titik leleh naik."
     }
    ],
-   "explanation": "Jawaban: B S B S. Wujud lemak terutama ditentukan oleh ikatan rangkap cis yang menekuk rantai. Hidrogenasi mengurangi ikatan rangkap sehingga rantai lebih lurus, rapat dan padat; prosesnya dapat menghasilkan lemak trans yang tidak umum di minyak alami."
+   "explanation": "Jawaban: B S S B. Wujud lemak terutama ditentukan oleh ikatan rangkap cis yang menekuk rantai. Hidrogenasi mengurangi ikatan rangkap sehingga rantai lebih lurus, rapat dan padat; prosesnya dapat menghasilkan lemak trans yang tidak umum di minyak alami."
   },
   {
    "id": "bio.biomolekul.asam_lemak.03",
@@ -4151,20 +4145,6 @@
    "stem": "Tentukan apakah setiap pernyataan tentang trigliserida berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Satu molekul trigliserida terbentuk dari satu gliserol dan tiga asam lemak dengan melepaskan tiga molekul air.",
-     "truth": true,
-     "atom": "bio.biomolekul.trigliserida",
-     "why": "Setiap ikatan ester terbentuk lewat dehidrasi yang melepas satu H₂O; ada tiga ikatan ester."
-    },
-    {
-     "text": "Ikatan yang menghubungkan gliserol dengan asam lemak adalah ikatan glikosidik.",
-     "truth": false,
-     "atom": "bio.biomolekul.trigliserida",
-     "why": "Gugus –OH gliserol dan –COOH asam lemak membentuk ikatan ester.",
-     "true_version": "Gliserol dan asam lemak dihubungkan ikatan ester; ikatan glikosidik menghubungkan monosakarida.",
-     "misconception": "Semua ikatan yang terbentuk lewat dehidrasi dalam molekul hayati disebut ikatan glikosidik."
-    },
-    {
      "text": "Trigliserida tergolong polimer karena tersusun dari beberapa asam lemak.",
      "truth": false,
      "atom": "bio.biomolekul.trigliserida",
@@ -4177,9 +4157,23 @@
      "truth": true,
      "atom": "bio.biomolekul.trigliserida",
      "why": "Lemak menyimpan sekitar 9 kkal/g, karbohidrat sekitar 4 kkal/g."
+    },
+    {
+     "text": "Ikatan yang menghubungkan gliserol dengan asam lemak adalah ikatan glikosidik.",
+     "truth": false,
+     "atom": "bio.biomolekul.trigliserida",
+     "why": "Gugus –OH gliserol dan –COOH asam lemak membentuk ikatan ester.",
+     "true_version": "Gliserol dan asam lemak dihubungkan ikatan ester; ikatan glikosidik menghubungkan monosakarida.",
+     "misconception": "Semua ikatan yang terbentuk lewat dehidrasi dalam molekul hayati disebut ikatan glikosidik."
+    },
+    {
+     "text": "Satu molekul trigliserida terbentuk dari satu gliserol dan tiga asam lemak dengan melepaskan tiga molekul air.",
+     "truth": true,
+     "atom": "bio.biomolekul.trigliserida",
+     "why": "Setiap ikatan ester terbentuk lewat dehidrasi yang melepas satu H₂O; ada tiga ikatan ester."
     }
    ],
-   "explanation": "Jawaban: B S S B. Trigliserida terbentuk dari gliserol dan tiga asam lemak lewat tiga ikatan ester (melepas 3 H₂O). Ia bukan polimer, tetapi cadangan energi yang sangat padat."
+   "explanation": "Jawaban: S B S B. Trigliserida terbentuk dari gliserol dan tiga asam lemak lewat tiga ikatan ester (melepas 3 H₂O). Ia bukan polimer, tetapi cadangan energi yang sangat padat."
   },
   {
    "id": "bio.biomolekul.trigliserida.02",
@@ -4213,13 +4207,15 @@
      "misconception": "Bagian gliserol yang polar membuat seluruh molekul lemak larut air."
     },
     {
-     "text": "Hidrolisis sempurna satu molekul trigliserida memerlukan tiga molekul air.",
-     "truth": true,
+     "text": "Hidrolisis sempurna satu molekul trigliserida hanya memerlukan satu molekul air.",
+     "truth": false,
      "atom": "bio.biomolekul.trigliserida",
-     "why": "Ada tiga ikatan ester, dan setiap ikatan yang diputus memerlukan satu molekul air."
+     "why": "Ada tiga ikatan ester, dan setiap ikatan yang diputus memerlukan satu molekul air, jadi diperlukan tiga molekul air.",
+     "true_version": "Hidrolisis sempurna satu molekul trigliserida memerlukan tiga molekul air, satu untuk tiap ikatan ester.",
+     "misconception": "Satu molekul yang dihidrolisis dianggap selalu memerlukan satu molekul air saja."
     }
    ],
-   "explanation": "Jawaban: B S S B. Pembentukan trigliserida melepas 3 H₂O; hidrolisisnya memakai 3 H₂O untuk memutus tiga ikatan ester. Asam lemaknya bisa berbeda-beda, dan molekulnya nonpolar sehingga tidak larut air."
+   "explanation": "Pembentukan trigliserida melepas 3 H₂O; hidrolisisnya oleh lipase memakai 3 H₂O untuk memutus tiga ikatan ester. Asam lemaknya bisa berbeda-beda, dan molekulnya nonpolar sehingga tidak larut air."
   },
   {
    "id": "bio.biomolekul.trigliserida.03",
@@ -4269,6 +4265,14 @@
      "why": "Gliserol fosfolipid mengikat dua asam lemak; posisi ketiganya mengikat gugus fosfat."
     },
     {
+     "text": "Fosfolipid hanya dapat membentuk lapis ganda di dalam air bila dibantu enzim dan energi ATP.",
+     "truth": false,
+     "atom": "bio.biomolekul.fosfolipid",
+     "why": "Lapis ganda terbentuk spontan karena sifat amfipatik fosfolipid, tanpa enzim atau ATP.",
+     "true_version": "Fosfolipid membentuk lapis ganda secara spontan di dalam air karena ekornya hidrofobik dan kepalanya hidrofilik.",
+     "misconception": "Pembentukan struktur membran selalu memerlukan energi dari sel."
+    },
+    {
      "text": "Kepala fosfolipid bersifat hidrofobik, sedangkan ekornya hidrofilik.",
      "truth": false,
      "atom": "bio.biomolekul.fosfolipid",
@@ -4277,21 +4281,15 @@
      "misconception": "Bagian kepala yang besar adalah bagian yang menolak air."
     },
     {
-     "text": "Pada lapis ganda membran, ekor asam lemak berada di bagian dalam lapisan, jauh dari air.",
-     "truth": true,
-     "atom": "bio.biomolekul.fosfolipid",
-     "why": "Ekor hidrofobik berkumpul di tengah, sedangkan kepala hidrofilik menghadap air di kedua sisi."
-    },
-    {
-     "text": "Fosfolipid hanya dapat membentuk lapis ganda di dalam air bila dibantu enzim dan energi ATP.",
+     "text": "Pada lapis ganda membran, ekor asam lemak dari kedua lapisan saling berikatan kovalen di bagian tengah membran.",
      "truth": false,
      "atom": "bio.biomolekul.fosfolipid",
-     "why": "Lapis ganda terbentuk spontan karena sifat amfipatik fosfolipid, tanpa enzim atau ATP.",
-     "true_version": "Fosfolipid membentuk lapis ganda secara spontan di dalam air karena ekornya hidrofobik dan kepalanya hidrofilik.",
-     "misconception": "Pembentukan struktur membran selalu memerlukan energi dari sel."
+     "why": "Kedua lapisan tidak terikat kovalen; ekor-ekornya hanya berkumpul karena interaksi hidrofobik, sehingga fosfolipid dapat bergerak dan membran bersifat cair.",
+     "true_version": "Pada lapis ganda membran, ekor asam lemak berkumpul di bagian tengah karena interaksi hidrofobik, tanpa ikatan kovalen antarlapisan.",
+     "misconception": "Membran dianggap utuh dan kuat karena kedua lapisannya terikat kovalen."
     }
    ],
-   "explanation": "Jawaban: B S B S. Fosfolipid amfipatik: kepala fosfat hidrofilik, dua ekor asam lemak hidrofobik. Sifat ini membuatnya spontan membentuk lapis ganda dengan ekor di dalam dan kepala menghadap air."
+   "explanation": "Fosfolipid amfipatik: kepala fosfat hidrofilik, dua ekor asam lemak hidrofobik. Sifat ini membuatnya spontan membentuk lapis ganda dengan ekor di dalam dan kepala menghadap air; kedua lapisan disatukan interaksi hidrofobik, bukan ikatan kovalen."
   },
   {
    "id": "bio.biomolekul.fosfolipid.02",
@@ -4310,29 +4308,27 @@
      "why": "Pada kedua molekul, asam lemak terikat pada gliserol melalui ikatan ester."
     },
     {
-     "text": "Trigliserida adalah penyusun utama lapis ganda membran sel.",
-     "truth": false,
-     "atom": "bio.biomolekul.trigliserida",
-     "why": "Trigliserida tidak punya kepala hidrofilik, sehingga tidak dapat membentuk lapis ganda.",
-     "true_version": "Penyusun utama lapis ganda membran sel adalah fosfolipid; trigliserida berfungsi sebagai cadangan energi.",
-     "misconception": "Semua jenis lipid sama-sama dapat menyusun membran sel."
-    },
-    {
-     "text": "Fosfolipid memiliki tiga ekor asam lemak, sama seperti trigliserida.",
-     "truth": false,
+     "text": "Fosfolipid memiliki dua ekor asam lemak, sedangkan trigliserida memiliki tiga.",
+     "truth": true,
      "atom": "bio.biomolekul.fosfolipid",
-     "why": "Fosfolipid hanya punya dua asam lemak; posisi ketiga gliserol mengikat gugus fosfat.",
-     "true_version": "Fosfolipid memiliki dua ekor asam lemak, sedangkan trigliserida memiliki tiga.",
-     "misconception": "Fosfolipid hanyalah trigliserida yang ditambah gugus fosfat."
+     "why": "Pada fosfolipid, posisi ketiga gliserol mengikat gugus fosfat, bukan asam lemak."
     },
     {
      "text": "Fosfolipid bersifat amfipatik, sedangkan trigliserida hampir seluruhnya nonpolar.",
      "truth": true,
      "atom": "bio.biomolekul.fosfolipid",
      "why": "Gugus fosfat memberi fosfolipid kepala hidrofilik; trigliserida tidak punya bagian seperti itu."
+    },
+    {
+     "text": "Trigliserida adalah penyusun utama lapis ganda membran sel.",
+     "truth": false,
+     "atom": "bio.biomolekul.trigliserida",
+     "why": "Trigliserida tidak punya kepala hidrofilik, sehingga tidak dapat membentuk lapis ganda.",
+     "true_version": "Penyusun utama lapis ganda membran sel adalah fosfolipid; trigliserida berfungsi sebagai cadangan energi.",
+     "misconception": "Semua jenis lipid sama-sama dapat menyusun membran sel."
     }
    ],
-   "explanation": "Jawaban: B S S B. Fosfolipid dan trigliserida sama-sama berkerangka gliserol dengan ikatan ester, tetapi fosfolipid mengganti satu asam lemak dengan gugus fosfat. Kepala hidrofilik inilah yang membuat fosfolipid, bukan trigliserida, membentuk membran."
+   "explanation": "Fosfolipid dan trigliserida sama-sama berkerangka gliserol dengan ikatan ester, tetapi fosfolipid mengganti satu asam lemak dengan gugus fosfat. Kepala hidrofilik inilah yang membuat fosfolipid, bukan trigliserida, membentuk membran."
   },
   {
    "id": "bio.biomolekul.fosfolipid.03",
@@ -4376,12 +4372,6 @@
    "stem": "Tentukan apakah setiap pernyataan tentang steroid berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Semua steroid memiliki kerangka empat cincin karbon yang menyatu.",
-     "truth": true,
-     "atom": "bio.biomolekul.steroid",
-     "why": "Ciri khas steroid adalah kerangka empat cincin karbon yang menyatu; steroid berbeda pada gugus yang menempel."
-    },
-    {
      "text": "Steroid digolongkan lipid karena tersusun dari gliserol dan asam lemak.",
      "truth": false,
      "atom": "bio.biomolekul.steroid",
@@ -4390,10 +4380,18 @@
      "misconception": "Semua lipid dibuat dari gliserol dan asam lemak."
     },
     {
-     "text": "Kolesterol adalah bahan baku pembuatan hormon seks seperti testosteron dan estrogen.",
+     "text": "Hormon seks seperti testosteron dan estrogen adalah protein, bukan turunan kolesterol.",
+     "truth": false,
+     "atom": "bio.biomolekul.steroid",
+     "why": "Testosteron dan estrogen adalah hormon steroid yang disintesis dari kolesterol, bukan protein.",
+     "true_version": "Testosteron dan estrogen adalah hormon steroid yang dibuat dari kolesterol.",
+     "misconception": "Semua hormon dianggap protein."
+    },
+    {
+     "text": "Semua steroid memiliki kerangka empat cincin karbon yang menyatu.",
      "truth": true,
      "atom": "bio.biomolekul.steroid",
-     "why": "Hormon steroid, termasuk hormon seks, disintesis dari kolesterol."
+     "why": "Ciri khas steroid adalah kerangka empat cincin karbon yang menyatu; steroid berbeda pada gugus yang menempel."
     },
     {
      "text": "Kolesterol hanya merugikan tubuh sehingga sebaiknya tidak ada sama sekali di dalam sel.",
@@ -4404,7 +4402,7 @@
      "misconception": "Kolesterol hanyalah zat berbahaya penyebab penyakit."
     }
    ],
-   "explanation": "Jawaban: B S B S. Steroid adalah lipid berkerangka empat cincin, bukan dari gliserol dan asam lemak. Kolesterol penting bagi membran sel hewan dan menjadi bahan baku hormon steroid."
+   "explanation": "Steroid adalah lipid berkerangka empat cincin yang menyatu, bukan dari gliserol dan asam lemak. Kolesterol penting bagi membran sel hewan dan menjadi bahan baku hormon steroid, termasuk hormon seks."
   },
   {
    "id": "bio.biomolekul.steroid.02",
@@ -4430,21 +4428,21 @@
      "misconception": "Semua hormon adalah steroid."
     },
     {
-     "text": "Estrogen dapat menembus membran sel dan berikatan dengan reseptor di dalam sel.",
-     "truth": true,
-     "atom": "bio.biomolekul.steroid",
-     "why": "Hormon steroid nonpolar sehingga dapat melintasi bagian hidrofobik membran."
-    },
-    {
      "text": "Estrogen mudah larut dalam air karena kerangka empat cincinnya bersifat polar.",
      "truth": false,
      "atom": "bio.biomolekul.steroid",
      "why": "Kerangka cincin karbon steroid nonpolar, sehingga hormon steroid sukar larut air dan di dalam darah banyak diangkut oleh protein pembawa.",
      "true_version": "Kerangka cincin karbon estrogen nonpolar, sehingga estrogen sukar larut dalam air.",
      "misconception": "Struktur cincin membuat molekul menjadi polar."
+    },
+    {
+     "text": "Estrogen dapat menembus membran sel dan berikatan dengan reseptor di dalam sel.",
+     "truth": true,
+     "atom": "bio.biomolekul.steroid",
+     "why": "Hormon steroid nonpolar sehingga dapat melintasi bagian hidrofobik membran."
     }
    ],
-   "explanation": "Jawaban: B S B S. Hormon steroid seperti estrogen nonpolar, sukar larut air, tetapi dapat menembus membran dan bekerja lewat reseptor di dalam sel. Insulin adalah protein, bukan steroid, dan bekerja lewat reseptor di permukaan sel."
+   "explanation": "Jawaban: B S S B. Hormon steroid seperti estrogen nonpolar, sukar larut air, tetapi dapat menembus membran dan bekerja lewat reseptor di dalam sel. Insulin adalah protein, bukan steroid, dan bekerja lewat reseptor di permukaan sel."
   },
   {
    "id": "bio.biomolekul.steroid.03",
@@ -4494,18 +4492,18 @@
      "why": "C-α mengikat gugus amino, gugus karboksil, atom H dan gugus R."
     },
     {
+     "text": "Pada pH sekitar 7, asam amino bebas umumnya berbentuk ion zwitter dengan gugus –NH₃⁺ dan –COO⁻.",
+     "truth": true,
+     "atom": "bio.biomolekul.asam_amino",
+     "why": "Pada pH netral, gugus amino menerima H⁺ dan gugus karboksil melepas H⁺."
+    },
+    {
      "text": "Dua puluh jenis asam amino standar berbeda satu sama lain pada gugus aminonya.",
      "truth": false,
      "atom": "bio.biomolekul.asam_amino",
      "why": "Semua asam amino standar punya gugus amino dan karboksil; perbedaannya ada pada gugus R.",
      "true_version": "Dua puluh jenis asam amino standar berbeda satu sama lain pada gugus R-nya.",
      "misconception": "Perbedaan asam amino terletak pada gugus amino, sesuai namanya."
-    },
-    {
-     "text": "Pada pH sekitar 7, asam amino bebas umumnya berbentuk ion zwitter dengan gugus –NH₃⁺ dan –COO⁻.",
-     "truth": true,
-     "atom": "bio.biomolekul.asam_amino",
-     "why": "Pada pH netral, gugus amino menerima H⁺ dan gugus karboksil melepas H⁺."
     },
     {
      "text": "Setiap asam amino mengandung atom belerang (S).",
@@ -4516,7 +4514,7 @@
      "misconception": "Karena protein mengandung S, setiap asam amino pasti mengandung S."
     }
    ],
-   "explanation": "Jawaban: B S B S. Semua asam amino punya C-α yang mengikat gugus amino, karboksil, H dan R; hanya R yang berbeda. Pada pH netral asam amino berupa ion zwitter, dan hanya beberapa yang mengandung S."
+   "explanation": "Jawaban: B B S S. Semua asam amino punya C-α yang mengikat gugus amino, karboksil, H dan R; hanya R yang berbeda. Pada pH netral asam amino berupa ion zwitter, dan hanya beberapa yang mengandung S."
   },
   {
    "id": "bio.biomolekul.asam_amino.02",
@@ -4528,10 +4526,12 @@
    "stem": "Glisin memiliki gugus R berupa –H, sedangkan alanin memiliki gugus R berupa –CH₃. Tentukan apakah setiap pernyataan berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Glisin adalah asam amino paling sederhana karena gugus R-nya hanya atom H.",
-     "truth": true,
+     "text": "Alanin juga tidak kiral, sama seperti glisin, karena gugus R-nya hanya terdiri atas atom C dan H.",
+     "truth": false,
      "atom": "bio.biomolekul.asam_amino",
-     "why": "Gugus R glisin adalah atom H, gugus samping terkecil yang mungkin."
+     "why": "Kiral tidaknya ditentukan oleh empat gugus pada C-α, bukan unsur penyusun gugus R. C-α alanin mengikat –NH₂, –COOH, –H dan –CH₃, empat gugus berbeda, sehingga alanin kiral.",
+     "true_version": "Alanin kiral karena C-α-nya mengikat empat gugus berbeda (–NH₂, –COOH, –H, –CH₃); hanya glisin yang tidak kiral.",
+     "misconception": "Asam amino dengan gugus R kecil dan nonpolar dianggap sama-sama tidak kiral seperti glisin."
     },
     {
      "text": "C-α glisin mengikat empat gugus yang berbeda, sama seperti alanin.",
@@ -4550,13 +4550,13 @@
      "misconception": "Nitrogen asam amino hanya terdapat pada gugus R tertentu."
     },
     {
-     "text": "C-α alanin mengikat empat gugus yang berbeda.",
+     "text": "Glisin adalah asam amino paling sederhana karena gugus R-nya hanya atom H.",
      "truth": true,
      "atom": "bio.biomolekul.asam_amino",
-     "why": "C-α alanin mengikat –NH₂, –COOH, –H dan –CH₃, empat gugus yang berbeda."
+     "why": "Gugus R glisin adalah atom H, gugus samping terkecil yang mungkin."
     }
    ],
-   "explanation": "Jawaban: B S S B. Glisin (R = H) adalah asam amino paling sederhana dan satu-satunya yang tidak kiral. Semua asam amino mengandung N pada gugus aminonya."
+   "explanation": "Glisin (R = H) adalah asam amino paling sederhana dan satu-satunya asam amino standar yang tidak kiral, karena C-α-nya mengikat dua atom H. Alanin (R = –CH₃) sudah kiral. Semua asam amino mengandung N pada gugus aminonya."
   },
   {
    "id": "bio.biomolekul.asam_amino.03",
@@ -4600,10 +4600,10 @@
    "stem": "Tentukan apakah setiap pernyataan tentang golongan asam amino berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Leusin dan valin tergolong asam amino nonpolar karena gugus R-nya berupa rantai hidrokarbon.",
+     "text": "Lisin tergolong asam amino basa karena gugus R-nya bermuatan positif pada pH sel.",
      "truth": true,
      "atom": "bio.biomolekul.asam_amino_golongan",
-     "why": "Gugus R hidrokarbon tidak bermuatan dan tidak polar, sehingga hidrofobik."
+     "why": "Gugus amino pada R lisin menerima H⁺ pada pH sel sehingga bermuatan positif."
     },
     {
      "text": "Asparagin tergolong asam amino asam (bermuatan negatif) karena namanya mirip asam aspartat.",
@@ -4614,12 +4614,10 @@
      "misconception": "Asparagin dan asam aspartat sama-sama bermuatan negatif."
     },
     {
-     "text": "Lisin tergolong asam amino nonpolar karena gugus R-nya tidak memiliki gugus –OH.",
-     "truth": false,
+     "text": "Leusin dan valin tergolong asam amino nonpolar karena gugus R-nya berupa rantai hidrokarbon.",
+     "truth": true,
      "atom": "bio.biomolekul.asam_amino_golongan",
-     "why": "Gugus R lisin memiliki gugus amino yang menerima H⁺ sehingga bermuatan positif.",
-     "true_version": "Lisin tergolong asam amino basa karena gugus R-nya bermuatan positif pada pH sel.",
-     "misconception": "Hanya gugus –OH yang dapat membuat gugus R bersifat polar."
+     "why": "Gugus R hidrokarbon tidak bermuatan dan tidak polar, sehingga hidrofobik."
     },
     {
      "text": "Gugus R asam glutamat bermuatan negatif pada pH sel.",
@@ -4628,7 +4626,7 @@
      "why": "Gugus karboksil pada R asam glutamat melepas H⁺ pada pH sel."
     }
    ],
-   "explanation": "Jawaban: B S S B. Golongan asam amino ditentukan gugus R: hidrokarbon (nonpolar), –OH atau amida (polar tak bermuatan), karboksil (asam, negatif), amino tambahan (basa, positif)."
+   "explanation": "Golongan asam amino ditentukan gugus R: hidrokarbon (nonpolar, misalnya leusin dan valin), –OH atau amida (polar tak bermuatan, misalnya asparagin), karboksil (asam, negatif, misalnya asam glutamat), amino tambahan (basa, positif, misalnya lisin)."
   },
   {
    "id": "bio.biomolekul.asam_amino_golongan.02",
@@ -4640,12 +4638,6 @@
    "stem": "Sebuah protein yang larut dalam sitoplasma terlipat menjadi bentuk tiga dimensi. Tentukan apakah setiap pernyataan tentang letak asam aminonya berikut benar (B) atau salah (S).",
    "statements": [
     {
-     "text": "Fenilalanin cenderung berada di bagian dalam protein, jauh dari air.",
-     "truth": true,
-     "atom": "bio.biomolekul.asam_amino_golongan",
-     "why": "Gugus R fenilalanin berupa cincin hidrokarbon yang nonpolar dan hidrofobik."
-    },
-    {
      "text": "Asam amino bermuatan, seperti arginin dan asam aspartat, cenderung tersembunyi di bagian dalam protein.",
      "truth": false,
      "atom": "bio.biomolekul.asam_amino_golongan",
@@ -4654,21 +4646,27 @@
      "misconception": "Gugus bermuatan menghindari air sehingga bersembunyi di dalam protein."
     },
     {
-     "text": "Serin dapat membentuk ikatan hidrogen dengan air melalui gugus –OH pada gugus R-nya.",
-     "truth": true,
-     "atom": "bio.biomolekul.asam_amino_golongan",
-     "why": "Serin tergolong polar tak bermuatan; gugus –OH-nya membentuk ikatan hidrogen."
-    },
-    {
      "text": "Mengganti valin di bagian dalam protein dengan asam glutamat tidak berpengaruh karena keduanya sama-sama asam amino.",
      "truth": false,
      "atom": "bio.biomolekul.asam_amino_golongan",
      "why": "Valin nonpolar, sedangkan asam glutamat bermuatan negatif; gugus bermuatan di bagian dalam yang hidrofobik dapat mengganggu lipatan protein.",
      "true_version": "Mengganti valin (nonpolar) dengan asam glutamat (bermuatan negatif) di bagian dalam protein dapat mengganggu lipatan protein.",
      "misconception": "Semua asam amino setara sehingga bisa saling ditukar tanpa akibat."
+    },
+    {
+     "text": "Fenilalanin cenderung berada di bagian dalam protein, jauh dari air.",
+     "truth": true,
+     "atom": "bio.biomolekul.asam_amino_golongan",
+     "why": "Gugus R fenilalanin berupa cincin hidrokarbon yang nonpolar dan hidrofobik."
+    },
+    {
+     "text": "Serin dapat membentuk ikatan hidrogen dengan air melalui gugus –OH pada gugus R-nya.",
+     "truth": true,
+     "atom": "bio.biomolekul.asam_amino_golongan",
+     "why": "Serin tergolong polar tak bermuatan; gugus –OH-nya membentuk ikatan hidrogen."
     }
    ],
-   "explanation": "Jawaban: B S B S. Pada protein larut air, asam amino nonpolar berkumpul di bagian dalam, sedangkan yang polar dan bermuatan di permukaan. Mengganti asam amino dengan golongan yang berbeda dapat mengubah lipatan protein."
+   "explanation": "Jawaban: S S B B. Pada protein larut air, asam amino nonpolar berkumpul di bagian dalam, sedangkan yang polar dan bermuatan di permukaan. Mengganti asam amino dengan golongan yang berbeda dapat mengubah lipatan protein."
   },
   {
    "id": "bio.biomolekul.asam_amino_golongan.03",
