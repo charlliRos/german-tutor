@@ -4,9 +4,9 @@
 
 **Goal:** Build OSN Biologi and OSN Kimia as real classes (engine + full OSN-K syllabus with OSN-P stretch, all fact-checked), hidden behind `released` until the design's completion checklist is true.
 
-**Architecture:** New package `app/osn/` reusing `ui`, `Profile`, `attempts`, `srs`, `telemetry`, `pictures`. Content is JSON under `content/osn/<subject>/`, produced by a four-stage agent pipeline (Fable maps, Sonnet writes in chunks, Fable fact-checks blind, `tools/validate_osn.py` checks format) run topic by topic.
+**Architecture:** New package `app/osn/` reusing `ui`, `Profile`, `attempts`, `srs`, `telemetry`, `pictures`. Content is JSON under `content/osn/<subject>/`, produced by a four-stage agent pipeline (Sonnet maps, Sonnet writes in chunks, a separate Sonnet fact-checks blind, `tools/validate_osn.py` checks format) run topic by topic.
 
-**Tech Stack:** Python 3, rich, unittest + unittest.mock; Workflow/Agent tool for the content pipeline (models: `fable` (the most capable model) for mapping and checking, `sonnet` for writing, `haiku` only for mechanical merging if useful).
+**Tech Stack:** Python 3, rich, unittest + unittest.mock; Workflow/Agent tool for the content pipeline (models: `sonnet` for mapping, writing and checking — user asked for no Fable to save tokens; `haiku` only for mechanical merging if useful).
 
 **Spec:** `docs/superpowers/specs/2026-12-03-osn-classes-design.md` (section numbers below refer to it).
 
@@ -159,10 +159,10 @@ The pipeline is run with the Workflow tool (user opted in to agents). Prompts li
 - `osn_pipeline.py` CLI: `todo <subject>` (topics lacking material or `ok` reviews, JSON list), `merge <subject> <topic> <file>` (write cards/items for a topic, bump `content/item_versions.json`), `review <subject> <topic> <file>` (write verdicts), `eval <template-json>` (instantiate + print), `status` (counts per subject vs. checklist 10–12).
 - [ ] Steps 1–5 (tests for `todo`, `merge` idempotence, `review`, `status` on the demo fixture).
 
-### Task 11: Syllabus maps (Fable)
+### Task 11: Syllabus maps (Sonnet)
 
-- [ ] For each subject: Fable agent (general-purpose, has WebFetch/WebSearch) fetches the newest official silabus + Panduan OSN, starting from `https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Panduan%20OSN%20SMA%20Tahun%202025..pdf` (record edition/URL; the scoring rule goes into `exam_format.scoring`), writes `content/osn/<subject>/syllabus.json` (spec 5.1 fields, `released: false`, exam_format with source, every silabus line mapped in `silabus_map`). Target 1,000–1,200 K atoms + P stretch.
-- [ ] Second Fable agent checks coverage, prereq errors, atom size; fixes applied; `python tools/validate_osn.py <subject> --no-reviews` reports only "missing material" errors.
+- [ ] For each subject: Sonnet agent (general-purpose, has WebFetch/WebSearch) fetches the newest official silabus + Panduan OSN, starting from `https://pusatprestasinasional.kemendikdasmen.go.id/uploads/lampiran/Panduan%20OSN%20SMA%20Tahun%202025..pdf` (record edition/URL; the scoring rule goes into `exam_format.scoring`), writes `content/osn/<subject>/syllabus.json` (spec 5.1 fields, `released: false`, exam_format with source, every silabus line mapped in `silabus_map`). Target 1,000–1,200 K atoms + P stretch.
+- [ ] Second, separate Sonnet agent checks coverage, prereq errors, atom size; fixes applied; `python tools/validate_osn.py <subject> --no-reviews` reports only "missing material" errors.
 - [ ] Commit + push.
 
 ### Task 12: The content loop (until `osn_pipeline.py status` shows every topic complete)
@@ -170,13 +170,13 @@ The pipeline is run with the Workflow tool (user opted in to agents). Prompts li
 Repeat, a batch of topics per Workflow run (both subjects interleaved), until `todo` is empty for both:
 - [ ] Writer (sonnet) per chunk of 5–8 atoms → JSON → `merge`.
 - [ ] `validate_osn.py --no-reviews` on the topic; format errors back to the writer (max 2 tries).
-- [ ] Blind checker (fable) per topic → `review`. `fix` items back to the writer with the problem; recheck; after 3 failed rounds drop the item, flag the atom; flagged atoms get a fresh writer.
+- [ ] Blind checker (sonnet, fresh agent) per topic → `review`. `fix` items back to the writer with the problem; recheck; after 3 failed rounds drop the item, flag the atom; flagged atoms get a fresh writer.
 - [ ] After each batch: full suite + `validate_content.py` green; commit + push (`OSN content: <subject> <topics> written and checked`).
 - [ ] Ledger line per batch with `status` output.
 
 ### Task 13: Practice exams
 
-- [ ] Per subject, ≥3 exams in the recorded OSN-K format from new `exam_only` items (writer sonnet with `exam.md`, blind checker fable), merged, validated, committed + pushed.
+- [ ] Per subject, ≥3 exams in the recorded OSN-K format from new `exam_only` items (writer sonnet with `exam.md`, blind checker sonnet, fresh agent), merged, validated, committed + pushed.
 
 ## Part C — Release
 
