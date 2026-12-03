@@ -117,11 +117,70 @@ class MoreRules(BrokenCopy):
         self.write("items/sel.json", items)
         self.one_error("demo/items/sel.json", "demo.sel.membran.01", "statement 4", "misconception")
 
-    def test_duplicate_stem(self):
+    def test_duplicate_mc_item(self):
+        # same stem (after normalising) and the same options, in another order: a true duplicate
         items = self.read("items/sel.json")
-        self.item(items, "demo.sel.membran.03")["stem"] = "  sel DARAH merah dimasukkan ke dalam air suling apa yang terjadi"
+        first, second = self.item(items, "demo.sel.osmosis.01"), self.item(items, "demo.sel.membran.03")
+        second["stem"] = "  sel DARAH merah dimasukkan ke dalam air suling apa yang terjadi"
+        second["options"] = first["options"][1:] + first["options"][:1]
+        second["answer"] = "A"
         self.write("items/sel.json", items)
-        self.one_error("demo.sel.membran.03", "demo.sel.osmosis.01", "stem")
+        self.one_error("demo.sel.membran.03", "demo.sel.osmosis.01", "same")
+
+    def test_same_stem_different_options_is_fine(self):
+        items = self.read("items/sel.json")
+        self.item(items, "demo.sel.membran.03")["stem"] = self.item(items, "demo.sel.osmosis.01")["stem"]
+        self.write("items/sel.json", items)
+        self.assertEqual(check_subject("demo", self.tmp), [])
+
+    def test_generic_bs_stem_with_different_statements_is_fine(self):
+        items = self.read("items/sel.json")
+        for iid in ("demo.sel.membran.01", "demo.sel.osmosis.02"):
+            self.item(items, iid)["stem"] = "Tentukan B atau S untuk setiap pernyataan."
+        self.write("items/sel.json", items)
+        self.assertEqual(check_subject("demo", self.tmp), [])
+
+    def test_duplicate_bs_item(self):
+        items = self.read("items/sel.json")
+        first, second = self.item(items, "demo.sel.membran.01"), self.item(items, "demo.sel.membran.03")
+        second.update(kind="bs", stem="Tentukan B atau S untuk setiap pernyataan.", statements=first["statements"])
+        first["stem"] = "Tentukan B atau S untuk setiap pernyataan."
+        del second["options"], second["answer"]
+        self.write("items/sel.json", items)
+        self.one_error("demo/items/sel.json", "demo.sel.membran.03", "demo.sel.membran.01", "same")
+
+    def test_k_atom_with_p_prerequisite(self):
+        syl = self.read("syllabus.json")
+        syl["topics"][1]["atoms"][0]["prereqs"] = ["demo.sel.transport_aktif"]  # demo.mol.massa_molar (K)
+        self.write("syllabus.json", syl)
+        self.one_error("demo/syllabus.json", "demo.mol.massa_molar", "demo.sel.transport_aktif", "never open")
+
+    def test_files_for_unknown_topic(self):
+        for sub in ("cards", "items", "review"):
+            shutil.copy(self.tmp / "demo" / sub / "mol.json", self.tmp / "demo" / sub / "genetika.json")
+            errors = check_subject("demo", self.tmp)
+            self.assertEqual(len(errors), 1, errors)
+            self.assertIn(f"demo/{sub}/genetika.json", errors[0])
+            self.assertIn("genetika", errors[0])
+            (self.tmp / "demo" / sub / "genetika.json").unlink()
+
+    def test_review_for_unknown_id(self):
+        rev = self.read("review/mol.json")
+        rev["reviews"].append({"id": "demo.mol.hilang.01", "verdict": "ok", "problem": "", "model": "x",
+                               "date": "2026-12-03"})
+        self.write("review/mol.json", rev)
+        self.one_error("demo/review/mol.json", "demo.mol.hilang.01")
+
+    def test_fewer_than_three_exams(self):
+        (self.tmp / "demo" / "exams" / "k_03.json").unlink()
+        self.one_error("demo/exams", "2", "3")
+        self.assertEqual(check_subject("demo", self.tmp, require_reviews=False), [])
+
+    def test_exam_id_not_text(self):
+        exam = self.read("exams/k_01.json")
+        exam["id"] = ["x"]
+        self.write("exams/k_01.json", exam)
+        self.one_error("demo/exams/k_01.json", "id")
 
     def test_too_few_items_for_atom(self):
         items = self.read("items/mol.json")
@@ -139,24 +198,29 @@ class MoreRules(BrokenCopy):
         self.write("items/sel.json", items)
         errors = check_subject("demo", self.tmp)
         self.assertEqual(len(errors), 2, errors)
-        self.assertTrue(any("demo.sel.membran:" in e for e in errors), errors)
-        self.assertTrue(any("demo.sel.osmosis:" in e for e in errors), errors)
+        self.assertIn("atom demo.sel.membran:", errors[0])
+        self.assertIn("atom demo.sel.osmosis:", errors[1])
 
     def test_exam_item_kind_not_in_exam_format(self):
         syl = self.read("syllabus.json")
         syl["exam_format"]["kinds"] = ["bs"]
         del syl["exam_format"]["scoring"]["mc"]
         self.write("syllabus.json", syl)
-        errors = check_subject("demo", self.tmp)
-        # demo.sel.transport_aktif's lesson items are mc + one bs (osmosis.02): still fine. Exams use mc items.
-        self.assertTrue(any("demo/exams/k_01.json" in e and "mc" in e for e in errors), errors)
+        # lesson items still have a bs item for every atom; the exams use mc items
+        expected = []
+        for e in ("k_01", "k_02", "k_03"):
+            expected += [f"demo/exams/{e}.json: uses mc questions, but exam_format kinds are bs",
+                         f"demo/exams/{e}.json: no scoring rule in exam_format for mc questions"]
+        self.assertEqual(check_subject("demo", self.tmp), expected)
 
     def test_exam_kind_without_scoring_rule(self):
         syl = self.read("syllabus.json")
         del syl["exam_format"]["scoring"]["mc"]
         self.write("syllabus.json", syl)
-        errors = check_subject("demo", self.tmp)
-        self.assertTrue(any("demo/exams/k_01.json" in e and "scoring" in e for e in errors), errors)
+        self.assertEqual(check_subject("demo", self.tmp),
+                         ["demo/syllabus.json: exam_format has no scoring rule for mc questions"]
+                         + [f"demo/exams/{e}.json: no scoring rule in exam_format for mc questions"
+                            for e in ("k_01", "k_02", "k_03")])
 
     def test_exam_item_not_exam_only(self):
         exam = self.read("exams/k_01.json")
@@ -168,13 +232,19 @@ class MoreRules(BrokenCopy):
         exam = self.read("exams/k_01.json")
         exam["items"].append("demo.sel.nope.01")
         self.write("exams/k_01.json", exam)
-        errors = check_subject("demo", self.tmp)
-        self.assertTrue(any("demo.sel.nope.01" in e for e in errors), errors)
+        self.assertEqual(check_subject("demo", self.tmp),
+                         ["demo/exams/k_01.json: unknown items demo.sel.nope.01",
+                          "demo/exams/k_01.json: has 5 questions, exam_format says 4"])
 
     def test_bad_json_file_is_an_error_not_a_crash(self):
         (self.tmp / "demo" / "items" / "sel.json").write_text("{not json", encoding="utf-8")
         errors = check_subject("demo", self.tmp)
-        self.assertTrue(any("demo/items/sel.json" in e for e in errors), errors)
+        # the file's problem, then what follows from losing its items: the three sel atoms have no lesson
+        # items and the three exams list sel items that no longer exist (no review noise for the lost items)
+        self.assertEqual(len(errors), 7, errors)
+        self.assertTrue(errors[0].startswith("demo/items/sel.json: can't read"), errors)
+        self.assertEqual(sum("lesson items count" in e for e in errors), 3, errors)
+        self.assertEqual(sum("unknown items" in e for e in errors), 3, errors)
 
     def test_missing_subject_is_an_error(self):
         errors = check_subject("nothing", self.tmp)
@@ -191,8 +261,7 @@ class MoreRules(BrokenCopy):
         items = self.read("items/mol.json")
         self.item(items, "demo.mol.konsep_mol.01")["template"]["vars"]["m"] = [2, 1e308, 1]
         self.write("items/mol.json", items)
-        errors = check_subject("demo", self.tmp)
-        self.assertTrue(any("demo.mol.konsep_mol.01" in e for e in errors), errors)
+        self.one_error("demo/items/mol.json", "demo.mol.konsep_mol.01", "template fails")
 
     def test_stem_placeholder_not_a_var(self):
         items = self.read("items/mol.json")

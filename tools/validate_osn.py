@@ -3,7 +3,11 @@
     python tools/validate_osn.py [subject] [--no-reviews]
 
 With no subject, checks biologi and kimia. Prints one line per problem (file, id, what is wrong) and exits 1 if
-there are any. --no-reviews skips the fact-check verdicts (for content that is still being written).
+there are any. --no-reviews skips the release-only rules (fact-check verdicts and at least 3 practice exams), for
+content that is still being written.
+
+Two items are duplicates when their stem and their statements (bs) or options (mc) match after normalising
+(case, punctuation, spacing; statements/options in any order): generic bs stems are normal in OSN.
 """
 from __future__ import annotations
 
@@ -22,6 +26,7 @@ from app.osn.evaluate import instantiate  # noqa: E402
 
 SUBJECTS = ("biologi", "kimia")
 MIN_LESSON_ITEMS = 3
+MIN_EXAMS = 3  # checked only with require_reviews (the release check): exams are written last
 BS_STATEMENTS = 4
 MC_OPTIONS = 5
 DRAWS = 20
@@ -34,8 +39,21 @@ def _blank(value) -> bool:
     return not isinstance(value, str) or not value.strip()
 
 
-def _normalise(stem: str) -> str:
-    return re.sub(r"[\W_]+", " ", stem.casefold()).strip()
+def _normalise(text) -> str:
+    return re.sub(r"[\W_]+", " ", text.casefold()).strip() if isinstance(text, str) else ""
+
+
+def _content_key(item) -> tuple:
+    """What makes two items the same question: the stem plus the statements (bs) or options (mc), each
+    normalised and in any order. Generic bs stems ("Tentukan B atau S ...") are normal, so the stem alone
+    is not enough."""
+    if item.kind == "bs":
+        rest = sorted(_normalise(s.text) for s in item.statements)
+    elif item.kind == "mc":
+        rest = sorted(_normalise(o.get("text")) for o in item.options)
+    else:
+        rest = []
+    return (item.kind, _normalise(item.stem), *rest)
 
 
 def _cycles(subj: Subject) -> list[list[str]]:
@@ -163,9 +181,15 @@ def _check_reviews(subj: Subject, base: Path, errors: list[str]):
             errors.append(f"{file}: needs a list \"reviews\"")
             continue
         verdicts: dict[str, list[dict]] = {}
+        known = set(topic.atoms) | {iid for iid, item in subj.items.items() if item.topic == tid}
+        items_broken = any(p.startswith(f"{name}/items/{tid}.json:") for p in subj.problems)
         for r in data["reviews"]:
             if isinstance(r, dict) and isinstance(r.get("id"), str):
                 verdicts.setdefault(r["id"], []).append(r)
+        if not items_broken:  # a dropped item's review is not stale: the loader already said why it was dropped
+            for rid in verdicts:
+                if rid not in known:
+                    errors.append(f"{file}: review for {rid}, which is not a card or item of topic {tid}")
         for rid in expected:
             if rid not in verdicts:
                 what = "card" if rid in subj.cards and rid not in subj.items else "item"
@@ -179,11 +203,15 @@ def _check_reviews(subj: Subject, base: Path, errors: list[str]):
                     break
 
 
-def _check_exams(subj: Subject, base: Path, fmt_ok: bool, errors: list[str]):
+def _check_exams(subj: Subject, base: Path, fmt_ok: bool, require_reviews: bool, errors: list[str]):
     name, fmt = subj.name, subj.exam_format
     exam_dir = base / "exams"
     ids: dict[str, str] = {}
-    for path in sorted(exam_dir.glob("*.json")) if exam_dir.is_dir() else []:
+    paths = sorted(exam_dir.glob("*.json")) if exam_dir.is_dir() else []
+    if require_reviews and len(paths) < MIN_EXAMS:
+        errors.append(f"{name}/exams/: {len(paths)} practice exam{'' if len(paths) == 1 else 's'}, "
+                      f"needs at least {MIN_EXAMS}")
+    for path in paths:
         file = f"{name}/exams/{path.name}"
         try:
             exam = json.loads(path.read_text(encoding="utf-8"))
@@ -192,9 +220,12 @@ def _check_exams(subj: Subject, base: Path, fmt_ok: bool, errors: list[str]):
         if not isinstance(exam, dict) or not isinstance(exam.get("items"), list):
             continue  # reported by the loader
         eid = exam.get("id", path.stem)
-        if eid in ids:
+        if _blank(eid):
+            errors.append(f"{file}: id must be text, not {eid!r}")
+        elif eid in ids:
             errors.append(f"{file}: exam id {eid} is also used by {ids[eid]}")
-        ids.setdefault(eid, file)
+        else:
+            ids[eid] = file
         if _blank(exam.get("title")):
             errors.append(f"{file}: needs a title")
         listed = exam["items"]
@@ -246,9 +277,19 @@ def check_subject(name: str, root: Path = OSN_DIR, require_reviews: bool = True)
         parts = atom.id.split(".")
         if len(parts) != 3 or parts[1] != atom.topic or not all(parts):
             errors.append(f"{syllabus}: atom {atom.id}: id should be <subject>.{atom.topic}.<name>")
+        for p in atom.prereqs:
+            if atom.level == "K" and subj.atoms[p].level == "P":
+                errors.append(f"{syllabus}: atom {atom.id} is K but needs the P atom {p}; K atoms open before "
+                              f"any P atom, so it would never open")
     for cycle in _cycles(subj):
         errors.append(f"{syllabus}: prerequisite cycle: {' -> '.join(cycle)}")
 
+    for sub in ("cards", "items", "review"):
+        folder = base / sub
+        for path in sorted(folder.glob("*.json")) if folder.is_dir() else []:
+            if path.stem not in subj.topics:
+                errors.append(f"{name}/{sub}/{path.name}: there is no topic {path.stem} in syllabus.json, "
+                              f"so this file is ignored")
     for atom in subj.atoms.values():
         if atom.id not in subj.cards:
             errors.append(f"{name}/cards/{atom.topic}.json: atom {atom.id} has no study card")
@@ -270,19 +311,19 @@ def check_subject(name: str, root: Path = OSN_DIR, require_reviews: bool = True)
                        for it in subj.items.values()):
                 errors.append(f"{file}: skill atom {atom.id} has no calc item with worked steps")
 
-    stems: dict[str, str] = {}
+    seen: dict[tuple, str] = {}
     for item in subj.items.values():
         file = f"{name}/items/{item.topic}.json"
         _check_item(item, file, subj, errors)
-        key = _normalise(item.stem)
-        if key in stems:
-            first = subj.items[stems[key]]
-            errors.append(f"{file}: item {item.id}: same stem as item {first.id} "
-                          f"({name}/items/{first.topic}.json)")
+        key = _content_key(item)
+        if key in seen:
+            first = subj.items[seen[key]]
+            errors.append(f"{file}: item {item.id}: same question (stem and statements/options) as item "
+                          f"{first.id} ({name}/items/{first.topic}.json)")
         else:
-            stems[key] = item.id
+            seen[key] = item.id
 
-    _check_exams(subj, base, fmt_ok, errors)
+    _check_exams(subj, base, fmt_ok, require_reviews, errors)
     if require_reviews:
         _check_reviews(subj, base, errors)
     return errors

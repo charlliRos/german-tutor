@@ -44,7 +44,7 @@ class LoadDemoTest(unittest.TestCase):
         self.assertEqual(len(s.cards), 6)
         self.assertEqual(set(s.cards), set(s.atoms))
         self.assertEqual(len(s.items), 15)
-        self.assertEqual(len(s.exams), 1)
+        self.assertEqual([e["id"] for e in s.exams], ["k_01", "k_02", "k_03"])
         self.assertEqual(len(s.exams[0]["items"]), 4)
         self.assertEqual(sum(a.level == "P" for a in s.atoms.values()), 1)
         self.assertEqual({i.kind for i in s.items.values()}, {"bs", "mc", "calc"})

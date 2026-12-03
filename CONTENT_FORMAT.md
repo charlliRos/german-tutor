@@ -242,7 +242,7 @@ review/<topic>.json    the fact-check record for the topic's cards and items
   (keys `"0"`–`"4"`); for `mc`, points for a right, wrong or blank answer.
 - Topics and atoms are in syllabus order (ties in the lesson order are broken by it). Topic ids are short
   (`stoikiometri`) and name the topic's files. Atom ids are stable: `<bio|kim>.<topic>.<name>`.
-- Atom: `title`; `prereqs` (atom ids, no cycles); `level` `K` (OSN-K) or `P` (OSN-P stretch); `weight` 1–3
+- Atom: `title`; `prereqs` (atom ids, no cycles; a `K` atom may not need a `P` atom: it would never open); `level` `K` (OSN-K) or `P` (OSN-P stretch); `weight` 1–3
   (how often OSN-K tests it); `kind` `fact`, `concept` or `skill`.
 
 **`cards/<topic>.json`**: `{"cards": [{"atom": "<atom id>", "title": "…", "body": "…", "picture": null}]}` —
@@ -269,7 +269,8 @@ not count for a `K` atom. By kind:
   stems use no other curly brackets). `tolerance` is relative (default 0.01 = 1%). No range end may divide by zero.
 
 **`exams/k_NN.json`**: `{"id": "k_01", "title": "Latihan OSN-K 1", "items": ["<item id>", …]}` — exactly
-`exam_format.questions` ids, all `exam_only` items, of the kinds in `exam_format.kinds`.
+`exam_format.questions` ids, all `exam_only` items, of the kinds in `exam_format.kinds`. At least 3 exams
+per subject before release.
 
 **`review/<topic>.json`**: `{"reviews": [{"id", "verdict": "ok"|"fix", "problem", "model", "date"}]}` — one
 entry per item (its id) and per card (its atom id). Only `ok` content counts as finished.
