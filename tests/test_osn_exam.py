@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest import mock
 
 from app import attempts
-from app.answers import WRONG
+from app.answers import CORRECT, WRONG
 from app.osn import exam, lesson, schedule
 from app.osn.content import load_subject
 from app.profile import Profile
@@ -210,6 +210,23 @@ class ScheduleTest(ExamCase):
         self.assertEqual({a for e in scheduled for a in e["atoms"]}, {OSMOSIS, MASSA})
         self.assertTrue(all(o == WRONG for e in scheduled for o in e["atoms"].values()))
 
+    def test_attempt_line_carries_all_outcomes_of_a_question_with_misses(self):
+        later = (TODAY + timedelta(days=10)).isoformat()
+        for atom in (MEMBRAN, OSMOSIS, MOL):
+            self.state()["atoms"][atom] = {"box": 3, "due": later, "seen": 2, "right": 2, "wrong": 0}
+        # membran.02 "BSBB": membran right, osmosis wrong; konsep_mol.02 "SSSS": konsep_mol (started) and
+        # konsentrasi (not started) both wrong
+        self.run_exam(["BSBB", "C", "B", "SSSS"])
+        lines = {e["item"]: e for e in attempts.read(self.profile) if e.get("type") == "attempt"}
+        membran = lines["demo.sel.membran.02"]
+        self.assertEqual(membran["atoms"], {OSMOSIS: WRONG})               # what moved boxes
+        self.assertEqual(membran["all_atoms"], {MEMBRAN: CORRECT, OSMOSIS: WRONG})
+        mol = lines["demo.mol.konsep_mol.02"]
+        self.assertEqual(mol["atoms"], {MOL: WRONG})
+        self.assertEqual(mol["all_atoms"], {MOL: WRONG, KONS: WRONG})
+        self.assertEqual(self.state()["atoms"][MEMBRAN]["box"], 3)
+        self.assertNotIn(KONS, self.state()["atoms"])
+
     def test_right_answers_do_not_move_boxes(self):
         later = (TODAY + timedelta(days=10)).isoformat()
         for atom in (MEMBRAN, OSMOSIS, MASSA):
@@ -254,6 +271,16 @@ class BreakAndContinueTest(ExamCase):
         result = self.run_exam(["B", "BSBS"], step=120)
         self.assertIn("sisa 16:00", self.out)
         self.assertAlmostEqual(result["score"], 3.6)
+
+    def test_exam_changed_since_the_break_starts_fresh(self):
+        with self.assertRaises(QuitSession):
+            self.run_exam(["BSBB", "C", "q"])
+        changed = dict(self.exam, items=["demo.sel.osmosis.03"] + [i for i in self.exam["items"] if i != "demo.sel.osmosis.03"])
+        result = self.run_exam(["C", "BSBS", "B", "BSBS"], exam_=changed)
+        self.assertIn("sudah berubah", self.out)
+        self.assertIn("Soal 1 dari 4", self.out)
+        self.assertEqual(result["answered"], 4)
+        self.assertAlmostEqual(result["score"], 4)
 
     def test_choosing_another_exam_drops_the_open_one(self):
         with self.assertRaises(QuitSession):

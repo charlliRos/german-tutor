@@ -94,12 +94,13 @@ def due_atoms(atoms: dict, today: date, rng) -> list[str]:
 
 
 def record(profile, subj: Subject, item: Item, atom_outcomes: dict[str, str], today: date,
-           context: str, response: str, practice: bool = False) -> dict:
+           context: str, response: str, practice: bool = False, all_atoms: dict[str, str] | None = None) -> dict:
     """Apply each atom's outcome to its box, log one attempt line, and give implicit credit: a prereq of an
     atom answered right that is due within 3 days, or already overdue (using it correctly counts as a
     review), gets the due date a right answer would give (box kept). practice=True (an atom already graded
     today): srs.apply_practice instead (a miss drops the box, a hit doesn't lift it) and no implicit credit.
-    Empty atom_outcomes: ValueError, nothing changed or logged."""
+    all_atoms (the practice exam): every atom outcome of the question, logged as "all_atoms" next to "atoms"
+    (the outcomes that moved boxes). Empty atom_outcomes: ValueError, nothing changed or logged."""
     if not atom_outcomes:
         raise ValueError("record needs at least one atom outcome")
     atoms = state(profile, subj)["atoms"]
@@ -124,4 +125,5 @@ def record(profile, subj: Subject, item: Item, atom_outcomes: dict[str, str], to
         item_version=attempts.version(item.kind, item.stem, item.atoms, item.answer, item.template),
         competency=f"osn-{subj.name}", subcompetency=item.topic, context=context,
         score=attempts.graded(counted), grader=GRADER, schedule="practice" if practice else "result", store=f"osn-{subj.name}",
-        counted=counted, response=response, atoms=dict(atom_outcomes))
+        counted=counted, response=response, atoms=dict(atom_outcomes),
+        all_atoms=dict(all_atoms) if all_atoms else None)

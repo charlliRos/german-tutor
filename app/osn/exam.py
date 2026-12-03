@@ -57,6 +57,15 @@ def _items(ctx, exam: dict) -> list[Item]:
     return [ctx.subject.items[i] for i in exam.get("items", []) if i in ctx.subject.items]
 
 
+def _continues(open_: dict | None, exam: dict, items: list[Item]) -> bool:
+    """The open exam is this one and its saved answers still match its questions (content updates can
+    change an exam)."""
+    if not open_ or open_.get("id") != exam.get("id"):
+        return False
+    answers = open_.get("answers", [])
+    return len(answers) <= len(items) and all(a.get("item") == it.id for a, it in zip(answers, items))
+
+
 def _limit(ctx) -> float:
     return ctx.subject.exam_format.minutes * 60
 
@@ -110,7 +119,7 @@ def choose_exam(ctx) -> dict | None:
         return None
     options: dict[str, str] = {}
     open_ = st.get("exam_open") or {}
-    current = next((e for e in subj.exams if e.get("id") == open_.get("id")), None)
+    current = next((e for e in subj.exams if _continues(open_, e, _items(ctx, e))), None)
     if current is not None:
         left = math.ceil(max(0, _limit(ctx) - open_.get("seconds", 0)) / 60)
         ui.console.print(f"[key]\\[l][/] [bold]Lanjutkan: {escape(current.get('title', current['id']))}[/] "
@@ -160,12 +169,16 @@ def run_exam(ctx, exam: dict, clock=time.monotonic) -> dict:
             ctx.profile.save()
 
     open_ = st.get("exam_open")
-    resumed = bool(open_) and open_.get("id") == exam.get("id")
+    resumed = _continues(open_, exam, items)
+    changed = bool(open_) and open_.get("id") == exam.get("id") and not resumed
     answers = list(open_.get("answers", [])) if resumed else []
     used = float(open_.get("seconds", 0)) if resumed else 0.0
 
     ui.console.print()
     ui.title(exam.get("title", exam.get("id", "")), "Latihan ujian")
+    if changed:
+        ui.console.print("[warn]Ujian ini sudah berubah sejak kamu berhenti (ada pembaruan soal), "
+                         "jadi dimulai lagi dari awal.[/]")
     if resumed:
         ui.console.print(f"Lanjutkan dari soal {len(answers) + 1} dari {len(items)}. "
                          f"Sisa waktu [bold]{_clock_text(limit - used)}[/].")
@@ -236,8 +249,9 @@ def run_exam(ctx, exam: dict, clock=time.monotonic) -> dict:
 
 
 def _record(ctx, items: list[Item], answers: list[dict], atoms: dict) -> None:
-    """Each answer into the attempt log. Misses on atoms already started: WRONG as practice (box drops);
-    everything else is logged only (no box moves)."""
+    """Each answer into the attempt log, with all its atom outcomes. Misses on atoms already started: WRONG as
+    practice (box drops; the line's "atoms" are those, "all_atoms" every outcome); everything else is logged
+    only (no box moves)."""
     subj = ctx.subject
     for item, saved in zip(items, answers):
         per_atom = saved["per_atom"]
@@ -245,7 +259,8 @@ def _record(ctx, items: list[Item], answers: list[dict], atoms: dict) -> None:
             continue
         misses = {a: WRONG for a, o in per_atom.items() if o == WRONG and atoms.get(a, {}).get("box", 0) >= 1}
         if misses:
-            schedule.record(ctx.profile, subj, item, misses, ctx.today, CONTEXT, saved["response"], practice=True)
+            schedule.record(ctx.profile, subj, item, misses, ctx.today, CONTEXT, saved["response"], practice=True,
+                            all_atoms=per_atom)
             continue
         primary = per_atom.get(item.atoms[0]) if item.atoms else None
         attempts.record(
