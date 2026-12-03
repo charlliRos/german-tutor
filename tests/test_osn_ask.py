@@ -124,6 +124,21 @@ class OnResultTest(AskCase):
         self.assertEqual(result.per_atom, {})
 
 
+class LevelTest(AskCase):
+    def test_levels_compare_by_explicit_order(self):
+        self.assertEqual(ask.level(self.subj, "demo.sel.membran"), "K")
+        self.assertEqual(ask.level(self.subj, "demo.sel.transport_aktif"), "P")
+        self.assertEqual(ask.level(self.subj, "no.such.atom"), "P")
+        self.assertLess(ask.level_rank(self.subj, "demo.sel.membran"), ask.level_rank(self.subj, "demo.sel.transport_aktif"))
+        with mock.patch("app.osn.ask.LEVEL_ORDER", ("P", "K")):  # the order list decides, not string comparison
+            self.assertGreater(ask.level_rank(self.subj, "demo.sel.membran"),
+                               ask.level_rank(self.subj, "demo.sel.transport_aktif"))
+
+    def test_keys_is_public(self):
+        with mock.patch("app.ui.keys", fake_keys()) as _:
+            self.assertEqual(ask.keys({"": "lanjut"}), "")
+
+
 class McTest(AskCase):
     def test_wrong_shows_chosen_misconception_and_right_option(self):
         item = self.subj.items["demo.mol.massa_molar.01"]  # D right

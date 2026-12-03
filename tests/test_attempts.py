@@ -113,10 +113,6 @@ class AnswerLog(unittest.TestCase):
         self.assertEqual([e["response"] for e in events if e["type"] == "attempt"], ["der", "das", "der"])
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class PaceTest(unittest.TestCase):
     """seconds_per_item: the German warm-up pace by default; another context prefix and default for OSN."""
 
@@ -149,3 +145,7 @@ class PaceTest(unittest.TestCase):
         self.assertEqual(attempts.seconds_per_item(self.profile, context_prefix="osn.", default=60), 60)
         self._log("osn.review", 45)
         self.assertEqual(attempts.seconds_per_item(self.profile, context_prefix="osn.", default=60), 45.0)
+
+
+if __name__ == "__main__":
+    unittest.main()

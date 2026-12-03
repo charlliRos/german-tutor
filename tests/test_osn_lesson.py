@@ -77,8 +77,8 @@ class LessonCase(unittest.TestCase):
         for key, (box, due) in boxes.items():
             self.atoms()[names[key]] = started(box, due)
 
-    def run_lesson(self, answerer, preview=False, cap=None, settings=None):
-        ctx = lesson.OsnContext(settings or self.settings, self.subj, self.profile, random.Random(3), TODAY, preview)
+    def run_lesson(self, answerer, preview=False, cap=None, settings=None, seed=3):
+        ctx = lesson.OsnContext(settings or self.settings, self.subj, self.profile, random.Random(seed), TODAY, preview)
         patches = [mock.patch("app.osn.ask.ask_item", answerer)]
         if cap is not None:
             patches.append(mock.patch("app.osn.schedule.adapt", lambda *a, **k: cap))
@@ -178,6 +178,31 @@ class SameDayPracticeTest(LessonCase):
         self.assertEqual(self.atoms()[MEMBRAN]["box"], 1)  # the right re-ask doesn't lift it the same day
 
 
+class AdaptAndPruneTest(LessonCase):
+    def test_practice_lines_do_not_count_as_recent_reviews(self):
+        item = self.subj.items["demo.sel.osmosis.01"]
+        self.seed(membran=(3, TODAY + timedelta(days=10)), osmosis=(3, TODAY + timedelta(days=10)))
+        schedule.record(self.profile, self.subj, item, {OSMOSIS: CORRECT}, TODAY - timedelta(days=1), "osn.review", "A")
+        for _ in range(25):
+            schedule.record(self.profile, self.subj, item, {OSMOSIS: WRONG}, TODAY - timedelta(days=1), "osn.miss",
+                            "B", practice=True)
+        seen = []
+        with mock.patch("app.osn.schedule.adapt", side_effect=lambda cap, recent, overdue: seen.append(recent) or 0):
+            self.run_lesson(Answerer())
+        self.assertEqual(seen, [[CORRECT]])
+
+    def test_old_days_are_pruned_at_the_start(self):
+        days = schedule.state(self.profile, self.subj)["days"]
+        for back in (61, 60, 10):
+            days[(TODAY - timedelta(days=back)).isoformat()] = {"done": True}
+        self.run_lesson(Answerer(), cap=1)
+        kept = set(schedule.state(self.profile, self.subj)["days"])
+        self.assertNotIn((TODAY - timedelta(days=61)).isoformat(), kept)
+        self.assertIn((TODAY - timedelta(days=60)).isoformat(), kept)
+        self.assertIn((TODAY - timedelta(days=10)).isoformat(), kept)
+        self.assertIn(TODAY.isoformat(), kept)
+
+
 class PaceAndContextTest(LessonCase):
     def test_lesson_uses_the_osn_pace(self):
         with mock.patch("app.osn.lesson.attempts.seconds_per_item", return_value=60.0) as pace:
@@ -197,7 +222,7 @@ class PaceAndContextTest(LessonCase):
 class ReviewTest(LessonCase):
     def test_time_budget_stops_reviews(self):
         self.seed(membran=(2, TODAY), osmosis=(2, TODAY), massa=(2, TODAY), mol=(2, TODAY))
-        # 2 minutes, 25% for reviews at 20 s a question: 1 review
+        # 2 minutes, 25% for reviews at the OSN pace (60 s a question until known): 1 review
         self.run_lesson(Answerer(), settings={"session_minutes": 2}, cap=4)
         self.assertEqual(len(self.logged("osn.review")), 1)
 
@@ -269,6 +294,35 @@ class QuitTest(LessonCase):
         self.run_lesson(again, cap=0)
         self.assertEqual(len(again.calls), 1)  # only the other review: the answered one isn't asked again
         self.assertEqual(len(self.logged("osn.review")), 2)
+
+    def test_quit_on_faded_feedback_goes_straight_to_the_checks(self):
+        later = TODAY + timedelta(days=10)
+        self.seed(membran=(3, later), osmosis=(3, later), massa=(3, later))
+        with mock.patch("app.osn.ask.worked_example", return_value={"answer": 1}):
+            with self.assertRaises(QuitSession):
+                self.run_lesson(Answerer(quit_at_feedback=1), cap=1)  # call 1 is mol's faded step
+        self.profile = Profile.load(self.path)
+        again = Answerer()
+        with mock.patch("app.osn.ask.worked_example", return_value={"answer": 1}) as worked, \
+                mock.patch("app.osn.ask.show_card") as card:
+            self.run_lesson(again, cap=1)
+        worked.assert_not_called()
+        card.assert_not_called()
+        self.assertEqual([c for c in again.calls if c[1]], [])  # no second faded step
+        self.assertEqual(len(self.logged("osn.faded")), 1)
+        self.assertEqual(len([e for e in self.logged("osn.new") if MOL in e["atoms"]]), 2)
+
+    def test_check_after_a_break_never_repeats_the_first_checks_item(self):
+        for seed in range(8):
+            with self.subTest(seed=seed):
+                self.setUp()
+                with self.assertRaises(QuitSession):
+                    self.run_lesson(Answerer(quit_at_feedback=1), cap=1, seed=seed)
+                self.profile = Profile.load(self.path)
+                self.run_lesson(Answerer(), cap=1, seed=seed)
+                checks = [e["item"] for e in self.logged("osn.new")]
+                self.assertEqual(len(checks), 2)
+                self.assertNotEqual(checks[0], checks[1])
 
     def test_break_and_continue_never_gives_extra_new_atoms(self):
         # quit during the first new atom's second check

@@ -26,7 +26,7 @@ QUIT_HINT = "[hint](q = berhenti)[/]"
 NOT_OPTION = "Pilihan itu tidak ada di sini."
 
 
-def _keys(options: dict[str, str], hint: str | None = None) -> str:
+def keys(options: dict[str, str], hint: str | None = None) -> str:
     """ui.keys with Indonesian stop hint and "not an option" text."""
     return ui.keys(options, hint, quit_hint=QUIT_HINT, not_option=NOT_OPTION)
 
@@ -203,7 +203,7 @@ def ask_item(item: Item, subj: Subject, rng, feedback: bool = True, faded: int =
     elif not feedback:
         sure = True
     else:
-        sure = _keys(CONFIDENCE, hint="[bold]Seberapa yakin?[/]   [key]\\[1][/] yakin   [key]\\[2][/] ragu") == "1"
+        sure = keys(CONFIDENCE, hint="[bold]Seberapa yakin?[/]   [key]\\[1][/] yakin   [key]\\[2][/] ragu") == "1"
     result = Result(item.id, right, sure, _outcomes(item, right, sure, marks), response, drawn)
     if on_result:
         on_result(result)
@@ -291,7 +291,7 @@ def show_feedback(item: Item, result: Result, subj: Subject, settings: dict | No
     if cards:
         options["k"] = "kartu"
     while True:
-        choice = _keys(options)
+        choice = keys(options)
         if choice == "p":
             _full(item, result)
             options.pop("p")
@@ -315,7 +315,16 @@ def show_card(card: Card, settings: dict) -> None:
 
 # ---- twins and worked examples -----------------------------------------------------------------------------
 
-def _level(subj: Subject, atom_id: str) -> str:
+LEVEL_ORDER = ("K", "P")  # OSN-K atoms before OSN-P stretch atoms
+
+
+def level_rank(subj: Subject, atom_id: str) -> int:
+    """The atom's place in LEVEL_ORDER (an unknown atom counts as the highest level)."""
+    lvl = level(subj, atom_id)
+    return LEVEL_ORDER.index(lvl) if lvl in LEVEL_ORDER else len(LEVEL_ORDER)
+
+
+def level(subj: Subject, atom_id: str) -> str:
     atom = subj.atoms.get(atom_id)
     return atom.level if atom else "P"  # "K" < "P"
 
@@ -324,10 +333,10 @@ def twin(item: Item, subj: Subject, used: set[str]) -> Item | None:
     """Another lesson question on the same atom: one sharing the primary atom first, else any shared atom.
     Never the same item, an exam_only item, one in `used`, or one with an atom above the primary (missed)
     atom's level (a K atom's twin tests K atoms only)."""
-    level = _level(subj, item.atoms[0]) if item.atoms else "P"
+    top = level_rank(subj, item.atoms[0]) if item.atoms else len(LEVEL_ORDER)
     candidates = [o for o in subj.items.values()
                   if o.id != item.id and not o.exam_only and o.id not in used and set(o.atoms) & set(item.atoms)
-                  and all(_level(subj, a) <= level for a in o.atoms)]
+                  and all(level_rank(subj, a) <= top for a in o.atoms)]
     for other in candidates:
         if item.atoms and item.atoms[0] in other.atoms:
             return other
@@ -351,5 +360,5 @@ def worked_example(item: Item, rng) -> dict | None:
     unit = f" {drawn['unit']}" if drawn["unit"] else ""
     ui.console.print(f"Jawaban: [bold]{fmt_number(drawn['answer'])}{escape(unit)}[/]")
     ui.console.print(escape(item.explanation))
-    _keys({"": "lanjut"})
+    keys({"": "lanjut"})
     return drawn

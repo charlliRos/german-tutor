@@ -14,7 +14,7 @@ from __future__ import annotations
 import copy
 import time
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 
 from rich.markup import escape
 
@@ -28,6 +28,7 @@ CHECKS = 2          # solo questions per new atom, after the card (and worked ex
 MAX_TRIES = 5       # a missed atom comes back at most this often in one lesson (no endless loop)
 RECENT = 50         # recent OSN answers adapt() looks at
 PARTS = ("review", "new", "exam", "misses")
+KEEP_DAYS = 60      # state["days"] entries older than this are dropped when a lesson starts
 OSN_SECONDS = 60    # seconds per OSN question (with its feedback) until the attempt log knows this kid's pace
 
 
@@ -43,7 +44,7 @@ class OsnContext:
 
 def _blank_day() -> dict:
     return {"cap": None, "reviewed": [], "new": [], "taught": [], "checks": {}, "exam": [], "misses": [],
-            "graded": [], "finished": [], "answered": 0, "right": 0}
+            "graded": [], "check_items": {}, "finished": [], "answered": 0, "right": 0}
 
 
 class _Lesson:
@@ -56,6 +57,9 @@ class _Lesson:
         else:
             self.st = schedule.state(ctx.profile, self.subj)
         self.atoms = self.st["atoms"]
+        oldest = (ctx.today - timedelta(days=KEEP_DAYS)).isoformat()
+        for day in [d for d in self.st["days"] if d < oldest]:
+            del self.st["days"][day]
         self.day = self.st["days"].setdefault(ctx.today.isoformat(), {})
         for key, value in _blank_day().items():
             self.day.setdefault(key, value)
@@ -90,7 +94,7 @@ class _Lesson:
             overdue = sum(1 for s in self.atoms.values() if s.get("box", 0) >= 1 and s.get("due") and s["due"] < today)
             recent = [e.get("counted") for e in attempts.tail(self.ctx.profile)
                       if e.get("type") == "attempt" and e.get("competency") == f"osn-{self.subj.name}"
-                      and e.get("counted")][-RECENT:]
+                      and e.get("counted") and e.get("schedule") != "practice"][-RECENT:]
             cap = schedule.new_cap(k_left, exam_date, self.ctx.today)
             self.day["cap"] = schedule.adapt(cap, recent, overdue / self.per_part)
         return self.day["cap"]
@@ -98,10 +102,10 @@ class _Lesson:
     def item_for(self, atom_id: str, avoid: set[str], kinds=None) -> Item | None:
         """A lesson question on this atom. Only items whose atoms are all at this atom's level or lower; best
         those whose atoms are all started, introduced today or open, with this atom first, not asked yet."""
-        level = ask._level(self.subj, atom_id)
+        top = ask.level_rank(self.subj, atom_id)
         candidates = sorted((it for it in self.subj.items.values()
                              if not it.exam_only and atom_id in it.atoms
-                             and all(ask._level(self.subj, a) <= level for a in it.atoms)
+                             and all(ask.level_rank(self.subj, a) <= top for a in it.atoms)
                              and (kinds is None or it.kind in kinds)), key=lambda it: it.id)
         if not candidates:
             return None
@@ -226,20 +230,24 @@ class _Lesson:
             atom_id = pending[0]
             if atom_id not in self.day["taught"]:
                 self.teach(atom_id)
-                self.day["taught"].append(atom_id)
-                self.save()
-            used: set[str] = set()
+                self.mark_taught(atom_id)
+            used = self.day["check_items"].setdefault(atom_id, [])  # kept over a break: check 2 isn't check 1
             while self.day["checks"][atom_id] < CHECKS:
-                item = self.item_for(atom_id, used)
+                item = self.item_for(atom_id, set(used))
                 if item is None:  # no lesson question on this atom: nothing to check
                     self.day["checks"][atom_id] = CHECKS
                     break
-                used.add(item.id)
 
-                def done(result, atom_id=atom_id, item=item):
+                def done(result, atom_id=atom_id, item=item, used=used):
                     self.day["checks"][atom_id] += 1
+                    used.append(item.id)
                     self.missed(result, item, atom_id)
                 self.ask(item, "osn.new", atom_id, done=done)
+
+    def mark_taught(self, atom_id: str) -> None:
+        if atom_id not in self.day["taught"]:
+            self.day["taught"].append(atom_id)
+            self.save()
 
     def teach(self, atom_id: str) -> None:
         """The study card; for a skill also a worked example, then the same template with the last step blank."""
@@ -249,13 +257,15 @@ class _Lesson:
         card = self.subj.cards.get(atom_id)
         if card:
             ask.show_card(card, self.ctx.settings)
-            ask._keys({"": "lanjut"})
+            ask.keys({"": "lanjut"})
         if atom.kind != "skill":
             return
         calc = self.item_for(atom_id, set(), kinds=("calc",))
         if calc is None or ask.worked_example(calc, self.ctx.rng) is None:
             return
-        self.ask(calc, "osn.faded", atom_id, faded=1, record=False)
+        # taught once the faded answer is in: a q on its feedback screen goes on to the checks next time
+        self.ask(calc, "osn.faded", atom_id, faded=1, record=False,
+                 done=lambda result: self.day["taught"].append(atom_id))
 
     def exam_set(self) -> None:
         """Questions in the OSN-K formats on atoms started before today and not asked yet today, weakest first."""
