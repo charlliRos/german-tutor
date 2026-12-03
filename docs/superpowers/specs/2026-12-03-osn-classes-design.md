@@ -51,10 +51,11 @@ relies on it; there is no early partial release.
   edition and URL in `syllabus.json`. If the newest guide still leaves the Kimia format unclear, the exam engine takes
   the format (question count, time, types) from data, so either version works; the practice exams use the newest
   official one, and the choice is noted in `syllabus.json`.
-- **Hidden until done.** No partial release: the class chooser keeps "coming soon" for both OSN classes until the
-  completion checklist (section 7) is fully true. The gate is one flag per subject in `syllabus.json`
-  (`"released": false`), switched on in the last step. Work-in-progress content can be pushed to `main` behind it.
-  Developers can open an unreleased class with `gtutor --osn-preview` for testing.
+- **Progressive release** *(user decision 2026-12-03, replaces "hidden until done")*: a subject is released
+  (`"released": true` in `syllabus.json`) as soon as its first topic is written and fact-checked; each later topic
+  goes live when it passes its fact check. Only checked content is ever pushed live. The release check needs every
+  shipped item reviewed but not yet the 3 practice exams; the practice exam menu says no exam is ready yet until one
+  exists. Developers can still open an unreleased class with `gtutor --osn-preview`.
 
 ## 4. Approaches (decided)
 
