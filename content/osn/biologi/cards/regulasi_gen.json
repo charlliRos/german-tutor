@@ -1,0 +1,106 @@
+{
+ "cards": [
+  {
+   "atom": "bio.regulasi_gen.regulasi_alasan",
+   "title": "Genom sama, ekspresi berbeda",
+   "body": "Hampir semua sel somatik dalam satu tubuh memiliki genom yang sama, karena semuanya berasal dari satu zigot melalui mitosis. Sel otot, sel saraf, dan sel hati berbeda bukan karena gennya berbeda, tetapi karena gen yang diekspresikan berbeda: tiap sel hanya menyalakan sebagian kecil gennya. Inilah dasar diferensiasi sel. Contoh: gen albumin ada di sel kulit maupun sel hati, tetapi hanya ditranskripsi di sel hati. Gen housekeeping, misalnya gen enzim glikolisis, diekspresikan di hampir semua sel. Bukti bahwa inti sel terdiferensiasi masih lengkap: inti sel usus berudu yang dipindahkan ke sel telur katak tanpa inti dapat menghasilkan berudu normal (Gurdon). Pengaturan paling hemat energi terjadi di tahap awal transkripsi, sebelum sel membuang energi membuat mRNA dan protein yang tidak diperlukan.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.operon",
+   "title": "Operon: satu saklar untuk beberapa gen",
+   "body": "Operon adalah satuan gen pada prokariot yang terdiri atas promotor, operator, dan beberapa gen struktural yang berurutan. RNA polimerase menempel pada promotor lalu mentranskripsi semua gen struktural menjadi satu mRNA polisistronik. Tiap gen pada mRNA itu memiliki kodon start dan stop sendiri, sehingga diterjemahkan menjadi polipeptida terpisah. Operator adalah segmen DNA (bukan gen penyandi protein) di antara promotor dan gen struktural pertama, tempat represor berikatan; represor yang terikat menghalangi RNA polimerase. Represor disandi oleh gen regulator yang terletak di luar operon dan memiliki promotor sendiri. Keuntungannya: semua enzim satu jalur metabolisme dinyalakan atau dimatikan sekaligus. Pada eukariot, gen umumnya memiliki promotor sendiri-sendiri.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.operon_lac",
+   "title": "Operon lac: dinyalakan oleh laktosa",
+   "body": "Operon lac E. coli berisi tiga gen struktural: lacZ (β-galaktosidase, memecah laktosa menjadi glukosa dan galaktosa), lacY (permease, memasukkan laktosa ke sel), dan lacA (transasetilase). Gen regulator lacI ditranskripsi terus-menerus dan menghasilkan represor yang aktif. Tanpa laktosa, represor menempel pada operator sehingga transkripsi sangat rendah. Jika laktosa ada, sebagian diubah menjadi alolaktosa, yaitu induser yang sebenarnya. Alolaktosa berikatan dengan represor (protein alosterik), mengubah bentuknya sehingga lepas dari operator, dan RNA polimerase dapat mentranskripsi operon. Saat laktosa habis, alolaktosa lepas dan represor kembali mengikat operator. Karena dinyalakan oleh substratnya, operon lac disebut operon terinduksi (induksibel); ciri khas jalur katabolik.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.operon_trp",
+   "title": "Operon trp: dimatikan oleh triptofan",
+   "body": "Operon trp E. coli berisi lima gen struktural (trpE, trpD, trpC, trpB, trpA) untuk enzim-enzim sintesis triptofan. Gen represornya, trpR, terletak jauh dari operon dan memiliki promotor sendiri. Represor trp disintesis dalam bentuk tidak aktif: sendirian ia tidak dapat menempel pada operator, sehingga operon biasanya aktif. Jika triptofan berlimpah, triptofan berikatan dengan represor sebagai korepresor; represor menjadi aktif, menempel pada operator, dan transkripsi berhenti. Jika triptofan berkurang, triptofan lepas dan operon aktif kembali. Ini umpan balik negatif: produk akhir menekan pembuatannya sendiri. Operon seperti ini disebut operon terepresi (represibel), ciri khas jalur anabolik. Bandingkan: represor lac aktif tanpa efektor, represor trp butuh triptofan agar aktif.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.cap_camp",
+   "title": "CAP–cAMP: regulasi positif operon lac",
+   "body": "Represor lac adalah kontrol negatif. Operon lac juga punya kontrol positif melalui CAP (catabolite activator protein). Saat glukosa rendah, kadar cAMP (dibuat dari ATP oleh adenilat siklase) meningkat. cAMP berikatan dengan CAP; kompleks CAP–cAMP menempel pada situs di hulu promotor lac dan membantu RNA polimerase mengikat promotor, sehingga transkripsi meningkat kuat. Saat glukosa tinggi, cAMP rendah, CAP tidak aktif, dan transkripsi lac tetap rendah walaupun ada laktosa. Jadi transkripsi lac tinggi hanya jika laktosa ada (represor lepas) dan glukosa tidak ada (CAP–cAMP terikat). Karena itu E. coli memakai glukosa lebih dulu. CAP juga mengaktifkan operon katabolik lain, misalnya operon arabinosa dan maltosa.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.mutasi_operon",
+   "title": "Memprediksi mutan operon lac",
+   "body": "Cara kerja: tentukan untuk tiap salinan operon apakah represor dapat menahan operator, lalu apakah gen lacZ-nya utuh. lacI⁻: represor tidak berfungsi, operon konstitutif (selalu aktif). lacOᶜ: operator tidak dapat diikat represor, konstitutif. lacIˢ: represor tidak dapat mengikat alolaktosa, operon tidak dapat diinduksi. Pada diploid parsial (kromosom / plasmid F′), represor adalah protein yang menyebar ke seluruh sel, jadi bekerja trans pada kedua salinan: I⁺ dominan terhadap I⁻, dan Iˢ dominan terhadap I⁺. Operator dan promotor hanya mengatur gen pada molekul DNA yang sama (cis). Contoh: I⁺ Oᶜ Z⁺ / I⁺ O⁺ Z⁻ membuat β-galaktosidase konstitutif, sedangkan I⁺ Oᶜ Z⁻ / I⁺ O⁺ Z⁺ hanya terinduksi.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.level_regulasi_eu",
+   "title": "Banyak titik kendali ekspresi gen eukariot",
+   "body": "Pada eukariot, jumlah protein aktif dari satu gen dapat diatur di banyak tahap:\n1. Kromatin: gen dalam kromatin padat (heterokromatin) sulit ditranskripsi; asetilasi histon dan metilasi DNA mengubah kepadatan ini.\n2. Inisiasi transkripsi: faktor transkripsi, promotor, dan enhancer. Inilah tahap pengaturan yang paling umum.\n3. Pemrosesan RNA: tudung 5′, ekor poli-A, dan splicing (termasuk splicing alternatif) di nukleus.\n4. Ekspor dan umur mRNA: mRNA yang cepat diuraikan menghasilkan lebih sedikit protein.\n5. Translasi: inisiasinya dapat dihambat, misalnya oleh miRNA atau protein pengikat mRNA.\n6. Pascatranslasi: pemotongan (proinsulin → insulin), fosforilasi, dan penguraian protein oleh proteasom.\nContoh: saat kadar besi rendah, protein pengikat menempel pada 5′ UTR mRNA feritin sehingga translasinya terhambat, padahal mRNA-nya tetap ada.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.asetilasi_metilasi",
+   "title": "Asetilasi histon dan metilasi DNA",
+   "body": "Histon kaya lisin dan arginin yang bermuatan positif, sehingga terikat kuat pada DNA yang bermuatan negatif (gugus fosfat).\n• Asetilasi histon: enzim histon asetiltransferase (HAT) menempelkan gugus asetil pada lisin ekor histon. Muatan positif dinetralkan, ikatan DNA–histon melonggar, kromatin terbuka, dan faktor transkripsi serta RNA polimerase dapat menjangkau promotor → transkripsi naik. Histon deasetilase (HDAC) membalikkannya.\n• Metilasi DNA: DNA metiltransferase menempelkan gugus metil pada sitosin, terutama pada CpG. Urutan basa tidak berubah. Promotor yang banyak termetilasi umumnya dibungkam; protein pengikat CpG termetilasi merekrut HDAC sehingga kromatin makin padat.\n• Metilasi histon berbeda: efeknya bergantung pada residu mana yang dimetilasi (bisa mengaktifkan atau menekan).\nContoh: pada banyak kanker, promotor gen penekan tumor mengalami hipermetilasi sehingga gen itu diam.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.epigenetik",
+   "title": "Epigenetika",
+   "body": "Epigenetika adalah perubahan ekspresi gen yang dapat diwariskan ke sel anak (kadang juga ke generasi berikutnya) tanpa mengubah urutan basa DNA. Mekanisme utamanya metilasi DNA dan modifikasi histon.\nPola metilasi ikut tersalin saat replikasi: setelah replikasi, DNA bersifat hemimetilasi (untai lama bermetil, untai baru belum), lalu metiltransferase pemeliharaan memetilasi untai baru pada posisi pasangannya. Karena itu sel hati yang membelah tetap menghasilkan sel hati.\nTanda epigenetik dapat berubah: dipengaruhi lingkungan (gizi, zat kimia, stres) dan sebagian besar dihapus lalu dipasang ulang pada sel germinal dan embrio awal.\nContoh: imprinting genomik, yaitu gen yang hanya diekspresikan dari alel ayah atau hanya dari alel ibu; alel lainnya dibungkam oleh metilasi meskipun urutannya normal. Kembar identik juga makin berbeda pola metilasinya seiring bertambahnya usia.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.mirna",
+   "title": "miRNA, siRNA, dan interferensi RNA",
+   "body": "miRNA dan siRNA adalah RNA pendek (sekitar 21–23 nukleotida) yang bekerja di dalam kompleks protein RISC. Satu untai (untai pemandu) berpasangan secara komplementer dengan mRNA target di sitoplasma.\n• Pasangan hampir sempurna (khas siRNA, juga banyak miRNA tumbuhan): mRNA target dipotong lalu diuraikan.\n• Pasangan tidak sempurna (khas miRNA hewan): translasi ditekan dan/atau mRNA dibuat kurang stabil.\nAsal: miRNA disandi gen sel itu sendiri (prekursor jepit rambut); siRNA berasal dari RNA untai ganda panjang, misalnya genom virus, transposon, atau RNA yang dimasukkan peneliti. Karena pasangannya tidak perlu sempurna, satu miRNA dapat mengatur banyak mRNA.\nInterferensi RNA ada pada tumbuhan, jamur, dan hewan termasuk manusia. Urutan DNA gen target tidak berubah; yang turun adalah mRNA atau translasinya. Contoh: siRNA terhadap mRNA GFP membuat sel yang berpendar hijau perlahan meredup.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.inaktivasi_x",
+   "title": "Inaktivasi kromosom X",
+   "body": "Mamalia betina (XX) memiliki dua kali lipat gen kromosom X dibanding jantan (XY). Untuk menyamakan dosis ini, pada embrio awal satu X di setiap sel somatik diinaktifkan dan dipadatkan menjadi heterokromatin yang tampak sebagai badan Barr di tepi nukleus. Jumlah badan Barr = jumlah X − 1.\nPada manusia, X mana yang diinaktifkan (dari ayah atau ibu) dipilih acak di tiap sel, lalu dipertahankan pada semua keturunan sel itu. Tubuh betina menjadi mosaik.\nMekanisme: gen XIST pada X yang akan diinaktifkan menghasilkan RNA nonkode yang menyelubungi kromosom itu; lalu terjadi metilasi DNA dan hipoasetilasi histon. Sebagian kecil gen lolos dari inaktivasi. Pada sel germinal betina, X inaktif diaktifkan kembali.\nContoh: kucing kaliko betina XᴼXᵒ berbulu belang oranye–hitam karena bercak yang berbeda menginaktifkan X yang berbeda.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.gen_homeotik",
+   "title": "Gen homeotik (Hox)",
+   "body": "Gen homeotik menentukan identitas tiap daerah tubuh sepanjang sumbu anterior–posterior (kepala ke ekor), misalnya segmen mana yang membawa antena, kaki, atau sayap. Gen ini tidak menentukan jumlah segmen.\nMutasinya memindahkan struktur normal ke tempat yang salah. Pada Drosophila: mutan Antennapedia menumbuhkan kaki di tempat antena; mutasi pada kompleks bithorax (Ultrabithorax) mengubah segmen toraks ketiga menjadi seperti toraks kedua, sehingga halter diganti sayap dan lalat bersayap empat.\nGen Hox memiliki homeoboks (sekitar 180 pasang basa) yang menyandi homeodomain (sekitar 60 asam amino) pengikat DNA. Jadi protein Hox adalah faktor transkripsi yang mengatur banyak gen lain.\nGen Hox tersusun berkelompok; urutannya pada kromosom sejajar dengan urutan daerah ekspresinya dari anterior ke posterior (kolinearitas). Gen ini sangat lestari: mamalia, termasuk manusia, memiliki empat kelompok gen Hox.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.enhancer",
+   "title": "Enhancer: mengendalikan gen dari jauh",
+   "body": "Selain promotor, banyak gen eukariot diatur oleh elemen kendali distal yang disebut enhancer. Enhancer dapat terletak ribuan pasang basa di hulu atau di hilir gen, bahkan di dalam intron, dan umumnya tetap bekerja bila orientasinya dibalik. Protein aktivator terikat pada urutan di enhancer. Protein pembengkok DNA membuat DNA melipat sehingga aktivator itu bertemu dengan kompleks Mediator, faktor transkripsi umum, dan RNA polimerase II di promotor. Kompleks inisiasi jadi lebih mudah terbentuk dan transkripsi meningkat. Satu gen dapat memiliki beberapa enhancer yang masing-masing aktif di jaringan atau waktu berbeda. Elemen insulator membatasi agar enhancer tidak mengaktifkan gen di luar daerahnya. Contoh: menghapus sebuah enhancer tidak mengubah urutan protein, tetapi menurunkan jumlah transkrip di jaringan tempat enhancer itu aktif.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.faktor_transkripsi",
+   "title": "Faktor transkripsi umum, spesifik, dan kendali kombinatorial",
+   "body": "Faktor transkripsi umum (misalnya TFIID, yang mengandung TBP) dibutuhkan pada semua promotor gen yang ditranskripsi RNA polimerase II, tetapi sendirian hanya menghasilkan transkripsi tingkat dasar yang rendah. Faktor transkripsi spesifik (aktivator dan represor) terikat pada elemen kendali, terutama di enhancer, dan menentukan di jaringan mana dan kapan sebuah gen aktif tinggi. Aktivator biasanya memiliki domain pengikat DNA dan domain aktivasi. Jenis elemen kendali relatif sedikit, tetapi kombinasinya pada tiap gen berbeda; gen menyala bila sel memiliki kombinasi aktivator yang cocok. Contoh: sel hati dan sel lensa mata sama-sama memiliki gen albumin dan gen kristalin, tetapi hanya sel hati yang memiliki aktivator yang cocok dengan enhancer albumin, sehingga hanya sel hati yang menyintesis albumin.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.induksi_embrio",
+   "title": "Determinan sitoplasma dan induksi",
+   "body": "Dua sumber informasi mengarahkan sel embrio ke nasib yang berbeda. Pertama, determinan sitoplasma: mRNA dan protein dari induk betina yang tersebar tidak merata di sitoplasma sel telur. Saat pembelahan, inti sel-sel anak mendapat sitoplasma yang berbeda, sehingga gen yang diaktifkan pun berbeda. Contoh: mRNA bicoid terkumpul di ujung anterior telur Drosophila; proteinnya membentuk gradien yang menentukan bagian kepala. Kedua, induksi: sinyal dari sel tetangga (molekul yang disekresikan atau kontak permukaan sel) memicu jalur transduksi sinyal yang mengubah aktivitas faktor transkripsi di sel target. Akibatnya sel terdeterminasi, yaitu terikat pada satu nasib sebelum tampak berbeda. Diferensiasi menyusul: misalnya gen myoD menghasilkan faktor transkripsi MyoD yang menyalakan gen-gen khas otot.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.riboswitch",
+   "title": "Riboswitch: mRNA yang mengindera metabolit",
+   "body": "Riboswitch adalah bagian mRNA, biasanya di daerah 5′ yang tidak ditranslasi (5′ UTR), yang mengikat metabolit tertentu secara langsung tanpa bantuan protein. Riboswitch terdiri atas domain aptamer yang mengikat metabolit dan platform ekspresi yang berubah bentuk. Ikatan metabolit mengubah pelipatan RNA, misalnya sehingga terbentuk jepit rambut terminator yang menghentikan transkripsi lebih awal, atau urutan Shine–Dalgarno tersembunyi dalam pasangan basa sehingga ribosom tidak dapat memulai translasi. Contoh: pada banyak bakteri, tiamin pirofosfat (TPP) terikat pada riboswitch di mRNA gen-gen sintesis tiamin dan mematikan ekspresinya; ini umpan balik oleh produk akhir. Sebagian riboswitch justru menyalakan ekspresi ketika ligannya terikat, misalnya riboswitch adenin.",
+   "picture": null
+  },
+  {
+   "atom": "bio.regulasi_gen.atenuasi_trp",
+   "title": "Atenuasi operon trp",
+   "body": "Selain oleh represor, operon trp E. coli diatur oleh atenuasi. Di depan gen struktural terdapat urutan pemimpin (trpL) dengan empat daerah (1–4) yang dapat saling berpasangan. Daerah 1 menyandikan peptida pemimpin pendek yang mengandung dua kodon triptofan berurutan. Jepit rambut 3:4 adalah terminator; jepit 2:3 adalah antiterminator. Bila triptofan banyak, ribosom cepat melewati kodon Trp, berhenti di kodon stop dan menutupi daerah 2, sehingga 3:4 terbentuk dan transkripsi berhenti. Bila triptofan sedikit, tRNA-Trp bermuatan langka sehingga ribosom tertahan di daerah 1; daerah 2 bebas berpasangan dengan daerah 3, terminator tidak terbentuk, dan transkripsi berlanjut ke gen-gen trp. Mekanisme ini memerlukan kopel transkripsi–translasi, sehingga khas prokariot.",
+   "picture": null
+  }
+ ]
+}

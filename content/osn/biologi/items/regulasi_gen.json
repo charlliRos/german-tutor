@@ -1,0 +1,2019 @@
+{
+ "items": [
+  {
+   "id": "bio.regulasi_gen.regulasi_alasan.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.regulasi_alasan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ekspresi gen pada berbagai sel dalam tubuh manusia berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Berbagai jenis sel dalam satu tubuh terbentuk karena tiap jenis sel mengalami mutasi yang berbeda pada DNA-nya.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.regulasi_alasan",
+     "why": "Diferensiasi terjadi karena pengaturan ekspresi gen, bukan karena perubahan urutan DNA.",
+     "true_version": "Berbagai jenis sel dalam satu tubuh terbentuk karena tiap jenis sel mengekspresikan kumpulan gen yang berbeda dari genom yang sama.",
+     "misconception": "Mengira diferensiasi sel disebabkan oleh mutasi atau perubahan urutan DNA."
+    },
+    {
+     "text": "Gen penyandi enzim glikolisis diekspresikan di hampir semua jenis sel.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.regulasi_alasan",
+     "why": "Glikolisis dibutuhkan hampir semua sel, sehingga gen enzimnya termasuk gen housekeeping yang selalu diekspresikan."
+    },
+    {
+     "text": "Sel hati menghasilkan albumin karena hanya sel hati yang memiliki gen albumin.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.regulasi_alasan",
+     "why": "Gen albumin terdapat di hampir semua sel somatik; yang khas pada sel hati adalah gen itu ditranskripsi.",
+     "true_version": "Gen albumin terdapat di hampir semua sel tubuh, tetapi hanya diekspresikan di sel hati.",
+     "misconception": "Mengira tiap jenis sel hanya memiliki gen untuk protein yang dibuatnya."
+    },
+    {
+     "text": "Sel darah merah matang pada manusia tidak dapat mentranskripsi gen karena tidak lagi memiliki inti.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.regulasi_alasan",
+     "why": "Eritrosit mamalia membuang intinya saat pematangan, sehingga tidak ada DNA inti yang dapat ditranskripsi; ini pengecualian dari genom sama di semua sel."
+    }
+   ],
+   "explanation": "Sel-sel somatik berasal dari satu zigot sehingga genomnya pada dasarnya sama. Perbedaan jenis sel berasal dari gen mana yang diekspresikan. Gen housekeeping aktif di hampir semua sel, sedangkan gen khas jaringan (misalnya albumin) aktif hanya di sel tertentu. Eritrosit matang mamalia adalah pengecualian karena tidak berinti."
+  },
+  {
+   "id": "bio.regulasi_gen.regulasi_alasan.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.regulasi_alasan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang alasan dan bukti pengaturan ekspresi gen berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel yang telah berdiferensiasi mengekspresikan hampir semua gen dalam genomnya, hanya dengan laju yang berbeda-beda.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.regulasi_alasan",
+     "why": "Tiap jenis sel hanya mengekspresikan sebagian dari gennya; banyak gen khas jaringan lain sama sekali tidak aktif.",
+     "true_version": "Sel yang telah berdiferensiasi hanya mengekspresikan sebagian dari gen dalam genomnya.",
+     "misconception": "Mengira semua gen selalu aktif dan perbedaan sel hanya soal jumlah produk."
+    },
+    {
+     "text": "Pada bakteri, semua gen ditranskripsi terus-menerus dengan laju yang sama, apa pun kondisi lingkungannya.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.regulasi_alasan",
+     "why": "Bakteri menyalakan dan mematikan banyak gen sesuai kebutuhan, misalnya gen pemecah laktosa hanya aktif bila laktosa tersedia.",
+     "true_version": "Bakteri mengatur ekspresi banyak gennya sesuai kondisi lingkungan, misalnya ketersediaan nutrien.",
+     "misconception": "Mengira regulasi gen hanya ada pada organisme multiseluler yang selnya berdiferensiasi."
+    },
+    {
+     "text": "Inti sel usus berudu yang dipindahkan ke sel telur katak yang intinya telah dirusak dapat mengarahkan perkembangan menjadi berudu normal.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.regulasi_alasan",
+     "why": "Percobaan transplantasi inti (Gurdon) ini menunjukkan bahwa inti sel terdiferensiasi masih menyimpan seluruh informasi genetik yang dibutuhkan untuk membentuk organisme."
+    },
+    {
+     "text": "Cara pengaturan ekspresi gen yang paling hemat energi adalah menguraikan protein yang sudah selesai dibuat.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.regulasi_alasan",
+     "why": "Menguraikan protein jadi berarti energi untuk transkripsi dan translasi sudah terbuang; menghentikan proses di awal transkripsi lebih hemat.",
+     "true_version": "Cara pengaturan ekspresi gen yang paling hemat energi adalah mengendalikan tahap awal transkripsi.",
+     "misconception": "Mengira membuang produk yang tidak diperlukan sama hematnya dengan tidak membuatnya sama sekali."
+    }
+   ],
+   "explanation": "Percobaan transplantasi inti membuktikan genom sel terdiferensiasi tetap lengkap; yang berbeda adalah gen yang aktif. Tiap sel hanya mengekspresikan sebagian gennya. Regulasi juga ada pada bakteri, dan paling hemat bila dilakukan di awal transkripsi."
+  },
+  {
+   "id": "bio.regulasi_gen.regulasi_alasan.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.regulasi_gen.regulasi_alasan"
+   ],
+   "stem": "Sel otot rangka membuat miosin dalam jumlah besar, sedangkan sel epidermis kulit pada orang yang sama hampir tidak membuatnya. Penjelasan yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Sel epidermis tidak memiliki gen miosin karena gen itu hilang saat diferensiasi.",
+     "misconception": "Mengira sel membuang gen yang tidak dipakainya ketika berdiferensiasi."
+    },
+    {
+     "text": "Kedua sel memiliki gen miosin, tetapi gen itu hanya ditranskripsi aktif pada sel otot."
+    },
+    {
+     "text": "Gen miosin pada sel epidermis termutasi sehingga tidak dapat berfungsi lagi.",
+     "misconception": "Mengira perbedaan antarsel disebabkan mutasi pada sel tertentu."
+    },
+    {
+     "text": "Sel otot memiliki jauh lebih banyak salinan gen miosin daripada sel epidermis.",
+     "misconception": "Mengira jumlah protein ditentukan oleh jumlah salinan gen di tiap sel."
+    },
+    {
+     "text": "Sel epidermis memiliki gen miosin, tetapi tidak memiliki ribosom untuk menerjemahkannya.",
+     "misconception": "Mengira sel yang tidak membuat suatu protein kekurangan perangkat sintesis protein."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Sel otot dan sel epidermis berasal dari zigot yang sama dan memiliki genom yang sama, termasuk gen miosin. Perbedaannya ada pada ekspresi gen: sel otot mentranskripsi gen miosin secara aktif, sel epidermis tidak. Kedua sel tetap memiliki ribosom untuk membuat protein lain."
+  },
+  {
+   "id": "bio.regulasi_gen.operon.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.operon"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang struktur operon pada bakteri berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen-gen struktural dalam satu operon ditranskripsi menjadi satu molekul mRNA yang menyandi beberapa polipeptida.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon",
+     "why": "Semua gen struktural operon berada di bawah satu promotor, sehingga hasil transkripsinya satu mRNA polisistronik."
+    },
+    {
+     "text": "Operator adalah gen yang menyandi protein represor.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon",
+     "why": "Operator hanya segmen DNA pengikat represor dan tidak menyandi protein; represor disandi oleh gen regulator.",
+     "true_version": "Protein represor disandi oleh gen regulator, sedangkan operator adalah segmen DNA tempat represor berikatan.",
+     "misconception": "Mengira operator adalah gen yang menghasilkan protein pengatur."
+    },
+    {
+     "text": "Pengelompokan gen-gen satu jalur metabolisme dalam satu operon memungkinkan semua gen itu dinyalakan atau dimatikan sekaligus.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon",
+     "why": "Satu promotor dan satu operator mengendalikan semua gen struktural, jadi satu saklar mengatur seluruh jalur."
+    },
+    {
+     "text": "Pada operon lac, operator terletak di antara promotor dan gen struktural pertama.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon",
+     "why": "Letak ini membuat represor yang terikat pada operator menghalangi RNA polimerase bergerak dari promotor ke gen struktural."
+    }
+   ],
+   "explanation": "Operon terdiri atas promotor (tempat RNA polimerase menempel), operator (tempat represor menempel, tidak menyandi protein), dan gen-gen struktural yang ditranskripsi bersama menjadi satu mRNA. Satu saklar mengatur semua gen satu jalur."
+  },
+  {
+   "id": "bio.regulasi_gen.operon.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.operon"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang operon dan gen regulatornya berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada eukariot, gen-gen untuk satu jalur metabolisme umumnya tersusun dalam operon seperti pada bakteri.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon",
+     "why": "Gen eukariot umumnya memiliki promotor masing-masing dan ditranskripsi terpisah; operon adalah ciri khas prokariot.",
+     "true_version": "Pada eukariot, gen umumnya memiliki promotor sendiri-sendiri dan ditranskripsi terpisah; operon khas prokariot.",
+     "misconception": "Mengira cara pengaturan gen bakteri berlaku sama pada eukariot."
+    },
+    {
+     "text": "mRNA polisistronik diterjemahkan menjadi satu polipeptida panjang yang kemudian dipotong menjadi beberapa enzim.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon",
+     "why": "Tiap gen pada mRNA polisistronik punya kodon start dan stop sendiri, sehingga ribosom membuat polipeptida yang terpisah.",
+     "true_version": "Tiap gen pada mRNA polisistronik memiliki kodon start dan kodon stop sendiri sehingga diterjemahkan menjadi polipeptida terpisah.",
+     "misconception": "Mengira satu mRNA selalu menghasilkan tepat satu polipeptida."
+    },
+    {
+     "text": "Gen regulator yang menyandi represor tidak termasuk bagian operon yang diaturnya dan memiliki promotor sendiri.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon",
+     "why": "Gen regulator ditranskripsi terpisah dari operon; represor yang dihasilkannya lalu berikatan dengan operator."
+    },
+    {
+     "text": "RNA polimerase memulai transkripsi operon dengan berikatan pada promotor.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon",
+     "why": "Promotor adalah urutan DNA yang dikenali RNA polimerase sebagai titik awal transkripsi."
+    }
+   ],
+   "explanation": "Operon dikendalikan oleh promotor dan operator; represornya disandi gen regulator terpisah yang memiliki promotor sendiri. mRNA polisistronik menghasilkan beberapa polipeptida terpisah. Susunan operon khas prokariot."
+  },
+  {
+   "id": "bio.regulasi_gen.operon.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.regulasi_gen.operon"
+   ],
+   "stem": "Sebuah operon bakteri berisi tiga gen struktural. Terjadi mutasi pada promotor operon itu sehingga RNA polimerase tidak lagi dapat berikatan dengannya. Akibat yang paling mungkin adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Hanya gen struktural pertama yang tidak ditranskripsi, dua gen lainnya tetap.",
+     "misconception": "Mengira tiap gen struktural dalam operon memiliki promotor sendiri."
+    },
+    {
+     "text": "Ketiga gen tetap ditranskripsi karena operator operon itu masih normal.",
+     "misconception": "Mengira RNA polimerase memulai transkripsi pada operator, bukan promotor."
+    },
+    {
+     "text": "Gen regulator tidak lagi dapat menghasilkan represor bagi operon itu.",
+     "misconception": "Mengira gen regulator ditranskripsi dari promotor operon yang diaturnya."
+    },
+    {
+     "text": "Ketiga gen struktural tidak ditranskripsi karena berbagi satu promotor."
+    },
+    {
+     "text": "Ketiga gen tetap ditranskripsi, tetapi mRNA-nya tidak dapat diterjemahkan.",
+     "misconception": "Mengira promotor berperan dalam translasi, bukan dalam transkripsi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Semua gen struktural operon ditranskripsi dari satu promotor menjadi satu mRNA. Jika RNA polimerase tidak dapat menempel pada promotor, tidak ada satu pun gen struktural yang ditranskripsi. Gen regulator tidak terpengaruh karena memiliki promotor sendiri."
+  },
+  {
+   "id": "bio.regulasi_gen.operon_lac.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.operon_lac"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaturan operon lac pada E. coli berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tanpa laktosa, represor lac menempel pada operator sehingga transkripsi lacZ, lacY, dan lacA sangat rendah.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "Represor lac dihasilkan dalam bentuk aktif; tanpa induser ia mengikat operator dan menghalangi RNA polimerase."
+    },
+    {
+     "text": "Laktosa menyalakan operon lac dengan berikatan langsung pada operator sehingga represor tergeser.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "Induser berikatan pada represor, bukan pada DNA operator; represor yang berubah bentuk lalu lepas dari operator.",
+     "true_version": "Alolaktosa berikatan dengan represor lac, mengubah bentuknya sehingga represor lepas dari operator.",
+     "misconception": "Mengira molekul induser bersaing dengan represor untuk menempel pada operator."
+    },
+    {
+     "text": "Induser operon lac yang sebenarnya adalah alolaktosa, yaitu isomer laktosa yang dibentuk oleh β-galaktosidase.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "β-galaktosidase (dalam jumlah kecil yang selalu ada) mengubah sebagian laktosa menjadi alolaktosa, yang kemudian berikatan dengan represor."
+    },
+    {
+     "text": "Represor lac hanya disintesis ketika laktosa tidak ada di dalam sel.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "Gen lacI ditranskripsi terus-menerus; yang berubah karena laktosa adalah bentuk represor, bukan pembuatannya.",
+     "true_version": "Represor lac disintesis terus-menerus, baik ada maupun tidak ada laktosa.",
+     "misconception": "Mengira operon lac dinyalakan dengan menghentikan pembuatan represor."
+    }
+   ],
+   "explanation": "Represor lac dibuat terus-menerus dalam bentuk aktif dan menempel pada operator. Laktosa diubah menjadi alolaktosa yang berikatan dengan represor, mengubah bentuknya, dan melepaskannya dari operator sehingga operon ditranskripsi."
+  },
+  {
+   "id": "bio.regulasi_gen.operon_lac.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.operon_lac"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang operon lac dan produknya berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Operon lac termasuk operon terepresi (represibel) karena produk akhir jalurnya menghentikan transkripsi.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "Operon lac dinyalakan oleh keberadaan substrat (laktosa), jadi termasuk operon terinduksi.",
+     "true_version": "Operon lac termasuk operon terinduksi (induksibel) karena dinyalakan oleh keberadaan laktosa.",
+     "misconception": "Tertukar antara operon terinduksi dan operon terepresi."
+    },
+    {
+     "text": "β-galaktosidase memecah laktosa menjadi dua molekul glukosa.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "Laktosa adalah disakarida glukosa dan galaktosa, sehingga hidrolisisnya menghasilkan satu glukosa dan satu galaktosa.",
+     "true_version": "β-galaktosidase memecah laktosa menjadi glukosa dan galaktosa.",
+     "misconception": "Mengira laktosa tersusun atas dua glukosa seperti maltosa."
+    },
+    {
+     "text": "Setelah mengikat alolaktosa, represor lac diuraikan oleh protease sehingga operator menjadi bebas.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "Represor tetap utuh; ia hanya berubah bentuk (alosterik) sehingga afinitasnya terhadap operator turun.",
+     "true_version": "Setelah mengikat alolaktosa, represor lac tetap utuh tetapi berubah bentuk sehingga lepas dari operator.",
+     "misconception": "Mengira represor dimatikan dengan cara dihancurkan, bukan diubah bentuknya."
+    },
+    {
+     "text": "Gen lacY menyandi permease yang membantu laktosa masuk ke dalam sel.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "lacY menyandi laktosa permease, protein membran pengangkut laktosa ke dalam sel."
+    }
+   ],
+   "explanation": "Operon lac menyandi β-galaktosidase (laktosa → glukosa + galaktosa), permease, dan transasetilase. Operon ini terinduksi: alolaktosa mengubah bentuk represor (alosterik) tanpa menghancurkannya, sehingga represor lepas dari operator."
+  },
+  {
+   "id": "bio.regulasi_gen.operon_lac.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.operon_lac"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang operon lac pada E. coli berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen lacZ, lacY, dan lacA masing-masing memiliki promotor sendiri sehingga dapat diinduksi secara terpisah.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "Ketiga gen berada di bawah satu promotor dan satu operator, sehingga ditranskripsi bersama menjadi satu mRNA.",
+     "true_version": "Gen lacZ, lacY, dan lacA berbagi satu promotor dan satu operator sehingga diinduksi bersama.",
+     "misconception": "Mengira tiap gen dalam operon diatur sendiri-sendiri."
+    },
+    {
+     "text": "Operon lac menyandi enzim untuk menguraikan laktosa, sehingga ekspresinya berguna terutama ketika laktosa tersedia.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "Enzim katabolik hanya bermanfaat bila substratnya ada; karena itu operon lac dinyalakan oleh laktosa."
+    },
+    {
+     "text": "Ketika laktosa habis, alolaktosa terlepas dari represor dan represor kembali menempel pada operator.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "Pengikatan alolaktosa bersifat reversibel; tanpa alolaktosa represor kembali ke bentuk aktif dan mematikan operon."
+    },
+    {
+     "text": "Represor lac adalah protein alosterik yang bentuknya berubah ketika mengikat alolaktosa.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_lac",
+     "why": "Alolaktosa berikatan pada situs selain situs pengikat DNA dan mengubah bentuk represor sehingga tidak lagi cocok dengan operator."
+    }
+   ],
+   "explanation": "Operon lac adalah operon katabolik terinduksi. Alolaktosa berikatan secara reversibel dengan represor alosterik; saat laktosa habis, represor kembali mematikan operon. Ketiga gen diatur bersama oleh satu promotor dan satu operator."
+  },
+  {
+   "id": "bio.regulasi_gen.operon_trp.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.operon_trp"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang operon trp pada E. coli berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Operon trp termasuk operon katabolik yang menyediakan enzim untuk menguraikan triptofan.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Enzim-enzim operon trp mengkatalisis sintesis triptofan, jadi operon ini anabolik.",
+     "true_version": "Operon trp termasuk operon anabolik yang menyediakan enzim untuk mensintesis triptofan.",
+     "misconception": "Mengira semua operon bakteri, seperti operon lac, berfungsi menguraikan zat."
+    },
+    {
+     "text": "Lima gen struktural operon trp ditranskripsi bersama menjadi satu molekul mRNA.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Gen trpE, trpD, trpC, trpB, dan trpA berada di bawah satu promotor sehingga menghasilkan satu mRNA polisistronik."
+    },
+    {
+     "text": "Represor trp yang tidak terikat triptofan tidak dapat menempel pada operator.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Represor trp disintesis dalam bentuk tidak aktif; ia baru dapat mengikat operator setelah berikatan dengan triptofan."
+    },
+    {
+     "text": "Gen trpR yang menyandi represor trp merupakan gen struktural pertama di dalam operon trp.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "trpR terletak jauh dari operon trp di kromosom dan ditranskripsi dari promotornya sendiri.",
+     "true_version": "Gen trpR terletak di luar operon trp, jauh di kromosom, dan memiliki promotor sendiri.",
+     "misconception": "Mengira gen represor selalu menjadi bagian dari operon yang diaturnya."
+    }
+   ],
+   "explanation": "Operon trp berisi lima gen enzim sintesis triptofan yang ditranskripsi bersama. Represornya disandi gen trpR yang terpisah dan baru aktif setelah mengikat triptofan."
+  },
+  {
+   "id": "bio.regulasi_gen.operon_trp.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.operon_trp"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaturan operon trp berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada operon trp, triptofan berikatan langsung dengan operator untuk menghalangi RNA polimerase.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Triptofan berikatan dengan represor, bukan dengan DNA; kompleks represor–triptofan itulah yang mengikat operator.",
+     "true_version": "Triptofan berikatan dengan represor trp, lalu kompleks represor–triptofan menempel pada operator.",
+     "misconception": "Mengira molekul efektor kecil langsung menempel pada DNA operator."
+    },
+    {
+     "text": "Operon trp umumnya ditranskripsi ketika kadar triptofan di dalam sel rendah.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Tanpa cukup triptofan, represor tidak aktif sehingga operator bebas dan enzim sintesis triptofan dibuat."
+    },
+    {
+     "text": "Represor lac dan represor trp sama-sama dapat menempel pada operator tanpa bantuan molekul lain.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Represor lac memang aktif tanpa efektor, tetapi represor trp memerlukan triptofan sebagai korepresor agar dapat mengikat operator.",
+     "true_version": "Represor lac dapat menempel pada operator tanpa molekul lain, sedangkan represor trp memerlukan triptofan agar dapat menempel.",
+     "misconception": "Mengira semua represor bekerja dengan cara yang sama seperti represor lac."
+    },
+    {
+     "text": "Penghentian transkripsi operon trp oleh triptofan merupakan contoh umpan balik positif.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Produk akhir (triptofan) menekan pembuatan enzim yang menghasilkannya; ini umpan balik negatif.",
+     "true_version": "Penghentian transkripsi operon trp oleh triptofan merupakan contoh umpan balik negatif.",
+     "misconception": "Mengira istilah umpan balik positif berarti produk akhir ikut berperan dalam pengaturan."
+    }
+   ],
+   "explanation": "Triptofan adalah korepresor: ia mengaktifkan represor trp sehingga represor mengikat operator. Saat triptofan rendah, operon aktif. Produk akhir yang menekan pembuatannya sendiri adalah umpan balik negatif. Berbeda dengan represor lac yang aktif tanpa efektor."
+  },
+  {
+   "id": "bio.regulasi_gen.operon_trp.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.operon_trp"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang operon trp dan perbandingannya dengan operon lain berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada mutan yang represor trp-nya tidak dapat mengikat triptofan, represor tidak menempel pada operator walaupun triptofan berlimpah.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Represor trp hanya aktif setelah mengikat triptofan; jika pengikatan itu gagal, represor tetap tidak aktif."
+    },
+    {
+     "text": "Operon trp termasuk operon terepresi (represibel), sedangkan operon lac termasuk operon terinduksi (induksibel).",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Operon trp dimatikan oleh produk akhirnya, sedangkan operon lac dinyalakan oleh substratnya."
+    },
+    {
+     "text": "Triptofan mematikan operon trp dengan menghambat kerja RNA polimerase di seluruh sel.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Pengaturan bersifat spesifik: triptofan mengaktifkan represor trp yang hanya mengikat operator trp, sehingga gen lain tetap ditranskripsi.",
+     "true_version": "Triptofan mematikan operon trp secara spesifik dengan mengaktifkan represor trp yang menempel pada operator trp.",
+     "misconception": "Mengira molekul pengatur bekerja dengan mematikan transkripsi secara umum."
+    },
+    {
+     "text": "Operon yang menyandi enzim jalur anabolik umumnya dimatikan oleh produk akhir jalur tersebut.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.operon_trp",
+     "why": "Jika produk sudah cukup, sel menghemat energi dengan berhenti membuat enzim sintesisnya, seperti pada operon trp."
+    }
+   ],
+   "explanation": "Operon anabolik seperti trp bersifat represibel: produk akhir (triptofan) mengaktifkan represor yang hanya mengikat operator trp. Jika represor tidak dapat mengikat triptofan, operon tidak dapat direpresi. Operon katabolik seperti lac bersifat induksibel."
+  },
+  {
+   "id": "bio.regulasi_gen.cap_camp.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.cap_camp"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaturan positif operon lac oleh CAP berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Glukosa berikatan langsung dengan represor lac sehingga represor menjadi lebih aktif.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.cap_camp",
+     "why": "Glukosa tidak mengikat represor lac; pengaruh glukosa dalam model ini melalui turunnya kadar cAMP sehingga CAP tidak aktif.",
+     "true_version": "Glukosa menurunkan kadar cAMP sehingga CAP tidak aktif dan transkripsi operon lac tetap rendah.",
+     "misconception": "Mengira glukosa menekan operon lac lewat represor lac."
+    },
+    {
+     "text": "Kompleks CAP–cAMP berikatan pada operator dan menggeser represor lac dari tempatnya.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.cap_camp",
+     "why": "CAP–cAMP menempel pada situs CAP di hulu promotor dan membantu RNA polimerase; ia tidak melepaskan represor.",
+     "true_version": "Kompleks CAP–cAMP berikatan pada situs di hulu promotor lac dan membantu RNA polimerase menempel pada promotor.",
+     "misconception": "Mengira CAP bekerja dengan melepaskan represor, sama seperti induser."
+    },
+    {
+     "text": "Saat kadar glukosa rendah, kadar cAMP dalam sel meningkat dan cAMP berikatan dengan CAP.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.cap_camp",
+     "why": "Kekurangan glukosa menaikkan kadar cAMP; cAMP mengikat CAP sehingga CAP dapat menempel pada DNA."
+    },
+    {
+     "text": "CAP merupakan regulator positif karena kompleks CAP–cAMP meningkatkan laju transkripsi operon lac.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.cap_camp",
+     "why": "Regulator positif (aktivator) meningkatkan transkripsi ketika terikat, berbeda dengan represor yang menurunkannya."
+    }
+   ],
+   "explanation": "Operon lac diatur ganda: represor (negatif) dan CAP (positif). Glukosa rendah → cAMP tinggi → CAP–cAMP menempel di hulu promotor dan membantu RNA polimerase, sehingga transkripsi meningkat. Glukosa tidak bekerja melalui represor lac."
+  },
+  {
+   "id": "bio.regulasi_gen.cap_camp.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.cap_camp"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaruh glukosa dan CAP–cAMP pada E. coli berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "cAMP dibentuk dari glukosa sehingga kadarnya naik ketika glukosa berlimpah.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.cap_camp",
+     "why": "cAMP dibuat dari ATP oleh adenilat siklase, dan kadarnya justru tinggi ketika glukosa rendah.",
+     "true_version": "cAMP dibentuk dari ATP oleh adenilat siklase, dan kadarnya naik ketika glukosa rendah.",
+     "misconception": "Mengira cAMP adalah turunan glukosa karena keduanya dikaitkan dengan metabolisme gula."
+    },
+    {
+     "text": "Jika laktosa tidak ada tetapi glukosa juga tidak ada, operon lac ditranskripsi tinggi karena CAP–cAMP sudah terikat.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.cap_camp",
+     "why": "Tanpa laktosa, represor tetap menempel pada operator dan menghalangi RNA polimerase, meskipun CAP–cAMP terikat.",
+     "true_version": "Jika laktosa tidak ada, transkripsi operon lac tetap rendah walaupun glukosa tidak ada, karena represor masih menempel pada operator.",
+     "misconception": "Mengira aktivator saja cukup untuk menyalakan operon walaupun represor masih terikat."
+    },
+    {
+     "text": "CAP hanya mengatur operon lac dan tidak berperan pada operon lain.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.cap_camp",
+     "why": "CAP–cAMP juga mengaktifkan operon katabolik lain, misalnya operon untuk arabinosa dan maltosa.",
+     "true_version": "CAP juga mengaktifkan operon-operon katabolik lain, misalnya operon arabinosa dan maltosa.",
+     "misconception": "Mengira setiap protein pengatur hanya mengendalikan satu operon."
+    },
+    {
+     "text": "E. coli yang tumbuh pada medium berisi glukosa dan laktosa umumnya menghabiskan glukosa lebih dahulu sebelum banyak memakai laktosa.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.cap_camp",
+     "why": "Selama glukosa ada, CAP tidak aktif sehingga operon lac hanya sedikit ditranskripsi; setelah glukosa habis, operon lac aktif penuh."
+    }
+   ],
+   "explanation": "Transkripsi lac tinggi hanya jika laktosa ada (represor lepas) dan glukosa tidak ada (CAP–cAMP terikat). Karena itu E. coli memakai glukosa lebih dulu. cAMP dibuat dari ATP, dan CAP juga mengatur operon katabolik lain."
+  },
+  {
+   "id": "bio.regulasi_gen.cap_camp.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.regulasi_gen.cap_camp",
+    "bio.regulasi_gen.operon_lac"
+   ],
+   "stem": "Sebuah mutan E. coli memiliki protein CAP yang tidak dapat mengikat cAMP, sedangkan represor dan operon lac-nya normal. Mutan ditumbuhkan dalam medium berisi laktosa tetapi tanpa glukosa. Ekspresi operon lac pada mutan ini adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Tinggi, karena alolaktosa sudah melepaskan represor dari operator.",
+     "misconception": "Mengira lepasnya represor saja cukup untuk transkripsi lac yang tinggi."
+    },
+    {
+     "text": "Tinggi, karena tidak ada glukosa yang menekan operon lac.",
+     "misconception": "Mengira glukosa menekan operon lac secara langsung, bukan melalui CAP–cAMP."
+    },
+    {
+     "text": "Rendah, karena tanpa CAP–cAMP RNA polimerase kurang efisien mengikat promotor."
+    },
+    {
+     "text": "Nol sama sekali, karena represor lac tetap menempel pada operator.",
+     "misconception": "Mengira cacat CAP membuat represor tidak dapat dilepas oleh alolaktosa."
+    },
+    {
+     "text": "Tinggi, karena cAMP dapat langsung menempel pada promotor tanpa CAP.",
+     "misconception": "Mengira cAMP sendiri adalah aktivator yang mengikat DNA."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Alolaktosa memang melepaskan represor, tetapi transkripsi lac yang tinggi juga memerlukan CAP–cAMP yang membantu RNA polimerase menempel pada promotor. CAP yang tidak dapat mengikat cAMP tidak menempel pada DNA, sehingga transkripsi hanya pada tingkat rendah."
+  },
+  {
+   "id": "bio.regulasi_gen.mutasi_operon.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.mutasi_operon"
+   ],
+   "stem": "E. coli ditumbuhkan dalam medium tanpa glukosa. Notasi: I⁻ = represor tidak berfungsi, Oᶜ = operator tidak dapat diikat represor, P⁻ = promotor rusak, Z⁺ = gen β-galaktosidase normal; tanda / memisahkan kromosom dan plasmid F′ pada diploid parsial. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mutan I⁺ Oᶜ Z⁺ tidak menghasilkan β-galaktosidase sama sekali, walaupun ada laktosa.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.mutasi_operon",
+     "why": "Operator Oᶜ tidak dapat diikat represor, jadi operon justru selalu aktif.",
+     "true_version": "Mutan I⁺ Oᶜ Z⁺ menghasilkan β-galaktosidase dalam jumlah tinggi, baik ada maupun tidak ada laktosa.",
+     "misconception": "Mengira mutasi pada operator selalu mematikan operon."
+    },
+    {
+     "text": "Diploid parsial I⁺ O⁺ Z⁺ / I⁻ O⁺ Z⁺ menghasilkan β-galaktosidase dalam jumlah tinggi hanya ketika ada laktosa.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.mutasi_operon",
+     "why": "Represor dari alel I⁺ menyebar dan menempel pada kedua operator O⁺, jadi kedua salinan terinduksi normal."
+    },
+    {
+     "text": "Mutan I⁻ O⁺ Z⁺ menghasilkan β-galaktosidase dalam jumlah tinggi, baik ada maupun tidak ada laktosa.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.mutasi_operon",
+     "why": "Tanpa represor yang berfungsi, tidak ada yang menahan operator, sehingga operon ditranskripsi konstitutif."
+    },
+    {
+     "text": "Mutan I⁻ P⁻ Z⁺ tetap menghasilkan β-galaktosidase dalam jumlah tinggi karena tidak ada represor yang menahan operator.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.mutasi_operon",
+     "why": "Tanpa promotor yang berfungsi, RNA polimerase tidak dapat memulai transkripsi, meskipun operator bebas.",
+     "true_version": "Mutan I⁻ P⁻ Z⁺ tidak menghasilkan β-galaktosidase karena RNA polimerase tidak dapat menempel pada promotor yang rusak.",
+     "misconception": "Mengira operator yang bebas saja cukup agar operon ditranskripsi."
+    }
+   ],
+   "explanation": "Periksa tiap salinan: adakah promotor berfungsi, dapatkah represor menahan operator, dan apakah lacZ utuh. I⁻ dan Oᶜ membuat operon konstitutif; P⁻ mematikannya. Represor menyebar dalam sel, jadi I⁺ dominan terhadap I⁻ pada diploid parsial."
+  },
+  {
+   "id": "bio.regulasi_gen.mutasi_operon.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.mutasi_operon"
+   ],
+   "stem": "E. coli ditumbuhkan dalam medium tanpa glukosa. Notasi: Oᶜ = operator tidak dapat diikat represor, Iˢ = superrepresor, yaitu represor yang tidak dapat mengikat alolaktosa tetapi tetap dapat mengikat operator, Z⁻ = β-galaktosidase tidak fungsional; tanda / memisahkan kromosom dan plasmid F′ pada diploid parsial. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Diploid parsial Iˢ O⁺ Z⁺ / I⁺ O⁺ Z⁺ dapat diinduksi normal oleh laktosa karena represor dari alel I⁺ mengimbangi superrepresor.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.mutasi_operon",
+     "why": "Superrepresor Iˢ menyebar ke kedua operator dan tidak dapat dilepas alolaktosa, sehingga kedua salinan tetap tertahan; Iˢ dominan.",
+     "true_version": "Diploid parsial Iˢ O⁺ Z⁺ / I⁺ O⁺ Z⁺ tidak dapat diinduksi karena superrepresor tetap menempel pada kedua operator.",
+     "misconception": "Mengira alel normal selalu dominan terhadap alel mutan."
+    },
+    {
+     "text": "Diploid parsial I⁺ Oᶜ Z⁻ / I⁺ O⁺ Z⁺ menghasilkan β-galaktosidase fungsional walaupun laktosa tidak ada.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.mutasi_operon",
+     "why": "Oᶜ hanya membuat gen pada molekul DNA-nya sendiri (Z⁻) konstitutif; gen Z⁺ berada di belakang O⁺ yang masih ditahan represor.",
+     "true_version": "Diploid parsial I⁺ Oᶜ Z⁻ / I⁺ O⁺ Z⁺ menghasilkan β-galaktosidase fungsional hanya ketika laktosa ada.",
+     "misconception": "Mengira operator Oᶜ membuat semua salinan operon di dalam sel menjadi konstitutif."
+    },
+    {
+     "text": "Mutan haploid Iˢ O⁺ Z⁺ tetap hanya menghasilkan sedikit β-galaktosidase walaupun ada laktosa.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.mutasi_operon",
+     "why": "Represor Iˢ tidak dapat mengikat alolaktosa, jadi tidak pernah lepas dari operator; operon tidak dapat diinduksi."
+    },
+    {
+     "text": "Diploid parsial I⁺ Oᶜ Z⁺ / I⁺ O⁺ Z⁻ menghasilkan β-galaktosidase fungsional walaupun laktosa tidak ada.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.mutasi_operon",
+     "why": "Gen Z⁺ berada pada molekul DNA yang sama dengan Oᶜ, sehingga selalu ditranskripsi; Oᶜ bekerja cis."
+    }
+   ],
+   "explanation": "Operator bekerja cis: Oᶜ hanya membuat konstitutif gen pada molekul DNA yang sama. Represor bekerja trans karena menyebar ke seluruh sel, sehingga superrepresor Iˢ menahan semua operator O⁺ dan dominan terhadap I⁺."
+  },
+  {
+   "id": "bio.regulasi_gen.mutasi_operon.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.regulasi_gen.mutasi_operon"
+   ],
+   "stem": "E. coli ditumbuhkan dalam medium tanpa glukosa dan tanpa laktosa. Notasi: I⁻ = represor tidak berfungsi, Iˢ = represor tidak dapat mengikat alolaktosa, Oᶜ = operator tidak dapat diikat represor, Z⁻ = β-galaktosidase tidak fungsional; tanda / memisahkan kromosom dan plasmid F′. Genotipe manakah yang menghasilkan β-galaktosidase fungsional dalam jumlah tinggi?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "I⁺ O⁺ Z⁺",
+     "misconception": "Mengira operon lac normal selalu aktif tanpa memerlukan induser."
+    },
+    {
+     "text": "I⁻ O⁺ Z⁻",
+     "misconception": "Mengira operon yang ditranskripsi konstitutif pasti menghasilkan enzim fungsional, walaupun gennya rusak."
+    },
+    {
+     "text": "Iˢ O⁺ Z⁺",
+     "misconception": "Mengira represor yang tidak dapat mengikat alolaktosa juga tidak dapat mengikat operator."
+    },
+    {
+     "text": "I⁺ O⁺ Z⁺ / I⁻ O⁺ Z⁺",
+     "misconception": "Mengira alel I⁻ dominan sehingga diploid parsial menjadi konstitutif."
+    },
+    {
+     "text": "I⁺ Oᶜ Z⁺"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Tanpa laktosa, β-galaktosidase fungsional dibuat dalam jumlah tinggi hanya jika ada gen Z⁺ yang operatornya tidak dapat ditahan represor. I⁺ Oᶜ Z⁺ memenuhi itu. I⁻ Z⁻ ditranskripsi tetapi enzimnya rusak, Iˢ tidak dapat diinduksi sama sekali, dan pada diploid parsial I⁺/I⁻ represor dari I⁺ menahan kedua operator."
+  },
+  {
+   "id": "bio.regulasi_gen.level_regulasi_eu.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.level_regulasi_eu"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang tahap-tahap pengaturan ekspresi gen pada sel eukariot berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pemotongan proinsulin menjadi insulin aktif merupakan contoh pengaturan ekspresi gen pada tahap pascatranslasi.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Proinsulin sudah selesai ditranslasi; pengaktifannya lewat pemotongan terjadi sesudah translasi."
+    },
+    {
+     "text": "Pada eukariot, tahap pengaturan ekspresi gen yang paling umum adalah penguraian protein oleh proteasom.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Sebagian besar gen eukariot diatur terutama pada inisiasi transkripsi; penguraian protein hanyalah salah satu titik kendali.",
+     "true_version": "Pada eukariot, tahap pengaturan ekspresi gen yang paling umum adalah inisiasi transkripsi.",
+     "misconception": "Mengira karena protein adalah produk akhir, pengaturan utamanya terjadi pada tahap paling akhir."
+    },
+    {
+     "text": "Lama sebuah mRNA bertahan di sitoplasma sebelum diuraikan ikut menentukan berapa banyak protein yang dibuat dari mRNA tersebut.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Setiap mRNA dapat ditranslasi berulang kali selama belum diuraikan; mRNA yang berumur panjang menghasilkan lebih banyak protein."
+    },
+    {
+     "text": "Tudung 5′ dan ekor poli-A pada mRNA eukariot hanya menandai ujung transkrip dan tidak memengaruhi jumlah protein yang dihasilkan.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Tudung 5′ dan ekor poli-A melindungi mRNA dari penguraian serta membantu ekspor dan inisiasi translasi, sehingga memengaruhi jumlah protein.",
+     "true_version": "Tudung 5′ dan ekor poli-A melindungi mRNA dari penguraian dan membantu translasinya, sehingga memengaruhi jumlah protein yang dihasilkan.",
+     "misconception": "Menganggap modifikasi ujung mRNA hanya label tanpa fungsi pengaturan."
+    }
+   ],
+   "explanation": "Ekspresi gen eukariot dikendalikan di banyak tahap: kromatin, inisiasi transkripsi (yang paling umum), pemrosesan RNA (tudung, ekor poli-A, splicing), umur mRNA, translasi, dan pascatranslasi seperti pemotongan proinsulin menjadi insulin."
+  },
+  {
+   "id": "bio.regulasi_gen.level_regulasi_eu.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.level_regulasi_eu"
+   ],
+   "stem": "Pada dua jenis sel dari satu individu, kadar mRNA gen X sama besar, tetapi kadar protein X di sel A sepuluh kali lebih tinggi daripada di sel B. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perbedaan kadar protein X dapat disebabkan oleh perbedaan efisiensi translasi mRNA X di sel A dan sel B.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Jumlah mRNA yang sama dapat menghasilkan jumlah protein berbeda jika inisiasi translasinya diatur berbeda."
+    },
+    {
+     "text": "Perbedaan kadar protein X pasti disebabkan oleh perbedaan laju transkripsi gen X di sel A dan sel B.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Kadar mRNA X sama di kedua sel, jadi perbedaan protein lebih mungkin terjadi sesudah transkripsi, misalnya pada translasi atau penguraian protein.",
+     "true_version": "Karena kadar mRNA X sama, perbedaan kadar protein X lebih mungkin berasal dari tahap sesudah transkripsi, seperti translasi atau penguraian protein.",
+     "misconception": "Menganggap semua perbedaan kadar protein berasal dari pengaturan transkripsi."
+    },
+    {
+     "text": "Penguraian protein X oleh proteasom yang lebih cepat di sel A dapat menjelaskan data tersebut.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Penguraian yang lebih cepat di sel A akan membuat protein X di sel A lebih rendah, bukan lebih tinggi.",
+     "true_version": "Penguraian protein X yang lebih cepat di sel B dapat menjelaskan data tersebut.",
+     "misconception": "Mengira setiap perbedaan laju penguraian protein bisa menjelaskan data tanpa memeriksa arah pengaruhnya."
+    },
+    {
+     "text": "Data tersebut tetap masuk akal jika promotor gen X di sel B sangat termetilasi sehingga gen X di sel B dibungkam.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Gen yang dibungkam pada tingkat kromatin hampir tidak ditranskripsi, sehingga mRNA X di sel B akan jauh lebih rendah; padahal kadar mRNA kedua sel sama.",
+     "true_version": "Jika gen X di sel B dibungkam oleh metilasi promotor, kadar mRNA X di sel B akan jauh lebih rendah, sehingga hal itu tidak sesuai dengan data.",
+     "misconception": "Lupa bahwa pengaturan pada tingkat kromatin memengaruhi transkripsi, sehingga dampaknya terlihat pada kadar mRNA."
+    }
+   ],
+   "explanation": "Jika kadar mRNA sama tetapi kadar protein berbeda, penyebabnya berada sesudah transkripsi: efisiensi translasi atau laju penguraian protein (yang lebih cepat di sel dengan protein lebih rendah). Pengaturan pada kromatin atau transkripsi akan tampak sebagai perbedaan kadar mRNA."
+  },
+  {
+   "id": "bio.regulasi_gen.level_regulasi_eu.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.level_regulasi_eu"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang contoh mekanisme dan tahap pengaturan ekspresi gen eukariot berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fosforilasi suatu enzim oleh kinase sehingga enzim itu menjadi aktif adalah pengaturan pada tahap pascatranslasi.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Fosforilasi mengubah protein yang sudah jadi, sehingga merupakan modifikasi pascatranslasi."
+    },
+    {
+     "text": "Saat kadar besi rendah, protein pengikat menempel pada 5′ UTR mRNA feritin sehingga translasinya terhambat; ini adalah pengaturan pada tahap translasi.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "mRNA feritin tetap ada, tetapi ribosom terhalang memulai translasi; jadi kendalinya pada tahap translasi."
+    },
+    {
+     "text": "Splicing alternatif adalah pengaturan pada tahap translasi karena menentukan protein mana yang dibuat ribosom.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Splicing terjadi pada pra-mRNA di nukleus sebelum translasi; ini pengaturan pada tahap pemrosesan RNA.",
+     "true_version": "Splicing alternatif adalah pengaturan pada tahap pemrosesan RNA, yang berlangsung di nukleus sebelum translasi.",
+     "misconception": "Mengira setiap proses yang memengaruhi jenis protein pasti terjadi saat translasi."
+    },
+    {
+     "text": "Pemadatan suatu gen menjadi heterokromatin umumnya menurunkan transkripsi gen tersebut.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.level_regulasi_eu",
+     "why": "Kromatin yang padat menghalangi faktor transkripsi dan RNA polimerase mencapai promotor."
+    }
+   ],
+   "explanation": "Kenali tahapnya dari apa yang diubah: kepadatan kromatin (sebelum transkripsi), pra-mRNA yang disambung (pemrosesan RNA), mRNA yang dihalangi ribosom (translasi), atau protein jadi yang dimodifikasi (pascatranslasi)."
+  },
+  {
+   "id": "bio.regulasi_gen.asetilasi_metilasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.asetilasi_metilasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang asetilasi histon dan metilasi DNA berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada mamalia, metilasi DNA umumnya terjadi pada basa sitosin, terutama pada dinukleotida CpG.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "DNA metiltransferase mamalia terutama menempelkan gugus metil pada sitosin yang diikuti guanin (CpG)."
+    },
+    {
+     "text": "Penghambatan enzim histon deasetilase (HDAC) membuat kromatin makin padat dan transkripsi gen makin rendah.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "HDAC melepas gugus asetil; jika dihambat, histon tetap terasetilasi, kromatin tetap longgar, dan transkripsi cenderung naik.",
+     "true_version": "Penghambatan histon deasetilase (HDAC) membuat histon tetap terasetilasi sehingga kromatin longgar dan transkripsi cenderung meningkat.",
+     "misconception": "Mengira menghambat enzim apa pun pada kromatin pasti menurunkan transkripsi, tanpa melihat apa yang dikerjakan enzim itu."
+    },
+    {
+     "text": "Metilasi DNA mengubah sitosin menjadi timin sehingga urutan basa gen berubah.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "Metilasi hanya menambahkan gugus metil pada sitosin (menjadi 5-metilsitosin); sitosin tetap berpasangan dengan guanin dan urutan basa tidak berubah.",
+     "true_version": "Metilasi DNA menambahkan gugus metil pada sitosin tanpa mengubah urutan basa gen.",
+     "misconception": "Menyamakan metilasi DNA dengan mutasi."
+    },
+    {
+     "text": "Asetilasi lisin pada ekor histon menetralkan muatan positifnya sehingga ikatan histon dengan DNA melemah.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "Gugus asetil menghilangkan muatan positif lisin, sehingga tarikan terhadap fosfat DNA yang negatif berkurang dan kromatin melonggar."
+    }
+   ],
+   "explanation": "Asetilasi histon (oleh HAT) menetralkan lisin, melonggarkan kromatin, dan mendukung transkripsi; HDAC membalikkannya. Metilasi DNA menempelkan gugus metil pada sitosin di CpG tanpa mengubah urutan basa, dan pada promotor umumnya membungkam gen."
+  },
+  {
+   "id": "bio.regulasi_gen.asetilasi_metilasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.asetilasi_metilasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang modifikasi kromatin dan pengaruhnya pada transkripsi berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Metilasi histon selalu menekan transkripsi, sama seperti metilasi DNA pada promotor.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "Efek metilasi histon bergantung pada residu yang dimetilasi: sebagian menandai gen aktif (misalnya H3K4), sebagian menandai gen yang ditekan (misalnya H3K9 dan H3K27).",
+     "true_version": "Metilasi histon dapat mengaktifkan atau menekan transkripsi, bergantung pada residu histon yang dimetilasi.",
+     "misconception": "Menganggap metilasi histon dan metilasi DNA selalu berefek sama karena namanya sama."
+    },
+    {
+     "text": "Asetilasi histon dikatalisis oleh histon asetiltransferase (HAT) dan dapat dibalik oleh histon deasetilase (HDAC).",
+     "truth": true,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "HAT menambahkan dan HDAC melepas gugus asetil, sehingga asetilasi histon bersifat dapat dibalik."
+    },
+    {
+     "text": "Histon mengikat DNA terutama melalui ikatan kovalen antara gugus asetil histon dan gugus fosfat DNA.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "Histon mengikat DNA lewat tarikan ionik antara lisin dan arginin yang bermuatan positif dengan fosfat DNA yang bermuatan negatif; gugus asetil justru melemahkan ikatan itu.",
+     "true_version": "Histon mengikat DNA terutama melalui tarikan ionik antara residu lisin dan arginin yang bermuatan positif dengan gugus fosfat DNA yang bermuatan negatif.",
+     "misconception": "Mengira gugus asetil adalah 'lem' yang mengikat histon pada DNA."
+    },
+    {
+     "text": "Metilasi DNA pada daerah promotor suatu gen umumnya mengaktifkan transkripsi gen tersebut.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "Promotor yang banyak termetilasi umumnya dibungkam: faktor transkripsi sulit mengikat dan protein pengikat metil-CpG memadatkan kromatin.",
+     "true_version": "Metilasi DNA pada daerah promotor suatu gen umumnya membungkam transkripsi gen tersebut.",
+     "misconception": "Mengira semua penambahan gugus kimia pada kromatin bersifat mengaktifkan, seperti asetilasi."
+    }
+   ],
+   "explanation": "Histon positif mengikat DNA negatif secara ionik. Asetilasi histon (HAT, dapat dibalik oleh HDAC) melonggarkan kromatin dan mendukung transkripsi. Metilasi DNA pada promotor umumnya membungkam gen, sedangkan efek metilasi histon bergantung pada residu yang dimetilasi."
+  },
+  {
+   "id": "bio.regulasi_gen.asetilasi_metilasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.asetilasi_metilasi"
+   ],
+   "stem": "Pada suatu sel kanker, promotor sebuah gen penekan tumor mengalami hipermetilasi sehingga gen itu tidak diekspresikan. Peneliti memberikan 5-azasitidin, obat penghambat DNA metiltransferase. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setelah sel membelah beberapa kali di bawah pengaruh 5-azasitidin, metilasi promotor dapat berkurang dan gen penekan tumor dapat kembali diekspresikan.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "Tanpa DNA metiltransferase yang bekerja, untai DNA baru tidak dimetilasi, sehingga metilasi promotor makin berkurang dari satu pembelahan ke pembelahan berikutnya."
+    },
+    {
+     "text": "Gen penekan tumor pada sel kanker itu dapat dibungkam walaupun urutan basanya tidak mengalami mutasi.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "Hipermetilasi promotor membungkam gen tanpa mengubah urutan basanya."
+    },
+    {
+     "text": "Protein yang mengenali CpG termetilasi dapat merekrut histon deasetilase sehingga kromatin di sekitar promotor menjadi lebih padat.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "Protein pengikat metil-CpG membawa HDAC; histon kehilangan asetil sehingga kromatin memadat dan pembungkaman makin kuat."
+    },
+    {
+     "text": "Obat penghambat histon asetiltransferase (HAT) akan membantu 5-azasitidin mengaktifkan kembali gen penekan tumor tersebut.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.asetilasi_metilasi",
+     "why": "Menghambat HAT mengurangi asetilasi histon sehingga kromatin makin padat dan gen makin tertekan; obat yang searah dengan 5-azasitidin adalah penghambat HDAC.",
+     "true_version": "Obat penghambat histon deasetilase (HDAC) dapat membantu 5-azasitidin mengaktifkan kembali gen penekan tumor tersebut.",
+     "misconception": "Tertukar antara HAT dan HDAC, atau mengira menghambat enzim kromatin mana pun akan mengaktifkan gen."
+    }
+   ],
+   "explanation": "Hipermetilasi promotor membungkam gen tanpa mutasi, diperkuat oleh protein pengikat metil-CpG yang merekrut HDAC. Penghambat DNA metiltransferase dan penghambat HDAC sama-sama dapat membuka kembali kromatin; penghambat HAT justru memperkuat pembungkaman."
+  },
+  {
+   "id": "bio.regulasi_gen.epigenetik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.epigenetik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang epigenetika berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setiap perbedaan sifat antara dua orang kembar identik pasti disebabkan oleh mutasi yang berbeda pada DNA mereka.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Kembar identik dapat berbeda karena pola epigenetik (dan lingkungan) yang berbeda walaupun urutan DNA-nya hampir sama.",
+     "true_version": "Perbedaan sifat antara dua orang kembar identik dapat disebabkan oleh perbedaan epigenetik dan lingkungan, tanpa perlu ada mutasi yang berbeda.",
+     "misconception": "Menganggap perbedaan fenotipe hanya bisa berasal dari perbedaan urutan DNA."
+    },
+    {
+     "text": "Perubahan epigenetik bersifat permanen seperti mutasi dan tidak dapat dihapus kembali.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Tanda epigenetik dapat dibalik; sebagian besar bahkan dihapus dan dipasang ulang pada sel germinal dan embrio awal.",
+     "true_version": "Perubahan epigenetik dapat dibalik, misalnya sebagian besar tanda metilasi dihapus dan dipasang ulang pada sel germinal dan embrio awal.",
+     "misconception": "Menganggap semua perubahan yang dapat diwariskan pasti permanen seperti mutasi."
+    },
+    {
+     "text": "Perubahan epigenetik tidak mengubah urutan basa DNA, tetapi mengubah gen mana yang diekspresikan.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Epigenetika bekerja lewat tanda kimia seperti metilasi DNA dan modifikasi histon, bukan lewat perubahan urutan basa."
+    },
+    {
+     "text": "Pola metilasi DNA dapat dipertahankan setelah replikasi karena enzim metiltransferase pemeliharaan memetilasi untai baru pada posisi yang berpasangan dengan sitosin termetilasi di untai lama.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "DNA hemimetilasi hasil replikasi dikenali enzim pemeliharaan, sehingga pola metilasi tersalin ke kedua sel anak."
+    }
+   ],
+   "explanation": "Epigenetika adalah perubahan ekspresi gen yang dapat diwariskan tanpa mengubah urutan DNA. Pola metilasi disalin saat replikasi oleh metiltransferase pemeliharaan, tetapi tanda ini dapat dibalik dan dipengaruhi lingkungan."
+  },
+  {
+   "id": "bio.regulasi_gen.epigenetik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.epigenetik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang contoh dan sifat pewarisan epigenetik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Faktor lingkungan seperti pola makan tidak dapat memengaruhi tanda epigenetik karena tanda itu sepenuhnya ditentukan oleh urutan DNA.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Gizi, zat kimia, dan stres terbukti dapat mengubah pola metilasi DNA dan modifikasi histon.",
+     "true_version": "Faktor lingkungan seperti pola makan dapat memengaruhi tanda epigenetik, misalnya pola metilasi DNA.",
+     "misconception": "Menganggap semua hal yang menyangkut gen ditentukan murni oleh urutan DNA dan kebal terhadap lingkungan."
+    },
+    {
+     "text": "Pada imprinting genomik, alel yang dibungkam memiliki urutan basa yang rusak sehingga tidak dapat ditranskripsi.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Alel yang dibungkam memiliki urutan normal; ia diam karena tanda epigenetik seperti metilasi DNA.",
+     "true_version": "Pada imprinting genomik, alel yang dibungkam memiliki urutan basa normal, tetapi tidak ditranskripsi karena tanda epigenetik seperti metilasi DNA.",
+     "misconception": "Mengira gen yang tidak diekspresikan pasti rusak atau bermutasi."
+    },
+    {
+     "text": "Semua sel tubuh seseorang memiliki pola metilasi DNA yang sama karena semuanya berasal dari satu zigot.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Urutan DNA hampir sama di semua sel, tetapi pola metilasinya berbeda antarjenis sel; perbedaan itu ikut menjaga identitas tiap jenis sel.",
+     "true_version": "Sel-sel tubuh seseorang memiliki urutan DNA yang hampir sama tetapi pola metilasi DNA yang berbeda-beda antarjenis sel.",
+     "misconception": "Menyamakan 'genom sama' dengan 'pola ekspresi dan tanda epigenetik sama'."
+    },
+    {
+     "text": "Imprinting genomik adalah contoh epigenetik: suatu gen hanya diekspresikan dari alel yang berasal dari salah satu induk, bergantung pada induk asalnya.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Pada gen yang mengalami imprinting, alel dari ayah atau dari ibu dibungkam oleh metilasi meskipun urutannya normal."
+    }
+   ],
+   "explanation": "Tanda epigenetik berbeda antarjenis sel, dapat dipengaruhi lingkungan, dan dapat membungkam alel yang urutannya normal. Imprinting genomik adalah contohnya: ekspresi suatu gen bergantung pada induk asal alelnya."
+  },
+  {
+   "id": "bio.regulasi_gen.epigenetik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.epigenetik"
+   ],
+   "stem": "Mencit yang identik secara genetik dan membawa alel agouti viable yellow (Aᵛʸ) dapat berbulu kuning sampai cokelat. Makin tinggi metilasi DNA di dekat gen agouti, makin rendah ekspresi gen itu dan makin cokelat bulunya. Induk bunting yang diberi makanan kaya donor gugus metil (asam folat, vitamin B12, kolin) melahirkan lebih banyak anak berbulu cokelat. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena mencit-mencit itu identik secara genetik, warna bulunya pasti sama jika dipelihara di lingkungan yang sama setelah lahir.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Pola metilasi di dekat gen agouti terbentuk selama perkembangan embrio dan berbeda antarindividu, sehingga warna bulu dapat berbeda walaupun genotipe dan lingkungan setelah lahir sama.",
+     "true_version": "Mencit-mencit yang identik secara genetik itu dapat berbeda warna bulunya walaupun dipelihara di lingkungan yang sama setelah lahir, karena pola metilasinya terbentuk berbeda selama perkembangan embrio.",
+     "misconception": "Menganggap fenotipe hanya ditentukan oleh genotipe ditambah lingkungan setelah lahir."
+    },
+    {
+     "text": "Mencit berbulu kuning memiliki metilasi DNA di dekat gen agouti yang lebih rendah daripada mencit berbulu cokelat.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Metilasi rendah berarti ekspresi agouti tinggi, dan ekspresi agouti tinggi memberi bulu kuning."
+    },
+    {
+     "text": "Makanan induk mengubah warna bulu anak dengan menimbulkan mutasi pada gen agouti di sel embrio.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Donor gugus metil meningkatkan metilasi DNA di dekat gen agouti; urutan basa gen tidak berubah.",
+     "true_version": "Makanan induk mengubah warna bulu anak dengan meningkatkan metilasi DNA di dekat gen agouti tanpa mengubah urutan basanya.",
+     "misconception": "Mengira pengaruh lingkungan pada keturunan pasti melalui mutasi."
+    },
+    {
+     "text": "Perbedaan warna bulu antarmencit tersebut adalah contoh perbedaan fenotipe tanpa perbedaan urutan DNA.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.epigenetik",
+     "why": "Mencit-mencit itu identik secara genetik; warna bulu berbeda karena tingkat metilasi di dekat gen agouti berbeda."
+    }
+   ],
+   "explanation": "Pada mencit Aᵛʸ, metilasi DNA di dekat gen agouti menekan ekspresi gen itu dan menggeser warna bulu ke cokelat. Makanan induk yang kaya donor metil menambah metilasi pada embrio tanpa mengubah urutan DNA: contoh klasik pengaruh lingkungan lewat epigenetika."
+  },
+  {
+   "id": "bio.regulasi_gen.mirna.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.mirna"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang cara kerja miRNA dan siRNA berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada interferensi RNA, untai RNA pendek pemandu bekerja di dalam kompleks protein RISC dan menemukan mRNA target melalui pasangan basa komplementer.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "RISC membawa untai pemandu; kecocokan pasangan basa dengan mRNA menentukan target mana yang dikenali."
+    },
+    {
+     "text": "Jika pasangan basa antara siRNA dan mRNA target hampir sempurna, mRNA target umumnya dipotong lalu diuraikan.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "Pasangan yang hampir sempurna memungkinkan protein Argonaute dalam RISC memotong mRNA target."
+    },
+    {
+     "text": "miRNA menurunkan ekspresi gen dengan berikatan pada promotor gen target sehingga RNA polimerase tidak dapat menempel.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "miRNA umumnya bekerja sesudah transkripsi, dengan berpasangan pada mRNA target di sitoplasma.",
+     "true_version": "miRNA umumnya menurunkan ekspresi gen dengan berpasangan pada mRNA target, lalu menekan translasi atau mempercepat penguraian mRNA itu.",
+     "misconception": "Mengira semua pengatur ekspresi gen bekerja seperti represor yang menempel pada DNA."
+    },
+    {
+     "text": "Satu jenis miRNA hanya dapat mengatur satu jenis mRNA target.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "Pada hewan, miRNA tidak memerlukan pasangan sempurna, sehingga satu miRNA dapat mengenali banyak mRNA berbeda.",
+     "true_version": "Satu jenis miRNA dapat mengatur banyak jenis mRNA target.",
+     "misconception": "Menyamakan miRNA dengan kunci yang hanya cocok untuk satu gembok."
+    }
+   ],
+   "explanation": "miRNA dan siRNA bekerja di dalam RISC dan mengenali mRNA target lewat pasangan basa. Pasangan hampir sempurna menyebabkan mRNA dipotong; pasangan tidak sempurna (khas miRNA hewan) menekan translasi dan memungkinkan satu miRNA mengatur banyak target."
+  },
+  {
+   "id": "bio.regulasi_gen.mirna.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.mirna"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang asal dan sebaran interferensi RNA berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Agar dapat menekan mRNA target, untai pemandu miRNA harus memiliki urutan basa yang identik dengan urutan mRNA target.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "Untai pemandu mengenali mRNA dengan berpasangan, jadi urutannya komplementer (antiparalel) dengan mRNA, bukan identik.",
+     "true_version": "Agar dapat menekan mRNA target, untai pemandu miRNA harus memiliki urutan basa yang komplementer dengan sebagian urutan mRNA target.",
+     "misconception": "Tertukar antara urutan yang identik dan urutan yang komplementer."
+    },
+    {
+     "text": "siRNA umumnya berasal dari RNA untai ganda panjang, misalnya dari genom virus atau yang dimasukkan peneliti ke dalam sel.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "RNA untai ganda panjang dipotong menjadi siRNA; berbeda dengan miRNA yang berasal dari gen sel itu sendiri."
+    },
+    {
+     "text": "Interferensi RNA hanya ditemukan pada tumbuhan; hewan dan manusia tidak memiliki mekanisme ini.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "Interferensi RNA ditemukan pada tumbuhan, jamur, dan hewan; manusia memiliki ratusan gen miRNA.",
+     "true_version": "Interferensi RNA ditemukan pada tumbuhan, jamur, dan hewan, termasuk manusia.",
+     "misconception": "Mengira RNAi hanya mekanisme pertahanan tumbuhan terhadap virus."
+    },
+    {
+     "text": "Sel tumbuhan memakai siRNA sebagai pertahanan antivirus dengan cara menguraikan protein virus secara langsung.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "siRNA mengarahkan RISC ke RNA virus, lalu RNA itu dipotong; siRNA tidak menguraikan protein.",
+     "true_version": "Sel tumbuhan memakai siRNA sebagai pertahanan antivirus dengan cara memotong RNA virus.",
+     "misconception": "Mengira RNA pendek pengatur bekerja langsung pada protein, bukan pada RNA."
+    }
+   ],
+   "explanation": "siRNA berasal dari RNA untai ganda panjang (virus, transposon, atau buatan peneliti), sedangkan miRNA disandi gen sel sendiri. Keduanya mengenali RNA target lewat pasangan basa komplementer dan ada pada tumbuhan, jamur, maupun hewan termasuk manusia."
+  },
+  {
+   "id": "bio.regulasi_gen.mirna.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.mirna"
+   ],
+   "stem": "Peneliti memasukkan siRNA yang komplementer dengan mRNA gen GFP (protein berpendar hijau) ke dalam sel mamalia yang terus mengekspresikan GFP. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Protein GFP yang sudah ada sebelum siRNA dimasukkan langsung diuraikan oleh RISC sehingga pendaran hilang seketika.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "RISC menyasar mRNA, bukan protein; GFP yang sudah ada tetap berpendar sampai terurai secara alami, sehingga pendaran turun bertahap.",
+     "true_version": "Protein GFP yang sudah ada tidak diuraikan oleh RISC, sehingga pendaran turun bertahap seiring penguraian alami protein itu.",
+     "misconception": "Mengira interferensi RNA menghancurkan protein yang sudah jadi."
+    },
+    {
+     "text": "Pendaran hijau sel akan menurun karena mRNA GFP dipotong sehingga lebih sedikit protein GFP yang dibuat.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "siRNA mengarahkan RISC untuk memotong mRNA GFP, sehingga sintesis GFP baru berkurang."
+    },
+    {
+     "text": "Efek siRNA yang dimasukkan sekali ke sel mamalia biasanya sementara, karena siRNA lama-kelamaan terurai dan terencerkan oleh pembelahan sel.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "Sel mamalia tidak memperbanyak siRNA, sehingga setelah siRNA habis, mRNA GFP kembali menumpuk dan pendaran pulih."
+    },
+    {
+     "text": "Urutan DNA gen GFP di sel tersebut tetap tidak berubah.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.mirna",
+     "why": "siRNA bekerja pada mRNA, bukan pada DNA; gen GFP tetap utuh dan terus ditranskripsi."
+    }
+   ],
+   "explanation": "siRNA menurunkan ekspresi dengan memotong mRNA target tanpa mengubah gen. Protein yang telah terbentuk tetap ada sampai terurai sendiri, dan pada sel mamalia efek siRNA yang diberikan sekali bersifat sementara."
+  },
+  {
+   "id": "bio.regulasi_gen.inaktivasi_x.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.inaktivasi_x"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang inaktivasi kromosom X pada manusia berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perempuan dengan kariotipe 47,XXX memiliki dua badan Barr pada sel somatiknya.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "Hanya satu X yang tetap aktif; X sisanya diinaktifkan, sehingga jumlah badan Barr = jumlah X − 1 = 2."
+    },
+    {
+     "text": "Pemilihan kromosom X yang diinaktifkan terjadi secara acak di tiap sel embrio awal, lalu dipertahankan pada semua keturunan sel tersebut.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "Pada manusia, X dari ayah atau dari ibu dipilih acak per sel; pilihan itu diwariskan secara mitosis sehingga tubuh menjadi mosaik."
+    },
+    {
+     "text": "Kromosom X yang diinaktifkan dibuang dari nukleus, sehingga sel somatik betina hanya memiliki satu kromosom X.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "X inaktif tetap ada di nukleus sebagai heterokromatin padat (badan Barr) dan tetap direplikasi setiap pembelahan.",
+     "true_version": "Kromosom X yang diinaktifkan tetap berada di nukleus sebagai heterokromatin padat yang disebut badan Barr.",
+     "misconception": "Menyamakan 'diinaktifkan' dengan 'dihilangkan'."
+    },
+    {
+     "text": "Inaktivasi kromosom X terjadi saat meiosis pembentukan sel telur, sehingga sel telur hanya membawa X yang inaktif.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "Inaktivasi terjadi pada sel somatik embrio awal; pada sel germinal betina, X yang inaktif diaktifkan kembali sehingga sel telur membawa X aktif.",
+     "true_version": "Inaktivasi kromosom X terjadi pada sel-sel embrio awal; pada sel germinal betina X inaktif diaktifkan kembali, sehingga sel telur membawa X yang aktif.",
+     "misconception": "Mengira inaktivasi X adalah peristiwa meiosis yang diturunkan langsung lewat gamet."
+    }
+   ],
+   "explanation": "Pada betina mamalia, satu X per sel somatik diinaktifkan secara acak pada embrio awal dan tetap berada di nukleus sebagai badan Barr (jumlahnya = jumlah X − 1). Pilihan itu diwariskan ke keturunan sel, tetapi dihapus lagi di sel germinal."
+  },
+  {
+   "id": "bio.regulasi_gen.inaktivasi_x.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.inaktivasi_x"
+   ],
+   "stem": "Pada kucing, alel warna bulu oranye (Xᴼ) dan hitam (Xᵒ) terletak di kromosom X. Kucing betina XᴼXᵒ berbulu belang oranye–hitam (kaliko atau tortoiseshell). Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kucing jantan normal (XY) dapat berbulu kaliko jika ayahnya oranye dan ibunya hitam.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "Jantan XY hanya memiliki satu X (dari ibu), sehingga hanya membawa satu alel warna; kucing jantan kaliko biasanya berkariotipe XXY.",
+     "true_version": "Kucing jantan normal (XY) tidak dapat berbulu kaliko karena hanya memiliki satu kromosom X; kucing jantan kaliko biasanya berkariotipe XXY.",
+     "misconception": "Lupa bahwa jantan menerima X hanya dari induk betinanya."
+    },
+    {
+     "text": "Kucing hasil kloning dari sel kucing kaliko pasti memiliki pola bercak yang sama persis dengan kucing donornya.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "Pola bercak ditentukan oleh inaktivasi X yang terjadi selama perkembangan embrio, bukan hanya oleh genotipe; kucing kloning dapat berpola berbeda.",
+     "true_version": "Kucing hasil kloning dari sel kucing kaliko dapat memiliki pola bercak yang berbeda dari kucing donornya, karena pola itu ditentukan oleh inaktivasi X selama perkembangan embrio.",
+     "misconception": "Menganggap genotipe identik pasti menghasilkan fenotipe identik sampai ke detail pola."
+    },
+    {
+     "text": "Sel-sel kulit dalam satu bercak warna berasal dari satu sel embrio dan menginaktifkan kromosom X yang sama.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "Setelah X dipilih acak di sel embrio, semua keturunan sel itu menginaktifkan X yang sama sehingga membentuk satu bercak sewarna."
+    },
+    {
+     "text": "Bercak putih pada kucing kaliko disebabkan oleh sel-sel yang menginaktifkan kedua kromosom X sekaligus.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "Setiap sel tetap mempertahankan satu X aktif; bercak putih disebabkan oleh gen lain di autosom yang mencegah sel pigmen menempati daerah itu.",
+     "true_version": "Bercak putih pada kucing kaliko disebabkan oleh gen bercak putih di autosom, sedangkan setiap sel tetap mempertahankan satu X aktif.",
+     "misconception": "Mengira setiap warna pada kucing kaliko dijelaskan oleh inaktivasi X."
+    }
+   ],
+   "explanation": "Pada kucing betina XᴼXᵒ, inaktivasi X acak di embrio menghasilkan mosaik: tiap bercak berasal dari satu sel dengan X aktif yang sama. Jantan XY hanya punya satu X sehingga tidak kaliko (kecuali XXY), dan bercak putih berasal dari gen autosom lain."
+  },
+  {
+   "id": "bio.regulasi_gen.inaktivasi_x.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.inaktivasi_x"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang mekanisme dan akibat inaktivasi kromosom X berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen XIST menghasilkan RNA nonkode yang menyelubungi kromosom X yang akan diinaktifkan.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "RNA XIST diekspresikan dari X yang akan diinaktifkan dan menyelubunginya, memicu pembungkaman kromosom itu."
+    },
+    {
+     "text": "Semua gen pada kromosom X inaktif dibungkam sepenuhnya tanpa kecuali.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "Sebagian gen, misalnya di daerah pseudoautosom, lolos dari inaktivasi, dan gen XIST sendiri justru aktif pada X inaktif.",
+     "true_version": "Sebagian gen pada kromosom X inaktif lolos dari inaktivasi dan tetap diekspresikan.",
+     "misconception": "Menganggap inaktivasi X berlaku mutlak untuk setiap gen di kromosom itu."
+    },
+    {
+     "text": "Kromosom X inaktif memiliki banyak daerah DNA termetilasi dan histon yang terhipoasetilasi.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "Metilasi DNA dan hilangnya asetilasi histon menjaga X inaktif tetap padat dan tidak ditranskripsi."
+    },
+    {
+     "text": "Seorang perempuan heterozigot untuk alel resesif terpaut X dapat memiliki bercak jaringan yang sel-selnya hanya mengekspresikan alel resesif tersebut.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.inaktivasi_x",
+     "why": "Di sel yang menginaktifkan X pembawa alel dominan, hanya alel resesif yang aktif, sehingga tubuhnya mosaik."
+    }
+   ],
+   "explanation": "Inaktivasi X dipicu RNA XIST dan dipertahankan oleh metilasi DNA serta hipoasetilasi histon. Akibatnya perempuan heterozigot untuk alel terpaut X menjadi mosaik. Pembungkaman tidak mutlak: sebagian gen lolos dari inaktivasi."
+  },
+  {
+   "id": "bio.regulasi_gen.gen_homeotik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.gen_homeotik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang gen homeotik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen Hox hanya dimiliki serangga; vertebrata membentuk rencana tubuhnya dengan kelompok gen yang sama sekali berbeda.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Gen Hox ditemukan pada hampir semua hewan; manusia dan mamalia lain memiliki empat kelompok gen Hox.",
+     "true_version": "Gen Hox ditemukan pada hampir semua hewan, termasuk vertebrata seperti manusia yang memiliki empat kelompok gen Hox.",
+     "misconception": "Mengira gen yang ditemukan pada lalat buah hanya berlaku untuk serangga."
+    },
+    {
+     "text": "Pada mutan Antennapedia Drosophila, kaki tumbuh di kepala pada posisi yang seharusnya ditempati antena.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Gen Antennapedia yang aktif di kepala membuat bagian kepala itu menjalankan program pembentukan kaki."
+    },
+    {
+     "text": "Protein yang disandi gen Hox adalah faktor transkripsi yang mengikat DNA melalui homeodomain.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Homeodomain adalah bagian protein Hox yang mengikat DNA, sehingga protein Hox mengatur transkripsi gen lain."
+    },
+    {
+     "text": "Mutasi gen homeotik mengubah jumlah segmen tubuh, tetapi tidak mengubah identitas segmen.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Gen homeotik menentukan identitas segmen; mutasinya menumbuhkan struktur normal di segmen yang salah. Jumlah segmen diatur oleh gen segmentasi lain.",
+     "true_version": "Mutasi gen homeotik mengubah identitas segmen tubuh, sehingga struktur normal tumbuh di tempat yang salah.",
+     "misconception": "Tertukar antara gen yang menentukan jumlah segmen dan gen yang menentukan identitas segmen."
+    }
+   ],
+   "explanation": "Gen homeotik (Hox) menyandi faktor transkripsi berhomeodomain yang menentukan identitas tiap daerah tubuh. Mutasinya memindahkan struktur ke tempat yang salah, seperti kaki di tempat antena. Gen Hox terdapat pada hampir semua hewan, termasuk manusia."
+  },
+  {
+   "id": "bio.regulasi_gen.gen_homeotik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.gen_homeotik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ekspresi gen homeotik dan akibat mutasinya berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen AGAMOUS, salah satu gen penentu identitas organ bunga dalam model ABC, adalah gen Hox yang memiliki homeoboks.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "AGAMOUS memang gen homeotik, tetapi termasuk keluarga gen MADS-box, bukan gen Hox berhomeoboks.",
+     "true_version": "Gen AGAMOUS adalah gen homeotik tumbuhan dari keluarga MADS-box, bukan gen Hox yang memiliki homeoboks.",
+     "misconception": "Menganggap semua gen homeotik pasti gen Hox berhomeoboks."
+    },
+    {
+     "text": "Lalat Drosophila bersayap empat akibat mutasi Ultrabithorax memperoleh sayap tambahannya dari segmen abdomen pertama.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Segmen toraks ketiga, yang normalnya membawa halter, berubah identitas menjadi seperti toraks kedua sehingga halter diganti sayap.",
+     "true_version": "Lalat Drosophila bersayap empat akibat mutasi Ultrabithorax memperoleh sayap tambahannya dari segmen toraks ketiga yang berubah identitas menjadi seperti toraks kedua.",
+     "misconception": "Tidak tahu bahwa sayap tambahan menggantikan halter di toraks ketiga."
+    },
+    {
+     "text": "Urutan gen Hox pada kromosom umumnya sejajar dengan urutan daerah tubuh tempat gen itu diekspresikan, dari anterior ke posterior.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Sifat ini disebut kolinearitas: gen di satu ujung kelompok diekspresikan di daerah depan, gen di ujung lain di daerah belakang."
+    },
+    {
+     "text": "Gen homeotik diekspresikan sama kuat di semua sel embrio; perbedaan antarsegmen ditentukan oleh perbedaan urutan DNA gen Hox di tiap segmen.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Semua sel memiliki gen Hox yang sama; tiap daerah tubuh mengekspresikan kombinasi gen Hox yang berbeda.",
+     "true_version": "Semua sel embrio memiliki gen Hox yang sama, tetapi tiap daerah tubuh mengekspresikan kombinasi gen Hox yang berbeda.",
+     "misconception": "Mengira perbedaan antarbagian tubuh berasal dari DNA yang berbeda, bukan dari ekspresi gen yang berbeda."
+    }
+   ],
+   "explanation": "Gen Hox tersusun berkelompok dan diekspresikan menurut kolinearitas: tiap daerah tubuh mendapat kombinasi Hox yang berbeda walaupun DNA-nya sama. Mutasi Ultrabithorax mengubah toraks ketiga menjadi seperti toraks kedua. Gen homeotik bunga seperti AGAMOUS adalah gen MADS-box, bukan gen Hox."
+  },
+  {
+   "id": "bio.regulasi_gen.gen_homeotik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.gen_homeotik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang gen Hox dan rencana tubuh hewan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Homeodomain protein Hox lalat buah dan mamalia sangat mirip urutan asam aminonya, menandakan gen ini lestari selama evolusi.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Homeodomain hanya sedikit berubah selama ratusan juta tahun; gen Hox diwarisi dari leluhur bersama hewan."
+    },
+    {
+     "text": "Satu protein Hox hanya mengatur satu gen target, sehingga mutasi gen Hox hanya mengubah satu jenis sel.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Protein Hox adalah faktor transkripsi yang mengatur banyak gen sekaligus, sehingga mutasinya dapat mengubah struktur seluruh bagian tubuh.",
+     "true_version": "Satu protein Hox mengatur banyak gen target, sehingga mutasi gen Hox dapat mengubah struktur seluruh bagian tubuh.",
+     "misconception": "Mengira faktor transkripsi bekerja satu-satu seperti enzim dengan satu substrat."
+    },
+    {
+     "text": "Ekspresi gen Hox di tempat yang salah hanya memengaruhi warna atau ukuran suatu bagian tubuh, bukan jenis struktur yang terbentuk.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Gen Hox menentukan identitas daerah tubuh, sehingga ekspresi di tempat yang salah dapat menumbuhkan struktur lain, misalnya kaki di tempat antena.",
+     "true_version": "Ekspresi gen Hox di tempat yang salah dapat mengubah jenis struktur yang terbentuk, misalnya kaki tumbuh di tempat antena.",
+     "misconception": "Meremehkan peran gen Hox sebagai pengatur utama identitas bagian tubuh."
+    },
+    {
+     "text": "Homeoboks adalah urutan DNA sekitar 180 pasang basa yang menyandi homeodomain sekitar 60 asam amino.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.gen_homeotik",
+     "why": "Setiap asam amino disandi satu kodon (3 basa), sehingga 180 pasang basa menyandi sekitar 60 asam amino."
+    }
+   ],
+   "explanation": "Gen Hox memiliki homeoboks (sekitar 180 pasang basa) yang menyandi homeodomain pengikat DNA (sekitar 60 asam amino) dan sangat lestari dari lalat sampai mamalia. Sebagai faktor transkripsi, satu protein Hox mengatur banyak gen, sehingga ekspresinya di tempat salah mengubah jenis struktur yang terbentuk."
+  },
+  {
+   "id": "bio.regulasi_gen.enhancer.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.enhancer"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang cara kerja enhancer pada gen eukariot.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sebuah enhancer dapat meningkatkan transkripsi gennya walaupun terletak ribuan pasang basa dari promotor, baik di hulu maupun di hilir gen.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Enhancer adalah elemen kendali distal; pelipatan DNA memungkinkannya bekerja dari jarak jauh di kedua sisi gen."
+    },
+    {
+     "text": "Enhancer hanya berfungsi bila orientasinya sama dengan arah transkripsi gen; jika segmen enhancer dibalik, pengaruhnya hilang.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Enhancer umumnya tidak bergantung orientasi: segmen yang dibalik tetap mengikat aktivator dan tetap meningkatkan transkripsi.",
+     "true_version": "Enhancer umumnya tetap berfungsi walaupun orientasinya dibalik.",
+     "misconception": "Enhancer dianggap bekerja seperti promotor, yang memang memiliki arah."
+    },
+    {
+     "text": "Pelipatan DNA membawa aktivator yang terikat di enhancer mendekati kompleks Mediator dan faktor transkripsi umum di promotor.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Protein pembengkok DNA membuat lengkung DNA sehingga aktivator dapat berinteraksi dengan Mediator dan kompleks inisiasi di promotor."
+    },
+    {
+     "text": "Enhancer disalin menjadi mRNA yang kemudian ditranslasi menjadi protein aktivator untuk gen tersebut.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Enhancer adalah urutan DNA tempat aktivator terikat; aktivator sendiri disandikan oleh gen lain yang terpisah.",
+     "true_version": "Enhancer adalah urutan DNA tempat protein aktivator terikat; aktivator itu disandikan oleh gen lain.",
+     "misconception": "Elemen pengatur dianggap menyandikan protein pengaturnya sendiri."
+    }
+   ],
+   "explanation": "Enhancer adalah tempat terikatnya aktivator, bukan gen penyandi. Karena DNA dapat melipat, enhancer bekerja dari jauh, di hulu atau hilir, dan umumnya tidak bergantung pada orientasinya; yang penting aktivatornya dapat bertemu Mediator dan kompleks inisiasi di promotor."
+  },
+  {
+   "id": "bio.regulasi_gen.enhancer.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.enhancer"
+   ],
+   "stem": "Gen X diekspresikan di hati dan ginjal. Gen ini memiliki dua enhancer: E1, sekitar 5.000 pasang basa di hulu promotor, aktif di hati; dan E2, di dalam intron pertama, aktif di ginjal. Peneliti menghapus E1 dari genom seekor mencit. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "E2 tidak mungkin mengatur transkripsi gen X karena intron dibuang ketika splicing.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Splicing membuang intron dari RNA, bukan dari DNA; enhancer di intron tetap ada di DNA dan bekerja saat transkripsi diatur.",
+     "true_version": "Enhancer di dalam intron tetap dapat mengatur transkripsi karena splicing hanya membuang intron dari pre-mRNA, bukan dari DNA.",
+     "misconception": "Intron dianggap hilang dari DNA atau tidak memiliki fungsi apa pun."
+    },
+    {
+     "text": "Penghapusan E1 menurunkan transkripsi gen X di hati, sedangkan transkripsi di ginjal tidak harus berubah.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Tiap enhancer mengendalikan ekspresi di jaringannya sendiri; E2 yang aktif di ginjal masih utuh."
+    },
+    {
+     "text": "E1 tidak mengaktifkan gen X di ginjal karena sel ginjal tidak memiliki aktivator yang cocok dengan urutan E1, walaupun DNA E1 ada di sel ginjal.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Semua sel memiliki DNA yang sama; enhancer hanya aktif di sel yang memiliki aktivator yang mengenali urutannya."
+    },
+    {
+     "text": "Protein X yang masih dihasilkan pada mencit tanpa E1 memiliki urutan asam amino yang sama dengan protein X normal.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "E1 berada di luar daerah penyandi; penghapusannya mengubah jumlah transkrip, bukan urutan protein."
+    }
+   ],
+   "explanation": "Satu gen dapat memiliki beberapa enhancer yang masing-masing aktif di jaringan berbeda, bergantung pada aktivator yang tersedia di sel itu. Menghapus enhancer mengubah jumlah transkrip di jaringan terkait saja, bukan urutan protein. Enhancer di intron tetap bekerja karena intron hanya dibuang dari RNA."
+  },
+  {
+   "id": "bio.regulasi_gen.enhancer.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.enhancer"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang elemen kendali jauh pada DNA eukariot dan protein yang terikat padanya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Insulator membatasi kerja enhancer sehingga enhancer tidak mengaktifkan gen yang terletak di seberang insulator.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Insulator (dengan protein pengikatnya) memisahkan domain kromatin sehingga enhancer hanya memengaruhi gen di domainnya."
+    },
+    {
+     "text": "Silencer adalah enhancer yang sedang tidak aktif karena tidak ada aktivator yang terikat padanya.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Silencer adalah elemen kendali tersendiri tempat represor terikat dan secara aktif menekan transkripsi.",
+     "true_version": "Silencer adalah elemen kendali tempat protein represor terikat dan secara aktif menekan transkripsi gen.",
+     "misconception": "Penekanan gen dianggap hanya berarti tidak adanya aktivasi."
+    },
+    {
+     "text": "Aktivator yang terikat pada enhancer membuat RNA polimerase II memulai transkripsi gen di enhancer itu, sehingga mRNA gen dimulai dari letak enhancer.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Titik awal transkripsi gen tetap di promotor; aktivator hanya membantu merakit kompleks inisiasi di promotor.",
+     "true_version": "Transkripsi mRNA gen tetap dimulai di promotor; aktivator di enhancer membantu perakitan kompleks inisiasi di promotor itu.",
+     "misconception": "Tempat terikatnya aktivator dianggap sama dengan tempat dimulainya transkripsi."
+    },
+    {
+     "text": "Protein pembengkok DNA memotong DNA di antara enhancer dan promotor agar keduanya dapat bersatu.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.enhancer",
+     "why": "Protein pembengkok DNA hanya membengkokkan DNA; DNA di antaranya membentuk lengkung tanpa diputus.",
+     "true_version": "Protein pembengkok DNA membengkokkan DNA tanpa memotongnya; DNA di antara enhancer dan promotor membentuk lengkung.",
+     "misconception": "Mendekatkan dua titik pada DNA dianggap memerlukan pemotongan DNA di antaranya."
+    }
+   ],
+   "explanation": "Enhancer (tempat aktivator) dan silencer (tempat represor) adalah elemen kendali yang berbeda. DNA dilipat, bukan dipotong, agar protein di enhancer menyentuh kompleks di promotor, dan transkripsi tetap dimulai di promotor. Insulator membatasi jangkauan enhancer pada domainnya sendiri."
+  },
+  {
+   "id": "bio.regulasi_gen.faktor_transkripsi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.faktor_transkripsi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang faktor transkripsi umum dan spesifik pada eukariot.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel hati dan sel lensa mata memiliki gen albumin dan gen kristalin yang sama; perbedaan ekspresinya terletak pada kumpulan aktivator yang tersedia di tiap sel.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Kedua sel memiliki genom yang sama; hanya sel hati yang memiliki kombinasi aktivator yang cocok dengan enhancer albumin, dan sel lensa yang cocok dengan enhancer kristalin."
+    },
+    {
+     "text": "Faktor transkripsi spesifik jaringan bekerja dengan mengubah urutan nukleotida promotor agar lebih mudah dikenali RNA polimerase.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Faktor transkripsi terikat pada urutan DNA tertentu tanpa mengubahnya; ia merekrut atau menghalangi protein lain.",
+     "true_version": "Faktor transkripsi spesifik terikat pada urutan DNA tertentu tanpa mengubahnya, lalu membantu atau menghambat perakitan kompleks inisiasi.",
+     "misconception": "Pengaturan ekspresi gen dianggap memerlukan perubahan urutan DNA."
+    },
+    {
+     "text": "Faktor transkripsi umum diperlukan untuk transkripsi gen penyandi protein oleh RNA polimerase II, tetapi tanpa aktivator transkripsi hanya berlangsung pada laju rendah.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Faktor umum membentuk kompleks inisiasi dasar; laju tinggi memerlukan aktivator yang terikat pada elemen kendali."
+    },
+    {
+     "text": "Setiap gen eukariot yang khas jaringan memiliki satu jenis aktivator khusus yang tidak dipakai oleh gen lain mana pun.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Jenis elemen kendali dan aktivator relatif sedikit; satu aktivator dipakai oleh banyak gen, dan kekhasan datang dari kombinasinya.",
+     "true_version": "Satu aktivator dapat dipakai oleh banyak gen; kekhasan ekspresi suatu gen ditentukan oleh kombinasi beberapa elemen kendali dan aktivator.",
+     "misconception": "Tiap gen dianggap memiliki pengatur uniknya sendiri."
+    }
+   ],
+   "explanation": "Faktor transkripsi umum ada di semua sel dan hanya memberi transkripsi dasar. Kekhasan jaringan datang dari faktor spesifik yang terikat pada elemen kendali tanpa mengubah DNA, dan dari kombinasinya: sedikit jenis aktivator, dipakai dalam kombinasi berbeda, cukup untuk membedakan banyak gen."
+  },
+  {
+   "id": "bio.regulasi_gen.faktor_transkripsi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.faktor_transkripsi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang struktur dan cara kerja faktor transkripsi spesifik pada eukariot.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Seperti pada operon bakteri, gen-gen eukariot yang diatur bersama biasanya terletak berdampingan dan ditranskripsi menjadi satu mRNA polisistronik.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Gen eukariot yang diatur bersama umumnya tersebar, masing-masing dengan promotornya; mereka menyala bersama karena memiliki elemen kendali yang sama.",
+     "true_version": "Gen-gen eukariot yang diatur bersama umumnya tersebar di tempat berbeda dengan promotor masing-masing, dan diaktifkan bersama karena memiliki elemen kendali yang dikenali aktivator yang sama.",
+     "misconception": "Regulasi gen eukariot disamakan dengan sistem operon prokariot."
+    },
+    {
+     "text": "Sebuah aktivator umumnya memiliki domain pengikat DNA dan domain aktivasi; domain aktivasi berinteraksi dengan protein lain seperti Mediator atau faktor transkripsi umum.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Domain pengikat DNA mengenali elemen kendali, sedangkan domain aktivasi merekrut protein yang membantu perakitan kompleks inisiasi."
+    },
+    {
+     "text": "Perbedaan kadar faktor transkripsi umum antarjaringan adalah penyebab utama gen albumin hanya aktif di sel hati.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Faktor transkripsi umum diperlukan semua gen di semua sel; kekhasan jaringan terutama ditentukan oleh faktor transkripsi spesifik dan kombinasinya.",
+     "true_version": "Gen albumin hanya aktif di sel hati karena hanya sel hati yang memiliki kombinasi aktivator spesifik yang cocok dengan elemen kendali gen albumin.",
+     "misconception": "Faktor transkripsi umum dianggap ikut menentukan gen mana yang khas jaringan."
+    },
+    {
+     "text": "Represor eukariot hanya dapat bekerja dengan menempati promotor sehingga RNA polimerase terhalang secara fisik.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Represor eukariot dapat terikat pada silencer, bersaing dengan aktivator, atau merekrut enzim yang memadatkan kromatin seperti deasetilase histon.",
+     "true_version": "Represor eukariot dapat bekerja dengan berbagai cara, misalnya terikat pada silencer, menghalangi aktivator, atau merekrut enzim yang memadatkan kromatin.",
+     "misconception": "Semua represor dianggap bekerja seperti represor lac yang menghalangi polimerase."
+    }
+   ],
+   "explanation": "Aktivator punya dua bagian: domain pengikat DNA yang mengenali elemen kendali dan domain aktivasi yang merekrut protein lain. Gen eukariot yang diatur bersama tidak membentuk operon, melainkan berbagi elemen kendali. Represor eukariot punya banyak cara kerja, dan kekhasan jaringan datang dari faktor spesifik, bukan dari faktor umum."
+  },
+  {
+   "id": "bio.regulasi_gen.faktor_transkripsi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.faktor_transkripsi"
+   ],
+   "stem": "Enhancer gen P mengandung elemen kendali A dan B; enhancer gen Q mengandung elemen kendali B dan C. Sel 1 memiliki aktivator yang mengenali A dan B; sel 2 memiliki aktivator yang mengenali B dan C. Anggap sebuah gen ditranskripsi dengan laju tinggi hanya bila semua elemen di enhancernya ditempati aktivator. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel 1 mentranskripsi gen P dengan laju tinggi.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Sel 1 memiliki aktivator untuk A dan B, yaitu semua elemen di enhancer gen P."
+    },
+    {
+     "text": "Sebuah sel yang memiliki aktivator untuk A, B, dan C sekaligus akan mentranskripsi gen P dan gen Q dengan laju tinggi.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Semua elemen kedua enhancer dapat ditempati; satu jenis aktivator B dapat terikat pada enhancer gen P dan gen Q sekaligus."
+    },
+    {
+     "text": "Sel 1 dan sel 2 memiliki gen P dan gen Q yang sama; perbedaan ekspresi keduanya ditentukan oleh aktivator yang ada di tiap sel.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Sel-sel satu individu memiliki DNA yang sama; yang berbeda adalah kumpulan faktor transkripsi spesifiknya."
+    },
+    {
+     "text": "Mutasi yang merusak elemen B pada enhancer gen P juga menurunkan transkripsi gen Q di sel 2.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.faktor_transkripsi",
+     "why": "Elemen kendali bekerja pada gen di dekatnya sendiri; elemen B di enhancer gen Q tetap utuh sehingga gen Q tetap aktif di sel 2.",
+     "true_version": "Mutasi elemen B pada enhancer gen P hanya memengaruhi gen P; elemen B di enhancer gen Q tetap utuh sehingga gen Q tetap aktif tinggi di sel 2.",
+     "misconception": "Merusak satu salinan elemen kendali dianggap merusak semua gen yang memakai elemen sejenis."
+    }
+   ],
+   "explanation": "Inilah kendali kombinatorial: gen menyala bila kombinasi aktivator di sel cocok dengan kombinasi elemen kendali di enhancernya. Aktivator yang sama (B) dapat dipakai banyak gen. Elemen kendali bekerja pada gennya sendiri, sehingga mutasi di enhancer satu gen tidak memengaruhi gen lain."
+  },
+  {
+   "id": "bio.regulasi_gen.induksi_embrio.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.induksi_embrio"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang determinan sitoplasma, induksi, dan determinasi sel embrio.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Determinan sitoplasma pada sel telur berasal dari ekspresi gen induk betina selama pembentukan sel telur, bukan dari gen embrio itu sendiri.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "mRNA dan protein determinan disimpan ke dalam sel telur oleh induk betina selama oogenesis, sebelum genom embrio aktif."
+    },
+    {
+     "text": "Induksi hanya dapat terjadi melalui molekul sinyal yang berdifusi; kontak langsung antara sel yang bersebelahan tidak dapat menginduksi.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "Induksi dapat melalui molekul yang disekresikan maupun kontak langsung antara molekul di permukaan sel yang bersebelahan.",
+     "true_version": "Induksi dapat terjadi melalui molekul sinyal yang disekresikan maupun melalui kontak langsung molekul permukaan sel yang bersebelahan.",
+     "misconception": "Sinyal antarsel dianggap selalu berupa zat yang berdifusi."
+    },
+    {
+     "text": "Sel yang sudah terdeterminasi selalu dapat dikenali dari bentuknya dan dari protein khas jaringan yang sudah dihasilkannya.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "Determinasi adalah komitmen nasib yang terjadi sebelum tanda diferensiasi tampak; sel terdeterminasi bisa terlihat sama dengan sel lain.",
+     "true_version": "Determinasi terjadi sebelum tanda diferensiasi tampak; sel yang terdeterminasi sering tampak sama dengan sel lain walaupun nasibnya sudah terikat.",
+     "misconception": "Determinasi disamakan dengan diferensiasi."
+    },
+    {
+     "text": "Pada induksi, sel target mengubah ekspresi gennya setelah menerima sinyal dari sel lain, biasanya melalui reseptor dan jalur transduksi sinyal.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "Sinyal dari sel tetangga mengaktifkan jalur transduksi sinyal yang mengubah aktivitas faktor transkripsi di sel target."
+    }
+   ],
+   "explanation": "Nasib sel embrio diarahkan oleh determinan sitoplasma dari induk betina dan oleh induksi dari sel tetangga, baik lewat molekul yang disekresikan maupun kontak sel. Keduanya mengubah faktor transkripsi yang aktif. Determinasi (komitmen) datang lebih dulu, sebelum diferensiasi yang terlihat."
+  },
+  {
+   "id": "bio.regulasi_gen.induksi_embrio.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.induksi_embrio"
+   ],
+   "stem": "Pada Drosophila, mRNA bicoid dari induk betina terkumpul di ujung anterior sel telur. Embrio dari betina homozigot mutan bicoid tidak membentuk kepala dan toraks, dan ujung anteriornya membentuk struktur ujung posterior. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fenotipe embrio ditentukan oleh genotipe induk betina, bukan oleh genotipe embrio itu sendiri, sehingga bicoid tergolong gen efek maternal.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "mRNA bicoid dibuat oleh induk dan disimpan di telur; embrio dari induk mutan tidak mendapatkannya, apa pun genotipe embrionya."
+    },
+    {
+     "text": "Protein Bicoid yang kadarnya tinggi di anterior dan makin rendah ke posterior bekerja sebagai morfogen: kadarnya di suatu posisi menentukan nasib sel di sana.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "Translasi mRNA bicoid yang terlokalisasi menghasilkan gradien protein; kadar yang berbeda mengaktifkan gen sasaran yang berbeda."
+    },
+    {
+     "text": "Jika mRNA bicoid disuntikkan ke ujung anterior embrio dari induk mutan bicoid, embrio itu dapat membentuk struktur kepala.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "Percobaan penyuntikan mRNA bicoid memulihkan struktur anterior; ini bukti bahwa bicoid adalah determinan anterior."
+    },
+    {
+     "text": "Karena embrio mutan tidak memiliki kepala, gen bicoid pasti menyandikan protein yang langsung menyusun struktur kepala, misalnya protein kutikula kepala.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "Bicoid adalah faktor transkripsi; sesuai kadarnya ia mengaktifkan gen-gen lain yang menentukan bagian anterior.",
+     "true_version": "Bicoid adalah faktor transkripsi yang, sesuai kadarnya, mengaktifkan gen-gen lain penentu bagian anterior embrio.",
+     "misconception": "Gen yang hilangnya menghapus suatu struktur dianggap menyandikan bahan penyusun struktur itu."
+    }
+   ],
+   "explanation": "bicoid adalah contoh determinan sitoplasma: mRNA dari induk yang terlokalisasi di anterior membentuk gradien faktor transkripsi (morfogen) yang menentukan bagian kepala. Karena asalnya dari induk, fenotipe embrio mengikuti genotipe induk betina, dan menyuntikkan mRNA bicoid dapat memulihkan kepala."
+  },
+  {
+   "id": "bio.regulasi_gen.induksi_embrio.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.induksi_embrio"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang contoh induksi dan diferensiasi sel pada hewan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sinyal induksi bekerja dengan masuk ke inti sel target dan menyisipkan gen baru ke dalam DNA sel target.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "Sinyal mengubah aktivitas faktor transkripsi lewat transduksi sinyal; gen yang sudah ada dinyalakan atau dimatikan, tidak ada gen baru.",
+     "true_version": "Sinyal induksi mengaktifkan jalur transduksi sinyal yang mengubah aktivitas faktor transkripsi, sehingga gen yang sudah ada di sel target dinyalakan atau dimatikan.",
+     "misconception": "Perubahan nasib sel dianggap memerlukan penambahan gen baru."
+    },
+    {
+     "text": "Pada embrio vertebrata, vesikel optik yang tumbuh dari otak menginduksi ektoderm di atasnya untuk membentuk lensa mata.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "Ini contoh klasik induksi: sinyal dari vesikel optik mengubah nasib ektoderm permukaan menjadi lensa."
+    },
+    {
+     "text": "Sel embrio yang dipindahkan ke lokasi lain sebelum terdeterminasi akan tetap berkembang sesuai nasib di lokasi asalnya.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "Sebelum determinasi, nasib sel masih dapat diubah oleh sinyal di lingkungan barunya; nasib baru terikat setelah determinasi.",
+     "true_version": "Sel embrio yang dipindahkan sebelum terdeterminasi dapat berkembang sesuai sinyal di lokasi barunya; setelah terdeterminasi, nasibnya tetap.",
+     "misconception": "Nasib sel embrio dianggap sudah tetap sejak awal."
+    },
+    {
+     "text": "Gen myoD menyandikan faktor transkripsi yang mengaktifkan gen-gen khas otot, termasuk gen myoD itu sendiri, sehingga komitmen sel menjadi otot bertahan.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.induksi_embrio",
+     "why": "MyoD adalah gen pengatur utama otot; umpan balik positif pada gennya sendiri menjaga ekspresinya tetap tinggi."
+    }
+   ],
+   "explanation": "Induksi (misalnya vesikel optik menginduksi lensa) mengubah gen mana yang aktif di sel target lewat transduksi sinyal, tanpa menambah gen. Sebelum determinasi, nasib sel masih dapat diubah oleh lingkungannya. Setelah itu, gen pengatur utama seperti myoD mengunci dan menjalankan diferensiasi."
+  },
+  {
+   "id": "bio.regulasi_gen.riboswitch.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.riboswitch"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang riboswitch.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Riboswitch mengikat metabolitnya secara langsung, tanpa memerlukan protein pengatur sebagai perantara.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "Domain aptamer riboswitch membentuk kantong pengikat yang mengenali metabolit secara langsung."
+    },
+    {
+     "text": "Ikatan ligan pada riboswitch dapat menghambat translasi dengan menyembunyikan urutan Shine–Dalgarno di dalam struktur pasangan basa.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "Perubahan pelipatan dapat menutup tempat pengikatan ribosom sehingga inisiasi translasi gagal."
+    },
+    {
+     "text": "Riboswitch adalah urutan DNA di depan gen tempat metabolit terikat untuk menghalangi RNA polimerase, mirip operator.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "Riboswitch adalah bagian molekul mRNA; ia bekerja setelah transkripsi dimulai dengan mengubah struktur RNA.",
+     "true_version": "Riboswitch adalah bagian mRNA (biasanya di 5′ UTR) yang berubah bentuk ketika metabolit terikat.",
+     "misconception": "Riboswitch disamakan dengan operator pada DNA."
+    },
+    {
+     "text": "Semua riboswitch mematikan ekspresi gen ketika metabolitnya terikat.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "Sebagian riboswitch menyalakan ekspresi saat ligannya terikat, misalnya riboswitch adenin.",
+     "true_version": "Sebagian besar riboswitch yang dikenal mematikan ekspresi saat ligannya terikat, tetapi ada juga yang menyalakannya, misalnya riboswitch adenin.",
+     "misconception": "Riboswitch dianggap selalu bekerja sebagai umpan balik negatif."
+    }
+   ],
+   "explanation": "Riboswitch adalah bagian mRNA yang mengikat metabolit langsung, lalu berubah bentuk sehingga transkripsi berhenti dini atau translasi terhambat. Arah pengaruhnya bergantung pada riboswitchnya: kebanyakan mematikan, tetapi ada yang menyalakan."
+  },
+  {
+   "id": "bio.regulasi_gen.riboswitch.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.riboswitch"
+   ],
+   "stem": "Pada suatu bakteri, mRNA gen-gen sintesis lisin memiliki riboswitch lisin di 5′ UTR. Ketika lisin terikat, riboswitch membentuk jepit rambut terminator. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada medium kaya lisin, sebagian besar transkripsi gen-gen tersebut berhenti sebelum mencapai daerah penyandi.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "Lisin yang melimpah terikat pada riboswitch, terminator terbentuk, dan transkripsi berhenti dini: umpan balik oleh produk akhir."
+    },
+    {
+     "text": "Mutasi yang membuat domain aptamer tidak dapat mengikat lisin menyebabkan gen-gen sintesis lisin tidak pernah diekspresikan.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "Tanpa ikatan lisin terminator tidak terbentuk, sehingga gen tetap ditranskripsi bahkan saat lisin melimpah.",
+     "true_version": "Mutasi yang membuat aptamer tidak dapat mengikat lisin menyebabkan gen-gen sintesis lisin tetap diekspresikan walaupun lisin melimpah.",
+     "misconception": "Merusak bagian pengatur dianggap selalu mematikan gen."
+    },
+    {
+     "text": "Agar riboswitch ini bekerja, lisin harus lebih dulu terikat pada protein represor yang kemudian menempel pada mRNA.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "Lisin terikat langsung pada aptamer di mRNA; tidak ada protein perantara.",
+     "true_version": "Lisin terikat langsung pada domain aptamer riboswitch tanpa protein perantara.",
+     "misconception": "Riboswitch disamakan dengan sistem korepresor seperti represor trp."
+    },
+    {
+     "text": "Karena terletak di 5′ UTR, mutasi titik pada riboswitch ini akan mengubah urutan asam amino enzim sintesis lisin.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "5′ UTR tidak ditranslasi; mutasi di sana dapat mengubah jumlah ekspresi, bukan urutan asam amino.",
+     "true_version": "Mutasi titik pada riboswitch di 5′ UTR tidak mengubah urutan asam amino enzim, tetapi dapat mengubah tingkat ekspresinya.",
+     "misconception": "Semua bagian mRNA dianggap ditranslasi menjadi protein."
+    }
+   ],
+   "explanation": "Riboswitch lisin adalah umpan balik oleh produk akhir: lisin terikat langsung pada aptamer mRNA dan memicu terminator, sehingga sintesis lisin dihentikan saat lisin cukup. Merusak aptamer membuat ekspresi tidak lagi dapat dimatikan. Mutasi di 5′ UTR mengubah jumlah, bukan urutan, protein."
+  },
+  {
+   "id": "bio.regulasi_gen.riboswitch.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.riboswitch"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sebaran, kekhasan, dan cara kerja riboswitch.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Riboswitch tiamin pirofosfat (TPP) tidak hanya dijumpai pada bakteri, tetapi juga pada tumbuhan dan fungi.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "Riboswitch TPP ditemukan pada eukariot seperti tumbuhan dan fungi; di sana ia dapat memengaruhi splicing atau pemrosesan mRNA."
+    },
+    {
+     "text": "Riboswitch hanya dapat bekerja pada tahap translasi, karena selama transkripsi mRNA belum terbentuk.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "RNA bakteri melipat saat transkripsi masih berlangsung, sehingga riboswitch dapat membentuk terminator dan menghentikan transkripsi dini.",
+     "true_version": "Riboswitch dapat bekerja pada tahap transkripsi (membentuk terminator saat RNA masih dibuat) maupun translasi.",
+     "misconception": "mRNA dianggap baru dapat berfungsi setelah transkripsinya selesai."
+    },
+    {
+     "text": "Satu riboswitch dapat mengikat berbagai metabolit yang berbeda sama kuatnya, sehingga responsnya tidak spesifik.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "Aptamer sangat selektif; misalnya riboswitch guanin dapat membedakan guanin dari adenin.",
+     "true_version": "Domain aptamer riboswitch sangat selektif terhadap ligannya; misalnya riboswitch guanin dapat membedakan guanin dari adenin.",
+     "misconception": "RNA dianggap terlalu sederhana untuk mengenali molekul secara spesifik seperti protein."
+    },
+    {
+     "text": "Riboswitch umumnya mengatur gen yang terlibat dalam sintesis atau pengangkutan metabolit yang diikatnya.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.riboswitch",
+     "why": "Dengan begitu kadar metabolit sendiri mengatur produksi atau pengambilannya, sebuah umpan balik."
+    }
+   ],
+   "explanation": "Riboswitch adalah sensor RNA yang sangat spesifik, terutama pada bakteri tetapi juga (riboswitch TPP) pada tumbuhan dan fungi. Ia biasanya mengatur gen untuk metabolit yang diikatnya, dan dapat bekerja saat transkripsi maupun translasi."
+  },
+  {
+   "id": "bio.regulasi_gen.atenuasi_trp.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.atenuasi_trp"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang atenuasi operon trp pada E. coli.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peptida pemimpin hasil translasi daerah 1 adalah protein pengatur yang terikat pada operator dan menghentikan transkripsi.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Yang mengatur adalah proses translasinya (posisi ribosom), bukan produk peptidanya.",
+     "true_version": "Peptida pemimpin tidak berperan sebagai pengatur; yang menentukan atenuasi adalah posisi ribosom saat menerjemahkan daerah 1.",
+     "misconception": "Setiap peptida yang ditranslasi dianggap pasti memiliki fungsi pengatur."
+    },
+    {
+     "text": "Atenuasi tetap mengatur operon trp pada mutan trpR⁻ yang tidak memiliki represor fungsional.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Atenuasi bergantung pada laju ribosom di urutan pemimpin, bukan pada represor."
+    },
+    {
+     "text": "Ribosom yang tertahan di kodon triptofan pada daerah 1 memungkinkan daerah 2 berpasangan dengan daerah 3.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Ribosom yang tertahan menutupi daerah 1 sehingga daerah 2 bebas membentuk antiterminator 2:3."
+    },
+    {
+     "text": "Pada atenuasi, triptofan terikat langsung pada mRNA pemimpin sehingga mRNA itu membentuk terminator.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Kadar triptofan dirasakan lewat ketersediaan tRNA-Trp bermuatan yang menentukan laju ribosom; triptofan tidak terikat pada mRNA.",
+     "true_version": "Pada atenuasi, kadar triptofan dirasakan melalui ketersediaan tRNA-Trp bermuatan yang menentukan laju ribosom di urutan pemimpin.",
+     "misconception": "Atenuasi disamakan dengan riboswitch yang mengikat metabolit langsung."
+    }
+   ],
+   "explanation": "Atenuasi mengindera triptofan secara tidak langsung: tRNA-Trp bermuatan menentukan apakah ribosom cepat melewati kodon Trp atau tertahan. Posisi ribosom menentukan jepit rambut mana yang terbentuk (2:3 antiterminator atau 3:4 terminator). Mekanisme ini terpisah dari represor."
+  },
+  {
+   "id": "bio.regulasi_gen.atenuasi_trp.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.atenuasi_trp"
+   ],
+   "stem": "Peneliti membuat mutasi pada urutan pemimpin operon trp di galur E. coli trpR⁻ (tanpa represor fungsional), lalu mengamati transkripsi gen-gen struktural trp. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada medium kaya triptofan, mutasi yang mencegah daerah 3 berpasangan dengan daerah 4 meningkatkan transkripsi gen-gen struktural trp.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Tanpa terminator 3:4, transkripsi tidak dapat dihentikan dini walaupun triptofan melimpah."
+    },
+    {
+     "text": "Jika kedua kodon triptofan di daerah 1 diganti kodon serin, transkripsi gen-gen trp tidak lagi meningkat ketika triptofan sedikit, selama serin tersedia cukup.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Ribosom tidak lagi tertahan karena kekurangan triptofan; ia melaju, menutupi daerah 2, dan terminator 3:4 terbentuk."
+    },
+    {
+     "text": "Menghapus daerah 2 membuat transkripsi selalu berlanjut ke gen-gen struktural, karena terminator tidak dapat terbentuk.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Daerah 2 adalah bagian antiterminator, bukan terminator; tanpa daerah 2, jepit 3:4 terbentuk dan transkripsi hampir selalu berhenti.",
+     "true_version": "Menghapus daerah 2 membuat antiterminator 2:3 tidak dapat terbentuk, sehingga terminator 3:4 terbentuk dan transkripsi hampir selalu berhenti dini.",
+     "misconception": "Daerah 2 dianggap bagian dari terminator."
+    },
+    {
+     "text": "Mutasi yang menghilangkan kodon start peptida pemimpin, sehingga daerah 1 tidak ditranslasi, membuat transkripsi gen-gen trp tetap rendah walaupun triptofan sedikit.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Tanpa ribosom, daerah 1 berpasangan dengan daerah 2, lalu daerah 3 berpasangan dengan daerah 4 membentuk terminator."
+    }
+   ],
+   "explanation": "Kuncinya adalah pasangan jepit rambut: 3:4 menghentikan, 2:3 mencegah 3:4. Transkripsi berlanjut hanya bila ribosom tertahan di kodon Trp (triptofan sedikit) sehingga daerah 2 bebas berpasangan dengan 3. Tanpa kodon Trp, tanpa translasi, atau tanpa daerah 2, terminator terbentuk; tanpa pasangan 3:4, tidak ada yang menghentikan transkripsi."
+  },
+  {
+   "id": "bio.regulasi_gen.atenuasi_trp.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.regulasi_gen.atenuasi_trp"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang atenuasi dan hubungannya dengan mekanisme pengaturan lain.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Atenuasi hanya ditemukan pada operon trp, karena hanya kodon triptofan yang dapat membuat ribosom tertahan.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Operon biosintesis asam amino lain juga memakai atenuasi; misalnya peptida pemimpin operon his memiliki tujuh kodon histidin berurutan.",
+     "true_version": "Atenuasi juga mengatur operon biosintesis asam amino lain; misalnya urutan pemimpin operon his memiliki tujuh kodon histidin berurutan.",
+     "misconception": "Atenuasi dianggap sifat khusus triptofan."
+    },
+    {
+     "text": "Atenuasi bekerja dengan menghalangi RNA polimerase mengikat promotor ketika triptofan melimpah.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Pada atenuasi, RNA polimerase sudah memulai transkripsi; transkripsi dihentikan dini di urutan pemimpin oleh terminator 3:4.",
+     "true_version": "Pada atenuasi, RNA polimerase sudah memulai transkripsi, lalu transkripsi dihentikan dini di urutan pemimpin oleh terminator 3:4.",
+     "misconception": "Atenuasi disamakan dengan represi di tahap inisiasi."
+    },
+    {
+     "text": "Ketika triptofan melimpah, ribosom melewati kodon Trp, berhenti di kodon stop peptida pemimpin, dan menutupi daerah 2, sehingga daerah 3 dapat berpasangan dengan daerah 4.",
+     "truth": true,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Kodon stop peptida pemimpin terletak di dekat daerah 2; ribosom yang berhenti di sana menutupi daerah 2 sehingga antiterminator 2:3 tidak terbentuk dan terminator 3:4 yang terbentuk."
+    },
+    {
+     "text": "Operon trp hanya diatur oleh atenuasi; represor trp tidak berperan ketika triptofan melimpah.",
+     "truth": false,
+     "atom": "bio.regulasi_gen.atenuasi_trp",
+     "why": "Kedua mekanisme bekerja bersama: represor dengan triptofan sebagai korepresor menekan inisiasi, sedangkan atenuasi menghentikan sebagian transkrip yang lolos.",
+     "true_version": "Operon trp diatur oleh represi (represor dengan triptofan sebagai korepresor) dan atenuasi yang bekerja bersama.",
+     "misconception": "Satu operon dianggap hanya memiliki satu mekanisme pengaturan."
+    }
+   ],
+   "explanation": "Atenuasi menghentikan transkripsi yang sudah dimulai, bukan mencegah inisiasi, dan bekerja bersama represor trp. Kodon asam amino mana pun dapat membuat ribosom tertahan bila tRNA bermuatannya langka, sehingga operon his dan lainnya juga memakai atenuasi. Bila triptofan melimpah, ribosom yang berhenti di kodon stop menutupi daerah 2 sehingga terminator 3:4 terbentuk."
+  }
+ ]
+}
