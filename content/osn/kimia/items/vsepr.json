@@ -1,0 +1,3276 @@
+{
+ "items": [
+  {
+   "id": "kim.vsepr.domain_elektron.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.domain_elektron"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jumlah domain elektron di sekitar atom pusat berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada molekul BF₃, PEB pada ketiga atom F ikut dihitung sebagai domain elektron atom B, sehingga B memiliki lebih dari 3 domain.",
+     "truth": false,
+     "atom": "kim.vsepr.domain_elektron",
+     "why": "Yang dihitung hanya ikatan dari atom pusat dan PEB milik atom pusat. B terikat pada 3 atom F tanpa PEB, jadi 3 domain.",
+     "true_version": "Pada molekul BF₃, hanya ikatan B–F dan PEB milik B yang dihitung, sehingga B memiliki 3 domain elektron.",
+     "misconception": "Semua PEB dalam molekul, termasuk PEB pada atom luar, dihitung sebagai domain atom pusat."
+    },
+    {
+     "text": "Pada molekul CO₂ (O=C=O), atom C memiliki 4 domain elektron karena setiap ikatan rangkap dua terdiri atas dua pasang elektron.",
+     "truth": false,
+     "atom": "kim.vsepr.domain_elektron",
+     "why": "Setiap ikatan dihitung satu domain, berapa pun ordenya. C terikat pada 2 atom O dan tidak memiliki PEB, jadi 2 domain.",
+     "true_version": "Pada molekul CO₂ (O=C=O), atom C memiliki 2 domain elektron karena setiap ikatan rangkap dua dihitung satu domain.",
+     "misconception": "Setiap pasangan elektron ikatan dihitung sebagai domain tersendiri, sehingga ikatan rangkap dua dihitung dua domain."
+    },
+    {
+     "text": "Atom Be dalam BeCl₂ (fasa gas) dan atom S dalam SCl₂ sama-sama terikat pada dua atom Cl, tetapi jumlah domain elektronnya berbeda.",
+     "truth": true,
+     "atom": "kim.vsepr.domain_elektron",
+     "why": "Be (golongan 2A) memakai kedua elektron valensinya untuk berikatan, jadi 2 domain. S (golongan 6A) memakai 2 elektron dan masih memiliki 2 PEB, jadi 4 domain."
+    },
+    {
+     "text": "Pada molekul H₂O, atom O memiliki 4 domain elektron.",
+     "truth": true,
+     "atom": "kim.vsepr.domain_elektron",
+     "why": "O membentuk 2 ikatan O–H dan masih memiliki 2 PEB; 2 + 2 = 4 domain."
+    }
+   ],
+   "explanation": "Jumlah domain = jumlah atom yang terikat pada atom pusat + jumlah PEB pada atom pusat. Ikatan tunggal, rangkap dua, dan rangkap tiga masing-masing satu domain, dan PEB atom luar tidak dihitung. Jadi C pada CO₂ punya 2 domain, O pada H₂O 4 domain, B pada BF₃ 3 domain. Jumlah atom terikat yang sama belum tentu berarti jumlah domain sama, karena PEB atom pusat bisa berbeda."
+  },
+  {
+   "id": "kim.vsepr.domain_elektron.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.domain_elektron"
+   ],
+   "stem": "Jumlah domain elektron di sekitar setiap atom C dalam molekul etuna (asetilena), H–C≡C–H, adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4",
+     "misconception": "Yang dihitung pasangan elektron ikatan: 3 pasang dari C≡C ditambah 1 pasang dari C–H, padahal ikatan rangkap tiga hanya satu domain."
+    },
+    {
+     "text": "8",
+     "misconception": "Yang dihitung jumlah elektron di sekitar C (oktet), bukan jumlah domain."
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3",
+     "misconception": "Atom C yang terikat pada kurang dari 4 atom dianggap memiliki PEB, padahal keempat elektron valensi C sudah dipakai berikatan."
+    },
+    {
+     "text": "1",
+     "misconception": "Hanya ikatan ke atom unsur lain (C–H) yang dihitung; ikatan C≡C dianggap kerangka, bukan domain."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Setiap atom C terikat pada dua atom (satu H lewat ikatan tunggal, satu C lewat ikatan rangkap tiga) dan tidak memiliki PEB: 1 + 3 = 4 elektron valensi C habis untuk berikatan. Ikatan rangkap tiga tetap satu domain, jadi tiap C memiliki 2 domain."
+  },
+  {
+   "id": "kim.vsepr.domain_elektron.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.domain_elektron"
+   ],
+   "stem": "Atom pusat manakah yang memiliki jumlah domain elektron sama dengan atom N dalam NH₃?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Atom Xe dalam XeF₂",
+     "misconception": "Xe dianggap hanya memiliki 2 PEB agar tepat oktet (2 ikatan + 2 PEB = 4), padahal Xe memiliki 3 PEB sehingga 5 domain."
+    },
+    {
+     "text": "Atom B dalam BF₃",
+     "misconception": "Jumlah domain disamakan dengan jumlah atom yang terikat (3 F seperti 3 H pada NH₃), padahal N juga memiliki 1 PEB."
+    },
+    {
+     "text": "Atom S dalam SO₂",
+     "misconception": "Setiap ikatan rangkap S=O dihitung dua domain, padahal S dalam SO₂ memiliki 2 ikatan + 1 PEB = 3 domain."
+    },
+    {
+     "text": "Atom S dalam SCl₂"
+    },
+    {
+     "text": "Atom C dalam C₂H₄",
+     "misconception": "Ikatan rangkap C=C dihitung dua domain sehingga C dianggap punya 4 domain, padahal C pada C₂H₄ hanya 3 domain."
+    }
+   ],
+   "answer": "D",
+   "explanation": "N dalam NH₃: 3 ikatan + 1 PEB = 4 domain. S dalam SCl₂: S (6 elektron valensi) memakai 2 untuk dua ikatan S–Cl, sisa 4 elektron = 2 PEB, jadi 2 + 2 = 4 domain. Xe dalam XeF₂ punya 5 domain, B dalam BF₃ 3 domain, S dalam SO₂ 3 domain, dan C dalam C₂H₄ 3 domain."
+  },
+  {
+   "id": "kim.vsepr.geometri_domain.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.geometri_domain"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang geometri domain elektron (susunan semua domain, termasuk PEB, di sekitar atom pusat) berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Atom S dalam SF₆ memiliki geometri domain oktahedral.",
+     "truth": true,
+     "atom": "kim.vsepr.geometri_domain",
+     "why": "S terikat pada 6 atom F tanpa PEB, jadi 6 domain; enam domain tersusun oktahedral."
+    },
+    {
+     "text": "Atom C dalam CO₂ memiliki geometri domain segitiga datar karena molekulnya terdiri atas tiga atom.",
+     "truth": false,
+     "atom": "kim.vsepr.geometri_domain",
+     "why": "Geometri domain ditentukan jumlah domain di sekitar atom pusat. C dalam CO₂ memiliki 2 domain, jadi linier.",
+     "true_version": "Atom C dalam CO₂ memiliki 2 domain elektron sehingga geometri domainnya linier.",
+     "misconception": "Geometri domain ditentukan oleh jumlah atom dalam molekul, bukan jumlah domain di sekitar atom pusat."
+    },
+    {
+     "text": "Atom P dalam PCl₅ memiliki geometri domain piramida segiempat.",
+     "truth": false,
+     "atom": "kim.vsepr.geometri_domain",
+     "why": "P memiliki 5 domain. Lima domain tersusun sebagai bipiramida trigonal: 3 ekuatorial dalam satu bidang dan 2 aksial.",
+     "true_version": "Atom P dalam PCl₅ memiliki geometri domain bipiramida trigonal.",
+     "misconception": "Lima domain dianggap tersusun sebagai alas persegi dengan satu puncak."
+    },
+    {
+     "text": "Atom N dalam NH₃ memiliki geometri domain piramida trigonal.",
+     "truth": false,
+     "atom": "kim.vsepr.geometri_domain",
+     "why": "N memiliki 4 domain (3 ikatan + 1 PEB), jadi geometri domainnya tetrahedral. Piramida trigonal adalah bentuk molekulnya.",
+     "true_version": "Atom N dalam NH₃ memiliki geometri domain tetrahedral; piramida trigonal adalah bentuk molekulnya.",
+     "misconception": "Geometri domain disamakan dengan bentuk molekul, yaitu PEB diabaikan."
+    }
+   ],
+   "explanation": "Geometri domain hanya bergantung pada jumlah domain di sekitar atom pusat: 2 linier, 3 segitiga datar, 4 tetrahedral, 5 bipiramida trigonal, 6 oktahedral. PEB ikut dihitung, jadi NH₃ (4 domain) geometri domainnya tetrahedral walaupun bentuk molekulnya piramida trigonal."
+  },
+  {
+   "id": "kim.vsepr.geometri_domain.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.geometri_domain"
+   ],
+   "stem": "Atom pusat suatu molekul membentuk 3 ikatan tunggal dan memiliki 2 PEB. Geometri domain elektron atom pusat tersebut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "segitiga datar",
+     "misconception": "Hanya ikatan yang dihitung sebagai domain; kedua PEB diabaikan."
+    },
+    {
+     "text": "bentuk T",
+     "misconception": "Bentuk molekul (yang hanya melihat posisi atom) disamakan dengan geometri domain."
+    },
+    {
+     "text": "tetrahedral",
+     "misconception": "Jumlah domain dianggap tidak mungkin lebih dari 4 karena aturan oktet."
+    },
+    {
+     "text": "piramida segiempat",
+     "misconception": "Lima domain dianggap tersusun sebagai alas persegi dengan satu puncak."
+    },
+    {
+     "text": "bipiramida trigonal"
+    }
+   ],
+   "answer": "E",
+   "explanation": "3 ikatan + 2 PEB = 5 domain. Lima domain selalu tersusun bipiramida trigonal. Bentuk molekulnya (hanya posisi atom) adalah bentuk T, misalnya ClF₃, tetapi pertanyaan menanyakan geometri domain."
+  },
+  {
+   "id": "kim.vsepr.geometri_domain.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.geometri_domain"
+   ],
+   "stem": "Pasangan jumlah domain elektron pada atom pusat dan geometri domainnya yang benar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4 domain – segiempat datar",
+     "misconception": "Bentuk dibaca dari gambar struktur Lewis di kertas, yang tampak datar, padahal 4 domain tersusun tetrahedral."
+    },
+    {
+     "text": "5 domain – bipiramida trigonal"
+    },
+    {
+     "text": "3 domain – piramida trigonal",
+     "misconception": "Piramida trigonal (bentuk NH₃ yang punya 3 atom H) disamakan dengan geometri untuk 3 domain, padahal 3 domain tersusun segitiga datar."
+    },
+    {
+     "text": "2 domain – bengkok",
+     "misconception": "Dua domain dianggap bengkok seperti H₂O yang terikat pada 2 atom, padahal 2 domain tersusun linier."
+    },
+    {
+     "text": "6 domain – heksagonal datar",
+     "misconception": "Enam domain dianggap tersusun dalam satu bidang seperti cincin, padahal 6 domain tersusun oktahedral."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Geometri domain: 2 linier, 3 segitiga datar, 4 tetrahedral, 5 bipiramida trigonal, 6 oktahedral. Domain menyebar ke tiga dimensi agar sejauh mungkin, jadi 4 domain tidak sebidang dan 6 domain tidak membentuk segienam."
+  },
+  {
+   "id": "kim.vsepr.notasi_axe.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.notasi_axe"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang notasi VSEPR AXₙEₘ (A = atom pusat, X = atom yang terikat pada A, E = PEB pada A) berikut. (Elektron valensi: C = 4, P = 5, S = 6, Xe = 8)",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Notasi VSEPR untuk H₂S adalah AX₂E₂.",
+     "truth": true,
+     "atom": "kim.vsepr.notasi_axe",
+     "why": "S memakai 2 dari 6 elektron valensinya untuk dua ikatan S–H; sisa 4 elektron = 2 PEB."
+    },
+    {
+     "text": "Notasi VSEPR untuk XeF₄ adalah AX₄E₂.",
+     "truth": true,
+     "atom": "kim.vsepr.notasi_axe",
+     "why": "Xe memakai 4 dari 8 elektron valensinya untuk empat ikatan Xe–F; sisa 4 elektron = 2 PEB."
+    },
+    {
+     "text": "Notasi VSEPR untuk CO₂ adalah AX₄ karena atom C membentuk empat pasang elektron ikatan.",
+     "truth": false,
+     "atom": "kim.vsepr.notasi_axe",
+     "why": "n menghitung atom yang terikat pada atom pusat, bukan pasangan elektron ikatan. C terikat pada 2 atom O dan tidak punya PEB: (4 − 4)/2 = 0.",
+     "true_version": "Notasi VSEPR untuk CO₂ adalah AX₂ karena atom C terikat pada dua atom O dan tidak memiliki PEB.",
+     "misconception": "Setiap pasangan elektron ikatan dihitung sebagai satu X, sehingga ikatan rangkap dua dihitung dua X."
+    },
+    {
+     "text": "Notasi VSEPR untuk PCl₃ adalah AX₃E.",
+     "truth": true,
+     "atom": "kim.vsepr.notasi_axe",
+     "why": "P memakai 3 dari 5 elektron valensinya untuk tiga ikatan P–Cl; sisa 2 elektron = 1 PEB."
+    }
+   ],
+   "explanation": "n = jumlah atom yang terikat pada atom pusat (bukan jumlah pasangan ikatan); m = PEB atom pusat = (elektron valensi atom pusat − elektron yang dipakai berikatan)/2. PCl₃: (5 − 3)/2 = 1 → AX₃E; XeF₄: (8 − 4)/2 = 2 → AX₄E₂; H₂S: (6 − 2)/2 = 2 → AX₂E₂; CO₂: (4 − 4)/2 = 0 → AX₂."
+  },
+  {
+   "id": "kim.vsepr.notasi_axe.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.notasi_axe"
+   ],
+   "stem": "Notasi VSEPR untuk molekul IF₅ adalah … (Elektron valensi: I = 7, F = 7)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "AX₅E"
+    },
+    {
+     "text": "AX₅",
+     "misconception": "Semua elektron valensi I dianggap habis dipakai berikatan, sehingga PEB pada I tidak dihitung."
+    },
+    {
+     "text": "AX₅E₂",
+     "misconception": "Sisa elektron (2) langsung dipakai sebagai m tanpa dibagi dua, padahal 2 elektron = 1 pasang."
+    },
+    {
+     "text": "AX₆",
+     "misconception": "PEB pada atom pusat ikut dihitung sebagai X."
+    },
+    {
+     "text": "AX₅E₃",
+     "misconception": "Atom I dianggap tetap memiliki 3 PEB seperti atom halogen yang hanya membentuk satu ikatan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "I memiliki 7 elektron valensi dan memakai 5 untuk lima ikatan tunggal I–F. Sisa 2 elektron = 1 PEB, jadi IF₅ adalah AX₅E (6 domain)."
+  },
+  {
+   "id": "kim.vsepr.notasi_axe.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.notasi_axe"
+   ],
+   "stem": "Belerang membentuk fluorida SF₂ₖ dengan k = {k}; semua ikatan S–F tunggal. Tentukan n dan m dalam notasi AXₙEₘ untuk atom S, lalu hitung jumlah domain elektron di sekitar S. (S golongan 6A)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k": [
+      1,
+      3,
+      0
+     ]
+    },
+    "answer": "2 * k + (6 - 2 * k) / 2",
+    "steps": [
+     {
+      "text": "n = jumlah atom F = 2 × {k}",
+      "expr": "2 * k"
+     },
+     {
+      "text": "Setiap ikatan tunggal memakai 1 elektron S, jadi m = (6 − 2 × {k}) / 2",
+      "expr": "(6 - 2 * k) / 2"
+     },
+     {
+      "text": "Jumlah domain = n + m = 2 × {k} + (6 − 2 × {k}) / 2",
+      "expr": "2 * k + (6 - 2 * k) / 2"
+     }
+    ],
+    "unit": "domain",
+    "tolerance": 0.01
+   },
+   "explanation": "n dihitung dari jumlah atom F, m dari sisa elektron valensi S dibagi dua. k = 1: SF₂ adalah AX₂E₂ (4 domain); k = 2: SF₄ adalah AX₄E (5 domain); k = 3: SF₆ adalah AX₆ (6 domain)."
+  },
+  {
+   "id": "kim.vsepr.bentuk_ax2_ax3_ax4.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.bentuk_ax2_ax3_ax4"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bentuk molekul berikut. (Golongan: Be 2A, B 3A, C 4A, Si 4A)",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Molekul BeCl₂ dalam fasa gas berbentuk linier.",
+     "truth": true,
+     "atom": "kim.vsepr.bentuk_ax2_ax3_ax4",
+     "why": "Be memakai kedua elektron valensinya untuk dua ikatan Be–Cl dan tidak memiliki PEB: AX₂, linier."
+    },
+    {
+     "text": "Molekul BF₃ berbentuk piramida trigonal karena atom B terikat pada tiga atom F.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_ax2_ax3_ax4",
+     "why": "B memakai ketiga elektron valensinya untuk berikatan, jadi tidak ada PEB: AX₃, bentuknya segitiga datar.",
+     "true_version": "Molekul BF₃ berbentuk segitiga datar karena atom B tidak memiliki PEB (AX₃).",
+     "misconception": "Semua molekul AB₃ dianggap berbentuk piramida seperti NH₃, tanpa memeriksa PEB atom pusat."
+    },
+    {
+     "text": "Molekul SiCl₄ berbentuk segiempat datar dengan atom Si di tengah.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_ax2_ax3_ax4",
+     "why": "Si terikat pada 4 atom Cl tanpa PEB: AX₄. Empat domain tersusun tetrahedral, jadi bentuknya tetrahedral.",
+     "true_version": "Molekul SiCl₄ berbentuk tetrahedral (AX₄).",
+     "misconception": "Bentuk molekul dibaca dari gambar struktur Lewis di kertas, yang tampak datar."
+    },
+    {
+     "text": "Molekul CO₂ berbentuk linier walaupun atom C membentuk dua ikatan rangkap dua.",
+     "truth": true,
+     "atom": "kim.vsepr.bentuk_ax2_ax3_ax4",
+     "why": "Setiap ikatan rangkap dua tetap satu domain; C memiliki 2 domain tanpa PEB: AX₂, linier."
+    }
+   ],
+   "explanation": "Jika atom pusat tidak memiliki PEB, bentuk molekul sama dengan geometri domainnya: AX₂ linier (BeCl₂, CO₂), AX₃ segitiga datar (BF₃), AX₄ tetrahedral (SiCl₄). Ikatan rangkap tidak mengubah jumlah domain."
+  },
+  {
+   "id": "kim.vsepr.bentuk_ax2_ax3_ax4.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.bentuk_ax2_ax3_ax4"
+   ],
+   "stem": "Molekul yang atom pusatnya tidak memiliki PEB dan berbentuk segitiga datar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NH₃",
+     "misconception": "PEB pada N diabaikan, sehingga setiap molekul AB₃ dianggap segitiga datar."
+    },
+    {
+     "text": "ClF₃",
+     "misconception": "Cl dianggap tidak memiliki PEB karena sudah berikatan dengan tiga atom F, padahal Cl masih memiliki 2 PEB."
+    },
+    {
+     "text": "SO₂",
+     "misconception": "S dianggap tidak memiliki PEB karena elektron valensinya dikira habis untuk dua ikatan rangkap dua, padahal S masih memiliki 1 PEB."
+    },
+    {
+     "text": "NF₃",
+     "misconception": "F yang sangat elektronegatif dianggap menarik PEB N sehingga N tidak lagi memiliki PEB."
+    },
+    {
+     "text": "SO₃"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pada SO₃ setiap O terikat rangkap dua pada S, sehingga keenam elektron valensi S dipakai berikatan: m = (6 − 6)/2 = 0. S memiliki 3 domain tanpa PEB (AX₃), jadi bentuknya segitiga datar. NH₃ dan NF₃ adalah AX₃E (piramida trigonal), ClF₃ adalah AX₃E₂ (bentuk T), SO₂ adalah AX₂E (bengkok)."
+  },
+  {
+   "id": "kim.vsepr.bentuk_ax2_ax3_ax4.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.bentuk_ax2_ax3_ax4"
+   ],
+   "stem": "Atom pusat E dari golongan {g}A membentuk molekul klorida (fasa gas, monomer) dengan memakai setiap elektron valensinya untuk satu ikatan tunggal E–Cl. Hitung jumlah domain elektron di sekitar E.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "g": [
+      2,
+      4,
+      0
+     ]
+    },
+    "answer": "g + (g - g) / 2",
+    "steps": [
+     {
+      "text": "Jumlah atom Cl yang terikat: n = {g}",
+      "expr": "g"
+     },
+     {
+      "text": "PEB pada E: m = ({g} − {g}) / 2",
+      "expr": "(g - g) / 2"
+     },
+     {
+      "text": "Jumlah domain = n + m",
+      "expr": "g + (g - g) / 2"
+     }
+    ],
+    "unit": "domain",
+    "tolerance": 0.01
+   },
+   "explanation": "Semua elektron valensi E dipakai berikatan, jadi m = 0 dan bentuk molekul sama dengan geometri domainnya. g = 2: BeCl₂, AX₂, linier; g = 3: BCl₃, AX₃, segitiga datar; g = 4: CCl₄, AX₄, tetrahedral."
+  },
+  {
+   "id": "kim.vsepr.bentuk_dengan_peb_4.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.bentuk_dengan_peb_4"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bentuk molekul yang atom pusatnya memiliki 4 domain elektron berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Molekul PCl₃ berbentuk piramida trigonal dengan atom P di puncak piramida.",
+     "truth": true,
+     "atom": "kim.vsepr.bentuk_dengan_peb_4",
+     "why": "P memiliki 3 ikatan dan 1 PEB (AX₃E). PEB menempati satu sudut tetrahedron, sehingga P dan tiga atom Cl membentuk piramida dengan P di puncak."
+    },
+    {
+     "text": "Molekul H₂O berbentuk linier karena atom O hanya terikat pada dua atom H.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_dengan_peb_4",
+     "why": "O memiliki 2 ikatan dan 2 PEB (AX₂E₂). Keempat domain tersusun tetrahedral, sehingga kedua atom H tidak segaris dengan O.",
+     "true_version": "Molekul H₂O berbentuk bengkok (AX₂E₂) karena atom O memiliki 2 PEB.",
+     "misconception": "Semua molekul tiga atom AB₂ dianggap linier, tanpa memperhitungkan PEB atom pusat."
+    },
+    {
+     "text": "Geometri domain atom O dalam H₂O sama dengan geometri domain atom C dalam CH₄.",
+     "truth": true,
+     "atom": "kim.vsepr.bentuk_dengan_peb_4",
+     "why": "Keduanya memiliki 4 domain (O: 2 ikatan + 2 PEB; C: 4 ikatan), jadi geometri domainnya sama-sama tetrahedral."
+    },
+    {
+     "text": "Molekul CH₄, NH₃, dan H₂O memiliki bentuk molekul yang sama karena atom pusatnya sama-sama memiliki 4 domain elektron.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_dengan_peb_4",
+     "why": "Geometri domainnya sama (tetrahedral), tetapi bentuk molekul hanya melihat posisi atom: CH₄ tetrahedral, NH₃ piramida trigonal, H₂O bengkok.",
+     "true_version": "CH₄, NH₃, dan H₂O memiliki geometri domain yang sama (tetrahedral), tetapi bentuk molekulnya berbeda: tetrahedral, piramida trigonal, dan bengkok.",
+     "misconception": "Jumlah domain yang sama dianggap selalu menghasilkan bentuk molekul yang sama."
+    }
+   ],
+   "explanation": "Dengan 4 domain, geometri domain selalu tetrahedral. Bentuk molekul bergantung pada berapa domain yang berupa PEB: AX₄ tetrahedral, AX₃E piramida trigonal, AX₂E₂ bengkok."
+  },
+  {
+   "id": "kim.vsepr.bentuk_dengan_peb_4.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.bentuk_dengan_peb_4"
+   ],
+   "stem": "Molekul berikut yang bentuk molekulnya sama dengan bentuk molekul NH₃ adalah … (Elektron valensi: B = 3, C = 4, As = 5, O = 6, Cl = 7)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "BF₃",
+     "misconception": "Molekul dengan rumus AB₃ dianggap pasti berbentuk sama, padahal B tidak memiliki PEB sehingga BF₃ segitiga datar."
+    },
+    {
+     "text": "AsCl₃"
+    },
+    {
+     "text": "ClF₃",
+     "misconception": "Setiap atom pusat yang terikat pada tiga atom dan memiliki PEB dianggap piramida trigonal, padahal Cl memiliki 2 PEB (5 domain) sehingga ClF₃ berbentuk T."
+    },
+    {
+     "text": "H₂O",
+     "misconception": "Molekul yang sama-sama memiliki 4 domain dianggap sama bentuknya."
+    },
+    {
+     "text": "CH₄",
+     "misconception": "NH₃ dianggap tetrahedral, yaitu bentuk molekul disamakan dengan geometri domainnya."
+    }
+   ],
+   "answer": "B",
+   "explanation": "NH₃ adalah AX₃E (piramida trigonal). As segolongan dengan N: As memakai 3 dari 5 elektron valensinya untuk tiga ikatan As–Cl, sisa 1 PEB, jadi AsCl₃ juga AX₃E dan berbentuk piramida trigonal."
+  },
+  {
+   "id": "kim.vsepr.bentuk_dengan_peb_4.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.bentuk_dengan_peb_4"
+   ],
+   "stem": "Atom pusat E dari golongan {g}A periode 2 membentuk hidrida netral EHₙ yang memenuhi oktet: E memiliki 4 domain elektron dan semua ikatan E–H tunggal. Hitung n (jumlah atom H).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "g": [
+      4,
+      6,
+      0
+     ]
+    },
+    "answer": "4 - (g - 4)",
+    "steps": [
+     {
+      "text": "Jumlah domain: n + m = 4",
+      "expr": "4"
+     },
+     {
+      "text": "Elektron valensi E terbagi untuk ikatan (1 per ikatan) dan PEB (2 per PEB): n + 2m = {g}",
+      "expr": "g"
+     },
+     {
+      "text": "Kurangkan kedua persamaan: m = {g} − 4",
+      "expr": "g - 4"
+     },
+     {
+      "text": "n = 4 − m = 4 − ({g} − 4)",
+      "expr": "4 - (g - 4)"
+     }
+    ],
+    "unit": "atom H",
+    "tolerance": 0.01
+   },
+   "explanation": "Golongan 4A (C): CH₄, AX₄, tetrahedral. Golongan 5A (N): NH₃, AX₃E, piramida trigonal. Golongan 6A (O): H₂O, AX₂E₂, bengkok. Geometri domain ketiganya tetrahedral; makin banyak PEB, makin sedikit atom H."
+  },
+  {
+   "id": "kim.vsepr.bentuk_dengan_peb_3.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.bentuk_dengan_peb_3"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang molekul yang atom pusatnya memiliki 3 domain elektron berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Atom pusat bertipe AX₂E memiliki geometri domain tetrahedral karena terdapat PEB.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_dengan_peb_3",
+     "why": "AX₂E memiliki 2 + 1 = 3 domain, dan 3 domain tersusun segitiga datar. Adanya PEB tidak menambah domain di luar PEB itu sendiri.",
+     "true_version": "Atom pusat bertipe AX₂E memiliki 3 domain sehingga geometri domainnya segitiga datar, sedangkan bentuk molekulnya bengkok.",
+     "misconception": "Adanya PEB dianggap selalu menghasilkan geometri domain tetrahedral seperti pada NH₃ dan H₂O."
+    },
+    {
+     "text": "Pada molekul O₃, atom O pusat tidak memiliki PEB karena sudah membentuk satu ikatan tunggal dan satu ikatan rangkap dua.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_dengan_peb_3",
+     "why": "Struktur Lewis O₃ (18 elektron valensi): O pusat berikatan rangkap dua dengan satu O, tunggal dengan O lainnya, dan masih memiliki 1 PEB. Jadi 3 domain (AX₂E).",
+     "true_version": "Pada molekul O₃, atom O pusat memiliki 1 PEB sehingga memiliki 3 domain elektron dan bentuknya bengkok.",
+     "misconception": "Atom yang sudah membentuk ikatan rangkap dianggap tidak lagi memiliki PEB."
+    },
+    {
+     "text": "Molekul SO₂ dan SO₃ memiliki bentuk molekul yang sama karena atom S pada keduanya memiliki 3 domain elektron.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_dengan_peb_3",
+     "why": "Jumlah domain sama (3) berarti geometri domain sama (segitiga datar), tetapi SO₃ tidak punya PEB (AX₃) sedangkan SO₂ punya 1 PEB (AX₂E).",
+     "true_version": "Atom S pada SO₂ dan SO₃ sama-sama memiliki 3 domain, tetapi SO₃ berbentuk segitiga datar (AX₃) sedangkan SO₂ berbentuk bengkok (AX₂E).",
+     "misconception": "Jumlah domain yang sama dianggap selalu menghasilkan bentuk molekul yang sama."
+    },
+    {
+     "text": "Molekul SnCl₂ dalam fasa gas berbentuk bengkok.",
+     "truth": true,
+     "atom": "kim.vsepr.bentuk_dengan_peb_3",
+     "why": "Sn (golongan 4A) memakai 2 elektron untuk dua ikatan Sn–Cl, sisa 2 elektron = 1 PEB. AX₂E, bentuknya bengkok."
+    }
+   ],
+   "explanation": "Atom pusat AX₂E memiliki 3 domain: geometri domain segitiga datar, tetapi karena satu domain berupa PEB, bentuk molekulnya bengkok. Contohnya SO₂, O₃, dan SnCl₂ (gas). Molekul dengan 3 domain tanpa PEB, seperti SO₃, berbentuk segitiga datar."
+  },
+  {
+   "id": "kim.vsepr.bentuk_dengan_peb_3.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.bentuk_dengan_peb_3"
+   ],
+   "stem": "Bentuk molekul SO₂ dan geometri domain atom S-nya berturut-turut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "linier dan linier",
+     "misconception": "PEB pada S diabaikan, sehingga SO₂ dianggap AX₂ seperti CO₂."
+    },
+    {
+     "text": "bengkok dan tetrahedral",
+     "misconception": "S dianggap memiliki 2 PEB seperti O pada H₂O, sehingga dikira memiliki 4 domain."
+    },
+    {
+     "text": "segitiga datar dan segitiga datar",
+     "misconception": "Bentuk molekul disamakan dengan geometri domain, padahal salah satu domain berupa PEB."
+    },
+    {
+     "text": "bengkok dan segitiga datar"
+    },
+    {
+     "text": "segitiga datar dan bengkok",
+     "misconception": "Istilah bentuk molekul dan geometri domain tertukar."
+    }
+   ],
+   "answer": "D",
+   "explanation": "S dalam SO₂ terikat pada 2 atom O dan memiliki 1 PEB (AX₂E), jadi 3 domain. Geometri domainnya segitiga datar; karena salah satu sudut segitiga ditempati PEB, bentuk molekulnya (hanya posisi atom) bengkok."
+  },
+  {
+   "id": "kim.vsepr.bentuk_dengan_peb_3.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.bentuk_dengan_peb_3"
+   ],
+   "stem": "Belerang oksida SOₙ dengan n = {n} digambarkan dengan struktur Lewis yang setiap atom O-nya terikat rangkap dua pada S (oktet S diperluas). Hitung jumlah PEB pada atom S (m dalam notasi AXₙEₘ). (S golongan 6A)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      2,
+      3,
+      0
+     ]
+    },
+    "answer": "(6 - 2 * n) / 2",
+    "steps": [
+     {
+      "text": "Elektron S yang dipakai berikatan = 2 × {n} (2 per ikatan rangkap dua)",
+      "expr": "2 * n"
+     },
+     {
+      "text": "m = (6 − 2 × {n}) / 2",
+      "expr": "(6 - 2 * n) / 2"
+     }
+    ],
+    "unit": "PEB",
+    "tolerance": 0.01
+   },
+   "explanation": "Jumlah domain S = n + m = 3 untuk kedua oksida. n = 2: SO₂ memiliki 1 PEB (AX₂E), bentuknya bengkok. n = 3: SO₃ tidak memiliki PEB (AX₃), bentuknya segitiga datar. Geometri domain keduanya sama-sama segitiga datar."
+  },
+  {
+   "id": "kim.vsepr.bentuk_5_domain.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.bentuk_5_domain"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bentuk molekul yang atom pusatnya memiliki 5 domain elektron berikut. (Elektron valensi: S = 6, Cl = 7, Br = 7, Xe = 8, F = 7)",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Molekul SF₄ berbentuk jungkat-jungkit (seesaw).",
+     "truth": true,
+     "atom": "kim.vsepr.bentuk_5_domain",
+     "why": "S memakai 4 dari 6 elektron valensinya untuk empat ikatan S–F, sisa 1 PEB: AX₄E, bentuk jungkat-jungkit."
+    },
+    {
+     "text": "Molekul BrF₃ berbentuk T.",
+     "truth": true,
+     "atom": "kim.vsepr.bentuk_5_domain",
+     "why": "Br memakai 3 dari 7 elektron valensinya untuk tiga ikatan Br–F, sisa 2 PEB: AX₃E₂, bentuk T."
+    },
+    {
+     "text": "Molekul XeF₂ berbentuk bengkok karena atom Xe memiliki PEB.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_5_domain",
+     "why": "Xe memiliki 2 ikatan dan 3 PEB (AX₂E₃). Ketiga PEB menempati posisi ekuatorial, sehingga kedua atom F berada di posisi aksial yang berseberangan: linier.",
+     "true_version": "Molekul XeF₂ (AX₂E₃) berbentuk linier karena ketiga PEB menempati posisi ekuatorial dan kedua atom F berada di posisi aksial yang berseberangan.",
+     "misconception": "Setiap molekul AB₂ yang atom pusatnya memiliki PEB pasti berbentuk bengkok, seperti H₂O."
+    },
+    {
+     "text": "Atom Cl dalam ClF₃ memiliki 5 domain elektron walaupun hanya terikat pada 3 atom F.",
+     "truth": true,
+     "atom": "kim.vsepr.bentuk_5_domain",
+     "why": "Cl memakai 3 dari 7 elektron valensinya untuk berikatan, sisa 4 elektron = 2 PEB; 3 + 2 = 5 domain."
+    }
+   ],
+   "explanation": "Lima domain tersusun bipiramida trigonal, dan PEB menempati posisi ekuatorial. Bentuknya: AX₄E jungkat-jungkit (SF₄), AX₃E₂ bentuk T (BrF₃, ClF₃), AX₂E₃ linier (XeF₂). Jadi molekul AB₂ dengan PEB tidak selalu bengkok."
+  },
+  {
+   "id": "kim.vsepr.bentuk_5_domain.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.bentuk_5_domain"
+   ],
+   "stem": "Molekul berikut yang berbentuk jungkat-jungkit (seesaw) adalah … (Elektron valensi: C = 4, P = 5, Se = 6, Cl = 7, Xe = 8)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CCl₄",
+     "misconception": "Semua molekul AB₄ dianggap berbentuk sama, padahal C tidak memiliki PEB sehingga CCl₄ tetrahedral."
+    },
+    {
+     "text": "XeF₄",
+     "misconception": "Xe dianggap hanya memiliki 1 PEB, padahal Xe memiliki 2 PEB (AX₄E₂, 6 domain)."
+    },
+    {
+     "text": "SeF₄"
+    },
+    {
+     "text": "PCl₅",
+     "misconception": "Jungkat-jungkit dikira nama lain bipiramida trigonal, padahal PCl₅ (AX₅) tidak memiliki PEB."
+    },
+    {
+     "text": "ClF₃",
+     "misconception": "Notasi AX₃E₂ tertukar dengan AX₄E; ClF₃ berbentuk T."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Se memakai 4 dari 6 elektron valensinya untuk empat ikatan Se–F, sisa 1 PEB: AX₄E (5 domain). PEB di posisi ekuatorial membuat bentuk jungkat-jungkit, sama seperti SF₄."
+  },
+  {
+   "id": "kim.vsepr.bentuk_5_domain.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.bentuk_5_domain"
+   ],
+   "stem": "Suatu fluorida netral EFₓ dengan atom pusat E dari golongan {g}A memiliki 5 domain elektron di sekitar E, dan semua ikatan E–F tunggal. Hitung jumlah PEB pada E (m dalam notasi AXₓEₘ).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "g": [
+      6,
+      8,
+      0
+     ]
+    },
+    "answer": "g - 5",
+    "steps": [
+     {
+      "text": "Jumlah domain: x + m = 5",
+      "expr": "5"
+     },
+     {
+      "text": "Elektron valensi E terbagi untuk ikatan (1 per ikatan) dan PEB (2 per PEB): x + 2m = {g}",
+      "expr": "g"
+     },
+     {
+      "text": "Kurangkan kedua persamaan: m = {g} − 5",
+      "expr": "g - 5"
+     }
+    ],
+    "unit": "PEB",
+    "tolerance": 0.01
+   },
+   "explanation": "Golongan 6A: SF₄, AX₄E, jungkat-jungkit. Golongan 7A: ClF₃, AX₃E₂, bentuk T. Golongan 8A: XeF₂, AX₂E₃, linier. Geometri domain ketiganya bipiramida trigonal; makin banyak PEB, makin sedikit atom F."
+  },
+  {
+   "id": "kim.vsepr.peb_ekuatorial.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.peb_ekuatorial"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang posisi pasangan elektron bebas (PEB) pada geometri domain bipiramida trigonal berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada molekul SF₄, pasangan elektron bebas atom S menempati salah satu posisi aksial karena posisi aksial paling jauh dari atom-atom F.",
+     "truth": false,
+     "atom": "kim.vsepr.peb_ekuatorial",
+     "why": "Posisi aksial justru paling sesak: bersudut 90° dengan tiga posisi lain. PEB mengambil posisi ekuatorial yang hanya punya dua tetangga pada 90°.",
+     "true_version": "Pada molekul SF₄, pasangan elektron bebas atom S menempati posisi ekuatorial karena di sana PEB hanya bersudut 90° dengan dua pasangan elektron, bukan tiga.",
+     "misconception": "Posisi aksial dianggap paling lapang, padahal posisi aksial punya tetangga 90° paling banyak."
+    },
+    {
+     "text": "Pada molekul ClF₃ (AX₃E₂), kedua pasangan elektron bebas atom Cl menempati posisi ekuatorial.",
+     "truth": true,
+     "atom": "kim.vsepr.peb_ekuatorial",
+     "why": "Setiap PEB memilih posisi ekuatorial agar tolakan 90° yang melibatkan PEB sesedikit mungkin; dengan dua PEB, keduanya ekuatorial."
+    },
+    {
+     "text": "Pada molekul XeF₂ (AX₂E₃), dua dari tiga PEB atom Xe berada di posisi aksial sehingga sudut F–Xe–F menjadi 120°.",
+     "truth": false,
+     "atom": "kim.vsepr.peb_ekuatorial",
+     "why": "Ketiga PEB menempati ketiga posisi ekuatorial; kedua atom F tinggal di posisi aksial sehingga F–Xe–F = 180°.",
+     "true_version": "Pada molekul XeF₂ (AX₂E₃), ketiga PEB atom Xe berada di posisi ekuatorial sehingga kedua atom F berada di posisi aksial dan sudut F–Xe–F 180°.",
+     "misconception": "PEB dianggap lebih cocok di posisi aksial, sedangkan atom F diletakkan di bidang ekuatorial."
+    },
+    {
+     "text": "Pada bipiramida trigonal, setiap posisi aksial membentuk sudut 90° dengan tiga posisi ekuatorial.",
+     "truth": true,
+     "atom": "kim.vsepr.peb_ekuatorial",
+     "why": "Sumbu aksial tegak lurus bidang segitiga ekuatorial, jadi sebuah posisi aksial bersudut 90° dengan ketiga posisi ekuatorial."
+    }
+   ],
+   "explanation": "Pada bipiramida trigonal, posisi aksial bersudut 90° dengan tiga posisi, posisi ekuatorial hanya dengan dua. Karena tolakan pada 90° paling kuat dan PEB menolak paling kuat, semua PEB mengambil posisi ekuatorial lebih dahulu."
+  },
+  {
+   "id": "kim.vsepr.peb_ekuatorial.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.peb_ekuatorial"
+   ],
+   "stem": "Atom S pada SF₄ memiliki lima domain elektron (4 PEI dan 1 PEB) yang tersusun bipiramida trigonal. Mengapa PEB menempati posisi ekuatorial, bukan aksial?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Di posisi aksial, PEB bersudut 180° dengan pasangan lain sehingga tolakannya paling besar.",
+     "misconception": "Tolakan dianggap paling besar pada sudut 180°, padahal tolakan makin kuat saat sudut makin kecil."
+    },
+    {
+     "text": "PEB menolak lebih lemah daripada PEI sehingga cukup ditempatkan di posisi yang lebih sesak.",
+     "misconception": "PEB dianggap menolak lebih lemah daripada PEI."
+    },
+    {
+     "text": "Posisi ekuatorial berjumlah tiga sehingga peluang PEB menempatinya lebih besar.",
+     "misconception": "Posisi PEB dianggap ditentukan oleh peluang, bukan oleh usaha memperkecil tolakan."
+    },
+    {
+     "text": "Di posisi ekuatorial, PEB hanya bersudut 90° dengan dua pasangan elektron lain, bukan tiga."
+    },
+    {
+     "text": "Di posisi ekuatorial, PEB membentuk sudut 109,5° dengan semua ikatan S–F.",
+     "misconception": "Sudut tetrahedral dianggap berlaku juga pada bipiramida trigonal."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Tolakan paling kuat terjadi pada sudut 90°. PEB di posisi aksial akan bersudut 90° dengan tiga PEI, sedangkan di posisi ekuatorial hanya dengan dua PEI (dua PEI ekuatorial lain berjarak 120°). Jadi posisi ekuatorial memberi tolakan total paling kecil."
+  },
+  {
+   "id": "kim.vsepr.peb_ekuatorial.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.peb_ekuatorial"
+   ],
+   "stem": "Atom Xe pada XeF₂ memiliki lima domain elektron: 2 PEI dan 3 PEB. Di mana ketiga PEB berada, dan berapa sudut F–Xe–F?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Dua aksial dan satu ekuatorial; sudut F–Xe–F 120°",
+     "misconception": "PEB dianggap lebih cocok di posisi aksial karena posisi itu dikira paling lapang."
+    },
+    {
+     "text": "Ketiganya ekuatorial; sudut F–Xe–F 120°",
+     "misconception": "Atom F dianggap tetap di bidang ekuatorial, padahal jika ketiga posisi ekuatorial diisi PEB, atom F harus aksial."
+    },
+    {
+     "text": "Ketiganya ekuatorial; sudut F–Xe–F 180°"
+    },
+    {
+     "text": "Satu aksial dan dua ekuatorial; sudut F–Xe–F 90°",
+     "misconception": "PEB ditempatkan sembarang tanpa memperhitungkan bahwa posisi aksial memberi tolakan 90° lebih banyak."
+    },
+    {
+     "text": "Tidak ada posisi khusus; sudut F–Xe–F sekitar 104,5°",
+     "misconception": "Setiap molekul AX₂ yang memiliki PEB dianggap bengkok seperti H₂O."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ketiga PEB mengisi ketiga posisi ekuatorial (tolakan 90° yang melibatkan PEB paling sedikit). Dua atom F tinggal di kedua posisi aksial yang saling berseberangan, jadi F–Xe–F = 180° dan molekulnya linier."
+  },
+  {
+   "id": "kim.vsepr.peb_ekuatorial.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.peb_ekuatorial"
+   ],
+   "stem": "Pada SF₄ (lima domain, 1 PEB), bandingkan dua kemungkinan letak PEB. Berapa banyak pasangan PEB–PEI yang bersudut 90° jika PEB di posisi aksial, dan jika PEB di posisi ekuatorial?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Aksial 2, ekuatorial 3",
+     "misconception": "Jumlah tetangga 90° posisi aksial dan ekuatorial tertukar."
+    },
+    {
+     "text": "Aksial 3, ekuatorial 2"
+    },
+    {
+     "text": "Aksial 4, ekuatorial 2",
+     "misconception": "Semua PEI lain dianggap bersudut 90° dengan posisi aksial, termasuk PEI aksial di seberangnya yang sebenarnya bersudut 180°."
+    },
+    {
+     "text": "Aksial 3, ekuatorial 3",
+     "misconception": "Posisi aksial dan ekuatorial dianggap setara."
+    },
+    {
+     "text": "Aksial 1, ekuatorial 2",
+     "misconception": "Hanya PEI aksial di seberangnya yang dianggap berinteraksi dengan PEB aksial."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Posisi aksial bersudut 90° dengan ketiga posisi ekuatorial (dan 180° dengan aksial lainnya): 3 interaksi PEB–PEI pada 90°. Posisi ekuatorial bersudut 90° hanya dengan dua posisi aksial (ekuatorial lain berjarak 120°): 2 interaksi. Karena itu PEB memilih posisi ekuatorial."
+  },
+  {
+   "id": "kim.vsepr.bentuk_6_domain.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.bentuk_6_domain"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang atom pusat dengan enam domain elektron berikut. (Golongan: S 6A, Br 7A, Xe 8A)",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada molekul XeF₄, kedua PEB atom Xe saling berseberangan dengan sudut 180°.",
+     "truth": true,
+     "atom": "kim.vsepr.bentuk_6_domain",
+     "why": "Dua PEB berseberangan agar tolakan PEB–PEB tidak terjadi pada 90°; keempat atom F tersisa membentuk segiempat datar."
+    },
+    {
+     "text": "Molekul BrF₅ berbentuk bipiramida trigonal karena atom Br mengikat lima atom F.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_6_domain",
+     "why": "Br punya 7 elektron valensi; 5 dipakai untuk ikatan, sisa 2 = 1 PEB. Enam domain (AX₅E) memberi bentuk piramida segiempat.",
+     "true_version": "Molekul BrF₅ berbentuk piramida segiempat karena atom Br memiliki lima PEI dan satu PEB (AX₅E).",
+     "misconception": "Bentuk molekul ditentukan hanya dari jumlah atom yang terikat; PEB diabaikan."
+    },
+    {
+     "text": "Pada molekul SF₆, atom S memiliki satu PEB sehingga molekulnya berbentuk piramida segiempat.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_6_domain",
+     "why": "S punya 6 elektron valensi dan keenamnya dipakai untuk enam ikatan S–F, jadi tidak ada PEB (AX₆): oktahedral.",
+     "true_version": "Pada molekul SF₆, atom S tidak memiliki PEB (6 − 6 = 0), sehingga notasinya AX₆ dan bentuknya oktahedral.",
+     "misconception": "Elektron sisa atom pusat salah dihitung sehingga muncul PEB yang sebenarnya tidak ada."
+    },
+    {
+     "text": "Atom pusat dengan notasi AX₄E₂ hanya memiliki empat domain elektron.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_6_domain",
+     "why": "Setiap PEB juga satu domain, jadi AX₄E₂ punya 4 + 2 = 6 domain.",
+     "true_version": "Atom pusat dengan notasi AX₄E₂ memiliki enam domain elektron: empat PEI dan dua PEB.",
+     "misconception": "Jumlah domain dianggap sama dengan jumlah atom yang terikat."
+    }
+   ],
+   "explanation": "Enam domain selalu tersusun oktahedral. Bentuk molekul hanya melihat posisi atom: satu PEB memberi piramida segiempat (AX₅E), dua PEB yang berseberangan memberi segiempat datar (AX₄E₂)."
+  },
+  {
+   "id": "kim.vsepr.bentuk_6_domain.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.bentuk_6_domain"
+   ],
+   "stem": "Iodin pentafluorida, IF₅, memiliki atom pusat I (golongan 7A). Bentuk molekul IF₅ adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "bipiramida trigonal",
+     "misconception": "PEB pada atom I diabaikan sehingga lima ikatan dianggap langsung memberi bipiramida trigonal."
+    },
+    {
+     "text": "segilima datar",
+     "misconception": "Kelima atom F dianggap tersebar rata pada satu bidang di sekitar atom I."
+    },
+    {
+     "text": "oktahedral",
+     "misconception": "Geometri domain (oktahedral) disamakan dengan bentuk molekul."
+    },
+    {
+     "text": "jungkat-jungkit",
+     "misconception": "Jumlah domain salah dihitung menjadi lima, dengan PEB dianggap menggantikan salah satu atom F."
+    },
+    {
+     "text": "piramida segiempat"
+    }
+   ],
+   "answer": "E",
+   "explanation": "I punya 7 elektron valensi; 5 dipakai untuk lima ikatan I–F, sisa 2 = 1 PEB. Jadi ada 6 domain (AX₅E). Domainnya oktahedral, satu posisi diisi PEB, sehingga atom-atomnya membentuk piramida segiempat."
+  },
+  {
+   "id": "kim.vsepr.bentuk_6_domain.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.bentuk_6_domain"
+   ],
+   "stem": "Pada XeF₄ (AX₄E₂), kedua PEB atom Xe berada pada posisi yang saling berseberangan (trans). Alasan yang tepat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "agar keempat atom F dapat tersusun tetrahedral di sekitar atom Xe",
+     "misconception": "Empat ikatan dianggap selalu tersusun tetrahedral."
+    },
+    {
+     "text": "agar tolakan PEB–PEB yang paling kuat tidak terjadi pada sudut 90°"
+    },
+    {
+     "text": "karena PEB menolak lebih lemah daripada PEI sehingga boleh diletakkan di mana saja",
+     "misconception": "PEB dianggap menolak lebih lemah daripada PEI."
+    },
+    {
+     "text": "karena Xe gas mulia sehingga elektronnya tersebar simetris tanpa tolakan",
+     "misconception": "Atom gas mulia dianggap tidak mengikuti tolakan pasangan elektron."
+    },
+    {
+     "text": "karena posisi trans membuat sudut F–Xe–F menjadi 109,5°",
+     "misconception": "Sudut tetrahedral dianggap muncul pada bentuk segiempat datar, padahal F–Xe–F bertetangga di sana 90°."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada oktahedron, dua posisi bisa bersudut 90° (cis) atau 180° (trans). Tolakan PEB–PEB paling kuat, jadi kedua PEB mengambil posisi trans agar tidak bertolakan pada 90°. Keempat atom F tersisa sebidang: segiempat datar dengan F–Xe–F 90°."
+  },
+  {
+   "id": "kim.vsepr.bentuk_6_domain.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.bentuk_6_domain"
+   ],
+   "exam_only": false,
+   "stem": "Brom pentafluorida, BrF₅, memiliki atom pusat Br (golongan 7A) yang dikelilingi lima atom F. Hitung jumlah seluruh pasangan elektron bebas (pada atom Br dan semua atom F) dalam {m} g BrF₅. (Ar Br = 80, F = 19; NA = 6,022 × 10²³)",
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      50,
+      1
+     ]
+    },
+    "answer": "16 * m / 175 * NA",
+    "steps": [
+     {
+      "text": "Mr BrF₅ = 80 + 5 × 19 = 175",
+      "expr": "80 + 5 * 19"
+     },
+     {
+      "text": "n BrF₅ = {m} / 175 mol",
+      "expr": "m / 175"
+     },
+     {
+      "text": "PEB atom Br = (7 − 5) / 2 = 1, jadi Br punya 6 domain (AX₅E, piramida segiempat)",
+      "expr": "(7 - 5) / 2"
+     },
+     {
+      "text": "Tiap atom F punya 3 PEB; PEB per molekul = 1 + 5 × 3 = 16",
+      "expr": "1 + 5 * 3"
+     },
+     {
+      "text": "Jumlah PEB = 16 × ({m} / 175) × 6,022 × 10²³",
+      "expr": "16 * m / 175 * NA"
+     }
+    ],
+    "unit": "pasangan",
+    "tolerance": 0.01
+   },
+   "explanation": "Br memakai 5 dari 7 elektron valensinya untuk lima ikatan Br–F, sisa 2 elektron = 1 PEB, sehingga BrF₅ adalah AX₅E (piramida segiempat). Tiap atom F mempunyai 3 PEB, jadi satu molekul memiliki 1 + 15 = 16 PEB. Kalikan dengan jumlah molekul: (massa / 175) × NA."
+  },
+  {
+   "id": "kim.vsepr.sudut_ikatan_ideal.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.sudut_ikatan_ideal"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sudut ikatan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada PCl₅ terdapat sudut Cl–P–Cl sebesar 90° dan juga sebesar 120°.",
+     "truth": true,
+     "atom": "kim.vsepr.sudut_ikatan_ideal",
+     "why": "Bipiramida trigonal: aksial–ekuatorial 90°, ekuatorial–ekuatorial 120° (dan aksial–aksial 180°)."
+    },
+    {
+     "text": "Sudut ikatan Cl–B–Cl pada BCl₃ adalah 120°.",
+     "truth": true,
+     "atom": "kim.vsepr.sudut_ikatan_ideal",
+     "why": "B punya 3 domain tanpa PEB, tersusun segitiga datar dengan sudut 120°."
+    },
+    {
+     "text": "Pada SF₆, sudut F–S–F antara dua atom F yang bertetangga adalah 90°.",
+     "truth": true,
+     "atom": "kim.vsepr.sudut_ikatan_ideal",
+     "why": "Oktahedral: posisi bertetangga bersudut 90°, posisi berseberangan 180°."
+    },
+    {
+     "text": "Sudut ikatan H–C–H pada CH₄ adalah 90° karena keempat atom H tersusun persegi di sekitar atom C.",
+     "truth": false,
+     "atom": "kim.vsepr.sudut_ikatan_ideal",
+     "why": "Empat domain tersusun tetrahedral (tiga dimensi), bukan persegi datar; sudutnya 109,5°.",
+     "true_version": "Sudut ikatan H–C–H pada CH₄ adalah 109,5° karena keempat atom H tersusun tetrahedral di sekitar atom C.",
+     "misconception": "Struktur Lewis yang digambar datar di kertas dianggap sebagai bentuk molekul sebenarnya."
+    }
+   ],
+   "explanation": "Sudut ideal ditentukan oleh jumlah domain: 2 → 180°, 3 → 120°, 4 → 109,5°, 5 → 90° dan 120° (serta 180° aksial–aksial), 6 → 90° (serta 180° untuk posisi berseberangan)."
+  },
+  {
+   "id": "kim.vsepr.sudut_ikatan_ideal.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.sudut_ikatan_ideal"
+   ],
+   "stem": "Molekul manakah yang sudut ikatannya 109,5°?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CO₂",
+     "misconception": "Semua molekul dianggap bersudut tetrahedral, padahal CO₂ hanya punya 2 domain (180°)."
+    },
+    {
+     "text": "BF₃",
+     "misconception": "Tiga ikatan dianggap tersusun piramida tetrahedral, padahal BF₃ segitiga datar (120°)."
+    },
+    {
+     "text": "SiH₄"
+    },
+    {
+     "text": "SF₆",
+     "misconception": "Banyak ikatan dianggap tetap bersudut tetrahedral, padahal enam domain oktahedral bersudut 90°."
+    },
+    {
+     "text": "XeF₄",
+     "misconception": "Molekul dengan empat ikatan dianggap selalu bersudut 109,5°, padahal XeF₄ segiempat datar (90°)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "SiH₄ punya 4 domain tanpa PEB (AX₄), jadi tetrahedral dengan sudut 109,5°. CO₂ 180°, BF₃ 120°, SF₆ dan XeF₄ 90°."
+  },
+  {
+   "id": "kim.vsepr.sudut_ikatan_ideal.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.sudut_ikatan_ideal"
+   ],
+   "stem": "Pada molekul PF₅ (bipiramida trigonal), sudut antara ikatan P–F aksial dan ikatan P–F ekuatorial adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "120°",
+     "misconception": "Sudut ekuatorial–ekuatorial disangka sudut aksial–ekuatorial."
+    },
+    {
+     "text": "180°",
+     "misconception": "Sudut aksial–aksial disangka sudut aksial–ekuatorial."
+    },
+    {
+     "text": "109,5°",
+     "misconception": "Sudut tetrahedral dianggap berlaku untuk semua geometri domain."
+    },
+    {
+     "text": "90°"
+    },
+    {
+     "text": "72°",
+     "misconception": "Lima ikatan dianggap tersebar rata pada satu bidang (360° : 5)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Sumbu aksial tegak lurus bidang ekuatorial, jadi setiap ikatan aksial bersudut 90° dengan ketiga ikatan ekuatorial. Antar-ekuatorial 120°, antar-aksial 180°."
+  },
+  {
+   "id": "kim.vsepr.sudut_ikatan_peb.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.sudut_ikatan_peb"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaruh pasangan elektron bebas (PEB) pada sudut ikatan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sudut H–O–H pada H₂O lebih besar daripada sudut H–N–H pada NH₃ karena atom O hanya mengikat dua atom H sehingga ikatannya lebih leluasa.",
+     "truth": false,
+     "atom": "kim.vsepr.sudut_ikatan_peb",
+     "why": "O memiliki dua PEB (N hanya satu), sehingga desakan pada PEI lebih besar: H₂O ≈104,5° < NH₃ ≈107°.",
+     "true_version": "Sudut H–O–H pada H₂O (≈104,5°) lebih kecil daripada sudut H–N–H pada NH₃ (≈107°) karena atom O memiliki dua PEB.",
+     "misconception": "Lebih sedikit atom terikat dianggap memberi ruang lebih lebar bagi ikatan, tanpa memperhitungkan PEB."
+    },
+    {
+     "text": "PEB menolak lebih kuat daripada PEI karena PEB ditarik oleh dua inti atom.",
+     "truth": false,
+     "atom": "kim.vsepr.sudut_ikatan_peb",
+     "why": "PEI-lah yang ditarik oleh dua inti. PEB hanya ditarik oleh atom pusat, sehingga awannya lebih lebar di dekat atom pusat.",
+     "true_version": "PEB menolak lebih kuat daripada PEI karena PEB hanya ditarik oleh satu inti (atom pusat), sehingga awannya lebih lebar di dekat atom pusat.",
+     "misconception": "Sifat PEI (ditarik dua inti) tertukar dengan sifat PEB."
+    },
+    {
+     "text": "Molekul CH₄ dan ion NH₄⁺ memiliki sudut ikatan H–X–H yang sama, yaitu 109,5°.",
+     "truth": true,
+     "atom": "kim.vsepr.sudut_ikatan_peb",
+     "why": "Keduanya AX₄ tanpa PEB pada atom pusat, sehingga sudutnya tetrahedral ideal 109,5°."
+    },
+    {
+     "text": "Sudut H–N–H pada NH₃ lebih kecil daripada 109,5° karena PEB atom N mendesak ketiga PEI.",
+     "truth": true,
+     "atom": "kim.vsepr.sudut_ikatan_peb",
+     "why": "NH₃ punya 4 domain (tetrahedral), tetapi PEB menolak lebih kuat sehingga sudut H–N–H menyusut menjadi ≈107°."
+    }
+   ],
+   "explanation": "Urutan tolakan PEB–PEB > PEB–PEI > PEI–PEI. Pada geometri domain yang sama, makin banyak PEB makin kecil sudut ikatan: CH₄ (109,5°) > NH₃ (≈107°) > H₂O (≈104,5°)."
+  },
+  {
+   "id": "kim.vsepr.sudut_ikatan_peb.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.sudut_ikatan_peb"
+   ],
+   "stem": "Urutan sudut ikatan H–X–H yang benar untuk CH₄, NH₃, dan H₂O adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H₂O > NH₃ > CH₄",
+     "misconception": "Makin banyak PEB dianggap membuat sudut ikatan makin besar."
+    },
+    {
+     "text": "CH₄ > NH₃ > H₂O"
+    },
+    {
+     "text": "CH₄ = NH₃ = H₂O",
+     "misconception": "Karena ketiganya punya 4 domain, sudut ikatannya dianggap sama-sama 109,5°."
+    },
+    {
+     "text": "CH₄ > H₂O > NH₃",
+     "misconception": "H₂O dianggap lebih leluasa karena hanya mengikat dua atom H; jumlah PEB tidak diperhitungkan."
+    },
+    {
+     "text": "NH₃ > H₂O > CH₄",
+     "misconception": "CH₄ dianggap paling rapat karena paling banyak atom H, padahal tanpa PEB sudutnya justru ideal."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ketiganya punya 4 domain (tetrahedral). CH₄ tanpa PEB: 109,5°. NH₃ dengan 1 PEB: ≈107°. H₂O dengan 2 PEB: ≈104,5°. PEB menolak lebih kuat sehingga makin banyak PEB, makin kecil sudutnya."
+  },
+  {
+   "id": "kim.vsepr.sudut_ikatan_peb.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.sudut_ikatan_peb"
+   ],
+   "stem": "Mengapa pasangan elektron bebas (PEB) menolak lebih kuat daripada pasangan elektron ikatan (PEI)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "PEB berisi lebih banyak elektron daripada PEI.",
+     "misconception": "PEB dianggap berisi lebih dari dua elektron."
+    },
+    {
+     "text": "PEB berada lebih jauh dari atom pusat daripada PEI.",
+     "misconception": "PEB dianggap terletak jauh dari atom pusat, padahal justru lebih dekat dan lebih lebar."
+    },
+    {
+     "text": "PEB ditarik oleh dua inti sehingga awannya lebih padat.",
+     "misconception": "Sifat PEI (ditarik dua inti) tertukar dengan sifat PEB."
+    },
+    {
+     "text": "PEB selalu bersudut 90° dengan semua PEI.",
+     "misconception": "Sudut 90° dianggap selalu terjadi antara PEB dan PEI pada semua geometri."
+    },
+    {
+     "text": "Awan PEB lebih lebar karena hanya ditarik satu inti."
+    }
+   ],
+   "answer": "E",
+   "explanation": "PEI ditarik oleh dua inti (atom pusat dan atom terikat), sehingga awannya memanjang di antara keduanya. PEB hanya ditarik oleh atom pusat, sehingga awannya melebar di dekat atom pusat dan mendesak PEI lebih kuat."
+  },
+  {
+   "id": "kim.vsepr.sudut_ikatan_en.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.sudut_ikatan_en"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaruh keelektronegatifan pada sudut ikatan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sudut F–N–F pada NF₃ lebih kecil daripada sudut H–N–H pada NH₃.",
+     "truth": true,
+     "atom": "kim.vsepr.sudut_ikatan_en",
+     "why": "NF₃ ≈102°, NH₃ ≈107°: atom F yang sangat elektronegatif menarik PEI menjauhi N."
+    },
+    {
+     "text": "Atom pusat yang lebih elektronegatif menarik PEI mendekat sehingga tolakan antar-PEI bertambah dan sudut ikatan cenderung membesar.",
+     "truth": true,
+     "atom": "kim.vsepr.sudut_ikatan_en",
+     "why": "PEI yang terkumpul dekat atom pusat saling berdesakan, sehingga saling menjauh dan sudut membesar (mis. H₂O > H₂S)."
+    },
+    {
+     "text": "Pada NF₃, atom F menarik PEI mendekati atom N sehingga sudut F–N–F mengecil.",
+     "truth": false,
+     "atom": "kim.vsepr.sudut_ikatan_en",
+     "why": "F lebih elektronegatif daripada N, jadi F menarik PEI menjauhi N. Di dekat N, PEI menjadi ramping dan tolakannya berkurang, sehingga sudut mengecil.",
+     "true_version": "Pada NF₃, atom F menarik PEI menjauhi atom N; tolakan antar-PEI di dekat N berkurang sehingga sudut F–N–F mengecil.",
+     "misconception": "Arah tarikan atom terikat yang elektronegatif tertukar: dikira menarik PEI ke arah atom pusat."
+    },
+    {
+     "text": "Sudut H–S–H pada H₂S lebih besar daripada sudut H–O–H pada H₂O karena atom S lebih besar sehingga atom-atom H lebih leluasa merenggang.",
+     "truth": false,
+     "atom": "kim.vsepr.sudut_ikatan_en",
+     "why": "H₂S ≈92°, H₂O ≈104,5°. S kurang elektronegatif, sehingga PEI tidak berdesakan di dekat atom pusat dan sudutnya lebih kecil.",
+     "true_version": "Sudut H–S–H pada H₂S (≈92°) lebih kecil daripada sudut H–O–H pada H₂O (≈104,5°) karena S kurang elektronegatif sehingga PEI tidak berdesakan di dekat atom pusat.",
+     "misconception": "Atom pusat yang lebih besar dianggap memberi ruang lebih lebar sehingga sudut ikatan membesar."
+    }
+   ],
+   "explanation": "Dua efek: atom terikat lebih elektronegatif menarik PEI menjauhi atom pusat sehingga sudut mengecil (NH₃ > NF₃); atom pusat lebih elektronegatif menarik PEI mendekat sehingga sudut membesar (H₂O > H₂S)."
+  },
+  {
+   "id": "kim.vsepr.sudut_ikatan_en.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.sudut_ikatan_en"
+   ],
+   "stem": "Di antara H₂O, H₂S, H₂Se, dan H₂Te, molekul mana yang sudut ikatan H–X–H-nya paling besar, dan apa alasannya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H₂O, karena O paling elektronegatif sehingga PEI berdesakan dekat pusat."
+    },
+    {
+     "text": "H₂Te, karena atom Te paling besar sehingga atom H paling leluasa merenggang.",
+     "misconception": "Atom pusat yang besar dianggap memberi ruang lebih lebar sehingga sudut membesar."
+    },
+    {
+     "text": "H₂S, karena atom S memiliki orbital d yang memperlebar sudut ikatannya.",
+     "misconception": "Orbital d dianggap ikut menentukan sudut ikatan H₂S."
+    },
+    {
+     "text": "Keempatnya sama, karena semuanya berbentuk bengkok dengan dua PEB.",
+     "misconception": "Molekul dengan notasi VSEPR yang sama dianggap pasti bersudut sama."
+    },
+    {
+     "text": "H₂Te, karena atom Te paling elektronegatif sehingga menarik PEI paling kuat.",
+     "misconception": "Keelektronegatifan dianggap naik dari atas ke bawah dalam satu golongan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Keempatnya AX₂E₂ (bengkok), tetapi atom pusatnya berbeda keelektronegatifan. O paling elektronegatif, sehingga PEI tertarik dekat atom O, saling berdesakan, dan saling menjauh: H₂O ≈104,5°, jauh lebih besar daripada H₂S ≈92°. Turun dalam golongan, sudutnya makin kecil."
+  },
+  {
+   "id": "kim.vsepr.sudut_ikatan_en.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.sudut_ikatan_en"
+   ],
+   "stem": "Sudut F–N–F pada NF₃ (≈102°) lebih kecil daripada sudut H–N–H pada NH₃ (≈107°). Penjelasan yang tepat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "F menarik PEI mendekati N sehingga tolakan antar-PEI di dekat N bertambah.",
+     "misconception": "Arah tarikan atom terikat yang elektronegatif tertukar: dikira menarik PEI ke arah atom pusat."
+    },
+    {
+     "text": "Atom N pada NF₃ memiliki dua PEB, sedangkan pada NH₃ hanya satu.",
+     "misconception": "Jumlah PEB pada atom N salah dihitung; keduanya AX₃E dengan satu PEB."
+    },
+    {
+     "text": "Atom-atom F yang besar saling tolak sehingga sudut F–N–F menyempit.",
+     "misconception": "Tolakan antar-atom terikat dianggap menyempitkan sudut, padahal tolakan seperti itu justru melebarkannya."
+    },
+    {
+     "text": "F menarik PEI menjauhi N sehingga tolakan antar-PEI di dekat N berkurang."
+    },
+    {
+     "text": "PEB pada atom-atom F menarik PEB atom N sehingga sudut ikatan mengecil.",
+     "misconception": "PEB pada atom terikat dianggap ikut menentukan sudut ikatan di atom pusat."
+    }
+   ],
+   "answer": "D",
+   "explanation": "NH₃ dan NF₃ sama-sama AX₃E. F jauh lebih elektronegatif daripada H, sehingga menarik PEI menjauhi N. Di dekat N, PEI menjadi lebih ramping dan tolakannya berkurang, sehingga PEB lebih leluasa mendesak dan sudut F–N–F mengecil."
+  },
+  {
+   "id": "kim.vsepr.bentuk_ion.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.bentuk_ion"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bentuk ion poliatomik berikut. (Golongan: N 5A, O 6A, F, Cl, dan I 7A)",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion NO₂⁺ berbentuk bengkok seperti molekul H₂O.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_ion",
+     "why": "Elektron sisa pada N = 5 − 1 − 2 × 2 = 0, jadi N tanpa PEB (AX₂): linier seperti CO₂.",
+     "true_version": "Ion NO₂⁺ berbentuk linier (AX₂, tanpa PEB pada atom N), seperti molekul CO₂.",
+     "misconception": "Semua spesi triatomik dengan atom pusat N atau O dianggap bengkok."
+    },
+    {
+     "text": "Ion ICl₄⁻ berbentuk segiempat datar.",
+     "truth": true,
+     "atom": "kim.vsepr.bentuk_ion",
+     "why": "Elektron sisa pada I = 7 + 1 − 4 = 4, yaitu 2 PEB: AX₄E₂, segiempat datar."
+    },
+    {
+     "text": "Ion I₃⁻ berbentuk bengkok karena atom I pusat memiliki pasangan elektron bebas.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_ion",
+     "why": "Atom I pusat: 7 + 1 − 2 = 6 elektron sisa = 3 PEB (AX₂E₃). Ketiga PEB ekuatorial, kedua atom I ujung aksial, sehingga linier.",
+     "true_version": "Ion I₃⁻ berbentuk linier: atom I pusat memiliki 3 PEB di posisi ekuatorial (AX₂E₃), sehingga kedua atom I ujung berada di posisi aksial.",
+     "misconception": "Adanya PEB pada atom pusat dianggap selalu membuat bentuk bengkok."
+    },
+    {
+     "text": "Ion ClF₂⁺ berbentuk linier karena atom Cl hanya mengikat dua atom F.",
+     "truth": false,
+     "atom": "kim.vsepr.bentuk_ion",
+     "why": "Elektron sisa pada Cl = 7 − 1 − 2 = 4, yaitu 2 PEB: AX₂E₂ dengan 4 domain, bentuknya bengkok.",
+     "true_version": "Ion ClF₂⁺ berbentuk bengkok karena atom Cl memiliki dua PEB (AX₂E₂).",
+     "misconception": "Bentuk ion ditentukan hanya dari jumlah atom yang terikat, tanpa menghitung PEB."
+    }
+   ],
+   "explanation": "Untuk ion, muatan mengubah jumlah elektron atom pusat (+1 per muatan negatif, −1 per muatan positif). Hitung PEB, tulis notasi AXₙEₘ, baru tentukan bentuknya; jumlah atom terikat saja tidak cukup."
+  },
+  {
+   "id": "kim.vsepr.bentuk_ion.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.bentuk_ion"
+   ],
+   "stem": "Pasangan ion yang keduanya berbentuk linier adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NO₂⁺ dan NO₂⁻",
+     "misconception": "NO₂⁻ dianggap tidak punya PEB pada N, sama seperti NO₂⁺."
+    },
+    {
+     "text": "ClF₂⁺ dan I₃⁻",
+     "misconception": "ClF₂⁺ dianggap linier hanya karena mengikat dua atom."
+    },
+    {
+     "text": "ClF₂⁻ dan ClF₂⁺",
+     "misconception": "Muatan ion dianggap tidak mengubah jumlah PEB atom pusat."
+    },
+    {
+     "text": "NO₂⁻ dan ICl₂⁻",
+     "misconception": "NO₂⁻ dianggap linier karena hanya punya dua atom terikat."
+    },
+    {
+     "text": "NO₂⁺ dan I₃⁻"
+    }
+   ],
+   "answer": "E",
+   "explanation": "NO₂⁺: 5 − 1 − 4 = 0, AX₂, linier. I₃⁻: 7 + 1 − 2 = 6 → 3 PEB, AX₂E₃, linier (PEB ekuatorial). NO₂⁻ (AX₂E) dan ClF₂⁺ (AX₂E₂) bengkok; ClF₂⁻ dan ICl₂⁻ (AX₂E₃) linier."
+  },
+  {
+   "id": "kim.vsepr.bentuk_ion.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.bentuk_ion"
+   ],
+   "stem": "Notasi VSEPR dan bentuk ion ClF₂⁺ adalah … (Cl dan F golongan 7A)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "AX₂, linier",
+     "misconception": "PEB pada atom Cl diabaikan."
+    },
+    {
+     "text": "AX₂E₃, linier",
+     "misconception": "Muatan positif dihitung sebagai tambahan elektron, bukan pengurangan."
+    },
+    {
+     "text": "AX₂E₂, bengkok"
+    },
+    {
+     "text": "AX₂E, bengkok",
+     "misconception": "Setiap atom F dianggap memakai 2 elektron atom pusat seperti atom O, sehingga sisa elektron menjadi 2."
+    },
+    {
+     "text": "AX₂E₂, linier",
+     "misconception": "Dua PEB dianggap selalu berseberangan sehingga kedua atom F segaris."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Cl: 7 elektron valensi, muatan + mengurangi 1 menjadi 6, dua ikatan Cl–F memakai 2, sisa 4 = 2 PEB. Notasinya AX₂E₂ (4 domain, tetrahedral), sehingga bentuknya bengkok seperti H₂O."
+  },
+  {
+   "id": "kim.vsepr.bentuk_ion.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.bentuk_ion"
+   ],
+   "exam_only": false,
+   "stem": "Hitung jumlah pasangan elektron bebas pada atom I pusat yang terdapat dalam {n} mol ion triiodida, I₃⁻ (atom I pusat terikat pada dua atom I lain). (I golongan 7A; NA = 6,022 × 10²³)",
+   "template": {
+    "vars": {
+     "n": [
+      0.1,
+      2,
+      2
+     ]
+    },
+    "answer": "3 * n * NA",
+    "steps": [
+     {
+      "text": "Elektron atom I pusat = 7 + 1 (muatan 1−) = 8",
+      "expr": "7 + 1"
+     },
+     {
+      "text": "Dua ikatan I–I memakai 2 elektron; sisa = 8 − 2 = 6",
+      "expr": "8 - 2"
+     },
+     {
+      "text": "PEB atom I pusat = 6 / 2 = 3 (AX₂E₃, linier)",
+      "expr": "6 / 2"
+     },
+     {
+      "text": "Jumlah PEB = 3 × {n} × 6,022 × 10²³",
+      "expr": "3 * n * NA"
+     }
+    ],
+    "unit": "pasangan",
+    "tolerance": 0.01
+   },
+   "explanation": "Muatan 1− menambah satu elektron pada atom I pusat (8 elektron). Dua elektron dipakai untuk dua ikatan, sisa 6 = 3 PEB, sehingga I₃⁻ adalah AX₂E₃ dan berbentuk linier. Setiap ion membawa 3 PEB di atom pusat, jadi jumlahnya 3 × n × NA."
+  },
+  {
+   "id": "kim.vsepr.geometri_atom_pusat_ganda.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.geometri_atom_pusat_ganda"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang geometri di sekitar atom-atom pusat molekul berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada hidrogen peroksida (H–O–O–H), setiap atom O berbentuk linier karena hanya terikat pada dua atom.",
+     "truth": false,
+     "atom": "kim.vsepr.geometri_atom_pusat_ganda",
+     "why": "Setiap O memiliki 2 ikatan dan 2 PEB, jadi 4 domain (AX₂E₂) → bengkok, seperti O pada air.",
+     "true_version": "Pada hidrogen peroksida (H–O–O–H), setiap atom O berbentuk bengkok (AX₂E₂).",
+     "misconception": "Atom yang terikat pada dua atom selalu linier; PEB tidak ikut menentukan bentuk."
+    },
+    {
+     "text": "Pada metanol (CH₃–OH), atom C berbentuk tetrahedral, sedangkan atom O berbentuk bengkok.",
+     "truth": true,
+     "atom": "kim.vsepr.geometri_atom_pusat_ganda",
+     "why": "C memiliki 4 domain ikatan (AX₄) → tetrahedral. O memiliki 2 ikatan dan 2 PEB (AX₂E₂) → bengkok."
+    },
+    {
+     "text": "Pada hidrazin (H₂N–NH₂), setiap atom N berbentuk piramida trigonal.",
+     "truth": true,
+     "atom": "kim.vsepr.geometri_atom_pusat_ganda",
+     "why": "Setiap N terikat pada 2 H dan 1 N serta memiliki 1 PEB (AX₃E) → piramida trigonal."
+    },
+    {
+     "text": "Pada asetonitril (CH₃–C≡N), kedua atom C berbentuk tetrahedral karena setiap atom C membentuk empat ikatan.",
+     "truth": false,
+     "atom": "kim.vsepr.geometri_atom_pusat_ganda",
+     "why": "C pada CH₃ memiliki 4 domain (tetrahedral), tetapi C pada –C≡N hanya terikat pada dua atom (C dan N), jadi 2 domain → linier.",
+     "true_version": "Pada asetonitril (CH₃–C≡N), atom C gugus CH₃ berbentuk tetrahedral, sedangkan atom C gugus C≡N berbentuk linier.",
+     "misconception": "Setiap atom C yang membentuk empat ikatan pasti tetrahedral, walaupun sebagian ikatannya rangkap."
+    }
+   ],
+   "explanation": "Pada molekul dengan beberapa atom pusat, VSEPR diterapkan pada tiap atom pusat secara terpisah. Hitung domain di setiap atom: atom terikat (apa pun orde ikatannya) dan PEB masing-masing satu domain. Jumlah ikatan kovalen tidak menentukan bentuk; jumlah domainlah yang menentukan."
+  },
+  {
+   "id": "kim.vsepr.geometri_atom_pusat_ganda.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.geometri_atom_pusat_ganda"
+   ],
+   "stem": "Pada molekul asetaldehida, CH₃–CHO, bentuk geometri di sekitar atom C gugus CH₃ dan atom C gugus CHO berturut-turut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tetrahedral dan tetrahedral",
+     "misconception": "Setiap atom C yang membentuk empat ikatan pasti tetrahedral, walaupun salah satunya ikatan rangkap."
+    },
+    {
+     "text": "segitiga datar dan segitiga datar",
+     "misconception": "Seluruh molekul mempunyai satu bentuk saja, sehingga semua atom pusatnya berbentuk sama."
+    },
+    {
+     "text": "tetrahedral dan linier",
+     "misconception": "Atom C yang memiliki ikatan rangkap selalu linier, seperti atom C pada CO₂."
+    },
+    {
+     "text": "piramida trigonal dan segitiga datar",
+     "misconception": "Ikatan C–C tidak dihitung sebagai domain, sehingga C metil dianggap punya tiga ikatan dan satu PEB."
+    },
+    {
+     "text": "tetrahedral dan segitiga datar"
+    }
+   ],
+   "answer": "E",
+   "explanation": "C gugus CH₃ terikat pada 3 H dan 1 C tanpa PEB: 4 domain → tetrahedral. C gugus CHO terikat pada C, H, dan O (ikatan rangkap C=O tetap 1 domain) tanpa PEB: 3 domain → segitiga datar, sudut ≈ 120°."
+  },
+  {
+   "id": "kim.vsepr.geometri_atom_pusat_ganda.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.geometri_atom_pusat_ganda"
+   ],
+   "stem": "Metil isosianat memiliki kerangka CH₃–N=C=O; atom N memiliki satu pasangan elektron bebas, sedangkan atom C tengah tidak memiliki pasangan elektron bebas. Menurut VSEPR, bentuk di sekitar atom C metil, atom N, dan atom C tengah berturut-turut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tetrahedral, linier, linier",
+     "misconception": "PEB tidak dihitung sebagai domain, sehingga N yang terikat pada dua atom dianggap linier."
+    },
+    {
+     "text": "tetrahedral, bengkok, linier"
+    },
+    {
+     "text": "tetrahedral, segitiga datar, linier",
+     "misconception": "Geometri domain (segitiga datar) dianggap sama dengan bentuk molekul, padahal satu domain N adalah PEB."
+    },
+    {
+     "text": "tetrahedral, bengkok, bengkok",
+     "misconception": "Setiap atom pusat dengan dua ikatan rangkap berbentuk bengkok, seperti SO₂, walaupun tidak memiliki PEB."
+    },
+    {
+     "text": "segitiga datar, bengkok, linier",
+     "misconception": "C metil hanya dihitung tiga domain karena terikat pada tiga atom H; ikatan C–N terlupakan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "C metil: 4 domain ikatan → tetrahedral. N: terikat pada C metil dan C tengah plus 1 PEB → 3 domain (AX₂E) → bengkok. C tengah: terikat pada N dan O tanpa PEB → 2 domain → linier. Setiap atom pusat dianalisis sendiri-sendiri."
+  },
+  {
+   "id": "kim.vsepr.geometri_atom_pusat_ganda.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.geometri_atom_pusat_ganda"
+   ],
+   "stem": "Asam karboksilat rantai lurus CₙH₂ₙ₊₁–COOH memiliki n = {n}. Atom pusat adalah atom (selain H) yang terikat pada dua atom lain atau lebih. Hitung jumlah atom pusat yang geometri domain elektronnya tetrahedral (4 domain).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      6,
+      0
+     ]
+    },
+    "answer": "n + 1",
+    "steps": [
+     {
+      "text": "Setiap atom C gugus alkil terikat pada 4 atom tanpa PEB (4 domain): ada {n} atom",
+      "expr": "n"
+     },
+     {
+      "text": "Atom C gugus –COOH: terikat pada C, =O, dan –OH tanpa PEB → 3 domain (segitiga datar), tidak dihitung",
+      "expr": "0"
+     },
+     {
+      "text": "Atom O gugus –OH: 2 ikatan + 2 PEB → 4 domain, dihitung 1; O pada C=O adalah atom ujung",
+      "expr": "1"
+     },
+     {
+      "text": "Jumlah = {n} + 1",
+      "expr": "n + 1"
+     }
+    ],
+    "unit": "atom",
+    "tolerance": 0.01
+   },
+   "explanation": "Periksa setiap atom pusat satu per satu. Semua C alkil memiliki 4 domain. C karboksil hanya 3 domain karena ikatan rangkap C=O dihitung satu domain. O gugus hidroksil memiliki 4 domain (geometri domain tetrahedral, bentuknya bengkok). Contoh: asam asetat (n = 1) memiliki 2 atom pusat dengan geometri domain tetrahedral."
+  },
+  {
+   "id": "kim.vsepr.momen_dipol_molekul.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.momen_dipol_molekul"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang momen dipol molekul berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satuan yang lazim untuk momen dipol molekul adalah debye (D), dengan 1 D ≈ 3,34 × 10⁻³⁰ C·m.",
+     "truth": true,
+     "atom": "kim.vsepr.momen_dipol_molekul",
+     "why": "Momen dipol = muatan × jarak; untuk molekul nilainya kecil sehingga dipakai satuan debye."
+    },
+    {
+     "text": "Molekul yang semua ikatannya polar pasti memiliki momen dipol tidak nol.",
+     "truth": false,
+     "atom": "kim.vsepr.momen_dipol_molekul",
+     "why": "Momen dipol molekul adalah jumlah vektor; dipol ikatan yang tersusun simetris dapat saling meniadakan, misalnya pada CO₂ dan BF₃.",
+     "true_version": "Molekul yang semua ikatannya polar dapat memiliki momen dipol nol bila dipol-dipol ikatannya saling meniadakan, misalnya CO₂.",
+     "misconception": "Kepolaran molekul ditentukan hanya oleh kepolaran ikatannya, tidak oleh susunan ikatan dalam ruang."
+    },
+    {
+     "text": "Molekul yang hanya tersusun dari satu jenis unsur, seperti ozon (O₃), pasti memiliki momen dipol nol.",
+     "truth": false,
+     "atom": "kim.vsepr.momen_dipol_molekul",
+     "why": "O₃ berbentuk bengkok dan atom O tengahnya berbeda lingkungan elektronnya dari atom O ujung, sehingga kerapatan elektron tidak tersebar merata; μ(O₃) ≈ 0,53 D.",
+     "true_version": "Ozon (O₃) memiliki momen dipol kecil (≈ 0,53 D) walaupun hanya tersusun dari atom O, karena bentuknya bengkok dan atom O tengah tidak setara dengan atom O ujung.",
+     "misconception": "Molekul yang semua atomnya sejenis pasti nonpolar."
+    },
+    {
+     "text": "Momen dipol NF₃ jauh lebih kecil daripada NH₃, walaupun ikatan N–F sedikit lebih polar daripada N–H.",
+     "truth": true,
+     "atom": "kim.vsepr.momen_dipol_molekul",
+     "why": "Pada NH₃, dipol ikatan N–H mengarah ke N, searah dengan sumbangan PEB N, sehingga saling menguatkan (1,47 D). Pada NF₃, dipol N–F mengarah ke F, berlawanan dengan sumbangan PEB, sehingga sebagian besar saling meniadakan (0,23 D)."
+    }
+   ],
+   "explanation": "Momen dipol molekul adalah jumlah vektor dipol ikatan ditambah sumbangan pasangan elektron bebas. Besarnya ikatan polar saja tidak cukup: arah dan susunan dalam ruang menentukan apakah dipol-dipol itu saling menguatkan atau meniadakan."
+  },
+  {
+   "id": "kim.vsepr.momen_dipol_molekul.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.momen_dipol_molekul"
+   ],
+   "stem": "Momen dipol CO₂ adalah 0, sedangkan momen dipol SO₂ sekitar 1,6 D. Penyebab utama perbedaan ini adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ikatan S–O jauh lebih polar daripada C–O, sehingga dipol SO₂ lebih besar",
+     "misconception": "Perbedaan momen dipol molekul hanya ditentukan oleh kepolaran ikatan (padahal keelektronegatifan C dan S hampir sama)."
+    },
+    {
+     "text": "massa molar SO₂ lebih besar, sehingga awan elektronnya lebih mudah bergeser",
+     "misconception": "Massa molekul menentukan besar momen dipol permanen."
+    },
+    {
+     "text": "CO₂ berikatan rangkap, sedangkan SO₂ berikatan tunggal sehingga dipolnya tidak seimbang",
+     "misconception": "Jenis ikatan (rangkap/tunggal) menentukan ada tidaknya momen dipol; padahal kedua molekul memiliki ikatan rangkap."
+    },
+    {
+     "text": "CO₂ linier sehingga kedua dipol C=O saling meniadakan, sedangkan SO₂ bengkok"
+    },
+    {
+     "text": "atom O pada CO₂ tidak punya pasangan elektron bebas, sehingga tidak ada dipol",
+     "misconception": "Atom O pada CO₂ dianggap tidak memiliki PEB, dan dipol hanya muncul dari PEB atom ujung."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Keelektronegatifan C (2,55) dan S (2,58) hampir sama, jadi ikatan C=O dan S=O sama-sama polar. Bedanya ada pada bentuk: C pada CO₂ memiliki 2 domain → linier, dua dipol berlawanan arah dan saling meniadakan. S pada SO₂ memiliki 1 PEB → bengkok, sehingga resultan dipolnya tidak nol."
+  },
+  {
+   "id": "kim.vsepr.momen_dipol_molekul.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.momen_dipol_molekul"
+   ],
+   "stem": "Molekul hipotetis AX₂ memiliki dua ikatan A–X dengan dipol ikatan yang sama besar. Bila sudut X–A–X dibuat 90°, 120°, dan 180°, urutan momen dipol molekul dari yang terbesar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "180° > 120° > 90°",
+     "misconception": "Makin jauh dua dipol ikatan terpisah, makin besar resultannya."
+    },
+    {
+     "text": "ketiganya sama, karena dipol ikatannya sama",
+     "misconception": "Momen dipol molekul hanya bergantung pada besar dipol ikatan, bukan pada sudut di antaranya."
+    },
+    {
+     "text": "90° > 120° > 180°"
+    },
+    {
+     "text": "120° > 90° > 180°",
+     "misconception": "Sudut 120° dianggap paling 'tidak simetris' sehingga resultannya paling besar."
+    },
+    {
+     "text": "90° = 120° > 180°",
+     "misconception": "Semua molekul bengkok memiliki momen dipol yang sama; hanya bentuk linier yang berbeda."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Resultan dua vektor sama besar μ yang membentuk sudut θ adalah 2μ cos(θ/2). Untuk 90°: 2μ × 0,707 ≈ 1,41μ; untuk 120°: 2μ × 0,5 = μ; untuk 180°: 2μ × 0 = 0. Makin kecil sudutnya, makin searah kedua dipol dan makin besar resultannya."
+  },
+  {
+   "id": "kim.vsepr.momen_dipol_molekul.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.momen_dipol_molekul"
+   ],
+   "stem": "Molekul air berbentuk bengkok dengan sudut H–O–H = 104,5°. Momen dipol satu ikatan O–H (termasuk sumbangan pasangan elektron bebas yang dibagi rata) dianggap {m} D. Hitung momen dipol molekul H₂O. (cos 52,25° = 0,612)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1.4,
+      1.6,
+      2
+     ]
+    },
+    "answer": "2 * m * 0.612",
+    "steps": [
+     {
+      "text": "Kedua dipol O–H sama besar; setengah sudut = 104,5° / 2 = 52,25°",
+      "expr": "104.5 / 2"
+     },
+     {
+      "text": "Komponen satu dipol sepanjang garis bagi sudut = {m} × 0,612",
+      "expr": "m * 0.612"
+     },
+     {
+      "text": "Komponen tegak lurus saling meniadakan; μ = 2 × {m} × 0,612",
+      "expr": "2 * m * 0.612"
+     }
+    ],
+    "unit": "D",
+    "tolerance": 0.01
+   },
+   "explanation": "Uraikan setiap dipol O–H menjadi komponen sepanjang garis bagi sudut H–O–H dan komponen tegak lurusnya. Komponen tegak lurus kedua dipol berlawanan arah dan saling meniadakan; komponen sepanjang garis bagi saling menjumlah: μ = 2 μ(O–H) cos(½ × 104,5°). Hasilnya sekitar 1,7–2,0 D, sesuai nilai percobaan 1,85 D."
+  },
+  {
+   "id": "kim.vsepr.molekul_polar_nonpolar.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.molekul_polar_nonpolar"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kepolaran molekul berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "NH₃ bersifat nonpolar karena ketiga ikatan N–H identik dan tersusun simetris di sekitar atom N.",
+     "truth": false,
+     "atom": "kim.vsepr.molekul_polar_nonpolar",
+     "why": "N memiliki 1 PEB sehingga NH₃ berbentuk piramida trigonal, bukan segitiga datar; resultan dipolnya tidak nol (≈ 1,47 D).",
+     "true_version": "NH₃ bersifat polar karena PEB pada N membuat bentuknya piramida trigonal sehingga dipol N–H tidak saling meniadakan.",
+     "misconception": "Molekul dengan atom-atom terikat yang identik selalu nonpolar, tanpa memperhatikan PEB pada atom pusat."
+    },
+    {
+     "text": "CH₂Cl₂ bersifat nonpolar karena bentuknya tetrahedral seperti CCl₄.",
+     "truth": false,
+     "atom": "kim.vsepr.molekul_polar_nonpolar",
+     "why": "Pada CH₂Cl₂ atom yang terikat pada C tidak identik (2 H dan 2 Cl), sehingga dipol C–Cl dan C–H tidak saling meniadakan; μ ≈ 1,6 D.",
+     "true_version": "CH₂Cl₂ bersifat polar karena, walaupun tetrahedral, atom-atom yang terikat pada C tidak identik.",
+     "misconception": "Setiap molekul tetrahedral pasti nonpolar, apa pun atom yang terikat pada atom pusat."
+    },
+    {
+     "text": "SO₂ bersifat polar karena atom S memiliki satu PEB sehingga molekulnya bengkok.",
+     "truth": true,
+     "atom": "kim.vsepr.molekul_polar_nonpolar",
+     "why": "S pada SO₂ memiliki 3 domain (2 atom O + 1 PEB) → bengkok; kedua dipol S=O tidak berlawanan arah lurus sehingga resultannya tidak nol."
+    },
+    {
+     "text": "BF₃ bersifat nonpolar walaupun ketiga ikatan B–F sangat polar.",
+     "truth": true,
+     "atom": "kim.vsepr.molekul_polar_nonpolar",
+     "why": "B tidak memiliki PEB dan terikat pada tiga F identik: bentuknya segitiga datar, sudut 120°, sehingga ketiga dipol B–F saling meniadakan."
+    }
+   ],
+   "explanation": "Molekul nonpolar bila atom pusat tidak memiliki PEB dan semua atom yang terikat identik (CO₂, BF₃, CCl₄). PEB pada atom pusat (NH₃, SO₂) atau substituen yang berbeda-beda (CH₂Cl₂) membuat dipol ikatan tidak saling meniadakan sehingga molekul polar."
+  },
+  {
+   "id": "kim.vsepr.molekul_polar_nonpolar.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.molekul_polar_nonpolar"
+   ],
+   "stem": "Pasangan molekul yang keduanya bersifat polar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "SO₂ dan NH₃"
+    },
+    {
+     "text": "CO₂ dan H₂O",
+     "misconception": "CO₂ dianggap polar karena ikatan C=O polar, tanpa memperhatikan bentuk liniernya."
+    },
+    {
+     "text": "BF₃ dan NH₃",
+     "misconception": "Rumus AX₃ yang sama dianggap berarti bentuk dan kepolaran yang sama."
+    },
+    {
+     "text": "CCl₄ dan CH₂Cl₂",
+     "misconception": "CCl₄ dianggap polar karena ikatan C–Cl polar, walaupun susunannya simetris."
+    },
+    {
+     "text": "SO₃ dan SO₂",
+     "misconception": "Molekul yang tersusun dari unsur yang sama dianggap memiliki kepolaran yang sama."
+    }
+   ],
+   "answer": "A",
+   "explanation": "SO₂ (bengkok, S memiliki 1 PEB) dan NH₃ (piramida trigonal, N memiliki 1 PEB) sama-sama polar. CO₂ (linier), BF₃ dan SO₃ (segitiga datar), serta CCl₄ (tetrahedral dengan substituen identik) nonpolar karena dipol ikatannya saling meniadakan."
+  },
+  {
+   "id": "kim.vsepr.molekul_polar_nonpolar.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.molekul_polar_nonpolar"
+   ],
+   "stem": "Di antara molekul berikut, yang bersifat nonpolar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "PF₃",
+     "misconception": "Setiap molekul AX₃ dianggap segitiga datar seperti BF₃, padahal P memiliki satu PEB."
+    },
+    {
+     "text": "OF₂",
+     "misconception": "Setiap molekul AX₂ dianggap linier seperti CO₂, padahal O memiliki dua PEB."
+    },
+    {
+     "text": "CHF₃",
+     "misconception": "Setiap molekul tetrahedral dianggap nonpolar, walaupun satu atom yang terikat berbeda."
+    },
+    {
+     "text": "SiF₄"
+    },
+    {
+     "text": "H₂S",
+     "misconception": "Ikatan S–H yang hampir nonpolar dianggap membuat seluruh molekul bengkok itu nonpolar."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Si pada SiF₄ terikat pada empat F identik tanpa PEB → tetrahedral simetris, empat dipol Si–F saling meniadakan. PF₃ (piramida trigonal), OF₂ dan H₂S (bengkok) memiliki PEB pada atom pusat; CHF₃ tetrahedral tetapi substituennya tidak identik. Semuanya polar. (Ikatan S–H memang kurang polar, tetapi H₂S tetap polar, μ ≈ 0,97 D.)"
+  },
+  {
+   "id": "kim.vsepr.molekul_polar_nonpolar.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.molekul_polar_nonpolar"
+   ],
+   "stem": "Bandingkan CCl₄ dan CH₂Cl₂. Sebagai pendekatan, dipol ikatan C–H diabaikan, dipol satu ikatan C–Cl = {m} D, dan sudut Cl–C–Cl dianggap tetrahedral ideal 109,47°. CCl₄ memiliki μ = 0 karena keempat dipol C–Cl saling meniadakan. Hitung momen dipol CH₂Cl₂ menurut pendekatan ini. (cos 54,74° = 1/√3 ≈ 0,577)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1.3,
+      1.7,
+      2
+     ]
+    },
+    "answer": "2 * m / sqrt(3)",
+    "steps": [
+     {
+      "text": "Setengah sudut Cl–C–Cl = 109,47° / 2 = 54,74°; cos 54,74° = 1/√3",
+      "expr": "1 / sqrt(3)"
+     },
+     {
+      "text": "Komponen satu dipol C–Cl sepanjang garis bagi sudut = {m} / √3",
+      "expr": "m / sqrt(3)"
+     },
+     {
+      "text": "μ(CH₂Cl₂) = 2 × {m} / √3",
+      "expr": "2 * m / sqrt(3)"
+     }
+    ],
+    "unit": "D",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada CCl₄ keempat substituen identik sehingga jumlah vektornya nol. Pada CH₂Cl₂ dua dipol C–Cl tidak diimbangi oleh dua C–Cl lainnya; resultannya 2 μ(C–Cl) cos(½ × 109,47°) = 2μ/√3 ≈ 1,15μ. Hasil pendekatan ini (≈ 1,5–2,0 D) dekat dengan nilai percobaan 1,6 D. Bentuk sama-sama tetrahedral, tetapi hanya CCl₄ yang nonpolar."
+  },
+  {
+   "id": "kim.vsepr.dipol_isomer_cis_trans.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.dipol_isomer_cis_trans"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kepolaran isomer cis dan trans berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "trans-1-Bromo-2-kloroetena (BrHC=CHCl) nonpolar karena atom Br dan Cl berada pada sisi yang berseberangan.",
+     "truth": false,
+     "atom": "kim.vsepr.dipol_isomer_cis_trans",
+     "why": "Dipol C–Br dan C–Cl tidak sama besar, jadi walaupun arahnya berlawanan, keduanya tidak saling meniadakan sepenuhnya; molekul tetap sedikit polar.",
+     "true_version": "trans-1-Bromo-2-kloroetena tetap sedikit polar karena dipol C–Br dan C–Cl tidak sama besar sehingga tidak saling meniadakan.",
+     "misconception": "Setiap isomer trans pasti nonpolar, walaupun substituen yang berseberangan berbeda."
+    },
+    {
+     "text": "cis-1,2-Dikloroetena memiliki titik didih lebih tinggi daripada trans-1,2-dikloroetena.",
+     "truth": true,
+     "atom": "kim.vsepr.dipol_isomer_cis_trans",
+     "why": "Isomer cis polar (μ ≈ 1,9 D) sehingga memiliki gaya dipol-dipol tambahan; titik didihnya ≈ 60 °C, isomer trans ≈ 48 °C."
+    },
+    {
+     "text": "trans-1,2-Dikloroetena memiliki momen dipol nol karena kedua dipol C–Cl sejajar dan berlawanan arah.",
+     "truth": true,
+     "atom": "kim.vsepr.dipol_isomer_cis_trans",
+     "why": "Pada isomer trans, kedua Cl berseberangan pada molekul datar sehingga dipol C–Cl (dan C–H) saling meniadakan."
+    },
+    {
+     "text": "Isomer cis dari kompleks segiempat datar PtCl₂(NH₃)₂ (sisplatin) bersifat polar, sedangkan isomer trans-nya nonpolar.",
+     "truth": true,
+     "atom": "kim.vsepr.dipol_isomer_cis_trans",
+     "why": "Pada isomer cis, kedua Cl bersebelahan (90°) sehingga dipol Pt–Cl tidak saling meniadakan. Pada isomer trans, pasangan ligan identik berseberangan (180°) sehingga dipolnya saling meniadakan."
+    }
+   ],
+   "explanation": "Isomer cis dan trans memiliki atom dan ikatan yang sama tetapi susunan ruang berbeda. Isomer trans nonpolar hanya bila substituen yang berseberangan identik sehingga dipolnya tepat saling meniadakan; isomer cis polar dan biasanya bertitik didih lebih tinggi."
+  },
+  {
+   "id": "kim.vsepr.dipol_isomer_cis_trans.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.dipol_isomer_cis_trans"
+   ],
+   "stem": "Molekul berikut yang memiliki momen dipol nol adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "cis-1,2-dikloroetena",
+     "misconception": "Isomer cis dianggap nonpolar karena kedua atom Cl tersusun simetris pada satu sisi."
+    },
+    {
+     "text": "1,1-dikloroetena",
+     "misconception": "Dua Cl pada atom C yang sama dianggap saling meniadakan, padahal keduanya mengarah ke sisi yang sama."
+    },
+    {
+     "text": "trans-1,2-dikloroetena"
+    },
+    {
+     "text": "cis-PtCl₂(NH₃)₂",
+     "misconception": "Kompleks segiempat datar dianggap selalu nonpolar, apa pun susunan ligannya."
+    },
+    {
+     "text": "kloroetena (CH₂=CHCl)",
+     "misconception": "Molekul datar dianggap selalu nonpolar, walaupun hanya ada satu ikatan C–Cl."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hanya pada trans-1,2-dikloroetena kedua dipol C–Cl (dan kedua C–H) berpasangan berlawanan arah sehingga resultannya nol. Pada isomer cis dan 1,1-dikloroetena kedua Cl berada di sisi yang sama; pada kloroetena hanya ada satu C–Cl; pada cis-PtCl₂(NH₃)₂ kedua Cl bersebelahan. Semuanya polar."
+  },
+  {
+   "id": "kim.vsepr.dipol_isomer_cis_trans.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.dipol_isomer_cis_trans"
+   ],
+   "stem": "Titik didih cis-1,2-dikloroetena (≈ 60 °C) lebih tinggi daripada trans-1,2-dikloroetena (≈ 48 °C). Penjelasan yang tepat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "massa molekul isomer cis lebih besar sehingga gaya Londonnya lebih kuat",
+     "misconception": "Isomer cis dan trans dianggap memiliki massa molekul berbeda, padahal rumusnya sama."
+    },
+    {
+     "text": "isomer cis membentuk ikatan hidrogen antarmolekul karena memiliki atom H dan Cl",
+     "misconception": "Ikatan hidrogen terbentuk asal ada H dan atom elektronegatif, padahal H harus terikat langsung pada N, O, atau F."
+    },
+    {
+     "text": "ikatan C=C pada isomer cis lebih kuat sehingga perlu energi lebih besar untuk mendidih",
+     "misconception": "Mendidih dianggap memutus ikatan kovalen di dalam molekul."
+    },
+    {
+     "text": "pada isomer trans dipolnya saling meniadakan sehingga tidak ada gaya antarmolekul",
+     "misconception": "Molekul nonpolar dianggap tidak memiliki gaya antarmolekul sama sekali, padahal gaya London tetap ada."
+    },
+    {
+     "text": "isomer cis polar sehingga ada gaya dipol-dipol tambahan di samping gaya London"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kedua isomer memiliki rumus dan massa yang sama, jadi gaya Londonnya hampir sama. Isomer cis polar (μ ≈ 1,9 D) sehingga molekulnya juga saling tarik melalui gaya dipol-dipol; isomer trans nonpolar dan hanya memiliki gaya London. Gaya antarmolekul total cis lebih besar, sehingga titik didihnya lebih tinggi."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_konsep.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.hibridisasi_konsep"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang teori ikatan valensi dan hibridisasi berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Orbital hibrida hanya dipakai untuk ikatan; pasangan elektron bebas selalu menempati orbital p murni yang tidak terhibridisasi.",
+     "truth": false,
+     "atom": "kim.vsepr.hibridisasi_konsep",
+     "why": "Dalam model hibridisasi yang lazim, PEB juga menempati orbital hibrida; contohnya PEB pada N dalam NH₃ berada pada salah satu orbital sp³.",
+     "true_version": "Pasangan elektron bebas juga dapat menempati orbital hibrida, misalnya PEB atom N dalam NH₃ menempati orbital sp³.",
+     "misconception": "Hanya elektron ikatan yang berada di orbital hibrida; PEB tidak ikut dalam hibridisasi."
+    },
+    {
+     "text": "Pencampuran satu orbital s dengan dua orbital p menghasilkan dua orbital hibrida.",
+     "truth": false,
+     "atom": "kim.vsepr.hibridisasi_konsep",
+     "why": "Jumlah orbital hibrida selalu sama dengan jumlah orbital atom yang dicampur: 1 + 2 = 3 orbital sp².",
+     "true_version": "Pencampuran satu orbital s dengan dua orbital p menghasilkan tiga orbital hibrida sp².",
+     "misconception": "Jumlah orbital hibrida sama dengan jumlah orbital p yang ikut dicampur."
+    },
+    {
+     "text": "Menurut teori ikatan valensi, ikatan kovalen terbentuk bila orbital dua atom tumpang tindih dan sepasang elektron dengan spin berlawanan menempati daerah tumpang tindih itu.",
+     "truth": true,
+     "atom": "kim.vsepr.hibridisasi_konsep",
+     "why": "Inilah gagasan dasar teori ikatan valensi: kerapatan elektron di antara dua inti mengikat keduanya."
+    },
+    {
+     "text": "Keempat orbital sp³ atom C dalam CH₄ tidak setara: satu berenergi seperti orbital s dan tiga seperti orbital p.",
+     "truth": false,
+     "atom": "kim.vsepr.hibridisasi_konsep",
+     "why": "Hibridisasi justru mencampur 2s dan ketiga 2p menjadi empat orbital yang identik bentuk dan energinya; itu sebabnya keempat ikatan C–H setara.",
+     "true_version": "Keempat orbital sp³ atom C dalam CH₄ setara (sama bentuk dan energinya), masing-masing berkarakter 25% s dan 75% p.",
+     "misconception": "Orbital hibrida tetap 'mengingat' asal orbitalnya, sehingga satu tetap seperti s dan sisanya seperti p."
+    }
+   ],
+   "explanation": "Teori ikatan valensi memandang ikatan sebagai tumpang tindih orbital. Hibridisasi mencampur orbital atom satu atom menjadi orbital hibrida yang setara; jumlah orbital hibrida sama dengan jumlah orbital yang dicampur, dan orbital hibrida dapat menampung elektron ikatan maupun PEB."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_konsep.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_konsep"
+   ],
+   "stem": "Konfigurasi elektron atom C keadaan dasar 1s² 2s² 2p² hanya memiliki dua elektron tidak berpasangan, tetapi CH₄ memiliki empat ikatan C–H yang setara. Menurut teori ikatan valensi, hal ini dijelaskan dengan …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "atom C menerima dua elektron dari atom H sehingga punya empat elektron tidak berpasangan",
+     "misconception": "Pembentukan ikatan kovalen dianggap sebagai perpindahan elektron dari H ke C."
+    },
+    {
+     "text": "dua ikatan C–H adalah ikatan kovalen koordinasi dari pasangan elektron 2s atom C",
+     "misconception": "Ikatan yang 'kurang' dianggap terbentuk sebagai ikatan koordinasi, padahal keempat ikatan setara."
+    },
+    {
+     "text": "promosi satu elektron 2s ke 2p, lalu 2s dan tiga 2p bercampur menjadi empat orbital sp³"
+    },
+    {
+     "text": "orbital 2s atom C tumpang tindih sekaligus dengan keempat orbital 1s atom H",
+     "misconception": "Satu orbital dianggap dapat membentuk beberapa ikatan sekaligus."
+    },
+    {
+     "text": "atom C memakai orbital 3d yang kosong untuk membentuk dua ikatan tambahan",
+     "misconception": "Atom periode 2 dianggap dapat memakai orbital d, padahal kulit n = 2 tidak memiliki subkulit d."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Promosi satu elektron 2s ke orbital 2p yang kosong memberi empat elektron tidak berpasangan. Bila keempat orbital itu (satu 2s dan tiga 2p) dibiarkan murni, ikatan C–H akan tidak setara; karena itu 2s dan ketiga 2p dicampur menjadi empat orbital sp³ yang setara dan mengarah ke sudut tetrahedron (109,5°). Energi untuk promosi terbayar oleh terbentuknya dua ikatan tambahan."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_konsep.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_konsep"
+   ],
+   "stem": "Pada hibridisasi, jumlah orbital hibrida yang terbentuk selalu sama dengan …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "jumlah elektron valensi atom pusat",
+     "misconception": "Setiap elektron valensi dianggap menempati satu orbital hibrida sendiri."
+    },
+    {
+     "text": "jumlah atom yang terikat pada atom pusat",
+     "misconception": "PEB dianggap tidak menempati orbital hibrida, sehingga hanya atom terikat yang dihitung."
+    },
+    {
+     "text": "jumlah orbital p yang ikut dicampur",
+     "misconception": "Orbital s dianggap tidak menambah jumlah orbital hibrida."
+    },
+    {
+     "text": "jumlah orbital atom yang dicampur"
+    },
+    {
+     "text": "dua kali jumlah orbital s yang dicampur",
+     "misconception": "Setiap orbital s dianggap terbelah menjadi dua orbital hibrida."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hibridisasi adalah penggabungan matematis orbital atom pada satu atom; jumlah orbital tidak berubah. Satu s + satu p → dua sp; satu s + dua p → tiga sp²; satu s + tiga p → empat sp³."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_sp_sp2_sp3.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.hibridisasi_sp_sp2_sp3"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hibridisasi atom pusat berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Atom C dalam CO₂ berhibridisasi sp² karena membentuk ikatan rangkap dua.",
+     "truth": false,
+     "atom": "kim.vsepr.hibridisasi_sp_sp2_sp3",
+     "why": "C dalam CO₂ hanya terikat pada dua atom O tanpa PEB: 2 domain → sp. Dua orbital p sisanya dipakai untuk dua ikatan π.",
+     "true_version": "Atom C dalam CO₂ berhibridisasi sp karena hanya memiliki dua domain elektron.",
+     "misconception": "Setiap atom yang membentuk ikatan rangkap dua pasti berhibridisasi sp², tanpa menghitung jumlah domain."
+    },
+    {
+     "text": "Atom O dalam H₂O berhibridisasi sp³ karena memiliki dua ikatan dan dua pasangan elektron bebas.",
+     "truth": true,
+     "atom": "kim.vsepr.hibridisasi_sp_sp2_sp3",
+     "why": "2 ikatan + 2 PEB = 4 domain → sp³."
+    },
+    {
+     "text": "Atom N dalam NH₃ berhibridisasi sp² karena hanya terikat pada tiga atom H.",
+     "truth": false,
+     "atom": "kim.vsepr.hibridisasi_sp_sp2_sp3",
+     "why": "PEB pada N juga merupakan domain: 3 ikatan + 1 PEB = 4 domain → sp³.",
+     "true_version": "Atom N dalam NH₃ berhibridisasi sp³ karena memiliki tiga ikatan dan satu PEB (4 domain).",
+     "misconception": "Pasangan elektron bebas tidak dihitung saat menentukan hibridisasi."
+    },
+    {
+     "text": "Atom B dalam BF₃ berhibridisasi sp³ karena terikat pada tiga atom F, seperti N dalam NH₃.",
+     "truth": false,
+     "atom": "kim.vsepr.hibridisasi_sp_sp2_sp3",
+     "why": "B tidak memiliki PEB, jadi hanya ada 3 domain → sp², bentuk segitiga datar. N dalam NH₃ sp³ karena memiliki tambahan 1 PEB.",
+     "true_version": "Atom B dalam BF₃ berhibridisasi sp² karena memiliki tiga domain dan tidak ada PEB.",
+     "misconception": "Atom pusat yang mengikat tiga atom selalu sp³, tanpa melihat ada tidaknya PEB."
+    }
+   ],
+   "explanation": "Hibridisasi ditentukan oleh jumlah domain, bukan jumlah ikatan: hitung atom yang terikat (ikatan rangkap = 1 domain) ditambah PEB. 2 domain → sp, 3 → sp², 4 → sp³."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_sp_sp2_sp3.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_sp_sp2_sp3"
+   ],
+   "stem": "Akrilonitril memiliki struktur CH₂=CH–C≡N. Hibridisasi atom C pertama (CH₂), kedua (CH), dan ketiga (C≡N) berturut-turut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "sp³, sp³, sp³",
+     "misconception": "Setiap atom C membentuk empat ikatan sehingga selalu sp³."
+    },
+    {
+     "text": "sp, sp, sp²",
+     "misconception": "Hubungan dibalik: makin banyak ikatan π, indeks p dianggap makin besar."
+    },
+    {
+     "text": "sp², sp, sp",
+     "misconception": "Atom C yang terikat pada gugus C≡N dianggap ikut berhibridisasi sp."
+    },
+    {
+     "text": "sp³, sp², sp",
+     "misconception": "C ujung yang mengikat dua H dianggap sp³ karena 'empat ikatan', walaupun salah satunya rangkap."
+    },
+    {
+     "text": "sp², sp², sp"
+    }
+   ],
+   "answer": "E",
+   "explanation": "C1 terikat pada 2 H dan C2 (3 domain) → sp². C2 terikat pada H, C1, dan C3 (3 domain) → sp². C3 terikat pada C2 dan N saja (2 domain) → sp. Ikatan rangkap dihitung satu domain."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_sp_sp2_sp3.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_sp_sp2_sp3"
+   ],
+   "stem": "Di antara molekul berikut, yang atom pusatnya berhibridisasi sp² adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "BeCl₂",
+     "misconception": "Atom pusat yang mengikat dua atom halogen dianggap sp² karena ada pasangan elektron pada Cl."
+    },
+    {
+     "text": "SO₂"
+    },
+    {
+     "text": "NH₃",
+     "misconception": "Atom pusat yang mengikat tiga atom dianggap sp², tanpa menghitung PEB."
+    },
+    {
+     "text": "H₂O",
+     "misconception": "Molekul bengkok dianggap selalu sp², seperti SO₂."
+    },
+    {
+     "text": "CO₂",
+     "misconception": "Atom yang membentuk ikatan rangkap dua dianggap pasti sp²."
+    }
+   ],
+   "answer": "B",
+   "explanation": "S pada SO₂ terikat pada dua O dan memiliki satu PEB: 3 domain → sp² (bentuk bengkok). BeCl₂ dan CO₂: 2 domain → sp. NH₃ (3 ikatan + 1 PEB) dan H₂O (2 ikatan + 2 PEB): 4 domain → sp³. Dua molekul bengkok (SO₂ dan H₂O) dapat berbeda hibridisasinya."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_sp_sp2_sp3.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_sp_sp2_sp3"
+   ],
+   "stem": "Suatu hidrokarbon rantai lurus memiliki struktur HC≡C–(CH₂)ₙ–CH=CH₂ dengan n = {n}. Hitung persentase atom C yang berhibridisasi sp³ terhadap seluruh atom C dalam molekul ini.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      6,
+      0
+     ]
+    },
+    "answer": "100 * n / (n + 4)",
+    "steps": [
+     {
+      "text": "Atom C pada HC≡C–: masing-masing 2 domain → sp; ada 2 atom",
+      "expr": "2"
+     },
+     {
+      "text": "Atom C pada –CH=CH₂: masing-masing 3 domain → sp²; ada 2 atom",
+      "expr": "2"
+     },
+     {
+      "text": "Atom C gugus CH₂ jenuh: masing-masing 4 domain → sp³; ada {n} atom",
+      "expr": "n"
+     },
+     {
+      "text": "Jumlah atom C = {n} + 4",
+      "expr": "n + 4"
+     },
+     {
+      "text": "Persentase C sp³ = 100 × {n} / ({n} + 4)",
+      "expr": "100 * n / (n + 4)"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Tentukan hibridisasi tiap atom C dari jumlah domainnya: kedua C pada ikatan rangkap tiga masing-masing hanya terikat pada 2 atom (sp), kedua C pada ikatan rangkap dua terikat pada 3 atom (sp²), dan setiap C gugus CH₂ jenuh terikat pada 4 atom (sp³). Contoh: n = 1 (CH≡C–CH₂–CH=CH₂, 5 atom C) memberi 20% C sp³."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_d.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.hibridisasi_d"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hibridisasi atom pusat pada molekul berikut.",
+   "statements": [
+    {
+     "text": "Atom I dalam IF₅ mengalami hibridisasi sp³d karena I mengikat lima atom F.",
+     "truth": false,
+     "atom": "kim.vsepr.hibridisasi_d",
+     "why": "I memiliki 7 elektron valensi; 5 dipakai berikatan dan 2 sisanya membentuk 1 PEB. Jadi ada 6 domain → sp³d², dengan bentuk piramida segiempat.",
+     "true_version": "Atom I dalam IF₅ mengalami hibridisasi sp³d² karena memiliki 5 ikatan dan 1 PEB (6 domain).",
+     "misconception": "Hibridisasi ditentukan dari jumlah atom yang terikat saja, sehingga PEB atom pusat tidak ikut dihitung."
+    },
+    {
+     "text": "Dalam PCl₅, satu orbital 3d atom P ikut membentuk orbital hibrida.",
+     "truth": true,
+     "atom": "kim.vsepr.hibridisasi_d",
+     "why": "P dalam PCl₅ memiliki 5 domain → sp³d, yaitu campuran satu orbital 3s, tiga orbital 3p, dan satu orbital 3d."
+    },
+    {
+     "text": "Atom Xe dalam XeF₂ mengalami hibridisasi sp karena molekul XeF₂ berbentuk linier.",
+     "truth": false,
+     "atom": "kim.vsepr.hibridisasi_d",
+     "why": "Xe memiliki 2 ikatan dan 3 PEB, jadi 5 domain → sp³d. Bentuknya linier karena ketiga PEB menempati posisi ekuatorial, bukan karena hibridisasinya sp.",
+     "true_version": "Atom Xe dalam XeF₂ mengalami hibridisasi sp³d (2 ikatan + 3 PEB = 5 domain), walaupun bentuk molekulnya linier.",
+     "misconception": "Bentuk molekul linier selalu berarti atom pusatnya berhibridisasi sp."
+    },
+    {
+     "text": "Atom S dalam SF₄ mengalami hibridisasi sp³d.",
+     "truth": true,
+     "atom": "kim.vsepr.hibridisasi_d",
+     "why": "S memiliki 6 elektron valensi; 4 dipakai untuk ikatan S–F dan 2 sisanya membentuk 1 PEB. Jadi ada 4 + 1 = 5 domain → sp³d."
+    }
+   ],
+   "explanation": "Hibridisasi mengikuti jumlah domain atom pusat, yaitu jumlah atom terikat ditambah jumlah PEB: 5 domain → sp³d, 6 domain → sp³d². PEB harus selalu dihitung; bentuk molekul (misalnya linier) tidak cukup untuk menentukan hibridisasi."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_d.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_d"
+   ],
+   "exam_only": false,
+   "stem": "Molekul manakah yang atom pusatnya mengalami hibridisasi sp³d²?",
+   "options": [
+    {
+     "text": "PF₅",
+     "misconception": "Mengira P dalam PF₅ memiliki satu PEB, padahal kelima elektron valensi P sudah dipakai untuk lima ikatan (5 domain, sp³d)."
+    },
+    {
+     "text": "ClF₃",
+     "misconception": "Menghitung PEB Cl sebanyak 3 (lupa bahwa 3 dari 7 elektron valensinya dipakai berikatan), sehingga domainnya dikira 6."
+    },
+    {
+     "text": "SiF₄",
+     "misconception": "Mengira setiap atom pusat periode 3 pasti memakai orbital d dalam hibridisasinya."
+    },
+    {
+     "text": "BrF₅"
+    },
+    {
+     "text": "SF₄",
+     "misconception": "Mengira S dalam SF₄ memiliki 2 PEB seperti Xe dalam XeF₄, padahal S hanya memiliki 1 PEB (5 domain, sp³d)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Br memiliki 7 elektron valensi: 5 dipakai untuk lima ikatan Br–F dan 2 sisanya membentuk 1 PEB. Jadi ada 6 domain → sp³d² (bentuk piramida segiempat). PF₅ (5 + 0), ClF₃ (3 + 2), dan SF₄ (4 + 1) memiliki 5 domain → sp³d; SiF₄ memiliki 4 domain → sp³."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_d.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_d"
+   ],
+   "exam_only": false,
+   "stem": "Molekul XeF₂ dan CO₂ sama-sama berbentuk linier. Hibridisasi atom Xe dalam XeF₂ dan atom C dalam CO₂ berturut-turut adalah …",
+   "options": [
+    {
+     "text": "sp dan sp",
+     "misconception": "Bentuk linier selalu berasal dari hibridisasi sp, sehingga ketiga PEB Xe diabaikan."
+    },
+    {
+     "text": "sp³d² dan sp",
+     "misconception": "Menghitung PEB Xe sebanyak 4 (lupa bahwa 2 elektron valensinya dipakai berikatan), sehingga Xe dikira memiliki 6 domain."
+    },
+    {
+     "text": "sp³d dan sp"
+    },
+    {
+     "text": "sp³ dan sp",
+     "misconception": "Aturan oktet dianggap berlaku juga untuk Xe, sehingga atom pusat dikira paling banyak memiliki 4 domain."
+    },
+    {
+     "text": "sp³d dan sp²",
+     "misconception": "Menganggap C dalam CO₂ memiliki tiga domain, seolah-olah ada PEB pada C atau salah satu ikatan rangkap dihitung dua domain."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Xe: 8 elektron valensi, 2 dipakai untuk dua ikatan Xe–F, sisanya 6 elektron = 3 PEB. Jadi 2 + 3 = 5 domain → sp³d; ketiga PEB di posisi ekuatorial sehingga F–Xe–F linier. C dalam CO₂ hanya memiliki dua domain (dua ikatan rangkap, tanpa PEB) → sp. Bentuk yang sama tidak berarti hibridisasi yang sama."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_d.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_d"
+   ],
+   "exam_only": false,
+   "stem": "Xenon membentuk fluorida dengan rumus XeF₂ₖ (semua ikatan Xe–F tunggal). Tinjau senyawa dengan k = {k}, yaitu molekul yang memiliki 2 × {k} atom F. Berapa jumlah orbital hibrida yang dimiliki atom Xe dalam molekul ini?",
+   "template": {
+    "vars": {
+     "k": [
+      1,
+      2,
+      0
+     ]
+    },
+    "answer": "4 + k",
+    "steps": [
+     {
+      "text": "Elektron valensi Xe yang dipakai untuk ikatan Xe–F = 2 × {k}",
+      "expr": "2*k"
+     },
+     {
+      "text": "PEB pada Xe = (8 − 2 × {k}) / 2",
+      "expr": "(8 - 2*k) / 2"
+     },
+     {
+      "text": "Jumlah domain = jumlah ikatan + PEB = 2 × {k} + (8 − 2 × {k}) / 2 = jumlah orbital hibrida",
+      "expr": "2*k + (8 - 2*k) / 2"
+     }
+    ],
+    "unit": "orbital",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap domain elektron menempati satu orbital hibrida. XeF₂ (k = 1): 2 ikatan + 3 PEB = 5 domain → 5 orbital sp³d. XeF₄ (k = 2): 4 ikatan + 2 PEB = 6 domain → 6 orbital sp³d². Jadi jumlah orbital hibrida = 4 + k."
+  },
+  {
+   "id": "kim.vsepr.ikatan_sigma_pi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.ikatan_sigma_pi"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ikatan sigma (σ) dan ikatan pi (π).",
+   "statements": [
+    {
+     "text": "Ikatan π terbentuk dari tumpang tindih sisi dua orbital p yang sejajar, sehingga rapatan elektronnya berada di atas dan di bawah sumbu ikatan.",
+     "truth": true,
+     "atom": "kim.vsepr.ikatan_sigma_pi",
+     "why": "Orbital p yang sejajar bertumpang tindih di samping sumbu antarinti; rapatan elektron π berada di dua sisi sumbu, dan sumbu ikatan terletak pada bidang simpulnya."
+    },
+    {
+     "text": "Kedua ikatan dalam ikatan rangkap dua C=C sama kuat karena keduanya menghubungkan dua atom karbon yang sama.",
+     "truth": false,
+     "atom": "kim.vsepr.ikatan_sigma_pi",
+     "why": "Ikatan rangkap dua terdiri atas satu σ dan satu π. Ikatan π lebih lemah karena tumpang tindih sisinya lebih kecil; karena itu energi ikatan C=C kurang dari dua kali energi ikatan C–C.",
+     "true_version": "Ikatan rangkap dua C=C terdiri atas satu ikatan σ dan satu ikatan π, dan ikatan π lebih lemah daripada ikatan σ.",
+     "misconception": "Ikatan-ikatan dalam ikatan rangkap identik dan sama kuat."
+    },
+    {
+     "text": "Ikatan σ dapat terbentuk dari tumpang tindih ujung ke ujung antara orbital s dan s, s dan p, atau p dan p.",
+     "truth": true,
+     "atom": "kim.vsepr.ikatan_sigma_pi",
+     "why": "Syarat ikatan σ adalah tumpang tindih tepat pada sumbu antarinti; contohnya H–H (s–s), H–Cl (s–p), dan Cl–Cl (p–p)."
+    },
+    {
+     "text": "Gugus-gugus pada ikatan rangkap dua C=C tidak dapat berotasi bebas di sekitar sumbu ikatan tanpa memutus ikatan π.",
+     "truth": true,
+     "atom": "kim.vsepr.ikatan_sigma_pi",
+     "why": "Ikatan π hanya ada selama kedua orbital p tetap sejajar; memutar satu ujung 90° menghilangkan tumpang tindih itu. Inilah sebabnya ada isomer cis–trans pada alkena."
+    }
+   ],
+   "explanation": "Ikatan σ: tumpang tindih ujung ke ujung pada sumbu ikatan, kuat, dan memungkinkan rotasi. Ikatan π: tumpang tindih sisi orbital p sejajar, rapatan elektron di atas dan di bawah sumbu, lebih lemah, dan mengunci rotasi. Rangkap dua = 1σ + 1π."
+  },
+  {
+   "id": "kim.vsepr.ikatan_sigma_pi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.ikatan_sigma_pi"
+   ],
+   "exam_only": false,
+   "stem": "Pada molekul etena (C₂H₄), ikatan π antara kedua atom karbon terbentuk dari tumpang tindih …",
+   "options": [
+    {
+     "text": "orbital hibrida sp² dengan sp² secara ujung ke ujung",
+     "misconception": "Mengira orbital hibrida juga membentuk ikatan π, padahal tumpang tindih sp²–sp² pada sumbu ikatan adalah ikatan σ C–C."
+    },
+    {
+     "text": "orbital 2p tak terhibridisasi dengan 2p secara sisi"
+    },
+    {
+     "text": "orbital hibrida sp² dengan orbital 1s atom hidrogen",
+     "misconception": "Menganggap ikatan C–H ikut membentuk ikatan rangkap, padahal sp²–1s adalah ikatan σ C–H."
+    },
+    {
+     "text": "orbital hibrida sp³ dengan sp³ secara sisi",
+     "misconception": "Mengira C dalam etena berhibridisasi sp³ seperti dalam etana, dan bahwa orbital hibrida dapat bertumpang tindih dari sisi."
+    },
+    {
+     "text": "orbital 2s dengan 2s secara ujung ke ujung",
+     "misconception": "Mengira ikatan π berasal dari orbital s, padahal orbital s berbentuk bola dan hanya dapat membentuk ikatan σ."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Setiap C dalam etena berhibridisasi sp². Ketiga orbital sp² membentuk ikatan σ (satu C–C dan dua C–H), sedangkan satu orbital 2p yang tersisa, tegak lurus bidang molekul, bertumpang tindih dari sisi dengan orbital 2p karbon lain membentuk ikatan π."
+  },
+  {
+   "id": "kim.vsepr.ikatan_sigma_pi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.ikatan_sigma_pi"
+   ],
+   "exam_only": false,
+   "stem": "Pernyataan yang benar tentang ikatan rangkap tiga N≡N dalam molekul N₂ adalah …",
+   "options": [
+    {
+     "text": "terdiri atas tiga ikatan σ yang sama kuat",
+     "misconception": "Menganggap setiap garis ikatan adalah ikatan σ, padahal dua atom hanya dapat memiliki satu ikatan σ di antara keduanya."
+    },
+    {
+     "text": "terdiri atas dua ikatan σ dan satu ikatan π",
+     "misconception": "Mengira ikatan σ bisa lebih dari satu antara dua atom yang sama, padahal hanya ada satu tumpang tindih pada sumbu antarinti."
+    },
+    {
+     "text": "terdiri atas satu ikatan σ dan dua ikatan π pada satu bidang yang sama",
+     "misconception": "Mengira kedua ikatan π berada pada bidang yang sama, padahal keduanya dibentuk oleh orbital p yang saling tegak lurus (px dan py)."
+    },
+    {
+     "text": "terdiri atas tiga ikatan π tanpa ikatan σ",
+     "misconception": "Mengira ikatan π bisa terbentuk tanpa ikatan σ, padahal ikatan π selalu menyertai sebuah ikatan σ."
+    },
+    {
+     "text": "terdiri atas satu ikatan σ dan dua ikatan π yang saling tegak lurus"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Antara dua atom hanya ada satu tumpang tindih pada sumbu ikatan, jadi hanya satu ikatan σ. Dua ikatan lainnya adalah ikatan π dari pasangan orbital p yang tegak lurus sumbu ikatan dan tegak lurus satu sama lain (misalnya px–px dan py–py)."
+  },
+  {
+   "id": "kim.vsepr.hitung_sigma_pi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.hitung_sigma_pi"
+   ],
+   "exam_only": false,
+   "stem": "Vinilasetilena memiliki struktur CH₂=CH–C≡CH. Jumlah ikatan σ dan ikatan π dalam satu molekulnya berturut-turut adalah …",
+   "options": [
+    {
+     "text": "10 dan 3",
+     "misconception": "Setiap garis ikatan dihitung sebagai ikatan σ, termasuk garis kedua dan ketiga pada ikatan rangkap."
+    },
+    {
+     "text": "3 dan 3",
+     "misconception": "Hanya ikatan C–C yang dihitung, keempat ikatan C–H terlupa."
+    },
+    {
+     "text": "7 dan 3"
+    },
+    {
+     "text": "8 dan 3",
+     "misconception": "Menganggap jumlah ikatan σ sama dengan jumlah atom, padahal molekul tanpa cincin dengan N atom memiliki N − 1 ikatan σ."
+    },
+    {
+     "text": "7 dan 5",
+     "misconception": "Setiap garis pada ikatan rangkap dianggap ikatan π, sehingga rangkap dua dihitung 2 π dan rangkap tiga 3 π."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ikatan σ: 4 ikatan C–H + 3 ikatan C–C (satu dari C=C, satu dari C–C tunggal, satu dari C≡C) = 7; cek: 8 atom tanpa cincin → 8 − 1 = 7. Ikatan π: 1 dari C=C + 2 dari C≡C = 3."
+  },
+  {
+   "id": "kim.vsepr.hitung_sigma_pi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.hitung_sigma_pi"
+   ],
+   "exam_only": false,
+   "stem": "Molekul manakah yang jumlah ikatan σ-nya sama dengan jumlah ikatan π-nya?",
+   "options": [
+    {
+     "text": "C₂H₂ (etuna)",
+     "misconception": "Ikatan σ di dalam C≡C terlupa: hanya dua ikatan C–H yang dihitung sebagai σ (2σ), lalu disamakan dengan 2π; etuna sebenarnya memiliki 3σ dan 2π."
+    },
+    {
+     "text": "C₂H₄ (etena)",
+     "misconception": "Ikatan rangkap dua dianggap memiliki σ dan π yang sama banyak, sehingga molekul dikira seimbang; etena sebenarnya memiliki 5σ dan 1π."
+    },
+    {
+     "text": "N₂ (nitrogen)",
+     "misconception": "Ikatan rangkap tiga dikira terdiri atas jumlah σ dan π yang sama; N₂ sebenarnya memiliki 1σ dan 2π."
+    },
+    {
+     "text": "CO₂ (karbon dioksida)"
+    },
+    {
+     "text": "C₆H₆ (benzena)",
+     "misconception": "Ikatan C–H dilupakan dan ketiga ikatan rangkap dianggap setara dengan semua ikatan cincin; benzena sebenarnya memiliki 12σ dan 3π."
+    }
+   ],
+   "answer": "D",
+   "explanation": "CO₂ (O=C=O) memiliki dua ikatan rangkap dua, masing-masing 1σ + 1π, jadi 2σ dan 2π. Etuna 3σ 2π, etena 5σ 1π, N₂ 1σ 2π, benzena 12σ 3π."
+  },
+  {
+   "id": "kim.vsepr.hitung_sigma_pi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.hitung_sigma_pi"
+   ],
+   "exam_only": false,
+   "stem": "Suatu alkuna rantai terbuka (tanpa cincin) memiliki rumus CₙH₂ₙ₋₂ dengan n = {n} dan mengandung tepat satu ikatan rangkap tiga C≡C. Berapa jumlah ikatan σ dalam satu molekulnya?",
+   "template": {
+    "vars": {
+     "n": [
+      2,
+      8,
+      0
+     ]
+    },
+    "answer": "3*n - 3",
+    "steps": [
+     {
+      "text": "Jumlah atom = {n} atom C + (2 × {n} − 2) atom H = 3 × {n} − 2",
+      "expr": "3*n - 2"
+     },
+     {
+      "text": "Tanpa cincin, jumlah pasangan atom yang terikat = jumlah atom − 1, dan tiap pasangan memiliki tepat satu ikatan σ: (3 × {n} − 2) − 1",
+      "expr": "3*n - 3"
+     }
+    ],
+    "unit": "ikatan σ",
+    "tolerance": 0.01
+   },
+   "explanation": "Ikatan rangkap tiga C≡C tetap hanya menyumbang satu ikatan σ (dua lainnya π). Dalam molekul tanpa cincin, setiap atom selain atom pertama dihubungkan oleh tepat satu ikatan σ baru, sehingga jumlah σ = jumlah atom − 1 = 3n − 3. Contoh: etuna C₂H₂ memiliki 3 ikatan σ dan 2 ikatan π."
+  },
+  {
+   "id": "kim.vsepr.hitung_sigma_pi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.hitung_sigma_pi"
+   ],
+   "exam_only": false,
+   "stem": "Sikloalkana CₙH₂ₙ dengan n = {n} memiliki satu cincin karbon dan hanya ikatan tunggal. Berapa jumlah ikatan σ dalam satu molekulnya?",
+   "template": {
+    "vars": {
+     "n": [
+      3,
+      8,
+      0
+     ]
+    },
+    "answer": "3*n",
+    "steps": [
+     {
+      "text": "Jumlah atom = {n} atom C + 2 × {n} atom H = 3 × {n}",
+      "expr": "3*n"
+     },
+     {
+      "text": "Rantai terbuka akan memiliki 3 × {n} − 1 ikatan σ; satu cincin menambah 1 ikatan σ",
+      "expr": "3*n - 1 + 1"
+     }
+    ],
+    "unit": "ikatan σ",
+    "tolerance": 0.01
+   },
+   "explanation": "Cincin terbentuk dengan menutup rantai lewat satu ikatan tambahan, jadi jumlah σ = (jumlah atom − 1) + 1 = 3n. Cek dengan cara langsung: n ikatan C–C di dalam cincin + 2n ikatan C–H = 3n. Contoh: siklopropana C₃H₆ memiliki 9 ikatan σ dan tidak memiliki ikatan π."
+  },
+  {
+   "id": "kim.vsepr.sudut_hibrid.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.sudut_hibrid"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hubungan hibridisasi dengan sudut ikatan.",
+   "statements": [
+    {
+     "text": "Sudut antara dua orbital hibrida sp² adalah 109,5°.",
+     "truth": false,
+     "atom": "kim.vsepr.sudut_hibrid",
+     "why": "Tiga orbital sp² terletak dalam satu bidang dan saling membentuk sudut 120° (segitiga datar).",
+     "true_version": "Sudut antara dua orbital hibrida sp² adalah 120°.",
+     "misconception": "Semua atom karbon membentuk sudut tetrahedral 109,5°, apa pun hibridisasinya."
+    },
+    {
+     "text": "Atom pusat yang berhibridisasi sp³ selalu memiliki sudut ikatan tepat 109,5°.",
+     "truth": false,
+     "atom": "kim.vsepr.sudut_hibrid",
+     "why": "109,5° adalah sudut ideal antarorbital sp³. Bila ada PEB, sudut ikatan menyempit; O dalam H₂O berhibridisasi sp³, tetapi sudut H–O–H sekitar 104,5°.",
+     "true_version": "Sudut ideal antarorbital sp³ adalah 109,5°, tetapi sudut ikatan nyata dapat lebih kecil bila atom pusat memiliki PEB, misalnya H–O–H pada H₂O sekitar 104,5°.",
+     "misconception": "Hibridisasi menentukan sudut ikatan secara pasti, tanpa pengaruh PEB."
+    },
+    {
+     "text": "Pada atom pusat berhibridisasi sp³d², terdapat pasangan orbital hibrida yang membentuk sudut 120°.",
+     "truth": false,
+     "atom": "kim.vsepr.sudut_hibrid",
+     "why": "Enam orbital sp³d² mengarah ke sudut-sudut oktahedron; sudut antarorbitalnya hanya 90° dan 180°. Sudut 120° hanya ada pada sp² dan antara posisi ekuatorial sp³d.",
+     "true_version": "Orbital hibrida sp³d² hanya membentuk sudut 90° dan 180° satu sama lain.",
+     "misconception": "Semua hibridisasi yang melibatkan orbital d memiliki posisi ekuatorial bersudut 120°, seperti bipiramida trigonal."
+    },
+    {
+     "text": "Atom C dalam CO₂ berhibridisasi sp, sehingga sudut O–C–O adalah 180°.",
+     "truth": true,
+     "atom": "kim.vsepr.sudut_hibrid",
+     "why": "C dalam CO₂ memiliki dua domain (dua ikatan rangkap, tanpa PEB) → sp; dua orbital sp mengarah berlawanan, 180°."
+    }
+   ],
+   "explanation": "Sudut ideal antarorbital hibrida: sp 180°, sp² 120°, sp³ 109,5°, sp³d 90°/120°/180°, sp³d² 90°/180°. Sudut ikatan nyata dapat menyimpang dari nilai ideal ini, terutama bila ada PEB."
+  },
+  {
+   "id": "kim.vsepr.sudut_hibrid.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.sudut_hibrid"
+   ],
+   "exam_only": false,
+   "stem": "Dalam molekul propuna, CH₃–C≡CH, besar sudut ikatan C–C–C pada atom karbon tengah mendekati …",
+   "options": [
+    {
+     "text": "109,5°",
+     "misconception": "Semua karbon dianggap tetrahedral (sp³) seperti dalam alkana."
+    },
+    {
+     "text": "120°",
+     "misconception": "Karbon yang terlibat ikatan rangkap dianggap selalu sp², tanpa membedakan rangkap dua dan rangkap tiga."
+    },
+    {
+     "text": "90°",
+     "misconception": "Mengira kedua ikatan π yang saling tegak lurus menentukan sudut antara ikatan C–C."
+    },
+    {
+     "text": "104,5°",
+     "misconception": "Mengira atom C tengah memiliki PEB yang menyempitkan sudut, seperti O pada H₂O."
+    },
+    {
+     "text": "180°"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Atom C tengah terikat pada CH₃ (ikatan tunggal) dan pada C ujung (ikatan rangkap tiga), tanpa PEB: dua domain → sp → 180°. Jadi ketiga atom C terletak pada satu garis lurus."
+  },
+  {
+   "id": "kim.vsepr.sudut_hibrid.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.sudut_hibrid"
+   ],
+   "exam_only": false,
+   "stem": "Pada asetaldehida, CH₃–CHO, sudut H–C–H pada gugus CH₃ dan sudut O=C–H pada gugus CHO berturut-turut mendekati …",
+   "options": [
+    {
+     "text": "120° dan 109,5°",
+     "misconception": "Hibridisasi kedua karbon tertukar: karbon gugus CH₃ dikira sp² dan karbon gugus CHO dikira sp³."
+    },
+    {
+     "text": "109,5° dan 120°"
+    },
+    {
+     "text": "109,5° dan 180°",
+     "misconception": "Ikatan rangkap C=O dikira membuat karbon gugus CHO berhibridisasi sp (linier)."
+    },
+    {
+     "text": "90° dan 120°",
+     "misconception": "Ikatan pada karbon sp³ dikira saling tegak lurus seperti gambar datar struktur Lewis di kertas."
+    },
+    {
+     "text": "120° dan 120°",
+     "misconception": "Seluruh molekul dianggap datar karena memiliki satu ikatan rangkap, sehingga semua karbon dikira sp²."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Karbon gugus CH₃ memiliki empat ikatan tunggal → sp³ → sekitar 109,5°. Karbon gugus CHO memiliki tiga domain (C–C, C–H, C=O) → sp² → sekitar 120°."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_ion_kation.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_ion_kation"
+   ],
+   "exam_only": false,
+   "stem": "Hibridisasi atom pusat pada ion NH₄⁺, CO₃²⁻, dan I₃⁻ berturut-turut adalah …",
+   "options": [
+    {
+     "text": "sp³, sp³, dan sp",
+     "misconception": "Muatan −2 pada CO₃²⁻ dikira menambah satu domain, dan I₃⁻ dianggap sp karena bentuknya linier."
+    },
+    {
+     "text": "sp², sp², dan sp³d",
+     "misconception": "Muatan positif NH₄⁺ dikira mengurangi satu domain, sehingga N dianggap hanya memiliki tiga domain."
+    },
+    {
+     "text": "sp³d, sp³, dan sp³d",
+     "misconception": "Elektron valensi N (5) dikira langsung sama dengan jumlah domain, tanpa memperhitungkan muatan."
+    },
+    {
+     "text": "sp³, sp², dan sp³d"
+    },
+    {
+     "text": "sp³, sp², dan sp",
+     "misconception": "Bentuk linier I₃⁻ dianggap berasal dari hibridisasi sp, sehingga ketiga PEB atom I pusat tidak dihitung."
+    }
+   ],
+   "answer": "D",
+   "explanation": "NH₄⁺: ½(5 + 4 − 1) = 4 domain → sp³. CO₃²⁻: ½(4 + 0 + 2) = 3 domain (tiga atom O, tanpa PEB pada C) → sp². I₃⁻: ½(7 + 2 + 1) = 5 domain (2 ikatan + 3 PEB) → sp³d, dan ketiga PEB di posisi ekuatorial membuat ion ini linier."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_ion_kation.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.hibridisasi_ion_kation"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hibridisasi atom pusat ion poliatomik.",
+   "statements": [
+    {
+     "text": "Atom N dalam ion NO₂⁺ berhibridisasi sp.",
+     "truth": true,
+     "atom": "kim.vsepr.hibridisasi_ion_kation",
+     "why": "½(5 + 0 − 1) = 2 domain: dua ikatan rangkap N=O tanpa PEB → sp, ion linier."
+    },
+    {
+     "text": "Atom O dalam ion H₃O⁺ berhibridisasi sp³.",
+     "truth": true,
+     "atom": "kim.vsepr.hibridisasi_ion_kation",
+     "why": "½(6 + 3 − 1) = 4 domain: 3 ikatan O–H + 1 PEB → sp³, bentuk piramida trigonal."
+    },
+    {
+     "text": "Atom P dalam ion PCl₄⁺ berhibridisasi sp³d karena P memiliki lima elektron valensi.",
+     "truth": false,
+     "atom": "kim.vsepr.hibridisasi_ion_kation",
+     "why": "Muatan +1 mengurangi satu elektron: ½(5 + 4 − 1) = 4 domain, semuanya ikatan → sp³, bentuk tetrahedral.",
+     "true_version": "Atom P dalam ion PCl₄⁺ berhibridisasi sp³ karena hanya memiliki 4 domain (4 ikatan, tanpa PEB).",
+     "misconception": "Jumlah elektron valensi atom pusat langsung dianggap sebagai jumlah domain, dan muatan ion diabaikan."
+    },
+    {
+     "text": "Atom I dalam ion ICl₄⁻ berhibridisasi sp³ karena mengikat empat atom Cl.",
+     "truth": false,
+     "atom": "kim.vsepr.hibridisasi_ion_kation",
+     "why": "½(7 + 4 + 1) = 6 domain: 4 ikatan + 2 PEB → sp³d², bentuk segiempat datar.",
+     "true_version": "Atom I dalam ion ICl₄⁻ berhibridisasi sp³d² karena memiliki 4 ikatan dan 2 PEB (6 domain).",
+     "misconception": "Hibridisasi ditentukan dari jumlah atom yang terikat saja, tanpa menghitung PEB dan muatan ion."
+    }
+   ],
+   "explanation": "Untuk ion, hitung domain dengan ½ × (elektron valensi atom pusat + atom monovalen − muatan). Muatan positif mengurangi elektron, muatan negatif menambah elektron; PEB yang dihasilkan ikut menentukan hibridisasi."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_ion_kation.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_ion_kation"
+   ],
+   "exam_only": false,
+   "stem": "Klorin membentuk kation fluorida ClF₂⁺, ClF₄⁺, dan ClF₆⁺, dengan rumus umum ClF₂ₖ⁺ (k = 1, 2, 3). Tinjau kation dengan k = {k}, yaitu ion yang memiliki 2 × {k} atom F. Berapa jumlah domain elektron (= jumlah orbital hibrida) pada atom Cl?",
+   "template": {
+    "vars": {
+     "k": [
+      1,
+      3,
+      0
+     ]
+    },
+    "answer": "3 + k",
+    "steps": [
+     {
+      "text": "Jumlah atom F (monovalen) = 2 × {k}",
+      "expr": "2*k"
+     },
+     {
+      "text": "Elektron yang dihitung = 7 (valensi Cl) + 2 × {k} − 1 (muatan +1)",
+      "expr": "7 + 2*k - 1"
+     },
+     {
+      "text": "Jumlah domain = (7 + 2 × {k} − 1) / 2",
+      "expr": "(7 + 2*k - 1) / 2"
+     }
+    ],
+    "unit": "domain",
+    "tolerance": 0.01
+   },
+   "explanation": "Domain = ½(elektron valensi atom pusat + atom monovalen − muatan) = ½(7 + 2k − 1) = 3 + k. ClF₂⁺: 4 domain (2 ikatan + 2 PEB) → sp³, bengkok. ClF₄⁺: 5 domain (4 ikatan + 1 PEB) → sp³d, jungkat-jungkit. ClF₆⁺: 6 domain (6 ikatan) → sp³d², oktahedral."
+  },
+  {
+   "id": "kim.vsepr.hibridisasi_ion_kation.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.hibridisasi_ion_kation"
+   ],
+   "exam_only": false,
+   "stem": "Ion manakah yang atom pusatnya berhibridisasi sp²?",
+   "options": [
+    {
+     "text": "NO₃⁻"
+    },
+    {
+     "text": "SO₃²⁻",
+     "misconception": "Disamakan dengan molekul SO₃ (sp²), padahal dua elektron tambahan dari muatan −2 membentuk satu PEB pada S sehingga ada 4 domain (sp³)."
+    },
+    {
+     "text": "ClO₃⁻",
+     "misconception": "Tiga atom O yang terikat dianggap berarti tiga domain, padahal Cl masih memiliki satu PEB (4 domain, sp³)."
+    },
+    {
+     "text": "NO₂⁺",
+     "misconception": "Atom O dikira ikut dihitung seperti atom monovalen dalam rumus domain, sehingga N dianggap memiliki 3 domain; sebenarnya ½(5 + 0 − 1) = 2 → sp."
+    },
+    {
+     "text": "BF₄⁻",
+     "misconception": "Disamakan dengan BF₃ (sp²), padahal ion BF₄⁻ memiliki empat ikatan B–F (4 domain, sp³)."
+    }
+   ],
+   "answer": "A",
+   "explanation": "NO₃⁻: ½(5 + 0 + 1) = 3 domain, tanpa PEB → sp², segitiga datar. SO₃²⁻ ½(6 + 0 + 2) = 4 → sp³; ClO₃⁻ ½(7 + 0 + 1) = 4 → sp³; NO₂⁺ ½(5 + 0 − 1) = 2 → sp; BF₄⁻ ½(3 + 4 + 1) = 4 → sp³."
+  },
+  {
+   "id": "kim.vsepr.planaritas_molekul.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.planaritas_molekul"
+   ],
+   "exam_only": false,
+   "stem": "Molekul manakah yang semua atomnya terletak pada satu bidang?",
+   "options": [
+    {
+     "text": "Alena, H₂C=C=CH₂",
+     "misconception": "Molekul yang hanya berisi karbon sp dan sp² dianggap pasti datar, padahal kedua ikatan π alena saling tegak lurus sehingga kedua gugus CH₂ tegak lurus."
+    },
+    {
+     "text": "Etena, H₂C=CH₂"
+    },
+    {
+     "text": "Propena, CH₃–CH=CH₂",
+     "misconception": "Satu ikatan rangkap dikira membuat seluruh molekul datar, padahal atom H pada gugus CH₃ (sp³) tidak semuanya sebidang."
+    },
+    {
+     "text": "Etana, CH₃–CH₃",
+     "misconception": "Struktur yang digambar datar di kertas dianggap sama dengan bentuk tiga dimensinya, padahal kedua C berhibridisasi sp³ (tetrahedral)."
+    },
+    {
+     "text": "Amonia, NH₃",
+     "misconception": "Tiga ikatan N–H dikira membentuk segitiga datar seperti BF₃, padahal PEB pada N membuat molekulnya piramida trigonal."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kedua C dalam etena berhibridisasi sp², sehingga masing-masing sebidang dengan ketiga tetangganya. Ikatan π memaksa kedua orbital p sejajar, sehingga kedua bidang itu menjadi satu bidang: keenam atom sebidang."
+  },
+  {
+   "id": "kim.vsepr.planaritas_molekul.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.planaritas_molekul"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang apakah semua atom dalam molekul terletak pada satu bidang.",
+   "statements": [
+    {
+     "text": "Semua atom dalam benzena, C₆H₆, terletak pada satu bidang.",
+     "truth": true,
+     "atom": "kim.vsepr.planaritas_molekul",
+     "why": "Keenam C berhibridisasi sp², dan orbital p yang tidak terhibridisasi harus sejajar untuk membentuk sistem π; cincin dan keenam H berada pada satu bidang."
+    },
+    {
+     "text": "Semua atom dalam hidrazin, H₂N–NH₂, terletak pada satu bidang karena setiap N hanya mengikat tiga atom.",
+     "truth": false,
+     "atom": "kim.vsepr.planaritas_molekul",
+     "why": "Setiap N memiliki 3 ikatan dan 1 PEB (sp³), sehingga lingkungan setiap N berbentuk piramida trigonal, bukan segitiga datar.",
+     "true_version": "Hidrazin tidak datar: setiap N berhibridisasi sp³ (3 ikatan + 1 PEB) dengan lingkungan piramida trigonal.",
+     "misconception": "Atom yang mengikat tiga atom selalu berbentuk segitiga datar, tanpa memperhitungkan PEB."
+    },
+    {
+     "text": "Semua atom dalam butatriena, H₂C=C=C=CH₂, terletak pada satu bidang.",
+     "truth": true,
+     "atom": "kim.vsepr.planaritas_molekul",
+     "why": "Ketiga ikatan π berselang-seling tegak lurus, sehingga ikatan π pertama dan ketiga sejajar. Karena itu kedua gugus CH₂ ujung berada pada bidang yang sama (jumlah ikatan rangkap kumulatif ganjil)."
+    },
+    {
+     "text": "Semua atom dalam alena, H₂C=C=CH₂, terletak pada satu bidang.",
+     "truth": false,
+     "atom": "kim.vsepr.planaritas_molekul",
+     "why": "C tengah alena berhibridisasi sp dan memakai dua orbital p yang saling tegak lurus untuk dua ikatan π. Akibatnya bidang H–C–H di kedua ujung saling tegak lurus.",
+     "true_version": "Dalam alena, bidang H–C–H di satu ujung tegak lurus terhadap bidang H–C–H di ujung lain, sehingga tidak semua atom sebidang.",
+     "misconception": "Molekul yang hanya berisi karbon sp dan sp² selalu datar."
+    }
+   ],
+   "explanation": "Molekul datar bila tidak ada atom sp³ yang mengikat tiga atom atau lebih dan semua ikatan π memaksa ujung-ujungnya ke bidang yang sama. Pada kumulena, dua ikatan π yang berurutan saling tegak lurus: jumlah ikatan rangkap genap (alena) → ujung tegak lurus, ganjil (butatriena) → sebidang."
+  },
+  {
+   "id": "kim.vsepr.planaritas_molekul.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.planaritas_molekul"
+   ],
+   "exam_only": false,
+   "stem": "Pada alena, H₂C=C=CH₂, bidang H–C–H di satu ujung tegak lurus terhadap bidang H–C–H di ujung lain. Penyebabnya adalah …",
+   "options": [
+    {
+     "text": "C tengah berhibridisasi sp dan memakai dua orbital p tegak lurus untuk kedua ikatan π"
+    },
+    {
+     "text": "C tengah berhibridisasi sp³, sehingga keempat atom H mengarah ke sudut-sudut tetrahedron",
+     "misconception": "C tengah dianggap sp³ karena membentuk empat ikatan, padahal ia hanya memiliki dua domain (dua ikatan rangkap) → sp."
+    },
+    {
+     "text": "atom H di kedua ujung saling tolak, sehingga molekul terpuntir sejauh mungkin",
+     "misconception": "Bentuk alena dianggap ditentukan oleh tolakan antaratom H yang berjauhan, bukan oleh arah orbital p pembentuk ikatan π."
+    },
+    {
+     "text": "ikatan π dapat berotasi bebas, sehingga kedua ujung berhenti pada posisi tegak lurus",
+     "misconception": "Ikatan π dikira dapat berotasi bebas seperti ikatan σ, padahal ikatan π justru mengunci rotasi."
+    },
+    {
+     "text": "C ujung berhibridisasi sp, sehingga kedua atom H pada tiap ujung membentuk garis lurus",
+     "misconception": "Hibridisasi C ujung dan C tengah tertukar; C ujung sebenarnya sp² dengan sudut H–C–H sekitar 120°."
+    }
+   ],
+   "answer": "A",
+   "explanation": "C tengah membentuk dua ikatan rangkap tanpa PEB → sp. Dua orbital p yang tersisa (misalnya px dan py) saling tegak lurus; masing-masing membentuk ikatan π dengan satu C ujung. Setiap C ujung (sp²) harus sebidang dengan orbital p pasangannya, sehingga kedua gugus CH₂ terletak pada bidang yang saling tegak lurus."
+  },
+  {
+   "id": "kim.vsepr.karakter_s_orbital_hibrid.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.karakter_s_orbital_hibrid"
+   ],
+   "exam_only": false,
+   "stem": "Berapa persen karakter s orbital hibrida atom karbon yang membentuk ikatan C–H dalam etena (C₂H₄)?",
+   "options": [
+    {
+     "text": "25%",
+     "misconception": "Setiap atom karbon dalam senyawa organik selalu berhibridisasi sp³ karena karbon membentuk empat ikatan."
+    },
+    {
+     "text": "50%",
+     "misconception": "Atom karbon yang memiliki ikatan rangkap berhibridisasi sp, tanpa membedakan rangkap dua dan rangkap tiga."
+    },
+    {
+     "text": "67%",
+     "misconception": "Fraksi p dan fraksi s tertukar: orbital sp² dianggap berisi dua bagian s dan satu bagian p."
+    },
+    {
+     "text": "33%"
+    },
+    {
+     "text": "75%",
+     "misconception": "Karakter p orbital sp³ (75%) dianggap sebagai karakter s orbital karbon pada etena."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Atom C pada etena memiliki tiga domain (dua ikatan C–H dan satu ikatan C=C), sehingga berhibridisasi sp². Orbital sp² dibentuk dari satu orbital s dan dua orbital p, jadi fraksi s = 1/3 ≈ 33% dan fraksi p ≈ 67%."
+  },
+  {
+   "id": "kim.vsepr.karakter_s_orbital_hibrid.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.karakter_s_orbital_hibrid"
+   ],
+   "exam_only": false,
+   "stem": "Ikatan C–H pada etuna (C₂H₂) lebih pendek daripada ikatan C–H pada etana (C₂H₆). Penjelasan yang paling tepat adalah …",
+   "options": [
+    {
+     "text": "Ikatan C–H pada etuna merupakan ikatan π, dan ikatan π selalu lebih pendek daripada ikatan σ.",
+     "misconception": "Atom H pada alkuna terikat melalui ikatan π, padahal ikatan C–H selalu ikatan σ."
+    },
+    {
+     "text": "Orbital sp karbon berkarakter s 50%, sehingga elektron ikatannya lebih dekat ke inti karbon."
+    },
+    {
+     "text": "Ikatan rangkap tiga C≡C menarik atom H lebih dekat melalui tumpang tindih orbital π dengan orbital H.",
+     "misconception": "Orbital π ikatan C≡C ikut bertumpang tindih dengan orbital 1s atom H."
+    },
+    {
+     "text": "Orbital sp karbon berkarakter p lebih besar daripada sp³, sehingga orbitalnya lebih terarah dan pendek.",
+     "misconception": "Orbital sp dianggap lebih kaya p daripada sp³; fraksi s dan p tertukar."
+    },
+    {
+     "text": "Etuna hanya memiliki dua atom H, sehingga tolakan antaratom H lebih kecil dan ikatan C–H memendek.",
+     "misconception": "Panjang ikatan C–H terutama ditentukan oleh tolakan antar-atom H, bukan oleh orbital karbon."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Karbon pada etuna berhibridisasi sp (50% s), sedangkan pada etana sp³ (25% s). Orbital s lebih dekat ke inti daripada orbital p, sehingga orbital yang lebih kaya s memegang elektron ikatan lebih dekat ke inti karbon dan ikatannya lebih pendek: C–H etuna ≈ 106 pm, etana ≈ 109,4 pm. Ikatan C–H tetap ikatan σ."
+  },
+  {
+   "id": "kim.vsepr.karakter_s_orbital_hibrid.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.karakter_s_orbital_hibrid"
+   ],
+   "exam_only": false,
+   "stem": "Berkaitan dengan karakter s orbital hibrida atom karbon dan nitrogen, tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "statements": [
+    {
+     "text": "Anion asetilida (HC≡C⁻) kurang stabil daripada anion etil (CH₃CH₂⁻), karena muatan negatifnya berada pada karbon yang sudah dikelilingi banyak elektron ikatan rangkap tiga.",
+     "truth": false,
+     "atom": "kim.vsepr.karakter_s_orbital_hibrid",
+     "why": "Pada asetilida, PEB menempati orbital sp (50% s) yang dekat ke inti, sehingga muatan negatifnya lebih stabil daripada PEB di orbital sp³ pada anion etil. Itulah sebabnya etuna (pKa ≈ 25) jauh lebih asam daripada etana (pKa ≈ 50).",
+     "true_version": "Anion asetilida lebih stabil daripada anion etil, karena PEB-nya berada di orbital sp yang berkarakter s 50% dan dekat ke inti karbon.",
+     "misconception": "Kerapatan elektron ikatan rangkap tiga di sekitar karbon membuat muatan negatif tambahan pada karbon itu tidak stabil."
+    },
+    {
+     "text": "Pasangan elektron bebas nitrogen pada asetonitril (CH₃C≡N) kurang basa daripada pasangan elektron bebas nitrogen pada metilamina (CH₃NH₂).",
+     "truth": true,
+     "atom": "kim.vsepr.karakter_s_orbital_hibrid",
+     "why": "PEB nitrogen nitril berada di orbital sp (50% s), dekat ke inti dan dipegang kuat, sehingga sukar diberikan ke H⁺. PEB nitrogen amina berada di orbital sp³ (25% s), lebih mudah diberikan, sehingga amina jauh lebih basa."
+    },
+    {
+     "text": "Ikatan C–H pada etena (C₂H₄) lebih kuat daripada ikatan C–H pada etana (C₂H₆).",
+     "truth": true,
+     "atom": "kim.vsepr.karakter_s_orbital_hibrid",
+     "why": "Karbon etena berhibridisasi sp² (33% s), karbon etana sp³ (25% s). Orbital yang lebih kaya s membentuk ikatan C–H yang lebih pendek dan lebih kuat; energi disosiasi C–H vinil ≈ 464 kJ/mol, C–H etana ≈ 423 kJ/mol."
+    },
+    {
+     "text": "Semua ikatan tunggal C–C memiliki panjang yang sama, sekitar 154 pm, tidak bergantung pada hibridisasi kedua atom karbonnya.",
+     "truth": false,
+     "atom": "kim.vsepr.karakter_s_orbital_hibrid",
+     "why": "Panjang ikatan tunggal C–C memendek bila salah satu karbon memakai orbital yang lebih kaya s: Csp³–Csp³ ≈ 154 pm, sedangkan Csp³–Csp pada propuna (H₃C–C≡CH) ≈ 146 pm.",
+     "true_version": "Ikatan tunggal C–C memendek bila karakter s orbital karbonnya bertambah: Csp³–Csp³ ≈ 154 pm, sedangkan Csp³–Csp pada propuna ≈ 146 pm.",
+     "misconception": "Panjang ikatan hanya ditentukan oleh orde ikatan (tunggal, rangkap dua, rangkap tiga), bukan oleh hibridisasi atom-atomnya."
+    }
+   ],
+   "explanation": "Makin besar karakter s suatu orbital hibrida, makin dekat elektronnya ke inti. Akibatnya ikatan yang dibentuknya lebih pendek dan kuat, sedangkan PEB yang menempatinya lebih stabil dan kurang basa. Karena itu C–H pada karbon sp paling asam, dan nitrogen nitril paling lemah kebasaannya."
+  },
+  {
+   "id": "kim.vsepr.karakter_s_orbital_hibrid.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.karakter_s_orbital_hibrid"
+   ],
+   "exam_only": false,
+   "stem": "Senyawa manakah yang dapat dideprotonasi oleh natrium amida (NaNH₂) dalam amonia cair membentuk anion karbon?",
+   "options": [
+    {
+     "text": "Etena (CH₂=CH₂)",
+     "misconception": "Setiap C–H pada karbon berikatan rangkap cukup asam untuk dideprotonasi NaNH₂."
+    },
+    {
+     "text": "2-Butuna (CH₃C≡CCH₃)",
+     "misconception": "Setiap alkuna bersifat asam, walaupun tidak ada atom H yang terikat pada karbon sp."
+    },
+    {
+     "text": "Etana (CH₃CH₃)",
+     "misconception": "NaNH₂ adalah basa yang cukup kuat untuk mencabut H dari karbon mana pun."
+    },
+    {
+     "text": "Benzena (C₆H₆)",
+     "misconception": "C–H aromatik dianggap sama asamnya dengan C–H alkuna karena cincinnya terkonjugasi."
+    },
+    {
+     "text": "Propuna (CH₃C≡CH)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Hanya C–H pada karbon sp (alkuna terminal, pKa ≈ 25) yang cukup asam untuk dideprotonasi NH₂⁻ (asam konjugatnya, NH₃, jauh lebih lemah). Anion yang terbentuk menyimpan PEB di orbital sp (50% s) yang dekat ke inti. Propuna memiliki ≡C–H sehingga membentuk CH₃C≡C⁻. 2-Butuna tidak punya H pada karbon sp, sedangkan C–H sp² (etena, benzena, pKa ≈ 43–44) dan sp³ (etana) terlalu lemah keasamannya."
+  },
+  {
+   "id": "kim.vsepr.aturan_bent.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.aturan_bent"
+   ],
+   "exam_only": false,
+   "stem": "Menurut aturan Bent, bagaimana orbital hibrida karbon yang mengarah ke atom F pada molekul CH₃F dibandingkan dengan orbital karbon yang mengarah ke atom H?",
+   "options": [
+    {
+     "text": "Karakter s-nya lebih besar, karena F yang elektronegatif menarik karakter s ke arahnya.",
+     "misconception": "Substituen elektronegatif mendapat orbital yang lebih kaya s karena menarik elektron lebih kuat."
+    },
+    {
+     "text": "Karakter s-nya sama persis, 25%, karena karbon pada CH₃F berhibridisasi sp³.",
+     "misconception": "Label sp³ berarti keempat orbital hibrida selalu setara, masing-masing tepat 25% s."
+    },
+    {
+     "text": "Karakter p-nya lebih besar, sehingga karakter s-nya kurang dari 25%."
+    },
+    {
+     "text": "Berupa orbital p murni tanpa karakter s, karena F sangat elektronegatif.",
+     "misconception": "Lebih kaya p berarti seluruhnya menjadi orbital p murni."
+    },
+    {
+     "text": "Karakter s-nya lebih besar, karena ikatan C–F lebih kuat daripada ikatan C–H.",
+     "misconception": "Kekuatan ikatan antara atom-atom berbeda hanya ditentukan oleh karakter s orbital atom pusat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Aturan Bent: karakter s atom pusat diarahkan ke substituen elektropositif, sedangkan substituen elektronegatif mendapat orbital berkarakter p lebih besar. Pada CH₃F, orbital C ke F berkarakter s kurang dari 25%, dan orbital C ke ketiga H sedikit lebih dari 25%; rata-ratanya tetap 25%. Orbital itu tidak menjadi p murni, hanya sedikit lebih kaya p."
+  },
+  {
+   "id": "kim.vsepr.aturan_bent.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.vsepr.aturan_bent"
+   ],
+   "exam_only": false,
+   "stem": "Pada PCl₂F₃ (bipiramida trigonal), kedua posisi aksial ditempati atom fluorin, sedangkan satu F dan dua Cl berada di posisi ekuatorial. Menurut aturan Bent, alasannya adalah …",
+   "options": [
+    {
+     "text": "posisi aksial paling lapang karena hanya bertetangga 90° dengan dua atom lain",
+     "misconception": "Posisi aksial dianggap memiliki sedikit tetangga pada 90°, padahal aksial bertetangga 90° dengan tiga atom ekuatorial."
+    },
+    {
+     "text": "orbital aksial atom P berkarakter s lebih besar, dan atom elektronegatif menarik karakter s",
+     "misconception": "Atom elektronegatif dianggap menempati orbital yang paling kaya s."
+    },
+    {
+     "text": "atom F lebih besar daripada atom Cl sehingga menempati posisi dengan ruang terluas",
+     "misconception": "Atom fluorin dianggap lebih besar daripada atom klorin."
+    },
+    {
+     "text": "orbital aksial atom P berkarakter p lebih besar daripada orbital ekuatorialnya"
+    },
+    {
+     "text": "susunan dengan kedua F aksial membuat momen dipol molekul tepat nol",
+     "misconception": "Molekul selalu memilih susunan yang momen dipolnya nol."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dalam bipiramida trigonal, orbital ekuatorial atom pusat lebih kaya s (mirip sp²), sedangkan orbital aksial lebih kaya p. Menurut aturan Bent, substituen paling elektronegatif (F) menempati orbital yang lebih kaya p, yaitu posisi aksial. Satu F tersisa harus ke ekuatorial bersama dua Cl, sehingga molekulnya tetap polar."
+  },
+  {
+   "id": "kim.vsepr.aturan_bent.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.aturan_bent"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut berdasarkan aturan Bent.",
+   "statements": [
+    {
+     "text": "Pada CH₂F₂, sudut H–C–H lebih besar daripada 109,5°, sedangkan sudut F–C–F lebih kecil daripada 109,5°.",
+     "truth": true,
+     "atom": "kim.vsepr.aturan_bent",
+     "why": "Orbital C ke F lebih kaya p, dan orbital yang lebih kaya p membentuk sudut lebih kecil, jadi F–C–F < 109,5°. Orbital C ke H lebih kaya s sehingga H–C–H > 109,5°."
+    },
+    {
+     "text": "Ikatan C–F pada CF₄ lebih pendek daripada ikatan C–F pada CH₃F.",
+     "truth": true,
+     "atom": "kim.vsepr.aturan_bent",
+     "why": "Pada CH₃F, orbital C ke F lebih kaya p (karakter s < 25%). Pada CF₄ keempat substituen sama, jadi tiap orbital C ke F tepat 25% s. Karakter s yang lebih besar memberi ikatan lebih pendek (C–F ≈ 139 pm pada CH₃F, ≈ 132 pm pada CF₄)."
+    },
+    {
+     "text": "Dalam molekul H₂O, orbital oksigen yang ditempati pasangan elektron bebas berkarakter s lebih besar daripada orbital oksigen yang membentuk ikatan O–H.",
+     "truth": true,
+     "atom": "kim.vsepr.aturan_bent",
+     "why": "PEB diperlakukan seperti substituen yang sangat elektropositif, karena elektronnya seluruhnya tetap pada atom pusat. Karakter s diarahkan ke PEB, sedangkan orbital ikatan O–H lebih kaya p; ini sejalan dengan sudut H–O–H (104,5°) yang lebih kecil dari 109,5°."
+    },
+    {
+     "text": "Pada CH₃Cl, keempat orbital hibrida karbon masing-masing tepat berkarakter s 25%, karena karbonnya berhibridisasi sp³.",
+     "truth": false,
+     "atom": "kim.vsepr.aturan_bent",
+     "why": "Label sp³ hanya menyatakan rata-rata. Orbital C ke Cl yang lebih elektronegatif berkarakter s kurang dari 25%, sedangkan orbital C ke H sedikit lebih dari 25%.",
+     "true_version": "Pada CH₃Cl, orbital karbon ke Cl berkarakter s kurang dari 25% dan orbital ke H sedikit lebih dari 25%; hanya rata-ratanya yang 25%.",
+     "misconception": "Label hibridisasi sp³ berarti keempat orbital hibrida selalu setara, masing-masing tepat 25% s, apa pun substituennya."
+    }
+   ],
+   "explanation": "Aturan Bent: atom pusat mengarahkan karakter s ke substituen elektropositif (dan ke PEB), sedangkan substituen elektronegatif mendapat orbital lebih kaya p. Orbital kaya p membentuk sudut lebih kecil dan ikatan lebih panjang; orbital kaya s membentuk sudut lebih besar dan ikatan lebih pendek. Orbital hibrida satu atom pusat dengan substituen berbeda tidak setara."
+  },
+  {
+   "id": "kim.vsepr.aturan_bent.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.vsepr.aturan_bent"
+   ],
+   "exam_only": false,
+   "stem": "Berkaitan dengan aturan Bent, tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "statements": [
+    {
+     "text": "Menurut aturan Bent, pasangan elektron bebas menempati orbital hibrida dengan karakter p terbesar, karena PEB membutuhkan ruang paling luas.",
+     "truth": false,
+     "atom": "kim.vsepr.aturan_bent",
+     "why": "PEB diperlakukan seperti substituen paling elektropositif karena elektronnya tetap sepenuhnya pada atom pusat, sehingga PEB menempati orbital yang lebih kaya s.",
+     "true_version": "Menurut aturan Bent, pasangan elektron bebas menempati orbital hibrida yang lebih kaya s, karena elektronnya tetap sepenuhnya pada atom pusat.",
+     "misconception": "Domain yang memakan ruang paling besar (PEB) harus memakai orbital yang paling kaya p."
+    },
+    {
+     "text": "Aturan Bent hanya berlaku untuk atom karbon; atom pusat lain seperti fosfor tidak mengikutinya.",
+     "truth": false,
+     "atom": "kim.vsepr.aturan_bent",
+     "why": "Aturan Bent berlaku umum untuk atom pusat unsur golongan utama. Contohnya pada PCl₂F₃, atom F menempati posisi aksial fosfor yang orbitalnya lebih kaya p.",
+     "true_version": "Aturan Bent berlaku umum untuk atom pusat unsur golongan utama, termasuk fosfor, misalnya F menempati posisi aksial pada PCl₂F₃.",
+     "misconception": "Aturan Bent adalah aturan khusus kimia organik yang hanya berlaku untuk karbon."
+    },
+    {
+     "text": "Pada CH₃F, orbital karbon yang membentuk ikatan C–H berkarakter s lebih dari 25%.",
+     "truth": true,
+     "atom": "kim.vsepr.aturan_bent",
+     "why": "Orbital C ke F yang elektronegatif lebih kaya p (s < 25%). Karena rata-rata keempat orbital tetap 25% s, sisa karakter s terkumpul pada orbital ke ketiga atom H, sehingga masing-masing lebih dari 25%."
+    },
+    {
+     "text": "Makin besar karakter p dua orbital hibrida, makin besar sudut di antara kedua orbital itu.",
+     "truth": false,
+     "atom": "kim.vsepr.aturan_bent",
+     "why": "Kebalikannya: orbital p murni saling tegak lurus (90°), sedangkan orbital sp yang 50% s membentuk 180°. Makin besar karakter p, sudutnya makin kecil mendekati 90°.",
+     "true_version": "Makin besar karakter p dua orbital hibrida, makin kecil sudut di antara keduanya, mendekati 90° untuk orbital p murni.",
+     "misconception": "Orbital yang lebih kaya p lebih besar sehingga saling menolak lebih kuat dan membentuk sudut yang lebih lebar."
+    }
+   ],
+   "explanation": "Aturan Bent berlaku untuk atom pusat golongan utama secara umum: karakter s diarahkan ke substituen elektropositif dan ke PEB, sedangkan substituen elektronegatif mendapat orbital yang lebih kaya p. Karena orbital kaya p membentuk sudut lebih kecil, substituen elektronegatif cenderung membentuk sudut ikatan yang lebih kecil di antara mereka."
+  }
+ ]
+}

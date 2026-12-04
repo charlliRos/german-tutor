@@ -1,0 +1,166 @@
+{
+ "cards": [
+  {
+   "atom": "kim.vsepr.domain_elektron",
+   "title": "Domain elektron",
+   "picture": null,
+   "body": "Menurut teori VSEPR (Valence Shell Electron Pair Repulsion), daerah-daerah elektron di sekitar atom pusat saling tolak sehingga menempati posisi sejauh mungkin satu sama lain. Daerah itu disebut domain elektron.\n\nCara menghitung: setiap ikatan dengan satu atom lain dihitung SATU domain, baik ikatan tunggal, rangkap dua, maupun rangkap tiga. Setiap pasangan elektron bebas (PEB) pada atom pusat juga satu domain. PEB pada atom luar tidak dihitung.\n\nJumlah domain = jumlah atom yang terikat pada atom pusat + jumlah PEB atom pusat.\n\nContoh: C pada CO₂ (O=C=O) punya 2 domain, bukan 4. C pada HCN (H–C≡N) punya 2 domain. O pada H₂O punya 2 ikatan + 2 PEB = 4 domain."
+  },
+  {
+   "atom": "kim.vsepr.geometri_domain",
+   "title": "Geometri domain",
+   "picture": null,
+   "body": "Susunan domain yang membuat tolakan paling kecil hanya bergantung pada jumlah domain:\n• 2 domain: linier\n• 3 domain: segitiga datar (trigonal planar)\n• 4 domain: tetrahedral\n• 5 domain: bipiramida trigonal (3 posisi ekuatorial dalam satu bidang + 2 posisi aksial di atas dan di bawah)\n• 6 domain: oktahedral\n\nGeometri domain menghitung SEMUA domain, termasuk PEB. Contoh: CH₄, NH₃, dan H₂O sama-sama punya 4 domain pada atom pusat, jadi geometri domainnya sama-sama tetrahedral. Bentuk molekulnya berbeda, karena bentuk molekul hanya melihat posisi atom, bukan posisi PEB."
+  },
+  {
+   "atom": "kim.vsepr.notasi_axe",
+   "title": "Notasi VSEPR AXₙEₘ",
+   "picture": null,
+   "body": "A = atom pusat, X = atom yang terikat pada A (n buah), E = PEB pada A (m buah). Jumlah domain = n + m.\n\nn menghitung atom, bukan pasangan ikatan: CO₂ adalah AX₂, bukan AX₄.\n\nMencari m untuk molekul netral: elektron valensi A dikurangi elektron A yang dipakai berikatan (1 per ikatan tunggal, 2 per ikatan rangkap dua), lalu dibagi 2.\n\nContoh: PCl₃: P punya 5 elektron valensi, 3 ikatan tunggal memakai 3, sisa 2 → m = 1, jadi AX₃E (4 domain). SO₂ (O=S=O): S punya 6, dua ikatan rangkap dua memakai 4, sisa 2 → m = 1, jadi AX₂E (3 domain). XeF₄: (8 − 4)/2 = 2 → AX₄E₂."
+  },
+  {
+   "atom": "kim.vsepr.bentuk_ax2_ax3_ax4",
+   "title": "Bentuk tanpa PEB: AX₂, AX₃, AX₄",
+   "picture": null,
+   "body": "Jika atom pusat tidak memiliki PEB (m = 0), bentuk molekul sama dengan geometri domainnya:\n• AX₂: linier, contoh BeCl₂ (gas), CO₂, HCN\n• AX₃: segitiga datar, contoh BF₃, SO₃, COCl₂\n• AX₄: tetrahedral, contoh CH₄, CCl₄, SiH₄\n\nIkatan rangkap tetap satu domain: CO₂ adalah AX₂ dan linier; SO₃ adalah AX₃ dan segitiga datar.\n\nLangkah: (1) tentukan atom pusat, (2) hitung n dan m, (3) jika m = 0, bentuknya langsung linier, segitiga datar, atau tetrahedral sesuai n. Jangan menilai bentuk dari gambar struktur Lewis di kertas: CCl₄ digambar datar, padahal bentuknya tetrahedral."
+  },
+  {
+   "atom": "kim.vsepr.bentuk_dengan_peb_4",
+   "title": "Empat domain: piramida trigonal dan bengkok",
+   "picture": null,
+   "body": "Dengan 4 domain, geometri domain selalu tetrahedral, tetapi bentuk molekul hanya dilihat dari posisi atom:\n• AX₄: tetrahedral (CH₄)\n• AX₃E: satu sudut tetrahedron ditempati PEB; atom pusat dan tiga atom X membentuk piramida trigonal (piramida beralas segitiga), contoh NH₃, PCl₃, NF₃\n• AX₂E₂: dua sudut ditempati PEB; tersisa atom pusat dengan dua atom X yang membentuk bentuk bengkok (huruf V), contoh H₂O, H₂S, OF₂, SCl₂\n\nKesalahan umum: menyebut NH₃ tetrahedral (itu geometri domainnya) atau menyebut H₂O linier hanya karena rumusnya AB₂."
+  },
+  {
+   "atom": "kim.vsepr.bentuk_dengan_peb_3",
+   "title": "Tiga domain dengan PEB: bengkok",
+   "picture": null,
+   "body": "Jika atom pusat punya 3 domain dengan 1 PEB (AX₂E), geometri domainnya segitiga datar, tetapi bentuk molekulnya bengkok.\n\nContoh:\n• SO₂: S terikat pada dua O dan punya 1 PEB.\n• O₃: atom O pusat berikatan rangkap dua dengan satu O, tunggal dengan O lainnya, dan punya 1 PEB.\n• SnCl₂ dalam fasa gas: Sn (golongan 4A) memakai 2 elektron untuk dua ikatan, sisa 1 PEB.\n\nBandingkan: SO₃ adalah AX₃ (segitiga datar) dan CO₂ adalah AX₂ (linier), sedangkan SO₂ bengkok. Jadi rumus AB₂ bisa linier (CO₂) atau bengkok (SO₂, H₂O); yang menentukan adalah ada tidaknya PEB pada atom pusat."
+  },
+  {
+   "atom": "kim.vsepr.bentuk_5_domain",
+   "title": "Lima domain: jungkat-jungkit, bentuk T, linier",
+   "picture": null,
+   "body": "Dengan 5 domain, geometri domainnya bipiramida trigonal, dan PEB selalu menempati posisi ekuatorial (alasannya dibahas di kartu lain). Hasilnya:\n• AX₅: bipiramida trigonal (PCl₅)\n• AX₄E: jungkat-jungkit atau seesaw (SF₄, SeF₄)\n• AX₃E₂: bentuk T (ClF₃, BrF₃)\n• AX₂E₃: linier (XeF₂, KrF₂), karena ketiga posisi ekuatorial diisi PEB dan dua atom F berada di posisi aksial yang berseberangan\n\nCara cepat untuk fluorida netral EFₓ: m = (elektron valensi E − x)/2. Contoh ClF₃: (7 − 3)/2 = 2, jadi AX₃E₂ (5 domain), bentuk T."
+  },
+  {
+   "atom": "kim.vsepr.peb_ekuatorial",
+   "title": "PEB pada bipiramida trigonal menempati posisi ekuatorial",
+   "body": "Bipiramida trigonal punya dua jenis posisi yang tidak setara: 2 posisi aksial (atas dan bawah) dan 3 posisi ekuatorial (pada bidang segitiga). Posisi aksial bersudut 90° dengan tiga posisi ekuatorial. Posisi ekuatorial hanya bersudut 90° dengan dua posisi aksial; dua posisi ekuatorial lainnya berjarak 120°. Tolakan paling kuat terjadi pada sudut 90°, dan PEB menolak lebih kuat daripada PEI. Karena itu PEB selalu mengambil posisi ekuatorial: tolakan 90° yang melibatkan PEB menjadi sesedikit mungkin.\n\nContoh: pada SF₄ (AX₄E), PEB di posisi ekuatorial hanya bersudut 90° dengan 2 PEI; di posisi aksial akan bersudut 90° dengan 3 PEI. Pada ClF₃ (AX₃E₂) dan XeF₂ (AX₂E₃), semua PEB juga ekuatorial; pada XeF₂ kedua atom F menjadi aksial, sehingga F–Xe–F = 180°.",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.bentuk_6_domain",
+   "title": "Bentuk dari 6 domain: piramida segiempat dan segiempat datar",
+   "body": "Enam domain tersusun oktahedral; keenam posisinya setara dan bersudut 90° (atau 180° untuk posisi yang berseberangan).\n\nCara kerja: (1) hitung elektron valensi atom pusat; (2) kurangi elektron yang dipakai untuk ikatan (1 per atom F, Cl, atau H); (3) sisa dibagi 2 = jumlah PEB (E); (4) tulis AXₙEₘ.\n• AX₆: oktahedral, mis. SF₆.\n• AX₅E: piramida segiempat, mis. BrF₅, IF₅.\n• AX₄E₂: segiempat datar, mis. XeF₄. Kedua PEB berseberangan (180°) agar tolakan PEB–PEB yang paling kuat tidak terjadi pada 90°.\n\nContoh XeF₄: Xe punya 8 elektron valensi, 4 dipakai untuk 4 ikatan Xe–F, sisa 4 = 2 PEB. Notasi AX₄E₂, bentuknya segiempat datar.",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.sudut_ikatan_ideal",
+   "title": "Sudut ikatan ideal",
+   "body": "Jika semua domain di sekitar atom pusat adalah PEI yang sama, sudut ikatannya ideal:\n• 2 domain, linier: 180° (BeCl₂, CO₂)\n• 3 domain, segitiga datar: 120° (BF₃)\n• 4 domain, tetrahedral: 109,5° (CH₄, SiH₄)\n• 5 domain, bipiramida trigonal: 120° antar-ekuatorial, 90° aksial–ekuatorial, 180° antar-aksial (PCl₅)\n• 6 domain, oktahedral: 90° antar-tetangga, 180° antar-posisi berseberangan (SF₆)\n\nSudut ideal ini hanya tepat bila tidak ada PEB dan semua atom terikat sama. PEB atau atom terikat yang berbeda membuat sudut menyimpang dari nilai ideal.",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.sudut_ikatan_peb",
+   "title": "PEB menolak lebih kuat: CH₄ > NH₃ > H₂O",
+   "body": "Urutan kekuatan tolakan: PEB–PEB > PEB–PEI > PEI–PEI. PEB hanya ditarik oleh satu inti (atom pusat), sehingga awan elektronnya lebih lebar di dekat atom pusat dan mendesak PEI. Akibatnya sudut antar-PEI menyusut dari sudut ideal.\n\nContoh: CH₄, NH₃, dan H₂O sama-sama punya 4 domain (geometri domain tetrahedral).\n• CH₄ (AX₄, 0 PEB): H–C–H = 109,5°\n• NH₃ (AX₃E, 1 PEB): H–N–H ≈ 107°\n• H₂O (AX₂E₂, 2 PEB): H–O–H ≈ 104,5°\nMakin banyak PEB pada geometri domain yang sama, makin kecil sudut ikatannya.",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.sudut_ikatan_en",
+   "title": "Keelektronegatifan dan sudut ikatan",
+   "body": "Selain PEB, keelektronegatifan juga menggeser sudut ikatan.\n• Atom terikat lebih elektronegatif: PEI ditarik menjauhi atom pusat, sehingga di dekat atom pusat PEI lebih ramping dan saling tolaknya berkurang. PEB makin mendesak, sudut mengecil. Contoh: NH₃ (≈107°) > NF₃ (≈102°).\n• Atom pusat lebih elektronegatif: PEI ditarik mendekati atom pusat, sehingga PEI berdesakan dan saling tolaknya bertambah. Sudut membesar. Contoh: H₂O (≈104,5°) > H₂S (≈92°), juga NH₃ (≈107°) > PH₃ (≈93°).\n\nIni kecenderungan, bukan hukum mutlak; ada pengecualian, mis. PF₃ (≈98°) justru lebih besar daripada PH₃ (≈93°).",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.bentuk_ion",
+   "title": "Bentuk ion poliatomik",
+   "body": "Ion diperlakukan seperti molekul, tetapi muatan mengubah jumlah elektron atom pusat: tambah 1 elektron per muatan negatif, kurangi 1 per muatan positif. Lalu kurangi elektron yang dipakai berikatan (1 per atom halogen atau H, 2 per atom O), dan bagi sisanya dengan 2 untuk mendapat jumlah PEB.\n• ICl₄⁻: 7 + 1 − 4 = 4 → 2 PEB, AX₄E₂, segiempat datar\n• I₃⁻ (pusat I): 7 + 1 − 2 = 6 → 3 PEB, AX₂E₃, linier\n• ClF₂⁺: 7 − 1 − 2 = 4 → 2 PEB, AX₂E₂, bengkok\n• NO₂⁺: 5 − 1 − 4 = 0 → AX₂, linier (seperti CO₂)\n• NO₂⁻: 5 + 1 − 4 = 2 → 1 PEB, AX₂E, bengkok (≈115°)",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.geometri_atom_pusat_ganda",
+   "title": "Molekul dengan beberapa atom pusat",
+   "picture": null,
+   "body": "Banyak molekul memiliki lebih dari satu atom pusat, yaitu atom yang terikat pada dua atom lain atau lebih. Molekul seperti ini tidak punya satu bentuk tunggal: terapkan VSEPR pada setiap atom pusat secara terpisah. Untuk tiap atom pusat, hitung domain elektronnya (setiap atom terikat = 1 domain, apa pun ordenya; setiap PEB = 1 domain), lalu tentukan bentuknya.\n\nContoh, asam asetat CH₃–COOH:\n• C gugus CH₃: 4 domain ikatan (AX₄) → tetrahedral, sudut ≈ 109,5°.\n• C gugus COOH: 3 domain (C, =O, –OH) → segitiga datar, sudut ≈ 120°.\n• O gugus –OH: 2 ikatan + 2 PEB (AX₂E₂) → bengkok, sudut < 109,5°.\nAtom ujung (O pada C=O, atom H) tidak punya 'bentuk' sendiri."
+  },
+  {
+   "atom": "kim.vsepr.momen_dipol_molekul",
+   "title": "Momen dipol molekul",
+   "picture": null,
+   "body": "Ikatan antara dua atom yang keelektronegatifannya berbeda memiliki dipol ikatan: sebuah vektor dengan besar dan arah (dari ujung δ+ ke ujung δ−). Momen dipol molekul (μ) adalah jumlah vektor semua dipol ikatan, ditambah sumbangan pasangan elektron bebas. Satuannya debye (D); 1 D ≈ 3,34 × 10⁻³⁰ C·m.\n\nKarena berupa jumlah vektor, μ bergantung pada dua hal: besar dipol ikatan dan bentuk molekul. Dua dipol sama besar yang berlawanan arah (sudut 180°) saling meniadakan; makin kecil sudut di antara keduanya, makin besar resultannya. Untuk molekul AX₂ bengkok: μ = 2 × μ(ikatan) × cos(½ sudut).\n\nContoh: CO₂ (linier) μ = 0, sedangkan H₂O (bengkok, 104,5°) μ ≈ 1,85 D."
+  },
+  {
+   "atom": "kim.vsepr.molekul_polar_nonpolar",
+   "title": "Menentukan polar atau nonpolar",
+   "picture": null,
+   "body": "Langkah: (1) gambar struktur Lewis, (2) tentukan bentuk dengan VSEPR, (3) periksa apakah dipol ikatan saling meniadakan.\n\nMolekul nonpolar bila atom pusat tidak memiliki PEB dan semua atom yang terikat padanya sama, sehingga susunannya simetris: CO₂ (linier), BF₃ (segitiga datar), CCl₄ (tetrahedral). Ikatannya polar, tetapi resultannya nol.\n\nMolekul polar bila:\n• atom pusat memiliki PEB sehingga bentuknya tidak simetris: SO₂ (bengkok), NH₃ (piramida trigonal), H₂O (bengkok);\n• atom yang terikat berbeda-beda: CH₂Cl₂ dan CHCl₃ (tetrahedral, tetapi tidak simetris).\n\nJadi 'tetrahedral' atau 'segitiga datar' saja belum cukup; lihat juga apakah semua substituennya identik.\n\nAwas: PEB tidak selalu membuat molekul polar. Bila PEB tersusun simetris, dipol ikatan tetap saling meniadakan: XeF₂ (AX₂E₃, linier) dan XeF₄ (AX₄E₂, segiempat datar) nonpolar."
+  },
+  {
+   "atom": "kim.vsepr.dipol_isomer_cis_trans",
+   "title": "Isomer cis dan trans: polar atau nonpolar",
+   "picture": null,
+   "body": "Pada 1,2-dikloroetena (ClHC=CHCl) kedua atom C berbentuk segitiga datar dan semua atom sebidang, sehingga ada dua isomer.\n• cis: kedua Cl di sisi yang sama. Dipol C–Cl tidak saling meniadakan → polar (μ ≈ 1,9 D).\n• trans: kedua Cl berseberangan. Dipol C–Cl sama besar dan berlawanan arah → μ = 0, nonpolar.\nAkibatnya isomer cis mempunyai gaya dipol-dipol tambahan dan titik didih lebih tinggi (≈ 60 °C) daripada trans (≈ 48 °C).\n\nHal yang sama berlaku pada kompleks segiempat datar PtCl₂(NH₃)₂: isomer cis (sisplatin, obat kanker) polar, isomer trans nonpolar.\n\nAwas: trans hanya nonpolar bila kedua substituen yang berseberangan identik. trans-BrHC=CHCl tetap (sedikit) polar."
+  },
+  {
+   "atom": "kim.vsepr.hibridisasi_konsep",
+   "title": "Teori ikatan valensi dan hibridisasi",
+   "picture": null,
+   "body": "Menurut teori ikatan valensi, ikatan kovalen terbentuk bila orbital dua atom tumpang tindih dan sepasang elektron (spin berlawanan) menempati daerah tumpang tindih itu. Biasanya tiap atom menyumbang satu orbital berisi satu elektron.\n\nMasalah: C keadaan dasar 1s² 2s² 2p² hanya punya dua elektron tidak berpasangan, padahal CH₄ memiliki empat ikatan C–H yang setara dengan sudut 109,5°. Penjelasannya: satu elektron 2s dipromosikan ke 2p, lalu orbital 2s dan ketiga 2p bercampur (hibridisasi) menjadi empat orbital sp³ yang setara, mengarah ke sudut-sudut tetrahedron.\n\nAturan penting: jumlah orbital hibrida = jumlah orbital atom yang dicampur. Orbital hibrida dapat berisi elektron ikatan maupun PEB (mis. PEB N pada NH₃ menempati orbital sp³)."
+  },
+  {
+   "atom": "kim.vsepr.hibridisasi_sp_sp2_sp3",
+   "title": "Hibridisasi sp, sp², sp³ dari jumlah domain",
+   "picture": null,
+   "body": "Hitung domain elektron di sekitar atom: setiap atom yang terikat = 1 domain (ikatan tunggal, rangkap dua, atau rangkap tiga sama-sama 1), setiap PEB = 1 domain.\n• 2 domain → sp (linier), sisa 2 orbital p tak terhibridisasi.\n• 3 domain → sp² (segitiga datar), sisa 1 orbital p.\n• 4 domain → sp³ (tetrahedral).\nOrbital p yang tersisa dipakai untuk ikatan π.\n\nContoh: C pada CH₄, N pada NH₃, O pada H₂O: 4 domain → sp³. B pada BF₃, C pada H₂C=O, S pada SO₂ (2 atom + 1 PEB): 3 domain → sp². Be pada BeCl₂, C pada CO₂ dan HC≡CH: 2 domain → sp.\nJangan menghitung jumlah ikatan; hitung jumlah domain."
+  },
+  {
+   "atom": "kim.vsepr.hibridisasi_d",
+   "title": "Hibridisasi sp³d dan sp³d²",
+   "body": "Jika atom pusat memiliki 5 atau 6 domain elektron, orbital s dan p saja tidak cukup. Dalam model ikatan valensi, orbital d kulit valensi ikut dicampur.\n\n• 5 domain → sp³d (1 s + 3 p + 1 d = 5 orbital hibrida), geometri domain bipiramida trigonal.\n• 6 domain → sp³d² (1 s + 3 p + 2 d = 6 orbital hibrida), geometri domain oktahedral.\n\nDomain = jumlah atom terikat + jumlah PEB pada atom pusat, jadi PEB wajib dihitung.\nContoh: PCl₅ (5 ikatan, 0 PEB), SF₄ (4 ikatan, 1 PEB), ClF₃ (3 ikatan, 2 PEB) dan XeF₂ (2 ikatan, 3 PEB) semuanya sp³d. SF₆ (6 ikatan), BrF₅ (5 ikatan, 1 PEB) dan XeF₄ (4 ikatan, 2 PEB) semuanya sp³d².\nAtom periode 2 (C, N, O, F) tidak pernah memiliki lebih dari 4 domain.",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.ikatan_sigma_pi",
+   "title": "Ikatan sigma (σ) dan pi (π)",
+   "body": "Ikatan σ: dua orbital tumpang tindih ujung ke ujung tepat pada sumbu antarinti. Rapatan elektronnya terpusat di sepanjang sumbu ikatan dan simetris silinder, sehingga atom dapat berotasi bebas di sekitar ikatan tunggal. Ikatan σ bisa berasal dari s–s, s–p, p–p (ujung), atau orbital hibrida.\n\nIkatan π: dua orbital p yang sejajar tumpang tindih dari sisi. Rapatan elektronnya di atas dan di bawah sumbu ikatan, dan sumbu itu sendiri terletak pada bidang simpul. Tumpang tindih sisi lebih kecil, jadi π lebih lemah daripada σ, dan π mencegah rotasi.\n\nIkatan tunggal = 1σ; rangkap dua = 1σ + 1π; rangkap tiga = 1σ + 2π (kedua π saling tegak lurus). Orbital hibrida hanya membentuk σ atau menampung PEB; π dibentuk oleh orbital p yang tidak terhibridisasi.\nContoh: C=C pada etena = σ (sp²–sp²) + π (2p–2p).",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.hitung_sigma_pi",
+   "title": "Menghitung ikatan σ dan π",
+   "body": "Cara:\n1. Gambar struktur lengkap, termasuk semua atom H.\n2. Setiap pasangan atom yang terikat memiliki tepat satu ikatan σ, berapa pun orde ikatannya.\n3. Tambahkan π: 1 untuk setiap ikatan rangkap dua, 2 untuk setiap rangkap tiga.\n\nJalan pintas untuk σ: molekul tanpa cincin dengan N atom memiliki N − 1 ikatan σ; setiap cincin menambah 1.\n\nContoh: akrilonitril CH₂=CH–C≡N memiliki 7 atom tanpa cincin → 6 σ; π = 1 (C=C) + 2 (C≡N) = 3.\nBenzena C₆H₆: 12 atom, 1 cincin → 12 σ; π = 3.\nKesalahan umum: menghitung setiap garis ikatan sebagai σ, atau lupa ikatan C–H.",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.sudut_hibrid",
+   "title": "Hibridisasi dan sudut ikatan",
+   "body": "Orbital hibrida mengarah sejauh mungkin satu sama lain, sehingga setiap hibridisasi memiliki sudut idealnya sendiri:\n• sp → 180° (linier)\n• sp² → 120° (segitiga datar)\n• sp³ → 109,5° (tetrahedral)\n• sp³d → 90° (aksial–ekuatorial), 120° (ekuatorial–ekuatorial), 180° (aksial–aksial)\n• sp³d² → 90° dan 180° saja\n\nItu sudut antarorbital yang ideal. Sudut ikatan nyata bisa menyimpang bila ada PEB atau substituen yang berbeda: O pada H₂O berhibridisasi sp³, tetapi H–O–H sekitar 104,5°; C pada CH₂O berhibridisasi sp², tetapi H–C–H sekitar 116°.\nContoh: pada propuna CH₃–C≡CH, sudut C–C–C pada C tengah (sp) 180°, sedangkan H–C–H pada CH₃ (sp³) sekitar 109,5°.",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.hibridisasi_ion_kation",
+   "title": "Hibridisasi atom pusat ion",
+   "body": "Caranya sama dengan molekul netral: hitung domain atom pusat (atom terikat + PEB), tetapi elektron ion sudah ditambah (anion) atau dikurangi (kation) sesuai muatannya.\n\nRumus cepat: domain = ½ × (elektron valensi atom pusat + jumlah atom monovalen (H, halogen) − muatan ion). Atom O terminal tidak dihitung (nilainya 0).\n\nContoh:\n• NH₄⁺: ½(5 + 4 − 1) = 4 → sp³\n• CO₃²⁻: ½(4 + 0 + 2) = 3 → sp²\n• I₃⁻: ½(7 + 2 + 1) = 5 → sp³d (2 ikatan + 3 PEB, bentuk linier)\n• ICl₄⁻: ½(7 + 4 + 1) = 6 → sp³d²\n\nKesalahan umum: mengabaikan muatan, atau menentukan hibridisasi hanya dari jumlah atom yang terikat.",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.planaritas_molekul",
+   "title": "Apakah semua atom sebidang?",
+   "body": "Periksa setiap atom yang mengikat atom lain:\n• Atom sp³ yang mengikat 3 atau 4 atom (atau 3 atom + 1 PEB) membuat molekul tidak datar: etana, propena (gugus CH₃), NH₃, hidrazin.\n• Atom sp² beserta ketiga tetangganya selalu sebidang. Ikatan π mengunci kedua ujung ikatan rangkap pada bidang yang sama, jadi keenam atom etena sebidang. Benzena juga datar.\n• Atom sp memakai dua orbital p yang saling tegak lurus untuk dua ikatan π. Pada alena H₂C=C=CH₂, bidang H–C–H di kedua ujung saling tegak lurus, jadi tidak semua atom sebidang.\n\nAturan kumulena (C=C=C…): bila jumlah ikatan rangkapnya genap, kedua ujungnya tegak lurus; bila ganjil (misalnya butatriena H₂C=C=C=CH₂), semua atom sebidang.",
+   "picture": null
+  },
+  {
+   "atom": "kim.vsepr.karakter_s_orbital_hibrid",
+   "title": "Karakter s orbital hibrida",
+   "picture": null,
+   "body": "Orbital hibrida spⁿ mengandung fraksi s = 1/(n + 1): sp 50%, sp² 33%, sp³ 25%. Orbital s lebih dekat ke inti daripada orbital p, jadi makin besar karakter s, makin dekat dan makin kuat elektron dipegang inti.\n\nAkibatnya:\n• Ikatan lebih pendek dan kuat. C–H: etuna ≈ 106 pm < etena ≈ 108,7 pm < etana ≈ 109,4 pm. Ikatan tunggal C–C juga memendek: Csp³–Csp³ ≈ 154 pm, tetapi H₃C–C≡CH ≈ 146 pm.\n• Atom C sp paling elektronegatif, dan PEB pada anion C sp paling stabil. Maka keasaman C–H: etuna (pKa ≈ 25) > etena (≈ 44) > etana (≈ 50). Etuna dapat dideprotonasi NaNH₂, etena dan etana tidak.\n• Untuk PEB nitrogen, karakter s besar berarti kurang basa: amina (sp³) > piridina (sp²) > nitril (sp)."
+  },
+  {
+   "atom": "kim.vsepr.aturan_bent",
+   "title": "Aturan Bent",
+   "picture": null,
+   "body": "Orbital hibrida satu atom pusat tidak harus setara. Aturan Bent: karakter s atom pusat diarahkan ke substituen yang elektropositif, sedangkan substituen yang lebih elektronegatif mendapat orbital berkarakter p lebih besar. Alasannya: substituen elektronegatif menarik elektron ikatan menjauh dari atom pusat, jadi orbital s yang berenergi rendah lebih berguna untuk ikatan (atau PEB) yang elektronnya tetap dekat atom pusat. PEB diperlakukan seperti substituen paling elektropositif, sehingga menempati orbital kaya s.\n\nAkibatnya:\n• Sudut: orbital kaya p membentuk sudut lebih kecil. Pada CH₂F₂, sudut F–C–F < 109,5° dan H–C–H > 109,5°.\n• Panjang ikatan: C–F memendek dari CH₃F → CH₂F₂ → CHF₃ → CF₄, karena orbital C ke tiap F makin kaya s.\n• Bipiramida trigonal: orbital aksial lebih kaya p daripada ekuatorial, sehingga pada PCl₂F₃ kedua posisi aksial ditempati F."
+  }
+ ]
+}
