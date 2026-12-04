@@ -1,0 +1,3676 @@
+{
+ "items": [
+  {
+   "id": "kim.kuantum.gelombang_em.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.gelombang_em"
+   ],
+   "exam_only": false,
+   "stem": "Cahaya hijau memiliki panjang gelombang 500 nm. Berapa frekuensinya? (c = 3,00 × 10⁸ m/s)",
+   "options": [
+    {
+     "text": "6,00 × 10⁵ Hz",
+     "misconception": "Panjang gelombang dalam nm boleh langsung dimasukkan ke c = λν tanpa diubah ke meter."
+    },
+    {
+     "text": "1,50 × 10² Hz",
+     "misconception": "Frekuensi diperoleh dengan mengalikan panjang gelombang dengan kelajuan cahaya."
+    },
+    {
+     "text": "6,00 × 10¹⁴ Hz"
+    },
+    {
+     "text": "1,67 × 10⁻¹⁵ Hz",
+     "misconception": "Frekuensi sama dengan panjang gelombang dibagi kelajuan cahaya (ν = λ/c)."
+    },
+    {
+     "text": "6,00 × 10¹⁷ Hz",
+     "misconception": "1 nm sama dengan 10⁻¹² m (tertukar dengan pikometer)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ubah dulu λ ke meter: 500 nm = 5,00 × 10⁻⁷ m. Dari c = λν, ν = c/λ = (3,00 × 10⁸) / (5,00 × 10⁻⁷) = 6,00 × 10¹⁴ Hz."
+  },
+  {
+   "id": "kim.kuantum.gelombang_em.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.gelombang_em"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan tentang radiasi elektromagnetik berikut.",
+   "statements": [
+    {
+     "text": "Radiasi elektromagnetik memerlukan medium seperti udara untuk merambat, sehingga tidak dapat melewati ruang hampa.",
+     "truth": false,
+     "atom": "kim.kuantum.gelombang_em",
+     "why": "Radiasi EM tidak memerlukan medium; cahaya Matahari sampai ke Bumi melalui ruang hampa antariksa.",
+     "true_version": "Radiasi elektromagnetik dapat merambat di ruang hampa tanpa medium, misalnya cahaya Matahari yang sampai ke Bumi.",
+     "misconception": "Radiasi elektromagnetik memerlukan medium seperti gelombang bunyi."
+    },
+    {
+     "text": "Frekuensi menyatakan banyaknya gelombang yang melewati suatu titik setiap detik, dengan satuan Hz (s⁻¹).",
+     "truth": true,
+     "atom": "kim.kuantum.gelombang_em",
+     "why": "Itulah definisi frekuensi; 1 Hz berarti satu gelombang per detik."
+    },
+    {
+     "text": "Jika panjang gelombang suatu radiasi elektromagnetik di ruang hampa tiga kali lebih panjang, frekuensinya menjadi sepertiganya.",
+     "truth": true,
+     "atom": "kim.kuantum.gelombang_em",
+     "why": "Di ruang hampa λν = c tetap, jadi λ dan ν berbanding terbalik."
+    },
+    {
+     "text": "Di ruang hampa, radiasi elektromagnetik berfrekuensi tinggi merambat lebih cepat daripada yang berfrekuensi rendah.",
+     "truth": false,
+     "atom": "kim.kuantum.gelombang_em",
+     "why": "Kelajuan semua radiasi EM di ruang hampa sama, yaitu c; yang berbeda hanya λ dan ν.",
+     "true_version": "Di ruang hampa semua radiasi elektromagnetik merambat dengan kelajuan yang sama, c = 3,00 × 10⁸ m/s, berapa pun frekuensinya.",
+     "misconception": "Gelombang dengan frekuensi lebih tinggi bergerak lebih cepat."
+    }
+   ],
+   "explanation": "Radiasi EM merambat tanpa medium dengan kelajuan c yang sama untuk semua frekuensi. Karena c = λν tetap, panjang gelombang dan frekuensi berbanding terbalik."
+  },
+  {
+   "id": "kim.kuantum.gelombang_em.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.gelombang_em"
+   ],
+   "exam_only": false,
+   "stem": "Sebuah stasiun radio FM memancarkan gelombang dengan frekuensi {f} MHz. Berapa panjang gelombangnya dalam meter? (c = 3,00 × 10⁸ m/s; 1 MHz = 10⁶ Hz)",
+   "template": {
+    "vars": {
+     "f": [
+      88,
+      108,
+      1
+     ]
+    },
+    "answer": "3.00 * 10**8 / (f * 10**6)",
+    "steps": [
+     {
+      "text": "Ubah frekuensi ke Hz: ν = {f} × 10⁶ Hz",
+      "expr": "f * 10**6"
+     },
+     {
+      "text": "λ = c / ν = 3,00 × 10⁸ / ({f} × 10⁶) m",
+      "expr": "3.00 * 10**8 / (f * 10**6)"
+     }
+    ],
+    "unit": "m",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari c = λν diperoleh λ = c/ν. Frekuensi harus dalam Hz (s⁻¹) agar λ keluar dalam meter. Gelombang radio FM memiliki λ sekitar 3 m."
+  },
+  {
+   "id": "kim.kuantum.energi_foton.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.energi_foton"
+   ],
+   "exam_only": false,
+   "stem": "Foton P memiliki panjang gelombang 300 nm dan foton Q memiliki panjang gelombang 600 nm. Perbandingan energi satu foton P terhadap energi satu foton Q adalah",
+   "options": [
+    {
+     "text": "1 : 2",
+     "misconception": "Energi foton berbanding lurus dengan panjang gelombangnya."
+    },
+    {
+     "text": "2 : 1"
+    },
+    {
+     "text": "4 : 1",
+     "misconception": "Energi foton berbanding terbalik dengan kuadrat panjang gelombang."
+    },
+    {
+     "text": "1 : 1",
+     "misconception": "Semua foton membawa energi yang sama, berapa pun panjang gelombangnya."
+    },
+    {
+     "text": "1 : 4",
+     "misconception": "Energi foton sebanding dengan kuadrat panjang gelombang."
+    }
+   ],
+   "answer": "B",
+   "explanation": "E = hc/λ, jadi energi berbanding terbalik dengan λ. E(P) : E(Q) = λ(Q) : λ(P) = 600 : 300 = 2 : 1."
+  },
+  {
+   "id": "kim.kuantum.energi_foton.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.energi_foton"
+   ],
+   "exam_only": false,
+   "stem": "Hitung energi satu foton cahaya tampak dengan panjang gelombang {l} nm. Nyatakan jawaban dalam satuan 10⁻¹⁹ J. (h = 6,626 × 10⁻³⁴ J·s; c = 3,00 × 10⁸ m/s)",
+   "template": {
+    "vars": {
+     "l": [
+      400,
+      700,
+      0
+     ]
+    },
+    "answer": "6.626 * 10**(-34) * 3.00 * 10**8 / (l * 10**(-9)) * 10**19",
+    "steps": [
+     {
+      "text": "Ubah λ ke meter: λ = {l} × 10⁻⁹ m",
+      "expr": "l * 10**(-9)"
+     },
+     {
+      "text": "E = hc/λ = (6,626 × 10⁻³⁴)(3,00 × 10⁸) / ({l} × 10⁻⁹) J",
+      "expr": "6.626 * 10**(-34) * 3.00 * 10**8 / (l * 10**(-9))"
+     },
+     {
+      "text": "Dalam satuan 10⁻¹⁹ J: bagi dengan 10⁻¹⁹",
+      "expr": "6.626 * 10**(-34) * 3.00 * 10**8 / (l * 10**(-9)) * 10**19"
+     }
+    ],
+    "unit": "× 10⁻¹⁹ J",
+    "tolerance": 0.01
+   },
+   "explanation": "Energi satu foton E = hc/λ dengan λ dalam meter. Foton cahaya tampak berenergi sekitar (3–5) × 10⁻¹⁹ J; makin pendek λ, makin besar energinya."
+  },
+  {
+   "id": "kim.kuantum.energi_foton.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.energi_foton"
+   ],
+   "exam_only": false,
+   "stem": "Radiasi ultraviolet dengan panjang gelombang {l} nm dapat memutus ikatan kimia. Berapa energi 1 mol foton radiasi ini dalam kJ/mol? (h = 6,626 × 10⁻³⁴ J·s; c = 3,00 × 10⁸ m/s; NA = 6,022 × 10²³ mol⁻¹)",
+   "template": {
+    "vars": {
+     "l": [
+      200,
+      400,
+      0
+     ]
+    },
+    "answer": "6.626 * 10**(-34) * 3.00 * 10**8 / (l * 10**(-9)) * 6.022 * 10**23 / 1000",
+    "steps": [
+     {
+      "text": "Energi satu foton: E = hc/λ = (6,626 × 10⁻³⁴)(3,00 × 10⁸) / ({l} × 10⁻⁹) J",
+      "expr": "6.626 * 10**(-34) * 3.00 * 10**8 / (l * 10**(-9))"
+     },
+     {
+      "text": "Energi 1 mol foton = E × NA (dalam J/mol)",
+      "expr": "6.626 * 10**(-34) * 3.00 * 10**8 / (l * 10**(-9)) * 6.022 * 10**23"
+     },
+     {
+      "text": "Ubah ke kJ/mol: bagi 1.000",
+      "expr": "6.626 * 10**(-34) * 3.00 * 10**8 / (l * 10**(-9)) * 6.022 * 10**23 / 1000"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung energi satu foton dengan E = hc/λ, lalu kalikan bilangan Avogadro untuk 1 mol foton, dan bagi 1.000 untuk kJ. Hasilnya (300–600 kJ/mol) sebanding dengan energi ikatan kimia, itulah sebabnya UV dapat memutus ikatan."
+  },
+  {
+   "id": "kim.kuantum.energi_foton.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.energi_foton"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan tentang energi foton (E = hν = hc/λ) berikut.",
+   "statements": [
+    {
+     "text": "Energi 1 mol foton sama dengan energi satu foton dikalikan bilangan Avogadro.",
+     "truth": true,
+     "atom": "kim.kuantum.energi_foton",
+     "why": "1 mol foton berisi 6,022 × 10²³ foton yang masing-masing berenergi hν."
+    },
+    {
+     "text": "Jika intensitas (kecerahan) seberkas cahaya monokromatik dijadikan dua kali, energi setiap fotonnya juga menjadi dua kali.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_foton",
+     "why": "Intensitas menentukan banyaknya foton; energi tiap foton hanya bergantung pada frekuensinya.",
+     "true_version": "Jika intensitas cahaya monokromatik dijadikan dua kali, jumlah fotonnya menjadi dua kali, tetapi energi setiap foton tetap.",
+     "misconception": "Cahaya yang lebih terang terdiri atas foton yang lebih berenergi."
+    },
+    {
+     "text": "Energi satu foton berbanding lurus dengan panjang gelombangnya.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_foton",
+     "why": "E = hc/λ, jadi energi berbanding terbalik dengan λ.",
+     "true_version": "Energi satu foton berbanding terbalik dengan panjang gelombangnya dan berbanding lurus dengan frekuensinya.",
+     "misconception": "Gelombang yang lebih panjang membawa energi lebih besar."
+    },
+    {
+     "text": "Dalam rumus E = hc/λ dengan h dalam J·s dan c dalam m/s, panjang gelombang dalam nanometer boleh langsung dimasukkan tanpa diubah ke meter.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_foton",
+     "why": "Satuan harus konsisten; jika λ dibiarkan dalam nm, hasilnya meleset 10⁹ kali.",
+     "true_version": "Dalam rumus E = hc/λ dengan c dalam m/s, panjang gelombang harus diubah ke meter (1 nm = 10⁻⁹ m).",
+     "misconception": "Satuan panjang gelombang tidak perlu disesuaikan dengan satuan c."
+    }
+   ],
+   "explanation": "Energi satu foton E = hν = hc/λ hanya bergantung pada frekuensi atau panjang gelombangnya (berbanding terbalik dengan λ), dengan satuan yang konsisten. Kecerahan cahaya hanya mengubah jumlah foton, dan 1 mol foton membawa NA kali energi satu foton."
+  },
+  {
+   "id": "kim.kuantum.bilangan_gelombang.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bilangan_gelombang"
+   ],
+   "exam_only": false,
+   "stem": "Suatu pita serapan inframerah muncul pada bilangan gelombang 2.000 cm⁻¹. Berapa panjang gelombang radiasi tersebut?",
+   "options": [
+    {
+     "text": "2.000 nm",
+     "misconception": "Bilangan gelombang dalam cm⁻¹ bernilai sama dengan panjang gelombang dalam nm, hanya satuannya berbeda."
+    },
+    {
+     "text": "5,00 × 10⁻⁴ nm",
+     "misconception": "Hasil 1/ν̃ (yang satuannya cm) dapat langsung dibaca dalam nm."
+    },
+    {
+     "text": "50,0 μm",
+     "misconception": "1 cm sama dengan 10⁵ μm."
+    },
+    {
+     "text": "5,00 μm"
+    },
+    {
+     "text": "50,0 nm",
+     "misconception": "1 cm sama dengan 10⁵ nm."
+    }
+   ],
+   "answer": "D",
+   "explanation": "λ = 1/ν̃ = 1 / (2.000 cm⁻¹) = 5,00 × 10⁻⁴ cm. Karena 1 cm = 10⁴ μm, λ = 5,00 μm (= 5.000 nm), daerah inframerah."
+  },
+  {
+   "id": "kim.kuantum.bilangan_gelombang.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.bilangan_gelombang"
+   ],
+   "exam_only": false,
+   "stem": "Suatu senyawa menyerap radiasi inframerah pada bilangan gelombang {w} cm⁻¹. Berapa panjang gelombang radiasi itu dalam μm? (1 cm = 10⁴ μm)",
+   "template": {
+    "vars": {
+     "w": [
+      1000,
+      3500,
+      0
+     ]
+    },
+    "answer": "10**4 / w",
+    "steps": [
+     {
+      "text": "λ = 1/ν̃ = 1 / {w} cm",
+      "expr": "1 / w"
+     },
+     {
+      "text": "Ubah ke μm: kalikan 10⁴",
+      "expr": "10**4 / w"
+     }
+    ],
+    "unit": "μm",
+    "tolerance": 0.01
+   },
+   "explanation": "Bilangan gelombang adalah kebalikan panjang gelombang, jadi λ = 1/ν̃. Dengan ν̃ dalam cm⁻¹, λ keluar dalam cm, lalu diubah ke μm. Serapan inframerah umumnya berada pada sekitar 2–10 μm."
+  },
+  {
+   "id": "kim.kuantum.bilangan_gelombang.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.bilangan_gelombang"
+   ],
+   "exam_only": false,
+   "stem": "Pada spektrum inframerah suatu keton, pita serapan ikatan C=O muncul pada {w} cm⁻¹. Berapa energi 1 mol foton dengan bilangan gelombang ini dalam kJ/mol? (h = 6,626 × 10⁻³⁴ J·s; c = 3,00 × 10¹⁰ cm/s; NA = 6,022 × 10²³ mol⁻¹)",
+   "template": {
+    "vars": {
+     "w": [
+      1650,
+      1800,
+      0
+     ]
+    },
+    "answer": "6.626 * 10**(-34) * 3.00 * 10**10 * w * 6.022 * 10**23 / 1000",
+    "steps": [
+     {
+      "text": "Energi satu foton: E = hcν̃ = (6,626 × 10⁻³⁴)(3,00 × 10¹⁰)({w}) J",
+      "expr": "6.626 * 10**(-34) * 3.00 * 10**10 * w"
+     },
+     {
+      "text": "Energi 1 mol foton = E × NA (dalam J/mol)",
+      "expr": "6.626 * 10**(-34) * 3.00 * 10**10 * w * 6.022 * 10**23"
+     },
+     {
+      "text": "Ubah ke kJ/mol: bagi 1.000",
+      "expr": "6.626 * 10**(-34) * 3.00 * 10**10 * w * 6.022 * 10**23 / 1000"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Karena E = hc/λ dan ν̃ = 1/λ, energi foton E = hcν̃. Dengan ν̃ dalam cm⁻¹, c harus dalam cm/s. Hasilnya sekitar 20 kJ/mol: foton inframerah jauh lebih lemah daripada foton UV, cukup untuk menggetarkan ikatan tetapi tidak memutusnya."
+  },
+  {
+   "id": "kim.kuantum.bilangan_gelombang.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.bilangan_gelombang"
+   ],
+   "exam_only": false,
+   "stem": "Foton P memiliki bilangan gelombang 4.000 cm⁻¹ dan foton Q memiliki bilangan gelombang 1.000 cm⁻¹. Tentukan benar (B) atau salah (S) pernyataan berikut.",
+   "statements": [
+    {
+     "text": "Energi foton P empat kali energi foton Q.",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_gelombang",
+     "why": "E = hcν̃, jadi energi sebanding dengan bilangan gelombang: 4.000 : 1.000 = 4 : 1."
+    },
+    {
+     "text": "Panjang gelombang foton P adalah 2,5 μm.",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_gelombang",
+     "why": "λ = 1/4.000 cm = 2,5 × 10⁻⁴ cm = 2,5 μm."
+    },
+    {
+     "text": "Frekuensi foton Q adalah 1.000 Hz, karena frekuensi sama dengan bilangan gelombang.",
+     "truth": false,
+     "atom": "kim.kuantum.bilangan_gelombang",
+     "why": "Frekuensi ν = cν̃ = (3,00 × 10¹⁰ cm/s)(1.000 cm⁻¹) = 3,00 × 10¹³ Hz.",
+     "true_version": "Frekuensi foton Q adalah ν = cν̃ = 3,00 × 10¹³ Hz.",
+     "misconception": "Bilangan gelombang dan frekuensi adalah besaran yang sama."
+    },
+    {
+     "text": "Untuk menghitung energi foton dari bilangan gelombang dalam cm⁻¹ dengan E = hcν̃, kelajuan cahaya harus dinyatakan dalam cm/s.",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_gelombang",
+     "why": "Satuan cm pada c dan cm⁻¹ pada ν̃ harus saling meniadakan, jadi c = 3,00 × 10¹⁰ cm/s."
+    }
+   ],
+   "explanation": "Bilangan gelombang ν̃ = 1/λ sebanding dengan energi (E = hcν̃) dan dengan frekuensi (ν = cν̃), tetapi tidak sama dengan frekuensi. Saat memakai cm⁻¹, gunakan c dalam cm/s."
+  },
+  {
+   "id": "kim.kuantum.spektrum_em.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.spektrum_em"
+   ],
+   "exam_only": false,
+   "stem": "Urutan daerah spektrum elektromagnetik berikut menurut energi foton yang makin besar adalah",
+   "options": [
+    {
+     "text": "sinar X < ultraviolet < cahaya tampak < inframerah",
+     "misconception": "Gelombang yang lebih panjang membawa energi lebih besar, sehingga urutannya terbalik."
+    },
+    {
+     "text": "inframerah < gelombang mikro < cahaya tampak < sinar X",
+     "misconception": "Gelombang mikro berenergi lebih tinggi daripada inframerah karena namanya 'mikro'."
+    },
+    {
+     "text": "gelombang radio < cahaya tampak < inframerah < ultraviolet",
+     "misconception": "Inframerah berenergi lebih tinggi daripada cahaya tampak karena terasa panas."
+    },
+    {
+     "text": "gelombang mikro < inframerah < sinar X < ultraviolet",
+     "misconception": "Ultraviolet berenergi paling tinggi karena dikenal berbahaya bagi kulit."
+    },
+    {
+     "text": "gelombang mikro < inframerah < ultraviolet < sinar X"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Urutan energi naik: radio < gelombang mikro < inframerah < cahaya tampak < ultraviolet < sinar X < sinar gamma. Panjang gelombang berurutan sebaliknya."
+  },
+  {
+   "id": "kim.kuantum.spektrum_em.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.spektrum_em"
+   ],
+   "exam_only": false,
+   "stem": "Daerah radiasi elektromagnetik manakah yang terutama menyebabkan getaran ikatan dalam molekul, sehingga dipakai dalam spektroskopi untuk mengenali gugus fungsi?",
+   "options": [
+    {
+     "text": "Ultraviolet",
+     "misconception": "Ultraviolet menggetarkan ikatan; padahal energinya cukup besar untuk mengeksitasi elektron."
+    },
+    {
+     "text": "Gelombang radio",
+     "misconception": "Gelombang radio cukup berenergi untuk menggetarkan ikatan; padahal energinya jauh terlalu kecil."
+    },
+    {
+     "text": "Inframerah"
+    },
+    {
+     "text": "Sinar X",
+     "misconception": "Sinar X menggetarkan ikatan; padahal energinya jauh lebih besar dan dapat melepaskan elektron kulit dalam."
+    },
+    {
+     "text": "Gelombang mikro",
+     "misconception": "Karena dipakai memanaskan makanan, gelombang mikro dianggap menggetarkan ikatan; padahal ia terutama memutar (rotasi) molekul."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Energi foton inframerah sesuai dengan selisih tingkat energi getaran ikatan, sehingga spektroskopi IR dipakai untuk mengenali gugus fungsi. Gelombang mikro memutar molekul, sedangkan UV dan cahaya tampak mengeksitasi elektron."
+  },
+  {
+   "id": "kim.kuantum.spektrum_em.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.spektrum_em"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan tentang daerah-daerah spektrum elektromagnetik berikut.",
+   "statements": [
+    {
+     "text": "Sinar gamma memiliki panjang gelombang terpanjang di seluruh spektrum elektromagnetik.",
+     "truth": false,
+     "atom": "kim.kuantum.spektrum_em",
+     "why": "Sinar gamma memiliki energi tertinggi sehingga panjang gelombangnya justru terpendek.",
+     "true_version": "Sinar gamma memiliki panjang gelombang terpendek; panjang gelombang terpanjang dimiliki gelombang radio.",
+     "misconception": "Radiasi berenergi tinggi memiliki panjang gelombang yang panjang."
+    },
+    {
+     "text": "Frekuensi gelombang mikro lebih rendah daripada frekuensi cahaya tampak.",
+     "truth": true,
+     "atom": "kim.kuantum.spektrum_em",
+     "why": "Gelombang mikro berada di bawah inframerah dalam urutan energi dan frekuensi, jadi juga di bawah cahaya tampak."
+    },
+    {
+     "text": "Cahaya tampak meliputi panjang gelombang sekitar 10–400 nm.",
+     "truth": false,
+     "atom": "kim.kuantum.spektrum_em",
+     "why": "Rentang 10–400 nm adalah daerah ultraviolet; cahaya tampak sekitar 400–700 nm.",
+     "true_version": "Cahaya tampak meliputi panjang gelombang sekitar 400–700 nm.",
+     "misconception": "Rentang ultraviolet dianggap sebagai rentang cahaya tampak."
+    },
+    {
+     "text": "Foton cahaya ungu berenergi lebih besar daripada foton cahaya merah.",
+     "truth": true,
+     "atom": "kim.kuantum.spektrum_em",
+     "why": "Cahaya ungu memiliki λ lebih pendek daripada cahaya merah, dan E = hc/λ, jadi energinya lebih besar."
+    }
+   ],
+   "explanation": "Urutan energi dan frekuensi: radio < gelombang mikro < IR < tampak (merah < ungu) < UV < sinar X < gamma; panjang gelombang sebaliknya. Cahaya tampak hanya pita sempit sekitar 400–700 nm."
+  },
+  {
+   "id": "kim.kuantum.efek_fotolistrik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.efek_fotolistrik"
+   ],
+   "exam_only": false,
+   "stem": "Seberkas cahaya dengan frekuensi di atas frekuensi ambang menyinari suatu logam sehingga elektron terlepas. Jika intensitas cahaya dijadikan dua kali tanpa mengubah frekuensinya, maka",
+   "options": [
+    {
+     "text": "energi kinetik maksimum elektron tetap, jumlah elektron per detik bertambah"
+    },
+    {
+     "text": "energi kinetik maksimum elektron dua kali, jumlah elektron per detik tetap",
+     "misconception": "Cahaya yang lebih terang memberi energi lebih besar kepada setiap elektron."
+    },
+    {
+     "text": "energi kinetik maksimum dan jumlah elektron per detik sama-sama dua kali",
+     "misconception": "Intensitas menambah jumlah elektron sekaligus energi setiap elektron."
+    },
+    {
+     "text": "energi kinetik maksimum dan jumlah elektron per detik sama-sama tetap",
+     "misconception": "Intensitas sama sekali tidak memengaruhi efek fotolistrik."
+    },
+    {
+     "text": "fungsi kerja logam turun sehingga energi kinetik maksimum elektron naik",
+     "misconception": "Fungsi kerja bergantung pada cahaya yang menyinari, bukan sifat khas logam."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Intensitas lebih tinggi berarti foton lebih banyak, jadi elektron yang terlepas per detik bertambah. Energi tiap foton (hν) dan fungsi kerja logam tidak berubah, sehingga Ek maksimum = hν − φ tetap."
+  },
+  {
+   "id": "kim.kuantum.efek_fotolistrik.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.efek_fotolistrik"
+   ],
+   "exam_only": false,
+   "stem": "Cahaya ultraviolet dengan panjang gelombang {l} nm disinarkan pada logam dengan fungsi kerja {p} eV. Berapa energi kinetik maksimum elektron yang terlepas, dalam eV? Gunakan E foton (eV) = 1.240 / λ (nm).",
+   "template": {
+    "vars": {
+     "l": [
+      150,
+      250,
+      0
+     ],
+     "p": [
+      2.0,
+      4.5,
+      1
+     ]
+    },
+    "answer": "1240 / l - p",
+    "steps": [
+     {
+      "text": "Energi foton: E = 1.240 / {l} eV",
+      "expr": "1240 / l"
+     },
+     {
+      "text": "Ek = E − φ = 1.240 / {l} − {p} eV",
+      "expr": "1240 / l - p"
+     }
+    ],
+    "unit": "eV",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu foton memberikan seluruh energinya kepada satu elektron; sebagian (fungsi kerja φ) dipakai untuk melepaskan elektron, sisanya menjadi energi kinetik maksimum: Ek = hν − φ."
+  },
+  {
+   "id": "kim.kuantum.efek_fotolistrik.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.efek_fotolistrik"
+   ],
+   "exam_only": false,
+   "stem": "Logam M memiliki fungsi kerja 2,0 eV dan disinari cahaya monokromatik dengan berbagai panjang gelombang. Tentukan benar (B) atau salah (S) pernyataan berikut.",
+   "statements": [
+    {
+     "text": "Foton berenergi 3,0 eV melepaskan elektron dari logam M dengan energi kinetik maksimum 1,0 eV.",
+     "truth": true,
+     "atom": "kim.kuantum.efek_fotolistrik",
+     "why": "Ek = hν − φ = 3,0 − 2,0 = 1,0 eV."
+    },
+    {
+     "text": "Untuk cahaya yang mampu melepaskan elektron dari logam M, makin panjang gelombangnya, makin besar energi kinetik elektron yang terlepas.",
+     "truth": false,
+     "atom": "kim.kuantum.efek_fotolistrik",
+     "why": "λ lebih panjang berarti energi foton lebih kecil, sehingga Ek = hc/λ − φ lebih kecil.",
+     "true_version": "Untuk cahaya yang mampu melepaskan elektron dari logam M, makin pendek panjang gelombangnya, makin besar energi kinetik elektron yang terlepas.",
+     "misconception": "Gelombang yang lebih panjang membawa energi lebih besar."
+    },
+    {
+     "text": "Cahaya dengan energi foton 1,5 eV tidak melepaskan elektron dari logam M, walaupun intensitasnya sangat tinggi.",
+     "truth": true,
+     "atom": "kim.kuantum.efek_fotolistrik",
+     "why": "1,5 eV lebih kecil daripada φ = 2,0 eV; satu foton tidak cukup, dan menambah jumlah foton tidak menolong."
+    },
+    {
+     "text": "Foton yang energinya tepat 2,0 eV melepaskan elektron dari logam M dengan energi kinetik 2,0 eV.",
+     "truth": false,
+     "atom": "kim.kuantum.efek_fotolistrik",
+     "why": "Seluruh 2,0 eV habis untuk melawan fungsi kerja, jadi Ek = 2,0 − 2,0 = 0.",
+     "true_version": "Foton yang energinya tepat 2,0 eV baru dapat melepaskan elektron dari logam M dengan energi kinetik nol.",
+     "misconception": "Energi kinetik elektron sama dengan seluruh energi foton (fungsi kerja dilupakan)."
+    }
+   ],
+   "explanation": "Kuncinya Ek = hν − φ untuk setiap foton. Foton dengan energi di bawah fungsi kerja tidak melepaskan elektron berapa pun intensitasnya; di atasnya, sisa energi menjadi Ek, yang makin besar jika λ makin pendek."
+  },
+  {
+   "id": "kim.kuantum.efek_fotolistrik.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.efek_fotolistrik"
+   ],
+   "exam_only": false,
+   "stem": "Fungsi kerja suatu logam adalah {p} × 10⁻¹⁹ J. Berapa panjang gelombang ambang, yaitu panjang gelombang terpanjang yang masih dapat melepaskan elektron dari logam ini, dalam nm? (h = 6,626 × 10⁻³⁴ J·s; c = 3,00 × 10⁸ m/s)",
+   "template": {
+    "vars": {
+     "p": [
+      3.0,
+      8.0,
+      1
+     ]
+    },
+    "answer": "6.626 * 10**(-34) * 3.00 * 10**8 / (p * 10**(-19)) * 10**9",
+    "steps": [
+     {
+      "text": "Pada ambang, energi foton sama dengan fungsi kerja: hc/λ₀ = φ = {p} × 10⁻¹⁹ J",
+      "expr": "p * 10**(-19)"
+     },
+     {
+      "text": "λ₀ = hc/φ = (6,626 × 10⁻³⁴)(3,00 × 10⁸) / ({p} × 10⁻¹⁹) m",
+      "expr": "6.626 * 10**(-34) * 3.00 * 10**8 / (p * 10**(-19))"
+     },
+     {
+      "text": "Ubah ke nm: kalikan 10⁹",
+      "expr": "6.626 * 10**(-34) * 3.00 * 10**8 / (p * 10**(-19)) * 10**9"
+     }
+    ],
+    "unit": "nm",
+    "tolerance": 0.01
+   },
+   "explanation": "Elektron baru terlepas jika hc/λ ≥ φ. Panjang gelombang ambang λ₀ = hc/φ adalah batas atas: cahaya dengan λ lebih panjang dari λ₀ tidak melepaskan elektron."
+  },
+  {
+   "id": "kim.kuantum.spektrum_garis.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.spektrum_garis"
+   ],
+   "exam_only": false,
+   "stem": "Mengapa spektrum emisi gas hidrogen berupa garis-garis terpisah, bukan pita warna yang kontinu?",
+   "options": [
+    {
+     "text": "Prisma hanya meloloskan beberapa warna tertentu, sehingga sebagian besar cahaya gas terserap oleh kaca",
+     "misconception": "Garis-garis spektrum disebabkan oleh alat pengurai cahaya, bukan oleh atom."
+    },
+    {
+     "text": "Atom hidrogen hanya mampu memancarkan cahaya tampak, sehingga daerah spektrum lain tidak muncul",
+     "misconception": "Hidrogen hanya memancarkan cahaya tampak, dan itulah penyebab spektrumnya bergaris."
+    },
+    {
+     "text": "Gas hidrogen bertekanan rendah memancarkan terlalu sedikit cahaya, sehingga hanya warna terterang yang terlihat",
+     "misconception": "Garis muncul karena cahayanya redup, bukan karena energinya tertentu."
+    },
+    {
+     "text": "Elektron dalam atom hanya dapat berada pada tingkat energi tertentu, sehingga foton yang dipancarkan berenergi tertentu"
+    },
+    {
+     "text": "Inti atom hidrogen bergetar pada frekuensi tertentu, sehingga hanya frekuensi getaran itu yang dipancarkan",
+     "misconception": "Cahaya spektrum atom berasal dari getaran inti, bukan dari perpindahan elektron."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Elektron dalam atom hanya boleh memiliki energi-energi tertentu. Saat elektron turun dari tingkat tinggi ke tingkat rendah, foton yang dipancarkan berenergi tepat sebesar selisihnya, sehingga hanya panjang gelombang tertentu yang muncul sebagai garis."
+  },
+  {
+   "id": "kim.kuantum.spektrum_garis.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.spektrum_garis"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan tentang spektrum garis atom berikut.",
+   "statements": [
+    {
+     "text": "Setiap garis pada spektrum atom berkaitan dengan foton yang energinya sama dengan selisih energi dua tingkat elektron.",
+     "truth": true,
+     "atom": "kim.kuantum.spektrum_garis",
+     "why": "ΔE = hν: elektron berpindah antara dua tingkat dan menyerap atau memancarkan foton sebesar selisihnya."
+    },
+    {
+     "text": "Setiap garis gelap pada spektrum absorpsi suatu unsur terletak pada panjang gelombang yang juga muncul sebagai garis terang di spektrum emisi unsur itu.",
+     "truth": true,
+     "atom": "kim.kuantum.spektrum_garis",
+     "why": "Penyerapan dan pemancaran terjadi antara tingkat energi yang sama, jadi energi fotonnya sama."
+    },
+    {
+     "text": "Gas natrium dan gas hidrogen menghasilkan pola garis emisi yang sama, hanya kecerahannya yang berbeda.",
+     "truth": false,
+     "atom": "kim.kuantum.spektrum_garis",
+     "why": "Tingkat energi elektron berbeda untuk tiap unsur, jadi posisi garisnya pun berbeda.",
+     "true_version": "Gas natrium dan gas hidrogen menghasilkan pola garis emisi yang berbeda karena tingkat energi elektronnya berbeda.",
+     "misconception": "Semua unsur memancarkan garis yang sama; yang berbeda hanya kecerahannya."
+    },
+    {
+     "text": "Filamen lampu pijar yang berpijar menghasilkan spektrum kontinu, sedangkan gas unsur yang dialiri listrik menghasilkan spektrum garis.",
+     "truth": true,
+     "atom": "kim.kuantum.spektrum_garis",
+     "why": "Padatan panas memancarkan semua panjang gelombang; atom gas yang terpisah hanya memancarkan panjang gelombang tertentu."
+    }
+   ],
+   "explanation": "Spektrum garis muncul karena atom gas hanya menyerap atau memancarkan foton yang energinya sama dengan selisih dua tingkat energinya. Tingkat energi itu khas tiap unsur, sehingga pola garisnya menjadi sidik jari unsur."
+  },
+  {
+   "id": "kim.kuantum.spektrum_garis.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.spektrum_garis"
+   ],
+   "exam_only": false,
+   "stem": "Energi foton yang menghasilkan satu garis pada spektrum emisi suatu atom sama dengan",
+   "options": [
+    {
+     "text": "energi tingkat awal elektron sebelum turun",
+     "misconception": "Foton membawa seluruh energi tingkat awal elektron."
+    },
+    {
+     "text": "selisih energi tingkat awal dan tingkat akhir elektron"
+    },
+    {
+     "text": "jumlah energi tingkat awal dan tingkat akhir elektron",
+     "misconception": "Energi kedua tingkat dijumlahkan untuk mendapatkan energi foton."
+    },
+    {
+     "text": "energi yang diperlukan untuk mengionkan atom itu",
+     "misconception": "Setiap garis emisi berasal dari pelepasan elektron dari atom."
+    },
+    {
+     "text": "energi kinetik elektron saat berada di tingkat awal",
+     "misconception": "Foton berasal dari energi gerak elektron, bukan dari perpindahan tingkat energi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Saat elektron turun dari tingkat energi tinggi ke tingkat yang lebih rendah, kelebihan energinya dipancarkan sebagai satu foton: E foton = hν = E(awal) − E(akhir)."
+  },
+  {
+   "id": "kim.kuantum.model_bohr.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.model_bohr"
+   ],
+   "exam_only": false,
+   "stem": "Menurut model atom Bohr, apa yang terjadi ketika elektron atom hidrogen berpindah dari orbit n = 3 ke orbit n = 1?",
+   "options": [
+    {
+     "text": "Atom menyerap foton yang energinya sama dengan selisih energi kedua orbit",
+     "misconception": "Elektron yang mendekat ke inti memerlukan tambahan energi."
+    },
+    {
+     "text": "Atom memancarkan foton yang energinya sama dengan energi orbit n = 3",
+     "misconception": "Energi foton sama dengan energi orbit asal, bukan selisih kedua orbit."
+    },
+    {
+     "text": "Atom memancarkan cahaya terus-menerus selama elektron bergerak spiral ke dalam",
+     "misconception": "Elektron berpindah orbit secara bertahap sambil terus memancarkan cahaya."
+    },
+    {
+     "text": "Atom tidak memancarkan apa pun karena energi elektron sama di semua orbit",
+     "misconception": "Semua orbit Bohr memiliki energi yang sama."
+    },
+    {
+     "text": "Atom memancarkan foton yang energinya sama dengan selisih energi kedua orbit"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Orbit n = 1 berenergi lebih rendah daripada n = 3. Saat elektron turun ke orbit yang lebih rendah, atom memancarkan satu foton yang energinya tepat sama dengan selisih energi kedua orbit."
+  },
+  {
+   "id": "kim.kuantum.model_bohr.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.model_bohr"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan tentang model atom Bohr untuk atom hidrogen berikut.",
+   "statements": [
+    {
+     "text": "Model Bohr dapat memperkirakan dengan tepat panjang gelombang garis spektrum atom berelektron banyak seperti natrium.",
+     "truth": false,
+     "atom": "kim.kuantum.model_bohr",
+     "why": "Model Bohr hanya tepat untuk atom dan ion berelektron satu; untuk atom berelektron banyak hasilnya tidak sesuai pengamatan.",
+     "true_version": "Model Bohr hanya tepat untuk hidrogen dan ion berelektron satu seperti He⁺ dan Li²⁺, tidak untuk atom berelektron banyak seperti natrium.",
+     "misconception": "Model Bohr berlaku tepat untuk semua atom."
+    },
+    {
+     "text": "Menurut model Bohr, keadaan dasar atom hidrogen adalah keadaan ketika elektronnya berada pada orbit n = 1.",
+     "truth": true,
+     "atom": "kim.kuantum.model_bohr",
+     "why": "Orbit n = 1 paling dekat ke inti dan berenergi paling rendah."
+    },
+    {
+     "text": "Menurut model Bohr, elektron yang tetap berada pada satu orbit tidak memancarkan energi.",
+     "truth": true,
+     "atom": "kim.kuantum.model_bohr",
+     "why": "Itu postulat Bohr: orbit yang diizinkan bersifat stasioner, energi dipancarkan hanya saat berpindah orbit."
+    },
+    {
+     "text": "Menurut model Bohr, energi elektron hidrogen dapat bernilai berapa saja di antara energi orbit n = 1 dan energi orbit n = 2.",
+     "truth": false,
+     "atom": "kim.kuantum.model_bohr",
+     "why": "Energi elektron terkuantisasi: hanya nilai-nilai orbit yang diizinkan, tidak ada nilai di antaranya.",
+     "true_version": "Menurut model Bohr, elektron hidrogen hanya dapat memiliki energi orbit-orbit tertentu; tidak ada energi yang diizinkan di antara energi orbit n = 1 dan n = 2.",
+     "misconception": "Energi elektron dalam atom dapat berubah secara kontinu."
+    }
+   ],
+   "explanation": "Model Bohr: elektron menempati orbit-orbit dengan energi tertentu (terkuantisasi), tidak memancarkan energi selama di orbitnya, dan n = 1 adalah keadaan dasar. Model ini hanya tepat untuk spesi berelektron satu."
+  },
+  {
+   "id": "kim.kuantum.model_bohr.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.model_bohr"
+   ],
+   "exam_only": false,
+   "stem": "Manakah yang merupakan keterbatasan model atom Bohr?",
+   "options": [
+    {
+     "text": "Tidak dapat menjelaskan spektrum garis atom hidrogen",
+     "misconception": "Model Bohr gagal untuk hidrogen; padahal justru dibuat untuk menjelaskan spektrum hidrogen dan berhasil."
+    },
+    {
+     "text": "Tidak dapat menjelaskan mengapa elektron tidak jatuh ke inti",
+     "misconception": "Model Bohr tidak membahas kestabilan atom; padahal Bohr mempostulatkan orbit stasioner yang tidak memancarkan energi."
+    },
+    {
+     "text": "Hanya berhasil untuk atom dan ion yang memiliki satu elektron"
+    },
+    {
+     "text": "Menganggap energi elektron dapat bernilai sembarang (kontinu)",
+     "misconception": "Model Bohr memakai energi kontinu; padahal justru memperkenalkan energi terkuantisasi."
+    },
+    {
+     "text": "Tidak memperhitungkan adanya inti atom yang bermuatan positif",
+     "misconception": "Model Bohr tidak memiliki inti; padahal model ini dibangun di atas inti atom Rutherford."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Model Bohr berhasil menjelaskan spektrum hidrogen dan ion berelektron satu (He⁺, Li²⁺), tetapi gagal untuk atom berelektron banyak karena tidak memperhitungkan tolakan antarelektron; kelemahan ini diatasi oleh model mekanika kuantum."
+  },
+  {
+   "id": "kim.kuantum.energi_bohr.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.energi_bohr"
+   ],
+   "stem": "Berapa energi elektron ion He⁺ (Z = 2) pada tingkat n = 2 menurut model Bohr?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−5,45 × 10⁻¹⁹ J",
+     "misconception": "Mengabaikan Z²: menghitung seperti atom H pada n = 2."
+    },
+    {
+     "text": "−1,09 × 10⁻¹⁸ J",
+     "misconception": "Mengalikan dengan Z, bukan Z² (Z/n² = 2/4)."
+    },
+    {
+     "text": "−2,18 × 10⁻¹⁸ J"
+    },
+    {
+     "text": "−8,72 × 10⁻¹⁸ J",
+     "misconception": "Mengalikan dengan Z² tetapi lupa membagi dengan n²."
+    },
+    {
+     "text": "+2,18 × 10⁻¹⁸ J",
+     "misconception": "Menganggap energi elektron terikat bernilai positif."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Eₙ = −2,18 × 10⁻¹⁸ × Z²/n² J. Untuk He⁺ pada n = 2: Z²/n² = 4/4 = 1, jadi E₂ = −2,18 × 10⁻¹⁸ J. Tanda negatif menunjukkan elektron terikat pada inti."
+  },
+  {
+   "id": "kim.kuantum.energi_bohr.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.energi_bohr"
+   ],
+   "stem": "Hitung energi elektron pada tingkat n = {n} dari atom atau ion mirip hidrogen dengan nomor atom Z = {Z} menurut model Bohr (dalam joule per atom).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Z": [
+      1,
+      3,
+      0
+     ],
+     "n": [
+      1,
+      5,
+      0
+     ]
+    },
+    "answer": "-2.18e-18 * Z**2 / n**2",
+    "steps": [
+     {
+      "text": "Z² = {Z}²",
+      "expr": "Z**2"
+     },
+     {
+      "text": "n² = {n}²",
+      "expr": "n**2"
+     },
+     {
+      "text": "Eₙ = −2,18 × 10⁻¹⁸ × Z²/n²",
+      "expr": "-2.18e-18 * Z**2 / n**2"
+     }
+    ],
+    "unit": "J",
+    "tolerance": 0.01
+   },
+   "explanation": "Pakai Eₙ = −2,18 × 10⁻¹⁸ × Z²/n² J. Energi selalu negatif untuk elektron terikat, makin negatif bila Z makin besar dan makin mendekati nol bila n makin besar."
+  },
+  {
+   "id": "kim.kuantum.energi_bohr.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.energi_bohr"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang energi elektron pada atom mirip hidrogen menurut model Bohr.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada atom hidrogen, selisih energi antara dua tingkat yang berurutan makin besar bila n makin besar.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_bohr",
+     "why": "Karena Eₙ sebanding dengan −1/n², tingkat-tingkat energi makin rapat bila n makin besar: E₂ − E₁ jauh lebih besar daripada E₃ − E₂.",
+     "true_version": "Pada atom hidrogen, selisih energi antara dua tingkat yang berurutan makin kecil bila n makin besar.",
+     "misconception": "Tingkat energi dalam atom berjarak makin lebar ke atas, seperti anak tangga yang makin tinggi."
+    },
+    {
+     "text": "Energi elektron pada atom hidrogen bernilai negatif, dan energi nol bersesuaian dengan elektron yang sudah lepas dari atom (n = ∞).",
+     "truth": true,
+     "atom": "kim.kuantum.energi_bohr",
+     "why": "Eₙ = −2,18 × 10⁻¹⁸/n² J selalu negatif untuk n berhingga dan mendekati nol bila n → ∞, yaitu elektron bebas."
+    },
+    {
+     "text": "Pada atom hidrogen, elektron pada n = 3 memiliki energi yang lebih negatif (lebih rendah) daripada elektron pada n = 1.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_bohr",
+     "why": "E₃ = −2,18 × 10⁻¹⁸/9 J lebih mendekati nol, jadi lebih tinggi daripada E₁ = −2,18 × 10⁻¹⁸ J.",
+     "true_version": "Pada atom hidrogen, elektron pada n = 3 memiliki energi yang lebih tinggi (kurang negatif) daripada elektron pada n = 1.",
+     "misconception": "Bilangan n yang lebih besar berarti angka energi yang lebih besar, sehingga −1/9 dianggap lebih kecil daripada −1."
+    },
+    {
+     "text": "Energi elektron ion Li²⁺ pada n = 1 adalah 9 kali energi elektron atom hidrogen pada n = 1.",
+     "truth": true,
+     "atom": "kim.kuantum.energi_bohr",
+     "why": "Energi sebanding dengan Z²; untuk Li (Z = 3), Z² = 9, jadi E₁(Li²⁺) = 9 × (−2,18 × 10⁻¹⁸ J)."
+    }
+   ],
+   "explanation": "Eₙ = −2,18 × 10⁻¹⁸ × Z²/n² J: negatif untuk elektron terikat, naik mendekati nol bila n bertambah, dengan tingkat yang makin rapat, dan sebanding dengan Z²."
+  },
+  {
+   "id": "kim.kuantum.energi_bohr.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.energi_bohr"
+   ],
+   "stem": "Pada ion mirip hidrogen manakah energi elektron di tingkat n = 3 sama dengan energi elektron atom hidrogen di tingkat n = 1?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "He⁺",
+     "misconception": "Menganggap energi sebanding dengan Z²/n, sehingga mencari Z² yang mendekati 3."
+    },
+    {
+     "text": "Li²⁺"
+    },
+    {
+     "text": "F⁸⁺",
+     "misconception": "Menganggap energi sebanding dengan Z/n², sehingga Z = 9."
+    },
+    {
+     "text": "H sendiri, karena semua tingkat atom hidrogen berenergi sama",
+     "misconception": "Menganggap energi elektron tidak bergantung pada n."
+    },
+    {
+     "text": "Tidak ada, karena tingkat n = 3 selalu lebih tinggi daripada n = 1",
+     "misconception": "Menganggap energi hanya bergantung pada n, bukan juga pada Z."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Syaratnya Z²/n² = 1²/1², jadi Z² = 9 dan Z = 3, yaitu Li²⁺. Energi bergantung pada Z dan n sekaligus, sehingga tingkat n yang tinggi pada inti bermuatan besar bisa setara dengan n = 1 pada hidrogen."
+  },
+  {
+   "id": "kim.kuantum.transisi_elektron.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.transisi_elektron"
+   ],
+   "stem": "Elektron atom hidrogen turun dari tingkat n = {nh} ke n = 2. Hitung panjang gelombang foton yang dipancarkan (Eₙ = −2,18 × 10⁻¹⁸/n² J, h = 6,626 × 10⁻³⁴ J s, c = 3,00 × 10⁸ m/s), dalam nanometer.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "nh": [
+      3,
+      7,
+      0
+     ]
+    },
+    "answer": "6.626e-34 * 3.00e8 / (2.18e-18 * (1/4 - 1/nh**2)) * 1e9",
+    "steps": [
+     {
+      "text": "ΔE = 2,18 × 10⁻¹⁸ × (1/2² − 1/{nh}²) J",
+      "expr": "2.18e-18 * (1/4 - 1/nh**2)"
+     },
+     {
+      "text": "λ = hc/ΔE dalam meter",
+      "expr": "6.626e-34 * 3.00e8 / (2.18e-18 * (1/4 - 1/nh**2))"
+     },
+     {
+      "text": "Ubah ke nm: kalikan 10⁹",
+      "expr": "6.626e-34 * 3.00e8 / (2.18e-18 * (1/4 - 1/nh**2)) * 1e9"
+     }
+    ],
+    "unit": "nm",
+    "tolerance": 0.01
+   },
+   "explanation": "Energi foton sama dengan selisih energi dua tingkat: ΔE = 2,18 × 10⁻¹⁸ × (1/n_b² − 1/nₐ²) J. Lalu λ = hc/ΔE. Transisi ke n = 2 memberi garis deret Balmer; makin tinggi tingkat awalnya, makin besar ΔE dan makin pendek λ."
+  },
+  {
+   "id": "kim.kuantum.transisi_elektron.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.transisi_elektron"
+   ],
+   "stem": "Transisi elektron atom hidrogen manakah yang memancarkan foton dengan energi terbesar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "n = 5 → n = 2",
+     "misconception": "Menganggap garis deret Balmer (berakhir di n = 2) berenergi lebih besar daripada garis deret Lyman (berakhir di n = 1)."
+    },
+    {
+     "text": "n = 6 → n = 3",
+     "misconception": "Menganggap tingkat awal yang paling tinggi selalu memberi energi terbesar."
+    },
+    {
+     "text": "n = 4 → n = 3",
+     "misconception": "Menganggap tingkat-tingkat atas berjarak paling lebar."
+    },
+    {
+     "text": "n = 1 → n = 3",
+     "misconception": "Lupa bahwa transisi ke tingkat yang lebih tinggi adalah penyerapan, bukan pemancaran."
+    },
+    {
+     "text": "n = 2 → n = 1"
+    }
+   ],
+   "answer": "E",
+   "explanation": "ΔE sebanding dengan (1/n_b² − 1/nₐ²). Untuk 2 → 1: 1 − 1/4 = 0,75; 5 → 2: 0,21; 6 → 3: 0,083; 4 → 3: 0,049. Transisi ke n = 1 memberi energi besar karena tingkat-tingkat bawah berjarak paling lebar. Transisi 1 → 3 adalah penyerapan foton, bukan pemancaran."
+  },
+  {
+   "id": "kim.kuantum.transisi_elektron.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.transisi_elektron"
+   ],
+   "stem": "Garis spektrum ion He⁺ dari transisi n = 4 → n = 2 memiliki panjang gelombang yang sama dengan garis spektrum atom hidrogen dari transisi …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "n = 4 → n = 2",
+     "misconception": "Menganggap panjang gelombang hanya bergantung pada n, tidak pada Z."
+    },
+    {
+     "text": "n = 2 → n = 1"
+    },
+    {
+     "text": "n = 3 → n = 2",
+     "misconception": "Hanya tingkat atas yang diturunkan satu angka (4 menjadi 3) karena inti He punya satu proton lebih banyak, sedangkan tingkat bawah tetap n = 2."
+    },
+    {
+     "text": "n = 8 → n = 4",
+     "misconception": "Mengalikan n dengan Z, padahal yang harus disamakan adalah Z²/n²; di H transisi ini justru berenergi lebih kecil."
+    },
+    {
+     "text": "n = 3 → n = 1",
+     "misconception": "Menganggap loncatan dua tingkat pada He⁺ setara dengan loncatan dua tingkat dari n = 1 pada H."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Untuk He⁺: ΔE ∝ Z²(1/2² − 1/4²) = 4 × (1/4 − 1/16) = 3/4. Untuk H: 2 → 1 memberi 1 × (1 − 1/4) = 3/4. Energi sama berarti panjang gelombang sama."
+  },
+  {
+   "id": "kim.kuantum.transisi_elektron.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.transisi_elektron"
+   ],
+   "stem": "Hitung energi foton (dalam kJ/mol) yang harus diserap agar elektron atom hidrogen naik dari n = 1 ke n = {nu}. Gunakan Eₙ = −2,18 × 10⁻¹⁸/n² J dan N_A = 6,022 × 10²³ mol⁻¹.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "nu": [
+      2,
+      6,
+      0
+     ]
+    },
+    "answer": "2.18e-18 * (1 - 1/nu**2) * NA / 1000",
+    "steps": [
+     {
+      "text": "ΔE per atom = 2,18 × 10⁻¹⁸ × (1/1² − 1/{nu}²) J",
+      "expr": "2.18e-18 * (1 - 1/nu**2)"
+     },
+     {
+      "text": "Per mol: kalikan N_A (J/mol)",
+      "expr": "2.18e-18 * (1 - 1/nu**2) * NA"
+     },
+     {
+      "text": "Ubah ke kJ/mol: bagi 1.000",
+      "expr": "2.18e-18 * (1 - 1/nu**2) * NA / 1000"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Penyerapan memerlukan energi yang tepat sama dengan selisih tingkat: ΔE = 2,18 × 10⁻¹⁸ × (1 − 1/n²) J per atom. Dikali N_A dan dibagi 1.000 memberi kJ/mol; untuk n = 2 hasilnya sekitar 985 kJ/mol."
+  },
+  {
+   "id": "kim.kuantum.deret_spektrum_h.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.deret_spektrum_h"
+   ],
+   "stem": "Transisi elektron atom hidrogen manakah yang menghasilkan garis di daerah cahaya tampak?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "n = 2 → n = 1",
+     "misconception": "Menganggap transisi paling sederhana memberi cahaya tampak; padahal ini deret Lyman (UV)."
+    },
+    {
+     "text": "n = 3 → n = 2"
+    },
+    {
+     "text": "n = 4 → n = 3",
+     "misconception": "Menganggap semua transisi antar tingkat rendah memberi cahaya tampak; ini deret Paschen (IR)."
+    },
+    {
+     "text": "n = 5 → n = 4",
+     "misconception": "Menganggap transisi dari tingkat tinggi memberi energi besar sehingga tampak; ini deret Brackett (IR)."
+    },
+    {
+     "text": "n = 6 → n = 1",
+     "misconception": "Menganggap loncatan besar memberi cahaya tampak; padahal energinya terlalu besar (UV)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Garis tampak hidrogen adalah deret Balmer, yaitu transisi yang berakhir di n = 2. Transisi 3 → 2 memberi garis merah 656 nm. Transisi ke n = 1 jatuh di ultraviolet, ke n = 3 atau lebih di inframerah."
+  },
+  {
+   "id": "kim.kuantum.deret_spektrum_h.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.deret_spektrum_h"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang deret spektrum emisi atom hidrogen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Garis-garis deret Lyman berada di daerah ultraviolet.",
+     "truth": true,
+     "atom": "kim.kuantum.deret_spektrum_h",
+     "why": "Deret Lyman berakhir di n = 1; selisih energinya besar (≥ 10,2 eV), panjang gelombangnya 91–122 nm, yaitu ultraviolet."
+    },
+    {
+     "text": "Semua garis deret Balmer berada di daerah cahaya tampak.",
+     "truth": false,
+     "atom": "kim.kuantum.deret_spektrum_h",
+     "why": "Garis-garis pertamanya (656, 486, 434, 410 nm) memang tampak. Garis dari tingkat awal yang tinggi mendekati batas deret 365 nm, yaitu ultraviolet dekat.",
+     "true_version": "Garis-garis utama deret Balmer berada di daerah tampak, tetapi garis dari tingkat awal yang tinggi masuk ke ultraviolet dekat.",
+     "misconception": "Satu deret seluruhnya jatuh dalam satu daerah spektrum, jadi semua garis Balmer pasti tampak."
+    },
+    {
+     "text": "Deret Paschen terdiri atas transisi yang berakhir di n = 3 dan berada di daerah inframerah.",
+     "truth": true,
+     "atom": "kim.kuantum.deret_spektrum_h",
+     "why": "Paschen: transisi dari n > 3 ke n = 3; selisih energinya kecil, panjang gelombangnya sekitar 820–1.875 nm (inframerah)."
+    },
+    {
+     "text": "Dalam deret Lyman, garis dengan panjang gelombang terpanjang berasal dari transisi n = 2 → n = 1.",
+     "truth": true,
+     "atom": "kim.kuantum.deret_spektrum_h",
+     "why": "Transisi 2 → 1 adalah selisih energi terkecil dalam deret Lyman, jadi panjang gelombangnya terpanjang (122 nm)."
+    }
+   ],
+   "explanation": "Deret dinamai menurut tingkat akhir: ke n = 1 Lyman (UV), ke n = 2 Balmer (tampak sampai UV dekat), ke n = 3 Paschen (IR). Dalam satu deret, energi terkecil (panjang gelombang terpanjang) berasal dari tingkat tepat di atasnya, energi terbesar dari n = ∞."
+  },
+  {
+   "id": "kim.kuantum.deret_spektrum_h.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.deret_spektrum_h"
+   ],
+   "stem": "Batas deret Balmer, yaitu garis dengan panjang gelombang terpendek dalam deret Balmer, bersesuaian dengan transisi …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "n = 3 → n = 2",
+     "misconception": "Tertukar: 3 → 2 adalah garis dengan panjang gelombang terpanjang deret Balmer."
+    },
+    {
+     "text": "n = ∞ → n = 1",
+     "misconception": "Ini batas deret Lyman, bukan Balmer."
+    },
+    {
+     "text": "n = 2 → n = 1",
+     "misconception": "Menganggap batas deret adalah transisi terdekat ke tingkat dasar."
+    },
+    {
+     "text": "n = ∞ → n = 2"
+    },
+    {
+     "text": "n = ∞ → n = 3",
+     "misconception": "Tertukar tingkat akhir: transisi ke n = 3 termasuk deret Paschen."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Panjang gelombang terpendek berarti energi terbesar. Dalam deret Balmer (tingkat akhir n = 2) energi terbesar dicapai bila elektron datang dari n = ∞, memberi λ ≈ 365 nm."
+  },
+  {
+   "id": "kim.kuantum.deret_spektrum_h.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.deret_spektrum_h"
+   ],
+   "stem": "Garis spektrum atom hidrogen dari transisi n = 5 → n = 3 termasuk deret … dan berada di daerah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Balmer; cahaya tampak",
+     "misconception": "Mengira transisi yang berakhir di n = 3 termasuk deret Balmer."
+    },
+    {
+     "text": "Lyman; ultraviolet",
+     "misconception": "Mengira deret ditentukan oleh besarnya loncatan, bukan tingkat akhir."
+    },
+    {
+     "text": "Paschen; inframerah"
+    },
+    {
+     "text": "Paschen; ultraviolet",
+     "misconception": "Benar nama deretnya, tetapi menganggap loncatan dua tingkat memberi energi besar."
+    },
+    {
+     "text": "Brackett; inframerah",
+     "misconception": "Mengira deret Brackett berakhir di n = 3; padahal Brackett berakhir di n = 4."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Deret ditentukan oleh tingkat akhir. Tingkat akhir n = 3 adalah deret Paschen. Energinya kecil (1/9 − 1/25 dari 2,18 × 10⁻¹⁸ J), panjang gelombangnya sekitar 1.282 nm, yaitu inframerah."
+  },
+  {
+   "id": "kim.kuantum.energi_ionisasi_bohr.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.energi_ionisasi_bohr"
+   ],
+   "stem": "Hitung energi ionisasi (dalam kJ/mol) atom atau ion mirip hidrogen dengan nomor atom Z = {Z} bila elektronnya berada di tingkat n = {n}. Gunakan Eₙ = −2,18 × 10⁻¹⁸ × Z²/n² J dan N_A = 6,022 × 10²³ mol⁻¹.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Z": [
+      1,
+      4,
+      0
+     ],
+     "n": [
+      1,
+      3,
+      0
+     ]
+    },
+    "answer": "2.18e-18 * Z**2 / n**2 * NA / 1000",
+    "steps": [
+     {
+      "text": "Energi ionisasi per atom = 2,18 × 10⁻¹⁸ × {Z}²/{n}² J",
+      "expr": "2.18e-18 * Z**2 / n**2"
+     },
+     {
+      "text": "Per mol: kalikan N_A (J/mol)",
+      "expr": "2.18e-18 * Z**2 / n**2 * NA"
+     },
+     {
+      "text": "Ubah ke kJ/mol: bagi 1.000",
+      "expr": "2.18e-18 * Z**2 / n**2 * NA / 1000"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Energi ionisasi = E∞ − Eₙ = 0 − (−2,18 × 10⁻¹⁸ × Z²/n²) = 2,18 × 10⁻¹⁸ × Z²/n² J per atom. Kalikan N_A dan bagi 1.000 untuk kJ/mol; untuk H dari n = 1 hasilnya sekitar 1.312 kJ/mol."
+  },
+  {
+   "id": "kim.kuantum.energi_ionisasi_bohr.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.energi_ionisasi_bohr"
+   ],
+   "stem": "Energi ionisasi atom hidrogen dari keadaan dasar adalah 1.312 kJ/mol. Berapa energi yang diperlukan untuk mengionkan atom hidrogen yang elektronnya berada di tingkat n = 2?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1.312 kJ/mol",
+     "misconception": "Menganggap energi ionisasi tidak bergantung pada tingkat tempat elektron berada."
+    },
+    {
+     "text": "984 kJ/mol",
+     "misconception": "Tertukar dengan energi eksitasi dari n = 1 ke n = 2 (1.312 × 3/4)."
+    },
+    {
+     "text": "656 kJ/mol",
+     "misconception": "Membagi dengan n, bukan dengan n²."
+    },
+    {
+     "text": "328 kJ/mol"
+    },
+    {
+     "text": "5.248 kJ/mol",
+     "misconception": "Mengalikan dengan n², padahal energi ionisasi berbanding terbalik dengan n²."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Energi ionisasi dari tingkat n = 1.312/n² kJ/mol. Untuk n = 2: 1.312/4 = 328 kJ/mol. Elektron di tingkat lebih tinggi sudah lebih dekat ke energi nol sehingga lebih mudah dilepas."
+  },
+  {
+   "id": "kim.kuantum.energi_ionisasi_bohr.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.energi_ionisasi_bohr"
+   ],
+   "stem": "Energi ionisasi atom hidrogen dari keadaan dasar 1.312 kJ/mol. Menurut model Bohr, energi yang diperlukan untuk melepas elektron ion Li²⁺ dari keadaan dasar adalah sekitar …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,18 × 10⁴ kJ/mol"
+    },
+    {
+     "text": "3,94 × 10³ kJ/mol",
+     "misconception": "Menganggap energi ionisasi sebanding dengan Z, bukan Z²."
+    },
+    {
+     "text": "1,31 × 10³ kJ/mol",
+     "misconception": "Menganggap semua atom mirip hidrogen punya energi ionisasi sama karena hanya punya satu elektron."
+    },
+    {
+     "text": "5,20 × 10² kJ/mol",
+     "misconception": "Tertukar dengan energi ionisasi pertama atom Li (melepas elektron 2s dari Li netral)."
+    },
+    {
+     "text": "1,06 × 10⁵ kJ/mol",
+     "misconception": "Mengalikan dengan Z⁴ (mengkuadratkan Z² sekali lagi)."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Untuk ion mirip hidrogen, energi ionisasi dari keadaan dasar = 1.312 × Z² kJ/mol. Li²⁺ (Z = 3): 1.312 × 9 ≈ 1,18 × 10⁴ kJ/mol. Inti bermuatan +3 menarik satu-satunya elektron jauh lebih kuat."
+  },
+  {
+   "id": "kim.kuantum.energi_ionisasi_bohr.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.energi_ionisasi_bohr"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang energi ionisasi atom mirip hidrogen menurut model Bohr.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Energi ionisasi atom hidrogen dari keadaan dasar sama dengan energi foton garis n = 2 → n = 1 deret Lyman.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_ionisasi_bohr",
+     "why": "Foton 2 → 1 hanya membawa 3/4 dari energi ionisasi. Energi ionisasi sama dengan energi batas deret Lyman (n = ∞ → n = 1).",
+     "true_version": "Energi ionisasi atom hidrogen dari keadaan dasar sama dengan energi batas deret Lyman (n = ∞ → n = 1).",
+     "misconception": "Garis Lyman yang pertama sudah cukup untuk melepaskan elektron dari atom."
+    },
+    {
+     "text": "Energi ionisasi ion He⁺ dari keadaan dasar adalah dua kali energi ionisasi atom hidrogen dari keadaan dasar.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_ionisasi_bohr",
+     "why": "Energi ionisasi sebanding dengan Z²; untuk He⁺ (Z = 2) besarnya 4 kali energi ionisasi H, sekitar 5.248 kJ/mol.",
+     "true_version": "Energi ionisasi ion He⁺ dari keadaan dasar adalah empat kali energi ionisasi atom hidrogen dari keadaan dasar.",
+     "misconception": "Energi ionisasi sebanding dengan nomor atom Z."
+    },
+    {
+     "text": "Energi ionisasi atom hidrogen dari keadaan dasar sekitar 2,18 × 10⁻¹⁸ J per atom, atau 1.312 kJ/mol.",
+     "truth": true,
+     "atom": "kim.kuantum.energi_ionisasi_bohr",
+     "why": "Energi ionisasi = E∞ − E₁ = 0 − (−2,18 × 10⁻¹⁸ J) = 2,18 × 10⁻¹⁸ J per atom."
+    },
+    {
+     "text": "Energi untuk mengionkan atom hidrogen dari tingkat n = 3 lebih besar daripada dari tingkat n = 1.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_ionisasi_bohr",
+     "why": "Energi ionisasi = 2,18 × 10⁻¹⁸/n² J, jadi dari n = 3 hanya 1/9 energi ionisasi dari n = 1.",
+     "true_version": "Energi untuk mengionkan atom hidrogen dari tingkat n = 3 lebih kecil daripada dari tingkat n = 1.",
+     "misconception": "Elektron di tingkat yang lebih tinggi memiliki energi lebih besar sehingga lebih sulit dilepas."
+    }
+   ],
+   "explanation": "Energi ionisasi dari tingkat n = 2,18 × 10⁻¹⁸ × Z²/n² J: sebanding dengan Z², berbanding terbalik dengan n², dan untuk H dari keadaan dasar sama dengan energi batas deret Lyman."
+  },
+  {
+   "id": "kim.kuantum.jumlah_garis_emisi.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.jumlah_garis_emisi"
+   ],
+   "stem": "Sampel gas hidrogen berisi sangat banyak atom yang elektronnya dieksitasi sampai tingkat n = {n}. Berapa banyak garis emisi berbeda yang mungkin teramati ketika elektron-elektron kembali ke keadaan dasar?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      3,
+      8,
+      0
+     ]
+    },
+    "answer": "n * (n - 1) / 2",
+    "steps": [
+     {
+      "text": "Banyaknya pasangan tingkat dari {n} tingkat = n(n − 1)/2",
+      "expr": "n * (n - 1) / 2"
+     }
+    ],
+    "unit": "garis",
+    "tolerance": 0.001
+   },
+   "explanation": "Setiap pasangan dua tingkat berbeda memberi satu garis, dan dalam sampel besar semua jalan turun terjadi. Jumlah pasangan dari n tingkat adalah n(n − 1)/2."
+  },
+  {
+   "id": "kim.kuantum.jumlah_garis_emisi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.jumlah_garis_emisi",
+    "kim.kuantum.deret_spektrum_h"
+   ],
+   "stem": "Sampel gas hidrogen dieksitasi sehingga elektron mencapai tingkat n = 5. Berapa banyak garis deret Balmer yang mungkin dipancarkan sampel tersebut?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "10",
+     "misconception": "Menghitung semua garis emisi n(n − 1)/2, bukan hanya yang berakhir di n = 2."
+    },
+    {
+     "text": "4",
+     "misconception": "Menghitung n − 1, yaitu semua transisi yang berawal dari n = 5."
+    },
+    {
+     "text": "6",
+     "misconception": "Memakai n(n − 1)/2 untuk n = 4."
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "1",
+     "misconception": "Menganggap satu deret hanya punya satu garis dari tingkat tertinggi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Deret Balmer adalah transisi yang berakhir di n = 2. Dari tingkat tertinggi n = 5 tersedia 5 → 2, 4 → 2 dan 3 → 2, jadi 3 garis."
+  },
+  {
+   "id": "kim.kuantum.jumlah_garis_emisi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.jumlah_garis_emisi"
+   ],
+   "stem": "Elektron dalam SATU atom hidrogen berada di tingkat n = 4. Berapa banyak foton paling banyak yang dapat dipancarkan atom itu ketika elektronnya kembali ke keadaan dasar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "6",
+     "misconception": "Memakai n(n − 1)/2 yang berlaku untuk sampel banyak atom, bukan untuk satu atom."
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4",
+     "misconception": "Menganggap jumlah foton sama dengan n."
+    },
+    {
+     "text": "1",
+     "misconception": "Menganggap elektron selalu turun langsung ke keadaan dasar dalam satu loncatan."
+    },
+    {
+     "text": "10",
+     "misconception": "Memakai n(n − 1)/2 dengan n = 5."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Satu atom paling banyak memancarkan foton bila elektron turun satu tingkat demi satu tingkat: 4 → 3 → 2 → 1, yaitu 3 foton. Enam garis hanya muncul dari sampel berisi banyak atom yang menempuh jalan berbeda-beda."
+  },
+  {
+   "id": "kim.kuantum.jumlah_garis_emisi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.jumlah_garis_emisi"
+   ],
+   "stem": "Spektrum emisi sampel gas hidrogen yang tereksitasi menunjukkan tepat 10 garis berbeda. Tingkat tertinggi yang dicapai elektron adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "n = 4",
+     "misconception": "Salah menghitung n(n − 1)/2: untuk n = 4 hanya 6 garis."
+    },
+    {
+     "text": "n = 10",
+     "misconception": "Menganggap jumlah garis sama dengan tingkat tertinggi."
+    },
+    {
+     "text": "n = 11",
+     "misconception": "Menganggap jumlah garis = n − 1."
+    },
+    {
+     "text": "n = 6",
+     "misconception": "Salah menghitung n(n − 1)/2: untuk n = 6 ada 15 garis."
+    },
+    {
+     "text": "n = 5"
+    }
+   ],
+   "answer": "E",
+   "explanation": "n(n − 1)/2 = 10 memberi n(n − 1) = 20, jadi n = 5."
+  },
+  {
+   "id": "kim.kuantum.dualisme_de_broglie.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.dualisme_de_broglie"
+   ],
+   "stem": "Sebuah elektron (m = 9,109 × 10⁻³¹ kg) bergerak dengan kecepatan {v} × 10⁶ m/s. Hitung panjang gelombang de Broglie elektron tersebut (h = 6,626 × 10⁻³⁴ J s), dalam nanometer.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "v": [
+      1.0,
+      5.0,
+      1
+     ]
+    },
+    "answer": "6.626e-34 / (9.109e-31 * v * 1e6) * 1e9",
+    "steps": [
+     {
+      "text": "Momentum p = m × v = 9,109 × 10⁻³¹ × {v} × 10⁶ kg m/s",
+      "expr": "9.109e-31 * v * 1e6"
+     },
+     {
+      "text": "λ = h/p dalam meter",
+      "expr": "6.626e-34 / (9.109e-31 * v * 1e6)"
+     },
+     {
+      "text": "Ubah ke nm: kalikan 10⁹",
+      "expr": "6.626e-34 / (9.109e-31 * v * 1e6) * 1e9"
+     }
+    ],
+    "unit": "nm",
+    "tolerance": 0.01
+   },
+   "explanation": "λ = h/(mv). Dengan massa dalam kg dan kecepatan dalam m/s, λ keluar dalam meter. Panjang gelombang elektron secepat ini sebanding dengan jarak antaratom, sehingga elektron dapat didifraksi oleh kristal."
+  },
+  {
+   "id": "kim.kuantum.dualisme_de_broglie.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.dualisme_de_broglie"
+   ],
+   "stem": "Sebuah bola bermassa 0,15 kg dilempar dengan kecepatan 40 m/s. Panjang gelombang de Broglie-nya sekitar 1 × 10⁻³⁴ m. Mengapa sifat gelombang bola ini tidak teramati?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Benda makroskopis sama sekali tidak memiliki sifat gelombang.",
+     "misconception": "Menganggap hubungan de Broglie hanya berlaku untuk partikel subatom."
+    },
+    {
+     "text": "Panjang gelombangnya jauh lebih kecil daripada ukuran apa pun yang dapat menimbulkan difraksi."
+    },
+    {
+     "text": "Bola bergerak terlalu lambat untuk memiliki panjang gelombang.",
+     "misconception": "Menganggap sifat gelombang hanya muncul pada kecepatan mendekati kecepatan cahaya."
+    },
+    {
+     "text": "Panjang gelombangnya terlalu besar sehingga gelombangnya tidak terlihat.",
+     "misconception": "Salah membaca 10⁻³⁴ sebagai angka besar; massa besar justru membuat λ sangat kecil."
+    },
+    {
+     "text": "Sifat gelombang hanya dimiliki benda bermuatan listrik.",
+     "misconception": "Mengira gelombang de Broglie adalah gelombang elektromagnetik yang memerlukan muatan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Semua benda bergerak punya λ = h/(mv). Untuk bola, massa yang besar membuat λ ≈ 10⁻³⁴ m, jauh lebih kecil daripada inti atom, sehingga tidak ada celah atau kisi yang dapat menunjukkan difraksinya."
+  },
+  {
+   "id": "kim.kuantum.dualisme_de_broglie.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.dualisme_de_broglie"
+   ],
+   "stem": "Sebuah elektron dan sebuah proton bergerak dengan kecepatan yang sama. Pernyataan yang benar tentang panjang gelombang de Broglie keduanya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Keduanya sama karena kecepatannya sama.",
+     "misconception": "Menganggap λ hanya bergantung pada kecepatan."
+    },
+    {
+     "text": "Panjang gelombang proton sekitar 1.836 kali panjang gelombang elektron.",
+     "misconception": "Menganggap λ sebanding dengan massa, padahal λ = h/(mv) berbanding terbalik dengan massa."
+    },
+    {
+     "text": "Panjang gelombang elektron sekitar 43 kali panjang gelombang proton.",
+     "misconception": "Memakai akar perbandingan massa, seperti untuk energi kinetik yang sama, padahal kecepatannya yang sama."
+    },
+    {
+     "text": "Panjang gelombang elektron sekitar 1.836 kali panjang gelombang proton."
+    },
+    {
+     "text": "Proton tidak memiliki panjang gelombang de Broglie karena berada di inti.",
+     "misconception": "Menganggap hanya elektron yang memiliki sifat gelombang."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada kecepatan sama, λ berbanding terbalik dengan massa. Massa proton sekitar 1.836 kali massa elektron, jadi λ elektron sekitar 1.836 kali λ proton."
+  },
+  {
+   "id": "kim.kuantum.dualisme_de_broglie.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.dualisme_de_broglie"
+   ],
+   "stem": "Sebuah neutron (m = 1,675 × 10⁻²⁷ kg) memiliki panjang gelombang de Broglie {L} nm. Berapa kecepatannya (h = 6,626 × 10⁻³⁴ J s), dalam m/s?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "L": [
+      0.1,
+      0.5,
+      2
+     ]
+    },
+    "answer": "6.626e-34 / (1.675e-27 * L * 1e-9)",
+    "steps": [
+     {
+      "text": "λ dalam meter = {L} × 10⁻⁹ m",
+      "expr": "L * 1e-9"
+     },
+     {
+      "text": "v = h/(mλ)",
+      "expr": "6.626e-34 / (1.675e-27 * L * 1e-9)"
+     }
+    ],
+    "unit": "m/s",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari λ = h/(mv) didapat v = h/(mλ). Ubah λ ke meter dulu. Neutron dengan λ sekitar 0,1–0,5 nm bergerak beberapa ratus sampai beberapa ribu m/s; neutron seperti ini dipakai untuk difraksi kristal."
+  },
+  {
+   "id": "kim.kuantum.ketidakpastian_heisenberg.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.ketidakpastian_heisenberg"
+   ],
+   "stem": "Akibat penting prinsip ketidakpastian Heisenberg bagi model atom adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "elektron bergerak pada orbit lingkaran dengan jari-jari tertentu yang dapat diukur tepat.",
+     "misconception": "Masih memakai gambaran orbit Bohr dengan lintasan pasti."
+    },
+    {
+     "text": "posisi elektron dapat diketahui tepat asalkan alat ukurnya cukup teliti.",
+     "misconception": "Menganggap ketidakpastian hanya berasal dari keterbatasan alat ukur."
+    },
+    {
+     "text": "lintasan elektron tidak dapat ditentukan, yang dapat dinyatakan hanya peluang menemukannya di suatu daerah."
+    },
+    {
+     "text": "elektron diam di tempat tertentu di sekitar inti sehingga momentumnya nol.",
+     "misconception": "Mengira posisi dan momentum dapat diketahui pasti sekaligus bila elektron diam."
+    },
+    {
+     "text": "energi elektron dalam atom tidak terkuantisasi dan dapat bernilai berapa saja.",
+     "misconception": "Mencampuradukkan ketidakpastian posisi–momentum dengan kuantisasi energi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Δx × Δp ≥ h/(4π): posisi dan momentum elektron tidak bisa diketahui tepat sekaligus, jadi lintasan pasti seperti orbit Bohr tidak bermakna. Model modern memakai orbital, yaitu daerah dengan peluang besar menemukan elektron."
+  },
+  {
+   "id": "kim.kuantum.ketidakpastian_heisenberg.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.ketidakpastian_heisenberg"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang prinsip ketidakpastian Heisenberg.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Untuk ketidakpastian posisi yang sama, ketidakpastian kecepatan minimum sebuah elektron lebih besar daripada ketidakpastian kecepatan minimum sebuah proton.",
+     "truth": true,
+     "atom": "kim.kuantum.ketidakpastian_heisenberg",
+     "why": "Δv ≥ h/(4π m Δx); massa elektron jauh lebih kecil, jadi Δv minimumnya sekitar 1.836 kali lebih besar."
+    },
+    {
+     "text": "Hasil kali ketidakpastian posisi dan ketidakpastian momentum suatu partikel tidak dapat lebih kecil daripada h/(4π).",
+     "truth": true,
+     "atom": "kim.kuantum.ketidakpastian_heisenberg",
+     "why": "Inilah rumusan prinsipnya: Δx × Δp ≥ h/(4π)."
+    },
+    {
+     "text": "Prinsip ketidakpastian Heisenberg hanya berlaku untuk elektron dan tidak berlaku untuk benda besar seperti bola.",
+     "truth": false,
+     "atom": "kim.kuantum.ketidakpastian_heisenberg",
+     "why": "Prinsip ini berlaku untuk semua benda; untuk benda bermassa besar Δv minimum sangat kecil sehingga tidak terasa.",
+     "true_version": "Prinsip ketidakpastian Heisenberg berlaku untuk semua benda, tetapi untuk benda besar ketidakpastiannya terlalu kecil untuk teramati.",
+     "misconception": "Hukum kuantum hanya berlaku di dunia subatom."
+    },
+    {
+     "text": "Ketidakpastian dalam prinsip Heisenberg muncul karena alat ukur yang ada belum cukup teliti; dengan alat yang lebih baik, posisi dan momentum dapat diketahui tepat sekaligus.",
+     "truth": false,
+     "atom": "kim.kuantum.ketidakpastian_heisenberg",
+     "why": "Batas Δx × Δp ≥ h/(4π) adalah sifat dasar alam (sifat gelombang materi), tidak bisa dihilangkan dengan alat apa pun.",
+     "true_version": "Ketidakpastian dalam prinsip Heisenberg adalah sifat dasar alam; alat ukur sebaik apa pun tidak dapat menentukan posisi dan momentum tepat sekaligus.",
+     "misconception": "Ketidakpastian hanyalah galat percobaan yang bisa diperkecil tanpa batas."
+    }
+   ],
+   "explanation": "Δx × Δp ≥ h/(4π) adalah batas dari alam, berlaku untuk semua benda, tetapi baru terasa untuk partikel bermassa sangat kecil seperti elektron. Karena Δp = mΔv, partikel yang lebih ringan mendapat Δv yang lebih besar."
+  },
+  {
+   "id": "kim.kuantum.ketidakpastian_heisenberg.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.ketidakpastian_heisenberg"
+   ],
+   "stem": "Posisi sebuah elektron (m = 9,109 × 10⁻³¹ kg) diketahui dengan ketidakpastian 1,0 × 10⁻¹⁰ m (kira-kira ukuran atom). Berapa ketidakpastian minimum kecepatannya? (h = 6,626 × 10⁻³⁴ J s)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "7,3 × 10⁶ m/s",
+     "misconception": "Memakai Δx × Δp ≥ h, tanpa faktor 4π."
+    },
+    {
+     "text": "1,2 × 10⁶ m/s",
+     "misconception": "Memakai h/(2π) sebagai batas, bukan h/(4π)."
+    },
+    {
+     "text": "5,3 × 10⁻²⁵ m/s",
+     "misconception": "Berhenti di Δp (kg m/s) dan lupa membaginya dengan massa."
+    },
+    {
+     "text": "5,8 × 10⁵ m/s"
+    },
+    {
+     "text": "5,8 × 10⁻⁵ m/s",
+     "misconception": "Salah memasukkan pangkat sepuluh pada massa elektron atau pada Δx."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Δv ≥ h/(4π m Δx) = 6,626 × 10⁻³⁴/(4 × 3,14 × 9,109 × 10⁻³¹ × 1,0 × 10⁻¹⁰) ≈ 5,8 × 10⁵ m/s. Ketidakpastian sebesar ini sebanding dengan kecepatan elektron dalam atom, jadi lintasan elektron tidak dapat ditentukan."
+  },
+  {
+   "id": "kim.kuantum.orbital_konsep.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.orbital_konsep"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang orbital dalam model mekanika kuantum.",
+   "statements": [
+    {
+     "text": "Orbital adalah fungsi gelombang ψ yang diperoleh sebagai penyelesaian persamaan Schrödinger.",
+     "truth": true,
+     "atom": "kim.kuantum.orbital_konsep",
+     "why": "Dalam mekanika kuantum, keadaan elektron dalam atom dinyatakan oleh fungsi gelombang ψ hasil penyelesaian persamaan Schrödinger; fungsi ini disebut orbital."
+    },
+    {
+     "text": "Elektron dalam orbital 1s tidak mungkin ditemukan di luar permukaan batas yang digambar untuk orbital 1s.",
+     "truth": false,
+     "atom": "kim.kuantum.orbital_konsep",
+     "why": "Permukaan batas orbital biasanya hanya melingkupi sekitar 90% peluang; di luarnya peluang menemukan elektron kecil tetapi tidak nol.",
+     "true_version": "Permukaan batas orbital 1s melingkupi sekitar 90% peluang menemukan elektron; di luarnya elektron masih mungkin ditemukan dengan peluang kecil.",
+     "misconception": "Gambar orbital dianggap batas mutlak yang tidak pernah dilewati elektron."
+    },
+    {
+     "text": "Satu orbital dapat ditempati paling banyak dua elektron.",
+     "truth": true,
+     "atom": "kim.kuantum.orbital_konsep",
+     "why": "Menurut larangan Pauli, dua elektron dalam satu orbital harus berbeda spin, dan spin hanya punya dua nilai."
+    },
+    {
+     "text": "Orbital adalah lintasan berbentuk lingkaran yang ditempuh elektron saat mengelilingi inti.",
+     "truth": false,
+     "atom": "kim.kuantum.orbital_konsep",
+     "why": "Lintasan tertentu adalah gagasan orbit Bohr. Orbital hanya menyatakan peluang menemukan elektron di suatu daerah ruang.",
+     "true_version": "Orbital adalah daerah dalam ruang dengan peluang besar menemukan elektron, bukan lintasan tertentu.",
+     "misconception": "Orbital dianggap sama dengan orbit Bohr, yaitu jalur gerak elektron yang pasti."
+    }
+   ],
+   "explanation": "Orbital adalah fungsi gelombang, dan kuadratnya menyatakan peluang menemukan elektron. Karena itu orbital bukan lintasan dan tidak memiliki batas tegas; gambarnya hanya melingkupi sebagian besar peluang. Setiap orbital memuat paling banyak dua elektron."
+  },
+  {
+   "id": "kim.kuantum.orbital_konsep.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.orbital_konsep"
+   ],
+   "exam_only": false,
+   "stem": "Mengapa model mekanika kuantum menggambarkan elektron dalam atom dengan orbital, bukan dengan lintasan yang pasti?",
+   "options": [
+    {
+     "text": "Posisi dan momentum elektron tidak dapat diketahui pasti bersamaan, jadi hanya peluangnya yang dinyatakan."
+    },
+    {
+     "text": "Elektron bergerak terlalu cepat sehingga alat ukur yang ada belum cukup teliti untuk melacaknya.",
+     "misconception": "Ketidakpastian dianggap hanya akibat keterbatasan alat ukur, bukan sifat dasar alam."
+    },
+    {
+     "text": "Elektron diam di satu titik tertentu, tetapi letak titik itu berbeda untuk setiap atom.",
+     "misconception": "Elektron dianggap diam di tempat tetap, dan orbital hanya menggambarkan variasi antaratom."
+    },
+    {
+     "text": "Elektron terpecah menjadi bagian-bagian kecil yang tersebar merata di seluruh ruang atom.",
+     "misconception": "Istilah awan elektron diartikan bahwa elektron benar-benar terbagi menjadi potongan-potongan muatan."
+    },
+    {
+     "text": "Lintasan elektron berubah secara acak setiap kali atom menyerap atau memancarkan cahaya.",
+     "misconception": "Elektron dianggap tetap punya lintasan pasti yang hanya berganti saat menyerap atau memancarkan cahaya."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Prinsip ketidakpastian Heisenberg menyatakan bahwa posisi dan momentum elektron tidak dapat ditentukan pasti secara bersamaan. Ini sifat dasar elektron, bukan kelemahan alat. Karena lintasan pasti tidak dapat diberikan, mekanika kuantum menyatakan keberadaan elektron sebagai peluang melalui orbital (fungsi gelombang)."
+  },
+  {
+   "id": "kim.kuantum.orbital_konsep.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.orbital_konsep"
+   ],
+   "exam_only": false,
+   "stem": "Orbital 1s atom hidrogen sering digambar sebagai bola. Apa arti permukaan bola tersebut?",
+   "options": [
+    {
+     "text": "Lintasan tempat elektron selalu bergerak mengelilingi inti",
+     "misconception": "Orbital disamakan dengan orbit, yaitu jalur gerak elektron yang pasti."
+    },
+    {
+     "text": "Permukaan yang melingkupi sekitar 90% peluang menemukan elektron"
+    },
+    {
+     "text": "Batas yang sama sekali tidak pernah dilewati oleh elektron",
+     "misconception": "Gambar orbital dianggap batas mutlak; padahal peluang di luarnya kecil tetapi tidak nol."
+    },
+    {
+     "text": "Kulit tipis tempat seluruh muatan elektron berkumpul",
+     "misconception": "Elektron dianggap hanya berada di permukaan bola, bukan di seluruh daerah di dalamnya."
+    },
+    {
+     "text": "Batas ukuran inti atom hidrogen yang dikelilingi elektron",
+     "misconception": "Gambar orbital dikira menggambarkan inti, bukan daerah keberadaan elektron."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kerapatan peluang elektron tidak berhenti tiba-tiba pada suatu jarak, jadi orbital tidak punya batas tegas. Untuk menggambarnya dipilih permukaan yang melingkupi sebagian besar peluang, biasanya sekitar 90%. Elektron dapat berada di mana saja di dalam daerah itu, dan dengan peluang kecil juga di luarnya."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_n.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_n"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bilangan kuantum utama n.",
+   "statements": [
+    {
+     "text": "Kulit yang paling dekat dengan inti memiliki bilangan kuantum utama n = 0.",
+     "truth": false,
+     "atom": "kim.kuantum.bilangan_kuantum_n",
+     "why": "Nilai n dimulai dari 1; kulit terdekat inti adalah kulit K dengan n = 1.",
+     "true_version": "Kulit yang paling dekat dengan inti adalah kulit K dengan n = 1.",
+     "misconception": "Penomoran n dianggap dimulai dari 0 seperti bilangan kuantum azimut l."
+    },
+    {
+     "text": "Kulit N adalah kulit dengan bilangan kuantum utama n = 4.",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_kuantum_n",
+     "why": "Urutannya K (n = 1), L (n = 2), M (n = 3), N (n = 4)."
+    },
+    {
+     "text": "Orbital 3s berukuran lebih besar daripada orbital 2s.",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_kuantum_n",
+     "why": "Makin besar n, elektron rata-rata makin jauh dari inti sehingga orbital makin besar."
+    },
+    {
+     "text": "Bilangan kuantum utama n dapat bernilai 1, 2, 3, dan seterusnya (bilangan bulat positif).",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_kuantum_n",
+     "why": "n adalah bilangan bulat positif yang dimulai dari 1."
+    }
+   ],
+   "explanation": "Bilangan kuantum utama n bernilai bulat mulai dari 1 dan menunjukkan kulit (K, L, M, N, …). Makin besar n, orbital makin besar dan energinya makin tinggi."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_n.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_n"
+   ],
+   "exam_only": false,
+   "stem": "Dibandingkan elektron pada orbital 2p, elektron pada orbital 3p dalam atom yang sama ...",
+   "options": [
+    {
+     "text": "rata-rata berada lebih jauh dari inti dan energinya lebih tinggi"
+    },
+    {
+     "text": "rata-rata lebih dekat ke inti karena n besar berarti tarikan inti lebih kuat",
+     "misconception": "Nilai n yang lebih besar dianggap membuat elektron lebih kuat ditarik dan lebih dekat ke inti."
+    },
+    {
+     "text": "berada pada jarak yang sama karena kedua orbital sama-sama berbentuk p",
+     "misconception": "Bentuk orbital yang sama dianggap berarti ukurannya juga sama."
+    },
+    {
+     "text": "energinya lebih rendah karena berada lebih jauh dari inti",
+     "misconception": "Elektron yang lebih jauh dari inti dianggap berenergi lebih rendah (tanda energi terbalik)."
+    },
+    {
+     "text": "energinya sama karena energi hanya ditentukan oleh jenis subkulit",
+     "misconception": "Energi orbital dianggap hanya bergantung pada huruf subkulit (s, p, d), bukan pada n."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Bilangan kuantum utama n menentukan ukuran dan, terutama, energi orbital. Orbital 3p memiliki n lebih besar daripada 2p, jadi lebih besar (elektronnya rata-rata lebih jauh dari inti) dan energinya lebih tinggi, yaitu kurang negatif karena elektronnya lebih lemah terikat."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_n.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_n"
+   ],
+   "exam_only": false,
+   "stem": "Berapa nilai bilangan kuantum utama n untuk elektron yang menempati orbital 4d?",
+   "options": [
+    {
+     "text": "n = 5",
+     "misconception": "Karena 4d terisi pada periode 5 tabel periodik, nilai n dianggap 5."
+    },
+    {
+     "text": "n = 2",
+     "misconception": "Nilai l = 2 untuk subkulit d dikira sebagai nilai n."
+    },
+    {
+     "text": "n = 6",
+     "misconception": "n dikira hasil penjumlahan angka depan dan l (4 + 2), tertukar dengan aturan n + l."
+    },
+    {
+     "text": "n = 4"
+    },
+    {
+     "text": "n = 3",
+     "misconception": "Subkulit d dianggap selalu milik kulit M karena orbital d pertama muncul pada n = 3."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Angka di depan lambang orbital adalah bilangan kuantum utama n. Orbital 4d berada di kulit n = 4 (kulit N). Bahwa 4d baru terisi pada periode 5 hanya soal urutan pengisian, tidak mengubah nilai n."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_l.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_l"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bilangan kuantum azimut l.",
+   "statements": [
+    {
+     "text": "Orbital dengan l = 1 disebut orbital p.",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_kuantum_l",
+     "why": "Lambangnya: l = 0 s, l = 1 p, l = 2 d, l = 3 f."
+    },
+    {
+     "text": "Untuk n = 3, nilai l yang mungkin adalah 0, 1, dan 2.",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_kuantum_l",
+     "why": "l berjalan dari 0 sampai n − 1, jadi untuk n = 3 nilainya 0, 1, 2."
+    },
+    {
+     "text": "Bilangan kuantum azimut l dapat bernilai negatif, misalnya l = −1.",
+     "truth": false,
+     "atom": "kim.kuantum.bilangan_kuantum_l",
+     "why": "l selalu bilangan bulat dari 0 sampai n − 1; nilai negatif hanya mungkin untuk bilangan kuantum magnetik m.",
+     "true_version": "Bilangan kuantum azimut l tidak pernah negatif; nilainya 0, 1, …, n − 1.",
+     "misconception": "Aturan nilai l tertukar dengan aturan nilai m yang boleh negatif."
+    },
+    {
+     "text": "Subkulit 2d ada karena untuk n = 2 nilai l boleh mencapai 2.",
+     "truth": false,
+     "atom": "kim.kuantum.bilangan_kuantum_l",
+     "why": "Untuk n = 2, l paling besar n − 1 = 1, sehingga hanya ada 2s dan 2p.",
+     "true_version": "Subkulit 2d tidak ada karena untuk n = 2 nilai l hanya 0 dan 1; subkulit d baru ada mulai n = 3.",
+     "misconception": "Nilai l dianggap boleh sama dengan n."
+    }
+   ],
+   "explanation": "Nilai l adalah bilangan bulat 0, 1, …, n − 1 dan menentukan jenis subkulit (s, p, d, f). Karena itu kulit ke-n punya tepat n subkulit, dan subkulit seperti 1p atau 2d tidak ada."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_l.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_l"
+   ],
+   "exam_only": false,
+   "stem": "Subkulit yang TIDAK mungkin ada adalah ...",
+   "options": [
+    {
+     "text": "1s",
+     "misconception": "Nilai l dianggap dimulai dari 1, sehingga kulit n = 1 dikira tidak memiliki subkulit."
+    },
+    {
+     "text": "2p",
+     "misconception": "l dianggap harus lebih kecil dari n − 1, sehingga kulit n = 2 dikira hanya punya subkulit s."
+    },
+    {
+     "text": "3d",
+     "misconception": "Orbital d dianggap baru ada mulai n = 4 karena 3d terisi setelah 4s."
+    },
+    {
+     "text": "3f"
+    },
+    {
+     "text": "4f",
+     "misconception": "Orbital f dianggap baru ada mulai n = 5 atau 6 karena 4f baru terisi pada periode 6."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Subkulit f memerlukan l = 3, sedangkan untuk n = 3 nilai l paling besar n − 1 = 2. Jadi 3f tidak ada. Subkulit lain dalam pilihan memenuhi 0 ≤ l ≤ n − 1; urutan pengisian elektron tidak menentukan apakah suatu subkulit ada."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_l.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_l"
+   ],
+   "exam_only": false,
+   "stem": "Subkulit apa saja yang terdapat pada kulit n = 4?",
+   "options": [
+    {
+     "text": "4s, 4p, dan 4d",
+     "misconception": "l dianggap paling besar n − 2, atau subkulit f tidak ikut dihitung."
+    },
+    {
+     "text": "4s, 4p, 4d, dan 4f"
+    },
+    {
+     "text": "4p, 4d, 4f, dan 4g",
+     "misconception": "Nilai l dianggap dimulai dari 1, bukan dari 0."
+    },
+    {
+     "text": "4s, 4p, 4d, 4f, dan 4g",
+     "misconception": "Nilai l dianggap boleh mencapai n."
+    },
+    {
+     "text": "4s dan 4p saja",
+     "misconception": "Subkulit kulit ke-4 dianggap hanya subkulit yang terisi pada periode 4 tabel periodik."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Untuk n = 4, nilai l = 0, 1, 2, 3, yaitu subkulit 4s, 4p, 4d, dan 4f. Kulit ke-n selalu memiliki n subkulit, walaupun tidak semuanya terisi pada periode yang sama."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_m.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_m"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bilangan kuantum magnetik m.",
+   "statements": [
+    {
+     "text": "Bilangan kuantum magnetik m menentukan ukuran orbital.",
+     "truth": false,
+     "atom": "kim.kuantum.bilangan_kuantum_m",
+     "why": "m menunjukkan orientasi orbital di ruang; ukuran orbital ditentukan terutama oleh n.",
+     "true_version": "Bilangan kuantum magnetik m menentukan orientasi orbital di ruang, sedangkan ukuran ditentukan oleh n.",
+     "misconception": "Ketiga bilangan kuantum dianggap sama-sama mengatur ukuran orbital."
+    },
+    {
+     "text": "Untuk l = 2, nilai m yang mungkin adalah −2, −1, 0, +1, dan +2.",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_kuantum_m",
+     "why": "m bernilai bulat dari −l sampai +l, jadi untuk l = 2 ada lima nilai."
+    },
+    {
+     "text": "Elektron pada orbital 2s dapat memiliki m = 0 atau m = +1.",
+     "truth": false,
+     "atom": "kim.kuantum.bilangan_kuantum_m",
+     "why": "Orbital s memiliki l = 0, sehingga m hanya boleh 0.",
+     "true_version": "Elektron pada orbital 2s hanya dapat memiliki m = 0 karena l = 0.",
+     "misconception": "Nilai m dianggap ditentukan oleh n (misalnya 0 sampai n − 1), bukan oleh l."
+    },
+    {
+     "text": "Bilangan kuantum magnetik m dapat bernilai pecahan, misalnya +½.",
+     "truth": false,
+     "atom": "kim.kuantum.bilangan_kuantum_m",
+     "why": "m selalu bilangan bulat; nilai ±½ adalah milik bilangan kuantum spin.",
+     "true_version": "Bilangan kuantum magnetik m selalu bilangan bulat; nilai +½ atau −½ adalah nilai bilangan kuantum spin.",
+     "misconception": "Bilangan kuantum magnetik tertukar dengan bilangan kuantum spin."
+    }
+   ],
+   "explanation": "Nilai m bergantung pada l: bilangan bulat dari −l sampai +l. Bilangan ini menyatakan orientasi orbital di ruang, sedangkan ukuran diatur oleh n dan nilai pecahan ±½ adalah milik spin."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_m.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_m"
+   ],
+   "exam_only": false,
+   "stem": "Nilai bilangan kuantum magnetik m yang mungkin untuk elektron pada subkulit 4f adalah ...",
+   "options": [
+    {
+     "text": "0, +1, +2, +3",
+     "misconception": "m dianggap hanya bernilai nol atau positif sampai l."
+    },
+    {
+     "text": "−2, −1, 0, +1, +2",
+     "misconception": "Subkulit f dianggap memiliki l = 2."
+    },
+    {
+     "text": "−3, −2, −1, 0, +1, +2, +3"
+    },
+    {
+     "text": "−4, −3, −2, −1, 0, +1, +2, +3, +4",
+     "misconception": "Rentang m dianggap ditentukan oleh n (−n sampai +n), bukan oleh l."
+    },
+    {
+     "text": "1, 2, 3, 4, 5, 6, 7",
+     "misconception": "m dianggap sekadar nomor urut orbital dari 1 sampai 2l + 1."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Subkulit f memiliki l = 3, sehingga m bernilai bulat dari −3 sampai +3: tujuh nilai, sesuai tujuh orbital f. Nilai n = 4 tidak memengaruhi rentang m."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_m.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_m"
+   ],
+   "exam_only": false,
+   "stem": "Suatu elektron memiliki bilangan kuantum magnetik m = −2. Elektron itu mungkin berada pada subkulit ...",
+   "options": [
+    {
+     "text": "2p",
+     "misconception": "Batas m dianggap ditentukan oleh n, sehingga n = 2 dikira sudah mengizinkan m = −2."
+    },
+    {
+     "text": "3s",
+     "misconception": "m = −2 dianggap dapat dimiliki subkulit apa pun asalkan n ≥ 3."
+    },
+    {
+     "text": "4p",
+     "misconception": "Kulit n = 4 dianggap mengizinkan m = −2 untuk semua subkulitnya, termasuk p."
+    },
+    {
+     "text": "4f"
+    },
+    {
+     "text": "5s",
+     "misconception": "Kulit yang lebih besar dianggap mengizinkan semua nilai m, bahkan untuk orbital s."
+    }
+   ],
+   "answer": "D",
+   "explanation": "m = −2 memerlukan l ≥ 2 karena |m| ≤ l. Subkulit s (l = 0) dan p (l = 1) tidak memenuhi, berapa pun n-nya. Subkulit 4f memiliki l = 3, sehingga m = −2 termasuk nilai −3 sampai +3."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_s.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_s"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bilangan kuantum spin elektron.",
+   "statements": [
+    {
+     "text": "Percobaan Stern–Gerlach menunjukkan berkas atom perak terbelah menjadi dua dalam medan magnet tak homogen, yang dijelaskan dengan dua arah spin elektron.",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_kuantum_s",
+     "why": "Atom perak punya satu elektron tak berpasangan; dua arah spinnya membuat berkas terbelah menjadi dua bagian."
+    },
+    {
+     "text": "Spin berarti elektron benar-benar berputar pada porosnya seperti gasing.",
+     "truth": false,
+     "atom": "kim.kuantum.bilangan_kuantum_s",
+     "why": "Spin adalah sifat kuantum intrinsik elektron; gambaran gasing hanyalah analogi.",
+     "true_version": "Spin adalah sifat kuantum intrinsik elektron; gambaran elektron berputar seperti gasing hanya analogi.",
+     "misconception": "Analogi gasing dianggap gambaran fisik yang sebenarnya."
+    },
+    {
+     "text": "Elektron di kulit n = 3 dapat memiliki bilangan kuantum spin +3/2 karena kulitnya lebih besar.",
+     "truth": false,
+     "atom": "kim.kuantum.bilangan_kuantum_s",
+     "why": "Nilai spin tidak bergantung pada n; untuk elektron di kulit mana pun hanya +½ atau −½.",
+     "true_version": "Elektron di kulit n = 3, seperti di kulit lain, hanya dapat memiliki spin +½ atau −½.",
+     "misconception": "Nilai spin dianggap bertambah mengikuti kulit, seperti l dan m."
+    },
+    {
+     "text": "Dua elektron yang menempati orbital yang sama harus memiliki spin berlawanan.",
+     "truth": true,
+     "atom": "kim.kuantum.bilangan_kuantum_s",
+     "why": "Kedua elektron sudah sama n, l, dan m; menurut larangan Pauli mereka harus berbeda spin."
+    }
+   ],
+   "explanation": "Spin elektron hanya bernilai +½ atau −½, terlepas dari n, l, dan m. Sifat ini terbukti dari percobaan Stern–Gerlach dan menjadi dasar larangan Pauli: dua elektron dalam satu orbital harus berlawanan spin."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_s.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_s"
+   ],
+   "exam_only": false,
+   "stem": "Menurut larangan Pauli, mengapa satu orbital dapat ditempati paling banyak dua elektron?",
+   "options": [
+    {
+     "text": "Gaya tolak antara tiga elektron terlalu besar untuk diimbangi tarikan inti",
+     "misconception": "Batas dua elektron dianggap berasal dari tolakan listrik, bukan dari larangan Pauli."
+    },
+    {
+     "text": "Setiap orbital hanya punya dua arah orientasi di ruang, yaitu atas dan bawah",
+     "misconception": "Spin tertukar dengan orientasi orbital (bilangan kuantum m)."
+    },
+    {
+     "text": "Elektron ketiga selalu pindah ke kulit berikutnya karena energinya lebih rendah",
+     "misconception": "Kulit yang lebih tinggi dianggap berenergi lebih rendah sehingga elektron ketiga memilih pindah."
+    },
+    {
+     "text": "Ruang di dalam satu orbital hanya cukup untuk memuat dua partikel bermuatan",
+     "misconception": "Orbital dianggap wadah fisik dengan ruang terbatas."
+    },
+    {
+     "text": "Elektron satu orbital sama n, l, m; hanya spin (dua nilai) yang membedakan"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Larangan Pauli melarang dua elektron dalam satu atom memiliki keempat bilangan kuantum yang sama. Elektron dalam satu orbital sudah sama n, l, dan m, jadi hanya spin yang dapat membedakan. Spin hanya punya dua nilai (+½ dan −½), sehingga orbital itu memuat paling banyak dua elektron."
+  },
+  {
+   "id": "kim.kuantum.bilangan_kuantum_s.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bilangan_kuantum_s"
+   ],
+   "exam_only": false,
+   "stem": "Dua elektron dalam satu atom sama-sama memiliki n = 2, l = 1, dan m = 0. Pernyataan yang benar adalah ...",
+   "options": [
+    {
+     "text": "keduanya boleh memiliki s = +½ karena berada di orbital yang sama",
+     "misconception": "Elektron dalam orbital yang sama dianggap boleh memiliki spin sama."
+    },
+    {
+     "text": "keduanya harus memiliki spin berbeda, satu +½ dan satu −½"
+    },
+    {
+     "text": "keduanya pasti menempati dua orbital 2p yang berbeda",
+     "misconception": "Nilai n, l, dan m yang sama dianggap masih bisa menunjuk orbital yang berbeda."
+    },
+    {
+     "text": "salah satunya harus memiliki s = 0 agar tidak melanggar aturan",
+     "misconception": "Bilangan kuantum spin dianggap boleh bernilai 0."
+    },
+    {
+     "text": "keadaan ini tidak mungkin karena satu orbital hanya memuat satu elektron",
+     "misconception": "Satu orbital dianggap hanya dapat menampung satu elektron."
+    }
+   ],
+   "answer": "B",
+   "explanation": "n = 2, l = 1, m = 0 menunjuk satu orbital 2p yang sama. Satu orbital boleh berisi dua elektron, tetapi menurut larangan Pauli keduanya harus berbeda pada bilangan kuantum keempat, yaitu spin: satu +½ dan satu −½."
+  },
+  {
+   "id": "kim.kuantum.set_bilangan_kuantum_valid.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.set_bilangan_kuantum_valid"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang set bilangan kuantum (n, l, m, s) berikut.",
+   "statements": [
+    {
+     "text": "Set (n, l, m, s) = (1, 0, 0, −½) diizinkan.",
+     "truth": true,
+     "atom": "kim.kuantum.set_bilangan_kuantum_valid",
+     "why": "Untuk n = 1 hanya l = 0 dan m = 0; s = −½ boleh. Ini elektron 1s."
+    },
+    {
+     "text": "Set (n, l, m, s) = (4, 2, 0, +½) diizinkan.",
+     "truth": true,
+     "atom": "kim.kuantum.set_bilangan_kuantum_valid",
+     "why": "l = 2 ≤ 3, m = 0 dalam rentang −2 sampai +2, s = +½: ini elektron 4d."
+    },
+    {
+     "text": "Set (n, l, m, s) = (3, 3, 0, −½) diizinkan.",
+     "truth": false,
+     "atom": "kim.kuantum.set_bilangan_kuantum_valid",
+     "why": "Untuk n = 3, l paling besar 2; l = 3 melanggar syarat l ≤ n − 1.",
+     "true_version": "Set (n, l, m, s) = (3, 3, 0, −½) tidak diizinkan karena untuk n = 3 nilai l paling besar 2.",
+     "misconception": "Nilai l dianggap boleh sama dengan n."
+    },
+    {
+     "text": "Set (n, l, m, s) = (2, 1, −1, +½) diizinkan.",
+     "truth": true,
+     "atom": "kim.kuantum.set_bilangan_kuantum_valid",
+     "why": "l = 1 ≤ n − 1 = 1, m = −1 dalam rentang −1 sampai +1, dan s = +½: semua syarat terpenuhi (elektron 2p)."
+    }
+   ],
+   "explanation": "Periksa berurutan: n bulat ≥ 1, lalu 0 ≤ l ≤ n − 1, lalu −l ≤ m ≤ +l, lalu s = ±½. Satu syarat gagal sudah cukup membuat set tidak diizinkan."
+  },
+  {
+   "id": "kim.kuantum.set_bilangan_kuantum_valid.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.set_bilangan_kuantum_valid"
+   ],
+   "exam_only": false,
+   "stem": "Set bilangan kuantum (n, l, m, s) yang TIDAK diizinkan adalah ...",
+   "options": [
+    {
+     "text": "(3, 2, −2, +½)",
+     "misconception": "Nilai m dianggap tidak boleh sama dengan −l, seolah batas rentangnya tidak termasuk."
+    },
+    {
+     "text": "(2, 0, 0, −½)",
+     "misconception": "l dianggap harus sama dengan n − 1, sehingga l = 0 dikira tidak boleh untuk n = 2."
+    },
+    {
+     "text": "(4, 1, +2, +½)"
+    },
+    {
+     "text": "(5, 3, −3, −½)",
+     "misconception": "Orbital 5f dianggap tidak ada karena baru terisi pada periode 7."
+    },
+    {
+     "text": "(3, 1, 0, −½)",
+     "misconception": "Nilai m = 0 dianggap hanya milik orbital s."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pada (4, 1, +2, +½), l = 1 sehingga m hanya boleh −1, 0, atau +1; m = +2 melanggar syarat |m| ≤ l. Set lainnya memenuhi semua syarat: (3, 2, −2) elektron 3d, (2, 0, 0) elektron 2s, (5, 3, −3) elektron 5f, dan (3, 1, 0) elektron 3p."
+  },
+  {
+   "id": "kim.kuantum.set_bilangan_kuantum_valid.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.set_bilangan_kuantum_valid"
+   ],
+   "exam_only": false,
+   "stem": "Berapa banyak set bilangan kuantum (n, l, m, s) yang diizinkan jika n = {n} dan m = +{k}?",
+   "template": {
+    "vars": {
+     "n": [
+      3,
+      7,
+      0
+     ],
+     "k": [
+      1,
+      2,
+      0
+     ]
+    },
+    "answer": "2 * (n - k)",
+    "steps": [
+     {
+      "text": "Syarat |m| ≤ l berarti l harus paling kecil {k}; syarat l ≤ n − 1 berarti l paling besar {n} − 1. Banyaknya nilai l = {n} − {k}",
+      "expr": "n - k"
+     },
+     {
+      "text": "Setiap nilai l itu memiliki tepat satu orbital dengan m = +{k}, jadi banyak orbitalnya = {n} − {k}",
+      "expr": "n - k"
+     },
+     {
+      "text": "Setiap orbital memberi dua nilai spin (+½ dan −½): 2 × ({n} − {k})",
+      "expr": "2 * (n - k)"
+     }
+    ],
+    "unit": "set",
+    "tolerance": 0.01
+   },
+   "explanation": "Nilai m yang tetap membatasi l dari bawah (l ≥ |m|), sedangkan n membatasi l dari atas (l ≤ n − 1). Hitung nilai l yang memenuhi keduanya; masing-masing memberi satu orbital dengan m tersebut, lalu kalikan dua untuk dua nilai spin."
+  },
+  {
+   "id": "kim.kuantum.jumlah_orbital.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.jumlah_orbital"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jumlah orbital dan elektron maksimum.",
+   "statements": [
+    {
+     "text": "Kulit n = 4 memiliki 16 orbital dan dapat menampung paling banyak 32 elektron.",
+     "truth": true,
+     "atom": "kim.kuantum.jumlah_orbital",
+     "why": "Jumlah orbital n² = 16 dan elektron maksimum 2n² = 32."
+    },
+    {
+     "text": "Subkulit d terdiri atas 10 orbital.",
+     "truth": false,
+     "atom": "kim.kuantum.jumlah_orbital",
+     "why": "Subkulit d (l = 2) punya 2l + 1 = 5 orbital; angka 10 adalah elektron maksimumnya.",
+     "true_version": "Subkulit d terdiri atas 5 orbital dan dapat menampung paling banyak 10 elektron.",
+     "misconception": "Jumlah orbital tertukar dengan jumlah elektron maksimum."
+    },
+    {
+     "text": "Kulit n = 3 hanya memiliki 3 orbital, yaitu 3s, 3p, dan 3d.",
+     "truth": false,
+     "atom": "kim.kuantum.jumlah_orbital",
+     "why": "3s, 3p, dan 3d adalah tiga subkulit; isinya 1 + 3 + 5 = 9 orbital.",
+     "true_version": "Kulit n = 3 memiliki 3 subkulit (3s, 3p, 3d) dengan total 9 orbital.",
+     "misconception": "Subkulit dianggap sama dengan satu orbital."
+    },
+    {
+     "text": "Periode ketiga tabel periodik berisi 18 unsur karena kulit n = 3 dapat menampung paling banyak 18 elektron.",
+     "truth": false,
+     "atom": "kim.kuantum.jumlah_orbital",
+     "why": "Periode 3 hanya berisi 8 unsur karena hanya 3s dan 3p yang terisi; 3d baru terisi pada periode 4.",
+     "true_version": "Kulit n = 3 dapat menampung 18 elektron, tetapi periode ketiga hanya berisi 8 unsur karena orbital 3d baru terisi pada periode 4.",
+     "misconception": "Daya tampung kulit 2n² dianggap sama dengan jumlah unsur dalam periode yang bernomor sama."
+    }
+   ],
+   "explanation": "Subkulit l punya 2l + 1 orbital; kulit n punya n² orbital; tiap orbital memuat 2 elektron, sehingga kulit menampung 2n² elektron. Bedakan subkulit dari orbital, dan bedakan daya tampung kulit dari jumlah unsur dalam satu periode."
+  },
+  {
+   "id": "kim.kuantum.jumlah_orbital.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.jumlah_orbital"
+   ],
+   "exam_only": false,
+   "stem": "Jumlah elektron maksimum yang dapat menempati subkulit 4f adalah ...",
+   "options": [
+    {
+     "text": "32",
+     "misconception": "Rumus 2n² untuk seluruh kulit dipakai untuk satu subkulit."
+    },
+    {
+     "text": "7",
+     "misconception": "Jumlah orbital f dianggap sebagai jumlah elektron maksimum."
+    },
+    {
+     "text": "16",
+     "misconception": "n² (jumlah orbital kulit ke-4) dianggap sebagai elektron maksimum subkulit."
+    },
+    {
+     "text": "10",
+     "misconception": "Subkulit f dianggap sama dengan subkulit d, berisi 5 orbital."
+    },
+    {
+     "text": "14"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Subkulit f memiliki l = 3, sehingga jumlah orbitalnya 2l + 1 = 7. Setiap orbital memuat 2 elektron, jadi subkulit 4f menampung paling banyak 14 elektron. Nilai n = 4 tidak memengaruhi daya tampung satu subkulit."
+  },
+  {
+   "id": "kim.kuantum.jumlah_orbital.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.jumlah_orbital"
+   ],
+   "exam_only": false,
+   "stem": "Berapa jumlah elektron maksimum yang dapat ditampung oleh kulit dengan n = {n}?",
+   "template": {
+    "vars": {
+     "n": [
+      2,
+      7,
+      0
+     ]
+    },
+    "answer": "2 * n**2",
+    "steps": [
+     {
+      "text": "Jumlah orbital dalam kulit = n² = {n}²",
+      "expr": "n**2"
+     },
+     {
+      "text": "Setiap orbital memuat 2 elektron: 2 × {n}²",
+      "expr": "2 * n**2"
+     }
+    ],
+    "unit": "elektron",
+    "tolerance": 0.01
+   },
+   "explanation": "Kulit ke-n memiliki subkulit l = 0 sampai n − 1 dengan total n² orbital. Karena setiap orbital memuat 2 elektron berlawanan spin, kulit itu menampung paling banyak 2n² elektron."
+  },
+  {
+   "id": "kim.kuantum.jumlah_orbital.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.jumlah_orbital"
+   ],
+   "exam_only": false,
+   "stem": "Berapa banyak orbital pada kulit n = {n} yang bukan orbital s (yaitu orbital dengan l ≥ 1)?",
+   "template": {
+    "vars": {
+     "n": [
+      2,
+      7,
+      0
+     ]
+    },
+    "answer": "n**2 - 1",
+    "steps": [
+     {
+      "text": "Jumlah seluruh orbital dalam kulit = {n}²",
+      "expr": "n**2"
+     },
+     {
+      "text": "Subkulit s (l = 0) hanya punya 1 orbital (m = 0)",
+      "expr": "1"
+     },
+     {
+      "text": "Orbital selain s = {n}² − 1",
+      "expr": "n**2 - 1"
+     }
+    ],
+    "unit": "orbital",
+    "tolerance": 0.01
+   },
+   "explanation": "Kulit ke-n berisi n² orbital. Hanya satu di antaranya orbital s, jadi sisanya n² − 1 orbital adalah orbital p, d, f, dan seterusnya. Contoh n = 3: 9 − 1 = 8, yaitu 3 orbital 3p dan 5 orbital 3d."
+  },
+  {
+   "id": "kim.kuantum.bentuk_orbital_s.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.bentuk_orbital_s"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang orbital s berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setiap kulit (n = 1, 2, 3, …) memiliki tepat satu orbital s.",
+     "truth": true,
+     "atom": "kim.kuantum.bentuk_orbital_s",
+     "why": "Untuk l = 0 hanya ada satu nilai m (m = 0), dan l = 0 diizinkan pada setiap n."
+    },
+    {
+     "text": "Orbital s berbentuk bola simetris, sehingga peluang menemukan elektron pada jarak tertentu dari inti sama ke segala arah.",
+     "truth": true,
+     "atom": "kim.kuantum.bentuk_orbital_s",
+     "why": "Orbital s (l = 0) tidak memiliki arah khusus; permukaan batasnya berbentuk bola."
+    },
+    {
+     "text": "Orbital 1s, 2s, dan 3s berukuran sama karena ketiganya sama-sama orbital s.",
+     "truth": false,
+     "atom": "kim.kuantum.bentuk_orbital_s",
+     "why": "Bentuknya sama-sama bola, tetapi ukurannya bertambah seiring n.",
+     "true_version": "Orbital 1s, 2s, dan 3s sama-sama berbentuk bola, tetapi ukurannya bertambah seiring n: 1s < 2s < 3s.",
+     "misconception": "Ukuran orbital s tidak bergantung pada n karena bentuknya sama."
+    },
+    {
+     "text": "Elektron dalam orbital s bergerak mengelilingi inti pada lintasan berbentuk lingkaran, seperti orbit pada model Bohr.",
+     "truth": false,
+     "atom": "kim.kuantum.bentuk_orbital_s",
+     "why": "Orbital adalah daerah peluang menemukan elektron, bukan lintasan yang ditempuh elektron.",
+     "true_version": "Orbital s adalah daerah peluang berbentuk bola; elektron tidak menempuh lintasan lingkaran tertentu.",
+     "misconception": "Orbital adalah lintasan (orbit) tempat elektron berputar mengelilingi inti."
+    }
+   ],
+   "explanation": "Orbital s (l = 0) selalu berbentuk bola simetris dan ada satu di setiap kulit. Yang berubah dengan n hanyalah ukurannya. Orbital menggambarkan peluang, bukan lintasan."
+  },
+  {
+   "id": "kim.kuantum.bentuk_orbital_s.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bentuk_orbital_s"
+   ],
+   "stem": "Nilai bilangan kuantum azimut (l) orbital s dan banyaknya orientasi orbital s dalam ruang adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "l = 1, tiga orientasi",
+     "misconception": "Menyamakan orbital s dengan orbital p yang memiliki tiga arah."
+    },
+    {
+     "text": "l = 0, satu orientasi"
+    },
+    {
+     "text": "l = 0, tiga orientasi",
+     "misconception": "Mengira bola juga dapat diarahkan pada sumbu x, y, dan z seperti orbital p."
+    },
+    {
+     "text": "l = 1, satu orientasi",
+     "misconception": "Mengira subkulit pertama (s) bernilai l = 1 karena penomoran dimulai dari 1."
+    },
+    {
+     "text": "l = 0, dua orientasi",
+     "misconception": "Menyamakan dua elektron yang dapat menempati orbital s dengan dua orientasi orbital."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Orbital s memiliki l = 0, sehingga hanya ada m = 0: satu orbital. Bentuk bola simetris tidak punya arah, jadi hanya ada satu orientasi."
+  },
+  {
+   "id": "kim.kuantum.bentuk_orbital_s.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bentuk_orbital_s"
+   ],
+   "stem": "Perbandingan permukaan batas orbital 1s dan orbital 3s yang tepat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1s berbentuk bola, sedangkan 3s berbentuk halter",
+     "misconception": "Mengira bentuk orbital s berubah ketika n bertambah."
+    },
+    {
+     "text": "keduanya berbentuk bola dengan ukuran yang sama",
+     "misconception": "Mengira ukuran orbital s tidak bergantung pada n."
+    },
+    {
+     "text": "keduanya berbentuk bola, tetapi 1s lebih besar",
+     "misconception": "Mengira orbital yang lebih dekat ke inti justru lebih besar."
+    },
+    {
+     "text": "keduanya berbentuk bola, tetapi 3s lebih besar"
+    },
+    {
+     "text": "1s berbentuk bola, sedangkan 3s bola memanjang ke sumbu z",
+     "misconception": "Mengira orbital s dengan n besar memiliki arah tertentu."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Semua orbital s berbentuk bola simetris. Makin besar n, makin jauh rata-rata elektron dari inti, sehingga bola 3s lebih besar daripada 1s."
+  },
+  {
+   "id": "kim.kuantum.bentuk_orbital_p.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.bentuk_orbital_p"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang orbital p berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang menemukan elektron orbital 2pz paling besar tepat di inti atom, di antara kedua cupingnya.",
+     "truth": false,
+     "atom": "kim.kuantum.bentuk_orbital_p",
+     "why": "Inti terletak pada bidang simpul xy orbital 2pz, tempat peluang menemukan elektron nol.",
+     "true_version": "Orbital 2pz memiliki bidang simpul xy yang melalui inti, sehingga peluang menemukan elektron di inti nol.",
+     "misconception": "Titik tengah halter (inti) adalah tempat elektron paling mungkin ditemukan."
+    },
+    {
+     "text": "Orbital p sudah ada pada kulit n = 1.",
+     "truth": false,
+     "atom": "kim.kuantum.bentuk_orbital_p",
+     "why": "Untuk n = 1 hanya l = 0 yang diizinkan, jadi kulit pertama hanya punya orbital 1s.",
+     "true_version": "Orbital p baru ada mulai kulit n = 2, karena l = 1 memerlukan n ≥ 2.",
+     "misconception": "Setiap kulit memiliki orbital s, p, dan seterusnya."
+    },
+    {
+     "text": "Orbital 2px berbentuk cincin (donat) yang melingkari sumbu x.",
+     "truth": false,
+     "atom": "kim.kuantum.bentuk_orbital_p",
+     "why": "Orbital px berbentuk halter dengan dua cuping pada sumbu x; bentuk cincin hanya muncul pada orbital dz².",
+     "true_version": "Orbital 2px berbentuk halter: dua cuping di sepanjang sumbu x, di kedua sisi inti.",
+     "misconception": "Orbital p berbentuk cincin yang mengelilingi sumbunya."
+    },
+    {
+     "text": "Pada atom bebas, ketiga orbital 2p (2px, 2py, 2pz) memiliki bentuk dan energi yang sama; yang berbeda hanya arahnya.",
+     "truth": true,
+     "atom": "kim.kuantum.bentuk_orbital_p",
+     "why": "Tanpa medan luar, ketiga orbital p satu subkulit terdegenerasi; masing-masing hanya mengarah ke sumbu yang berbeda."
+    }
+   ],
+   "explanation": "Orbital p (l = 1) ada mulai n = 2, berupa tiga halter pada sumbu x, y, dan z dengan energi sama pada atom bebas. Setiap orbital p memiliki bidang simpul melalui inti, sehingga peluang elektron di inti nol."
+  },
+  {
+   "id": "kim.kuantum.bentuk_orbital_p.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bentuk_orbital_p"
+   ],
+   "stem": "Bidang simpul orbital 2py adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "bidang xy",
+     "misconception": "Memilih bidang yang memuat sumbu y, padahal cuping justru berada di sumbu y."
+    },
+    {
+     "text": "bidang yz",
+     "misconception": "Mengira bidang simpul harus memuat sumbu orbital, bukan tegak lurus terhadapnya."
+    },
+    {
+     "text": "bidang xz"
+    },
+    {
+     "text": "tidak ada bidang simpul",
+     "misconception": "Mengira orbital p tidak bersimpul, seperti orbital 1s."
+    },
+    {
+     "text": "bidang xy dan bidang yz",
+     "misconception": "Mengira orbital p memiliki dua bidang simpul seperti orbital d."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Cuping orbital 2py terletak di sepanjang sumbu y. Bidang simpulnya melalui inti dan tegak lurus sumbu y, yaitu bidang xz."
+  },
+  {
+   "id": "kim.kuantum.bentuk_orbital_p.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bentuk_orbital_p"
+   ],
+   "stem": "Pernyataan yang tepat tentang orbital-orbital dalam satu subkulit p adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ada tiga orbital, cupingnya terletak di antara sumbu koordinat",
+     "misconception": "Mengacaukan orbital p dengan orbital dxy, dxz, dan dyz."
+    },
+    {
+     "text": "ada dua orbital, px dan py, karena orbital p datar",
+     "misconception": "Mengira orbital p hanya terletak pada satu bidang datar."
+    },
+    {
+     "text": "ada lima orbital, sesuai nilai m dari −2 sampai +2",
+     "misconception": "Memakai l = 2 (subkulit d) untuk subkulit p."
+    },
+    {
+     "text": "ada tiga orbital, tetapi pz berenergi lebih tinggi pada atom bebas",
+     "misconception": "Mengira arah orbital menentukan energinya pada atom bebas."
+    },
+    {
+     "text": "ada tiga orbital, cupingnya masing-masing pada satu sumbu koordinat"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Subkulit p (l = 1) memiliki tiga orbital (m = −1, 0, +1): px, py, dan pz, masing-masing berupa halter di sepanjang sumbu x, y, atau z, dengan energi sama pada atom bebas."
+  },
+  {
+   "id": "kim.kuantum.bentuk_orbital_d.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.bentuk_orbital_d"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bentuk orbital d berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satu subkulit d hanya memiliki empat orbital karena hanya ada empat bentuk daun semanggi.",
+     "truth": false,
+     "atom": "kim.kuantum.bentuk_orbital_d",
+     "why": "Nilai m untuk l = 2 ada lima (−2 … +2), jadi ada lima orbital d; dz² ikut dihitung walaupun bentuknya lain.",
+     "true_version": "Satu subkulit d memiliki lima orbital: empat berbentuk daun semanggi dan satu orbital dz².",
+     "misconception": "Orbital dz² tidak dihitung sebagai orbital d karena bentuknya berbeda."
+    },
+    {
+     "text": "Orbital dz² terdiri atas dua cuping di sepanjang sumbu z dan sebuah cincin (donat) di bidang xy.",
+     "truth": true,
+     "atom": "kim.kuantum.bentuk_orbital_d",
+     "why": "Ini bentuk khas dz², satu-satunya orbital d yang tidak berbentuk daun semanggi."
+    },
+    {
+     "text": "Orbital dxy, dxz, dan dyz memiliki cuping yang terletak di antara sumbu-sumbu koordinat.",
+     "truth": true,
+     "atom": "kim.kuantum.bentuk_orbital_d",
+     "why": "Subskrip menunjukkan bidang tempat cuping berada; cupingnya mengarah di antara dua sumbu pada bidang itu."
+    },
+    {
+     "text": "Orbital dx²−y² memiliki empat cuping yang terletak tepat pada sumbu x dan sumbu y.",
+     "truth": true,
+     "atom": "kim.kuantum.bentuk_orbital_d",
+     "why": "Orbital dx²−y² berbentuk daun semanggi di bidang xy dengan cuping mengarah ke sumbu x dan y."
+    }
+   ],
+   "explanation": "Subkulit d (l = 2) memiliki lima orbital. dxy, dxz, dyz: daun semanggi dengan cuping di antara sumbu. dx²−y²: daun semanggi dengan cuping pada sumbu x dan y. dz²: dua cuping pada sumbu z dan cincin di bidang xy."
+  },
+  {
+   "id": "kim.kuantum.bentuk_orbital_d.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bentuk_orbital_d"
+   ],
+   "stem": "Orbital d yang keempat cupingnya terletak tepat pada sumbu x dan sumbu y adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "dx²−y²"
+    },
+    {
+     "text": "dxy",
+     "misconception": "Mengira subskrip xy berarti cuping berada di atas sumbu x dan sumbu y."
+    },
+    {
+     "text": "dz²",
+     "misconception": "Mengira cincin dz² di bidang xy berupa empat cuping pada sumbu x dan y."
+    },
+    {
+     "text": "dxz",
+     "misconception": "Mengira setiap orbital d yang memuat huruf x di namanya mempunyai cuping di sumbu x."
+    },
+    {
+     "text": "dyz",
+     "misconception": "Mengira setiap orbital d yang memuat huruf y di namanya mempunyai cuping di sumbu y."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Orbital dx²−y² berbentuk daun semanggi di bidang xy dengan cuping tepat pada sumbu x dan y. Orbital dxy juga di bidang xy, tetapi cupingnya di antara kedua sumbu."
+  },
+  {
+   "id": "kim.kuantum.bentuk_orbital_d.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.bentuk_orbital_d"
+   ],
+   "stem": "Di antara kelima orbital d, orbital yang bentuknya berbeda dari empat orbital d lainnya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "dxy",
+     "misconception": "Mengira dxy berbeda karena memuat dua sumbu di namanya, padahal bentuknya daun semanggi seperti dxz dan dyz."
+    },
+    {
+     "text": "dz²"
+    },
+    {
+     "text": "dx²−y²",
+     "misconception": "Mengira dx²−y² berbeda bentuk karena cupingnya pada sumbu, padahal bentuknya tetap daun semanggi, hanya arahnya lain."
+    },
+    {
+     "text": "dyz",
+     "misconception": "Mengira orbital d yang tidak memuat x di namanya berbentuk lain."
+    },
+    {
+     "text": "dxz",
+     "misconception": "Mengira setiap orbital yang memuat z di namanya berbentuk seperti dz²."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Empat orbital d (dxy, dxz, dyz, dx²−y²) berbentuk daun semanggi dengan empat cuping. Hanya dz² yang berbeda: dua cuping pada sumbu z ditambah cincin di bidang xy."
+  },
+  {
+   "id": "kim.kuantum.simpul_orbital.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.simpul_orbital"
+   ],
+   "stem": "Jumlah simpul radial dan simpul sudut orbital 4d berturut-turut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 dan 1",
+     "misconception": "Menukar rumus: simpul sudut dihitung n − l − 1 dan simpul radial dihitung l."
+    },
+    {
+     "text": "3 dan 2",
+     "misconception": "Mengira simpul radial = n − 1 (padahal n − 1 adalah total simpul)."
+    },
+    {
+     "text": "0 dan 2",
+     "misconception": "Mengira semua orbital d tidak punya simpul radial, seperti 3d."
+    },
+    {
+     "text": "1 dan 3",
+     "misconception": "Mengira simpul sudut = l + 1."
+    },
+    {
+     "text": "1 dan 2"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Orbital 4d: n = 4, l = 2. Simpul sudut = l = 2; simpul radial = n − l − 1 = 4 − 2 − 1 = 1. Total 3 = n − 1."
+  },
+  {
+   "id": "kim.kuantum.simpul_orbital.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.simpul_orbital"
+   ],
+   "stem": "Suatu orbital memiliki 2 simpul radial dan 1 simpul sudut. Orbital tersebut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3p",
+     "misconception": "Menghitung simpul radial sebagai n − l, tanpa dikurangi 1."
+    },
+    {
+     "text": "3d",
+     "misconception": "Mengira simpul radial = l dan total simpul = n, sehingga 3d dianggap punya 2 simpul radial dan 1 simpul sudut."
+    },
+    {
+     "text": "4p"
+    },
+    {
+     "text": "4s",
+     "misconception": "Hanya mencocokkan total simpul 3 tanpa memeriksa simpul sudut = l."
+    },
+    {
+     "text": "5p",
+     "misconception": "Menghitung simpul radial sebagai n − l − 2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Simpul sudut 1 berarti l = 1 (orbital p). Simpul radial n − l − 1 = 2, maka n = 4. Orbitalnya 4p (total simpul 3 = n − 1)."
+  },
+  {
+   "id": "kim.kuantum.simpul_orbital.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.simpul_orbital"
+   ],
+   "stem": "Berapa jumlah simpul radial pada orbital {n}d?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      4,
+      7,
+      0
+     ]
+    },
+    "answer": "n - 3",
+    "steps": [
+     {
+      "text": "Orbital d: l = 2",
+      "expr": "2"
+     },
+     {
+      "text": "Simpul radial = n − l − 1 = {n} − 2 − 1",
+      "expr": "n - 2 - 1"
+     }
+    ],
+    "unit": "simpul",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk orbital d, l = 2. Simpul radial = n − l − 1 = n − 3. Simpul sudutnya selalu 2, dan totalnya n − 1."
+  },
+  {
+   "id": "kim.kuantum.simpul_orbital.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.simpul_orbital"
+   ],
+   "stem": "Sebuah orbital p memiliki total {t} simpul. Berapa jumlah simpul radialnya?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "t": [
+      2,
+      6,
+      0
+     ]
+    },
+    "answer": "t - 1",
+    "steps": [
+     {
+      "text": "Orbital p: l = 1, jadi simpul sudut = 1",
+      "expr": "1"
+     },
+     {
+      "text": "Simpul radial = total − simpul sudut = {t} − 1",
+      "expr": "t - 1"
+     }
+    ],
+    "unit": "simpul",
+    "tolerance": 0.01
+   },
+   "explanation": "Total simpul = simpul radial + simpul sudut. Orbital p memiliki l = 1 simpul sudut, jadi simpul radial = total − 1. (Total = n − 1, sehingga orbital ini juga dapat dikenali nilai n-nya.)"
+  },
+  {
+   "id": "kim.kuantum.simpul_orbital.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.simpul_orbital"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang simpul orbital berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Orbital 3d tidak memiliki simpul radial.",
+     "truth": true,
+     "atom": "kim.kuantum.simpul_orbital",
+     "why": "Simpul radial 3d = n − l − 1 = 3 − 2 − 1 = 0."
+    },
+    {
+     "text": "Orbital 1s memiliki satu simpul, yaitu inti atom.",
+     "truth": false,
+     "atom": "kim.kuantum.simpul_orbital",
+     "why": "Total simpul 1s = n − 1 = 0; inti tidak dihitung sebagai simpul.",
+     "true_version": "Orbital 1s tidak memiliki simpul sama sekali (n − 1 = 0).",
+     "misconception": "Inti atom dihitung sebagai simpul orbital."
+    },
+    {
+     "text": "Orbital 5f memiliki 1 simpul sudut.",
+     "truth": false,
+     "atom": "kim.kuantum.simpul_orbital",
+     "why": "Simpul sudut = l = 3 untuk orbital f; angka 1 adalah simpul radialnya (5 − 3 − 1).",
+     "true_version": "Orbital 5f memiliki 3 simpul sudut (= l) dan 1 simpul radial.",
+     "misconception": "Simpul sudut dihitung dengan rumus n − l − 1."
+    },
+    {
+     "text": "Semua orbital dengan n = 4 memiliki total 3 simpul, apa pun jenis subkulitnya.",
+     "truth": true,
+     "atom": "kim.kuantum.simpul_orbital",
+     "why": "Total simpul = n − 1 = 3; yang berbeda antar-subkulit hanyalah pembagian radial dan sudut."
+    }
+   ],
+   "explanation": "Simpul sudut = l, simpul radial = n − l − 1, total = n − 1. Inti tidak dihitung sebagai simpul."
+  },
+  {
+   "id": "kim.kuantum.energi_orbital_hidrogen.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.energi_orbital_hidrogen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang energi orbital pada atom atau ion berelektron satu berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada atom hidrogen, orbital 4s berenergi lebih rendah daripada orbital 3d.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_orbital_hidrogen",
+     "why": "Pada atom hidrogen n = 3 lebih rendah daripada n = 4; urutan 4s sebelum 3d hanya berlaku pada atom berelektron banyak.",
+     "true_version": "Pada atom hidrogen, orbital 3d (n = 3) berenergi lebih rendah daripada 4s (n = 4).",
+     "misconception": "Urutan pengisian atom berelektron banyak (4s sebelum 3d) juga berlaku untuk atom hidrogen."
+    },
+    {
+     "text": "Pada atom hidrogen, elektron di orbital 2p dan elektron di orbital 3p berenergi sama karena keduanya orbital p.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_orbital_hidrogen",
+     "why": "Energi ditentukan oleh n, bukan jenis subkulit; n = 3 berenergi lebih tinggi daripada n = 2.",
+     "true_version": "Pada atom hidrogen, orbital 3p berenergi lebih tinggi daripada 2p karena n-nya lebih besar.",
+     "misconception": "Energi orbital ditentukan oleh jenis subkulit (s, p, d), bukan oleh n."
+    },
+    {
+     "text": "Pada atom hidrogen, orbital 2s dan orbital 2p memiliki energi yang sama.",
+     "truth": true,
+     "atom": "kim.kuantum.energi_orbital_hidrogen",
+     "why": "Pada atom berelektron satu energi orbital hanya bergantung pada n; 2s dan 2p sama-sama n = 2."
+    },
+    {
+     "text": "Pada ion He⁺, energi orbital juga hanya bergantung pada n karena ion ini hanya memiliki satu elektron.",
+     "truth": true,
+     "atom": "kim.kuantum.energi_orbital_hidrogen",
+     "why": "He⁺ adalah ion mirip hidrogen: tanpa elektron lain tidak ada perisaian, jadi Eₙ = −2,18 × 10⁻¹⁸ Z²/n² J."
+    }
+   ],
+   "explanation": "Pada atom atau ion berelektron satu (H, He⁺, Li²⁺) tidak ada perisaian, sehingga energi orbital hanya ditentukan oleh n. Semua orbital dengan n sama berenergi sama; n lebih besar berarti energi lebih tinggi."
+  },
+  {
+   "id": "kim.kuantum.energi_orbital_hidrogen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.energi_orbital_hidrogen"
+   ],
+   "stem": "Pada atom hidrogen, orbital yang energinya sama dengan orbital 3p adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1s",
+     "misconception": "Mengira semua orbital atom hidrogen berenergi sama karena hanya ada satu elektron."
+    },
+    {
+     "text": "4s",
+     "misconception": "Mengira orbital dengan n + l sama (4s dan 3p sama-sama 4) berenergi sama pada hidrogen."
+    },
+    {
+     "text": "4p",
+     "misconception": "Mengira semua orbital p berenergi sama, dari kulit mana pun."
+    },
+    {
+     "text": "3d"
+    },
+    {
+     "text": "tidak ada; setiap orbital berbeda energinya",
+     "misconception": "Mengira nilai l selalu memengaruhi energi, juga pada atom berelektron satu."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada atom hidrogen energi hanya bergantung pada n. Orbital 3p (n = 3) berenergi sama dengan 3s dan 3d."
+  },
+  {
+   "id": "kim.kuantum.energi_orbital_hidrogen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.energi_orbital_hidrogen",
+    "kim.kuantum.energi_orbital_polielektron"
+   ],
+   "stem": "Pada atom hidrogen orbital 2s dan 2p berenergi sama, sedangkan pada atom litium orbital 2s berenergi lebih rendah daripada 2p. Penyebabnya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pada hidrogen tidak ada elektron lain yang memerisai, jadi energi hanya ditentukan n"
+    },
+    {
+     "text": "pada hidrogen orbital 2p belum terbentuk, jadi 2s dan 2p dianggap satu orbital",
+     "misconception": "Mengira orbital hanya ada jika ditempati elektron."
+    },
+    {
+     "text": "inti hidrogen sangat kecil, sehingga semua orbitalnya berenergi nol",
+     "misconception": "Mengira energi orbital hidrogen nol karena muatan intinya kecil."
+    },
+    {
+     "text": "pada litium elektron 2p lebih banyak berada dekat inti daripada elektron 2s",
+     "misconception": "Membalik penetrasi: mengira elektron p menembus lebih dekat ke inti daripada elektron s."
+    },
+    {
+     "text": "pada hidrogen spin elektron menghapus selisih energi antara 2s dan 2p",
+     "misconception": "Mengira spin elektron menentukan energi orbital."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Atom hidrogen hanya punya satu elektron, sehingga tidak ada perisaian dan energi hanya bergantung n. Pada litium, elektron 2s menembus lebih dekat ke inti dan kurang terperisai oleh elektron 1s daripada elektron 2p, sehingga 2s lebih rendah."
+  },
+  {
+   "id": "kim.kuantum.energi_orbital_polielektron.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.energi_orbital_polielektron"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang energi orbital pada atom berelektron banyak berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika dua subkulit memiliki nilai n + l yang sama, subkulit dengan n lebih besar terisi lebih dahulu.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_orbital_polielektron",
+     "why": "Bila n + l sama, penentunya adalah n: yang n-nya lebih kecil terisi lebih dahulu, misalnya 3d (n + l = 5) sebelum 4p (n + l = 5).",
+     "true_version": "Jika dua subkulit memiliki nilai n + l yang sama, subkulit dengan n lebih kecil terisi lebih dahulu, misalnya 3d sebelum 4p.",
+     "misconception": "Pada nilai n + l yang sama, subkulit dengan n lebih besar didahulukan."
+    },
+    {
+     "text": "Pada atom litium, orbital 2s berenergi lebih tinggi daripada 2p karena elektron 2s rata-rata lebih jauh dari inti.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_orbital_polielektron",
+     "why": "Elektron 2s menembus lebih dekat ke inti dan kurang terperisai, sehingga 2s justru lebih rendah.",
+     "true_version": "Pada atom litium, orbital 2s berenergi lebih rendah daripada 2p karena elektron 2s menembus lebih dekat ke inti dan kurang terperisai.",
+     "misconception": "Elektron s lebih jauh dari inti daripada elektron p dalam kulit yang sama."
+    },
+    {
+     "text": "Pada atom berelektron banyak, subkulit 3s, 3p, dan 3d tetap berenergi sama seperti pada atom hidrogen.",
+     "truth": false,
+     "atom": "kim.kuantum.energi_orbital_polielektron",
+     "why": "Perisaian dan penetrasi yang berbeda membuat energi dalam satu kulit bergantung pada l.",
+     "true_version": "Pada atom berelektron banyak energinya 3s < 3p < 3d karena perisaian dan penetrasi berbeda.",
+     "misconception": "Energi orbital hanya bergantung pada n pada semua atom, seperti pada hidrogen."
+    },
+    {
+     "text": "Orbital 4s terisi sebelum 3d karena nilai n + l untuk 4s (4) lebih kecil daripada untuk 3d (5).",
+     "truth": true,
+     "atom": "kim.kuantum.energi_orbital_polielektron",
+     "why": "Menurut aturan n + l, subkulit dengan n + l lebih kecil terisi lebih dahulu."
+    }
+   ],
+   "explanation": "Pada atom berelektron banyak energi bergantung pada n dan l: dalam satu kulit s < p < d < f karena penetrasi dan perisaian. Urutan pengisian: n + l kecil dahulu; jika n + l sama, n kecil dahulu."
+  },
+  {
+   "id": "kim.kuantum.energi_orbital_polielektron.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.energi_orbital_polielektron"
+   ],
+   "stem": "Menurut aturan n + l, urutan pengisian subkulit yang benar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3p, 3d, 4s, 4p",
+     "misconception": "Mengira kulit dengan n lebih kecil selalu terisi penuh lebih dahulu."
+    },
+    {
+     "text": "3p, 4s, 3d, 4p"
+    },
+    {
+     "text": "3p, 4s, 4p, 3d",
+     "misconception": "Mengira semua subkulit n = 4 terisi sebelum 3d karena 4s sudah lebih dahulu."
+    },
+    {
+     "text": "4s, 3p, 3d, 4p",
+     "misconception": "Mengira 4s paling rendah hanya karena l = 0, tanpa menghitung n + l (3p: 4, 4s: 4)."
+    },
+    {
+     "text": "3p, 4s, 4p, 4d",
+     "misconception": "Melewatkan subkulit 3d karena mengira kulit ketiga hanya berisi s dan p."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Nilai n + l: 3p = 4, 4s = 4, 3d = 5, 4p = 5. 3p dan 4s sama-sama 4, n kecil dahulu: 3p lalu 4s. 3d dan 4p sama-sama 5: 3d lalu 4p."
+  },
+  {
+   "id": "kim.kuantum.energi_orbital_polielektron.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.energi_orbital_polielektron"
+   ],
+   "stem": "Pada atom berelektron banyak, subkulit yang terisi tepat sesudah subkulit 4d adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5s",
+     "misconception": "Mengira 5s terisi sesudah 4d karena n-nya lebih besar, padahal 5s (n + l = 5) terisi sebelum 4d (6)."
+    },
+    {
+     "text": "4f",
+     "misconception": "Mengira subkulit dalam kulit yang sama selalu dilengkapi dahulu."
+    },
+    {
+     "text": "5d",
+     "misconception": "Mengira sesudah subkulit d langsung berlanjut ke subkulit d berikutnya."
+    },
+    {
+     "text": "6s",
+     "misconception": "Bila n + l sama (6s dan 5p sama-sama 6), memilih yang n-nya lebih besar."
+    },
+    {
+     "text": "5p"
+    }
+   ],
+   "answer": "E",
+   "explanation": "4d memiliki n + l = 6. Subkulit lain dengan n + l = 6 adalah 5p dan 6s; yang n-nya lebih kecil (5p) terisi lebih dahulu. Urutannya: 5s, 4d, 5p, 6s."
+  },
+  {
+   "id": "kim.kuantum.fungsi_gelombang_psi2.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.fungsi_gelombang_psi2"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan berikut tentang fungsi gelombang ψ dan ψ² untuk elektron dalam atom.",
+   "statements": [
+    {
+     "text": "Fungsi gelombang ψ boleh bernilai negatif; yang memiliki arti fisik langsung adalah ψ², yaitu kerapatan peluang menemukan elektron per satuan volume.",
+     "truth": true,
+     "atom": "kim.kuantum.fungsi_gelombang_psi2",
+     "why": "Menurut interpretasi Born, ψ hanyalah amplitudo yang tandanya bisa positif atau negatif, sedangkan ψ² (kuadratnya) selalu positif dan menyatakan kerapatan peluang."
+    },
+    {
+     "text": "Pada permukaan simpul radial suatu orbital, ψ berganti tanda dan ψ² bernilai nol, sehingga peluang menemukan elektron tepat di permukaan itu nol.",
+     "truth": true,
+     "atom": "kim.kuantum.fungsi_gelombang_psi2",
+     "why": "Simpul radial adalah jarak r tempat ψ = 0; di kedua sisinya ψ berbeda tanda, dan karena ψ² = 0 di sana, elektron tidak pernah ditemukan tepat pada permukaan bola tersebut."
+    },
+    {
+     "text": "Integral ψ² di seluruh ruang untuk satu elektron bernilai 1, karena elektron pasti berada di suatu tempat.",
+     "truth": true,
+     "atom": "kim.kuantum.fungsi_gelombang_psi2",
+     "why": "Ini syarat normalisasi: jumlah semua peluang di seluruh ruang harus 1 (100%)."
+    },
+    {
+     "text": "Untuk orbital 1s hidrogen, jarak dari inti yang paling mungkin ditempati elektron adalah r = 0, karena ψ² paling besar tepat di inti.",
+     "truth": false,
+     "atom": "kim.kuantum.fungsi_gelombang_psi2",
+     "why": "ψ² memang maksimum di inti, tetapi peluang menemukan elektron pada jarak r ditentukan oleh 4πr²ψ², yang bernilai nol di r = 0 dan maksimum pada r = a₀ = 52,9 pm.",
+     "true_version": "Untuk orbital 1s hidrogen, jarak yang paling mungkin adalah r = a₀ = 52,9 pm, karena fungsi distribusi radial 4πr²ψ² maksimum di sana walaupun ψ² sendiri maksimum di inti.",
+     "misconception": "Kerapatan peluang ψ² di suatu titik disamakan dengan peluang menemukan elektron pada jarak tertentu dari inti."
+    }
+   ],
+   "explanation": "ψ adalah amplitudo yang boleh negatif; ψ² adalah kerapatan peluang per volume dan dinormalisasi sehingga total peluangnya 1. Untuk peluang pada jarak r dari inti, kalikan ψ² dengan luas kulit bola 4πr²: itulah fungsi distribusi radial, yang untuk 1s maksimum pada a₀, bukan di inti."
+  },
+  {
+   "id": "kim.kuantum.fungsi_gelombang_psi2.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.fungsi_gelombang_psi2"
+   ],
+   "exam_only": false,
+   "stem": "Berapa banyak maksimum (puncak) yang dimiliki kurva fungsi distribusi radial 4πr²ψ² untuk orbital 3s?",
+   "options": [
+    {
+     "text": "1",
+     "misconception": "Semua orbital s berbentuk bola, jadi kurva radialnya dianggap selalu satu puncak seperti 1s."
+    },
+    {
+     "text": "2",
+     "misconception": "Banyaknya puncak disamakan dengan banyaknya simpul radial (n − l − 1 = 2), padahal puncak selalu satu lebih banyak daripada simpul."
+    },
+    {
+     "text": "9",
+     "misconception": "Banyaknya puncak dihitung sebagai n², yaitu jumlah orbital pada kulit ketiga."
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4",
+     "misconception": "Banyaknya puncak dianggap n + 1."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kurva distribusi radial memiliki n − l puncak, dipisahkan oleh n − l − 1 simpul radial. Untuk 3s, n = 3 dan l = 0, jadi ada 2 simpul radial dan 3 puncak; puncak terbesar adalah yang terjauh dari inti."
+  },
+  {
+   "id": "kim.kuantum.fungsi_gelombang_psi2.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.fungsi_gelombang_psi2"
+   ],
+   "exam_only": false,
+   "stem": "Untuk orbital 1s hidrogen, ψ² paling besar di inti, tetapi fungsi distribusi radial 4πr²ψ² bernilai nol di inti. Mengapa?",
+   "options": [
+    {
+     "text": "Volume kulit bola tipis 4πr²dr mendekati nol ketika r mendekati nol."
+    },
+    {
+     "text": "Di inti terdapat simpul radial sehingga ψ bernilai nol di sana.",
+     "misconception": "Orbital 1s dianggap punya simpul radial di inti, padahal 1s tidak punya simpul radial dan ψ maksimum di inti."
+    },
+    {
+     "text": "Elektron ditolak oleh inti sehingga tidak bisa mendekat.",
+     "misconception": "Inti dianggap menolak elektron, padahal inti yang positif justru menarik elektron."
+    },
+    {
+     "text": "Fungsi ψ berganti tanda tepat di inti atom.",
+     "misconception": "Pergantian tanda ψ dianggap terjadi di inti, padahal ψ 1s bertanda sama di semua jarak."
+    },
+    {
+     "text": "Prinsip Pauli melarang elektron berada di inti.",
+     "misconception": "Prinsip larangan Pauli dikira mengatur posisi elektron terhadap inti, padahal prinsip itu mengatur bilangan kuantum dua elektron."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Peluang menemukan elektron pada jarak r adalah ψ² dikali volume kulit bola tipis 4πr²dr. Di dekat inti ψ² besar, tetapi volume kulit bola itu sangat kecil, sehingga hasil kalinya nol di r = 0. Makin jauh, volume kulit bertambah sementara ψ² berkurang; keduanya seimbang paling baik pada r = a₀."
+  },
+  {
+   "id": "kim.kuantum.fungsi_gelombang_psi2.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.fungsi_gelombang_psi2"
+   ],
+   "exam_only": false,
+   "stem": "Pada atom litium, elektron valensi menempati 2s, bukan 2p, karena 2s lebih rendah energinya. Ciri kurva distribusi radial yang menjelaskan hal ini adalah …",
+   "options": [
+    {
+     "text": "Puncak utama kurva 2s terletak lebih dekat ke inti daripada puncak 2p.",
+     "misconception": "Puncak utama 2s dikira lebih dekat ke inti, padahal pada hidrogen puncak utama 2s (sekitar 5,2a₀) justru lebih jauh daripada puncak 2p (4a₀)."
+    },
+    {
+     "text": "Kurva 2p memiliki satu simpul radial, sedangkan kurva 2s tidak.",
+     "misconception": "Banyaknya simpul radial tertukar: 2s punya satu simpul radial, 2p tidak punya."
+    },
+    {
+     "text": "Kurva 2p bernilai nol di seluruh daerah yang dekat dengan inti.",
+     "misconception": "Bidang simpul sudut orbital p dikira membuat seluruh daerah dekat inti kosong, padahal kurva radial 2p tetap positif untuk r > 0."
+    },
+    {
+     "text": "Kurva 2s dan 2p sama persis, hanya orientasinya yang berbeda.",
+     "misconception": "Orbital dengan n sama dianggap pasti punya distribusi radial yang sama."
+    },
+    {
+     "text": "Kurva 2s memiliki puncak kecil di dekat inti, di dalam elektron 1s."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kurva distribusi radial 2s memiliki puncak kecil di dekat inti, sehingga elektron 2s sesekali menembus (penetrasi) ke dalam awan 1s. Di sana elektron 2s merasakan muatan inti yang kurang terlindungi, jadi rata-rata Z_eff-nya lebih besar dan energinya lebih rendah daripada 2p."
+  },
+  {
+   "id": "kim.kuantum.partikel_dalam_kotak.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.partikel_dalam_kotak"
+   ],
+   "exam_only": false,
+   "stem": "Sebuah elektron (m = 9,109 × 10⁻³¹ kg) terkurung dalam kotak satu dimensi sepanjang {L} nm. Berapa energinya pada tingkat n = {n}, dalam eV? (h = 6,626 × 10⁻³⁴ J s; 1 eV = 1,602 × 10⁻¹⁹ J)",
+   "template": {
+    "vars": {
+     "L": [
+      0.3,
+      1.5,
+      2
+     ],
+     "n": [
+      1,
+      4,
+      0
+     ]
+    },
+    "answer": "n**2 * (6.626e-34)**2 / (8 * 9.109e-31 * (L * 1e-9)**2) / 1.602e-19",
+    "steps": [
+     {
+      "text": "L = {L} nm = {L} × 10⁻⁹ m",
+      "expr": "L * 1e-9"
+     },
+     {
+      "text": "E₁ = h² / (8mL²) = (6,626 × 10⁻³⁴)² / (8 × 9,109 × 10⁻³¹ × ({L} × 10⁻⁹)²) J",
+      "expr": "(6.626e-34)**2 / (8 * 9.109e-31 * (L * 1e-9)**2)"
+     },
+     {
+      "text": "Eₙ = n² × E₁ dengan n = {n} (dalam J)",
+      "expr": "n**2 * (6.626e-34)**2 / (8 * 9.109e-31 * (L * 1e-9)**2)"
+     },
+     {
+      "text": "Eₙ dalam eV = Eₙ (J) / 1,602 × 10⁻¹⁹",
+      "expr": "n**2 * (6.626e-34)**2 / (8 * 9.109e-31 * (L * 1e-9)**2) / 1.602e-19"
+     }
+    ],
+    "unit": "eV",
+    "tolerance": 0.01
+   },
+   "explanation": "Energi partikel dalam kotak Eₙ = n²h² / (8mL²). Hitung dulu E₁ dengan L dalam meter, kalikan n², lalu bagi dengan 1,602 × 10⁻¹⁹ J/eV. Energi sebanding dengan n² dan berbanding terbalik dengan L², jadi kotak yang lebih pendek memberi energi yang jauh lebih besar."
+  },
+  {
+   "id": "kim.kuantum.partikel_dalam_kotak.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.partikel_dalam_kotak"
+   ],
+   "exam_only": false,
+   "stem": "Sebuah elektron (m = 9,109 × 10⁻³¹ kg) dalam kotak satu dimensi sepanjang {L} nm menyerap foton dan berpindah dari tingkat n = {n} ke tingkat tepat di atasnya. Berapa panjang gelombang foton itu, dalam nm? (h = 6,626 × 10⁻³⁴ J s; c = 2,998 × 10⁸ m/s)",
+   "template": {
+    "vars": {
+     "L": [
+      0.5,
+      1.5,
+      2
+     ],
+     "n": [
+      1,
+      3,
+      0
+     ]
+    },
+    "answer": "6.626e-34 * 2.998e8 / ((2 * n + 1) * (6.626e-34)**2 / (8 * 9.109e-31 * (L * 1e-9)**2)) * 1e9",
+    "steps": [
+     {
+      "text": "h² / (8mL²) = (6,626 × 10⁻³⁴)² / (8 × 9,109 × 10⁻³¹ × ({L} × 10⁻⁹)²) J",
+      "expr": "(6.626e-34)**2 / (8 * 9.109e-31 * (L * 1e-9)**2)"
+     },
+     {
+      "text": "ΔE = [(n + 1)² − n²] × h² / (8mL²) = (2 × {n} + 1) × h² / (8mL²) J",
+      "expr": "(2 * n + 1) * (6.626e-34)**2 / (8 * 9.109e-31 * (L * 1e-9)**2)"
+     },
+     {
+      "text": "λ = hc / ΔE (dalam m)",
+      "expr": "6.626e-34 * 2.998e8 / ((2 * n + 1) * (6.626e-34)**2 / (8 * 9.109e-31 * (L * 1e-9)**2))"
+     },
+     {
+      "text": "λ dalam nm = λ (m) × 10⁹",
+      "expr": "6.626e-34 * 2.998e8 / ((2 * n + 1) * (6.626e-34)**2 / (8 * 9.109e-31 * (L * 1e-9)**2)) * 1e9"
+     }
+    ],
+    "unit": "nm",
+    "tolerance": 0.01
+   },
+   "explanation": "Selisih energi dua tingkat berurutan adalah ΔE = [(n + 1)² − n²]h² / (8mL²) = (2n + 1)h² / (8mL²). Panjang gelombang foton yang diserap λ = hc / ΔE. Makin panjang kotak, makin kecil ΔE dan makin panjang λ; inilah sebab polien terkonjugasi yang panjang menyerap cahaya tampak."
+  },
+  {
+   "id": "kim.kuantum.partikel_dalam_kotak.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.partikel_dalam_kotak"
+   ],
+   "exam_only": false,
+   "stem": "Elektron π pada 1,3-butadiena (4 elektron π) dimodelkan sebagai partikel dalam kotak satu dimensi. Transisi elektron dengan energi terendah (dari tingkat terisi tertinggi ke tingkat kosong terendah) terjadi dari tingkat …",
+   "options": [
+    {
+     "text": "n = 1 ke n = 2",
+     "misconception": "Tingkat n = 1 dianggap tingkat terisi tertinggi, seolah-olah keempat elektron π cukup berada di tingkat dasar."
+    },
+    {
+     "text": "n = 2 ke n = 3"
+    },
+    {
+     "text": "n = 4 ke n = 5",
+     "misconception": "Tiap tingkat dianggap hanya menampung satu elektron, sehingga 4 elektron mengisi n = 1 sampai n = 4."
+    },
+    {
+     "text": "n = 1 ke n = 3",
+     "misconception": "Transisi dianggap selalu berawal dari tingkat dasar n = 1, padahal tingkat itu sudah penuh dan bukan tingkat terisi tertinggi."
+    },
+    {
+     "text": "n = 2 ke n = 4",
+     "misconception": "Elektron dianggap melompati satu tingkat, padahal transisi berenergi terendah menuju tingkat kosong terendah."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Menurut prinsip Pauli, tiap tingkat menampung dua elektron dengan spin berlawanan. Empat elektron π mengisi n = 1 dan n = 2, sehingga tingkat terisi tertinggi (HOMO) adalah n = 2 dan tingkat kosong terendah (LUMO) adalah n = 3. Selisih energinya ΔE = (3² − 2²)h² / (8mL²) = 5h² / (8mL²)."
+  },
+  {
+   "id": "kim.kuantum.partikel_dalam_kotak.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.partikel_dalam_kotak"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan berikut tentang partikel dalam kotak satu dimensi dengan Eₙ = n²h² / (8mL²).",
+   "statements": [
+    {
+     "text": "Pada panjang kotak dan nilai n yang sama, partikel yang lebih berat memiliki energi lebih tinggi daripada elektron.",
+     "truth": false,
+     "atom": "kim.kuantum.partikel_dalam_kotak",
+     "why": "Eₙ berbanding terbalik dengan massa m, sehingga partikel yang lebih berat memiliki energi lebih rendah dan tingkat-tingkatnya lebih rapat.",
+     "true_version": "Pada panjang kotak dan nilai n yang sama, partikel yang lebih berat memiliki energi lebih rendah daripada elektron.",
+     "misconception": "Partikel yang lebih berat dianggap pasti membawa energi lebih besar, seperti energi kinetik benda klasik pada kecepatan yang sama."
+    },
+    {
+     "text": "Selisih energi antara dua tingkat berurutan pada partikel dalam kotak selalu sama besar, berapa pun nilai n.",
+     "truth": false,
+     "atom": "kim.kuantum.partikel_dalam_kotak",
+     "why": "Karena Eₙ sebanding dengan n², selisih tingkat berurutan adalah (2n + 1)h² / (8mL²), yang makin besar untuk n yang lebih tinggi.",
+     "true_version": "Selisih energi antara dua tingkat berurutan pada partikel dalam kotak makin besar untuk n yang lebih tinggi, yaitu (2n + 1)h² / (8mL²).",
+     "misconception": "Tingkat energi terkuantisasi dianggap selalu berjarak sama, seperti anak tangga yang rata."
+    },
+    {
+     "text": "Energi terendah partikel dalam kotak tidak sama dengan nol.",
+     "truth": true,
+     "atom": "kim.kuantum.partikel_dalam_kotak",
+     "why": "n paling kecil adalah 1 (n = 0 tidak diizinkan karena fungsi gelombangnya nol di mana-mana), sehingga E₁ = h² / (8mL²) > 0. Ini disebut energi titik nol."
+    },
+    {
+     "text": "Bila panjang kotak diperbesar, semua tingkat energi turun dan jarak antartingkat mengecil.",
+     "truth": true,
+     "atom": "kim.kuantum.partikel_dalam_kotak",
+     "why": "Eₙ berbanding terbalik dengan L², jadi kotak yang lebih panjang menurunkan semua tingkat energi dan merapatkannya."
+    }
+   ],
+   "explanation": "Eₙ = n²h² / (8mL²): energi sebanding dengan n², berbanding terbalik dengan massa partikel dan dengan kuadrat panjang kotak. Karena n dimulai dari 1, energi terendah tidak nol. Efek kuantisasi paling terasa untuk partikel ringan dalam ruang sempit, misalnya elektron dalam molekul."
+  },
+  {
+   "id": "kim.kuantum.muatan_inti_efektif_slater.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.kuantum.muatan_inti_efektif_slater"
+   ],
+   "exam_only": false,
+   "stem": "Suatu unsur periode 2 bernomor atom {Z} memiliki konfigurasi 1s² 2s² 2pˣ (semua elektron di luar 1s² berada pada kulit n = 2). Dengan aturan Slater, hitung muatan inti efektif yang dirasakan oleh satu elektron 2p.",
+   "template": {
+    "vars": {
+     "Z": [
+      5,
+      10,
+      0
+     ]
+    },
+    "answer": "Z - (0.35 * (Z - 3) + 0.85 * 2)",
+    "steps": [
+     {
+      "text": "Elektron lain di kelompok (2s,2p): {Z} − 2 − 1 = {Z} − 3 elektron, masing-masing 0,35",
+      "expr": "0.35 * (Z - 3)"
+     },
+     {
+      "text": "Elektron 1s (kulit n − 1): 2 elektron, masing-masing 0,85",
+      "expr": "0.85 * 2"
+     },
+     {
+      "text": "S = 0,35 × ({Z} − 3) + 0,85 × 2",
+      "expr": "0.35 * (Z - 3) + 0.85 * 2"
+     },
+     {
+      "text": "Z_eff = {Z} − S",
+      "expr": "Z - (0.35 * (Z - 3) + 0.85 * 2)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk elektron 2p, elektron lain di kelompok (2s,2p) melindungi 0,35 masing-masing, dan dua elektron 1s (kulit n − 1) melindungi 0,85 masing-masing. Z_eff = Z − S. Setiap kenaikan satu nomor atom menambah Z sebesar 1 tetapi S hanya 0,35, sehingga Z_eff naik sekitar 0,65 sepanjang periode."
+  },
+  {
+   "id": "kim.kuantum.muatan_inti_efektif_slater.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.muatan_inti_efektif_slater"
+   ],
+   "exam_only": false,
+   "stem": "Kalium (Z = 19) berkonfigurasi 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹. Dengan aturan Slater, berapa Z_eff untuk elektron terluar bila berada di 4s, dan bila (secara hipotetis) berada di 3d?",
+   "options": [
+    {
+     "text": "4s: 1,0 dan 3d: 1,0",
+     "misconception": "Semua elektron di dalam dianggap melindungi penuh (1,00), termasuk elektron kulit n − 1 bagi elektron 4s."
+    },
+    {
+     "text": "4s: 2,2 dan 3d: 2,2",
+     "misconception": "Elektron 3s dan 3p dianggap menyumbang 0,85 bagi elektron 3d, sama seperti bagi elektron 4s."
+    },
+    {
+     "text": "4s: 1,0 dan 3d: 2,2",
+     "misconception": "Hasil untuk 4s dan 3d tertukar, seolah-olah elektron 3d lebih menembus ke dekat inti daripada 4s."
+    },
+    {
+     "text": "4s: 2,2 dan 3d: 1,0"
+    },
+    {
+     "text": "4s: 6,2 dan 3d: 1,0",
+     "misconception": "Elektron kulit n − 1 (3s, 3p) dianggap hanya melindungi 0,35 seperti elektron dalam kelompok yang sama."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Elektron 4s: 8 elektron (3s,3p) di kulit n − 1 masing-masing 0,85 dan 10 elektron lebih dalam masing-masing 1,00, jadi S = 6,8 + 10 = 16,8 dan Z_eff = 2,2. Elektron 3d: semua 18 elektron di kelompok sebelah kiri melindungi 1,00, jadi Z_eff = 19 − 18 = 1,0. Z_eff 4s lebih besar, sehingga pada kalium elektron terluar menempati 4s, bukan 3d."
+  },
+  {
+   "id": "kim.kuantum.muatan_inti_efektif_slater.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.kuantum.muatan_inti_efektif_slater"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan berikut tentang aturan Slater untuk menghitung konstanta perlindungan S (Z_eff = Z − S).",
+   "statements": [
+    {
+     "text": "Menurut aturan Slater, elektron yang berada di kelompok lebih luar (sebelah kanan) daripada elektron yang diamati ikut melindunginya sebesar 0,35 per elektron.",
+     "truth": false,
+     "atom": "kim.kuantum.muatan_inti_efektif_slater",
+     "why": "Elektron yang lebih luar hampir tidak berada di antara inti dan elektron yang diamati, sehingga Slater memberinya sumbangan nol.",
+     "true_version": "Menurut aturan Slater, elektron yang berada di kelompok lebih luar (sebelah kanan) daripada elektron yang diamati tidak menyumbang apa pun pada S.",
+     "misconception": "Semua elektron lain dalam atom dianggap ikut melindungi, termasuk yang letaknya lebih jauh dari inti."
+    },
+    {
+     "text": "Menurut aturan Slater, sumbangan satu elektron 1s terhadap elektron 1s lainnya adalah 0,30, bukan 0,35.",
+     "truth": true,
+     "atom": "kim.kuantum.muatan_inti_efektif_slater",
+     "why": "Kelompok (1s) adalah pengecualian: elektron 1s lain menyumbang 0,30, sehingga Z_eff elektron 1s helium = 2 − 0,30 = 1,70."
+    },
+    {
+     "text": "Menurut aturan Slater, elektron 3s, 3p, dan 3d termasuk satu kelompok karena n-nya sama, sehingga satu sama lain saling melindungi sebesar 0,35.",
+     "truth": false,
+     "atom": "kim.kuantum.muatan_inti_efektif_slater",
+     "why": "Slater memisahkan kelompok (3s,3p) dan (3d). Bagi elektron 3d, elektron 3s dan 3p berada di kelompok sebelah kiri dan masing-masing menyumbang 1,00.",
+     "true_version": "Menurut aturan Slater, (3s,3p) dan (3d) adalah kelompok terpisah; bagi elektron 3d, setiap elektron 3s dan 3p menyumbang 1,00.",
+     "misconception": "Semua subkulit dengan n yang sama dianggap satu kelompok perlindungan."
+    },
+    {
+     "text": "Menurut aturan Slater, Z_eff untuk elektron valensi turun dari kiri ke kanan dalam satu periode, karena jumlah elektron pelindung bertambah.",
+     "truth": false,
+     "atom": "kim.kuantum.muatan_inti_efektif_slater",
+     "why": "Setiap langkah ke kanan menambah satu proton (Z naik 1) tetapi elektron baru berada di kelompok yang sama dan hanya menyumbang 0,35, sehingga Z_eff naik sekitar 0,65 per unsur.",
+     "true_version": "Menurut aturan Slater, Z_eff untuk elektron valensi naik dari kiri ke kanan dalam satu periode, sekitar 0,65 per unsur.",
+     "misconception": "Tambahan elektron dalam kulit yang sama dianggap melindungi penuh dan mengalahkan tambahan proton."
+    }
+   ],
+   "explanation": "Aturan Slater: elektron lebih luar menyumbang 0; elektron sekelompok 0,35 (khusus 1s: 0,30); untuk elektron s/p, kulit n − 1 menyumbang 0,85 dan yang lebih dalam 1,00; untuk elektron d/f, semua elektron di kelompok sebelah kiri menyumbang 1,00. Karena elektron sekelompok hanya melindungi sebagian, Z_eff valensi naik sepanjang periode."
+  },
+  {
+   "id": "kim.kuantum.muatan_inti_efektif_slater.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kuantum.muatan_inti_efektif_slater"
+   ],
+   "exam_only": false,
+   "stem": "Seng (Z = 30) berkonfigurasi 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s². Dengan aturan Slater, Z_eff untuk satu elektron 4s adalah …",
+   "options": [
+    {
+     "text": "2,00",
+     "misconception": "Semua 28 elektron di bawah kulit 4 dianggap melindungi penuh dan elektron 4s lainnya tidak dihitung, sehingga Z_eff = 30 − 28."
+    },
+    {
+     "text": "2,85",
+     "misconception": "Elektron 3d dianggap menyumbang 1,00 karena berada di kelompok tersendiri, padahal bagi elektron 4s semua elektron kulit n = 3 (termasuk 3d) menyumbang 0,85."
+    },
+    {
+     "text": "4,35"
+    },
+    {
+     "text": "4,70",
+     "misconception": "Elektron 4s yang lain lupa dihitung sebagai pelindung 0,35."
+    },
+    {
+     "text": "9,35",
+     "misconception": "Elektron 3d dianggap sekelompok dengan elektron valensi sehingga hanya menyumbang 0,35."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Untuk elektron 4s: satu elektron 4s lain menyumbang 0,35; 18 elektron kulit n = 3 (3s, 3p, 3d) masing-masing 0,85 = 15,30; 10 elektron kulit 1 dan 2 masing-masing 1,00 = 10. S = 0,35 + 15,30 + 10 = 25,65, sehingga Z_eff = 30 − 25,65 = 4,35."
+  }
+ ]
+}

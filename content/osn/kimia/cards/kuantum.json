@@ -1,0 +1,184 @@
+{
+ "cards": [
+  {
+   "atom": "kim.kuantum.gelombang_em",
+   "title": "Radiasi elektromagnetik: c = λν",
+   "body": "Cahaya dan radiasi elektromagnetik (EM) lainnya merambat sebagai gelombang medan listrik dan medan magnet. Ciri gelombang: panjang gelombang λ (jarak antara dua puncak, satuan m atau nm) dan frekuensi ν (banyaknya gelombang yang lewat per detik, satuan Hz = s⁻¹). Di ruang hampa semua radiasi EM merambat dengan kelajuan yang sama, c = 3,00 × 10⁸ m/s, sehingga c = λν. Jadi λ dan ν berbanding terbalik: jika λ dua kali lebih panjang, ν menjadi setengahnya. Contoh: cahaya merah λ = 700 nm = 7,00 × 10⁻⁷ m mempunyai ν = (3,00 × 10⁸) / (7,00 × 10⁻⁷) = 4,29 × 10¹⁴ Hz. Ubah dulu nm ke m (1 nm = 10⁻⁹ m).",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.energi_foton",
+   "title": "Energi foton: E = hν = hc/λ",
+   "body": "Cahaya juga berperilaku sebagai paket-paket energi yang disebut foton. Energi satu foton sebanding dengan frekuensinya: E = hν = hc/λ, dengan tetapan Planck h = 6,626 × 10⁻³⁴ J·s. Makin pendek λ (makin besar ν), makin besar energi tiap foton. Untuk 1 mol foton, kalikan dengan NA = 6,022 × 10²³. Contoh: foton λ = 500 nm = 5,00 × 10⁻⁷ m: E = (6,626 × 10⁻³⁴)(3,00 × 10⁸) / (5,00 × 10⁻⁷) = 3,98 × 10⁻¹⁹ J. Per mol: 3,98 × 10⁻¹⁹ × 6,022 × 10²³ = 2,39 × 10⁵ J = 239 kJ/mol. Energi total seberkas cahaya = jumlah foton × energi satu foton; cahaya yang lebih terang berarti fotonnya lebih banyak, bukan fotonnya lebih berenergi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.bilangan_gelombang",
+   "title": "Bilangan gelombang ν̃ = 1/λ",
+   "body": "Bilangan gelombang ν̃ adalah kebalikan panjang gelombang: ν̃ = 1/λ, yaitu banyaknya gelombang dalam setiap 1 cm. Satuan yang lazim adalah cm⁻¹, terutama di spektroskopi inframerah. Karena E = hc/λ, maka E = hcν̃: energi foton berbanding lurus dengan bilangan gelombang. Jika ν̃ dalam cm⁻¹, pakai c = 3,00 × 10¹⁰ cm/s. Contoh: λ = 500 nm = 5,00 × 10⁻⁵ cm, sehingga ν̃ = 1 / (5,00 × 10⁻⁵ cm) = 2,00 × 10⁴ cm⁻¹ = 20.000 cm⁻¹. Hati-hati, ν̃ tidak sama dengan frekuensi ν: hubungannya ν = cν̃.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.spektrum_em",
+   "title": "Urutan daerah spektrum elektromagnetik",
+   "body": "Dari energi foton paling rendah ke paling tinggi: gelombang radio < gelombang mikro < inframerah (IR) < cahaya tampak < ultraviolet (UV) < sinar X < sinar gamma. Frekuensi mengikuti urutan yang sama, sedangkan panjang gelombang sebaliknya: radio paling panjang, gamma paling pendek. Cahaya tampak hanya pita sempit, sekitar 400–700 nm. Di dalamnya, urutan warna mejikuhibiniu (merah, jingga, kuning, hijau, biru, nila, ungu) berarti λ makin pendek dan energi makin besar: foton ungu (≈ 400 nm) lebih berenergi daripada foton merah (≈ 700 nm). Kaitannya dengan kimia: UV dan cahaya tampak mengeksitasi elektron, IR menggetarkan ikatan, gelombang mikro memutar molekul.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.efek_fotolistrik",
+   "title": "Efek fotolistrik: Ek = hν − φ",
+   "body": "Jika cahaya mengenai permukaan logam, elektron dapat terlepas (efek fotolistrik). Satu foton memberikan seluruh energinya kepada satu elektron. Sebagian energi dipakai untuk melepaskan elektron dari logam (fungsi kerja φ, khas untuk tiap logam), sisanya menjadi energi kinetik maksimum: Ek = hν − φ. Elektron hanya terlepas jika hν ≥ φ, yaitu ν ≥ frekuensi ambang ν₀ = φ/h (atau λ ≤ λ₀ = hc/φ). Di bawah frekuensi ambang tidak ada elektron yang keluar, seterang apa pun cahayanya. Intensitas hanya menambah jumlah elektron, bukan Ek-nya. Contoh: φ = 2,3 eV, foton λ = 400 nm berenergi 3,1 eV, maka Ek = 3,1 − 2,3 = 0,8 eV. Konversi praktis: E (eV) = 1.240 / λ (nm).",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.spektrum_garis",
+   "title": "Spektrum emisi dan absorpsi berupa garis",
+   "body": "Jika gas suatu unsur dipanaskan atau dialiri listrik lalu cahayanya diuraikan dengan prisma, yang tampak bukan pelangi utuh (spektrum kontinu), melainkan garis-garis terang pada panjang gelombang tertentu: spektrum emisi garis. Jika cahaya putih dilewatkan melalui gas dingin unsur itu, muncul garis-garis gelap: spektrum absorpsi, dan setiap garis gelapnya terletak pada panjang gelombang yang juga muncul di spektrum emisinya. Adanya garis berarti atom hanya dapat memancarkan atau menyerap foton dengan energi tertentu, yaitu selisih energi dua tingkat elektron: ΔE = hν. Pola garis setiap unsur khas seperti sidik jari, sehingga dipakai untuk mengenali unsur; helium misalnya ditemukan dari spektrum Matahari.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.model_bohr",
+   "title": "Model atom Bohr",
+   "body": "Bohr (1913) menjelaskan spektrum garis hidrogen dengan model berikut. (1) Elektron mengelilingi inti pada orbit-orbit tertentu (n = 1, 2, 3, …) dan selama berada di orbit itu tidak memancarkan energi. (2) Setiap orbit mempunyai energi tertentu (terkuantisasi); makin jauh dari inti, makin tinggi energinya; n = 1 adalah keadaan dasar. (3) Elektron berpindah orbit hanya dengan menyerap atau memancarkan foton yang energinya tepat sama dengan selisih energi kedua orbit. Energi orbit bernilai negatif (elektron terikat); E = 0 berarti elektron sudah lepas dari atom. Keterbatasan: model Bohr hanya tepat untuk hidrogen dan ion berelektron satu (He⁺, Li²⁺) dan gagal untuk atom berelektron banyak; model ini kemudian digantikan model mekanika kuantum (orbital).",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.energi_bohr",
+   "title": "Energi tingkat n pada atom mirip hidrogen",
+   "body": "Atom mirip hidrogen hanya punya satu elektron: H, He⁺, Li²⁺, Be³⁺, dan seterusnya. Menurut model Bohr, energi elektron pada tingkat n adalah Eₙ = −2,18 × 10⁻¹⁸ × Z²/n² J, dengan Z nomor atom. Tanda negatif berarti elektron terikat; energi nol adalah elektron yang sudah lepas (n = ∞). Makin besar n, energi makin tinggi (makin mendekati nol) dan jarak antartingkat makin rapat. Makin besar Z, energi makin negatif (sebanding Z²). Per mol: Eₙ = −1.312 × Z²/n² kJ/mol. Contoh: He⁺ (Z = 2) pada n = 2: E₂ = −2,18 × 10⁻¹⁸ × 4/4 = −2,18 × 10⁻¹⁸ J, sama dengan energi H pada n = 1.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.transisi_elektron",
+   "title": "Energi dan panjang gelombang foton transisi",
+   "body": "Saat elektron turun dari tingkat nₐ (atas) ke n_b (bawah), atom memancarkan foton dengan energi ΔE = 2,18 × 10⁻¹⁸ × Z² × (1/n_b² − 1/nₐ²) J. Saat menyerap foton dengan energi yang sama, elektron naik dari n_b ke nₐ. Panjang gelombang foton: λ = hc/ΔE, dengan h = 6,626 × 10⁻³⁴ J s dan c = 3,00 × 10⁸ m/s. Bentuk ini sama dengan persamaan Rydberg 1/λ = R_H × Z² × (1/n_b² − 1/nₐ²), R_H = 1,097 × 10⁷ m⁻¹. Contoh: H, n = 3 → n = 2: ΔE = 2,18 × 10⁻¹⁸ × (1/4 − 1/9) = 3,03 × 10⁻¹⁹ J, λ = (6,626 × 10⁻³⁴ × 3,00 × 10⁸)/(3,03 × 10⁻¹⁹) ≈ 656 nm (merah).",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.deret_spektrum_h",
+   "title": "Deret spektrum hidrogen",
+   "body": "Garis spektrum hidrogen dikelompokkan menurut tingkat akhir transisi emisi. Deret Lyman: turun ke n = 1, energinya paling besar, di daerah ultraviolet. Deret Balmer: turun ke n = 2, garis-garis utamanya di daerah tampak (656 nm merah, 486 nm biru-hijau, 434 nm dan 410 nm ungu), garis dari n yang tinggi masuk ke ultraviolet dekat. Deret Paschen: turun ke n = 3, di daerah inframerah (Brackett ke n = 4 dan Pfund ke n = 5 juga inframerah). Dalam satu deret, panjang gelombang terpanjang berasal dari tingkat tepat di atasnya (misalnya 3 → 2 untuk Balmer), dan yang terpendek (batas deret) dari n = ∞. Batas deret Balmer ≈ 365 nm.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.energi_ionisasi_bohr",
+   "title": "Energi ionisasi dari tingkat n",
+   "body": "Energi ionisasi dari tingkat n adalah energi untuk memindahkan elektron dari tingkat n ke n = ∞ (elektron lepas). Karena E∞ = 0, energi ionisasi = 0 − Eₙ = 2,18 × 10⁻¹⁸ × Z²/n² J per atom, atau 1.312 × Z²/n² kJ/mol. Energi ionisasi sebanding dengan Z² dan berbanding terbalik dengan n²: elektron di tingkat tinggi lebih mudah dilepas. Energi ionisasi H dari keadaan dasar (1.312 kJ/mol) sama dengan energi batas deret Lyman. Contoh: He⁺ dari keadaan dasar: 1.312 × 2²/1² = 5.248 kJ/mol (nilai percobaan sekitar 5.250 kJ/mol).",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.jumlah_garis_emisi",
+   "title": "Banyaknya garis emisi",
+   "body": "Jika banyak atom hidrogen tereksitasi sampai tingkat n, elektronnya bisa turun lewat berbagai jalan. Setiap pasangan tingkat yang berbeda memberi satu garis, jadi banyaknya garis yang mungkin adalah n(n − 1)/2. Contoh: dari n = 4 ada 4 × 3/2 = 6 garis: 4→3, 4→2, 4→1, 3→2, 3→1, 2→1. Hati-hati: satu atom saja hanya bisa memancarkan paling banyak n − 1 foton dalam sekali turun (turun satu tingkat demi satu tingkat), sedangkan rumus n(n − 1)/2 berlaku untuk sampel berisi banyak atom. Jika ditanya garis satu deret saja, hitung transisi yang berakhir di tingkat deret tersebut.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.dualisme_de_broglie",
+   "title": "Panjang gelombang de Broglie",
+   "body": "De Broglie mengusulkan bahwa setiap partikel yang bergerak juga bersifat gelombang, dengan panjang gelombang λ = h/(mv) = h/p, h = 6,626 × 10⁻³⁴ J s. Makin kecil massa atau kecepatan, makin panjang gelombangnya. Untuk elektron (m = 9,109 × 10⁻³¹ kg) λ sebanding dengan ukuran atom, sehingga sifat gelombangnya nyata (difraksi elektron). Untuk benda sehari-hari λ sangat kecil sehingga tidak teramati. Contoh: elektron dengan v = 1,00 × 10⁶ m/s: λ = 6,626 × 10⁻³⁴/(9,109 × 10⁻³¹ × 1,00 × 10⁶) = 7,27 × 10⁻¹⁰ m = 0,727 nm. Pakai massa dalam kg dan kecepatan dalam m/s.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.ketidakpastian_heisenberg",
+   "title": "Prinsip ketidakpastian Heisenberg",
+   "body": "Posisi dan momentum sebuah partikel tidak dapat diketahui tepat sekaligus: Δx × Δp ≥ h/(4π), dengan Δp = m × Δv. Makin tepat posisi diketahui, makin tidak pasti momentumnya, dan sebaliknya. Batas ini sifat alam, bukan akibat alat ukur yang kurang baik. Akibatnya lintasan elektron yang pasti (orbit Bohr) tidak dapat ditentukan; yang bisa dinyatakan hanyalah peluang menemukan elektron di suatu daerah (orbital). Untuk benda besar batas ini tetap berlaku, tetapi terlalu kecil untuk berarti. Contoh: elektron dengan Δx = 1 × 10⁻¹⁰ m memiliki Δv minimum = h/(4π m Δx) ≈ 5,8 × 10⁵ m/s.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.orbital_konsep",
+   "title": "Orbital: daerah peluang, bukan lintasan",
+   "body": "Menurut prinsip ketidakpastian Heisenberg, posisi dan momentum elektron tidak dapat diketahui pasti secara bersamaan. Karena itu model mekanika kuantum tidak memberi lintasan elektron seperti orbit Bohr, tetapi fungsi gelombang ψ, yaitu penyelesaian persamaan Schrödinger. Fungsi ini disebut orbital. Kuadratnya, ψ², menyatakan kerapatan peluang menemukan elektron di suatu titik. Gambar orbital biasanya berupa permukaan batas yang melingkupi sekitar 90% peluang menemukan elektron; di luar batas itu peluangnya kecil, tetapi tidak nol. Setiap orbital dicirikan oleh tiga bilangan kuantum (n, l, m) dan dapat ditempati paling banyak dua elektron. Contoh: elektron 1s hidrogen paling mungkin ditemukan sekitar 0,529 Å dari inti, tetapi dapat juga ditemukan lebih dekat atau lebih jauh.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.bilangan_kuantum_n",
+   "title": "Bilangan kuantum utama n",
+   "body": "Bilangan kuantum utama n bernilai bulat positif: 1, 2, 3, … (tidak pernah 0 atau negatif). Nilai n menunjukkan kulit: n = 1 kulit K, n = 2 kulit L, n = 3 kulit M, n = 4 kulit N, dan seterusnya. Makin besar n, makin besar ukuran orbital: elektron rata-rata berada makin jauh dari inti dan energinya makin tinggi (makin kurang negatif). Kulit ke-n berisi n subkulit. Angka di depan lambang orbital adalah nilai n. Contoh: elektron pada orbital 3p memiliki n = 3, jadi berada di kulit M; orbital 3s lebih besar daripada orbital 2s.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.bilangan_kuantum_l",
+   "title": "Bilangan kuantum azimut l",
+   "body": "Bilangan kuantum azimut l menentukan subkulit dan bentuk orbital. Untuk suatu n, nilai l adalah bilangan bulat dari 0 sampai n − 1. Lambangnya: l = 0 subkulit s, l = 1 subkulit p, l = 2 subkulit d, l = 3 subkulit f. Jadi kulit ke-n memiliki tepat n subkulit. Contoh: n = 3 memberi l = 0, 1, 2, yaitu 3s, 3p, dan 3d; tidak ada 3f. Akibatnya subkulit seperti 1p, 2d, dan 3f tidak ada. Hati-hati: urutan pengisian (misalnya 4s sebelum 3d) tidak mengubah aturan ini; orbital 3d tetap milik kulit n = 3.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.bilangan_kuantum_m",
+   "title": "Bilangan kuantum magnetik m",
+   "body": "Bilangan kuantum magnetik m (sering ditulis mₗ) menunjukkan orientasi orbital di dalam ruang. Nilainya bilangan bulat dari −l sampai +l, termasuk 0, sehingga ada 2l + 1 nilai. Nilai m dibatasi oleh l, bukan oleh n, dan selalu bulat (tidak pernah pecahan). Contoh: l = 0 (s) hanya m = 0; l = 1 (p) memberi m = −1, 0, +1 (tiga orbital p); l = 2 (d) memberi m = −2, −1, 0, +1, +2 (lima orbital d). Jadi elektron dengan m = −2 hanya mungkin berada di subkulit d, f, atau yang lebih tinggi, misalnya 3d atau 4f, tetapi tidak di 4p.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.bilangan_kuantum_s",
+   "title": "Bilangan kuantum spin",
+   "body": "Bilangan kuantum spin (ditulis s atau mₛ) hanya memiliki dua nilai: +½ atau −½, sering digambar sebagai panah ↑ dan ↓. Nilainya tidak bergantung pada n, l, maupun m. Spin adalah sifat kuantum intrinsik elektron; gambaran elektron berputar seperti gasing hanyalah analogi. Bukti eksperimennya adalah percobaan Stern–Gerlach: berkas atom perak terbelah menjadi dua dalam medan magnet tak homogen. Larangan Pauli: dalam satu atom tidak ada dua elektron dengan keempat bilangan kuantum sama. Elektron dalam satu orbital sudah sama n, l, dan m, jadi orbital itu memuat paling banyak dua elektron dengan spin berlawanan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.set_bilangan_kuantum_valid",
+   "title": "Memeriksa set (n, l, m, s)",
+   "body": "Untuk menilai apakah suatu set (n, l, m, s) diizinkan, periksa berurutan: 1) n bilangan bulat ≥ 1; 2) l bilangan bulat dengan 0 ≤ l ≤ n − 1; 3) m bilangan bulat dengan −l ≤ m ≤ +l; 4) s hanya +½ atau −½. Satu syarat saja gagal, set itu tidak diizinkan. Contoh: (2, 0, 0, −½) diizinkan (elektron 2s); (4, 3, −3, +½) diizinkan (4f); (3, 2, −3, +½) tidak diizinkan karena |m| lebih besar dari l; (2, 2, 0, +½) tidak diizinkan karena l harus lebih kecil dari n; (3, 1, 0, 0) tidak diizinkan karena s tidak boleh 0.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.jumlah_orbital",
+   "title": "Menghitung orbital dan elektron maksimum",
+   "body": "Subkulit dengan bilangan azimut l memiliki 2l + 1 orbital (satu untuk setiap nilai m): s 1, p 3, d 5, f 7. Karena tiap orbital memuat 2 elektron, subkulit menampung paling banyak 2(2l + 1) elektron: s 2, p 6, d 10, f 14. Kulit ke-n berisi subkulit l = 0 sampai n − 1, sehingga jumlah orbitalnya n² dan elektron maksimumnya 2n². Contoh n = 3: 3s (1) + 3p (3) + 3d (5) = 9 orbital = 3², paling banyak 18 elektron. Ingat, 2n² adalah daya tampung kulit, bukan jumlah unsur dalam satu periode.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.bentuk_orbital_s",
+   "title": "Orbital s berbentuk bola",
+   "body": "Orbital s adalah orbital dengan l = 0. Hanya ada satu nilai m (m = 0), jadi setiap kulit (n = 1, 2, 3, …) punya tepat satu orbital s. Permukaan batasnya berbentuk bola yang simetris: peluang menemukan elektron pada jarak tertentu dari inti sama ke segala arah, sehingga orbital s tidak punya arah khusus. Bentuknya selalu bola, tetapi ukurannya bertambah seiring n: 1s < 2s < 3s. Orbital bukan lintasan; elektron tidak berputar pada lingkaran, melainkan berada di daerah berpeluang tinggi itu.\nContoh: orbital 1s dan 3s sama-sama bola, tetapi bola 3s jauh lebih besar dan elektronnya rata-rata lebih jauh dari inti.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.bentuk_orbital_p",
+   "title": "Orbital p: halter pada tiga sumbu",
+   "body": "Orbital p memiliki l = 1, sehingga m = −1, 0, +1: ada tiga orbital p dalam satu subkulit. Orbital p baru ada mulai kulit n = 2. Setiap orbital p berbentuk halter (dua cuping) di kedua sisi inti, sepanjang satu sumbu: px pada sumbu x, py pada sumbu y, pz pada sumbu z. Di antara kedua cuping ada bidang simpul yang melalui inti dan tegak lurus sumbu cuping; di bidang itu peluang menemukan elektron nol. Pada atom bebas ketiga orbital p satu subkulit berenergi sama; yang berbeda hanya arahnya.\nContoh: orbital 2pz memiliki cuping di atas dan di bawah inti pada sumbu z, dengan bidang simpul xy.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.bentuk_orbital_d",
+   "title": "Lima orbital d",
+   "body": "Orbital d memiliki l = 2, sehingga m = −2 … +2: ada lima orbital d dalam satu subkulit. Orbital d baru ada mulai kulit n = 3. Empat di antaranya berbentuk daun semanggi (empat cuping):\n• dxy, dxz, dyz: cuping di antara sumbu, pada bidang xy, xz, dan yz.\n• dx²−y²: cuping tepat pada sumbu x dan sumbu y.\nOrbital kelima, dz², berbeda bentuk: dua cuping sepanjang sumbu z ditambah sebuah cincin (donat) di bidang xy.\nContoh: subskrip pada dxy berarti cuping terletak di antara sumbu x dan y, bukan di atas sumbunya; yang cupingnya di atas sumbu x dan y adalah dx²−y².",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.simpul_orbital",
+   "title": "Menghitung simpul orbital",
+   "body": "Simpul adalah tempat peluang menemukan elektron nol. Ada dua jenis:\n• Simpul sudut (bidang atau kerucut melalui inti) = l.\n• Simpul radial (kulit bola di sekitar inti) = n − l − 1.\n• Total simpul = n − 1.\nCara: tentukan n dan l dari nama orbital (s: l = 0, p: 1, d: 2, f: 3), lalu pakai rumus. Inti tidak dihitung sebagai simpul.\nContoh: orbital 4d: n = 4, l = 2. Simpul sudut = 2, simpul radial = 4 − 2 − 1 = 1, total = 3 (= 4 − 1). Orbital 1s, 2p, dan 3d tidak punya simpul radial sama sekali.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.energi_orbital_hidrogen",
+   "title": "Atom hidrogen: energi hanya bergantung n",
+   "body": "Pada atom mirip hidrogen (satu elektron saja: H, He⁺, Li²⁺, …) energi orbital hanya ditentukan oleh bilangan kuantum utama n: Eₙ = −2,18 × 10⁻¹⁸ Z²/n² J. Nilai l dan m tidak berpengaruh, sebab tidak ada elektron lain yang memerisai inti. Akibatnya semua orbital dengan n sama berenergi sama (terdegenerasi).\nContoh: pada atom hidrogen 2s = 2p, dan 3s = 3p = 3d. Orbital 3d hidrogen berenergi lebih rendah daripada 4s karena n-nya lebih kecil, berbeda dengan urutan pengisian pada atom berelektron banyak.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.energi_orbital_polielektron",
+   "title": "Atom berelektron banyak: aturan n + l",
+   "body": "Pada atom berelektron banyak, elektron saling memerisai. Elektron s menembus (penetrasi) lebih dekat ke inti daripada p, dan p lebih daripada d, sehingga dalam satu kulit energinya s < p < d < f. Energi kini bergantung pada n dan l.\nUrutan pengisian mengikuti aturan n + l: subkulit dengan n + l lebih kecil terisi lebih dahulu; jika n + l sama, yang n-nya lebih kecil lebih dahulu.\nUrutan: 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p 7s.\nContoh: 4s (4 + 0 = 4) terisi sebelum 3d (3 + 2 = 5); 3d dan 4p sama-sama 5, maka 3d (n = 3) lebih dahulu.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.fungsi_gelombang_psi2",
+   "title": "Arti ψ² dan fungsi distribusi radial",
+   "body": "Fungsi gelombang ψ sendiri tidak punya arti fisik langsung dan boleh bernilai negatif. Yang bermakna adalah ψ²: kerapatan peluang menemukan elektron per satuan volume di suatu titik (interpretasi Born). Integral ψ² di seluruh ruang bernilai 1. Untuk mengetahui pada jarak r berapa elektron paling mungkin berada, pakai fungsi distribusi radial P(r) = 4πr²ψ² (untuk orbital s): peluang elektron berada dalam kulit bola tipis berjari-jari r. Contoh 1s hidrogen: ψ² terbesar tepat di inti, tetapi P(r) = 0 di inti (karena faktor r²) dan maksimum pada r = a₀ = 52,9 pm. Kurva P(r) memiliki n − l maksimum, dipisah oleh simpul radial. Orbital 2s punya maksimum kecil dekat inti (penetrasi), sehingga pada atom berelektron banyak 2s lebih rendah energinya daripada 2p.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.partikel_dalam_kotak",
+   "title": "Partikel dalam kotak satu dimensi",
+   "body": "Partikel bermassa m yang terkurung dalam kotak sepanjang L hanya boleh memiliki energi Eₙ = n²h² / (8mL²), dengan n = 1, 2, 3, … Akibatnya: energi terendah (n = 1) tidak nol (energi titik nol); selisih tingkat berurutan ΔE = (2n + 1)h² / (8mL²) makin besar untuk n tinggi; kotak lebih panjang atau partikel lebih berat membuat tingkat lebih rapat. Contoh: elektron (m = 9,109 × 10⁻³¹ kg) dalam kotak L = 1,00 nm: E₁ = (6,626 × 10⁻³⁴)² / (8 × 9,109 × 10⁻³¹ × (1,00 × 10⁻⁹)²) = 6,02 × 10⁻²⁰ J ≈ 0,376 eV, dan E₂ = 4E₁. Untuk elektron π polien terkonjugasi, elektron mengisi tingkat dua-dua; foton memicu transisi dari tingkat terisi tertinggi (HOMO) ke tingkat kosong terendah (LUMO), dengan λ = hc / ΔE.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kuantum.muatan_inti_efektif_slater",
+   "title": "Muatan inti efektif dengan aturan Slater",
+   "body": "Muatan inti efektif Z_eff = Z − S, dengan S konstanta perlindungan. Aturan Slater: tulis konfigurasi dalam kelompok (1s)(2s,2p)(3s,3p)(3d)(4s,4p)(4d)(4f)(5s,5p)… Untuk elektron ns atau np: elektron lain dalam kelompok yang sama menyumbang 0,35 (khusus 1s: 0,30); elektron di kulit n − 1 masing-masing 0,85; elektron di kulit n − 2 atau lebih dalam 1,00. Untuk elektron nd atau nf: kelompok sama 0,35; semua elektron di kelompok sebelah kiri 1,00. Elektron di kelompok sebelah kanan (lebih luar) tidak menyumbang. Contoh elektron 2p nitrogen (Z = 7, 1s² 2s² 2p³): S = 4 × 0,35 + 2 × 0,85 = 3,10, jadi Z_eff = 7 − 3,10 = 3,90. Dalam satu periode Z_eff elektron valensi naik sekitar 0,65 per unsur, sehingga jari-jari atom mengecil.",
+   "picture": null
+  }
+ ]
+}
