@@ -1,0 +1,142 @@
+{
+ "cards": [
+  {
+   "atom": "kim.lewis.elektron_valensi_molekul",
+   "title": "Total elektron valensi molekul dan ion",
+   "body": "Langkah pertama menggambar struktur Lewis adalah menghitung total elektron valensi (A). Jumlahkan elektron valensi setiap atom (golongan utama: sama dengan nomor golongan A; H = 1). Untuk anion, TAMBAHKAN elektron sebanyak muatan negatifnya; untuk kation, KURANGKAN sebanyak muatan positifnya. Elektron kulit dalam tidak dihitung.\n\nContoh: SO₄²⁻ → S 6 + O 4 × 6 = 30, ditambah 2 (muatan 2−) = 32 elektron. NH₄⁺ → N 5 + H 4 × 1 = 9, dikurangi 1 = 8 elektron. CO₂ → 4 + 2 × 6 = 16 elektron.\n\nSemua elektron ini, tidak lebih dan tidak kurang, harus muncul dalam struktur Lewis sebagai pasangan ikatan atau pasangan bebas.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.struktur_lewis_molekul",
+   "title": "Menggambar struktur Lewis molekul",
+   "body": "Metode langkah demi langkah:\n1. Hitung total elektron valensi A.\n2. Susun kerangka: atom pusat di tengah, H dan atom lain di ujung; hubungkan dengan ikatan tunggal.\n3. Lengkapi oktet atom ujung (H cukup 2) dengan pasangan elektron bebas, sisanya taruh di atom pusat.\n4. Jika atom pusat belum oktet, ubah pasangan bebas atom ujung menjadi ikatan rangkap.\n\nCara cepat: elektron yang dibutuhkan N = 8 × (atom selain H) + 2 × (atom H); elektron ikatan = N − A.\n\nContoh: CO₂, A = 16, N = 24, elektron ikatan = 8 (4 pasang) → O=C=O dengan 2 pasangan bebas pada setiap O. HCN: A = 10 → H–C≡N dengan 1 pasangan bebas pada N. H₂O: 2 ikatan, 2 pasangan bebas pada O; NH₃: 3 ikatan, 1 pasangan bebas pada N.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.struktur_lewis_ion",
+   "title": "Struktur Lewis ion poliatomik",
+   "body": "Caranya sama dengan molekul, tetapi total elektron valensi memperhitungkan muatan (anion +, kation −). Hasilnya ditulis dalam kurung siku dengan muatan total di kanan atas, karena muatan itu milik seluruh ion.\n\nContoh (struktur yang memenuhi oktet):\n• NH₄⁺: A = 8 → empat ikatan N–H, N tanpa pasangan bebas.\n• NO₃⁻: A = 24 → satu N=O dan dua N–O; N tanpa pasangan bebas, O rangkap 2 pasangan bebas, O tunggal 3 pasangan bebas.\n• ClO₃⁻: A = 26 → tiga Cl–O, Cl memiliki 1 pasangan bebas.\n• SO₄²⁻: A = 32 → empat S–O tunggal, S tanpa pasangan bebas, tiap O 3 pasangan bebas.\n\nPeriksa: jumlah elektron dalam gambar harus sama dengan A.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.atom_pusat",
+   "title": "Memilih atom pusat",
+   "body": "Atom pusat biasanya atom dengan keelektronegatifan PALING RENDAH, karena atom itu paling mudah membagi elektronnya ke beberapa atom sekaligus. Atom yang sangat elektronegatif (F, biasanya O) cenderung berada di ujung.\n\nPengecualian penting: H tidak pernah menjadi atom pusat walaupun keelektronegatifannya rendah, sebab H hanya punya orbital 1s dan hanya dapat membentuk satu ikatan.\n\nContoh: COCl₂ → C di pusat (C 2,55 < Cl 3,16 < O 3,44). OF₂ → O di pusat (O 3,44 < F 3,98). SiCl₄ → Si di pusat. H₂S → S di pusat, bukan H. N₂O → kerangka N–N–O, bukan N–O–N. Jumlah atom dalam rumus tidak menentukan atom pusat.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.pasangan_bebas",
+   "title": "Menghitung PEI dan PEB",
+   "body": "PEI (pasangan elektron ikatan) = pasangan yang dipakai bersama dua atom. Ikatan tunggal = 1 PEI, rangkap dua = 2 PEI, rangkap tiga = 3 PEI. PEB (pasangan elektron bebas) = pasangan yang hanya dimiliki satu atom.\n\nHubungan penting (elektron genap): PEI + PEB = A / 2, dengan A total elektron valensi.\n\nContoh:\n• CO₂ (O=C=O): A = 16 → 8 pasang; PEI = 4, PEB = 4 (2 pada tiap O).\n• N₂ (N≡N): A = 10 → PEI = 3, PEB = 2.\n• H₂O: PEI 2, PEB 2; NH₃: PEI 3, PEB 1; CH₄: PEI 4, PEB 0.\n\nPEB yang ditanyakan biasanya PEB seluruh molekul atau PEB atom pusat; baca soalnya dengan teliti.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.muatan_formal",
+   "title": "Muatan formal",
+   "body": "Muatan formal (MF) membandingkan elektron yang \"dimiliki\" atom dalam struktur Lewis dengan elektron valensi atom bebasnya:\n\nMF = elektron valensi − elektron bebas − ½ × elektron ikatan\n\nElektron bebas dihitung semua (1 PEB = 2 elektron); elektron ikatan dibagi rata antara dua atom.\n\nContoh: CO (:C≡O:). C: 4 − 2 − ½(6) = −1. O: 6 − 2 − ½(6) = +1. Jumlah MF = 0, sama dengan muatan molekul.\nNH₄⁺: N: 5 − 0 − ½(8) = +1; H: 1 − 0 − ½(2) = 0.\n\nPemeriksaan: jumlah muatan formal semua atom selalu sama dengan muatan total spesi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.struktur_terbaik_muatan_formal",
+   "title": "Memilih struktur Lewis terbaik",
+   "body": "Untuk satu kerangka sering ada beberapa struktur yang memenuhi oktet. Pilih dengan muatan formal:\n1. Muatan formal sekecil mungkin (paling baik semuanya nol).\n2. Jika harus ada muatan, muatan negatif pada atom yang lebih elektronegatif.\n3. Hindari muatan bertanda sama pada atom yang bersebelahan.\n\nContoh: CO₂. O=C=O memberi MF 0, 0, 0. O≡C–O memberi +1 (O rangkap tiga), 0, −1 → kurang baik. Nitrosil klorida (kerangka Cl–N–O): Cl–N=O memberi MF 0, 0, 0, sedangkan Cl=N–O memberi Cl +1, O −1, jadi Cl–N=O lebih baik.\n\nJumlah ikatan rangkap tidak menjadi ukuran; yang menentukan adalah muatan formal.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.isomer_struktur_lewis",
+   "title": "Membandingkan kerangka alternatif",
+   "body": "Rumus yang sama bisa disusun dengan urutan atom berbeda. Total elektron valensinya sama, jadi gambar struktur terbaik untuk tiap kerangka lalu bandingkan muatan formalnya. Kerangka dengan muatan formal lebih kecil biasanya lebih stabil.\n\nContoh:\n• HCN: H–C≡N, semua MF 0. HNC: H–N≡C, N +1 dan C −1. Jadi HCN lebih stabil (HNC tetap ada, misalnya di ruang antarbintang, tetapi kurang stabil).\n• Sianat NCO⁻: N=C=O dengan N −1, atom lain 0. Fulminat CNO⁻: setiap struktur oktetnya memberi N +1 dan muatan negatif total 2 di atom lain (misalnya C −1, O −1). Fulminat jauh kurang stabil; garam fulminat bersifat eksplosif.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.resonansi_konsep",
+   "title": "Resonansi: satu struktur nyata, beberapa gambar",
+   "body": "Kadang satu struktur Lewis tidak cukup untuk menggambarkan sebuah molekul atau ion, karena elektron π atau pasangan elektron bebasnya tersebar (terdelokalisasi) pada lebih dari dua atom. Kita lalu menggambar beberapa struktur resonansi dan menghubungkannya dengan panah berkepala dua (↔). Struktur yang nyata adalah hibrida resonansi: gabungan dari semua struktur itu sekaligus. Molekul tidak berganti-ganti bolak-balik di antara struktur-struktur tersebut. Semua struktur resonansi memiliki susunan atom yang sama, jumlah elektron yang sama, dan muatan total yang sama; yang berbeda hanya letak elektron π dan pasangan elektron bebas. Contoh: ozon (O₃) digambar sebagai O=O–O ↔ O–O=O, tetapi molekul nyatanya memiliki dua ikatan O–O yang identik.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.struktur_resonansi_menggambar",
+   "title": "Cara menggambar struktur resonansi ekivalen",
+   "body": "Langkah: (1) gambar satu struktur Lewis yang sah (hitung elektron valensi, semua atom periode 2 oktet). (2) Cari ikatan rangkap yang berada di samping atom yang setara, misalnya beberapa atom O yang terikat pada atom pusat yang sama. (3) Pindahkan ikatan rangkap ke atom setara itu: pasangan π menjadi pasangan bebas di satu O, dan satu pasangan bebas O lain menjadi ikatan π. Inti atom tidak boleh dipindah, jumlah elektron tetap. Hasilnya: O₃ dan NO₂⁻ masing-masing 2 struktur, CO₃²⁻ dan NO₃⁻ masing-masing 3 struktur, benzena 2 struktur Kekulé. Contoh CO₃²⁻: ikatan C=O dapat berada pada salah satu dari tiga atom O; dua atom O lainnya masing-masing bermuatan formal −1.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.orde_ikatan_resonansi",
+   "title": "Orde ikatan rata-rata dalam hibrida resonansi",
+   "body": "Bila beberapa ikatan setara karena resonansi, orde ikatannya dihitung sebagai rata-rata: orde ikatan = (jumlah semua ikatan antara pasangan atom itu dalam satu struktur resonansi) ÷ (jumlah posisi ikatan yang setara). Ikatan rangkap dua dihitung 2, tunggal 1. Contoh CO₃²⁻: dalam satu struktur ada satu C=O dan dua C–O, jadi total 2 + 1 + 1 = 4 ikatan untuk 3 posisi; orde ikatan C–O = 4/3 = 1⅓. Dengan cara yang sama: NO₃⁻ 1⅓, NO₂⁻ dan O₃ 1,5, ikatan C–C benzena 1,5. Orde ikatan pecahan itu wajar; setiap struktur tunggal memang hanya berisi orde bulat, tetapi hibridanya merupakan rata-rata.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.panjang_ikatan_resonansi",
+   "title": "Panjang ikatan dalam spesi beresonansi",
+   "body": "Karena struktur nyata adalah hibrida, ikatan-ikatan yang setara karena resonansi memiliki panjang yang sama persis. Panjangnya berada di antara panjang ikatan tunggal dan rangkap dua, sesuai orde ikatan rata-ratanya (orde lebih besar, ikatan lebih pendek). Contoh ozon: kedua ikatan O–O sama, sekitar 128 pm; bandingkan O–O tunggal pada H₂O₂ sekitar 148 pm dan O=O pada O₂ sekitar 121 pm. Benzena: keenam ikatan C–C sama, sekitar 140 pm, di antara C–C pada etana (sekitar 154 pm) dan C=C pada etena (sekitar 134 pm). Jadi data panjang ikatan adalah bukti bahwa tidak ada ikatan tunggal dan rangkap yang bergantian.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.kontributor_resonansi_utama",
+   "title": "Kontributor resonansi utama dan minor",
+   "body": "Struktur resonansi yang ekivalen menyumbang sama besar. Bila tidak ekivalen, sumbangannya berbeda, dan hibrida lebih mirip kontributor utama. Ciri kontributor utama, berurutan menurut kepentingannya: (1) semua atom periode 2 mencapai oktet; (2) muatan formal sesedikit dan sekecil mungkin; (3) muatan negatif berada pada atom yang lebih elektronegatif (dan muatan positif pada atom yang kurang elektronegatif); (4) tidak ada muatan sejenis pada atom yang bersebelahan. Contoh CO₂: O=C=O (semua muatan formal 0) adalah kontributor utama; ⁻O–C≡O⁺ tetap memenuhi oktet, tetapi memisahkan muatan dan menaruh muatan positif pada O, jadi hanya kontributor minor.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.oktet_kurang",
+   "title": "Oktet tidak lengkap: Be, B, Al",
+   "body": "Atom dengan sedikit elektron valensi, seperti Be (2), B (3), dan Al (3), dapat membentuk molekul yang atom pusatnya dikelilingi kurang dari 8 elektron. BeCl₂ (fase gas): Be membentuk 2 ikatan, jadi hanya 4 elektron. BF₃ dan AlCl₃ (molekul tunggal): B dan Al membentuk 3 ikatan, jadi 6 elektron. Struktur BF₃ dengan ikatan B=F memang membuat B oktet, tetapi menaruh muatan formal +1 pada F, atom paling elektronegatif, sehingga hanya kontributor minor; struktur terbaik adalah tiga ikatan tunggal dengan semua muatan formal 0. Akibat kekurangan elektron, molekul ini adalah asam Lewis: dapat menerima pasangan elektron, misalnya BF₃ + NH₃ → F₃B–NH₃.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.oktet_diperluas",
+   "title": "Oktet diperluas pada periode 3 ke atas",
+   "body": "Atom pusat dari periode 3 atau lebih (P, S, Cl, Br, I, Xe, …) dapat dikelilingi lebih dari 8 elektron. Hitung pasangan ikatan dan pasangan bebasnya: PCl₅: 5 ikatan, 10 elektron. SF₆: 6 ikatan, 12 elektron. ClF₃: 3 ikatan + 2 pasangan bebas, 10 elektron. XeF₄: 4 ikatan + 2 pasangan bebas, 12 elektron. Atom periode 2 (C, N, O, F) tidak pernah melebihi 8 elektron: PCl₅ dan SF₆ ada, tetapi NCl₅ dan OF₆ tidak ada. Penjelasan buku teks: kulit n = 2 hanya punya orbital 2s dan 2p (maksimum 8 elektron), sedangkan atom periode 3 ke atas lebih besar dan memiliki orbital d kosong, sehingga dapat dikelilingi lebih banyak atom.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.elektron_ganjil",
+   "title": "Molekul berelektron ganjil (radikal)",
+   "body": "Jika jumlah elektron valensi suatu molekul ganjil, elektronnya tidak mungkin seluruhnya berpasangan: paling sedikit satu atom memiliki elektron tak berpasangan dan tidak mencapai oktet. Spesi seperti ini disebut radikal dan bersifat paramagnetik (tertarik oleh medan magnet). Contoh: NO (5 + 6 = 11 elektron), NO₂ (5 + 2 × 6 = 17) dan ClO₂ (7 + 2 × 6 = 19). Pada struktur Lewis NO, atom N berikatan rangkap dua dengan O dan memiliki satu PEB serta satu elektron tunggal, jadi N dikelilingi 7 elektron; muatan formal N dan O sama-sama nol. Langkah cepat: hitung dulu total elektron valensi (ingat muatan ion). Bila ganjil, pasti ada elektron tunggal. Radikal umumnya reaktif dan cenderung bergabung untuk memasangkan elektronnya.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.dimerisasi_radikal",
+   "title": "Dimerisasi NO₂ dan AlCl₃",
+   "body": "Spesi yang ‘kekurangan’ elektron cenderung bergabung berdua (berdimer). NO₂ adalah radikal (17 elektron valensi). Dua molekul NO₂ memasangkan elektron tunggalnya membentuk ikatan N–N: 2NO₂ ⇌ N₂O₄. Dalam N₂O₄ (34 elektron) semua elektron berpasangan dan semua atom oktet. NO₂ berwarna cokelat, N₂O₄ tidak berwarna; dimerisasi ini eksoterm, sehingga pendinginan memucatkan warna gas. AlCl₃ bukan radikal (24 elektron), tetapi Al hanya dikelilingi 6 elektron. Dalam fasa uap pada suhu yang tidak terlalu tinggi, dua AlCl₃ bergabung menjadi Al₂Cl₆: dua atom Cl menjadi jembatan, masing-masing memberikan satu PEB kepada atom Al yang lain (ikatan kovalen koordinasi). Hasilnya setiap Al terikat pada 4 Cl dan oktet.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.struktur_lewis_oksoasam",
+   "title": "Struktur Lewis asam okso: H terikat pada O",
+   "body": "Pada asam okso, atom pusat (S, P, Cl, N) dikelilingi atom O, dan atom H yang asam terikat pada O, bukan pada atom pusat. Jadi H₂SO₄ adalah (HO)₂SO₂, H₃PO₄ adalah (HO)₃PO dan HClO₄ adalah (HO)ClO₃. Tidak ada ikatan O–O. Langkah: (1) atom pusat di tengah, semua O di sekelilingnya; (2) setiap H yang asam menempel pada satu O; (3) hitung total elektron valensi dan lengkapi oktet; (4) bila ingin muatan formal lebih kecil, ubah ikatan tunggal menjadi rangkap S=O, P=O atau Cl=O (atom periode 3 boleh oktet diperluas). Pengecualian penting: H₃PO₃ memiliki satu H yang terikat langsung pada P, yaitu HPO(OH)₂, sehingga hanya 2 H yang dapat lepas sebagai H⁺ (asam diprotik).",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.struktur_lewis_gas_mulia",
+   "title": "Struktur Lewis senyawa xenon",
+   "body": "Xenon (8 elektron valensi) dapat membentuk senyawa dengan F dan O karena Xe (periode 5) dapat dikelilingi lebih dari 8 elektron (oktet diperluas). Caranya sama seperti biasa: hitung elektron valensi, letakkan F atau O di luar, lengkapi oktet atom luar, lalu sisa elektron ditaruh pada Xe. XeF₂: 8 + 2 × 7 = 22 elektron; Xe membentuk 2 ikatan dan memiliki 3 PEB (10 elektron di sekitar Xe). XeF₄: 36 elektron; 4 ikatan dan 2 PEB (12 elektron). XeF₆: 6 ikatan dan 1 PEB. Polanya: setiap ikatan Xe–F memakai satu elektron Xe, sisa elektron Xe menjadi PEB. XeO₃: 26 elektron; Xe terikat pada 3 O dan memiliki 1 PEB; struktur dengan muatan formal nol memakai tiga ikatan rangkap Xe=O.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.struktur_lewis_organik_sederhana",
+   "title": "Struktur Lewis molekul organik kecil",
+   "body": "Pada molekul organik, pegang pola ikatan yang biasa: C membentuk 4 ikatan tanpa PEB, H 1 ikatan, O 2 ikatan dengan 2 PEB, N 3 ikatan dengan 1 PEB. Dengan pola ini semua muatan formal nol. Baca rumus kondensasi sebagai urutan sambungan atom: CH₃OH berarti H₃C–O–H (14 elektron valensi; O memiliki 2 PEB). CH₃CHO (asetaldehida) berarti H₃C–CH=O: H yang ditulis terakhir terikat pada C, dan C itu berikatan rangkap dua dengan O (18 elektron). HCOOH (asam format) berarti H–C(=O)–O–H: satu O berikatan rangkap dua dengan C, O yang lain membawa H (18 elektron: 5 PEI dan 4 PEB). Cek terakhir: jumlah elektron dalam gambar harus sama dengan total elektron valensi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.lewis_dari_kerangka",
+   "title": "Melengkapi struktur Lewis dari kerangka",
+   "body": "Bila soal memberi kerangka (atom mana terikat pada atom mana), kerangka itu tidak boleh diubah; tugasnya hanya menaruh elektron. Langkah: (1) hitung total elektron valensi, tambahkan satu untuk setiap muatan negatif dan kurangi satu untuk setiap muatan positif; (2) hubungkan atom sesuai kerangka dengan ikatan tunggal; (3) lengkapi oktet atom luar; (4) sisa elektron ke atom pusat; (5) bila masih ada atom yang belum oktet, ubah PEB atom tetangga menjadi ikatan rangkap; (6) hitung muatan formal dan pilih susunan dengan muatan formal paling kecil. Jalan pintas: jumlah pasangan elektron ikatan = (elektron yang dibutuhkan untuk semua oktet dan duplet − elektron tersedia) / 2. Contoh N₂O₃²⁻ dengan kerangka O–N–N(–O)–O: 30 elektron, dibutuhkan 40, jadi 5 pasangan ikatan: 4 ikatan tunggal kerangka ditambah 1 ikatan rangkap.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.muatan_formal_vs_biloks",
+   "title": "Muatan formal tidak sama dengan bilangan oksidasi",
+   "body": "Keduanya dapat dihitung dari struktur Lewis, tetapi dengan aturan berbeda. Muatan formal (MF) menganggap elektron ikatan dibagi sama rata: MF = elektron valensi − elektron bebas − ½ elektron ikatan. Bilangan oksidasi (biloks) menganggap seluruh elektron ikatan menjadi milik atom yang lebih elektronegatif (ikatan antara atom sejenis dibagi rata). Contoh CO (:C≡O:): MF C = −1 dan MF O = +1, tetapi biloks C = +2 dan biloks O = −2. Pada NH₄⁺, MF N = +1 sedangkan biloks N = −3. Pada H₂O₂, MF setiap O = 0 tetapi biloks O = −1. Kesamaannya hanya satu: jumlah MF semua atom dan jumlah biloks semua atom sama-sama sama dengan muatan spesi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.lewis.energi_resonansi",
+   "title": "Energi resonansi benzena dari entalpi hidrogenasi",
+   "body": "Hidrogenasi sikloheksena (satu C=C) menjadi sikloheksana melepas kalor sekitar 120 kJ/mol. Jika benzena benar-benar 'sikloheksatriena' dengan tiga C=C terpisah, hidrogenasinya menjadi sikloheksana seharusnya melepas 3 × 120 = 360 kJ/mol. Kenyataannya hanya sekitar 208 kJ/mol.\n\nKarena produknya sama (sikloheksana), kalor yang lebih sedikit berarti benzena berada pada energi lebih rendah, yaitu lebih stabil. Selisihnya, 360 − 208 ≈ 152 kJ/mol, disebut energi resonansi (energi stabilisasi): stabilisasi akibat delokalisasi elektron π di seluruh cincin. Nilai ini hanya perkiraan, karena dibandingkan dengan struktur hipotetis yang tidak ada.\n\nBandingkan 1,3-sikloheksadiena: ΔH hidrogenasi −232 kJ/mol, hanya 8 kJ/mol lebih kecil dari 2 × 120. Konjugasi biasa memberi stabilisasi kecil; cincin aromatik jauh lebih besar.",
+   "picture": null
+  }
+ ]
+}
