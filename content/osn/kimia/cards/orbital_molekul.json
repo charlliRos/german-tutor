@@ -1,0 +1,100 @@
+{
+ "cards": [
+  {
+   "atom": "kim.orbital_molekul.kombinasi_linier_ao",
+   "title": "Orbital molekul: gabungan orbital atom",
+   "picture": null,
+   "body": "Dalam teori orbital molekul (OM), orbital atom (OA) dari atom-atom yang berikatan digabung secara linier (LCAO) menjadi orbital molekul yang menyebar ke seluruh molekul. Aturan dasarnya: n OA menghasilkan tepat n OM.\n\n• Gabungan sefase (fungsi gelombang dijumlahkan): kerapatan elektron di antara inti bertambah → **orbital ikatan**, energinya lebih rendah daripada OA asal.\n• Gabungan berlawanan fase (dikurangkan): ada bidang simpul di antara inti → **orbital antiikatan** (diberi tanda *), energinya lebih tinggi daripada OA asal.\n\nOA hanya bergabung efektif bila energinya berdekatan, simetrinya cocok, dan tumpang-tindihnya besar.\n\nContoh: 1s(H) + 1s(H) → σ1s (ikatan) dan σ*1s (antiikatan). Orbital antiikatan naik sedikit lebih jauh daripada turunnya orbital ikatan."
+  },
+  {
+   "atom": "kim.orbital_molekul.om_sigma_pi",
+   "title": "OM σ dan π dari orbital s dan p",
+   "picture": null,
+   "body": "Ambil sumbu ikatan sebagai sumbu z.\n\n• **σ (sigma)**: simetris berputar terhadap sumbu ikatan, tanpa bidang simpul yang memuat sumbu itu. Terbentuk dari s + s, s + pz, atau pz + pz (tumpang-tindih ujung ke ujung).\n• **σ***: seperti σ, tetapi punya bidang simpul tegak lurus sumbu, di antara kedua inti.\n• **π (pi)**: dari px + px atau py + py yang bertumpang-tindih sisi ke sisi. Punya satu bidang simpul yang memuat sumbu ikatan; kerapatan elektron di atas dan di bawah sumbu.\n• **π***: bidang simpul yang memuat sumbu, ditambah bidang simpul di antara inti.\n\nDua orbital 2p dari tiap atom menghasilkan π2px dan π2py yang energinya sama (terdegenerasi), begitu pula π*2px dan π*2py.\n\nContoh: s dengan px (tegak lurus sumbu) tumpang-tindih netonya nol, jadi tidak membentuk ikatan."
+  },
+  {
+   "atom": "kim.orbital_molekul.diagram_om_h2_he2",
+   "title": "Diagram OM H₂, H₂⁺, He₂, He₂⁺",
+   "picture": null,
+   "body": "Untuk dua atom periode 1 hanya ada dua OM: σ1s (bawah) dan σ*1s (atas). Isi elektron dari bawah, maksimal 2 per orbital (Pauli), lalu hitung orde ikatan.\n\nCara: (1) jumlahkan elektron semua atom, kurangi muatan positif; (2) isi σ1s dulu, sisanya ke σ*1s.\n\n• H₂ (2 e): σ1s² → orde 1, diamagnetik.\n• H₂⁺ (1 e): σ1s¹ → orde ½, paramagnetik, ada (lebih lemah dari H₂).\n• He₂ (4 e): σ1s² σ*1s² → orde 0, tidak terbentuk sebagai molekul stabil.\n• He₂⁺ (3 e): σ1s² σ*1s¹ → orde ½, ada dan paramagnetik.\n\nTeori Lewis tidak bisa menjelaskan ikatan satu elektron seperti di H₂⁺; teori OM bisa."
+  },
+  {
+   "atom": "kim.orbital_molekul.orde_ikatan_om",
+   "title": "Orde ikatan dari diagram OM",
+   "picture": null,
+   "body": "Orde ikatan = ½ × (jumlah elektron di OM ikatan − jumlah elektron di OM antiikatan).\n\nMaknanya:\n• Orde 1, 2, 3 ≈ ikatan tunggal, rangkap dua, rangkap tiga.\n• Orde boleh pecahan, misalnya ½ atau 1½.\n• Orde 0 → molekul tidak stabil, tidak terbentuk.\n• Makin besar orde ikatan (untuk pasangan atom yang sama), ikatan makin kuat.\n\nElektron inti (misalnya σ1s² σ*1s² pada molekul periode 2) menyumbang 2 elektron ikatan dan 2 antiikatan, jadi saling meniadakan. Karena itu cukup hitung elektron valensi.\n\nContoh: N₂ (10 elektron valensi): σ2s² σ*2s² π2p⁴ σ2p² → elektron ikatan 8, antiikatan 2, orde = ½(8 − 2) = 3."
+  },
+  {
+   "atom": "kim.orbital_molekul.diagram_om_diatomik_periode2",
+   "title": "Diagram OM diatomik periode 2",
+   "picture": null,
+   "body": "OM valensi untuk X₂ (X = Li sampai Ne), dari energi rendah ke tinggi:\n• O₂, F₂, Ne₂: σ2s, σ*2s, σ2p, π2p (2 orbital), π*2p (2), σ*2p.\n• Li₂ sampai N₂: σ2s, σ*2s, π2p, σ2p, π*2p, σ*2p (π2p di bawah σ2p).\n\nIsi elektron valensi dari bawah; pada orbital π yang setara, isi satu per satu dulu (Hund).\n\n| Molekul | Orde | Magnet |\n|---|---|---|\n| Li₂ | 1 | dia |\n| Be₂ | 0 | tidak stabil |\n| B₂ | 1 | para |\n| C₂ | 2 | dia |\n| N₂ | 3 | dia |\n| O₂ | 2 | para |\n| F₂ | 1 | dia |\n| Ne₂ | 0 | tidak stabil |\n\nContoh: F₂ (14 e): σ2s² σ*2s² σ2p² π2p⁴ π*2p⁴ → orde ½(8 − 6) = 1."
+  },
+  {
+   "atom": "kim.orbital_molekul.pencampuran_s_p",
+   "title": "Pencampuran s-p: urutan σ2p dan π2p",
+   "picture": null,
+   "body": "Orbital σ2s dan σ2p punya simetri yang sama (keduanya σ), sehingga bisa saling berinteraksi bila energi 2s dan 2p atom berdekatan. Interaksi ini menurunkan σ2s dan mendorong σ2p ke atas.\n\n• B, C, N: selisih energi 2s–2p kecil → pencampuran kuat → σ2p naik di atas π2p.\n• O, F: selisih energi 2s–2p besar → pencampuran lemah → σ2p tetap di bawah π2p.\n\nBukti eksperimen: B₂ paramagnetik (π2p¹ π2p¹) dan C₂ diamagnetik (π2p⁴). Tanpa pencampuran s-p, B₂ akan diamagnetik (σ2p²) dan C₂ paramagnetik (σ2p² π2p¹ π2p¹).\n\nUntuk molekul netral ini, urutan itu mengubah sifat magnet, tetapi tidak mengubah orde ikatannya."
+  },
+  {
+   "atom": "kim.orbital_molekul.paramagnetik_o2",
+   "title": "Mengapa O₂ paramagnetik",
+   "picture": null,
+   "body": "Struktur Lewis O=O menempatkan semua elektron berpasangan, jadi meramalkan O₂ diamagnetik. Kenyataannya O₂ cair tertarik ke kutub magnet: O₂ **paramagnetik**.\n\nTeori OM menjelaskannya. O₂ punya 12 elektron valensi:\nσ2s² σ*2s² σ2p² π2p⁴ π*2p²\n\nDua elektron terakhir masuk ke dua orbital π*2p yang energinya sama. Menurut aturan Hund, keduanya menempati orbital berbeda dengan spin sejajar: π*2px¹ π*2py¹. Jadi O₂ punya **2 elektron tak berpasangan**.\n\nOrde ikatan = ½(8 − 4) = 2, tetap sesuai ikatan rangkap dua.\n\nBandingkan: N₂ cair tidak tertarik magnet karena semua elektronnya berpasangan."
+  },
+  {
+   "atom": "kim.orbital_molekul.ion_diatomik_om",
+   "title": "Orde ikatan dan sifat magnet ion diatomik",
+   "body": "Langkah untuk ion diatomik periode 2:\n1. Hitung elektron valensi: jumlah elektron valensi kedua atom, dikurangi muatan (kation) atau ditambah muatan (anion).\n2. Isi diagram OM dari bawah. Untuk B₂, C₂, N₂ dan ionnya urutannya σ2s, σ*2s, π2p, σ2p, π*2p, σ*2p; untuk O₂, F₂ dan ionnya σ2p di bawah π2p.\n3. Orde ikatan = ½ (elektron ikatan − elektron antiikatan).\n4. Ada elektron tak berpasangan → paramagnetik; semua berpasangan → diamagnetik.\n\nHasil: O₂⁺ (11 e) orde 2,5, paramagnetik; O₂ (12 e) orde 2, paramagnetik; O₂⁻ (13 e) orde 1,5, paramagnetik; O₂²⁻ (14 e) orde 1, diamagnetik; N₂⁺ (9 e) orde 2,5, paramagnetik; C₂²⁻ (10 e) orde 3, diamagnetik.",
+   "picture": null
+  },
+  {
+   "atom": "kim.orbital_molekul.panjang_ikatan_dari_om",
+   "title": "Orde ikatan, panjang ikatan, dan kekuatan ikatan",
+   "body": "Makin tinggi orde ikatan, makin banyak kelebihan elektron ikatan yang menarik kedua inti. Akibatnya ikatan makin pendek dan makin kuat (energi disosiasi makin besar). Perbandingan ini paling tepat untuk pasangan atom yang sama.\n\nContoh deret oksigen:\n• O₂⁺: orde 2,5, sekitar 112 pm\n• O₂: orde 2, sekitar 121 pm\n• O₂⁻ (superoksida): orde 1,5, sekitar 133 pm\n• O₂²⁻ (peroksida): orde 1, sekitar 149 pm\n\nJadi panjang ikatan O₂⁺ < O₂ < O₂⁻ < O₂²⁻, sedangkan kekuatan ikatannya berurutan sebaliknya. Muatan ion sendiri tidak menentukan panjang ikatan; yang menentukan adalah orbital tempat elektron ditambah atau dilepas.",
+   "picture": null
+  },
+  {
+   "atom": "kim.orbital_molekul.om_heteronuklir",
+   "title": "Diagram OM molekul diatomik heteronuklir",
+   "body": "Pada molekul dari dua atom berbeda (CO, NO, NF, CN⁻), orbital atom milik atom yang lebih elektronegatif digambar lebih rendah, karena elektronnya lebih kuat ditarik inti. Orbital molekul ikatan lebih mirip (lebih banyak berasal dari) orbital atom yang elektronegatif; orbital antiikatan lebih mirip orbital atom yang kurang elektronegatif.\n\nCara menghitung tetap sama: jumlahkan elektron valensi, isi orbital dari bawah, lalu orde ikatan = ½ (ikatan − antiikatan).\n\nContoh NO: 5 + 6 = 11 elektron valensi. Orbital ikatan berisi 8, antiikatan 3 (2 di σ*2s, 1 di π*2p). Orde ikatan = ½ (8 − 3) = 2,5; satu elektron tak berpasangan, jadi NO paramagnetik. CO dan CN⁻ (10 e): orde 3, diamagnetik. NF (12 e): orde 2.",
+   "picture": null
+  },
+  {
+   "atom": "kim.orbital_molekul.homo_lumo",
+   "title": "HOMO dan LUMO",
+   "body": "HOMO (highest occupied molecular orbital) adalah orbital molekul terisi dengan energi tertinggi. LUMO (lowest unoccupied molecular orbital) adalah orbital molekul kosong dengan energi terendah. Keduanya disebut orbital perbatasan: molekul memberi elektron dari HOMO dan menerima elektron ke LUMO.\n\nContoh:\n• N₂ (10 e): HOMO σ2p, LUMO π*2p.\n• C₂ (8 e): HOMO π2p, LUMO σ2p (LUMO tidak harus antiikatan).\n• F₂ (14 e): HOMO π*2p, LUMO σ*2p.\n• CO: HOMO berupa orbital σ yang terpusat pada atom C, LUMO π*. Karena itu CO menyumbangkan elektron ke atom logam melalui atom C, misalnya dalam Ni(CO)₄.",
+   "picture": null
+  },
+  {
+   "atom": "kim.orbital_molekul.spesies_isoelektronik_om",
+   "title": "Spesies isoelektronik dalam teori OM",
+   "body": "Spesies diatomik periode 2 yang memiliki jumlah elektron valensi sama mengisi diagram OM dengan cara yang sama, sehingga orde ikatan dan sifat magnetnya sama.\n\nHitung: elektron valensi = jumlah elektron valensi atom − muatan.\n• 10 elektron: N₂, CO, CN⁻, NO⁺, C₂²⁻ → orde 3, diamagnetik.\n• 11 elektron: O₂⁺, NO → orde 2,5, paramagnetik.\n• 12 elektron: O₂, NF, NO⁻ → orde 2, paramagnetik (2 elektron tak berpasangan).\n• 14 elektron: F₂, O₂²⁻ → orde 1, diamagnetik.\n\nCatatan: isoelektronik tidak berarti identik. N₂ (109,8 pm) dan CO (112,8 pm) sama-sama berorde 3, tetapi panjang dan energi ikatannya berbeda.",
+   "picture": null
+  },
+  {
+   "atom": "kim.orbital_molekul.energi_ionisasi_molekul",
+   "title": "Ionisasi molekul melepas elektron dari HOMO",
+   "body": "Saat molekul diionisasi, elektron yang paling mudah lepas adalah elektron di HOMO. Pengaruhnya pada ikatan tergantung jenis HOMO:\n• HOMO orbital ikatan (N₂: σ2p) → orde ikatan turun, ikatan memanjang. N₂ (orde 3) → N₂⁺ (orde 2,5).\n• HOMO orbital antiikatan (O₂, NO, F₂: π*2p) → orde ikatan naik, ikatan memendek. O₂ (2) → O₂⁺ (2,5); NO (2,5) → NO⁺ (3).\n\nHal ini juga terlihat pada energi ionisasi: HOMO ikatan N₂ lebih rendah daripada orbital 2p atom N, jadi EI(N₂) ≈ 15,6 eV > EI(N) ≈ 14,5 eV. HOMO antiikatan O₂ lebih tinggi daripada orbital 2p atom O, jadi EI(O₂) ≈ 12,1 eV < EI(O) ≈ 13,6 eV.",
+   "picture": null
+  },
+  {
+   "atom": "kim.orbital_molekul.om_terdelokalisasi",
+   "title": "OM π terdelokalisasi",
+   "picture": null,
+   "body": "Jika beberapa atom berurutan masing-masing punya satu orbital p yang sejajar, orbital-orbital p itu bergabung menjadi OM π yang tersebar di seluruh atom tersebut (terdelokalisasi). Aturannya: n orbital p menghasilkan n OM π.\n\n• Ozon (O₃) dan alil (C₃H₅): 3 orbital p → 3 OM π: ikatan, nonikatan, dan antiikatan. OM nonikatan memiliki simpul tepat di atom pusat, jadi kerapatannya hanya di kedua atom ujung.\n• Butadiena: 4 orbital p → 4 OM π (2 ikatan terisi, 2 antiikatan kosong).\n\nContoh: pada O₃, 4 elektron π mengisi OM ikatan dan nonikatan. Hanya OM ikatan yang mengikat, dan ia terbagi atas dua ikatan O–O, sehingga orde tiap ikatan O–O = 1,5. Kedua ikatan sama panjang (≈ 128 pm), di antara O=O pada O₂ (121 pm) dan O–O pada H₂O₂ (148 pm). Struktur resonansi hanyalah cara menuliskan delokalisasi ini, bukan molekul yang berganti-ganti."
+  },
+  {
+   "atom": "kim.orbital_molekul.huckel_butadiena",
+   "title": "Metode Hückel: butadiena dan benzena",
+   "picture": null,
+   "body": "Metode Hückel menghitung energi OM π dengan dua parameter: α (energi elektron di orbital p karbon terisolasi) dan β (interaksi dua orbital p bertetangga). Keduanya bernilai negatif, jadi α + β lebih rendah (lebih stabil) daripada α.\n\n• Etena: α + β dan α − β. Dua elektron π: E = 2α + 2β.\n• Butadiena: α + 1,618β; α + 0,618β; α − 0,618β; α − 1,618β. Empat elektron: E = 4α + 4,472β.\n• Benzena: α + 2β; α + β (2×); α − β (2×); α − 2β. Enam elektron: E = 6α + 8β.\n\nMetode: isi elektron dari OM terendah, jumlahkan energinya, lalu bandingkan dengan ikatan C=C terlokalisasi (tiap C=C = 2α + 2β). Energi delokalisasi butadiena = 4,472β − 4β = 0,472β; benzena = 8β − 6β = 2β. Dengan β ≈ −75 kJ/mol, benzena distabilkan ≈ 150 kJ/mol."
+  },
+  {
+   "atom": "kim.orbital_molekul.teori_pita",
+   "title": "Teori pita",
+   "picture": null,
+   "body": "Dalam padatan, N atom menggabungkan N orbital atom menjadi N OM. Karena N sangat besar, tingkat-tingkat energinya sangat rapat dan membentuk pita. Pita terisi teratas disebut pita valensi, pita kosong di atasnya pita konduksi, dan selang energi di antaranya celah pita (Eg).\n\n• Konduktor (logam): pita terisi sebagian (Na: pita 3s terisi setengah) atau pita penuh tumpang tindih dengan pita kosong (Mg: pita 3s dan 3p). Elektron mudah pindah ke tingkat kosong terdekat.\n• Semikonduktor: Eg kecil (Si ≈ 1,1 eV; Ge ≈ 0,7 eV). Makin tinggi suhu, makin banyak elektron melompat ke pita konduksi, jadi daya hantarnya naik (logam justru turun).\n• Isolator: Eg besar (intan ≈ 5,5 eV).\n\nDoping: Si + P (5 elektron valensi) → tipe-n (tingkat donor dekat pita konduksi); Si + B (3 elektron valensi) → tipe-p (tingkat akseptor dekat pita valensi, terbentuk lubang/hole)."
+  }
+ ]
+}

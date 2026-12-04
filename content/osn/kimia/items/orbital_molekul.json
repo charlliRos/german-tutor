@@ -1,0 +1,1843 @@
+{
+ "items": [
+  {
+   "id": "kim.orbital_molekul.kombinasi_linier_ao.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.kombinasi_linier_ao"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pembentukan orbital molekul dari orbital atom berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Orbital 1s atom H dan orbital 1s atom Ne dapat bergabung efektif membentuk orbital ikatan yang kuat, karena keduanya orbital s.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.kombinasi_linier_ao",
+     "why": "Energi 1s Ne jauh lebih rendah daripada 1s H (muatan inti Ne jauh lebih besar), sehingga interaksinya sangat lemah.",
+     "true_version": "Orbital 1s H dan 1s Ne hampir tidak bergabung karena energinya berbeda jauh; penggabungan efektif butuh energi yang berdekatan.",
+     "misconception": "Asal jenis orbitalnya sama, dua orbital atom pasti bergabung efektif tanpa memperhatikan energinya."
+    },
+    {
+     "text": "Orbital molekul ikatan energinya lebih tinggi daripada orbital atom asalnya, karena dua inti harus berbagi elektron.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.kombinasi_linier_ao",
+     "why": "Orbital ikatan lebih rendah energinya; elektron di antara dua inti ditarik oleh keduanya sehingga lebih stabil.",
+     "true_version": "Orbital molekul ikatan energinya lebih rendah daripada orbital atom asalnya.",
+     "misconception": "Berbagi elektron antara dua inti dianggap membuat elektron kurang stabil."
+    },
+    {
+     "text": "Penggabungan dua orbital atom selalu menghasilkan tepat dua orbital molekul.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.kombinasi_linier_ao",
+     "why": "Jumlah orbital kekal: n orbital atom menghasilkan n orbital molekul, satu ikatan dan satu antiikatan."
+    },
+    {
+     "text": "Orbital molekul antiikatan memiliki bidang simpul di antara kedua inti, sehingga kerapatan elektron di daerah antarinti sangat kecil.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.kombinasi_linier_ao",
+     "why": "Gabungan berlawanan fase saling meniadakan di tengah, sehingga terbentuk simpul di antara inti."
+    }
+   ],
+   "explanation": "Dalam LCAO, n orbital atom menghasilkan n orbital molekul. Gabungan sefase menumpuk elektron di antara inti (ikatan, energi lebih rendah); gabungan berlawanan fase membuat simpul di antara inti (antiikatan, energi lebih tinggi). Penggabungan efektif hanya terjadi bila energi berdekatan, simetri cocok, dan tumpang-tindih besar."
+  },
+  {
+   "id": "kim.orbital_molekul.kombinasi_linier_ao.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.kombinasi_linier_ao"
+   ],
+   "stem": "Dua orbital 1s dari dua atom H digabungkan. Pernyataan yang benar tentang orbital molekul ikatan yang terbentuk adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Energinya sama dengan orbital 1s, hanya bentuknya yang berubah",
+     "misconception": "Penggabungan dianggap hanya mengubah bentuk, bukan energi orbital."
+    },
+    {
+     "text": "Terbentuk dari gabungan berlawanan fase kedua orbital 1s",
+     "misconception": "Gabungan berlawanan fase tertukar dengan gabungan sefase; berlawanan fase menghasilkan antiikatan."
+    },
+    {
+     "text": "Kerapatan elektronnya besar di antara kedua inti atom H"
+    },
+    {
+     "text": "Memiliki satu bidang simpul tepat di tengah kedua inti",
+     "misconception": "Ciri orbital antiikatan (simpul di antara inti) dikira milik orbital ikatan."
+    },
+    {
+     "text": "Dapat menampung empat elektron karena berasal dari dua orbital",
+     "misconception": "Kapasitas dua orbital atom dikira pindah ke satu orbital molekul; tiap orbital tetap maksimal 2 elektron."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Orbital ikatan σ1s berasal dari penjumlahan sefase dua fungsi gelombang 1s. Akibatnya kerapatan elektron menumpuk di antara inti, menarik kedua inti, dan energinya lebih rendah dari 1s. Seperti orbital mana pun, ia memuat paling banyak 2 elektron; dua orbital atom menghasilkan dua orbital molekul (σ1s dan σ*1s)."
+  },
+  {
+   "id": "kim.orbital_molekul.kombinasi_linier_ao.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.kombinasi_linier_ao"
+   ],
+   "stem": "Atom-atom dalam suatu molekul diatomik menyumbang total 8 orbital atom untuk dikombinasikan secara linier. Jumlah orbital molekul yang terbentuk adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 orbital, satu ikatan dan satu antiikatan",
+     "misconception": "Setiap pasangan atom dikira hanya menghasilkan satu pasang orbital molekul, berapa pun orbital atomnya."
+    },
+    {
+     "text": "4 orbital, karena tiap dua orbital atom menyatu jadi satu",
+     "misconception": "Dua orbital atom dikira melebur menjadi satu orbital molekul."
+    },
+    {
+     "text": "16 orbital, karena tiap orbital atom pecah menjadi dua",
+     "misconception": "Tiap orbital atom dikira terbelah menjadi orbital ikatan dan antiikatan sendiri-sendiri."
+    },
+    {
+     "text": "Bergantung pada jumlah elektron yang dimiliki molekul",
+     "misconception": "Jumlah orbital dikira ditentukan oleh elektron, padahal ditentukan oleh jumlah orbital atom."
+    },
+    {
+     "text": "8 orbital, sama dengan jumlah orbital atom yang digabung"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Jumlah orbital kekal dalam LCAO: n orbital atom selalu menghasilkan n orbital molekul. Contoh: 2s dan tiga 2p dari tiap atom (8 orbital) menghasilkan 8 OM valensi, yaitu σ2s, σ*2s, σ2p, σ*2p, dua π2p, dan dua π*2p. Jumlah elektron hanya menentukan orbital mana yang terisi."
+  },
+  {
+   "id": "kim.orbital_molekul.om_sigma_pi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.om_sigma_pi"
+   ],
+   "stem": "Sumbu ikatan sebuah molekul diatomik adalah sumbu z. Tentukan benar (B) atau salah (S) setiap pernyataan tentang orbital molekul σ dan π berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Orbital π2p memiliki satu bidang simpul yang memuat sumbu ikatan.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.om_sigma_pi",
+     "why": "Orbital π berasal dari px atau py yang bersisian; bidang simpul orbital p asal (yang memuat sumbu z) tetap ada pada OM π."
+    },
+    {
+     "text": "Orbital 2s atom pertama dan orbital 2px atom kedua bertumpang-tindih membentuk orbital ikatan π.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.om_sigma_pi",
+     "why": "Bagian positif dan negatif 2px bertumpang-tindih sama besar dengan 2s, sehingga tumpang-tindih netonya nol; tidak terbentuk ikatan.",
+     "true_version": "Orbital 2s dan 2px (tegak lurus sumbu ikatan) memiliki tumpang-tindih neto nol, sehingga tidak membentuk orbital ikatan.",
+     "misconception": "Setiap orbital s dan p dari atom tetangga dianggap pasti membentuk ikatan, tanpa memperhatikan simetrinya."
+    },
+    {
+     "text": "Tumpang-tindih ujung ke ujung dua orbital 2pz menghasilkan orbital molekul σ2p dan σ*2p.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.om_sigma_pi",
+     "why": "Orbital pz mengarah sepanjang sumbu ikatan, sehingga bertumpang-tindih ujung ke ujung dan membentuk OM yang simetris terhadap sumbu (σ)."
+    },
+    {
+     "text": "Orbital π2px dan π2py memiliki energi yang sama.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.om_sigma_pi",
+     "why": "Keduanya identik kecuali arahnya (diputar 90° terhadap sumbu ikatan), sehingga terdegenerasi."
+    }
+   ],
+   "explanation": "OM σ simetris terhadap sumbu ikatan (dari s + s, s + pz, pz + pz). OM π berasal dari px + px atau py + py yang bersisian, punya bidang simpul yang memuat sumbu, dan muncul berpasangan dengan energi sama. Orbital yang simetrinya tidak cocok, seperti s dengan px, tidak menghasilkan tumpang-tindih neto."
+  },
+  {
+   "id": "kim.orbital_molekul.om_sigma_pi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.om_sigma_pi"
+   ],
+   "stem": "Sumbu ikatan suatu molekul diatomik adalah sumbu z. Ciri yang membedakan orbital π*2p dari orbital π2p adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "π*2p tidak memiliki bidang simpul yang memuat sumbu ikatan",
+     "misconception": "Bidang simpul yang memuat sumbu dikira hilang pada π*, padahal tetap ada."
+    },
+    {
+     "text": "π*2p memiliki tambahan bidang simpul di antara kedua inti"
+    },
+    {
+     "text": "π*2p terbentuk dari tumpang-tindih ujung ke ujung orbital pz",
+     "misconception": "Tumpang-tindih pz ujung ke ujung (σ) tertukar dengan tumpang-tindih sisi px/py (π)."
+    },
+    {
+     "text": "π*2p simetris berputar terhadap sumbu ikatan seperti σ",
+     "misconception": "Tanda * dikira mengubah jenis simetri orbital dari π menjadi σ."
+    },
+    {
+     "text": "π*2p energinya lebih rendah karena elektronnya lebih jauh",
+     "misconception": "Orbital antiikatan dikira lebih stabil karena elektronnya jauh dari daerah antarinti."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Baik π maupun π* dibentuk dari px atau py yang bersisian, sehingga keduanya punya bidang simpul yang memuat sumbu ikatan. Pada π* (gabungan berlawanan fase) ada tambahan bidang simpul tegak lurus sumbu di antara kedua inti, sehingga energinya lebih tinggi daripada π2p."
+  },
+  {
+   "id": "kim.orbital_molekul.om_sigma_pi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.om_sigma_pi"
+   ],
+   "stem": "Sumbu ikatan suatu molekul diatomik adalah sumbu z. Pasangan orbital atom yang menghasilkan orbital molekul jenis σ adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2px dan 2px",
+     "misconception": "Orbital px yang bersisian dikira membentuk σ; tumpang-tindih sisi ke sisi menghasilkan π."
+    },
+    {
+     "text": "2py dan 2py",
+     "misconception": "Orbital py yang bersisian dikira membentuk σ; tumpang-tindih sisi ke sisi menghasilkan π."
+    },
+    {
+     "text": "2s dan 2py",
+     "misconception": "Orbital s dan p tegak lurus sumbu dikira bertumpang-tindih efektif; tumpang-tindih netonya nol."
+    },
+    {
+     "text": "2s dan 2pz"
+    },
+    {
+     "text": "2px dan 2py",
+     "misconception": "Dua orbital p yang tegak lurus satu sama lain dikira dapat bergabung; tumpang-tindih netonya nol."
+    }
+   ],
+   "answer": "D",
+   "explanation": "OM σ terbentuk dari tumpang-tindih di sepanjang sumbu ikatan. Orbital 2s (bulat) dan 2pz (mengarah sepanjang sumbu z) bertumpang-tindih ujung ke ujung, jadi menghasilkan σ dan σ*. px + px atau py + py menghasilkan π; s + py dan px + py tumpang-tindih netonya nol."
+  },
+  {
+   "id": "kim.orbital_molekul.diagram_om_h2_he2.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.orbital_molekul.diagram_om_h2_he2"
+   ],
+   "stem": "Suatu spesies terbentuk dari dua atom He lalu kehilangan {q} elektron (0 elektron: He₂, 1 elektron: He₂⁺, 2 elektron: He₂²⁺). Dengan diagram OM σ1s dan σ*1s, tentukan orde ikatan spesies ini.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "q": [
+      0,
+      2,
+      0
+     ]
+    },
+    "answer": "(2 - (4 - q - 2)) / 2",
+    "steps": [
+     {
+      "text": "Jumlah elektron = 2 + 2 − {q}",
+      "expr": "4 - q"
+     },
+     {
+      "text": "σ1s terisi penuh: 2 elektron ikatan",
+      "expr": "2"
+     },
+     {
+      "text": "Sisa elektron masuk σ*1s: (4 − {q}) − 2 elektron antiikatan",
+      "expr": "4 - q - 2"
+     },
+     {
+      "text": "Orde ikatan = ½ × (2 − elektron antiikatan)",
+      "expr": "(2 - (4 - q - 2)) / 2"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Isi σ1s dulu (maksimal 2 elektron), sisanya ke σ*1s. He₂ (4 e): σ1s² σ*1s², orde 0, tidak stabil. He₂⁺ (3 e): σ1s² σ*1s¹, orde ½. He₂²⁺ (2 e): σ1s², orde 1. Melepas elektron dari σ*1s justru memperkuat ikatan."
+  },
+  {
+   "id": "kim.orbital_molekul.diagram_om_h2_he2.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.diagram_om_h2_he2"
+   ],
+   "stem": "Berdasarkan diagram orbital molekul, spesies yang paramagnetik dan memiliki orde ikatan ½ adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H₂⁺ dan He₂⁺"
+    },
+    {
+     "text": "H₂ dan He₂",
+     "misconception": "Orde ikatan 1 (H₂) dan 0 (He₂) tertukar dengan ½; keduanya juga diamagnetik."
+    },
+    {
+     "text": "H₂⁺ saja, karena He₂⁺ memiliki orde 0",
+     "misconception": "Elektron di σ*1s dikira meniadakan seluruh ikatan, padahal He₂⁺ hanya punya satu elektron antiikatan."
+    },
+    {
+     "text": "He₂⁺ saja, karena H₂⁺ tidak memiliki ikatan",
+     "misconception": "Ikatan dikira butuh sepasang elektron; satu elektron di σ1s sudah memberi orde ½."
+    },
+    {
+     "text": "He₂ saja, karena memiliki elektron antiikatan",
+     "misconception": "Adanya elektron antiikatan dikira membuat spesies paramagnetik; di He₂ semua elektron berpasangan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "H₂⁺: σ1s¹ → orde ½(1 − 0) = ½, satu elektron tak berpasangan. He₂⁺: σ1s² σ*1s¹ → orde ½(2 − 1) = ½, satu elektron tak berpasangan. H₂ (σ1s²) orde 1 dan He₂ (σ1s² σ*1s²) orde 0, keduanya diamagnetik."
+  },
+  {
+   "id": "kim.orbital_molekul.diagram_om_h2_he2.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.diagram_om_h2_he2"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang diagram orbital molekul H₂, H₂⁺, He₂, dan He₂⁺ berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ikatan dalam H₂⁺ lebih kuat daripada ikatan dalam H₂, karena H₂⁺ bermuatan positif sehingga elektronnya lebih kuat ditarik inti.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.diagram_om_h2_he2",
+     "why": "H₂⁺ hanya punya 1 elektron ikatan (orde ½), H₂ punya 2 (orde 1), jadi ikatan H₂ lebih kuat.",
+     "true_version": "Ikatan dalam H₂⁺ (orde ½) lebih lemah daripada ikatan dalam H₂ (orde 1).",
+     "misconception": "Muatan positif dianggap selalu memperkuat ikatan, tanpa melihat elektron mana yang dilepas."
+    },
+    {
+     "text": "He₂ tidak terbentuk sebagai molekul stabil karena atom He sudah memiliki konfigurasi gas mulia sehingga orbital 1s-nya tidak dapat bertumpang-tindih.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.diagram_om_h2_he2",
+     "why": "Orbital 1s He tetap bertumpang-tindih membentuk σ1s dan σ*1s; He₂ tidak stabil karena keempat elektron mengisi keduanya sehingga orde ikatannya 0.",
+     "true_version": "He₂ tidak stabil karena σ1s dan σ*1s sama-sama terisi penuh (σ1s² σ*1s²), sehingga orde ikatannya 0.",
+     "misconception": "Gas mulia dianggap tidak punya orbital yang bisa bergabung; alasan yang benar adalah pengisian orbital antiikatan."
+    },
+    {
+     "text": "Konfigurasi OM He₂⁺ adalah σ1s² σ*1s¹.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.diagram_om_h2_he2",
+     "why": "He₂⁺ punya 2 + 2 − 1 = 3 elektron: dua di σ1s, satu di σ*1s."
+    },
+    {
+     "text": "Elektron di σ*1s pada He₂⁺ ikut memperkuat ikatan, karena setiap elektron yang berada di antara dua inti menarik kedua inti.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.diagram_om_h2_he2",
+     "why": "Elektron di orbital antiikatan menurunkan orde ikatan; kerapatannya justru kecil di antara inti (ada simpul).",
+     "true_version": "Elektron di σ*1s melemahkan ikatan He₂⁺, sehingga orde ikatannya hanya ½(2 − 1) = ½.",
+     "misconception": "Semua elektron dalam molekul dianggap elektron ikatan."
+    }
+   ],
+   "explanation": "Diagram OM periode 1 hanya punya σ1s dan σ*1s. Elektron di σ1s memperkuat ikatan, elektron di σ*1s melemahkannya. H₂ orde 1, H₂⁺ dan He₂⁺ orde ½ (paramagnetik), He₂ orde 0 sehingga tidak stabil."
+  },
+  {
+   "id": "kim.orbital_molekul.orde_ikatan_om.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.orbital_molekul.orde_ikatan_om"
+   ],
+   "stem": "Molekul diatomik homonuklir X₂ terbentuk dari unsur periode 2 dengan nomor atom Z = {z} (Z = 7 sampai 10: N, O, F, Ne). Hitung orde ikatan X₂ dengan menghitung SEMUA elektron, termasuk elektron inti di σ1s dan σ*1s. Gunakan urutan OM: σ1s, σ*1s, σ2s, σ*2s, σ2p, π2p, π*2p, σ*2p (untuk N₂, π2p sebenarnya di bawah σ2p, tetapi urutan ini tidak mengubah orde ikatan).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "z": [
+      7,
+      10,
+      0
+     ]
+    },
+    "answer": "(10 - (2 * z - 10)) / 2",
+    "steps": [
+     {
+      "text": "Jumlah elektron X₂ = 2 × {z}",
+      "expr": "2 * z"
+     },
+     {
+      "text": "Elektron ikatan: σ1s² + σ2s² + σ2p² + π2p⁴ = 10 (semua terisi penuh karena 2 × {z} ≥ 14)",
+      "expr": "2 + 2 + 2 + 4"
+     },
+     {
+      "text": "Elektron antiikatan = 2 × {z} − 10 (termasuk σ*1s² dan σ*2s²)",
+      "expr": "2 * z - 10"
+     },
+     {
+      "text": "Orde ikatan = ½ × (10 − (2 × {z} − 10))",
+      "expr": "(10 - (2 * z - 10)) / 2"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Orde ikatan = ½(elektron ikatan − elektron antiikatan). Elektron inti σ1s² σ*1s² menyumbang 2 ikatan dan 2 antiikatan, jadi hasilnya sama dengan perhitungan elektron valensi saja. Hasil: N₂ 3, O₂ 2, F₂ 1, Ne₂ 0."
+  },
+  {
+   "id": "kim.orbital_molekul.orde_ikatan_om.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.orde_ikatan_om"
+   ],
+   "stem": "Suatu spesies diatomik memiliki 8 elektron di orbital molekul ikatan dan 3 elektron di orbital molekul antiikatan. Orde ikatan spesies ini adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5",
+     "misconception": "Selisih elektron tidak dibagi dua; orde ikatan dihitung per pasang elektron."
+    },
+    {
+     "text": "5,5",
+     "misconception": "Elektron ikatan dan antiikatan dijumlahkan lalu dibagi dua, padahal harus dikurangkan."
+    },
+    {
+     "text": "2",
+     "misconception": "Orde ikatan dianggap harus bilangan bulat sehingga hasil 2,5 dibulatkan ke bawah."
+    },
+    {
+     "text": "4",
+     "misconception": "Hanya elektron ikatan yang dihitung (8 ÷ 2); elektron antiikatan diabaikan."
+    },
+    {
+     "text": "2,5"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Orde ikatan = ½(8 − 3) = ½ × 5 = 2,5. Orde ikatan boleh pecahan bila ada elektron tak berpasangan di orbital ikatan atau antiikatan."
+  },
+  {
+   "id": "kim.orbital_molekul.orde_ikatan_om.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.orde_ikatan_om"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang orde ikatan menurut teori orbital molekul berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Orde ikatan sama dengan setengah dari jumlah seluruh elektron valensi molekul.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.orde_ikatan_om",
+     "why": "Rumus yang benar mengurangkan elektron antiikatan dari elektron ikatan; jumlah total elektron valensi tidak langsung memberi orde.",
+     "true_version": "Orde ikatan = ½ × (elektron di OM ikatan − elektron di OM antiikatan).",
+     "misconception": "Semua elektron valensi dianggap elektron ikatan."
+    },
+    {
+     "text": "Orde ikatan suatu spesies dapat berupa pecahan, misalnya ½.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.orde_ikatan_om",
+     "why": "Bila jumlah elektron ikatan dikurangi antiikatan ganjil, orde ikatannya pecahan, contohnya H₂⁺ (½)."
+    },
+    {
+     "text": "Elektron di orbital inti σ1s dan σ*1s pada molekul Li₂ menambah orde ikatan sebesar 1, sehingga orde ikatan Li₂ adalah 2.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.orde_ikatan_om",
+     "why": "σ1s² dan σ*1s² berisi 2 elektron ikatan dan 2 antiikatan; sumbangan netonya 0. Orde Li₂ = ½(2 − 0) = 1 dari σ2s².",
+     "true_version": "Elektron inti σ1s² σ*1s² tidak mengubah orde ikatan; orde ikatan Li₂ adalah 1.",
+     "misconception": "Elektron di orbital σ1s dianggap ikut menambah ikatan tanpa memperhitungkan elektron di σ*1s."
+    },
+    {
+     "text": "Spesies dengan orde ikatan 0 diramalkan tidak terbentuk sebagai molekul stabil.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.orde_ikatan_om",
+     "why": "Orde 0 berarti efek elektron antiikatan menghapus efek elektron ikatan, sehingga tidak ada ikatan neto (contoh He₂, Ne₂)."
+    }
+   ],
+   "explanation": "Orde ikatan = ½(elektron ikatan − elektron antiikatan). Nilainya boleh pecahan; orde 0 berarti tidak ada ikatan neto. Pasangan elektron inti di σ1s dan σ*1s saling meniadakan, jadi cukup hitung elektron valensi."
+  },
+  {
+   "id": "kim.orbital_molekul.diagram_om_diatomik_periode2.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.orbital_molekul.diagram_om_diatomik_periode2"
+   ],
+   "stem": "Unsur X periode 2 memiliki {v} elektron valensi (v = 2 untuk Be, 3 untuk B, 4 untuk C). Dengan urutan OM valensi σ2s, σ*2s, π2p, σ2p, π*2p, σ*2p (berlaku untuk B₂, C₂, N₂ dan sebelumnya), hitung orde ikatan molekul X₂.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "v": [
+      2,
+      4,
+      0
+     ]
+    },
+    "answer": "((2 * v - 2) - 2) / 2",
+    "steps": [
+     {
+      "text": "Elektron valensi X₂ = 2 × {v}",
+      "expr": "2 * v"
+     },
+     {
+      "text": "σ2s² dan σ*2s² terisi dulu: 2 elektron antiikatan",
+      "expr": "2"
+     },
+     {
+      "text": "Elektron ikatan = 2 (σ2s) + sisanya di π2p: 2 × {v} − 2",
+      "expr": "2 * v - 2"
+     },
+     {
+      "text": "Orde ikatan = ½ × ((2 × {v} − 2) − 2)",
+      "expr": "((2 * v - 2) - 2) / 2"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Be₂ (4 e): σ2s² σ*2s², orde 0, tidak stabil. B₂ (6 e): σ2s² σ*2s² π2p¹ π2p¹, orde 1, paramagnetik. C₂ (8 e): σ2s² σ*2s² π2p⁴, orde 2, diamagnetik. Setelah σ*2s terisi, semua elektron tambahan masuk orbital ikatan."
+  },
+  {
+   "id": "kim.orbital_molekul.diagram_om_diatomik_periode2.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.diagram_om_diatomik_periode2"
+   ],
+   "stem": "Konfigurasi elektron valensi OM yang benar untuk molekul F₂ adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "σ2s² σ*2s² π2p⁴ σ2p² π*2p⁴",
+     "misconception": "Urutan B₂–N₂ (π2p di bawah σ2p) dipakai untuk F₂, padahal untuk O₂ dan F₂ σ2p lebih rendah."
+    },
+    {
+     "text": "σ2s² σ*2s² σ2p² π2p⁴ π*2p³ σ*2p¹",
+     "misconception": "σ*2p dikira terisi sebelum π*2p penuh, atau elektron dibagi rata agar semua orbital terisi."
+    },
+    {
+     "text": "σ2s² σ*2s² σ2p² π2p⁴ π*2p⁴"
+    },
+    {
+     "text": "σ2s² σ*2s² σ2p² π2p⁴ π*2p²",
+     "misconception": "Jumlah elektron valensi F₂ salah hitung (12, seperti O₂), padahal 2 × 7 = 14."
+    },
+    {
+     "text": "σ2s² σ2p² π2p⁴ σ*2s² π*2p⁴",
+     "misconception": "Semua orbital ikatan dikira lebih rendah dari semua antiikatan; σ*2s sebenarnya di bawah σ2p."
+    }
+   ],
+   "answer": "C",
+   "explanation": "F₂ punya 14 elektron valensi. Untuk O₂ dan F₂ urutannya σ2s, σ*2s, σ2p, π2p, π*2p, σ*2p. Isi dari bawah: σ2s² σ*2s² σ2p² π2p⁴ π*2p⁴, σ*2p kosong. Orde = ½(8 − 6) = 1, diamagnetik."
+  },
+  {
+   "id": "kim.orbital_molekul.diagram_om_diatomik_periode2.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.diagram_om_diatomik_periode2"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang molekul diatomik homonuklir periode 2 (Li₂ sampai Ne₂) berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Di antara Li₂ sampai Ne₂, orde ikatan tertinggi dimiliki O₂, karena atom O memiliki elektron valensi terbanyak yang bisa membentuk ikatan.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.diagram_om_diatomik_periode2",
+     "why": "Orde tertinggi adalah N₂ (3). O₂ hanya 2 karena dua elektron tambahannya masuk π*2p.",
+     "true_version": "Di antara Li₂ sampai Ne₂, orde ikatan tertinggi dimiliki N₂, yaitu 3.",
+     "misconception": "Makin banyak elektron valensi dianggap makin kuat ikatan, tanpa memperhitungkan elektron antiikatan."
+    },
+    {
+     "text": "Orde ikatan C₂ adalah 2, tetapi kedua komponen ikatannya merupakan ikatan π karena orbital σ2p dalam C₂ kosong.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.diagram_om_diatomik_periode2",
+     "why": "C₂: σ2s² σ*2s² π2p⁴. Orde ½(6 − 2) = 2 berasal dari empat elektron π2p, bukan dari σ2p."
+    },
+    {
+     "text": "Li₂ memiliki orde ikatan 1 dan bersifat diamagnetik.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.diagram_om_diatomik_periode2",
+     "why": "Li₂ (2 elektron valensi): σ2s², orde 1, kedua elektron berpasangan."
+    },
+    {
+     "text": "Ne₂ memiliki orde ikatan 1, karena orbital σ*2p hanya terisi setelah semua orbital lain penuh.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.diagram_om_diatomik_periode2",
+     "why": "Ne₂ punya 16 elektron valensi sehingga semua OM valensi termasuk σ*2p terisi: 8 ikatan dan 8 antiikatan, orde 0.",
+     "true_version": "Ne₂ memiliki orde ikatan 0 karena 8 elektron ikatan dan 8 elektron antiikatan, termasuk σ*2p².",
+     "misconception": "Orbital antiikatan paling atas dianggap tidak pernah ikut terisi."
+    }
+   ],
+   "explanation": "Isi OM valensi dari bawah, dengan π2p di bawah σ2p untuk Li₂–N₂ dan σ2p di bawah π2p untuk O₂–Ne₂. Orde ikatan naik dari Li₂ (1) sampai N₂ (3), lalu turun karena elektron mulai mengisi π*2p dan σ*2p: O₂ 2, F₂ 1, Ne₂ 0."
+  },
+  {
+   "id": "kim.orbital_molekul.pencampuran_s_p.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.pencampuran_s_p"
+   ],
+   "stem": "Pada molekul B₂, C₂, dan N₂, orbital σ2p berada di atas π2p, sedangkan pada O₂ dan F₂ σ2p berada di bawah π2p. Penyebab utama perbedaan ini adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Atom B, C, dan N lebih elektronegatif sehingga orbital σ2p-nya tertarik ke atas",
+     "misconception": "Keelektronegatifan B, C, N justru lebih kecil dari O dan F; urutan bukan soal keelektronegatifan."
+    },
+    {
+     "text": "Orbital π2p pada B, C, dan N terisi lebih dulu karena aturan Hund",
+     "misconception": "Aturan Hund (cara mengisi orbital setara) dikira menentukan urutan energi orbital."
+    },
+    {
+     "text": "O₂ dan F₂ memiliki ikatan rangkap sehingga σ2p-nya distabilkan",
+     "misconception": "Urutan energi dikira ditentukan oleh orde ikatan; F₂ bahkan berikatan tunggal."
+    },
+    {
+     "text": "Selisih energi 2s dan 2p pada B, C, N kecil sehingga σ2s dan σ2p berinteraksi"
+    },
+    {
+     "text": "Orbital 2p pada B, C, dan N tidak dapat bertumpang-tindih ujung ke ujung",
+     "misconception": "Pencampuran s-p dikira berarti tumpang-tindih pz gagal; σ2p tetap terbentuk, hanya energinya naik."
+    }
+   ],
+   "answer": "D",
+   "explanation": "σ2s dan σ2p bersimetri sama sehingga dapat saling berinteraksi (pencampuran s-p) bila energi 2s dan 2p atomnya berdekatan. Pada B, C, N selisih itu kecil sehingga interaksinya kuat: σ2s turun, σ2p terdorong naik melewati π2p. Pada O dan F selisihnya besar, interaksinya lemah, σ2p tetap di bawah π2p."
+  },
+  {
+   "id": "kim.orbital_molekul.pencampuran_s_p.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.pencampuran_s_p"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaruh pencampuran s-p pada diagram OM molekul diatomik periode 2 berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pencampuran s-p hanya terjadi antara orbital bersimetri sama (σ dengan σ), misalnya antara σ2s dan σ2p, dan tidak terjadi antara σ2s dan π2p.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.pencampuran_s_p",
+     "why": "Orbital dengan simetri berbeda (σ dan π) tumpang-tindih netonya nol, sehingga tidak dapat bercampur."
+    },
+    {
+     "text": "Tanpa pencampuran s-p, C₂ diramalkan paramagnetik, padahal eksperimen menunjukkan C₂ diamagnetik.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.pencampuran_s_p",
+     "why": "Tanpa pencampuran: σ2s² σ*2s² σ2p² π2p¹ π2p¹ (2 tak berpasangan). Dengan pencampuran: π2p⁴, semua berpasangan, sesuai eksperimen."
+    },
+    {
+     "text": "Pencampuran s-p mengubah orde ikatan N₂ dari 2 menjadi 3.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.pencampuran_s_p",
+     "why": "Pada N₂ σ2p dan π2p sama-sama terisi penuh di kedua urutan, sehingga orde ikatannya 3 baik dengan maupun tanpa pencampuran.",
+     "true_version": "Pencampuran s-p tidak mengubah orde ikatan N₂; orde ikatannya 3 dengan urutan mana pun.",
+     "misconception": "Perubahan urutan orbital dianggap selalu mengubah orde ikatan, padahal yang berubah hanya letak elektron di antara orbital ikatan."
+    },
+    {
+     "text": "Fakta bahwa B₂ paramagnetik mendukung urutan π2p di bawah σ2p untuk B₂.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.pencampuran_s_p",
+     "why": "Dengan π2p lebih rendah, dua elektron terakhir B₂ masuk π2px¹ π2py¹ (tak berpasangan). Bila σ2p lebih rendah, keduanya berpasangan di σ2p² dan B₂ diamagnetik."
+    }
+   ],
+   "explanation": "Pencampuran s-p terjadi antara σ2s dan σ2p (simetri sama) bila energi 2s dan 2p atom berdekatan, yaitu pada B, C, N. Akibatnya σ2p naik di atas π2p. Bukti terkuatnya adalah sifat magnet: B₂ paramagnetik dan C₂ diamagnetik. Untuk molekul netral ini, orde ikatan tidak berubah karena elektron hanya berpindah antar orbital ikatan."
+  },
+  {
+   "id": "kim.orbital_molekul.pencampuran_s_p.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.pencampuran_s_p"
+   ],
+   "stem": "Seorang siswa memakai urutan OM O₂ (σ2p di bawah π2p) untuk molekul B₂. Ramalan siswa itu yang BERBEDA dari hasil eksperimen adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Orde ikatan B₂ adalah 2",
+     "misconception": "Orde ikatan dihitung salah; dengan urutan mana pun B₂ (6 elektron valensi) berorde 1."
+    },
+    {
+     "text": "B₂ bersifat diamagnetik"
+    },
+    {
+     "text": "B₂ memiliki orde ikatan 0 sehingga tidak stabil",
+     "misconception": "Elektron σ2p dikira masuk orbital antiikatan."
+    },
+    {
+     "text": "B₂ memiliki dua elektron tak berpasangan di π2p",
+     "misconception": "Ini hasil urutan yang benar (dengan pencampuran s-p), bukan ramalan dengan urutan O₂."
+    },
+    {
+     "text": "B₂ memiliki satu elektron tak berpasangan di σ2p",
+     "misconception": "Dua elektron di satu orbital σ2p dikira tidak berpasangan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Dengan urutan O₂, B₂ (6 e) menjadi σ2s² σ*2s² σ2p²: semua berpasangan, jadi diramalkan diamagnetik, orde 1. Eksperimen menunjukkan B₂ paramagnetik, sesuai urutan dengan pencampuran s-p: σ2s² σ*2s² π2p¹ π2p¹. Orde ikatan (1) sama pada kedua urutan; yang berbeda hanya sifat magnetnya."
+  },
+  {
+   "id": "kim.orbital_molekul.paramagnetik_o2.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.paramagnetik_o2"
+   ],
+   "stem": "Oksigen cair tertarik ke kutub magnet, sedangkan nitrogen cair tidak. Penjelasan yang tepat menurut teori orbital molekul adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "O₂ memiliki dua elektron tak berpasangan di dua orbital π*2p"
+    },
+    {
+     "text": "O₂ memiliki satu pasangan elektron di orbital σ*2p",
+     "misconception": "σ*2p dikira terisi pada O₂; orbital itu kosong, dan elektron berpasangan tidak memberi paramagnetisme."
+    },
+    {
+     "text": "O₂ memiliki ikatan rangkap dua yang lebih polar daripada N₂",
+     "misconception": "Sifat magnet dikira berasal dari kepolaran ikatan; O₂ homonuklir dan nonpolar."
+    },
+    {
+     "text": "O₂ memiliki dua elektron tak berpasangan di orbital π2p",
+     "misconception": "Elektron tak berpasangan diletakkan di π2p (ikatan), padahal π2p O₂ penuh; yang setengah terisi adalah π*2p."
+    },
+    {
+     "text": "O₂ memiliki pasangan elektron bebas lebih banyak daripada N₂",
+     "misconception": "Pasangan elektron bebas Lewis dikira menyebabkan paramagnetisme, padahal elektron berpasangan tidak."
+    }
+   ],
+   "answer": "A",
+   "explanation": "O₂ (12 elektron valensi): σ2s² σ*2s² σ2p² π2p⁴ π*2p². Dua elektron di π*2p menempati dua orbital setara secara terpisah dengan spin sejajar (Hund), sehingga ada 2 elektron tak berpasangan dan O₂ paramagnetik. N₂ (σ2s² σ*2s² π2p⁴ σ2p²) semua elektronnya berpasangan, jadi diamagnetik."
+  },
+  {
+   "id": "kim.orbital_molekul.paramagnetik_o2.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.paramagnetik_o2"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sifat magnet molekul O₂ berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Struktur Lewis O=O dengan semua elektron berpasangan tidak dapat menjelaskan sifat paramagnetik O₂.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.paramagnetik_o2",
+     "why": "Struktur Lewis O=O (dua pasangan bebas pada tiap O) tidak punya elektron tak berpasangan, sehingga meramalkan O₂ diamagnetik, bertentangan dengan eksperimen."
+    },
+    {
+     "text": "Dua elektron π*2p pada O₂ berpasangan dalam satu orbital π*2px, karena elektron selalu mengisi orbital secara berpasangan.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.paramagnetik_o2",
+     "why": "Kedua orbital π*2p setara energinya; menurut Hund elektron mengisi satu per satu dengan spin sejajar: π*2px¹ π*2py¹.",
+     "true_version": "Dua elektron π*2p pada O₂ menempati dua orbital π*2p yang berbeda dengan spin sejajar (π*2px¹ π*2py¹).",
+     "misconception": "Aturan Hund dilupakan: elektron dianggap selalu berpasangan dalam satu orbital sebelum orbital setara lainnya diisi."
+    },
+    {
+     "text": "O₂ paramagnetik karena orde ikatannya pecahan, yaitu 1,5.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.paramagnetik_o2",
+     "why": "Orde ikatan O₂ = ½(8 − 4) = 2, bilangan bulat. Paramagnetisme berasal dari elektron tak berpasangan, bukan dari orde pecahan.",
+     "true_version": "O₂ memiliki orde ikatan 2; sifat paramagnetiknya berasal dari 2 elektron tak berpasangan di π*2p.",
+     "misconception": "Sifat paramagnetik dianggap selalu disertai orde ikatan pecahan."
+    },
+    {
+     "text": "Elektron tak berpasangan pada O₂ berada di orbital σ*2p karena orbital ini paling tinggi energinya.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.paramagnetik_o2",
+     "why": "σ*2p pada O₂ kosong; dua elektron teratas berada di π*2p, yang energinya di bawah σ*2p.",
+     "true_version": "Elektron tak berpasangan pada O₂ berada di orbital π*2p; σ*2p kosong.",
+     "misconception": "Elektron teratas dianggap selalu masuk orbital paling atas dalam diagram, padahal pengisian berhenti di π*2p."
+    }
+   ],
+   "explanation": "O₂ paramagnetik karena dua elektron teratasnya berada di dua orbital π*2p yang setara, satu di tiap orbital dengan spin sejajar (Hund). Orde ikatannya tetap 2. Struktur Lewis gagal menjelaskan hal ini; inilah salah satu keberhasilan utama teori orbital molekul."
+  },
+  {
+   "id": "kim.orbital_molekul.paramagnetik_o2.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.paramagnetik_o2"
+   ],
+   "stem": "Jumlah elektron tak berpasangan dan orde ikatan molekul O₂ menurut teori orbital molekul berturut-turut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0 dan 2",
+     "misconception": "Jumlah elektron tak berpasangan diambil dari struktur Lewis O=O, yang semua elektronnya berpasangan."
+    },
+    {
+     "text": "2 dan 1",
+     "misconception": "Elektron di π*2p dihitung dua kali sebagai antiikatan, sehingga orde ikatan turun ke 1."
+    },
+    {
+     "text": "2 dan 2"
+    },
+    {
+     "text": "1 dan 2,5",
+     "misconception": "Satu elektron π*2p dikira berpindah ke orbital ikatan, sehingga orde menjadi 2,5 dan hanya satu tak berpasangan."
+    },
+    {
+     "text": "4 dan 2",
+     "misconception": "Semua elektron di orbital π (π2p dan π*2p) dikira tak berpasangan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "O₂: σ2s² σ*2s² σ2p² π2p⁴ π*2p¹ π*2p¹. Elektron ikatan 8 (σ2s, σ2p, π2p), antiikatan 4 (σ*2s, π*2p), orde = ½(8 − 4) = 2. Dua elektron π*2p terpisah di dua orbital setara, jadi ada 2 elektron tak berpasangan."
+  },
+  {
+   "id": "kim.orbital_molekul.ion_diatomik_om.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.ion_diatomik_om"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ion diatomik periode 2 berikut menurut teori orbital molekul.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion C₂²⁻ memiliki orde ikatan 3.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.ion_diatomik_om",
+     "why": "C₂²⁻ memiliki 4 + 4 + 2 = 10 elektron valensi: (σ2s)²(σ*2s)²(π2p)⁴(σ2p)². Elektron ikatan 8, antiikatan 2, orde = ½ (8 − 2) = 3."
+    },
+    {
+     "text": "Ion O₂⁻ memiliki dua elektron tak berpasangan, sama seperti molekul O₂.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.ion_diatomik_om",
+     "why": "O₂⁻ memiliki 13 elektron valensi; orbital π*2p berisi 3 elektron, yaitu satu pasang dan satu elektron tunggal.",
+     "true_version": "Ion O₂⁻ memiliki satu elektron tak berpasangan karena tiga elektron di orbital π*2p terdiri atas satu pasangan dan satu elektron tunggal.",
+     "misconception": "Elektron tambahan pada O₂ masuk ke orbital baru sehingga kedua elektron tak berpasangan O₂ tetap tidak berpasangan."
+    },
+    {
+     "text": "Ion N₂⁺ bersifat diamagnetik karena terbentuk dari molekul N₂ yang diamagnetik.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.ion_diatomik_om",
+     "why": "N₂⁺ memiliki 9 elektron valensi. Elektron yang lepas berasal dari σ2p, sehingga σ2p tinggal berisi 1 elektron tak berpasangan.",
+     "true_version": "Ion N₂⁺ bersifat paramagnetik karena memiliki satu elektron tak berpasangan di orbital σ2p.",
+     "misconception": "Ion selalu memiliki sifat magnet yang sama dengan molekul netral asalnya."
+    },
+    {
+     "text": "Ion O₂²⁻ bersifat diamagnetik karena keempat elektron di orbital π*2p-nya berpasangan.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.ion_diatomik_om",
+     "why": "O₂²⁻ memiliki 6 + 6 + 2 = 14 elektron valensi; orbital π*2p berisi 4 elektron (penuh), jadi tidak ada elektron tak berpasangan."
+    }
+   ],
+   "explanation": "Untuk setiap ion, hitung dulu elektron valensinya (anion: tambah muatan, kation: kurangi), isi diagram OM, lalu hitung orde ikatan dan elektron tak berpasangan. O₂²⁻ (14 e) diamagnetik, O₂⁻ (13 e) hanya punya 1 elektron tak berpasangan, C₂²⁻ (10 e) berorde 3, dan N₂⁺ (9 e) paramagnetik karena σ2p-nya tinggal berisi satu elektron."
+  },
+  {
+   "id": "kim.orbital_molekul.ion_diatomik_om.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.ion_diatomik_om"
+   ],
+   "stem": "Spesies manakah yang bersifat paramagnetik dan memiliki orde ikatan 2,5?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "O₂⁻",
+     "misconception": "Elektron tambahan pada O₂ dikira masuk ke orbital ikatan sehingga orde ikatannya naik, padahal elektron itu masuk ke π*2p dan orde turun menjadi 1,5."
+    },
+    {
+     "text": "C₂²⁻",
+     "misconception": "Setiap ion bermuatan dikira pasti memiliki elektron tak berpasangan, padahal 10 elektron valensi C₂²⁻ semuanya berpasangan (orde 3)."
+    },
+    {
+     "text": "O₂⁺"
+    },
+    {
+     "text": "O₂²⁻",
+     "misconception": "Dua elektron tambahan dikira membuat ion paramagnetik dengan orde pecahan, padahal π*2p O₂²⁻ penuh (orde 1, diamagnetik)."
+    },
+    {
+     "text": "O₂",
+     "misconception": "Orbital π*2p O₂ dikira hanya berisi satu elektron, padahal berisi dua sehingga orde ikatannya 2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "O₂⁺ memiliki 11 elektron valensi. Elektron ikatan 8 dan antiikatan 3 (2 di σ*2s, 1 di π*2p), jadi orde = ½ (8 − 3) = 2,5. Satu elektron di π*2p tidak berpasangan, sehingga O₂⁺ paramagnetik. O₂ berorde 2, O₂⁻ 1,5, O₂²⁻ 1, dan C₂²⁻ 3."
+  },
+  {
+   "id": "kim.orbital_molekul.ion_diatomik_om.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.ion_diatomik_om"
+   ],
+   "stem": "Urutan orde ikatan spesies N₂⁺, C₂²⁻, O₂⁻, dan O₂²⁻ dari yang terkecil ke yang terbesar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "O₂⁻ < O₂²⁻ < N₂⁺ < C₂²⁻",
+     "misconception": "Elektron kedua yang ditambahkan pada O₂ dikira mengisi orbital ikatan sehingga O₂²⁻ lebih kuat daripada O₂⁻."
+    },
+    {
+     "text": "C₂²⁻ < O₂²⁻ < O₂⁻ < N₂⁺",
+     "misconception": "Anion dikira selalu berorde ikatan lebih rendah daripada kation, makin negatif makin rendah."
+    },
+    {
+     "text": "O₂²⁻ < O₂⁻ < C₂²⁻ < N₂⁺",
+     "misconception": "Melepas elektron dikira selalu menaikkan orde ikatan, sehingga N₂⁺ dianggap lebih kuat daripada N₂ dan C₂²⁻."
+    },
+    {
+     "text": "O₂²⁻ < O₂⁻ < N₂⁺ < C₂²⁻"
+    },
+    {
+     "text": "N₂⁺ < O₂⁻ < O₂²⁻ < C₂²⁻",
+     "misconception": "Elektron tambahan dikira selalu memperkuat ikatan, sehingga kation dianggap paling lemah."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hitung elektron valensinya: O₂²⁻ 14 (orde 1), O₂⁻ 13 (orde 1,5), N₂⁺ 9 (orde ½ (7 − 2) = 2,5), C₂²⁻ 10 (orde 3). Jadi O₂²⁻ < O₂⁻ < N₂⁺ < C₂²⁻. Pada O₂ elektron tambahan masuk π*2p sehingga orde turun; pada N₂ elektron yang lepas berasal dari σ2p ikatan sehingga orde juga turun."
+  },
+  {
+   "id": "kim.orbital_molekul.ion_diatomik_om.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.orbital_molekul.ion_diatomik_om"
+   ],
+   "stem": "Suatu spesies diatomik homonuklir dari unsur periode 2 memiliki total {n} elektron valensi. (Sebagai gambaran: C₂²⁻ memiliki 10, O₂⁺ 11, O₂ 12, O₂⁻ 13, dan O₂²⁻ 14 elektron valensi.) Hitung orde ikatan spesies tersebut menurut teori orbital molekul.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      10,
+      14,
+      0
+     ]
+    },
+    "answer": "(16 - n) / 2",
+    "steps": [
+     {
+      "text": "Sepuluh elektron pertama mengisi σ2s, σ*2s, π2p (dua orbital), dan σ2p. Elektron di orbital ikatan σ2s, π2p, dan σ2p = 2 + 4 + 2",
+      "expr": "2 + 4 + 2"
+     },
+     {
+      "text": "Elektron antiikatan: 2 di σ*2s ditambah ({n} − 10) di π*2p, total {n} − 8",
+      "expr": "n - 8"
+     },
+     {
+      "text": "Orde ikatan = ½ × (8 − ({n} − 8))",
+      "expr": "(8 - (n - 8)) / 2"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Mulai dari 10 elektron valensi, semua orbital ikatan (8 elektron) sudah penuh, sehingga setiap elektron tambahan masuk ke π*2p dan menurunkan orde ikatan sebesar ½. Hasilnya C₂²⁻ orde 3, O₂⁺ 2,5, O₂ 2, O₂⁻ 1,5, dan O₂²⁻ 1."
+  },
+  {
+   "id": "kim.orbital_molekul.panjang_ikatan_dari_om.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.panjang_ikatan_dari_om"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang panjang dan kekuatan ikatan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ikatan O–O dalam kation O₂⁺ lebih panjang daripada dalam O₂ karena kehilangan satu elektron melemahkan ikatan.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.panjang_ikatan_dari_om",
+     "why": "Elektron yang lepas dari O₂ berasal dari π*2p antiikatan, sehingga orde naik dari 2 menjadi 2,5 dan ikatan memendek (sekitar 112 pm).",
+     "true_version": "Ikatan O–O dalam kation O₂⁺ lebih pendek daripada dalam O₂ karena elektron yang lepas berasal dari orbital π*2p antiikatan (orde naik menjadi 2,5).",
+     "misconception": "Kehilangan elektron selalu melemahkan dan memperpanjang ikatan."
+    },
+    {
+     "text": "Ikatan O–O dalam ion O₂⁻ lebih kuat daripada dalam O₂ karena elektron tambahan memperbesar gaya tarik antara kedua atom.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.panjang_ikatan_dari_om",
+     "why": "Elektron tambahan O₂⁻ masuk ke orbital π*2p antiikatan, sehingga orde turun dari 2 menjadi 1,5 dan ikatan melemah.",
+     "true_version": "Ikatan O–O dalam ion O₂⁻ lebih lemah daripada dalam O₂ karena elektron tambahannya masuk ke orbital π*2p antiikatan (orde 1,5).",
+     "misconception": "Makin banyak elektron di antara dua atom, makin kuat ikatannya, tanpa memperhatikan jenis orbitalnya."
+    },
+    {
+     "text": "Ikatan dalam ion N₂⁺ lebih pendek daripada dalam N₂ karena muatan positif menarik kedua inti lebih dekat.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.panjang_ikatan_dari_om",
+     "why": "Elektron yang lepas dari N₂ berasal dari σ2p ikatan, sehingga orde turun dari 3 menjadi 2,5 dan ikatan sedikit memanjang.",
+     "true_version": "Ikatan dalam ion N₂⁺ sedikit lebih panjang daripada dalam N₂ karena elektron yang lepas berasal dari orbital ikatan σ2p (orde turun menjadi 2,5).",
+     "misconception": "Muatan positif ion menarik kedua inti lebih dekat sehingga kation selalu berikatan lebih pendek."
+    },
+    {
+     "text": "Ikatan O–O dalam ion peroksida O₂²⁻ (misalnya pada Na₂O₂) lebih panjang daripada ikatan O–O dalam molekul O₂.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.panjang_ikatan_dari_om",
+     "why": "O₂²⁻ berorde ikatan 1, sedangkan O₂ berorde 2. Orde lebih rendah berarti ikatan lebih panjang (sekitar 149 pm dibanding 121 pm)."
+    }
+   ],
+   "explanation": "Panjang dan kekuatan ikatan ditentukan oleh orde ikatan, bukan oleh muatan atau jumlah elektron semata. Orde lebih tinggi berarti ikatan lebih pendek dan lebih kuat. Deret oksigen: O₂⁺ (2,5) < O₂ (2) < O₂⁻ (1,5) < O₂²⁻ (1) untuk panjang ikatan. Pada N₂, elektron yang lepas berasal dari orbital ikatan sehingga N₂⁺ justru lebih lemah."
+  },
+  {
+   "id": "kim.orbital_molekul.panjang_ikatan_dari_om.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.panjang_ikatan_dari_om"
+   ],
+   "stem": "Urutan panjang ikatan O–O dari yang paling pendek ke yang paling panjang adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "O₂²⁻ < O₂⁻ < O₂ < O₂⁺",
+     "misconception": "Orde ikatan yang lebih tinggi dikira menghasilkan ikatan yang lebih panjang."
+    },
+    {
+     "text": "O₂⁺ < O₂ < O₂⁻ < O₂²⁻"
+    },
+    {
+     "text": "O₂ < O₂⁻ < O₂⁺ < O₂²⁻",
+     "misconception": "Panjang ikatan dikira hanya ditentukan besar muatan (positif atau negatif): makin besar muatan, makin panjang ikatan."
+    },
+    {
+     "text": "O₂⁺ < O₂ < O₂²⁻ < O₂⁻",
+     "misconception": "Spesies dengan elektron tak berpasangan dikira selalu berikatan lebih lemah daripada spesies yang elektronnya berpasangan semua."
+    },
+    {
+     "text": "O₂ < O₂⁺ < O₂⁻ < O₂²⁻",
+     "misconception": "Molekul netral dikira selalu berikatan paling pendek, dan ion apa pun dianggap memperpanjang ikatan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Orde ikatan: O₂⁺ 2,5; O₂ 2; O₂⁻ 1,5; O₂²⁻ 1. Makin tinggi orde ikatan, makin pendek ikatannya, jadi O₂⁺ (sekitar 112 pm) < O₂ (121 pm) < O₂⁻ (sekitar 133 pm) < O₂²⁻ (sekitar 149 pm)."
+  },
+  {
+   "id": "kim.orbital_molekul.panjang_ikatan_dari_om.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.panjang_ikatan_dari_om"
+   ],
+   "stem": "Pada pasangan manakah spesies pertama memiliki ikatan yang LEBIH KUAT daripada spesies kedua?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "O₂⁻ dibanding O₂",
+     "misconception": "Elektron tambahan dikira selalu memperkuat ikatan, padahal pada O₂ elektron itu masuk ke π*2p antiikatan."
+    },
+    {
+     "text": "O₂²⁻ dibanding O₂⁻",
+     "misconception": "Ion bermuatan lebih besar dikira berikatan lebih kuat karena gaya listriknya lebih besar."
+    },
+    {
+     "text": "N₂⁺ dibanding N₂",
+     "misconception": "Melepas elektron dikira selalu memperkuat ikatan seperti pada O₂, padahal HOMO N₂ adalah orbital ikatan."
+    },
+    {
+     "text": "F₂ dibanding F₂⁺",
+     "misconception": "Molekul netral dikira selalu berikatan lebih kuat daripada ionnya."
+    },
+    {
+     "text": "O₂⁺ dibanding O₂"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Bandingkan orde ikatannya. O₂⁺ (2,5) > O₂ (2), jadi ikatan O₂⁺ lebih kuat. Pasangan lain terbalik: O₂⁻ (1,5) < O₂ (2), O₂²⁻ (1) < O₂⁻ (1,5), N₂⁺ (2,5) < N₂ (3), dan F₂ (1) < F₂⁺ (1,5)."
+  },
+  {
+   "id": "kim.orbital_molekul.om_heteronuklir.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.om_heteronuklir"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang diagram orbital molekul diatomik heteronuklir berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena atom penyusunnya berbeda, orde ikatan molekul heteronuklir seperti NF tidak dapat dihitung dengan rumus ½ (elektron ikatan − elektron antiikatan).",
+     "truth": false,
+     "atom": "kim.orbital_molekul.om_heteronuklir",
+     "why": "Rumus orde ikatan berlaku juga untuk molekul heteronuklir. NF memiliki 12 elektron valensi: ikatan 8, antiikatan 4, orde = 2.",
+     "true_version": "Orde ikatan molekul heteronuklir seperti NF dihitung dengan rumus yang sama, ½ (elektron ikatan − elektron antiikatan); untuk NF hasilnya 2.",
+     "misconception": "Rumus orde ikatan dari teori OM hanya berlaku untuk molekul homonuklir."
+    },
+    {
+     "text": "Pada diagram OM molekul CO, orbital atom 2s dan 2p milik O digambar lebih rendah energinya daripada orbital atom 2s dan 2p milik C.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.om_heteronuklir",
+     "why": "O lebih elektronegatif daripada C; elektronnya lebih kuat ditarik inti, sehingga energi orbital atomnya lebih rendah."
+    },
+    {
+     "text": "Molekul NO memiliki satu elektron tak berpasangan di orbital π*2p sehingga bersifat paramagnetik.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.om_heteronuklir",
+     "why": "NO memiliki 5 + 6 = 11 elektron valensi; setelah orbital sampai σ2p dan π2p terisi (10 elektron), elektron ke-11 menempati π*2p sendirian."
+    },
+    {
+     "text": "Ion CN⁻ bersifat diamagnetik dan memiliki orde ikatan 3.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.om_heteronuklir",
+     "why": "CN⁻ memiliki 4 + 5 + 1 = 10 elektron valensi: elektron ikatan 8, antiikatan 2, orde = 3, dan semua elektron berpasangan."
+    }
+   ],
+   "explanation": "Pada molekul heteronuklir, orbital atom dari atom yang lebih elektronegatif digambar lebih rendah, tetapi cara mengisi dan menghitung orde ikatan tetap sama. CN⁻ (10 e) berorde 3 dan diamagnetik, NO (11 e) berorde 2,5 dengan satu elektron tak berpasangan, dan NF (12 e) berorde 2."
+  },
+  {
+   "id": "kim.orbital_molekul.om_heteronuklir.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.om_heteronuklir"
+   ],
+   "stem": "Pada diagram orbital molekul CO, orbital atom milik O digambar lebih rendah daripada orbital atom milik C. Alasan yang tepat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "O lebih elektronegatif sehingga elektronnya lebih kuat ditarik inti"
+    },
+    {
+     "text": "O memiliki jari-jari atom lebih besar sehingga elektronnya lebih stabil",
+     "misconception": "Atom O dikira lebih besar daripada atom C, padahal dalam satu periode jari-jari mengecil ke kanan."
+    },
+    {
+     "text": "O memiliki lebih banyak elektron sehingga orbitalnya lebih penuh",
+     "misconception": "Energi orbital dikira ditentukan oleh banyaknya elektron yang mengisi, bukan oleh tarikan inti."
+    },
+    {
+     "text": "Atom yang ditulis kedua dalam rumus selalu digambar lebih rendah",
+     "misconception": "Posisi orbital atom dalam diagram dikira ditentukan oleh urutan penulisan rumus."
+    },
+    {
+     "text": "O memiliki energi ionisasi lebih kecil daripada C, jadi orbitalnya lebih rendah",
+     "misconception": "Energi ionisasi O dikira lebih kecil daripada C; padahal EI O lebih besar, sesuai orbitalnya yang lebih rendah."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Atom yang lebih elektronegatif menarik elektronnya lebih kuat (muatan inti efektifnya lebih besar), sehingga energi orbital atomnya lebih rendah. O lebih elektronegatif daripada C, jadi orbital 2s dan 2p milik O digambar di bawah orbital C. Akibatnya orbital ikatan CO lebih banyak bersifat orbital O."
+  },
+  {
+   "id": "kim.orbital_molekul.om_heteronuklir.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.om_heteronuklir"
+   ],
+   "stem": "Menurut teori orbital molekul, molekul NF (N golongan 5A, F golongan 7A) memiliki orde ikatan dan jumlah elektron tak berpasangan berturut-turut …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1 dan 0",
+     "misconception": "Ikatan N–F dikira selalu tunggal seperti dalam NF₃, dengan semua elektron berpasangan."
+    },
+    {
+     "text": "2 dan 0",
+     "misconception": "Molekul dengan jumlah elektron genap dikira pasti diamagnetik."
+    },
+    {
+     "text": "2 dan 2"
+    },
+    {
+     "text": "2,5 dan 1",
+     "misconception": "Elektron valensi F dihitung 6 sehingga NF dianggap memiliki 11 elektron valensi seperti NO."
+    },
+    {
+     "text": "3 dan 0",
+     "misconception": "NF disamakan dengan N₂ karena sama-sama mengandung atom N."
+    }
+   ],
+   "answer": "C",
+   "explanation": "NF memiliki 5 + 7 = 12 elektron valensi, sama dengan O₂. Elektron ikatan 8, antiikatan 4 (2 di σ*2s dan 2 di π*2p), jadi orde = ½ (8 − 4) = 2. Dua elektron π*2p menempati dua orbital π* yang berbeda dengan spin sejajar (aturan Hund), sehingga ada 2 elektron tak berpasangan."
+  },
+  {
+   "id": "kim.orbital_molekul.om_heteronuklir.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.orbital_molekul.om_heteronuklir"
+   ],
+   "stem": "Molekul diatomik netral XY tersusun atas atom X dari golongan {a}A dan atom Y dari golongan {b}A; keduanya unsur periode 2 (misalnya golongan 4A dan 6A membentuk CO). Hitung orde ikatan XY menurut teori orbital molekul.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      4,
+      5,
+      0
+     ],
+     "b": [
+      6,
+      7,
+      0
+     ]
+    },
+    "answer": "(16 - (a + b)) / 2",
+    "steps": [
+     {
+      "text": "Total elektron valensi = {a} + {b}",
+      "expr": "a + b"
+     },
+     {
+      "text": "Sepuluh elektron pertama mengisi σ2s, σ*2s, π2p, dan σ2p. Elektron ikatan (σ2s, π2p, σ2p) = 2 + 4 + 2",
+      "expr": "2 + 4 + 2"
+     },
+     {
+      "text": "Elektron antiikatan = 2 di σ*2s ditambah sisanya di π*2p = ({a} + {b}) − 8",
+      "expr": "a + b - 8"
+     },
+     {
+      "text": "Orde ikatan = ½ × (8 − (({a} + {b}) − 8))",
+      "expr": "(8 - (a + b - 8)) / 2"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada molekul heteronuklir, orbital atom yang lebih elektronegatif lebih rendah, tetapi pengisian elektronnya tetap sama seperti diatomik homonuklir. Setelah 10 elektron, semua orbital ikatan penuh dan elektron berikutnya masuk π*2p. CO (10 e) berorde 3, CF dan NO (11 e) 2,5, dan NF (12 e) 2."
+  },
+  {
+   "id": "kim.orbital_molekul.homo_lumo.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.homo_lumo"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang HOMO dan LUMO molekul diatomik periode 2 berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "HOMO molekul N₂ adalah orbital σ2p, bukan orbital π2p.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.homo_lumo",
+     "why": "Pada N₂ urutan energinya σ2s, σ*2s, π2p, σ2p; sepuluh elektron valensi mengisi sampai σ2p, jadi σ2p adalah orbital terisi tertinggi."
+    },
+    {
+     "text": "LUMO molekul F₂ adalah orbital π*2p.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.homo_lumo",
+     "why": "F₂ memiliki 14 elektron valensi sehingga π*2p sudah penuh. Orbital kosong terendahnya adalah σ*2p.",
+     "true_version": "LUMO molekul F₂ adalah orbital σ*2p karena orbital π*2p-nya sudah terisi penuh.",
+     "misconception": "LUMO molekul diatomik selalu orbital π*2p, berapa pun jumlah elektronnya."
+    },
+    {
+     "text": "HOMO molekul C₂ adalah orbital π2p.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.homo_lumo",
+     "why": "C₂ memiliki 8 elektron valensi: (σ2s)²(σ*2s)²(π2p)⁴. Orbital terisi tertinggi adalah π2p; σ2p masih kosong."
+    },
+    {
+     "text": "LUMO suatu molekul selalu berupa orbital antiikatan, karena semua orbital ikatan pasti terisi lebih dulu.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.homo_lumo",
+     "why": "LUMO adalah orbital kosong yang energinya paling rendah; bisa saja orbital ikatan bila elektronnya belum cukup. Contoh: LUMO C₂ adalah σ2p, sebuah orbital ikatan.",
+     "true_version": "LUMO suatu molekul bisa berupa orbital ikatan (misalnya σ2p pada C₂) atau antiikatan, tergantung orbital kosong mana yang energinya paling rendah.",
+     "misconception": "Orbital ikatan selalu sudah penuh sehingga LUMO pasti orbital antiikatan."
+    }
+   ],
+   "explanation": "Untuk menentukan HOMO dan LUMO, isi diagram OM dengan elektron valensi sesuai urutan energinya. Orbital terisi paling atas adalah HOMO, orbital kosong paling bawah adalah LUMO. N₂: HOMO σ2p; C₂: HOMO π2p dan LUMO σ2p (orbital ikatan); F₂: π*2p penuh, jadi LUMO-nya σ*2p."
+  },
+  {
+   "id": "kim.orbital_molekul.homo_lumo.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.homo_lumo"
+   ],
+   "stem": "HOMO dan LUMO molekul N₂ berturut-turut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "π2p dan π*2p",
+     "misconception": "Urutan energi O₂ dan F₂ (σ2p di bawah π2p) dipakai untuk N₂."
+    },
+    {
+     "text": "σ2p dan σ*2p",
+     "misconception": "LUMO dikira selalu pasangan antiikatan dari orbital HOMO."
+    },
+    {
+     "text": "σ*2s dan σ2p",
+     "misconception": "HOMO dikira orbital antiikatan terakhir yang terisi, bukan orbital terisi yang energinya tertinggi."
+    },
+    {
+     "text": "π*2p dan σ*2p",
+     "misconception": "Elektron N₂ dikira sudah mengisi π*2p seperti pada O₂."
+    },
+    {
+     "text": "σ2p dan π*2p"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Urutan energi OM N₂ adalah σ2s, σ*2s, π2p, σ2p, π*2p, σ*2p. Sepuluh elektron valensi mengisi sampai σ2p, jadi HOMO = σ2p. Orbital kosong terendah berikutnya adalah π*2p, jadi LUMO = π*2p."
+  },
+  {
+   "id": "kim.orbital_molekul.homo_lumo.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.homo_lumo"
+   ],
+   "stem": "Dalam senyawa karbonil logam seperti Ni(CO)₄, ligan CO terikat pada atom logam melalui atom C, bukan atom O. Penjelasan yang sesuai dengan teori orbital molekul adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Atom C lebih elektronegatif daripada O sehingga lebih kuat menyumbang elektron",
+     "misconception": "C dikira lebih elektronegatif daripada O, dan atom yang lebih elektronegatif dikira lebih mudah menyumbang elektron."
+    },
+    {
+     "text": "HOMO CO berupa orbital σ yang terutama terpusat pada atom C"
+    },
+    {
+     "text": "HOMO CO berupa orbital π* yang terutama terpusat pada atom O",
+     "misconception": "HOMO CO dikira orbital antiikatan π*, padahal π* pada CO masih kosong (LUMO)."
+    },
+    {
+     "text": "Atom O dalam CO sama sekali tidak memiliki pasangan elektron bebas",
+     "misconception": "Atom O dalam CO dikira tidak memiliki pasangan elektron bebas."
+    },
+    {
+     "text": "LUMO CO terpusat pada atom O sehingga O tidak dapat berikatan",
+     "misconception": "Atom yang menyumbangkan elektron dikira ditentukan oleh LUMO, bukan oleh HOMO."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Saat menyumbangkan pasangan elektron ke logam, molekul memakai elektron di HOMO-nya. HOMO CO adalah orbital σ yang sebagian besar berada pada atom C (mirip pasangan elektron bebas C), sehingga CO terikat melalui C. Orbital ikatan lebih banyak bersifat orbital O yang elektronegatif, sedangkan HOMO ini lebih banyak bersifat orbital C."
+  },
+  {
+   "id": "kim.orbital_molekul.spesies_isoelektronik_om.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.spesies_isoelektronik_om"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang spesies diatomik isoelektronik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion NO⁻ bersifat paramagnetik seperti O₂ karena keduanya memiliki 12 elektron valensi.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.spesies_isoelektronik_om",
+     "why": "NO⁻ memiliki 5 + 6 + 1 = 12 elektron valensi seperti O₂, sehingga dua elektron π*2p-nya tidak berpasangan."
+    },
+    {
+     "text": "NO⁺ dan CN⁻ sama-sama memiliki orde ikatan 3.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.spesies_isoelektronik_om",
+     "why": "NO⁺ memiliki 5 + 6 − 1 = 10 dan CN⁻ memiliki 4 + 5 + 1 = 10 elektron valensi; keduanya isoelektronik dengan N₂ sehingga berorde 3."
+    },
+    {
+     "text": "Karena isoelektronik, molekul CO dan N₂ memiliki panjang ikatan dan energi ikatan yang persis sama.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.spesies_isoelektronik_om",
+     "why": "Isoelektronik hanya menjamin pengisian OM dan orde ikatan yang sama. Atomnya berbeda, sehingga panjang ikatan CO (112,8 pm) berbeda dari N₂ (109,8 pm), begitu pula energi ikatannya.",
+     "true_version": "CO dan N₂ isoelektronik sehingga orde ikatannya sama (3), tetapi panjang ikatan dan energi ikatannya berbeda.",
+     "misconception": "Spesies isoelektronik memiliki semua sifat ikatan yang identik, termasuk panjang dan energi ikatan."
+    },
+    {
+     "text": "Ion CN⁻ isoelektronik dengan radikal CN netral karena keduanya tersusun atas atom C dan N.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.spesies_isoelektronik_om",
+     "why": "Isoelektronik berarti jumlah elektronnya sama, bukan atomnya sama. CN⁻ memiliki 10 elektron valensi, CN netral hanya 9.",
+     "true_version": "Ion CN⁻ (10 elektron valensi) tidak isoelektronik dengan radikal CN netral (9 elektron valensi), walaupun atom penyusunnya sama.",
+     "misconception": "Spesies yang tersusun atas atom yang sama dianggap isoelektronik, tanpa memperhitungkan muatannya."
+    }
+   ],
+   "explanation": "Isoelektronik berarti jumlah elektron (valensi) sama; hitung dengan menjumlahkan elektron valensi atom lalu mengurangi muatan. Spesies diatomik periode 2 yang isoelektronik memiliki konfigurasi OM, orde ikatan, dan sifat magnet yang sama, tetapi panjang dan energi ikatannya tetap bisa berbeda karena atomnya berbeda."
+  },
+  {
+   "id": "kim.orbital_molekul.spesies_isoelektronik_om.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.spesies_isoelektronik_om"
+   ],
+   "stem": "Spesies manakah yang isoelektronik dengan O₂⁺ (jumlah elektron valensinya sama)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NO⁺",
+     "misconception": "NO⁺ dikira isoelektronik dengan O₂⁺ karena keduanya sama-sama kation bermuatan +1."
+    },
+    {
+     "text": "O₂⁻",
+     "misconception": "O₂⁻ dikira isoelektronik dengan O₂⁺ karena keduanya berasal dari O₂ dan muatannya sama-sama satu."
+    },
+    {
+     "text": "N₂⁺",
+     "misconception": "Spesies yang orde ikatannya sama (2,5) dikira pasti isoelektronik."
+    },
+    {
+     "text": "NO"
+    },
+    {
+     "text": "NF",
+     "misconception": "Muatan +1 pada O₂⁺ tidak diperhitungkan sehingga O₂⁺ dihitung memiliki 12 elektron valensi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "O₂⁺ memiliki 6 + 6 − 1 = 11 elektron valensi. NO memiliki 5 + 6 = 11, jadi keduanya isoelektronik (orde 2,5, satu elektron tak berpasangan). NO⁺ dan N₂⁺ memiliki 10 dan 9, O₂⁻ 13, dan NF 12 elektron valensi. N₂⁺ memang berorde 2,5 juga, tetapi jumlah elektronnya berbeda."
+  },
+  {
+   "id": "kim.orbital_molekul.spesies_isoelektronik_om.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.spesies_isoelektronik_om"
+   ],
+   "stem": "Pasangan spesies berikut yang TIDAK isoelektronik adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "O₂²⁻ dan NO⁻"
+    },
+    {
+     "text": "CO dan NO⁺",
+     "misconception": "Muatan +1 pada NO⁺ dihitung sebagai tambahan elektron, sehingga NO⁺ dianggap memiliki 12 elektron valensi."
+    },
+    {
+     "text": "O₂ dan NF",
+     "misconception": "Dua molekul yang tidak memiliki unsur yang sama dikira tidak mungkin isoelektronik."
+    },
+    {
+     "text": "O₂⁺ dan NO",
+     "misconception": "Muatan +1 pada O₂⁺ lupa dikurangkan sehingga O₂⁺ dihitung memiliki 12 elektron valensi."
+    },
+    {
+     "text": "F₂ dan O₂²⁻",
+     "misconception": "Molekul netral dikira tidak mungkin isoelektronik dengan suatu anion."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Hitung elektron valensi (jumlah elektron valensi atom dikurangi muatan): O₂²⁻ 14 tetapi NO⁻ 12, jadi pasangan ini tidak isoelektronik. Pasangan lain sama: CO dan NO⁺ 10, O₂ dan NF 12, O₂⁺ dan NO 11, F₂ dan O₂²⁻ 14."
+  },
+  {
+   "id": "kim.orbital_molekul.energi_ionisasi_molekul.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.energi_ionisasi_molekul"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ionisasi molekul diatomik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ionisasi F₂ menjadi F₂⁺ menurunkan orde ikatan dari 1 menjadi 0,5.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.energi_ionisasi_molekul",
+     "why": "HOMO F₂ adalah π*2p antiikatan. Melepas satu elektron antiikatan menaikkan orde ikatan menjadi ½ (8 − 5) = 1,5.",
+     "true_version": "Ionisasi F₂ menjadi F₂⁺ menaikkan orde ikatan dari 1 menjadi 1,5 karena elektron dilepas dari orbital π*2p antiikatan.",
+     "misconception": "Melepas elektron dari molekul selalu menurunkan orde ikatan."
+    },
+    {
+     "text": "Energi ionisasi pertama molekul O₂ lebih kecil daripada energi ionisasi pertama atom O.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.energi_ionisasi_molekul",
+     "why": "HOMO O₂ adalah π*2p antiikatan yang energinya di atas orbital 2p atom O, sehingga lebih mudah dilepas (sekitar 12,1 eV dibanding 13,6 eV)."
+    },
+    {
+     "text": "Energi ionisasi pertama molekul N₂ lebih kecil daripada energi ionisasi pertama atom N.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.energi_ionisasi_molekul",
+     "why": "HOMO N₂ adalah σ2p, orbital ikatan yang energinya di bawah orbital 2p atom N, sehingga lebih sulit dilepas (sekitar 15,6 eV dibanding 14,5 eV).",
+     "true_version": "Energi ionisasi pertama molekul N₂ lebih besar daripada energi ionisasi pertama atom N karena HOMO N₂ adalah orbital ikatan yang energinya lebih rendah daripada orbital 2p atom N.",
+     "misconception": "Elektron dalam molekul selalu lebih mudah dilepas daripada elektron dalam atom bebasnya."
+    },
+    {
+     "text": "Ionisasi NO menjadi NO⁺ memperpendek ikatan N–O.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.energi_ionisasi_molekul",
+     "why": "HOMO NO adalah π*2p yang berisi satu elektron. Melepasnya menaikkan orde ikatan dari 2,5 menjadi 3, sehingga ikatan memendek."
+    }
+   ],
+   "explanation": "Ionisasi melepas elektron dari HOMO. Jika HOMO antiikatan (O₂, NO, F₂), orde ikatan naik dan HOMO itu lebih tinggi daripada orbital atomnya, sehingga energi ionisasi molekul lebih kecil daripada atomnya. Jika HOMO orbital ikatan (N₂), orde ikatan turun dan energi ionisasi molekul lebih besar daripada atomnya."
+  },
+  {
+   "id": "kim.orbital_molekul.energi_ionisasi_molekul.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.energi_ionisasi_molekul"
+   ],
+   "stem": "Ikatan pada spesies manakah yang menjadi LEBIH LEMAH bila spesies itu kehilangan satu elektron?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "O₂",
+     "misconception": "Melepas elektron dikira selalu melemahkan ikatan, apa pun orbital asal elektron itu."
+    },
+    {
+     "text": "NO",
+     "misconception": "HOMO NO dikira orbital ikatan karena NO memiliki orde ikatan yang tinggi."
+    },
+    {
+     "text": "N₂"
+    },
+    {
+     "text": "F₂",
+     "misconception": "HOMO F₂ dikira orbital ikatan σ2p seperti pada N₂."
+    },
+    {
+     "text": "O₂⁻",
+     "misconception": "Elektron ekstra pada anion dikira menempati orbital ikatan, sehingga melepasnya dianggap melemahkan ikatan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Elektron yang lepas berasal dari HOMO. HOMO N₂ adalah σ2p ikatan, sehingga orde turun dari 3 menjadi 2,5 dan ikatan melemah. Pada O₂, NO, F₂, dan O₂⁻ HOMO-nya π*2p antiikatan, sehingga melepas satu elektron justru menaikkan orde ikatan dan memperkuat ikatan."
+  },
+  {
+   "id": "kim.orbital_molekul.energi_ionisasi_molekul.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.energi_ionisasi_molekul"
+   ],
+   "stem": "Energi ionisasi pertama O₂ (sekitar 12,1 eV) lebih kecil daripada atom O (13,6 eV), sedangkan energi ionisasi pertama N₂ (sekitar 15,6 eV) lebih besar daripada atom N (14,5 eV). Penjelasan yang tepat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Molekul O₂ jauh lebih besar daripada N₂, sehingga elektron terluar O₂ lebih jauh dari kedua inti",
+     "misconception": "Perbedaan energi ionisasi molekul dikira hanya ditentukan ukuran molekul, bukan jenis orbital HOMO."
+    },
+    {
+     "text": "O lebih elektronegatif daripada N, sehingga molekul O₂ lebih mudah melepaskan elektron daripada N₂",
+     "misconception": "Atom yang lebih elektronegatif dikira lebih mudah melepaskan elektron."
+    },
+    {
+     "text": "O₂ bersifat paramagnetik, dan spesies paramagnetik selalu berenergi ionisasi lebih kecil daripada atomnya",
+     "misconception": "Sifat paramagnetik dikira langsung menentukan besar energi ionisasi."
+    },
+    {
+     "text": "HOMO kedua molekul adalah orbital ikatan, tetapi orbital ikatan O₂ lebih lemah daripada orbital ikatan N₂",
+     "misconception": "HOMO O₂ dikira orbital ikatan, padahal HOMO O₂ adalah π*2p antiikatan."
+    },
+    {
+     "text": "HOMO O₂ berupa π*2p di atas tingkat 2p atom O, sedangkan HOMO N₂ berupa σ2p di bawah tingkat 2p atom N"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Energi ionisasi pertama molekul adalah energi untuk melepas elektron dari HOMO. HOMO O₂ adalah orbital antiikatan π*2p yang energinya lebih tinggi daripada orbital 2p atom O, jadi lebih mudah dilepas. HOMO N₂ adalah orbital ikatan σ2p yang energinya lebih rendah daripada orbital 2p atom N, jadi lebih sulit dilepas."
+  },
+  {
+   "id": "kim.orbital_molekul.om_terdelokalisasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.om_terdelokalisasi"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang orbital molekul π terdelokalisasi berikut.",
+   "statements": [
+    {
+     "text": "Dalam molekul ozon (O₃), elektron π terlokalisasi pada satu ikatan O=O, sehingga ozon memiliki satu ikatan O–O yang pendek dan satu yang panjang.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.om_terdelokalisasi",
+     "why": "OM π ikatan ozon tersebar di ketiga atom O, sehingga kedua ikatan O–O identik (≈ 128 pm) dengan orde ikatan masing-masing 1,5.",
+     "true_version": "Dalam ozon, elektron π terdelokalisasi di ketiga atom O, sehingga kedua ikatan O–O sama panjang (≈ 128 pm) dengan orde ikatan 1,5.",
+     "misconception": "Satu struktur Lewis (dengan satu O=O dan satu O–O) menggambarkan molekul ozon yang sebenarnya."
+    },
+    {
+     "text": "Pada ozon (O₃), tiga orbital 2p yang tegak lurus bidang molekul bergabung menjadi tiga OM π: satu ikatan, satu nonikatan, dan satu antiikatan.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.om_terdelokalisasi",
+     "why": "Tiga orbital atom yang bergabung selalu menghasilkan tiga OM. Untuk sistem tiga pusat seperti O₃ atau alil, ketiganya adalah OM ikatan, nonikatan, dan antiikatan."
+    },
+    {
+     "text": "Pada kation alil (CH₂=CH–CH₂⁺), muatan positif tersebar sama besar pada atom C1 dan C3, sedangkan atom C2 tidak menanggung muatan positif.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.om_terdelokalisasi",
+     "why": "Kation alil kehilangan elektron dari OM nonikatan, yang hanya berada di C1 dan C3 (simpul di C2). Maka kekurangan elektron, yaitu muatan positif, terbagi rata pada C1 dan C3."
+    },
+    {
+     "text": "Butadiena (CH₂=CH–CH=CH₂) hanya memiliki dua OM π, karena di dalam molekulnya terdapat dua ikatan rangkap C=C.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.om_terdelokalisasi",
+     "why": "Jumlah OM π sama dengan jumlah orbital p yang bergabung. Butadiena memiliki empat atom C sp², jadi empat orbital p dan empat OM π.",
+     "true_version": "Butadiena memiliki empat OM π (dua ikatan yang terisi dan dua antiikatan yang kosong), karena empat orbital p bergabung.",
+     "misconception": "Jumlah OM π sama dengan jumlah ikatan rangkap yang ditulis dalam struktur Lewis."
+    }
+   ],
+   "explanation": "Orbital p yang sejajar pada atom-atom berurutan bergabung menjadi OM π yang meliputi seluruh atom itu: n orbital p menghasilkan n OM π. Akibatnya ikatan menjadi seragam (O₃) dan muatan positif kation alil tersebar ke atom-atom tempat OM nonikatan (yang kini kosong) berada, yaitu C1 dan C3."
+  },
+  {
+   "id": "kim.orbital_molekul.om_terdelokalisasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.om_terdelokalisasi"
+   ],
+   "exam_only": false,
+   "stem": "Kedua ikatan O–O pada ozon (O₃) sama panjang, sekitar 128 pm, yaitu di antara O=O pada O₂ (121 pm) dan O–O pada H₂O₂ (148 pm). Penjelasan teori orbital molekul yang paling tepat untuk fakta ini adalah …",
+   "options": [
+    {
+     "text": "Molekul ozon berganti sangat cepat antara dua struktur resonansi, sehingga yang terukur adalah panjang rata-rata keduanya.",
+     "misconception": "Struktur resonansi adalah molekul-molekul nyata yang saling berganti, bukan satu struktur terdelokalisasi."
+    },
+    {
+     "text": "Keempat elektron π mengisi OM ikatan dan OM nonikatan yang sama-sama mengikat, sehingga orde tiap ikatan O–O adalah 2.",
+     "misconception": "OM nonikatan ikut menambah orde ikatan seperti OM ikatan."
+    },
+    {
+     "text": "Atom O pusat berhibridisasi sp³ sehingga kedua orbital hibridanya identik dan membentuk dua ikatan yang sama.",
+     "misconception": "Atom O pusat pada ozon berhibridisasi sp³; padahal ia sp² (sudut ≈ 117°) dan ikatan yang sama berasal dari delokalisasi π."
+    },
+    {
+     "text": "Dua elektron di OM π ikatan tersebar pada ketiga atom O, dan OM nonikatan tidak mengikat, sehingga orde tiap ikatan O–O adalah 1,5."
+    },
+    {
+     "text": "Ozon tidak memiliki ikatan π sama sekali; elektron p menjadi pasangan bebas di atom O ujung, sehingga kedua ikatan tunggal.",
+     "misconception": "Ikatan yang lebih pendek dari ikatan tunggal tetap dapat dijelaskan tanpa ikatan π; padahal 128 pm jauh lebih pendek dari O–O tunggal (148 pm)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Tiga orbital 2p membentuk OM π ikatan, nonikatan, dan antiikatan. Empat elektron π mengisi OM ikatan dan nonikatan. Hanya sepasang elektron di OM ikatan yang memberi satu ikatan π, terbagi atas dua ikatan O–O: orde tiap ikatan = 1 (σ) + ½ (π) = 1,5. Karena itu panjangnya di antara ikatan tunggal dan rangkap dua."
+  },
+  {
+   "id": "kim.orbital_molekul.om_terdelokalisasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.om_terdelokalisasi"
+   ],
+   "exam_only": false,
+   "stem": "Pada radikal alil (•CH₂–CH=CH₂), elektron tak berpasangan menempati OM π nonikatan. Menurut teori OM, di mana kerapatan elektron tak berpasangan itu berada?",
+   "options": [
+    {
+     "text": "Hanya pada atom C2 (karbon pusat), karena atom pusat terikat pada dua atom karbon lainnya.",
+     "misconception": "OM nonikatan terpusat di atom tengah; padahal justru atom tengah adalah simpulnya."
+    },
+    {
+     "text": "Sama besar pada atom C1 dan C3, dan nol pada atom C2 yang merupakan simpul OM nonikatan."
+    },
+    {
+     "text": "Tersebar merata pada ketiga atom karbon, masing-masing sepertiga elektron.",
+     "misconception": "Setiap OM terdelokalisasi tersebar merata di semua atom, tanpa simpul."
+    },
+    {
+     "text": "Hanya pada atom C1, yaitu atom yang digambar membawa titik radikal pada struktur Lewis.",
+     "misconception": "Satu struktur Lewis menunjukkan letak elektron yang sebenarnya, tanpa delokalisasi."
+    },
+    {
+     "text": "Pada atom C1 dan C3 masing-masing seperempat, dan setengah sisanya pada atom C2.",
+     "misconception": "Pola kerapatan OM ikatan (terbesar di atom pusat) berlaku juga untuk OM nonikatan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "OM nonikatan sistem alil berbentuk ψ₂ ∝ p₁ − p₃: koefisien di C2 nol (simpul), sedangkan di C1 dan C3 sama besar. Jadi elektron tak berpasangan berada setengah di C1 dan setengah di C3, cocok dengan dua struktur resonansi radikal alil."
+  },
+  {
+   "id": "kim.orbital_molekul.huckel_butadiena.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.orbital_molekul.huckel_butadiena"
+   ],
+   "exam_only": false,
+   "stem": "Menurut metode Hückel, energi OM π benzena adalah α + 2β, α + β (dua OM), α − β (dua OM), dan α − 2β, sedangkan satu ikatan C=C terlokalisasi (etena) memiliki energi π 2α + 2β. Jika |β| = {b} kJ/mol, berapa besar energi delokalisasi benzena?",
+   "template": {
+    "vars": {
+     "b": [
+      60,
+      90,
+      0
+     ]
+    },
+    "answer": "2 * b",
+    "steps": [
+     {
+      "text": "Enam elektron π mengisi α + 2β (2 elektron) dan α + β (4 elektron): E_π = 6α + 8β. Tiga C=C terlokalisasi: 3(2α + 2β) = 6α + 6β. Selisih koefisien β = 8 − 6",
+      "expr": "8 - 6"
+     },
+     {
+      "text": "Energi delokalisasi = 2|β| = 2 × {b} kJ/mol",
+      "expr": "2 * b"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Isi keenam elektron π ke tiga OM ikatan benzena: E_π = 6α + 8β. Struktur Kekulé dengan tiga C=C terlokalisasi memberi 6α + 6β. Selisihnya 2β; karena β negatif, benzena lebih stabil sebesar 2|β|."
+  },
+  {
+   "id": "kim.orbital_molekul.huckel_butadiena.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.orbital_molekul.huckel_butadiena"
+   ],
+   "exam_only": false,
+   "stem": "Menurut metode Hückel, energi OM π butadiena adalah α ± 1,618β dan α ± 0,618β, sedangkan satu ikatan C=C terlokalisasi memiliki energi π 2α + 2β. Jika |β| = {b} kJ/mol, berapa besar energi delokalisasi butadiena?",
+   "template": {
+    "vars": {
+     "b": [
+      60,
+      90,
+      0
+     ]
+    },
+    "answer": "(2 * sqrt(5) - 4) * b",
+    "steps": [
+     {
+      "text": "Empat elektron π mengisi α + 1,618β dan α + 0,618β: koefisien β total = 2 × (1,618 + 0,618)",
+      "expr": "2 * (1.618 + 0.618)"
+     },
+     {
+      "text": "E_π = 4α + 4,472β; dua C=C terlokalisasi = 4α + 4β. Selisih koefisien β = 4,472 − 4",
+      "expr": "2 * sqrt(5) - 4"
+     },
+     {
+      "text": "Energi delokalisasi = 0,472 × {b} kJ/mol",
+      "expr": "(2 * sqrt(5) - 4) * b"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Hanya dua OM ikatan yang terisi (masing-masing 2 elektron): E_π = 4α + 4,472β. Dua ikatan C=C terlokalisasi memberi 4α + 4β. Energi delokalisasi = 0,472|β|, jauh lebih kecil daripada benzena (2|β|)."
+  },
+  {
+   "id": "kim.orbital_molekul.huckel_butadiena.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.orbital_molekul.huckel_butadiena"
+   ],
+   "exam_only": false,
+   "stem": "Menurut metode Hückel, energi OM π sistem alil adalah α + 1,414β, α, dan α − 1,414β. Pembandingnya adalah struktur terlokalisasi: satu ikatan C=C (2α + 2β) ditambah dua elektron pada orbital p karbon terisolasi (2α). Jika |β| = {b} kJ/mol, berapa besar energi delokalisasi anion alil (CH₂=CH–CH₂⁻)?",
+   "template": {
+    "vars": {
+     "b": [
+      60,
+      90,
+      0
+     ]
+    },
+    "answer": "(2 * sqrt(2) - 2) * b",
+    "steps": [
+     {
+      "text": "Empat elektron π: 2 di α + 1,414β dan 2 di α. Koefisien β total = 2 × 1,414",
+      "expr": "2 * sqrt(2)"
+     },
+     {
+      "text": "E_π = 4α + 2,828β; struktur terlokalisasi = 4α + 2β. Selisih koefisien β = 2,828 − 2",
+      "expr": "2 * sqrt(2) - 2"
+     },
+     {
+      "text": "Energi delokalisasi = 0,828 × {b} kJ/mol",
+      "expr": "(2 * sqrt(2) - 2) * b"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada anion alil, dua elektron mengisi OM ikatan (α + 1,414β) dan dua mengisi OM nonikatan (α), yang tidak menambah energi β. E_π = 4α + 2,828β dibanding 4α + 2β untuk struktur terlokalisasi, jadi energi delokalisasinya 0,828|β|."
+  },
+  {
+   "id": "kim.orbital_molekul.huckel_butadiena.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.huckel_butadiena"
+   ],
+   "exam_only": false,
+   "stem": "Energi OM π butadiena menurut metode Hückel adalah α ± 1,618β dan α ± 0,618β. Berapa selisih energi HOMO–LUMO butadiena?",
+   "options": [
+    {
+     "text": "0,618|β|",
+     "misconception": "Selisih HOMO–LUMO sama dengan jarak HOMO ke α, bukan jarak antara α + 0,618β dan α − 0,618β."
+    },
+    {
+     "text": "1,618|β|",
+     "misconception": "Selisih HOMO–LUMO dibaca langsung dari koefisien OM terendah."
+    },
+    {
+     "text": "2|β|",
+     "misconception": "Konjugasi tidak mengubah selisih HOMO–LUMO, sehingga butadiena sama dengan etena."
+    },
+    {
+     "text": "3,236|β|",
+     "misconception": "HOMO–LUMO adalah selisih OM terendah (ψ₁) dan OM tertinggi (ψ₄)."
+    },
+    {
+     "text": "1,236|β|"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Empat elektron π mengisi ψ₁ (α + 1,618β) dan ψ₂ (α + 0,618β). HOMO = ψ₂, LUMO = ψ₃ (α − 0,618β). Selisihnya 2 × 0,618|β| = 1,236|β|, lebih kecil daripada etena (2|β|), sehingga butadiena menyerap pada panjang gelombang lebih panjang."
+  },
+  {
+   "id": "kim.orbital_molekul.huckel_butadiena.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.huckel_butadiena"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang OM π butadiena dan benzena menurut metode Hückel berikut.",
+   "statements": [
+    {
+     "text": "Besar energi delokalisasi benzena menurut Hückel (2|β|) lebih dari empat kali besar energi delokalisasi butadiena.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.huckel_butadiena",
+     "why": "Benzena: 8β − 6β = 2β. Butadiena: 4,472β − 4β = 0,472β. Perbandingannya 2/0,472 ≈ 4,2."
+    },
+    {
+     "text": "Pada butadiena, HOMO adalah OM π berenergi α + 0,618β, yang memiliki satu simpul di antara atom C2 dan C3.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.huckel_butadiena",
+     "why": "Empat elektron mengisi α + 1,618β dan α + 0,618β, jadi HOMO = ψ₂. Koefisien ψ₂ (0,60; 0,37; −0,37; −0,60) berganti tanda di antara C2 dan C3: satu simpul di sana."
+    },
+    {
+     "text": "Pada benzena, keenam elektron π mengisi tiga OM ikatan: satu OM berenergi α + 2β dan dua OM terdegenerasi berenergi α + β.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.huckel_butadiena",
+     "why": "OM π benzena: α + 2β, α + β (2×), α − β (2×), α − 2β. Enam elektron mengisi tiga OM terendah, yaitu ketiga OM ikatan."
+    },
+    {
+     "text": "Karena parameter β pada metode Hückel bernilai positif, OM benzena berenergi α + 2β adalah OM π dengan energi tertinggi.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.huckel_butadiena",
+     "why": "β (dan α) bernilai negatif, sehingga α + 2β adalah OM π paling rendah dan paling mengikat.",
+     "true_version": "Karena β bernilai negatif, OM benzena berenergi α + 2β adalah OM π dengan energi terendah (paling stabil).",
+     "misconception": "Tanda + pada α + 2β berarti energinya lebih tinggi, karena β dianggap positif."
+    }
+   ],
+   "explanation": "Dalam metode Hückel α dan β negatif, jadi OM dengan koefisien β positif paling besar adalah yang terendah. Elektron diisi dari bawah; energi delokalisasi diperoleh dengan membandingkan E_π terhadap ikatan C=C terlokalisasi (2α + 2β per ikatan)."
+  },
+  {
+   "id": "kim.orbital_molekul.teori_pita.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.orbital_molekul.teori_pita"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang teori pita berikut.",
+   "statements": [
+    {
+     "text": "Intan bersifat isolator karena celah pita antara pita valensi dan pita konduksinya besar, sekitar 5,5 eV.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.teori_pita",
+     "why": "Energi termal pada suhu kamar (≈ 0,025 eV) jauh terlalu kecil untuk mengeksitasi elektron melintasi celah 5,5 eV, jadi pita konduksi intan praktis kosong."
+    },
+    {
+     "text": "Logam magnesium seharusnya bersifat isolator karena pita 3s-nya terisi penuh; magnesium dapat menghantarkan listrik hanya karena adanya pengotor.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.teori_pita",
+     "why": "Pada Mg, pita 3s yang penuh tumpang tindih dengan pita 3p yang kosong, sehingga tetap ada tingkat kosong yang sangat dekat.",
+     "true_version": "Magnesium adalah konduktor karena pita 3s yang terisi penuh tumpang tindih dengan pita 3p yang kosong.",
+     "misconception": "Pita yang terisi penuh selalu membuat padatan menjadi isolator, tanpa memperhatikan tumpang tindih pita."
+    },
+    {
+     "text": "Pada logam natrium, pita 3s hanya terisi setengah, sehingga elektron mudah berpindah ke tingkat kosong yang sangat dekat dan natrium menghantarkan listrik.",
+     "truth": true,
+     "atom": "kim.orbital_molekul.teori_pita",
+     "why": "N atom Na memberi N OM dalam pita 3s yang dapat menampung 2N elektron, tetapi hanya ada N elektron. Tepat di atas tingkat terisi masih ada tingkat kosong."
+    },
+    {
+     "text": "Daya hantar listrik semikonduktor murni seperti silikon menurun jika suhunya dinaikkan, sama seperti pada logam.",
+     "truth": false,
+     "atom": "kim.orbital_molekul.teori_pita",
+     "why": "Pada semikonduktor, kenaikan suhu mengeksitasi lebih banyak elektron melintasi celah pita ke pita konduksi, sehingga daya hantarnya naik.",
+     "true_version": "Daya hantar listrik semikonduktor murni naik jika suhunya dinaikkan, kebalikan dari logam.",
+     "misconception": "Semua penghantar listrik makin buruk menghantar pada suhu tinggi, seperti logam."
+    }
+   ],
+   "explanation": "Padatan menghantar listrik jika elektron di pita teratas yang berisi dapat pindah ke tingkat kosong yang sangat dekat: pita terisi sebagian atau pita yang tumpang tindih (logam). Jika ada celah pita, besarnya celah menentukan semikonduktor (kecil) atau isolator (besar)."
+  },
+  {
+   "id": "kim.orbital_molekul.teori_pita.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.teori_pita"
+   ],
+   "exam_only": false,
+   "stem": "Silikon murni didoping dengan sedikit fosfor (P). Pernyataan yang tepat tentang bahan hasil doping ini adalah …",
+   "options": [
+    {
+     "text": "Terbentuk semikonduktor tipe-n; atom P memberi tingkat donor dekat pita konduksi, dan elektron ekstranya mudah masuk ke pita konduksi."
+    },
+    {
+     "text": "Terbentuk semikonduktor tipe-p; atom P menarik elektron dari pita valensi silikon sehingga terbentuk lubang (hole).",
+     "misconception": "Fosfor (golongan 15) bersifat akseptor seperti boron; padahal P memiliki satu elektron valensi lebih banyak dari Si."
+    },
+    {
+     "text": "Terbentuk semikonduktor tipe-n; atom P memberi tingkat akseptor dekat pita valensi yang menangkap elektron silikon.",
+     "misconception": "Tipe-n terjadi karena tingkat akseptor; tingkat donor dan akseptor tertukar."
+    },
+    {
+     "text": "Bahan berubah menjadi isolator, karena atom P yang lebih besar mengganggu keteraturan kisi silikon.",
+     "misconception": "Pengotor selalu menurunkan daya hantar karena merusak kisi, seperti pada logam."
+    },
+    {
+     "text": "Bahan berubah menjadi logam sejati, karena doping menghilangkan celah pita silikon sepenuhnya.",
+     "misconception": "Doping dalam jumlah kecil menghapus celah pita; padahal ia hanya menambah tingkat energi di dalam celah."
+    }
+   ],
+   "answer": "A",
+   "explanation": "P (5 elektron valensi) menggantikan Si (4 elektron valensi). Elektron kelima menempati tingkat donor tepat di bawah pita konduksi dan mudah tereksitasi ke sana, sehingga pembawa muatannya elektron (negatif): tipe-n. Doping dengan B (3 elektron valensi) menghasilkan tipe-p."
+  },
+  {
+   "id": "kim.orbital_molekul.teori_pita.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.orbital_molekul.teori_pita"
+   ],
+   "exam_only": false,
+   "stem": "Pada sepotong logam, orbital-orbital atom membentuk pita energi, bukan tingkat-tingkat energi terpisah seperti pada molekul kecil. Penyebabnya adalah …",
+   "options": [
+    {
+     "text": "Elektron-elektron logam terus bertumbukan, sehingga energinya tersebar ke seluruh rentang tertentu.",
+     "misconception": "Pita terjadi karena tumbukan atau gerak acak elektron, bukan karena banyaknya OM."
+    },
+    {
+     "text": "Getaran termal atom-atom melebarkan setiap tingkat energi atom menjadi pita, sehingga pita hilang pada 0 K.",
+     "misconception": "Pita adalah efek suhu; padahal pita tetap ada pada 0 K."
+    },
+    {
+     "text": "N orbital atom bergabung menjadi N OM, dan untuk N yang sangat besar jarak antartingkatnya sangat kecil sehingga membentuk pita."
+    },
+    {
+     "text": "Seluruh elektron valensi menempati satu OM raksasa yang dapat menampung elektron dalam jumlah tak terbatas.",
+     "misconception": "Satu OM bisa menampung lebih dari dua elektron; aturan Pauli tidak berlaku di padatan."
+    },
+    {
+     "text": "Setiap atom tetap mempertahankan orbital atomnya, tetapi orbital itu bergeser energinya secara acak.",
+     "misconception": "Orbital atom dalam padatan tidak bergabung menjadi OM, hanya bergeser acak."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Kombinasi N orbital atom selalu menghasilkan N OM. Dalam padatan N berorde 10²³, sehingga OM-OM itu tersebar di rentang energi terbatas dengan jarak antartingkat yang sangat kecil: praktis kontinu, yaitu pita. Tiap OM tetap menampung paling banyak dua elektron."
+  }
+ ]
+}
