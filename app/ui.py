@@ -13,6 +13,8 @@ from rich.table import Table
 from rich.text import Text
 from rich.theme import Theme
 
+from .foul import is_foul, is_gibberish
+
 # Named styles that stay readable on dark AND light terminal backgrounds (no yellow, no dim).
 THEME = Theme({
     "de": "cyan",
@@ -501,12 +503,61 @@ def _read(prompt: str, wait_for_quiet: bool = True, typed: bool = False, on_idle
         _tick()
 
 
-def ask(prompt: str, wait_for_quiet: bool = True, typed: bool = False, on_idle=None) -> str:
-    """One line. With typed, pasting is caught (for answers; see paste_count())."""
+def ask(prompt: str, wait_for_quiet: bool = True, typed: bool = False, on_idle=None, lang: str = "en") -> str:
+    """One line. With typed, pasting is caught (for answers; see paste_count()), and an answer with foul
+    language or obvious keyboard mashing in it gets a gentle reminder page from the mascot (in `lang`: "en",
+    or "id" for OSN) before it's graded as usual."""
     value = _read(prompt, wait_for_quiet, typed, on_idle).strip()
     if value.lower() in QUIT_WORDS:
         raise QuitSession
+    if typed and is_foul(value):
+        gentle_reminder(lang, "foul")
+    elif typed and is_gibberish(value):
+        gentle_reminder(lang, "gibberish")
     return value
+
+
+GENTLE = {  # (lang, why) -> (heading, what Fritz and Pip say)
+    ("en", "foul"): ("Let's take a breath",
+                     "That answer had some strong words in it. Getting things wrong is part of learning, and "
+                     "it's OK to feel frustrated."),
+    ("en", "gibberish"): ("Let's take a breath",
+                          "That looked like random keys. It's OK not to know something: that's why you're "
+                          "learning it."),
+    ("id", "foul"): ("Tarik napas dulu",
+                     "Jawabanmu tadi memakai kata-kata kasar. Salah itu bagian dari belajar, dan wajar kalau "
+                     "merasa kesal."),
+    ("id", "gibberish"): ("Tarik napas dulu",
+                          "Sepertinya tadi tombolnya ditekan asal. Tidak apa-apa kalau belum tahu: justru itu "
+                          "yang sedang kamu pelajari."),
+}
+GENTLE_END = {
+    "en": ("If you don't know an answer, type {dont_know} and you'll see it. Take a deep breath, then let's go on.",
+           "go on"),
+    "id": ("Kalau tidak tahu jawabannya, ketik {dont_know} dan jawabannya akan ditunjukkan. Tarik napas "
+           "dalam-dalam, lalu kita lanjut.", "lanjut"),
+}
+
+
+def gentle_reminder(lang: str = "en", why: str = "foul") -> None:
+    """A calm page from Fritz and Pip after foul language or keyboard mashing: no punishment, no report, just
+    a reminder that '?' is always OK. The drawing is left out in narrow windows."""
+    from rich.align import Align
+    from rich.console import Group
+    from . import mascot
+    lang = lang if lang in GENTLE_END else "en"
+    heading, said = GENTLE.get((lang, why), GENTLE[(lang, "foul")])
+    end, go_on = GENTLE_END[lang]
+    text = Text(f"{said}\n\n{end.format(dont_know=DONT_KNOW)}")
+    parts = [text]
+    if console.width >= 75:
+        art = Text("\n", justify="left").join(Text.assemble(*line) for line in mascot.ART)
+        parts = [Align.center(art), Text(), text]
+    console.print(Panel(Group(*parts), title=heading, border_style=mascot.DOG, padding=(1, 2), expand=False))
+    if lang == "id":  # the OSN screens' Indonesian stop hint
+        keys({"": go_on}, quit_hint="[hint](q = berhenti)[/]", not_option="Pilihan itu tidak ada di sini.")
+    else:
+        keys({"": go_on})
 
 
 DONT_KNOW = "?"

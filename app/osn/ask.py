@@ -84,7 +84,7 @@ def fill(text: str, template: dict, values: dict) -> str:
 def _ask(prompt: str, hint: str) -> str:
     """One typed answer (paste-aware). '?' = tidak tahu (returns ''); a bare Enter asks again."""
     while True:
-        value = ui.ask(prompt, typed=True)
+        value = ui.ask(prompt, typed=True, lang="id")
         if value == DONT_KNOW:
             return ""
         if value:
