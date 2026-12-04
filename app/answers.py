@@ -261,6 +261,23 @@ def capital_message(answer: str, cand: str) -> str:
     return f"Check the capitals: {cand}."
 
 
+VERB_PREFIXES = ("zusammen", "zurueck", "heraus", "herein", "hinaus", "weiter", "fest", "fort", "nach", "nieder",
+                 "voran", "vorbei", "weg", "ab", "an", "auf", "aus", "bei", "ein", "her", "hin", "los", "mit", "um",
+                 "vor", "zu", "be", "emp", "ent", "er", "ge", "miss", "ver", "zer")
+
+
+def _missing_prefix(given: str, norm: str) -> str:
+    """The prefix left off a verb ("stehen" for aufstehen gives "auf"), or ''. Reflexive "sich" is ignored."""
+    target = norm[5:] if norm.startswith("sich ") else norm
+    given = given[5:] if given.startswith("sich ") else given
+    if len(given) < 4 or " " in target:
+        return ""
+    for prefix in VERB_PREFIXES:
+        if target == prefix + given:
+            return prefix
+    return ""
+
+
 def check_german(answer: str, word, real: frozenset[str] = frozenset()) -> Check:
     given = normalize(answer)
     if not given:
@@ -299,6 +316,9 @@ def check_german(answer: str, word, real: frozenset[str] = frozenset()) -> Check
                 return Check(ALMOST, f"It{_umlaut_message(cand)[2:]}.")
             if norm.startswith("sich ") and given == norm[5:]:
                 return Check(ALMOST, f"It's reflexive: {cand}.")
+            prefix = _missing_prefix(given, norm)
+            if prefix:
+                return Check(ALMOST, f"Add the prefix {prefix}-: it's {cand}.")
             if _is_typo(given, norm):
                 if given in real:
                     return Check(WRONG, OTHER_WORD)

@@ -5,7 +5,7 @@ import unittest
 from unittest import mock
 
 from app import grammar, main, placement, verbs
-from app.answers import ALMOST
+from app.answers import ALMOST, WRONG
 from app.content import Content, Verb, Word
 from app.ui import QuitSession, console
 from tests.test_flows import make_ctx
@@ -93,3 +93,51 @@ class QuoteBeforeTheArticle(unittest.TestCase):
         from app.grammar import article_items
         self.assertEqual([i.shown for i in article_items("Er sagte: „Der Hund bellt laut.“")],
                          ["Er sagte: „D___ Hund bellt laut.“"])
+
+
+class TesterFixes20261204(unittest.TestCase):
+    """From the testers' answers on 2026-12-04: say which tense was typed, name a missing prefix, log the mic."""
+
+    def test_perfect_or_present_typed_for_the_past_says_so(self):
+        liegen = Verb("liegen", "to lie", "lag", "hat gelegen")
+        check = verbs.check_form("hat gelegen", liegen, "past", "lag")
+        self.assertEqual(check.outcome, WRONG)
+        self.assertIn("perfect", check.message)
+        self.assertIn("lag", check.message)
+        kommen = Verb("kommen", "to come", "kam", "ist gekommen")
+        for typed in ("kommt", "er kommt"):
+            check = verbs.check_form(typed, kommen, "past", "kam")
+            self.assertEqual(check.outcome, WRONG, typed)
+            self.assertIn("present", check.message)
+            self.assertIn("kam", check.message)
+        fahren = Verb("fahren", "to drive", "fuhr", "ist gefahren")
+        for typed in ("fährt", "fahrt"):
+            self.assertIn("present", verbs.check_form(typed, fahren, "past", "fuhr").message, typed)
+
+    def test_past_typed_for_the_perfect_says_so(self):
+        kommen = Verb("kommen", "to come", "kam", "ist gekommen")
+        check = verbs.check_form("kam", kommen, "perfect", "ist gekommen")
+        self.assertEqual(check.outcome, WRONG)
+        self.assertIn("simple past", check.message)
+        self.assertIn("ist gekommen", check.message)
+
+    def test_a_verb_without_its_prefix_is_almost(self):
+        from app.answers import ALMOST, check_german
+        from app.content import Word
+        for de, typed, prefix in (("aufstehen", "stehen", "auf-"), ("abschneiden", "schneiden", "ab-"),
+                                  ("sich umsehen", "sehen", "um-"), ("verstehen", "stehen", "ver-")):
+            w = Word(id="t", bank="daily", de=de, en=["x"], pos="verb")
+            check = check_german(typed, w)
+            self.assertEqual(check.outcome, ALMOST, typed)
+            self.assertIn(de, check.message)
+            self.assertIn(prefix, check.message)
+        w = Word(id="t", bank="daily", de="aufstehen", en=["to get up"], pos="verb")
+        self.assertEqual(check_german("gehen", w).outcome, WRONG)  # another verb is still wrong
+
+    def test_the_mic_level_is_logged_on_every_speaking_turn(self):
+        from app import speaking
+        speaking._TURN.update(heard="hallo", peak=0.31)
+        self.assertEqual(speaking.take_diagnostics(True), {"mic_peak": 0.31})
+        speaking._TURN.update(heard="die", peak=0.05)
+        self.assertEqual(speaking.take_diagnostics(False), {"heard_as": "die", "mic_peak": 0.05})
+        self.assertEqual(speaking.take_diagnostics(True), {})  # nothing recorded: nothing to log

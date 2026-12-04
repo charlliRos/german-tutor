@@ -78,14 +78,21 @@ def record_seconds_for(ctx, text: str) -> float:
     return round(min(10.0, max(float(ctx.settings["word_record_seconds"]), 1.5 + 0.12 * len(text))), 1)
 
 
-# What the speech check heard on the latest speaking turn, for the answer log, but only when it was NOT heard:
-# that tells apart "mic too quiet / nothing heard" from "the checker heard something else". Kept tiny, no audio.
+# The latest speaking turn, for the answer log: the mic level always (so a fair "too quiet" level can be set
+# from real turns), and what the checker heard only when it was NOT heard ("too quiet" vs "heard something
+# else"). Kept tiny, no audio.
 _TURN: dict = {}
 
 
 def take_diagnostics(heard: bool) -> dict:
-    """{"heard": what the checker made of the last try, "peak": mic loudness} for a turn that wasn't heard."""
-    out = {} if heard or not _TURN else {"heard_as": _TURN.get("heard", ""), "mic_peak": _TURN.get("peak")}
+    """{"mic_peak": mic loudness} for the last turn, plus {"heard_as": what the checker made of it} when it
+    wasn't heard. Empty when nothing was recorded."""
+    if not _TURN:
+        out = {}
+    elif heard:
+        out = {"mic_peak": _TURN.get("peak")}
+    else:
+        out = {"heard_as": _TURN.get("heard", ""), "mic_peak": _TURN.get("peak")}
     _TURN.clear()
     return out
 

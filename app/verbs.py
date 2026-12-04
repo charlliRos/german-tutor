@@ -83,6 +83,18 @@ def other_forms(content) -> dict[str, str]:
     return _OTHER_FORMS[key]
 
 
+def _plain(text: str) -> str:
+    """Normalised, with umlauts dropped: "faehrt" and "fahrt" both become "fahrt"."""
+    return text.replace("ae", "a").replace("oe", "o").replace("ue", "u")
+
+
+def _present_forms(verb: Verb) -> set[str]:
+    """er/sie/es and ihr in the present, umlauts dropped: kommen → kommt; fahren → fahrt (fährt)."""
+    stem = _plain(normalize(verb.inf))
+    stem = stem[:-2] if stem.endswith("en") else stem[:-1]
+    return {stem + "t", stem + "et"}
+
+
 def check_form(answer: str, verb: Verb, kind: str, expected: str, others: dict[str, str] | None = None) -> Check:
     given = " ".join(w for w in normalize(answer).split() if w not in PRONOUNS)  # "er ging" = "ging"
     want = normalize(expected)
@@ -97,6 +109,8 @@ def check_form(answer: str, verb: Verb, kind: str, expected: str, others: dict[s
     if other and other != verb.inf and not own_participle:
         return Check(WRONG, f"That's a form of {other}. Here we need {verb.inf}.")
     if kind == "perfect":
+        if given in {normalize(f) for f in verb.past_forms}:
+            return Check(WRONG, f"That's the simple past. The perfect is {verb.perfect}.")
         words = given.split()
         if words and words[-1] == normalize(verb.participle):
             if len(words) == 1:
@@ -106,6 +120,10 @@ def check_form(answer: str, verb: Verb, kind: str, expected: str, others: dict[s
     else:
         if given in {normalize(f) for f in verb.past_forms}:
             return Check(ALMOST, f"Right verb, but here it's {expected}.")
+        if given.split()[-1:] == [normalize(verb.participle)]:  # "hat gelegen" for lag
+            return Check(WRONG, f"That's the perfect. The simple past is {expected}.")
+        if _plain(given) in _present_forms(verb):  # "kommt" for kam
+            return Check(WRONG, f"That's the present. The simple past is {expected}.")
         if given.endswith("te") and not verb.past.endswith("te") and not verb.alt:
             return Check(WRONG, f"{verb.inf} is irregular: {verb.past}, not +te.")
     if len(want) >= 4 and _distance(given, want) == 1:
