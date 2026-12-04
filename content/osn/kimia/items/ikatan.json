@@ -1,0 +1,3352 @@
+{
+ "items": [
+  {
+   "id": "kim.ikatan.aturan_oktet.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.aturan_oktet"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang aturan oktet dan duplet berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion Li⁺ memiliki konfigurasi elektron yang sama dengan helium, sehingga stabil walaupun hanya memiliki 2 elektron.",
+     "truth": true,
+     "atom": "kim.ikatan.aturan_oktet",
+     "why": "Li (2, 1) melepas 1 elektron menjadi Li⁺ (2) = konfigurasi He. Untuk atom kecil, yang dicapai adalah duplet, bukan oktet."
+    },
+    {
+     "text": "Dalam molekul BF₃, atom boron hanya dikelilingi 6 elektron, sehingga BF₃ termasuk pengecualian aturan oktet.",
+     "truth": true,
+     "atom": "kim.ikatan.aturan_oktet",
+     "why": "B memiliki 3 elektron valensi dan membentuk 3 ikatan dengan F, jadi di sekitar B hanya ada 3 pasang = 6 elektron."
+    },
+    {
+     "text": "Atom natrium yang melepas satu elektron berubah menjadi atom neon karena konfigurasinya sama dengan neon.",
+     "truth": false,
+     "atom": "kim.ikatan.aturan_oktet",
+     "why": "Jenis unsur ditentukan jumlah proton. Na⁺ tetap memiliki 11 proton; hanya susunan elektronnya (2, 8) yang sama dengan neon.",
+     "true_version": "Ion Na⁺ isoelektronik dengan neon, tetapi tetap natrium karena jumlah protonnya tetap 11.",
+     "misconception": "Mencapai konfigurasi gas mulia berarti berubah menjadi unsur gas mulia itu."
+    },
+    {
+     "text": "Atom fosfor dalam PCl₅ dikelilingi tepat 8 elektron, sama seperti atom fosfor dalam PCl₃.",
+     "truth": false,
+     "atom": "kim.ikatan.aturan_oktet",
+     "why": "Dalam PCl₅, P membentuk 5 ikatan tunggal, jadi dikelilingi 5 pasang = 10 elektron. Dalam PCl₃, P dikelilingi 3 pasang ikatan + 1 pasang bebas = 8 elektron.",
+     "true_version": "Atom fosfor dalam PCl₅ dikelilingi 10 elektron (melebihi oktet), sedangkan dalam PCl₃ dikelilingi 8 elektron.",
+     "misconception": "Setiap atom dalam senyawa stabil pasti dikelilingi tepat 8 elektron."
+    }
+   ],
+   "explanation": "Aturan oktet adalah kecenderungan atom golongan utama untuk mencapai konfigurasi gas mulia. H, Li, dan Be menuju duplet (seperti He). Ada pengecualian: B dalam BF₃ kurang dari oktet, sedangkan P dalam PCl₅ dan S dalam SF₆ melebihi oktet. Ion yang isoelektronik dengan gas mulia tetap unsur asalnya karena jumlah protonnya tidak berubah."
+  },
+  {
+   "id": "kim.ikatan.aturan_oktet.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.aturan_oktet"
+   ],
+   "stem": "Spesi manakah yang TIDAK memiliki konfigurasi elektron gas mulia (oktet atau duplet)? (Z: H = 1, Li = 3, N = 7, S = 16, Ca = 20)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H⁻",
+     "misconception": "Hanya 8 elektron yang dianggap stabil, sehingga H⁻ dengan 2 elektron dikira tidak stabil; padahal H⁻ berkonfigurasi He (duplet)."
+    },
+    {
+     "text": "Ca⁺"
+    },
+    {
+     "text": "N³⁻",
+     "misconception": "Menerima tiga elektron dianggap terlalu banyak; padahal N³⁻ (2, 8) berkonfigurasi neon."
+    },
+    {
+     "text": "Li⁺",
+     "misconception": "Li⁺ dikira kurang dari oktet; padahal Li⁺ (2) berkonfigurasi helium (duplet)."
+    },
+    {
+     "text": "S²⁻",
+     "misconception": "S²⁻ dengan 18 elektron dikira melebihi oktet; padahal oktet dihitung pada kulit terluar saja: S²⁻ (2, 8, 8) = argon."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ca (2, 8, 8, 2) harus melepas 2 elektron untuk mencapai konfigurasi argon. Ca⁺ (2, 8, 8, 1) masih memiliki 1 elektron di kulit keempat, jadi belum berkonfigurasi gas mulia. H⁻ dan Li⁺ berkonfigurasi He, N³⁻ berkonfigurasi Ne, dan S²⁻ berkonfigurasi Ar."
+  },
+  {
+   "id": "kim.ikatan.aturan_oktet.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.aturan_oktet"
+   ],
+   "stem": "Atom natrium (Z = 11) secara teori dapat mencapai oktet dengan melepas 1 elektron (menjadi Na⁺) atau menerima 7 elektron (menjadi Na⁷⁻). Mengapa yang terbentuk adalah Na⁺?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Na⁷⁻ sebenarnya sama stabilnya, tetapi jarang terbentuk karena natrium jarang bertemu nonlogam.",
+     "misconception": "Kedua cara mencapai oktet dianggap sama mudahnya, dan hanya peluang bertemu yang menentukan."
+    },
+    {
+     "text": "Na⁺ belum mencapai oktet, tetapi natrium lebih suka melepas elektron karena termasuk logam.",
+     "misconception": "Na⁺ dikira tidak oktet; padahal Na⁺ (2, 8) berkonfigurasi neon dengan 8 elektron di kulit terluar."
+    },
+    {
+     "text": "Natrium melepas elektron dari kulit kedua agar kulit terluarnya tinggal satu elektron.",
+     "misconception": "Elektron yang dilepas dikira berasal dari kulit dalam; padahal yang dilepas adalah elektron terluar (3s¹)."
+    },
+    {
+     "text": "Melepas satu elektron 3s jauh lebih mudah daripada menerima tujuh; Na⁺ sudah seperti neon."
+    },
+    {
+     "text": "Semua unsur logam selalu melepas tepat satu elektron saat membentuk ion yang stabil.",
+     "misconception": "Semua logam dikira bermuatan 1+; padahal Mg membentuk Mg²⁺ dan Al membentuk Al³⁺."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Atom mencapai konfigurasi gas mulia lewat jalan yang paling sedikit memerlukan perubahan. Natrium hanya punya satu elektron valensi (3s¹); melepaskannya menghasilkan Na⁺ (2, 8) yang isoelektronik dengan neon. Menerima tujuh elektron akan menumpuk muatan negatif yang sangat besar pada atom kecil, sehingga Na⁷⁻ tidak terbentuk."
+  },
+  {
+   "id": "kim.ikatan.lambang_lewis_atom.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.lambang_lewis_atom"
+   ],
+   "stem": "Lambang titik Lewis ion nitrida, N³⁻ (Z N = 7), adalah lambang N yang …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "dikelilingi 5 titik, di dalam kurung siku dengan muatan 3−",
+     "misconception": "Jumlah titik pada anion dikira sama dengan elektron valensi atom netralnya, tanpa menambah elektron yang diterima."
+    },
+    {
+     "text": "dikelilingi 3 titik, karena atom N menerima 3 elektron",
+     "misconception": "Titik dikira hanya menggambarkan elektron yang diterima, bukan seluruh elektron valensi."
+    },
+    {
+     "text": "dikelilingi 8 titik, di dalam kurung siku dengan muatan 3−"
+    },
+    {
+     "text": "dikelilingi 8 titik, tanpa kurung siku dan tanpa muatan",
+     "misconception": "Muatan dianggap tidak perlu ditulis karena ion sudah mencapai oktet."
+    },
+    {
+     "text": "dikelilingi 10 titik, di dalam kurung siku dengan muatan 3−",
+     "misconception": "Semua elektron ion (termasuk elektron kulit dalam 1s²) ikut digambar sebagai titik."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Atom N punya 5 elektron valensi. N³⁻ menerima 3 elektron sehingga kulit terluarnya berisi 8 elektron (4 pasang). Lambang Lewis anion ditulis dengan 8 titik di dalam kurung siku dan muatan 3− di luar kurung. Elektron kulit dalam tidak pernah digambar."
+  },
+  {
+   "id": "kim.ikatan.lambang_lewis_atom.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.lambang_lewis_atom"
+   ],
+   "stem": "Unsur X adalah unsur golongan utama periode 3 dengan nomor atom Z = {Z}. Lambang Lewis X digambar dengan mengisi keempat sisi satu titik dulu, baru kemudian titik berikutnya dipasangkan. Berapa titik tunggal (tidak berpasangan) pada lambang Lewis atom X?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Z": [
+      15,
+      17,
+      0
+     ]
+    },
+    "answer": "18 - Z",
+    "steps": [
+     {
+      "text": "Konfigurasi 2, 8, ...: kulit pertama dan kedua berisi 10 elektron, jadi elektron valensi = {Z} − 10",
+      "expr": "Z - 10"
+     },
+     {
+      "text": "Keempat sisi menampung 8 titik bila penuh. Elektron valensi lebih dari 4, jadi keempat sisi sudah terisi satu titik dan ({Z} − 10) − 4 sisi sudah berpasangan",
+      "expr": "Z - 14"
+     },
+     {
+      "text": "Titik tunggal = 4 − ({Z} − 14) = 18 − {Z}",
+      "expr": "18 - Z"
+     }
+    ],
+    "unit": "titik",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk unsur dengan 5 sampai 7 elektron valensi, jumlah titik tunggal = 8 − elektron valensi, yaitu jumlah elektron yang masih kurang untuk mencapai oktet. P (5 elektron valensi) memiliki 3 titik tunggal, S (6) memiliki 2, dan Cl (7) memiliki 1."
+  },
+  {
+   "id": "kim.ikatan.lambang_lewis_atom.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.lambang_lewis_atom"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang lambang titik Lewis berikut. (Z: C = 6, F = 9, Ne = 10, Mg = 12, Ca = 20)",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Lambang Lewis atom neon dan lambang Lewis ion F⁻ sama-sama memiliki 8 titik.",
+     "truth": true,
+     "atom": "kim.ikatan.lambang_lewis_atom",
+     "why": "Ne memiliki 8 elektron valensi; F (7 elektron valensi) menerima 1 elektron sehingga [F]⁻ juga digambar dengan 8 titik (dalam kurung siku)."
+    },
+    {
+     "text": "Lambang Lewis ion Ca²⁺ adalah lambang Ca yang dikelilingi 2 titik dengan muatan 2+.",
+     "truth": false,
+     "atom": "kim.ikatan.lambang_lewis_atom",
+     "why": "Ca²⁺ sudah melepas kedua elektron valensinya, sehingga tidak ada titik yang tersisa di sekeliling lambang Ca.",
+     "true_version": "Lambang Lewis ion Ca²⁺ ditulis tanpa titik: Ca²⁺.",
+     "misconception": "Titik pada lambang Lewis kation sama dengan elektron valensi atom netralnya."
+    },
+    {
+     "text": "Lambang Lewis atom magnesium memiliki 2 titik.",
+     "truth": true,
+     "atom": "kim.ikatan.lambang_lewis_atom",
+     "why": "Mg (2, 8, 2) berada di golongan 2 dan memiliki 2 elektron valensi."
+    },
+    {
+     "text": "Lambang Lewis atom karbon memiliki 4 titik walaupun hanya 2 elektronnya berada di subkulit p.",
+     "truth": true,
+     "atom": "kim.ikatan.lambang_lewis_atom",
+     "why": "Karbon (1s² 2s² 2p²) memiliki 4 elektron valensi (2s² 2p²); semuanya digambar sebagai titik, bukan hanya elektron p."
+    }
+   ],
+   "explanation": "Lambang Lewis atom menampilkan semua elektron valensi (elektron s dan p kulit terluar) sebagai titik. Kation logam golongan utama sudah kehilangan semua elektron valensinya sehingga ditulis tanpa titik, sedangkan anion ditulis dengan 8 titik di dalam kurung siku."
+  },
+  {
+   "id": "kim.ikatan.ikatan_ion.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.ikatan_ion"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ikatan ion berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada pembentukan kalium oksida, satu atom kalium menyerahkan dua elektron kepada satu atom oksigen.",
+     "truth": false,
+     "atom": "kim.ikatan.ikatan_ion",
+     "why": "K hanya punya satu elektron valensi dan membentuk K⁺. Oksigen memerlukan 2 elektron, jadi dua atom K masing-masing menyerahkan 1 elektron: K₂O.",
+     "true_version": "Pada pembentukan kalium oksida, dua atom kalium masing-masing menyerahkan satu elektron kepada satu atom oksigen.",
+     "misconception": "Satu atom logam akan menyerahkan elektron sebanyak yang dibutuhkan nonlogam, berapa pun elektron valensinya."
+    },
+    {
+     "text": "Ikatan ion terbentuk karena atom logam dan atom nonlogam memakai bersama sepasang elektron.",
+     "truth": false,
+     "atom": "kim.ikatan.ikatan_ion",
+     "why": "Pemakaian bersama pasangan elektron adalah ciri ikatan kovalen. Pada ikatan ion, elektron berpindah dan ion yang berlawanan muatan saling tarik.",
+     "true_version": "Ikatan ion terbentuk karena serah terima elektron dari logam ke nonlogam, lalu kation dan anion saling tarik secara elektrostatik.",
+     "misconception": "Ikatan ion sama dengan ikatan kovalen, yaitu pemakaian bersama pasangan elektron."
+    },
+    {
+     "text": "Pada pembentukan magnesium klorida, satu atom Mg menyerahkan satu elektron kepada masing-masing dari dua atom Cl.",
+     "truth": true,
+     "atom": "kim.ikatan.ikatan_ion",
+     "why": "Mg melepas 2 elektron menjadi Mg²⁺; setiap atom Cl hanya perlu 1 elektron, jadi dua atom Cl masing-masing menerima satu (MgCl₂)."
+    },
+    {
+     "text": "Amonium klorida, NH₄Cl, termasuk senyawa ion walaupun tidak mengandung atom logam.",
+     "truth": true,
+     "atom": "kim.ikatan.ikatan_ion",
+     "why": "NH₄Cl tersusun dari kation NH₄⁺ dan anion Cl⁻ yang terikat secara ion."
+    }
+   ],
+   "explanation": "Ikatan ion adalah gaya tarik elektrostatik antara kation dan anion yang terbentuk melalui serah terima elektron. Setiap atom hanya melepas atau menerima elektron sampai berkonfigurasi gas mulia, sehingga jumlah atom yang terlibat menyesuaikan (MgCl₂, K₂O). Kation tidak harus logam: NH₄⁺ juga membentuk senyawa ion."
+  },
+  {
+   "id": "kim.ikatan.ikatan_ion.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.ikatan_ion"
+   ],
+   "stem": "Pasangan unsur manakah (nomor atom diberikan) yang paling mungkin membentuk senyawa dengan ikatan ion?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Z = 19 dan Z = 9"
+    },
+    {
+     "text": "Z = 6 dan Z = 8",
+     "misconception": "Setiap pasangan dua unsur yang berbeda dikira membentuk ikatan ion; padahal C dan O sama-sama nonlogam."
+    },
+    {
+     "text": "Z = 1 dan Z = 17",
+     "misconception": "Hidrogen dianggap logam karena terletak di golongan 1; padahal H nonlogam dan HCl molekul kovalen."
+    },
+    {
+     "text": "Z = 12 dan Z = 20",
+     "misconception": "Dua logam dikira dapat saling serah terima elektron; padahal Mg dan Ca sama-sama cenderung melepas elektron."
+    },
+    {
+     "text": "Z = 7 dan Z = 17",
+     "misconception": "Unsur yang kekurangan banyak elektron (N) dikira dapat menerima elektron dari nonlogam lain secara ion; padahal N dan Cl sama-sama nonlogam."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Z = 19 adalah kalium (2, 8, 8, 1), logam golongan 1 yang mudah melepas 1 elektron; Z = 9 adalah fluorin (2, 7), nonlogam yang mudah menerima 1 elektron. Serah terima elektron menghasilkan K⁺ dan F⁻ (KF). Pasangan lain terdiri atas dua nonlogam atau dua logam."
+  },
+  {
+   "id": "kim.ikatan.ikatan_ion.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.ikatan_ion"
+   ],
+   "stem": "Kalsium (Z = 20) bereaksi dengan nitrogen (Z = 7) membentuk senyawa ion kalsium nitrida. Berapa elektron yang berpindah dari atom kalsium ke atom nitrogen untuk setiap satuan rumus senyawa yang terbentuk?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2",
+     "misconception": "Hanya elektron dari satu atom Ca yang dihitung, padahal satu satuan rumus mengandung lebih dari satu atom Ca."
+    },
+    {
+     "text": "3",
+     "misconception": "Hanya kebutuhan satu atom N yang dihitung, padahal satu satuan rumus mengandung dua atom N."
+    },
+    {
+     "text": "5",
+     "misconception": "Muatan kedua ion (2 dan 3) dijumlahkan, bukan menghitung total elektron yang berpindah."
+    },
+    {
+     "text": "12",
+     "misconception": "Elektron yang dilepas dan elektron yang diterima dihitung dua kali, padahal keduanya adalah elektron yang sama."
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ca melepas 2 elektron menjadi Ca²⁺, N menerima 3 elektron menjadi N³⁻. Agar jumlah elektron yang dilepas sama dengan yang diterima, diperlukan 3 atom Ca (3 × 2 = 6) dan 2 atom N (2 × 3 = 6), sehingga rumusnya Ca₃N₂ dan 6 elektron berpindah per satuan rumus."
+  },
+  {
+   "id": "kim.ikatan.rumus_senyawa_ion.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.rumus_senyawa_ion"
+   ],
+   "stem": "Ion Fe³⁺ bergabung dengan ion sulfat, SO₄²⁻, membentuk senyawa ion. Rumus senyawa tersebut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Fe₃(SO₄)₂",
+     "misconception": "Muatan ion dipakai sebagai indeks ion itu sendiri, bukan disilangkan ke ion pasangannya."
+    },
+    {
+     "text": "Fe₂SO₄₃",
+     "misconception": "Kurung pada ion poliatomik dianggap tidak perlu, sehingga indeks 3 ikut menempel pada atom O."
+    },
+    {
+     "text": "FeSO₄",
+     "misconception": "Kation dan anion dianggap selalu bergabung 1 : 1, tanpa memperhatikan muatan."
+    },
+    {
+     "text": "Fe₂(SO₄)₃"
+    },
+    {
+     "text": "Fe(SO₄)₃",
+     "misconception": "Hanya muatan Fe yang diperhatikan; jumlah muatan negatif (−6) tidak diimbangi muatan positif (+3)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Muatan disilangkan: Fe³⁺ memberi indeks 3 pada SO₄, SO₄²⁻ memberi indeks 2 pada Fe. Periksa: 2 × (+3) + 3 × (−2) = 0. Karena SO₄²⁻ ion poliatomik dan jumlahnya lebih dari satu, ion itu ditulis dalam kurung: Fe₂(SO₄)₃."
+  },
+  {
+   "id": "kim.ikatan.rumus_senyawa_ion.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.rumus_senyawa_ion"
+   ],
+   "stem": "Aluminium sulfat tersusun dari ion Al³⁺ dan ion SO₄²⁻. Berapa mol ion sulfat yang terdapat dalam {m} g aluminium sulfat? (Ar Al = 27, S = 32, O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      50,
+      1
+     ]
+    },
+    "answer": "3 * m / 342",
+    "steps": [
+     {
+      "text": "Silangkan muatan: Al³⁺ dan SO₄²⁻ membentuk Al₂(SO₄)₃. Mr = 2 × 27 + 3 × (32 + 4 × 16)",
+      "expr": "2 * 27 + 3 * (32 + 4 * 16)"
+     },
+     {
+      "text": "Mol Al₂(SO₄)₃ = {m} / 342",
+      "expr": "m / 342"
+     },
+     {
+      "text": "Setiap satuan rumus mengandung 3 ion SO₄²⁻: mol SO₄²⁻ = 3 × {m} / 342",
+      "expr": "3 * m / 342"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Rumus Al₂(SO₄)₃ diperoleh dari syarat netral: 2 × (+3) = 3 × (−2). Indeks 3 di luar kurung berarti satu satuan rumus berisi 3 ion sulfat, jadi mol ion sulfat = 3 × mol aluminium sulfat (Mr 342)."
+  },
+  {
+   "id": "kim.ikatan.rumus_senyawa_ion.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.rumus_senyawa_ion"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang rumus senyawa ion berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Rumus senyawa ion magnesium oksida adalah Mg₂O₂, karena muatan Mg²⁺ dan O²⁻ disilangkan.",
+     "truth": false,
+     "atom": "kim.ikatan.rumus_senyawa_ion",
+     "why": "Setelah disilangkan, indeks harus disederhanakan ke perbandingan terkecil. Mg₂O₂ disederhanakan menjadi MgO.",
+     "true_version": "Rumus magnesium oksida adalah MgO, karena perbandingan Mg²⁺ : O²⁻ = 1 : 1.",
+     "misconception": "Hasil menyilangkan muatan langsung menjadi rumus tanpa perlu disederhanakan."
+    },
+    {
+     "text": "Rumus kalsium fosfat adalah Ca₃(PO₄)₂, karena 3 × (+2) sama besar dengan 2 × (−3).",
+     "truth": true,
+     "atom": "kim.ikatan.rumus_senyawa_ion",
+     "why": "Ca²⁺ dan PO₄³⁻: 3 ion Ca²⁺ memberi +6 dan 2 ion PO₄³⁻ memberi −6, jadi senyawanya netral."
+    },
+    {
+     "text": "Dalam rumus Al₂O₃, angka indeks 2 menyatakan muatan ion aluminium.",
+     "truth": false,
+     "atom": "kim.ikatan.rumus_senyawa_ion",
+     "why": "Indeks menyatakan jumlah ion dalam satu satuan rumus. Muatan ion aluminium adalah +3.",
+     "true_version": "Dalam rumus Al₂O₃, angka indeks 2 menyatakan jumlah ion Al³⁺ dalam satu satuan rumus.",
+     "misconception": "Indeks suatu unsur dalam rumus sama dengan muatan ion unsur itu sendiri."
+    },
+    {
+     "text": "Rumus senyawa ion yang terbentuk dari ion amonium, NH₄⁺, dan ion sulfida, S²⁻, adalah NH₄S₂.",
+     "truth": false,
+     "atom": "kim.ikatan.rumus_senyawa_ion",
+     "why": "Untuk mengimbangi muatan 2− dari satu S²⁻ diperlukan dua ion NH₄⁺, ditulis dalam kurung: (NH₄)₂S.",
+     "true_version": "Rumus senyawa ion dari NH₄⁺ dan S²⁻ adalah (NH₄)₂S.",
+     "misconception": "Indeks diletakkan pada ion yang muatannya lebih besar, bukan pada ion pasangannya."
+    }
+   ],
+   "explanation": "Rumus senyawa ion harus netral dan memakai perbandingan bilangan bulat terkecil. Indeks menyatakan jumlah ion, bukan muatan. Ion poliatomik yang jumlahnya lebih dari satu ditulis dalam kurung, seperti Ca₃(PO₄)₂ dan (NH₄)₂S."
+  },
+  {
+   "id": "kim.ikatan.rumus_senyawa_ion.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.rumus_senyawa_ion"
+   ],
+   "stem": "Logam M membentuk oksida dengan rumus M₂O₃. Jika ion M yang sama bergabung dengan ion nitrat, NO₃⁻, rumus senyawanya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "MNO₃",
+     "misconception": "Semua senyawa logam dengan ion bermuatan 1− dikira berperbandingan 1 : 1."
+    },
+    {
+     "text": "M₂(NO₃)₃",
+     "misconception": "Indeks pada oksida disalin begitu saja ke rumus nitrat, padahal muatan nitrat berbeda dengan oksida."
+    },
+    {
+     "text": "M(NO₃)₃"
+    },
+    {
+     "text": "M₃NO₃",
+     "misconception": "Indeks muatan diletakkan pada logam, bukan pada ion pasangannya."
+    },
+    {
+     "text": "M(NO₃)₂",
+     "misconception": "Muatan M dikira +2 karena oksigen bermuatan −2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dari M₂O₃: 3 ion O²⁻ bermuatan total −6, dibagi 2 ion M, jadi tiap ion M bermuatan +3. Ion M³⁺ memerlukan tiga ion NO₃⁻ untuk netral: M(NO₃)₃."
+  },
+  {
+   "id": "kim.ikatan.ion_poliatomik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.ion_poliatomik"
+   ],
+   "stem": "Pasangan rumus dan nama ion poliatomik manakah yang benar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "SO₃²⁻ : sulfat",
+     "misconception": "Akhiran -at dan -it tertukar; SO₃²⁻ adalah sulfit, sedangkan sulfat SO₄²⁻."
+    },
+    {
+     "text": "NO₂⁻ : nitrat",
+     "misconception": "Ion dengan oksigen lebih sedikit dikira nitrat; NO₂⁻ adalah nitrit, sedangkan nitrat NO₃⁻."
+    },
+    {
+     "text": "ClO₃⁻ : perklorat",
+     "misconception": "Awalan per- dikira berlaku untuk ion klorin mana pun; ClO₃⁻ adalah klorat, sedangkan perklorat ClO₄⁻."
+    },
+    {
+     "text": "MnO₄²⁻ : permanganat",
+     "misconception": "Muatan permanganat dikira 2− seperti sulfat; permanganat adalah MnO₄⁻ (1−), sedangkan MnO₄²⁻ manganat."
+    },
+    {
+     "text": "CO₃²⁻ : karbonat"
+    }
+   ],
+   "answer": "E",
+   "explanation": "CO₃²⁻ adalah ion karbonat. Pasangan yang benar untuk rumus lain: SO₃²⁻ sulfit (SO₄²⁻ sulfat), NO₂⁻ nitrit (NO₃⁻ nitrat), ClO₃⁻ klorat (ClO₄⁻ perklorat), dan MnO₄⁻ permanganat. Akhiran -at memiliki satu O lebih banyak daripada -it dengan muatan yang sama."
+  },
+  {
+   "id": "kim.ikatan.ion_poliatomik.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.ion_poliatomik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ion poliatomik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion sulfit memiliki rumus SO₃⁻ karena memiliki satu atom O lebih sedikit daripada ion sulfat.",
+     "truth": false,
+     "atom": "kim.ikatan.ion_poliatomik",
+     "why": "Pasangan -at/-it berbeda satu atom O tetapi muatannya sama. Sulfat SO₄²⁻, sulfit SO₃²⁻.",
+     "true_version": "Ion sulfit memiliki rumus SO₃²⁻, bermuatan sama dengan ion sulfat (SO₄²⁻).",
+     "misconception": "Mengurangi satu atom O mengurangi muatan negatif ion poliatomik."
+    },
+    {
+     "text": "Ion amonium, NH₄⁺, bermuatan positif walaupun seluruh atomnya nonlogam.",
+     "truth": true,
+     "atom": "kim.ikatan.ion_poliatomik",
+     "why": "NH₄⁺ adalah kation poliatomik yang umum; muatannya 1+ untuk seluruh gugus."
+    },
+    {
+     "text": "Ion fosfat bermuatan 3−, sehingga satu ion fosfat tepat diimbangi oleh tiga ion Na⁺.",
+     "truth": true,
+     "atom": "kim.ikatan.ion_poliatomik",
+     "why": "PO₄³⁻ bermuatan 3−; tiga ion Na⁺ memberi +3, membentuk Na₃PO₄."
+    },
+    {
+     "text": "Ion hidrogen karbonat, HCO₃⁻, sebenarnya bermuatan 2−, sama seperti ion karbonat.",
+     "truth": false,
+     "atom": "kim.ikatan.ion_poliatomik",
+     "why": "Penambahan H⁺ ke CO₃²⁻ menetralkan satu muatan negatif: CO₃²⁻ + H⁺ → HCO₃⁻ (1−).",
+     "true_version": "Ion hidrogen karbonat, HCO₃⁻, bermuatan 1−; muatan negatifnya satu lebih sedikit daripada ion karbonat (2−).",
+     "misconception": "Menambahkan H ke ion poliatomik tidak mengubah muatannya."
+    }
+   ],
+   "explanation": "Muatan ion poliatomik perlu dihafal bersama rumusnya. Pola yang membantu: -at dan -it bermuatan sama dan berbeda satu atom O; menambah H⁺ mengurangi muatan negatif satu (CO₃²⁻ → HCO₃⁻, PO₄³⁻ → HPO₄²⁻)."
+  },
+  {
+   "id": "kim.ikatan.ion_poliatomik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.ion_poliatomik"
+   ],
+   "stem": "Di antara ion-ion berikut, ion manakah yang bermuatan 2−?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kromat"
+    },
+    {
+     "text": "fosfat",
+     "misconception": "Fosfat dikira bermuatan sama dengan sulfat (2−); padahal fosfat PO₄³⁻ bermuatan 3−."
+    },
+    {
+     "text": "perklorat",
+     "misconception": "Ion dengan 4 atom O dikira bermuatan 2− seperti sulfat; padahal perklorat ClO₄⁻ bermuatan 1−."
+    },
+    {
+     "text": "hidrogen karbonat",
+     "misconception": "Hidrogen karbonat dikira bermuatan sama dengan karbonat; padahal HCO₃⁻ bermuatan 1−."
+    },
+    {
+     "text": "nitrat",
+     "misconception": "Nitrat dikira bermuatan 2− karena rumusnya mirip karbonat (XO₃); padahal NO₃⁻ bermuatan 1−."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Ion kromat adalah CrO₄²⁻. Ion lainnya: fosfat PO₄³⁻ (3−), perklorat ClO₄⁻ (1−), hidrogen karbonat HCO₃⁻ (1−), nitrat NO₃⁻ (1−). Rumus yang mirip tidak menjamin muatan yang sama, jadi muatan tiap ion harus dihafal."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_senyawa_ion.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.tata_nama_senyawa_ion"
+   ],
+   "stem": "Nama yang benar untuk senyawa ion Fe₂O₃ adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "besi(II) oksida",
+     "misconception": "Angka Romawi dikira menyatakan jumlah atom logam (indeks 2), bukan muatan ion logam."
+    },
+    {
+     "text": "besi(III) oksida"
+    },
+    {
+     "text": "dibesi trioksida",
+     "misconception": "Awalan jumlah atom (di-, tri-) dipakai untuk senyawa ion; awalan itu untuk senyawa kovalen biner."
+    },
+    {
+     "text": "besi(VI) oksida",
+     "misconception": "Angka Romawi dikira jumlah muatan seluruh atom besi (+6), bukan muatan satu ion besi."
+    },
+    {
+     "text": "besi oksida",
+     "misconception": "Angka Romawi dianggap tidak perlu; padahal besi membentuk Fe²⁺ dan Fe³⁺ sehingga muatannya harus disebut."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tiga ion O²⁻ memberi muatan −6. Muatan itu diimbangi dua ion besi, jadi setiap ion besi bermuatan +3. Karena besi dapat membentuk Fe²⁺ maupun Fe³⁺, muatan ditulis dengan angka Romawi: besi(III) oksida."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_senyawa_ion.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.tata_nama_senyawa_ion"
+   ],
+   "stem": "Sebuah sampel tembaga(I) oksida bermassa {m} g. Tentukan rumus senyawa ini dari namanya, lalu hitung massa tembaga di dalam sampel tersebut. (Ar Cu = 63,5; O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      30,
+      1
+     ]
+    },
+    "answer": "127 * m / 143",
+    "steps": [
+     {
+      "text": "Tembaga(I) berarti ion Cu⁺; oksida = O²⁻. Dua Cu⁺ mengimbangi satu O²⁻, jadi rumusnya Cu₂O. Mr = 2 × 63,5 + 16",
+      "expr": "2 * 63.5 + 16"
+     },
+     {
+      "text": "Mol Cu₂O = {m} / 143",
+      "expr": "m / 143"
+     },
+     {
+      "text": "Massa Cu = 2 × 63,5 × {m} / 143",
+      "expr": "2 * 63.5 * m / 143"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Angka Romawi (I) menyatakan muatan ion tembaga, +1, bukan jumlah atomnya. Agar netral, diperlukan dua Cu⁺ untuk satu O²⁻, sehingga rumusnya Cu₂O (Mr 143). Setiap mol Cu₂O mengandung 2 mol Cu, jadi massa Cu = 127/143 × massa sampel."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_senyawa_ion.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.tata_nama_senyawa_ion"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pasangan rumus dan nama senyawa ion berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "CaCl₂ bernama kalsium klorida, tanpa angka Romawi, karena kalsium hanya membentuk ion Ca²⁺.",
+     "truth": true,
+     "atom": "kim.ikatan.tata_nama_senyawa_ion",
+     "why": "Logam golongan 2 hanya membentuk ion 2+, jadi muatannya tidak perlu disebut dalam nama."
+    },
+    {
+     "text": "CuSO₄ bernama tembaga(II) sulfat.",
+     "truth": true,
+     "atom": "kim.ikatan.tata_nama_senyawa_ion",
+     "why": "Sulfat bermuatan 2−, jadi tembaga bermuatan +2. Tembaga membentuk Cu⁺ dan Cu²⁺, sehingga muatannya ditulis (II)."
+    },
+    {
+     "text": "KMnO₄ bernama kalium mangan oksida.",
+     "truth": false,
+     "atom": "kim.ikatan.tata_nama_senyawa_ion",
+     "why": "MnO₄⁻ adalah ion poliatomik bernama permanganat, sehingga nama senyawanya memakai nama ion itu.",
+     "true_version": "KMnO₄ bernama kalium permanganat.",
+     "misconception": "Ion poliatomik dinamai dengan menyebut unsur-unsurnya satu per satu."
+    },
+    {
+     "text": "SnCl₄ bernama timah(IV) klorida.",
+     "truth": true,
+     "atom": "kim.ikatan.tata_nama_senyawa_ion",
+     "why": "Empat ion Cl⁻ memberi −4, jadi timah bermuatan +4. Timah membentuk Sn²⁺ dan Sn⁴⁺, sehingga muatannya ditulis (IV)."
+    }
+   ],
+   "explanation": "Nama senyawa ion = nama kation + nama anion. Angka Romawi hanya ditulis untuk logam yang dapat membentuk lebih dari satu jenis ion, dan nilainya sama dengan muatan ion logam itu (dihitung dari muatan anion). Ion poliatomik memakai namanya sendiri (sulfat, permanganat)."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_asam.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.tata_nama_asam"
+   ],
+   "stem": "Nama yang benar untuk HClO₂ adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam klorit"
+    },
+    {
+     "text": "asam hipoklorit",
+     "misconception": "Hipo- dikira untuk asam dengan 2 atom O; asam hipoklorit adalah HClO (1 atom O)."
+    },
+    {
+     "text": "asam klorat",
+     "misconception": "Semua asam okso klorin dikira bernama klorat; asam klorat adalah HClO₃."
+    },
+    {
+     "text": "asam perklorat",
+     "misconception": "Awalan per- dikira berarti lebih dari satu atom O; asam perklorat adalah HClO₄."
+    },
+    {
+     "text": "asam klorida",
+     "misconception": "Akhiran -ida dipakai untuk asam okso; -ida hanya untuk asam biner seperti HCl."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Deret asam okso klorin: HClO asam hipoklorit, HClO₂ asam klorit, HClO₃ asam klorat, HClO₄ asam perklorat. HClO₂ mengandung ion klorit (ClO₂⁻), jadi namanya asam klorit."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_asam.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.tata_nama_asam"
+   ],
+   "stem": "Suatu asam okso klorin memiliki rumus HClOₓ dengan x = {n}. Berapa bilangan oksidasi Cl dalam asam tersebut? (Nama asam ini ditentukan oleh bilangan oksidasi itu: +1 hipoklorit, +3 klorit, +5 klorat, +7 perklorat.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      4,
+      0
+     ]
+    },
+    "answer": "2 * n - 1",
+    "steps": [
+     {
+      "text": "Biloks H = +1 dan biloks O = −2; jumlah biloks O = −2 × {n}",
+      "expr": "-2 * n"
+     },
+     {
+      "text": "Molekul netral: (+1) + biloks Cl + (−2 × {n}) = 0, jadi biloks Cl = 2 × {n} − 1",
+      "expr": "2 * n - 1"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada asam okso, jumlah bilangan oksidasi semua atom = 0. Dengan H = +1 dan O = −2, biloks Cl dalam HClOₓ = 2x − 1. Setiap tambahan satu atom O menaikkan biloks Cl sebesar 2 dan menggeser nama dari hipo-...-it ke -it, -at, lalu per-...-at."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_asam.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.tata_nama_asam"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang tata nama asam berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "HNO₂ bernama asam nitrat karena anionnya ion nitrat.",
+     "truth": false,
+     "atom": "kim.ikatan.tata_nama_asam",
+     "why": "Anion HNO₂ adalah NO₂⁻, yaitu ion nitrit, sehingga namanya asam nitrit. Asam nitrat adalah HNO₃.",
+     "true_version": "HNO₂ bernama asam nitrit karena anionnya ion nitrit, NO₂⁻.",
+     "misconception": "Semua asam okso nitrogen bernama asam nitrat, berapa pun jumlah atom O-nya."
+    },
+    {
+     "text": "Larutan HBr dalam air bernama asam bromat.",
+     "truth": false,
+     "atom": "kim.ikatan.tata_nama_asam",
+     "why": "HBr adalah asam biner (tanpa O); anionnya Br⁻ (bromida), jadi namanya asam bromida. Asam bromat adalah HBrO₃.",
+     "true_version": "Larutan HBr dalam air bernama asam bromida.",
+     "misconception": "Akhiran -at dipakai untuk semua asam, termasuk asam biner tanpa oksigen."
+    },
+    {
+     "text": "Asam perklorat mengandung lebih sedikit atom oksigen daripada asam klorat.",
+     "truth": false,
+     "atom": "kim.ikatan.tata_nama_asam",
+     "why": "Awalan per- berarti satu O lebih banyak daripada -at: asam perklorat HClO₄, asam klorat HClO₃.",
+     "true_version": "Asam perklorat (HClO₄) mengandung satu atom oksigen lebih banyak daripada asam klorat (HClO₃).",
+     "misconception": "Awalan per- menandakan jumlah oksigen yang lebih sedikit."
+    },
+    {
+     "text": "H₃PO₄ bernama asam fosfat, dan anionnya adalah ion fosfat, PO₄³⁻.",
+     "truth": true,
+     "atom": "kim.ikatan.tata_nama_asam",
+     "why": "Anion berakhiran -at memberi nama asam berakhiran -at; tiga H⁺ mengimbangi muatan 3− fosfat."
+    }
+   ],
+   "explanation": "Nama asam mengikuti anionnya: anion -ida → asam ...ida (asam biner, tanpa O), anion -at → asam ...at, anion -it → asam ...it. Per- berarti satu O lebih banyak daripada -at, hipo- berarti satu O lebih sedikit daripada -it."
+  },
+  {
+   "id": "kim.ikatan.energi_kisi_konsep.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.energi_kisi_konsep"
+   ],
+   "stem": "Perubahan entalpi reaksi manakah yang sama dengan energi kisi KBr (dihitung pada arah pembentukan kristal)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "K(s) + ½Br₂(l) → KBr(s)",
+     "misconception": "Energi kisi sama dengan entalpi pembentukan standar, yang berangkat dari unsur-unsurnya."
+    },
+    {
+     "text": "K(g) + Br(g) → KBr(s)",
+     "misconception": "Kristal ion dalam definisi energi kisi dibentuk dari atom-atom gas netral, bukan dari ion gas."
+    },
+    {
+     "text": "K⁺(aq) + Br⁻(aq) → KBr(s)",
+     "misconception": "Energi kisi dihitung dari ion dalam larutan; padahal proses itu juga melibatkan pelepasan ion dari air (energi hidrasi)."
+    },
+    {
+     "text": "K⁺(g) + Br⁻(g) → KBr(s)"
+    },
+    {
+     "text": "KBr(s) → KBr(l)",
+     "misconception": "Energi kisi sama dengan energi untuk melelehkan kristal."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Energi kisi didefinisikan dari ion-ion dalam wujud gas yang terpisah jauh menjadi 1 mol kristal ion: K⁺(g) + Br⁻(g) → KBr(s). Reaksi dari unsur adalah entalpi pembentukan, reaksi dari atom gas masih memerlukan pembentukan ion, reaksi dari ion dalam larutan melibatkan hidrasi, dan peleburan hanya membuat ion bisa bergeser tanpa memisahkannya."
+  },
+  {
+   "id": "kim.ikatan.energi_kisi_konsep.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.energi_kisi_konsep"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut tentang energi kisi natrium klorida (NaCl).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembentukan 1 mol NaCl padat dari ion Na⁺ dan ion Cl⁻ dalam wujud gas melepaskan energi.",
+     "truth": true,
+     "atom": "kim.ikatan.energi_kisi_konsep",
+     "why": "Kation dan anion saling tarik, sehingga energi sistem turun ketika keduanya mendekat dan tersusun dalam kisi. Perubahan entalpinya sekitar −787 kJ/mol."
+    },
+    {
+     "text": "Energi kisi NaCl dapat diukur langsung dengan kalorimeter, yaitu dengan mereaksikan gas ion Na⁺ dengan gas ion Cl⁻.",
+     "truth": false,
+     "atom": "kim.ikatan.energi_kisi_konsep",
+     "why": "Gas ion Na⁺ dan Cl⁻ tidak dapat disiapkan dan dicampur untuk diukur kalornya. Energi kisi dihitung secara tidak langsung dari data lain (atomisasi, energi ionisasi, afinitas elektron, entalpi pembentukan) dengan siklus Born–Haber.",
+     "true_version": "Energi kisi NaCl tidak diukur langsung, tetapi dihitung secara tidak langsung dengan siklus Born–Haber (hukum Hess).",
+     "misconception": "Energi kisi dapat diukur langsung di laboratorium seperti kalor reaksi biasa."
+    },
+    {
+     "text": "Ketika NaCl padat meleleh pada 801 °C, energi yang diserap sama besarnya dengan energi kisi NaCl.",
+     "truth": false,
+     "atom": "kim.ikatan.energi_kisi_konsep",
+     "why": "Dalam lelehan, ion-ion masih berdekatan dan masih saling tarik; hanya susunan teraturnya yang rusak. Kalor lebur NaCl hanya sekitar 28 kJ/mol, jauh lebih kecil daripada energi kisinya (sekitar 787 kJ/mol).",
+     "true_version": "Energi untuk melelehkan NaCl jauh lebih kecil daripada energi kisinya, karena dalam lelehan ion-ion masih berdekatan dan saling tarik.",
+     "misconception": "Meleleh berarti kisi terurai menjadi ion-ion gas yang terpisah sepenuhnya."
+    },
+    {
+     "text": "Energi kisi NaCl berasal dari tarik-menarik dan tolak-menolak antara banyak ion di seluruh kristal, bukan hanya dari satu pasang ion Na⁺ dan Cl⁻.",
+     "truth": true,
+     "atom": "kim.ikatan.energi_kisi_konsep",
+     "why": "Dalam kristal NaCl, setiap ion dikelilingi beberapa ion lawan terdekat, lalu ion senama di lapisan berikutnya, dan seterusnya. Energi kisi adalah jumlah semua interaksi ini, sehingga lebih besar daripada energi tarikan satu pasang ion saja."
+    }
+   ],
+   "explanation": "Energi kisi adalah energi yang menyertai pembentukan 1 mol kristal dari ion-ion gas (atau, dengan tanda berlawanan, pemecahan kristal menjadi ion gas). Nilainya besar karena mencakup interaksi seluruh ion dalam kristal, jauh lebih besar daripada energi untuk meleleh, dan hanya dapat diperoleh secara tidak langsung melalui siklus Born–Haber."
+  },
+  {
+   "id": "kim.ikatan.energi_kisi_konsep.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.energi_kisi_konsep"
+   ],
+   "stem": "Entalpi pembentukan standar NaCl(s) adalah −411 kJ/mol, sedangkan perubahan entalpi Na⁺(g) + Cl⁻(g) → NaCl(s) sekitar −787 kJ/mol. Mengapa kedua nilai ini berbeda?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Energi kisi diukur pada suhu tinggi, sedangkan entalpi pembentukan diukur pada 25 °C",
+     "misconception": "Perbedaan kedua nilai hanya disebabkan oleh kondisi pengukuran, bukan oleh perbedaan zat awal."
+    },
+    {
+     "text": "Entalpi pembentukan berangkat dari Na(s) dan Cl₂(g), sedangkan energi kisi dari ion gas"
+    },
+    {
+     "text": "Energi kisi dihitung untuk 2 mol NaCl, sedangkan entalpi pembentukan untuk 1 mol NaCl",
+     "misconception": "Kedua besaran memakai jumlah mol yang berbeda; padahal keduanya per 1 mol NaCl."
+    },
+    {
+     "text": "Entalpi pembentukan hanya menghitung pemutusan ikatan Cl–Cl, bukan tarikan antara ion",
+     "misconception": "Entalpi pembentukan hanya satu langkah; padahal ia adalah jumlah semua langkah termasuk pembentukan kisi."
+    },
+    {
+     "text": "Energi kisi sudah memuat kalor lebur NaCl, sedangkan entalpi pembentukan tidak memuatnya",
+     "misconception": "Energi kisi mencakup peleburan kristal."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Menurut hukum Hess, pembentukan NaCl dari unsur dapat diuraikan: atomisasi Na (+107), setengah disosiasi Cl₂ (+122), ionisasi Na (+496), afinitas elektron Cl (−349), lalu pembentukan kisi dari ion gas (−787). Jumlahnya −411 kJ/mol. Jadi entalpi pembentukan memuat energi untuk mengubah unsur menjadi ion gas (total +376 kJ/mol), sedangkan energi kisi hanya langkah terakhir."
+  },
+  {
+   "id": "kim.ikatan.energi_kisi_tren.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.energi_kisi_tren"
+   ],
+   "stem": "Urutan besar energi kisi (nilai mutlaknya) dari yang terbesar untuk senyawa MgO, CaO, NaF, dan KCl adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "KCl > NaF > CaO > MgO",
+     "misconception": "Ion yang lebih besar memiliki lebih banyak elektron sehingga menarik lebih kuat."
+    },
+    {
+     "text": "CaO > MgO > NaF > KCl",
+     "misconception": "Ion yang lebih berat (Ca²⁺ dibanding Mg²⁺) membentuk kisi yang lebih kuat."
+    },
+    {
+     "text": "MgO > CaO > NaF > KCl"
+    },
+    {
+     "text": "NaF > MgO > CaO > KCl",
+     "misconception": "Fluorin paling elektronegatif sehingga senyawanya pasti paling kuat; pengaruh muatan ion diabaikan."
+    },
+    {
+     "text": "MgO > NaF > CaO > KCl",
+     "misconception": "Ukuran ion lebih menentukan daripada muatan, sehingga NaF yang ionnya kecil mengalahkan CaO."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Energi kisi ∝ (q⁺ × q⁻)/(r⁺ + r⁻). MgO dan CaO memiliki hasil kali muatan 4, sedangkan NaF dan KCl hanya 1, sehingga oksida berada di atas. Di antara oksida, Mg²⁺ lebih kecil daripada Ca²⁺, jadi MgO (sekitar 3.800 kJ/mol) > CaO (sekitar 3.400 kJ/mol). Di antara senyawa bermuatan 1, NaF ionnya lebih kecil daripada KCl, jadi NaF (sekitar 920 kJ/mol) > KCl (sekitar 715 kJ/mol)."
+  },
+  {
+   "id": "kim.ikatan.energi_kisi_tren.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.energi_kisi_tren"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut tentang besar energi kisi (tanpa memperhatikan tanda).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Energi kisi BaO lebih besar daripada energi kisi MgO karena barium jauh lebih reaktif daripada magnesium.",
+     "truth": false,
+     "atom": "kim.ikatan.energi_kisi_tren",
+     "why": "Kereaktifan logam tidak menentukan energi kisi. Ba²⁺ jauh lebih besar daripada Mg²⁺, sehingga jarak antarion pada BaO lebih besar dan tarikannya lebih lemah: energi kisi BaO (sekitar 3.050 kJ/mol) lebih kecil daripada MgO (sekitar 3.800 kJ/mol).",
+     "true_version": "Energi kisi BaO lebih kecil daripada MgO karena ion Ba²⁺ jauh lebih besar daripada Mg²⁺.",
+     "misconception": "Logam yang lebih reaktif membentuk kisi ion yang lebih kuat."
+    },
+    {
+     "text": "Untuk senyawa ion yang muatan ionnya sama, energi kisi hanya bergantung pada jari-jari kation; jari-jari anion tidak berpengaruh.",
+     "truth": false,
+     "atom": "kim.ikatan.energi_kisi_tren",
+     "why": "Energi kisi bergantung pada jarak antarion, yaitu r⁺ + r⁻. Dengan kation yang sama, energi kisi NaF > NaCl > NaBr > NaI karena anionnya makin besar.",
+     "true_version": "Energi kisi bergantung pada jumlah jari-jari kation dan anion; dengan kation yang sama, energi kisi NaF > NaCl > NaBr > NaI karena anionnya makin besar.",
+     "misconception": "Hanya ukuran kation yang menentukan energi kisi."
+    },
+    {
+     "text": "Energi kisi MgO jauh lebih besar daripada energi kisi NaF, walaupun ukuran ion-ion pada kedua senyawa itu mirip.",
+     "truth": true,
+     "atom": "kim.ikatan.energi_kisi_tren",
+     "why": "Mg²⁺, O²⁻, Na⁺, dan F⁻ semuanya isoelektronik dengan neon dan ukurannya mirip, tetapi hasil kali muatan MgO adalah 4, sedangkan NaF hanya 1. Energi kisi MgO sekitar 3.800 kJ/mol, NaF sekitar 920 kJ/mol."
+    },
+    {
+     "text": "Dua senyawa ion yang hasil kali muatan ionnya sama pasti memiliki energi kisi yang sama.",
+     "truth": false,
+     "atom": "kim.ikatan.energi_kisi_tren",
+     "why": "Selain muatan, jarak antarion juga menentukan. NaCl dan KCl sama-sama bermuatan 1+ dan 1−, tetapi energi kisi NaCl (sekitar 787 kJ/mol) lebih besar daripada KCl (sekitar 715 kJ/mol) karena Na⁺ lebih kecil.",
+     "true_version": "Senyawa dengan hasil kali muatan sama masih dapat berbeda energi kisinya karena jarak antarionnya berbeda, misalnya NaCl lebih besar daripada KCl.",
+     "misconception": "Muatan ion saja yang menentukan energi kisi."
+    }
+   ],
+   "explanation": "Energi kisi ∝ (q⁺ × q⁻)/(r⁺ + r⁻): muatan dan jarak antarion (jari-jari kation ditambah jari-jari anion) sama-sama berpengaruh. Muatan biasanya berpengaruh paling besar; bila muatannya sama, ion yang lebih kecil memberi energi kisi yang lebih besar. Kereaktifan logam tidak masuk ke dalam rumus ini."
+  },
+  {
+   "id": "kim.ikatan.energi_kisi_tren.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.energi_kisi_tren"
+   ],
+   "stem": "Di antara senyawa ion berikut, manakah yang diperkirakan memiliki titik leleh paling tinggi?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaF",
+     "misconception": "Keelektronegatifan anion saja yang menentukan kekuatan kisi, sehingga muatan ion diabaikan."
+    },
+    {
+     "text": "CsI",
+     "misconception": "Ion yang paling berat menghasilkan titik leleh paling tinggi."
+    },
+    {
+     "text": "BaCl₂",
+     "misconception": "Cukup ada satu ion bermuatan 2+ agar kisi paling kuat; besarnya ion Ba²⁺ dan muatan anion yang hanya 1− diabaikan."
+    },
+    {
+     "text": "Na₂O",
+     "misconception": "Makin banyak ion dalam satu satuan rumus, makin tinggi titik lelehnya."
+    },
+    {
+     "text": "MgO"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Titik leleh senyawa ion naik dengan energi kisi, yang ∝ (q⁺ × q⁻)/(r⁺ + r⁻). Hanya MgO yang kedua ionnya bermuatan 2 (2+ dan 2−) dan ukurannya kecil, sehingga energi kisinya paling besar. Data: MgO sekitar 2.850 °C, Na₂O sekitar 1.130 °C, NaF 993 °C, BaCl₂ 962 °C, CsI sekitar 630 °C."
+  },
+  {
+   "id": "kim.ikatan.sifat_senyawa_ion.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.sifat_senyawa_ion"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut tentang sifat senyawa ion.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sebagian senyawa ion, misalnya AgCl dan CaCO₃, sukar larut dalam air.",
+     "truth": true,
+     "atom": "kim.ikatan.sifat_senyawa_ion",
+     "why": "Tidak semua senyawa ion larut dalam air. Kelarutan bergantung pada perbandingan energi kisi dengan energi hidrasi ion-ionnya; AgCl dan CaCO₃ hanya larut sangat sedikit."
+    },
+    {
+     "text": "Kristal NaCl yang dipukul dengan palu akan pecah, karena pergeseran lapisan membuat ion-ion bermuatan sama saling berhadapan dan tolak-menolak.",
+     "truth": true,
+     "atom": "kim.ikatan.sifat_senyawa_ion",
+     "why": "Inilah sebab senyawa ion rapuh. Pada logam, pergeseran lapisan tidak menimbulkan tolakan karena lautan elektron tetap mengikat kation, sehingga logam dapat ditempa."
+    },
+    {
+     "text": "Kristal KBr padat tidak menghantarkan listrik walaupun tersusun dari ion-ion.",
+     "truth": true,
+     "atom": "kim.ikatan.sifat_senyawa_ion",
+     "why": "Arus listrik memerlukan pembawa muatan yang dapat bergerak. Dalam kristal padat, ion K⁺ dan Br⁻ terikat di posisinya dalam kisi, sehingga tidak dapat mengalir."
+    },
+    {
+     "text": "Larutan NaCl dalam air menghantarkan listrik karena elektron bebas bergerak di antara ion-ion, seperti pada logam.",
+     "truth": false,
+     "atom": "kim.ikatan.sifat_senyawa_ion",
+     "why": "Dalam larutan NaCl tidak ada elektron bebas. Yang membawa muatan adalah ion Na⁺ (bergerak ke katode) dan ion Cl⁻ (bergerak ke anode).",
+     "true_version": "Larutan NaCl menghantarkan listrik karena ion Na⁺ dan Cl⁻ bebas bergerak dan membawa muatan.",
+     "misconception": "Hantaran listrik pada senyawa ion dibawa oleh elektron bebas seperti pada logam."
+    }
+   ],
+   "explanation": "Ion dalam kristal terikat kuat di posisinya: titik lelehnya tinggi, kristalnya rapuh, dan padatannya tidak menghantarkan listrik. Setelah dilelehkan atau dilarutkan, ion-ion dapat bergerak sehingga menghantarkan listrik; pembawa muatannya ion, bukan elektron. Banyak senyawa ion larut dalam air, tetapi ada juga yang sukar larut."
+  },
+  {
+   "id": "kim.ikatan.sifat_senyawa_ion.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.sifat_senyawa_ion"
+   ],
+   "stem": "Padatan NaCl tidak menghantarkan listrik, tetapi lelehan NaCl menghantarkan listrik. Penjelasan yang tepat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ion dalam padatan terikat di posisinya, sedangkan dalam lelehan ion bebas bergerak"
+    },
+    {
+     "text": "pemanasan membuat NaCl melepaskan elektron bebas yang kemudian membawa arus",
+     "misconception": "Arus pada lelehan senyawa ion dibawa oleh elektron bebas yang muncul karena pemanasan."
+    },
+    {
+     "text": "padatan NaCl tersusun dari atom netral, dan ion baru terbentuk ketika meleleh",
+     "misconception": "Ion baru terbentuk ketika senyawa ion meleleh atau larut; padahal kristal NaCl sudah tersusun dari ion."
+    },
+    {
+     "text": "ketika meleleh, NaCl terurai menjadi logam natrium yang dapat menghantarkan listrik",
+     "misconception": "Lelehan menghantarkan karena terbentuk logam; padahal penguraian menjadi Na dan Cl₂ adalah akibat elektrolisis, bukan sebab hantaran."
+    },
+    {
+     "text": "ketika meleleh, ikatan ion berubah menjadi ikatan logam yang menghantarkan listrik",
+     "misconception": "Jenis ikatan berubah saat zat meleleh."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Kristal NaCl sudah tersusun dari ion Na⁺ dan Cl⁻, tetapi dalam padatan ion-ion itu terikat di kisi. Setelah meleleh, ion-ion dapat bergerak bebas: kation ke katode dan anion ke anode, sehingga arus mengalir. Tidak ada elektron bebas dalam proses ini."
+  },
+  {
+   "id": "kim.ikatan.sifat_senyawa_ion.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.sifat_senyawa_ion"
+   ],
+   "stem": "Sifat berikut yang TIDAK dimiliki oleh senyawa ion pada umumnya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "titik leleh yang tinggi",
+     "misconception": "Senyawa ion memiliki titik leleh rendah seperti senyawa molekul."
+    },
+    {
+     "text": "rapuh dan mudah pecah bila dipukul",
+     "misconception": "Senyawa ion lentur karena ikatannya kuat."
+    },
+    {
+     "text": "lelehannya dapat menghantarkan listrik",
+     "misconception": "Senyawa ion tidak pernah menghantarkan listrik dalam wujud apa pun."
+    },
+    {
+     "text": "dapat ditempa tanpa pecah"
+    },
+    {
+     "text": "kristalnya keras",
+     "misconception": "Kristal ion lunak karena mudah bergeser."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Senyawa ion bertitik leleh tinggi, keras, rapuh, dan lelehan atau larutannya menghantarkan listrik. Senyawa ion tidak dapat ditempa: bila lapisannya bergeser, ion bermuatan sama saling berhadapan dan tolak-menolak sehingga kristal pecah. Sifat dapat ditempa adalah ciri logam."
+  },
+  {
+   "id": "kim.ikatan.ikatan_kovalen.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.ikatan_kovalen"
+   ],
+   "stem": "Ikatan dalam molekul HCl adalah ikatan kovalen. Ikatan ini terbentuk karena …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "atom H menyerahkan elektronnya kepada atom Cl sehingga terbentuk ion H⁺ dan Cl⁻",
+     "misconception": "Setiap ikatan antara dua unsur berbeda terjadi melalui serah terima elektron."
+    },
+    {
+     "text": "kedua atom melepaskan elektronnya ke lautan elektron yang dipakai bersama",
+     "misconception": "Ikatan kovalen sama dengan ikatan logam yang memakai lautan elektron."
+    },
+    {
+     "text": "atom H dan atom Cl masing-masing menyumbang satu elektron untuk dipakai bersama"
+    },
+    {
+     "text": "inti atom H dan inti atom Cl saling tarik secara langsung",
+     "misconception": "Ikatan terjadi karena inti-inti saling tarik; padahal kedua inti positif saling tolak dan yang mengikat adalah pasangan elektron di antaranya."
+    },
+    {
+     "text": "molekul HCl saling tarik dengan molekul HCl lain di sekitarnya",
+     "misconception": "Ikatan kovalen sama dengan gaya tarik antarmolekul."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Atom H (1 elektron valensi) dan Cl (7 elektron valensi) masing-masing menyumbang satu elektron membentuk satu pasangan elektron bersama. Pasangan ini ditarik oleh kedua inti, sehingga H mencapai duplet dan Cl mencapai oktet. Tidak ada serah terima elektron, dan ikatan di dalam molekul berbeda dari gaya tarik antarmolekul."
+  },
+  {
+   "id": "kim.ikatan.ikatan_kovalen.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.ikatan_kovalen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut tentang ikatan kovalen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembentukan ikatan kovalen H–H dari dua atom hidrogen yang terpisah memerlukan energi.",
+     "truth": false,
+     "atom": "kim.ikatan.ikatan_kovalen",
+     "why": "Ketika ikatan terbentuk, energi sistem turun dan energi dilepaskan: pembentukan 1 mol ikatan H–H dari atom H melepas sekitar 436 kJ. Yang memerlukan energi adalah pemutusan ikatan.",
+     "true_version": "Pembentukan ikatan kovalen H–H dari dua atom hidrogen melepaskan energi (sekitar 436 kJ/mol); energi justru diperlukan untuk memutuskannya.",
+     "misconception": "Membentuk ikatan memerlukan energi, seperti membangun sesuatu."
+    },
+    {
+     "text": "Dalam molekul Cl₂, kedua atom klorin memakai bersama satu pasang elektron, sehingga setiap atom klorin dikelilingi delapan elektron.",
+     "truth": true,
+     "atom": "kim.ikatan.ikatan_kovalen",
+     "why": "Setiap Cl memiliki 7 elektron valensi. Dengan memakai bersama satu pasang elektron, setiap Cl dikelilingi 6 elektron pasangan bebas ditambah 2 elektron ikatan, yaitu 8 elektron."
+    },
+    {
+     "text": "Ketika air mendidih, ikatan kovalen O–H dalam molekul air terputus sehingga terbentuk gas hidrogen dan gas oksigen.",
+     "truth": false,
+     "atom": "kim.ikatan.ikatan_kovalen",
+     "why": "Pendidihan hanya memisahkan molekul-molekul H₂O satu sama lain (melawan gaya antarmolekul). Uap air tetap berupa molekul H₂O dengan ikatan O–H utuh.",
+     "true_version": "Ketika air mendidih, molekul-molekul H₂O saling berpisah, tetapi ikatan kovalen O–H di dalam setiap molekul tetap utuh.",
+     "misconception": "Mendidih memutus ikatan kovalen di dalam molekul."
+    },
+    {
+     "text": "Yang menahan dua atom dalam ikatan kovalen adalah tarikan kedua inti atom terhadap pasangan elektron yang dipakai bersama.",
+     "truth": true,
+     "atom": "kim.ikatan.ikatan_kovalen",
+     "why": "Pasangan elektron berada di antara kedua inti dan ditarik oleh keduanya. Tarikan inilah yang mengalahkan tolakan antarinti dan mengikat kedua atom."
+    }
+   ],
+   "explanation": "Ikatan kovalen adalah pemakaian bersama pasangan elektron oleh dua atom, umumnya nonlogam; kedua inti menarik pasangan elektron yang sama. Pembentukan ikatan melepas energi, pemutusannya memerlukan energi. Ikatan di dalam molekul jauh lebih kuat daripada gaya antarmolekul, sehingga perubahan wujud seperti mendidih tidak memutus ikatan kovalen."
+  },
+  {
+   "id": "kim.ikatan.ikatan_kovalen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.ikatan_kovalen"
+   ],
+   "stem": "Dalam molekul PCl₃ (setiap atom mencapai oktet), berapa jumlah elektron yang dipakai bersama dalam ikatan dan berapa jumlah pasangan elektron bebas di seluruh molekul?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3 elektron ikatan dan 10 pasangan bebas",
+     "misconception": "Jumlah pasangan ikatan sama dengan jumlah elektron ikatan; padahal setiap pasangan berisi 2 elektron."
+    },
+    {
+     "text": "6 elektron ikatan dan 1 pasangan bebas",
+     "misconception": "Pasangan elektron bebas hanya dihitung pada atom pusat; pasangan bebas pada atom Cl terlupakan."
+    },
+    {
+     "text": "6 elektron ikatan dan 9 pasangan bebas",
+     "misconception": "Atom P tidak memiliki pasangan elektron bebas karena semua elektronnya dipakai untuk ikatan."
+    },
+    {
+     "text": "12 elektron ikatan dan 10 pasangan bebas",
+     "misconception": "Setiap elektron ikatan dihitung dua kali, sekali untuk setiap atom yang berikatan."
+    },
+    {
+     "text": "6 elektron ikatan dan 10 pasangan bebas"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Elektron valensi total: P = 5 dan 3 × Cl = 21, jumlah 26. Tiga ikatan P–Cl memakai 3 pasang = 6 elektron. Sisa 20 elektron = 10 pasangan bebas: 3 pasang pada setiap Cl (9 pasang) dan 1 pasang pada P. Cek: P dikelilingi 3 × 2 + 2 = 8 elektron."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_senyawa_kovalen.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.tata_nama_senyawa_kovalen"
+   ],
+   "stem": "Nama yang benar untuk senyawa N₂O₅ adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "dinitrogen pentoksida"
+    },
+    {
+     "text": "nitrogen pentoksida",
+     "misconception": "Awalan jumlah untuk unsur pertama boleh dihilangkan walaupun jumlahnya lebih dari satu."
+    },
+    {
+     "text": "pentanitrogen dioksida",
+     "misconception": "Awalan ditempelkan pada unsur yang salah; angka indeks dibaca tertukar."
+    },
+    {
+     "text": "dinitrogen tetroksida",
+     "misconception": "Awalan tetra- berarti lima; padahal tetra- berarti empat dan penta- berarti lima."
+    },
+    {
+     "text": "nitrogen oksida",
+     "misconception": "Awalan jumlah tidak diperlukan untuk senyawa kovalen."
+    }
+   ],
+   "answer": "A",
+   "explanation": "N₂O₅: 2 atom N (di-) dan 5 atom O (penta-), unsur kedua diberi akhiran -ida. Jadi dinitrogen pentoksida (sebagian buku menulis dinitrogen pentaoksida). Awalan unsur pertama hanya dihilangkan bila jumlahnya satu (mono-), dan nama tanpa awalan seperti 'nitrogen oksida' tidak menunjukkan senyawa yang mana."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_senyawa_kovalen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.tata_nama_senyawa_kovalen"
+   ],
+   "stem": "Rumus kimia diklorin heptoksida adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Cl₇O₂",
+     "misconception": "Awalan di- dan hepta- tertukar unsurnya: angka dari nama unsur kedua dipasang pada unsur pertama."
+    },
+    {
+     "text": "Cl₂O₇"
+    },
+    {
+     "text": "ClO₇",
+     "misconception": "Awalan di- pada unsur pertama tidak berarti apa-apa."
+    },
+    {
+     "text": "Cl₂O₆",
+     "misconception": "Awalan hepta- berarti enam; padahal heksa- enam dan hepta- tujuh."
+    },
+    {
+     "text": "Cl₂O₈",
+     "misconception": "Awalan hepta- berarti delapan; padahal okta- delapan dan hepta- tujuh."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Di- = 2 untuk klorin dan hepta- = 7 untuk oksigen, jadi rumusnya Cl₂O₇. Urutan awalan Yunani: mono 1, di 2, tri 3, tetra 4, penta 5, heksa 6, hepta 7, okta 8, nona 9, deka 10."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_senyawa_kovalen.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.tata_nama_senyawa_kovalen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut tentang tata nama senyawa.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Senyawa N₂O₃ diberi nama dinitrogen trioksida.",
+     "truth": true,
+     "atom": "kim.ikatan.tata_nama_senyawa_kovalen",
+     "why": "Dua atom N (di-) dan tiga atom O (tri-), unsur kedua diberi akhiran -ida: dinitrogen trioksida."
+    },
+    {
+     "text": "Nama nitrogen dioksida dan dinitrogen tetroksida menunjuk zat yang sama, karena perbandingan atom N : O pada keduanya 1 : 2.",
+     "truth": false,
+     "atom": "kim.ikatan.tata_nama_senyawa_kovalen",
+     "why": "Nama senyawa kovalen menunjukkan jumlah atom sebenarnya dalam satu molekul. NO₂ (gas cokelat) dan N₂O₄ (tidak berwarna) adalah dua zat yang berbeda.",
+     "true_version": "Nitrogen dioksida (NO₂) dan dinitrogen tetroksida (N₂O₄) adalah dua zat berbeda; nama menunjukkan jumlah atom sebenarnya dalam molekul, bukan hanya perbandingannya.",
+     "misconception": "Nama senyawa kovalen hanya menunjukkan perbandingan atom paling sederhana."
+    },
+    {
+     "text": "Senyawa ion Na₂O diberi nama dinatrium oksida.",
+     "truth": false,
+     "atom": "kim.ikatan.tata_nama_senyawa_kovalen",
+     "why": "Awalan jumlah dipakai untuk senyawa kovalen dari dua nonlogam. Na₂O adalah senyawa ion; perbandingan ionnya sudah pasti dari muatan Na⁺ dan O²⁻, sehingga namanya natrium oksida.",
+     "true_version": "Senyawa Na₂O diberi nama natrium oksida, karena awalan jumlah tidak dipakai untuk senyawa ion.",
+     "misconception": "Awalan jumlah dipakai untuk semua senyawa biner, termasuk senyawa ion."
+    },
+    {
+     "text": "Senyawa CO diberi nama monokarbon monoksida.",
+     "truth": false,
+     "atom": "kim.ikatan.tata_nama_senyawa_kovalen",
+     "why": "Awalan mono- tidak dipakai untuk unsur pertama. Nama CO adalah karbon monoksida.",
+     "true_version": "Senyawa CO diberi nama karbon monoksida; awalan mono- tidak dipakai untuk unsur pertama.",
+     "misconception": "Awalan mono- selalu ditulis untuk setiap unsur yang jumlahnya satu."
+    }
+   ],
+   "explanation": "Senyawa kovalen biner diberi nama dengan awalan jumlah yang menunjukkan jumlah atom sebenarnya dalam molekul, dan mono- tidak ditulis untuk unsur pertama. Senyawa ion tidak memakai awalan jumlah karena perbandingan ionnya ditentukan oleh muatan."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_senyawa_kovalen.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.tata_nama_senyawa_kovalen"
+   ],
+   "stem": "Sebuah sampel dinitrogen tetroksida bermassa {m} gram. Tentukan rumus senyawa ini dari namanya, lalu hitung jumlah mol atom oksigen dalam sampel itu (Ar N = 14, O = 16).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      4.6,
+      46,
+      1
+     ]
+    },
+    "answer": "4 * m / 92",
+    "steps": [
+     {
+      "text": "Dari nama: di- = 2 atom N, tetra- = 4 atom O, jadi rumusnya N₂O₄; atom O per molekul",
+      "expr": "4"
+     },
+     {
+      "text": "Mr N₂O₄ = 2 × 14 + 4 × 16",
+      "expr": "2 * 14 + 4 * 16"
+     },
+     {
+      "text": "n N₂O₄ = {m} / 92",
+      "expr": "m / 92"
+     },
+     {
+      "text": "n atom O = 4 × {m} / 92",
+      "expr": "4 * m / 92"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Kunci soal ini adalah membaca nama: dinitrogen = 2 atom N, tetroksida = 4 atom O, jadi N₂O₄ (bukan NO₂, nitrogen dioksida). Mr = 92. Setiap mol N₂O₄ mengandung 4 mol atom O, sehingga mol atom O = 4 × massa / 92."
+  },
+  {
+   "id": "kim.ikatan.tata_nama_senyawa_kovalen.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.tata_nama_senyawa_kovalen"
+   ],
+   "stem": "Berapa gram belerang heksafluorida yang mengandung {n} mol atom fluorin? (Ar S = 32, F = 19)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.6,
+      6,
+      1
+     ]
+    },
+    "answer": "n / 6 * 146",
+    "steps": [
+     {
+      "text": "Dari nama: belerang (1 atom S) heksafluorida (heksa- = 6 atom F), jadi rumusnya SF₆; atom F per molekul",
+      "expr": "6"
+     },
+     {
+      "text": "Mr SF₆ = 32 + 6 × 19",
+      "expr": "32 + 6 * 19"
+     },
+     {
+      "text": "n SF₆ = {n} / 6",
+      "expr": "n / 6"
+     },
+     {
+      "text": "massa SF₆ = ({n} / 6) × 146",
+      "expr": "n / 6 * 146"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Heksa- berarti 6, jadi rumusnya SF₆ dan setiap molekul mengandung 6 atom F. Mol SF₆ = mol atom F / 6, lalu massa = mol × Mr, dengan Mr SF₆ = 32 + 114 = 146."
+  },
+  {
+   "id": "kim.ikatan.kovalen_rangkap.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kovalen_rangkap"
+   ],
+   "stem": "Molekul manakah yang mengandung ikatan kovalen rangkap tiga?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "O₂",
+     "misconception": "Setiap atom O memerlukan tiga ikatan; padahal O (6 elektron valensi) hanya memerlukan dua pasang bersama, sehingga O=O."
+    },
+    {
+     "text": "CO₂",
+     "misconception": "Karbon berikatan rangkap tiga dengan salah satu oksigen; padahal pada CO₂ kedua ikatan C–O rangkap dua (O=C=O)."
+    },
+    {
+     "text": "C₂H₄",
+     "misconception": "Ikatan antara dua karbon pada C₂H₄ rangkap tiga; padahal setiap C sudah terikat pada dua H, sehingga cukup rangkap dua."
+    },
+    {
+     "text": "NH₃",
+     "misconception": "Tiga ikatan tunggal N–H pada satu atom N sama dengan satu ikatan rangkap tiga."
+    },
+    {
+     "text": "N₂"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Setiap atom N memiliki 5 elektron valensi dan memerlukan 3 elektron lagi untuk oktet. Pada N₂ kedua atom memakai bersama 3 pasang elektron (N≡N), dan setiap N masih memiliki satu pasangan bebas. O₂ dan CO₂ memiliki ikatan rangkap dua, C₂H₄ memiliki satu ikatan rangkap dua C=C, sedangkan NH₃ hanya memiliki tiga ikatan tunggal ke tiga atom H yang berbeda."
+  },
+  {
+   "id": "kim.ikatan.kovalen_rangkap.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.kovalen_rangkap"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut tentang ikatan tunggal dan ikatan rangkap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam molekul CO₂, atom karbon terikat pada setiap atom oksigen dengan ikatan tunggal.",
+     "truth": false,
+     "atom": "kim.ikatan.kovalen_rangkap",
+     "why": "Dengan ikatan tunggal saja, C hanya dikelilingi 4 elektron. Struktur yang membuat C dan kedua O oktet adalah O=C=O, dengan dua ikatan rangkap dua.",
+     "true_version": "Dalam molekul CO₂, karbon terikat pada setiap atom oksigen dengan ikatan rangkap dua (O=C=O).",
+     "misconception": "Ikatan antara dua atom dalam molekul sederhana selalu ikatan tunggal."
+    },
+    {
+     "text": "Dalam molekul HCN, atom karbon membentuk satu ikatan tunggal dengan hidrogen dan satu ikatan rangkap tiga dengan nitrogen.",
+     "truth": true,
+     "atom": "kim.ikatan.kovalen_rangkap",
+     "why": "Elektron valensi: 1 + 4 + 5 = 10. Struktur H–C≡N memakai 4 pasang dalam ikatan dan menyisakan satu pasangan bebas pada N; C dan N oktet, H duplet."
+    },
+    {
+     "text": "Atom hidrogen dapat membentuk ikatan rangkap dua bila berikatan dengan atom oksigen.",
+     "truth": false,
+     "atom": "kim.ikatan.kovalen_rangkap",
+     "why": "Hidrogen hanya memiliki satu elektron dan hanya memerlukan satu elektron lagi untuk mencapai duplet, sehingga hanya dapat membentuk satu ikatan tunggal.",
+     "true_version": "Atom hidrogen hanya dapat membentuk satu ikatan tunggal, dengan atom apa pun ia berikatan.",
+     "misconception": "Atom hidrogen dapat membentuk ikatan rangkap seperti karbon, nitrogen, atau oksigen."
+    },
+    {
+     "text": "Satu ikatan rangkap dua antara dua atom terdiri atas dua pasang elektron, yaitu empat elektron yang dipakai bersama.",
+     "truth": true,
+     "atom": "kim.ikatan.kovalen_rangkap",
+     "why": "Ikatan tunggal = 1 pasang (2 elektron), rangkap dua = 2 pasang (4 elektron), rangkap tiga = 3 pasang (6 elektron)."
+    }
+   ],
+   "explanation": "Ikatan rangkap muncul bila ikatan tunggal belum cukup membuat atom-atom mencapai oktet: CO₂ memerlukan dua ikatan rangkap dua dan HCN satu ikatan rangkap tiga. Ikatan rangkap dua berisi 4 elektron, rangkap tiga 6 elektron. Hidrogen selalu membentuk tepat satu ikatan tunggal."
+  },
+  {
+   "id": "kim.ikatan.kovalen_rangkap.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kovalen_rangkap"
+   ],
+   "stem": "Berapa jumlah pasangan elektron ikatan (PEI) dalam satu molekul etuna, C₂H₂ (H–C≡C–H)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3",
+     "misconception": "Setiap garis hubungan antaratom (H–C, C–C, C–H) dihitung satu pasang, walaupun ikatan C–C rangkap tiga."
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "4",
+     "misconception": "Ikatan antara dua karbon pada C₂H₂ dianggap rangkap dua."
+    },
+    {
+     "text": "6",
+     "misconception": "C₂H₂ dibayangkan seperti etena, dengan dua H pada setiap karbon dan satu ikatan rangkap dua."
+    },
+    {
+     "text": "10",
+     "misconception": "Yang dihitung adalah jumlah elektron ikatan, bukan jumlah pasangannya."
+    }
+   ],
+   "answer": "B",
+   "explanation": "C₂H₂ memiliki dua ikatan tunggal C–H (2 pasang) dan satu ikatan rangkap tiga C≡C (3 pasang), jadi PEI = 5 pasang (10 elektron). Cek: elektron valensi total 2 × 4 + 2 × 1 = 10, semuanya dipakai dalam ikatan, dan setiap C dikelilingi 8 elektron."
+  },
+  {
+   "id": "kim.ikatan.orde_panjang_energi_ikatan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.orde_panjang_energi_ikatan"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang orde ikatan, panjang ikatan, dan energi ikatan berikut.",
+   "statements": [
+    {
+     "text": "Energi ikatan C=C kira-kira dua kali energi ikatan C–C, karena ikatan rangkap dua berisi dua pasang elektron bersama.",
+     "truth": false,
+     "atom": "kim.ikatan.orde_panjang_energi_ikatan",
+     "why": "Energi ikatan C=C sekitar 614 kJ/mol, sedangkan dua kali energi C–C adalah sekitar 2 × 348 = 696 kJ/mol. Pasangan elektron kedua menambah kekuatan ikatan, tetapi tidak sebesar ikatan tunggal pertama.",
+     "true_version": "Energi ikatan C=C (sekitar 614 kJ/mol) lebih besar daripada energi ikatan C–C (sekitar 348 kJ/mol), tetapi kurang dari dua kalinya.",
+     "misconception": "Setiap pasangan elektron tambahan dianggap menambah energi ikatan sebesar satu ikatan tunggal, sehingga energi ikatan sebanding dengan orde ikatan."
+    },
+    {
+     "text": "Untuk orde ikatan yang sama, ikatan antara atom yang lebih kecil selalu lebih kuat; karena itu ikatan F–F lebih kuat daripada ikatan Cl–Cl.",
+     "truth": false,
+     "atom": "kim.ikatan.orde_panjang_energi_ikatan",
+     "why": "Energi ikatan F–F hanya sekitar 159 kJ/mol, lebih kecil daripada Cl–Cl (sekitar 243 kJ/mol), walaupun ikatan F–F lebih pendek. Atom F sangat kecil sehingga pasangan elektron bebas kedua atom F saling tolak dengan kuat dan melemahkan ikatannya.",
+     "true_version": "Ikatan F–F (sekitar 159 kJ/mol) justru lebih lemah daripada ikatan Cl–Cl (sekitar 243 kJ/mol), karena tolakan antarpasangan elektron bebas pada atom F yang kecil.",
+     "misconception": "Ikatan yang lebih pendek dianggap selalu lebih kuat, bahkan ketika membandingkan pasangan atom yang berbeda."
+    },
+    {
+     "text": "Ikatan N≡N dalam molekul N₂ lebih pendek daripada ikatan N=N dalam diazena (HN=NH).",
+     "truth": true,
+     "atom": "kim.ikatan.orde_panjang_energi_ikatan",
+     "why": "Orde ikatan N≡N adalah 3 dan orde N=N adalah 2. Orde lebih tinggi berarti lebih banyak elektron menarik kedua inti, sehingga ikatan lebih pendek: sekitar 110 pm untuk N≡N dibanding sekitar 125 pm untuk N=N."
+    },
+    {
+     "text": "Dalam ion karbonat (CO₃²⁻), ketiga ikatan C–O sama panjang, dan panjangnya berada di antara panjang ikatan tunggal C–O dan ikatan rangkap dua C=O.",
+     "truth": true,
+     "atom": "kim.ikatan.orde_panjang_energi_ikatan",
+     "why": "Ion karbonat memiliki tiga struktur resonans; ikatan rangkap dua tersebar merata ke tiga ikatan, sehingga orde setiap ikatan C–O = 4/3 (sekitar 1,33). Karena itu ketiganya sama panjang, di antara ikatan tunggal dan rangkap dua."
+    }
+   ],
+   "explanation": "Untuk pasangan atom yang sama, orde ikatan lebih tinggi berarti ikatan lebih pendek dan lebih kuat, dan resonans dapat menghasilkan orde pecahan (seperti 4/3 dalam CO₃²⁻). Namun energi ikatan tidak sebanding lurus dengan orde ikatan, dan membandingkan pasangan atom yang berbeda tidak cukup hanya dengan melihat ukuran atom (contoh: F–F lebih lemah daripada Cl–Cl)."
+  },
+  {
+   "id": "kim.ikatan.orde_panjang_energi_ikatan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.orde_panjang_energi_ikatan"
+   ],
+   "exam_only": false,
+   "stem": "Urutan panjang ikatan karbon–oksigen dari yang terpendek ke yang terpanjang dalam CO, CO₂, CO₃²⁻, dan CH₃OH adalah …",
+   "options": [
+    {
+     "text": "CH₃OH < CO₃²⁻ < CO₂ < CO",
+     "misconception": "Ikatan dengan orde lebih tinggi dianggap lebih panjang karena berisi lebih banyak elektron."
+    },
+    {
+     "text": "CO₂ < CO < CO₃²⁻ < CH₃OH",
+     "misconception": "CO dianggap berikatan rangkap dua seperti CO₂; padahal ikatan dalam CO adalah rangkap tiga (orde 3)."
+    },
+    {
+     "text": "CO < CO₃²⁻ < CO₂ < CH₃OH",
+     "misconception": "Muatan negatif ion karbonat dianggap menarik kedua inti lebih dekat, sehingga ikatannya lebih pendek daripada dalam CO₂."
+    },
+    {
+     "text": "CO < CO₂ < CO₃²⁻ < CH₃OH"
+    },
+    {
+     "text": "CO < CO₂ < CH₃OH < CO₃²⁻",
+     "misconception": "Ketiga ikatan dalam CO₃²⁻ dianggap ikatan tunggal yang bahkan lebih panjang daripada ikatan C–O dalam metanol; padahal karena resonans ordenya sekitar 1,33."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Orde ikatan C–O: dalam CO = 3 (C≡O), dalam CO₂ = 2 (O=C=O), dalam CO₃²⁻ = 4/3 (resonans tiga struktur), dalam CH₃OH = 1 (C–O tunggal). Makin tinggi orde, makin pendek ikatan: sekitar 113 pm (CO) < 116 pm (CO₂) < 129 pm (CO₃²⁻) < 143 pm (CH₃OH)."
+  },
+  {
+   "id": "kim.ikatan.orde_panjang_energi_ikatan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.orde_panjang_energi_ikatan"
+   ],
+   "exam_only": false,
+   "stem": "Gas nitrogen (N₂) hampir tidak bereaksi pada suhu kamar, sedangkan gas oksigen (O₂) jauh lebih reaktif. Faktor utama penyebab perbedaan ini adalah …",
+   "options": [
+    {
+     "text": "molekul N₂ nonpolar, sedangkan molekul O₂ bersifat polar",
+     "misconception": "O₂ dianggap polar; padahal ikatan antara dua atom O yang sama nonpolar, sehingga polaritas tidak membedakan N₂ dan O₂."
+    },
+    {
+     "text": "ikatan rangkap tiga N≡N jauh lebih kuat daripada ikatan O=O"
+    },
+    {
+     "text": "atom N lebih elektronegatif daripada atom O, sehingga sulit bereaksi",
+     "misconception": "Nitrogen dianggap lebih elektronegatif daripada oksigen; padahal keelektronegatifan O (3,44) lebih besar daripada N (3,04)."
+    },
+    {
+     "text": "ikatan dalam N₂ lebih panjang, sehingga atom N sulit didekati",
+     "misconception": "Ikatan rangkap tiga dianggap lebih panjang daripada rangkap dua; padahal N≡N (sekitar 110 pm) lebih pendek daripada O=O (sekitar 121 pm)."
+    },
+    {
+     "text": "massa molar N₂ lebih besar, sehingga molekulnya bergerak lambat",
+     "misconception": "N₂ dianggap lebih berat daripada O₂; padahal massa molar N₂ (28 g/mol) lebih kecil daripada O₂ (32 g/mol)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "N₂ memiliki ikatan rangkap tiga (orde 3) dengan energi ikatan sekitar 945 kJ/mol, hampir dua kali energi ikatan O=O (sekitar 498 kJ/mol, orde 2). Reaksi N₂ memerlukan pemutusan ikatan yang sangat kuat ini, sehingga N₂ sangat tidak reaktif pada suhu kamar."
+  },
+  {
+   "id": "kim.ikatan.kovalen_polar.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.kovalen_polar"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ikatan kovalen polar berikut. Keelektronegatifan (skala Pauling): H 2,20; C 2,55; P 2,19; O 3,44; F 3,98; Cl 3,16.",
+   "statements": [
+    {
+     "text": "Ikatan C–F lebih polar daripada ikatan C–Cl.",
+     "truth": true,
+     "atom": "kim.ikatan.kovalen_polar",
+     "why": "Beda keelektronegatifan C–F adalah 3,98 − 2,55 = 1,43, sedangkan C–Cl adalah 3,16 − 2,55 = 0,61. Beda yang lebih besar menghasilkan dipol ikatan yang lebih besar."
+    },
+    {
+     "text": "Ikatan P–H hampir nonpolar karena keelektronegatifan P dan H hampir sama.",
+     "truth": true,
+     "atom": "kim.ikatan.kovalen_polar",
+     "why": "Beda keelektronegatifan P (2,19) dan H (2,20) hanya 0,01, sehingga pasangan elektron bersama terbagi hampir rata."
+    },
+    {
+     "text": "Dalam ikatan O–F, atom O bermuatan parsial positif (δ⁺).",
+     "truth": true,
+     "atom": "kim.ikatan.kovalen_polar",
+     "why": "F (3,98) lebih elektronegatif daripada O (3,44), sehingga pasangan elektron bersama lebih tertarik ke F. F menjadi δ⁻ dan O menjadi δ⁺, walaupun O sendiri sangat elektronegatif."
+    },
+    {
+     "text": "Dalam ikatan kovalen polar H–Cl, satu elektron berpindah seluruhnya dari H ke Cl, sehingga terbentuk ion H⁺ dan Cl⁻.",
+     "truth": false,
+     "atom": "kim.ikatan.kovalen_polar",
+     "why": "Pada ikatan kovalen polar pasangan elektron tetap dipakai bersama, hanya lebih tertarik ke atom yang lebih elektronegatif. Muatan pada H dan Cl hanya parsial (δ⁺ dan δ⁻), bukan muatan ion penuh.",
+     "true_version": "Dalam ikatan H–Cl pasangan elektron tetap dipakai bersama tetapi lebih tertarik ke Cl, sehingga H bermuatan parsial δ⁺ dan Cl bermuatan parsial δ⁻.",
+     "misconception": "Ikatan kovalen polar dianggap sama dengan serah terima elektron pada ikatan ion."
+    }
+   ],
+   "explanation": "Polaritas ikatan ditentukan oleh beda keelektronegatifan kedua atom: atom yang lebih elektronegatif menjadi δ⁻, dan makin besar bedanya, makin polar ikatannya. Pasangan elektron tetap dipakai bersama; muatannya hanya parsial. Yang menentukan arah dipol adalah perbandingan kedua atom, bukan besarnya keelektronegatifan satu atom saja."
+  },
+  {
+   "id": "kim.ikatan.kovalen_polar.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kovalen_polar"
+   ],
+   "exam_only": false,
+   "stem": "Keelektronegatifan (skala Pauling): H 2,20; C 2,55; Si 1,90; N 3,04; O 3,44; Cl 3,16. Pada ikatan manakah atom hidrogen bermuatan parsial negatif (δ⁻)?",
+   "options": [
+    {
+     "text": "O–H",
+     "misconception": "H dianggap lebih elektronegatif daripada O; padahal H (2,20) jauh lebih rendah daripada O (3,44), sehingga H bermuatan δ⁺."
+    },
+    {
+     "text": "N–H",
+     "misconception": "H dianggap lebih elektronegatif daripada N; padahal N (3,04) lebih tinggi, sehingga H bermuatan δ⁺."
+    },
+    {
+     "text": "C–H",
+     "misconception": "Karbon dianggap kurang elektronegatif daripada hidrogen; padahal C (2,55) sedikit lebih tinggi daripada H (2,20), sehingga H sedikit δ⁺."
+    },
+    {
+     "text": "Cl–H",
+     "misconception": "Cl dianggap kurang elektronegatif daripada H; padahal Cl (3,16) lebih tinggi, sehingga H bermuatan δ⁺."
+    },
+    {
+     "text": "Si–H"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Atom H menjadi δ⁻ hanya bila pasangannya kurang elektronegatif daripada H. Di antara pilihan, hanya Si (1,90) yang lebih rendah daripada H (2,20), sehingga pada Si–H pasangan elektron lebih tertarik ke H. Jadi H tidak selalu bermuatan δ⁺."
+  },
+  {
+   "id": "kim.ikatan.kovalen_polar.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kovalen_polar"
+   ],
+   "exam_only": false,
+   "stem": "Ikatan H–Cl bersifat polar, sedangkan ikatan Cl–Cl nonpolar. Penyebab ikatan H–Cl bersifat polar adalah …",
+   "options": [
+    {
+     "text": "jumlah elektron valensi H dan Cl berbeda, sehingga Cl menyumbang lebih banyak elektron ke ikatan",
+     "misconception": "Polaritas dianggap berasal dari perbedaan jumlah elektron yang disumbangkan; padahal dalam H–Cl masing-masing atom menyumbang satu elektron."
+    },
+    {
+     "text": "atom Cl memiliki tiga pasangan elektron bebas, sehingga sisi atom Cl selalu bermuatan negatif",
+     "misconception": "Pasangan elektron bebas dianggap membuat ikatan polar; padahal atom Cl dalam Cl–Cl juga memiliki pasangan bebas tetapi ikatannya nonpolar."
+    },
+    {
+     "text": "keelektronegatifan H dan Cl berbeda, sehingga pasangan elektron bersama lebih tertarik ke atom Cl"
+    },
+    {
+     "text": "massa atom Cl jauh lebih besar daripada H, sehingga Cl menarik pasangan elektron bersama lebih kuat",
+     "misconception": "Atom yang lebih berat dianggap menarik elektron lebih kuat; padahal yang menentukan adalah keelektronegatifan, bukan massa atom."
+    },
+    {
+     "text": "ikatan H–Cl lebih pendek daripada ikatan Cl–Cl, sehingga elektron ikatan lebih rapat di dekat atom H",
+     "misconception": "Panjang ikatan dianggap menentukan polaritas; padahal polaritas ditentukan oleh beda keelektronegatifan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ikatan kovalen menjadi polar bila kedua atom memiliki keelektronegatifan berbeda. Cl (3,16) lebih elektronegatif daripada H (2,20), sehingga pasangan elektron bersama lebih dekat ke Cl (δ⁻) dan H menjadi δ⁺. Pada Cl–Cl kedua atom sama, jadi pasangan elektron terbagi rata."
+  },
+  {
+   "id": "kim.ikatan.karakter_ion_dari_beda_en.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.karakter_ion_dari_beda_en"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hubungan beda keelektronegatifan (ΔEN) dengan jenis ikatan berikut. Keelektronegatifan (skala Pauling): H 2,20; O 3,44; F 3,98; Na 0,93; Cs 0,79; Cl 3,16.",
+   "statements": [
+    {
+     "text": "Ikatan dalam CsF memiliki karakter ion lebih besar daripada ikatan dalam NaCl.",
+     "truth": true,
+     "atom": "kim.ikatan.karakter_ion_dari_beda_en",
+     "why": "ΔEN Cs–F = 3,98 − 0,79 = 3,19, lebih besar daripada ΔEN Na–Cl = 3,16 − 0,93 = 2,23. Makin besar ΔEN, makin besar karakter ion."
+    },
+    {
+     "text": "Ikatan antara dua atom nonlogam selalu kovalen nonpolar, karena keduanya sama-sama cenderung menarik elektron.",
+     "truth": false,
+     "atom": "kim.ikatan.karakter_ion_dari_beda_en",
+     "why": "Dua nonlogam yang keelektronegatifannya berbeda membentuk ikatan kovalen polar. Contohnya O–H dengan ΔEN 3,44 − 2,20 = 1,24.",
+     "true_version": "Ikatan antara dua atom nonlogam bersifat kovalen polar bila keelektronegatifannya berbeda, misalnya O–H (ΔEN 1,24); hanya bila ΔEN nol atau sangat kecil ikatannya nonpolar.",
+     "misconception": "Semua ikatan antaratom nonlogam dianggap nonpolar karena keduanya nonlogam."
+    },
+    {
+     "text": "Ikatan ion murni (100% ion) terbentuk bila beda keelektronegatifan lebih dari 2,0, seperti pada NaCl.",
+     "truth": false,
+     "atom": "kim.ikatan.karakter_ion_dari_beda_en",
+     "why": "Karakter ion naik berangsur-angsur seiring naiknya ΔEN dan tidak pernah mencapai 100%. Bahkan pada NaCl atau CsF masih ada sedikit karakter kovalen.",
+     "true_version": "Tidak ada ikatan yang 100% ion; pada ΔEN besar (NaCl, CsF) karakter ionnya besar, tetapi tetap ada sedikit karakter kovalen.",
+     "misconception": "Di atas suatu batas ΔEN, ikatan dianggap menjadi ion murni tanpa karakter kovalen sama sekali."
+    },
+    {
+     "text": "Karena beda keelektronegatifan H dan F (1,78) lebih dari 1,7, senyawa HF adalah senyawa ion yang tersusun atas ion H⁺ dan F⁻.",
+     "truth": false,
+     "atom": "kim.ikatan.karakter_ion_dari_beda_en",
+     "why": "Batas 1,7 hanya patokan kasar. HF adalah senyawa molekuler dengan ikatan kovalen polar (titik didihnya hanya sekitar 20 °C), bukan kristal ion.",
+     "true_version": "Walaupun ΔEN H–F sekitar 1,78, HF adalah senyawa kovalen polar; batas ΔEN 1,7 hanya patokan kasar.",
+     "misconception": "Batas ΔEN 1,7 dianggap garis tegas yang selalu memisahkan ikatan ion dan ikatan kovalen."
+    }
+   ],
+   "explanation": "Beda keelektronegatifan memberi gambaran kasar jenis ikatan: kecil berarti kovalen nonpolar, sedang berarti kovalen polar, besar berarti ion. Karakter ion berubah berangsur-angsur, tidak ada batas tegas dan tidak ada ikatan 100% ion; ada pengecualian seperti HF yang tetap kovalen polar walaupun ΔEN-nya sekitar 1,78."
+  },
+  {
+   "id": "kim.ikatan.karakter_ion_dari_beda_en.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.karakter_ion_dari_beda_en"
+   ],
+   "exam_only": false,
+   "stem": "Unsur X, Y, dan Z memiliki keelektronegatifan (skala Pauling) berturut-turut 0,9; 3,0; dan 2,2. Jenis ikatan yang paling mungkin pada X–Y, Y–Z, dan Z–Z berturut-turut adalah …",
+   "options": [
+    {
+     "text": "ion; kovalen polar; kovalen nonpolar"
+    },
+    {
+     "text": "kovalen polar; ion; kovalen nonpolar",
+     "misconception": "Jenis ikatan dianggap ditentukan oleh besarnya keelektronegatifan masing-masing atom (Y dan Z sama-sama tinggi), bukan oleh beda keduanya."
+    },
+    {
+     "text": "ion; kovalen nonpolar; kovalen polar",
+     "misconception": "Ikatan antara dua atom yang sama dianggap bisa polar bila atomnya cukup elektronegatif, sedangkan beda 0,8 dianggap nonpolar."
+    },
+    {
+     "text": "ion; ion; kovalen nonpolar",
+     "misconception": "Setiap ikatan yang melibatkan atom paling elektronegatif (Y) dianggap pasti ikatan ion."
+    },
+    {
+     "text": "logam; kovalen polar; kovalen nonpolar",
+     "misconception": "Unsur dengan keelektronegatifan rendah (logam) dianggap membentuk ikatan logam dengan unsur lain; padahal ikatan logam hanya terjadi antaratom logam."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Hitung bedanya: X–Y = 3,0 − 0,9 = 2,1 (besar, ikatan ion); Y–Z = 3,0 − 2,2 = 0,8 (sedang, kovalen polar); Z–Z = 0 (dua atom sama, kovalen nonpolar). Yang menentukan jenis ikatan adalah beda keelektronegatifan, bukan nilai masing-masing atom."
+  },
+  {
+   "id": "kim.ikatan.karakter_ion_dari_beda_en.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.karakter_ion_dari_beda_en"
+   ],
+   "exam_only": false,
+   "stem": "Keelektronegatifan (skala Pauling): Li 0,98; K 0,82; H 2,20; N 3,04; Cl 3,16. Urutan ikatan berikut dari karakter ion terkecil ke terbesar adalah …",
+   "options": [
+    {
+     "text": "H–Cl < N–Cl < Li–Cl < K–Cl",
+     "misconception": "Ikatan antara dua atom yang sama-sama sangat elektronegatif (N dan Cl) dianggap sangat polar; padahal yang menentukan adalah bedanya, dan beda N–Cl hanya 0,12."
+    },
+    {
+     "text": "N–Cl < H–Cl < K–Cl < Li–Cl",
+     "misconception": "Karakter ion dianggap lebih besar untuk atom logam yang lebih kecil (Li); padahal menurut beda keelektronegatifan, K–Cl (2,34) lebih besar daripada Li–Cl (2,18)."
+    },
+    {
+     "text": "K–Cl < Li–Cl < H–Cl < N–Cl",
+     "misconception": "Karakter ion dianggap makin besar bila beda keelektronegatifan makin kecil."
+    },
+    {
+     "text": "N–Cl < H–Cl < Li–Cl < K–Cl"
+    },
+    {
+     "text": "N–Cl < Li–Cl < H–Cl < K–Cl",
+     "misconception": "H dianggap lebih mudah membentuk ikatan ion daripada Li karena H dapat menjadi ion H⁺; padahal beda keelektronegatifan H–Cl (0,96) jauh lebih kecil daripada Li–Cl (2,18)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Beda keelektronegatifan: N–Cl = 0,12; H–Cl = 0,96; Li–Cl = 2,18; K–Cl = 2,34. Karakter ion naik seiring naiknya beda keelektronegatifan, jadi urutannya N–Cl < H–Cl < Li–Cl < K–Cl."
+  },
+  {
+   "id": "kim.ikatan.ikatan_kovalen_koordinasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.ikatan_kovalen_koordinasi"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ikatan kovalen koordinasi berikut.",
+   "statements": [
+    {
+     "text": "Ikatan kovalen koordinasi sebenarnya adalah ikatan ion, karena satu atom memberikan dua elektronnya kepada atom lain.",
+     "truth": false,
+     "atom": "kim.ikatan.ikatan_kovalen_koordinasi",
+     "why": "Pada ikatan koordinasi, pasangan elektron dipakai bersama oleh kedua atom, sama seperti ikatan kovalen biasa. Bedanya hanya asal kedua elektronnya, yaitu dari satu atom.",
+     "true_version": "Ikatan kovalen koordinasi tetap ikatan kovalen: pasangan elektron dipakai bersama oleh kedua atom, hanya kedua elektronnya berasal dari satu atom.",
+     "misconception": "Menyumbangkan pasangan elektron untuk dipakai bersama dianggap sama dengan serah terima elektron pada ikatan ion."
+    },
+    {
+     "text": "Dalam ion NH₄⁺, atom N tidak lagi memiliki pasangan elektron bebas.",
+     "truth": true,
+     "atom": "kim.ikatan.ikatan_kovalen_koordinasi",
+     "why": "Dalam NH₃, atom N memiliki satu pasangan elektron bebas. Pasangan itu dipakai untuk ikatan koordinasi dengan H⁺, sehingga dalam NH₄⁺ atom N dikelilingi empat pasangan ikatan tanpa pasangan bebas."
+    },
+    {
+     "text": "Dalam senyawa adisi H₃N–BF₃, atom N bertindak sebagai donor pasangan elektron dan atom B sebagai akseptor.",
+     "truth": true,
+     "atom": "kim.ikatan.ikatan_kovalen_koordinasi",
+     "why": "Atom N dalam NH₃ memiliki satu pasangan elektron bebas, sedangkan atom B dalam BF₃ hanya dikelilingi 6 elektron dan memiliki orbital kosong. Pasangan elektron N dipakai bersama dengan B."
+    },
+    {
+     "text": "Dalam ion NH₄⁺, ikatan N–H yang berasal dari ikatan koordinasi lebih panjang dan lebih lemah daripada tiga ikatan N–H lainnya.",
+     "truth": false,
+     "atom": "kim.ikatan.ikatan_kovalen_koordinasi",
+     "why": "Setelah terbentuk, ikatan koordinasi tidak berbeda dari ikatan kovalen biasa. Keempat ikatan N–H dalam NH₄⁺ sama panjang dan sama kuat, dan ion ini berbentuk tetrahedral sempurna.",
+     "true_version": "Keempat ikatan N–H dalam NH₄⁺ identik (sama panjang dan sama kuat); asal elektron tidak membedakan ikatan setelah terbentuk.",
+     "misconception": "Ikatan koordinasi dianggap tetap berbeda dan lebih lemah daripada ikatan kovalen biasa setelah terbentuk."
+    }
+   ],
+   "explanation": "Ikatan kovalen koordinasi adalah ikatan kovalen yang pasangan elektronnya berasal dari satu atom (donor, yang memiliki pasangan elektron bebas) dan dipakai bersama dengan atom lain (akseptor, yang memiliki orbital kosong). Setelah terbentuk, ikatan ini tidak dapat dibedakan dari ikatan kovalen lain dalam spesi yang sama."
+  },
+  {
+   "id": "kim.ikatan.ikatan_kovalen_koordinasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.ikatan_kovalen_koordinasi"
+   ],
+   "exam_only": false,
+   "stem": "Pasangan spesi manakah yang dapat membentuk ikatan kovalen koordinasi satu sama lain?",
+   "options": [
+    {
+     "text": "CH₄ dan BF₃",
+     "misconception": "Cukup ada satu spesi yang kekurangan elektron; donor dianggap tidak perlu memiliki pasangan elektron bebas (padahal CH₄ tidak punya)."
+    },
+    {
+     "text": "NH₃ dan BF₃"
+    },
+    {
+     "text": "NH₃ dan CH₄",
+     "misconception": "Cukup ada satu spesi yang memiliki pasangan elektron bebas; akseptor dianggap tidak perlu orbital kosong (padahal C dalam CH₄ sudah oktet)."
+    },
+    {
+     "text": "NH₃ dan PH₃",
+     "misconception": "Dua spesi yang sama-sama memiliki pasangan elektron bebas dianggap dapat saling berbagi pasangan itu, padahal tidak ada akseptor."
+    },
+    {
+     "text": "BF₃ dan BCl₃",
+     "misconception": "Dua spesi yang sama-sama kekurangan elektron dianggap dapat saling melengkapi, padahal tidak ada donor yang cocok."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ikatan koordinasi memerlukan donor yang memiliki pasangan elektron bebas dan akseptor yang memiliki orbital kosong. NH₃ adalah donor (satu pasangan bebas pada N) dan BF₃ adalah akseptor (B hanya dikelilingi 6 elektron), sehingga terbentuk H₃N→BF₃."
+  },
+  {
+   "id": "kim.ikatan.ikatan_kovalen_koordinasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.ikatan_kovalen_koordinasi"
+   ],
+   "exam_only": false,
+   "stem": "Ion hidronium (H₃O⁺) terbentuk dari H₂O dan H⁺. Jumlah ikatan kovalen koordinasi dalam H₃O⁺ dan jumlah pasangan elektron bebas pada atom O berturut-turut adalah …",
+   "options": [
+    {
+     "text": "1 dan 2",
+     "misconception": "Pasangan elektron bebas O dalam H₂O (dua) dianggap tidak berkurang setelah satu pasangan dipakai untuk mengikat H⁺."
+    },
+    {
+     "text": "3 dan 1",
+     "misconception": "Ketiga ikatan O–H dalam H₃O⁺ dianggap ikatan koordinasi; padahal dua di antaranya sudah ada dalam H₂O sebagai ikatan kovalen biasa."
+    },
+    {
+     "text": "2 dan 0",
+     "misconception": "Kedua pasangan elektron bebas O dianggap dipakai untuk ikatan koordinasi, padahal hanya satu ion H⁺ yang diikat."
+    },
+    {
+     "text": "1 dan 0",
+     "misconception": "H₃O⁺ dianggap seperti NH₄⁺ yang tidak punya pasangan bebas; padahal O dalam H₂O memiliki dua pasangan bebas, sehingga masih tersisa satu."
+    },
+    {
+     "text": "1 dan 1"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Atom O dalam H₂O memiliki dua ikatan O–H dan dua pasangan elektron bebas. Satu pasangan bebas dipakai bersama dengan H⁺ (yang tidak membawa elektron), membentuk satu ikatan koordinasi. Jadi dalam H₃O⁺ ada 1 ikatan koordinasi dan atom O masih memiliki 1 pasangan elektron bebas."
+  },
+  {
+   "id": "kim.ikatan.ikatan_logam.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.ikatan_logam"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ikatan logam menurut model lautan elektron berikut.",
+   "statements": [
+    {
+     "text": "Ikatan logam hanya ada dalam logam padat; dalam logam cair seperti raksa, ikatan logam sudah terputus seluruhnya.",
+     "truth": false,
+     "atom": "kim.ikatan.ikatan_logam",
+     "why": "Pada logam cair kation tidak lagi tersusun teratur, tetapi tetap dikelilingi elektron terdelokalisasi. Karena itu raksa dan natrium cair tetap menghantar listrik dengan baik.",
+     "true_version": "Ikatan logam tetap ada dalam logam cair; raksa dan natrium cair tetap menghantar listrik karena elektron valensinya terdelokalisasi.",
+     "misconception": "Mencair dianggap berarti semua ikatan antarpartikel putus."
+    },
+    {
+     "text": "Dalam padatan logam, ikatan terjadi antara ion positif dan ion negatif logam yang tersusun berselang-seling.",
+     "truth": false,
+     "atom": "kim.ikatan.ikatan_logam",
+     "why": "Logam murni tidak mengandung anion. Kisinya tersusun atas kation logam, dan yang mengikat kation-kation itu adalah elektron valensi yang terdelokalisasi.",
+     "true_version": "Dalam padatan logam hanya ada kation logam; kation-kation itu diikat oleh lautan elektron valensi yang terdelokalisasi, bukan oleh anion.",
+     "misconception": "Ikatan logam dianggap seperti ikatan ion, dengan kation dan anion yang tersusun berselang-seling."
+    },
+    {
+     "text": "Jumlah elektron dalam lautan elektron natrium padat sama dengan jumlah seluruh elektron semua atom Na.",
+     "truth": false,
+     "atom": "kim.ikatan.ikatan_logam",
+     "why": "Hanya elektron valensi (satu elektron 3s per atom Na) yang terdelokalisasi. Elektron dalam (1s² 2s² 2p⁶) tetap terikat erat pada inti sebagai bagian dari kation Na⁺.",
+     "true_version": "Lautan elektron natrium hanya berisi elektron valensi, yaitu satu elektron 3s dari setiap atom Na; elektron dalamnya tetap terikat pada kation Na⁺.",
+     "misconception": "Semua elektron atom logam dianggap ikut terdelokalisasi ke lautan elektron."
+    },
+    {
+     "text": "Ikatan logam tidak berarah, karena elektron valensi terdelokalisasi di seluruh kristal dan menarik setiap kation ke segala arah.",
+     "truth": true,
+     "atom": "kim.ikatan.ikatan_logam",
+     "why": "Elektron valensi tidak terikat pada pasangan atom tertentu, sehingga gaya tariknya bekerja ke semua arah. Inilah beda utama ikatan logam dari ikatan kovalen yang berarah."
+    }
+   ],
+   "explanation": "Menurut model lautan elektron, padatan logam tersusun atas kation logam yang dikelilingi elektron valensi terdelokalisasi. Hanya elektron valensi yang terdelokalisasi, tidak ada anion, dan gaya tariknya tidak berarah. Ikatan logam tetap ada pada logam cair."
+  },
+  {
+   "id": "kim.ikatan.ikatan_logam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.ikatan_logam"
+   ],
+   "exam_only": false,
+   "stem": "Menurut model lautan elektron, ikatan logam adalah …",
+   "options": [
+    {
+     "text": "gaya tarik elektrostatik antara kation logam dan anion logam yang tersusun berselang-seling",
+     "misconception": "Logam dianggap mengandung anion seperti kristal ion."
+    },
+    {
+     "text": "pemakaian bersama satu pasang elektron oleh dua atom logam yang saling bertetangga",
+     "misconception": "Ikatan logam dianggap sama dengan ikatan kovalen yang terlokalisasi di antara dua atom."
+    },
+    {
+     "text": "gaya tarik elektrostatik antara kation logam dan elektron valensi yang terdelokalisasi"
+    },
+    {
+     "text": "gaya tarik lemah antaratom logam netral akibat dipol sesaat pada awan elektronnya",
+     "misconception": "Ikatan logam dianggap sama dengan gaya London antaratom netral."
+    },
+    {
+     "text": "gaya tarik antara kation logam dan elektron yang tetap terikat pada satu kation tertentu",
+     "misconception": "Elektron valensi dalam logam dianggap tetap milik atom asalnya."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dalam logam, elektron valensi lepas dari atom asalnya dan bergerak bebas di seluruh kristal. Ikatan logam adalah gaya tarik elektrostatik antara kation-kation logam dan lautan elektron terdelokalisasi ini; tidak ada anion dan tidak ada pasangan elektron yang terlokalisasi di antara dua atom."
+  },
+  {
+   "id": "kim.ikatan.ikatan_logam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.ikatan_logam"
+   ],
+   "exam_only": false,
+   "stem": "Magnesium (nomor atom 12) memiliki konfigurasi elektron 1s² 2s² 2p⁶ 3s². Menurut model lautan elektron, setiap atom Mg dalam kristal magnesium menyumbang … elektron ke lautan elektron, dan partikel yang tertinggal di kisi adalah …",
+   "options": [
+    {
+     "text": "1 elektron; ion Mg⁺",
+     "misconception": "Setiap atom logam dianggap hanya menyumbang satu elektron, seperti natrium."
+    },
+    {
+     "text": "2 elektron; ion Mg²⁺"
+    },
+    {
+     "text": "2 elektron; atom Mg netral",
+     "misconception": "Atom yang menyumbangkan elektron ke lautan elektron dianggap tetap netral."
+    },
+    {
+     "text": "12 elektron; inti Mg tanpa elektron",
+     "misconception": "Semua elektron atom logam dianggap ikut terdelokalisasi, termasuk elektron dalam."
+    },
+    {
+     "text": "0 elektron; atom Mg netral",
+     "misconception": "Atom logam dalam kristal dianggap tidak melepas elektron sama sekali, seperti atom gas mulia."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Elektron valensi Mg adalah dua elektron 3s. Keduanya terdelokalisasi ke lautan elektron, sedangkan elektron dalam (1s² 2s² 2p⁶) tetap terikat pada inti. Partikel yang tertinggal di kisi adalah kation Mg²⁺."
+  },
+  {
+   "id": "kim.ikatan.sifat_logam.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.sifat_logam"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sifat fisik logam berikut.",
+   "statements": [
+    {
+     "text": "Hambatan listrik logam bertambah bila suhunya dinaikkan, karena getaran kation yang makin kuat menghambat gerak elektron.",
+     "truth": true,
+     "atom": "kim.ikatan.sifat_logam",
+     "why": "Pada suhu lebih tinggi kation dalam kisi bergetar lebih kuat, sehingga elektron yang bergerak lebih sering terhambur. Akibatnya daya hantar listrik logam turun dan hambatannya naik."
+    },
+    {
+     "text": "Logam menghantarkan listrik karena kation-kation logam bergerak menuju kutub negatif ketika diberi beda potensial.",
+     "truth": false,
+     "atom": "kim.ikatan.sifat_logam",
+     "why": "Pada logam, pembawa muatannya adalah elektron terdelokalisasi yang bergerak ke arah kutub positif. Kation tetap di posisinya dalam kisi, sehingga tidak ada perpindahan zat maupun perubahan kimia.",
+     "true_version": "Logam menghantarkan listrik karena elektron terdelokalisasi bergerak ke arah kutub positif; kation logam tetap di posisinya dalam kisi.",
+     "misconception": "Hantaran listrik pada logam dianggap terjadi melalui gerakan ion, seperti pada larutan atau lelehan elektrolit."
+    },
+    {
+     "text": "Baja (paduan besi dengan sedikit karbon) lebih keras daripada besi murni, karena atom karbon yang ukurannya berbeda menghambat pergeseran lapisan atom besi.",
+     "truth": true,
+     "atom": "kim.ikatan.sifat_logam",
+     "why": "Pada logam murni lapisan atom yang seragam mudah bergeser. Atom lain yang ukurannya berbeda mengganggu keteraturan lapisan itu, sehingga pergeseran lebih sulit dan paduannya lebih keras."
+    },
+    {
+     "text": "Logam dapat ditempa karena ikatan logamnya lemah, sehingga lapisan atomnya mudah bergeser tanpa ada gaya yang menahannya.",
+     "truth": false,
+     "atom": "kim.ikatan.sifat_logam",
+     "why": "Banyak logam yang mudah ditempa memiliki ikatan logam yang kuat (titik lelehnya tinggi). Logam dapat ditempa karena ikatannya tidak berarah: setelah lapisan kation bergeser, lautan elektron tetap mengikat kation di posisi barunya.",
+     "true_version": "Logam dapat ditempa karena ikatan logam tidak berarah: setelah lapisan kation bergeser, lautan elektron tetap mengikat kation di posisi barunya, sehingga logam tidak patah.",
+     "misconception": "Mudah ditempa dianggap berarti ikatan antaratomnya lemah."
+    }
+   ],
+   "explanation": "Sifat fisik logam berasal dari lautan elektron terdelokalisasi: elektron membawa arus listrik (dan hambatan naik saat getaran kisi bertambah), dan ikatan yang tidak berarah membuat lapisan kation dapat bergeser tanpa patah. Paduan lebih keras karena atom asing menghambat pergeseran lapisan itu."
+  },
+  {
+   "id": "kim.ikatan.sifat_logam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.sifat_logam"
+   ],
+   "exam_only": false,
+   "stem": "Permukaan logam yang baru dipotong atau digosok tampak berkilap. Penjelasan yang paling tepat berdasarkan ikatan logam adalah …",
+   "options": [
+    {
+     "text": "kation logam terus memancarkan cahaya sendiri karena atomnya selalu dalam keadaan tereksitasi",
+     "misconception": "Kilap logam dianggap berasal dari cahaya yang dipancarkan logam sendiri, bukan dari cahaya yang datang."
+    },
+    {
+     "text": "permukaan logam sangat rata, sehingga cahaya dipantulkan seperti oleh permukaan kaca yang halus",
+     "misconception": "Kilap dianggap hanya soal kehalusan permukaan; padahal kaca yang halus pun tembus cahaya dan tidak berkilap seperti logam."
+    },
+    {
+     "text": "elektron dalam logam terikat erat pada atomnya dan hanya menyerap cahaya pada satu frekuensi tertentu",
+     "misconception": "Elektron dalam logam dianggap terikat erat seperti dalam atom tunggal."
+    },
+    {
+     "text": "lapisan oksida tipis di permukaan logam memantulkan hampir seluruh cahaya yang datang padanya",
+     "misconception": "Kilap dianggap berasal dari lapisan oksida; padahal lapisan oksida justru membuat permukaan logam kusam."
+    },
+    {
+     "text": "elektron terdelokalisasi menyerap cahaya berbagai frekuensi, lalu memancarkannya kembali"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Elektron terdelokalisasi dalam logam dapat menyerap cahaya pada rentang frekuensi yang lebar dan segera memancarkannya kembali. Akibatnya cahaya dipantulkan oleh permukaan logam, sehingga logam tampak berkilap. Itulah sebabnya permukaan yang baru dipotong (belum tertutup oksida) paling berkilap."
+  },
+  {
+   "id": "kim.ikatan.sifat_logam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.sifat_logam"
+   ],
+   "exam_only": false,
+   "stem": "Tembaga dapat ditarik menjadi kawat tipis tanpa putus. Sifat ini terjadi karena …",
+   "options": [
+    {
+     "text": "lapisan kation dapat bergeser, dan lautan elektron tetap mengikatnya di posisi baru"
+    },
+    {
+     "text": "ikatan antaratom tembaga berarah dan dapat berputar mengikuti arah tarikan pada kawat",
+     "misconception": "Ikatan logam dianggap berarah seperti ikatan kovalen; padahal ikatan logam tidak berarah."
+    },
+    {
+     "text": "kation tembaga dan anion tembaga dalam kisi tetap saling menarik pada jarak berapa pun",
+     "misconception": "Logam dianggap mengandung anion seperti kristal ion."
+    },
+    {
+     "text": "titik leleh tembaga rendah, sehingga tembaga sudah melunak pada suhu kamar",
+     "misconception": "Mudah dibentuk dianggap karena titik leleh rendah; padahal titik leleh tembaga sekitar 1.085 °C."
+    },
+    {
+     "text": "atom tembaga bermassa besar, sehingga lapisan atomnya sulit terlepas satu sama lain",
+     "misconception": "Massa atom dianggap menentukan kelenturan logam; padahal yang menentukan adalah sifat ikatan logam yang tidak berarah."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Ikatan logam tidak berarah. Ketika tembaga ditarik, lapisan kation Cu bergeser satu terhadap yang lain, tetapi lautan elektron terdelokalisasi tetap mengikat kation di posisi barunya. Karena itu tembaga berubah bentuk menjadi kawat tanpa putus."
+  },
+  {
+   "id": "kim.ikatan.sel_satuan_kubus.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.sel_satuan_kubus"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sel satuan kubus berikut.",
+   "statements": [
+    {
+     "text": "Atom yang terletak di sudut sel satuan kubus hanya disumbangkan 1/8 bagiannya ke sel itu, karena satu titik sudut dipakai bersama oleh 8 sel.",
+     "truth": true,
+     "atom": "kim.ikatan.sel_satuan_kubus",
+     "why": "Di setiap titik sudut bertemu 8 kubus yang saling menempel, sehingga satu atom sudut terbagi rata ke 8 sel."
+    },
+    {
+     "text": "Sel satuan kubus berpusat badan (bcc) berisi 2 atom.",
+     "truth": true,
+     "atom": "kim.ikatan.sel_satuan_kubus",
+     "why": "8 atom sudut × 1/8 = 1, ditambah 1 atom di pusat badan yang seluruhnya milik sel itu, jadi 2 atom."
+    },
+    {
+     "text": "Atom yang terletak di tengah muka sel satuan kubus dihitung 1/4 karena dipakai bersama oleh 4 sel.",
+     "truth": false,
+     "atom": "kim.ikatan.sel_satuan_kubus",
+     "why": "Satu muka kubus hanya dibatasi oleh 2 sel (sel ini dan sel di seberang muka), jadi atom di tengah muka dihitung 1/2. Nilai 1/4 berlaku untuk atom di tengah rusuk.",
+     "true_version": "Atom di tengah muka sel satuan kubus dihitung 1/2 karena dipakai bersama oleh 2 sel; atom di tengah rusuklah yang dihitung 1/4.",
+     "misconception": "Mengira atom di tengah muka dipakai bersama 4 sel, tertukar dengan atom di tengah rusuk."
+    },
+    {
+     "text": "Dalam kisi logam kubus berpusat muka (fcc), setiap atom bersentuhan langsung dengan 12 atom tetangga terdekat.",
+     "truth": true,
+     "atom": "kim.ikatan.sel_satuan_kubus",
+     "why": "Pada fcc setiap atom punya 4 tetangga di bidangnya sendiri, 4 di bidang atas dan 4 di bidang bawah: bilangan koordinasi 12."
+    }
+   ],
+   "explanation": "Kunci menghitung isi sel satuan adalah faktor berbagi: sudut 1/8, rusuk 1/4, muka 1/2, dalam sel 1. Dengan faktor ini kubus sederhana berisi 1 atom, bcc 2 atom, fcc 4 atom. Bilangan koordinasinya berturut-turut 6, 8 dan 12."
+  },
+  {
+   "id": "kim.ikatan.sel_satuan_kubus.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.sel_satuan_kubus"
+   ],
+   "exam_only": false,
+   "stem": "Suatu senyawa mengkristal dalam sel satuan kubus: atom A menempati setiap sudut kubus, atom B menempati tengah setiap muka kubus, dan atom C menempati pusat badan kubus. Rumus empiris senyawa itu adalah …",
+   "options": [
+    {
+     "text": "AB₃C"
+    },
+    {
+     "text": "A₈B₆C",
+     "misconception": "Menghitung setiap atom yang tampak pada gambar sel sebagai milik penuh sel itu, tanpa membagi atom sudut dan muka dengan sel tetangga."
+    },
+    {
+     "text": "AB₆C",
+     "misconception": "Membagi atom sudut dengan benar (1/8) tetapi menganggap atom di tengah muka milik penuh satu sel."
+    },
+    {
+     "text": "A₂B₃C",
+     "misconception": "Mengira atom di sudut kubus dipakai bersama oleh 4 sel saja, sehingga 8 × 1/4 = 2."
+    },
+    {
+     "text": "A₂B₃C₂",
+     "misconception": "Mengira atom di tengah muka dihitung 1/4 (6 × 1/4 = 3/2), lalu mengalikan semua angka dengan 2."
+    }
+   ],
+   "answer": "A",
+   "explanation": "A: 8 sudut × 1/8 = 1. B: 6 muka × 1/2 = 3. C: 1 atom di pusat badan, milik penuh sel. Perbandingan A : B : C = 1 : 3 : 1, jadi AB₃C. Susunan ini adalah struktur perovskit, misalnya CaTiO₃ (Ca di sudut, O di muka, Ti di pusat badan)."
+  },
+  {
+   "id": "kim.ikatan.sel_satuan_kubus.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.sel_satuan_kubus"
+   ],
+   "exam_only": false,
+   "stem": "Dalam sel satuan NaCl, ion Na⁺ menempati tengah setiap rusuk kubus (12 rusuk) dan pusat badan kubus. Berapa ion Na⁺ yang dimiliki satu sel satuan NaCl?",
+   "options": [
+    {
+     "text": "13",
+     "misconception": "Menjumlahkan semua posisi Na⁺ yang tampak (12 + 1) tanpa membagi ion di rusuk dengan sel-sel tetangga."
+    },
+    {
+     "text": "7",
+     "misconception": "Mengira ion di tengah rusuk dipakai bersama 2 sel (12 × 1/2 = 6), padahal satu rusuk dibatasi 4 sel."
+    },
+    {
+     "text": "3",
+     "misconception": "Menghitung ion di rusuk dengan benar (12 × 1/4 = 3) tetapi melupakan ion di pusat badan."
+    },
+    {
+     "text": "1",
+     "misconception": "Mengira hanya ion yang seluruhnya berada di dalam sel yang termasuk milik sel itu."
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ion di tengah rusuk dipakai bersama 4 sel: 12 × 1/4 = 3. Ion di pusat badan milik penuh: 1. Jumlah Na⁺ = 3 + 1 = 4. Ion Cl⁻ (kisi fcc) juga 4 per sel, jadi satu sel satuan NaCl berisi 4 satuan rumus NaCl."
+  },
+  {
+   "id": "kim.ikatan.sel_satuan_kubus.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.sel_satuan_kubus"
+   ],
+   "exam_only": false,
+   "stem": "Tembaga mengkristal dalam kisi kubus berpusat muka (fcc); Ar Cu = 63,55. Sebutir kristal tembaga bermassa {m} mg. Berapa banyak sel satuan yang menyusun butir itu? Nyatakan jawaban dalam satuan 10¹⁸ sel satuan. (NA = 6,022 × 10²³ mol⁻¹)",
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      10,
+      1
+     ]
+    },
+    "answer": "m / 1000 / 63.55 * NA / 4 / 1e18",
+    "steps": [
+     {
+      "text": "Mol Cu: n = {m} × 10⁻³ g / 63,55 g/mol",
+      "expr": "m / 1000 / 63.55"
+     },
+     {
+      "text": "Jumlah atom Cu = n × 6,022 × 10²³",
+      "expr": "m / 1000 / 63.55 * NA"
+     },
+     {
+      "text": "Sel fcc berisi 8 × 1/8 + 6 × 1/2 = 4 atom",
+      "expr": "8 * 1/8 + 6 * 1/2"
+     },
+     {
+      "text": "Jumlah sel satuan = jumlah atom / 4, dalam 10¹⁸",
+      "expr": "m / 1000 / 63.55 * NA / 4 / 1e18"
+     }
+    ],
+    "unit": "× 10¹⁸ sel satuan",
+    "tolerance": 0.01
+   },
+   "explanation": "Ubah massa ke mol, mol ke jumlah atom, lalu bagi dengan jumlah atom per sel. Untuk fcc, satu sel berisi 4 atom (8 sudut × 1/8 + 6 muka × 1/2), sehingga jumlah sel adalah seperempat jumlah atom."
+  },
+  {
+   "id": "kim.ikatan.densitas_kristal.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.densitas_kristal"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang densitas kristal kubus, ρ = Z × M / (NA × a³), berikut.",
+   "statements": [
+    {
+     "text": "Dua logam dengan jenis kisi kubus yang sama dan panjang rusuk sel satuan yang sama mempunyai densitas yang sebanding dengan massa molarnya.",
+     "truth": true,
+     "atom": "kim.ikatan.densitas_kristal",
+     "why": "Bila Z dan a sama, satu-satunya besaran yang berbeda dalam ρ = Z × M / (NA × a³) adalah M, jadi ρ sebanding dengan M."
+    },
+    {
+     "text": "Jika panjang rusuk sel satuan menjadi dua kali semula sedangkan Z dan M tetap, densitas kristal menjadi setengah kali semula.",
+     "truth": false,
+     "atom": "kim.ikatan.densitas_kristal",
+     "why": "Volume sel sebanding dengan a³; rusuk dua kali membuat volume 2³ = 8 kali, sehingga densitas menjadi 1/8 kali semula.",
+     "true_version": "Jika panjang rusuk sel satuan menjadi dua kali semula sedangkan Z dan M tetap, densitas kristal menjadi 1/8 kali semula.",
+     "misconception": "Menganggap densitas berbanding terbalik dengan panjang rusuk, lupa bahwa volume sel adalah a³."
+    },
+    {
+     "text": "Pada kisi kubus berpusat muka (fcc), panjang rusuk sel satuan a = 2√2 r, dengan r jari-jari atom.",
+     "truth": true,
+     "atom": "kim.ikatan.densitas_kristal",
+     "why": "Pada fcc atom-atom bersentuhan sepanjang diagonal muka: 4r = a√2, sehingga a = 4r/√2 = 2√2 r."
+    },
+    {
+     "text": "Pada kisi kubus berpusat badan (bcc), atom-atom bersentuhan sepanjang rusuk kubus, sehingga a = 2r.",
+     "truth": false,
+     "atom": "kim.ikatan.densitas_kristal",
+     "why": "Pada bcc atom pusat badan memisahkan atom-atom sudut, sehingga atom bersentuhan sepanjang diagonal ruang: 4r = a√3. Hubungan a = 2r hanya berlaku untuk kubus sederhana.",
+     "true_version": "Pada kisi kubus berpusat badan (bcc), atom-atom bersentuhan sepanjang diagonal ruang kubus, sehingga 4r = a√3.",
+     "misconception": "Mengira atom-atom sudut pada bcc saling bersentuhan sepanjang rusuk seperti pada kubus sederhana."
+    }
+   ],
+   "explanation": "Densitas kristal adalah massa isi satu sel (Z × M / NA) dibagi volumenya (a³). Panjang rusuk a dihubungkan dengan jari-jari atom melalui arah tempat atom-atom bersentuhan: rusuk (kubus sederhana, a = 2r), diagonal ruang (bcc, 4r = a√3) atau diagonal muka (fcc, 4r = a√2)."
+  },
+  {
+   "id": "kim.ikatan.densitas_kristal.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.densitas_kristal"
+   ],
+   "exam_only": false,
+   "stem": "Natrium klorida (M = 58,44 g/mol) mengkristal dengan struktur garam dapur: satu sel satuan kubus berisi 4 ion Na⁺ dan 4 ion Cl⁻. Panjang rusuk sel satuannya 564 pm. Densitas NaCl adalah sekitar … (NA = 6,022 × 10²³ mol⁻¹)",
+   "options": [
+    {
+     "text": "0,54 g/cm³",
+     "misconception": "Menganggap satu sel satuan hanya berisi 1 satuan rumus NaCl, seperti kubus sederhana."
+    },
+    {
+     "text": "2,16 g/cm³"
+    },
+    {
+     "text": "4,33 g/cm³",
+     "misconception": "Menjumlahkan 4 Na⁺ dan 4 Cl⁻ menjadi 8 lalu mengalikannya dengan massa molar NaCl, sehingga setiap satuan rumus terhitung dua kali."
+    },
+    {
+     "text": "1,31 g/cm³",
+     "misconception": "Hanya menghitung massa ion Cl⁻ penyusun kisi fcc (4 × 35,45), mengira ion Na⁺ di rongga tidak ikut menyumbang massa sel."
+    },
+    {
+     "text": "1,08 g/cm³",
+     "misconception": "Menganggap satu sel berisi 2 satuan rumus seperti kisi bcc."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Satu sel berisi 4 satuan rumus NaCl, jadi Z = 4. a = 564 pm = 5,64 × 10⁻⁸ cm, a³ = 1,794 × 10⁻²² cm³. ρ = 4 × 58,44 / (6,022 × 10²³ × 1,794 × 10⁻²²) = 233,8 / 108,0 ≈ 2,16 g/cm³, sesuai nilai percobaan 2,17 g/cm³."
+  },
+  {
+   "id": "kim.ikatan.densitas_kristal.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.densitas_kristal"
+   ],
+   "exam_only": false,
+   "stem": "Tembaga (Ar = 63,55) mengkristal dalam kisi kubus berpusat muka (fcc) dengan panjang rusuk sel satuan {a} pm. Hitung densitas tembaga dalam g/cm³. (NA = 6,022 × 10²³ mol⁻¹)",
+   "template": {
+    "vars": {
+     "a": [
+      358,
+      364,
+      0
+     ]
+    },
+    "answer": "4 * 63.55 / (NA * (a * 1e-10) ** 3)",
+    "steps": [
+     {
+      "text": "Sel fcc berisi Z = 4 atom",
+      "expr": "4"
+     },
+     {
+      "text": "Massa satu sel = 4 × 63,55 / (6,022 × 10²³) (g)",
+      "expr": "4 * 63.55 / NA"
+     },
+     {
+      "text": "a = {a} pm = {a} × 10⁻¹⁰ cm; volume sel = a³ (cm³)",
+      "expr": "(a * 1e-10) ** 3"
+     },
+     {
+      "text": "ρ = massa sel / volume sel",
+      "expr": "4 * 63.55 / (NA * (a * 1e-10) ** 3)"
+     }
+    ],
+    "unit": "g/cm³",
+    "tolerance": 0.01
+   },
+   "explanation": "ρ = Z × M / (NA × a³). Untuk fcc Z = 4. Ubah pm ke cm dengan mengalikan 10⁻¹⁰ sebelum dipangkatkan tiga. Untuk tembaga sebenarnya a ≈ 361 pm sehingga ρ ≈ 8,96 g/cm³."
+  },
+  {
+   "id": "kim.ikatan.densitas_kristal.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.densitas_kristal"
+   ],
+   "exam_only": false,
+   "stem": "Besi-α (Ar Fe = 55,85) mengkristal dalam kisi kubus berpusat badan (bcc). Jari-jari atom besi {r} pm. Hitung densitas besi-α dalam g/cm³. (NA = 6,022 × 10²³ mol⁻¹)",
+   "template": {
+    "vars": {
+     "r": [
+      122,
+      126,
+      0
+     ]
+    },
+    "answer": "2 * 55.85 / (NA * (4 * r / sqrt(3) * 1e-10) ** 3)",
+    "steps": [
+     {
+      "text": "Pada bcc atom bersentuhan sepanjang diagonal ruang: a = 4 × {r} / √3 (pm)",
+      "expr": "4 * r / sqrt(3)"
+     },
+     {
+      "text": "Volume sel = a³, dengan a dalam cm (1 pm = 10⁻¹⁰ cm)",
+      "expr": "(4 * r / sqrt(3) * 1e-10) ** 3"
+     },
+     {
+      "text": "Massa satu sel = 2 × 55,85 / (6,022 × 10²³) (g), karena bcc berisi 2 atom",
+      "expr": "2 * 55.85 / NA"
+     },
+     {
+      "text": "ρ = massa sel / volume sel",
+      "expr": "2 * 55.85 / (NA * (4 * r / sqrt(3) * 1e-10) ** 3)"
+     }
+    ],
+    "unit": "g/cm³",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada bcc, atom pusat bersentuhan dengan atom-atom sudut sepanjang diagonal ruang yang panjangnya a√3 = 4r. Setelah a didapat, ρ = 2 × M / (NA × a³). Untuk r = 124 pm, a ≈ 286 pm dan ρ ≈ 7,9 g/cm³, dekat dengan densitas besi yang sebenarnya (7,87 g/cm³)."
+  },
+  {
+   "id": "kim.ikatan.efisiensi_kemasan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.efisiensi_kemasan"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang efisiensi kemasan dan rasio jari-jari kation/anion berikut.",
+   "statements": [
+    {
+     "text": "Kisi kubus berpusat muka (fcc) dan kisi kubus berpusat badan (bcc) mempunyai efisiensi kemasan yang sama, sekitar 74%.",
+     "truth": false,
+     "atom": "kim.ikatan.efisiensi_kemasan",
+     "why": "Efisiensi kemasan fcc π/(3√2) ≈ 74%, sedangkan bcc π√3/8 ≈ 68%; bcc lebih longgar.",
+     "true_version": "Efisiensi kemasan fcc sekitar 74%, sedangkan bcc hanya sekitar 68%.",
+     "misconception": "Mengira semua kisi kubus yang 'berpusat' (badan atau muka) sama rapatnya."
+    },
+    {
+     "text": "Efisiensi kemasan logam berkisi kubus sederhana, sekitar 52%, tidak bergantung pada besar jari-jari atomnya.",
+     "truth": true,
+     "atom": "kim.ikatan.efisiensi_kemasan",
+     "why": "Dengan a = 2r, efisiensi = (4/3)πr³ / (2r)³ = π/6; r saling menghapus, jadi hasilnya ≈ 52,4% untuk jari-jari berapa pun."
+    },
+    {
+     "text": "Kemasan rapat heksagonal (hcp) mempunyai efisiensi kemasan lebih kecil daripada kubus berpusat muka (fcc).",
+     "truth": false,
+     "atom": "kim.ikatan.efisiensi_kemasan",
+     "why": "hcp dan fcc sama-sama kemas rapat: keduanya bertumpuk lapisan-lapisan rapat yang sama, hanya urutannya berbeda (ABAB dan ABCABC), sehingga efisiensinya sama, ≈ 74%.",
+     "true_version": "Kemasan rapat heksagonal (hcp) dan kubus berpusat muka (fcc) mempunyai efisiensi kemasan yang sama, sekitar 74%.",
+     "misconception": "Mengira kisi heksagonal kurang rapat daripada kisi kubus karena bentuk selnya berbeda."
+    },
+    {
+     "text": "Makin besar rasio jari-jari r⁺/r⁻ dalam kristal ion, makin kecil bilangan koordinasi kation.",
+     "truth": false,
+     "atom": "kim.ikatan.efisiensi_kemasan",
+     "why": "Kation yang relatif besar dapat dikelilingi lebih banyak anion tanpa anion-anion saling berdesakan, jadi rasio makin besar memberi bilangan koordinasi makin besar (KK 4, 6, lalu 8).",
+     "true_version": "Makin besar rasio jari-jari r⁺/r⁻ dalam kristal ion, makin besar bilangan koordinasi kation.",
+     "misconception": "Mengira kation besar hanya muat dikelilingi sedikit anion, tanpa memperhatikan bahwa yang menentukan adalah ukuran kation relatif terhadap anion."
+    }
+   ],
+   "explanation": "Efisiensi kemasan hanya bergantung pada geometri kisi: kubus sederhana 52%, bcc 68%, fcc dan hcp 74%. Dalam kristal ion, rasio r⁺/r⁻ yang makin besar memungkinkan lebih banyak anion mengelilingi kation, sehingga bilangan koordinasi naik."
+  },
+  {
+   "id": "kim.ikatan.efisiensi_kemasan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.efisiensi_kemasan"
+   ],
+   "exam_only": false,
+   "stem": "Jari-jari ion Mg²⁺ = 72 pm dan jari-jari ion O²⁻ = 140 pm. Berdasarkan aturan rasio jari-jari, bilangan koordinasi Mg²⁺ dalam kristal MgO diramalkan sebesar …",
+   "options": [
+    {
+     "text": "2",
+     "misconception": "Mengira bilangan koordinasi sama dengan besar muatan ion (Mg²⁺ bermuatan 2)."
+    },
+    {
+     "text": "4",
+     "misconception": "Menukar batas rentang: mengira rasio 0,414–0,732 menghasilkan koordinasi tetrahedral."
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "8",
+     "misconception": "Membalik rasio menjadi r⁻/r⁺ = 140/72 ≈ 1,94, yang lebih dari 0,732, sehingga memilih koordinasi kubus."
+    },
+    {
+     "text": "12",
+     "misconception": "Menyamakan kristal ion dengan logam kemas rapat, yang tiap atomnya mempunyai 12 tetangga."
+    }
+   ],
+   "answer": "C",
+   "explanation": "r⁺/r⁻ = 72/140 = 0,51. Nilai ini terletak pada rentang 0,414–0,732, yaitu rongga oktahedral dengan bilangan koordinasi 6. Ramalan ini cocok dengan kenyataan: MgO berstruktur garam dapur seperti NaCl."
+  },
+  {
+   "id": "kim.ikatan.efisiensi_kemasan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.efisiensi_kemasan"
+   ],
+   "exam_only": false,
+   "stem": "Urutan efisiensi kemasan kisi logam dari yang paling kecil ke yang paling besar adalah …",
+   "options": [
+    {
+     "text": "kubus sederhana < fcc < bcc",
+     "misconception": "Mengira atom tambahan di pusat badan mengisi ruang lebih banyak daripada atom-atom di tengah muka."
+    },
+    {
+     "text": "bcc < kubus sederhana < fcc",
+     "misconception": "Mengira atom di pusat badan membuat sel menggelembung sehingga bcc lebih longgar daripada kubus sederhana."
+    },
+    {
+     "text": "fcc < bcc < kubus sederhana",
+     "misconception": "Mengira kisi dengan atom paling sedikit per sel paling rapat karena atom-atomnya bersentuhan sepanjang rusuk."
+    },
+    {
+     "text": "kubus sederhana < bcc < fcc"
+    },
+    {
+     "text": "kubus sederhana < bcc = fcc",
+     "misconception": "Mengira semua kisi kubus berpusat (badan atau muka) sama rapatnya."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kubus sederhana π/6 ≈ 52%, bcc π√3/8 ≈ 68%, fcc π/(3√2) ≈ 74%. Makin banyak tetangga terdekat (bilangan koordinasi 6, 8, 12), makin rapat kemasannya."
+  },
+  {
+   "id": "kim.ikatan.efisiensi_kemasan.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.efisiensi_kemasan"
+   ],
+   "exam_only": false,
+   "stem": "Tembaga mengkristal dalam kisi kubus berpusat muka (fcc) dengan jari-jari atom {r} pm. Sebatang tembaga murni bervolume {V} cm³. Dengan menganggap atom sebagai bola keras, hitung volume ruang kosong di antara atom-atom dalam batang itu (cm³).",
+   "template": {
+    "vars": {
+     "r": [
+      125,
+      130,
+      0
+     ],
+     "V": [
+      1,
+      10,
+      1
+     ]
+    },
+    "answer": "V * (1 - 4 * (4 / 3) * pi * r ** 3 / (2 * sqrt(2) * r) ** 3)",
+    "steps": [
+     {
+      "text": "fcc: 4r = a√2, jadi a = 2√2 × {r} pm",
+      "expr": "2 * sqrt(2) * r"
+     },
+     {
+      "text": "Volume sel = a³ (pm³)",
+      "expr": "(2 * sqrt(2) * r) ** 3"
+     },
+     {
+      "text": "Volume 4 atom = 4 × (4/3) × π × {r}³ (pm³)",
+      "expr": "4 * (4 / 3) * pi * r ** 3"
+     },
+     {
+      "text": "Efisiensi kemasan = volume atom / volume sel",
+      "expr": "4 * (4 / 3) * pi * r ** 3 / (2 * sqrt(2) * r) ** 3"
+     },
+     {
+      "text": "Ruang kosong = {V} × (1 − efisiensi)",
+      "expr": "V * (1 - 4 * (4 / 3) * pi * r ** 3 / (2 * sqrt(2) * r) ** 3)"
+     }
+    ],
+    "unit": "cm³",
+    "tolerance": 0.01
+   },
+   "explanation": "Efisiensi kemasan fcc = 4 × (4/3)πr³ / (2√2 r)³ = π/(3√2) ≈ 0,740, berapa pun jari-jarinya (r saling menghapus). Jadi sekitar 26% volume kristal adalah ruang kosong, dan volume kosong = V × 0,260."
+  },
+  {
+   "id": "kim.ikatan.kekuatan_ikatan_logam.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kekuatan_ikatan_logam"
+   ],
+   "exam_only": false,
+   "stem": "Titik didih natrium, magnesium dan aluminium berturut-turut 883 °C, 1.090 °C dan sekitar 2.500 °C. Faktor utama yang menjelaskan kenaikan ini adalah ….",
+   "options": [
+    {
+     "text": "massa atom yang makin besar membuat atom makin sulit berpindah ke fase gas",
+     "misconception": "Titik didih logam ditentukan oleh massa atom, bukan oleh kekuatan ikatan logam."
+    },
+    {
+     "text": "elektron terdelokalisasi per atom makin banyak dan kationnya makin kecil serta bermuatan makin besar"
+    },
+    {
+     "text": "jari-jari atom yang makin besar membuat lautan elektron makin luas sehingga ikatan makin kuat",
+     "misconception": "Atom yang lebih besar memberi lautan elektron yang lebih luas sehingga ikatan lebih kuat (padahal jari-jari justru mengecil dari Na ke Al, dan kation besar melemahkan ikatan)."
+    },
+    {
+     "text": "aluminium berikatan kovalen antaratom, sedangkan natrium dan magnesium berikatan logam",
+     "misconception": "Logam dengan banyak elektron valensi berikatan kovalen, bukan ikatan logam."
+    },
+    {
+     "text": "keelektronegatifan yang naik membuat atom-atom sejenis saling terikat dengan ikatan ion",
+     "misconception": "Kenaikan keelektronegatifan dapat menghasilkan ikatan ion di antara atom-atom unsur yang sama."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ketiganya berikatan logam. Dari Na ke Al, setiap atom menyumbang 1, 2, lalu 3 elektron ke lautan elektron, dan kationnya (Na⁺, Mg²⁺, Al³⁺) makin kecil dengan muatan makin besar. Tarikan antara kation dan lautan elektron makin kuat, sehingga dibutuhkan energi makin besar untuk memisahkan atom-atomnya."
+  },
+  {
+   "id": "kim.ikatan.kekuatan_ikatan_logam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kekuatan_ikatan_logam"
+   ],
+   "exam_only": false,
+   "stem": "Di antara logam berikut, manakah yang ikatan logamnya paling kuat?",
+   "options": [
+    {
+     "text": "Natrium (Na)",
+     "misconception": "Logam yang paling khas sifat logamnya atau paling reaktif memiliki ikatan logam paling kuat."
+    },
+    {
+     "text": "Kalium (K)",
+     "misconception": "Atom yang lebih besar memberi lautan elektron lebih luas sehingga ikatannya lebih kuat."
+    },
+    {
+     "text": "Magnesium (Mg)",
+     "misconception": "Ion Mg²⁺ dianggap lebih kecil daripada Al³⁺, atau 2 elektron valensi dianggap sama efektifnya dengan 3."
+    },
+    {
+     "text": "Aluminium (Al)"
+    },
+    {
+     "text": "Sesium (Cs)",
+     "misconception": "Atom dengan massa terbesar memiliki ikatan logam terkuat."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Al menyumbang 3 elektron per atom ke lautan elektron dan ion Al³⁺ paling kecil di antara pilihan, sehingga tarikan kation–elektron paling kuat. K dan Cs hanya menyumbang 1 elektron dan kationnya besar, jadi ikatan logamnya paling lemah (Cs meleleh pada 28 °C)."
+  },
+  {
+   "id": "kim.ikatan.kekuatan_ikatan_logam.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.kekuatan_ikatan_logam"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang kekuatan ikatan logam.",
+   "statements": [
+    {
+     "text": "Titik leleh logam alkali naik dari litium ke sesium karena massa atomnya bertambah.",
+     "truth": false,
+     "atom": "kim.ikatan.kekuatan_ikatan_logam",
+     "why": "Titik leleh justru turun dari Li (181 °C) ke Cs (28 °C) karena kation makin besar dan elektron terdelokalisasi makin jauh dari inti.",
+     "true_version": "Titik leleh logam alkali turun dari litium (181 °C) ke sesium (28 °C) karena jari-jari atom bertambah sehingga ikatan logam melemah.",
+     "misconception": "Atom yang lebih berat selalu memiliki titik leleh lebih tinggi."
+    },
+    {
+     "text": "Natrium cukup lunak untuk dipotong dengan pisau karena atom-atom Na hanya diikat gaya van der Waals, bukan ikatan logam.",
+     "truth": false,
+     "atom": "kim.ikatan.kekuatan_ikatan_logam",
+     "why": "Natrium tetap berikatan logam; ikatannya hanya lemah karena tiap atom menyumbang 1 elektron dan Na⁺ berukuran besar.",
+     "true_version": "Natrium lunak karena ikatan logamnya lemah: tiap atom hanya menyumbang 1 elektron ke lautan elektron dan ion Na⁺ relatif besar.",
+     "misconception": "Logam yang lunak tidak memiliki ikatan logam, melainkan gaya antarmolekul."
+    },
+    {
+     "text": "Ikatan logam selalu lebih lemah daripada ikatan ion, sehingga semua logam meleleh di bawah titik leleh NaCl (801 °C).",
+     "truth": false,
+     "atom": "kim.ikatan.kekuatan_ikatan_logam",
+     "why": "Banyak logam meleleh jauh di atas 801 °C, misalnya besi (1.538 °C) dan wolfram (3.422 °C).",
+     "true_version": "Kekuatan ikatan logam sangat bervariasi; ada logam yang meleleh di bawah 801 °C (Na, Al) dan banyak yang jauh di atasnya, misalnya besi (1.538 °C) dan wolfram (3.422 °C).",
+     "misconception": "Ikatan logam selalu lemah dibanding ikatan ion."
+    },
+    {
+     "text": "Aluminium mempunyai titik didih jauh lebih tinggi daripada natrium karena setiap atom Al menyumbang 3 elektron ke lautan elektron dan ion Al³⁺ berukuran kecil.",
+     "truth": true,
+     "atom": "kim.ikatan.kekuatan_ikatan_logam",
+     "why": "Makin banyak elektron terdelokalisasi dan makin kecil kation bermuatan besar, makin kuat ikatan logam; Al (sekitar 2.500 °C) jauh di atas Na (883 °C)."
+    }
+   ],
+   "explanation": "Kekuatan ikatan logam ditentukan oleh jumlah elektron terdelokalisasi per atom (dan muatan kation) serta ukuran kation. Banyak elektron dan kation kecil memberi ikatan kuat; satu elektron dan kation besar memberi ikatan lemah, tetapi tetap ikatan logam."
+  },
+  {
+   "id": "kim.ikatan.kekuatan_ikatan_logam.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kekuatan_ikatan_logam"
+   ],
+   "exam_only": false,
+   "stem": "Kalium (golongan 1) meleleh pada 63 °C, sedangkan kalsium (golongan 2, periode yang sama) meleleh pada 842 °C. Penjelasan yang tepat adalah ….",
+   "options": [
+    {
+     "text": "kalsium lebih berat, sehingga atom-atomnya bergetar lebih lambat dan sukar meleleh",
+     "misconception": "Titik leleh logam ditentukan oleh massa atom."
+    },
+    {
+     "text": "kalsium membentuk ikatan ion antar-ion Ca²⁺, sedangkan kalium membentuk ikatan logam",
+     "misconception": "Kation logam bermuatan 2+ saling berikatan ion di dalam logamnya sendiri."
+    },
+    {
+     "text": "kalium memiliki lebih banyak kulit elektron daripada kalsium sehingga ikatannya lemah",
+     "misconception": "Kalium dan kalsium berbeda jumlah kulit elektronnya (padahal keduanya periode 4)."
+    },
+    {
+     "text": "kalsium berkeelektronegatifan lebih rendah sehingga elektronnya lebih mudah terdelokalisasi",
+     "misconception": "Keelektronegatifan Ca lebih rendah daripada K, dan keelektronegatifan rendah menentukan kekuatan ikatan logam."
+    },
+    {
+     "text": "tiap atom kalsium menyumbang 2 elektron ke lautan elektron dan ion Ca²⁺ lebih kecil daripada K⁺"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kalsium menyumbang dua elektron per atom, dan Ca²⁺ (muatan lebih besar) lebih kecil daripada K⁺. Akibatnya tarikan antara kation dan lautan elektron jauh lebih kuat, sehingga titik leleh Ca jauh lebih tinggi. Keduanya periode 4 dan sama-sama berikatan logam."
+  },
+  {
+   "id": "kim.ikatan.jenis_padatan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.jenis_padatan"
+   ],
+   "exam_only": false,
+   "stem": "Padatan manakah yang tergolong padatan molekuler?",
+   "options": [
+    {
+     "text": "Natrium klorida (NaCl)",
+     "misconception": "NaCl padat tersusun atas molekul-molekul NaCl."
+    },
+    {
+     "text": "Silikon dioksida (SiO₂)",
+     "misconception": "Rumus yang sederhana seperti SiO₂ berarti molekul kecil, seperti CO₂."
+    },
+    {
+     "text": "Iodin (I₂)"
+    },
+    {
+     "text": "Tembaga (Cu)",
+     "misconception": "Unsur murni selalu tersusun atas molekul."
+    },
+    {
+     "text": "Silikon karbida (SiC)",
+     "misconception": "Senyawa dari dua unsur nonlogam selalu molekuler."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Padatan iodin tersusun atas molekul I₂ yang diikat gaya antarmolekul lemah; karena itu iodin meleleh pada 114 °C dan mudah menyublim. NaCl adalah padatan ion, SiO₂ dan SiC kovalen raksasa, Cu padatan logam."
+  },
+  {
+   "id": "kim.ikatan.jenis_padatan.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.jenis_padatan"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang jenis-jenis padatan.",
+   "statements": [
+    {
+     "text": "Padatan logam menghantar listrik baik dalam keadaan padat maupun cair karena elektronnya terdelokalisasi.",
+     "truth": true,
+     "atom": "kim.ikatan.jenis_padatan",
+     "why": "Lautan elektron terdelokalisasi ada pada logam padat maupun cair, sehingga logam menghantar dalam kedua keadaan."
+    },
+    {
+     "text": "Saat padatan iodin (I₂) meleleh, yang diatasi adalah gaya antarmolekul, bukan ikatan kovalen I–I.",
+     "truth": true,
+     "atom": "kim.ikatan.jenis_padatan",
+     "why": "Iodin adalah padatan molekuler; molekul I₂ tetap utuh dalam cairan, hanya gaya antarmolekulnya yang diatasi."
+    },
+    {
+     "text": "Semua padatan yang tersusun dari unsur nonlogam saja merupakan padatan molekuler dengan titik leleh rendah.",
+     "truth": false,
+     "atom": "kim.ikatan.jenis_padatan",
+     "why": "Intan, grafit, SiO₂ dan SiC hanya mengandung nonlogam, tetapi merupakan kovalen raksasa dengan titik leleh sangat tinggi.",
+     "true_version": "Padatan dari unsur nonlogam saja dapat berupa padatan molekuler (I₂, es) atau kovalen raksasa (intan, SiO₂) yang titik lelehnya sangat tinggi.",
+     "misconception": "Ikatan kovalen antar-nonlogam selalu menghasilkan molekul kecil."
+    },
+    {
+     "text": "Padatan ion menghantar listrik dalam keadaan padat karena tersusun atas ion-ion bermuatan.",
+     "truth": false,
+     "atom": "kim.ikatan.jenis_padatan",
+     "why": "Dalam padatan, ion-ion terikat di posisi tetap dalam kisi sehingga tidak dapat bergerak membawa muatan.",
+     "true_version": "Padatan ion tidak menghantar listrik dalam keadaan padat; ia menghantar setelah dilelehkan atau dilarutkan, ketika ion-ionnya bebas bergerak.",
+     "misconception": "Adanya partikel bermuatan sudah cukup untuk menghantar listrik, walaupun partikel itu tidak dapat bergerak."
+    }
+   ],
+   "explanation": "Jenis padatan ditentukan oleh partikel penyusunnya dan gaya yang mengikatnya: ion (ikatan ion), molekul (gaya antarmolekul), atom dalam jaringan kovalen, atau kation dalam lautan elektron. Daya hantar listrik memerlukan partikel bermuatan yang bebas bergerak."
+  },
+  {
+   "id": "kim.ikatan.jenis_padatan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.jenis_padatan"
+   ],
+   "exam_only": false,
+   "stem": "Ketika es meleleh menjadi air pada 0 °C, yang diatasi terutama adalah ….",
+   "options": [
+    {
+     "text": "ikatan hidrogen dan gaya antarmolekul lain di antara molekul-molekul H₂O"
+    },
+    {
+     "text": "ikatan kovalen O–H di dalam setiap molekul H₂O",
+     "misconception": "Saat zat molekuler meleleh, ikatan kovalen di dalam molekulnya putus."
+    },
+    {
+     "text": "ikatan ion antara ion H⁺ dan ion OH⁻ di dalam kisi es",
+     "misconception": "Es adalah padatan ion yang tersusun atas H⁺ dan OH⁻."
+    },
+    {
+     "text": "ikatan kovalen jaringan yang menghubungkan semua atom O di seluruh kristal es",
+     "misconception": "Es yang keras dan berbentuk kristal adalah padatan kovalen raksasa."
+    },
+    {
+     "text": "sebagian ikatan O–H, sehingga sebagian air terurai menjadi gas H₂ dan O₂",
+     "misconception": "Meleleh adalah perubahan kimia yang menguraikan zat."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Es adalah padatan molekuler. Molekul H₂O tetap utuh ketika es meleleh; yang diatasi hanyalah sebagian ikatan hidrogen di antara molekul. Karena gaya antarmolekul jauh lebih lemah daripada ikatan kovalen, es meleleh pada suhu rendah."
+  },
+  {
+   "id": "kim.ikatan.jenis_padatan.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.jenis_padatan"
+   ],
+   "exam_only": false,
+   "stem": "Pasangan padatan manakah yang tergolong jenis padatan yang sama?",
+   "options": [
+    {
+     "text": "CO₂ padat (es kering) dan SiO₂ (kuarsa)",
+     "misconception": "Zat dengan rumus yang mirip tergolong jenis padatan yang sama."
+    },
+    {
+     "text": "NaCl dan HCl padat",
+     "misconception": "Semua klorida tergolong padatan ion."
+    },
+    {
+     "text": "Tembaga (Cu) dan tembaga(II) oksida (CuO)",
+     "misconception": "Semua zat yang mengandung logam adalah padatan logam."
+    },
+    {
+     "text": "Intan dan silikon karbida (SiC)"
+    },
+    {
+     "text": "Es dan natrium klorida (NaCl)",
+     "misconception": "Semua padatan kristal yang bening tergolong jenis yang sama."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Intan dan SiC sama-sama kovalen raksasa: atom-atomnya terikat kovalen dalam jaringan tiga dimensi, sehingga keduanya sangat keras. CO₂ padat molekuler tetapi SiO₂ kovalen raksasa; HCl padat molekuler tetapi NaCl ion; Cu logam tetapi CuO ion; es molekuler tetapi NaCl ion."
+  },
+  {
+   "id": "kim.ikatan.kovalen_raksasa.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kovalen_raksasa"
+   ],
+   "exam_only": false,
+   "stem": "Grafit dapat menghantar listrik, sedangkan intan tidak. Penyebabnya adalah ….",
+   "options": [
+    {
+     "text": "grafit mengandung ion-ion karbon yang bebas bergerak di antara lapisannya",
+     "misconception": "Daya hantar grafit berasal dari ion yang bergerak, seperti pada lelehan senyawa ion."
+    },
+    {
+     "text": "atom karbon dalam grafit lebih kecil sehingga elektronnya lebih mudah lepas",
+     "misconception": "Atom karbon dalam alotrop yang berbeda memiliki ukuran yang berbeda."
+    },
+    {
+     "text": "grafit sebenarnya logam karena berwarna abu-abu dan agak mengilap",
+     "misconception": "Warna dan kilap menentukan bahwa suatu zat adalah logam."
+    },
+    {
+     "text": "lapisan grafit dapat bergeser sehingga atom-atomnya ikut membawa muatan",
+     "misconception": "Pergeseran lapisan grafit adalah aliran muatan listrik."
+    },
+    {
+     "text": "tiap atom C dalam grafit terikat pada 3 atom C, sehingga satu elektronnya terdelokalisasi"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Dalam grafit setiap atom C hanya memakai 3 elektron valensi untuk berikatan dengan 3 atom C di lapisannya. Elektron keempat terdelokalisasi di sepanjang lapisan dan dapat bergerak membawa muatan. Dalam intan keempat elektron valensi terpakai dalam ikatan C–C, jadi tidak ada elektron bebas."
+  },
+  {
+   "id": "kim.ikatan.kovalen_raksasa.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.kovalen_raksasa"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang padatan kovalen raksasa.",
+   "statements": [
+    {
+     "text": "Grafit licin dan dipakai sebagai pelumas karena ikatan kovalen C–C di dalam lapisannya lemah.",
+     "truth": false,
+     "atom": "kim.ikatan.kovalen_raksasa",
+     "why": "Ikatan C–C di dalam lapisan sangat kuat; yang lemah adalah gaya van der Waals di antara lapisan.",
+     "true_version": "Grafit licin karena lapisan-lapisannya hanya diikat gaya van der Waals yang lemah sehingga mudah bergeser, sedangkan ikatan C–C di dalam lapisan sangat kuat.",
+     "misconception": "Zat yang lunak atau licin pasti memiliki ikatan kovalen yang lemah."
+    },
+    {
+     "text": "Padatan kovalen raksasa seperti SiO₂ mudah larut dalam air karena ikatan Si–O bersifat polar.",
+     "truth": false,
+     "atom": "kim.ikatan.kovalen_raksasa",
+     "why": "Melarutkan SiO₂ berarti memutus ikatan kovalen Si–O yang kuat di seluruh jaringan; air tidak mampu melakukannya, jadi pasir tidak larut dalam air.",
+     "true_version": "SiO₂ tidak larut dalam air karena untuk melarutkannya jaringan ikatan kovalen Si–O yang kuat harus diputus.",
+     "misconception": "Zat apa pun yang ikatannya polar pasti larut dalam air."
+    },
+    {
+     "text": "Dalam kuarsa (SiO₂), setiap atom Si terikat pada 4 atom O dan setiap atom O terikat pada 2 atom Si.",
+     "truth": true,
+     "atom": "kim.ikatan.kovalen_raksasa",
+     "why": "Inilah jaringan SiO₂: tetrahedron SiO₄ yang saling berbagi sudut O, sehingga perbandingan Si : O = 1 : 2."
+    },
+    {
+     "text": "Intan menghantar listrik dengan baik karena semua atomnya tersambung dalam satu jaringan kovalen.",
+     "truth": false,
+     "atom": "kim.ikatan.kovalen_raksasa",
+     "why": "Semua elektron valensi intan terlokalisasi dalam ikatan C–C, sehingga tidak ada pembawa muatan yang bebas; intan adalah isolator.",
+     "true_version": "Intan tidak menghantar listrik karena keempat elektron valensi setiap atom C terpakai dalam ikatan C–C dan tidak ada elektron yang bebas bergerak.",
+     "misconception": "Jaringan atom yang tersambung otomatis dapat menghantar listrik."
+    }
+   ],
+   "explanation": "Padatan kovalen raksasa adalah jaringan ikatan kovalen yang sinambung. Akibatnya titik lelehnya sangat tinggi dan zatnya tidak larut. Daya hantar bergantung pada ada tidaknya elektron terdelokalisasi (ada pada grafit, tidak ada pada intan dan SiO₂). Kelicinan grafit berasal dari gaya lemah antar-lapisan, bukan dari ikatan C–C."
+  },
+  {
+   "id": "kim.ikatan.kovalen_raksasa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kovalen_raksasa"
+   ],
+   "exam_only": false,
+   "stem": "Karbon dioksida padat menyublim pada −78 °C, sedangkan silikon dioksida (kuarsa) meleleh pada sekitar 1.700 °C. Perbedaan ini terutama disebabkan oleh ….",
+   "options": [
+    {
+     "text": "ikatan Si–O yang jauh lebih kuat daripada ikatan C=O",
+     "misconception": "Perbedaan titik leleh selalu berasal dari perbedaan kekuatan ikatan di dalam molekul (padahal ikatan C=O justru sangat kuat)."
+    },
+    {
+     "text": "SiO₂ berupa jaringan ikatan kovalen, sedangkan CO₂ berupa molekul terpisah"
+    },
+    {
+     "text": "silikon adalah logam sehingga SiO₂ merupakan padatan ion",
+     "misconception": "Silikon adalah logam dan oksidanya senyawa ion."
+    },
+    {
+     "text": "massa molar SiO₂ lebih besar sehingga gaya antarmolekulnya jauh lebih kuat",
+     "misconception": "SiO₂ tersusun atas molekul, dan selisih massa molar yang kecil (60 dan 44) dapat menjelaskan selisih titik leleh hampir 1.800 °C."
+    },
+    {
+     "text": "molekul SiO₂ lebih polar sehingga ikatan hidrogen di antaranya lebih kuat",
+     "misconception": "SiO₂ adalah molekul polar yang membentuk ikatan hidrogen (padahal tidak ada atom H)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "CO₂ terdiri atas molekul O=C=O yang diikat gaya antarmolekul lemah, sehingga cukup sedikit energi untuk memisahkannya. Dalam SiO₂ setiap Si terikat pada 4 O dan setiap O pada 2 Si dalam jaringan raksasa; untuk melelehkannya ikatan kovalen Si–O harus diputus. Kedua unsur segolongan, tetapi jenis padatannya berbeda."
+  },
+  {
+   "id": "kim.ikatan.kovalen_raksasa.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.kovalen_raksasa"
+   ],
+   "exam_only": false,
+   "stem": "Sebutir intan bermassa {m} g (anggap karbon murni, Ar C = 12). Dalam intan setiap atom C terikat pada 4 atom C lain, dan setiap ikatan C–C dipakai bersama oleh 2 atom C. Hitung jumlah mol ikatan C–C dalam intan tersebut.",
+   "template": {
+    "vars": {
+     "m": [
+      0.2,
+      6,
+      1
+     ]
+    },
+    "answer": "m / 12 * 4 / 2",
+    "steps": [
+     {
+      "text": "Mol atom C = {m} / 12",
+      "expr": "m / 12"
+     },
+     {
+      "text": "Ikatan per atom C = 4 / 2 = 2 (tiap ikatan dihitung untuk dua atom)",
+      "expr": "4 / 2"
+     },
+     {
+      "text": "Mol ikatan C–C = ({m} / 12) × 2",
+      "expr": "m / 12 * 4 / 2"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Jika setiap atom dihitung memiliki 4 ikatan, setiap ikatan terhitung dua kali (sekali dari setiap ujungnya). Jadi dalam intan ada 2 mol ikatan C–C per mol atom C. Inilah sebabnya intan sangat keras: untuk memisahkan atom-atomnya, banyak ikatan kovalen kuat harus diputus."
+  },
+  {
+   "id": "kim.ikatan.alotrop_karbon.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.alotrop_karbon"
+   ],
+   "exam_only": false,
+   "stem": "Alotrop karbon manakah yang tersusun atas molekul-molekul terpisah dengan rumus molekul tertentu?",
+   "options": [
+    {
+     "text": "Fulerena C₆₀"
+    },
+    {
+     "text": "Intan",
+     "misconception": "Setiap kristal, termasuk intan, tersusun atas molekul-molekul kecil."
+    },
+    {
+     "text": "Grafit",
+     "misconception": "Karena antar-lapisan grafit hanya ada gaya lemah, grafit dianggap kumpulan molekul kecil."
+    },
+    {
+     "text": "Grafena",
+     "misconception": "Lapisan setebal satu atom berarti molekul kecil dengan rumus tertentu."
+    },
+    {
+     "text": "Semua alotrop karbon",
+     "misconception": "Karbon adalah nonlogam sehingga semua bentuknya pasti molekuler."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Fulerena C₆₀ adalah molekul tertutup berbentuk bola yang terdiri atas tepat 60 atom C; padatannya adalah padatan molekuler dan larut dalam pelarut organik seperti toluena. Intan, grafit dan grafena adalah jaringan atom C yang tidak mempunyai rumus molekul tertentu."
+  },
+  {
+   "id": "kim.ikatan.alotrop_karbon.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.alotrop_karbon"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang alotrop karbon.",
+   "statements": [
+    {
+     "text": "Intan adalah bentuk karbon yang paling stabil pada 25 °C dan 1 atm.",
+     "truth": false,
+     "atom": "kim.ikatan.alotrop_karbon",
+     "why": "Pada kondisi standar grafit yang paling stabil (ΔH°f grafit = 0, intan +1,9 kJ/mol); intan hanya bertahan karena perubahannya sangat lambat.",
+     "true_version": "Grafit adalah bentuk karbon yang paling stabil pada 25 °C dan 1 atm; intan sedikit kurang stabil (ΔH°f = +1,9 kJ/mol) tetapi berubah sangat lambat.",
+     "misconception": "Zat yang paling keras pasti paling stabil secara termodinamika."
+    },
+    {
+     "text": "Molekul fulerena C₆₀ tersusun atas 12 cincin segilima dan 20 cincin segienam.",
+     "truth": true,
+     "atom": "kim.ikatan.alotrop_karbon",
+     "why": "Itulah bentuk bola sepak C₆₀: 12 segilima dan 20 segienam, dengan 60 atom C di titik-titik sudutnya."
+    },
+    {
+     "text": "Grafena adalah satu lapisan atom karbon dari grafit, setebal satu atom.",
+     "truth": true,
+     "atom": "kim.ikatan.alotrop_karbon",
+     "why": "Grafit adalah tumpukan banyak lapisan grafena yang diikat gaya van der Waals."
+    },
+    {
+     "text": "Karena strukturnya berbeda, intan tidak dapat terbakar seperti grafit.",
+     "truth": false,
+     "atom": "kim.ikatan.alotrop_karbon",
+     "why": "Intan tetap karbon; bila dipanaskan cukup tinggi dalam oksigen, intan terbakar menjadi CO₂ seperti grafit.",
+     "true_version": "Intan dapat terbakar dalam oksigen pada suhu tinggi menghasilkan CO₂, sama seperti grafit, karena keduanya tersusun atas atom karbon.",
+     "misconception": "Alotrop yang strukturnya berbeda mempunyai unsur atau sifat kimia yang sama sekali berbeda."
+    }
+   ],
+   "explanation": "Alotrop karbon tersusun atas atom yang sama dengan susunan berbeda: sifat fisiknya (kekerasan, daya hantar, kelarutan) berbeda, tetapi semuanya tetap karbon dan bereaksi dengan oksigen menghasilkan CO₂. Pada kondisi standar grafit adalah bentuk paling stabil."
+  },
+  {
+   "id": "kim.ikatan.alotrop_karbon.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.alotrop_karbon"
+   ],
+   "exam_only": false,
+   "stem": "Intan, grafit, grafena dan fulerena disebut alotrop karbon karena ….",
+   "options": [
+    {
+     "text": "inti atom karbon di setiap bentuk mengandung jumlah neutron yang berbeda",
+     "misconception": "Alotrop sama dengan isotop."
+    },
+    {
+     "text": "masing-masing adalah senyawa karbon dengan unsur lain yang berbeda-beda",
+     "misconception": "Alotrop adalah senyawa karbon dengan unsur lain, bukan unsur karbon murni."
+    },
+    {
+     "text": "semuanya tersusun atas atom karbon saja, tetapi susunan dan ikatannya berbeda"
+    },
+    {
+     "text": "semuanya mempunyai sifat fisik dan sifat kimia yang sama persis",
+     "misconception": "Alotrop adalah zat yang identik dalam semua sifat."
+    },
+    {
+     "text": "atom karbonnya mempunyai nomor atom yang berbeda di setiap bentuk",
+     "misconception": "Bentuk unsur yang berbeda berarti nomor atom yang berbeda."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Alotrop adalah bentuk-bentuk berbeda dari satu unsur dalam wujud yang sama. Keempatnya hanya berisi atom C (nomor atom 6), tetapi atom-atomnya tersusun dan berikatan berbeda: jaringan 3D (intan), lapisan (grafit), satu lapisan (grafena), molekul bola (fulerena). Karena itu sifat fisiknya berbeda."
+  },
+  {
+   "id": "kim.ikatan.alotrop_karbon.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.alotrop_karbon"
+   ],
+   "exam_only": false,
+   "stem": "Dalam grafena, setiap atom karbon terikat secara kovalen pada berapa atom karbon lain?",
+   "options": [
+    {
+     "text": "2",
+     "misconception": "Atom karbon dalam grafena tersusun seperti rantai lurus."
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4",
+     "misconception": "Setiap atom karbon dalam padatan selalu terikat pada 4 atom lain, seperti dalam intan."
+    },
+    {
+     "text": "6",
+     "misconception": "Karena grafena tersusun dari cincin segienam, setiap atom bertetangga dengan 6 atom."
+    },
+    {
+     "text": "5",
+     "misconception": "Grafena mengandung cincin segilima seperti fulerena, sehingga setiap atom punya 5 tetangga."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Grafena adalah satu lapisan grafit: setiap atom C terikat pada 3 atom C lain dalam pola sarang lebah (cincin segienam). Elektron valensi keempat terdelokalisasi di seluruh lapisan, sehingga grafena menghantar listrik dengan sangat baik."
+  },
+  {
+   "id": "kim.ikatan.membedakan_jenis_ikatan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.membedakan_jenis_ikatan"
+   ],
+   "exam_only": false,
+   "stem": "Padatan X meleleh pada sekitar 1.700 °C, sangat keras, tidak larut dalam air, dan tidak menghantar listrik baik dalam keadaan padat maupun leleh. X paling mungkin merupakan padatan ….",
+   "options": [
+    {
+     "text": "ion",
+     "misconception": "Setiap padatan bertitik leleh tinggi adalah padatan ion (padahal lelehan padatan ion menghantar listrik)."
+    },
+    {
+     "text": "logam",
+     "misconception": "Zat yang keras dan bertitik leleh tinggi pasti logam (padahal logam menghantar listrik)."
+    },
+    {
+     "text": "molekuler",
+     "misconception": "Setiap zat yang tidak menghantar listrik adalah padatan molekuler, tanpa memperhatikan titik leleh."
+    },
+    {
+     "text": "kovalen raksasa"
+    },
+    {
+     "text": "molekuler dengan ikatan hidrogen kuat",
+     "misconception": "Ikatan hidrogen cukup kuat untuk memberi titik leleh setinggi 1.700 °C."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Tidak menghantar dalam keadaan padat maupun leleh menyingkirkan padatan logam dan ion. Titik leleh yang sangat tinggi, kekerasan dan ketidaklarutan menunjukkan bahwa untuk meleleh, ikatan kovalen kuat harus diputus: ciri kovalen raksasa (contohnya SiO₂). Padatan molekuler, termasuk yang berikatan hidrogen, meleleh jauh lebih rendah."
+  },
+  {
+   "id": "kim.ikatan.membedakan_jenis_ikatan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.membedakan_jenis_ikatan"
+   ],
+   "exam_only": false,
+   "stem": "Padatan Y meleleh pada 1.085 °C, menghantar listrik dalam keadaan padat maupun leleh, dan dapat ditempa menjadi lembaran tipis. Y paling mungkin merupakan padatan ….",
+   "options": [
+    {
+     "text": "logam"
+    },
+    {
+     "text": "ion",
+     "misconception": "Karena lelehannya menghantar dan titik lelehnya tinggi, Y adalah padatan ion (padahal padatan ion tidak menghantar saat padat dan rapuh)."
+    },
+    {
+     "text": "kovalen raksasa tiga dimensi seperti intan",
+     "misconception": "Titik leleh tinggi saja sudah menunjukkan kovalen raksasa."
+    },
+    {
+     "text": "molekuler",
+     "misconception": "Zat yang dapat ditempa itu lunak, jadi partikelnya diikat gaya antarmolekul yang lemah."
+    },
+    {
+     "text": "kovalen raksasa berlapis seperti grafit",
+     "misconception": "Daya hantar dalam keadaan padat cukup untuk menyamakannya dengan grafit (padahal grafit rapuh dan tidak dapat ditempa)."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Menghantar listrik dalam keadaan padat dan dapat ditempa adalah ciri padatan logam: lautan elektron membawa muatan, dan lapisan kation dapat bergeser tanpa memutus ikatan. Data ini cocok dengan tembaga. Padatan ion tidak menghantar saat padat dan rapuh; grafit menghantar tetapi tidak dapat ditempa."
+  },
+  {
+   "id": "kim.ikatan.membedakan_jenis_ikatan.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.membedakan_jenis_ikatan"
+   ],
+   "exam_only": false,
+   "stem": "Seorang siswa menguji beberapa padatan lalu menarik kesimpulan. Tentukan benar (B) atau salah (S) untuk setiap kesimpulan berikut.",
+   "statements": [
+    {
+     "text": "Padatan yang tidak menghantar listrik saat padat, tetapi menghantar setelah dilelehkan, kemungkinan besar padatan ion.",
+     "truth": true,
+     "atom": "kim.ikatan.membedakan_jenis_ikatan",
+     "why": "Ion terikat di tempat dalam padatan, tetapi bebas bergerak dalam lelehan; pola ini khas padatan ion."
+    },
+    {
+     "text": "Padatan bertitik leleh di atas 1.000 °C dapat langsung digolongkan sebagai padatan ion tanpa menguji daya hantarnya.",
+     "truth": false,
+     "atom": "kim.ikatan.membedakan_jenis_ikatan",
+     "why": "Kovalen raksasa (SiO₂ sekitar 1.700 °C) dan banyak logam (besi 1.538 °C) juga bertitik leleh di atas 1.000 °C; daya hantar diperlukan untuk membedakannya.",
+     "true_version": "Titik leleh di atas 1.000 °C dapat dimiliki padatan ion, kovalen raksasa maupun logam, sehingga daya hantar listrik saat padat dan leleh harus diuji untuk membedakannya.",
+     "misconception": "Titik leleh tinggi hanya dimiliki padatan ion."
+    },
+    {
+     "text": "Setiap padatan yang menghantar listrik dalam keadaan padat tergolong padatan logam.",
+     "truth": false,
+     "atom": "kim.ikatan.membedakan_jenis_ikatan",
+     "why": "Grafit menghantar listrik saat padat, tetapi merupakan kovalen raksasa dari unsur nonlogam.",
+     "true_version": "Padatan yang menghantar listrik dalam keadaan padat biasanya logam, tetapi grafit (kovalen raksasa) juga menghantar; sifat lain seperti dapat ditempa perlu diperiksa.",
+     "misconception": "Hanya logam yang dapat menghantar listrik dalam keadaan padat."
+    },
+    {
+     "text": "Padatan yang lunak, meleleh di bawah 150 °C, dan tidak menghantar listrik baik padat maupun cair kemungkinan besar padatan molekuler.",
+     "truth": true,
+     "atom": "kim.ikatan.membedakan_jenis_ikatan",
+     "why": "Titik leleh rendah menunjukkan gaya antarpartikel yang lemah, dan tidak adanya daya hantar menunjukkan tidak ada ion atau elektron bebas: ciri padatan molekuler."
+    }
+   ],
+   "explanation": "Jenis padatan ditentukan dari beberapa data sekaligus: daya hantar saat padat, daya hantar saat leleh atau larut, titik leleh, kekerasan atau kelenturan, dan kelarutan. Satu data saja, misalnya titik leleh tinggi atau daya hantar saat padat, belum cukup."
+  },
+  {
+   "id": "kim.ikatan.membedakan_jenis_ikatan.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.ikatan.membedakan_jenis_ikatan",
+    "kim.ikatan.kovalen_raksasa"
+   ],
+   "exam_only": false,
+   "stem": "Es kering (CO₂ padat) cukup menyerap sekitar 25 kJ/mol untuk menyublim, karena hanya gaya antarmolekul yang diatasi. Untuk mengubah kuarsa (SiO₂) menjadi atom-atom gas, semua ikatan Si–O harus diputus. Hitung energi untuk memutus semua ikatan Si–O dalam {m} g SiO₂. (Mr SiO₂ = 60; setiap atom Si terikat pada 4 atom O; energi ikatan Si–O rata-rata 452 kJ/mol)",
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      30,
+      0
+     ]
+    },
+    "answer": "m / 60 * 4 * 452",
+    "steps": [
+     {
+      "text": "Mol SiO₂ = {m} / 60",
+      "expr": "m / 60"
+     },
+     {
+      "text": "Mol ikatan Si–O = 4 × ({m} / 60)",
+      "expr": "4 * m / 60"
+     },
+     {
+      "text": "Energi = 4 × ({m} / 60) × 452",
+      "expr": "m / 60 * 4 * 452"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap satuan SiO₂ mengandung satu Si yang memiliki 4 ikatan Si–O (setiap ikatan Si–O hanya punya satu atom Si, jadi tidak ada yang terhitung dua kali). Per mol SiO₂ diperlukan 4 × 452 = 1.808 kJ, sekitar 70 kali energi sublimasi CO₂. Perbedaan sebesar ini adalah petunjuk bahwa SiO₂ kovalen raksasa, sedangkan CO₂ padatan molekuler."
+  },
+  {
+   "id": "kim.ikatan.kisi_kristal_ion.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kisi_kristal_ion"
+   ],
+   "exam_only": false,
+   "stem": "Bilangan koordinasi ion Na⁺ dalam kristal NaCl dan ion Cs⁺ dalam kristal CsCl berturut-turut adalah ….",
+   "options": [
+    {
+     "text": "8 dan 6",
+     "misconception": "Kation yang lebih kecil (Na⁺) dapat dikelilingi lebih banyak anion daripada kation besar (Cs⁺)."
+    },
+    {
+     "text": "4 dan 8",
+     "misconception": "Na⁺ dalam NaCl dikelilingi Cl⁻ secara tetrahedral."
+    },
+    {
+     "text": "6 dan 8"
+    },
+    {
+     "text": "6 dan 6",
+     "misconception": "Semua halida golongan 1 mempunyai struktur kristal yang sama."
+    },
+    {
+     "text": "1 dan 1",
+     "misconception": "Rumus 1 : 1 berarti setiap kation hanya bertetangga dengan satu anion."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dalam NaCl setiap Na⁺ dikelilingi 6 Cl⁻ di sudut-sudut oktahedron. Dalam CsCl, Cs⁺ berada di pusat kubus yang delapan sudutnya ditempati Cl⁻. Cs⁺ yang jauh lebih besar memberi ruang bagi lebih banyak anion. Rumus 1 : 1 hanya menyatakan perbandingan ion, bukan jumlah tetangga."
+  },
+  {
+   "id": "kim.ikatan.kisi_kristal_ion.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.ikatan.kisi_kristal_ion"
+   ],
+   "exam_only": false,
+   "stem": "Senyawa manakah yang mengkristal dengan struktur seperti CsCl (bilangan koordinasi 8 : 8)?",
+   "options": [
+    {
+     "text": "NaCl",
+     "misconception": "Semua klorida logam alkali berstruktur sama dengan CsCl."
+    },
+    {
+     "text": "KCl",
+     "misconception": "K⁺ cukup besar sehingga KCl pasti mengikuti struktur CsCl."
+    },
+    {
+     "text": "MgO",
+     "misconception": "Ion bermuatan 2+ selalu mempunyai bilangan koordinasi lebih tinggi."
+    },
+    {
+     "text": "LiF",
+     "misconception": "Ion yang kecil dapat dikemas lebih rapat sehingga bilangan koordinasinya lebih besar."
+    },
+    {
+     "text": "CsBr"
+    }
+   ],
+   "answer": "E",
+   "explanation": "CsBr (juga CsI) berstruktur seperti CsCl: kation Cs⁺ yang besar dikelilingi 8 anion. NaCl, KCl, LiF dan MgO semuanya berstruktur seperti NaCl dengan bilangan koordinasi 6 : 6."
+  },
+  {
+   "id": "kim.ikatan.kisi_kristal_ion.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.ikatan.kisi_kristal_ion"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang struktur kristal NaCl dan CsCl.",
+   "statements": [
+    {
+     "text": "Struktur CsCl adalah kisi kubus berpusat badan (bcc), karena ada partikel di pusat dan di kedelapan sudut kubus.",
+     "truth": false,
+     "atom": "kim.ikatan.kisi_kristal_ion",
+     "why": "Pada bcc partikel di pusat dan di sudut harus sejenis; pada CsCl yang di pusat Cs⁺ dan yang di sudut Cl⁻, jadi kisinya kubus sederhana dengan basis dua ion.",
+     "true_version": "Struktur CsCl adalah kisi kubus sederhana dengan dua ion (Cs⁺ dan Cl⁻) per titik kisi, bukan bcc, karena partikel di pusat berbeda jenis dengan partikel di sudut.",
+     "misconception": "Setiap susunan dengan partikel di pusat dan di sudut kubus adalah bcc, apa pun jenis partikelnya."
+    },
+    {
+     "text": "Kalium klorida (KCl) dan magnesium oksida (MgO) mempunyai susunan ion seperti NaCl, dengan bilangan koordinasi 6.",
+     "truth": true,
+     "atom": "kim.ikatan.kisi_kristal_ion",
+     "why": "KCl dan MgO berstruktur garam dapur (NaCl), koordinasi 6 : 6."
+    },
+    {
+     "text": "Dalam kristal CsCl, setiap ion Cl⁻ dikelilingi 8 ion Cs⁺ terdekat.",
+     "truth": true,
+     "atom": "kim.ikatan.kisi_kristal_ion",
+     "why": "Struktur CsCl mempunyai koordinasi 8 : 8, jadi anion pun dikelilingi 8 kation di sudut-sudut kubus."
+    },
+    {
+     "text": "Dalam kristal NaCl, setiap ion Na⁺ dikelilingi 6 ion Cl⁻ terdekat yang membentuk oktahedron.",
+     "truth": true,
+     "atom": "kim.ikatan.kisi_kristal_ion",
+     "why": "Struktur NaCl mempunyai koordinasi 6 : 6; keenam Cl⁻ terletak di atas, bawah, kiri, kanan, depan dan belakang Na⁺."
+    }
+   ],
+   "explanation": "NaCl mempunyai koordinasi 6 : 6 (juga KCl, LiF, MgO), CsCl koordinasi 8 : 8 (juga CsBr, CsI). Dalam keduanya kation dan anion mempunyai bilangan koordinasi yang sama karena perbandingan ionnya 1 : 1. CsCl bukan bcc karena ion di pusat dan di sudut berbeda jenis."
+  }
+ ]
+}
