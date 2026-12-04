@@ -1,0 +1,154 @@
+{
+ "cards": [
+  {
+   "atom": "bio.bioteknologi.enzim_restriksi",
+   "title": "Enzim restriksi dan situs palindrom",
+   "body": "Enzim restriksi (endonuklease restriksi) adalah enzim bakteri yang memotong DNA untai ganda pada urutan pengenal khusus sepanjang 4–8 pasang basa. Di alam, enzim ini melindungi bakteri dari DNA bakteriofag; DNA bakteri sendiri aman karena situs pengenalnya dimetilasi. Situs pengenal umumnya palindrom: urutan untai atas dibaca 5′→3′ sama dengan urutan untai bawah dibaca 5′→3′. Contoh: EcoRI mengenali 5′-GAATTC-3′ dan memotong di antara G dan A pada kedua untai, sehingga tiap fragmen memiliki ujung lengket berupa tonjolan 5′-AATT. SmaI (CCC↓GGG) memotong tepat di tengah dan menghasilkan ujung tumpul. Yang diputus adalah ikatan fosfodiester pada kerangka gula-fosfat.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.peta_restriksi",
+   "title": "Menghitung jumlah dan ukuran fragmen",
+   "body": "DNA linear yang dipotong di n situs menghasilkan n + 1 fragmen; DNA sirkular (misalnya plasmid) yang dipotong di n situs menghasilkan n fragmen. Jumlah panjang semua fragmen selalu sama dengan panjang DNA awal. Caranya: gambar DNA sebagai garis (atau lingkaran), tandai posisi setiap situs, lalu hitung jarak antar situs. Contoh: plasmid 5.000 pb dengan situs EcoRI pada posisi 500 dan 2.000 menghasilkan 2 fragmen: 1.500 pb dan 3.500 pb. DNA linear 5.000 pb dengan situs di posisi yang sama menghasilkan 3 fragmen: 500, 1.500, dan 3.000 pb. Pada pemotongan ganda (dua enzim sekaligus), gabungkan semua situs, lalu hitung seperti biasa.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.ligase_rekombinan",
+   "title": "DNA ligase dan DNA rekombinan",
+   "body": "DNA ligase menyambung dua ujung DNA dengan membentuk ikatan fosfodiester antara gugus 3′-OH satu nukleotida dan gugus 5′-fosfat nukleotida di sebelahnya; reaksi ini memerlukan energi (ATP untuk ligase T4). Dalam sel, ligase menyambung fragmen Okazaki. Dalam rekayasa genetika, vektor dan DNA sisipan dipotong dengan enzim restriksi yang sama sehingga ujung lengketnya komplementer. Ujung lengket hanya menempel sementara lewat ikatan hidrogen; ligase menutup celah (nick) pada kerangka gula-fosfat sehingga terbentuk DNA rekombinan yang utuh. Ligase T4 juga dapat menyambung ujung tumpul, tetapi kurang efisien. Contoh: gen yang dipotong EcoRI disisipkan ke plasmid yang dipotong EcoRI, lalu disambung ligase.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.plasmid_vektor",
+   "title": "Plasmid sebagai vektor pengklonan",
+   "body": "Plasmid adalah DNA sirkular untai ganda berukuran kecil di luar kromosom bakteri yang dapat bereplikasi sendiri. Plasmid vektor memiliki tiga bagian penting. (1) Ori (origin of replication): titik awal replikasi agar plasmid ikut diperbanyak; tanpa ori, plasmid hilang saat sel membelah. (2) Gen penanda seleksi, biasanya gen resistensi antibiotik seperti ampR (menyandi β-laktamase yang menguraikan ampisilin), sehingga hanya sel pembawa plasmid yang tumbuh di medium berantibiotik. (3) Situs pengklonan ganda (MCS/polilinker): deretan situs restriksi yang masing-masing hanya ada satu kali pada plasmid, tempat gen asing disisipkan. Contoh: pUC19 (2.686 pb) membawa ori, ampR, dan MCS di dalam lacZα. Vektor ekspresi juga memiliki promotor agar sisipan ditranskripsi.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.seleksi_klon",
+   "title": "Memilih koloni rekombinan",
+   "body": "Setelah transformasi, hanya sebagian sel yang menerima plasmid, dan tidak semua plasmid membawa sisipan. Seleksi dilakukan dua tahap. (1) Antibiotik: sel ditumbuhkan pada medium berampisilin; hanya sel pembawa plasmid (dengan atau tanpa sisipan) yang membentuk koloni. (2) Penapisan biru-putih: MCS terletak di dalam gen lacZα yang menyandi bagian β-galaktosidase. Medium diberi X-gal (substrat tak berwarna) dan IPTG (penginduksi). Plasmid tanpa sisipan menghasilkan β-galaktosidase aktif yang memecah X-gal menjadi produk biru, sehingga koloni biru. Sisipan memutus lacZα (inaktivasi penyisipan), X-gal tidak dipecah, sehingga koloni putih adalah calon rekombinan. Contoh: dari 80 koloni biru dan 20 koloni putih di cawan ampisilin, yang dipilih adalah koloni putih.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.cdna",
+   "title": "cDNA: salinan DNA dari mRNA",
+   "body": "cDNA (DNA komplementer) adalah DNA yang disalin dari mRNA oleh transkriptase balik. Primer oligo(dT) menempel pada ekor poli-A mRNA, transkriptase balik membuat untai DNA pertama, RNA diuraikan, lalu DNA polimerase membuat untai kedua sehingga terbentuk cDNA untai ganda. Karena mRNA matang sudah tanpa intron, cDNA tidak memiliki intron, dan juga tidak memiliki promotor. Karena itu cDNA dipakai untuk menghasilkan protein eukariot di bakteri: bakteri tidak dapat membuang intron, dan cDNA harus diletakkan di belakang promotor bakteri pada vektor ekspresi. Pustaka cDNA suatu jaringan hanya memuat gen yang aktif di jaringan itu. Contoh: cDNA dari sel beta pankreas memuat gen insulin; cDNA dari sel kulit tidak.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.pcr",
+   "title": "PCR: memperbanyak DNA di dalam tabung",
+   "body": "Reaksi berantai polimerase (PCR) memperbanyak satu daerah DNA tertentu secara in vitro. Bahan: DNA cetakan, dua primer DNA pendek (sekitar 18–25 nukleotida) yang mengapit daerah target, keempat dNTP, ion Mg²⁺ (kofaktor polimerase), dan Taq polimerase, yaitu DNA polimerase tahan panas dari bakteri Thermus aquaticus. Satu siklus terdiri atas tiga tahap: (1) denaturasi sekitar 94–98 °C: ikatan hidrogen putus sehingga untai ganda terpisah, tanpa helikase; (2) penempelan (annealing) sekitar 50–65 °C: setiap primer berpasangan dengan urutan komplementernya pada salah satu untai; (3) pemanjangan sekitar 72 °C: Taq polimerase menambah nukleotida ke ujung 3′ primer, sehingga untai baru tumbuh 5′→3′. Siklus diulang 25–35 kali dalam mesin termosiklus.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.pcr_jumlah",
+   "title": "Menghitung hasil PCR: 2ⁿ",
+   "body": "Pada kondisi ideal setiap siklus menggandakan jumlah DNA target, karena setiap untai menjadi cetakan bagi satu untai baru. Jika awalnya ada N₀ molekul untai ganda, setelah n siklus jumlahnya N = N₀ × 2ⁿ. Contoh: 5 molekul setelah 10 siklus menjadi 5 × 2¹⁰ = 5 × 1.024 = 5.120 molekul. Patokan cepat: 2¹⁰ ≈ 10³, jadi 20 siklus ≈ sejuta kali lipat dan 30 siklus ≈ semiliar kali lipat. Untuk mencari jumlah siklus, hitung berapa kali lipat lalu nyatakan sebagai pangkat dua: dari 100 menjadi 6.400 salinan = 64 kali = 2⁶, yaitu 6 siklus. Pertumbuhannya eksponensial, bukan bertambah tetap tiap siklus. Pada siklus-siklus akhir laju melambat (fase plato) karena primer dan dNTP mulai habis dan aktivitas enzim menurun.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.elektroforesis",
+   "title": "Elektroforesis gel agarosa",
+   "body": "Elektroforesis memisahkan fragmen DNA berdasarkan ukuran. Gugus fosfat pada tulang punggung DNA bermuatan negatif, sehingga dalam medan listrik DNA bergerak menuju anoda (kutub positif). Karena itu sumur tempat sampel dimasukkan diletakkan di dekat katode (kutub negatif). Muatan DNA sebanding dengan panjangnya, sehingga rasio muatan per massa hampir sama untuk semua fragmen; yang membedakan kecepatan adalah gel agarosa yang berpori seperti saringan. Fragmen kecil lebih mudah menyelinap melalui pori dan bergerak paling jauh; fragmen besar tertahan dekat sumur. Gel berkadar agarosa lebih tinggi berpori lebih kecil, cocok untuk memisahkan fragmen kecil. DNA tidak terlihat langsung; pita tampak setelah gel diwarnai, misalnya dengan etidium bromida di bawah sinar UV.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.membaca_gel",
+   "title": "Membaca pita gel: penanda, forensik, paternitas",
+   "body": "Penanda ukuran (DNA ladder) berisi fragmen yang ukurannya diketahui dan dijalankan di lajur sebelah sampel pada gel yang sama. Ukuran pita sampel diperkirakan dengan membandingkan posisinya: pita yang terletak di antara pita penanda 1.000 pb dan 500 pb berukuran antara 500 dan 1.000 pb. Jarak tempuh tidak berbanding lurus dengan ukuran, melainkan kira-kira linear terhadap logaritma ukuran. Sidik jari DNA membandingkan pola pita dari daerah DNA yang sangat bervariasi antarindividu (misalnya STR). Forensik: sampel cocok dengan tersangka bila semua pitanya sama. Uji paternitas: setiap pita anak berasal dari ibu atau ayah biologis, jadi pita anak yang tidak dimiliki ibu harus ada pada calon ayah. Ayah boleh memiliki pita yang tidak diwarisi anak. Kembar identik memiliki pola yang sama.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.hibridisasi",
+   "title": "Blotting: Southern, Northern, Western",
+   "body": "Blotting mendeteksi satu molekul tertentu di antara banyak molekul yang telah dipisahkan dengan elektroforesis. Isi gel dipindahkan (di-blot) ke membran nitroselulosa atau nilon, lalu membran direndam dengan pelacak berlabel (radioaktif atau fluoresens) dan sisa pelacak yang tidak menempel dicuci. Southern blot (dinamai dari penemunya, Edwin Southern) mendeteksi DNA; DNA didenaturasi menjadi untai tunggal agar probe asam nukleat dapat berhibridisasi dengan urutan komplementernya. Northern blot mendeteksi RNA, juga dengan probe asam nukleat, sehingga dapat menunjukkan apakah mRNA suatu gen dibuat di suatu jaringan. Western blot mendeteksi protein dengan antibodi yang mengikat protein target secara spesifik. Pengingat: DNA–Southern, RNA–Northern, protein–Western.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.sekuensing_sanger",
+   "title": "Sekuensing Sanger (metode dideoksi)",
+   "body": "Sekuensing Sanger membaca urutan basa DNA. Reaksi berisi DNA cetakan untai tunggal, satu primer, DNA polimerase, keempat dNTP, dan sedikit ddNTP (dideoksinukleotida) berlabel. ddNTP tidak memiliki gugus –OH pada karbon 3′, sehingga setelah ddNTP terpasang tidak dapat terbentuk ikatan fosfodiester berikutnya: pemanjangan berhenti. Karena ddNTP hanya sedikit, penghentian terjadi acak di setiap posisi, menghasilkan fragmen dengan semua panjang yang masing-masing berakhir dengan ddNTP tertentu. Fragmen dipisahkan menurut ukuran (gel atau elektroforesis kapiler) dengan ketelitian satu nukleotida. Membaca dari fragmen terpendek ke terpanjang memberi urutan untai baru dari 5′ ke 3′, yaitu komplemen untai cetakan. Contoh: terbaca 5′-AGCT-3′, maka cetakannya 3′-TCGA-5′.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.crispr",
+   "title": "CRISPR-Cas9: gunting gen yang dipandu RNA",
+   "picture": null,
+   "body": "CRISPR-Cas9 berasal dari sistem imun adaptif bakteri melawan virus (bakteriofag). Untuk penyuntingan gen, dua komponen dimasukkan ke sel: enzim Cas9 (nuklease) dan RNA pemandu (sgRNA) yang sekitar 20 basanya komplementer dengan DNA target. RNA pemandu berpasangan dengan target; Cas9 memotong hanya bila tepat di sebelah target ada urutan PAM pendek (untuk Cas9 Streptococcus pyogenes: 5′-NGG-3′), dan memutus kedua untai DNA. Sel lalu memperbaiki putusan itu. Penyambungan ujung non-homolog (NHEJ) sering menyisipkan atau menghapus beberapa basa sehingga gen rusak (knockout). Perbaikan terarah homologi (HDR) dengan DNA cetakan donor dapat memasukkan urutan baru yang tepat. Mengganti target cukup dengan mengganti urutan RNA pemandu."
+  },
+  {
+   "atom": "bio.bioteknologi.organisme_transgenik",
+   "title": "Tanaman transgenik dengan Agrobacterium",
+   "picture": null,
+   "body": "Organisme transgenik membawa gen dari spesies lain di genomnya. Pada tumbuhan, alat yang paling sering dipakai adalah bakteri tanah Agrobacterium tumefaciens, penyebab tumor (crown gall). Bakteri ini memiliki plasmid Ti (tumor-inducing) yang memindahkan sepotong DNA, yaitu T-DNA, ke kromosom inti sel tumbuhan; pemindahan dijalankan gen-gen vir di plasmid. Di laboratorium, gen penyebab tumor di T-DNA dibuang dan diganti gen yang diinginkan beserta gen penanda seleksi. Sel yang berhasil ditransformasi diregenerasi menjadi tanaman utuh. Contoh: tanaman Bt (kapas, jagung) membawa gen cry dari Bacillus thuringiensis. Protein Cry diaktifkan di usus basa larva serangga tertentu, merusak sel usus, dan membunuh larva; manusia aman karena lambungnya asam dan tidak memiliki reseptornya."
+  },
+  {
+   "atom": "bio.bioteknologi.kloning_hewan",
+   "title": "Kloning reproduktif: domba Dolly",
+   "picture": null,
+   "body": "Kloning reproduktif menghasilkan individu yang genom intinya sama dengan donor, lewat transfer inti sel somatik (SCNT). Domba Dolly (lahir 1996 di Roslin Institute, Skotlandia; tim Ian Wilmut) dibuat begini. Inti sel kelenjar susu domba Finn Dorset (muka putih) dipindahkan ke sel telur domba Scottish Blackface (muka hitam) yang intinya sudah dibuang, lalu keduanya difusikan dengan kejutan listrik. Sel hasil fusi membelah menjadi embrio, yang ditanam ke rahim domba Scottish Blackface lain sebagai induk pengganti. Dolly bermuka putih, seperti donor inti. Ini membuktikan inti sel terdiferensiasi masih membawa informasi genetik lengkap. Dolly bukan salinan 100% donor: DNA mitokondrianya terutama berasal dari sel telur. Keberhasilannya rendah: 277 fusi menghasilkan satu anak."
+  },
+  {
+   "atom": "bio.bioteknologi.sel_punca",
+   "title": "Sel punca: totipoten, pluripoten, multipoten",
+   "picture": null,
+   "body": "Sel punca dapat memperbarui diri (membelah menghasilkan sel punca lagi) dan berdiferensiasi menjadi sel khusus. Zigot bersifat totipoten: dapat membentuk semua sel tubuh sekaligus jaringan ekstraembrionik seperti plasenta. Sel punca embrionik diambil dari massa sel dalam blastokista dan bersifat pluripoten: dapat menjadi turunan ketiga lapisan lembaga (ektoderm, mesoderm, endoderm), tetapi tidak membentuk plasenta. Sel punca dewasa, misalnya sel punca hematopoietik di sumsum tulang, bersifat multipoten: hanya membentuk jenis sel dalam satu garis keturunan (semua sel darah). Pada 2006 Shinya Yamanaka memprogram ulang fibroblas menjadi sel punca pluripoten terinduksi (iPSC) dengan faktor transkripsi Oct4, Sox2, Klf4, dan c-Myc. iPSC dari pasien sendiri tidak memerlukan embrio dan kecil kemungkinan ditolak sistem imun."
+  },
+  {
+   "atom": "bio.bioteknologi.bioteknologi_konvensional",
+   "title": "Bioteknologi konvensional: fermentasi pangan",
+   "picture": null,
+   "body": "Bioteknologi konvensional memanfaatkan mikroorganisme utuh apa adanya, tanpa rekayasa genetik, terutama lewat fermentasi. Tempe dibuat dari kedelai rebus yang dikupas lalu diberi ragi tempe berisi spora kapang Rhizopus (misalnya R. oligosporus). Hifa kapang tumbuh menjadi miselium putih yang mengikat biji kedelai, dan enzim protease serta lipasenya memecah protein dan lemak sehingga tempe lebih mudah dicerna. Yoghurt dibuat dengan bakteri Lactobacillus bulgaricus dan Streptococcus thermophilus yang mengubah laktosa menjadi asam laktat. Tapai dibuat dari singkong atau beras ketan dengan ragi tapai: mikroba amilolitik (kapang) dalam ragi memecah pati menjadi gula, lalu khamir Saccharomyces cerevisiae mengubah gula menjadi etanol dan CO₂."
+  },
+  {
+   "atom": "bio.bioteknologi.transformasi",
+   "title": "Transformasi: memasukkan plasmid ke bakteri",
+   "body": "Transformasi adalah pengambilan DNA telanjang (biasanya plasmid) dari medium oleh bakteri. Sel harus dibuat kompeten. Cara kimia: sel dingin dengan CaCl₂, lalu kejutan panas (sekitar 42 °C, setengah sampai satu menit) dan kembali ke es. Cara listrik: elektroporasi, denyut listrik singkat membuka pori sementara pada membran. Sesudahnya sel dipulihkan sekitar satu jam di medium tanpa antibiotik agar gen resistensi sempat diekspresikan, lalu ditebar pada medium berantibiotik. Efisiensinya rendah: hanya sebagian kecil sel mengambil plasmid. Contoh: Escherichia coli yang menerima plasmid rekombinan.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.rt_pcr",
+   "title": "RT-PCR dan qPCR: mengukur mRNA",
+   "body": "RT-PCR mengukur ekspresi gen lewat mRNA: transkriptase balik mengubah mRNA menjadi cDNA, lalu cDNA diperbanyak dengan PCR. Pada qPCR (PCR waktu nyata) fluoresensi (misalnya SYBR Green yang menyisip ke DNA untai ganda) dibaca setiap siklus. Siklus saat sinyal melewati ambang disebut Ct. Makin banyak mRNA awal, makin kecil Ct. Dengan efisiensi sekitar 100%, selisih 1 Ct berarti jumlah awal berbeda sekitar dua kali lipat. Hasil dinormalkan dengan gen rujukan, dan kontrol tanpa transkriptase balik (−RT) memeriksa kontaminasi DNA genom. Contoh: membandingkan ekspresi suatu gen pada jaringan sehat dan sakit.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.antibodi_monoklonal",
+   "title": "Antibodi monoklonal dan hibridoma",
+   "body": "Antibodi monoklonal berasal dari satu klon sel B sehingga semua molekulnya mengenali epitop yang sama. Pembuatannya: mencit diimunisasi antigen, sel B dari limpa difusikan dengan sel mieloma (kanker sel B yang membelah terus), menghasilkan hibridoma. Pada medium HAT hanya hibridoma yang hidup: mieloma mati, sel B normal tidak bertahan lama. Klon terpilih dikultur terus untuk memproduksi antibodi. Pemakaiannya: ELISA, strip tes kehamilan (hCG), diagnostik, dan terapi (misalnya trastuzumab terhadap HER2). Antibodi poliklonal sebaliknya campuran dari banyak klon.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.terapi_gen",
+   "title": "Terapi gen dengan vektor virus",
+   "body": "Terapi gen memasukkan salinan gen yang berfungsi ke sel pasien yang gennya cacat. Pembawanya sering virus (retrovirus, lentivirus, adenovirus, AAV) yang telah dilucuti gen penyebab penyakit dan kemampuan bereplikasinya, lalu diberi gen terapi. Pada pendekatan ex vivo, sel (misalnya sel punca darah) diambil, diberi gen di luar tubuh, lalu dikembalikan; pada in vivo vektor langsung disuntikkan. Terapi ini paling cocok untuk penyakit resesif akibat hilang fungsi. Terapi gen somatik tidak diwariskan. Risikonya: respons imun dan sisipan di dekat onkogen. Contoh: SCID-X1 dan Luxturna (AAV, gen RPE65).",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.ngs",
+   "title": "Sekuensing generasi baru (NGS)",
+   "body": "NGS membaca jutaan fragmen DNA sekaligus secara paralel. DNA dipotong menjadi fragmen pendek, dipasangi adaptor (pustaka), lalu tiap fragmen dibaca di permukaan khusus; platform Illumina memakai nukleotida berlabel fluoresen dengan terminator yang dapat dibalik. Hasilnya read pendek (sekitar 50 sampai 300 basa) yang dirakit atau dipetakan ke genom acuan dengan komputer. Dibanding Sanger (satu fragmen per reaksi, sekitar 800 sampai 1000 basa, akurat), NGS jauh lebih murah per basa tetapi read-nya lebih pendek. Cakupan 30× berarti tiap basa terbaca rata-rata 30 kali. Contoh: sekuensing genom, metagenomik.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.microarray",
+   "title": "Microarray dan RNA-seq",
+   "body": "Microarray adalah chip dengan ribuan titik, tiap titik berisi probe DNA untuk satu gen. cDNA dari sampel diberi label fluoresen lalu dihibridisasi; makin terang titik, makin banyak transkrip gen itu. Pada microarray dua warna, kontrol dan perlakuan diberi warna berbeda (misalnya hijau dan merah). Microarray hanya mengukur gen yang probenya tersedia. RNA-seq mengubah RNA menjadi cDNA, menyekuensingnya, dan menghitung read per gen; ia dapat mendeteksi transkrip baru dan varian sambungan serta memiliki rentang pengukuran lebih luas. Hasil biasanya ditampilkan sebagai heatmap gen yang berekspresi berbeda.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.bioinformatika_blast",
+   "title": "Bioinformatika: BLAST",
+   "body": "BLAST (Basic Local Alignment Search Tool) membandingkan urutan query (DNA atau protein) dengan basis data seperti GenBank untuk mencari urutan serupa lewat penjajaran lokal. Hasilnya mencakup skor, persen identitas, cakupan query, dan E-value, yaitu jumlah kecocokan serupa yang diharapkan muncul karena kebetulan; makin kecil E-value, makin signifikan. Varian: blastn (nukleotida), blastp (protein), blastx (nukleotida diterjemahkan lalu dicocokkan ke protein). Kemiripan tinggi menunjukkan homologi dan memberi dugaan fungsi, tetapi bukan bukti pasti. Contoh: mengidentifikasi bakteri dari urutan 16S rRNA.",
+   "picture": null
+  },
+  {
+   "atom": "bio.bioteknologi.gwas_snp",
+   "title": "SNP, GWAS, dan RFLP sebagai penanda genetik",
+   "body": "SNP (single nucleotide polymorphism) adalah variasi satu nukleotida pada posisi tertentu genom yang ditemukan pada sebagian populasi. Kebanyakan netral dan banyak berada di luar gen, tetapi dapat dipakai sebagai penanda bila terpaut dengan alel penyebab penyakit. GWAS membandingkan frekuensi ribuan sampai jutaan SNP antara penderita dan kontrol; asosiasi belum tentu berarti sebab. RFLP adalah variasi yang menambah atau menghilangkan situs restriksi sehingga panjang fragmen dan pola pita gel berbeda. Contoh: mutasi sel sabit (GAG menjadi GTG) menghilangkan situs MstII pada gen β-globin.",
+   "picture": null
+  }
+ ]
+}

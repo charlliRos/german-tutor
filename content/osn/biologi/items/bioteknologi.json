@@ -1,0 +1,3034 @@
+{
+ "items": [
+  {
+   "id": "bio.bioteknologi.enzim_restriksi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.enzim_restriksi"
+   ],
+   "stem": "Enzim EcoRI mengenali urutan 5′-GAATTC-3′ dan memotong di antara G dan A pada kedua untai. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada kondisi reaksi normal, DNA yang tidak memiliki urutan GAATTC sama sekali tidak dipotong oleh EcoRI.",
+     "truth": true,
+     "why": "Enzim restriksi sangat spesifik pada urutan pengenalnya, jadi tanpa situs itu tidak ada pemotongan.",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    },
+    {
+     "text": "EcoRI bekerja dengan memutus ikatan hidrogen antara pasangan basa pada situs GAATTC sehingga kedua untai terpisah.",
+     "truth": false,
+     "why": "EcoRI memutus ikatan fosfodiester pada kerangka gula-fosfat di kedua untai; setelah itu ikatan hidrogen yang tersisa hanya sedikit sehingga potongan pendek terlepas.",
+     "true_version": "EcoRI memutus ikatan fosfodiester pada kedua untai di dalam situs GAATTC.",
+     "misconception": "Mengira enzim restriksi membuka heliks seperti helikase dengan memutus ikatan hidrogen.",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    },
+    {
+     "text": "Ujung fragmen yang terbentuk oleh pemotongan EcoRI berupa untai tunggal 5′-AATT yang menonjol.",
+     "truth": true,
+     "why": "Pemotongan di antara G dan A pada kedua untai meninggalkan tonjolan empat basa AATT di ujung 5′, yaitu ujung lengket.",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    },
+    {
+     "text": "Urutan GAATTC disebut palindrom karena satu untai itu sendiri dibaca sama dari kiri ke kanan maupun dari kanan ke kiri.",
+     "truth": false,
+     "why": "Kebalikan GAATTC adalah CTTAAG, bukan GAATTC. Palindrom DNA berarti kedua untai, masing-masing dibaca 5′→3′, berurutan sama.",
+     "true_version": "Urutan GAATTC disebut palindrom karena untai komplementernya, bila dibaca dari 5′ ke 3′, juga GAATTC.",
+     "misconception": "Mengira palindrom DNA sama dengan palindrom kata (satu untai dibaca bolak-balik).",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    }
+   ],
+   "explanation": "Enzim restriksi mengenali urutan palindrom tertentu dan memutus ikatan fosfodiester pada kedua untai. Potongan yang bergeser (G↓AATTC) menghasilkan ujung lengket; palindrom berarti kedua untai berurutan sama bila dibaca 5′→3′."
+  },
+  {
+   "id": "bio.bioteknologi.enzim_restriksi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.enzim_restriksi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang enzim restriksi dan perannya pada bakteri.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua enzim restriksi menghasilkan ujung lengket; ujung tumpul hanya terbentuk jika DNA dipotong secara mekanis.",
+     "truth": false,
+     "why": "Beberapa enzim, misalnya SmaI (CCC↓GGG) dan HaeIII (GG↓CC), memotong tepat di tengah situs sehingga menghasilkan ujung tumpul.",
+     "true_version": "Ada enzim restriksi yang menghasilkan ujung lengket (EcoRI) dan ada yang menghasilkan ujung tumpul (SmaI).",
+     "misconception": "Mengira ujung tumpul bukan hasil kerja enzim restriksi.",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    },
+    {
+     "text": "Enzim restriksi yang mengenali 4 pasang basa memotong DNA acak lebih jarang daripada yang mengenali 6 pasang basa.",
+     "truth": false,
+     "why": "Peluang suatu urutan 4 basa muncul sekitar 1 dari 4⁴ = 256 pb, sedangkan urutan 6 basa 1 dari 4⁶ = 4.096 pb; jadi enzim 4 basa memotong lebih sering.",
+     "true_version": "Pada DNA berurutan acak, enzim yang mengenali 4 pasang basa memotong lebih sering (kira-kira tiap 256 pb) daripada enzim 6 pasang basa (kira-kira tiap 4.096 pb).",
+     "misconception": "Mengira situs yang lebih pendek lebih sulit ditemukan.",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    },
+    {
+     "text": "Di alam, enzim restriksi melindungi bakteri dengan memotong DNA bakteriofag yang masuk ke dalam sel.",
+     "truth": true,
+     "why": "Inilah fungsi aslinya: sistem pertahanan terhadap DNA asing, terutama DNA fag.",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    },
+    {
+     "text": "Bakteri penghasil enzim restriksi tidak memotong DNA-nya sendiri karena kromosomnya sama sekali tidak mengandung situs pengenal enzim itu.",
+     "truth": false,
+     "why": "Kromosom bakteri biasanya memiliki situs tersebut, tetapi basa pada situs itu dimetilasi oleh metiltransferase sehingga tidak dikenali enzim.",
+     "true_version": "DNA bakteri terlindung karena situs pengenalnya dimetilasi oleh metiltransferase.",
+     "misconception": "Menganggap perlindungan berasal dari ketiadaan situs, bukan dari modifikasi (metilasi).",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    }
+   ],
+   "explanation": "Enzim restriksi adalah pertahanan bakteri terhadap fag; DNA inang dilindungi metilasi. Makin pendek urutan pengenalnya, makin sering situsnya muncul. Bentuk ujung (lengket atau tumpul) bergantung pada enzim."
+  },
+  {
+   "id": "bio.bioteknologi.enzim_restriksi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.enzim_restriksi"
+   ],
+   "stem": "Empat enzim restriksi berikut dikenal dengan situs pengenal dan titik potong (↓) pada untai 5′→3′: BamHI G↓GATCC, BglII A↓GATCT, SmaI CCC↓GGG, PstI CTGCA↓G. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "PstI menghasilkan tonjolan pada ujung 5′, sama seperti BamHI.",
+     "truth": false,
+     "why": "Pada CTGCA↓G titik potong berada dekat ujung 3′ situs, sehingga tonjolan TGCA berada di ujung 3′.",
+     "true_version": "PstI menghasilkan ujung lengket dengan tonjolan di ujung 3′, sedangkan BamHI menghasilkan tonjolan di ujung 5′.",
+     "misconception": "Mengira semua ujung lengket berupa tonjolan 5′.",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    },
+    {
+     "text": "Setelah dipotong enzim restriksi, setiap untai fragmen berakhir dengan gugus fosfat di ujung 5′ dan gugus OH di ujung 3′.",
+     "truth": true,
+     "why": "Hidrolisis ikatan fosfodiester meninggalkan 5′-fosfat dan 3′-OH, yang kelak dibutuhkan ligase untuk menyambung.",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    },
+    {
+     "text": "Ujung lengket hasil BamHI dapat berpasangan dengan ujung lengket hasil BglII.",
+     "truth": true,
+     "why": "Keduanya menghasilkan tonjolan 5′-GATC yang komplementer terhadap dirinya, sehingga fragmen BamHI dan BglII dapat berpasangan walaupun situsnya berbeda.",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    },
+    {
+     "text": "SmaI memotong tepat di tengah situsnya pada kedua untai sehingga menghasilkan ujung tumpul.",
+     "truth": true,
+     "why": "Titik potong CCC↓GGG sama pada kedua untai (situs palindrom), jadi tidak ada tonjolan.",
+     "atom": "bio.bioteknologi.enzim_restriksi"
+    }
+   ],
+   "explanation": "Letak titik potong dalam situs menentukan jenis ujung: di tengah menghasilkan ujung tumpul, bergeser ke 5′ menghasilkan tonjolan 5′, bergeser ke 3′ menghasilkan tonjolan 3′. Ujung lengket yang komplementer dapat berasal dari enzim berbeda, dan semua potongan meninggalkan 5′-fosfat serta 3′-OH."
+  },
+  {
+   "id": "bio.bioteknologi.peta_restriksi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.peta_restriksi"
+   ],
+   "stem": "Sebuah plasmid 6.000 pb memiliki satu situs EcoRI pada posisi 1.000 dan dua situs BamHI pada posisi 2.500 dan 4.000 (posisi diukur searah dari sebuah titik acuan 0). Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika plasmid lebih dulu dibuka menjadi DNA linear di titik acuan 0 lalu dipotong BamHI, dihasilkan tiga fragmen: 2.500, 1.500, dan 2.000 pb.",
+     "truth": true,
+     "why": "DNA linear 0–6.000 dengan dua situs (2.500 dan 4.000) menjadi 2.500, 1.500, dan 6.000 − 4.000 = 2.000 pb.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    },
+    {
+     "text": "Pemotongan dengan BamHI saja menghasilkan fragmen 1.500 pb dan 4.500 pb.",
+     "truth": true,
+     "why": "Jarak antar situs 4.000 − 2.500 = 1.500 pb; sisa lingkaran 6.000 − 1.500 = 4.500 pb.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    },
+    {
+     "text": "Pemotongan ganda EcoRI dan BamHI menghasilkan fragmen 1.500 pb, 1.500 pb, dan 3.000 pb.",
+     "truth": true,
+     "why": "Situs di 1.000, 2.500, dan 4.000: jarak 1.500, 1.500, lalu dari 4.000 melewati titik acuan ke 1.000 sejauh 2.000 + 1.000 = 3.000 pb.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    },
+    {
+     "text": "Pemotongan dengan EcoRI saja menghasilkan dua fragmen, yaitu 1.000 pb dan 5.000 pb.",
+     "truth": false,
+     "why": "Plasmid sirkular dengan satu situs hanya dibuka menjadi satu molekul linear 6.000 pb, bukan dua fragmen.",
+     "true_version": "Pemotongan dengan EcoRI saja menghasilkan satu fragmen linear 6.000 pb.",
+     "misconception": "Memperlakukan plasmid sirkular seperti DNA linear (n situs menjadi n + 1 fragmen).",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    }
+   ],
+   "explanation": "Pada lingkaran, n situs memberi n fragmen dan satu situs hanya melinearkan molekul. Pada garis, n situs memberi n + 1 fragmen, termasuk fragmen ujung. Selalu periksa bahwa jumlah panjang fragmen sama dengan panjang awal."
+  },
+  {
+   "id": "bio.bioteknologi.peta_restriksi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.peta_restriksi"
+   ],
+   "stem": "Sebuah DNA linear 10 kb dipotong dengan enzim A saja, enzim B saja, dan keduanya sekaligus. Hasil: A saja memberi fragmen 3 kb dan 7 kb; B saja memberi 4 kb dan 6 kb; A + B memberi 3 kb, 3 kb, dan 4 kb. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Data pemotongan tunggal saja sudah cukup untuk menentukan jarak antara situs A dan situs B.",
+     "truth": false,
+     "why": "Dari data tunggal, situs B bisa berjarak 1 kb atau 3 kb dari situs A (4 kb atau 6 kb dari ujung); pemotongan ganda yang menentukan mana yang benar.",
+     "true_version": "Data pemotongan tunggal belum cukup; pemotongan ganda diperlukan untuk memilih susunan situs yang benar.",
+     "misconception": "Mengira posisi relatif dua situs dapat disimpulkan tanpa pemotongan ganda.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    },
+    {
+     "text": "Situs B terletak pada fragmen 3 kb hasil pemotongan A saja, sehingga fragmen 3 kb itu terpotong oleh B.",
+     "truth": false,
+     "why": "Fragmen 3, 3, dan 4 kb hanya mungkin bila B memotong fragmen 7 kb menjadi 3 kb dan 4 kb; fragmen 3 kb dari A tetap utuh.",
+     "true_version": "Situs B berada pada fragmen 7 kb hasil pemotongan A saja dan membelahnya menjadi 3 kb dan 4 kb.",
+     "misconception": "Tidak memeriksa fragmen mana yang terbelah saat membandingkan pemotongan tunggal dan ganda.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    },
+    {
+     "text": "Enzim A dan enzim B masing-masing memiliki tepat satu situs pemotongan pada DNA ini.",
+     "truth": true,
+     "why": "Pada DNA linear, dua fragmen berarti satu situs; kedua enzim masing-masing menghasilkan dua fragmen.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    },
+    {
+     "text": "Situs A dan situs B berjarak 3 kb satu sama lain.",
+     "truth": true,
+     "why": "Hanya susunan A di 3 kb dan B di 6 kb (atau bayangan cerminnya) yang memberi fragmen 3, 3, dan 4 kb.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    }
+   ],
+   "explanation": "Pemotongan ganda menunjukkan fragmen mana yang dibelah enzim kedua. Fragmen A 7 kb terbelah menjadi 3 + 4 kb, sedangkan B sendiri memberi 4 + 6 kb; dengan kedua petunjuk itu susunan situs dapat dipetakan."
+  },
+  {
+   "id": "bio.bioteknologi.peta_restriksi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.peta_restriksi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jumlah dan ukuran fragmen hasil pemotongan restriksi sempurna.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Plasmid 4.400 pb dengan situs enzim X pada posisi 200, 1.400, dan 3.000 menghasilkan fragmen 1.200, 1.600, dan 1.600 pb.",
+     "truth": true,
+     "why": "1.400 − 200 = 1.200; 3.000 − 1.400 = 1.600; sisanya 4.400 − 3.000 + 200 = 1.600 pb.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    },
+    {
+     "text": "DNA linear yang memiliki 4 situs suatu enzim menghasilkan 5 fragmen.",
+     "truth": true,
+     "why": "Pada DNA linear, jumlah fragmen = jumlah situs + 1.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    },
+    {
+     "text": "Plasmid yang hanya memiliki satu situs suatu enzim menghasilkan dua fragmen bila dipotong enzim itu.",
+     "truth": false,
+     "why": "Satu potongan pada lingkaran hanya membukanya menjadi satu molekul linear sepanjang plasmid.",
+     "true_version": "Plasmid dengan satu situs menghasilkan satu fragmen linear seukuran plasmid.",
+     "misconception": "Menerapkan aturan n + 1 untuk DNA sirkular.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    },
+    {
+     "text": "DNA linear 8.000 pb yang dipotong pada posisi 1.000 dan 5.000 menghasilkan fragmen 1.000 pb dan 4.000 pb saja.",
+     "truth": false,
+     "why": "Dua situs pada DNA linear memberi tiga fragmen; fragmen ujung 8.000 − 5.000 = 3.000 pb terlewat.",
+     "true_version": "DNA tersebut menghasilkan tiga fragmen: 1.000, 4.000, dan 3.000 pb.",
+     "misconception": "Lupa menghitung fragmen di ujung DNA linear.",
+     "atom": "bio.bioteknologi.peta_restriksi"
+    }
+   ],
+   "explanation": "Jumlah fragmen: linear = situs + 1, sirkular = situs (minimal satu). Ukuran dihitung dari selisih posisi situs berdekatan; pada lingkaran, fragmen terakhir melewati titik acuan. Jumlah semua fragmen harus sama dengan panjang awal."
+  },
+  {
+   "id": "bio.bioteknologi.ligase_rekombinan.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.ligase_rekombinan"
+   ],
+   "stem": "Seorang peneliti mencampur plasmid dan fragmen gen yang sama-sama telah dipotong EcoRI, lalu menambahkan DNA ligase. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ujung lengket plasmid dan fragmen gen dapat saling berpasangan karena dihasilkan oleh enzim restriksi yang sama.",
+     "truth": true,
+     "why": "Tonjolan AATT yang sama saling komplementer sehingga ujung-ujung itu dapat menempel.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    },
+    {
+     "text": "Plasmid yang tidak mendapat sisipan tidak dapat tersambung kembali menjadi lingkaran karena ujungnya sudah terbuka.",
+     "truth": false,
+     "why": "Kedua ujung plasmid yang dipotong enzim yang sama komplementer satu sama lain, sehingga plasmid dapat menutup kembali (self-ligation) tanpa sisipan.",
+     "true_version": "Plasmid yang dipotong satu enzim dapat menyambung kembali dirinya sendiri tanpa sisipan.",
+     "misconception": "Mengira plasmid terbuka tidak bisa menutup lagi tanpa fragmen gen.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    },
+    {
+     "text": "Karena hanya satu enzim yang dipakai, fragmen gen hanya dapat masuk ke plasmid dalam satu arah.",
+     "truth": false,
+     "why": "Kedua ujung fragmen identik (sama-sama ujung EcoRI), sehingga fragmen dapat masuk dalam dua orientasi.",
+     "true_version": "Dengan satu enzim, fragmen dapat masuk ke plasmid dalam dua orientasi; arah tertentu dicapai dengan memakai dua enzim berbeda.",
+     "misconception": "Mengira ujung lengket otomatis menentukan arah sisipan.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    },
+    {
+     "text": "Setelah ujung-ujung lengket plasmid dan sisipan berpasangan lewat ikatan hidrogen, kerangka gula-fosfat sudah utuh sehingga ligase tidak diperlukan lagi.",
+     "truth": false,
+     "why": "Ikatan hidrogen antartonjolan hanya menempelkan ujung secara sementara; kerangka gula-fosfat masih terputus (nick) sampai ligase membentuk ikatan fosfodiester.",
+     "true_version": "Setelah ujung-ujung lengket berpasangan lewat ikatan hidrogen, kerangka gula-fosfat masih terputus sehingga ligase diperlukan untuk membentuk ikatan fosfodiester.",
+     "misconception": "Mengira pasangan basa ujung lengket sudah cukup menyambung DNA secara permanen.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    }
+   ],
+   "explanation": "Ligase menyambung kerangka gula-fosfat setelah ujung lengket berpasangan lewat ikatan hidrogen. Satu enzim saja menghasilkan ujung yang identik, sehingga sisipan dapat terbalik dan vektor dapat menutup sendiri."
+  },
+  {
+   "id": "bio.bioteknologi.ligase_rekombinan.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.ligase_rekombinan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang DNA ligase.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "DNA ligase memerlukan sumber energi, misalnya ATP, untuk membentuk ikatan fosfodiester.",
+     "truth": true,
+     "why": "Pembentukan ikatan fosfodiester oleh ligase digerakkan oleh ATP (ligase T4) atau NAD⁺ (ligase bakteri).",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    },
+    {
+     "text": "DNA ligase hanya menyambung DNA yang memiliki urutan basa tertentu, seperti enzim restriksi yang hanya bekerja pada situs pengenalnya.",
+     "truth": false,
+     "why": "Ligase tidak mengenali urutan; ia menyambung gugus 3′-OH dan 5′-fosfat yang berdekatan, apa pun urutan basanya.",
+     "true_version": "DNA ligase tidak bergantung pada urutan basa; ia menyambung ujung DNA yang bersebelahan.",
+     "misconception": "Menyamakan kespesifikan ligase dengan kespesifikan enzim restriksi.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    },
+    {
+     "text": "Dalam sel, DNA ligase juga menyambung fragmen Okazaki pada replikasi untai lambat.",
+     "truth": true,
+     "why": "Setelah primer RNA diganti DNA, celah antarfragmen Okazaki ditutup ligase.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    },
+    {
+     "text": "Ujung tumpul tidak dapat disambung oleh DNA ligase, sehingga hanya fragmen berujung lengket yang dapat diklon.",
+     "truth": false,
+     "why": "Ligase T4 dapat menyambung ujung tumpul, walaupun kurang efisien daripada ujung lengket.",
+     "true_version": "Ligase T4 dapat menyambung ujung tumpul, meski kurang efisien daripada ujung lengket.",
+     "misconception": "Mengira pengklonan mutlak memerlukan ujung lengket.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    }
+   ],
+   "explanation": "Ligase adalah enzim penyambung yang tidak bergantung pada urutan, dan bekerja baik dalam replikasi di sel maupun dalam pembuatan DNA rekombinan. Reaksinya memerlukan energi dan dapat menyambung ujung lengket maupun tumpul."
+  },
+  {
+   "id": "bio.bioteknologi.ligase_rekombinan.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.ligase_rekombinan"
+   ],
+   "stem": "Seorang peneliti memotong plasmid dengan EcoRI dan BamHI sekaligus, lalu memotong DNA yang berisi gen target dengan kedua enzim yang sama. Kedua hasil potongan dicampur dan ditambah DNA ligase. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Molekul DNA rekombinan yang terbentuk mengandung urutan DNA dari dua sumber berbeda.",
+     "truth": true,
+     "why": "Rekombinan berarti gabungan DNA vektor dan DNA sisipan dari sumber lain.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    },
+    {
+     "text": "Fragmen gen yang kedua ujungnya berbeda (EcoRI dan BamHI) hanya dapat tersambung ke plasmid dalam satu orientasi.",
+     "truth": true,
+     "why": "Ujung EcoRI hanya cocok dengan ujung EcoRI dan ujung BamHI hanya dengan ujung BamHI, sehingga arah sisipan ditentukan.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    },
+    {
+     "text": "Setelah disambung ligase, situs pengenal EcoRI pada titik sambungan hilang sehingga sisipan tidak dapat dipotong keluar lagi dengan EcoRI.",
+     "truth": false,
+     "why": "Ujung EcoRI yang disambung dengan ujung EcoRI membentuk kembali urutan GAATTC utuh.",
+     "true_version": "Titik sambungan EcoRI–EcoRI membentuk kembali situs GAATTC sehingga sisipan dapat dipotong keluar lagi dengan EcoRI.",
+     "misconception": "Mengira penyambungan mengubah urutan situs restriksi.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    },
+    {
+     "text": "Plasmid yang telah dipotong kedua enzim sulit menutup kembali tanpa sisipan.",
+     "truth": true,
+     "why": "Ujung EcoRI (tonjolan AATT) dan ujung BamHI (tonjolan GATC) tidak komplementer, sehingga tidak dapat berpasangan satu sama lain.",
+     "atom": "bio.bioteknologi.ligase_rekombinan"
+    }
+   ],
+   "explanation": "Memakai dua enzim yang berbeda memberi pengklonan terarah dan mengurangi penutupan kembali vektor. Sambungan antara ujung dari enzim yang sama membentuk kembali situs asal, sehingga sisipan dapat dilepas lagi."
+  },
+  {
+   "id": "bio.bioteknologi.plasmid_vektor.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.plasmid_vektor"
+   ],
+   "stem": "Plasmid pUC19 memiliki ori, gen ampR, dan situs pengklonan ganda (MCS). Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setiap situs restriksi di MCS sebaiknya hanya ada satu kali pada seluruh plasmid.",
+     "truth": true,
+     "why": "Bila ada dua situs, enzim memotong plasmid menjadi beberapa bagian sehingga vektor rusak; satu situs hanya membuka lingkaran.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    },
+    {
+     "text": "Plasmid vektor bereplikasi hanya sekali tiap siklus sel bersama kromosom, sehingga setiap sel selalu membawa tepat satu salinan.",
+     "truth": false,
+     "why": "Banyak plasmid, termasuk pUC, bereplikasi bebas dari kromosom dan terdapat dalam puluhan hingga ratusan salinan per sel.",
+     "true_version": "Banyak plasmid vektor bereplikasi mandiri dan terdapat dalam banyak salinan per sel.",
+     "misconception": "Mengira plasmid diperbanyak mengikuti replikasi kromosom.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    },
+    {
+     "text": "Ori adalah tempat gen asing disisipkan ke dalam plasmid.",
+     "truth": false,
+     "why": "Ori adalah titik awal replikasi; gen asing disisipkan di MCS.",
+     "true_version": "Ori adalah titik awal replikasi plasmid, sedangkan gen asing disisipkan di MCS.",
+     "misconception": "Mengacaukan fungsi ori dengan fungsi situs pengklonan.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    },
+    {
+     "text": "Gen ampR menyandi β-laktamase yang menguraikan ampisilin, sehingga bakteri pembawa plasmid dapat tumbuh di medium berampisilin.",
+     "truth": true,
+     "why": "β-laktamase memecah cincin β-laktam ampisilin sehingga antibiotik itu tidak aktif.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    }
+   ],
+   "explanation": "Tiga unsur vektor: ori untuk replikasi mandiri, gen resistensi antibiotik untuk seleksi, dan MCS dengan situs unik untuk menyisipkan gen. Karena plasmid bereplikasi mandiri dalam banyak salinan, sisipan ikut diperbanyak."
+  },
+  {
+   "id": "bio.bioteknologi.plasmid_vektor.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.plasmid_vektor"
+   ],
+   "stem": "Seorang siswa merancang percobaan pengklonan gen dengan plasmid vektor. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila gen asing disisipkan tepat di dalam ori, plasmid rekombinan tetap dapat diperbanyak secara normal di dalam bakteri.",
+     "truth": false,
+     "why": "Ori yang terputus tidak lagi dikenali mesin replikasi sehingga plasmid tidak diperbanyak dan hilang.",
+     "true_version": "Sisipan di dalam ori merusak replikasi plasmid sehingga plasmid hilang dari sel yang membelah.",
+     "misconception": "Menganggap letak sisipan tidak berpengaruh pada unsur vektor lain.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    },
+    {
+     "text": "Agar protein dari gen sisipan dihasilkan bakteri, gen itu perlu diletakkan di belakang promotor yang dikenali RNA polimerase bakteri.",
+     "truth": true,
+     "why": "Tanpa promotor yang berfungsi di inang, gen tidak ditranskripsi; vektor ekspresi menyediakannya.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    },
+    {
+     "text": "Semakin besar plasmid vektor, semakin mudah ia masuk ke dalam sel bakteri, sehingga vektor yang baik berukuran sebesar mungkin.",
+     "truth": false,
+     "why": "Plasmid kecil masuk ke sel lebih efisien dan lebih mudah dimurnikan serta dimanipulasi, sehingga vektor dibuat sekecil mungkin.",
+     "true_version": "Vektor yang baik berukuran kecil karena lebih efisien masuk ke sel dan lebih mudah ditangani.",
+     "misconception": "Mengira ukuran besar memudahkan masuknya DNA ke sel.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    },
+    {
+     "text": "Plasmid vektor adalah DNA linear yang menyatu dengan kromosom bakteri.",
+     "truth": false,
+     "why": "Plasmid vektor berbentuk sirkular dan terpisah dari kromosom.",
+     "true_version": "Plasmid vektor adalah DNA sirkular yang terpisah dari kromosom bakteri.",
+     "misconception": "Mencampuradukkan plasmid dengan DNA yang terintegrasi ke kromosom.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    }
+   ],
+   "explanation": "Sisipan harus ditempatkan di MCS, bukan di dalam ori atau gen penanda. Vektor berbentuk sirkular, kecil, terpisah dari kromosom, dan vektor ekspresi memerlukan promotor yang dikenali inang."
+  },
+  {
+   "id": "bio.bioteknologi.plasmid_vektor.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.plasmid_vektor"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bagian-bagian plasmid vektor.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen resistensi antibiotik pada plasmid bekerja dengan membunuh bakteri lain yang tidak membawa plasmid.",
+     "truth": false,
+     "why": "Antibiotik di dalam medium yang membunuh bakteri tanpa plasmid; gen resistensi hanya melindungi sel pembawanya, misalnya dengan menguraikan antibiotik.",
+     "true_version": "Antibiotik dalam medium yang membunuh sel tanpa plasmid; gen resistensi hanya melindungi sel pembawa plasmid.",
+     "misconception": "Menganggap produk gen resistensi bersifat toksik bagi bakteri lain.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    },
+    {
+     "text": "Situs pengklonan ganda memberi peneliti pilihan beberapa enzim restriksi untuk menyisipkan gen dalam satu daerah kecil plasmid.",
+     "truth": true,
+     "why": "MCS berisi banyak situs restriksi yang berdekatan dan masing-masing unik.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    },
+    {
+     "text": "Gen sisipan pada plasmid ikut diperbanyak setiap kali plasmid bereplikasi di dalam bakteri.",
+     "truth": true,
+     "why": "Inilah dasar pengklonan: sisipan menjadi bagian dari molekul plasmid yang diperbanyak lewat ori.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    },
+    {
+     "text": "Plasmid tanpa gen resistensi antibiotik tidak dapat bereplikasi di dalam bakteri.",
+     "truth": false,
+     "why": "Replikasi ditentukan oleh ori; gen resistensi hanya dipakai untuk memilih sel pembawa plasmid.",
+     "true_version": "Replikasi ditentukan oleh ori; gen resistensi antibiotik hanya berfungsi sebagai penanda seleksi.",
+     "misconception": "Mengira gen penanda diperlukan untuk replikasi.",
+     "atom": "bio.bioteknologi.plasmid_vektor"
+    }
+   ],
+   "explanation": "Ori menentukan replikasi, gen resistensi menentukan siapa yang bertahan di medium antibiotik, dan MCS menyediakan tempat sisipan. Fungsi-fungsi ini terpisah."
+  },
+  {
+   "id": "bio.bioteknologi.seleksi_klon.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.seleksi_klon"
+   ],
+   "stem": "Plasmid dengan gen ampR dan gen lacZα (MCS berada di dalam lacZα) dipakai untuk mengklon sebuah gen. Hasil transformasi ditumbuhkan di medium berisi ampisilin, X-gal, dan IPTG. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "IPTG ditambahkan ke medium untuk menginduksi ekspresi gen lacZα.",
+     "truth": true,
+     "why": "IPTG meniru alolaktosa dan melepas represor lac sehingga lacZα ditranskripsi.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    },
+    {
+     "text": "Koloni biru berasal dari sel yang membawa plasmid tanpa sisipan.",
+     "truth": true,
+     "why": "Pada plasmid tanpa sisipan lacZα utuh, β-galaktosidase aktif terbentuk, dan X-gal dipecah menjadi produk biru.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    },
+    {
+     "text": "Koloni putih berwarna putih karena sel-selnya tidak membawa plasmid sama sekali.",
+     "truth": false,
+     "why": "Sel tanpa plasmid mati karena ampisilin; koloni putih membawa plasmid yang lacZα-nya terputus oleh sisipan.",
+     "true_version": "Koloni putih membawa plasmid dengan lacZα yang terputus oleh sisipan, sehingga X-gal tidak dipecah.",
+     "misconception": "Mengira putih berarti tidak ada plasmid, bukan lacZα yang rusak.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    },
+    {
+     "text": "Warna biru berasal dari produk pemecahan X-gal oleh β-galaktosidase.",
+     "truth": true,
+     "why": "X-gal tidak berwarna; hanya setelah dipecah β-galaktosidase terbentuk senyawa berwarna biru.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    }
+   ],
+   "explanation": "Antibiotik menyaring sel yang memiliki plasmid; X-gal dan lacZα menyaring plasmid yang bersisipan. Biru berarti lacZα utuh (tanpa sisipan), putih berarti lacZα terputus (calon rekombinan)."
+  },
+  {
+   "id": "bio.bioteknologi.seleksi_klon.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.seleksi_klon"
+   ],
+   "stem": "Plasmid pBR322 memiliki gen resistensi ampisilin (ampR) dan resistensi tetrasiklin (tetR). Satu-satunya situs BamHI terletak di dalam tetR dan satu-satunya situs PstI terletak di dalam ampR. E. coli yang digunakan semula peka terhadap kedua antibiotik. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bakteri pembawa pBR322 tanpa sisipan hanya tumbuh di medium ampisilin, tidak di medium tetrasiklin.",
+     "truth": false,
+     "why": "Tanpa sisipan, ampR dan tetR sama-sama utuh sehingga sel tumbuh di kedua medium.",
+     "true_version": "Bakteri pembawa pBR322 tanpa sisipan tumbuh di medium ampisilin maupun tetrasiklin.",
+     "misconception": "Mengira plasmid tanpa sisipan hanya memiliki satu resistensi.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    },
+    {
+     "text": "Bila gen disisipkan di situs PstI, koloni rekombinan dikenali sebagai koloni yang tumbuh di medium ampisilin.",
+     "truth": false,
+     "why": "Sisipan di PstI memutus ampR, sehingga rekombinan peka ampisilin tetapi tetap tahan tetrasiklin.",
+     "true_version": "Bila gen disisipkan di situs PstI, rekombinan kehilangan resistensi ampisilin dan tetap tahan tetrasiklin.",
+     "misconception": "Tidak memperhatikan gen penanda mana yang terputus oleh sisipan.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    },
+    {
+     "text": "Bakteri pembawa plasmid dengan sisipan di situs BamHI tumbuh di medium ampisilin tetapi tidak di medium tetrasiklin.",
+     "truth": true,
+     "why": "Sisipan memutus tetR sedangkan ampR tetap utuh.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    },
+    {
+     "text": "Bakteri yang tidak menerima plasmid tidak tumbuh di medium ampisilin maupun di medium tetrasiklin.",
+     "truth": true,
+     "why": "Tanpa plasmid, sel tidak memiliki gen resistensi dan mati oleh kedua antibiotik.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    }
+   ],
+   "explanation": "Pada inaktivasi penyisipan, rekombinan kehilangan resistensi yang gennya terputus oleh sisipan namun mempertahankan resistensi lainnya. Sel tanpa plasmid tidak tumbuh pada antibiotik apa pun."
+  },
+  {
+   "id": "bio.bioteknologi.seleksi_klon.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.seleksi_klon"
+   ],
+   "stem": "Pada penapisan biru-putih, seorang siswa memperoleh koloni biru dan putih pada cawan berisi ampisilin, X-gal, dan IPTG. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penapisan biru-putih tidak dapat dilakukan bila medium tidak diberi X-gal, karena semua koloni akan tampak putih.",
+     "truth": true,
+     "why": "Warna biru hanya muncul bila X-gal tersedia sebagai substrat β-galaktosidase.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    },
+    {
+     "text": "Koloni putih pasti membawa gen sisipan yang benar dan utuh sehingga tidak perlu diperiksa lagi.",
+     "truth": false,
+     "why": "Koloni putih juga dapat muncul karena sisipan yang salah atau kerusakan lacZα lain; kebenaran sisipan perlu dikonfirmasi, misalnya dengan pemotongan restriksi atau PCR koloni.",
+     "true_version": "Koloni putih hanyalah calon rekombinan; sisipannya perlu dikonfirmasi dengan pemotongan restriksi atau PCR koloni.",
+     "misconception": "Menganggap uji warna menjamin kebenaran sisipan.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    },
+    {
+     "text": "Koloni yang diambil sebagai calon pembawa gen sisipan adalah koloni biru.",
+     "truth": false,
+     "why": "Koloni biru memiliki lacZα utuh, yaitu plasmid tanpa sisipan; calon rekombinan adalah koloni putih.",
+     "true_version": "Calon pembawa gen sisipan adalah koloni putih, bukan koloni biru.",
+     "misconception": "Mengira warna biru berarti ada gen asing.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    },
+    {
+     "text": "Dengan penapisan biru-putih, antibiotik ampisilin tidak lagi diperlukan di dalam medium.",
+     "truth": false,
+     "why": "Tanpa ampisilin, sel tanpa plasmid juga tumbuh sebagai koloni putih sehingga tidak dapat dibedakan dari rekombinan.",
+     "true_version": "Ampisilin tetap diperlukan agar hanya sel pembawa plasmid yang tumbuh; warna hanya membedakan ada tidaknya sisipan.",
+     "misconception": "Menganggap warna koloni menggantikan seleksi antibiotik.",
+     "atom": "bio.bioteknologi.seleksi_klon"
+    }
+   ],
+   "explanation": "Seleksi biru-putih hanya bekerja bersama seleksi antibiotik: ampisilin memilih sel pembawa plasmid, X-gal memilih plasmid bersisipan. Hasil putih tetap hanya calon yang perlu dikonfirmasi."
+  },
+  {
+   "id": "bio.bioteknologi.cdna.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.cdna"
+   ],
+   "stem": "Seorang peneliti ingin menghasilkan protein manusia di E. coli. Ia mengisolasi mRNA dari jaringan yang mengekspresikan gen protein itu, lalu membuat cDNA. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Primer oligo(dT) dapat memulai sintesis cDNA karena menempel pada ekor poli-A di ujung 3′ mRNA eukariot.",
+     "truth": true,
+     "why": "Ekor poli-A berupa deretan A yang berpasangan dengan deretan T pada primer oligo(dT).",
+     "atom": "bio.bioteknologi.cdna"
+    },
+    {
+     "text": "cDNA hanya berisi urutan dari kodon awal sampai kodon stop, tanpa daerah yang tidak diterjemahkan.",
+     "truth": false,
+     "why": "mRNA matang juga memuat daerah tak diterjemahkan 5′ dan 3′ (UTR), sehingga cDNA lengkap memuatnya juga.",
+     "true_version": "cDNA lengkap memuat seluruh urutan mRNA matang, termasuk daerah tak diterjemahkan 5′ dan 3′.",
+     "misconception": "Menyamakan cDNA dengan urutan pengode protein saja.",
+     "atom": "bio.bioteknologi.cdna"
+    },
+    {
+     "text": "cDNA yang terbentuk sudah membawa promotor gen manusia sehingga langsung dapat ditranskripsi oleh RNA polimerase E. coli.",
+     "truth": false,
+     "why": "Promotor tidak ikut ditranskripsi menjadi mRNA sehingga tidak ada pada cDNA; promotor harus disediakan oleh vektor ekspresi.",
+     "true_version": "cDNA tidak memiliki promotor; gen harus diletakkan di belakang promotor bakteri pada vektor ekspresi.",
+     "misconception": "Mengira cDNA membawa seluruh unsur pengatur gen asalnya.",
+     "atom": "bio.bioteknologi.cdna"
+    },
+    {
+     "text": "Protein manusia yang dihasilkan di E. coli dapat kurang berfungsi bila memerlukan modifikasi seperti glikosilasi, karena bakteri umumnya tidak melakukannya.",
+     "truth": true,
+     "why": "E. coli tidak memiliki sistem glikosilasi seperti sel eukariot, sehingga protein yang bergula perlu dibuat di sel eukariot.",
+     "atom": "bio.bioteknologi.cdna"
+    }
+   ],
+   "explanation": "cDNA adalah salinan mRNA matang: tanpa intron dan tanpa promotor, tetapi dengan UTR. Untuk ekspresi di bakteri ia perlu promotor bakteri, dan protein yang memerlukan modifikasi tertentu mungkin tidak berfungsi."
+  },
+  {
+   "id": "bio.bioteknologi.cdna.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.cdna"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang cDNA, pustaka cDNA, dan pustaka genom.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pustaka cDNA dari sel hati dan pustaka cDNA dari sel otak orang yang sama memuat kumpulan gen yang persis sama karena genom keduanya sama.",
+     "truth": false,
+     "why": "cDNA berasal dari mRNA, dan jenis mRNA berbeda antarsel; yang terwakili hanya gen yang diekspresikan.",
+     "true_version": "Pustaka cDNA bersifat spesifik jaringan karena hanya memuat gen yang ditranskripsi di jaringan itu.",
+     "misconception": "Menyamakan cDNA dengan DNA genom.",
+     "atom": "bio.bioteknologi.cdna"
+    },
+    {
+     "text": "Transkriptase balik membuat cDNA dengan memakai DNA genom sebagai cetakan.",
+     "truth": false,
+     "why": "Cetakan transkriptase balik adalah RNA (mRNA); ia membuat DNA dari cetakan RNA.",
+     "true_version": "Transkriptase balik membuat DNA dengan cetakan RNA (mRNA).",
+     "misconception": "Mengacaukan transkriptase balik dengan DNA polimerase biasa.",
+     "atom": "bio.bioteknologi.cdna"
+    },
+    {
+     "text": "Satu gen eukariot selalu menghasilkan tepat satu macam cDNA di semua jaringan.",
+     "truth": false,
+     "why": "Karena splicing alternatif, satu gen dapat menghasilkan beberapa mRNA berbeda sehingga cDNA-nya pun berbeda antarjaringan.",
+     "true_version": "Satu gen dapat menghasilkan beberapa macam cDNA melalui splicing alternatif.",
+     "misconception": "Mengira satu gen hanya menghasilkan satu mRNA.",
+     "atom": "bio.bioteknologi.cdna"
+    },
+    {
+     "text": "Pustaka genom manusia memuat intron dan DNA bukan pengode, sedangkan pustaka cDNA tidak memuat intron.",
+     "truth": true,
+     "why": "Pustaka genom berasal dari DNA kromosom sehingga lengkap; cDNA berasal dari mRNA yang sudah disambung.",
+     "atom": "bio.bioteknologi.cdna"
+    }
+   ],
+   "explanation": "cDNA mencerminkan mRNA yang ada di sel pada saat itu: spesifik jaringan, tanpa intron, dan dapat berbeda untuk gen yang sama karena splicing alternatif. Pustaka genom mencerminkan seluruh DNA kromosom."
+  },
+  {
+   "id": "bio.bioteknologi.cdna.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.cdna"
+   ],
+   "stem": "Hormon pertumbuhan manusia dapat diproduksi di bakteri dengan menyisipkan salinan gennya ke plasmid. Gen ini pada genom manusia mengandung beberapa intron. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "mRNA untuk membuat cDNA hormon pertumbuhan dapat diambil dari sel mana saja, misalnya sel kulit, karena semua sel tubuh memiliki gen tersebut.",
+     "truth": false,
+     "why": "Hanya sel yang mengekspresikan gen itu, yaitu sel somatotrof hipofisis anterior, yang memiliki mRNA-nya dalam jumlah memadai.",
+     "true_version": "mRNA diambil dari sel yang mengekspresikan gen itu, yaitu sel hipofisis anterior penghasil hormon pertumbuhan.",
+     "misconception": "Menganggap adanya gen sama dengan adanya mRNA di semua sel.",
+     "atom": "bio.bioteknologi.cdna"
+    },
+    {
+     "text": "Sintesis cDNA berlangsung di dalam sel E. coli, karena E. coli mengubah mRNA manusia yang dimasukkan menjadi DNA.",
+     "truth": false,
+     "why": "cDNA dibuat in vitro di dalam tabung dengan transkriptase balik (umumnya berasal dari retrovirus), baru kemudian disisipkan ke plasmid.",
+     "true_version": "cDNA dibuat in vitro dengan transkriptase balik dari retrovirus, lalu disisipkan ke plasmid sebelum dimasukkan ke bakteri.",
+     "misconception": "Mengira bakteri yang mengubah mRNA menjadi DNA.",
+     "atom": "bio.bioteknologi.cdna"
+    },
+    {
+     "text": "Untai pertama cDNA memiliki urutan basa yang komplementer terhadap mRNA cetakannya.",
+     "truth": true,
+     "why": "Transkriptase balik memasangkan nukleotida DNA dengan basa mRNA (A dengan U, dst.), sehingga untai DNA pertama komplementer terhadap mRNA.",
+     "atom": "bio.bioteknologi.cdna"
+    },
+    {
+     "text": "Untuk menyisipkan cDNA ke plasmid yang telah dipotong enzim restriksi, DNA ligase diperlukan untuk menyambung ikatan fosfodiester antara cDNA dan plasmid.",
+     "truth": true,
+     "why": "Enzim restriksi membuka plasmid dan menyediakan ujung yang cocok; DNA ligase membentuk ikatan fosfodiester yang menyambung cDNA dengan plasmid.",
+     "atom": "bio.bioteknologi.cdna"
+    }
+   ],
+   "explanation": "cDNA dibuat in vitro dari mRNA yang diisolasi dari sel penghasil protein target, sehingga bebas intron dan cocok untuk ekspresi di bakteri."
+  },
+  {
+   "id": "bio.bioteknologi.pcr.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.pcr"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang tahapan dalam satu siklus PCR berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada tahap pemanjangan sekitar 72 °C, Taq polimerase menambahkan nukleotida ke ujung 5′ primer.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "DNA polimerase hanya dapat menambahkan nukleotida pada gugus –OH di ujung 3′, sehingga untai baru tumbuh ke arah 5′→3′.",
+     "true_version": "Pada tahap pemanjangan sekitar 72 °C, Taq polimerase menambahkan nukleotida ke ujung 3′ primer, sehingga untai baru tumbuh dengan arah 5′→3′.",
+     "misconception": "Mengira DNA polimerase dapat memperpanjang untai dari ujung mana saja."
+    },
+    {
+     "text": "Suhu tahap penempelan primer lebih rendah daripada suhu denaturasi agar primer dapat membentuk ikatan hidrogen dengan untai cetakan.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "Pada suhu sekitar 50–65 °C, primer yang pendek dapat berpasangan stabil dengan urutan komplementernya; pada 95 °C pasangan basa tidak bertahan."
+    },
+    {
+     "text": "PCR memerlukan enzim helikase untuk membuka untai ganda DNA cetakan pada awal setiap siklus.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "Pada PCR, pemisahan untai dilakukan oleh suhu tinggi pada tahap denaturasi, bukan oleh enzim.",
+     "true_version": "PCR tidak memerlukan helikase; untai ganda DNA dipisahkan oleh suhu tinggi pada tahap denaturasi.",
+     "misconception": "Mengira PCR memakai semua enzim replikasi seperti di dalam sel, termasuk helikase."
+    },
+    {
+     "text": "Pada tahap denaturasi sekitar 95 °C, ikatan hidrogen antarbasa putus sehingga untai ganda DNA terpisah menjadi untai tunggal.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "Panas memutus ikatan hidrogen antarpasangan basa, sedangkan ikatan fosfodiester pada tiap untai tetap utuh."
+    }
+   ],
+   "explanation": "Satu siklus PCR: denaturasi (±95 °C) memisahkan untai dengan panas, penempelan (±50–65 °C) membuat primer berpasangan dengan cetakan, dan pemanjangan (±72 °C) oleh Taq polimerase yang menambah nukleotida ke ujung 3′ primer."
+  },
+  {
+   "id": "bio.bioteknologi.pcr.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.pcr"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang komponen campuran reaksi PCR berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Campuran PCR memerlukan keempat jenis dNTP (dATP, dTTP, dGTP, dCTP) sebagai bahan penyusun untai DNA baru.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "Polimerase merangkai dNTP sesuai pasangan basa dengan cetakan; tanpa salah satu dNTP, sintesis terhenti."
+    },
+    {
+     "text": "Ion Mg²⁺ dalam campuran PCR diperlukan sebagai kofaktor bagi Taq polimerase.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "Mg²⁺ adalah kofaktor DNA polimerase; tanpa Mg²⁺ polimerase tidak dapat menyintesis untai baru secara efisien."
+    },
+    {
+     "text": "Dua primer yang berbeda diperlukan, masing-masing berpasangan dengan salah satu untai cetakan pada ujung daerah target.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "Primer maju dan primer mundur menempel pada untai yang berlawanan dan mengapit daerah target, sehingga kedua untai disalin."
+    },
+    {
+     "text": "Primer PCR berupa RNA pendek, seperti primer yang dibuat primase pada replikasi DNA di dalam sel.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "Primer PCR dibuat secara sintesis kimia sebagai DNA untai tunggal pendek; tidak ada primase dalam reaksi PCR.",
+     "true_version": "Primer PCR berupa DNA untai tunggal pendek hasil sintesis kimia yang urutannya dirancang komplementer dengan ujung daerah target.",
+     "misconception": "Menyamakan primer PCR dengan primer RNA buatan primase pada replikasi di dalam sel."
+    }
+   ],
+   "explanation": "Campuran PCR berisi DNA cetakan, dua primer DNA sintetis yang mengapit target, keempat dNTP, ion Mg²⁺, dan DNA polimerase tahan panas (Taq). Tidak ada helikase atau primase karena fungsi keduanya digantikan oleh panas dan primer sintetis."
+  },
+  {
+   "id": "bio.bioteknologi.pcr.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.pcr"
+   ],
+   "stem": "Seorang siswa menjalankan PCR untuk memperbanyak sebuah gen dari sampel DNA genom. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setelah satu siklus selesai, tabung harus diberi primer dan dNTP baru karena semuanya telah terpakai pada siklus pertama.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "Primer dan dNTP diberikan berlebih di awal reaksi sehingga cukup untuk puluhan siklus tanpa membuka tabung.",
+     "true_version": "Primer dan dNTP diberikan berlebih di awal reaksi sehingga cukup untuk seluruh siklus.",
+     "misconception": "Mengira bahan reaksi habis dalam satu siklus."
+    },
+    {
+     "text": "PCR menyalin seluruh DNA genom yang ada di dalam tabung reaksi.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "Hanya daerah yang diapit kedua primer yang diperbanyak secara eksponensial; bagian genom lainnya tidak ikut diperbanyak.",
+     "true_version": "PCR hanya memperbanyak daerah DNA yang diapit oleh kedua primer.",
+     "misconception": "Mengira PCR memperbanyak semua DNA dalam sampel, bukan hanya daerah target."
+    },
+    {
+     "text": "Jika DNA polimerase dari Escherichia coli dipakai menggantikan Taq polimerase, enzim cukup ditambahkan sekali di awal untuk seluruh 30 siklus.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "DNA polimerase E. coli rusak (terdenaturasi) pada suhu sekitar 95 °C, sehingga tidak aktif lagi setelah tahap denaturasi pertama.",
+     "true_version": "DNA polimerase E. coli rusak pada tahap denaturasi sekitar 95 °C sehingga harus ditambahkan lagi setiap siklus; Taq polimerase yang tahan panas cukup ditambahkan sekali.",
+     "misconception": "Mengira semua DNA polimerase tahan terhadap suhu denaturasi."
+    },
+    {
+     "text": "Jika suhu penempelan terlalu rendah, primer dapat menempel pada urutan yang hanya mirip sebagian, sehingga muncul produk yang tidak diinginkan.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr",
+     "why": "Pada suhu rendah, pasangan basa yang tidak sempurna pun cukup stabil, sehingga primer menempel di tempat lain dan menghasilkan produk nonspesifik."
+    }
+   ],
+   "explanation": "PCR hanya memperbanyak daerah yang diapit primer. Semua bahan dimasukkan sekali di awal; ini mungkin karena Taq polimerase tahan panas. Suhu penempelan menentukan spesifisitas: terlalu rendah membuat primer menempel di tempat yang salah."
+  },
+  {
+   "id": "bio.bioteknologi.pcr_jumlah.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.pcr_jumlah"
+   ],
+   "stem": "Dalam PCR ideal, jumlah molekul DNA target berlipat dua setiap siklus. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dari 1 molekul DNA untai ganda, setelah 5 siklus diperoleh 32 molekul DNA untai ganda.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "Jumlah = 1 × 2⁵ = 32 molekul."
+    },
+    {
+     "text": "Dari 4 molekul DNA untai ganda, setelah 3 siklus diperoleh 12 molekul DNA untai ganda.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "Jumlah = 4 × 2³ = 4 × 8 = 32 molekul; 12 diperoleh dari mengalikan jumlah awal dengan jumlah siklus.",
+     "true_version": "Dari 4 molekul DNA untai ganda, setelah 3 siklus diperoleh 4 × 2³ = 32 molekul.",
+     "misconception": "Mengira hasil PCR bertambah linear (jumlah awal dikali jumlah siklus), bukan berlipat dua tiap siklus."
+    },
+    {
+     "text": "Jika awalnya terdapat 3 molekul DNA untai ganda, setelah 4 siklus diperoleh 48 molekul.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "Jumlah = 3 × 2⁴ = 3 × 16 = 48 molekul."
+    },
+    {
+     "text": "Pada PCR yang sebenarnya, pertumbuhan eksponensial berlanjut tanpa batas selama mesin terus menjalankan siklus.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "Setelah banyak siklus, primer dan dNTP menipis dan aktivitas enzim menurun, sehingga penambahan melambat hingga mencapai plato.",
+     "true_version": "Pada PCR yang sebenarnya, pertumbuhan melambat dan mencapai plato pada siklus-siklus akhir karena primer dan dNTP menipis serta aktivitas enzim menurun.",
+     "misconception": "Mengira rumus 2ⁿ berlaku tanpa batas karena bahan reaksi tidak pernah habis."
+    }
+   ],
+   "explanation": "Rumus ideal hasil PCR: N = N₀ × 2ⁿ (N₀ jumlah awal, n jumlah siklus). Pertambahannya berlipat dua, bukan bertambah tetap. Pada praktiknya pertumbuhan eksponensial hanya bertahan sampai bahan reaksi mulai habis, lalu mencapai plato."
+  },
+  {
+   "id": "bio.bioteknologi.pcr_jumlah.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.pcr_jumlah"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang perhitungan jumlah salinan DNA pada PCR ideal berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satu molekul DNA untai ganda menghasilkan 2 molekul setelah siklus pertama dan 4 molekul setelah siklus kedua, sehingga setelah 4 siklus diperoleh 8 molekul.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "Penggandaan berlanjut: 8 molekul setelah siklus ketiga dan 16 molekul setelah siklus keempat (2⁴ = 16).",
+     "true_version": "Satu molekul DNA untai ganda menghasilkan 2, 4, 8, lalu 16 molekul, sehingga setelah 4 siklus diperoleh 2⁴ = 16 molekul.",
+     "misconception": "Menghitung hasil sebagai 2 × n atau kehilangan satu kali penggandaan, padahal hasilnya 2ⁿ."
+    },
+    {
+     "text": "Untuk memperbanyak 100 salinan DNA menjadi 6.400 salinan diperlukan 64 siklus PCR.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "6.400 : 100 = 64 kali lipat = 2⁶, sehingga cukup 6 siklus.",
+     "true_version": "Untuk memperbanyak 100 salinan DNA menjadi 6.400 salinan (64 = 2⁶ kali lipat) diperlukan 6 siklus PCR.",
+     "misconception": "Mengira besarnya kelipatan sama dengan jumlah siklus."
+    },
+    {
+     "text": "Jumlah molekul DNA setelah 6 siklus adalah dua kali jumlah setelah 3 siklus.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "Tiga siklus tambahan melipatkan jumlah sebanyak 2³ = 8 kali, bukan 2 kali.",
+     "true_version": "Jumlah molekul DNA setelah 6 siklus adalah 2³ = 8 kali jumlah setelah 3 siklus.",
+     "misconception": "Mengira menggandakan jumlah siklus hanya menggandakan hasil."
+    },
+    {
+     "text": "Setelah 20 siklus, jumlah DNA target kira-kira menjadi sejuta kali lipat jumlah awal.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "2²⁰ = 1.048.576, yaitu sekitar 10⁶ kali lipat."
+    }
+   ],
+   "explanation": "Setiap siklus melipatduakan DNA, jadi n siklus memberi kelipatan 2ⁿ. Untuk mencari jumlah siklus, hitung kelipatannya lalu tulis sebagai pangkat dua (64 = 2⁶ berarti 6 siklus). Patokan: 2¹⁰ ≈ 10³, sehingga 20 siklus ≈ 10⁶ kali lipat."
+  },
+  {
+   "id": "bio.bioteknologi.pcr_jumlah.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.pcr_jumlah"
+   ],
+   "stem": "Dua tabung PCR dijalankan dengan kondisi ideal yang sama. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tabung yang awalnya mengandung DNA target 10 kali lebih banyak akan mencapai jumlah DNA tertentu sekitar 3 sampai 4 siklus lebih cepat.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "Kelipatan 10 setara dengan sekitar 3,3 kali penggandaan, karena 2³ = 8 dan 2⁴ = 16."
+    },
+    {
+     "text": "Jika tabung pertama berisi 1 molekul awal dan tabung kedua 2 molekul awal, setelah 10 siklus selisih jumlah DNA keduanya tetap 1 molekul.",
+     "truth": false,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "Tabung pertama berisi 2¹⁰ = 1.024 molekul dan tabung kedua 2 × 1.024 = 2.048 molekul, sehingga selisihnya 1.024 molekul.",
+     "true_version": "Setelah 10 siklus, tabung pertama berisi 1.024 molekul dan tabung kedua 2.048 molekul, sehingga selisihnya 1.024 molekul.",
+     "misconception": "Mengira selisih jumlah awal tetap sama sepanjang siklus, padahal selisih itu ikut berlipat dua."
+    },
+    {
+     "text": "Setelah 10 siklus dari 1 molekul DNA untai ganda, jumlah molekul DNA melebihi 1.000.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "2¹⁰ = 1.024, sedikit lebih dari 1.000."
+    },
+    {
+     "text": "Jumlah DNA setelah n siklus dari N₀ molekul awal dapat dihitung dengan N₀ × 2ⁿ, selama tiap siklus berjalan sempurna.",
+     "truth": true,
+     "atom": "bio.bioteknologi.pcr_jumlah",
+     "why": "Setiap siklus sempurna menggandakan jumlah, sehingga n siklus mengalikan jumlah awal dengan 2ⁿ."
+    }
+   ],
+   "explanation": "Pada PCR ideal N = N₀ × 2ⁿ. Karena perbandingan antartabung dipertahankan, selisih jumlahnya ikut berlipat dua tiap siklus. Kelipatan 10 kali setara dengan sekitar 3,3 siklus, sehingga sampel berkadar awal lebih tinggi mencapai ambang lebih cepat."
+  },
+  {
+   "id": "bio.bioteknologi.elektroforesis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.elektroforesis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang elektroforesis gel agarosa untuk DNA berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada elektroforesis gel, fragmen DNA yang besar bergerak paling jauh karena membawa muatan negatif lebih banyak.",
+     "truth": false,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "Muatan bertambah sebanding dengan panjang, tetapi fragmen besar juga lebih tertahan oleh pori gel, sehingga justru bergerak paling lambat.",
+     "true_version": "Pada elektroforesis gel, fragmen DNA yang kecil bergerak paling jauh karena lebih mudah melewati pori gel.",
+     "misconception": "Mengira kecepatan ditentukan oleh jumlah muatan total, padahal rasio muatan per massa DNA hampir sama."
+    },
+    {
+     "text": "DNA bergerak menuju anoda karena gugus fosfat pada tulang punggungnya bermuatan negatif.",
+     "truth": true,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "Pada pH larutan penyangga, setiap gugus fosfat bermuatan negatif sehingga DNA tertarik ke anoda (kutub positif)."
+    },
+    {
+     "text": "Semakin tinggi kadar agarosa dalam gel, semakin besar porinya sehingga fragmen DNA bergerak lebih cepat.",
+     "truth": false,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "Agarosa yang lebih pekat membentuk jaringan lebih rapat dengan pori lebih kecil.",
+     "true_version": "Semakin tinggi kadar agarosa dalam gel, semakin kecil porinya sehingga fragmen bergerak lebih lambat dan fragmen kecil terpisah lebih baik.",
+     "misconception": "Mengira gel yang lebih pekat memiliki pori lebih besar."
+    },
+    {
+     "text": "Pita DNA dalam gel tidak terlihat dengan mata telanjang, sehingga gel perlu diwarnai, misalnya dengan etidium bromida yang berpendar di bawah sinar UV.",
+     "truth": true,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "DNA tidak berwarna; pewarna yang terselip di antara pasangan basa membuat pita tampak berpendar di bawah UV."
+    }
+   ],
+   "explanation": "DNA bermuatan negatif karena gugus fosfatnya dan bergerak ke anoda. Pemisahan menurut ukuran terjadi karena gel berpori seperti saringan: fragmen kecil bergerak paling jauh. Gel lebih pekat berpori lebih kecil. Pita dilihat setelah pewarnaan."
+  },
+  {
+   "id": "bio.bioteknologi.elektroforesis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.elektroforesis"
+   ],
+   "stem": "Campuran fragmen DNA linear berukuran 300 pb, 1.200 pb, dan 5.000 pb dielektroforesis pada gel agarosa. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sumur tempat campuran dimasukkan harus diletakkan di dekat katode (kutub negatif).",
+     "truth": true,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "DNA bergerak ke anoda, sehingga sumur di dekat katode membuat DNA bergerak melintasi gel."
+    },
+    {
+     "text": "Pemisahan fragmen 300 pb dari fragmen 1.200 pb terjadi karena fragmen pendek memiliki muatan per pasang basa yang lebih besar.",
+     "truth": false,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "Setiap pasang basa membawa dua gugus fosfat, sehingga muatan per pasang basa sama untuk semua fragmen; perbedaan kecepatan berasal dari hambatan pori gel.",
+     "true_version": "Muatan per pasang basa sama untuk semua fragmen; fragmen 300 pb terpisah dari 1.200 pb karena pori gel lebih menghambat fragmen yang panjang.",
+     "misconception": "Mengira fragmen pendek bermuatan lebih rapat sehingga lebih cepat."
+    },
+    {
+     "text": "Setelah gel diwarnai, campuran ini tampak sebagai tiga pita terpisah dalam satu lajur.",
+     "truth": true,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "Ketiga fragmen berbeda ukuran sehingga berhenti di tiga posisi berbeda dalam lajur yang sama."
+    },
+    {
+     "text": "Setelah elektroforesis, fragmen 300 pb berada paling jauh dari sumur.",
+     "truth": true,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "Fragmen terkecil paling sedikit dihambat pori gel sehingga bergerak paling jauh."
+    }
+   ],
+   "explanation": "Sampel dimasukkan di sumur dekat katode dan DNA bergerak ke anoda. Karena rasio muatan per massa sama, gel memisahkan fragmen hanya menurut ukuran: 300 pb paling jauh, 5.000 pb paling dekat sumur, sehingga terbentuk tiga pita."
+  },
+  {
+   "id": "bio.bioteknologi.elektroforesis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.elektroforesis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang prinsip elektroforesis gel DNA berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pita yang terletak paling dekat dengan sumur berisi fragmen DNA yang paling kecil.",
+     "truth": false,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "Fragmen kecil bergerak paling jauh; yang tertahan dekat sumur adalah fragmen terbesar.",
+     "true_version": "Pita yang terletak paling dekat dengan sumur berisi fragmen DNA yang paling besar.",
+     "misconception": "Mengira fragmen kecil bergerak paling lambat."
+    },
+    {
+     "text": "Muatan negatif sebuah fragmen DNA bertambah sebanding dengan panjangnya, sehingga rasio muatan terhadap massa hampir sama untuk semua fragmen.",
+     "truth": true,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "Setiap nukleotida menyumbang satu gugus fosfat bermuatan negatif dan massa yang hampir sama."
+    },
+    {
+     "text": "Elektroforesis gel agarosa memisahkan DNA berdasarkan urutan basanya, sehingga dua fragmen linear 500 pb dengan urutan berbeda tampak sebagai dua pita terpisah.",
+     "truth": false,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "Gel agarosa memisahkan menurut ukuran; dua fragmen linear berukuran sama bergerak sejauh yang sama.",
+     "true_version": "Elektroforesis gel agarosa memisahkan DNA berdasarkan ukurannya, sehingga dua fragmen linear 500 pb dengan urutan berbeda tampak sebagai satu pita.",
+     "misconception": "Mengira elektroforesis dapat membedakan urutan basa DNA."
+    },
+    {
+     "text": "Pada alat elektroforesis DNA, anoda adalah kutub negatif sehingga DNA bergerak menjauhinya.",
+     "truth": false,
+     "atom": "bio.bioteknologi.elektroforesis",
+     "why": "Pada elektroforesis (sel elektrolisis), anoda adalah kutub positif yang menarik DNA bermuatan negatif.",
+     "true_version": "Pada alat elektroforesis DNA, anoda adalah kutub positif sehingga DNA yang bermuatan negatif bergerak menuju anoda.",
+     "misconception": "Tertukar antara anoda dan katode, misalnya terbawa tanda kutub pada sel volta."
+    }
+   ],
+   "explanation": "Anoda pada elektroforesis adalah kutub positif dan DNA bergerak ke sana. Karena rasio muatan per massa semua fragmen hampir sama, gel memisahkan hanya menurut ukuran, bukan urutan basa: fragmen besar dekat sumur, fragmen kecil paling jauh."
+  },
+  {
+   "id": "bio.bioteknologi.membaca_gel.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.membaca_gel"
+   ],
+   "stem": "Penanda ukuran (DNA ladder) berisi pita 3.000, 2.000, 1.000, 500, dan 200 pb dijalankan di sebelah sampel X pada gel yang sama. Sampel X menghasilkan satu pita yang terletak di antara pita penanda 1.000 pb dan 500 pb. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika pita X tepat di tengah-tengah antara pita 1.000 pb dan 500 pb, ukurannya pasti 750 pb.",
+     "truth": false,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Jarak tempuh kira-kira linear terhadap logaritma ukuran (makin besar ukuran, makin dekat ke sumur), bukan terhadap ukuran itu sendiri, sehingga titik tengah jarak sekitar 700 pb (rata-rata geometrik 500 dan 1.000), bukan 750; nilai pastinya dibaca dari kurva baku penanda.",
+     "true_version": "Jika pita X tepat di tengah-tengah antara pita 1.000 pb dan 500 pb, ukurannya sekitar 700 pb, karena jarak tempuh sebanding dengan logaritma ukuran.",
+     "misconception": "Mengira jarak tempuh berbanding lurus dengan ukuran fragmen."
+    },
+    {
+     "text": "Fragmen pada sampel X diperkirakan berukuran antara 500 dan 1.000 pb.",
+     "truth": true,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Pita X menempuh jarak di antara kedua pita penanda tersebut, sehingga ukurannya berada di antara keduanya."
+    },
+    {
+     "text": "Penanda ukuran dijalankan pada gel yang sama dengan sampel agar keduanya bergerak dalam kondisi yang sama.",
+     "truth": true,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Jarak tempuh bergantung pada kadar gel, tegangan, dan lama elektroforesis; perbandingan hanya sah bila kondisinya sama."
+    },
+    {
+     "text": "Pada lajur penanda, pita 3.000 pb terletak paling jauh dari sumur.",
+     "truth": false,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Fragmen terbesar paling tertahan pori gel sehingga paling dekat sumur; pita 200 pb yang paling jauh.",
+     "true_version": "Pada lajur penanda, pita 3.000 pb terletak paling dekat dengan sumur, sedangkan pita 200 pb paling jauh.",
+     "misconception": "Mengira fragmen besar bergerak paling jauh."
+    }
+   ],
+   "explanation": "Ukuran fragmen diperkirakan dengan membandingkan posisi pitanya terhadap penanda ukuran pada gel yang sama. Pita besar dekat sumur, pita kecil jauh. Jarak tempuh linear terhadap logaritma ukuran, sehingga ukuran tepat dibaca dari kurva baku, bukan dari interpolasi lurus."
+  },
+  {
+   "id": "bio.bioteknologi.membaca_gel.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.membaca_gel"
+   ],
+   "stem": "Pada uji paternitas dengan sidik jari DNA, anak memiliki pita 1, 2, 3, dan 4. Ibu memiliki pita 1, 3, 5, dan 6. Calon ayah P memiliki pita 2, 4, 7, dan 8, sedangkan calon ayah Q memiliki pita 2, 5, 7, dan 9. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pita 2 dan pita 4 pada anak berasal dari ayah biologisnya.",
+     "truth": true,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Ibu tidak memiliki pita 2 dan 4, sehingga kedua pita itu harus diwariskan oleh ayah biologis."
+    },
+    {
+     "text": "Calon ayah P tidak mungkin ayah biologis anak karena memiliki pita 7 dan 8 yang tidak ada pada anak.",
+     "truth": false,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Pada setiap lokus anak hanya menerima satu dari dua alel ayah, sehingga sebagian pita ayah memang tidak muncul pada anak.",
+     "true_version": "Calon ayah P tetap mungkin ayah biologis; pita 7 dan 8 miliknya tidak harus diwariskan kepada anak.",
+     "misconception": "Mengira semua pita ayah harus muncul pada anak."
+    },
+    {
+     "text": "Pita 1 dan pita 3 pada anak harus juga dimiliki oleh ayah biologisnya.",
+     "truth": false,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Pita 1 dan 3 terdapat pada ibu, sehingga dapat berasal dari ibu dan tidak harus ada pada ayah.",
+     "true_version": "Pita 1 dan pita 3 pada anak dapat berasal dari ibu, sehingga tidak harus dimiliki ayah biologisnya.",
+     "misconception": "Mengira ayah biologis harus memiliki semua pita anak."
+    },
+    {
+     "text": "Jika anak tersebut memiliki saudara kembar identik, pola pita sidik jari DNA saudara kembarnya sama persis dengan pola pita anak.",
+     "truth": true,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Kembar identik berasal dari satu zigot sehingga DNA-nya sama."
+    }
+   ],
+   "explanation": "Setiap pita anak berasal dari ibu atau ayah biologis. Cara membaca: coret pita anak yang dimiliki ibu; sisa pitanya harus ada pada ayah. Ayah tidak harus mewariskan semua pitanya. Di sini pita 2 dan 4 harus dari ayah, dan P memiliki keduanya."
+  },
+  {
+   "id": "bio.bioteknologi.membaca_gel.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.membaca_gel"
+   ],
+   "stem": "Sampel darah dari tempat kejadian perkara (TKP) dibandingkan dengan DNA tiga tersangka melalui sidik jari DNA. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dua saudara kandung yang bukan kembar, dari ayah dan ibu yang sama, selalu memiliki pola pita sidik jari DNA yang identik.",
+     "truth": false,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Setiap anak menerima kombinasi alel yang berbeda dari orang tuanya, sehingga polanya hanya sebagian sama.",
+     "true_version": "Dua saudara kandung yang bukan kembar umumnya memiliki pola pita yang berbeda, meskipun banyak pitanya sama; hanya kembar identik yang polanya sama persis.",
+     "misconception": "Mengira anak dari orang tua yang sama mewarisi DNA yang sama persis."
+    },
+    {
+     "text": "Seorang tersangka dinyatakan cocok dengan sampel TKP cukup jika satu pitanya sama dengan salah satu pita sampel TKP.",
+     "truth": false,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Satu pita yang sama dapat dimiliki banyak orang; kecocokan memerlukan pola pita yang sama pada semua lokus yang diuji.",
+     "true_version": "Seorang tersangka dinyatakan cocok dengan sampel TKP jika seluruh pola pitanya pada semua lokus yang diuji sama dengan sampel TKP.",
+     "misconception": "Mengira kesamaan satu pita sudah cukup untuk mengidentifikasi seseorang."
+    },
+    {
+     "text": "Sidik jari DNA memakai daerah DNA yang sangat bervariasi antarindividu, seperti pengulangan tandem pendek (STR).",
+     "truth": true,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Jumlah pengulangan STR sangat beragam antarorang, sehingga gabungan beberapa lokus hampir unik bagi setiap individu."
+    },
+    {
+     "text": "Pada sampel darah manusia, DNA untuk sidik jari terutama diperoleh dari sel darah merah dewasa.",
+     "truth": false,
+     "atom": "bio.bioteknologi.membaca_gel",
+     "why": "Sel darah merah dewasa manusia tidak memiliki inti, sehingga DNA inti dalam darah berasal dari sel darah putih.",
+     "true_version": "Pada sampel darah manusia, DNA untuk sidik jari diperoleh dari sel darah putih, karena sel darah merah dewasa tidak berinti.",
+     "misconception": "Mengira semua sel darah memiliki inti berisi DNA."
+    }
+   ],
+   "explanation": "Sidik jari DNA membandingkan pola pita dari daerah yang sangat bervariasi (misalnya STR) pada beberapa lokus. Sampel cocok dengan seseorang hanya jika seluruh polanya sama. Hanya kembar identik yang polanya sama persis. Pada darah, DNA berasal dari sel darah putih."
+  },
+  {
+   "id": "bio.bioteknologi.hibridisasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.hibridisasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang teknik blotting berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Northern blot mendeteksi protein tertentu menggunakan antibodi.",
+     "truth": false,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Northern blot adalah teknik untuk RNA dan memakai probe asam nukleat; teknik untuk protein dengan antibodi adalah Western blot.",
+     "true_version": "Northern blot mendeteksi RNA tertentu menggunakan probe asam nukleat berlabel.",
+     "misconception": "Tertukar antara Northern blot dan Western blot."
+    },
+    {
+     "text": "Southern blot mendeteksi urutan DNA tertentu menggunakan probe asam nukleat berlabel yang komplementer dengan urutan tersebut.",
+     "truth": true,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Probe berhibridisasi (berpasangan basa) dengan urutan DNA target yang telah dibuat untai tunggal di membran."
+    },
+    {
+     "text": "Nama Southern blot berasal dari arah perpindahan DNA dari gel ke membran, yaitu ke arah selatan.",
+     "truth": false,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Nama itu berasal dari penemunya, Edwin Southern; nama Northern dan Western dibuat sebagai plesetan arah mata angin.",
+     "true_version": "Nama Southern blot berasal dari penemunya, Edwin Southern; Northern dan Western blot adalah plesetan dari nama tersebut.",
+     "misconception": "Mengira nama-nama blot menunjukkan arah perpindahan molekul."
+    },
+    {
+     "text": "Western blot dapat menunjukkan apakah suatu protein tertentu terdapat dalam ekstrak sel sekaligus perkiraan ukurannya.",
+     "truth": true,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Protein dipisahkan menurut ukuran dengan elektroforesis, lalu antibodi spesifik menandai protein target pada membran."
+    }
+   ],
+   "explanation": "Pasangan yang harus diingat: Southern untuk DNA dan Northern untuk RNA, keduanya dideteksi dengan probe asam nukleat melalui pasangan basa; Western untuk protein, dideteksi dengan antibodi. Nama Southern berasal dari Edwin Southern."
+  },
+  {
+   "id": "bio.bioteknologi.hibridisasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.hibridisasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang langkah-langkah Southern blot berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Probe yang tidak menempel dicuci sebelum deteksi, sehingga hanya pita yang mengandung urutan komplementer yang tampak.",
+     "truth": true,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Pencucian membuang probe bebas; label hanya tersisa pada pita tempat probe berhibridisasi."
+    },
+    {
+     "text": "Pelacak yang dipakai pada Southern blot adalah antibodi yang mengenali urutan basa DNA target.",
+     "truth": false,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Southern blot mendeteksi DNA melalui pasangan basa dengan probe asam nukleat; antibodi dipakai pada Western blot untuk protein.",
+     "true_version": "Pelacak yang dipakai pada Southern blot adalah probe asam nukleat untai tunggal berlabel yang komplementer dengan urutan DNA target.",
+     "misconception": "Mengira semua teknik blot memakai antibodi."
+    },
+    {
+     "text": "DNA pada membran harus dalam bentuk untai tunggal agar probe dapat berpasangan basa dengannya.",
+     "truth": true,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "DNA didenaturasi (misalnya dengan larutan basa) agar basanya bebas membentuk ikatan hidrogen dengan probe."
+    },
+    {
+     "text": "Sebelum dipindahkan ke membran, fragmen DNA dipisahkan berdasarkan ukuran dengan elektroforesis gel.",
+     "truth": true,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Elektroforesis menyusun fragmen menurut ukuran, lalu pola itu dipindahkan ke membran tanpa berubah posisi."
+    }
+   ],
+   "explanation": "Urutan Southern blot: potong DNA dan pisahkan dengan elektroforesis, denaturasi menjadi untai tunggal, pindahkan ke membran, rendam dengan probe asam nukleat berlabel, cuci, lalu deteksi. Probe mengenali target melalui pasangan basa komplementer."
+  },
+  {
+   "id": "bio.bioteknologi.hibridisasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.hibridisasi"
+   ],
+   "stem": "Seorang peneliti ingin mengetahui apakah gen insulin ditranskripsi di sel pankreas tetapi tidak di sel hati. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Western blot dengan antibodi anti-insulin dapat dipakai untuk memeriksa keberadaan protein insulin dalam ekstrak sel.",
+     "truth": true,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Antibodi spesifik mengikat insulin pada membran sehingga keberadaan proteinnya dapat dideteksi."
+    },
+    {
+     "text": "Northern blot terhadap RNA dari kedua jenis sel dapat menunjukkan perbedaan transkripsi gen insulin tersebut.",
+     "truth": true,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Northern blot mendeteksi mRNA insulin; pita hanya muncul pada RNA dari sel yang mentranskripsi gen itu."
+    },
+    {
+     "text": "Probe untuk Northern blot ini harus memiliki urutan yang identik dengan mRNA insulin, bukan komplementer.",
+     "truth": false,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Probe menempel melalui pasangan basa, sehingga harus komplementer dengan mRNA target; probe yang identik tidak dapat berpasangan dengannya.",
+     "true_version": "Probe untuk Northern blot ini harus memiliki urutan yang komplementer dengan mRNA insulin.",
+     "misconception": "Mengira probe mengenali target karena urutannya sama, bukan karena berpasangan basa."
+    },
+    {
+     "text": "Southern blot terhadap DNA genom kedua jenis sel akan menunjukkan pita gen insulin hanya pada sel pankreas.",
+     "truth": false,
+     "atom": "bio.bioteknologi.hibridisasi",
+     "why": "Sel pankreas dan sel hati dari individu yang sama memiliki genom yang sama, termasuk gen insulin.",
+     "true_version": "Southern blot terhadap DNA genom kedua jenis sel akan menunjukkan pita gen insulin pada sel pankreas maupun sel hati.",
+     "misconception": "Mengira sel yang tidak mengekspresikan suatu gen tidak memiliki gen tersebut."
+    }
+   ],
+   "explanation": "Semua sel tubuh memiliki gen yang sama, jadi Southern blot DNA tidak membedakan ekspresi. Ekspresi gen dilihat dari mRNA (Northern blot dengan probe komplementer) atau proteinnya (Western blot dengan antibodi)."
+  },
+  {
+   "id": "bio.bioteknologi.sekuensing_sanger.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.sekuensing_sanger"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang reaksi sekuensing Sanger berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Campuran reaksi Sanger berisi dNTP biasa dalam jumlah jauh lebih banyak daripada ddNTP.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "Dengan ddNTP yang sedikit, penghentian terjadi acak di sepanjang untai sehingga terbentuk fragmen dari berbagai panjang."
+    },
+    {
+     "text": "ddNTP menghentikan pemanjangan karena tidak memiliki gugus –OH pada karbon 2′ gula.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "Gugus –OH pada karbon 2′ memang sudah tidak ada pada semua deoksinukleotida; yang hilang khusus pada ddNTP adalah –OH pada karbon 3′, tempat nukleotida berikutnya seharusnya disambung.",
+     "true_version": "ddNTP menghentikan pemanjangan karena tidak memiliki gugus –OH pada karbon 3′ gula, sehingga ikatan fosfodiester berikutnya tidak dapat terbentuk.",
+     "misconception": "Mengira gugus –OH pada karbon 2′ yang dipakai untuk menyambung nukleotida berikutnya."
+    },
+    {
+     "text": "Sekuensing Sanger memerlukan primer dan DNA polimerase, seperti pada PCR.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "Polimerase hanya dapat memperpanjang ujung 3′ primer yang sudah menempel pada cetakan."
+    },
+    {
+     "text": "Setiap fragmen hasil reaksi Sanger berakhir dengan dNTP biasa pada ujung 3′-nya.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "Fragmen berhenti tepat ketika ddNTP terpasang, sehingga nukleotida terakhir di ujung 3′ setiap fragmen adalah ddNTP.",
+     "true_version": "Setiap fragmen hasil reaksi Sanger berakhir dengan ddNTP pada ujung 3′-nya.",
+     "misconception": "Mengira ddNTP dapat terpasang di tengah untai lalu pemanjangan berlanjut."
+    }
+   ],
+   "explanation": "Pada metode Sanger, polimerase memperpanjang primer dengan dNTP; sesekali ddNTP terpasang dan, karena tidak memiliki –OH pada karbon 3′, pemanjangan berhenti. Hasilnya fragmen berbagai panjang yang masing-masing berakhir dengan ddNTP."
+  },
+  {
+   "id": "bio.bioteknologi.sekuensing_sanger.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.sekuensing_sanger"
+   ],
+   "stem": "Pada sekuensing Sanger dengan empat reaksi terpisah (masing-masing diberi satu jenis ddNTP), pita-pita gel dibaca dari fragmen terpendek ke terpanjang dan menghasilkan urutan A, C, C, T, G. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Urutan untai cetakan sama dengan urutan yang terbaca dari gel.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "Yang terbaca adalah untai baru hasil sintesis, yang komplementer dan antiparalel dengan untai cetakan.",
+     "true_version": "Urutan untai cetakan merupakan komplemen dari urutan yang terbaca dari gel, dengan arah yang berlawanan.",
+     "misconception": "Mengira sekuensing Sanger langsung membaca untai cetakan."
+    },
+    {
+     "text": "Urutan untai DNA baru yang terbaca dari gel ini adalah 5′-GTCCA-3′.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "Fragmen terpendek berakhir paling dekat dengan primer, yaitu di ujung 5′ untai baru, sehingga urutan dari pendek ke panjang adalah arah 5′→3′.",
+     "true_version": "Urutan untai DNA baru yang terbaca dari gel ini adalah 5′-ACCTG-3′.",
+     "misconception": "Mengira fragmen terpendek mewakili ujung 3′ untai baru."
+    },
+    {
+     "text": "Pada lajur reaksi ddCTP terdapat dua pita.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "Basa C muncul dua kali dalam urutan, sehingga ada dua fragmen berbeda panjang yang berakhir dengan ddC."
+    },
+    {
+     "text": "Pita di lajur reaksi ddATP adalah pita yang paling jauh dari sumur, sehingga fragmennya merupakan fragmen terpanjang.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "Pita yang paling jauh dari sumur adalah fragmen terpendek; di sini fragmen terpendek berakhir dengan A.",
+     "true_version": "Pita di lajur reaksi ddATP adalah pita yang paling jauh dari sumur, sehingga fragmennya merupakan fragmen terpendek.",
+     "misconception": "Mengira fragmen yang bergerak paling jauh adalah fragmen terpanjang."
+    }
+   ],
+   "explanation": "Pita dibaca dari fragmen terpendek (paling jauh dari sumur) ke terpanjang; hasilnya urutan untai baru dari 5′ ke 3′, di sini 5′-ACCTG-3′. Untai cetakannya adalah komplemennya, 3′-TGGAC-5′. Setiap kemunculan suatu basa memberi satu pita di lajur ddNTP yang sesuai."
+  },
+  {
+   "id": "bio.bioteknologi.sekuensing_sanger.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.sekuensing_sanger"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang prinsip sekuensing Sanger berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Metode pemisahan fragmen dalam sekuensing Sanger harus mampu membedakan fragmen yang panjangnya hanya berselisih satu nukleotida.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "Fragmen yang berurutan hanya berbeda satu nukleotida; setiap posisi basa dibaca dari satu fragmen."
+    },
+    {
+     "text": "Pada sekuensing Sanger modern, keempat ddNTP diberi pewarna fluoresens berbeda sehingga reaksinya dapat dilakukan dalam satu tabung dan dibaca dengan elektroforesis kapiler.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "Warna pendaran tiap fragmen menunjukkan ddNTP terakhirnya, sehingga empat reaksi terpisah tidak diperlukan."
+    },
+    {
+     "text": "Sekuensing Sanger tidak memerlukan primer karena ddNTP sendiri menjadi titik awal sintesis untai baru.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "DNA polimerase memerlukan primer untuk memulai sintesis; ddNTP justru menjadi titik akhir sintesis.",
+     "true_version": "Sekuensing Sanger memerlukan primer sebagai titik awal sintesis, sedangkan ddNTP menjadi titik akhirnya.",
+     "misconception": "Tertukar antara peran primer (awal) dan ddNTP (akhir)."
+    },
+    {
+     "text": "ddNTP berbeda dari dNTP karena tidak memiliki basa nitrogen, sehingga polimerase tidak dapat memasang nukleotida berikutnya.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sekuensing_sanger",
+     "why": "ddNTP tetap memiliki basa (A, T, G, atau C) yang berpasangan dengan cetakan; perbedaannya terletak pada gula.",
+     "true_version": "ddNTP tetap memiliki basa nitrogen; perbedaannya dengan dNTP adalah tidak adanya gugus –OH pada karbon 3′ gula.",
+     "misconception": "Mengira ddNTP adalah nukleotida tanpa basa."
+    }
+   ],
+   "explanation": "ddNTP memiliki basa yang normal tetapi tidak memiliki –OH pada karbon 3′, sehingga menjadi titik akhir sintesis, sedangkan primer menjadi titik awalnya. Fragmen dipisahkan dengan ketelitian satu nukleotida; pada sistem modern, empat warna fluoresens memungkinkan satu reaksi saja."
+  },
+  {
+   "id": "bio.bioteknologi.crispr.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.crispr"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang komponen dan cara kerja CRISPR-Cas9 untuk penyuntingan gen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Cas9 memutus kedua untai DNA pada situs target sehingga terbentuk putusan untai ganda.",
+     "truth": true,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "Cas9 memiliki dua domain nuklease (HNH dan RuvC), masing-masing memotong satu untai."
+    },
+    {
+     "text": "Urutan DNA yang menjadi target Cas9 ditentukan oleh basa-basa RNA pemandu yang berpasangan komplementer dengan DNA tersebut.",
+     "truth": true,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "RNA pemandu berpasangan basa dengan DNA target dan membawa Cas9 ke sana; inilah sebabnya target baru cukup dibuat dengan RNA pemandu baru."
+    },
+    {
+     "text": "RNA pemandu berfungsi sebagai cetakan untuk menyintesis gen baru yang disisipkan ke DNA target.",
+     "truth": false,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "RNA pemandu hanya mengarahkan Cas9; sisipan baru hanya terjadi bila disediakan DNA cetakan donor untuk perbaikan HDR.",
+     "true_version": "RNA pemandu hanya mengarahkan Cas9 ke target; urutan baru yang tepat hanya dapat disisipkan bila disediakan DNA cetakan donor.",
+     "misconception": "Mengira RNA pemandu adalah cetakan untuk urutan baru, bukan penunjuk lokasi."
+    },
+    {
+     "text": "Cas9 dapat memotong setiap urutan DNA yang komplementer dengan RNA pemandu, di mana pun letaknya, tanpa syarat urutan lain.",
+     "truth": false,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "Cas9 juga memerlukan urutan PAM (mis. 5′-NGG-3′) tepat di sebelah target; tanpa PAM, DNA tidak dipotong walaupun komplementer dengan RNA pemandu.",
+     "true_version": "Cas9 memotong DNA yang komplementer dengan RNA pemandu hanya bila tepat di sebelahnya terdapat urutan PAM.",
+     "misconception": "Mengira kecocokan RNA pemandu saja sudah cukup untuk pemotongan."
+    }
+   ],
+   "explanation": "CRISPR-Cas9 memakai RNA pemandu untuk menunjuk lokasi dan Cas9 untuk memotong, dengan syarat tambahan urutan PAM di sebelah target. RNA pemandu tidak menjadi cetakan; urutan baru hanya masuk bila ada DNA donor."
+  },
+  {
+   "id": "bio.bioteknologi.crispr.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.crispr"
+   ],
+   "stem": "Seorang peneliti memakai CRISPR-Cas9 untuk mematikan (knockout) gen pigmen pada ikan zebra tanpa memberikan DNA cetakan donor. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "RNA pemandu harus dirancang komplementer dengan seluruh panjang gen pigmen, bukan hanya sebagian kecilnya.",
+     "truth": false,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "RNA pemandu hanya sekitar 20 basa dan cukup komplementer dengan satu situs pendek di dalam gen.",
+     "true_version": "RNA pemandu hanya sekitar 20 basa dan komplementer dengan satu situs pendek pada gen pigmen.",
+     "misconception": "Mengira RNA pemandu harus sepanjang gen target."
+    },
+    {
+     "text": "Penyisipan atau penghapusan satu atau dua basa di ekson gen pigmen dapat menggeser kerangka baca sehingga protein yang dihasilkan tidak berfungsi.",
+     "truth": true,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "Indel yang bukan kelipatan tiga basa menggeser kerangka baca dan umumnya menghasilkan protein rusak (knockout)."
+    },
+    {
+     "text": "Situs target yang dipilih pada gen pigmen harus terletak tepat di sebelah urutan PAM agar Cas9 dapat memotong.",
+     "truth": true,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "Cas9 hanya memotong bila urutan PAM berada tepat di samping urutan target."
+    },
+    {
+     "text": "Putusan untai ganda pada gen pigmen itu terutama diperbaiki melalui penyambungan ujung non-homolog (NHEJ).",
+     "truth": true,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "Tanpa DNA donor, sel tidak punya cetakan untuk HDR, sehingga NHEJ yang dominan."
+    }
+   ],
+   "explanation": "Tanpa DNA donor, putusan diperbaiki oleh NHEJ yang rawan galat; indel yang menggeser kerangka baca mematikan gen. RNA pemandu pendek (sekitar 20 basa) dan target harus berdampingan dengan PAM."
+  },
+  {
+   "id": "bio.bioteknologi.crispr.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.crispr"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang asal-usul dan sifat CRISPR-Cas9.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada bakteri, urutan spacer di lokus CRISPR berasal dari potongan DNA virus yang pernah menyerang bakteri itu atau leluhurnya.",
+     "truth": true,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "Spacer berfungsi sebagai catatan infeksi sehingga bakteri dapat mengenali virus yang sama pada serangan berikutnya."
+    },
+    {
+     "text": "Penyuntingan dengan CRISPR-Cas9 hanya dapat dilakukan pada sel prokariot karena sistem ini berasal dari bakteri.",
+     "truth": false,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "CRISPR-Cas9 telah dipakai pada sel tumbuhan, hewan, dan manusia; asal-usul sistem tidak membatasi sel yang dapat disunting.",
+     "true_version": "CRISPR-Cas9 dapat dipakai pada sel eukariot, termasuk tumbuhan, hewan, dan manusia.",
+     "misconception": "Mengira alat dari bakteri hanya bekerja di bakteri."
+    },
+    {
+     "text": "Hasil penyuntingan CRISPR-Cas9 pada sel tubuh (somatik) seorang pasien diwariskan kepada anak-anaknya.",
+     "truth": false,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "Hanya perubahan pada sel germinal, sel telur, sperma, atau embrio awal yang dapat diwariskan.",
+     "true_version": "Penyuntingan pada sel somatik tidak diwariskan; hanya penyuntingan pada sel germinal atau embrio yang dapat diwariskan.",
+     "misconception": "Mengira setiap perubahan DNA di tubuh otomatis diwariskan."
+    },
+    {
+     "text": "Karena RNA pemandu sangat spesifik, Cas9 tidak pernah memotong DNA di luar situs target.",
+     "truth": false,
+     "atom": "bio.bioteknologi.crispr",
+     "why": "RNA pemandu dapat berpasangan dengan urutan yang mirip walaupun ada beberapa ketidakcocokan, sehingga terjadi pemotongan di luar target (off-target).",
+     "true_version": "Cas9 kadang memotong situs lain yang urutannya mirip dengan target (efek off-target).",
+     "misconception": "Mengira CRISPR-Cas9 sempurna dan tanpa efek di luar target."
+    }
+   ],
+   "explanation": "CRISPR-Cas9 berasal dari kekebalan bakteri tetapi bekerja di banyak jenis sel. Efek off-target nyata, dan hanya penyuntingan pada sel germinal atau embrio yang diwariskan."
+  },
+  {
+   "id": "bio.bioteknologi.crispr.04",
+   "kind": "mc",
+   "atoms": [
+    "bio.bioteknologi.crispr"
+   ],
+   "stem": "Setelah Cas9 memutus kedua untai sebuah gen, peneliti menyediakan DNA donor yang berisi urutan baru yang diapit urutan homolog dengan sisi putusan. Mekanisme perbaikan sel yang memasukkan urutan baru itu secara tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "penyambungan ujung non-homolog (NHEJ)",
+     "misconception": "Mengira NHEJ memakai DNA donor sebagai cetakan; NHEJ langsung menyambung ujung putus tanpa cetakan dan sering menimbulkan indel."
+    },
+    {
+     "text": "perbaikan eksisi nukleotida (NER)",
+     "misconception": "NER memperbaiki kerusakan pada satu untai, misalnya dimer timin, bukan putusan untai ganda."
+    },
+    {
+     "text": "perbaikan terarah homologi (HDR)"
+    },
+    {
+     "text": "perbaikan salah pasang (mismatch repair)",
+     "misconception": "Mismatch repair mengoreksi basa yang salah pasang setelah replikasi, bukan menyisipkan urutan donor."
+    },
+    {
+     "text": "pemeriksaan ulang oleh DNA polimerase (proofreading)",
+     "misconception": "Proofreading hanya terjadi saat replikasi, bukan memperbaiki putusan untai ganda."
+    }
+   ],
+   "answer": "C",
+   "explanation": "HDR memakai DNA yang homolog sebagai cetakan, sehingga urutan donor dapat masuk secara tepat ke situs putusan. NHEJ tidak memakai cetakan."
+  },
+  {
+   "id": "bio.bioteknologi.organisme_transgenik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.organisme_transgenik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pembuatan tanaman transgenik memakai Agrobacterium tumefaciens.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada plasmid Ti yang dipakai di laboratorium, gen penyebab tumor tetap dipertahankan karena dibutuhkan agar T-DNA dapat berpindah.",
+     "truth": false,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Pemindahan bergantung pada gen vir dan urutan batas, bukan pada gen tumor; gen tumor dibuang (vektor dilemahkan) agar sel tumbuhan tidak menjadi tumor.",
+     "true_version": "Pada vektor Ti laboratorium, gen penyebab tumor dibuang karena pemindahan T-DNA bergantung pada gen vir dan urutan batas.",
+     "misconception": "Mengira gen tumor diperlukan untuk transfer T-DNA."
+    },
+    {
+     "text": "Bagian plasmid Ti yang berpindah dan menyisip ke kromosom sel tumbuhan adalah T-DNA, yaitu daerah yang diapit dua urutan batas (border).",
+     "truth": true,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Hanya T-DNA yang ditransfer; gen asing yang diinginkan diletakkan di antara urutan batas itu."
+    },
+    {
+     "text": "Gen penanda seleksi, misalnya gen resistensi kanamisin, disisipkan bersama gen yang diinginkan agar sel tumbuhan yang tertransformasi dapat dipilih.",
+     "truth": true,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Hanya sel yang menerima T-DNA tahan terhadap antibiotik pada medium seleksi."
+    },
+    {
+     "text": "Gen asing hanya ada pada sel yang terinfeksi sehingga tanaman transgenik hasil Agrobacterium tidak mewariskan gen itu ke keturunannya.",
+     "truth": false,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Tanaman utuh diregenerasi dari satu sel yang telah ditransformasi, sehingga gen asing ada di semua selnya, termasuk sel germinal, dan diwariskan lewat biji.",
+     "true_version": "Tanaman yang diregenerasi dari sel tertransformasi membawa gen asing di semua selnya dan dapat mewariskannya lewat biji.",
+     "misconception": "Mengira transformasi hanya mengenai sebagian sel dan tidak sampai ke sel kelamin."
+    }
+   ],
+   "explanation": "Agrobacterium memindahkan T-DNA dari plasmid Ti ke kromosom tumbuhan. Gen tumornya dibuang dan diganti gen yang diinginkan serta penanda seleksi, lalu tanaman diregenerasi dari sel tertransformasi sehingga sifatnya diwariskan."
+  },
+  {
+   "id": "bio.bioteknologi.organisme_transgenik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.organisme_transgenik"
+   ],
+   "stem": "Jagung Bt ditanam untuk melawan larva penggerek batang. Tentukan benar (B) atau salah (S) setiap pernyataan tentang tanaman Bt.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen cry pada tanaman Bt berasal dari bakteri Bacillus thuringiensis dan menyandikan protein yang beracun bagi larva serangga tertentu.",
+     "truth": true,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Gen cry dari bakteri tanah ini dipindahkan ke tanaman sehingga tanaman membuat protein Cry sendiri."
+    },
+    {
+     "text": "Protein Cry membunuh larva karena langsung merusak DNA inti sel larva begitu termakan.",
+     "truth": false,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Protein Cry diaktifkan di usus basa larva, menempel pada reseptor sel epitel usus, lalu membentuk pori sehingga sel usus pecah.",
+     "true_version": "Protein Cry diaktifkan di usus basa larva, menempel pada reseptor sel usus, dan membentuk pori yang memecahkan sel usus.",
+     "misconception": "Mengira racun Cry bekerja dengan merusak DNA."
+    },
+    {
+     "text": "Protein Cry sama beracunnya bagi manusia karena semua hewan memiliki usus yang serupa.",
+     "truth": false,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Racun Cry memerlukan pH basa dan reseptor khusus di usus serangga; lambung manusia asam dan tidak memiliki reseptor itu.",
+     "true_version": "Protein Cry tidak beracun bagi manusia karena lambung manusia asam dan tidak memiliki reseptor Cry.",
+     "misconception": "Mengira racun yang mematikan serangga pasti mematikan semua hewan."
+    },
+    {
+     "text": "Karena larva yang memakan tanaman Bt mati, hama tidak mungkin menjadi resisten terhadap protein Cry.",
+     "truth": false,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Seleksi alam dapat menyebabkan hama resisten berkembang; karena itu ditanam area refugia tanaman non-Bt untuk memperlambatnya.",
+     "true_version": "Hama dapat menjadi resisten terhadap protein Cry, sehingga ditanam area refugia tanaman non-Bt.",
+     "misconception": "Mengira racun yang sangat mematikan tidak dapat memunculkan resistensi."
+    }
+   ],
+   "explanation": "Tanaman Bt membawa gen cry dari Bacillus thuringiensis. Protein Cry bekerja di usus basa serangga tertentu dan tidak di manusia, tetapi resistensi hama tetap dapat muncul lewat seleksi alam."
+  },
+  {
+   "id": "bio.bioteknologi.organisme_transgenik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.organisme_transgenik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang Agrobacterium tumefaciens dan rekayasa tumbuhan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen-gen vir yang menjalankan pemindahan T-DNA terletak di plasmid Ti, di luar daerah T-DNA.",
+     "truth": true,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Gen vir tidak ikut berpindah; mereka bertugas memotong dan memindahkan T-DNA."
+    },
+    {
+     "text": "Agrobacterium tumefaciens menyisipkan T-DNA ke DNA kloroplas sel tumbuhan, bukan ke DNA inti.",
+     "truth": false,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "T-DNA terintegrasi pada kromosom di inti sel tumbuhan.",
+     "true_version": "T-DNA terintegrasi pada kromosom di inti sel tumbuhan.",
+     "misconception": "Mengira gen asing masuk ke organel kloroplas."
+    },
+    {
+     "text": "Di alam, Agrobacterium tumefaciens menyebabkan tumor (crown gall) karena T-DNA-nya membawa gen untuk sintesis hormon auksin dan sitokinin.",
+     "truth": true,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Hormon yang berlebih memicu pembelahan sel tak terkendali pada tempat infeksi."
+    },
+    {
+     "text": "Satu sel tumbuhan yang tertransformasi dapat ditumbuhkan menjadi tanaman transgenik utuh karena sel tumbuhan bersifat totipoten.",
+     "truth": true,
+     "atom": "bio.bioteknologi.organisme_transgenik",
+     "why": "Kultur jaringan mengubah sel tertransformasi menjadi kalus lalu tunas dan akar."
+    }
+   ],
+   "explanation": "T-DNA dari plasmid Ti masuk ke kromosom inti, dengan bantuan gen vir. Totipotensi memungkinkan satu sel tertransformasi menjadi tanaman utuh."
+  },
+  {
+   "id": "bio.bioteknologi.kloning_hewan.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.kloning_hewan"
+   ],
+   "stem": "Domba Dolly dibuat dari inti sel kelenjar susu domba Finn Dorset (muka putih), sel telur tanpa inti dari domba Scottish Blackface (muka hitam), dan induk pengganti Scottish Blackface. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dolly bermuka putih karena gen inti yang menentukan warna muka berasal dari domba Finn Dorset.",
+     "truth": true,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Genom inti Dolly berasal dari sel kelenjar susu donor Finn Dorset."
+    },
+    {
+     "text": "Sebagian besar DNA mitokondria Dolly berasal dari domba pemberi sel telur.",
+     "truth": true,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Sitoplasma sel telur membawa mitokondria; hanya intinya yang diganti dengan inti donor."
+    },
+    {
+     "text": "Induk pengganti yang mengandung Dolly menyumbangkan sebagian gen inti Dolly selama kehamilan.",
+     "truth": false,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Induk pengganti hanya menyediakan rahim dan nutrisi; gen intinya tidak berpindah ke embrio.",
+     "true_version": "Induk pengganti hanya menyediakan rahim dan nutrisi; seluruh gen inti Dolly berasal dari donor inti.",
+     "misconception": "Mengira kehamilan memindahkan gen ibu pengganti ke anak."
+    },
+    {
+     "text": "Sel telur dipakai sebagai penerima inti karena sitoplasmanya dapat memprogram ulang inti sel somatik sehingga mampu mengarahkan perkembangan embrio.",
+     "truth": true,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Sitoplasma sel telur mengaktifkan kembali gen-gen perkembangan awal pada inti somatik."
+    }
+   ],
+   "explanation": "Pada SCNT, genom inti berasal dari donor inti, sedangkan DNA mitokondria dari sel telur. Induk pengganti hanya menyediakan rahim."
+  },
+  {
+   "id": "bio.bioteknologi.kloning_hewan.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.kloning_hewan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang tahapan dan sifat kloning dengan transfer inti sel somatik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setelah inti donor difusikan dengan sel telur, embrio mamalia hasil kloning dapat berkembang menjadi individu utuh di cawan kultur tanpa ditanam ke rahim induk pengganti.",
+     "truth": false,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Embrio mamalia hasil SCNT harus ditanam ke rahim induk pengganti agar dapat berkembang sampai lahir, seperti Dolly yang dikandung domba Scottish Blackface.",
+     "true_version": "Embrio mamalia hasil kloning harus ditanam ke rahim induk pengganti agar berkembang menjadi individu utuh.",
+     "misconception": "Mengira embrio mamalia dapat tumbuh penuh di luar tubuh induk."
+    },
+    {
+     "text": "Kloning dengan transfer inti sel somatik termasuk reproduksi seksual karena melibatkan sel telur.",
+     "truth": false,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Tidak ada meiosis dan pembuahan; satu inti somatik mengarahkan perkembangan, jadi ini reproduksi aseksual buatan.",
+     "true_version": "Kloning dengan transfer inti sel somatik bersifat aseksual karena tidak ada meiosis dan pembuahan.",
+     "misconception": "Mengira keterlibatan sel telur otomatis berarti reproduksi seksual."
+    },
+    {
+     "text": "Dalam percobaan Dolly, sel donor dibuat memasuki fase istirahat (G0) dengan mengurangi nutrien serum pada medium kultur.",
+     "truth": true,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Inti pada G0 lebih mudah diprogram ulang oleh sitoplasma telur."
+    },
+    {
+     "text": "Inti sel telur penerima dibuang agar embrio kloning hanya membawa genom inti dari donor dan tetap diploid.",
+     "truth": true,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Bila inti telur (haploid) dibiarkan, embrio memiliki genom campuran."
+    }
+   ],
+   "explanation": "SCNT adalah cara aseksual: inti telur dibuang dan diganti inti somatik donor. Genom inti sama tidak berarti fenotipe identik."
+  },
+  {
+   "id": "bio.bioteknologi.kloning_hewan.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.kloning_hewan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hasil dan makna kloning domba Dolly.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kloning Dolly berlangsung efisien: sebagian besar sel telur hasil fusi berkembang menjadi anak domba yang sehat.",
+     "truth": false,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Dari 277 sel hasil fusi hanya satu menjadi anak domba hidup (Dolly).",
+     "true_version": "Keberhasilan kloning Dolly sangat rendah: dari 277 sel hasil fusi hanya satu menjadi anak domba.",
+     "misconception": "Mengira kloning adalah teknik yang hampir selalu berhasil."
+    },
+    {
+     "text": "Domba Dolly dikandung dan dilahirkan oleh domba Finn Dorset yang juga menjadi donor inti selnya.",
+     "truth": false,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Dolly dikandung oleh domba Scottish Blackface sebagai induk pengganti; donor intinya Finn Dorset.",
+     "true_version": "Dolly dikandung dan dilahirkan oleh domba Scottish Blackface sebagai induk pengganti, bukan oleh donor inti.",
+     "misconception": "Mengira donor inti juga ibu yang melahirkan."
+    },
+    {
+     "text": "Kloning reproduktif dan kloning gen (pengklonan DNA dalam bakteri) adalah istilah untuk proses yang sama, yaitu membuat salinan individu.",
+     "truth": false,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Kloning reproduktif menghasilkan individu utuh dengan SCNT; kloning gen memperbanyak potongan DNA dalam sel inang.",
+     "true_version": "Kloning reproduktif menghasilkan salinan individu, sedangkan kloning gen memperbanyak potongan DNA tertentu dalam sel inang.",
+     "misconception": "Menyamakan semua penggunaan kata kloning."
+    },
+    {
+     "text": "Keberhasilan Dolly menunjukkan bahwa inti sel tubuh dewasa yang telah terdiferensiasi masih menyimpan informasi genetik lengkap untuk membentuk individu utuh.",
+     "truth": true,
+     "atom": "bio.bioteknologi.kloning_hewan",
+     "why": "Inti sel kelenjar susu yang terdiferensiasi dapat diprogram ulang sehingga mengarahkan seluruh perkembangan embrio."
+    }
+   ],
+   "explanation": "Dolly membuktikan inti sel terdiferensiasi dapat diprogram ulang, tetapi efisiensinya sangat rendah (1 dari 277). Kloning reproduktif berbeda dari kloning gen."
+  },
+  {
+   "id": "bio.bioteknologi.sel_punca.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.sel_punca"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang potensi diferensiasi berbagai sel punca.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel punca embrionik dari massa sel dalam blastokista dapat berdiferensiasi menjadi sel saraf, sel otot, maupun sel hati.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "Sel pluripoten dapat membentuk turunan ketiga lapisan lembaga."
+    },
+    {
+     "text": "Sel punca hematopoietik secara alami dapat menggantikan sel saraf yang rusak karena sel punca dewasa bersifat pluripoten.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "Sel punca dewasa bersifat multipoten dan terbatas pada garis keturunan jaringannya; sel hematopoietik hanya membentuk sel darah.",
+     "true_version": "Sel punca dewasa bersifat multipoten; sel punca hematopoietik hanya menghasilkan sel darah dan tidak menggantikan sel saraf secara alami.",
+     "misconception": "Mengira sel punca dewasa sama potensinya dengan sel punca embrionik."
+    },
+    {
+     "text": "Sel punca embrionik bersifat totipoten karena dapat membentuk seluruh bagian embrio termasuk plasenta.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "Sel punca embrionik pluripoten: tidak membentuk jaringan ekstraembrionik seperti plasenta. Yang totipoten adalah zigot dan sel-sel embrio paling awal.",
+     "true_version": "Sel punca embrionik bersifat pluripoten, bukan totipoten, karena tidak dapat membentuk plasenta.",
+     "misconception": "Menyamakan pluripoten dengan totipoten."
+    },
+    {
+     "text": "Sel punca hematopoietik di sumsum tulang dapat menghasilkan eritrosit, neutrofil, maupun limfosit.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "Sel ini multipoten dalam garis keturunan sel darah."
+    }
+   ],
+   "explanation": "Urutan potensi: totipoten (zigot) > pluripoten (sel punca embrionik, iPSC) > multipoten (sel punca dewasa). Hanya totipoten yang membentuk plasenta."
+  },
+  {
+   "id": "bio.bioteknologi.sel_punca.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.sel_punca"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sel punca pluripoten terinduksi (iPSC).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "iPSC dapat dibuat dari sel kulit (fibroblas) dewasa dengan memasukkan gen beberapa faktor transkripsi, misalnya Oct4, Sox2, Klf4, dan c-Myc.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "Itulah metode Yamanaka (2006); faktor transkripsi ini memprogram ulang ekspresi gen sel."
+    },
+    {
+     "text": "Pembuatan iPSC tidak memerlukan perusakan embrio, sehingga mengurangi masalah etika sel punca embrionik.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "iPSC berasal dari sel tubuh dewasa, bukan dari embrio."
+    },
+    {
+     "text": "iPSC bersifat multipoten, sehingga iPSC dari fibroblas hanya dapat kembali menjadi jenis sel jaringan ikat.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "iPSC pluripoten dan dapat berdiferensiasi menjadi turunan ketiga lapisan lembaga, bukan hanya jaringan ikat.",
+     "true_version": "iPSC bersifat pluripoten dan dapat menjadi berbagai jenis sel dari ketiga lapisan lembaga.",
+     "misconception": "Mengira sel hasil pemrograman ulang tetap terbatas pada asalnya."
+    },
+    {
+     "text": "Sel turunan iPSC dari pasien sendiri lebih kecil kemungkinannya ditolak sistem imun dibandingkan sel dari donor lain.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "Sel itu membawa penanda permukaan yang sama dengan pasien."
+    }
+   ],
+   "explanation": "iPSC adalah sel dewasa yang diprogram ulang menjadi pluripoten oleh faktor transkripsi. Tanpa embrio dan cocok dengan pasien."
+  },
+  {
+   "id": "bio.bioteknologi.sel_punca.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.sel_punca"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sifat umum dan pemanfaatan sel punca.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Transplantasi sumsum tulang pada penderita leukemia bekerja karena sel punca hematopoietik donor membentuk kembali sel-sel darah pasien.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "Sel punca donor menetap di sumsum dan menghasilkan sel darah baru."
+    },
+    {
+     "text": "Zigot manusia bersifat totipoten karena dapat menghasilkan seluruh sel tubuh janin maupun sel penyusun plasenta.",
+     "truth": true,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "Totipoten berarti mampu membentuk organisme utuh beserta jaringan ekstraembrionik."
+    },
+    {
+     "text": "Sel iPSC aman dipakai tanpa risiko karena tidak mungkin membentuk tumor.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "iPSC yang tidak berdiferensiasi dapat membentuk teratoma, dan c-Myc adalah onkogen; risiko tumor harus dikendalikan.",
+     "true_version": "iPSC yang tidak berdiferensiasi dapat membentuk tumor (teratoma), sehingga risikonya harus dikendalikan.",
+     "misconception": "Mengira sel hasil pemrograman ulang pasti aman."
+    },
+    {
+     "text": "Sel punca berbeda dari sel biasa karena hanya dapat berdiferensiasi, tetapi tidak dapat membelah untuk menghasilkan sel punca baru.",
+     "truth": false,
+     "atom": "bio.bioteknologi.sel_punca",
+     "why": "Ciri sel punca adalah kemampuan memperbarui diri (menghasilkan sel punca lagi) sekaligus berdiferensiasi.",
+     "true_version": "Sel punca mampu memperbarui diri dan juga berdiferensiasi.",
+     "misconception": "Melupakan ciri pembaruan diri."
+    }
+   ],
+   "explanation": "Sel punca memperbarui diri dan berdiferensiasi. Potensinya bertingkat dan pemakaian klinisnya (misalnya transplantasi sumsum tulang) perlu mempertimbangkan risiko tumor."
+  },
+  {
+   "id": "bio.bioteknologi.bioteknologi_konvensional.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.bioteknologi_konvensional"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pembuatan tempe.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Selama fermentasi tempe protein kedelai dihancurkan sehingga nilai gizi tempe lebih rendah daripada kedelai rebus.",
+     "truth": false,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Protease memecah protein menjadi peptida dan asam amino, sehingga tempe lebih mudah dicerna.",
+     "true_version": "Protease Rhizopus memecah protein kedelai menjadi peptida dan asam amino sehingga tempe lebih mudah dicerna.",
+     "misconception": "Mengira pemecahan protein oleh mikroba hanya merugikan."
+    },
+    {
+     "text": "Miselium kapang Rhizopus yang tumbuh di antara biji kedelai mengikat biji-biji itu menjadi padatan kompak.",
+     "truth": true,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Hifa Rhizopus menjalin biji kedelai sehingga tempe dapat diiris."
+    },
+    {
+     "text": "Mikroorganisme utama pembuatan tempe adalah bakteri asam laktat, sama seperti pada yoghurt.",
+     "truth": false,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Tempe dibuat oleh kapang Rhizopus, yaitu jamur; bakteri asam laktat dipakai untuk yoghurt.",
+     "true_version": "Tempe dibuat oleh kapang Rhizopus, bukan bakteri asam laktat.",
+     "misconception": "Menyamakan semua makanan fermentasi dengan fermentasi bakteri asam laktat."
+    },
+    {
+     "text": "Tempe harus dibungkus rapat tanpa celah udara karena Rhizopus tumbuh paling baik tanpa oksigen.",
+     "truth": false,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Rhizopus memerlukan oksigen; pembungkus tempe biasanya diberi lubang kecil agar udara masuk.",
+     "true_version": "Rhizopus tumbuh dengan oksigen, sehingga pembungkus tempe diberi lubang udara.",
+     "misconception": "Mengira semua fermentasi berlangsung tanpa oksigen."
+    }
+   ],
+   "explanation": "Tempe dihasilkan oleh kapang Rhizopus yang membutuhkan oksigen. Enzimnya memecah protein dan lemak kedelai, sedangkan miselium mengikat biji."
+  },
+  {
+   "id": "bio.bioteknologi.bioteknologi_konvensional.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.bioteknologi_konvensional"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pembuatan tapai singkong.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembentukan alkohol pada tapai berlangsung melalui respirasi aerob oleh khamir.",
+     "truth": false,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Alkohol terbentuk lewat fermentasi alkohol, tanpa oksigen sebagai penerima elektron akhir.",
+     "true_version": "Alkohol pada tapai dibentuk lewat fermentasi alkohol, bukan respirasi aerob.",
+     "misconception": "Menyamakan fermentasi dengan respirasi aerob."
+    },
+    {
+     "text": "Rasa manis tapai berasal dari gula hasil pemecahan pati oleh enzim amilase mikroba dalam ragi tapai.",
+     "truth": true,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Mikroba amilolitik memecah pati menjadi gula sederhana."
+    },
+    {
+     "text": "Semakin lama fermentasi, tapai cenderung berasa lebih beralkohol karena khamir terus mengubah gula menjadi etanol.",
+     "truth": true,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Etanol menumpuk selama fermentasi alkohol berlangsung."
+    },
+    {
+     "text": "Khamir Saccharomyces cerevisiae dapat langsung memfermentasi pati singkong menjadi alkohol tanpa pemecahan pati lebih dulu.",
+     "truth": false,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "S. cerevisiae tidak membentuk amilase yang memadai; pati harus dipecah dulu oleh mikroba amilolitik di ragi menjadi gula.",
+     "true_version": "Pati harus dipecah dulu menjadi gula oleh mikroba amilolitik sebelum difermentasi khamir menjadi alkohol.",
+     "misconception": "Mengira khamir dapat memakai pati secara langsung."
+    }
+   ],
+   "explanation": "Tapai melibatkan dua tahap: pati dipecah menjadi gula oleh mikroba amilolitik, lalu khamir memfermentasi gula menjadi etanol dan CO₂."
+  },
+  {
+   "id": "bio.bioteknologi.bioteknologi_konvensional.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.bioteknologi_konvensional"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bioteknologi konvensional dan mikroorganisme yang dipakainya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Rhizopus pada tempe dan Lactobacillus pada yoghurt sama-sama tergolong jamur.",
+     "truth": false,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Rhizopus adalah jamur (eukariot), sedangkan Lactobacillus adalah bakteri (prokariot).",
+     "true_version": "Rhizopus tergolong jamur, sedangkan Lactobacillus tergolong bakteri.",
+     "misconception": "Menyamakan semua mikroba fermentasi."
+    },
+    {
+     "text": "Pembuatan tempe, tapai, dan yoghurt termasuk bioteknologi konvensional karena memakai mikroorganisme tanpa rekayasa genetik.",
+     "truth": true,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Mikroba dipakai apa adanya; tidak ada DNA rekombinan."
+    },
+    {
+     "text": "Kecap dan nata de coco juga dihasilkan lewat fermentasi: kecap oleh kapang Aspergillus, nata de coco oleh bakteri Acetobacter xylinum.",
+     "truth": true,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Aspergillus memfermentasi kedelai untuk kecap; Acetobacter membentuk selulosa pada nata de coco."
+    },
+    {
+     "text": "Pembuatan keju dengan enzim kimosin hasil bakteri rekayasa genetik juga tergolong bioteknologi konvensional karena keju adalah makanan tradisional.",
+     "truth": false,
+     "atom": "bio.bioteknologi.bioteknologi_konvensional",
+     "why": "Enzim dari bakteri rekayasa genetik adalah bioteknologi modern; yang menentukan adalah ada tidaknya rekayasa genetik.",
+     "true_version": "Pemakaian enzim dari bakteri rekayasa genetik termasuk bioteknologi modern, walaupun produknya makanan tradisional.",
+     "misconception": "Menggolongkan bioteknologi dari jenis produknya, bukan dari ada tidaknya rekayasa genetik."
+    }
+   ],
+   "explanation": "Bioteknologi konvensional memakai mikroba utuh tanpa rekayasa genetik. Penggolongannya ditentukan oleh caranya, bukan oleh produknya."
+  },
+  {
+   "id": "bio.bioteknologi.transformasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.transformasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang transformasi Escherichia coli dengan kejutan panas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kejutan panas dilakukan untuk membunuh sel yang tidak membawa plasmid.",
+     "truth": false,
+     "why": "Kejutan panas bukan tahap seleksi; ia membantu DNA masuk. Sel tanpa plasmid disingkirkan oleh antibiotik pada tahap berikutnya.",
+     "atom": "bio.bioteknologi.transformasi",
+     "true_version": "Kejutan panas membuat membran sementara lebih permeabel agar plasmid masuk; sel tanpa plasmid disingkirkan kemudian oleh antibiotik.",
+     "misconception": "Kejutan panas dikira tahap seleksi yang mematikan sel tanpa plasmid."
+    },
+    {
+     "text": "Sel kompeten kimia diinkubasi dingin dengan CaCl₂, lalu dipindah sebentar ke suhu sekitar 42 °C sebelum didinginkan lagi.",
+     "truth": true,
+     "why": "Inilah prosedur kejutan panas: perubahan suhu mendadak membuat plasmid lebih mudah masuk ke sel yang telah dikondisikan.",
+     "atom": "bio.bioteknologi.transformasi"
+    },
+    {
+     "text": "Elektroporasi memasukkan plasmid ke sel dengan bantuan virus pembawa DNA.",
+     "truth": false,
+     "why": "Elektroporasi tidak memakai virus; ia memakai medan listrik. Perpindahan DNA oleh virus disebut transduksi.",
+     "atom": "bio.bioteknologi.transformasi",
+     "true_version": "Elektroporasi memakai denyut listrik singkat yang membuka pori sementara pada membran sel, tanpa perantara virus.",
+     "misconception": "Elektroporasi dikira sama dengan transduksi oleh virus."
+    },
+    {
+     "text": "Ion Ca²⁺ membantu DNA yang bermuatan negatif menempel pada permukaan sel yang juga cenderung bermuatan negatif.",
+     "truth": true,
+     "why": "Ca²⁺ menetralkan tolakan muatan negatif antara DNA dan permukaan sel sehingga DNA dapat mendekat dan kemudian masuk.",
+     "atom": "bio.bioteknologi.transformasi"
+    }
+   ],
+   "explanation": "Transformasi kimia memakai CaCl₂ dingin dan kejutan panas; elektroporasi memakai denyut listrik. Keduanya hanya membantu DNA masuk, tidak menyeleksi sel."
+  },
+  {
+   "id": "bio.bioteknologi.transformasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.transformasi"
+   ],
+   "stem": "Setelah kejutan panas, sel dipulihkan di medium tanpa antibiotik, lalu ditebar pada cawan berantibiotik. Tentukan B atau S setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Masa pemulihan tanpa antibiotik memberi waktu agar gen resistensi pada plasmid diekspresikan sebelum sel terkena antibiotik.",
+     "truth": true,
+     "why": "Tanpa ekspresi gen resistensi, sel yang sebenarnya sudah membawa plasmid pun akan mati di medium berantibiotik.",
+     "atom": "bio.bioteknologi.transformasi"
+    },
+    {
+     "text": "Hampir semua sel kompeten mengambil plasmid, sehingga seleksi sebenarnya tidak diperlukan.",
+     "truth": false,
+     "why": "Efisiensi transformasi rendah; hanya sebagian kecil sel yang mengambil plasmid, sehingga seleksi antibiotik wajib.",
+     "atom": "bio.bioteknologi.transformasi",
+     "true_version": "Hanya sebagian kecil sel kompeten yang mengambil plasmid, karena itu diperlukan seleksi dengan antibiotik.",
+     "misconception": "Efisiensi transformasi dikira hampir 100%."
+    },
+    {
+     "text": "Kontrol berupa sel kompeten tanpa plasmid yang ditebar pada medium berantibiotik seharusnya tidak menumbuhkan koloni.",
+     "truth": true,
+     "why": "Kontrol negatif ini menunjukkan bahwa antibiotik efektif; koloni pada kontrol berarti ada masalah (antibiotik rusak atau kontaminasi).",
+     "atom": "bio.bioteknologi.transformasi"
+    },
+    {
+     "text": "Koloni yang tumbuh pada medium berantibiotik berasal dari sel yang mengambil plasmid pembawa gen resistensi.",
+     "truth": true,
+     "why": "Hanya sel bergen resistensi yang dapat tumbuh, dan gen itu dibawa plasmid.",
+     "atom": "bio.bioteknologi.transformasi"
+    }
+   ],
+   "explanation": "Pemulihan tanpa antibiotik memberi waktu ekspresi gen resistensi. Transformasi berefisiensi rendah, jadi seleksi dan kontrol negatif penting."
+  },
+  {
+   "id": "bio.bioteknologi.transformasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.transformasi"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang transformasi pada bakteri.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Plasmid yang masuk lewat transformasi pasti menyatu ke kromosom bakteri.",
+     "truth": false,
+     "why": "Plasmid pada vektor pengklonan biasanya tetap berada di sitoplasma dan bereplikasi sendiri berkat ori-nya.",
+     "atom": "bio.bioteknologi.transformasi",
+     "true_version": "Plasmid vektor umumnya tetap sebagai molekul terpisah yang bereplikasi mandiri lewat ori, bukan menyatu dengan kromosom.",
+     "misconception": "Plasmid dikira selalu terintegrasi ke kromosom inang."
+    },
+    {
+     "text": "Transformasi sama dengan konjugasi karena pada keduanya DNA berpindah lewat kontak langsung antara sel donor dan sel penerima.",
+     "truth": false,
+     "why": "Pada transformasi DNA diambil dari medium tanpa kontak sel donor; kontak langsung lewat pili adalah ciri konjugasi.",
+     "atom": "bio.bioteknologi.transformasi",
+     "true_version": "Pada transformasi sel mengambil DNA telanjang dari medium; konjugasi berbeda karena DNA dipindahkan lewat pili dari sel donor yang kontak.",
+     "misconception": "Transformasi dan konjugasi dikira proses yang sama."
+    },
+    {
+     "text": "Transformasi hanya terjadi di laboratorium dan tidak pernah terjadi pada bakteri di alam.",
+     "truth": false,
+     "why": "Beberapa bakteri, misalnya Streptococcus pneumoniae, secara alami kompeten dan mengambil DNA dari lingkungan; eksperimen Griffith memperlihatkannya.",
+     "atom": "bio.bioteknologi.transformasi",
+     "true_version": "Beberapa bakteri secara alami kompeten dan mengambil DNA dari lingkungannya (misalnya Streptococcus pneumoniae pada eksperimen Griffith).",
+     "misconception": "Transformasi dikira hanya hasil rekayasa laboratorium."
+    },
+    {
+     "text": "Elektroporasi tidak terbatas pada bakteri; denyut listrik juga dipakai untuk memasukkan DNA ke ragi dan sel hewan yang dikultur.",
+     "truth": true,
+     "why": "Prinsipnya membuka pori membran sementara, yang berlaku untuk banyak jenis sel.",
+     "atom": "bio.bioteknologi.transformasi"
+    }
+   ],
+   "explanation": "Transformasi adalah pengambilan DNA telanjang; dapat alami atau buatan, dan plasmid vektor biasanya bereplikasi mandiri."
+  },
+  {
+   "id": "bio.bioteknologi.rt_pcr.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.rt_pcr"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang RT-PCR.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pita produk RT-PCR membuktikan bahwa protein dari gen itu sudah ada dan aktif.",
+     "truth": false,
+     "why": "RT-PCR hanya menunjukkan adanya mRNA. Protein masih bergantung pada translasi, modifikasi, dan stabilitasnya.",
+     "atom": "bio.bioteknologi.rt_pcr",
+     "true_version": "Pita RT-PCR hanya membuktikan adanya mRNA; adanya protein aktif harus diperiksa dengan cara lain.",
+     "misconception": "Adanya mRNA dikira sama dengan adanya protein fungsional."
+    },
+    {
+     "text": "PCR biasa dapat langsung memperbanyak mRNA karena Taq polimerase menyalin templat RNA.",
+     "truth": false,
+     "why": "Taq polimerase adalah DNA polimerase yang memerlukan templat DNA; RNA harus diubah menjadi cDNA terlebih dulu.",
+     "atom": "bio.bioteknologi.rt_pcr",
+     "true_version": "Taq polimerase memerlukan templat DNA, sehingga mRNA harus lebih dulu diubah menjadi cDNA oleh transkriptase balik.",
+     "misconception": "Taq polimerase dikira dapat memakai RNA sebagai templat."
+    },
+    {
+     "text": "Gen yang ada di genom tetapi tidak ditranskripsi pada suatu jaringan tidak menghasilkan cDNA dari jaringan itu, sehingga RT-PCR dengan RNA jaringan tersebut tidak memberi produk (bila DNA genom telah disingkirkan).",
+     "truth": true,
+     "why": "RT-PCR bergantung pada adanya mRNA; tanpa transkripsi tidak ada mRNA untuk disalin.",
+     "atom": "bio.bioteknologi.rt_pcr"
+    },
+    {
+     "text": "RT-PCR dapat mengukur mRNA karena tahap awalnya mengubah RNA menjadi cDNA dengan transkriptase balik.",
+     "truth": true,
+     "why": "PCR memerlukan templat DNA, sehingga RNA harus disalin lebih dulu menjadi cDNA.",
+     "atom": "bio.bioteknologi.rt_pcr"
+    }
+   ],
+   "explanation": "RT-PCR memerlukan cDNA dan hanya melaporkan mRNA, bukan protein."
+  },
+  {
+   "id": "bio.bioteknologi.rt_pcr.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.rt_pcr"
+   ],
+   "stem": "Pada qPCR, sampel A dan B dibandingkan. Tentukan B atau S setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sampel dengan Ct lebih besar mengandung mRNA target awal lebih banyak.",
+     "truth": false,
+     "why": "Ct besar berarti diperlukan lebih banyak siklus untuk mencapai ambang, yaitu jumlah awal lebih sedikit.",
+     "atom": "bio.bioteknologi.rt_pcr",
+     "true_version": "Sampel dengan Ct lebih besar mengandung mRNA awal lebih sedikit.",
+     "misconception": "Nilai Ct dikira berbanding lurus dengan jumlah awal."
+    },
+    {
+     "text": "Bila efisiensi sekitar 100%, selisih Ct sebesar 3 siklus berarti jumlah awal berbeda sekitar 8 kali (2³).",
+     "truth": true,
+     "why": "Tiap siklus menggandakan produk, sehingga selisih 3 siklus setara 2³ = 8 kali.",
+     "atom": "bio.bioteknologi.rt_pcr"
+    },
+    {
+     "text": "Sampel yang mengandung mRNA target lebih banyak mencapai ambang fluoresensi pada siklus lebih awal, yaitu Ct lebih kecil.",
+     "truth": true,
+     "why": "Jumlah awal yang besar membuat produk cepat mencapai ambang.",
+     "atom": "bio.bioteknologi.rt_pcr"
+    },
+    {
+     "text": "Gen rujukan yang ekspresinya stabil dipakai untuk menormalkan hasil qPCR antar sampel.",
+     "truth": true,
+     "why": "Normalisasi menghilangkan perbedaan jumlah RNA awal dan efisiensi antar sampel.",
+     "atom": "bio.bioteknologi.rt_pcr"
+    }
+   ],
+   "explanation": "Ct lebih kecil berarti templat awal lebih banyak; tiap selisih 1 Ct sekitar dua kali lipat pada efisiensi 100%."
+  },
+  {
+   "id": "bio.bioteknologi.rt_pcr.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.rt_pcr"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang rancangan dan kontrol RT-PCR.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kontrol tanpa transkriptase balik (−RT) dipakai untuk memastikan Taq polimerase bekerja.",
+     "truth": false,
+     "why": "Kontrol −RT mendeteksi kontaminasi DNA genom; produk pada kontrol ini berarti DNA genom ikut teramplifikasi.",
+     "atom": "bio.bioteknologi.rt_pcr",
+     "true_version": "Kontrol −RT dipakai untuk mendeteksi kontaminasi DNA genom; bila ada produk, sinyal berasal dari DNA genom, bukan mRNA.",
+     "misconception": "Kontrol −RT dikira kontrol aktivitas Taq."
+    },
+    {
+     "text": "Pada gen eukariot berintron, primer yang mengapit intron menghasilkan produk cDNA yang lebih pendek daripada produk dari DNA genom.",
+     "truth": true,
+     "why": "Intron sudah dibuang dari mRNA, sehingga cDNA lebih pendek dan dapat dibedakan dari DNA genom di gel.",
+     "atom": "bio.bioteknologi.rt_pcr"
+    },
+    {
+     "text": "SYBR Green berpendar kuat ketika berikatan dengan DNA untai tunggal sehingga sinyal naik seiring primer yang menempel.",
+     "truth": false,
+     "why": "SYBR Green menyisip pada DNA untai ganda, sehingga sinyal naik seiring bertambahnya produk untai ganda.",
+     "atom": "bio.bioteknologi.rt_pcr",
+     "true_version": "SYBR Green berikatan dengan DNA untai ganda; sinyal naik seiring bertambahnya produk PCR.",
+     "misconception": "SYBR Green dikira mengikat DNA untai tunggal atau primer."
+    },
+    {
+     "text": "Primer oligo-dT dapat dipakai pada langkah transkripsi balik karena menempel pada ekor poli-A mRNA eukariot.",
+     "truth": true,
+     "why": "Ekor poli-A hanya terdapat pada mRNA eukariot sehingga oligo-dT memilih mRNA.",
+     "atom": "bio.bioteknologi.rt_pcr"
+    }
+   ],
+   "explanation": "Kontrol −RT, primer yang mengapit intron, dan SYBR Green (DNA untai ganda) adalah kunci rancangan RT-PCR/qPCR."
+  },
+  {
+   "id": "bio.bioteknologi.antibodi_monoklonal.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.antibodi_monoklonal"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang pembuatan antibodi monoklonal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hibridoma adalah fusi sel B penghasil antibodi dengan sel mieloma, sehingga mewarisi spesifisitas dari sel B dan kemampuan membelah terus dari mieloma.",
+     "truth": true,
+     "why": "Itulah alasan hibridoma menjadi pabrik antibodi tunggal yang abadi.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal"
+    },
+    {
+     "text": "Antibodi monoklonal adalah campuran antibodi yang mengenali banyak epitop berbeda pada satu antigen.",
+     "truth": false,
+     "why": "Itu ciri antibodi poliklonal. Antibodi monoklonal berasal dari satu klon dan mengenali satu epitop.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal",
+     "true_version": "Antibodi monoklonal mengenali satu epitop; campuran antibodi terhadap banyak epitop adalah antibodi poliklonal.",
+     "misconception": "Monoklonal dan poliklonal dikira sama."
+    },
+    {
+     "text": "Sel B normal yang tidak berfusi dapat hidup abadi dalam kultur sehingga ikut menghasilkan antibodi.",
+     "truth": false,
+     "why": "Sel B normal tidak dapat dikultur lama dan mati; hanya hibridoma yang bertahan pada medium HAT.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal",
+     "true_version": "Sel B normal tidak bertahan lama dalam kultur; hanya hibridoma yang hidup terus pada medium seleksi HAT.",
+     "misconception": "Semua sel B dikira abadi dalam kultur."
+    },
+    {
+     "text": "Mencit diimunisasi dengan antigen lebih dulu agar limpanya mengandung sel B yang spesifik terhadap antigen itu.",
+     "truth": true,
+     "why": "Imunisasi memperbanyak sel B spesifik sehingga peluang mendapatkan hibridoma yang tepat meningkat.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal"
+    }
+   ],
+   "explanation": "Hibridoma = sel B spesifik + mieloma abadi; hasilnya antibodi monoklonal yang mengenali satu epitop."
+  },
+  {
+   "id": "bio.bioteknologi.antibodi_monoklonal.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.antibodi_monoklonal"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang ELISA dengan antibodi monoklonal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada ELISA sandwich, antibodi penangkap yang menempel di dasar sumur mengikat antigen, lalu antibodi kedua berlabel enzim mengikat antigen yang sama dan substrat menghasilkan warna.",
+     "truth": true,
+     "why": "Warna muncul hanya bila antigen terjepit di antara dua antibodi.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal"
+    },
+    {
+     "text": "Intensitas warna ELISA tidak berhubungan dengan jumlah antigen dalam sampel.",
+     "truth": false,
+     "why": "Pada rentang yang sesuai, makin banyak antigen makin banyak antibodi berenzim yang terikat dan makin pekat warnanya.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal",
+     "true_version": "Intensitas warna ELISA umumnya sebanding dengan jumlah antigen dalam sampel (dalam rentang liniernya).",
+     "misconception": "Warna ELISA dikira hanya penanda ada atau tidak ada tanpa hubungan jumlah."
+    },
+    {
+     "text": "Pencucian antar langkah membuang antibodi yang tidak terikat agar warna hanya berasal dari kompleks antigen-antibodi yang terbentuk.",
+     "truth": true,
+     "why": "Tanpa pencucian, antibodi berenzim yang bebas akan memberi warna palsu.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal"
+    },
+    {
+     "text": "Antibodi monoklonal yang spesifik menjamin ELISA tidak pernah memberi hasil positif palsu.",
+     "truth": false,
+     "why": "Positif palsu masih mungkin, misalnya karena protein lain berepitop mirip (reaksi silang) atau pencucian dan pemblokiran kurang.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal",
+     "true_version": "Walau spesifik, ELISA masih dapat memberi positif palsu akibat reaksi silang epitop mirip atau pencucian yang kurang baik.",
+     "misconception": "Spesifisitas monoklonal dikira menghilangkan semua galat uji."
+    }
+   ],
+   "explanation": "ELISA memakai antibodi berlabel enzim; warna sebanding dengan antigen, tetapi reaksi silang dan pencucian yang buruk tetap dapat menyesatkan."
+  },
+  {
+   "id": "bio.bioteknologi.antibodi_monoklonal.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.antibodi_monoklonal"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang pemakaian antibodi monoklonal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Strip tes kehamilan memakai antibodi monoklonal yang mengenali hormon hCG dalam urin.",
+     "truth": true,
+     "why": "Antibodi mengikat hCG dan menimbulkan garis berwarna pada strip.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal"
+    },
+    {
+     "text": "Trastuzumab adalah antibodi monoklonal yang mengikat reseptor HER2 pada sel kanker payudara tertentu.",
+     "truth": true,
+     "why": "Pengikatan ini menghambat sinyal pertumbuhan dan membantu sistem imun mengenali sel kanker.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal"
+    },
+    {
+     "text": "Antibodi monoklonal mencit dapat dipakai berulang pada manusia tanpa menimbulkan respons imun.",
+     "truth": false,
+     "why": "Protein mencit dikenali sebagai asing sehingga tubuh dapat membentuk antibodi terhadapnya; karena itu dibuat antibodi kimerik atau dihumanisasi.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal",
+     "true_version": "Antibodi mencit dapat memicu respons imun pada manusia; untuk terapi dibuat versi kimerik atau dihumanisasi.",
+     "misconception": "Antibodi dari mencit dikira tidak dikenali sebagai asing oleh manusia."
+    },
+    {
+     "text": "Antibodi monoklonal dapat diproduksi dalam jumlah besar karena hibridoma dapat dikultur terus-menerus.",
+     "truth": true,
+     "why": "Sifat abadi mieloma diwarisi hibridoma sehingga pasokan antibodi seragam tersedia.",
+     "atom": "bio.bioteknologi.antibodi_monoklonal"
+    }
+   ],
+   "explanation": "Monoklonal dipakai dalam diagnostik dan terapi; antibodi mencit perlu dihumanisasi agar tidak ditolak."
+  },
+  {
+   "id": "bio.bioteknologi.terapi_gen.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.terapi_gen"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang prinsip terapi gen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Vektor virus untuk terapi gen dilucuti gen yang menyebabkan penyakit, lalu diberi gen terapeutik.",
+     "truth": true,
+     "why": "Virus dimanfaatkan hanya sebagai kendaraan pengantar gen.",
+     "atom": "bio.bioteknologi.terapi_gen"
+    },
+    {
+     "text": "Terapi gen dengan penambahan gen paling lugas untuk penyakit dominan karena gen normal tambahan menutupi alel berbahaya.",
+     "truth": false,
+     "why": "Penambahan gen paling cocok untuk penyakit resesif akibat hilang fungsi; pada alel dominan yang merusak, produk alel itu tetap dibuat.",
+     "atom": "bio.bioteknologi.terapi_gen",
+     "true_version": "Penambahan salinan gen paling cocok untuk penyakit resesif akibat hilang fungsi, karena salinan normal menggantikan fungsi yang hilang.",
+     "misconception": "Gen normal tambahan dikira otomatis menetralkan alel dominan berbahaya."
+    },
+    {
+     "text": "Pada terapi ex vivo, sel pasien diambil, diberi gen terapi di luar tubuh, lalu dikembalikan ke pasien.",
+     "truth": true,
+     "why": "Cara ini memudahkan pemeriksaan sel sebelum dikembalikan.",
+     "atom": "bio.bioteknologi.terapi_gen"
+    },
+    {
+     "text": "Terapi gen somatik mengubah gen sel kelamin sehingga keturunan pasien ikut sehat.",
+     "truth": false,
+     "why": "Terapi somatik hanya menyasar sel tubuh tertentu dan tidak diwariskan lewat gamet.",
+     "atom": "bio.bioteknologi.terapi_gen",
+     "true_version": "Terapi gen somatik hanya mengubah sel tubuh target dan tidak diwariskan kepada keturunan.",
+     "misconception": "Perubahan gen pada terapi dikira otomatis diwariskan."
+    }
+   ],
+   "explanation": "Terapi gen memasukkan gen fungsional dengan vektor virus yang dilucuti; cocok untuk penyakit resesif hilang fungsi dan bersifat somatik."
+  },
+  {
+   "id": "bio.bioteknologi.terapi_gen.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.terapi_gen"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang vektor virus dalam terapi gen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Vektor virus dipilih karena virus tidak pernah memicu respons imun pada pasien.",
+     "truth": false,
+     "why": "Vektor virus dapat memicu respons imun yang kadang berbahaya sehingga keamanannya harus dinilai cermat.",
+     "atom": "bio.bioteknologi.terapi_gen",
+     "true_version": "Vektor virus dapat memicu respons imun, kadang berbahaya, sehingga menjadi salah satu risiko terapi gen.",
+     "misconception": "Virus yang dilucuti dikira tidak dikenali sistem imun."
+    },
+    {
+     "text": "Virus dipakai sebagai vektor karena secara alami efisien memasukkan materi genetiknya ke dalam sel inang.",
+     "truth": true,
+     "why": "Kemampuan infeksi virus dimanfaatkan untuk mengantar gen terapi.",
+     "atom": "bio.bioteknologi.terapi_gen"
+    },
+    {
+     "text": "Retrovirus menyisipkan gennya ke kromosom inang sehingga diwariskan ke sel anak, tetapi sisipan di dekat onkogen dapat berisiko memicu kanker.",
+     "truth": true,
+     "why": "Integrasi membuat efek tahan lama, namun posisi sisipan yang acak dapat mengaktifkan onkogen.",
+     "atom": "bio.bioteknologi.terapi_gen"
+    },
+    {
+     "text": "Gen terapi yang tidak menyatu dengan kromosom tetap ada dalam jumlah sama di semua sel anak setelah pembelahan berulang.",
+     "truth": false,
+     "why": "Gen di luar kromosom tidak direplikasi bersama kromosom sehingga terencerkan atau hilang pada sel yang aktif membelah.",
+     "atom": "bio.bioteknologi.terapi_gen",
+     "true_version": "Gen terapi yang tidak terintegrasi tidak ikut direplikasi bersama kromosom, sehingga terencerkan atau hilang pada sel yang aktif membelah.",
+     "misconception": "Gen di luar kromosom dikira diwariskan sempurna ke sel anak."
+    }
+   ],
+   "explanation": "Vektor virus efisien mengantar gen, tetapi dapat memicu imun; vektor yang berintegrasi bertahan lama dengan risiko sisipan, yang tidak berintegrasi dapat hilang."
+  },
+  {
+   "id": "bio.bioteknologi.terapi_gen.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.terapi_gen"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang contoh terapi gen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Luxturna memakai vektor AAV untuk mengantar gen RPE65 yang berfungsi ke sel retina pasien yang membawa mutasi pada gen itu.",
+     "truth": true,
+     "why": "Ini contoh terapi gen in vivo untuk penyakit retina resesif.",
+     "atom": "bio.bioteknologi.terapi_gen"
+    },
+    {
+     "text": "Terapi gen dengan vektor virus selalu memperbaiki urutan DNA mutan di tempat aslinya.",
+     "truth": false,
+     "why": "Terapi gen umumnya menambahkan salinan gen fungsional dan gen mutan tetap ada; perbaikan di tempat asli adalah penyuntingan gen.",
+     "atom": "bio.bioteknologi.terapi_gen",
+     "true_version": "Terapi gen umumnya menambahkan salinan fungsional, sedangkan gen mutan di tempat aslinya tetap ada.",
+     "misconception": "Penambahan gen dikira sama dengan perbaikan gen mutan di tempatnya."
+    },
+    {
+     "text": "Vektor virus terapi gen berkembang biak tanpa batas dalam tubuh pasien seperti virus penyebab penyakit.",
+     "truth": false,
+     "why": "Vektor dilucuti gen replikasinya sehingga tidak dapat membentuk virus baru.",
+     "atom": "bio.bioteknologi.terapi_gen",
+     "true_version": "Vektor virus terapi gen tidak mampu bereplikasi karena gen replikasinya telah dibuang.",
+     "misconception": "Vektor dikira virus utuh yang tetap menular dan berkembang."
+    },
+    {
+     "text": "Pada terapi gen SCID-X1, gen normal yang dimasukkan ke sel punca darah pasien diwariskan kepada anak pasien.",
+     "truth": false,
+     "why": "Sel punca darah adalah sel somatik; perubahan di dalamnya tidak sampai ke sel kelamin.",
+     "atom": "bio.bioteknologi.terapi_gen",
+     "true_version": "Gen yang dimasukkan ke sel punca darah (sel somatik) tidak diwariskan kepada anak pasien.",
+     "misconception": "Sel punca dikira dapat meneruskan perubahan gen ke keturunan."
+    }
+   ],
+   "explanation": "Terapi gen SCID-X1 (ex vivo) dan Luxturna (in vivo, AAV) bersifat somatik dan menambah salinan gen, dengan vektor yang tidak dapat bereplikasi."
+  },
+  {
+   "id": "bio.bioteknologi.ngs.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.ngs"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang NGS dan Sanger.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "NGS membaca banyak fragmen DNA sekaligus secara paralel, sedangkan Sanger membaca satu fragmen per reaksi.",
+     "truth": true,
+     "why": "Paralelisme massal adalah ciri utama NGS.",
+     "atom": "bio.bioteknologi.ngs"
+    },
+    {
+     "text": "Setelah NGS selesai, urutan genom utuh langsung tersedia tanpa pengolahan komputer.",
+     "truth": false,
+     "why": "Read pendek harus dirakit (assembly) atau dipetakan ke genom acuan secara komputasi.",
+     "atom": "bio.bioteknologi.ngs",
+     "true_version": "Read NGS yang pendek harus dirakit atau dipetakan ke genom acuan dengan komputer untuk memperoleh urutan genom.",
+     "misconception": "Mesin NGS dikira langsung menghasilkan genom utuh."
+    },
+    {
+     "text": "NGS menurunkan biaya per basa secara drastis sehingga sekuensing seluruh genom menjadi praktis.",
+     "truth": true,
+     "why": "Pembacaan paralel membuat biaya per basa jauh lebih rendah daripada Sanger.",
+     "atom": "bio.bioteknologi.ngs"
+    },
+    {
+     "text": "Read pada NGS short-read (misalnya Illumina) lebih panjang daripada hasil bacaan Sanger.",
+     "truth": false,
+     "why": "Sanger membaca sekitar 800 sampai 1000 basa, sedangkan Illumina sekitar 50 sampai 300 basa.",
+     "atom": "bio.bioteknologi.ngs",
+     "true_version": "Read NGS short-read lebih pendek daripada Sanger, tetapi jumlahnya jauh lebih banyak.",
+     "misconception": "Karena throughput besar, read NGS dikira juga lebih panjang."
+    }
+   ],
+   "explanation": "NGS: banyak read pendek paralel, murah per basa, perlu analisis komputer."
+  },
+  {
+   "id": "bio.bioteknologi.ngs.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.ngs"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang proses dan mutu data NGS.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Cakupan tinggi tidak berguna karena satu kali pembacaan sudah cukup akurat.",
+     "truth": false,
+     "why": "Cakupan tinggi mengoreksi galat pembacaan dan membantu membedakan varian sejati, termasuk heterozigot, dari galat.",
+     "atom": "bio.bioteknologi.ngs",
+     "true_version": "Cakupan tinggi meningkatkan keyakinan karena galat acak dikoreksi oleh banyak read dan varian heterozigot dapat dikenali.",
+     "misconception": "Satu pembacaan dikira bebas galat."
+    },
+    {
+     "text": "Sanger tetap dipakai untuk memverifikasi varian tertentu karena akurasinya tinggi.",
+     "truth": true,
+     "why": "Untuk satu fragmen target, Sanger sederhana dan sangat akurat.",
+     "atom": "bio.bioteknologi.ngs"
+    },
+    {
+     "text": "Dalam penyiapan pustaka, DNA dipotong menjadi fragmen pendek dan ujungnya dipasangi adaptor.",
+     "truth": true,
+     "why": "Adaptor memungkinkan fragmen menempel pada permukaan dan diperbanyak serta dibaca.",
+     "atom": "bio.bioteknologi.ngs"
+    },
+    {
+     "text": "Cakupan 30× berarti tiap basa genom terbaca rata-rata sekitar 30 kali.",
+     "truth": true,
+     "why": "Cakupan adalah rata-rata jumlah read yang menutupi suatu posisi.",
+     "atom": "bio.bioteknologi.ngs"
+    }
+   ],
+   "explanation": "Pustaka beradaptor, cakupan tinggi untuk akurasi, dan Sanger sebagai verifikasi."
+  },
+  {
+   "id": "bio.bioteknologi.ngs.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.ngs"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang pemakaian NGS.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "NGS hanya dapat dipakai pada spesies yang genom acuannya sudah tersedia.",
+     "truth": false,
+     "why": "NGS juga dapat dipakai untuk perakitan de novo genom baru.",
+     "atom": "bio.bioteknologi.ngs",
+     "true_version": "NGS dapat dipakai pada spesies tanpa genom acuan lewat perakitan de novo.",
+     "misconception": "Pemetaan ke genom acuan dikira satu-satunya cara memakai NGS."
+    },
+    {
+     "text": "Metagenomik memakai NGS pada seluruh DNA komunitas mikroba dari sampel lingkungan tanpa mengkultur tiap spesies.",
+     "truth": true,
+     "why": "Semua DNA dibaca sekaligus, lalu dikelompokkan berdasarkan kemiripan.",
+     "atom": "bio.bioteknologi.ngs"
+    },
+    {
+     "text": "Pada platform Illumina, nukleotida yang ditambahkan menghentikan rantai secara permanen seperti ddNTP pada Sanger.",
+     "truth": false,
+     "why": "Illumina memakai terminator yang dapat dibalik: label dilepas dan rantai dapat dilanjutkan pada siklus berikutnya.",
+     "atom": "bio.bioteknologi.ngs",
+     "true_version": "Illumina memakai terminator reversibel; label dan penghalang dilepas sehingga rantai diperpanjang pada siklus berikutnya.",
+     "misconception": "Penghentian rantai dikira selalu permanen."
+    },
+    {
+     "text": "NGS hanya dapat mendeteksi mutasi pada gen yang sudah diketahui sebelumnya, seperti PCR spesifik.",
+     "truth": false,
+     "why": "NGS dapat menemukan varian yang tidak terduga karena membaca semua fragmen tanpa primer spesifik gen.",
+     "atom": "bio.bioteknologi.ngs",
+     "true_version": "NGS dapat menemukan varian baru yang tidak terduga karena tidak bergantung pada primer untuk gen tertentu.",
+     "misconception": "NGS dikira terbatas pada target yang sudah ditentukan."
+    }
+   ],
+   "explanation": "NGS dapat dipakai tanpa genom acuan, untuk metagenomik, dan menemukan varian baru; terminatornya reversibel."
+  },
+  {
+   "id": "bio.bioteknologi.microarray.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.microarray"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang microarray.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Microarray dapat menemukan transkrip dari gen yang belum diketahui urutannya.",
+     "truth": false,
+     "why": "Microarray hanya mendeteksi gen yang probenya sudah dipasang di chip; penemuan transkrip baru adalah kekuatan RNA-seq.",
+     "atom": "bio.bioteknologi.microarray",
+     "true_version": "Microarray hanya mengukur gen yang probenya ada di chip; transkrip baru lebih mudah ditemukan dengan RNA-seq.",
+     "misconception": "Microarray dikira dapat mendeteksi apa pun."
+    },
+    {
+     "text": "Titik yang berpendar lebih terang menunjukkan gen pada titik itu bermutasi.",
+     "truth": false,
+     "why": "Intensitas menunjukkan jumlah transkrip, bukan mutasi: lebih terang berarti lebih banyak cDNA yang terhibridisasi.",
+     "atom": "bio.bioteknologi.microarray",
+     "true_version": "Titik yang lebih terang menunjukkan lebih banyak transkrip gen itu, yaitu ekspresi lebih tinggi.",
+     "misconception": "Terang fluoresensi dikira penanda mutasi."
+    },
+    {
+     "text": "Microarray dapat membandingkan ekspresi ribuan gen sekaligus, misalnya pada sel sehat dan sel kanker.",
+     "truth": true,
+     "why": "Satu chip memuat ribuan probe sehingga banyak gen diukur bersamaan.",
+     "atom": "bio.bioteknologi.microarray"
+    },
+    {
+     "text": "Tiap titik pada microarray berisi probe DNA untuk satu gen, dan cDNA berlabel dari sampel menempel pada probe yang komplementer.",
+     "truth": true,
+     "why": "Dasarnya hibridisasi pasangan basa antara probe dan cDNA.",
+     "atom": "bio.bioteknologi.microarray"
+    }
+   ],
+   "explanation": "Microarray = hibridisasi probe tetap; terang = ekspresi tinggi; hanya gen yang ada probenya."
+  },
+  {
+   "id": "bio.bioteknologi.microarray.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.microarray"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang RNA-seq.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada RNA-seq standar, mRNA dibaca langsung tanpa diubah menjadi cDNA.",
+     "truth": false,
+     "why": "Pada protokol umum (misalnya Illumina) RNA diubah dulu menjadi cDNA oleh transkriptase balik.",
+     "atom": "bio.bioteknologi.microarray",
+     "true_version": "Pada RNA-seq standar, RNA lebih dulu diubah menjadi cDNA sebelum disekuensing.",
+     "misconception": "RNA dikira dapat dibaca langsung pada platform standar."
+    },
+    {
+     "text": "RNA-seq memakai jumlah read yang terpetakan pada tiap gen sebagai ukuran tingkat ekspresi gen itu.",
+     "truth": true,
+     "why": "Makin banyak transkrip, makin banyak fragmen yang dibaca.",
+     "atom": "bio.bioteknologi.microarray"
+    },
+    {
+     "text": "Selisih jumlah read mentah antar sampel selalu langsung mencerminkan selisih ekspresi tanpa normalisasi.",
+     "truth": false,
+     "why": "Jumlah read dipengaruhi kedalaman sekuensing dan panjang gen, sehingga data perlu dinormalkan.",
+     "atom": "bio.bioteknologi.microarray",
+     "true_version": "Jumlah read mentah harus dinormalkan terhadap kedalaman sekuensing (dan panjang gen) sebelum dibandingkan.",
+     "misconception": "Read mentah dikira sudah sebanding antar sampel."
+    },
+    {
+     "text": "RNA-seq dapat mendeteksi transkrip baru dan varian sambungan alternatif karena tidak bergantung pada probe yang dirancang lebih dulu.",
+     "truth": true,
+     "why": "Semua RNA yang ada dibaca, bukan hanya yang probenya tersedia.",
+     "atom": "bio.bioteknologi.microarray"
+    }
+   ],
+   "explanation": "RNA-seq menghitung read per gen, menemukan transkrip baru, dan memerlukan normalisasi."
+  },
+  {
+   "id": "bio.bioteknologi.microarray.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.microarray"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang membaca hasil ekspresi gen skala besar.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada microarray dua warna dengan kontrol berlabel hijau dan perlakuan merah, titik kuning berarti ekspresi gen itu relatif sama pada kedua sampel.",
+     "truth": true,
+     "why": "Campuran merah dan hijau seimbang tampak kuning, tanda tidak ada perbedaan besar.",
+     "atom": "bio.bioteknologi.microarray"
+    },
+    {
+     "text": "Gen yang pola ekspresinya serupa pada banyak sampel dapat dikelompokkan (klasterisasi) karena mungkin diatur bersama atau berfungsi pada jalur yang sama.",
+     "truth": true,
+     "why": "Pola ekspresi yang serupa merupakan petunjuk keterkaitan fungsi atau pengaturan.",
+     "atom": "bio.bioteknologi.microarray"
+    },
+    {
+     "text": "Probe pada microarray adalah antibodi yang mengikat protein hasil gen.",
+     "truth": false,
+     "why": "Probe microarray adalah potongan asam nukleat yang berpasangan basa dengan cDNA; antibodi dipakai pada pendekatan berbasis protein.",
+     "atom": "bio.bioteknologi.microarray",
+     "true_version": "Probe microarray berupa asam nukleat yang berhibridisasi dengan cDNA, bukan antibodi.",
+     "misconception": "Microarray dikira alat deteksi protein."
+    },
+    {
+     "text": "Gen yang ekspresinya berbeda antar sampel berarti urutan DNA gen itu berbeda antar sampel.",
+     "truth": false,
+     "why": "Ekspresi berbeda berarti jumlah transkrip berbeda; urutan DNA dapat sama sementara pengaturan transkripsinya berbeda.",
+     "atom": "bio.bioteknologi.microarray",
+     "true_version": "Ekspresi diferensial berarti jumlah transkrip berbeda, bukan urutan DNA berbeda.",
+     "misconception": "Perbedaan ekspresi dikira akibat perbedaan urutan gen."
+    }
+   ],
+   "explanation": "Titik kuning dan klasterisasi adalah alat membaca data; ekspresi berbeda tidak sama dengan urutan DNA berbeda."
+  },
+  {
+   "id": "bio.bioteknologi.bioinformatika_blast.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.bioinformatika_blast"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang hasil BLAST.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "blastp membandingkan urutan protein query dengan basis data urutan protein.",
+     "truth": true,
+     "why": "Huruf p menandakan protein.",
+     "atom": "bio.bioteknologi.bioinformatika_blast"
+    },
+    {
+     "text": "Makin kecil nilai E-value, makin kecil kemungkinan kecocokan itu terjadi karena kebetulan.",
+     "truth": true,
+     "why": "E-value adalah jumlah kecocokan serupa yang diharapkan secara kebetulan, sehingga kecil berarti signifikan.",
+     "atom": "bio.bioteknologi.bioinformatika_blast"
+    },
+    {
+     "text": "E-value yang besar, misalnya 10, menandakan kecocokan yang sangat baik.",
+     "truth": false,
+     "why": "E-value besar berarti kecocokan seperti itu mudah muncul secara kebetulan, sehingga tidak signifikan.",
+     "atom": "bio.bioteknologi.bioinformatika_blast",
+     "true_version": "E-value yang besar berarti kecocokan tidak signifikan; kecocokan baik ditandai E-value sangat kecil.",
+     "misconception": "Nilai E-value besar dikira berarti kecocokan baik."
+    },
+    {
+     "text": "BLAST hanya dapat menemukan urutan yang identik 100% dengan urutan query.",
+     "truth": false,
+     "why": "BLAST memakai penjajaran lokal sehingga menemukan daerah yang mirip meski tidak identik.",
+     "atom": "bio.bioteknologi.bioinformatika_blast",
+     "true_version": "BLAST menemukan daerah serupa lewat penjajaran lokal, termasuk yang tidak identik sempurna.",
+     "misconception": "BLAST dikira pencocokan persis."
+    }
+   ],
+   "explanation": "E-value kecil berarti signifikan; BLAST mencari kemiripan lokal, bukan hanya identik."
+  },
+  {
+   "id": "bio.bioteknologi.bioinformatika_blast.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.bioinformatika_blast"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang menafsirkan hasil BLAST.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "BLAST terhadap urutan 16S rRNA bakteri dapat membantu mengidentifikasi spesies bakteri.",
+     "truth": true,
+     "why": "16S rRNA dipakai sebagai penanda identitas karena kombinasi daerah lestari dan bervariasi.",
+     "atom": "bio.bioteknologi.bioinformatika_blast"
+    },
+    {
+     "text": "Kemiripan urutan yang tinggi antar spesies mengisyaratkan homologi, yaitu leluhur yang sama.",
+     "truth": true,
+     "why": "Kemiripan jauh melebihi kebetulan paling mudah dijelaskan oleh keturunan bersama.",
+     "atom": "bio.bioteknologi.bioinformatika_blast"
+    },
+    {
+     "text": "Bila urutan query mirip dengan gen berfungsi diketahui pada spesies lain, fungsi gen query dapat diduga, tetapi masih perlu dibuktikan percobaan.",
+     "truth": true,
+     "why": "Kemiripan memberi hipotesis, bukan kepastian.",
+     "atom": "bio.bioteknologi.bioinformatika_blast"
+    },
+    {
+     "text": "Persen identitas tinggi pada hanya 20 basa dari query 1.000 basa menunjukkan seluruh gen sangat mirip.",
+     "truth": false,
+     "why": "Kecocokan pendek mudah terjadi kebetulan; perlu diperiksa cakupan query (berapa bagian query yang cocok).",
+     "atom": "bio.bioteknologi.bioinformatika_blast",
+     "true_version": "Kecocokan yang hanya mencakup bagian sangat kecil query tidak mewakili seluruh gen; cakupan query harus diperiksa.",
+     "misconception": "Persen identitas dikira cukup tanpa melihat cakupan query."
+    }
+   ],
+   "explanation": "Kemiripan memberi dugaan homologi dan fungsi; perhatikan cakupan query dan E-value."
+  },
+  {
+   "id": "bio.bioteknologi.bioinformatika_blast.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.bioinformatika_blast"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang BLAST dan alat bioinformatika.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "BLAST menyusun potongan read NGS menjadi genom utuh.",
+     "truth": false,
+     "why": "BLAST mencari kemiripan urutan; penyusunan read menjadi genom dilakukan oleh perangkat lunak perakit (assembler).",
+     "atom": "bio.bioteknologi.bioinformatika_blast",
+     "true_version": "BLAST mencari urutan serupa di basis data; perakitan read menjadi genom dikerjakan oleh perangkat lunak perakit.",
+     "misconception": "Pencarian kemiripan dikira sama dengan perakitan."
+    },
+    {
+     "text": "blastx menerjemahkan urutan nukleotida query pada enam kerangka baca lalu membandingkannya dengan basis data protein.",
+     "truth": true,
+     "why": "Cara ini berguna bila belum diketahui kerangka baca atau protein hasil urutan itu.",
+     "atom": "bio.bioteknologi.bioinformatika_blast"
+    },
+    {
+     "text": "Kemiripan urutan yang tinggi membuktikan bahwa dua gen berfungsi persis sama.",
+     "truth": false,
+     "why": "Kemiripan hanya menunjukkan kemungkinan fungsi sama; paralog dapat memiliki fungsi berbeda, sehingga perlu diverifikasi.",
+     "atom": "bio.bioteknologi.bioinformatika_blast",
+     "true_version": "Kemiripan tinggi hanya memberi dugaan fungsi serupa dan perlu dibuktikan, karena gen homolog dapat berbeda fungsi.",
+     "misconception": "Kemiripan urutan dikira bukti fungsi yang sama."
+    },
+    {
+     "text": "BLAST dapat dijalankan secara daring di situs NCBI terhadap basis data besar seperti GenBank.",
+     "truth": true,
+     "why": "Pengguna cukup mengirim urutan query dan membaca hasil penjajarannya.",
+     "atom": "bio.bioteknologi.bioinformatika_blast"
+    }
+   ],
+   "explanation": "BLAST mencari kemiripan (blastx untuk nukleotida ke protein), bukan merakit genom dan bukan bukti fungsi."
+  },
+  {
+   "id": "bio.bioteknologi.gwas_snp.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.gwas_snp"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang SNP.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "SNP adalah penyisipan atau delesi segmen DNA yang besar.",
+     "truth": false,
+     "why": "SNP adalah substitusi satu nukleotida, bukan segmen besar.",
+     "atom": "bio.bioteknologi.gwas_snp",
+     "true_version": "SNP adalah penggantian satu nukleotida; penyisipan atau delesi besar termasuk jenis variasi lain.",
+     "misconception": "SNP dikira variasi struktural besar."
+    },
+    {
+     "text": "SNP dapat dipakai sebagai penanda penyakit walau bukan penyebabnya, bila terpaut dengan alel penyebab.",
+     "truth": true,
+     "why": "Alel yang berdekatan di kromosom cenderung diwariskan bersama sehingga SNP menjadi penunjuk.",
+     "atom": "bio.bioteknologi.gwas_snp"
+    },
+    {
+     "text": "SNP adalah variasi satu pasang basa pada posisi tertentu genom yang ditemukan pada sebagian populasi.",
+     "truth": true,
+     "why": "Itu definisi SNP: polimorfisme satu nukleotida.",
+     "atom": "bio.bioteknologi.gwas_snp"
+    },
+    {
+     "text": "Semua SNP mengubah asam amino dan menyebabkan penyakit.",
+     "truth": false,
+     "why": "Banyak SNP berada di daerah non-pengkode atau bersifat sinonim sehingga netral.",
+     "atom": "bio.bioteknologi.gwas_snp",
+     "true_version": "Kebanyakan SNP netral karena terletak di daerah non-pengkode atau tidak mengubah asam amino.",
+     "misconception": "Setiap variasi DNA dikira berbahaya."
+    }
+   ],
+   "explanation": "SNP adalah substitusi satu basa, umumnya netral, dan berguna sebagai penanda karena keterpautan."
+  },
+  {
+   "id": "bio.bioteknologi.gwas_snp.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.gwas_snp"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang GWAS.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "GWAS membandingkan frekuensi banyak SNP antara kelompok penderita dan kelompok kontrol.",
+     "truth": true,
+     "why": "SNP yang lebih sering pada penderita menjadi kandidat terkait penyakit.",
+     "atom": "bio.bioteknologi.gwas_snp"
+    },
+    {
+     "text": "GWAS memerlukan sampel besar dan ambang nilai-p yang ketat karena jutaan SNP diuji sekaligus.",
+     "truth": true,
+     "why": "Banyaknya uji meningkatkan peluang temuan palsu bila ambang tidak diperketat.",
+     "atom": "bio.bioteknologi.gwas_snp"
+    },
+    {
+     "text": "Sifat kompleks seperti tinggi badan dipengaruhi banyak SNP yang masing-masing berefek kecil.",
+     "truth": true,
+     "why": "Pewarisan poligenik membuat efek tiap varian kecil.",
+     "atom": "bio.bioteknologi.gwas_snp"
+    },
+    {
+     "text": "SNP yang berasosiasi kuat dengan penyakit pada GWAS pasti merupakan penyebab langsung penyakit itu.",
+     "truth": false,
+     "why": "Asosiasi dapat muncul karena SNP terpaut dengan variasi penyebab lain di dekatnya (linkage disequilibrium).",
+     "atom": "bio.bioteknologi.gwas_snp",
+     "true_version": "SNP yang berasosiasi mungkin hanya terpaut dengan variasi penyebab yang sebenarnya; asosiasi belum membuktikan sebab.",
+     "misconception": "Asosiasi dikira sama dengan penyebab."
+    }
+   ],
+   "explanation": "GWAS menemukan asosiasi, bukan sebab, dan membutuhkan sampel besar."
+  },
+  {
+   "id": "bio.bioteknologi.gwas_snp.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.bioteknologi.gwas_snp"
+   ],
+   "stem": "Tentukan B atau S setiap pernyataan tentang RFLP.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mutasi sel sabit (GAG menjadi GTG pada kodon 6 gen β-globin) menghilangkan situs MstII sehingga fragmen dari alel sel sabit lebih panjang.",
+     "truth": true,
+     "why": "Situs yang hilang berarti satu pemotongan berkurang, sehingga fragmen lebih panjang.",
+     "atom": "bio.bioteknologi.gwas_snp"
+    },
+    {
+     "text": "Mutasi titik yang terletak di luar situs pengenalan enzim restriksi tetap mengubah pola pita RFLP.",
+     "truth": false,
+     "why": "Bila situs pengenalan tidak berubah dan panjang fragmen sama, pola pita tidak berubah.",
+     "atom": "bio.bioteknologi.gwas_snp",
+     "true_version": "Mutasi titik di luar situs pengenalan enzim tidak mengubah pola pita RFLP.",
+     "misconception": "Setiap mutasi dikira terdeteksi oleh RFLP."
+    },
+    {
+     "text": "Orang heterozigot Hb A/S menunjukkan satu pita saja karena hanya satu alel yang terekspresi.",
+     "truth": false,
+     "why": "Pada penanda DNA kedua alel terdeteksi (kodominan), sehingga tampak pita dari kedua alel.",
+     "atom": "bio.bioteknologi.gwas_snp",
+     "true_version": "Orang heterozigot menunjukkan pita dari kedua alel, sehingga tampak dua pola pita.",
+     "misconception": "Heterozigot dikira hanya tampak seperti satu alel."
+    },
+    {
+     "text": "Variasi urutan yang menambah atau menghilangkan situs restriksi mengubah panjang fragmen dan pola pita pada gel.",
+     "truth": true,
+     "why": "Itulah dasar RFLP: perbedaan panjang fragmen restriksi.",
+     "atom": "bio.bioteknologi.gwas_snp"
+    }
+   ],
+   "explanation": "RFLP mendeteksi perubahan situs restriksi; heterozigot menunjukkan pita kedua alel."
+  }
+ ]
+}
