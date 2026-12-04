@@ -43,20 +43,31 @@ class Result:
 
 # ---- numbers -----------------------------------------------------------------------------------------------
 
+def _indonesian(text: str) -> str:
+    """A plain number string ("-1234.5") the Indonesian way: thousands dot, decimal comma ("-1.234,5")."""
+    sign = "-" if text.startswith("-") else ""
+    whole, _, frac = text.lstrip("-").partition(".")
+    whole = f"{int(whole):,}".replace(",", ".")
+    return sign + whole + ("," + frac if frac else "")
+
+
 def fmt_number(value: float) -> str:
-    """A computed value the Indonesian way, 4 significant figures: 0,25 · 1,5×10^-3 · 1200."""
+    """A computed value the Indonesian way, 4 significant figures: 0,25 · 1,5×10^-5 · 1.200."""
     if value == 0:
         return "0"
     text = f"{value:.4g}"
     mantissa, _, exponent = text.partition("e")
-    mantissa = mantissa.replace(".", ",")
+    mantissa = _indonesian(mantissa)
     return f"{mantissa}×10^{int(exponent)}" if exponent else mantissa
 
 
 def _fmt_var(value, decimals) -> str:
     if isinstance(decimals, int) and decimals > 0:
-        return f"{value:.{decimals}f}".replace(".", ",")
-    return f"{value:.10g}".replace(".", ",")  # no float noise: 0.1 + 0.2 shows as 0,3
+        return _indonesian(f"{value:.{decimals}f}")
+    text = f"{value:.10g}"  # no float noise: 0.1 + 0.2 shows as 0,3
+    if "e" in text:
+        return text.replace(".", ",")
+    return _indonesian(text)
 
 
 def fill(text: str, template: dict, values: dict) -> str:

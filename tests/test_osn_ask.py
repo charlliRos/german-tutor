@@ -286,6 +286,17 @@ class FormatTest(unittest.TestCase):
         self.assertEqual(ask.fill("{v} L", {"vars": {}}, {"v": 2.0}), "2 L")
         self.assertEqual(ask.fill("{v} L", {"vars": {"v": [0, 1, 2]}}, {"v": 0.5}), "0,50 L")
 
+    def test_thousands_get_a_dot(self):
+        self.assertEqual(ask.fill("{k} cm⁻¹", {"vars": {"k": [500, 4000, 0]}}, {"k": 3500}), "3.500 cm⁻¹")
+        self.assertEqual(ask.fill("{k}", {"vars": {"k": [0, 1e6, 2]}}, {"k": 1234567.5}), "1.234.567,50")
+        self.assertEqual(ask.fill("{k}", {"vars": {}}, {"k": -1312.0}), "-1.312")
+        self.assertEqual(ask.fill("{k}", {"vars": {}}, {"k": 999.0}), "999")
+        self.assertEqual(ask.fmt_number(1312.0), "1.312")
+        self.assertEqual(ask.fmt_number(-5248.0), "-5.248")
+        self.assertEqual(ask.fmt_number(0.25), "0,25")
+        self.assertEqual(ask.fmt_number(1.5e-5), "1,5×10^-5")
+        self.assertEqual(ask.fmt_number(6.02e23), "6,02×10^23")
+
 
 class KeysTest(unittest.TestCase):
     def run_keys(self, answers, **kw):
