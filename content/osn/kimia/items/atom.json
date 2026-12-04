@@ -1,0 +1,3436 @@
+{
+ "items": [
+  {
+   "id": "kim.atom.partikel_dasar.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.partikel_dasar"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang proton, neutron dan elektron.",
+   "statements": [
+    {
+     "text": "Massa satu neutron sedikit lebih besar daripada massa satu proton.",
+     "truth": true,
+     "atom": "kim.atom.partikel_dasar",
+     "why": "Massa neutron 1,00866 u, sedangkan massa proton 1,00728 u; keduanya hampir sama, tetapi neutron sedikit lebih berat."
+    },
+    {
+     "text": "Hampir seluruh massa atom terpusat di inti atom.",
+     "truth": true,
+     "atom": "kim.atom.partikel_dasar",
+     "why": "Inti berisi proton dan neutron yang masing-masing sekitar 1836 kali lebih berat daripada elektron."
+    },
+    {
+     "text": "Neutron bermuatan negatif sehingga menetralkan muatan positif proton di dalam inti.",
+     "truth": false,
+     "atom": "kim.atom.partikel_dasar",
+     "why": "Neutron tidak bermuatan. Atom menjadi netral karena jumlah elektron di sekitar inti sama dengan jumlah proton.",
+     "true_version": "Neutron tidak bermuatan; atom netral karena jumlah elektronnya sama dengan jumlah protonnya.",
+     "misconception": "Neutron yang menetralkan proton, sehingga atom netral berkat neutron."
+    },
+    {
+     "text": "Massa elektron kira-kira setengah massa proton karena besar muatan keduanya sama.",
+     "truth": false,
+     "atom": "kim.atom.partikel_dasar",
+     "why": "Besar muatan elektron memang sama dengan proton (tanda berlawanan), tetapi massanya hanya sekitar 1/1836 massa proton. Besar muatan tidak menentukan massa.",
+     "true_version": "Muatan elektron sama besar dengan muatan proton tetapi berlawanan tanda, sedangkan massanya hanya sekitar 1/1836 massa proton.",
+     "misconception": "Partikel yang muatannya sama besar pasti massanya juga sebanding."
+    }
+   ],
+   "explanation": "Proton (+1, massa ≈ 1) dan neutron (0, massa ≈ 1, sedikit lebih berat) berada di inti, sedangkan elektron (−1, massa ≈ 1/1836) berada di sekitar inti. Karena itu massa atom terpusat di inti, dan kenetralan atom berasal dari jumlah elektron yang sama dengan jumlah proton."
+  },
+  {
+   "id": "kim.atom.partikel_dasar.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.partikel_dasar"
+   ],
+   "exam_only": false,
+   "stem": "Partikel manakah yang bermuatan relatif +1 dan bermassa relatif sekitar 1?",
+   "options": [
+    {
+     "text": "Elektron",
+     "misconception": "Elektron dikira partikel bermassa 1 karena muatannya sama besar dengan proton, padahal elektron bermuatan −1 dan massanya ≈ 1/1836."
+    },
+    {
+     "text": "Neutron",
+     "misconception": "Neutron dipilih karena massanya ≈ 1, padahal neutron tidak bermuatan."
+    },
+    {
+     "text": "Atom hidrogen ¹H netral",
+     "misconception": "Massa ≈ 1 disamakan dengan muatan +1, padahal atom hidrogen netral karena punya satu proton dan satu elektron."
+    },
+    {
+     "text": "Proton"
+    },
+    {
+     "text": "Ion hidrida H⁻",
+     "misconception": "Ion hidrogen dikira selalu positif, padahal H⁻ menerima satu elektron sehingga bermuatan −1."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Proton bermuatan relatif +1 dan bermassa relatif sekitar 1 (1,00728 u). Neutron juga bermassa ≈ 1 tetapi netral, sedangkan elektron bermuatan −1 dengan massa yang sangat kecil."
+  },
+  {
+   "id": "kim.atom.partikel_dasar.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.partikel_dasar"
+   ],
+   "exam_only": false,
+   "stem": "Massa satu proton kira-kira berapa kali massa satu elektron?",
+   "options": [
+    {
+     "text": "1 kali (sama)",
+     "misconception": "Karena besar muatannya sama, massanya dikira sama juga."
+    },
+    {
+     "text": "2 kali",
+     "misconception": "Elektron dikira 'setengah' partikel inti, padahal perbedaan massanya jauh lebih besar."
+    },
+    {
+     "text": "1836 kali"
+    },
+    {
+     "text": "18,36 kali",
+     "misconception": "Ingat angka 1836 tetapi salah meletakkan koma, sehingga perbedaan massa dianggap kecil."
+    },
+    {
+     "text": "1/1836 kali",
+     "misconception": "Perbandingan terbalik: elektron dikira lebih berat daripada proton."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Massa proton 1,673 × 10⁻²⁷ kg dan massa elektron 9,109 × 10⁻³¹ kg; perbandingannya sekitar 1836. Inilah sebabnya massa elektron biasanya diabaikan saat menghitung massa atom."
+  },
+  {
+   "id": "kim.atom.partikel_dasar.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.partikel_dasar"
+   ],
+   "exam_only": false,
+   "stem": "Mengapa sebuah atom bersifat netral secara listrik?",
+   "options": [
+    {
+     "text": "Karena jumlah proton sama dengan jumlah neutron",
+     "misconception": "Neutron dikira membawa muatan yang mengimbangi proton."
+    },
+    {
+     "text": "Karena jumlah elektron sama dengan jumlah proton"
+    },
+    {
+     "text": "Karena neutron menetralkan muatan proton di dalam inti",
+     "misconception": "Neutron dikira bermuatan negatif atau 'menetralkan', padahal neutron tidak bermuatan."
+    },
+    {
+     "text": "Karena massa elektron sangat kecil sehingga muatannya dapat diabaikan",
+     "misconception": "Massa kecil disamakan dengan muatan kecil, padahal muatan elektron sama besar dengan muatan proton."
+    },
+    {
+     "text": "Karena inti atom tidak bermuatan",
+     "misconception": "Inti dikira netral, padahal inti bermuatan positif karena berisi proton."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Setiap proton bermuatan +1 dan setiap elektron −1 dengan besar yang sama. Atom netral jika jumlah elektronnya sama dengan jumlah protonnya; neutron tidak berperan dalam muatan."
+  },
+  {
+   "id": "kim.atom.nomor_atom_massa.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.nomor_atom_massa"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang nomor atom dan nomor massa. (Nomor atom natrium = 11.)",
+   "statements": [
+    {
+     "text": "Semua atom natrium memiliki 11 proton di dalam intinya.",
+     "truth": true,
+     "atom": "kim.atom.nomor_atom_massa",
+     "why": "Nomor atom adalah jumlah proton dan menentukan identitas unsur; setiap atom dengan 11 proton adalah natrium."
+    },
+    {
+     "text": "Nomor massa suatu nuklida sama persis dengan massa satu atomnya dalam satuan u.",
+     "truth": false,
+     "atom": "kim.atom.nomor_atom_massa",
+     "why": "Nomor massa adalah bilangan bulat hasil menghitung nukleon, sedangkan massa atom hanya mendekatinya; massa satu atom ²³Na adalah 22,990 u.",
+     "true_version": "Nomor massa adalah jumlah nukleon (bilangan bulat); massa atom dalam u hanya mendekati nomor massa, mis. ²³Na bermassa 22,990 u.",
+     "misconception": "Nomor massa adalah massa atom yang sebenarnya."
+    },
+    {
+     "text": "Dua atom yang nomor atomnya berbeda pasti merupakan atom dari unsur yang berbeda.",
+     "truth": true,
+     "atom": "kim.atom.nomor_atom_massa",
+     "why": "Jumlah proton menentukan unsur; nomor atom berbeda berarti unsur berbeda, walaupun nomor massanya bisa sama."
+    },
+    {
+     "text": "Nomor massa adalah jumlah proton ditambah jumlah neutron dalam inti.",
+     "truth": true,
+     "atom": "kim.atom.nomor_atom_massa",
+     "why": "Nomor massa menghitung semua nukleon (proton dan neutron); elektron tidak dihitung."
+    }
+   ],
+   "explanation": "Nomor atom Z (jumlah proton) menentukan unsur, sedangkan nomor massa A (proton + neutron) hanya menghitung nukleon. A adalah bilangan bulat, sementara massa atom sebenarnya hanya mendekati A."
+  },
+  {
+   "id": "kim.atom.nomor_atom_massa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.nomor_atom_massa"
+   ],
+   "exam_only": false,
+   "stem": "Pada notasi nuklida ³⁹₁₉K, angka 39 menyatakan …",
+   "options": [
+    {
+     "text": "jumlah proton",
+     "misconception": "Angka atas dan angka bawah tertukar; jumlah proton adalah angka bawah (19)."
+    },
+    {
+     "text": "jumlah neutron",
+     "misconception": "Angka atas dikira langsung jumlah neutron, padahal neutron = 39 − 19 = 20."
+    },
+    {
+     "text": "jumlah proton, neutron dan elektron",
+     "misconception": "Elektron ikut dihitung dalam nomor massa, padahal nomor massa hanya menghitung partikel di inti."
+    },
+    {
+     "text": "massa satu atom kalium dalam gram",
+     "misconception": "Nomor massa dikira massa dalam gram, padahal nomor massa adalah bilangan cacah partikel tanpa satuan."
+    },
+    {
+     "text": "jumlah proton dan neutron"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Angka kiri atas adalah nomor massa A, yaitu jumlah proton dan neutron (nukleon). Pada ³⁹₁₉K ada 19 proton dan 39 − 19 = 20 neutron."
+  },
+  {
+   "id": "kim.atom.nomor_atom_massa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.nomor_atom_massa"
+   ],
+   "exam_only": false,
+   "stem": "Suatu atom mempunyai 17 proton dan 20 neutron. Notasi nuklida yang benar untuk atom ini adalah …",
+   "options": [
+    {
+     "text": "³⁷₁₇Cl"
+    },
+    {
+     "text": "²⁰₁₇Cl",
+     "misconception": "Jumlah neutron dikira nomor massa, padahal nomor massa = proton + neutron."
+    },
+    {
+     "text": "³⁷₂₀Ca",
+     "misconception": "Jumlah neutron dikira nomor atom, padahal nomor atom adalah jumlah proton."
+    },
+    {
+     "text": "¹⁷₃₇Cl",
+     "misconception": "Posisi nomor massa (kiri atas) dan nomor atom (kiri bawah) tertukar."
+    },
+    {
+     "text": "³⁷₁₇Rb",
+     "misconception": "Lambang unsur dipilih dari nomor massa (Rb bernomor atom 37), padahal unsur ditentukan oleh nomor atom."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Nomor atom = 17 (unsur klorin) dan nomor massa = 17 + 20 = 37, sehingga notasinya ³⁷₁₇Cl, dengan A di kiri atas dan Z di kiri bawah."
+  },
+  {
+   "id": "kim.atom.hitung_partikel.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.hitung_partikel"
+   ],
+   "exam_only": false,
+   "stem": "Jumlah proton, neutron dan elektron dalam ion ²⁷₁₃Al³⁺ berturut-turut adalah …",
+   "options": [
+    {
+     "text": "13, 14, 16",
+     "misconception": "Kation dikira menerima elektron, padahal muatan positif berarti elektron dilepas."
+    },
+    {
+     "text": "10, 14, 10",
+     "misconception": "Muatan ion dikira mengubah jumlah proton, padahal hanya elektron yang berubah."
+    },
+    {
+     "text": "13, 27, 10",
+     "misconception": "Nomor massa dikira jumlah neutron, padahal neutron = A − Z."
+    },
+    {
+     "text": "13, 14, 13",
+     "misconception": "Jumlah elektron ion dikira sama dengan nomor atom, muatannya diabaikan."
+    },
+    {
+     "text": "13, 14, 10"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Proton = Z = 13, neutron = 27 − 13 = 14, elektron = 13 − 3 = 10 karena ion Al³⁺ telah melepas tiga elektron."
+  },
+  {
+   "id": "kim.atom.hitung_partikel.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.hitung_partikel"
+   ],
+   "exam_only": false,
+   "stem": "Spesi manakah yang jumlah elektronnya sama dengan ion ³⁵₁₇Cl⁻?",
+   "options": [
+    {
+     "text": "³⁷₁₇Cl",
+     "misconception": "Atom satu unsur dikira selalu punya jumlah elektron sama dengan ionnya; muatan −1 pada Cl⁻ diabaikan."
+    },
+    {
+     "text": "⁴⁰₂₀Ca²⁺"
+    },
+    {
+     "text": "¹⁹₉F⁻",
+     "misconception": "Ion dengan muatan sama dikira punya jumlah elektron sama, padahal F⁻ hanya punya 9 + 1 = 10 elektron."
+    },
+    {
+     "text": "³⁴₁₆S²⁺",
+     "misconception": "Kation dikira menerima elektron (16 + 2 = 18), padahal S²⁺ melepas dua elektron sehingga punya 14."
+    },
+    {
+     "text": "¹⁸₈O²⁻",
+     "misconception": "Nomor massa 18 dikira jumlah elektron, padahal O²⁻ punya 8 + 2 = 10 elektron."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Cl⁻ punya 17 + 1 = 18 elektron. Ca²⁺ punya 20 − 2 = 18 elektron, jadi keduanya isoelektronik. Hitung elektron dari Z dan muatan, bukan dari nomor massa."
+  },
+  {
+   "id": "kim.atom.hitung_partikel.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.hitung_partikel"
+   ],
+   "exam_only": false,
+   "stem": "Suatu ion X²⁺ memiliki {e} elektron. Di dalam intinya, jumlah neutron {d} lebih banyak daripada jumlah proton. Berapa nomor massa X?",
+   "template": {
+    "vars": {
+     "e": [
+      18,
+      28,
+      0
+     ],
+     "d": [
+      2,
+      6,
+      0
+     ]
+    },
+    "answer": "2 * (e + 2) + d",
+    "steps": [
+     {
+      "text": "Ion X²⁺ telah melepas 2 elektron, jadi proton = {e} + 2",
+      "expr": "e + 2"
+     },
+     {
+      "text": "Neutron = proton + {d}",
+      "expr": "e + 2 + d"
+     },
+     {
+      "text": "Nomor massa A = proton + neutron",
+      "expr": "2 * (e + 2) + d"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Mulai dari elektron: kation 2+ punya 2 elektron lebih sedikit daripada protonnya, jadi p = e + 2. Neutron = p + selisihnya, dan nomor massa adalah jumlah proton dan neutron."
+  },
+  {
+   "id": "kim.atom.hitung_partikel.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.hitung_partikel"
+   ],
+   "exam_only": false,
+   "stem": "Berapa jumlah elektron dalam ion sulfat SO₄²⁻? (Nomor atom S = 16, O = 8)",
+   "options": [
+    {
+     "text": "48",
+     "misconception": "Muatan ion poliatom diabaikan; hanya nomor atom yang dijumlahkan."
+    },
+    {
+     "text": "46",
+     "misconception": "Muatan negatif dikira berarti elektron berkurang, padahal anion menerima elektron."
+    },
+    {
+     "text": "26",
+     "misconception": "Indeks 4 pada O diabaikan, sehingga hanya satu atom O yang dihitung."
+    },
+    {
+     "text": "50"
+    },
+    {
+     "text": "98",
+     "misconception": "Nomor massa (32 + 4 × 16) dipakai sebagai jumlah elektron, padahal elektron dihitung dari nomor atom."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Jumlah elektron = 16 + 4 × 8 + 2 = 50. Jumlahkan nomor atom semua atom, lalu tambahkan elektron sebanyak muatan negatif ion."
+  },
+  {
+   "id": "kim.atom.hitung_partikel.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.hitung_partikel"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang jumlah partikel dalam atom dan ion. (Nomor atom Na = 11, O = 8, Fe = 26)",
+   "statements": [
+    {
+     "text": "Ion ²³₁₁Na⁺ memiliki 12 elektron.",
+     "truth": false,
+     "atom": "kim.atom.hitung_partikel",
+     "why": "Na⁺ melepas satu elektron, sehingga elektronnya 11 − 1 = 10.",
+     "true_version": "Ion ²³₁₁Na⁺ memiliki 10 elektron.",
+     "misconception": "Kation bermuatan positif karena menerima elektron tambahan."
+    },
+    {
+     "text": "Atom ⁵⁶₂₆Fe dan ion ⁵⁶₂₆Fe³⁺ memiliki jumlah neutron yang berbeda.",
+     "truth": false,
+     "atom": "kim.atom.hitung_partikel",
+     "why": "Pembentukan ion tidak menyentuh inti; keduanya punya 56 − 26 = 30 neutron.",
+     "true_version": "Atom ⁵⁶₂₆Fe dan ion ⁵⁶₂₆Fe³⁺ sama-sama memiliki 30 neutron.",
+     "misconception": "Saat atom menjadi ion, partikel di inti ikut berubah."
+    },
+    {
+     "text": "Ion ⁵⁶₂₆Fe²⁺ memiliki 24 proton karena muatannya 2+.",
+     "truth": false,
+     "atom": "kim.atom.hitung_partikel",
+     "why": "Muatan ion hanya mengubah jumlah elektron; Fe²⁺ tetap punya 26 proton (dan 24 elektron).",
+     "true_version": "Ion ⁵⁶₂₆Fe²⁺ memiliki 26 proton, 30 neutron dan 24 elektron.",
+     "misconception": "Pembentukan ion mengubah jumlah proton."
+    },
+    {
+     "text": "Ion ¹⁶₈O²⁻ memiliki 8 proton, 8 neutron dan 10 elektron.",
+     "truth": true,
+     "atom": "kim.atom.hitung_partikel",
+     "why": "Proton = 8, neutron = 16 − 8 = 8, elektron = 8 + 2 = 10."
+    }
+   ],
+   "explanation": "Proton = Z dan neutron = A − Z tidak berubah ketika atom menjadi ion. Yang berubah hanya elektron: kation melepas elektron sebanyak muatannya, anion menerima elektron sebanyak muatannya."
+  },
+  {
+   "id": "kim.atom.isotop_isobar_isoton.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.isotop_isobar_isoton"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang isotop, isobar dan isoton.",
+   "statements": [
+    {
+     "text": "¹²₆C dan ¹⁴₆C memiliki sifat kimia yang sangat berbeda karena massanya berbeda.",
+     "truth": false,
+     "atom": "kim.atom.isotop_isobar_isoton",
+     "why": "Sifat kimia ditentukan oleh elektron; kedua isotop karbon punya 6 elektron dengan susunan yang sama, sehingga sifat kimianya hampir sama.",
+     "true_version": "¹²₆C dan ¹⁴₆C memiliki sifat kimia yang hampir sama; yang berbeda terutama sifat fisisnya, seperti massa.",
+     "misconception": "Perbedaan massa membuat isotop bereaksi secara berbeda."
+    },
+    {
+     "text": "¹³₆C dan ¹⁴₇N adalah isoton.",
+     "truth": true,
+     "atom": "kim.atom.isotop_isobar_isoton",
+     "why": "¹³C punya 13 − 6 = 7 neutron dan ¹⁴N punya 14 − 7 = 7 neutron."
+    },
+    {
+     "text": "¹⁵₇N dan ¹⁶₈O adalah isotop karena jumlah neutronnya sama.",
+     "truth": false,
+     "atom": "kim.atom.isotop_isobar_isoton",
+     "why": "Keduanya memang punya 8 neutron, tetapi nuklida dengan jumlah neutron sama disebut isoton. Isotop harus punya nomor atom sama.",
+     "true_version": "¹⁵₇N dan ¹⁶₈O adalah isoton karena keduanya memiliki 8 neutron.",
+     "misconception": "Isotop adalah nuklida yang jumlah neutronnya sama."
+    },
+    {
+     "text": "¹⁴₆C dan ¹⁴₇N adalah isobar.",
+     "truth": true,
+     "atom": "kim.atom.isotop_isobar_isoton",
+     "why": "Keduanya bernomor massa 14 tetapi nomor atomnya berbeda (6 dan 7)."
+    }
+   ],
+   "explanation": "Isotop: Z sama; isobar: A sama; isoton: jumlah neutron (A − Z) sama. Isotop satu unsur punya elektron yang sama, sehingga sifat kimianya hampir sama dan hanya sifat fisisnya yang berbeda."
+  },
+  {
+   "id": "kim.atom.isotop_isobar_isoton.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.isotop_isobar_isoton"
+   ],
+   "exam_only": false,
+   "stem": "Pasangan nuklida manakah yang merupakan isoton?",
+   "options": [
+    {
+     "text": "³⁹₁₉K dan ⁴⁰₁₉K",
+     "misconception": "Isoton dikira nuklida yang nomor atomnya sama, padahal itu isotop."
+    },
+    {
+     "text": "⁴⁰₁₈Ar dan ⁴⁰₂₀Ca",
+     "misconception": "Isoton dikira nuklida yang nomor massanya sama, padahal itu isobar."
+    },
+    {
+     "text": "¹⁶₈O dan ¹⁸₈O",
+     "misconception": "Isoton dan isotop dianggap sama karena namanya mirip; pasangan ini isotop."
+    },
+    {
+     "text": "²³₁₁Na dan ²⁴₁₂Mg"
+    },
+    {
+     "text": "²⁷₁₃Al³⁺ dan ²⁰₁₀Ne",
+     "misconception": "Isoton disamakan dengan isoelektronik; keduanya punya 10 elektron, tetapi neutronnya 14 dan 10."
+    }
+   ],
+   "answer": "D",
+   "explanation": "²³Na punya 23 − 11 = 12 neutron dan ²⁴Mg punya 24 − 12 = 12 neutron, jadi keduanya isoton. Untuk menguji isoton, selalu hitung A − Z untuk tiap nuklida."
+  },
+  {
+   "id": "kim.atom.isotop_isobar_isoton.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.isotop_isobar_isoton"
+   ],
+   "exam_only": false,
+   "stem": "Mengapa ³⁵Cl dan ³⁷Cl memiliki sifat kimia yang hampir sama?",
+   "options": [
+    {
+     "text": "Karena jumlah neutronnya sama",
+     "misconception": "Isotop dikira punya neutron sama, padahal justru neutronnya yang berbeda (18 dan 20)."
+    },
+    {
+     "text": "Karena massanya sama",
+     "misconception": "Isotop dikira bermassa sama, padahal nomor massanya berbeda (35 dan 37)."
+    },
+    {
+     "text": "Karena keduanya isobar",
+     "misconception": "Isotop dan isobar tertukar; isobar punya nomor massa sama, sedangkan ³⁵Cl dan ³⁷Cl berbeda nomor massanya."
+    },
+    {
+     "text": "Karena jumlah nukleonnya sama",
+     "misconception": "Nukleon dikira menentukan sifat kimia, padahal jumlah nukleon keduanya pun berbeda."
+    },
+    {
+     "text": "Karena jumlah dan susunan elektronnya sama"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Sifat kimia ditentukan oleh elektron. Kedua isotop klorin punya 17 proton sehingga atom netralnya punya 17 elektron dengan susunan yang sama; perbedaan neutron hanya mengubah massa."
+  },
+  {
+   "id": "kim.atom.massa_atom_relatif.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.massa_atom_relatif"
+   ],
+   "exam_only": false,
+   "stem": "Unsur X di alam terdiri atas dua isotop. Isotop yang lebih ringan bermassa {m} u dengan kelimpahan {p}%. Isotop yang lebih berat bermassa tepat 2,00 u lebih besar. Hitung massa atom relatif (Ar) X.",
+   "template": {
+    "vars": {
+     "m": [
+      20.0,
+      80.0,
+      2
+     ],
+     "p": [
+      55,
+      90,
+      0
+     ]
+    },
+    "answer": "(m * p + (m + 2) * (100 - p)) / 100",
+    "steps": [
+     {
+      "text": "Massa isotop berat = {m} + 2,00",
+      "expr": "m + 2"
+     },
+     {
+      "text": "Kelimpahan isotop berat = 100 − {p} (dalam %)",
+      "expr": "100 - p"
+     },
+     {
+      "text": "Ar = ({m} × {p} + massa isotop berat × kelimpahan isotop berat) / 100",
+      "expr": "(m * p + (m + 2) * (100 - p)) / 100"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.001
+   },
+   "explanation": "Ar adalah rata-rata tertimbang: tiap massa isotop dikalikan fraksi kelimpahannya (persen ÷ 100), lalu dijumlahkan. Karena isotop ringan lebih melimpah, Ar lebih dekat ke massa isotop ringan."
+  },
+  {
+   "id": "kim.atom.massa_atom_relatif.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.massa_atom_relatif"
+   ],
+   "exam_only": false,
+   "stem": "Tembaga di alam terdiri atas 69,15% ⁶³Cu (62,93 u) dan 30,85% ⁶⁵Cu (64,93 u). Massa atom relatif tembaga adalah …",
+   "options": [
+    {
+     "text": "63,93",
+     "misconception": "Ar dihitung sebagai rata-rata biasa kedua massa isotop, tanpa memperhitungkan kelimpahan."
+    },
+    {
+     "text": "63,55"
+    },
+    {
+     "text": "64,31",
+     "misconception": "Kelimpahan dipasangkan dengan isotop yang salah (69,15% dikalikan dengan massa ⁶⁵Cu)."
+    },
+    {
+     "text": "64,00",
+     "misconception": "Ar dikira rata-rata nomor massa (63 dan 65)."
+    },
+    {
+     "text": "6.355",
+     "misconception": "Persen kelimpahan langsung dikalikan tanpa dibagi 100."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ar = 0,6915 × 62,93 + 0,3085 × 64,93 = 43,52 + 20,03 = 63,55. Hasilnya lebih dekat ke 62,93 karena ⁶³Cu lebih melimpah."
+  },
+  {
+   "id": "kim.atom.massa_atom_relatif.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.massa_atom_relatif"
+   ],
+   "exam_only": false,
+   "stem": "Klorin di alam terdiri atas isotop ³⁵Cl (34,97 u) dan ³⁷Cl (36,97 u), dan Ar klorin 35,45. Tentukan benar (B) atau salah (S) untuk setiap pernyataan.",
+   "statements": [
+    {
+     "text": "Di alam terdapat atom klorin yang massanya tepat 35,45 u.",
+     "truth": false,
+     "atom": "kim.atom.massa_atom_relatif",
+     "why": "Setiap atom klorin adalah ³⁵Cl atau ³⁷Cl; 35,45 hanya rata-rata tertimbang dari keduanya.",
+     "true_version": "Tidak ada atom klorin bermassa 35,45 u; nilai itu rata-rata tertimbang massa ³⁵Cl (34,97 u) dan ³⁷Cl (36,97 u).",
+     "misconception": "Ar adalah massa satu atom nyata dari unsur tersebut."
+    },
+    {
+     "text": "Ar klorin dihitung dengan merata-ratakan biasa kedua massa isotop: (34,97 + 36,97) / 2.",
+     "truth": false,
+     "atom": "kim.atom.massa_atom_relatif",
+     "why": "Rata-rata biasa menghasilkan 35,97, bukan 35,45; setiap massa isotop harus dikalikan fraksi kelimpahannya.",
+     "true_version": "Ar klorin adalah rata-rata tertimbang: Ar = fraksi ³⁵Cl × 34,97 + fraksi ³⁷Cl × 36,97.",
+     "misconception": "Ar adalah rata-rata biasa massa isotop-isotopnya."
+    },
+    {
+     "text": "Nilai Ar klorin 35,45 menunjukkan bahwa ³⁵Cl lebih melimpah daripada ³⁷Cl.",
+     "truth": true,
+     "atom": "kim.atom.massa_atom_relatif",
+     "why": "Ar 35,45 lebih dekat ke 34,97 daripada ke 36,97, jadi isotop ³⁵Cl mendapat bobot lebih besar (sekitar 76%)."
+    },
+    {
+     "text": "Ar suatu unsur selalu terletak di antara massa isotop teringan dan massa isotop terberatnya.",
+     "truth": true,
+     "atom": "kim.atom.massa_atom_relatif",
+     "why": "Rata-rata tertimbang dengan bobot positif yang jumlahnya 1 tidak bisa keluar dari rentang nilai yang dirata-ratakan."
+    }
+   ],
+   "explanation": "Ar adalah rata-rata tertimbang massa isotop menurut kelimpahannya. Karena itu Ar berada di antara massa isotop, condong ke isotop yang lebih melimpah, dan bukan massa atom tertentu."
+  },
+  {
+   "id": "kim.atom.massa_atom_relatif.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.massa_atom_relatif"
+   ],
+   "exam_only": false,
+   "stem": "Magnesium di alam terdiri atas 78,99% ²⁴Mg (23,985 u), 10,00% ²⁵Mg (24,986 u) dan 11,01% ²⁶Mg (25,983 u). Massa atom relatif magnesium adalah …",
+   "options": [
+    {
+     "text": "24,98",
+     "misconception": "Ar dihitung sebagai rata-rata biasa ketiga massa isotop, tanpa kelimpahan."
+    },
+    {
+     "text": "23,99",
+     "misconception": "Ar dikira sama dengan massa isotop yang paling melimpah saja."
+    },
+    {
+     "text": "24,31"
+    },
+    {
+     "text": "2.431",
+     "misconception": "Persen kelimpahan dipakai langsung tanpa dibagi 100."
+    },
+    {
+     "text": "21,44",
+     "misconception": "Isotop ketiga (²⁶Mg) lupa dimasukkan ke dalam jumlah."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ar = 0,7899 × 23,985 + 0,1000 × 24,986 + 0,1101 × 25,983 = 18,95 + 2,499 + 2,861 = 24,31. Untuk tiga isotop atau lebih caranya sama: jumlahkan semua suku massa × fraksi."
+  },
+  {
+   "id": "kim.atom.kelimpahan_dari_ar.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.kelimpahan_dari_ar"
+   ],
+   "exam_only": false,
+   "stem": "Unsur hipotetis Q hanya terdiri atas dua isotop: ⁵⁰Q (49,95 u) dan ⁵²Q (51,95 u). Massa atom relatif Q adalah {a}. Berapa persen kelimpahan ⁵⁰Q?",
+   "template": {
+    "vars": {
+     "a": [
+      50.2,
+      51.7,
+      2
+     ]
+    },
+    "answer": "(51.95 - a) / (51.95 - 49.95) * 100",
+    "steps": [
+     {
+      "text": "Misalkan fraksi ⁵⁰Q = x: {a} = x × 49,95 + (1 − x) × 51,95",
+      "expr": "a"
+     },
+     {
+      "text": "x = (51,95 − {a}) / (51,95 − 49,95)",
+      "expr": "(51.95 - a) / (51.95 - 49.95)"
+     },
+     {
+      "text": "Persen kelimpahan ⁵⁰Q = x × 100",
+      "expr": "(51.95 - a) / (51.95 - 49.95) * 100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Dengan dua isotop hanya ada satu anu, yaitu fraksi x isotop pertama; fraksi isotop kedua 1 − x. Susun Ar = x · m₁ + (1 − x) · m₂ lalu selesaikan x = (m₂ − Ar) / (m₂ − m₁)."
+  },
+  {
+   "id": "kim.atom.kelimpahan_dari_ar.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.kelimpahan_dari_ar"
+   ],
+   "exam_only": false,
+   "stem": "Galium di alam terdiri atas ⁶⁹Ga (68,926 u) dan ⁷¹Ga (70,925 u). Jika Ar galium 69,723, kelimpahan ⁶⁹Ga adalah …",
+   "options": [
+    {
+     "text": "39,9%",
+     "misconception": "Rumus dibalik, sehingga yang dihitung justru kelimpahan ⁷¹Ga."
+    },
+    {
+     "text": "50,0%",
+     "misconception": "Ar yang berada di antara dua massa isotop dikira berarti kedua isotop sama banyak."
+    },
+    {
+     "text": "69,7%",
+     "misconception": "Angka Ar dikira langsung menyatakan persen kelimpahan."
+    },
+    {
+     "text": "60,1%"
+    },
+    {
+     "text": "1,2%",
+     "misconception": "Hanya selisih 70,925 − 69,723 yang dihitung, tanpa dibagi selisih massa kedua isotop."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Fraksi ⁶⁹Ga = (70,925 − 69,723) / (70,925 − 68,926) = 1,202 / 1,999 = 0,601, jadi 60,1%. Cek: Ar lebih dekat ke 68,926, maka ⁶⁹Ga memang lebih melimpah."
+  },
+  {
+   "id": "kim.atom.kelimpahan_dari_ar.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.kelimpahan_dari_ar"
+   ],
+   "exam_only": false,
+   "stem": "Litium di alam hanya terdiri atas ⁶Li (6,015 u) dan ⁷Li (7,016 u), dengan Ar litium 6,94. Tentukan benar (B) atau salah (S) untuk setiap pernyataan.",
+   "statements": [
+    {
+     "text": "Kelimpahan ⁶Li dan ⁷Li tidak dapat dihitung hanya dari Ar litium dan massa kedua isotop; diperlukan data tambahan.",
+     "truth": false,
+     "atom": "kim.atom.kelimpahan_dari_ar",
+     "why": "Untuk dua isotop hanya ada satu anu (fraksi x), dan Ar = x · m₁ + (1 − x) · m₂ adalah satu persamaan, jadi data itu sudah cukup.",
+     "true_version": "Untuk unsur dengan dua isotop, kelimpahan dapat dihitung dari Ar dan massa kedua isotop karena hanya ada satu anu.",
+     "misconception": "Dua kelimpahan yang tidak diketahui selalu butuh dua persamaan terpisah, sehingga syarat jumlah fraksi = 1 terlupakan."
+    },
+    {
+     "text": "Jumlah fraksi kelimpahan ⁶Li dan ⁷Li sama dengan 1.",
+     "truth": true,
+     "atom": "kim.atom.kelimpahan_dari_ar",
+     "why": "Litium alam hanya berisi kedua isotop ini, jadi semua atomnya terbagi di antara keduanya: x + (1 − x) = 1."
+    },
+    {
+     "text": "Karena Ar litium 6,94 lebih dekat ke 7,016 u, isotop ⁷Li lebih melimpah daripada ⁶Li.",
+     "truth": true,
+     "atom": "kim.atom.kelimpahan_dari_ar",
+     "why": "Rata-rata tertimbang condong ke isotop yang bobotnya lebih besar; perhitungan memberi ⁷Li sekitar 92%."
+    },
+    {
+     "text": "Kelimpahan ⁶Li sekitar 94%, sesuai angka di belakang koma pada Ar litium 6,94.",
+     "truth": false,
+     "atom": "kim.atom.kelimpahan_dari_ar",
+     "why": "Fraksi ⁶Li = (7,016 − 6,94) / (7,016 − 6,015) = 0,076 / 1,001 ≈ 0,076, jadi hanya sekitar 7,6%.",
+     "true_version": "Kelimpahan ⁶Li sekitar 7,6%, dihitung dari (7,016 − 6,94) / (7,016 − 6,015).",
+     "misconception": "Angka desimal pada Ar menyatakan persen kelimpahan salah satu isotop."
+    }
+   ],
+   "explanation": "Jika unsur hanya punya dua isotop, fraksi keduanya x dan 1 − x, sehingga Ar = x · m₁ + (1 − x) · m₂ cukup untuk mencari x. Isotop yang massanya lebih dekat ke Ar selalu lebih melimpah."
+  },
+  {
+   "id": "kim.atom.satuan_massa_atom.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.satuan_massa_atom"
+   ],
+   "exam_only": false,
+   "stem": "Satu satuan massa atom (1 u) didefinisikan sebagai …",
+   "options": [
+    {
+     "text": "massa satu atom ¹H",
+     "misconception": "Hidrogen sebagai atom teringan dikira menjadi standar massa atom, padahal massa ¹H sekitar 1,008 u."
+    },
+    {
+     "text": "massa satu proton",
+     "misconception": "Proton dikira bermassa tepat 1 u, padahal massanya sekitar 1,007 u."
+    },
+    {
+     "text": "1/16 massa satu atom oksigen",
+     "misconception": "Standar lama berbasis oksigen dikira masih dipakai; sejak 1961 standarnya karbon-12."
+    },
+    {
+     "text": "1/12 massa rata-rata atom karbon alami",
+     "misconception": "Karbon alami (campuran ¹²C dan ¹³C) dikira standarnya, padahal standarnya isotop ¹²C saja."
+    },
+    {
+     "text": "1/12 massa satu atom ¹²C"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Satuan massa atom adalah 1/12 massa satu atom isotop ¹²C (1,6605 × 10⁻²⁷ kg). Karena itu massa satu atom ¹²C tepat 12 u, sedangkan atom dan partikel lain hanya mendekati bilangan bulat."
+  },
+  {
+   "id": "kim.atom.satuan_massa_atom.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.satuan_massa_atom"
+   ],
+   "exam_only": false,
+   "stem": "Ar besi = 55,85 dan NA = 6,022 × 10²³ mol⁻¹. Massa rata-rata satu atom besi adalah …",
+   "options": [
+    {
+     "text": "9,274 × 10⁻²³ g"
+    },
+    {
+     "text": "55,85 g",
+     "misconception": "Massa satu atom dikira sama dengan Ar dalam gram, padahal 55,85 g adalah massa 1 mol atom besi."
+    },
+    {
+     "text": "3,363 × 10²⁵ g",
+     "misconception": "Ar dikalikan dengan NA, padahal massa satu atom diperoleh dengan membagi massa 1 mol dengan NA."
+    },
+    {
+     "text": "1,078 × 10²² g",
+     "misconception": "Pembagian dibalik (NA / Ar)."
+    },
+    {
+     "text": "9,274 × 10⁻²⁶ g",
+     "misconception": "Hasil dalam kilogram ditulis sebagai gram."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Karena 1 u ≈ 1 g / NA, massa satu atom = Ar / NA = 55,85 / (6,022 × 10²³) = 9,274 × 10⁻²³ g."
+  },
+  {
+   "id": "kim.atom.satuan_massa_atom.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.satuan_massa_atom"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang satuan massa atom (u).",
+   "statements": [
+    {
+     "text": "Massa satu atom ¹²C sama dengan jumlah massa 6 proton, 6 neutron dan 6 elektron dalam keadaan terpisah.",
+     "truth": false,
+     "atom": "kim.atom.satuan_massa_atom",
+     "why": "Jumlah massa partikel terpisah ≈ 6 × 1,00728 + 6 × 1,00866 + 6 × 0,00055 = 12,099 u, lebih besar daripada 12 u; selisihnya (defek massa) setara energi ikat inti.",
+     "true_version": "Massa satu atom ¹²C (12 u) lebih kecil daripada jumlah massa 6 proton, 6 neutron dan 6 elektron terpisah (≈ 12,099 u).",
+     "misconception": "Massa atom selalu sama persis dengan jumlah massa partikel penyusunnya."
+    },
+    {
+     "text": "Massa satu atom ¹²C tepat 12 u.",
+     "truth": true,
+     "atom": "kim.atom.satuan_massa_atom",
+     "why": "1 u didefinisikan sebagai 1/12 massa satu atom ¹²C, jadi massa atom ¹²C tepat 12 u menurut definisi."
+    },
+    {
+     "text": "Massa satu atom ¹H tepat 1 u.",
+     "truth": false,
+     "atom": "kim.atom.satuan_massa_atom",
+     "why": "Massa atom ¹H adalah 1,00783 u; hanya ¹²C yang massanya tepat bilangan bulat karena menjadi standar.",
+     "true_version": "Massa satu atom ¹H sekitar 1,008 u.",
+     "misconception": "Atom hidrogen-1 adalah standar 1 u sehingga massanya tepat 1 u."
+    },
+    {
+     "text": "Massa atom relatif (Ar) bersatuan gram.",
+     "truth": false,
+     "atom": "kim.atom.satuan_massa_atom",
+     "why": "Ar adalah perbandingan massa atom dengan 1/12 massa atom ¹²C, sehingga tidak bersatuan; yang bersatuan g/mol adalah massa molar.",
+     "true_version": "Massa atom relatif (Ar) tidak bersatuan; massa molar yang nilainya sama bersatuan g/mol.",
+     "misconception": "Ar adalah massa dalam gram."
+    }
+   ],
+   "explanation": "Standar massa atom adalah ¹²C: 1 u = 1/12 massa atom ¹²C, sehingga hanya ¹²C yang tepat 12 u. Atom lain, termasuk ¹H, punya massa yang hanya mendekati bilangan bulat, dan Ar adalah perbandingan tanpa satuan."
+  },
+  {
+   "id": "kim.atom.model_atom_sejarah.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.model_atom_sejarah"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang model atom Dalton, Thomson, Rutherford dan Bohr.",
+   "statements": [
+    {
+     "text": "Model atom Thomson sudah memuat elektron, tetapi belum memuat inti atom.",
+     "truth": true,
+     "atom": "kim.atom.model_atom_sejarah",
+     "why": "Thomson menggambarkan muatan positif tersebar di seluruh bola atom; gagasan inti yang kecil baru muncul dari percobaan Rutherford."
+    },
+    {
+     "text": "Model atom Dalton menggambarkan atom sebagai bola bermuatan positif yang ditaburi elektron.",
+     "truth": false,
+     "atom": "kim.atom.model_atom_sejarah",
+     "why": "Pada masa Dalton elektron belum ditemukan; Dalton memandang atom sebagai bola pejal tak terbagi tanpa partikel bermuatan.",
+     "true_version": "Model atom Dalton menggambarkan atom sebagai bola pejal yang tidak dapat dibagi; bola positif berisi elektron adalah model atom Thomson.",
+     "misconception": "Model Dalton dan model Thomson tertukar, seakan-akan Dalton sudah mengenal elektron."
+    },
+    {
+     "text": "Model atom Bohr menjelaskan spektrum semua atom berelektron banyak dengan tepat.",
+     "truth": false,
+     "atom": "kim.atom.model_atom_sejarah",
+     "why": "Perhitungan Bohr cocok untuk spesi berelektron satu, tetapi gagal untuk atom berelektron banyak; kekurangan ini kemudian diatasi oleh model mekanika kuantum.",
+     "true_version": "Model atom Bohr hanya berhasil untuk atom atau ion berelektron satu, seperti H dan He⁺.",
+     "misconception": "Karena berhasil untuk hidrogen, model Bohr dianggap berlaku untuk semua atom."
+    },
+    {
+     "text": "Model atom Bohr dapat menjelaskan spektrum garis atom hidrogen.",
+     "truth": true,
+     "atom": "kim.atom.model_atom_sejarah",
+     "why": "Menurut Bohr, elektron hanya berpindah antara tingkat energi tertentu, sehingga cahaya yang dipancarkan hanya memiliki energi (panjang gelombang) tertentu."
+    }
+   ],
+   "explanation": "Setiap model memperbaiki model sebelumnya berdasarkan percobaan baru: Dalton (atom tak terbagi), Thomson (ada elektron, muatan positif tersebar), Rutherford (ada inti kecil dan padat), Bohr (tingkat energi elektron tertentu, hanya tepat untuk spesi berelektron satu)."
+  },
+  {
+   "id": "kim.atom.model_atom_sejarah.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.model_atom_sejarah"
+   ],
+   "exam_only": false,
+   "stem": "Percobaan manakah yang menjadi dasar model atom Thomson?",
+   "options": [
+    {
+     "text": "Hamburan sinar alfa oleh lempeng emas tipis",
+     "misconception": "Percobaan hamburan sinar alfa dikira dasar model Thomson, padahal percobaan itu justru membantah model Thomson dan melahirkan model Rutherford."
+    },
+    {
+     "text": "Percobaan tetes minyak untuk mengukur muatan elektron",
+     "misconception": "Semua percobaan tentang elektron dikira dasar model Thomson, padahal percobaan tetes minyak Millikan dilakukan setelah model itu diusulkan."
+    },
+    {
+     "text": "Percobaan tabung sinar katode"
+    },
+    {
+     "text": "Pengamatan spektrum garis gas hidrogen",
+     "misconception": "Spektrum garis dikira dasar model Thomson, padahal spektrum garis hidrogen baru dijelaskan oleh model Bohr."
+    },
+    {
+     "text": "Penembakan berilium dengan partikel alfa yang menghasilkan radiasi tak bermuatan",
+     "misconception": "Percobaan yang menemukan neutron (Chadwick, 1932) dikira berhubungan dengan model Thomson, padahal model Thomson tidak memuat neutron."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dari tabung sinar katode, Thomson menunjukkan bahwa sinar katode terdiri atas partikel bermuatan negatif yang jauh lebih ringan daripada atom (elektron). Karena atom netral, ia mengusulkan bola bermuatan positif yang berisi elektron (model roti kismis)."
+  },
+  {
+   "id": "kim.atom.model_atom_sejarah.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.model_atom_sejarah"
+   ],
+   "exam_only": false,
+   "stem": "Kelemahan model atom Rutherford yang kemudian diperbaiki oleh Bohr adalah ...",
+   "options": [
+    {
+     "text": "model ini tidak memuat inti atom yang bermuatan positif",
+     "misconception": "Model Rutherford dikira tidak punya inti, padahal justru Rutherford yang pertama kali mengusulkan inti atom."
+    },
+    {
+     "text": "model ini tidak memuat elektron",
+     "misconception": "Model Rutherford dikira tanpa elektron, padahal elektron mengelilingi inti dalam model itu."
+    },
+    {
+     "text": "model ini menganggap atom tidak dapat dibagi lagi",
+     "misconception": "Kelemahan model Dalton dikira kelemahan model Rutherford."
+    },
+    {
+     "text": "model ini tidak dapat menjelaskan mengapa hampir semua partikel alfa menembus lempeng emas",
+     "misconception": "Pengamatan yang justru dijelaskan oleh model Rutherford (atom sebagian besar ruang kosong) dikira kelemahannya."
+    },
+    {
+     "text": "model ini tidak dapat menjelaskan mengapa elektron tidak jatuh ke inti"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Muatan yang bergerak melingkar memancarkan energi menurut fisika klasik, jadi elektron dalam model Rutherford seharusnya berputar makin dekat ke inti dan jatuh. Bohr mengatasinya dengan lintasan berenergi tertentu: selama berada di lintasannya, elektron tidak memancarkan energi."
+  },
+  {
+   "id": "kim.atom.percobaan_rutherford.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.percobaan_rutherford"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang percobaan hamburan sinar alfa pada lempeng emas tipis.",
+   "statements": [
+    {
+     "text": "Partikel alfa yang dipantulkan kembali adalah partikel yang bergerak sangat dekat ke arah inti atom emas.",
+     "truth": true,
+     "atom": "kim.atom.percobaan_rutherford",
+     "why": "Tolakan listrik makin kuat jika jaraknya makin dekat; hanya partikel alfa yang hampir menabrak inti kecil dan positif itu yang terbalik arahnya."
+    },
+    {
+     "text": "Sebagian besar partikel alfa dipantulkan kembali oleh lempeng emas.",
+     "truth": false,
+     "atom": "kim.atom.percobaan_rutherford",
+     "why": "Hampir semua partikel alfa menembus lurus karena atom sebagian besar ruang kosong; pantulan balik hanya terjadi sangat jarang.",
+     "true_version": "Hampir semua partikel alfa menembus lempeng emas tanpa dibelokkan; hanya sangat sedikit yang dipantulkan kembali.",
+     "misconception": "Logam padat seperti emas dikira memantulkan sebagian besar partikel yang ditembakkan."
+    },
+    {
+     "text": "Partikel alfa dibelokkan karena ditarik oleh elektron-elektron atom emas.",
+     "truth": false,
+     "atom": "kim.atom.percobaan_rutherford",
+     "why": "Massa partikel alfa sekitar 7.000 kali massa elektron, sehingga elektron hampir tidak mengubah arahnya. Pembelokan disebabkan tolakan inti positif.",
+     "true_version": "Partikel alfa dibelokkan karena ditolak oleh inti atom emas yang bermuatan positif.",
+     "misconception": "Partikel bermuatan positif dikira dibelokkan terutama oleh tarikan elektron."
+    },
+    {
+     "text": "Percobaan hamburan sinar alfa menunjukkan bahwa inti atom tersusun atas proton dan neutron.",
+     "truth": false,
+     "atom": "kim.atom.percobaan_rutherford",
+     "why": "Percobaan ini hanya menunjukkan bahwa ada inti yang kecil, padat dan positif. Neutron baru ditemukan Chadwick pada 1932.",
+     "true_version": "Percobaan hamburan sinar alfa menunjukkan adanya inti atom yang kecil, padat dan bermuatan positif, tanpa menunjukkan penyusunnya.",
+     "misconception": "Semua pengetahuan tentang inti atom dikira berasal dari percobaan Rutherford."
+    }
+   ],
+   "explanation": "Pola hamburan (hampir semua lurus, sedikit dibelokkan, sangat sedikit memantul) berarti atom hampir kosong, dengan muatan positif dan hampir seluruh massanya terpusat di inti yang sangat kecil. Yang membelokkan partikel alfa adalah tolakan inti, bukan elektron."
+  },
+  {
+   "id": "kim.atom.percobaan_rutherford.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.percobaan_rutherford"
+   ],
+   "exam_only": false,
+   "stem": "Dalam percobaan hamburan sinar alfa, pengamatan bahwa hampir semua partikel alfa menembus lempeng emas tanpa dibelokkan menunjukkan bahwa ...",
+   "options": [
+    {
+     "text": "inti atom bermuatan negatif",
+     "misconception": "Partikel yang lewat lurus dikira menandakan inti bermuatan negatif, padahal pengamatan ini tidak berkaitan dengan tanda muatan inti; pembelokan menunjukkan inti positif."
+    },
+    {
+     "text": "sebagian besar volume atom adalah ruang kosong"
+    },
+    {
+     "text": "atom emas tidak memiliki inti",
+     "misconception": "Karena kebanyakan partikel lewat lurus, inti dikira tidak ada, padahal partikel yang dibelokkan dan dipantulkan membuktikan adanya inti."
+    },
+    {
+     "text": "partikel alfa tidak bermuatan",
+     "misconception": "Partikel alfa dikira netral, padahal muatannya +2."
+    },
+    {
+     "text": "massa atom tersebar merata di seluruh volume atom",
+     "misconception": "Gambaran model Thomson dipakai, padahal adanya pantulan balik menunjukkan massa terpusat di inti."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Partikel alfa yang tidak menemui apa-apa di jalurnya lewat lurus. Karena hampir semuanya lurus, sebagian besar ruang di dalam atom harus kosong; inti hanya menempati bagian yang sangat kecil."
+  },
+  {
+   "id": "kim.atom.percobaan_rutherford.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.percobaan_rutherford"
+   ],
+   "exam_only": false,
+   "stem": "Jari-jari atom emas sekitar 1,4 × 10⁻¹⁰ m dan jari-jari intinya sekitar 7 × 10⁻¹⁵ m. Jika inti atom emas digambarkan sebagai bola berjari-jari 1 cm dengan skala yang sama, jari-jari atomnya kira-kira menjadi ...",
+   "options": [
+    {
+     "text": "2 cm",
+     "misconception": "Inti dan atom dikira berukuran hampir sama, padahal perbandingan jari-jarinya sekitar 20.000."
+    },
+    {
+     "text": "2 m",
+     "misconception": "Pangkat sepuluh salah dihitung: 1,4 × 10⁻¹⁰ / 7 × 10⁻¹⁵ = 2 × 10⁴, bukan 2 × 10²."
+    },
+    {
+     "text": "20 m",
+     "misconception": "Pangkat sepuluh salah dihitung: perbandingannya 2 × 10⁴, bukan 2 × 10³."
+    },
+    {
+     "text": "200 m"
+    },
+    {
+     "text": "8 × 10¹² cm",
+     "misconception": "Perbandingan volume (jari-jari dipangkatkan tiga) dipakai, padahal yang ditanyakan jari-jari."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Perbandingan jari-jari = 1,4 × 10⁻¹⁰ m / 7 × 10⁻¹⁵ m = 2 × 10⁴. Jadi inti 1 cm berarti atom berjari-jari 2 × 10⁴ cm = 200 m. Gambaran ini menunjukkan betapa kosongnya atom."
+  },
+  {
+   "id": "kim.atom.spektrometri_massa_isotop.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.spektrometri_massa_isotop"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang spektrum massa.",
+   "statements": [
+    {
+     "text": "Tinggi relatif puncak isotop pada spektrum massa suatu unsur sebanding dengan kelimpahan isotop tersebut.",
+     "truth": true,
+     "atom": "kim.atom.spektrometri_massa_isotop",
+     "why": "Detektor menghitung banyaknya ion pada tiap m/z; isotop yang lebih melimpah menghasilkan lebih banyak ion."
+    },
+    {
+     "text": "Puncak pada m/z 72 dalam spektrum massa Cl₂ berasal dari isotop klorin bermassa 72.",
+     "truth": false,
+     "atom": "kim.atom.spektrometri_massa_isotop",
+     "why": "Klorin hanya memiliki isotop stabil ³⁵Cl dan ³⁷Cl. Puncak m/z 72 adalah ion molekul yang berisi satu atom ³⁵Cl dan satu atom ³⁷Cl.",
+     "true_version": "Puncak m/z 72 dalam spektrum massa Cl₂ berasal dari molekul ³⁵Cl³⁷Cl.",
+     "misconception": "Setiap puncak pada spektrum massa dikira satu isotop, juga pada spektrum molekul."
+    },
+    {
+     "text": "Pada spektrum massa magnesium, ion ²⁴Mg⁺ dan ion ²⁶Mg⁺ muncul sebagai dua puncak terpisah.",
+     "truth": true,
+     "atom": "kim.atom.spektrometri_massa_isotop",
+     "why": "Kedua ion bermuatan sama tetapi massanya berbeda, jadi m/z-nya berbeda (24 dan 26) dan dipisahkan oleh spektrometer."
+    },
+    {
+     "text": "Spektrum massa gas klorin (Cl₂) memiliki puncak ion molekul pada m/z 70, 72 dan 74.",
+     "truth": true,
+     "atom": "kim.atom.spektrometri_massa_isotop",
+     "why": "Molekul Cl₂ dapat berupa ³⁵Cl³⁵Cl (70), ³⁵Cl³⁷Cl (72) atau ³⁷Cl³⁷Cl (74)."
+    }
+   ],
+   "explanation": "Spektrometer massa memisahkan ion menurut m/z. Untuk atom tunggal, satu puncak berarti satu isotop dan tingginya menunjukkan kelimpahan. Untuk molekul, puncak menunjukkan kombinasi isotop di dalam molekul, sehingga jumlah puncaknya bisa lebih banyak daripada jumlah isotop."
+  },
+  {
+   "id": "kim.atom.spektrometri_massa_isotop.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.spektrometri_massa_isotop"
+   ],
+   "exam_only": false,
+   "stem": "Spektrum massa magnesium (ion Mg⁺) menunjukkan puncak pada m/z 24, 25 dan 26 dengan tinggi relatif 79 : 10 : 11. Kesimpulan yang benar adalah ...",
+   "options": [
+    {
+     "text": "magnesium memiliki tiga isotop, dan ²⁴Mg yang paling melimpah"
+    },
+    {
+     "text": "magnesium memiliki tiga alotrop dengan massa berbeda",
+     "misconception": "Isotop (atom satu unsur dengan jumlah neutron berbeda) tertukar dengan alotrop (bentuk struktur berbeda dari satu unsur)."
+    },
+    {
+     "text": "atom ²⁶Mg memiliki proton lebih banyak daripada atom ²⁴Mg",
+     "misconception": "Isotop yang lebih berat dikira berproton lebih banyak, padahal semua isotop Mg berproton 12; bedanya pada jumlah neutron."
+    },
+    {
+     "text": "massa atom relatif magnesium sama dengan 25 karena puncak tengah berada pada m/z 25",
+     "misconception": "Ar dikira nilai tengah nomor massa isotop, padahal Ar adalah rata-rata berbobot kelimpahan; karena ²⁴Mg dominan, Ar Mg sekitar 24,3."
+    },
+    {
+     "text": "ketiga isotop magnesium memiliki sifat kimia yang sangat berbeda",
+     "misconception": "Massa yang berbeda dikira mengubah sifat kimia, padahal sifat kimia ditentukan oleh elektron, yang sama untuk semua isotop."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Setiap puncak ion Mg⁺ adalah satu isotop, dan tinggi puncak sebanding dengan kelimpahannya. Puncak m/z 24 paling tinggi (79), jadi ²⁴Mg paling melimpah. Semua isotop Mg memiliki 12 proton dan 12 elektron, sehingga sifat kimianya sama."
+  },
+  {
+   "id": "kim.atom.spektrometri_massa_isotop.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.spektrometri_massa_isotop"
+   ],
+   "exam_only": false,
+   "stem": "Dalam spektrometer massa, ion ³²S²⁺ akan tercatat pada m/z ...",
+   "options": [
+    {
+     "text": "32",
+     "misconception": "m/z dikira selalu sama dengan massa ion, padahal massa harus dibagi muatannya; ini hanya benar untuk ion bermuatan +1."
+    },
+    {
+     "text": "64",
+     "misconception": "Massa dikalikan dengan muatan, padahal m/z adalah massa dibagi muatan."
+    },
+    {
+     "text": "30",
+     "misconception": "Lepasnya dua elektron dikira mengurangi nomor massa sebesar 2, padahal massa elektron sangat kecil dan tidak masuk nomor massa."
+    },
+    {
+     "text": "tidak tercatat, karena spektrometer massa hanya mendeteksi ion bermuatan +1",
+     "misconception": "Spektrometer massa dikira hanya mendeteksi ion +1, padahal ion bermuatan lebih tinggi juga dipisahkan, menurut m/z-nya."
+    },
+    {
+     "text": "16"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Spektrometer massa memisahkan ion menurut massa dibagi muatan. Untuk ³²S²⁺: m/z = 32 / 2 = 16. Ion bermuatan +2 dibelokkan seperti ion +1 yang massanya setengahnya."
+  },
+  {
+   "id": "kim.atom.pola_isotop_cl_br.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.pola_isotop_cl_br"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang puncak ion molekul pada spektrum massa senyawa yang mengandung klorin atau bromin (isotop C dan H diabaikan).",
+   "statements": [
+    {
+     "text": "Senyawa yang mengandung satu atom bromin memberi puncak M dan M+2 yang tingginya hampir sama.",
+     "truth": true,
+     "atom": "kim.atom.pola_isotop_cl_br",
+     "why": "Kelimpahan ⁷⁹Br (50,7%) dan ⁸¹Br (49,3%) hampir sama, jadi kedua jenis molekul terbentuk hampir sama banyak."
+    },
+    {
+     "text": "Senyawa yang mengandung satu atom klorin memberi puncak M dan M+2 dengan perbandingan tinggi 1 : 3.",
+     "truth": false,
+     "atom": "kim.atom.pola_isotop_cl_br",
+     "why": "Isotop yang lebih ringan, ³⁵Cl, adalah yang lebih melimpah (sekitar 3 : 1 terhadap ³⁷Cl), jadi puncak M lebih tinggi daripada M+2.",
+     "true_version": "Senyawa yang mengandung satu atom klorin memberi puncak M dan M+2 dengan perbandingan tinggi 3 : 1.",
+     "misconception": "Isotop klorin yang lebih berat dikira yang lebih melimpah, sehingga perbandingannya terbalik."
+    },
+    {
+     "text": "Spektrum massa Br₂ memiliki tiga puncak ion molekul dengan perbandingan tinggi kira-kira 1 : 2 : 1.",
+     "truth": true,
+     "atom": "kim.atom.pola_isotop_cl_br",
+     "why": "Dengan peluang 1/2 untuk tiap isotop: ⁷⁹Br⁷⁹Br = 1/4, ⁷⁹Br⁸¹Br dan ⁸¹Br⁷⁹Br = 2/4, ⁸¹Br⁸¹Br = 1/4."
+    },
+    {
+     "text": "Senyawa yang mengandung dua atom klorin memberi puncak M : M+2 : M+4 dengan perbandingan 3 : 2 : 1.",
+     "truth": false,
+     "atom": "kim.atom.pola_isotop_cl_br",
+     "why": "Peluang kombinasi harus dikalikan: (3/4)² : 2 × (3/4)(1/4) : (1/4)² = 9 : 6 : 1.",
+     "true_version": "Senyawa yang mengandung dua atom klorin memberi puncak M : M+2 : M+4 dengan perbandingan 9 : 6 : 1.",
+     "misconception": "Perbandingan puncak untuk dua atom dikira cukup diturunkan satu per satu, bukan dihitung dengan mengalikan peluang tiap isotop."
+    }
+   ],
+   "explanation": "Kuncinya perbandingan isotop (Cl 3 : 1, Br 1 : 1) dan perkalian peluang untuk tiap kombinasi atom. Satu Cl: 3 : 1; satu Br: 1 : 1; dua Cl: 9 : 6 : 1; dua Br: 1 : 2 : 1; satu Cl dan satu Br: 3 : 4 : 1."
+  },
+  {
+   "id": "kim.atom.pola_isotop_cl_br.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.pola_isotop_cl_br"
+   ],
+   "exam_only": false,
+   "stem": "Spektrum massa suatu senyawa organik menunjukkan puncak ion molekul pada m/z 156 dan 158 dengan tinggi hampir sama, tanpa puncak berarti pada m/z 160. Senyawa ini kemungkinan besar mengandung ...",
+   "options": [
+    {
+     "text": "tepat satu atom klorin",
+     "misconception": "Pola klorin dikira 1 : 1, padahal satu atom Cl memberi M : M+2 = 3 : 1."
+    },
+    {
+     "text": "tepat satu atom bromin"
+    },
+    {
+     "text": "dua atom bromin",
+     "misconception": "Dua atom Br dikira memberi dua puncak sama tinggi, padahal Br₂ memberi tiga puncak M, M+2, M+4 dengan perbandingan 1 : 2 : 1."
+    },
+    {
+     "text": "dua atom klorin",
+     "misconception": "Banyaknya puncak dikira menunjukkan banyaknya atom Cl, padahal dua atom Cl memberi tiga puncak 9 : 6 : 1."
+    },
+    {
+     "text": "satu atom klorin dan satu atom bromin",
+     "misconception": "Gabungan Cl dan Br dikira memberi dua puncak, padahal pola gabungan ini 3 : 4 : 1 dengan puncak M+4."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Dua puncak berselisih 2 satuan dengan tinggi hampir sama dan tanpa M+4 adalah ciri satu atom bromin (⁷⁹Br : ⁸¹Br ≈ 1 : 1). Contohnya bromobenzena, C₆H₅Br: 6 × 12 + 5 × 1 + 79 = 156."
+  },
+  {
+   "id": "kim.atom.pola_isotop_cl_br.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.pola_isotop_cl_br"
+   ],
+   "exam_only": false,
+   "stem": "Pada spektrum massa diklorometana (CH₂Cl₂), puncak ion molekul M (m/z 84) mempunyai tinggi {h} satuan. Anggap ³⁵Cl : ³⁷Cl = 3 : 1 dan abaikan isotop C dan H. Berapa tinggi puncak M+4 (m/z 88)?",
+   "template": {
+    "vars": {
+     "h": [
+      450,
+      900,
+      0
+     ]
+    },
+    "answer": "h * (1/4)**2 / (3/4)**2",
+    "steps": [
+     {
+      "text": "Peluang M (dua ³⁵Cl) = (3/4)²",
+      "expr": "(3/4)**2"
+     },
+     {
+      "text": "Peluang M+4 (dua ³⁷Cl) = (1/4)²",
+      "expr": "(1/4)**2"
+     },
+     {
+      "text": "Perbandingan M+4 : M = (1/4)² / (3/4)² = 1 : 9",
+      "expr": "(1/4)**2 / (3/4)**2"
+     },
+     {
+      "text": "Tinggi M+4 = {h} × 1/9",
+      "expr": "h * (1/4)**2 / (3/4)**2"
+     }
+    ],
+    "unit": "satuan",
+    "tolerance": 0.01
+   },
+   "explanation": "Kedua atom Cl dipilih bebas: peluang dua ³⁵Cl = 9/16, satu ³⁵Cl dan satu ³⁷Cl = 6/16, dua ³⁷Cl = 1/16. Jadi M : M+2 : M+4 = 9 : 6 : 1, dan tinggi M+4 sepersembilan tinggi M."
+  },
+  {
+   "id": "kim.atom.pola_isotop_cl_br.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.pola_isotop_cl_br"
+   ],
+   "exam_only": false,
+   "stem": "Bromoklorometana (CH₂BrCl) mengandung satu atom Cl dan satu atom Br. Pada spektrum massanya, puncak ion molekul M (m/z 128) mempunyai tinggi {h} satuan. Anggap ³⁵Cl : ³⁷Cl = 3 : 1 dan ⁷⁹Br : ⁸¹Br = 1 : 1, abaikan isotop C dan H. Berapa tinggi puncak M+2 (m/z 130)?",
+   "template": {
+    "vars": {
+     "h": [
+      30,
+      90,
+      0
+     ]
+    },
+    "answer": "h * (1/4*1/2 + 3/4*1/2) / (3/4*1/2)",
+    "steps": [
+     {
+      "text": "Peluang M (³⁵Cl dan ⁷⁹Br) = 3/4 × 1/2",
+      "expr": "3/4*1/2"
+     },
+     {
+      "text": "Peluang M+2 = (³⁷Cl dan ⁷⁹Br) + (³⁵Cl dan ⁸¹Br) = 1/4 × 1/2 + 3/4 × 1/2",
+      "expr": "1/4*1/2 + 3/4*1/2"
+     },
+     {
+      "text": "Perbandingan M+2 : M = 0,5 / 0,375 = 4 : 3",
+      "expr": "(1/4*1/2 + 3/4*1/2) / (3/4*1/2)"
+     },
+     {
+      "text": "Tinggi M+2 = {h} × 4/3",
+      "expr": "h * (1/4*1/2 + 3/4*1/2) / (3/4*1/2)"
+     }
+    ],
+    "unit": "satuan",
+    "tolerance": 0.01
+   },
+   "explanation": "Puncak M+2 berasal dari dua kombinasi sekaligus: ³⁷Cl dengan ⁷⁹Br dan ³⁵Cl dengan ⁸¹Br. Jumlah peluangnya 1/2, sedangkan peluang M hanya 3/8, sehingga M : M+2 : M+4 = 3 : 4 : 1 dan puncak M+2 lebih tinggi daripada M."
+  },
+  {
+   "id": "kim.atom.gaya_inti_stabilitas.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.gaya_inti_stabilitas"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang gaya inti dan kestabilan inti.",
+   "statements": [
+    {
+     "text": "Nuklida stabil selalu memiliki jumlah neutron yang sama dengan jumlah proton.",
+     "truth": false,
+     "atom": "kim.atom.gaya_inti_stabilitas",
+     "why": "n/p ≈ 1 hanya berlaku untuk unsur ringan; misalnya ⁵⁶Fe (30 neutron, 26 proton) dan ²⁰⁸Pb (126 neutron, 82 proton) stabil.",
+     "true_version": "Nuklida stabil ringan memiliki n/p sekitar 1, sedangkan nuklida stabil berat memiliki n/p sampai sekitar 1,5.",
+     "misconception": "Aturan n/p = 1 untuk unsur ringan dikira berlaku untuk semua unsur."
+    },
+    {
+     "text": "Gaya inti kuat bekerja pada jarak berapa pun, seperti gaya listrik.",
+     "truth": false,
+     "atom": "kim.atom.gaya_inti_stabilitas",
+     "why": "Gaya inti kuat hanya terasa antara nukleon yang bersebelahan, pada jarak berorde 10⁻¹⁵ m; di luar itu gaya ini hampir hilang, sedangkan tolakan listrik tetap bekerja.",
+     "true_version": "Gaya inti kuat hanya bekerja pada jarak yang sangat pendek, kira-kira seukuran inti (orde 10⁻¹⁵ m).",
+     "misconception": "Gaya inti kuat dikira berjangkauan jauh seperti gaya listrik."
+    },
+    {
+     "text": "Nuklida stabil yang berat memiliki perbandingan n/p lebih besar daripada nuklida stabil yang ringan.",
+     "truth": true,
+     "atom": "kim.atom.gaya_inti_stabilitas",
+     "why": "Pita kestabilan melengkung ke atas: n/p ≈ 1 untuk unsur ringan dan naik sampai sekitar 1,5 untuk unsur berat seperti ²⁰⁸Pb."
+    },
+    {
+     "text": "Gaya inti kuat bekerja antara proton dan proton, proton dan neutron, serta neutron dan neutron.",
+     "truth": true,
+     "atom": "kim.atom.gaya_inti_stabilitas",
+     "why": "Gaya inti kuat tidak bergantung pada muatan; semua nukleon saling tarik dengan gaya ini."
+    }
+   ],
+   "explanation": "Kestabilan inti adalah keseimbangan antara tarikan gaya inti kuat yang berjangkauan pendek dan tolakan listrik antarproton yang berjangkauan jauh. Makin banyak proton, makin banyak neutron tambahan yang diperlukan, sehingga n/p nuklida stabil naik dengan Z."
+  },
+  {
+   "id": "kim.atom.gaya_inti_stabilitas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.gaya_inti_stabilitas"
+   ],
+   "exam_only": false,
+   "stem": "Mengapa nuklida stabil yang berat memerlukan neutron lebih banyak daripada proton?",
+   "options": [
+    {
+     "text": "Neutron bermuatan negatif sehingga menetralkan muatan proton.",
+     "misconception": "Neutron dikira bermuatan negatif, padahal neutron tidak bermuatan."
+    },
+    {
+     "text": "Neutron menahan elektron agar tetap berada di sekitar inti.",
+     "misconception": "Kestabilan inti dikira berkaitan dengan elektron, padahal yang menentukan adalah gaya di dalam inti."
+    },
+    {
+     "text": "Neutron tidak terkena gaya inti kuat, sehingga dapat mengisi ruang di antara proton.",
+     "misconception": "Neutron dikira tidak ikut gaya inti kuat, padahal neutron justru menambah tarikan gaya inti kuat."
+    },
+    {
+     "text": "Neutron menambah tarikan gaya inti kuat tanpa menambah tolakan listrik antarproton."
+    },
+    {
+     "text": "Makin banyak neutron, makin kecil massa inti, sehingga inti lebih stabil.",
+     "misconception": "Penambahan neutron dikira mengurangi massa inti, padahal setiap neutron menambah massa inti."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Tolakan listrik bekerja antara setiap pasangan proton di seluruh inti, sedangkan gaya inti kuat hanya antara nukleon yang berdekatan. Pada inti besar tolakan tumbuh lebih cepat, sehingga perlu neutron tambahan yang ikut menarik tetapi tidak bermuatan."
+  },
+  {
+   "id": "kim.atom.gaya_inti_stabilitas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.gaya_inti_stabilitas"
+   ],
+   "exam_only": false,
+   "stem": "Nuklida manakah yang tidak stabil (radioaktif)?",
+   "options": [
+    {
+     "text": "²²²₈₆Rn"
+    },
+    {
+     "text": "¹²₆C",
+     "misconception": "Karbon dikira radioaktif karena dipakai dalam penanggalan radiokarbon, padahal yang radioaktif ¹⁴C, bukan ¹²C."
+    },
+    {
+     "text": "⁴⁰₂₀Ca",
+     "misconception": "n/p = 1 dikira hanya stabil untuk unsur yang sangat ringan, padahal untuk Z = 20 nilai ini masih di dalam pita kestabilan."
+    },
+    {
+     "text": "⁵⁶₂₆Fe",
+     "misconception": "Nuklida yang neutronnya lebih banyak daripada protonnya dikira selalu tidak stabil."
+    },
+    {
+     "text": "²⁰⁸₈₂Pb",
+     "misconception": "n/p ≈ 1,54 dikira terlalu jauh dari 1, padahal untuk Z = 82 nilai ini tepat berada di pita kestabilan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tidak ada nuklida stabil dengan Z > 83, jadi radon (Z = 86) pasti radioaktif. Keempat nuklida lainnya stabil: n/p-nya sesuai dengan pita kestabilan untuk nomor atomnya."
+  },
+  {
+   "id": "kim.atom.peluruhan_alfa.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.peluruhan_alfa"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang peluruhan alfa.",
+   "statements": [
+    {
+     "text": "Partikel alfa sama dengan atom helium netral yang memiliki dua elektron.",
+     "truth": false,
+     "atom": "kim.atom.peluruhan_alfa",
+     "why": "Partikel alfa hanya terdiri atas 2 proton dan 2 neutron, tanpa elektron, sehingga bermuatan +2.",
+     "true_version": "Partikel alfa adalah inti helium (⁴₂He²⁺) tanpa elektron.",
+     "misconception": "Partikel alfa dikira atom helium lengkap dengan elektronnya."
+    },
+    {
+     "text": "Peluruhan alfa inti ²²⁶₈₈Ra menghasilkan inti ²²²₈₆Rn.",
+     "truth": true,
+     "atom": "kim.atom.peluruhan_alfa",
+     "why": "A turun 4 (226 → 222) dan Z turun 2 (88 → 86); unsur dengan Z = 86 adalah radon."
+    },
+    {
+     "text": "Pada peluruhan alfa, nomor massa inti turun 2 dan nomor atomnya turun 4.",
+     "truth": false,
+     "atom": "kim.atom.peluruhan_alfa",
+     "why": "Partikel alfa membawa 4 nukleon (A = 4), di antaranya 2 proton (Z = 2).",
+     "true_version": "Pada peluruhan alfa, nomor massa inti turun 4 dan nomor atomnya turun 2.",
+     "misconception": "Perubahan nomor massa dan nomor atom pada peluruhan alfa tertukar."
+    },
+    {
+     "text": "Inti hasil peluruhan alfa masih merupakan isotop dari unsur semula.",
+     "truth": false,
+     "atom": "kim.atom.peluruhan_alfa",
+     "why": "Nomor atom berubah (turun 2), jadi inti hasilnya adalah unsur lain, bukan isotop unsur semula.",
+     "true_version": "Inti hasil peluruhan alfa adalah unsur lain, dengan nomor atom 2 lebih kecil daripada unsur semula.",
+     "misconception": "Peluruhan dikira hanya mengubah massa inti tanpa mengubah jenis unsurnya."
+    }
+   ],
+   "explanation": "Partikel alfa adalah ⁴₂He: inti induk kehilangan 4 nukleon, termasuk 2 proton. Karena nomor atom turun 2, peluruhan alfa selalu menghasilkan unsur lain."
+  },
+  {
+   "id": "kim.atom.peluruhan_alfa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.peluruhan_alfa"
+   ],
+   "exam_only": false,
+   "stem": "Polonium-210 (Z = 84) meluruh dengan memancarkan partikel alfa. Inti yang terbentuk adalah ...",
+   "options": [
+    {
+     "text": "²⁰⁶₈₄Po",
+     "misconception": "Hanya nomor massa yang dikurangi, padahal partikel alfa juga membawa 2 proton."
+    },
+    {
+     "text": "²⁰⁸₈₂Pb",
+     "misconception": "Nomor massa dikira turun 2 seperti nomor atom, padahal partikel alfa membawa 4 nukleon."
+    },
+    {
+     "text": "²⁰⁶₈₂Pb"
+    },
+    {
+     "text": "²¹⁰₈₅At",
+     "misconception": "Peluruhan alfa tertukar dengan peluruhan β⁻ (A tetap, Z naik 1)."
+    },
+    {
+     "text": "²⁰⁶₈₀Hg",
+     "misconception": "Nomor atom dikira turun 4 seperti nomor massa."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A: 210 − 4 = 206; Z: 84 − 2 = 82, yaitu timbal. Jadi ²¹⁰₈₄Po → ²⁰⁶₈₂Pb + ⁴₂He."
+  },
+  {
+   "id": "kim.atom.peluruhan_alfa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.peluruhan_alfa"
+   ],
+   "exam_only": false,
+   "stem": "Inti ²³⁸₉₂U meluruh dengan memancarkan partikel alfa menjadi ²³⁴₉₀Th. Bagaimana perbandingan jumlah neutron terhadap proton (n/p) berubah?",
+   "options": [
+    {
+     "text": "n/p turun, karena inti kehilangan neutron",
+     "misconception": "Hilangnya neutron dikira pasti menurunkan n/p, padahal proton juga hilang dalam jumlah yang sama."
+    },
+    {
+     "text": "n/p tetap, karena proton dan neutron yang hilang sama banyak",
+     "misconception": "Pengurangan jumlah yang sama pada pembilang dan penyebut dikira membuat perbandingan tetap; ini hanya benar jika n = p."
+    },
+    {
+     "text": "n/p turun tajam menjadi sekitar 1,0",
+     "misconception": "Peluruhan alfa dikira langsung membawa inti ke n/p = 1 karena partikel alfa sendiri ber-n/p 1."
+    },
+    {
+     "text": "n/p naik dua kali lipat",
+     "misconception": "Perubahan kecil pada jumlah nukleon dikira mengubah perbandingan secara besar."
+    },
+    {
+     "text": "n/p naik sedikit, dari sekitar 1,59 menjadi 1,60"
+    }
+   ],
+   "answer": "E",
+   "explanation": "U-238: n = 238 − 92 = 146, n/p = 146/92 ≈ 1,59. Th-234: n = 234 − 90 = 144, n/p = 144/90 = 1,60. Karena inti berat memiliki n > p, kehilangan 2 proton dan 2 neutron menaikkan n/p sedikit."
+  },
+  {
+   "id": "kim.atom.peluruhan_beta_minus.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.peluruhan_beta_minus"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang peluruhan beta minus (β⁻).",
+   "statements": [
+    {
+     "text": "Peluruhan β⁻ menurunkan nomor massa sebesar 1 karena inti kehilangan sebuah elektron.",
+     "truth": false,
+     "atom": "kim.atom.peluruhan_beta_minus",
+     "why": "Elektron bernomor massa 0 (⁰₋₁e). Satu neutron diganti satu proton, jadi jumlah nukleon tetap.",
+     "true_version": "Peluruhan β⁻ tidak mengubah nomor massa; nomor atom naik 1.",
+     "misconception": "Setiap partikel yang dipancarkan dikira mengurangi nomor massa inti."
+    },
+    {
+     "text": "Pada peluruhan β⁻, jumlah neutron inti berkurang 1 dan jumlah proton bertambah 1.",
+     "truth": true,
+     "atom": "kim.atom.peluruhan_beta_minus",
+     "why": "Sebuah neutron di dalam inti berubah menjadi proton sambil memancarkan elektron dan antineutrino."
+    },
+    {
+     "text": "Partikel β⁻ adalah elektron yang terlepas dari kulit terluar atom.",
+     "truth": false,
+     "atom": "kim.atom.peluruhan_beta_minus",
+     "why": "Elektron β⁻ tercipta di inti ketika neutron berubah menjadi proton; elektron yang lepas dari kulit atom hanya menghasilkan ion, bukan peluruhan inti.",
+     "true_version": "Partikel β⁻ adalah elektron yang tercipta di dalam inti ketika sebuah neutron berubah menjadi proton.",
+     "misconception": "Karena partikel β⁻ adalah elektron, partikel itu dikira berasal dari kulit elektron atom."
+    },
+    {
+     "text": "Peluruhan β⁻ inti ⁹⁰₃₈Sr menghasilkan inti ⁹⁰₃₉Y.",
+     "truth": true,
+     "atom": "kim.atom.peluruhan_beta_minus",
+     "why": "A tetap 90 dan Z naik dari 38 menjadi 39; unsur dengan Z = 39 adalah itrium."
+    }
+   ],
+   "explanation": "Inti peluruhan β⁻ adalah perubahan ¹₀n → ¹₁p + ⁰₋₁e + ν̄ di dalam inti. Jumlah nukleon tetap (A tetap), proton bertambah satu (Z naik 1), sehingga terbentuk unsur satu nomor atom di atasnya."
+  },
+  {
+   "id": "kim.atom.peluruhan_beta_minus.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.peluruhan_beta_minus"
+   ],
+   "exam_only": false,
+   "stem": "Iodin-131 (Z = 53), yang dipakai dalam pengobatan kelenjar tiroid, meluruh dengan memancarkan partikel β⁻. Inti yang terbentuk adalah ...",
+   "options": [
+    {
+     "text": "¹³¹₅₂Te",
+     "misconception": "Memancarkan partikel bermuatan negatif dikira menurunkan nomor atom, padahal pada β⁻ sebuah neutron menjadi proton sehingga Z naik."
+    },
+    {
+     "text": "¹³¹₅₄Xe"
+    },
+    {
+     "text": "¹³⁰₅₃I",
+     "misconception": "Memancarkan elektron dikira mengurangi nomor massa 1 tanpa mengubah unsur."
+    },
+    {
+     "text": "¹³⁰₅₄Xe",
+     "misconception": "Nomor massa dikira ikut turun 1 karena ada partikel yang keluar, padahal elektron bernomor massa 0."
+    },
+    {
+     "text": "¹²⁷₅₁Sb",
+     "misconception": "Peluruhan β⁻ tertukar dengan peluruhan alfa (A turun 4, Z turun 2)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada β⁻, A tetap (131) dan Z naik 1 (53 → 54). Unsur dengan Z = 54 adalah xenon: ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e."
+  },
+  {
+   "id": "kim.atom.peluruhan_beta_minus.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.peluruhan_beta_minus"
+   ],
+   "exam_only": false,
+   "stem": "Pada peluruhan β⁻, besaran inti manakah yang tidak berubah?",
+   "options": [
+    {
+     "text": "Nomor atom",
+     "misconception": "Nomor atom dikira tetap karena partikel β⁻ hanya elektron, padahal sebuah neutron berubah menjadi proton sehingga Z naik 1."
+    },
+    {
+     "text": "Jumlah neutron",
+     "misconception": "Partikel β⁻ dikira berasal dari luar inti sehingga isi inti tidak berubah, padahal satu neutron berubah menjadi proton."
+    },
+    {
+     "text": "Jenis unsur",
+     "misconception": "Peluruhan yang tidak mengubah massa dikira tidak mengubah unsur, padahal Z naik 1 sehingga unsurnya berganti."
+    },
+    {
+     "text": "Nomor massa (jumlah nukleon)"
+    },
+    {
+     "text": "Perbandingan n/p",
+     "misconception": "n/p dikira tetap, padahal n turun 1 dan p naik 1 sehingga n/p turun."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Satu neutron berubah menjadi satu proton, jadi jumlah nukleon (A) tetap, sedangkan Z, jumlah neutron, jenis unsur dan n/p berubah. Karena n/p turun, peluruhan β⁻ membawa inti yang kelebihan neutron mendekati pita kestabilan."
+  },
+  {
+   "id": "kim.atom.konstanta_peluruhan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.konstanta_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Suatu radionuklida memiliki waktu paruh 6,0 jam. Berapakah konstanta peluruhannya?",
+   "options": [
+    {
+     "text": "8,66 jam⁻¹",
+     "misconception": "Rumus dibalik menjadi λ = t½ / ln 2, padahal λ berbanding terbalik dengan t½."
+    },
+    {
+     "text": "0,167 jam⁻¹",
+     "misconception": "Menganggap λ = 1 / t½, lupa faktor ln 2."
+    },
+    {
+     "text": "0,116 jam⁻¹"
+    },
+    {
+     "text": "4,16 jam⁻¹",
+     "misconception": "Mengalikan ln 2 dengan t½, padahal ln 2 harus dibagi t½."
+    },
+    {
+     "text": "0,0833 jam⁻¹",
+     "misconception": "Menganggap λ = 1 / (2 t½) karena 'paruh' berarti setengah, padahal faktor yang benar adalah ln 2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "λ = ln 2 / t½ = 0,693 / 6,0 jam = 0,116 jam⁻¹. Konstanta peluruhan berbanding terbalik dengan waktu paruh, dan satuannya adalah kebalikan satuan waktu yang dipakai."
+  },
+  {
+   "id": "kim.atom.konstanta_peluruhan.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.konstanta_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang konstanta peluruhan λ dan persamaan N = N₀ e^(−λt) berikut.",
+   "statements": [
+    {
+     "text": "Makin besar konstanta peluruhan suatu radionuklida, makin pendek waktu paruhnya.",
+     "truth": true,
+     "atom": "kim.atom.konstanta_peluruhan",
+     "why": "t½ = ln 2 / λ, sehingga λ yang besar memberi t½ yang kecil: inti meluruh lebih cepat."
+    },
+    {
+     "text": "Konstanta peluruhan suatu radionuklida bertambah besar jika sampelnya dipanaskan.",
+     "truth": false,
+     "atom": "kim.atom.konstanta_peluruhan",
+     "why": "Peluruhan terjadi di dalam inti; suhu, tekanan dan bentuk senyawa praktis tidak mengubah λ.",
+     "true_version": "Konstanta peluruhan suatu radionuklida praktis tidak berubah oleh suhu, tekanan atau bentuk senyawanya.",
+     "misconception": "Peluruhan inti dikira seperti reaksi kimia biasa yang makin cepat bila suhunya dinaikkan."
+    },
+    {
+     "text": "Persamaan N = N₀ e^(−λt) dapat dipakai untuk menghitung sisa inti setelah waktu yang bukan kelipatan bulat waktu paruh.",
+     "truth": true,
+     "atom": "kim.atom.konstanta_peluruhan",
+     "why": "Persamaan eksponensial berlaku untuk sembarang t; t tidak harus 1, 2, 3, … kali t½."
+    },
+    {
+     "text": "Jika waktu paruh dinyatakan dalam hari, konstanta peluruhan yang diperoleh boleh langsung dipakai dengan waktu t dalam detik pada persamaan N = N₀ e^(−λt).",
+     "truth": false,
+     "atom": "kim.atom.konstanta_peluruhan",
+     "why": "Hasil kali λt harus tak bersatuan; λ dalam hari⁻¹ hanya cocok dengan t dalam hari.",
+     "true_version": "Satuan konstanta peluruhan dan waktu t harus cocok, misalnya λ dalam hari⁻¹ dengan t dalam hari.",
+     "misconception": "Satuan λ dan t dianggap tidak perlu disamakan karena eksponennya hanya sebuah angka."
+    }
+   ],
+   "explanation": "Konstanta peluruhan λ = ln 2 / t½ adalah sifat tetap tiap radionuklida, tidak dipengaruhi kondisi kimia atau fisika sampel. Persamaan N = N₀ e^(−λt) berlaku untuk waktu berapa pun, asalkan λt tak bersatuan."
+  },
+  {
+   "id": "kim.atom.konstanta_peluruhan.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.konstanta_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Sampel fosfor-32 (t½ = 14,3 hari) mula-mula mengandung {m} mg P-32. Berapa mg P-32 yang masih tersisa setelah {t} hari?",
+   "template": {
+    "vars": {
+     "m": [
+      10,
+      100,
+      0
+     ],
+     "t": [
+      1,
+      40,
+      0
+     ]
+    },
+    "answer": "m * exp(-ln(2) / 14.3 * t)",
+    "steps": [
+     {
+      "text": "λ = ln 2 / 14,3 hari",
+      "expr": "ln(2) / 14.3"
+     },
+     {
+      "text": "λt = λ × {t} hari",
+      "expr": "ln(2) / 14.3 * t"
+     },
+     {
+      "text": "m = {m} mg × e^(−λt)",
+      "expr": "m * exp(-ln(2) / 14.3 * t)"
+     }
+    ],
+    "unit": "mg",
+    "tolerance": 0.01
+   },
+   "explanation": "Massa P-32 sebanding dengan jumlah intinya, jadi m = m₀ e^(−λt) dengan λ = ln 2 / t½ dalam hari⁻¹ dan t dalam hari."
+  },
+  {
+   "id": "kim.atom.konstanta_peluruhan.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.konstanta_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Suatu radionuklida memiliki konstanta peluruhan {k} hari⁻¹. Berapa hari yang diperlukan hingga jumlah intinya tinggal {p}% dari jumlah awal?",
+   "template": {
+    "vars": {
+     "k": [
+      0.01,
+      0.2,
+      3
+     ],
+     "p": [
+      5,
+      90,
+      0
+     ]
+    },
+    "answer": "ln(100 / p) / k",
+    "steps": [
+     {
+      "text": "ln(N₀/N) = ln(100 / {p})",
+      "expr": "ln(100 / p)"
+     },
+     {
+      "text": "t = ln(N₀/N) / λ = ln(100 / {p}) / {k}",
+      "expr": "ln(100 / p) / k"
+     }
+    ],
+    "unit": "hari",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari N = N₀ e^(−λt) diperoleh ln(N₀/N) = λt, jadi t = ln(N₀/N) / λ. Karena λ dalam hari⁻¹, waktu yang diperoleh langsung dalam hari."
+  },
+  {
+   "id": "kim.atom.aktivitas.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.aktivitas"
+   ],
+   "exam_only": false,
+   "stem": "Sampel X (t½ = 2 hari) dan sampel Y (t½ = 8 hari) masing-masing mengandung jumlah inti radioaktif yang sama. Berapakah perbandingan aktivitas X terhadap Y pada saat itu?",
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "1/4",
+     "misconception": "Mengira radionuklida dengan waktu paruh lebih panjang lebih aktif, padahal λ dan aktivitasnya justru lebih kecil."
+    },
+    {
+     "text": "1",
+     "misconception": "Mengira aktivitas hanya ditentukan oleh jumlah inti, tanpa melihat konstanta peluruhannya."
+    },
+    {
+     "text": "16",
+     "misconception": "Mengira aktivitas sebanding dengan kuadrat konstanta peluruhan."
+    },
+    {
+     "text": "Tidak dapat ditentukan tanpa mengetahui massa kedua sampel",
+     "misconception": "Mengira massa diperlukan, padahal jumlah inti sudah diketahui sama sehingga cukup membandingkan λ."
+    }
+   ],
+   "answer": "A",
+   "explanation": "A = λN dan λ = ln 2 / t½. Dengan N sama, A_X / A_Y = λ_X / λ_Y = t½(Y) / t½(X) = 8 / 2 = 4."
+  },
+  {
+   "id": "kim.atom.aktivitas.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.aktivitas"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang aktivitas sampel radioaktif berikut.",
+   "statements": [
+    {
+     "text": "Aktivitas sampel radioaktif tetap selama sampelnya masih ada, karena konstanta peluruhannya tidak berubah.",
+     "truth": false,
+     "atom": "kim.atom.aktivitas",
+     "why": "A = λN; λ tetap, tetapi N terus berkurang, sehingga A turun.",
+     "true_version": "Aktivitas sampel radioaktif berkurang seiring waktu menurut A = A₀ e^(−λt), karena jumlah inti N terus berkurang.",
+     "misconception": "Konstanta peluruhan yang tetap dikira berarti aktivitasnya juga tetap."
+    },
+    {
+     "text": "Untuk menghitung aktivitas dalam becquerel dengan A = λN, N boleh dinyatakan dalam mol.",
+     "truth": false,
+     "atom": "kim.atom.aktivitas",
+     "why": "A = λN dalam Bq memerlukan N berupa jumlah inti; mol harus dikalikan dengan NA.",
+     "true_version": "Untuk menghitung aktivitas dalam becquerel dengan A = λN, N harus berupa jumlah inti (mol × NA) dan λ dalam s⁻¹.",
+     "misconception": "Satuan jumlah zat dikira bebas dipilih seperti pada perhitungan stoikiometri."
+    },
+    {
+     "text": "Satu becquerel sama dengan satu peluruhan per detik.",
+     "truth": true,
+     "atom": "kim.atom.aktivitas",
+     "why": "Becquerel adalah satuan SI aktivitas: 1 Bq = 1 peluruhan s⁻¹."
+    },
+    {
+     "text": "Dua sampel bermassa sama dari dua radionuklida yang berbeda selalu memiliki aktivitas yang sama.",
+     "truth": false,
+     "atom": "kim.atom.aktivitas",
+     "why": "Aktivitas bergantung pada λ dan jumlah inti; massa sama tidak berarti jumlah inti sama, dan λ tiap radionuklida berbeda.",
+     "true_version": "Aktivitas dua sampel bermassa sama dari radionuklida berbeda umumnya berbeda, karena konstanta peluruhan dan jumlah intinya (m / Ar × NA) berbeda.",
+     "misconception": "Aktivitas dikira hanya ditentukan oleh massa sampel."
+    }
+   ],
+   "explanation": "Aktivitas A = λN menghitung banyaknya inti yang meluruh tiap detik, jadi bergantung pada λ (s⁻¹) dan jumlah inti N. Karena N berkurang, aktivitas juga meluruh dengan waktu paruh yang sama."
+  },
+  {
+   "id": "kim.atom.aktivitas.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.aktivitas"
+   ],
+   "exam_only": false,
+   "stem": "Sebuah sampel mengandung {m} µg iodin-131 murni (Ar = 131, t½ = 8,02 hari). Berapa aktivitas sampel itu dalam GBq? (NA = 6,022 × 10²³ mol⁻¹; 1 GBq = 10⁹ Bq)",
+   "template": {
+    "vars": {
+     "m": [
+      0.5,
+      5.0,
+      2
+     ]
+    },
+    "answer": "ln(2) / (8.02 * 86400) * (m / 1000000 / 131 * NA) / 1000000000",
+    "steps": [
+     {
+      "text": "N = ({m} × 10⁻⁶ g / 131 g mol⁻¹) × 6,022 × 10²³ mol⁻¹",
+      "expr": "m / 1000000 / 131 * NA"
+     },
+     {
+      "text": "λ = ln 2 / (8,02 × 86.400 s)",
+      "expr": "ln(2) / (8.02 * 86400)"
+     },
+     {
+      "text": "A = λN (dalam Bq)",
+      "expr": "ln(2) / (8.02 * 86400) * (m / 1000000 / 131 * NA)"
+     },
+     {
+      "text": "A dalam GBq = A / 10⁹",
+      "expr": "ln(2) / (8.02 * 86400) * (m / 1000000 / 131 * NA) / 1000000000"
+     }
+    ],
+    "unit": "GBq",
+    "tolerance": 0.01
+   },
+   "explanation": "Ubah massa menjadi jumlah inti (m / Ar × NA) dan waktu paruh menjadi detik (1 hari = 86.400 s) agar λ dalam s⁻¹. Hasil kali λN langsung bersatuan Bq, lalu dibagi 10⁹ untuk GBq."
+  },
+  {
+   "id": "kim.atom.aktivitas.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.aktivitas"
+   ],
+   "exam_only": false,
+   "stem": "Sebuah sumber kobalt-60 (t½ = 5,27 tahun) beraktivitas {a} MBq ketika dibeli. Berapa aktivitasnya, dalam MBq, {t} tahun kemudian?",
+   "template": {
+    "vars": {
+     "a": [
+      50,
+      500,
+      0
+     ],
+     "t": [
+      1,
+      20,
+      1
+     ]
+    },
+    "answer": "a * exp(-ln(2) / 5.27 * t)",
+    "steps": [
+     {
+      "text": "λ = ln 2 / 5,27 tahun",
+      "expr": "ln(2) / 5.27"
+     },
+     {
+      "text": "A = {a} MBq × e^(−λ × {t})",
+      "expr": "a * exp(-ln(2) / 5.27 * t)"
+     }
+    ],
+    "unit": "MBq",
+    "tolerance": 0.01
+   },
+   "explanation": "Aktivitas sebanding dengan jumlah inti, sehingga meluruh dengan cara yang sama: A = A₀ e^(−λt). Di sini λ cukup dalam tahun⁻¹ karena t dalam tahun dan A₀ sudah dalam MBq."
+  },
+  {
+   "id": "kim.atom.penanggalan_c14.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.penanggalan_c14"
+   ],
+   "exam_only": false,
+   "stem": "Manakah benda yang umurnya paling tepat ditentukan dengan penanggalan radiokarbon C-14?",
+   "options": [
+    {
+     "text": "Batuan vulkanik berumur sekitar 2 juta tahun",
+     "misconception": "Mengira C-14 dapat menanggali benda apa pun, padahal batuan tidak berasal dari makhluk hidup dan umurnya jauh melebihi batas sekitar 50.000 tahun."
+    },
+    {
+     "text": "Arang dari perapian purba berumur sekitar 8.000 tahun"
+    },
+    {
+     "text": "Patung perunggu kuno",
+     "misconception": "Mengira semua benda kuno dapat ditanggali dengan C-14, padahal perunggu adalah logam yang tidak mengandung karbon dari makhluk hidup."
+    },
+    {
+     "text": "Tulang dinosaurus berumur sekitar 70 juta tahun",
+     "misconception": "Mengira semua sisa makhluk hidup dapat ditanggali dengan C-14, padahal setelah puluhan juta tahun C-14 sudah habis meluruh."
+    },
+    {
+     "text": "Bongkah bijih besi dari tambang",
+     "misconception": "Mengira mineral di kerak bumi menyerap C-14 dari udara seperti makhluk hidup."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Penanggalan C-14 hanya untuk bahan yang pernah hidup (kayu, arang, tulang, kain) dan berumur sampai sekitar 50.000 tahun. Arang berumur 8.000 tahun memenuhi kedua syarat itu."
+  },
+  {
+   "id": "kim.atom.penanggalan_c14.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.penanggalan_c14"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penanggalan radiokarbon C-14 berikut.",
+   "statements": [
+    {
+     "text": "Penanggalan radiokarbon cocok untuk menentukan umur batuan beku yang berumur jutaan tahun.",
+     "truth": false,
+     "atom": "kim.atom.penanggalan_c14",
+     "why": "Batuan bukan bahan yang pernah hidup, dan setelah jutaan tahun C-14 sudah habis; batas penanggalan C-14 sekitar 50.000 tahun.",
+     "true_version": "Penanggalan radiokarbon hanya cocok untuk bahan yang pernah hidup berumur sampai sekitar 50.000 tahun; batuan tua ditanggali dengan radionuklida berwaktu paruh panjang seperti U-238 atau K-40.",
+     "misconception": "C-14 dikira dapat menanggali benda apa pun, berapa pun umurnya."
+    },
+    {
+     "text": "C-14 dalam tubuh makhluk hidup baru mulai meluruh setelah makhluk itu mati.",
+     "truth": false,
+     "atom": "kim.atom.penanggalan_c14",
+     "why": "C-14 selalu meluruh; selama hidup, yang meluruh diganti oleh asupan karbon baru sehingga kadarnya tetap.",
+     "true_version": "C-14 dalam tubuh makhluk hidup terus meluruh, tetapi selama hidup selalu diganti sehingga kadarnya tetap; setelah mati penggantian berhenti dan kadarnya turun.",
+     "misconception": "Peluruhan radioaktif dikira hanya terjadi setelah organisme mati."
+    },
+    {
+     "text": "Penanggalan radiokarbon mengukur lamanya waktu sejak organisme berhenti bertukar karbon dengan lingkungannya.",
+     "truth": true,
+     "atom": "kim.atom.penanggalan_c14",
+     "why": "Sejak organisme mati, C-14 tidak diganti lagi; penurunan aktivitas per gram karbon menunjukkan waktu sejak saat itu."
+    },
+    {
+     "text": "Selama organisme hidup, perbandingan C-14 terhadap C-12 dalam tubuhnya kira-kira sama dengan di atmosfer.",
+     "truth": true,
+     "atom": "kim.atom.penanggalan_c14",
+     "why": "Organisme terus mengambil karbon dari lingkungan (fotosintesis, makanan), sehingga C-14 yang meluruh selalu diganti."
+    }
+   ],
+   "explanation": "Penanggalan C-14 bertumpu pada dua hal: selama hidup kadar C-14 tetap karena terus diganti, dan setelah mati C-14 meluruh dengan t½ = 5.730 tahun tanpa pengganti. Karena itu cara ini hanya untuk bahan organik dan umur sampai sekitar 50.000 tahun."
+  },
+  {
+   "id": "kim.atom.penanggalan_c14.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.penanggalan_c14"
+   ],
+   "exam_only": false,
+   "stem": "Karbon dari sepotong kayu kuno memiliki aktivitas {a} peluruhan per menit per gram C, sedangkan karbon dari kayu hidup 15,3 peluruhan per menit per gram C. Jika t½ C-14 = 5.730 tahun, berapa tahun umur kayu kuno itu?",
+   "template": {
+    "vars": {
+     "a": [
+      2.0,
+      14.0,
+      1
+     ]
+    },
+    "answer": "5730 / ln(2) * ln(15.3 / a)",
+    "steps": [
+     {
+      "text": "λ = ln 2 / 5.730 tahun",
+      "expr": "ln(2) / 5730"
+     },
+     {
+      "text": "ln(A₀/A) = ln(15,3 / {a})",
+      "expr": "ln(15.3 / a)"
+     },
+     {
+      "text": "t = ln(A₀/A) / λ",
+      "expr": "5730 / ln(2) * ln(15.3 / a)"
+     }
+    ],
+    "unit": "tahun",
+    "tolerance": 0.01
+   },
+   "explanation": "Aktivitas per gram karbon meluruh menurut A = A₀ e^(−λt), dengan A₀ aktivitas karbon hidup. Jadi t = ln(A₀/A) / λ = (t½ / ln 2) × ln(A₀/A)."
+  },
+  {
+   "id": "kim.atom.penanggalan_c14.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.penanggalan_c14"
+   ],
+   "exam_only": false,
+   "stem": "Sepotong tulang dari situs purba mengandung C-14 sebanyak {p}% dari kadar C-14 pada tulang hewan yang masih hidup (per gram karbon). Jika t½ C-14 = 5.730 tahun, berapa tahun umur tulang itu?",
+   "template": {
+    "vars": {
+     "p": [
+      10,
+      90,
+      0
+     ]
+    },
+    "answer": "5730 / ln(2) * ln(100 / p)",
+    "steps": [
+     {
+      "text": "N₀/N = 100 / {p}",
+      "expr": "100 / p"
+     },
+     {
+      "text": "λ = ln 2 / 5.730 tahun",
+      "expr": "ln(2) / 5730"
+     },
+     {
+      "text": "t = ln(N₀/N) / λ",
+      "expr": "5730 / ln(2) * ln(100 / p)"
+     }
+    ],
+    "unit": "tahun",
+    "tolerance": 0.01
+   },
+   "explanation": "Persentase C-14 yang tersisa memberi N/N₀. Dari N = N₀ e^(−λt) diperoleh t = ln(N₀/N) / λ, dengan λ = ln 2 / 5.730 tahun⁻¹."
+  },
+  {
+   "id": "kim.atom.fisi_fusi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.fisi_fusi"
+   ],
+   "exam_only": false,
+   "stem": "Salah satu reaksi fisi uranium-235 adalah ²³⁵₉₂U + ¹₀n → ¹⁴⁰₅₄Xe + X + 2 ¹₀n. Inti X adalah …",
+   "options": [
+    {
+     "text": "⁹⁶₃₈Sr",
+     "misconception": "Dua neutron hasil fisi tidak ikut dihitung saat menyetarakan nomor massa."
+    },
+    {
+     "text": "⁹³₃₈Sr",
+     "misconception": "Neutron penembak di ruas kiri tidak ikut dihitung saat menyetarakan nomor massa."
+    },
+    {
+     "text": "⁹⁴₃₆Kr",
+     "misconception": "Neutron dianggap membawa muatan sehingga nomor atom X dikurangi jumlah neutron yang dilepas."
+    },
+    {
+     "text": "⁹⁴₃₈Sr"
+    },
+    {
+     "text": "⁹⁴₄₀Zr",
+     "misconception": "Neutron dianggap ikut menyumbang nomor atom sehingga nomor atom X ditambah jumlah neutron."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kekekalan nomor massa: 235 + 1 = 140 + A + 2, jadi A = 94. Kekekalan nomor atom: 92 + 0 = 54 + Z + 0, jadi Z = 38 (stronsium). X = ⁹⁴₃₈Sr. Neutron bernomor massa 1 dan nomor atom 0."
+  },
+  {
+   "id": "kim.atom.fisi_fusi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.fisi_fusi"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang reaksi fisi dan fusi inti berikut.",
+   "statements": [
+    {
+     "text": "Energi yang dilepas reaksi inti berasal dari pemutusan ikatan kimia antaratom dalam bahan bakarnya.",
+     "truth": false,
+     "atom": "kim.atom.fisi_fusi",
+     "why": "Energi reaksi inti berasal dari perubahan massa inti (defek massa), bukan dari ikatan kimia antaratom.",
+     "true_version": "Energi yang dilepas reaksi inti berasal dari massa yang hilang dalam reaksi (E = mc²), jauh lebih besar daripada energi reaksi kimia.",
+     "misconception": "Energi nuklir dikira sejenis dengan energi pembakaran, yaitu dari ikatan kimia."
+    },
+    {
+     "text": "Fusi deuterium dan tritium memerlukan suhu sangat tinggi agar kedua inti yang bermuatan positif dapat saling mendekat meskipun saling tolak.",
+     "truth": true,
+     "atom": "kim.atom.fisi_fusi",
+     "why": "Inti-inti positif saling tolak; hanya pada suhu jutaan kelvin energi geraknya cukup besar untuk mendekat hingga gaya inti bekerja."
+    },
+    {
+     "text": "Fisi inti berat dan fusi inti ringan sama-sama melepaskan energi karena produknya memiliki energi ikat per nukleon yang lebih besar.",
+     "truth": true,
+     "atom": "kim.atom.fisi_fusi",
+     "why": "Energi ikat per nukleon mencapai puncak di sekitar Fe-56; inti berat yang membelah dan inti ringan yang bergabung sama-sama bergerak ke arah puncak itu."
+    },
+    {
+     "text": "Reaksi berantai pada fisi U-235 dapat terjadi karena setiap fisi melepaskan lebih dari satu neutron yang dapat memicu fisi berikutnya.",
+     "truth": true,
+     "atom": "kim.atom.fisi_fusi",
+     "why": "Satu fisi U-235 melepaskan 2–3 neutron; bila cukup banyak yang memicu fisi baru, reaksinya berlanjut sendiri."
+    }
+   ],
+   "explanation": "Fisi dan fusi melepaskan energi dari defek massa karena produknya lebih stabil (energi ikat per nukleon lebih besar). Fisi berlanjut menjadi reaksi berantai lewat neutron yang dilepaskan, sedangkan fusi memerlukan suhu sangat tinggi untuk mengatasi tolakan antarinti."
+  },
+  {
+   "id": "kim.atom.fisi_fusi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.fisi_fusi"
+   ],
+   "exam_only": false,
+   "stem": "Pada tahun 1932, Chadwick menembaki berilium dengan partikel alfa: ⁹₄Be + ⁴₂He → ¹²₆C + X. Partikel X adalah …",
+   "options": [
+    {
+     "text": "proton, ¹₁H",
+     "misconception": "Hanya nomor massa yang disetarakan, nomor atom diabaikan."
+    },
+    {
+     "text": "sinar gamma",
+     "misconception": "Hanya nomor atom yang disetarakan; sinar gamma bernomor massa 0 sehingga jumlah nomor massanya tidak setara."
+    },
+    {
+     "text": "elektron (partikel β⁻)",
+     "misconception": "Partikel bermassa sangat kecil dikira dapat menutup selisih nomor massa 1, padahal elektron bernomor massa 0 dan bermuatan −1."
+    },
+    {
+     "text": "deuteron, ²₁H",
+     "misconception": "Hasil transmutasi dikira selalu berupa isotop hidrogen tanpa memeriksa kekekalan nomor massa dan nomor atom."
+    },
+    {
+     "text": "neutron, ¹₀n"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Nomor massa: 9 + 4 = 12 + A, jadi A = 1. Nomor atom: 4 + 2 = 6 + Z, jadi Z = 0. Partikel dengan A = 1 dan Z = 0 adalah neutron; reaksi inilah yang membuktikan keberadaan neutron."
+  },
+  {
+   "id": "kim.atom.fisi_fusi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.fisi_fusi"
+   ],
+   "exam_only": false,
+   "stem": "Dalam reaktor nuklir fisi, apa fungsi batang kendali yang terbuat dari boron atau kadmium?",
+   "options": [
+    {
+     "text": "Memperlambat neutron cepat agar mudah ditangkap U-235",
+     "misconception": "Batang kendali dikira sama dengan moderator (mis. air atau grafit) yang memperlambat neutron."
+    },
+    {
+     "text": "Menyerap neutron sehingga laju reaksi fisi dapat diatur"
+    },
+    {
+     "text": "Membawa panas dari teras reaktor ke turbin",
+     "misconception": "Batang kendali dikira sebagai pendingin, padahal panas dibawa oleh zat pendingin seperti air."
+    },
+    {
+     "text": "Menghasilkan neutron tambahan untuk memulai reaksi berantai",
+     "misconception": "Batang kendali dikira sumber neutron, padahal fungsinya justru mengurangi jumlah neutron."
+    },
+    {
+     "text": "Menahan sinar gamma agar tidak keluar dari gedung reaktor",
+     "misconception": "Batang kendali dikira perisai radiasi, padahal perisai dibuat dari beton tebal atau timbal di sekeliling reaktor."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Boron dan kadmium mudah menyerap neutron. Dengan memasukkan atau menarik batang kendali, jumlah neutron yang memicu fisi baru diatur sehingga reaksi berantai tetap terkendali."
+  },
+  {
+   "id": "kim.atom.peluruhan_beta_plus_ec.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.peluruhan_beta_plus_ec"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang peluruhan β⁺ dan tangkapan elektron.",
+   "statements": [
+    {
+     "text": "Pada tangkapan elektron, nomor massa inti tidak berubah.",
+     "truth": true,
+     "atom": "kim.atom.peluruhan_beta_plus_ec",
+     "why": "Proton bergabung dengan elektron menjadi neutron: jumlah nukleon tetap sehingga A tetap; hanya Z yang turun 1."
+    },
+    {
+     "text": "Pada tangkapan elektron, elektron yang ditangkap inti berasal dari kulit terluar atom.",
+     "truth": false,
+     "atom": "kim.atom.peluruhan_beta_plus_ec",
+     "why": "Elektron kulit terdalam (kulit K) paling dekat dengan inti sehingga paling mungkin ditangkap; kekosongannya lalu diisi elektron luar sambil memancarkan sinar-X.",
+     "true_version": "Pada tangkapan elektron, inti biasanya menangkap elektron dari kulit terdalam (kulit K).",
+     "misconception": "Elektron valensi dikira yang terlibat, seperti pada reaksi kimia."
+    },
+    {
+     "text": "Peluruhan β⁺ menaikkan nomor atom sebanyak 1 karena partikel yang dipancarkan bermuatan positif.",
+     "truth": false,
+     "atom": "kim.atom.peluruhan_beta_plus_ec",
+     "why": "Muatan +1 dibawa keluar dari inti, sehingga muatan inti (Z) justru berkurang 1.",
+     "true_version": "Peluruhan β⁺ menurunkan nomor atom sebanyak 1, sedangkan nomor massa tetap.",
+     "misconception": "Memancarkan partikel positif dikira menambah muatan inti, disamakan dengan β⁻ yang menaikkan Z."
+    },
+    {
+     "text": "Pada peluruhan β⁺, sebuah proton di dalam inti berubah menjadi neutron.",
+     "truth": true,
+     "atom": "kim.atom.peluruhan_beta_plus_ec",
+     "why": "Positron membawa muatan +1 keluar dari inti, jadi satu proton berubah menjadi neutron dan Z turun 1."
+    }
+   ],
+   "explanation": "Peluruhan β⁺ dan tangkapan elektron sama-sama mengubah proton menjadi neutron, sehingga Z turun 1 dan A tetap. Bedanya, β⁺ melepas positron keluar dari inti, sedangkan tangkapan elektron memasukkan elektron kulit K ke dalam inti."
+  },
+  {
+   "id": "kim.atom.peluruhan_beta_plus_ec.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.peluruhan_beta_plus_ec"
+   ],
+   "exam_only": false,
+   "stem": "Nuklida ²²₁₁Na meluruh dengan memancarkan positron. Nuklida hasil peluruhan ini adalah ...",
+   "options": [
+    {
+     "text": "²²₁₂Mg",
+     "misconception": "Pemancaran positron dikira menaikkan Z seperti peluruhan β⁻."
+    },
+    {
+     "text": "²²₁₀Ne"
+    },
+    {
+     "text": "²¹₁₀Ne",
+     "misconception": "Positron dikira membawa satu satuan nomor massa seperti proton, padahal nomor massanya 0."
+    },
+    {
+     "text": "¹⁸₉F",
+     "misconception": "Positron dikira partikel alfa, sehingga A dikurangi 4 dan Z dikurangi 2."
+    },
+    {
+     "text": "Ion ²²₁₁Na⁺, karena atom hanya kehilangan muatan negatif",
+     "misconception": "Peluruhan positron dikira hanya mengubah muatan atom (ionisasi), bukan mengubah inti."
+    }
+   ],
+   "answer": "B",
+   "explanation": "²²₁₁Na → ²²₁₀Ne + ⁰₊₁e. Angka atas: 22 = 22 + 0; angka bawah: 11 = 10 + 1. Z turun 1 menjadi 10 (neon), sedangkan A tetap 22."
+  },
+  {
+   "id": "kim.atom.peluruhan_beta_plus_ec.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.peluruhan_beta_plus_ec"
+   ],
+   "exam_only": false,
+   "stem": "Kalium-40 (Z = 19) dapat meluruh menjadi argon-40 (Z = 18) dengan menangkap satu elektron dari kulit K. Pernyataan yang tepat tentang proses ini adalah ...",
+   "options": [
+    {
+     "text": "Sebuah neutron dalam inti berubah menjadi proton, sehingga Z naik dari 19 menjadi 20.",
+     "misconception": "Semua peluruhan beta dikira mengubah neutron menjadi proton dan menaikkan Z."
+    },
+    {
+     "text": "Elektron yang ditangkap menambah satu satuan nomor massa, sehingga terbentuk argon-41.",
+     "misconception": "Elektron dikira menyumbang nomor massa, padahal nomor massanya 0."
+    },
+    {
+     "text": "Sebuah proton bergabung dengan elektron menjadi neutron; Z turun dari 19 menjadi 18 dan A tetap 40."
+    },
+    {
+     "text": "Atom kalium hanya berubah menjadi ion K⁻ karena menerima elektron; intinya tidak berubah.",
+     "misconception": "Tangkapan elektron dikira proses kimia, yaitu atom menerima elektron menjadi anion."
+    },
+    {
+     "text": "Tidak ada radiasi apa pun yang dipancarkan, karena tidak ada partikel yang keluar dari inti.",
+     "misconception": "Tangkapan elektron dikira berlangsung tanpa pancaran; padahal neutrino keluar dari inti dan pengisian kekosongan di kulit K memancarkan sinar-X."
+    }
+   ],
+   "answer": "C",
+   "explanation": "⁴⁰₁₉K + ⁰₋₁e → ⁴⁰₁₈Ar. Di dalam inti, ¹₁p + ⁰₋₁e → ¹₀n: jumlah nukleon tetap 40, tetapi proton berkurang satu sehingga unsurnya berubah dari kalium menjadi argon."
+  },
+  {
+   "id": "kim.atom.peluruhan_gamma.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.peluruhan_gamma"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang sinar gamma.",
+   "statements": [
+    {
+     "text": "Sinar gamma adalah partikel bermuatan negatif, sejenis elektron berenergi tinggi.",
+     "truth": false,
+     "atom": "kim.atom.peluruhan_gamma",
+     "why": "Sinar gamma adalah gelombang elektromagnetik (foton) tanpa muatan dan tanpa massa; elektron cepat yang dipancarkan inti adalah partikel β⁻.",
+     "true_version": "Sinar gamma adalah gelombang elektromagnetik (foton) berenergi tinggi yang tidak bermuatan.",
+     "misconception": "Sinar gamma disamakan dengan sinar beta karena keduanya sering muncul bersamaan."
+    },
+    {
+     "text": "Pemancaran sinar gamma menurunkan nomor massa inti sebanyak 1.",
+     "truth": false,
+     "atom": "kim.atom.peluruhan_gamma",
+     "why": "Sinar gamma adalah foton tanpa massa; tidak ada nukleon yang keluar sehingga A tetap.",
+     "true_version": "Pemancaran sinar gamma tidak mengubah nomor massa inti.",
+     "misconception": "Setiap radiasi dari inti dikira membawa keluar sebagian nukleon inti."
+    },
+    {
+     "text": "Inti yang memancarkan sinar gamma berubah menjadi unsur lain.",
+     "truth": false,
+     "atom": "kim.atom.peluruhan_gamma",
+     "why": "Unsur ditentukan oleh Z; sinar gamma tidak bermuatan sehingga Z tetap dan unsurnya tetap sama.",
+     "true_version": "Inti yang memancarkan sinar gamma tetap unsur yang sama; hanya energinya yang turun.",
+     "misconception": "Semua peluruhan radioaktif dikira mengubah satu unsur menjadi unsur lain."
+    },
+    {
+     "text": "Sinar gamma dipancarkan ketika inti dalam keadaan tereksitasi turun ke tingkat energi yang lebih rendah.",
+     "truth": true,
+     "atom": "kim.atom.peluruhan_gamma",
+     "why": "Kelebihan energi inti dilepas sebagai foton berenergi tinggi, mirip elektron yang memancarkan cahaya saat turun ke tingkat energi lebih rendah."
+    }
+   ],
+   "explanation": "Sinar gamma adalah foton berenergi tinggi dari inti tereksitasi. Karena tidak bermassa dan tidak bermuatan, pemancarannya tidak mengubah A maupun Z: nuklidanya tetap sama, hanya energinya berkurang."
+  },
+  {
+   "id": "kim.atom.peluruhan_gamma.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.peluruhan_gamma"
+   ],
+   "exam_only": false,
+   "stem": "Inti ⁶⁰₂₈Ni yang terbentuk dari peluruhan ⁶⁰Co berada dalam keadaan tereksitasi (ditulis ⁶⁰₂₈Ni*), lalu memancarkan sinar gamma. Nuklida yang terbentuk setelah pemancaran gamma ini adalah ...",
+   "options": [
+    {
+     "text": "⁶⁰₂₉Cu",
+     "misconception": "Pemancaran gamma disamakan dengan peluruhan β⁻ yang menaikkan Z."
+    },
+    {
+     "text": "⁵⁶₂₆Fe",
+     "misconception": "Pemancaran gamma disamakan dengan peluruhan α yang menurunkan A sebanyak 4 dan Z sebanyak 2."
+    },
+    {
+     "text": "⁶⁰₂₇Co",
+     "misconception": "Pemancaran gamma dikira mengembalikan inti ke nuklida induknya."
+    },
+    {
+     "text": "⁶⁰₂₈Ni dalam keadaan energi lebih rendah"
+    },
+    {
+     "text": "⁵⁹₂₈Ni",
+     "misconception": "Foton gamma dikira membawa keluar satu nukleon sehingga A turun 1."
+    }
+   ],
+   "answer": "D",
+   "explanation": "⁶⁰₂₈Ni* → ⁶⁰₂₈Ni + ⁰₀γ. Gamma tidak bermassa dan tidak bermuatan, jadi A tetap 60 dan Z tetap 28; inti nikel hanya melepas kelebihan energinya."
+  },
+  {
+   "id": "kim.atom.peluruhan_gamma.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.peluruhan_gamma"
+   ],
+   "exam_only": false,
+   "stem": "Mengapa pemancaran sinar gamma tidak mengubah nomor atom maupun nomor massa inti?",
+   "options": [
+    {
+     "text": "Karena sinar gamma hanya dipancarkan oleh elektron di kulit atom, bukan oleh inti.",
+     "misconception": "Sinar gamma disamakan dengan cahaya atau sinar-X dari kulit elektron; padahal gamma berasal dari inti."
+    },
+    {
+     "text": "Karena sinar gamma hanya dipancarkan oleh inti yang sudah stabil.",
+     "misconception": "Inti yang sudah stabil dikira masih memancarkan radiasi; gamma justru berasal dari inti tereksitasi."
+    },
+    {
+     "text": "Karena sinar gamma adalah foton tanpa muatan dan tanpa massa, sehingga tidak ada proton atau neutron yang keluar atau berubah."
+    },
+    {
+     "text": "Karena sinar gamma membawa keluar satu proton dan satu neutron sekaligus sehingga perubahannya saling meniadakan.",
+     "misconception": "Gamma dikira berupa nukleon; padahal keluarnya proton dan neutron justru akan menurunkan A dan Z."
+    },
+    {
+     "text": "Karena sinar gamma langsung diserap kembali oleh inti yang memancarkannya.",
+     "misconception": "Radiasi yang dipancarkan dikira tidak benar-benar meninggalkan inti."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A menghitung nukleon dan Z menghitung proton. Sinar gamma adalah foton, bukan nukleon dan tidak bermuatan, sehingga keduanya tidak berubah. Yang berkurang hanya energi inti."
+  },
+  {
+   "id": "kim.atom.daya_tembus_radiasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.daya_tembus_radiasi"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang sifat sinar α, β⁻ dan γ.",
+   "statements": [
+    {
+     "text": "Di antara α, β⁻ dan γ, partikel α mempunyai daya ionisasi paling besar.",
+     "truth": true,
+     "atom": "kim.atom.daya_tembus_radiasi",
+     "why": "Partikel α bermuatan +2, bermassa besar dan bergerak relatif lambat, sehingga berinteraksi kuat dengan atom yang dilewatinya dan cepat kehilangan energi."
+    },
+    {
+     "text": "Dalam medan listrik, partikel β⁻ dibelokkan ke arah pelat bermuatan positif.",
+     "truth": true,
+     "atom": "kim.atom.daya_tembus_radiasi",
+     "why": "Partikel β⁻ adalah elektron (muatan −1), sehingga tertarik ke pelat positif."
+    },
+    {
+     "text": "Sinar gamma dapat dihentikan sepenuhnya oleh selembar kertas.",
+     "truth": false,
+     "atom": "kim.atom.daya_tembus_radiasi",
+     "why": "Kertas hanya menghentikan α; sinar γ menembus jauh lebih dalam dan baru melemah berarti oleh beberapa cm timbal atau beton tebal.",
+     "true_version": "Partikel α dapat dihentikan oleh selembar kertas, sedangkan sinar γ perlu beberapa cm timbal atau beton tebal untuk dilemahkan.",
+     "misconception": "Semua jenis radiasi dikira sama mudahnya ditahan."
+    },
+    {
+     "text": "Radiasi yang daya tembusnya paling besar juga mempunyai daya ionisasi paling besar.",
+     "truth": false,
+     "atom": "kim.atom.daya_tembus_radiasi",
+     "why": "Keduanya berlawanan: radiasi yang banyak mengionisasi cepat kehilangan energi sehingga daya tembusnya kecil (α), sedangkan γ paling tembus tetapi paling lemah mengionisasi.",
+     "true_version": "Radiasi dengan daya tembus paling besar (γ) justru mempunyai daya ionisasi paling kecil.",
+     "misconception": "Radiasi yang dianggap paling kuat dikira unggul dalam semua sifat."
+    }
+   ],
+   "explanation": "Urutan daya ionisasi α > β⁻ > γ, sedangkan urutan daya tembus γ > β⁻ > α. Dalam medan listrik, α ke pelat negatif, β⁻ ke pelat positif, dan γ tidak dibelokkan."
+  },
+  {
+   "id": "kim.atom.daya_tembus_radiasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.daya_tembus_radiasi"
+   ],
+   "exam_only": false,
+   "stem": "Suatu radiasi dari sumber radioaktif dapat menembus selembar kertas, tetapi hampir seluruhnya tertahan oleh lempeng aluminium setebal 5 mm. Radiasi itu paling mungkin adalah ...",
+   "options": [
+    {
+     "text": "Partikel β⁻, karena daya tembusnya sedang"
+    },
+    {
+     "text": "Partikel α, karena daya ionisasinya paling besar",
+     "misconception": "Daya ionisasi besar dikira berarti daya tembus besar; padahal α sudah tertahan oleh kertas."
+    },
+    {
+     "text": "Sinar γ, karena tidak bermuatan",
+     "misconception": "Sinar γ dikira tertahan oleh aluminium tipis; padahal perlu beberapa cm timbal untuk melemahkannya."
+    },
+    {
+     "text": "Partikel α, karena massanya paling besar sehingga paling sulit dihentikan",
+     "misconception": "Massa besar dikira membuat daya tembus besar; padahal α yang besar dan bermuatan +2 cepat kehilangan energi."
+    },
+    {
+     "text": "Sinar γ, karena daya tembusnya paling kecil",
+     "misconception": "Urutan daya tembus dibalik; sinar γ justru paling tembus."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Kertas menahan α, aluminium beberapa mm menahan β⁻, dan γ menembus keduanya. Radiasi yang lolos dari kertas tetapi berhenti di aluminium adalah β⁻."
+  },
+  {
+   "id": "kim.atom.daya_tembus_radiasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.daya_tembus_radiasi"
+   ],
+   "exam_only": false,
+   "stem": "Berkas radiasi yang berisi α, β⁻ dan γ dilewatkan di antara dua pelat yang bermuatan listrik berlawanan. Pernyataan yang tepat adalah ...",
+   "options": [
+    {
+     "text": "α dibelokkan ke pelat positif, β⁻ ke pelat negatif, dan γ lurus.",
+     "misconception": "Arah pembelokan tertukar: partikel dikira tertarik ke pelat yang muatannya sejenis."
+    },
+    {
+     "text": "α dan β⁻ dibelokkan sama besar ke arah berlawanan, dan γ lurus.",
+     "misconception": "Besar pembelokan dikira hanya bergantung pada muatan, tanpa memperhitungkan massa partikel."
+    },
+    {
+     "text": "α dibelokkan ke pelat negatif lebih kuat daripada β⁻ ke pelat positif, karena muatan α +2, dan γ lurus.",
+     "misconception": "Muatan +2 dikira membuat α lebih mudah dibelokkan; padahal massa α sekitar 7.000 kali massa elektron, sehingga α jauh lebih sulit dibelokkan."
+    },
+    {
+     "text": "α dibelokkan ke pelat negatif, β⁻ ke pelat positif dengan pembelokan lebih besar, dan γ lurus."
+    },
+    {
+     "text": "Ketiganya dibelokkan ke pelat positif, dengan γ paling sedikit dibelokkan.",
+     "misconception": "Sinar γ dikira bermuatan, dan semua radiasi dikira bermuatan sejenis."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Partikel α (+2) tertarik ke pelat negatif, β⁻ (−1) ke pelat positif, dan γ tak bermuatan sehingga lurus. β⁻ dibelokkan jauh lebih besar karena massanya sangat kecil dibandingkan α."
+  },
+  {
+   "id": "kim.atom.menyetarakan_reaksi_inti.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.menyetarakan_reaksi_inti"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang penyetaraan reaksi inti.",
+   "statements": [
+    {
+     "text": "Pada reaksi ²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n, jumlah nomor massa dan jumlah nomor atom di kedua ruas sudah setara.",
+     "truth": true,
+     "atom": "kim.atom.menyetarakan_reaksi_inti",
+     "why": "Angka atas: 235 + 1 = 236 dan 141 + 92 + 3 × 1 = 236; angka bawah: 92 + 0 = 92 dan 56 + 36 + 0 = 92."
+    },
+    {
+     "text": "Pada reaksi ¹⁴₇N + ⁴₂He → ¹⁷₈O + X, partikel X adalah proton (¹₁H).",
+     "truth": true,
+     "atom": "kim.atom.menyetarakan_reaksi_inti",
+     "why": "Angka atas: 14 + 4 = 17 + A, jadi A = 1; angka bawah: 7 + 2 = 8 + Z, jadi Z = 1. Partikel dengan A = 1 dan Z = 1 adalah proton."
+    },
+    {
+     "text": "Pada reaksi ⁹₄Be + ⁴₂He → ¹²₆C + X, partikel X adalah neutron.",
+     "truth": true,
+     "atom": "kim.atom.menyetarakan_reaksi_inti",
+     "why": "Angka atas: 9 + 4 = 12 + A, jadi A = 1; angka bawah: 4 + 2 = 6 + Z, jadi Z = 0. Partikel dengan A = 1 dan Z = 0 adalah neutron ¹₀n."
+    },
+    {
+     "text": "Dalam reaksi inti, jumlah atom tiap unsur di ruas kiri harus sama dengan di ruas kanan, seperti pada reaksi kimia.",
+     "truth": false,
+     "atom": "kim.atom.menyetarakan_reaksi_inti",
+     "why": "Reaksi inti justru mengubah unsur menjadi unsur lain; yang kekal adalah jumlah nomor massa dan jumlah nomor atom.",
+     "true_version": "Dalam reaksi inti, jumlah nomor massa dan jumlah nomor atom di kedua ruas sama, walaupun unsurnya berubah.",
+     "misconception": "Aturan penyetaraan reaksi kimia (jumlah atom tiap unsur tetap) dikira berlaku juga untuk reaksi inti."
+    }
+   ],
+   "explanation": "Reaksi inti disetarakan dengan dua hitungan: jumlah angka atas (A) dan jumlah angka bawah (Z) di kedua ruas harus sama. Partikel yang belum diketahui dikenali dari pasangan A dan Z-nya, dan koefisien (seperti 3 neutron) ikut dikalikan."
+  },
+  {
+   "id": "kim.atom.menyetarakan_reaksi_inti.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.menyetarakan_reaksi_inti"
+   ],
+   "exam_only": false,
+   "stem": "Lengkapi reaksi inti berikut: ²⁷₁₃Al + ⁴₂He → ¹₀n + X. Nuklida X adalah ...",
+   "options": [
+    {
+     "text": "³¹₁₅P",
+     "misconception": "Neutron yang keluar dikira tidak mengurangi jumlah nomor massa di ruas kanan."
+    },
+    {
+     "text": "³⁰₁₄Si",
+     "misconception": "Neutron dikira bernomor atom 1 seperti proton, sehingga Z produk dihitung 14."
+    },
+    {
+     "text": "²³₁₁Na",
+     "misconception": "Partikel alfa dikira dilepas, bukan ditembakkan, sehingga A dan Z dikurangi."
+    },
+    {
+     "text": "³⁰₁₃Al",
+     "misconception": "Reaksi inti dikira tidak mengubah unsur, sehingga Z dibiarkan 13 dan hanya A yang diubah."
+    },
+    {
+     "text": "³⁰₁₅P"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Angka atas: 27 + 4 = 1 + A, jadi A = 30. Angka bawah: 13 + 2 = 0 + Z, jadi Z = 15, yaitu fosfor. X = ³⁰₁₅P."
+  },
+  {
+   "id": "kim.atom.menyetarakan_reaksi_inti.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.menyetarakan_reaksi_inti"
+   ],
+   "exam_only": false,
+   "stem": "Nitrogen-14 di atmosfer yang menangkap neutron berubah menjadi karbon-14 menurut reaksi ¹⁴₇N + ¹₀n → ¹⁴₆C + X. Partikel X adalah ...",
+   "options": [
+    {
+     "text": "⁰₊₁e (positron)",
+     "misconception": "Hanya angka bawah yang diperiksa (7 = 6 + 1), sedangkan angka atas tidak dicek: 14 + 1 tidak sama dengan 14 + 0."
+    },
+    {
+     "text": "¹₁H (proton)"
+    },
+    {
+     "text": "¹₀n (neutron)",
+     "misconception": "Neutron dikira hanya lewat tanpa berubah; padahal dengan neutron di kanan, angka bawah tidak setara (7 ≠ 6)."
+    },
+    {
+     "text": "⁴₂He (partikel alfa)",
+     "misconception": "Partikel yang keluar dari reaksi inti dikira selalu partikel alfa."
+    },
+    {
+     "text": "⁰₋₁e (elektron)",
+     "misconception": "Tanda muatan β⁻ dan positron tertukar, dan angka atas tidak dicek."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Angka atas: 14 + 1 = 14 + A, jadi A = 1. Angka bawah: 7 + 0 = 6 + Z, jadi Z = 1. Partikel dengan A = 1 dan Z = 1 adalah proton ¹₁H."
+  },
+  {
+   "id": "kim.atom.menyetarakan_reaksi_inti.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.menyetarakan_reaksi_inti"
+   ],
+   "exam_only": false,
+   "stem": "Sebuah isotop polonium (Z = 84) dengan nomor massa {a} memancarkan satu partikel alfa (⁴₂He). Berapa jumlah neutron dalam inti hasil peluruhannya?",
+   "template": {
+    "vars": {
+     "a": [
+      208,
+      218,
+      0
+     ]
+    },
+    "answer": "a - 4 - 82",
+    "steps": [
+     {
+      "text": "Nomor massa inti hasil: A = {a} − 4",
+      "expr": "a - 4"
+     },
+     {
+      "text": "Nomor atom inti hasil: Z = 84 − 2 = 82 (timbal)",
+      "expr": "84 - 2"
+     },
+     {
+      "text": "Jumlah neutron = A − Z = ({a} − 4) − 82",
+      "expr": "a - 4 - 82"
+     }
+    ],
+    "unit": "neutron",
+    "tolerance": 0.01
+   },
+   "explanation": "Setarakan dulu reaksinya: ᴬPo → ⁴₂He + produk, sehingga A produk = A − 4 dan Z produk = 84 − 2 = 82. Jumlah neutron adalah nomor massa dikurangi nomor atom."
+  },
+  {
+   "id": "kim.atom.deret_peluruhan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.deret_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Deret peluruhan alami ²³⁵₉₂U berakhir pada ²⁰⁷₈₂Pb yang stabil. Berapa jumlah partikel α dan β⁻ yang dipancarkan sepanjang deret ini?",
+   "options": [
+    {
+     "text": "7 α dan 10 β⁻",
+     "misconception": "Selisih nomor atom (10) dikira langsung sama dengan jumlah β⁻, tanpa memperhitungkan penurunan Z oleh α."
+    },
+    {
+     "text": "4 α dan 7 β⁻",
+     "misconception": "Jumlah α dan jumlah β⁻ tertukar."
+    },
+    {
+     "text": "7 α dan 4 β⁻"
+    },
+    {
+     "text": "7 α dan 14 β⁻",
+     "misconception": "Penurunan Z akibat peluruhan α (14) dikira sama dengan jumlah β⁻."
+    },
+    {
+     "text": "5 α dan 4 β⁻",
+     "misconception": "Jumlah α dihitung dari selisih Z dibagi 2 (10 / 2 = 5), padahal jumlah α harus dihitung dari selisih A dibagi 4."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Jumlah α = (235 − 207) / 4 = 7. Tujuh α menurunkan Z sebanyak 14, dari 92 menjadi 78. Agar Z menjadi 82 diperlukan 82 − 78 = 4 peluruhan β⁻."
+  },
+  {
+   "id": "kim.atom.deret_peluruhan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.deret_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Deret peluruhan alami torium berawal dari ²³²₉₀Th dan berakhir pada ²⁰⁸₈₂Pb. Nuklida yang dapat menjadi anggota deret ini adalah ...",
+   "options": [
+    {
+     "text": "²²²₈₆Rn",
+     "misconception": "Radon-222 dikira ada di semua deret karena dikenal sebagai gas radioaktif alami; padahal 222 tidak habis dibagi 4."
+    },
+    {
+     "text": "²³⁰₉₀Th",
+     "misconception": "Isotop torium mana pun dikira termasuk deret torium; padahal 230 bukan kelipatan 4."
+    },
+    {
+     "text": "²²⁶₈₈Ra",
+     "misconception": "Nomor massa dikira dapat turun dengan selisih berapa saja; padahal hanya α yang mengubah A, selalu sebesar 4."
+    },
+    {
+     "text": "²²⁰₈₆Rn"
+    },
+    {
+     "text": "²³¹₉₁Pa",
+     "misconception": "Setiap nuklida dengan A lebih kecil dari 232 dikira dapat terbentuk dari ²³²Th."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dalam deret, A hanya berubah karena α (turun 4), jadi semua anggota deret torium mempunyai A kelipatan 4, seperti 232 dan 208. Dari pilihan, hanya 220 = 4 × 55 yang memenuhi; 222, 230 dan 226 bersisa 2 bila dibagi 4, dan 231 bersisa 3."
+  },
+  {
+   "id": "kim.atom.deret_peluruhan.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.deret_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Dalam suatu deret peluruhan, inti induk berubah menjadi isotop timbal yang stabil dengan memancarkan {x} partikel α dan sejumlah partikel β⁻. Nomor atom timbal itu {dz} lebih kecil daripada nomor atom induknya. Berapa partikel β⁻ yang dipancarkan?",
+   "template": {
+    "vars": {
+     "x": [
+      6,
+      8,
+      0
+     ],
+     "dz": [
+      8,
+      10,
+      0
+     ]
+    },
+    "answer": "2 * x - dz",
+    "steps": [
+     {
+      "text": "Penurunan Z akibat {x} peluruhan α: 2 × {x}",
+      "expr": "2 * x"
+     },
+     {
+      "text": "Tiap β⁻ menaikkan Z sebanyak 1, jadi jumlah β⁻ = 2 × {x} − {dz}",
+      "expr": "2 * x - dz"
+     }
+    ],
+    "unit": "partikel β⁻",
+    "tolerance": 0.01
+   },
+   "explanation": "Peluruhan α menurunkan Z lebih banyak daripada penurunan Z yang teramati; kelebihan itu dikembalikan oleh β⁻, yang masing-masing menaikkan Z sebanyak 1. Jadi jumlah β⁻ = 2 × (jumlah α) − (penurunan Z total)."
+  },
+  {
+   "id": "kim.atom.deret_peluruhan.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.deret_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang deret peluruhan.",
+   "statements": [
+    {
+     "text": "Jumlah peluruhan β⁻ dalam suatu deret sama dengan selisih nomor atom induk dan hasil akhir.",
+     "truth": false,
+     "atom": "kim.atom.deret_peluruhan",
+     "why": "Z turun 2 tiap α dan naik 1 tiap β⁻, sehingga jumlah β⁻ = 2 × (jumlah α) − (Z induk − Z akhir).",
+     "true_version": "Jumlah peluruhan β⁻ dalam suatu deret = 2 × (jumlah α) − (Z induk − Z akhir).",
+     "misconception": "Perubahan nomor atom dalam deret dikira hanya disebabkan oleh peluruhan β⁻."
+    },
+    {
+     "text": "Peluruhan ²³⁸₉₂U menjadi ²⁰⁶₈₂Pb melibatkan 8 peluruhan α dan 6 peluruhan β⁻.",
+     "truth": true,
+     "atom": "kim.atom.deret_peluruhan",
+     "why": "(238 − 206) / 4 = 8 α, yang menurunkan Z dari 92 ke 76; untuk mencapai Z = 82 diperlukan 6 β⁻."
+    },
+    {
+     "text": "Jumlah peluruhan α dalam suatu deret dapat dihitung dari selisih nomor massa induk dan hasil akhir dibagi 4.",
+     "truth": true,
+     "atom": "kim.atom.deret_peluruhan",
+     "why": "Hanya peluruhan α yang mengubah A (turun 4 tiap kali); β⁻ dan γ tidak mengubah A."
+    },
+    {
+     "text": "Jumlah α dan β⁻ yang dihitung dari nuklida induk dan nuklida akhir bergantung pada urutan terjadinya peluruhan.",
+     "truth": false,
+     "atom": "kim.atom.deret_peluruhan",
+     "why": "Perubahan total A dan Z adalah jumlah perubahan setiap langkah, berapa pun urutannya, sehingga jumlah α dan β⁻ hanya ditentukan oleh selisih A dan Z.",
+     "true_version": "Jumlah α dan β⁻ dalam deret hanya ditentukan oleh selisih A dan Z antara induk dan hasil akhir, tidak oleh urutannya.",
+     "misconception": "Urutan peluruhan dikira mengubah jumlah total α dan β⁻ yang terjadi."
+    }
+   ],
+   "explanation": "Hitung jumlah α dari selisih A dibagi 4, lalu jumlah β⁻ = 2 × (jumlah α) − (selisih Z). Hasilnya hanya bergantung pada nuklida induk dan nuklida akhir."
+  },
+  {
+   "id": "kim.atom.pilih_jenis_peluruhan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.pilih_jenis_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang jenis peluruhan dan pita kestabilan.",
+   "statements": [
+    {
+     "text": "Nuklida yang kelebihan proton cenderung memancarkan β⁻ untuk membuang muatan positifnya.",
+     "truth": false,
+     "atom": "kim.atom.pilih_jenis_peluruhan",
+     "why": "β⁻ mengubah neutron menjadi proton sehingga proton malah bertambah; inti yang kelebihan proton memerlukan β⁺ atau tangkapan elektron.",
+     "true_version": "Nuklida yang kelebihan proton cenderung mengalami peluruhan β⁺ atau tangkapan elektron.",
+     "misconception": "Memancarkan partikel bermuatan negatif dikira mengurangi muatan positif inti."
+    },
+    {
+     "text": "Perbandingan n/p isotop stabil makin besar untuk unsur yang makin berat.",
+     "truth": true,
+     "atom": "kim.atom.pilih_jenis_peluruhan",
+     "why": "Unsur ringan stabil pada n/p sekitar 1, unsur berat sampai sekitar 1,5, karena tambahan neutron diperlukan untuk mengimbangi tolakan antarproton."
+    },
+    {
+     "text": "Semua nuklida dengan nomor atom lebih dari 83 hanya dapat meluruh dengan memancarkan partikel α.",
+     "truth": false,
+     "atom": "kim.atom.pilih_jenis_peluruhan",
+     "why": "Inti sangat berat umumnya meluruh α, tetapi ada juga yang meluruh β⁻ bila kelebihan neutron, misalnya ²²⁸₈₈Ra yang meluruh menjadi ²²⁸₈₉Ac.",
+     "true_version": "Nuklida dengan nomor atom lebih dari 83 umumnya meluruh α, tetapi sebagian meluruh β⁻, misalnya ²²⁸₈₈Ra.",
+     "misconception": "Aturan 'inti berat meluruh α' dikira berlaku mutlak."
+    },
+    {
+     "text": "Nuklida yang terletak di atas pita kestabilan (kelebihan neutron) cenderung mengalami peluruhan β⁻.",
+     "truth": true,
+     "atom": "kim.atom.pilih_jenis_peluruhan",
+     "why": "Peluruhan β⁻ mengubah neutron menjadi proton, sehingga n/p turun mendekati pita kestabilan."
+    }
+   ],
+   "explanation": "Kelebihan neutron (di atas pita) diatasi dengan β⁻; kelebihan proton (di bawah pita) dengan β⁺ atau tangkapan elektron; inti yang terlalu berat umumnya dengan α. Pola ini kecenderungan umum, bukan aturan mutlak."
+  },
+  {
+   "id": "kim.atom.pilih_jenis_peluruhan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.pilih_jenis_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Satu-satunya isotop stabil natrium adalah ²³₁₁Na. Isotop radioaktif ²⁴₁₁Na kemungkinan besar meluruh dengan cara ...",
+   "options": [
+    {
+     "text": "Pemancaran β⁻"
+    },
+    {
+     "text": "Pemancaran α",
+     "misconception": "Semua inti radioaktif dikira meluruh α; padahal α khas untuk inti sangat berat (Z > 83)."
+    },
+    {
+     "text": "Pemancaran β⁺",
+     "misconception": "Arah perubahan tertukar: inti kelebihan neutron dikira perlu mengubah proton menjadi neutron."
+    },
+    {
+     "text": "Tangkapan elektron",
+     "misconception": "Inti dikira perlu menambah elektron; padahal tangkapan elektron menambah neutron, kebalikan dari yang diperlukan ²⁴Na."
+    },
+    {
+     "text": "Pemancaran γ saja",
+     "misconception": "Sinar γ dikira dapat mengubah perbandingan n/p; padahal γ tidak mengubah A maupun Z."
+    }
+   ],
+   "answer": "A",
+   "explanation": "²⁴Na mempunyai 13 neutron, satu lebih banyak daripada ²³Na yang stabil (12 neutron), jadi kelebihan neutron. Peluruhan β⁻ mengubah satu neutron menjadi proton: ²⁴₁₁Na → ²⁴₁₂Mg + ⁰₋₁e."
+  },
+  {
+   "id": "kim.atom.pilih_jenis_peluruhan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.pilih_jenis_peluruhan"
+   ],
+   "exam_only": false,
+   "stem": "Isotop stabil karbon adalah ¹²C dan ¹³C. Pernyataan yang benar tentang isotop radioaktif ¹¹₆C dan ¹⁴₆C adalah ...",
+   "options": [
+    {
+     "text": "¹¹C meluruh β⁻ dan ¹⁴C meluruh β⁺.",
+     "misconception": "Arah peluruhan tertukar: inti kelebihan proton dikira memancarkan β⁻ dan inti kelebihan neutron memancarkan β⁺."
+    },
+    {
+     "text": "¹¹C meluruh β⁺ (atau tangkapan elektron) dan ¹⁴C meluruh β⁻."
+    },
+    {
+     "text": "Keduanya meluruh α karena tidak stabil.",
+     "misconception": "Setiap inti tidak stabil dikira meluruh α, termasuk inti ringan."
+    },
+    {
+     "text": "Keduanya meluruh β⁻ karena semua isotop radioaktif karbon meluruh seperti C-14.",
+     "misconception": "Jenis peluruhan C-14 dikira berlaku untuk semua isotop karbon, tanpa melihat kelebihan neutron atau proton."
+    },
+    {
+     "text": "¹¹C tidak meluruh karena nomor massanya lebih kecil daripada isotop stabil karbon.",
+     "misconception": "Inti yang lebih ringan dikira otomatis lebih stabil."
+    }
+   ],
+   "answer": "B",
+   "explanation": "¹¹C mempunyai 5 neutron dan 6 proton (n/p < 1, kelebihan proton), jadi meluruh β⁺ atau tangkapan elektron menjadi ¹¹B. ¹⁴C mempunyai 8 neutron dan 6 proton (kelebihan neutron), jadi meluruh β⁻ menjadi ¹⁴N."
+  },
+  {
+   "id": "kim.atom.waktu_paruh_inti.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.waktu_paruh_inti"
+   ],
+   "exam_only": false,
+   "stem": "Sebanyak 64 mg fosfor-32 (waktu paruh 14 hari) disimpan selama 56 hari. Massa fosfor-32 yang tersisa adalah ...",
+   "options": [
+    {
+     "text": "16 mg",
+     "misconception": "Massa awal dibagi jumlah waktu paruh (64 / 4), bukan dibagi 2 pangkat jumlah waktu paruh."
+    },
+    {
+     "text": "0 mg",
+     "misconception": "Peluruhan dikira linear: tiap waktu paruh hilang separuh massa awal, sehingga zat habis setelah dua waktu paruh."
+    },
+    {
+     "text": "60 mg",
+     "misconception": "Yang dihitung massa yang telah meluruh (64 − 4), bukan massa yang tersisa."
+    },
+    {
+     "text": "8 mg",
+     "misconception": "Jumlah waktu paruh dihitung kurang satu (3 kali), padahal 56 / 14 = 4."
+    },
+    {
+     "text": "4 mg"
+    }
+   ],
+   "answer": "E",
+   "explanation": "56 hari = 56 / 14 = 4 kali waktu paruh. Sisa = 64 × (1/2)⁴ = 64 / 16 = 4 mg."
+  },
+  {
+   "id": "kim.atom.waktu_paruh_inti.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.waktu_paruh_inti"
+   ],
+   "exam_only": false,
+   "stem": "Teknesium-99m, yang dipakai dalam pencitraan medis, mempunyai waktu paruh 6,0 jam. Sebuah sampel berisi {m} mg teknesium-99m. Berapa mg teknesium-99m yang tersisa setelah {t} jam?",
+   "template": {
+    "vars": {
+     "m": [
+      10,
+      100,
+      0
+     ],
+     "t": [
+      3,
+      36,
+      0
+     ]
+    },
+    "answer": "m * 0.5 ** (t / 6)",
+    "steps": [
+     {
+      "text": "Banyaknya waktu paruh: t / t½ = {t} / 6,0",
+      "expr": "t / 6"
+     },
+     {
+      "text": "Sisa: N = {m} × (1/2)^(t / t½)",
+      "expr": "m * 0.5 ** (t / 6)"
+     }
+    ],
+    "unit": "mg",
+    "tolerance": 0.01
+   },
+   "explanation": "Pakai N = N₀ × (1/2)^(t/t½). Hitung dulu berapa kali waktu paruh telah lewat, lalu kalikan massa awal dengan 1/2 pangkat bilangan itu; pangkat pecahan dihitung dengan kalkulator."
+  },
+  {
+   "id": "kim.atom.waktu_paruh_inti.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.waktu_paruh_inti"
+   ],
+   "exam_only": false,
+   "stem": "Kobalt-60 mempunyai waktu paruh 5,27 tahun. Berapa tahun diperlukan agar aktivitas suatu sumber kobalt-60 tinggal {p} persen dari aktivitas awalnya?",
+   "template": {
+    "vars": {
+     "p": [
+      5,
+      80,
+      0
+     ]
+    },
+    "answer": "5.27 * log(100 / p) / log(2)",
+    "steps": [
+     {
+      "text": "Bagian yang tersisa: N / N₀ = {p} / 100 = (1/2)^(t / 5,27)",
+      "expr": "p / 100"
+     },
+     {
+      "text": "Banyaknya waktu paruh: t / t½ = log(100 / {p}) / log 2",
+      "expr": "log(100 / p) / log(2)"
+     },
+     {
+      "text": "Waktu: t = 5,27 × log(100 / {p}) / log 2",
+      "expr": "5.27 * log(100 / p) / log(2)"
+     }
+    ],
+    "unit": "tahun",
+    "tolerance": 0.01
+   },
+   "explanation": "Aktivitas mengikuti rumus yang sama dengan jumlah inti: A = A₀ × (1/2)^(t/t½). Ambil logaritma kedua ruas untuk mendapatkan t/t½ = log(A₀/A) / log 2, lalu kalikan dengan waktu paruh."
+  },
+  {
+   "id": "kim.atom.waktu_paruh_inti.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.waktu_paruh_inti"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang waktu paruh zat radioaktif.",
+   "statements": [
+    {
+     "text": "Setelah dua kali waktu paruh, suatu zat radioaktif telah meluruh seluruhnya.",
+     "truth": false,
+     "atom": "kim.atom.waktu_paruh_inti",
+     "why": "Setiap waktu paruh yang tersisa separuh dari jumlah sebelumnya: setelah dua waktu paruh masih tersisa 1/4.",
+     "true_version": "Setelah dua kali waktu paruh, masih tersisa 1/4 dari zat radioaktif semula.",
+     "misconception": "Peluruhan dikira linear: separuh pertama hilang dalam satu waktu paruh dan separuh sisanya dalam waktu paruh berikutnya."
+    },
+    {
+     "text": "Waktu paruh 10 g iodin-131 dua kali lebih lama daripada waktu paruh 5 g iodin-131.",
+     "truth": false,
+     "atom": "kim.atom.waktu_paruh_inti",
+     "why": "Waktu paruh adalah sifat khas nuklida dan tidak bergantung pada banyaknya zat.",
+     "true_version": "Waktu paruh iodin-131 sama, sekitar 8 hari, berapa pun massa sampelnya.",
+     "misconception": "Sampel yang lebih banyak dikira perlu waktu lebih lama untuk berkurang separuh."
+    },
+    {
+     "text": "Setelah tiga kali waktu paruh, bagian zat radioaktif yang telah meluruh adalah 7/8.",
+     "truth": true,
+     "atom": "kim.atom.waktu_paruh_inti",
+     "why": "Sisa = (1/2)³ = 1/8, jadi yang telah meluruh 1 − 1/8 = 7/8."
+    },
+    {
+     "text": "Memanaskan sampel radioaktif sampai ratusan derajat Celsius akan memperpendek waktu paruhnya secara nyata.",
+     "truth": false,
+     "atom": "kim.atom.waktu_paruh_inti",
+     "why": "Peluruhan terjadi di dalam inti, yang praktis tidak terpengaruh oleh suhu, tekanan, maupun ikatan kimia.",
+     "true_version": "Pemanasan sampel radioaktif praktis tidak mengubah waktu paruhnya.",
+     "misconception": "Laju peluruhan dikira naik dengan suhu seperti laju reaksi kimia."
+    }
+   ],
+   "explanation": "Sisa zat radioaktif mengikuti N = N₀ × (1/2)^(t/t½): berkurang separuh setiap waktu paruh dan tidak pernah tepat habis. Waktu paruh khas untuk tiap nuklida, tidak bergantung pada jumlah zat, dan praktis tidak dipengaruhi suhu atau bentuk senyawanya."
+  },
+  {
+   "id": "kim.atom.energi_ikat_inti.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.energi_ikat_inti"
+   ],
+   "exam_only": false,
+   "stem": "Defek massa suatu inti adalah {dm} u. Berapa energi ikat inti tersebut, dalam MeV? (1 u setara dengan 931,5 MeV)",
+   "template": {
+    "vars": {
+     "dm": [
+      0.03,
+      1.9,
+      4
+     ]
+    },
+    "answer": "dm * 931.5",
+    "steps": [
+     {
+      "text": "E = Δm × 931,5 MeV/u = {dm} u × 931,5 MeV/u",
+      "expr": "dm * 931.5"
+     }
+    ],
+    "unit": "MeV",
+    "tolerance": 0.01
+   },
+   "explanation": "Energi ikat setara dengan defek massa menurut E = Δm c². Dengan faktor konversi 1 u ≙ 931,5 MeV, cukup kalikan defek massa (dalam u) dengan 931,5. Sebagai pembanding, ⁴He memiliki defek massa sekitar 0,030 u (28,3 MeV) dan ²³⁸U sekitar 1,93 u (sekitar 1.800 MeV)."
+  },
+  {
+   "id": "kim.atom.energi_ikat_inti.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.energi_ikat_inti",
+    "kim.atom.fisi_fusi"
+   ],
+   "exam_only": false,
+   "stem": "Dalam suatu reaksi inti, jumlah massa produk {dm} g lebih kecil daripada jumlah massa pereaksi untuk setiap mol reaksi. Berapa energi yang dilepaskan per mol reaksi, dalam kJ? (c = 3,00 × 10⁸ m/s)",
+   "template": {
+    "vars": {
+     "dm": [
+      0.005,
+      0.25,
+      3
+     ]
+    },
+    "answer": "dm / 1000 * (3 * 10**8)**2 / 1000",
+    "steps": [
+     {
+      "text": "Δm = {dm} g/mol = {dm} ÷ 1.000 kg/mol",
+      "expr": "dm / 1000"
+     },
+     {
+      "text": "E = Δm c² = Δm × (3,00 × 10⁸)² J/mol",
+      "expr": "dm / 1000 * (3 * 10**8)**2"
+     },
+     {
+      "text": "E dalam kJ/mol = E dalam J/mol ÷ 1.000",
+      "expr": "dm / 1000 * (3 * 10**8)**2 / 1000"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "E = Δm c² hanya memberi joule bila massa dalam kilogram dan c dalam m/s, jadi gram harus diubah ke kilogram dulu. Hasilnya ratusan juta hingga puluhan miliar kJ per mol, jutaan kali lebih besar daripada kalor reaksi kimia (puluhan sampai ribuan kJ/mol)."
+  },
+  {
+   "id": "kim.atom.energi_ikat_inti.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.energi_ikat_inti"
+   ],
+   "exam_only": false,
+   "stem": "Massa proton 1,00728 u, massa neutron 1,00866 u, dan massa inti ⁴He 4,00151 u. Jika 1 u setara dengan 931,5 MeV, energi ikat inti ⁴He adalah …",
+   "options": [
+    {
+     "text": "0,0304 MeV",
+     "misconception": "Defek massa dalam satuan u dianggap langsung bernilai sama dalam MeV, tanpa dikalikan 931,5."
+    },
+    {
+     "text": "7,07 MeV",
+     "misconception": "Energi ikat per nukleon (energi ikat dibagi 4) dikira sebagai energi ikat inti seluruhnya."
+    },
+    {
+     "text": "28,3 MeV"
+    },
+    {
+     "text": "25,7 MeV",
+     "misconception": "Keempat nukleon ⁴He dianggap proton semua, sehingga massa neutron tidak dipakai."
+    },
+    {
+     "text": "3,73 × 10³ MeV",
+     "misconception": "Seluruh massa inti dikira berubah menjadi energi ikat, bukan hanya defek massanya."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Δm = 2(1,00728) + 2(1,00866) − 4,00151 = 4,03188 − 4,00151 = 0,03037 u. Energi ikat = 0,03037 × 931,5 ≈ 28,3 MeV. Hanya selisih massa yang setara dengan energi ikat, bukan seluruh massa inti."
+  },
+  {
+   "id": "kim.atom.energi_ikat_inti.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.energi_ikat_inti"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang defek massa dan energi ikat inti berikut.",
+   "statements": [
+    {
+     "text": "Defek massa terjadi karena sebagian nukleon lenyap menjadi energi ketika proton dan neutron bergabung membentuk inti.",
+     "truth": false,
+     "atom": "kim.atom.energi_ikat_inti",
+     "why": "Jumlah proton dan jumlah neutron tetap; yang berkurang hanya massa totalnya, sesuai energi yang dilepas saat inti terbentuk.",
+     "true_version": "Ketika proton dan neutron bergabung membentuk inti, jumlah nukleonnya tetap; massa totalnya berkurang sebesar Δm = E/c², dengan E energi ikat yang dilepaskan.",
+     "misconception": "Massa yang hilang dikira berasal dari nukleon yang ikut musnah."
+    },
+    {
+     "text": "Defek massa sebesar 1 u setara dengan energi sekitar 931,5 MeV.",
+     "truth": true,
+     "atom": "kim.atom.energi_ikat_inti",
+     "why": "1 u = 1,6605 × 10⁻²⁷ kg; dikalikan c² memberi sekitar 1,49 × 10⁻¹⁰ J, yaitu sekitar 931,5 MeV."
+    },
+    {
+     "text": "Massa inti ¹²C lebih kecil daripada jumlah massa 6 proton bebas dan 6 neutron bebas.",
+     "truth": true,
+     "atom": "kim.atom.energi_ikat_inti",
+     "why": "Setiap inti yang terikat stabil memiliki defek massa: massanya lebih kecil daripada jumlah massa nukleon bebasnya, sebesar energi ikat ÷ c²."
+    },
+    {
+     "text": "Energi ikat inti adalah energi yang dilepaskan ketika sebuah inti dipecah menjadi proton dan neutron bebas.",
+     "truth": false,
+     "atom": "kim.atom.energi_ikat_inti",
+     "why": "Memecah inti memerlukan energi; energi sebesar energi ikat justru dilepaskan ketika inti terbentuk dari nukleon bebasnya.",
+     "true_version": "Energi ikat inti adalah energi yang diperlukan untuk memecah sebuah inti menjadi proton dan neutron bebas; energi sebesar itu dilepaskan ketika inti terbentuk dari nukleon-nukleonnya.",
+     "misconception": "Energi ikat dikira tersimpan di dalam ikatan dan keluar ketika ikatan diputus."
+    }
+   ],
+   "explanation": "Defek massa adalah selisih antara jumlah massa nukleon bebas dan massa inti. Selisih itu setara dengan energi ikat (E = Δm c², 1 u ≙ 931,5 MeV): energi yang dilepas saat inti terbentuk, atau yang harus diberikan untuk memecahnya kembali. Jumlah nukleon tidak berubah."
+  },
+  {
+   "id": "kim.atom.energi_ikat_per_nukleon.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.energi_ikat_per_nukleon"
+   ],
+   "exam_only": false,
+   "stem": "Di antara nuklida berikut, manakah yang memiliki energi ikat per nukleon terbesar?",
+   "options": [
+    {
+     "text": "⁴He",
+     "misconception": "Karena ⁴He jauh lebih stabil daripada inti-inti ringan di sekitarnya, ⁴He dikira inti yang paling stabil dari semua inti."
+    },
+    {
+     "text": "¹²C",
+     "misconception": "Inti yang dipakai sebagai standar satuan massa atom dikira yang paling kuat terikat."
+    },
+    {
+     "text": "²⁰⁸Pb",
+     "misconception": "Inti stabil terberat dikira memiliki nukleon yang paling kuat terikat."
+    },
+    {
+     "text": "⁵⁶Fe"
+    },
+    {
+     "text": "²³⁸U",
+     "misconception": "Energi ikat total yang paling besar dikira berarti energi ikat per nukleon juga paling besar."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Energi ikat per nukleon mencapai puncak sekitar 8,8 MeV di daerah besi–nikel. Nilainya kira-kira 7,1 MeV untuk ⁴He, 7,7 MeV untuk ¹²C, 7,9 MeV untuk ²⁰⁸Pb dan 7,6 MeV untuk ²³⁸U. Uranium memang memiliki energi ikat total terbesar, tetapi itu karena nukleonnya banyak."
+  },
+  {
+   "id": "kim.atom.energi_ikat_per_nukleon.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.energi_ikat_per_nukleon",
+    "kim.atom.fisi_fusi"
+   ],
+   "exam_only": false,
+   "stem": "Inti ²³⁶U (energi ikat per nukleon 7,59 MeV) membelah menjadi dua inti yang energi ikat per nukleonnya rata-rata 8,45 MeV. Anggap tidak ada neutron yang dilepaskan. Kira-kira berapa energi yang dilepaskan oleh satu peristiwa fisi ini?",
+   "options": [
+    {
+     "text": "0,86 MeV",
+     "misconception": "Selisih energi ikat per nukleon dikira langsung sama dengan energi yang dilepas, tanpa dikalikan jumlah nukleon."
+    },
+    {
+     "text": "203 MeV"
+    },
+    {
+     "text": "1,99 × 10³ MeV",
+     "misconception": "Energi yang dilepas dikira sama dengan energi ikat total produk, tanpa dikurangi energi ikat pereaksi."
+    },
+    {
+     "text": "1,79 × 10³ MeV",
+     "misconception": "Energi yang dilepas dikira sama dengan energi ikat total inti yang membelah."
+    },
+    {
+     "text": "3,79 × 10³ MeV",
+     "misconception": "Energi ikat produk dan energi ikat pereaksi dijumlahkan, padahal yang menentukan energi reaksi adalah selisihnya."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Energi yang dilepas = energi ikat total produk − energi ikat total pereaksi = 236 × 8,45 − 236 × 7,59 = 236 × 0,86 ≈ 203 MeV. Hasil ini cocok dengan nilai khas sekitar 200 MeV per fisi uranium."
+  },
+  {
+   "id": "kim.atom.energi_ikat_per_nukleon.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.energi_ikat_per_nukleon"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang energi ikat per nukleon dan kestabilan inti berikut.",
+   "statements": [
+    {
+     "text": "Selain inti-inti yang paling ringan, energi ikat per nukleon inti-inti stabil berada pada kisaran sekitar 7,5 sampai 8,8 MeV.",
+     "truth": true,
+     "atom": "kim.atom.energi_ikat_per_nukleon",
+     "why": "Setelah kenaikan tajam pada inti ringan, kurvanya cukup datar: dari sekitar 7,7 MeV (¹²C) naik ke 8,8 MeV (daerah besi) lalu turun ke sekitar 7,6 MeV (uranium)."
+    },
+    {
+     "text": "Penggabungan dua inti ⁵⁶Fe menjadi satu inti yang lebih berat tidak melepaskan energi, tetapi memerlukan energi.",
+     "truth": true,
+     "atom": "kim.atom.energi_ikat_per_nukleon",
+     "why": "⁵⁶Fe berada di puncak kurva; inti hasil penggabungan (A = 112) memiliki energi ikat per nukleon lebih kecil, sehingga reaksinya memerlukan energi."
+    },
+    {
+     "text": "Penggabungan dua inti ²H menjadi ⁴He melepaskan energi karena energi ikat per nukleon ⁴He jauh lebih besar daripada energi ikat per nukleon ²H.",
+     "truth": true,
+     "atom": "kim.atom.energi_ikat_per_nukleon",
+     "why": "Energi ikat per nukleon naik dari sekitar 1,1 MeV (²H) ke sekitar 7,1 MeV (⁴He); produk yang lebih kuat terikat berarti energi dilepaskan."
+    },
+    {
+     "text": "Inti ²³⁸U lebih stabil daripada inti ¹²⁰Sn karena energi ikat total ²³⁸U jauh lebih besar.",
+     "truth": false,
+     "atom": "kim.atom.energi_ikat_per_nukleon",
+     "why": "Kestabilan dibandingkan dengan energi ikat per nukleon: ¹²⁰Sn sekitar 8,5 MeV, ²³⁸U hanya sekitar 7,6 MeV.",
+     "true_version": "Inti ¹²⁰Sn lebih stabil daripada inti ²³⁸U karena energi ikat per nukleonnya lebih besar (sekitar 8,5 MeV dibanding 7,6 MeV), walaupun energi ikat total ²³⁸U lebih besar.",
+     "misconception": "Energi ikat total dipakai sebagai ukuran kestabilan, padahal nilainya besar hanya karena nukleonnya banyak."
+    }
+   ],
+   "explanation": "Kestabilan inti dibandingkan lewat energi ikat per nukleon, bukan energi ikat total. Puncaknya di daerah besi–nikel, sehingga fusi inti ringan dan fisi inti berat melepaskan energi, sedangkan penggabungan inti di sekitar puncak justru memerlukan energi."
+  },
+  {
+   "id": "kim.atom.kesetimbangan_sekuler.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.atom.kesetimbangan_sekuler"
+   ],
+   "exam_only": false,
+   "stem": "Sampel 1,00 g ²²⁶Ra (t½ = 1.600 tahun) disimpan dalam wadah tertutup hingga tercapai kesetimbangan sekuler dengan anaknya, ²²²Rn (t½ = 3,82 hari). Massa ²²²Rn dalam wadah kira-kira … (1 tahun = 365,25 hari)",
+   "options": [
+    {
+     "text": "1,00 g",
+     "misconception": "Pada kesetimbangan, jumlah atau massa anak dikira sama dengan jumlah atau massa induk."
+    },
+    {
+     "text": "6,54 µg",
+     "misconception": "Perbandingan jumlah atom dikira sama dengan perbandingan massa, padahal massa atom Rn dan Ra berbeda."
+    },
+    {
+     "text": "2,35 mg",
+     "misconception": "Waktu paruh dalam hari dan dalam tahun langsung dibandingkan tanpa disamakan satuannya."
+    },
+    {
+     "text": "1,50 × 10⁵ g",
+     "misconception": "Perbandingannya dibalik: nuklida yang berumur lebih pendek dikira lebih banyak jumlahnya."
+    },
+    {
+     "text": "6,42 µg"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pada kesetimbangan sekuler λ(Ra)·N(Ra) = λ(Rn)·N(Rn), jadi N(Rn)/N(Ra) = t½(Rn)/t½(Ra) = 3,82 / (1.600 × 365,25) = 6,54 × 10⁻⁶. Mol Ra = 1,00/226; mol Rn = 6,54 × 10⁻⁶ × 1,00/226; massa Rn = mol × 222 ≈ 6,42 × 10⁻⁶ g = 6,42 µg."
+  },
+  {
+   "id": "kim.atom.kesetimbangan_sekuler.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.atom.kesetimbangan_sekuler"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang peluruhan berurutan berikut. Data: t½ ⁹⁰Sr = 28,8 tahun dan t½ anaknya, ⁹⁰Y, = 64,1 jam.",
+   "statements": [
+    {
+     "text": "Kesetimbangan sekuler juga tercapai bila t½ induk lebih pendek daripada t½ anak, asalkan ditunggu cukup lama.",
+     "truth": false,
+     "atom": "kim.atom.kesetimbangan_sekuler",
+     "why": "Bila induk berumur lebih pendek, induk habis lebih dulu dan anak kemudian meluruh dengan t½-nya sendiri; tidak ada kesetimbangan.",
+     "true_version": "Kesetimbangan sekuler hanya tercapai bila t½ induk jauh lebih panjang daripada t½ anak; bila t½ induk lebih pendek, tidak terjadi kesetimbangan.",
+     "misconception": "Setiap rantai peluruhan dikira pasti menuju kesetimbangan bila ditunggu cukup lama."
+    },
+    {
+     "text": "Pada kesetimbangan sekuler, jumlah inti anak sama dengan jumlah inti induk.",
+     "truth": false,
+     "atom": "kim.atom.kesetimbangan_sekuler",
+     "why": "Yang sama adalah aktivitasnya (λN). Karena λ anak jauh lebih besar, jumlah inti anak jauh lebih sedikit.",
+     "true_version": "Pada kesetimbangan sekuler, aktivitas anak sama dengan aktivitas induk, sedangkan perbandingan jumlah intinya N(anak)/N(induk) = t½(anak)/t½(induk), jauh lebih kecil dari 1.",
+     "misconception": "Kata 'kesetimbangan' dikira berarti jumlah zatnya sama."
+    },
+    {
+     "text": "Pada kesetimbangan sekuler antara ⁹⁰Sr dan ⁹⁰Y, aktivitas total sampel kira-kira dua kali aktivitas ⁹⁰Sr saja.",
+     "truth": true,
+     "atom": "kim.atom.kesetimbangan_sekuler",
+     "why": "t½ ⁹⁰Sr jauh lebih panjang daripada t½ ⁹⁰Y, sehingga ⁹⁰Y meluruh secepat ia dibentuk: A(Y) = A(Sr), jadi aktivitas total = 2 A(Sr)."
+    },
+    {
+     "text": "Setelah ⁹⁰Y dipisahkan secara kimia dari sampel ⁹⁰Sr, aktivitas ⁹⁰Y yang terbentuk kembali baru mencapai kesetimbangan setelah sekitar 28,8 tahun.",
+     "truth": false,
+     "atom": "kim.atom.kesetimbangan_sekuler",
+     "why": "Pertumbuhan anak mengikuti A(Y) = A(Sr)(1 − e^(−λ(Y)·t)), yang diatur oleh t½ anak: sekitar 99% setelah 7 × 64,1 jam ≈ 19 hari.",
+     "true_version": "Setelah ⁹⁰Y dipisahkan dari sampel ⁹⁰Sr, aktivitas ⁹⁰Y tumbuh kembali dan mencapai sekitar 99% aktivitas ⁹⁰Sr dalam sekitar 7 kali t½ ⁹⁰Y, yaitu sekitar 19 hari.",
+     "misconception": "Waktu untuk mencapai kesetimbangan dikira ditentukan oleh waktu paruh induk."
+    }
+   ],
+   "explanation": "Kesetimbangan sekuler terjadi bila t½ induk jauh lebih panjang daripada t½ anak. Setelah beberapa kali t½ anak, aktivitas anak sama dengan aktivitas induk, sedangkan jumlah inti anak jauh lebih sedikit, sebanding dengan waktu paruhnya."
+  },
+  {
+   "id": "kim.atom.kesetimbangan_sekuler.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.atom.kesetimbangan_sekuler",
+    "kim.atom.aktivitas"
+   ],
+   "exam_only": false,
+   "stem": "Sampel ⁹⁰Sr dimurnikan sehingga bebas dari anaknya, ⁹⁰Y (t½ = 64,1 jam). Karena t½ ⁹⁰Sr 28,8 tahun, aktivitas ⁹⁰Sr dianggap tetap. Berapa persen aktivitas ⁹⁰Y terhadap aktivitas ⁹⁰Sr setelah {t} jam?",
+   "template": {
+    "vars": {
+     "t": [
+      10,
+      300,
+      0
+     ]
+    },
+    "answer": "100 * (1 - exp(-ln(2) / 64.1 * t))",
+    "steps": [
+     {
+      "text": "λ(Y) = ln 2 / 64,1 jam",
+      "expr": "ln(2) / 64.1"
+     },
+     {
+      "text": "e^(−λ(Y) × {t})",
+      "expr": "exp(-ln(2) / 64.1 * t)"
+     },
+     {
+      "text": "A(Y)/A(Sr) × 100% = (1 − e^(−λ(Y) × {t})) × 100%",
+      "expr": "100 * (1 - exp(-ln(2) / 64.1 * t))"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari induk murni yang aktivitasnya praktis tetap, aktivitas anak tumbuh menurut A(anak) = A(induk)(1 − e^(−λ(anak)·t)). Pertumbuhan ini diatur oleh t½ anak: 50% setelah 64,1 jam dan mendekati 100% (kesetimbangan sekuler) setelah beberapa kali t½ anak."
+  }
+ ]
+}

@@ -9,7 +9,7 @@ lesson items you are shown.
 - Spread over the topics like OSN-K does: more questions on atoms with higher `weight`; K atoms only.
 - Everything the student reads is **Indonesian**; numbers in Indonesian style (`1.000`, `1,5`).
 - OSN-K difficulty: as hard as a real OSN-K paper, mixing recall, understanding and short reasoning.
-- Original text only: never copy or closely paraphrase past OSN papers, textbooks or websites.
+- Wording need not be original (private use only): textbook phrasing or past-paper style is fine. What matters is that every fact is correct.
 - Same item shapes and rules as lesson items (CONTENT_FORMAT.md): `bs` with exactly 4 statements, each with `atom`
   and `why`, false ones with `true_version` and a real `misconception`; `mc` with 5 options A–E, every wrong one
   with a `misconception`, `answer` letter; every item has `explanation` (the feedback shown after the exam).

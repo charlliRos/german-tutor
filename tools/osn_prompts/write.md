@@ -9,7 +9,7 @@ already written for neighbouring atoms (do not repeat them).
 - Indonesian number style: thousands with a dot, decimals with a comma: `1.000`, `1,5`, `6,02 × 10²³`, `0,25 mol`.
   (Inside calc `expr`/`answer` formulas use plain arithmetic: `1000`, `1.5`.)
 - Depth: OSN-K level for `K` atoms (what OSN-K actually tests, a step beyond school); OSN-P depth only for `P` atoms.
-- Original text only: never copy or closely paraphrase past OSN papers, textbooks or websites.
+- Wording need not be original (private use only): textbook phrasing or past-paper style is fine. What matters is that every fact is correct.
 - Facts must be right. If you are not sure of a fact, do not use it.
 
 ## What to write, per atom
@@ -26,8 +26,11 @@ already written for neighbouring atoms (do not repeat them).
   fine), so the count is never a clue. Don't write the answer pattern ("Jawaban: B S B S") or statement numbers
   into explanations or `why`; a tool reorders the statements after writing, so every statement must make sense
   on its own (no "hukum ini" / "zat tersebut" pointing to another statement; name things in the stem or in full).
+  Statements must not give each other away: knowing one must not settle another (e.g. two that both claim
+  "paling tipis", or a true one that directly negates a false one).
 - `mc`: stem + exactly 5 options A–E (by position), one right; `answer` is its letter. Every wrong option has a
-  `misconception` (the wrong belief that leads to it); the right option has none. Vary the right letter.
+  `misconception` (the wrong belief that leads to it); the right option has none. Vary the right letter. Keep options similar in length and detail: the right
+  option must not be the longest or the only full cause-and-effect sentence.
 - `calc` (Kimia): `template` with `vars` `{"m": [lo, hi, decimals]}`, `answer` formula, `steps`
   `[{"text": "n = {m} / 40", "expr": "m / 40"}]`, `unit`, `tolerance` (relative, default 0,01). Formulas use only
   the evaluator grammar: numbers, the variable names, `+ - * / **`, brackets, `log` (base 10), `ln`, `exp`,
