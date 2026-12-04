@@ -1,0 +1,3120 @@
+{
+ "items": [
+  {
+   "id": "bio.siklus_sel.siklus_sel_fase.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.siklus_sel_fase"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang tahap-tahap siklus sel eukariot.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada sebagian besar sel yang aktif membelah, interfase berlangsung jauh lebih lama daripada fase M.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklus_sel_fase",
+     "why": "Interfase menempati sebagian besar waktu siklus; fase M relatif singkat."
+    },
+    {
+     "text": "Replikasi DNA inti pada sel eukariot berlangsung selama fase S interfase.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklus_sel_fase",
+     "why": "Fase S (sintesis) adalah bagian interfase tempat seluruh DNA inti disalin."
+    },
+    {
+     "text": "Fase G2 berlangsung di antara selesainya mitosis dan dimulainya fase S.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_sel_fase",
+     "why": "Selang antara mitosis dan fase S adalah G1; G2 berada sesudah fase S dan sebelum mitosis.",
+     "true_version": "Fase G2 berlangsung di antara selesainya fase S dan dimulainya mitosis.",
+     "misconception": "Urutan G1 dan G2 tertukar, seolah G2 adalah celah sesudah pembelahan."
+    },
+    {
+     "text": "Interfase disebut fase istirahat karena selama interfase sel hampir tidak melakukan aktivitas metabolisme.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_sel_fase",
+     "why": "Selama interfase sel sangat aktif: tumbuh, membuat protein dan organel, serta mereplikasi DNA.",
+     "true_version": "Interfase adalah fase ketika sel sangat aktif: sel tumbuh, membuat protein dan organel, serta mereplikasi DNA.",
+     "misconception": "Sel yang tidak sedang membelah berarti sedang beristirahat."
+    }
+   ],
+   "explanation": "Urutan siklus sel adalah G1 → S → G2 → M. Interfase (G1, S, G2) adalah fase paling lama dan sel sangat aktif di dalamnya; DNA direplikasi di fase S."
+  },
+  {
+   "id": "bio.siklus_sel.siklus_sel_fase.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.siklus_sel_fase"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang peristiwa yang terjadi pada interfase dan fase M.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Histon dalam jumlah besar terutama disintesis pada fase G2, setelah replikasi DNA selesai.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_sel_fase",
+     "why": "Histon baru dibutuhkan untuk mengemas DNA yang baru disalin, sehingga sintesisnya berlangsung bersamaan dengan replikasi di fase S.",
+     "true_version": "Histon dalam jumlah besar terutama disintesis pada fase S, bersamaan dengan replikasi DNA.",
+     "misconception": "Protein pengemas DNA baru dibuat setelah seluruh DNA selesai disalin."
+    },
+    {
+     "text": "Sel yang diberi zat penghambat sintesis DNA tertahan di awal atau di dalam fase S dan tidak masuk ke mitosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklus_sel_fase",
+     "why": "Tanpa sintesis DNA, fase S tidak dapat diselesaikan, sehingga sel tidak sampai ke G2 dan mitosis."
+    },
+    {
+     "text": "Pertumbuhan sel, yaitu bertambahnya ukuran, protein, dan organel, hanya terjadi pada fase G1.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_sel_fase",
+     "why": "Sel tumbuh sepanjang interfase, yaitu pada G1, S, dan G2.",
+     "true_version": "Pertumbuhan sel terjadi sepanjang interfase, yaitu pada fase G1, S, dan G2.",
+     "misconception": "Hanya G1 yang merupakan fase tumbuh, karena G sering diartikan growth."
+    },
+    {
+     "text": "Fase M hanya terdiri atas mitosis, sedangkan sitokinesis termasuk awal fase G1.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_sel_fase",
+     "why": "Fase M mencakup dua proses: mitosis (pembelahan inti) dan sitokinesis (pembelahan sitoplasma).",
+     "true_version": "Fase M mencakup mitosis (pembelahan inti) dan sitokinesis (pembelahan sitoplasma).",
+     "misconception": "Sitokinesis dianggap bagian interfase karena terjadi di akhir pembelahan."
+    }
+   ],
+   "explanation": "Fase M terdiri atas mitosis dan sitokinesis. Interfase meliputi G1, S, dan G2; sel tumbuh di sepanjang interfase, sedangkan replikasi DNA beserta sintesis histon berlangsung di fase S."
+  },
+  {
+   "id": "bio.siklus_sel.siklus_sel_fase.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.siklus_sel.siklus_sel_fase"
+   ],
+   "stem": "Sebuah sel hewan dalam kultur memiliki nukleus utuh dengan nukleolus yang jelas. Kromatinnya belum memadat, tetapi setiap kromosom sudah terdiri atas dua kromatid saudara. Sel ini berada pada fase …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "G1",
+     "misconception": "Mengira kromosom sudah berkromatid dua sejak G1, padahal replikasi baru terjadi di fase S."
+    },
+    {
+     "text": "G2"
+    },
+    {
+     "text": "profase",
+     "misconception": "Mengira profase berlangsung dengan kromatin yang belum memadat, padahal ciri profase adalah kromatin memadat dan nukleolus menghilang."
+    },
+    {
+     "text": "anafase",
+     "misconception": "Mengira kromatid saudara masih menyatu saat anafase, padahal pada anafase keduanya sudah berpisah."
+    },
+    {
+     "text": "telofase",
+     "misconception": "Mengira kromosom di telofase masih berkromatid dua, padahal setiap kromosom di telofase hanya satu kromatid."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kromosom berkromatid dua berarti DNA sudah direplikasi (setelah fase S). Nukleus utuh, nukleolus terlihat, dan kromatin belum memadat berarti sel belum masuk mitosis. Jadi sel berada di G2."
+  },
+  {
+   "id": "bio.siklus_sel.kromosom_struktur.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kromosom_struktur"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bagian-bagian kromosom eukariot.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kinetokor adalah urutan DNA berulang di ujung kromosom yang mencegah ujung-ujung kromosom saling menyatu.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Struktur berulang di ujung kromosom adalah telomer. Kinetokor adalah kompleks protein di sentromer tempat mikrotubulus gelendong melekat.",
+     "true_version": "Telomer adalah urutan DNA berulang di ujung kromosom yang mencegah ujung-ujung kromosom saling menyatu; kinetokor adalah kompleks protein di sentromer tempat mikrotubulus gelendong melekat.",
+     "misconception": "Kinetokor dan telomer tertukar."
+    },
+    {
+     "text": "Kromatid saudara dari satu kromosom terbentuk melalui replikasi DNA di fase S, sehingga urutan DNA-nya identik kecuali ada kesalahan replikasi.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Kromatid saudara adalah dua salinan dari satu molekul DNA yang direplikasi."
+    },
+    {
+     "text": "Satu kromosom metafase memiliki dua kinetokor, satu pada setiap kromatid saudara.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Setiap kromatid merakit kinetokornya sendiri di daerah sentromer, sehingga kedua kromatid dapat ditarik ke kutub berlawanan."
+    },
+    {
+     "text": "Telomer manusia tersusun atas urutan pendek TTAGGG yang diulang ratusan hingga ribuan kali.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Telomer vertebrata, termasuk manusia, terdiri atas ulangan TTAGGG sepanjang beberapa ribu pasang basa."
+    }
+   ],
+   "explanation": "Kromosom yang sudah bereplikasi terdiri atas dua kromatid saudara identik yang menyatu di sentromer. Setiap kromatid punya kinetokor (protein) untuk melekat ke gelendong, dan setiap ujung kromosom ditutup telomer (DNA berulang) sebagai pelindung."
+  },
+  {
+   "id": "bio.siklus_sel.kromosom_struktur.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kromosom_struktur"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sentromer dan kinetokor.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mikrotubulus gelendong melekat pada kromosom melalui kinetokor, yaitu kompleks protein yang dirakit di daerah sentromer.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Kinetokor adalah tempat melekatnya mikrotubulus gelendong; letaknya di sentromer."
+    },
+    {
+     "text": "Dua kromatid saudara yang masih menyatu di sentromer dihitung sebagai dua kromosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Jumlah kromosom dihitung dari jumlah sentromer; dua kromatid yang masih menyatu di satu sentromer adalah satu kromosom.",
+     "true_version": "Dua kromatid saudara yang masih menyatu di sentromer dihitung sebagai satu kromosom.",
+     "misconception": "Setiap kromatid dihitung sebagai kromosom tersendiri walaupun belum berpisah."
+    },
+    {
+     "text": "Kromosom akrosentrik memiliki sentromer yang sangat dekat dengan salah satu ujung, sehingga salah satu lengannya sangat pendek.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Itulah definisi akrosentrik; pada manusia contohnya kromosom 13, 14, 15, 21, dan 22."
+    },
+    {
+     "text": "Sentromer selalu terletak tepat di tengah kromosom sehingga kedua lengan kromosom sama panjang.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Letak sentromer bervariasi: di tengah (metasentrik), agak ke pinggir (submetasentrik), atau dekat ujung (akrosentrik).",
+     "true_version": "Letak sentromer bervariasi; hanya pada kromosom metasentrik sentromer berada di tengah sehingga kedua lengan kira-kira sama panjang.",
+     "misconception": "Semua kromosom berbentuk X simetris seperti gambar di buku."
+    }
+   ],
+   "explanation": "Sentromer adalah daerah DNA tempat kromatid saudara menyatu dan tempat kinetokor dirakit; letaknya bisa di tengah, agak ke pinggir, atau dekat ujung. Satu sentromer = satu kromosom, berapa pun kromatidnya."
+  },
+  {
+   "id": "bio.siklus_sel.kromosom_struktur.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kromosom_struktur"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kromatid saudara, sentromer, dan telomer.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sentromer adalah kompleks protein, sedangkan kinetokor adalah daerah DNA pada kromosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Kebalikannya: sentromer adalah daerah DNA, kinetokor adalah kompleks protein yang dirakit di atasnya.",
+     "true_version": "Sentromer adalah daerah DNA pada kromosom, sedangkan kinetokor adalah kompleks protein yang dirakit di sentromer.",
+     "misconception": "Sentromer dan kinetokor dianggap nama lain untuk hal yang sama atau tertukar perannya."
+    },
+    {
+     "text": "Telomer melindungi ujung kromosom linear agar tidak terurai dan tidak tersambung dengan ujung kromosom lain.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Tanpa telomer, ujung kromosom dikenali seperti DNA yang putus, lalu dapat diurai atau disambungkan dengan kromosom lain."
+    },
+    {
+     "text": "Kromatid saudara adalah sepasang kromosom yang satu berasal dari ayah dan yang lain dari ibu.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Pasangan kromosom dari ayah dan ibu adalah kromosom homolog. Kromatid saudara adalah dua salinan identik dari satu kromosom hasil replikasi.",
+     "true_version": "Kromatid saudara adalah dua salinan identik dari satu kromosom hasil replikasi DNA; pasangan kromosom dari ayah dan ibu disebut kromosom homolog.",
+     "misconception": "Kromatid saudara disamakan dengan kromosom homolog."
+    },
+    {
+     "text": "Setiap kromosom linear hanya memiliki telomer pada satu ujung, yaitu ujung yang paling jauh dari sentromer.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kromosom_struktur",
+     "why": "Kedua ujung kromosom linear memiliki telomer.",
+     "true_version": "Setiap kromosom linear memiliki telomer pada kedua ujungnya.",
+     "misconception": "Telomer dianggap hanya ada di ujung lengan yang panjang."
+    }
+   ],
+   "explanation": "Kromatid saudara identik (hasil replikasi), berbeda dari kromosom homolog (dari ayah dan ibu). Sentromer adalah DNA, kinetokor adalah protein di atasnya. Telomer ada di kedua ujung kromosom linear dan melindungi ujung tersebut."
+  },
+  {
+   "id": "bio.siklus_sel.kromatin.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kromatin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang nukleosom dan pengemasan DNA eukariot.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Inti nukleosom terdiri atas oktamer histon, yaitu masing-masing dua molekul H2A, H2B, H3, dan H4.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kromatin",
+     "why": "Delapan histon (2 × empat jenis) membentuk inti tempat DNA melilit sekitar 1,65 kali."
+    },
+    {
+     "text": "Kromatin yang diregangkan perlahan tampak seperti manik-manik pada tali di mikroskop elektron, dan manik-maniknya adalah nukleosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kromatin",
+     "why": "Nukleosom (manik-manik) dihubungkan DNA penghubung (tali) membentuk serat sekitar 10 nm."
+    },
+    {
+     "text": "Histon mengikat DNA dengan kuat karena histon kaya asam amino bermuatan negatif seperti aspartat dan glutamat.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kromatin",
+     "why": "DNA bermuatan negatif karena gugus fosfatnya; histon mengikatnya karena kaya lisin dan arginin yang bermuatan positif.",
+     "true_version": "Histon mengikat DNA dengan kuat karena histon kaya asam amino bermuatan positif seperti lisin dan arginin, yang menarik fosfat DNA yang bermuatan negatif.",
+     "misconception": "Lupa bahwa DNA bermuatan negatif sehingga pengikatnya harus bermuatan positif."
+    },
+    {
+     "text": "DNA dililitkan pada histon hanya ketika sel akan membelah; selama interfase DNA berada bebas tanpa histon.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kromatin",
+     "why": "DNA eukariot dikemas dalam nukleosom sepanjang siklus sel; saat mitosis kromatin hanya dipadatkan lebih jauh.",
+     "true_version": "DNA eukariot terikat histon dalam bentuk nukleosom sepanjang siklus sel, termasuk interfase; saat pembelahan kromatin dipadatkan lebih jauh.",
+     "misconception": "Kromatin interfase dianggap DNA telanjang karena tidak tampak sebagai kromosom."
+    }
+   ],
+   "explanation": "Nukleosom adalah satuan dasar kromatin: DNA melilit oktamer histon (dua masing-masing H2A, H2B, H3, H4). Histon bermuatan positif sehingga mengikat DNA yang bermuatan negatif. Pengemasan ini ada sepanjang siklus sel, bukan hanya saat membelah."
+  },
+  {
+   "id": "bio.siklus_sel.kromatin.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kromatin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang eukromatin dan heterokromatin.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen di eukromatin umumnya lebih mudah ditranskripsi daripada gen di heterokromatin karena DNA-nya lebih mudah dijangkau RNA polimerase.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kromatin",
+     "why": "Eukromatin longgar sehingga faktor transkripsi dan RNA polimerase dapat mencapai DNA."
+    },
+    {
+     "text": "Badan Barr pada sel betina mamalia adalah kromosom X yang aktif dan sedang banyak ditranskripsi.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kromatin",
+     "why": "Badan Barr adalah kromosom X yang diinaktifkan dan dipadatkan menjadi heterokromatin.",
+     "true_version": "Badan Barr pada sel betina mamalia adalah kromosom X yang diinaktifkan dan dipadatkan menjadi heterokromatin.",
+     "misconception": "Struktur yang tampak jelas di nukleus dianggap pasti sedang aktif bekerja."
+    },
+    {
+     "text": "Eukromatin tersusun atas DNA dan histon, sedangkan heterokromatin hanya tersusun atas DNA tanpa histon.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kromatin",
+     "why": "Keduanya tersusun atas DNA dan histon; perbedaannya pada tingkat kepadatan dan aktivitas gen.",
+     "true_version": "Eukromatin dan heterokromatin sama-sama tersusun atas DNA dan histon; perbedaannya pada tingkat kepadatan dan aktivitas gen.",
+     "misconception": "Kromatin yang lebih padat dianggap berbeda bahan penyusunnya."
+    },
+    {
+     "text": "Pada nukleus interfase yang diwarnai, heterokromatin tampak lebih gelap daripada eukromatin karena kromatinnya lebih padat.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kromatin",
+     "why": "Kepadatan heterokromatin membuat lebih banyak DNA terkumpul di ruang kecil sehingga menyerap pewarna lebih kuat."
+    }
+   ],
+   "explanation": "Eukromatin dan heterokromatin sama-sama DNA + histon, tetapi berbeda kepadatannya. Eukromatin longgar dan gennya umumnya aktif; heterokromatin padat, tampak gelap, dan gennya umumnya tidak aktif, seperti kromosom X yang diinaktifkan (badan Barr)."
+  },
+  {
+   "id": "bio.siklus_sel.kromatin.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.siklus_sel.kromatin"
+   ],
+   "stem": "Suatu daerah kromosom yang semula berupa heterokromatin berubah menjadi eukromatin. Akibat yang paling mungkin adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "DNA di daerah itu kehilangan seluruh histonnya",
+     "misconception": "Eukromatin dianggap DNA tanpa histon, padahal eukromatin tetap tersusun dalam nukleosom."
+    },
+    {
+     "text": "daerah itu tampak lebih gelap saat nukleus diwarnai",
+     "misconception": "Eukromatin dianggap lebih gelap, padahal yang padat dan gelap adalah heterokromatin."
+    },
+    {
+     "text": "urutan basa DNA di daerah itu ikut berubah",
+     "misconception": "Perubahan kepadatan kromatin dianggap mengubah urutan DNA, padahal urutan basa tetap."
+    },
+    {
+     "text": "gen di daerah itu menjadi lebih mudah ditranskripsi"
+    },
+    {
+     "text": "DNA di daerah itu tidak dapat direplikasi lagi",
+     "misconception": "Kromatin yang longgar dianggap tidak bisa disalin, padahal seluruh DNA tetap direplikasi di fase S."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Eukromatin lebih longgar sehingga DNA-nya mudah dijangkau RNA polimerase; gen di daerah itu cenderung menjadi aktif. Histon dan urutan basa tetap ada, daerahnya justru tampak lebih pucat, dan DNA tetap direplikasi."
+  },
+  {
+   "id": "bio.siklus_sel.ploidi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.ploidi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jumlah kromosom dan kromosom homolog.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel tubuh manusia normal memiliki 22 pasang autosom dan sepasang kromosom seks.",
+     "truth": true,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "2n = 46 terdiri atas 44 autosom (22 pasang) dan 2 kromosom seks (XX atau XY)."
+    },
+    {
+     "text": "Sel sperma manusia normal mengandung 23 pasang kromosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "Sperma haploid (n = 23): 23 kromosom tunggal, satu dari setiap pasangan, bukan 23 pasang.",
+     "true_version": "Sel sperma manusia normal mengandung 23 kromosom tunggal (n = 23), satu dari setiap pasangan homolog.",
+     "misconception": "Angka 23 pasang pada sel tubuh disamakan dengan isi gamet."
+    },
+    {
+     "text": "Kromosom homolog membawa gen yang sama pada lokus yang sama, tetapi alel pada lokus itu dapat berbeda.",
+     "truth": true,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "Homolog berasal dari ayah dan ibu; gennya sama, alelnya bisa berbeda (misalnya A dan a)."
+    },
+    {
+     "text": "Jumlah kromosom diploid makin besar pada organisme yang makin kompleks, sehingga manusia memiliki jumlah kromosom terbanyak di antara mamalia.",
+     "truth": false,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "Jumlah kromosom tidak berkaitan dengan kerumitan organisme; anjing misalnya 2n = 78, lebih banyak daripada manusia.",
+     "true_version": "Jumlah kromosom tidak berkaitan dengan kerumitan organisme; anjing (2n = 78) memiliki lebih banyak kromosom daripada manusia (2n = 46).",
+     "misconception": "Organisme yang lebih kompleks pasti memiliki kromosom lebih banyak."
+    }
+   ],
+   "explanation": "Manusia 2n = 46 = 22 pasang autosom + sepasang kromosom seks; gametnya n = 23 kromosom tunggal. Homolog membawa gen yang sama, alelnya bisa berbeda. Jumlah kromosom bukan ukuran kerumitan organisme."
+  },
+  {
+   "id": "bio.siklus_sel.ploidi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.ploidi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sel diploid dan haploid.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam sel diploid, satu kromosom dari setiap pasangan homolog berasal dari ayah dan pasangannya berasal dari ibu.",
+     "truth": true,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "Zigot terbentuk dari gamet ayah (n) dan gamet ibu (n), masing-masing menyumbang satu anggota setiap pasangan."
+    },
+    {
+     "text": "Lebah jantan berkembang dari telur yang tidak dibuahi, sehingga sel-sel tubuhnya haploid.",
+     "truth": true,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "Pada lebah madu, telur tak dibuahi (n) berkembang menjadi jantan; telur dibuahi (2n) menjadi betina."
+    },
+    {
+     "text": "Lalat buah Drosophila melanogaster dengan 2n = 8 memiliki 4 kromosom pada setiap gametnya.",
+     "truth": true,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "Gamet haploid berisi satu perangkat: n = 8/2 = 4."
+    },
+    {
+     "text": "Kromosom homolog memiliki urutan DNA yang identik karena keduanya terbentuk dari replikasi satu molekul DNA.",
+     "truth": false,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "Yang terbentuk dari replikasi satu DNA adalah kromatid saudara. Homolog berasal dari dua orang tua sehingga alelnya bisa berbeda.",
+     "true_version": "Kromatid saudara memiliki urutan DNA identik karena hasil replikasi; kromosom homolog berasal dari ayah dan ibu sehingga alelnya dapat berbeda.",
+     "misconception": "Kromosom homolog disamakan dengan kromatid saudara."
+    }
+   ],
+   "explanation": "Sel diploid (2n) memiliki pasangan homolog, satu dari ayah dan satu dari ibu; gamet haploid (n) berisi satu perangkat. Homolog tidak identik seperti kromatid saudara. Ada organisme yang tubuhnya haploid, misalnya lebah jantan."
+  },
+  {
+   "id": "bio.siklus_sel.ploidi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.ploidi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kromosom manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Zigot manusia terbentuk dari peleburan dua gamet haploid sehingga zigot memiliki 46 kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "n + n = 23 + 23 = 46 = 2n."
+    },
+    {
+     "text": "Pada sel diploid, kedua kromosom dalam satu pasangan homolog selalu membawa alel yang sama untuk setiap gen.",
+     "truth": false,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "Alel pada homolog bisa sama (homozigot) atau berbeda (heterozigot).",
+     "true_version": "Pada sel diploid, kedua kromosom homolog membawa gen yang sama, tetapi alelnya dapat sama (homozigot) atau berbeda (heterozigot).",
+     "misconception": "Homolog dianggap salinan identik satu sama lain."
+    },
+    {
+     "text": "Kromosom X dan Y pada laki-laki memiliki ukuran dan bentuk yang sama seperti pasangan autosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "Kromosom Y jauh lebih kecil daripada X dan membawa jauh lebih sedikit gen.",
+     "true_version": "Kromosom Y jauh lebih kecil daripada kromosom X dan membawa jauh lebih sedikit gen, berbeda dari pasangan autosom yang serupa ukurannya.",
+     "misconception": "Semua pasangan kromosom dalam sel diploid pasti berukuran sama."
+    },
+    {
+     "text": "Notasi 2n = 46 berarti sel tubuh manusia memiliki 46 pasang kromosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.ploidi",
+     "why": "2n = 46 berarti total 46 kromosom, yaitu 23 pasang; n = 23 adalah satu perangkat.",
+     "true_version": "Notasi 2n = 46 berarti sel tubuh manusia memiliki 46 kromosom, yaitu 23 pasang.",
+     "misconception": "Angka pada notasi 2n dianggap jumlah pasangan."
+    }
+   ],
+   "explanation": "2n = 46 artinya 46 kromosom dalam 23 pasang; zigot mendapat 23 dari tiap gamet. Homolog membawa gen yang sama tetapi alelnya bisa berbeda, dan X serta Y berbeda jauh ukurannya."
+  },
+  {
+   "id": "bio.siklus_sel.jumlah_dna.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.jumlah_dna"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jumlah kromosom dan DNA sel manusia (2n = 46) selama siklus sel mitosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setelah fase S, sel manusia menjadi 4n karena jumlah kromosomnya menjadi 92.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Replikasi menggandakan DNA (2c → 4c), tetapi kromatid saudara tetap menyatu di satu sentromer, sehingga jumlah kromosom tetap 46 (2n).",
+     "true_version": "Setelah fase S, sel manusia tetap 2n dengan 46 kromosom (92 kromatid), sedangkan kandungan DNA-nya menjadi 4c.",
+     "misconception": "Penggandaan DNA disamakan dengan penggandaan jumlah kromosom."
+    },
+    {
+     "text": "Sel manusia pada metafase mitosis memiliki 46 kromosom dan 92 kromatid.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Pada metafase setiap kromosom masih terdiri atas dua kromatid: 46 sentromer, 92 kromatid."
+    },
+    {
+     "text": "Pada anafase mitosis sel manusia, terdapat 92 kromosom di dalam satu sel sebelum sitokinesis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Kromatid saudara berpisah dan masing-masing menjadi kromosom; selama sel belum terbagi ada 92 kromosom."
+    },
+    {
+     "text": "Kandungan DNA setiap sel anak hasil mitosis sama dengan kandungan DNA sel induk pada fase G2.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Sel induk G2 berisi 4c; setiap sel anak menerima setengahnya, yaitu 2c, sama dengan sel induk pada G1.",
+     "true_version": "Kandungan DNA setiap sel anak hasil mitosis (2c) sama dengan kandungan DNA sel induk pada fase G1, yaitu setengah dari fase G2 (4c).",
+     "misconception": "Sel anak dianggap menerima seluruh DNA yang ada di sel induk menjelang pembelahan."
+    }
+   ],
+   "explanation": "Hitung kromosom dari sentromer dan DNA dari c. Manusia: G1 46 kromosom, 2c; G2 dan metafase 46 kromosom, 4c; anafase 92 kromosom, 4c; sel anak 46 kromosom, 2c."
+  },
+  {
+   "id": "bio.siklus_sel.jumlah_dna.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.jumlah_dna"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jumlah kromosom dan DNA sel selama meiosis pada manusia (2n = 46).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jumlah kromosom per sel berkurang menjadi setengahnya pada meiosis II.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Pengurangan jumlah kromosom (46 → 23) terjadi pada meiosis I. Meiosis II memisahkan kromatid, sehingga sel hasilnya tetap 23 kromosom tetapi DNA-nya turun dari 2c ke 1c.",
+     "true_version": "Jumlah kromosom per sel berkurang menjadi setengahnya pada meiosis I; meiosis II mempertahankan 23 kromosom tetapi menurunkan DNA dari 2c menjadi 1c.",
+     "misconception": "Pembelahan reduksi dianggap terjadi pada pembelahan kedua."
+    },
+    {
+     "text": "Pada anafase II meiosis manusia, setiap sel mengandung 23 kromosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Pada anafase II kromatid saudara berpisah, sehingga 23 kromosom berkromatid dua menjadi 46 kromosom tunggal dalam satu sel sebelum sel membelah.",
+     "true_version": "Pada anafase II meiosis manusia, setiap sel mengandung 46 kromosom tunggal (2c) karena kromatid saudara sudah berpisah tetapi sel belum membelah.",
+     "misconception": "Lupa bahwa kromatid yang berpisah dihitung sebagai kromosom tersendiri."
+    },
+    {
+     "text": "Kandungan DNA sel pada profase I meiosis sama dengan kandungan DNA sel pada fase G1, yaitu 2c.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Sebelum meiosis DNA sudah direplikasi, sehingga sel pada profase I berisi 4c.",
+     "true_version": "Kandungan DNA sel pada profase I meiosis adalah 4c, dua kali kandungan DNA sel pada fase G1 (2c).",
+     "misconception": "Meiosis dianggap dimulai tanpa replikasi DNA sebelumnya."
+    },
+    {
+     "text": "Setiap sel hasil meiosis I pada manusia memiliki 23 kromosom yang masing-masing terdiri atas dua kromatid.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Meiosis I memisahkan homolog, bukan kromatid; setiap sel mendapat 23 kromosom berkromatid dua (2c)."
+    }
+   ],
+   "explanation": "Meiosis diawali replikasi (4c). Meiosis I membagi homolog: tiap sel 23 kromosom berkromatid dua, 2c. Pada anafase II kromatid berpisah (sementara 46 kromosom tunggal, 2c), lalu tiap sel hasil meiosis II berisi 23 kromosom, 1c."
+  },
+  {
+   "id": "bio.siklus_sel.jumlah_dna.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.siklus_sel.jumlah_dna"
+   ],
+   "stem": "Sel somatik suatu hewan memiliki 2n = 12. Pada fase G1, kandungan DNA inti satu sel adalah 6 pg. Berapa jumlah kromosom dan kandungan DNA dalam satu sel pada anafase mitosis?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "24 kromosom dan 12 pg DNA"
+    },
+    {
+     "text": "12 kromosom dan 6 pg DNA",
+     "misconception": "Mengabaikan replikasi DNA di fase S dan pemisahan kromatid di anafase."
+    },
+    {
+     "text": "12 kromosom dan 12 pg DNA",
+     "misconception": "Menghitung DNA yang sudah ganda, tetapi lupa bahwa kromatid yang berpisah di anafase dihitung sebagai kromosom."
+    },
+    {
+     "text": "24 kromosom dan 24 pg DNA",
+     "misconception": "Mengira DNA berlipat ganda lagi saat kromatid berpisah, padahal pemisahan tidak menambah DNA."
+    },
+    {
+     "text": "6 kromosom dan 6 pg DNA",
+     "misconception": "Mengira mitosis membagi dua jumlah kromosom seperti meiosis."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Fase S menggandakan DNA: 6 pg → 12 pg, jumlah kromosom tetap 12. Pada anafase kromatid saudara berpisah sehingga ada 24 kromosom dalam satu sel, DNA tetap 12 pg sampai sitokinesis."
+  },
+  {
+   "id": "bio.siklus_sel.jumlah_dna.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.jumlah_dna"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jumlah kromosom, kromatid, dan DNA per sel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel fase G2 dari hewan dengan 2n = 12 memiliki 12 kromosom dan 24 kromatid.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Setelah fase S jumlah kromosom tetap 12, masing-masing berkromatid dua: 24 kromatid."
+    },
+    {
+     "text": "Kandungan DNA sel pada metafase mitosis dua kali kandungan DNA sel yang sama pada fase G1.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "G1 berisi 2c; setelah replikasi, metafase berisi 4c."
+    },
+    {
+     "text": "Sel sperma manusia normal mengandung DNA inti sebanyak 1c.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Sperma hasil meiosis II berisi satu perangkat kromosom yang belum direplikasi: 1c."
+    },
+    {
+     "text": "Setiap inti yang terbentuk pada telofase II meiosis mengandung DNA sebanyak 2c.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jumlah_dna",
+     "why": "Meiosis II membagi 2c menjadi dua, sehingga setiap inti pada telofase II berisi 1c.",
+     "true_version": "Setiap inti yang terbentuk pada telofase II meiosis mengandung DNA sebanyak 1c.",
+     "misconception": "Mengira sel hasil meiosis masih berisi DNA sebanyak sel diploid yang belum bereplikasi."
+    }
+   ],
+   "explanation": "Kromosom dihitung dari sentromer, kromatid dihitung terpisah, dan DNA dalam c. Replikasi di fase S menggandakan c (2c → 4c) tanpa mengubah jumlah kromosom; meiosis berakhir dengan sel 1c."
+  },
+  {
+   "id": "bio.siklus_sel.mitosis_fase.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.mitosis_fase"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang peristiwa pada tahap-tahap mitosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada telofase, kromatid saudara dipisahkan dan ditarik menuju kutub yang berlawanan.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_fase",
+     "why": "Pemisahan kromatid saudara terjadi pada anafase; pada telofase kromosom sudah tiba di kutub dan selubung nukleus terbentuk kembali.",
+     "true_version": "Pada anafase, kromatid saudara dipisahkan dan ditarik menuju kutub yang berlawanan; pada telofase selubung nukleus terbentuk kembali.",
+     "misconception": "Anafase dan telofase tertukar urutannya."
+    },
+    {
+     "text": "Selubung nukleus baru terfragmentasi pada metafase, setelah kromosom berjajar di bidang ekuator.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_fase",
+     "why": "Selubung nukleus terfragmentasi pada prometafase; tanpa itu mikrotubulus tidak dapat mencapai kromosom untuk menjajarkannya.",
+     "true_version": "Selubung nukleus terfragmentasi pada prometafase, sebelum kromosom berjajar di bidang ekuator pada metafase.",
+     "misconception": "Kromosom dianggap dapat dijajarkan gelendong walaupun masih terbungkus selubung nukleus."
+    },
+    {
+     "text": "Pada profase, kromatin memadat menjadi kromosom yang tampak di mikroskop cahaya dan nukleolus menghilang.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_fase",
+     "why": "Pemadatan kromatin dan hilangnya nukleolus adalah ciri utama profase."
+    },
+    {
+     "text": "Pada prometafase, mikrotubulus gelendong mulai melekat pada kinetokor kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_fase",
+     "why": "Setelah selubung nukleus pecah, mikrotubulus dapat menangkap kinetokor."
+    }
+   ],
+   "explanation": "Profase: kromatin memadat, nukleolus hilang. Prometafase: selubung nukleus pecah, mikrotubulus menangkap kinetokor. Metafase: kromosom berjajar. Anafase: kromatid saudara berpisah. Telofase: selubung nukleus terbentuk kembali."
+  },
+  {
+   "id": "bio.siklus_sel.mitosis_fase.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.mitosis_fase"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang metafase, anafase, dan telofase pada mitosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada telofase mitosis, selubung nukleus terbentuk kembali di sekitar setiap kelompok kromosom dan kromosom mulai membuka kembali menjadi kromatin.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_fase",
+     "why": "Telofase adalah kebalikan profase-prometafase: selubung nukleus dan nukleolus muncul lagi, kromosom membuka."
+    },
+    {
+     "text": "Pada metafase, kinetokor kedua kromatid saudara satu kromosom terhubung dengan mikrotubulus dari kutub yang berlawanan.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_fase",
+     "why": "Perlekatan ke dua kutub berlawanan memastikan kedua kromatid ditarik ke sel anak yang berbeda."
+    },
+    {
+     "text": "Selama anafase mitosis, mikrotubulus kinetokor memanjang sehingga mendorong kromosom menuju kutub.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_fase",
+     "why": "Mikrotubulus kinetokor memendek sehingga menarik kromosom ke kutub; yang memanjang adalah mikrotubulus nonkinetokor yang membuat sel memanjang.",
+     "true_version": "Selama anafase mitosis, mikrotubulus kinetokor memendek sehingga menarik kromosom ke kutub, sedangkan mikrotubulus nonkinetokor memanjang sehingga sel memanjang.",
+     "misconception": "Kromosom dianggap didorong oleh mikrotubulus yang tumbuh memanjang ke arah kutub."
+    },
+    {
+     "text": "Pada metafase mitosis, kromosom homolog berpasangan dan berjajar berdua-dua di bidang ekuator.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_fase",
+     "why": "Pada mitosis kromosom berjajar satu per satu; homolog berpasangan dan berjajar berpasangan hanya pada metafase I meiosis.",
+     "true_version": "Pada metafase mitosis, kromosom berjajar satu per satu di bidang ekuator tanpa berpasangan dengan homolognya.",
+     "misconception": "Metafase mitosis disamakan dengan metafase I meiosis."
+    }
+   ],
+   "explanation": "Pada metafase kromosom berjajar sendiri-sendiri dengan kedua kinetokor menghadap kutub berlawanan. Pada anafase mikrotubulus kinetokor memendek dan menarik kromosom ke kutub. Telofase membentuk kembali nukleus di kedua kutub."
+  },
+  {
+   "id": "bio.siklus_sel.mitosis_fase.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.siklus_sel.mitosis_fase"
+   ],
+   "stem": "Perhatikan peristiwa berikut: (1) kromatid saudara berpisah; (2) selubung nukleus terfragmentasi; (3) kromosom berjajar di bidang ekuator; (4) kromatin mulai memadat; (5) selubung nukleus terbentuk kembali. Urutan yang benar pada mitosis adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 – 4 – 3 – 1 – 5",
+     "misconception": "Mengira selubung nukleus pecah sebelum kromatin mulai memadat."
+    },
+    {
+     "text": "4 – 3 – 2 – 1 – 5",
+     "misconception": "Mengira kromosom dapat berjajar di ekuator sebelum selubung nukleus pecah."
+    },
+    {
+     "text": "4 – 2 – 1 – 3 – 5",
+     "misconception": "Mengira kromatid saudara berpisah sebelum kromosom berjajar di ekuator."
+    },
+    {
+     "text": "4 – 2 – 3 – 5 – 1",
+     "misconception": "Mengira selubung nukleus terbentuk kembali sebelum kromatid saudara berpisah."
+    },
+    {
+     "text": "4 – 2 – 3 – 1 – 5"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kromatin memadat (profase), selubung nukleus pecah (prometafase), kromosom berjajar (metafase), kromatid saudara berpisah (anafase), lalu selubung nukleus terbentuk kembali (telofase)."
+  },
+  {
+   "id": "bio.siklus_sel.mitosis_hasil.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.mitosis_hasil"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hasil pembelahan mitosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mitosis hanya dapat terjadi pada sel diploid karena memerlukan pasangan kromosom homolog.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Mitosis tidak memerlukan pasangan homolog; sel haploid seperti sel gametofit lumut dan sel lebah jantan juga membelah secara mitosis.",
+     "true_version": "Mitosis dapat terjadi pada sel diploid maupun haploid karena tidak memerlukan pasangan kromosom homolog.",
+     "misconception": "Pemasangan homolog pada meiosis dianggap juga diperlukan pada mitosis."
+    },
+    {
+     "text": "Sel hasil mitosis memiliki jumlah kromosom yang sama dengan sel induknya.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Setiap sel anak menerima satu kromatid dari setiap kromosom, sehingga jumlah kromosomnya sama dengan sel induk."
+    },
+    {
+     "text": "Tanaman hasil stek dari satu induk memiliki susunan genetik yang sama dengan induknya karena terbentuk melalui pembelahan mitosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Perbanyakan vegetatif hanya melibatkan mitosis, sehingga keturunannya klon induk (kecuali ada mutasi)."
+    },
+    {
+     "text": "Mitosis pada sel diploid menghasilkan dua sel anak yang haploid.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Mitosis tidak mengurangi jumlah kromosom; sel diploid menghasilkan sel diploid. Pengurangan menjadi haploid terjadi pada meiosis.",
+     "true_version": "Mitosis pada sel diploid menghasilkan dua sel anak yang juga diploid.",
+     "misconception": "Setiap pembelahan sel dianggap membagi dua jumlah kromosom."
+    }
+   ],
+   "explanation": "Mitosis mempertahankan jumlah kromosom dan menghasilkan sel yang identik secara genetik dengan induknya, baik pada sel diploid maupun haploid. Karena itu perbanyakan vegetatif menghasilkan klon."
+  },
+  {
+   "id": "bio.siklus_sel.mitosis_hasil.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.mitosis_hasil"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang mengapa mitosis menghasilkan sel yang identik dan apa perannya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kedua sel anak hasil mitosis mendapat salinan lengkap genom karena setiap sel anak menerima satu kromatid dari setiap kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Kromatid saudara identik dan dipisahkan ke kutub berlawanan, jadi tiap sel anak mendapat satu salinan setiap kromosom."
+    },
+    {
+     "text": "Sel gametofit lumut yang haploid membelah secara mitosis dan menghasilkan sel-sel anak yang juga haploid.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Mitosis mempertahankan jumlah kromosom sel induk, berapa pun jumlahnya."
+    },
+    {
+     "text": "Sel anak hasil mitosis berbeda secara genetik dari sel induknya karena terjadi pindah silang selama profase.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Pindah silang antarhomolog terjadi pada profase I meiosis, bukan pada mitosis; homolog tidak berpasangan dalam mitosis.",
+     "true_version": "Sel anak hasil mitosis identik secara genetik dengan sel induknya karena pada mitosis tidak terjadi pindah silang.",
+     "misconception": "Peristiwa meiosis seperti pindah silang dianggap juga terjadi pada mitosis."
+    },
+    {
+     "text": "Mitosis berperan dalam penyembuhan luka di kulit karena menghasilkan sel-sel baru yang menggantikan sel yang rusak.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Perbaikan jaringan dan pertumbuhan dilakukan melalui pembelahan mitosis sel-sel tubuh."
+    }
+   ],
+   "explanation": "Mitosis membagi kromatid saudara yang identik ke dua sel anak, sehingga kedua sel anak memiliki genom yang sama dengan induk dan jumlah kromosom yang sama, baik haploid maupun diploid. Mitosis dipakai untuk pertumbuhan dan perbaikan jaringan, bukan untuk menciptakan variasi."
+  },
+  {
+   "id": "bio.siklus_sel.mitosis_hasil.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.mitosis_hasil"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kesamaan sel induk dan sel anak hasil mitosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Amoeba berkembang biak secara aseksual dengan membelah diri melalui mitosis, sehingga keturunannya identik secara genetik dengan induknya.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Pembelahan diri amoeba diawali mitosis inti, sehingga kedua sel baru membawa genom yang sama dengan induknya."
+    },
+    {
+     "text": "Pada mitosis, sitoplasma dan organel selalu terbagi persis sama banyak sehingga kedua sel anak identik dalam segala hal.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Yang dijamin identik adalah materi genetik inti. Sitoplasma dan organel tidak harus terbagi sama persis; ada pembelahan yang ukurannya tidak sama.",
+     "true_version": "Mitosis menjamin kedua sel anak memiliki materi genetik inti yang identik, tetapi sitoplasma dan organel tidak harus terbagi sama persis.",
+     "misconception": "Identik secara genetik dianggap berarti identik dalam segala hal, termasuk ukuran dan isi sitoplasma."
+    },
+    {
+     "text": "Mitosis menambah variasi genetik dalam populasi karena setiap pembelahan menghasilkan kombinasi kromosom baru.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Mitosis menyalin genom apa adanya; kombinasi kromosom baru muncul dari meiosis dan fertilisasi. Perbedaan pada mitosis hanya muncul bila terjadi mutasi.",
+     "true_version": "Mitosis tidak menambah variasi genetik karena sel anak menerima kombinasi kromosom yang sama dengan sel induk; variasi baru hanya muncul bila terjadi mutasi.",
+     "misconception": "Semua pembelahan sel dianggap menghasilkan kombinasi genetik baru."
+    },
+    {
+     "text": "Jika sel induk membawa alel A pada satu kromosom dan alel a pada homolognya, salah satu sel anak hasil mitosis menerima A dan sel anak lainnya menerima a.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_hasil",
+     "why": "Mitosis memisahkan kromatid saudara, bukan homolog; kedua sel anak menerima kromosom pembawa A dan pembawa a, sehingga keduanya Aa.",
+     "true_version": "Jika sel induk bergenotipe Aa, kedua sel anak hasil mitosis juga bergenotipe Aa.",
+     "misconception": "Mitosis dianggap memisahkan kromosom homolog seperti meiosis I."
+    }
+   ],
+   "explanation": "Mitosis memisahkan kromatid saudara, sehingga sel anak bergenotipe sama dengan induk (Aa menghasilkan Aa). Yang identik adalah genom inti; pembagian sitoplasma dan organel tidak harus sama. Mitosis tidak menciptakan variasi kecuali ada mutasi."
+  },
+  {
+   "id": "bio.siklus_sel.sitokinesis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.sitokinesis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang cara sitoplasma dibagi pada sel hewan dan sel tumbuhan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Lempeng sel tumbuhan mulai terbentuk di tepi sel, menempel pada dinding sel induk, lalu tumbuh ke arah tengah sel.",
+     "truth": false,
+     "atom": "bio.siklus_sel.sitokinesis",
+     "why": "Lempeng sel mulai di tengah sel, lalu meluas ke tepi sampai menyatu dengan membran dan dinding sel induk.",
+     "true_version": "Lempeng sel tumbuhan mulai terbentuk di tengah sel, lalu tumbuh ke arah tepi sampai menyatu dengan membran dan dinding sel induk.",
+     "misconception": "Lempeng sel dianggap tumbuh dari luar ke dalam seperti alur pembelahan sel hewan."
+    },
+    {
+     "text": "Pada sel hewan, alur pembelahan terbentuk karena membran plasma ditarik ke dalam oleh mikrotubulus gelendong.",
+     "truth": false,
+     "atom": "bio.siklus_sel.sitokinesis",
+     "why": "Alur pembelahan terbentuk karena cincin kontraktil aktin–miosin di bawah membran mengerut, bukan karena tarikan mikrotubulus gelendong.",
+     "true_version": "Pada sel hewan, alur pembelahan terbentuk karena cincin kontraktil dari aktin dan miosin di bawah membran plasma mengerut.",
+     "misconception": "Gelendong mikrotubulus dianggap juga menggerakkan pembelahan sitoplasma."
+    },
+    {
+     "text": "Alur pembelahan pada sel hewan terbentuk di bidang bekas lempeng metafase, sehingga sitoplasma terbagi di antara kedua kelompok kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.sitokinesis",
+     "why": "Cincin kontraktil terbentuk di bidang ekuator lama, tepat di antara kedua inti anak."
+    },
+    {
+     "text": "Vesikel yang menyatu membentuk lempeng sel tumbuhan berasal dari badan Golgi dan membawa bahan dinding sel seperti polisakarida.",
+     "truth": true,
+     "atom": "bio.siklus_sel.sitokinesis",
+     "why": "Badan Golgi mengemas polisakarida dinding sel (misalnya pektin) dalam vesikel yang diangkut ke bidang pembelahan."
+    }
+   ],
+   "explanation": "Sel hewan membelah dengan alur pembelahan dari cincin aktin–miosin di bidang bekas metafase. Sel tumbuhan membentuk lempeng sel dari vesikel Golgi berisi bahan dinding; lempeng itu tumbuh dari tengah ke tepi."
+  },
+  {
+   "id": "bio.siklus_sel.sitokinesis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.sitokinesis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang waktu dan akibat sitokinesis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Endosperma cair kelapa berisi banyak inti bebas karena pada perkembangan awalnya sitokinesis terjadi lebih dahulu daripada pembelahan inti.",
+     "truth": false,
+     "atom": "bio.siklus_sel.sitokinesis",
+     "why": "Inti bebas terbentuk karena inti membelah berulang kali tanpa diikuti sitokinesis, sehingga banyak inti berada dalam satu sitoplasma.",
+     "true_version": "Endosperma cair kelapa berisi banyak inti bebas karena pada perkembangan awalnya inti membelah berulang kali tanpa diikuti sitokinesis.",
+     "misconception": "Banyaknya inti dianggap akibat sitoplasma yang membelah, bukan akibat inti yang membelah tanpa sitokinesis."
+    },
+    {
+     "text": "Sel tumbuhan membagi sitoplasmanya dengan alur pembelahan seperti sel hewan, hanya saja alurnya terbentuk lebih lambat.",
+     "truth": false,
+     "atom": "bio.siklus_sel.sitokinesis",
+     "why": "Dinding sel yang kaku membuat sel tumbuhan tidak dapat membentuk alur; sel tumbuhan membangun lempeng sel dari dalam.",
+     "true_version": "Sel tumbuhan tidak membentuk alur pembelahan karena dindingnya kaku; sitoplasmanya dibagi oleh lempeng sel yang dibangun dari vesikel Golgi.",
+     "misconception": "Semua sel eukariot dianggap membelah sitoplasma dengan cara yang sama."
+    },
+    {
+     "text": "Sitokinesis biasanya sudah dimulai pada akhir anafase atau pada telofase, sehingga berlangsung tumpang tindih dengan akhir mitosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.sitokinesis",
+     "why": "Pada banyak sel, alur pembelahan atau lempeng sel mulai terbentuk sebelum telofase selesai."
+    },
+    {
+     "text": "Jika sitokinesis sel hewan dihambat, pembelahan inti juga tidak dapat berlangsung sehingga sel tetap berinti satu.",
+     "truth": false,
+     "atom": "bio.siklus_sel.sitokinesis",
+     "why": "Mitosis dan sitokinesis dapat dipisahkan: tanpa sitokinesis, inti tetap membelah dan sel menjadi berinti dua.",
+     "true_version": "Jika sitokinesis sel hewan dihambat, pembelahan inti tetap berlangsung sehingga terbentuk sel berinti dua.",
+     "misconception": "Mitosis dan sitokinesis dianggap satu proses yang tak terpisahkan."
+    }
+   ],
+   "explanation": "Sitokinesis biasanya dimulai pada akhir anafase atau telofase dan merupakan proses terpisah dari mitosis. Bila sitokinesis tidak terjadi, inti tetap membelah dan terbentuk sel berinti banyak, seperti pada endosperma cair kelapa. Sel tumbuhan membelah sitoplasma dengan lempeng sel, bukan alur."
+  },
+  {
+   "id": "bio.siklus_sel.sitokinesis.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.siklus_sel.sitokinesis"
+   ],
+   "stem": "Sel hewan dalam kultur diberi sitokalasin B, zat yang menghambat polimerisasi aktin, tepat sebelum mitosis. Akibat yang paling mungkin adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "sel berhenti di profase karena kromosom gagal memadat",
+     "misconception": "Aktin dianggap berperan memadatkan kromosom, padahal pemadatan kromosom tidak bergantung pada aktin."
+    },
+    {
+     "text": "kromatid saudara tidak berpisah karena gelendong gagal terbentuk",
+     "misconception": "Gelendong dianggap tersusun atas aktin, padahal gelendong tersusun atas mikrotubulus."
+    },
+    {
+     "text": "inti tetap membelah, tetapi terbentuk satu sel berinti dua"
+    },
+    {
+     "text": "sel membentuk lempeng sel dari vesikel Golgi sebagai gantinya",
+     "misconception": "Sel hewan dianggap dapat beralih ke cara sitokinesis sel tumbuhan."
+    },
+    {
+     "text": "sel membelah normal karena alur dibentuk oleh mikrotubulus",
+     "misconception": "Alur pembelahan dianggap digerakkan mikrotubulus, padahal digerakkan cincin aktin–miosin."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Sitokalasin B mencegah terbentuknya cincin kontraktil aktin–miosin, sehingga alur pembelahan tidak terbentuk. Gelendong mikrotubulus tidak terganggu, jadi mitosis tetap selesai dan sel menjadi berinti dua."
+  },
+  {
+   "id": "bio.siklus_sel.checkpoint.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.checkpoint"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang titik kendali (checkpoint) siklus sel eukariot.",
+   "statements": [
+    {
+     "text": "Pada titik kendali G1 (titik restriksi), sel memeriksa ukuran sel, ketersediaan nutrien, sinyal faktor pertumbuhan, dan kerusakan DNA sebelum memasuki fase S.",
+     "truth": true,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Titik kendali G1 menilai apakah kondisi di dalam dan di luar sel layak untuk memulai replikasi DNA."
+    },
+    {
+     "text": "Titik kendali G2/M bertugas memastikan semua kinetokor sudah terikat pada mikrotubulus gelendong sebelum sel memasuki mitosis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Gelendong belum terbentuk sebelum mitosis; pengikatan kinetokor diperiksa di titik kendali gelendong pada metafase. Titik kendali G2/M memeriksa replikasi DNA dan kerusakan DNA.",
+     "true_version": "Titik kendali G2/M memeriksa apakah replikasi DNA sudah tuntas dan DNA tidak rusak; pengikatan kinetokor ke gelendong diperiksa di titik kendali gelendong pada metafase.",
+     "misconception": "Semua pemeriksaan kesiapan mitosis, termasuk pengikatan kromosom ke gelendong, terjadi sebelum mitosis dimulai."
+    },
+    {
+     "text": "Titik kendali hanya berfungsi sebagai penanda waktu, sehingga sel tetap maju ke fase berikutnya meskipun ditemukan kesalahan, asalkan waktunya sudah tiba.",
+     "truth": false,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Titik kendali adalah mekanisme umpan balik: bila ada masalah (DNA rusak, kromosom belum terikat), sinyal berhenti dikirim dan siklus ditahan.",
+     "true_version": "Titik kendali menahan siklus bila ditemukan masalah, dan sel baru maju setelah masalah teratasi.",
+     "misconception": "Siklus sel berjalan otomatis menurut waktu seperti jam, tanpa memeriksa keadaan sel."
+    },
+    {
+     "text": "Sel mamalia yang telah melewati titik restriksi umumnya akan menyelesaikan siklusnya walaupun faktor pertumbuhan kemudian dihilangkan.",
+     "truth": true,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Setelah titik restriksi dilewati, sel sudah berkomitmen untuk membelah dan tidak lagi bergantung pada faktor pertumbuhan dari luar."
+    }
+   ],
+   "explanation": "Ada tiga titik kendali utama: G1 (titik restriksi) memeriksa ukuran, nutrien, faktor pertumbuhan, dan DNA; G2/M memeriksa replikasi dan kerusakan DNA; titik kendali gelendong pada metafase memeriksa pengikatan kinetokor. Titik kendali benar-benar menahan siklus bila ada masalah. Setelah titik restriksi dilewati, sel berkomitmen untuk membelah."
+  },
+  {
+   "id": "bio.siklus_sel.checkpoint.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.checkpoint"
+   ],
+   "exam_only": false,
+   "stem": "Seorang peneliti mengamati sel-sel kultur yang berhenti di berbagai titik kendali siklus sel. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "statements": [
+    {
+     "text": "Sel yang DNA-nya belum selesai direplikasi akan dihentikan di titik kendali gelendong pada metafase.",
+     "truth": false,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Replikasi yang belum tuntas dideteksi sebelum mitosis, yaitu di titik kendali G2/M; sel tidak sampai ke metafase.",
+     "true_version": "Sel yang DNA-nya belum selesai direplikasi dihentikan di titik kendali G2/M sehingga tidak memasuki mitosis.",
+     "misconception": "Semua masalah kromosom, termasuk replikasi yang belum tuntas, baru diperiksa saat metafase."
+    },
+    {
+     "text": "Sel yang diberi kolkisin, zat yang mencegah terbentuknya mikrotubulus gelendong, akan tertahan di mitosis dan tidak memasuki anafase.",
+     "truth": true,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Tanpa gelendong, kinetokor tidak dapat terikat; titik kendali gelendong terus memberi sinyal tunggu sehingga anafase tidak dimulai."
+    },
+    {
+     "text": "Jika satu kinetokor saja belum terikat ke gelendong, sel tetap memulai anafase asalkan sebagian besar kromosom sudah berjajar di bidang ekuator.",
+     "truth": false,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Satu kinetokor yang belum terikat sudah cukup untuk mengirim sinyal tunggu yang menunda anafase; ini mencegah sel anak kekurangan atau kelebihan kromosom.",
+     "true_version": "Satu kinetokor yang belum terikat sudah cukup untuk menunda anafase sampai semua kromosom terikat dengan benar.",
+     "misconception": "Titik kendali gelendong cukup puas bila mayoritas kromosom sudah siap."
+    },
+    {
+     "text": "Sel yang tidak menerima sinyal lanjut di titik kendali G1 langsung mati melalui apoptosis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Sel yang tidak mendapat sinyal lanjut di G1 umumnya keluar dari siklus ke fase G0 dan tetap hidup serta berfungsi tanpa membelah.",
+     "true_version": "Sel yang tidak menerima sinyal lanjut di titik kendali G1 umumnya keluar ke fase G0, yaitu tetap hidup tetapi tidak membelah.",
+     "misconception": "Gagal lolos titik kendali berarti sel pasti mati."
+    }
+   ],
+   "explanation": "Setiap titik kendali memeriksa hal berbeda: replikasi dan kerusakan DNA di G2/M, pengikatan semua kinetokor di titik kendali gelendong (satu kinetokor lepas saja sudah menunda anafase; kolkisin menahan sel di mitosis). Sel yang tidak mendapat sinyal lanjut di G1 biasanya masuk G0, bukan mati."
+  },
+  {
+   "id": "bio.siklus_sel.checkpoint.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.checkpoint"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sistem kendali siklus sel.",
+   "statements": [
+    {
+     "text": "Titik kendali siklus sel berupa struktur fisik, misalnya sekat membran di dalam inti, yang secara mekanis menghalangi kromosom berpindah ke fase berikutnya.",
+     "truth": false,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Titik kendali bukan struktur, melainkan jaringan sinyal protein (misalnya siklin–Cdk dan protein pendeteksi kerusakan DNA) yang mengizinkan atau menahan kelanjutan siklus.",
+     "true_version": "Titik kendali siklus sel adalah sistem sinyal molekuler dari protein pengatur yang mengizinkan atau menahan kelanjutan siklus.",
+     "misconception": "Titik kendali dibayangkan sebagai gerbang fisik di dalam sel."
+    },
+    {
+     "text": "Titik kendali gelendong bekerja pada metafase dan menunda anafase sampai semua kromosom terikat dengan benar ke gelendong.",
+     "truth": true,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Kromosom yang belum terikat memberi sinyal tunggu; anafase baru dimulai setelah semua kinetokor terikat."
+    },
+    {
+     "text": "Pada khamir (ragi), titik kendali di fase G1 yang setara dengan titik restriksi pada sel mamalia dikenal sebagai START.",
+     "truth": true,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "START adalah titik komitmen G1 pada khamir; setelah melewatinya sel khamir berkomitmen memulai siklus pembelahan."
+    },
+    {
+     "text": "Titik kendali G2/M mencegah sel dengan DNA yang rusak atau belum tuntas direplikasi memasuki mitosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.checkpoint",
+     "why": "Memasuki mitosis dengan DNA rusak atau belum lengkap akan menghasilkan sel anak dengan genom cacat; titik kendali G2/M mencegahnya."
+    }
+   ],
+   "explanation": "Titik kendali adalah sistem sinyal protein, bukan struktur fisik. Titik kendali G1 (pada khamir disebut START) menentukan komitmen membelah, G2/M menjaga agar DNA utuh dan lengkap sebelum mitosis, dan titik kendali gelendong menunda anafase sampai semua kromosom terikat."
+  },
+  {
+   "id": "bio.siklus_sel.siklin_cdk.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.siklin_cdk"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang siklin dan kinase bergantung siklin (Cdk).",
+   "statements": [
+    {
+     "text": "Cdk memindahkan gugus fosfat dari ATP ke protein sasaran sehingga aktivitas protein sasaran tersebut berubah.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "Itulah definisi kinase; fosforilasi dapat mengaktifkan atau menonaktifkan protein sasaran."
+    },
+    {
+     "text": "Kompleks siklin–Cdk yang memicu mitosis disebut MPF, dan aktivitasnya paling tinggi pada awal fase G1.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "Aktivitas MPF memuncak pada peralihan G2 ke M karena siklin mitosis menumpuk selama S dan G2; pada G1 siklin mitosis sudah diuraikan sehingga aktivitas MPF rendah.",
+     "true_version": "Aktivitas MPF paling tinggi pada peralihan G2 ke M (awal mitosis) dan rendah pada G1.",
+     "misconception": "Pemicu mitosis bekerja paling kuat di awal siklus, jauh sebelum mitosis."
+    },
+    {
+     "text": "Siklin adalah enzim kinase yang memfosforilasi protein sasaran secara langsung tanpa memerlukan Cdk.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "Siklin bukan kinase; siklin adalah protein pengatur yang mengikat dan mengaktifkan Cdk. Cdk-lah yang memfosforilasi protein sasaran.",
+     "true_version": "Siklin bukan kinase; siklin mengikat dan mengaktifkan Cdk, lalu Cdk yang memfosforilasi protein sasaran.",
+     "misconception": "Siklin sendiri adalah enzim yang bekerja memfosforilasi protein."
+    },
+    {
+     "text": "Kadar Cdk di dalam sel relatif tetap sepanjang siklus sel, sedangkan kadar siklin naik-turun.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "Siklin disintesis dan diuraikan secara siklik (dari situlah namanya), sedangkan jumlah Cdk relatif konstan."
+    }
+   ],
+   "explanation": "Cdk adalah kinase yang kadarnya tetap tetapi hanya aktif bila terikat siklin, yang kadarnya naik-turun. Siklin mitosis menumpuk selama S dan G2, sehingga aktivitas MPF (siklin + Cdk) memuncak saat peralihan G2 ke M."
+  },
+  {
+   "id": "bio.siklus_sel.siklin_cdk.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.siklin_cdk"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang MPF (kompleks siklin mitosis dan Cdk).",
+   "statements": [
+    {
+     "text": "Jika sel fase M difusikan dengan sel fase G1, kromatin inti sel G1 ikut memadat sebelum waktunya; ini menunjukkan adanya faktor di sitoplasma yang memicu mitosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "Percobaan fusi sel menunjukkan sitoplasma sel fase M mengandung faktor pemicu mitosis (MPF) yang dapat bekerja pada inti lain."
+    },
+    {
+     "text": "Penguraian siklin pada anafase menurunkan aktivitas MPF sehingga sel dapat keluar dari mitosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "Tanpa siklin, Cdk tidak aktif; turunnya aktivitas MPF memungkinkan selubung inti terbentuk kembali dan sel menyelesaikan mitosis."
+    },
+    {
+     "text": "MPF bekerja dengan cara mengikat DNA secara langsung dan menggulungnya menjadi kromosom padat.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "MPF adalah kinase: ia memfosforilasi protein lain, misalnya lamina inti dan protein pemadat kromosom, yang kemudian menjalankan perubahan mitosis.",
+     "true_version": "MPF memfosforilasi protein lain (misalnya lamina inti dan protein pemadat kromosom), dan protein-protein itulah yang menjalankan perubahan mitosis.",
+     "misconception": "Pemicu mitosis bekerja langsung pada DNA seperti protein struktural."
+    },
+    {
+     "text": "Nama maturation-promoting factor (MPF) berasal dari percobaan pada oosit katak, karena faktor ini memicu oosit melanjutkan pembelahan meiosis (pematangan).",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "MPF pertama ditemukan sebagai faktor sitoplasma yang memicu pematangan oosit katak; kemudian diketahui juga memicu mitosis (M-phase promoting factor)."
+    }
+   ],
+   "explanation": "MPF ditemukan pada oosit katak dan dibuktikan lewat percobaan fusi sel sebagai faktor sitoplasma pemicu fase M. Sebagai kinase, MPF bekerja dengan memfosforilasi protein lain. Pada anafase siklin diuraikan sehingga MPF tidak aktif dan sel keluar dari mitosis."
+  },
+  {
+   "id": "bio.siklus_sel.siklin_cdk.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.siklin_cdk"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaturan siklus sel oleh siklin dan Cdk.",
+   "statements": [
+    {
+     "text": "Karena kadar Cdk tetap sepanjang siklus, aktivitas Cdk juga tetap sepanjang siklus sel.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "Cdk hanya aktif bila terikat siklin, sehingga aktivitasnya naik-turun mengikuti kadar siklin pasangannya walaupun jumlah molekul Cdk tetap.",
+     "true_version": "Walaupun kadar Cdk tetap, aktivitas Cdk naik-turun mengikuti kadar siklin pasangannya.",
+     "misconception": "Jumlah enzim yang tetap berarti aktivitasnya juga tetap."
+    },
+    {
+     "text": "Satu jenis siklin yang sama mengatur semua transisi siklus sel, dari G1 ke S hingga G2 ke M.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "Eukariot memiliki beberapa jenis siklin (siklin G1, siklin S, siklin M) yang muncul pada saat berbeda dan berpasangan dengan Cdk untuk transisi berbeda.",
+     "true_version": "Sel eukariot memiliki beberapa jenis siklin (misalnya siklin G1, S, dan M) yang masing-masing mengatur transisi berbeda bersama Cdk pasangannya.",
+     "misconception": "Hanya ada satu siklin yang mengatur seluruh siklus sel."
+    },
+    {
+     "text": "Kenaikan kadar siklin mitosis selama fase S dan G2 memungkinkan semakin banyak Cdk membentuk MPF menjelang mitosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "Siklin mitosis disintesis terus selama interfase; makin banyak siklin, makin banyak kompleks MPF yang terbentuk hingga cukup untuk memicu mitosis."
+    },
+    {
+     "text": "Sel yang membuat siklin mitosis versi mutan yang tidak dapat diuraikan akan tertahan di mitosis dan sulit menyelesaikan pembelahan.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklin_cdk",
+     "why": "Bila siklin tidak diuraikan, MPF tetap aktif, sehingga sel tidak dapat keluar dari mitosis."
+    }
+   ],
+   "explanation": "Jumlah Cdk tetap, tetapi aktivitasnya ditentukan oleh siklin. Ada beberapa jenis siklin untuk transisi berbeda. Siklin mitosis menumpuk selama S dan G2 hingga MPF cukup untuk memicu mitosis, lalu harus diuraikan agar sel dapat keluar dari mitosis."
+  },
+  {
+   "id": "bio.siklus_sel.p53_rb.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.p53_rb"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang protein p53 dan Rb.",
+   "statements": [
+    {
+     "text": "Protein p53 bekerja sebagai enzim yang langsung memperbaiki basa DNA yang rusak.",
+     "truth": false,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "p53 adalah faktor transkripsi: ia mengaktifkan gen-gen lain, misalnya p21 (penghambat Cdk) dan gen perbaikan DNA. Perbaikan basanya dilakukan oleh enzim perbaikan DNA.",
+     "true_version": "p53 adalah faktor transkripsi yang mengaktifkan gen-gen penghenti siklus (misalnya p21) dan gen perbaikan DNA; perbaikan DNA sendiri dilakukan enzim lain.",
+     "misconception": "p53 adalah enzim perbaikan DNA."
+    },
+    {
+     "text": "Protein Rb yang tidak terfosforilasi mendorong sel memasuki fase S.",
+     "truth": false,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "Rb yang tidak terfosforilasi mengikat faktor transkripsi E2F sehingga gen fase S tidak aktif; sel tertahan di G1. Baru setelah difosforilasi siklin–Cdk, Rb melepas E2F.",
+     "true_version": "Protein Rb yang tidak terfosforilasi mengikat E2F dan menahan sel di G1; fosforilasi Rb oleh siklin–Cdk melepas E2F sehingga sel memasuki fase S.",
+     "misconception": "Bentuk aktif Rb adalah pendorong pembelahan, bukan penghambat."
+    },
+    {
+     "text": "Protein p53 hanya dapat menghentikan siklus sel dan tidak berperan dalam memicu kematian sel.",
+     "truth": false,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "Bila kerusakan DNA terlalu parah untuk diperbaiki, p53 mengaktifkan gen-gen pemicu apoptosis sehingga sel yang rusak disingkirkan.",
+     "true_version": "Selain menghentikan siklus, p53 dapat memicu apoptosis bila kerusakan DNA terlalu parah untuk diperbaiki.",
+     "misconception": "Satu-satunya tugas p53 adalah menahan siklus sel."
+    },
+    {
+     "text": "Saat DNA rusak, kadar p53 meningkat dan p53 mengaktifkan gen p21 yang menghasilkan penghambat Cdk, sehingga siklus berhenti di G1.",
+     "truth": true,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "p21 menghambat kompleks siklin–Cdk sehingga sel tidak dapat melewati G1; sel mendapat waktu untuk memperbaiki DNA."
+    }
+   ],
+   "explanation": "p53 adalah faktor transkripsi yang naik kadarnya saat DNA rusak: ia mengaktifkan p21 (menghentikan siklus di G1), gen perbaikan DNA, dan bila kerusakan terlalu parah memicu apoptosis. Rb yang tidak terfosforilasi menahan E2F; fosforilasi oleh siklin–Cdk melepas E2F sehingga sel masuk fase S."
+  },
+  {
+   "id": "bio.siklus_sel.p53_rb.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.p53_rb"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang gen penekan tumor p53 dan Rb.",
+   "statements": [
+    {
+     "text": "Rb dan p53 disebut protein penekan tumor karena bentuk normalnya menghambat kemajuan siklus sel.",
+     "truth": true,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "Keduanya berperan sebagai rem siklus sel; bila fungsinya hilang, sel lebih mudah membelah tanpa kendali."
+    },
+    {
+     "text": "Pada sel sehat tanpa kerusakan DNA, kadar p53 selalu tinggi agar siklus sel terus tertahan.",
+     "truth": false,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "Dalam sel normal p53 cepat diuraikan sehingga kadarnya rendah; kadar p53 baru naik bila ada kerusakan DNA atau stres sel.",
+     "true_version": "Pada sel sehat kadar p53 rendah karena cepat diuraikan; kadarnya baru naik bila DNA rusak atau sel mengalami stres.",
+     "misconception": "Protein penekan tumor selalu bekerja penuh sepanjang waktu."
+    },
+    {
+     "text": "Gen Rb dinamai dari retinoblastoma karena protein Rb hanya terdapat di sel retina.",
+     "truth": false,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "Protein Rb terdapat di hampir semua sel; namanya berasal dari retinoblastoma, kanker mata anak tempat mutasi gen ini pertama kali dikenali.",
+     "true_version": "Protein Rb terdapat di hampir semua sel; namanya berasal dari retinoblastoma, kanker mata anak tempat mutasi gen ini pertama kali dikenali.",
+     "misconception": "Nama gen menunjukkan satu-satunya jaringan tempat gen itu bekerja."
+    },
+    {
+     "text": "Fosforilasi Rb oleh kompleks siklin–Cdk fase G1 melepaskan faktor transkripsi E2F, yang kemudian mengaktifkan gen-gen yang diperlukan untuk replikasi DNA.",
+     "truth": true,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "Rb terfosforilasi tidak lagi mengikat E2F; E2F bebas menyalakan gen fase S sehingga sel melewati G1."
+    }
+   ],
+   "explanation": "p53 dan Rb adalah rem siklus sel. Kadar p53 rendah pada sel sehat dan naik bila DNA rusak. Rb bekerja di hampir semua sel: tidak terfosforilasi ia menahan E2F; setelah difosforilasi siklin–Cdk fase G1, E2F lepas dan sel memasuki fase S."
+  },
+  {
+   "id": "bio.siklus_sel.p53_rb.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.p53_rb"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang peran p53 dan Rb dalam mencegah kanker.",
+   "statements": [
+    {
+     "text": "Sel yang kehilangan p53 fungsional tetap dapat membelah walaupun DNA-nya rusak, sehingga mutasi lebih mudah terkumpul.",
+     "truth": true,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "Tanpa p53, siklus tidak dihentikan dan sel rusak tidak diapoptosiskan, sehingga kerusakan DNA diwariskan ke sel anak sebagai mutasi."
+    },
+    {
+     "text": "Protein p53 dijuluki penjaga genom karena membentuk selubung pelindung di sekeliling DNA di dalam inti.",
+     "truth": false,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "Julukan itu diberikan karena p53 merespons kerusakan DNA: menghentikan siklus, mengaktifkan perbaikan DNA, atau memicu apoptosis; p53 tidak membungkus DNA.",
+     "true_version": "p53 dijuluki penjaga genom karena saat DNA rusak ia menghentikan siklus sel, mengaktifkan perbaikan DNA, atau memicu apoptosis.",
+     "misconception": "Menjaga genom berarti melindunginya secara fisik seperti pembungkus."
+    },
+    {
+     "text": "Mutasi pada gen penyandi p53 ditemukan pada sekitar separuh kasus kanker manusia.",
+     "truth": true,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "p53 adalah gen yang paling sering bermutasi pada kanker manusia; kira-kira setengah tumor membawa mutasi p53."
+    },
+    {
+     "text": "Protein E7 dari virus papiloma manusia (HPV) risiko tinggi menonaktifkan Rb, sedangkan protein E6-nya mendorong penguraian p53.",
+     "truth": true,
+     "atom": "bio.siklus_sel.p53_rb",
+     "why": "Dengan melumpuhkan dua rem utama siklus sel, HPV risiko tinggi mendorong sel terinfeksi terus membelah; ini berkaitan dengan kanker serviks."
+    }
+   ],
+   "explanation": "p53 menjaga genom dengan menghentikan siklus, memicu perbaikan, atau memicu apoptosis saat DNA rusak. Kehilangan p53 membuat mutasi menumpuk, sehingga p53 bermutasi pada sekitar separuh kanker manusia. HPV risiko tinggi melumpuhkan Rb (E7) dan p53 (E6)."
+  },
+  {
+   "id": "bio.siklus_sel.kanker.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kanker"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang dasar genetik kanker.",
+   "statements": [
+    {
+     "text": "Mutasi yang mengubah proto-onkogen menjadi onkogen umumnya menghilangkan fungsi protein yang disandikannya.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Onkogen biasanya hasil mutasi yang menambah fungsi: protein menjadi terus aktif atau diproduksi berlebihan, sehingga sinyal pembelahan berlebih.",
+     "true_version": "Mutasi yang mengubah proto-onkogen menjadi onkogen umumnya menambah atau menetapkan aktivitas protein (terus aktif atau diproduksi berlebihan).",
+     "misconception": "Semua mutasi penyebab kanker merusak atau menghilangkan fungsi gen."
+    },
+    {
+     "text": "Kanker umumnya muncul setelah beberapa mutasi terkumpul pada satu garis keturunan sel, bukan dari satu mutasi tunggal.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Perkembangan kanker bertahap: biasanya diperlukan mutasi pada beberapa onkogen dan gen penekan tumor; itu sebabnya risiko kanker meningkat dengan usia."
+    },
+    {
+     "text": "Proto-onkogen adalah gen normal yang mendorong pertumbuhan dan pembelahan sel, misalnya gen penyandi reseptor faktor pertumbuhan.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Proto-onkogen diperlukan sel normal untuk tumbuh dan membelah; baru menjadi berbahaya bila bermutasi menjadi onkogen."
+    },
+    {
+     "text": "Sel kanker tetap berhenti membelah ketika bersentuhan dengan sel di sekitarnya, sama seperti sel normal.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Sel kanker kehilangan penghambatan kontak (penghambatan bergantung kepadatan), sehingga terus membelah dan menumpuk berlapis-lapis.",
+     "true_version": "Sel kanker kehilangan penghambatan kontak, sehingga terus membelah walaupun sudah bersentuhan dengan sel lain dan menumpuk berlapis-lapis.",
+     "misconception": "Sel kanker hanya membelah lebih cepat, tetapi tetap mematuhi aturan pembelahan sel normal."
+    }
+   ],
+   "explanation": "Proto-onkogen adalah gen pendorong pembelahan yang normal; mutasi yang menambah fungsi mengubahnya menjadi onkogen. Kanker umumnya butuh beberapa mutasi yang terkumpul, dan sel kanker kehilangan kendali seperti penghambatan kontak."
+  },
+  {
+   "id": "bio.siklus_sel.kanker.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kanker"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang onkogen, gen penekan tumor, dan tumor.",
+   "statements": [
+    {
+     "text": "Protein Ras hasil mutasi tertentu tidak dapat menghidrolisis GTP, sehingga terus aktif dan meneruskan sinyal pembelahan walaupun tidak ada faktor pertumbuhan.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Ras normal aktif saat mengikat GTP dan mati setelah menghidrolisisnya menjadi GDP; Ras mutan terjebak dalam keadaan aktif."
+    },
+    {
+     "text": "Mutasi pada gen penekan tumor menyebabkan kanker karena gen itu menjadi lebih aktif menghambat siklus sel.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Gen penekan tumor adalah rem pembelahan; kanker terjadi bila fungsinya hilang, sehingga hambatan terhadap siklus sel ikut hilang.",
+     "true_version": "Mutasi gen penekan tumor berperan dalam kanker bila fungsi gen itu hilang, sehingga hambatan terhadap siklus sel lenyap.",
+     "misconception": "Setiap mutasi penyebab kanker membuat gennya lebih aktif."
+    },
+    {
+     "text": "Translokasi kromosom yang memindahkan proto-onkogen ke dekat promoter yang sangat aktif dapat mengubah proto-onkogen tersebut menjadi onkogen.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Gen yang diekspresikan berlebihan menghasilkan protein pendorong pembelahan dalam jumlah berlebih; contohnya gen MYC pada limfoma Burkitt."
+    },
+    {
+     "text": "Tumor jinak sudah tergolong kanker ganas karena sel-selnya menyebar ke organ lain melalui darah.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Tumor jinak tetap di tempat asalnya; tumor ganas menyerang jaringan sekitar dan dapat bermetastasis melalui darah atau limfa.",
+     "true_version": "Tumor jinak tetap di tempat asalnya; hanya tumor ganas yang menyerang jaringan sekitar dan dapat menyebar (metastasis) ke organ lain.",
+     "misconception": "Setiap benjolan tumor pasti kanker yang menyebar."
+    }
+   ],
+   "explanation": "Onkogen bisa muncul dari mutasi titik (Ras yang terus aktif), amplifikasi, atau translokasi ke dekat promoter kuat. Gen penekan tumor berperan dalam kanker saat fungsinya hilang. Tumor ganas menyerang dan dapat bermetastasis; tumor jinak tidak."
+  },
+  {
+   "id": "bio.siklus_sel.kanker.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kanker"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kanker sebagai penyakit siklus sel.",
+   "statements": [
+    {
+     "text": "Onkogen selalu berasal dari virus yang memasukkan gen asing ke dalam sel manusia.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Kebanyakan onkogen berasal dari proto-onkogen milik sel sendiri yang bermutasi; sebagian virus memang membawa onkogen, tetapi itu bukan satu-satunya asal.",
+     "true_version": "Kebanyakan onkogen berasal dari proto-onkogen milik sel sendiri yang bermutasi; virus hanyalah salah satu kemungkinan asal onkogen.",
+     "misconception": "Onkogen adalah gen asing yang selalu dibawa virus."
+    },
+    {
+     "text": "Semua sel kanker memiliki siklus sel yang lebih singkat daripada sel normal mana pun di tubuh.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Beberapa sel normal, misalnya sel di dasar kripta usus, membelah lebih cepat daripada banyak sel kanker. Ciri utama kanker adalah lolos dari kendali, bukan selalu lebih cepat.",
+     "true_version": "Sel kanker tidak selalu membelah lebih cepat daripada sel normal; ciri utamanya adalah tetap membelah ketika seharusnya berhenti.",
+     "misconception": "Tak terkendali berarti selalu membelah paling cepat."
+    },
+    {
+     "text": "Pada tingkat sel, mutasi proto-onkogen umumnya bersifat dominan (satu alel bermutasi sudah berpengaruh), sedangkan mutasi gen penekan tumor umumnya resesif (kedua alel harus kehilangan fungsi).",
+     "truth": true,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Satu alel onkogen sudah cukup memberi sinyal berlebih; untuk gen penekan tumor, satu alel normal yang tersisa biasanya masih cukup sebagai rem."
+    },
+    {
+     "text": "Semua kanker diturunkan dari orang tua karena semua mutasi penyebab kanker terdapat pada sel gamet.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kanker",
+     "why": "Sebagian besar mutasi penyebab kanker adalah mutasi somatik yang terjadi selama hidup (misalnya akibat radiasi UV, rokok, atau kesalahan replikasi); hanya sebagian kecil kanker terkait mutasi warisan seperti BRCA1.",
+     "true_version": "Sebagian besar kanker disebabkan mutasi somatik yang terjadi selama hidup; hanya sebagian kecil terkait mutasi warisan (misalnya pada BRCA1).",
+     "misconception": "Kanker selalu merupakan penyakit keturunan."
+    }
+   ],
+   "explanation": "Onkogen bersifat dominan di tingkat sel, gen penekan tumor resesif. Onkogen kebanyakan berasal dari proto-onkogen sel sendiri, dan kebanyakan mutasi kanker bersifat somatik. Inti masalah kanker adalah hilangnya kendali pembelahan, bukan kecepatan pembelahan semata."
+  },
+  {
+   "id": "bio.siklus_sel.apoptosis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.apoptosis"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang apoptosis.",
+   "statements": [
+    {
+     "text": "Sel yang mengalami apoptosis menyusut, kromatinnya memadat, dan DNA-nya terpotong-potong menjadi fragmen.",
+     "truth": true,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Itulah ciri morfologi khas apoptosis, berbeda dari nekrosis yang ditandai sel membengkak."
+    },
+    {
+     "text": "Apoptosis selalu memicu peradangan karena isi sel tumpah ke jaringan sekitar.",
+     "truth": false,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Pada apoptosis isi sel tetap terbungkus membran dalam badan apoptotik yang cepat dimakan fagosit, sehingga tidak ada peradangan. Nekrosislah yang menumpahkan isi sel dan memicu radang.",
+     "true_version": "Apoptosis tidak memicu peradangan karena isi sel terbungkus dalam badan apoptotik yang cepat dimakan fagosit; nekrosislah yang menumpahkan isi sel.",
+     "misconception": "Setiap kematian sel pasti menimbulkan peradangan."
+    },
+    {
+     "text": "Hilangnya selaput di antara jari-jari tangan embrio manusia terjadi melalui apoptosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Sel-sel jaringan di antara jari mati secara terprogram selama perkembangan sehingga jari-jari terpisah."
+    },
+    {
+     "text": "Kaspase adalah protease yang dibuat dalam bentuk tidak aktif (prokaspase) dan diaktifkan secara berantai saat apoptosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Kaspase pemicu yang aktif memotong dan mengaktifkan kaspase eksekutor; kaskade ini memperkuat sinyal kematian."
+    }
+   ],
+   "explanation": "Apoptosis dijalankan kaskade kaspase yang berawal dari prokaspase tidak aktif. Sel menyusut, kromatin memadat, DNA terfragmentasi, dan sisa sel dimakan fagosit tanpa peradangan. Apoptosis penting dalam perkembangan, misalnya membentuk jari."
+  },
+  {
+   "id": "bio.siklus_sel.apoptosis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.apoptosis"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kematian sel terprogram.",
+   "statements": [
+    {
+     "text": "Pada cacing Caenorhabditis elegans hermafrodit, dari 1.090 sel somatik yang terbentuk selama perkembangan, 131 sel mati melalui apoptosis dengan pola yang selalu sama.",
+     "truth": true,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Pola kematian sel pada C. elegans sangat tetap; penelitian ini mengungkap gen-gen pengatur apoptosis (Nobel 2002)."
+    },
+    {
+     "text": "Ekor berudu menghilang saat metamorfosis karena sel-sel ekor mengering dan terlepas, bukan karena kematian sel terprogram.",
+     "truth": false,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Hilangnya ekor berudu dipicu hormon tiroid dan melibatkan apoptosis sel-sel ekor yang kemudian dimakan fagosit.",
+     "true_version": "Ekor berudu menghilang saat metamorfosis melalui apoptosis sel-sel ekor yang dipicu hormon tiroid.",
+     "misconception": "Bagian tubuh yang hilang saat perkembangan cukup lepas atau mengering, tanpa program kematian sel."
+    },
+    {
+     "text": "Fosfatidilserin yang berpindah ke lapisan luar membran sel apoptotik menjadi sinyal 'makan aku' bagi makrofag.",
+     "truth": true,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Pada sel sehat fosfatidilserin berada di lapisan dalam; kemunculannya di lapisan luar dikenali fagosit sebagai tanda sel apoptotik."
+    },
+    {
+     "text": "Apoptosis dan nekrosis pada dasarnya sama: keduanya kematian sel akibat cedera dan selalu merugikan organisme.",
+     "truth": false,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Apoptosis adalah kematian terprogram yang teratur dan sering bermanfaat (membentuk organ, membuang sel rusak atau berbahaya). Nekrosis adalah kematian akibat cedera: sel membengkak, pecah, dan memicu radang.",
+     "true_version": "Apoptosis adalah kematian sel terprogram yang teratur dan sering bermanfaat, sedangkan nekrosis adalah kematian akibat cedera yang membuat sel membengkak, pecah, dan memicu radang.",
+     "misconception": "Semua kematian sel adalah kerusakan yang merugikan."
+    }
+   ],
+   "explanation": "Apoptosis adalah kematian terprogram yang teratur dan bermanfaat, berbeda dari nekrosis. Contohnya 131 sel pada perkembangan C. elegans dan hilangnya ekor berudu. Sel apoptotik memajang fosfatidilserin di permukaan agar dimakan makrofag."
+  },
+  {
+   "id": "bio.siklus_sel.apoptosis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.apoptosis"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang mekanisme dan peran apoptosis.",
+   "statements": [
+    {
+     "text": "Sel yang memasuki apoptosis langsung pecah (lisis), sehingga membrannya hancur sebelum terjadi perubahan lain di dalam sel.",
+     "truth": false,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Pada apoptosis membran tetap utuh cukup lama; sel menggelembung (blebbing) lalu terbagi menjadi badan apoptotik bermembran. Lisis cepat adalah ciri nekrosis.",
+     "true_version": "Pada apoptosis membran sel tetap utuh; sel menggelembung lalu terpecah menjadi badan apoptotik yang terbungkus membran.",
+     "misconception": "Sel yang mati pasti langsung pecah."
+    },
+    {
+     "text": "Kaspase adalah nuklease yang memotong DNA, sedangkan protein lain di dalam sel tidak ikut dipotong.",
+     "truth": false,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Kaspase adalah protease sistein yang memotong banyak protein sasaran (setelah residu aspartat). Pemotongan DNA dikerjakan nuklease yang diaktifkan oleh kaspase.",
+     "true_version": "Kaspase adalah protease yang memotong banyak protein sel; DNA dipotong oleh nuklease yang diaktifkan kaspase.",
+     "misconception": "Karena DNA terfragmentasi saat apoptosis, enzim utama apoptosis pasti pemotong DNA."
+    },
+    {
+     "text": "Apoptosis hanya terjadi pada sel yang rusak atau sakit; sel yang sehat tidak pernah mati secara terprogram selama perkembangan normal.",
+     "truth": false,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Banyak sel sehat mati terprogram sebagai bagian perkembangan normal, misalnya sel selaput di antara jari embrio dan 131 sel pada perkembangan C. elegans.",
+     "true_version": "Apoptosis juga terjadi pada sel sehat sebagai bagian perkembangan normal, misalnya hilangnya selaput di antara jari embrio.",
+     "misconception": "Kematian sel dianggap selalu tanda kerusakan atau penyakit."
+    },
+    {
+     "text": "Limfosit T yang mengenali protein tubuh sendiri secara kuat disingkirkan di timus, terutama melalui apoptosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.apoptosis",
+     "why": "Seleksi negatif di timus memicu apoptosis pada sel T yang berpotensi menyerang tubuh sendiri, sehingga mencegah autoimunitas."
+    }
+   ],
+   "explanation": "Kaspase adalah protease; fragmentasi DNA dikerjakan nuklease yang diaktifkan kaspase. Sel apoptotik tidak langsung lisis tetapi terbagi menjadi badan apoptotik. Apoptosis membuang sel berbahaya seperti sel T autoreaktif dan juga membentuk tubuh selama perkembangan normal, misalnya memisahkan jari."
+  },
+  {
+   "id": "bio.siklus_sel.meiosis_ringkas.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.meiosis_ringkas"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang meiosis.",
+   "statements": [
+    {
+     "text": "Keempat sel hasil meiosis identik secara genetik satu sama lain, sama seperti sel hasil mitosis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Pindah silang dan pemilahan bebas kromosom homolog membuat keempat sel hasil meiosis berbeda secara genetik.",
+     "true_version": "Keempat sel hasil meiosis berbeda secara genetik satu sama lain karena pindah silang dan pemilahan bebas.",
+     "misconception": "Semua pembelahan sel menghasilkan sel anak yang identik."
+    },
+    {
+     "text": "Pada manusia, meiosis sel bakal sperma (spermatosit) yang mengandung 46 kromosom menghasilkan sel-sel yang masing-masing mengandung 23 kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Meiosis mengurangi jumlah kromosom dari 2n = 46 menjadi n = 23."
+    },
+    {
+     "text": "Meiosis diawali satu kali replikasi DNA, kemudian diikuti dua kali pembelahan berturut-turut.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Replikasi terjadi pada fase S sebelum meiosis I; meiosis I dan meiosis II menyusul tanpa replikasi di antaranya."
+    },
+    {
+     "text": "Meiosis terjadi pada semua sel tubuh yang sedang tumbuh, misalnya sel kulit dan sel ujung akar.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Meiosis hanya terjadi pada sel tertentu (sel germinal di gonad hewan, sel induk spora pada tumbuhan); sel tubuh yang tumbuh membelah dengan mitosis.",
+     "true_version": "Meiosis hanya terjadi pada sel tertentu, misalnya sel germinal di gonad; sel kulit dan sel ujung akar membelah dengan mitosis.",
+     "misconception": "Setiap sel yang membelah dapat melakukan meiosis."
+    }
+   ],
+   "explanation": "Meiosis: satu replikasi DNA, dua pembelahan, empat sel haploid yang berbeda secara genetik. Meiosis hanya terjadi pada sel tertentu (pada manusia di gonad) dan mengubah 2n = 46 menjadi n = 23."
+  },
+  {
+   "id": "bio.siklus_sel.meiosis_ringkas.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.meiosis_ringkas"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang proses dan hasil meiosis.",
+   "statements": [
+    {
+     "text": "Sel haploid tidak dapat menjalani meiosis normal karena tidak memiliki pasangan kromosom homolog.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Meiosis I memerlukan pasangan homolog untuk berpasangan dan dipisahkan; sel haploid tidak memilikinya (sel haploid dapat membelah dengan mitosis)."
+    },
+    {
+     "text": "Meiosis menjaga jumlah kromosom spesies tetap dari generasi ke generasi, karena gamet haploid bersatu saat fertilisasi membentuk zigot diploid.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Reduksi kromosom pada meiosis diimbangi penggabungan dua gamet saat fertilisasi, sehingga jumlah kromosom kembali 2n."
+    },
+    {
+     "text": "Pada oogenesis manusia, meiosis satu oosit primer menghasilkan hanya satu sel telur fungsional, sedangkan sel-sel lainnya menjadi badan polar.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Sitokinesis pada oogenesis tidak sama besar; hampir semua sitoplasma diberikan ke satu sel telur, sisanya menjadi badan polar kecil."
+    },
+    {
+     "text": "Di antara meiosis I dan meiosis II terjadi replikasi DNA kedua agar setiap sel hasil memiliki DNA yang lengkap.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Interkinesis (jeda antara meiosis I dan II) tidak memiliki fase S; justru karena tidak ada replikasi kedua, sel hasil menjadi haploid.",
+     "true_version": "Tidak ada replikasi DNA di antara meiosis I dan meiosis II; replikasi hanya terjadi sekali sebelum meiosis I.",
+     "misconception": "Setiap pembelahan sel harus didahului replikasi DNA."
+    }
+   ],
+   "explanation": "Replikasi DNA hanya sekali, sebelum meiosis I. Meiosis memerlukan pasangan homolog, sehingga dijalani sel diploid. Pada oogenesis, sitokinesis tidak sama besar sehingga hanya satu sel telur yang fungsional. Meiosis dan fertilisasi bersama-sama menjaga jumlah kromosom tetap."
+  },
+  {
+   "id": "bio.siklus_sel.meiosis_ringkas.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.meiosis_ringkas"
+   ],
+   "exam_only": false,
+   "stem": "Suatu sel hewan memiliki 2n = 8 dan menjalani meiosis. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "statements": [
+    {
+     "text": "Sel-sel hasil meiosis sel 2n = 8 tersebut berbeda secara genetik tidak hanya satu sama lain, tetapi juga dari sel induknya.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Setiap sel hasil hanya membawa satu set kromosom dengan kombinasi alel baru hasil pindah silang dan pemilahan bebas, jadi berbeda dari sel induk diploid."
+    },
+    {
+     "text": "Meiosis sel 2n = 8 tersebut menghasilkan empat sel diploid yang masing-masing memiliki pasangan kromosom homolog lengkap.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Hasil meiosis adalah sel haploid: setiap sel hanya membawa satu kromosom dari setiap pasangan homolog.",
+     "true_version": "Meiosis sel 2n = 8 menghasilkan empat sel haploid yang masing-masing membawa satu kromosom dari setiap pasangan homolog.",
+     "misconception": "Hasil meiosis mempertahankan jumlah kromosom seperti mitosis."
+    },
+    {
+     "text": "Setiap sel hasil meiosis sel 2n = 8 tersebut memiliki 8 kromosom, karena DNA sudah digandakan sebelum pembelahan.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Replikasi sekali diikuti dua pembelahan, sehingga jumlah kromosom setiap sel hasil menjadi n = 4.",
+     "true_version": "Setiap sel hasil meiosis sel 2n = 8 memiliki 4 kromosom (n = 4).",
+     "misconception": "Replikasi sebelum meiosis membuat jumlah kromosom sel hasil tetap sama dengan sel induk."
+    },
+    {
+     "text": "Jika sel 2n = 8 tersebut adalah sel germinal hewan jantan, keempat sel hasil meiosisnya dapat berkembang menjadi sperma.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_ringkas",
+     "why": "Pada spermatogenesis sitokinesis sama besar, sehingga keempat spermatid berkembang menjadi sperma."
+    }
+   ],
+   "explanation": "Satu replikasi diikuti dua pembelahan, sehingga sel 2n = 8 menghasilkan empat sel n = 4 yang masing-masing membawa satu kromosom dari setiap pasangan homolog. Sel-sel ini berbeda secara genetik satu sama lain dan dari sel induk. Pada jantan keempatnya menjadi sperma."
+  },
+  {
+   "id": "bio.siklus_sel.profase_1.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.profase_1"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang peristiwa pada profase I meiosis.",
+   "statements": [
+    {
+     "text": "Sinapsis kromosom homolog juga terjadi pada profase mitosis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Pada mitosis kromosom homolog tidak berpasangan; masing-masing berjajar sendiri di bidang ekuator. Sinapsis khas profase I meiosis.",
+     "true_version": "Sinapsis kromosom homolog hanya terjadi pada profase I meiosis, tidak pada mitosis.",
+     "misconception": "Semua pembelahan sel melibatkan berpasangannya kromosom homolog."
+    },
+    {
+     "text": "Pindah silang terjadi antara dua kromatid saudara dari kromosom yang sama.",
+     "truth": false,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Pindah silang terjadi antara kromatid bukan saudara dari dua kromosom homolog; pertukaran antarkromatid saudara (yang identik) tidak menghasilkan kombinasi alel baru.",
+     "true_version": "Pindah silang terjadi antara kromatid bukan saudara dari pasangan kromosom homolog.",
+     "misconception": "Kromatid yang paling berdekatan, yaitu kromatid saudara, yang saling bertukar segmen."
+    },
+    {
+     "text": "Sinapsis adalah peristiwa berpasangannya kromosom homolog secara erat sepanjang panjangnya, dibantu oleh kompleks sinaptonemal.",
+     "truth": true,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Kompleks sinaptonemal adalah rangka protein yang merekatkan kedua homolog selama sinapsis."
+    },
+    {
+     "text": "Satu tetrad (bivalen) terdiri atas empat kromosom homolog yang berbeda.",
+     "truth": false,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Tetrad terdiri atas dua kromosom homolog; masing-masing memiliki dua kromatid saudara, sehingga ada empat kromatid.",
+     "true_version": "Satu tetrad (bivalen) terdiri atas dua kromosom homolog, masing-masing dengan dua kromatid saudara, jadi empat kromatid.",
+     "misconception": "Kata tetrad (empat) menunjuk empat kromosom, bukan empat kromatid."
+    }
+   ],
+   "explanation": "Pada profase I, homolog berpasangan erat (sinapsis) melalui kompleks sinaptonemal membentuk bivalen/tetrad: dua kromosom, empat kromatid. Pindah silang terjadi antara kromatid bukan saudara. Sinapsis tidak terjadi pada mitosis."
+  },
+  {
+   "id": "bio.siklus_sel.profase_1.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.profase_1"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bivalen, kiasma, dan pindah silang.",
+   "statements": [
+    {
+     "text": "Kiasma adalah titik tempat kromatid bukan saudara terlihat bersilangan, yang menandai lokasi terjadinya pindah silang.",
+     "truth": true,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Kiasma adalah tampakan sitologis dari pindah silang yang telah terjadi."
+    },
+    {
+     "text": "Kiasma ikut menahan pasangan homolog tetap bersatu sampai anafase I, sehingga homolog dapat dipisahkan dengan benar.",
+     "truth": true,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Setelah kompleks sinaptonemal terurai, kiasma (bersama kohesi kromatid) yang menjaga homolog tetap berpasangan hingga dipisahkan."
+    },
+    {
+     "text": "Pada spermatosit primer manusia, profase I memperlihatkan 46 bivalen.",
+     "truth": false,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Satu bivalen adalah sepasang kromosom homolog; 46 kromosom membentuk 23 pasang, jadi 23 bivalen.",
+     "true_version": "Pada spermatosit primer manusia, profase I memperlihatkan 23 bivalen.",
+     "misconception": "Satu kromosom dihitung sebagai satu bivalen."
+    },
+    {
+     "text": "Pindah silang menambah jumlah gen dalam kromosom karena gen dari homolognya disalin lalu ditempelkan.",
+     "truth": false,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Pindah silang adalah pertukaran timbal balik segmen yang setara antara kromatid bukan saudara; jumlah gen tetap, yang berubah adalah kombinasi alel.",
+     "true_version": "Pindah silang menukar segmen setara antara kromatid bukan saudara; jumlah gen tetap, hanya kombinasi alelnya yang berubah.",
+     "misconception": "Pindah silang adalah penyalinan gen tambahan."
+    }
+   ],
+   "explanation": "Bivalen adalah sepasang homolog, jadi manusia memiliki 23 bivalen. Pindah silang menukar segmen setara antara kromatid bukan saudara sehingga kombinasi alel berubah tanpa menambah gen. Kiasma menandai lokasi pindah silang dan menahan homolog bersama hingga anafase I."
+  },
+  {
+   "id": "bio.siklus_sel.profase_1.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.profase_1"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang profase I.",
+   "statements": [
+    {
+     "text": "Oosit primer manusia sudah memasuki profase I sejak masa janin dan tertahan di tahap itu hingga menjelang ovulasi, yang bisa berlangsung puluhan tahun.",
+     "truth": true,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Oosit primer berhenti di profase I sebelum lahir; meiosis I baru dilanjutkan menjelang ovulasi setelah pubertas."
+    },
+    {
+     "text": "Selama profase I setiap kromosom masih berupa satu kromatid, karena DNA baru direplikasi setelah sinapsis selesai.",
+     "truth": false,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "DNA sudah direplikasi pada fase S sebelum meiosis, sehingga saat sinapsis setiap kromosom terdiri atas dua kromatid saudara.",
+     "true_version": "Selama profase I setiap kromosom sudah terdiri atas dua kromatid saudara, karena DNA direplikasi pada fase S sebelum meiosis.",
+     "misconception": "Replikasi DNA terjadi di tengah meiosis, setelah homolog berpasangan."
+    },
+    {
+     "text": "Pindah silang menghasilkan kromatid rekombinan yang membawa kombinasi alel baru yang tidak terdapat pada kromosom induk mana pun.",
+     "truth": true,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Pertukaran segmen antara homolog asal ayah dan ibu menggabungkan alel keduanya pada satu kromatid."
+    },
+    {
+     "text": "Profase I biasanya merupakan tahap terlama dalam meiosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.profase_1",
+     "why": "Sinapsis, pindah silang, dan pemadatan kromosom memerlukan waktu, sehingga profase I berlangsung jauh lebih lama daripada tahap lain."
+    }
+   ],
+   "explanation": "Profase I adalah tahap terlama meiosis; pada oosit manusia bahkan tertahan sejak masa janin. Saat itu setiap kromosom sudah terdiri atas dua kromatid, dan pindah silang menghasilkan kromatid rekombinan dengan kombinasi alel baru."
+  },
+  {
+   "id": "bio.siklus_sel.meiosis_1_2.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.meiosis_1_2"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pemisahan kromosom pada meiosis I dan meiosis II.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada hewan dengan 2n = 8, meiosis II kembali membagi dua jumlah kromosom sehingga setiap sel akhir hanya memiliki 2 kromosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Meiosis II memisahkan kromatid saudara, bukan homolog, jadi jumlah kromosom per sel tetap n = 4; yang berkurang hanya jumlah kromatid per kromosom.",
+     "true_version": "Pada hewan dengan 2n = 8, meiosis II memisahkan kromatid saudara sehingga setiap sel akhir tetap memiliki 4 kromosom (n = 4).",
+     "misconception": "Kedua pembelahan meiosis sama-sama mengurangi jumlah kromosom menjadi separuhnya."
+    },
+    {
+     "text": "Meiosis I disebut pembelahan reduksi karena sel hasilnya hanya membawa satu anggota dari tiap pasangan kromosom homolog.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Setelah homolog berpisah, tiap sel hanya memiliki satu set kromosom (n), walaupun tiap kromosom masih berkromatid dua."
+    },
+    {
+     "text": "Di antara meiosis I dan meiosis II terjadi replikasi DNA lagi, sehingga sel memasuki meiosis II dengan jumlah DNA yang kembali berlipat dua.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Interkinesis (jeda antara meiosis I dan II) tidak memiliki fase S; tanpa replikasi inilah jumlah DNA per sel turun menjadi seperempat dari sel induk setelah replikasi.",
+     "true_version": "Di antara meiosis I dan meiosis II tidak terjadi replikasi DNA; meiosis II langsung memisahkan kromatid saudara yang sudah ada.",
+     "misconception": "Setiap pembelahan sel selalu didahului fase S."
+    },
+    {
+     "text": "Pada anafase I, kromosom homolog bergerak ke kutub berlawanan, sedangkan kromatid saudara tetap menyatu pada sentromernya.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Anafase I memisahkan pasangan homolog; kohesi di sentromer dipertahankan sampai anafase II, sehingga kromatid saudara bergerak bersama."
+    }
+   ],
+   "explanation": "Reduksi jumlah kromosom hanya terjadi pada meiosis I, ketika homolog berpisah. Meiosis II, tanpa replikasi DNA sebelumnya, berjalan seperti mitosis: kromatid saudara berpisah dan jumlah kromosom per sel tetap n."
+  },
+  {
+   "id": "bio.siklus_sel.meiosis_1_2.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.meiosis_1_2"
+   ],
+   "stem": "Sebuah sel germinal hewan dengan 2n = 6 menjalani meiosis. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Meiosis II pada sel ini berlangsung mirip mitosis karena yang berpisah pada anafase II adalah kromatid saudara.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Seperti anafase mitosis, anafase II memisahkan dua kromatid dari setiap kromosom ke kutub berlawanan."
+    },
+    {
+     "text": "Sel hasil meiosis I masih diploid karena setiap kromosomnya masih terdiri atas dua kromatid.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Ploidi ditentukan oleh jumlah set kromosom, bukan jumlah kromatid. Sel hasil meiosis I hanya membawa satu anggota tiap pasangan homolog, jadi haploid (n = 3).",
+     "true_version": "Sel hasil meiosis I sudah haploid (n = 3) karena hanya membawa satu anggota dari tiap pasangan homolog, walaupun setiap kromosom masih terdiri atas dua kromatid.",
+     "misconception": "Ploidi dihitung dari jumlah kromatid, sehingga kromosom berkromatid dua berarti sel masih diploid."
+    },
+    {
+     "text": "Akibat pindah silang pada profase I, dua kromatid saudara yang dipisahkan pada anafase II umumnya tidak lagi identik secara genetik.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Pindah silang menukar segmen antara kromatid bukan saudara, sehingga setelah profase I satu kromatid membawa segmen dari homolognya sedangkan kromatid saudaranya tidak."
+    },
+    {
+     "text": "Pada metafase I, yang berjajar di bidang ekuator adalah pasangan kromosom homolog (bivalen), bukan kromosom satu per satu.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Homolog yang bersinapsis pada profase I tetap berpasangan sampai metafase I, sehingga yang tersusun di ekuator adalah 3 bivalen."
+    }
+   ],
+   "explanation": "Setelah meiosis I sel sudah haploid walaupun kromosomnya masih berkromatid dua. Metafase I menyusun bivalen di ekuator; meiosis II memisahkan kromatid saudara seperti mitosis, dan karena pindah silang kromatid itu tidak lagi identik."
+  },
+  {
+   "id": "bio.siklus_sel.meiosis_1_2.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.meiosis_1_2"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang perbedaan meiosis I dan meiosis II.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada anafase I, sentromer setiap kromosom membelah sehingga kromatid saudara bergerak ke kutub yang berlawanan.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Pada anafase I kromatid saudara tetap bersatu di sentromer; yang bergerak ke kutub berlawanan adalah kromosom homolog. Kromatid saudara baru berpisah pada anafase II.",
+     "true_version": "Pada anafase I, kromatid saudara tetap bersatu di sentromer; yang bergerak ke kutub berlawanan adalah kromosom homolog.",
+     "misconception": "Anafase I berlangsung sama seperti anafase mitosis."
+    },
+    {
+     "text": "Pada metafase II, kromosom homolog berpasangan membentuk tetrad di bidang ekuator.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Pasangan homolog sudah terpisah sejak meiosis I; pada metafase II kromosom berkromatid dua berjajar satu per satu di ekuator.",
+     "true_version": "Pada metafase II, kromosom berkromatid dua berjajar satu per satu di bidang ekuator karena pasangan homolog sudah terpisah pada meiosis I.",
+     "misconception": "Sinapsis kromosom homolog terjadi pada kedua pembelahan meiosis."
+    },
+    {
+     "text": "Pada akhir meiosis II, setiap kromosom di sel anak hanya terdiri atas satu kromatid.",
+     "truth": true,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Anafase II memisahkan kromatid saudara, sehingga tiap sel hasil menerima satu kromatid (kini satu kromosom tunggal) dari setiap kromosom."
+    },
+    {
+     "text": "Dua sel hasil meiosis I identik secara genetik satu sama lain karena keduanya berasal dari sel induk yang sama.",
+     "truth": false,
+     "atom": "bio.siklus_sel.meiosis_1_2",
+     "why": "Setiap sel hasil meiosis I menerima anggota homolog yang berbeda (satu dari ayah, satu dari ibu, atau versi rekombinannya), sehingga keduanya berbeda secara genetik.",
+     "true_version": "Dua sel hasil meiosis I berbeda secara genetik karena masing-masing menerima anggota homolog yang berbeda, ditambah hasil pindah silang.",
+     "misconception": "Sel-sel yang berasal dari satu sel induk selalu identik secara genetik."
+    }
+   ],
+   "explanation": "Meiosis I memisahkan homolog (sentromer tidak membelah), sehingga dua selnya berbeda secara genetik. Meiosis II memisahkan kromatid saudara: kromosom berjajar satu per satu pada metafase II, dan di akhir meiosis II setiap kromosom berkromatid tunggal."
+  },
+  {
+   "id": "bio.siklus_sel.variasi_meiosis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.variasi_meiosis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sumber variasi genetik pada reproduksi seksual.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada manusia (n = 23), pemilahan bebas saja dapat menghasilkan 2²³, yaitu sekitar 8,4 juta, kombinasi kromosom yang berbeda pada gamet.",
+     "truth": true,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Setiap dari 23 pasangan homolog dapat berorientasi dengan dua cara di metafase I, sehingga ada 2²³ = 8.388.608 kombinasi."
+    },
+    {
+     "text": "Pemilahan bebas kromosom homolog terjadi pada anafase II, ketika kromatid saudara berpisah.",
+     "truth": false,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Pemilahan bebas homolog berasal dari orientasi acak setiap bivalen di bidang ekuator pada metafase I, lalu homolog berpisah pada anafase I.",
+     "true_version": "Pemilahan bebas kromosom homolog terjadi pada meiosis I, akibat orientasi acak setiap bivalen pada metafase I.",
+     "misconception": "Variasi dari pemilahan bebas muncul ketika kromatid saudara dipisahkan."
+    },
+    {
+     "text": "Fertilisasi acak tidak menambah variasi genetik karena setiap gamet sudah unik sebelum pembuahan.",
+     "truth": false,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Karena gamet mana pun dapat bertemu gamet mana pun, kombinasi kedua induk dikalikan: pada manusia sekitar 2²³ × 2²³ ≈ 7 × 10¹³ kemungkinan zigot tanpa menghitung pindah silang.",
+     "true_version": "Fertilisasi acak melipatgandakan variasi: pada manusia, tanpa pindah silang pun ada sekitar 2²³ × 2²³ ≈ 7 × 10¹³ kombinasi zigot.",
+     "misconception": "Variasi genetik hanya dibentuk di dalam meiosis, bukan saat pembuahan."
+    },
+    {
+     "text": "Pindah silang terjadi pada profase I antara kromatid bukan saudara dari kromosom homolog, menghasilkan kromosom rekombinan.",
+     "truth": true,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Saat homolog bersinapsis, kromatid bukan saudara bertukar segmen di kiasma, sehingga terbentuk kromosom dengan kombinasi alel baru."
+    }
+   ],
+   "explanation": "Ada tiga sumber variasi: pindah silang (profase I), pemilahan bebas akibat orientasi acak bivalen pada metafase I (2ⁿ kombinasi), dan fertilisasi acak yang mengalikan kombinasi gamet kedua induk."
+  },
+  {
+   "id": "bio.siklus_sel.variasi_meiosis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.variasi_meiosis"
+   ],
+   "stem": "Suatu organisme memiliki 2n = 8. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tanpa pindah silang, peluang sebuah gamet membawa keempat kromosom yang semuanya berasal dari induk jantan (paternal) adalah 1/16.",
+     "truth": true,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Untuk setiap pasangan homolog peluang mendapat kromosom paternal 1/2; untuk empat pasangan yang memilah bebas peluangnya (1/2)⁴ = 1/16."
+    },
+    {
+     "text": "Tanpa pindah silang, banyak kombinasi kromosom berbeda pada gamet yang dapat dihasilkan satu individu adalah 2⁸ = 256.",
+     "truth": false,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Eksponennya adalah jumlah pasangan homolog (n = 4), bukan jumlah kromosom 2n, sehingga kombinasinya 2⁴ = 16.",
+     "true_version": "Tanpa pindah silang, satu individu dapat menghasilkan 2⁴ = 16 kombinasi kromosom berbeda pada gametnya.",
+     "misconception": "Rumus 2ⁿ memakai jumlah kromosom diploid (2n), bukan jumlah pasangan homolog."
+    },
+    {
+     "text": "Pindah silang menambah jumlah kromosom pada gamet, sehingga gamet rekombinan memiliki lebih dari 4 kromosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Pindah silang hanya menukar segmen antara kromatid homolog; jumlah kromosom tidak berubah, yang berubah adalah kombinasi alel pada kromosom.",
+     "true_version": "Pindah silang menukar segmen antara kromatid homolog tanpa mengubah jumlah kromosom, sehingga gamet rekombinan tetap memiliki 4 kromosom.",
+     "misconception": "Pindah silang berarti menambah materi genetik pada kromosom."
+    },
+    {
+     "text": "Jika dua individu organisme ini kawin, banyak kombinasi kromosom zigot yang mungkin (tanpa pindah silang) adalah 16 + 16 = 32.",
+     "truth": false,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Setiap jenis gamet jantan dapat bertemu setiap jenis gamet betina, sehingga kombinasinya dikalikan: 16 × 16 = 256.",
+     "true_version": "Jika dua individu organisme ini kawin, banyak kombinasi zigot yang mungkin (tanpa pindah silang) adalah 16 × 16 = 256.",
+     "misconception": "Kombinasi gamet dari dua induk dijumlahkan, bukan dikalikan."
+    }
+   ],
+   "explanation": "Dengan n = 4 pasangan homolog, pemilahan bebas menghasilkan 2⁴ = 16 jenis gamet, dan peluang satu kombinasi tertentu adalah (1/2)⁴ = 1/16. Fertilisasi acak mengalikan pilihan kedua induk (16 × 16). Pindah silang mengubah kombinasi alel, bukan jumlah kromosom."
+  },
+  {
+   "id": "bio.siklus_sel.variasi_meiosis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.variasi_meiosis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang variasi genetik pada keturunan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mitosis pada sel kulit juga menghasilkan variasi genetik melalui pemilahan bebas kromosom homolog.",
+     "truth": false,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Pada mitosis homolog tidak berpasangan dan tidak dipilah; setiap sel anak menerima salinan semua kromosom, sehingga sel anak identik dengan induknya (kecuali bila terjadi mutasi).",
+     "true_version": "Mitosis tidak melibatkan pemilahan kromosom homolog; sel anak identik secara genetik dengan sel induknya, kecuali terjadi mutasi.",
+     "misconception": "Setiap pembelahan sel menghasilkan variasi genetik seperti meiosis."
+    },
+    {
+     "text": "Pemilahan bebas terjadi karena orientasi setiap pasangan homolog pada metafase I tidak bergantung pada orientasi pasangan homolog lainnya.",
+     "truth": true,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Arah kromosom paternal atau maternal menghadap kutub mana ditentukan secara acak untuk tiap bivalen secara terpisah."
+    },
+    {
+     "text": "Pindah silang dapat memisahkan dua alel yang semula terletak pada kromosom yang sama, sehingga muncul kombinasi alel baru pada satu kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Bila titik pindah silang berada di antara dua gen, alel-alel kedua gen itu pada kromatid rekombinan berasal dari homolog yang berbeda."
+    },
+    {
+     "text": "Dua saudara kandung yang bukan kembar identik hampir pasti memiliki kombinasi alel yang berbeda walaupun orang tuanya sama.",
+     "truth": true,
+     "atom": "bio.siklus_sel.variasi_meiosis",
+     "why": "Pindah silang, pemilahan bebas, dan fertilisasi acak menghasilkan begitu banyak kombinasi sehingga peluang dua zigot terpisah identik hampir nol."
+    }
+   ],
+   "explanation": "Pemilahan bebas (orientasi bivalen yang saling bebas pada metafase I), pindah silang (kombinasi alel baru pada satu kromosom), dan fertilisasi acak hanya bekerja pada reproduksi seksual. Mitosis menghasilkan sel identik."
+  },
+  {
+   "id": "bio.siklus_sel.mitosis_vs_meiosis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.mitosis_vs_meiosis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang perbandingan mitosis dan meiosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mitosis dan meiosis sama-sama didahului satu kali replikasi DNA pada fase S.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Baik sebelum mitosis maupun sebelum meiosis I, DNA direplikasi sekali; meiosis hanya menambah satu pembelahan tanpa replikasi."
+    },
+    {
+     "text": "Sel haploid tidak dapat membelah secara mitosis, sehingga semua sel haploid pasti terbentuk langsung melalui meiosis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Mitosis mempertahankan ploidi apa pun. Gametofit tumbuhan dan lebah jantan yang haploid tumbuh melalui mitosis sel-sel haploid.",
+     "true_version": "Sel haploid dapat membelah secara mitosis, misalnya pada gametofit tumbuhan dan lebah jantan; mitosis mempertahankan ploidi sel.",
+     "misconception": "Mitosis hanya dapat terjadi pada sel diploid."
+    },
+    {
+     "text": "Sinapsis kromosom homolog terjadi pada meiosis tetapi tidak pada mitosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Homolog berpasangan membentuk bivalen hanya pada profase I; pada mitosis setiap kromosom bergerak sendiri-sendiri."
+    },
+    {
+     "text": "Satu kali meiosis menghasilkan jumlah sel yang sama dengan dua kali mitosis berturut-turut, sehingga keempat sel hasil meiosis identik secara genetik.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Meiosis memang menghasilkan empat sel, tetapi keempatnya haploid dan berbeda secara genetik akibat pemilahan bebas dan pindah silang.",
+     "true_version": "Meiosis menghasilkan empat sel, tetapi keempatnya haploid dan berbeda secara genetik satu sama lain.",
+     "misconception": "Jumlah sel hasil yang sama berarti sifat genetik sel hasil juga sama."
+    }
+   ],
+   "explanation": "Kedua proses diawali satu replikasi DNA. Mitosis mempertahankan ploidi (juga pada sel haploid) dan menghasilkan sel identik; meiosis melibatkan sinapsis homolog dan menghasilkan empat sel haploid yang berbeda secara genetik."
+  },
+  {
+   "id": "bio.siklus_sel.mitosis_vs_meiosis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.mitosis_vs_meiosis"
+   ],
+   "stem": "Sel A membelah secara mitosis dan sel B secara meiosis; keduanya berasal dari organisme dengan 2n = 20. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada metafase mitosis sel A, kromosom homolog berpasangan di bidang ekuator seperti pada metafase I meiosis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Pada mitosis homolog tidak berpasangan; 20 kromosom berkromatid dua berjajar sendiri-sendiri di ekuator.",
+     "true_version": "Pada metafase mitosis sel A, 20 kromosom berjajar sendiri-sendiri di ekuator tanpa berpasangan dengan homolognya.",
+     "misconception": "Pasangan homolog selalu berjajar bersama di ekuator pada setiap pembelahan."
+    },
+    {
+     "text": "Anafase mitosis sel A lebih mirip anafase II daripada anafase I karena yang berpisah adalah kromatid saudara.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Anafase mitosis dan anafase II sama-sama memisahkan kromatid saudara, sedangkan anafase I memisahkan homolog."
+    },
+    {
+     "text": "Setiap sel anak hasil mitosis sel A memiliki 20 kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Mitosis mempertahankan jumlah kromosom sel induk, jadi sel anak tetap 2n = 20."
+    },
+    {
+     "text": "Setiap sel hasil akhir meiosis sel B memiliki 10 kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Meiosis mengurangi jumlah kromosom menjadi separuh: n = 10."
+    }
+   ],
+   "explanation": "Mitosis: 2n = 20 tetap menjadi 20 kromosom, homolog tidak berpasangan, dan kromatid saudara berpisah (seperti anafase II). Meiosis: hasil akhirnya n = 10."
+  },
+  {
+   "id": "bio.siklus_sel.mitosis_vs_meiosis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.mitosis_vs_meiosis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang tempat dan peran mitosis serta meiosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada oogenesis manusia, satu oosit primer menghasilkan empat sel telur fungsional.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Pembelahan sitoplasma pada oogenesis tidak sama besar: satu oosit primer menghasilkan satu sel telur dan badan polar yang kemudian berdegenerasi.",
+     "true_version": "Pada oogenesis manusia, satu oosit primer menghasilkan satu sel telur fungsional dan badan polar yang tidak berfungsi sebagai gamet.",
+     "misconception": "Setiap meiosis selalu menghasilkan empat gamet fungsional, seperti spermatogenesis."
+    },
+    {
+     "text": "Pindah silang antara kromosom homolog terjadi pada mitosis sesering pada meiosis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Pindah silang adalah ciri profase I meiosis, ketika homolog bersinapsis. Pada mitosis homolog tidak bersinapsis, sehingga rekombinasi semacam itu sangat jarang.",
+     "true_version": "Pindah silang adalah ciri khas profase I meiosis; pada mitosis homolog tidak bersinapsis sehingga pindah silang sangat jarang.",
+     "misconception": "Pindah silang adalah bagian rutin dari setiap pembelahan sel."
+    },
+    {
+     "text": "Mitosis berperan dalam reproduksi aseksual, misalnya pembentukan tunas pada Hydra, sehingga keturunannya identik secara genetik dengan induk.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Tunas tumbuh dari sel tubuh induk melalui mitosis, sehingga individu baru membawa genom yang sama dengan induk."
+    },
+    {
+     "text": "Pada tumbuhan berbunga, meiosis terjadi di kepala sari (antera) dan bakal biji (ovulum) dan menghasilkan spora haploid.",
+     "truth": true,
+     "atom": "bio.siklus_sel.mitosis_vs_meiosis",
+     "why": "Sel induk mikrospora di antera dan sel induk megaspora di ovulum bermeiosis menghasilkan mikrospora dan megaspora haploid."
+    }
+   ],
+   "explanation": "Meiosis terjadi di jaringan penghasil spora atau gamet (pada tumbuhan berbunga: antera dan ovulum), dengan pindah silang pada profase I; oogenesis menghasilkan satu sel telur. Mitosis menghasilkan sel identik untuk pertumbuhan dan reproduksi aseksual."
+  },
+  {
+   "id": "bio.siklus_sel.nondisjungsi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.nondisjungsi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang nondisjungsi pada meiosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Aneuploidi adalah perubahan jumlah set kromosom secara utuh, misalnya dari 2n menjadi 3n.",
+     "truth": false,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "Aneuploidi berarti kelebihan atau kekurangan satu atau beberapa kromosom (2n+1, 2n−1). Penambahan set utuh seperti 3n disebut poliploidi.",
+     "true_version": "Aneuploidi adalah kelebihan atau kekurangan satu atau beberapa kromosom, misalnya 2n+1 atau 2n−1; perubahan set utuh seperti 3n disebut poliploidi.",
+     "misconception": "Aneuploidi dan poliploidi adalah istilah yang sama untuk perubahan jumlah kromosom."
+    },
+    {
+     "text": "Pembuahan gamet n+1 oleh gamet normal menghasilkan zigot trisomi (2n+1), misalnya 47 kromosom pada manusia.",
+     "truth": true,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "n+1 ditambah n menghasilkan 2n+1; pada manusia 24 + 23 = 47 kromosom, dengan salah satu kromosom berjumlah tiga salinan."
+    },
+    {
+     "text": "Bila kromatid saudara gagal berpisah pada meiosis II di salah satu sel hasil meiosis I saja, tidak ada gamet normal yang terbentuk.",
+     "truth": false,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "Sel hasil meiosis I yang lain membelah normal dan menghasilkan dua gamet n; sel yang mengalami nondisjungsi menghasilkan satu gamet n+1 dan satu n−1.",
+     "true_version": "Bila nondisjungsi terjadi pada meiosis II di salah satu sel saja, terbentuk dua gamet normal (n), satu gamet n+1, dan satu gamet n−1.",
+     "misconception": "Nondisjungsi pada tahap mana pun selalu membuat semua gamet abnormal."
+    },
+    {
+     "text": "Bila sepasang kromosom homolog gagal berpisah pada meiosis I, keempat gamet yang dihasilkan abnormal: dua n+1 dan dua n−1.",
+     "truth": true,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "Kedua homolog masuk ke satu sel hasil meiosis I; sel itu menghasilkan dua gamet n+1, sedangkan sel lainnya menghasilkan dua gamet n−1."
+    }
+   ],
+   "explanation": "Nondisjungsi meiosis I membuat keempat gamet abnormal, sedangkan nondisjungsi meiosis II di satu sel menyisakan dua gamet normal. Gamet n+1 atau n−1 menghasilkan zigot trisomi atau monosomi, yaitu aneuploidi (bukan poliploidi)."
+  },
+  {
+   "id": "bio.siklus_sel.nondisjungsi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.nondisjungsi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kelainan akibat nondisjungsi pada manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sindrom Down (trisomi 21) hanya dapat terjadi bila nondisjungsi berlangsung pada spermatogenesis ayah.",
+     "truth": false,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "Sebagian besar kasus trisomi 21 berasal dari nondisjungsi pada oogenesis ibu, dan risikonya meningkat dengan bertambahnya usia ibu; nondisjungsi pada ayah juga mungkin tetapi lebih jarang.",
+     "true_version": "Sindrom Down (trisomi 21) paling sering berasal dari nondisjungsi pada oogenesis ibu, dan risikonya naik dengan usia ibu.",
+     "misconception": "Kelainan jumlah kromosom pada anak hanya dapat diwariskan dari satu pihak orang tua tertentu."
+    },
+    {
+     "text": "Sindrom Turner (45,X) adalah monosomi kromosom seks; kariotipe ini dapat terbentuk bila gamet yang tidak membawa kromosom seks dibuahi gamet normal yang membawa kromosom X.",
+     "truth": true,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "Gamet tanpa kromosom seks (n−1) yang bertemu gamet berkromosom X menghasilkan zigot 45,X yang kekurangan satu kromosom."
+    },
+    {
+     "text": "Nondisjungsi hanya dapat terjadi pada kromosom seks, tidak pada autosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "Nondisjungsi dapat menimpa kromosom mana pun; trisomi 21, 18, dan 13 adalah contoh aneuploidi autosom pada bayi lahir hidup.",
+     "true_version": "Nondisjungsi dapat terjadi pada kromosom mana pun, termasuk autosom, misalnya pada trisomi 21, 18, dan 13.",
+     "misconception": "Hanya kromosom seks yang dapat gagal berpisah saat meiosis."
+    },
+    {
+     "text": "Nondisjungsi pada mitosis salah satu sel tubuh embrio membuat seluruh sel tubuh individu tersebut memiliki jumlah kromosom abnormal.",
+     "truth": false,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "Hanya sel-sel keturunan dari sel yang salah membelah yang aneuploid; sel lain tetap normal. Individu dengan dua populasi sel seperti ini disebut mosaik.",
+     "true_version": "Nondisjungsi pada mitosis sel tubuh embrio hanya membuat sel-sel turunan sel itu aneuploid, sehingga individu menjadi mosaik.",
+     "misconception": "Kesalahan pada satu pembelahan sel tubuh selalu memengaruhi seluruh tubuh."
+    }
+   ],
+   "explanation": "Nondisjungsi dapat terjadi pada autosom maupun kromosom seks. Trisomi 21 paling sering berasal dari oogenesis ibu, Turner (45,X) adalah monosomi, dan nondisjungsi mitosis pada embrio menghasilkan mosaik, bukan perubahan di seluruh tubuh."
+  },
+  {
+   "id": "bio.siklus_sel.nondisjungsi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.nondisjungsi"
+   ],
+   "stem": "Sebuah sel germinal organisme dengan 2n = 8 mengalami nondisjungsi pada satu pasang kromosom. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika pasangan homolog itu gagal berpisah pada meiosis I, dua gamet memiliki 5 kromosom dan dua gamet memiliki 3 kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "Normalnya gamet memiliki n = 4. Satu sel hasil meiosis I mendapat kedua homolog (5 kromosom) dan sel lainnya kehilangannya (3 kromosom); keduanya lalu membelah menjadi dua gamet."
+    },
+    {
+     "text": "Zigot organisme ini yang memiliki 9 kromosom disebut trisomi karena salah satu kromosomnya terdapat dalam tiga salinan.",
+     "truth": true,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "9 = 2n + 1: satu jenis kromosom memiliki tiga salinan, kromosom lain tetap dua."
+    },
+    {
+     "text": "Jika gamet dengan 3 kromosom dibuahi gamet normal, zigot yang terbentuk memiliki 7 kromosom dan disebut monosomi.",
+     "truth": true,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "3 + 4 = 7 = 2n − 1; satu kromosom hanya memiliki satu salinan."
+    },
+    {
+     "text": "Jika nondisjungsi terjadi pada meiosis II di salah satu sel saja, gamet yang dihasilkan memiliki 5, 5, 3, dan 3 kromosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.nondisjungsi",
+     "why": "Sel yang membelah normal pada meiosis II menghasilkan dua gamet berkromosom 4; hanya sel yang gagal memisahkan kromatid yang menghasilkan gamet 5 dan 3.",
+     "true_version": "Jika nondisjungsi terjadi pada meiosis II di salah satu sel saja, gamet yang dihasilkan memiliki 5, 3, 4, dan 4 kromosom.",
+     "misconception": "Nondisjungsi pada meiosis II memberi hasil yang sama dengan nondisjungsi pada meiosis I."
+    }
+   ],
+   "explanation": "Pada 2n = 8, gamet normal berisi 4 kromosom. Nondisjungsi meiosis I menghasilkan 5, 5, 3, 3; nondisjungsi meiosis II di satu sel menghasilkan 5, 3, 4, 4. Zigot 2n+1 = 9 adalah trisomi, zigot 2n−1 = 7 adalah monosomi."
+  },
+  {
+   "id": "bio.siklus_sel.pembelahan_biner.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.pembelahan_biner"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pembelahan biner pada bakteri seperti Escherichia coli.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Protein FtsZ, yang mirip tubulin, membentuk cincin di tengah sel yang menandai tempat terbentuknya sekat pembelahan.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Cincin Z dari FtsZ merekrut protein lain yang membangun sekat (septum) sehingga sel terbagi dua."
+    },
+    {
+     "text": "Replikasi kromosom sirkular E. coli dimulai dari satu titik asal replikasi (ori) dan berlangsung ke dua arah.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Dari ori terbentuk dua garpu replikasi yang bergerak berlawanan arah mengelilingi kromosom sampai bertemu di daerah terminus."
+    },
+    {
+     "text": "Pembelahan biner disebut juga mitosis bakteri karena melewati tahap profase sampai telofase.",
+     "truth": false,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Prokariot tidak memiliki inti dan tidak mengalami tahap-tahap mitosis; pembelahan biner adalah proses yang berbeda.",
+     "true_version": "Pembelahan biner bukan mitosis; bakteri tidak memiliki inti dan tidak melewati tahap profase sampai telofase.",
+     "misconception": "Pembelahan biner adalah mitosis versi sederhana."
+    },
+    {
+     "text": "Sebelum membelah, bakteri membentuk gelendong mikrotubulus untuk menarik kromosom ke kedua kutub sel.",
+     "truth": false,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Bakteri tidak membentuk gelendong mikrotubulus; salinan kromosom dipisahkan oleh mekanisme lain sambil sel memanjang.",
+     "true_version": "Bakteri tidak membentuk gelendong mikrotubulus; salinan kromosomnya terpisah ke kedua bagian sel tanpa gelendong.",
+     "misconception": "Semua pembelahan sel memerlukan gelendong mikrotubulus seperti mitosis."
+    }
+   ],
+   "explanation": "Pada pembelahan biner, kromosom sirkular direplikasi dua arah dari satu ori, salinannya terpisah tanpa gelendong, lalu cincin FtsZ di tengah sel memandu pembentukan sekat. Tidak ada tahap mitosis."
+  },
+  {
+   "id": "bio.siklus_sel.pembelahan_biner.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.pembelahan_biner"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hasil dan kecepatan pembelahan biner.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dua sel anak hasil pembelahan biner pada umumnya identik secara genetik satu sama lain.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Setiap sel anak menerima satu salinan kromosom hasil replikasi; perbedaan hanya muncul bila terjadi mutasi."
+    },
+    {
+     "text": "Dalam kondisi optimum di laboratorium, E. coli dapat membelah kira-kira setiap 20 menit.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Waktu generasi E. coli pada medium kaya dan suhu 37 °C sekitar 20 menit."
+    },
+    {
+     "text": "Kromosom bakteri memiliki banyak titik asal replikasi seperti kromosom eukariot.",
+     "truth": false,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Kromosom bakteri umumnya hanya memiliki satu ori; kromosom eukariot yang linear dan panjang memiliki banyak titik asal replikasi.",
+     "true_version": "Kromosom bakteri umumnya hanya memiliki satu titik asal replikasi (ori), berbeda dari kromosom eukariot yang memiliki banyak.",
+     "misconception": "Semua kromosom direplikasi dari banyak titik asal seperti kromosom eukariot."
+    },
+    {
+     "text": "Setelah replikasi dimulai, dua salinan daerah ori bergerak menjauh ke arah ujung sel yang berlawanan, sehingga tiap sel anak kelak menerima satu kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Pemisahan salinan ori ke dua bagian sel adalah langkah awal segregasi kromosom bakteri sebelum sekat terbentuk."
+    }
+   ],
+   "explanation": "Kromosom bakteri memiliki satu ori; salinan ori bergerak ke dua ujung sel sehingga setiap sel anak mendapat satu kromosom yang identik. Pada kondisi optimum E. coli membelah sekitar tiap 20 menit."
+  },
+  {
+   "id": "bio.siklus_sel.pembelahan_biner.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.pembelahan_biner"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan yang membandingkan pembelahan biner bakteri dengan pembelahan sel eukariot.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sebelum pembelahan biner, membran inti bakteri lebur seperti pada prometafase mitosis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Bakteri tidak memiliki membran inti; kromosomnya berada di daerah nukleoid di sitoplasma.",
+     "true_version": "Bakteri tidak memiliki membran inti; kromosomnya terletak di nukleoid, sehingga tidak ada peleburan membran inti.",
+     "misconception": "Semua sel memiliki membran inti yang harus lebur sebelum pembelahan."
+    },
+    {
+     "text": "Pembelahan biner menghasilkan keragaman genetik tinggi karena kromosom bakteri mengalami pindah silang setiap kali sel membelah.",
+     "truth": false,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Pembelahan biner tidak melibatkan pindah silang; keragaman bakteri berasal dari mutasi dan transfer gen horizontal (transformasi, transduksi, konjugasi).",
+     "true_version": "Pembelahan biner menghasilkan sel anak yang umumnya identik; keragaman bakteri berasal dari mutasi dan transfer gen horizontal.",
+     "misconception": "Pindah silang terjadi pada setiap pembelahan sel."
+    },
+    {
+     "text": "Populasi bakteri yang mula-mula 100 sel dan membelah biner selama 3 generasi tanpa kematian akan berjumlah 300 sel.",
+     "truth": false,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Setiap generasi jumlah sel berlipat dua, jadi 100 × 2³ = 800 sel.",
+     "true_version": "Populasi bakteri yang mula-mula 100 sel dan membelah biner selama 3 generasi tanpa kematian akan berjumlah 100 × 2³ = 800 sel.",
+     "misconception": "Jumlah bakteri bertambah secara linear (ditambah jumlah awal setiap generasi)."
+    },
+    {
+     "text": "Pembelahan biner dan mitosis sama-sama didahului replikasi DNA, sehingga tiap sel anak menerima salinan lengkap genom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pembelahan_biner",
+     "why": "Pada kedua proses, genom digandakan lebih dulu lalu dibagi rata ke dua sel anak."
+    }
+   ],
+   "explanation": "Bakteri tidak memiliki inti dan tidak mengalami pindah silang saat membelah; seperti mitosis, pembelahan biner didahului replikasi DNA sehingga sel anak identik. Jumlah sel berlipat dua tiap generasi: N = N₀ × 2ᵍ."
+  },
+  {
+   "id": "bio.siklus_sel.siklus_hidup.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.siklus_hidup"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang letak meiosis dalam siklus hidup organisme.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada tumbuhan, gamet dibentuk langsung melalui meiosis di dalam gametofit.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Gametofit sudah haploid, sehingga gametnya terbentuk melalui mitosis. Meiosis pada tumbuhan terjadi di sporofit dan menghasilkan spora.",
+     "true_version": "Pada tumbuhan, gametofit haploid membentuk gamet melalui mitosis; meiosis terjadi di sporofit dan menghasilkan spora.",
+     "misconception": "Gamet pada semua organisme selalu dibentuk melalui meiosis."
+    },
+    {
+     "text": "Pada siklus hidup zigotik, zigot adalah satu-satunya tahap diploid dan segera mengalami meiosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Pada banyak jamur dan alga seperti Chlamydomonas, tubuhnya haploid; zigot bermeiosis menghasilkan sel haploid yang tumbuh secara mitosis."
+    },
+    {
+     "text": "Pada siklus hidup gametik seperti pada hewan, meiosis langsung menghasilkan gamet dan satu-satunya tahap haploid adalah gamet.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Hewan multiseluler diploid; sel haploid hanya ada sebagai gamet sampai pembuahan membentuk zigot diploid."
+    },
+    {
+     "text": "Spora tumbuhan paku bersifat diploid karena dihasilkan oleh sporofit yang diploid.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Sporofit diploid menghasilkan spora melalui meiosis, sehingga spora haploid; spora lalu tumbuh menjadi gametofit (protalium) haploid.",
+     "true_version": "Spora tumbuhan paku bersifat haploid karena dihasilkan sporofit melalui meiosis.",
+     "misconception": "Ploidi spora sama dengan ploidi individu yang menghasilkannya."
+    }
+   ],
+   "explanation": "Letak meiosis menentukan tipe siklus: gametik (meiosis menghasilkan gamet), zigotik (zigot langsung bermeiosis), dan sporik (sporofit bermeiosis menghasilkan spora haploid; gametofit membuat gamet secara mitosis)."
+  },
+  {
+   "id": "bio.siklus_sel.siklus_hidup.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.siklus_hidup"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang tipe siklus hidup berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada manusia, meiosis menghasilkan spora haploid yang kemudian membelah secara mitosis menjadi sel telur dan sperma.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Manusia memiliki siklus gametik: meiosis di gonad langsung menghasilkan gamet (spermatid berkembang menjadi sperma tanpa membelah lagi), tidak ada tahap spora.",
+     "true_version": "Pada manusia, meiosis langsung menghasilkan gamet haploid; tidak ada tahap spora.",
+     "misconception": "Semua organisme melewati tahap spora seperti tumbuhan."
+    },
+    {
+     "text": "Pada siklus hidup sporik (pergiliran keturunan), terdapat tahap multiseluler haploid dan tahap multiseluler diploid.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Sporofit diploid dan gametofit haploid sama-sama tumbuh melalui mitosis menjadi tubuh multiseluler."
+    },
+    {
+     "text": "Jamur dengan siklus hidup zigotik memiliki hifa diploid, dan hanya gametnya yang haploid.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Pada siklus zigotik tubuh organisme (hifa) haploid; satu-satunya sel diploid adalah zigot, yang segera bermeiosis.",
+     "true_version": "Jamur dengan siklus hidup zigotik memiliki hifa haploid, dan satu-satunya tahap diploid adalah zigot.",
+     "misconception": "Tubuh multiseluler selalu diploid seperti pada hewan."
+    },
+    {
+     "text": "Pada lumut, generasi yang dominan dan berumur panjang adalah sporofit.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Tumbuhan lumut yang hijau adalah gametofit haploid; sporofitnya (seta dan kapsul) kecil dan bergantung pada gametofit.",
+     "true_version": "Pada lumut, generasi yang dominan adalah gametofit haploid, sedangkan sporofitnya menempel dan bergantung pada gametofit.",
+     "misconception": "Pada semua tumbuhan sporofit adalah generasi yang dominan."
+    }
+   ],
+   "explanation": "Hanya siklus sporik yang memiliki dua tahap multiseluler (haploid dan diploid); pada lumut gametofitnya dominan. Siklus zigotik bertubuh haploid dengan zigot sebagai satu-satunya sel diploid; siklus gametik (manusia) tidak memiliki tahap spora."
+  },
+  {
+   "id": "bio.siklus_sel.siklus_hidup.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.siklus_hidup"
+   ],
+   "stem": "Suatu organisme memiliki siklus hidup berikut: zigot (2n) tumbuh secara mitosis menjadi individu multiseluler 2n; individu ini menghasilkan spora melalui meiosis; spora tumbuh menjadi individu multiseluler n yang menghasilkan gamet. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Organisme ini pasti hewan karena memiliki tahap multiseluler diploid.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Hewan memiliki siklus gametik tanpa tahap multiseluler haploid. Siklus sporik dimiliki tumbuhan dan sebagian alga, misalnya Ulva.",
+     "true_version": "Organisme ini bukan hewan; siklus sporik dimiliki tumbuhan dan sebagian alga seperti Ulva.",
+     "misconception": "Organisme yang memiliki tubuh diploid multiseluler pasti hewan."
+    },
+    {
+     "text": "Siklus hidup organisme ini termasuk tipe sporik (pergiliran keturunan).",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Meiosis menghasilkan spora, dan terdapat dua generasi multiseluler (2n dan n) yang bergiliran."
+    },
+    {
+     "text": "Karena spora terbentuk melalui meiosis, individu multiseluler n tidak dapat tumbuh melalui mitosis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Individu haploid justru tumbuh dari spora melalui mitosis berulang; mitosis dapat terjadi pada sel haploid maupun diploid.",
+     "true_version": "Individu multiseluler n tumbuh dari spora melalui mitosis berulang, karena mitosis dapat terjadi pada sel haploid.",
+     "misconception": "Sel hasil meiosis tidak dapat membelah lagi secara mitosis."
+    },
+    {
+     "text": "Jika individu diploidnya memiliki 2n = 24, sel-sel individu multiseluler haploidnya memiliki 12 kromosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.siklus_hidup",
+     "why": "Spora hasil meiosis memiliki n = 12, dan mitosis selama pertumbuhan individu haploid mempertahankan jumlah itu."
+    }
+   ],
+   "explanation": "Meiosis yang menghasilkan spora dan adanya generasi multiseluler n serta 2n menandai siklus sporik (tumbuhan, sebagian alga). Spora n tumbuh secara mitosis, sehingga semua sel generasi haploid memiliki n kromosom."
+  },
+  {
+   "id": "bio.siklus_sel.pengamatan_mitosis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.pengamatan_mitosis"
+   ],
+   "stem": "Seorang siswa membuat preparat squash ujung akar bawang merah (Allium cepa) untuk mengamati mitosis. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sebagian besar sel dalam preparat berada pada tahap metafase karena tahap ini paling mudah dikenali.",
+     "truth": false,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Jumlah sel di suatu tahap sebanding dengan lamanya tahap itu, bukan dengan mudahnya dikenali. Interfase adalah tahap terlama, sehingga sebagian besar sel tampak interfase.",
+     "true_version": "Sebagian besar sel dalam preparat berada pada interfase karena interfase adalah tahap terlama dalam siklus sel.",
+     "misconception": "Tahap yang paling mudah dikenali adalah tahap yang paling banyak ditemukan."
+    },
+    {
+     "text": "Ujung akar dipilih karena mengandung jaringan meristem yang sel-selnya aktif membelah.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Meristem apikal di dekat ujung akar membelah terus-menerus, sehingga banyak sel tertangkap sedang bermitosis."
+    },
+    {
+     "text": "Pewarna aseto-orsein atau asetokarmin dipakai karena mewarnai kromosom sehingga tahap mitosis dapat dikenali.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Pewarna ini mengikat kromatin, sehingga kromosom tampak gelap dan bentuk serta letaknya dapat diamati."
+    },
+    {
+     "text": "Perendaman potongan akar dalam HCl sebelum pewarnaan bertujuan melunakkan jaringan agar sel mudah terpisah dan dapat diratakan.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "HCl menghidrolisis lamela tengah (pektin) yang merekatkan sel, sehingga jaringan dapat ditekan menjadi satu lapis sel."
+    }
+   ],
+   "explanation": "Pengamatan mitosis memakai meristem ujung akar, dilunakkan dengan HCl, dan kromosom diwarnai aseto-orsein atau asetokarmin. Interfase paling lama, sehingga sel interfase paling banyak dijumpai."
+  },
+  {
+   "id": "bio.siklus_sel.pengamatan_mitosis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.pengamatan_mitosis"
+   ],
+   "stem": "Dari 400 sel meristem ujung akar yang diamati, 360 sel berada pada interfase, 16 profase, 8 metafase, 6 anafase, dan 10 telofase. Anggap sel-sel membelah tidak serempak. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Anafase adalah tahap mitosis yang paling lama pada sel-sel ini.",
+     "truth": false,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Lama tahap sebanding dengan jumlah sel di tahap itu. Anafase hanya 6 sel, jadi paling singkat; profase dengan 16 sel paling lama.",
+     "true_version": "Anafase adalah tahap mitosis yang paling singkat pada sel-sel ini, sedangkan profase yang paling lama.",
+     "misconception": "Tahap dengan pergerakan kromosom paling dramatis berlangsung paling lama."
+    },
+    {
+     "text": "Indeks mitosis jaringan ini adalah 10%.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Sel yang sedang mitosis = 16 + 8 + 6 + 10 = 40; indeks mitosis = 40 ÷ 400 × 100% = 10%."
+    },
+    {
+     "text": "Sel telofase dikenali dari kromosom yang berjajar membentuk satu garis di bidang ekuator sel.",
+     "truth": false,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Kromosom berjajar di ekuator adalah ciri metafase. Telofase menunjukkan dua kelompok kromosom di kedua kutub, dengan lempeng sel mulai terbentuk di antaranya.",
+     "true_version": "Sel telofase dikenali dari dua kelompok kromosom di kedua kutub sel dan lempeng sel yang mulai terbentuk di tengah.",
+     "misconception": "Ciri metafase dan telofase tertukar."
+    },
+    {
+     "text": "Jika satu siklus sel berlangsung 20 jam, lama metafase diperkirakan sekitar 24 menit.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Lama metafase = 8 ÷ 400 × 20 jam = 0,4 jam = 24 menit."
+    }
+   ],
+   "explanation": "Indeks mitosis = sel yang bermitosis ÷ total sel × 100% = 40 ÷ 400 = 10%. Pada populasi yang membelah tidak serempak, lama tiap tahap ≈ (jumlah sel di tahap itu ÷ total sel) × lama siklus."
+  },
+  {
+   "id": "bio.siklus_sel.pengamatan_mitosis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.pengamatan_mitosis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ciri sel yang terlihat pada preparat ujung akar bawang merah dan penafsirannya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel anafase menunjukkan dua kelompok kromosom yang bergerak ke kutub berlawanan, dengan lengan kromosom sering tampak membentuk huruf V.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Kromatid ditarik pada sentromernya, sehingga lengannya tertinggal di belakang dan tampak seperti huruf V."
+    },
+    {
+     "text": "Sel telofase tumbuhan menunjukkan dua kelompok kromosom di kedua kutub dan lempeng sel yang mulai terbentuk di tengah sel.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Pada telofase kromosom berkumpul di kutub, dan sel tumbuhan membentuk lempeng sel di bidang ekuator sebagai awal dinding baru."
+    },
+    {
+     "text": "Sel ujung akar bawang merah tidak memiliki sentriol, tetapi tetap membentuk gelendong mikrotubulus saat mitosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Sel tumbuhan berbunga tidak memiliki sentriol; gelendongnya tersusun dari mikrotubulus yang diorganisasi tanpa sentriol."
+    },
+    {
+     "text": "Jaringan dengan indeks mitosis lebih tinggi memiliki proporsi sel yang sedang membelah lebih besar.",
+     "truth": true,
+     "atom": "bio.siklus_sel.pengamatan_mitosis",
+     "why": "Indeks mitosis adalah persentase sel yang sedang bermitosis dari seluruh sel yang diamati, jadi nilainya langsung menunjukkan proporsi itu."
+    }
+   ],
+   "explanation": "Anafase ditandai kromosom berbentuk V yang menuju kutub, telofase tumbuhan oleh dua kelompok kromosom dan lempeng sel. Sel tumbuhan berbunga membentuk gelendong tanpa sentriol. Indeks mitosis menyatakan proporsi sel yang sedang membelah."
+  },
+  {
+   "id": "bio.siklus_sel.g0.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.g0"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang fase G0 pada sel hewan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hepatosit (sel hati) dewasa umumnya berada di G0, tetapi dapat kembali memasuki G1 dan membelah bila sebagian hati hilang atau rusak.",
+     "truth": true,
+     "atom": "bio.siklus_sel.g0",
+     "why": "Hepatosit berada di G0 yang dapat dibalik; setelah hepatektomi parsial, faktor pertumbuhan merangsangnya kembali ke siklus sehingga hati beregenerasi."
+    },
+    {
+     "text": "Sel biasanya memasuki G0 dari fase G1, sebelum melewati titik restriksi, misalnya ketika faktor pertumbuhan tidak tersedia.",
+     "truth": true,
+     "atom": "bio.siklus_sel.g0",
+     "why": "Tanpa sinyal faktor pertumbuhan, sel tidak melewati titik restriksi G1 dan dapat keluar dari siklus ke G0."
+    },
+    {
+     "text": "Sel pada fase G0 tidak melakukan metabolisme sehingga dapat disamakan dengan sel dorman yang tidak berfungsi.",
+     "truth": false,
+     "atom": "bio.siklus_sel.g0",
+     "why": "G0 hanya berarti sel berhenti membelah; sel tetap aktif bermetabolisme dan menjalankan fungsi khususnya.",
+     "true_version": "Sel G0 tetap aktif bermetabolisme dan menjalankan fungsinya (misalnya neuron menghantarkan impuls); yang berhenti hanyalah pembelahannya.",
+     "misconception": "Sel yang berhenti membelah berarti juga berhenti beraktivitas."
+    },
+    {
+     "text": "Sel otot jantung dewasa membelah dengan cepat untuk mengganti jaringan otot yang mati setelah serangan jantung.",
+     "truth": false,
+     "atom": "bio.siklus_sel.g0",
+     "why": "Sel otot jantung dewasa adalah sel terdiferensiasi akhir yang praktis menetap di G0; daerah yang mati diganti jaringan parut.",
+     "true_version": "Sel otot jantung dewasa hampir tidak pernah membelah lagi (G0 praktis permanen); jaringan yang mati setelah serangan jantung diganti jaringan parut ikat.",
+     "misconception": "Semua jaringan tubuh dapat beregenerasi dengan membelahnya sel-sel yang tersisa."
+    }
+   ],
+   "explanation": "G0 adalah keadaan tidak membelah yang dimasuki dari G1 sebelum titik restriksi. Sel G0 tetap aktif bekerja. Sebagian sel G0 dapat kembali ke siklus (hepatosit), sedangkan sel terdiferensiasi akhir seperti otot jantung praktis menetap di G0."
+  },
+  {
+   "id": "bio.siklus_sel.g0.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.g0"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang sel yang keluar dari siklus sel (G0) dan kemampuannya untuk membelah kembali.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Limfosit T yang beristirahat di G0 dapat masuk kembali ke siklus sel dan membelah cepat setelah dirangsang oleh antigen yang dikenalinya.",
+     "truth": true,
+     "atom": "bio.siklus_sel.g0",
+     "why": "Pengenalan antigen dan sinyal sitokin mengaktifkan limfosit sehingga keluar dari G0 dan berproliferasi (ekspansi klonal)."
+    },
+    {
+     "text": "Serat otot rangka dewasa yang rusak diperbaiki dengan cara inti-inti di dalam serat itu kembali membelah melalui mitosis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.g0",
+     "why": "Inti serat otot rangka tidak membelah lagi; perbaikan dilakukan oleh sel satelit, yaitu sel punca otot yang diam di G0.",
+     "true_version": "Inti serat otot rangka dewasa tidak membelah lagi; perbaikan otot dilakukan oleh sel satelit (sel punca otot) yang keluar dari G0, membelah, lalu berfusi dengan serat.",
+     "misconception": "Sel berinti banyak memperbaiki dirinya dengan membelahkan inti-inti yang sudah ada."
+    },
+    {
+     "text": "Sel kanker cenderung lebih mudah memasuki G0 dibanding sel normal ketika faktor pertumbuhan di lingkungannya habis.",
+     "truth": false,
+     "atom": "bio.siklus_sel.g0",
+     "why": "Sel kanker umumnya tidak bergantung pada faktor pertumbuhan dari luar dan mengabaikan sinyal berhenti, sehingga terus membelah.",
+     "true_version": "Sel kanker cenderung terus membelah walaupun faktor pertumbuhan habis, karena tidak menanggapi sinyal untuk berhenti dan masuk G0.",
+     "misconception": "Sel kanker menanggapi kekurangan faktor pertumbuhan sama seperti sel normal."
+    },
+    {
+     "text": "Semua sel yang telah memasuki fase G0 tidak dapat lagi kembali ke siklus sel.",
+     "truth": false,
+     "atom": "bio.siklus_sel.g0",
+     "why": "G0 ada yang dapat dibalik (hepatosit, limfosit, fibroblas) dan ada yang praktis permanen (neuron, otot jantung).",
+     "true_version": "Sebagian sel G0, misalnya hepatosit dan limfosit, dapat kembali ke siklus sel bila mendapat rangsangan yang tepat, sedangkan neuron dan sel otot jantung umumnya menetap di G0.",
+     "misconception": "Keluar dari siklus sel (G0) selalu bersifat permanen."
+    }
+   ],
+   "explanation": "Keluar ke G0 tidak selalu permanen: limfosit dan hepatosit dapat kembali membelah bila dirangsang. Inti serat otot rangka tidak membelah; perbaikan otot oleh sel satelit. Sel kanker justru gagal masuk G0 karena mengabaikan sinyal berhenti."
+  },
+  {
+   "id": "bio.siklus_sel.g0.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.g0"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang fase G0 dan contoh sel yang berada di dalamnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Neuron dewasa yang berada di G0 tetap menyintesis protein dan menghantarkan impuls saraf.",
+     "truth": true,
+     "atom": "bio.siklus_sel.g0",
+     "why": "Neuron berhenti membelah tetapi tetap menjalankan transkripsi, translasi, dan fungsi penghantaran impuls."
+    },
+    {
+     "text": "Sel epitel usus halus termasuk contoh khas sel yang menetap permanen di G0.",
+     "truth": false,
+     "atom": "bio.siklus_sel.g0",
+     "why": "Epitel usus halus diperbarui terus-menerus oleh sel punca di kripta yang aktif membelah.",
+     "true_version": "Sel punca di kripta usus halus terus membelah sehingga epitel usus diganti setiap beberapa hari; contoh sel yang menetap di G0 adalah neuron dan sel otot jantung.",
+     "misconception": "Semua sel yang sudah terdiferensiasi pasti menetap permanen di G0."
+    },
+    {
+     "text": "Sel fibroblas normal dalam kultur yang telah memenuhi seluruh permukaan cawan berhenti membelah dan masuk G0 karena penghambatan kontak.",
+     "truth": true,
+     "atom": "bio.siklus_sel.g0",
+     "why": "Penghambatan yang bergantung pada kepadatan (penghambatan kontak) membuat sel normal berhenti membelah dan diam di G0 setelah membentuk satu lapisan."
+    },
+    {
+     "text": "Sebagian besar sel tubuh manusia dewasa berada di G0, bukan sedang aktif menjalani siklus sel.",
+     "truth": true,
+     "atom": "bio.siklus_sel.g0",
+     "why": "Hanya sebagian kecil sel (misalnya sel punca dan sel progenitor) yang aktif membelah; kebanyakan sel terdiferensiasi berada di G0."
+    }
+   ],
+   "explanation": "Sebagian besar sel dewasa berada di G0 dan tetap berfungsi, misalnya neuron. Sel normal masuk G0 bila terkena penghambatan kontak. Jaringan yang cepat diperbarui seperti epitel usus justru memiliki sel punca yang aktif membelah."
+  },
+  {
+   "id": "bio.siklus_sel.telomerase.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.telomerase"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang pemendekan telomer dan telomerase.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada replikasi DNA linear, celah di ujung untai lambat (lagging) setelah primer RNA terakhir dibuang tidak dapat diisi DNA polimerase, sehingga kromosom memendek tiap replikasi.",
+     "truth": true,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "DNA polimerase hanya menambah nukleotida pada ujung 3′-OH yang sudah ada; di ujung kromosom tidak ada ujung 3′ di depan celah itu, sehingga celah tidak terisi."
+    },
+    {
+     "text": "Telomerase menambahkan ulangan telomer dengan memakai untai DNA kromosom sebagai cetakan.",
+     "truth": false,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Telomerase membawa cetakan RNA sendiri; ia bekerja sebagai transkriptase balik (RNA → DNA).",
+     "true_version": "Telomerase memakai RNA miliknya sendiri sebagai cetakan untuk menambahkan ulangan DNA telomer (transkripsi balik).",
+     "misconception": "Semua enzim yang menyintesis DNA memakai cetakan DNA."
+    },
+    {
+     "text": "Pada manusia, telomer tersusun dari ratusan hingga ribuan ulangan urutan pendek TTAGGG yang tidak mengode protein.",
+     "truth": true,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Telomer manusia panjangnya beberapa ribu pasang basa, berupa ulangan TTAGGG bukan pengode yang menjadi penyangga ujung kromosom."
+    },
+    {
+     "text": "Bakteri seperti Escherichia coli memerlukan telomerase karena kromosomnya memendek setiap kali sel membelah.",
+     "truth": false,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Kromosom E. coli sirkuler sehingga tidak berujung; masalah replikasi ujung tidak terjadi.",
+     "true_version": "Kromosom E. coli berbentuk sirkuler sehingga tidak memiliki ujung; masalah replikasi ujung tidak terjadi dan telomerase tidak diperlukan.",
+     "misconception": "Semua kromosom, termasuk kromosom bakteri, memendek setiap replikasi."
+    }
+   ],
+   "explanation": "Masalah replikasi ujung hanya terjadi pada kromosom linear: celah primer terakhir di ujung tidak dapat diisi. Telomer (TTAGGG berulang, bukan pengode) menjadi penyangga, dan telomerase memperpanjangnya memakai cetakan RNA sendiri."
+  },
+  {
+   "id": "bio.siklus_sel.telomerase.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.telomerase"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang aktivitas telomerase pada berbagai jenis sel manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Telomerase adalah ribonukleoprotein yang subunit proteinnya (TERT) bekerja sebagai transkriptase balik.",
+     "truth": true,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Telomerase terdiri atas RNA cetakan (TERC) dan protein TERT yang menyintesis DNA dari cetakan RNA tersebut."
+    },
+    {
+     "text": "Sel germinal di testis memiliki aktivitas telomerase tinggi sehingga panjang telomer pada sperma tetap terjaga dari generasi ke generasi.",
+     "truth": true,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Telomerase aktif di sel germinal sehingga telomer yang diwariskan ke keturunan tidak terus memendek."
+    },
+    {
+     "text": "Sebagian besar sel kanker manusia mengaktifkan kembali telomerase, sehingga dapat terus membelah tanpa mencapai senesens.",
+     "truth": true,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Sekitar 85–90% kanker manusia mengekspresikan telomerase; telomernya dipertahankan sehingga sel menjadi imortal."
+    },
+    {
+     "text": "Fibroblas manusia normal dalam kultur dapat terus membelah tanpa batas karena telomerase aktif di sel somatik.",
+     "truth": false,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Sebagian besar sel somatik hampir tidak memiliki aktivitas telomerase, sehingga telomernya memendek hingga sel berhenti membelah.",
+     "true_version": "Fibroblas normal hanya membelah sekitar 40–60 kali (batas Hayflick) lalu mengalami senesens, karena telomerasenya hampir tidak aktif dan telomernya terus memendek.",
+     "misconception": "Sel tubuh biasa dapat membelah tanpa batas selama nutrien tersedia."
+    }
+   ],
+   "explanation": "Telomerase (RNA + TERT, transkriptase balik) aktif di sel germinal, sel punca, dan sebagian besar sel kanker. Sel somatik biasa hampir tidak memilikinya, sehingga telomer memendek dan sel berhenti membelah setelah sekitar 40–60 pembelahan (batas Hayflick)."
+  },
+  {
+   "id": "bio.siklus_sel.telomerase.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.telomerase"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang cara kerja telomer dan telomerase.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Telomerase menambahkan nukleotida pada ujung 5′ untai DNA telomer.",
+     "truth": false,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Seperti DNA polimerase lain, telomerase memperpanjang ujung 3′ (untai kaya G); untai pasangannya kemudian dilengkapi primase dan DNA polimerase.",
+     "true_version": "Telomerase menambahkan nukleotida pada ujung 3′ untai telomer yang kaya G; untai pasangannya kemudian dilengkapi oleh primase dan DNA polimerase.",
+     "misconception": "Enzim penyintesis DNA dapat memperpanjang untai ke arah ujung 5′."
+    },
+    {
+     "text": "Sebagian sel kanker yang tidak memiliki telomerase tetap dapat mempertahankan panjang telomernya melalui mekanisme berbasis rekombinasi yang disebut ALT.",
+     "truth": true,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Sekitar 10–15% kanker memakai ALT (alternative lengthening of telomeres), yaitu pemanjangan telomer melalui rekombinasi homolog."
+    },
+    {
+     "text": "Telomer yang sudah terlalu pendek dikenali sel sebagai kerusakan DNA, sehingga sel berhenti membelah (senesens) atau mengalami apoptosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Ujung kromosom yang kehilangan perlindungan telomer memicu respons kerusakan DNA (misalnya lewat p53), yang menghentikan siklus atau memicu apoptosis."
+    },
+    {
+     "text": "Telomer mengandung gen-gen penting, sehingga setiap pemendekan telomer langsung menghapus gen dari kromosom.",
+     "truth": false,
+     "atom": "bio.siklus_sel.telomerase",
+     "why": "Telomer adalah ulangan DNA bukan pengode; justru karena itu pemendekannya tidak langsung merusak gen.",
+     "true_version": "Telomer adalah ulangan DNA bukan pengode yang berfungsi sebagai penyangga; pemendekan mengikis ulangan ini lebih dulu sehingga gen di dekatnya terlindungi selama telomer masih cukup panjang.",
+     "misconception": "Telomer adalah bagian kromosom yang berisi gen."
+    }
+   ],
+   "explanation": "Telomer adalah penyangga bukan pengode yang diperpanjang telomerase pada ujung 3′ untai kaya G. Bila telomer terlalu pendek, sel menganggapnya kerusakan DNA dan berhenti membelah atau mati. Sebagian kanker tanpa telomerase memakai ALT."
+  },
+  {
+   "id": "bio.siklus_sel.kohesin_separase.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kohesin_separase"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang protein yang menyatukan dan memisahkan kromatid saudara.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kromatid saudara berpisah pada anafase karena serat gelendong menarik cukup kuat hingga merobek kohesin.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Pemisahan adalah peristiwa enzimatik: separase memotong kohesin; tarikan gelendong saja tidak memisahkan kromatid.",
+     "true_version": "Kromatid berpisah karena separase memotong subunit kohesin secara enzimatik; baru setelah itu serat gelendong dapat menarik kromatid ke kutub.",
+     "misconception": "Pemisahan kromatid semata-mata disebabkan gaya tarik mekanik serat gelendong."
+    },
+    {
+     "text": "Kondensin dan kohesin adalah nama lain untuk kompleks protein yang sama, yang menyatukan kromatid saudara.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Keduanya kompleks SMC yang berbeda dengan fungsi berbeda: kohesin menyatukan kromatid, kondensin memadatkan kromosom.",
+     "true_version": "Kohesin menyatukan kromatid saudara, sedangkan kondensin adalah kompleks lain yang memadatkan (mengondensasi) kromosom saat mitosis.",
+     "misconception": "Semua protein yang bekerja pada kromosom mitosis memiliki fungsi yang sama."
+    },
+    {
+     "text": "Ikatan kohesin antara kedua kromatid saudara terbentuk bersamaan dengan replikasi DNA pada fase S.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Kohesi kromatid saudara dibentuk saat garpu replikasi bergerak, sehingga kedua salinan DNA langsung terikat oleh cincin kohesin."
+    },
+    {
+     "text": "Separase adalah enzim protease yang sebelum anafase dihambat oleh protein sekurin.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Sekurin mengikat dan menghambat separase sampai sekurin dihancurkan pada transisi metafase–anafase."
+    }
+   ],
+   "explanation": "Kohesin mengikat kromatid saudara sejak fase S. Pada anafase, separase (protease yang sebelumnya dihambat sekurin) memotong kohesin; baru kemudian gelendong dapat menarik kromatid. Kondensin berbeda: ia memadatkan kromosom."
+  },
+  {
+   "id": "bio.siklus_sel.kohesin_separase.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kohesin_separase"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang pengaturan awal anafase pada sel vertebrata.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Titik kendali gelendong menahan aktivasi APC/C–Cdc20 selama masih ada kinetokor yang belum terikat mikrotubulus.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Kinetokor yang belum terikat menghasilkan sinyal penghambat (misalnya Mad2) yang menahan Cdc20, sehingga anafase tertunda sampai semua kromosom terikat."
+    },
+    {
+     "text": "Pada vertebrata, seluruh kohesin tetap berada di sepanjang lengan kromatid sampai metafase, lalu dibuang sekaligus oleh separase.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Sebagian besar kohesin lengan dilepas lebih awal pada profase–prometafase; yang tersisa sampai metafase terutama kohesin sentromer yang dilindungi shugoshin.",
+     "true_version": "Pada vertebrata, sebagian besar kohesin di lengan kromatid dilepas pada profase–prometafase; kohesin di sentromer dilindungi shugoshin dan baru dipotong separase saat anafase.",
+     "misconception": "Seluruh kohesi kromatid dilepas dalam satu langkah pada anafase."
+    },
+    {
+     "text": "Jika separase dibuat tidak aktif melalui mutasi, kromatid saudara akan berpisah lebih awal, sebelum metafase.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Separase dibutuhkan untuk memotong kohesin; tanpanya kromatid justru tidak dapat berpisah.",
+     "true_version": "Tanpa separase aktif, kohesin di sentromer tidak terpotong sehingga kromatid saudara tetap menyatu dan tidak dapat berpisah di anafase.",
+     "misconception": "Separase berfungsi menjaga kromatid tetap menyatu."
+    },
+    {
+     "text": "APC/C adalah protease yang langsung memotong kohesin pada awal anafase.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "APC/C adalah ubikuitin ligase E3; pemotong kohesin adalah separase.",
+     "true_version": "APC/C adalah ubikuitin ligase; ia menandai sekurin dengan ubikuitin agar dihancurkan proteasom sehingga separase bebas memotong kohesin.",
+     "misconception": "Enzim yang memicu anafase pastilah enzim yang memotong kohesin."
+    }
+   ],
+   "explanation": "Titik kendali gelendong menahan APC/C–Cdc20 sampai semua kinetokor terikat. APC/C (ubikuitin ligase) lalu menandai sekurin untuk dihancurkan, sehingga separase bebas memotong kohesin sentromer yang tersisa (kohesin lengan sebagian besar sudah dilepas pada profase)."
+  },
+  {
+   "id": "bio.siklus_sel.kohesin_separase.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.kohesin_separase"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang peristiwa molekuler pada transisi metafase ke anafase dan pemisahan kromosom.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sekurin berperan mengaktifkan separase, sehingga kadar sekurin harus naik tepat saat anafase dimulai.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Sekurin adalah penghambat separase; separase baru aktif setelah sekurin dihancurkan.",
+     "true_version": "Sekurin adalah penghambat separase; kadarnya harus turun (dihancurkan setelah ditandai APC/C) agar separase aktif saat anafase.",
+     "misconception": "Protein yang terikat pada suatu enzim pasti berperan mengaktifkannya."
+    },
+    {
+     "text": "Pada meiosis I, kohesin di lengan kromosom dipotong sehingga homolog dapat berpisah, sedangkan kohesin di sentromer dilindungi shugoshin sampai meiosis II.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Pemotongan kohesin lengan melepas kiasma sehingga homolog terpisah; kohesin sentromer yang dilindungi shugoshin menjaga kromatid saudara tetap bersatu hingga anafase II."
+    },
+    {
+     "text": "Separase memecah ikatan fosfodiester DNA di daerah sentromer untuk memisahkan kromatid saudara.",
+     "truth": false,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Separase adalah protease; sasarannya subunit protein kohesin, bukan DNA.",
+     "true_version": "Separase adalah protease yang memotong subunit protein kohesin (Scc1/Rad21, atau Rec8 pada meiosis), bukan DNA.",
+     "misconception": "Kromatid saudara terhubung oleh DNA sehingga harus dipotong oleh nuklease."
+    },
+    {
+     "text": "APC/C juga menandai siklin B untuk dihancurkan, sehingga aktivitas MPF turun dan sel dapat keluar dari mitosis.",
+     "truth": true,
+     "atom": "bio.siklus_sel.kohesin_separase",
+     "why": "Ubikuitinasi siklin B oleh APC/C menyebabkan siklin dihancurkan proteasom; Cdk1 menjadi tidak aktif sehingga telofase dan sitokinesis dapat berlangsung."
+    }
+   ],
+   "explanation": "Pada transisi metafase–anafase, APC/C menandai sekurin (penghambat separase) dan siklin B untuk dihancurkan. Separase, sebuah protease, memotong protein kohesin, bukan DNA. Pada meiosis I hanya kohesin lengan yang dipotong; kohesin sentromer dilindungi shugoshin sampai meiosis II."
+  },
+  {
+   "id": "bio.siklus_sel.jalur_apoptosis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.jalur_apoptosis"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang jalur apoptosis intrinsik dan ekstrinsik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Protein Bcl-2 mendorong apoptosis dengan membentuk pori di membran luar mitokondria.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "Bcl-2 adalah anggota keluarga Bcl-2 yang antiapoptosis; pembentuk pori adalah Bax dan Bak.",
+     "true_version": "Bcl-2 bersifat antiapoptosis dan mencegah pelepasan sitokrom c; pembentuk pori di membran luar mitokondria adalah Bax dan Bak.",
+     "misconception": "Semua protein keluarga Bcl-2 bersifat proapoptosis."
+    },
+    {
+     "text": "Pada jalur intrinsik, sitokrom c yang keluar dari ruang antarmembran mitokondria ke sitosol berikatan dengan Apaf-1 membentuk apoptosom.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "Sitokrom c di sitosol mengikat Apaf-1 (bersama dATP/ATP) membentuk apoptosom yang mengaktifkan kaspase-9."
+    },
+    {
+     "text": "Jalur ekstrinsik dimulai ketika kerusakan DNA di dalam sel mengaktifkan reseptor kematian di membran plasma.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "Jalur ekstrinsik dipicu dari luar sel oleh ligan kematian; kerusakan DNA adalah pemicu jalur intrinsik.",
+     "true_version": "Jalur ekstrinsik dimulai dari luar sel, ketika ligan kematian seperti FasL atau TNF berikatan dengan reseptor kematian (misalnya Fas) di membran plasma; kerusakan DNA memicu jalur intrinsik.",
+     "misconception": "Semua apoptosis, termasuk jalur ekstrinsik, dipicu oleh kerusakan di dalam sel."
+    },
+    {
+     "text": "Kaspase-8 adalah kaspase inisiator utama jalur ekstrinsik, sedangkan kaspase-9 adalah kaspase inisiator jalur intrinsik.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "Kaspase-8 diaktifkan di kompleks reseptor kematian (DISC); kaspase-9 diaktifkan di apoptosom."
+    }
+   ],
+   "explanation": "Jalur intrinsik: stres internal → Bax/Bak membuat pori (dihambat Bcl-2) → sitokrom c + Apaf-1 → apoptosom → kaspase-9. Jalur ekstrinsik: ligan kematian dari luar → reseptor kematian → kaspase-8."
+  },
+  {
+   "id": "bio.siklus_sel.jalur_apoptosis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.jalur_apoptosis"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang pemicu dan hubungan antara jalur-jalur apoptosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Protein p53 yang aktif akibat kerusakan DNA dapat meningkatkan ekspresi protein proapoptosis seperti Bax dan PUMA.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "p53 adalah faktor transkripsi; bila kerusakan DNA berat, ia menginduksi gen proapoptosis sehingga jalur intrinsik berjalan."
+    },
+    {
+     "text": "Sel T sitotoksik dapat memicu apoptosis sel target melalui ligan Fas (FasL) yang berikatan dengan reseptor Fas pada sel target.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "Ikatan FasL–Fas mengaktifkan jalur ekstrinsik pada sel target; sel T sitotoksik juga memakai perforin dan granzim."
+    },
+    {
+     "text": "Sitokrom c yang lepas ke sitosol bekerja dengan memotong DNA secara langsung sehingga inti sel hancur.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "Sitokrom c bukan nuklease; perannya mengaktifkan kaspase melalui apoptosom. Fragmentasi DNA terjadi belakangan oleh nuklease yang diaktifkan kaspase.",
+     "true_version": "Di sitosol, sitokrom c berikatan dengan Apaf-1 membentuk apoptosom yang mengaktifkan kaspase-9; kaspase eksekutor kemudian memicu fragmentasi DNA dan perombakan inti.",
+     "misconception": "Molekul yang dilepas mitokondria saat apoptosis langsung merusak DNA."
+    },
+    {
+     "text": "Kaspase-8 yang aktif dapat memotong protein Bid menjadi tBid yang memicu pelepasan sitokrom c, sehingga sinyal jalur ekstrinsik diperkuat lewat mitokondria.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "tBid mengaktifkan Bax/Bak di mitokondria; ini penghubung utama jalur ekstrinsik dengan jalur intrinsik."
+    }
+   ],
+   "explanation": "Jalur ekstrinsik dapat dipicu sel T sitotoksik (FasL) dan diperkuat melalui mitokondria lewat pemotongan Bid oleh kaspase-8. Jalur intrinsik dapat dipicu p53 yang menginduksi Bax dan PUMA. Sitokrom c bekerja sebagai pengaktif kaspase, bukan perusak DNA."
+  },
+  {
+   "id": "bio.siklus_sel.jalur_apoptosis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.siklus_sel.jalur_apoptosis"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang komponen-komponen jalur apoptosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam keadaan normal, sitokrom c berada di sitosol dan baru masuk ke mitokondria ketika apoptosis dimulai.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "Arahnya terbalik: sitokrom c normalnya di ruang antarmembran mitokondria dan dilepas ke sitosol saat apoptosis.",
+     "true_version": "Sitokrom c normalnya berada di ruang antarmembran mitokondria sebagai pembawa elektron antara kompleks III dan IV; saat apoptosis ia dilepas ke sitosol.",
+     "misconception": "Sitokrom c adalah protein sitosol yang bekerja dengan masuk ke mitokondria."
+    },
+    {
+     "text": "Jalur intrinsik dan jalur ekstrinsik masing-masing memakai kaspase eksekutor yang berbeda, sehingga kedua jalur tidak pernah bertemu.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "Kaspase inisiatornya berbeda (kaspase-9 dan kaspase-8), tetapi keduanya mengaktifkan kaspase eksekutor yang sama.",
+     "true_version": "Kedua jalur memakai kaspase inisiator yang berbeda tetapi bertemu pada kaspase eksekutor yang sama, terutama kaspase-3 (dan kaspase-7).",
+     "misconception": "Karena pemicunya berbeda, seluruh rangkaian kaspase kedua jalur juga berbeda."
+    },
+    {
+     "text": "Kelebihan ekspresi Bcl-2, seperti pada limfoma folikular, membuat sel lebih tahan terhadap sinyal apoptosis intrinsik sehingga sel abnormal bertahan hidup.",
+     "truth": true,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "Translokasi t(14;18) menempatkan gen BCL2 di dekat penguat gen imunoglobulin; Bcl-2 yang berlebih mencegah pelepasan sitokrom c."
+    },
+    {
+     "text": "Reseptor kematian Fas yang terikat ligannya mengaktifkan kaspase-8 secara langsung tanpa memerlukan protein adaptor.",
+     "truth": false,
+     "atom": "bio.siklus_sel.jalur_apoptosis",
+     "why": "Fas merekrut adaptor FADD melalui domain kematian; FADD lalu merekrut prokaspase-8 sehingga terbentuk kompleks DISC.",
+     "true_version": "Fas yang terikat ligan merekrut protein adaptor FADD, yang kemudian merekrut dan mengaktifkan prokaspase-8 dalam kompleks DISC.",
+     "misconception": "Reseptor permukaan sel selalu langsung mengaktifkan enzim sasarannya."
+    }
+   ],
+   "explanation": "Sitokrom c berpindah dari ruang antarmembran mitokondria ke sitosol saat apoptosis. Jalur ekstrinsik memerlukan adaptor FADD untuk mengaktifkan kaspase-8. Kedua jalur bertemu pada kaspase-3. Bcl-2 berlebih (limfoma folikular) menghambat jalur intrinsik."
+  }
+ ]
+}
