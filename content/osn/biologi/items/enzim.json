@@ -1,0 +1,2960 @@
+{
+ "items": [
+  {
+   "id": "bio.enzim.energi_bebas.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.energi_bebas"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang perubahan energi bebas (ΔG) pada reaksi kimia di dalam sel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan sukrosa dalam air steril cepat terurai menjadi glukosa dan fruktosa karena hidrolisis sukrosa bersifat eksergonik.",
+     "truth": false,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "Hidrolisis sukrosa memang eksergonik, tetapi tanpa enzim berlangsung sangat lambat; larutan sukrosa dapat bertahan lama tanpa terurai berarti.",
+     "true_version": "Hidrolisis sukrosa eksergonik, tetapi tanpa enzim berlangsung sangat lambat sehingga larutan sukrosa steril dapat bertahan lama.",
+     "misconception": "Reaksi spontan pasti berlangsung cepat."
+    },
+    {
+     "text": "Reaksi dengan ΔG positif melepaskan energi bebas ke lingkungannya.",
+     "truth": false,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "ΔG positif berarti produk memiliki energi bebas lebih tinggi daripada reaktan, jadi reaksi menyerap energi bebas.",
+     "true_version": "Reaksi dengan ΔG positif menyerap energi bebas sehingga membutuhkan masukan energi.",
+     "misconception": "Tanda positif pada ΔG berarti energi dikeluarkan (positif = menghasilkan)."
+    },
+    {
+     "text": "Pembakaran glukosa menjadi CO₂ dan H₂O pada respirasi seluler (ΔG ≈ −2.870 kJ/mol) adalah reaksi eksergonik.",
+     "truth": true,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "ΔG negatif berarti reaksi melepaskan energi bebas; itulah definisi reaksi eksergonik."
+    },
+    {
+     "text": "Jika suatu reaksi memiliki ΔG = −20 kJ/mol, reaksi kebalikannya pada kondisi yang sama memiliki ΔG = +20 kJ/mol dan bersifat endergonik.",
+     "truth": true,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "Energi bebas adalah fungsi keadaan: membalik reaksi membalik tanda ΔG dengan besar yang sama."
+    }
+   ],
+   "explanation": "ΔG negatif (eksergonik) berarti reaksi melepaskan energi bebas dan dapat berlangsung spontan; ΔG positif (endergonik) berarti reaksi butuh masukan energi. Reaksi kebalikan memiliki ΔG berlawanan tanda. Spontan hanya menyatakan arah, bukan kecepatan."
+  },
+  {
+   "id": "bio.enzim.energi_bebas.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.energi_bebas"
+   ],
+   "stem": "Perubahan energi bebas dirumuskan ΔG = ΔH − TΔS. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada keadaan setimbang kimia, ΔG reaksi sama dengan nol sehingga reaksi itu tidak dapat menghasilkan kerja.",
+     "truth": true,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "Pada kesetimbangan tidak ada lagi kecenderungan bersih ke salah satu arah, jadi ΔG = 0 dan tidak ada energi bebas yang dapat dipakai untuk kerja."
+    },
+    {
+     "text": "Reaksi dengan ΔH < 0 dan ΔS > 0 selalu eksergonik pada suhu berapa pun.",
+     "truth": true,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "Dengan ΔH negatif dan −TΔS juga negatif (T selalu positif dalam kelvin), ΔG pasti negatif."
+    },
+    {
+     "text": "Sel hidup menjaga banyak reaksinya tetap jauh dari kesetimbangan, misalnya dengan terus memasok reaktan dan memindahkan produk ke reaksi berikutnya.",
+     "truth": true,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "Metabolisme adalah sistem terbuka; produk satu reaksi menjadi reaktan reaksi berikutnya sehingga ΔG tetap negatif dan sel tetap dapat melakukan kerja."
+    },
+    {
+     "text": "Nilai ΔG suatu reaksi di dalam sel selalu sama dengan ΔG standarnya, berapa pun konsentrasi reaktan dan produknya.",
+     "truth": false,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "ΔG standar hanya berlaku pada konsentrasi standar; ΔG sebenarnya bergantung pada perbandingan konsentrasi produk dan reaktan di dalam sel.",
+     "true_version": "ΔG suatu reaksi di dalam sel bergantung pada konsentrasi reaktan dan produknya, sehingga dapat berbeda dari ΔG standarnya.",
+     "misconception": "ΔG adalah nilai tetap milik suatu reaksi yang tidak dipengaruhi kondisi."
+    }
+   ],
+   "explanation": "ΔG = ΔH − TΔS: penurunan entalpi dan kenaikan entropi sama-sama membuat ΔG negatif. ΔG bergantung pada konsentrasi, dan pada kesetimbangan ΔG = 0. Sel bertahan hidup karena reaksinya dijaga jauh dari kesetimbangan."
+  },
+  {
+   "id": "bio.enzim.energi_bebas.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.energi_bebas"
+   ],
+   "stem": "Reaksi total fotosintesis 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ memiliki ΔG ≈ +2.870 kJ/mol. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena ΔG fotosintesis positif, reaksi ini melanggar hukum kekekalan energi.",
+     "truth": false,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "ΔG positif hanya berarti sistem menyerap energi bebas dari luar; energi itu berasal dari cahaya, bukan diciptakan.",
+     "true_version": "Meskipun ΔG fotosintesis positif, reaksi ini tidak melanggar hukum kekekalan energi karena energinya berasal dari cahaya.",
+     "misconception": "Reaksi dengan ΔG positif menciptakan energi dari ketiadaan."
+    },
+    {
+     "text": "Glukosa memiliki energi bebas lebih rendah daripada CO₂ dan H₂O yang menjadi bahan pembentuknya.",
+     "truth": false,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "ΔG positif berarti produk (glukosa dan O₂) berenergi bebas lebih tinggi daripada reaktan; karena itu glukosa dapat menjadi sumber energi.",
+     "true_version": "Glukosa dan O₂ memiliki energi bebas lebih tinggi daripada CO₂ dan H₂O yang menjadi bahan pembentuknya.",
+     "misconception": "Produk sintesis selalu lebih stabil dan berenergi lebih rendah daripada bahan bakunya."
+    },
+    {
+     "text": "Reaksi endergonik hanya terjadi pada organisme fotosintetik; sel hewan tidak menjalankan reaksi endergonik.",
+     "truth": false,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "Semua sel menjalankan reaksi endergonik, misalnya sintesis protein, DNA, dan glikogen, dengan energi dari ATP.",
+     "true_version": "Semua sel, termasuk sel hewan, menjalankan reaksi endergonik seperti sintesis protein dan glikogen dengan energi dari ATP.",
+     "misconception": "Hanya tumbuhan yang membuat molekul yang butuh energi; hewan hanya mengurai."
+    },
+    {
+     "text": "Fotosintesis dapat berlangsung karena energi cahaya yang diserap pigmen seperti klorofil menyediakan energi yang dibutuhkan reaksi endergonik ini.",
+     "truth": true,
+     "atom": "bio.enzim.energi_bebas",
+     "why": "Reaksi endergonik hanya berjalan bila ada masukan energi; pada fotosintesis sumbernya adalah cahaya."
+    }
+   ],
+   "explanation": "Fotosintesis endergonik: produknya berenergi bebas lebih tinggi daripada reaktannya, dan energi itu berasal dari cahaya. Reaksi endergonik terjadi di semua sel; sel hewan menggerakkannya dengan energi dari ATP."
+  },
+  {
+   "id": "bio.enzim.kopling_atp.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kopling_atp"
+   ],
+   "stem": "Sintesis glutamin: glutamat + NH₃ → glutamin, ΔG ≈ +14,2 kJ/mol. Di sel, ATP lebih dulu memindahkan gugus fosfatnya ke glutamat membentuk glutamil fosfat, lalu NH₃ menggantikan gugus fosfat itu. Hidrolisis ATP memiliki ΔG ≈ −30,5 kJ/mol. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "ΔG total proses pembentukan glutamin yang digandengkan dengan hidrolisis ATP sekitar −16,3 kJ/mol, sehingga proses ini eksergonik.",
+     "truth": true,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "ΔG reaksi gandeng adalah jumlah ΔG kedua reaksi: +14,2 + (−30,5) = −16,3 kJ/mol."
+    },
+    {
+     "text": "Glutamil fosfat lebih reaktif (berenergi bebas lebih tinggi) daripada glutamat.",
+     "truth": true,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "Fosforilasi menghasilkan zat antara yang kurang stabil sehingga mudah bereaksi dengan NH₃."
+    },
+    {
+     "text": "Pada sintesis glutamin, energi hidrolisis ATP dilepas lebih dulu sebagai panas, lalu panas itu diserap glutamat agar dapat bereaksi dengan amonia.",
+     "truth": false,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "Panas tidak dapat menggerakkan reaksi tertentu di sel; energi dipindahkan lewat pemindahan gugus fosfat langsung ke glutamat.",
+     "true_version": "Pada sintesis glutamin, energi ATP dipindahkan melalui pemindahan gugus fosfat ke glutamat (fosforilasi), bukan melalui panas.",
+     "misconception": "ATP bekerja dengan melepaskan panas yang kemudian dipakai reaksi lain."
+    },
+    {
+     "text": "Pada akhir sintesis glutamin, gugus fosfat dari ATP tetap terikat pada molekul glutamin yang terbentuk.",
+     "truth": false,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "NH₃ menggantikan gugus fosfat, sehingga fosfat lepas sebagai fosfat anorganik (Pi); glutamin tidak mengandung fosfat.",
+     "true_version": "Pada akhir sintesis glutamin, gugus fosfat dilepas sebagai fosfat anorganik (Pi) ketika NH₃ menggantikannya.",
+     "misconception": "Fosfat dari ATP menjadi bagian tetap dari produk reaksi yang digerakkannya."
+    }
+   ],
+   "explanation": "Kopling energi: ATP memfosforilasi reaktan sehingga terbentuk zat antara yang reaktif; zat antara itu bereaksi dan fosfat lepas sebagai Pi. ΔG total adalah jumlah ΔG kedua reaksi; di sini +14,2 − 30,5 = −16,3 kJ/mol."
+  },
+  {
+   "id": "bio.enzim.kopling_atp.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kopling_atp"
+   ],
+   "stem": "Sel memakai ATP untuk kerja kimia, kerja transpor, dan kerja mekanik. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada pompa natrium-kalium, pemindahan gugus fosfat dari ATP ke protein pompa mengubah bentuk protein sehingga ion dipindahkan melawan gradien konsentrasinya.",
+     "truth": true,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "Kerja transpor juga digerakkan fosforilasi: protein pompa yang terfosforilasi berubah bentuk dan memindahkan ion."
+    },
+    {
+     "text": "Hidrolisis satu molekul ATP dapat membuat reaksi endergonik dengan ΔG berapa pun menjadi eksergonik.",
+     "truth": false,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "Hidrolisis satu ATP hanya menyediakan sekitar −30,5 kJ/mol (pada kondisi standar); reaksi dengan ΔG lebih besar dari itu memerlukan lebih dari satu ATP.",
+     "true_version": "Hidrolisis satu ATP hanya cukup bila ΔG reaksi endergonik lebih kecil daripada energi yang dilepaskan hidrolisis ATP; jika lebih besar, perlu lebih banyak ATP.",
+     "misconception": "ATP adalah sumber energi tak terbatas untuk reaksi apa pun."
+    },
+    {
+     "text": "Agar terjadi kopling energi, ATP dan reaksi endergonik cukup berada di sel yang sama; tidak diperlukan enzim atau protein yang menghubungkan keduanya.",
+     "truth": false,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "Kopling hanya terjadi bila satu enzim atau protein mengikat ATP dan reaktan sekaligus, sehingga gugus fosfat dipindahkan langsung.",
+     "true_version": "Kopling energi memerlukan enzim atau protein yang mengikat ATP dan reaktan sekaligus sehingga gugus fosfat dipindahkan langsung.",
+     "misconception": "Energi ATP menyebar bebas di sitoplasma dan dapat dipakai reaksi mana pun di dekatnya."
+    },
+    {
+     "text": "Pada kontraksi otot, ATP memberi energi dengan memutus ikatan peptida protein motor miosin.",
+     "truth": false,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "ATP terikat pada miosin lalu dihidrolisis; pengikatan dan hidrolisis ini mengubah bentuk miosin. Ikatan peptida miosin tidak diputus.",
+     "true_version": "Pada kontraksi otot, pengikatan dan hidrolisis ATP pada miosin mengubah bentuk miosin; ikatan peptidanya tidak diputus.",
+     "misconception": "Energi untuk gerak berasal dari penguraian protein motor itu sendiri."
+    }
+   ],
+   "explanation": "Ketiga jenis kerja sel digerakkan ATP melalui protein: fosfat dipindahkan atau ATP dihidrolisis pada protein sehingga bentuk protein atau reaktivitas zat antara berubah. Kopling memerlukan enzim/protein penghubung, dan ΔG total harus negatif."
+  },
+  {
+   "id": "bio.enzim.kopling_atp.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kopling_atp"
+   ],
+   "stem": "Reaksi A + B → AB memiliki ΔG = +20 kJ/mol. Di sel, reaksi ini digandengkan dengan hidrolisis ATP (ΔG ≈ −30,5 kJ/mol) melalui zat antara A–P. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Seandainya ΔG reaksi A + B → AB adalah +40 kJ/mol, hidrolisis satu ATP saja sudah cukup membuat reaksi gandengnya eksergonik.",
+     "truth": false,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "+40 + (−30,5) = +9,5 kJ/mol, masih positif; diperlukan energi tambahan, misalnya hidrolisis ATP lain.",
+     "true_version": "Jika ΔG reaksi A + B → AB adalah +40 kJ/mol, hidrolisis satu ATP belum cukup karena ΔG totalnya masih sekitar +9,5 kJ/mol.",
+     "misconception": "Menggandengkan dengan satu ATP selalu cukup untuk reaksi endergonik apa pun."
+    },
+    {
+     "text": "Urutan reaksinya: A + ATP → A–P + ADP, lalu A–P + B → AB + Pi.",
+     "truth": true,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "Ini pola umum fosforilasi zat antara: fosfat dipindahkan ke A, lalu dilepas saat B bergabung."
+    },
+    {
+     "text": "Kopling dengan ATP tidak mengubah ΔG reaksi A + B → AB itu sendiri; yang negatif adalah ΔG reaksi gabungannya.",
+     "truth": true,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "ΔG ditentukan oleh keadaan awal dan akhir A, B, dan AB; ATP hanya menyediakan reaksi tambahan yang membuat jumlah totalnya negatif."
+    },
+    {
+     "text": "ΔG total reaksi gandeng tersebut sekitar −10,5 kJ/mol.",
+     "truth": true,
+     "atom": "bio.enzim.kopling_atp",
+     "why": "+20 + (−30,5) = −10,5 kJ/mol."
+    }
+   ],
+   "explanation": "Pada kopling, ΔG dijumlahkan: reaksi gabungan berjalan bila jumlahnya negatif. ATP tidak mengubah ΔG reaksi endergonik itu sendiri; ATP menambahkan reaksi eksergonik melalui zat antara terfosforilasi."
+  },
+  {
+   "id": "bio.enzim.katabolisme_anabolisme.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.katabolisme_anabolisme"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang katabolisme dan anabolisme berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pencernaan protein makanan menjadi asam amino di usus termasuk katabolisme.",
+     "truth": true,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "Protein (molekul besar) diurai menjadi asam amino (molekul kecil) melalui hidrolisis; ini penguraian, jadi katabolisme."
+    },
+    {
+     "text": "Energi yang dilepaskan katabolisme sebagian disimpan dalam ATP, yang kemudian dipakai untuk menjalankan anabolisme.",
+     "truth": true,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "ATP menghubungkan kedua sisi metabolisme: dibentuk dari energi katabolisme, dipakai untuk reaksi anabolik yang endergonik."
+    },
+    {
+     "text": "Pembentukan glikogen dari glukosa di hati adalah contoh anabolisme.",
+     "truth": true,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "Glikogen disusun dari banyak glukosa; menyusun molekul besar dari yang kecil adalah anabolisme."
+    },
+    {
+     "text": "Dalam satu sel, katabolisme dan anabolisme tidak pernah berlangsung bersamaan; sel hanya menjalankan salah satunya pada satu waktu.",
+     "truth": false,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "Sel terus-menerus mengurai dan menyusun molekul secara bersamaan; yang diatur adalah lajunya, bukan bergantian sepenuhnya.",
+     "true_version": "Dalam satu sel, katabolisme dan anabolisme berlangsung bersamaan; sel mengatur laju masing-masing.",
+     "misconception": "Sel bergantian antara mode mengurai dan mode menyusun."
+    }
+   ],
+   "explanation": "Katabolisme mengurai molekul besar dan melepas energi; anabolisme menyusun molekul besar dan butuh energi. ATP menjembatani keduanya, dan keduanya berlangsung bersamaan di dalam sel."
+  },
+  {
+   "id": "bio.enzim.katabolisme_anabolisme.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.katabolisme_anabolisme"
+   ],
+   "stem": "Respirasi seluler, sintesis protein, dan fotosintesis adalah bagian dari metabolisme. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Respirasi seluler yang mengurai glukosa menjadi CO₂ dan H₂O adalah jalur katabolik yang eksergonik.",
+     "truth": true,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "Glukosa diurai menjadi molekul kecil dan energi dilepaskan; ini ciri katabolisme."
+    },
+    {
+     "text": "Fotosintesis termasuk anabolisme karena menyusun glukosa dari CO₂ dan H₂O dengan masukan energi.",
+     "truth": true,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "Glukosa disusun dari molekul kecil dengan energi cahaya; ini jalur anabolik."
+    },
+    {
+     "text": "Katabolisme menghasilkan molekul yang lebih besar dan lebih kompleks dari molekul-molekul kecil.",
+     "truth": false,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "Yang menyusun molekul besar adalah anabolisme; katabolisme mengurai molekul besar menjadi kecil.",
+     "true_version": "Katabolisme mengurai molekul besar dan kompleks menjadi molekul yang lebih kecil dan sederhana.",
+     "misconception": "Istilah katabolisme dan anabolisme tertukar."
+    },
+    {
+     "text": "Sintesis protein dari asam amino melepaskan energi karena membentuk banyak ikatan peptida baru.",
+     "truth": false,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "Sintesis protein adalah anabolisme endergonik; sel memakai ATP untuk mengaktifkan asam amino dan GTP di ribosom.",
+     "true_version": "Sintesis protein dari asam amino membutuhkan energi (dari ATP dan GTP) karena termasuk anabolisme.",
+     "misconception": "Membentuk ikatan baru dalam sel selalu menghasilkan energi."
+    }
+   ],
+   "explanation": "Katabolisme (contoh: respirasi seluler) mengurai molekul dan melepas energi. Anabolisme (contoh: sintesis protein, fotosintesis) menyusun molekul dan membutuhkan energi."
+  },
+  {
+   "id": "bio.enzim.katabolisme_anabolisme.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.katabolisme_anabolisme"
+   ],
+   "stem": "Saat puasa, tubuh mengurai cadangan glikogen dan lemak; setelah makan, tubuh menyusun kembali cadangan tersebut. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembentukan trigliserida dari gliserol dan asam lemak setelah makan termasuk anabolisme yang membutuhkan energi.",
+     "truth": true,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "Trigliserida disusun dari molekul lebih kecil; asam lemak harus diaktifkan dengan ATP lebih dulu."
+    },
+    {
+     "text": "Jalur penyusunan glikogen adalah kebalikan persis jalur penguraiannya, dengan enzim yang sama pada setiap langkah.",
+     "truth": false,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "Penyusunan memakai glikogen sintase, penguraian memakai glikogen fosforilase; jalur berbeda memungkinkan keduanya diatur terpisah.",
+     "true_version": "Jalur penyusunan dan penguraian glikogen memakai enzim berbeda pada langkah kunci, yaitu glikogen sintase dan glikogen fosforilase.",
+     "misconception": "Anabolisme hanyalah katabolisme yang dijalankan mundur oleh enzim yang sama."
+    },
+    {
+     "text": "Anabolisme tidak memerlukan enzim karena energinya sudah disediakan oleh ATP.",
+     "truth": false,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "ATP menyediakan energi, tetapi setiap langkah anabolisme tetap dikatalisis enzim agar berlangsung cukup cepat.",
+     "true_version": "Anabolisme dan katabolisme sama-sama dikatalisis enzim; ATP hanya menyediakan energi untuk anabolisme.",
+     "misconception": "Enzim hanya diperlukan untuk mengurai molekul, tidak untuk menyusunnya."
+    },
+    {
+     "text": "Penguraian glikogen menjadi glukosa saat puasa termasuk katabolisme.",
+     "truth": true,
+     "atom": "bio.enzim.katabolisme_anabolisme",
+     "why": "Glikogen (polimer) diurai menjadi glukosa (monomer); ini penguraian."
+    }
+   ],
+   "explanation": "Mengurai cadangan (glikogen, lemak) adalah katabolisme; menyusunnya kembali adalah anabolisme yang memakai ATP. Keduanya dikatalisis enzim, dan jalur penyusunan serta penguraian memakai enzim berbeda pada langkah kunci."
+  },
+  {
+   "id": "bio.enzim.energi_aktivasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.energi_aktivasi"
+   ],
+   "stem": "Sebuah grafik menunjukkan energi bebas terhadap jalannya suatu reaksi eksergonik, dengan dan tanpa enzim. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Selisih energi antara reaktan dan puncak kurva (keadaan transisi) lebih kecil pada reaksi dengan enzim.",
+     "truth": true,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Selisih ini adalah energi aktivasi, dan enzim menurunkannya."
+    },
+    {
+     "text": "Pada grafik, kehadiran enzim menurunkan tingkat energi produk sehingga ΔG reaksi menjadi lebih negatif.",
+     "truth": false,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Enzim hanya menurunkan puncak kurva (keadaan transisi); energi reaktan dan produk tidak berubah.",
+     "true_version": "Kehadiran enzim tidak mengubah tingkat energi reaktan maupun produk, sehingga ΔG reaksi tetap sama.",
+     "misconception": "Enzim menambah energi yang dilepaskan reaksi."
+    },
+    {
+     "text": "Enzim mempercepat reaksi ke arah produk, tetapi memperlambat reaksi baliknya.",
+     "truth": false,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Keadaan transisi sama untuk kedua arah, jadi penurunan puncaknya mempercepat reaksi maju dan balik dengan faktor yang sama; posisi kesetimbangan tidak berubah.",
+     "true_version": "Enzim mempercepat reaksi maju dan reaksi balik dengan faktor yang sama, sehingga posisi kesetimbangan tidak berubah.",
+     "misconception": "Enzim mendorong reaksi hanya ke satu arah."
+    },
+    {
+     "text": "Enzim dapat membuat reaksi endergonik menjadi spontan karena enzim menurunkan energi aktivasinya.",
+     "truth": false,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Arah spontan ditentukan ΔG, bukan energi aktivasi; enzim tidak mengubah ΔG sehingga reaksi endergonik tetap butuh masukan energi.",
+     "true_version": "Enzim tidak dapat membuat reaksi endergonik menjadi spontan; enzim hanya mempercepat reaksi yang memang dapat terjadi.",
+     "misconception": "Energi aktivasi rendah berarti reaksi pasti spontan."
+    }
+   ],
+   "explanation": "Enzim menurunkan energi aktivasi (jarak reaktan ke puncak), tetapi tidak mengubah energi reaktan dan produk. Karena itu ΔG dan kesetimbangan tetap; enzim mempercepat kedua arah dan tidak membuat reaksi endergonik spontan."
+  },
+  {
+   "id": "bio.enzim.energi_aktivasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.energi_aktivasi"
+   ],
+   "stem": "Larutan hidrogen peroksida (H₂O₂) terurai sangat lambat menjadi H₂O dan O₂. Ketika potongan hati yang mengandung enzim katalase dimasukkan, gelembung O₂ segera terbentuk banyak. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penguraian H₂O₂ menjadi H₂O dan O₂ bersifat eksergonik, baik dengan maupun tanpa katalase.",
+     "truth": true,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Katalase tidak mengubah ΔG; reaksi ini eksergonik tetapi lambat tanpa enzim karena energi aktivasinya tinggi."
+    },
+    {
+     "text": "Dengan katalase, pada suhu yang sama lebih banyak molekul H₂O₂ per detik yang mampu mencapai keadaan transisi.",
+     "truth": true,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Energi aktivasi yang lebih rendah berarti lebih banyak molekul memiliki energi cukup untuk mencapai keadaan transisi, sehingga laju naik."
+    },
+    {
+     "text": "Katalase ikut bereaksi dan berubah menjadi H₂O dan O₂ bersama H₂O₂.",
+     "truth": false,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Enzim adalah katalis: keluar dari reaksi tanpa berubah dan dapat dipakai lagi.",
+     "true_version": "Katalase tidak berubah menjadi produk; setelah reaksi, katalase dapat dipakai lagi untuk mengurai H₂O₂ lain.",
+     "misconception": "Enzim adalah salah satu reaktan yang habis terpakai."
+    },
+    {
+     "text": "Dari volume dan konsentrasi H₂O₂ yang sama, jumlah total O₂ yang akhirnya terbentuk lebih banyak bila diberi katalase.",
+     "truth": false,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Enzim hanya mempercepat; jumlah O₂ akhir ditentukan jumlah H₂O₂ yang tersedia.",
+     "true_version": "Dari H₂O₂ yang sama, jumlah total O₂ yang terbentuk sama dengan atau tanpa katalase; katalase hanya mempercepat pembentukannya.",
+     "misconception": "Enzim menambah jumlah produk, bukan hanya kecepatannya."
+    }
+   ],
+   "explanation": "Katalase menurunkan energi aktivasi penguraian H₂O₂ sehingga lebih banyak molekul mencapai keadaan transisi tiap detik. ΔG dan jumlah produk akhir tidak berubah, dan katalase tidak habis terpakai."
+  },
+  {
+   "id": "bio.enzim.energi_aktivasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.energi_aktivasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang cara enzim menurunkan energi aktivasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Enzim dapat menurunkan energi aktivasi dengan menempatkan dua substrat pada jarak dan orientasi yang tepat untuk bereaksi.",
+     "truth": true,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Pada larutan, tumbukan dengan orientasi yang tepat jarang terjadi; enzim menahan substrat pada posisi yang pas."
+    },
+    {
+     "text": "Enzim mempercepat reaksi terutama dengan menaikkan suhu di sekitar molekul substrat.",
+     "truth": false,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Enzim tidak memanaskan substrat; enzim menyediakan jalur reaksi dengan energi aktivasi lebih rendah pada suhu yang sama.",
+     "true_version": "Enzim mempercepat reaksi dengan menurunkan energi aktivasi pada suhu yang sama, bukan dengan menaikkan suhu.",
+     "misconception": "Enzim bekerja seperti pemanas kecil di dalam sel."
+    },
+    {
+     "text": "Gugus R asam amino tertentu di sisi aktif dapat memberi atau menerima ion H⁺ dari substrat sehingga reaksi lebih mudah terjadi.",
+     "truth": true,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Gugus R bersifat asam atau basa menciptakan lingkungan mikro yang membantu memutus atau membentuk ikatan."
+    },
+    {
+     "text": "Enzim dapat meregangkan ikatan pada substrat sehingga substrat lebih mudah mencapai keadaan transisi.",
+     "truth": true,
+     "atom": "bio.enzim.energi_aktivasi",
+     "why": "Pengikatan dapat menekuk atau meregangkan ikatan yang akan diputus, membuat substrat lebih mirip keadaan transisi."
+    }
+   ],
+   "explanation": "Enzim menurunkan energi aktivasi dengan beberapa cara: mengatur orientasi substrat, meregangkan ikatan, dan menyediakan lingkungan mikro (misalnya gugus asam/basa). Semuanya terjadi pada suhu yang sama, tanpa memanaskan substrat."
+  },
+  {
+   "id": "bio.enzim.sisi_aktif.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.sisi_aktif"
+   ],
+   "stem": "Ketika glukosa terikat pada enzim heksokinase, kedua bagian enzim bergerak mendekat dan menutup di sekeliling glukosa. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perubahan bentuk heksokinase saat glukosa terikat mendukung model kecocokan terinduksi (induced fit).",
+     "truth": true,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Model kecocokan terinduksi menyatakan pengikatan substrat mengubah bentuk enzim sehingga lebih pas; itulah yang terlihat pada heksokinase."
+    },
+    {
+     "text": "Setelah produk dilepaskan, heksokinase kembali ke bentuk semula dan dapat mengikat glukosa lain.",
+     "truth": true,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Enzim tidak berubah permanen oleh reaksi; ia kembali ke bentuk awal dan dipakai berulang."
+    },
+    {
+     "text": "Glukosa terikat pada sisi aktif heksokinase terutama melalui ikatan kovalen yang kuat.",
+     "truth": false,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Substrat umumnya diikat oleh banyak ikatan lemah (ikatan hidrogen, ikatan ionik) sehingga dapat terikat dan lepas dengan mudah.",
+     "true_version": "Glukosa terikat pada sisi aktif heksokinase terutama melalui ikatan lemah seperti ikatan hidrogen.",
+     "misconception": "Substrat harus diikat sekuat mungkin, yaitu secara kovalen, agar dapat bereaksi."
+    },
+    {
+     "text": "Menurut model kecocokan terinduksi, bentuk sisi aktif sudah persis sama dengan bentuk substrat sebelum substrat datang.",
+     "truth": false,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Itu gambaran model gembok-anak kunci; pada model kecocokan terinduksi sisi aktif baru menjadi pas setelah substrat terikat.",
+     "true_version": "Menurut model kecocokan terinduksi, sisi aktif berubah bentuk saat substrat terikat sehingga menjadi lebih pas.",
+     "misconception": "Model kecocokan terinduksi sama dengan model gembok-anak kunci."
+    }
+   ],
+   "explanation": "Heksokinase adalah contoh klasik kecocokan terinduksi: pengikatan glukosa melalui ikatan lemah mengubah bentuk sisi aktif sehingga lebih pas. Setelah produk lepas, enzim kembali ke bentuk awal."
+  },
+  {
+   "id": "bio.enzim.sisi_aktif.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.sisi_aktif"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang struktur sisi aktif enzim berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sisi aktif biasanya hanya merupakan bagian kecil dari seluruh molekul enzim, berupa celah atau lekukan.",
+     "truth": true,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Sebagian besar enzim adalah kerangka yang menjaga bentuk; substrat hanya terikat pada lekukan kecil."
+    },
+    {
+     "text": "Asam amino yang membentuk sisi aktif dapat berjauhan dalam urutan primer enzim, tetapi saling didekatkan oleh pelipatan struktur tersier.",
+     "truth": true,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Pelipatan rantai polipeptida mempertemukan gugus R dari bagian-bagian rantai yang jauh."
+    },
+    {
+     "text": "Mutasi yang mengganti satu asam amino penting di sisi aktif dapat menghilangkan aktivitas enzim, walaupun asam amino lainnya tidak berubah.",
+     "truth": true,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Gugus R asam amino sisi aktif langsung mengikat substrat atau ikut dalam katalisis; menggantinya dapat merusak fungsi."
+    },
+    {
+     "text": "Model gembok-anak kunci (Fischer) diajukan lebih dulu daripada model kecocokan terinduksi (Koshland).",
+     "truth": true,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Fischer mengajukan model gembok-anak kunci pada 1894; Koshland memperbaruinya dengan model kecocokan terinduksi pada 1958."
+    }
+   ],
+   "explanation": "Sisi aktif adalah lekukan kecil yang dibentuk oleh gugus R asam amino yang didekatkan pelipatan struktur tersier, sehingga satu asam amino penting dapat menentukan aktivitas enzim. Model kecocokan terinduksi (1958) memperbarui model gembok-anak kunci (1894)."
+  },
+  {
+   "id": "bio.enzim.sisi_aktif.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.sisi_aktif"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kompleks enzim–substrat dan siklus katalisis berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satu molekul enzim hanya dapat mengkatalisis satu reaksi lalu rusak, sehingga sel harus membuat satu molekul enzim untuk setiap molekul substrat.",
+     "truth": false,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Enzim kembali ke bentuk awal setelah melepas produk dan dapat mengubah banyak molekul substrat, sering ribuan per detik.",
+     "true_version": "Satu molekul enzim dapat dipakai berulang kali untuk mengubah banyak molekul substrat.",
+     "misconception": "Enzim habis setelah satu kali bekerja, seperti reaktan."
+    },
+    {
+     "text": "Enzim yang tersusun atas beberapa subunit dapat memiliki lebih dari satu sisi aktif.",
+     "truth": true,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Banyak enzim multimer memiliki satu sisi aktif pada tiap subunit, sehingga satu molekul enzim punya beberapa sisi aktif."
+    },
+    {
+     "text": "Selama satu siklus katalisis, enzim dan substrat membentuk kompleks enzim–substrat sebelum produk dilepaskan.",
+     "truth": true,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Substrat harus terikat di sisi aktif dulu; di dalam kompleks itulah substrat diubah menjadi produk."
+    },
+    {
+     "text": "Pada model kecocokan terinduksi, hanya substrat yang berubah bentuk, sedangkan enzim tetap kaku.",
+     "truth": false,
+     "atom": "bio.enzim.sisi_aktif",
+     "why": "Inti model ini justru perubahan bentuk enzim: sisi aktif menyesuaikan diri di sekeliling substrat.",
+     "true_version": "Pada model kecocokan terinduksi, sisi aktif enzim berubah bentuk menyesuaikan substrat yang terikat.",
+     "misconception": "Protein enzim adalah struktur kaku yang tidak bergerak."
+    }
+   ],
+   "explanation": "Katalisis berlangsung lewat kompleks enzim–substrat; setelah produk lepas, enzim siap dipakai lagi. Pada kecocokan terinduksi enzimlah yang menyesuaikan bentuk, dan enzim multimer dapat memiliki beberapa sisi aktif."
+  },
+  {
+   "id": "bio.enzim.spesifisitas.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.spesifisitas"
+   ],
+   "stem": "Tripsin memutus ikatan peptida tepat setelah residu lisin atau arginin (gugus R bermuatan positif). Di dasar kantong pengikat substrat pada tripsin terdapat residu asam aspartat yang bermuatan negatif. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika asam aspartat di kantong pengikat tripsin diganti lisin yang bermuatan positif, tripsin akan memotong setelah lisin dan arginin lebih cepat.",
+     "truth": false,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Kantong yang bermuatan positif akan menolak gugus R positif lisin dan arginin, sehingga pengikatan dan pemotongan melemah.",
+     "true_version": "Jika asam aspartat di kantong pengikat tripsin diganti lisin, gugus R positif substrat ditolak sehingga pemotongan setelah lisin dan arginin melemah.",
+     "misconception": "Gugus bermuatan sejenis saling memperkuat pengikatan."
+    },
+    {
+     "text": "Tripsin tidak dapat memotong protein yang sudah terdenaturasi karena tripsin mengenali bentuk tiga dimensi protein substratnya.",
+     "truth": false,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Tripsin mengenali gugus R di sekitar ikatan yang diputus, bukan bentuk 3D seluruh protein; protein terdenaturasi justru lebih mudah dipotong karena rantainya terbuka.",
+     "true_version": "Tripsin tetap dapat memotong protein terdenaturasi, bahkan lebih mudah, karena yang dikenali adalah gugus R lisin atau arginin di sekitar ikatan.",
+     "misconception": "Enzim pencerna protein mengenali bentuk utuh protein makanan."
+    },
+    {
+     "text": "Spesifisitas tripsin terhadap lisin dan arginin antara lain disebabkan oleh tarikan muatan antara gugus R positif substrat dan asam aspartat negatif di kantong pengikat.",
+     "truth": true,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Spesifisitas ditentukan bentuk dan muatan sisi aktif; gugus R positif cocok dengan kantong yang bermuatan negatif."
+    },
+    {
+     "text": "Karena spesifik, tripsin hanya dapat memotong satu jenis protein tertentu dari makanan.",
+     "truth": false,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Spesifisitas tripsin adalah terhadap jenis ikatan (setelah lisin atau arginin), dan ikatan itu ada di banyak protein berbeda.",
+     "true_version": "Tripsin dapat memotong banyak jenis protein, asalkan protein itu memiliki ikatan peptida setelah lisin atau arginin.",
+     "misconception": "Spesifik berarti hanya bekerja pada satu molekul utuh tertentu."
+    }
+   ],
+   "explanation": "Spesifisitas tripsin berasal dari kecocokan muatan dan bentuk antara kantong pengikatnya dan gugus R lisin/arginin. Tripsin spesifik terhadap jenis ikatan, bukan terhadap satu protein, sehingga memotong banyak protein, termasuk yang terdenaturasi."
+  },
+  {
+   "id": "bio.enzim.spesifisitas.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.spesifisitas"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang spesifisitas enzim terhadap substratnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Amilase dapat menghidrolisis pati tetapi tidak dapat menghidrolisis selulosa, walaupun keduanya polimer glukosa, karena jenis ikatan glikosidik dan bentuk rantainya berbeda.",
+     "truth": true,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Pati berikatan α-1,4 dan selulosa β-1,4; sisi aktif amilase hanya cocok dengan bentuk ikatan α."
+    },
+    {
+     "text": "Laktase juga dapat menghidrolisis sukrosa karena sukrosa dan laktosa sama-sama disakarida.",
+     "truth": false,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Sukrosa (glukosa–fruktosa) dan laktosa (galaktosa–glukosa) berbeda susunan dan ikatannya; laktase hanya cocok dengan laktosa.",
+     "true_version": "Laktase menghidrolisis laktosa tetapi tidak sukrosa, karena susunan dan ikatan kedua disakarida itu berbeda.",
+     "misconception": "Enzim mengenali golongan zat secara umum, bukan struktur molekul tertentu."
+    },
+    {
+     "text": "Enzim dapat membedakan dua isomer optik, misalnya asam amino L dan D, walaupun rumus molekul keduanya sama.",
+     "truth": true,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Sisi aktif bersifat tiga dimensi dan kiral, sehingga hanya cocok dengan satu susunan ruang gugus-gugus substrat."
+    },
+    {
+     "text": "Semua enzim memiliki spesifisitas mutlak, yaitu masing-masing hanya bekerja pada satu jenis molekul saja.",
+     "truth": false,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Tingkat spesifisitas berbeda-beda; heksokinase dapat memfosforilasi glukosa, fruktosa, dan manosa, dan lipase menghidrolisis berbagai trigliserida.",
+     "true_version": "Tingkat spesifisitas enzim berbeda-beda; sebagian enzim, seperti heksokinase, bekerja pada beberapa substrat yang mirip.",
+     "misconception": "Spesifik selalu berarti satu enzim untuk tepat satu molekul."
+    }
+   ],
+   "explanation": "Enzim mengenali struktur tiga dimensi substrat, termasuk jenis ikatan dan susunan ruangnya, sehingga dapat membedakan pati dan selulosa atau isomer L dan D. Namun tingkat spesifisitas beragam: ada enzim yang bekerja pada beberapa substrat mirip."
+  },
+  {
+   "id": "bio.enzim.spesifisitas.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.spesifisitas"
+   ],
+   "stem": "Di dalam satu sel terdapat ribuan jenis molekul dan ribuan jenis enzim. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel memerlukan banyak jenis enzim karena tiap enzim umumnya hanya mengkatalisis satu reaksi atau sekelompok reaksi yang mirip.",
+     "truth": true,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Karena spesifik, setiap langkah metabolisme memerlukan enzimnya sendiri."
+    },
+    {
+     "text": "Bentuk sisi aktif suatu enzim ditentukan oleh urutan asam amino enzim itu, karena urutan tersebut menentukan cara protein melipat.",
+     "truth": true,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Urutan asam amino (struktur primer) menentukan pelipatan, dan pelipatan menentukan bentuk serta muatan sisi aktif."
+    },
+    {
+     "text": "Molekul yang bentuknya mirip substrat tidak mungkin terikat pada sisi aktif enzim.",
+     "truth": false,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Molekul mirip substrat dapat masuk dan terikat pada sisi aktif, kadang tanpa diubah menjadi produk; inilah dasar kerja inhibitor kompetitif.",
+     "true_version": "Molekul yang mirip substrat dapat terikat pada sisi aktif enzim, kadang tanpa diubah menjadi produk.",
+     "misconception": "Sisi aktif hanya dapat dimasuki substrat aslinya, tidak oleh molekul lain."
+    },
+    {
+     "text": "Molekul apa pun yang ukurannya muat di dalam sisi aktif pasti diikat dan diubah oleh enzim tersebut.",
+     "truth": false,
+     "atom": "bio.enzim.spesifisitas",
+     "why": "Selain ukuran, bentuk dan sifat kimia (muatan, polaritas, gugus ikatan hidrogen) molekul harus cocok dengan sisi aktif, dan ikatannya harus dapat diubah oleh gugus katalitik enzim.",
+     "true_version": "Agar diikat dan diubah enzim, molekul harus cocok dengan sisi aktif dalam bentuk dan sifat kimia, bukan sekadar ukurannya muat.",
+     "misconception": "Spesifisitas enzim hanya soal ukuran, seperti saringan."
+    }
+   ],
+   "explanation": "Spesifisitas berasal dari bentuk dan sifat kimia sisi aktif, yang ditentukan oleh urutan asam amino enzim. Ukuran yang muat saja tidak cukup, tetapi molekul yang mirip substrat dapat ikut terikat. Karena spesifik, sel memerlukan banyak jenis enzim."
+  },
+  {
+   "id": "bio.enzim.kofaktor_koenzim.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kofaktor_koenzim"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang kofaktor dan koenzim enzim.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua kofaktor enzim adalah molekul organik yang dibentuk dari vitamin.",
+     "truth": false,
+     "atom": "bio.enzim.kofaktor_koenzim",
+     "why": "Banyak kofaktor adalah ion logam anorganik, misalnya Zn²⁺, Mg²⁺, Fe²⁺, dan Cu²⁺; hanya koenzim yang organik.",
+     "true_version": "Kofaktor dapat berupa ion logam anorganik (misalnya Zn²⁺, Mg²⁺) atau molekul organik (koenzim), dan banyak koenzim dibentuk dari vitamin.",
+     "misconception": "Kofaktor selalu berupa vitamin atau turunan vitamin."
+    },
+    {
+     "text": "Gugus prostetik adalah kofaktor yang terikat sangat erat, bahkan kovalen, pada enzim, misalnya gugus heme pada katalase.",
+     "truth": true,
+     "atom": "bio.enzim.kofaktor_koenzim",
+     "why": "Gugus prostetik tetap melekat pada enzim selama katalisis; heme katalase adalah contohnya."
+    },
+    {
+     "text": "Koenzim NAD⁺ keluar dari reaksi yang dikatalisis enzim tanpa perubahan kimia, sama seperti enzim itu sendiri.",
+     "truth": false,
+     "atom": "bio.enzim.kofaktor_koenzim",
+     "why": "NAD⁺ menerima elektron dan hidrogen sehingga berubah menjadi NADH; ia harus dioksidasi kembali oleh reaksi lain sebelum dapat dipakai lagi.",
+     "true_version": "Koenzim NAD⁺ berubah selama reaksi (menjadi NADH) dan harus diregenerasi oleh reaksi lain, berbeda dengan enzim yang keluar dari reaksi tanpa berubah.",
+     "misconception": "Koenzim bersifat seperti katalis sehingga tidak berubah dalam reaksi."
+    },
+    {
+     "text": "Bagian protein enzim (apoenzim) tanpa kofaktornya umumnya tidak aktif; enzim lengkap yang aktif disebut holoenzim.",
+     "truth": true,
+     "atom": "bio.enzim.kofaktor_koenzim",
+     "why": "Kofaktor ikut membentuk sisi aktif atau ikut dalam reaksi, sehingga apoenzim saja tidak dapat mengkatalisis; apoenzim + kofaktor = holoenzim."
+    }
+   ],
+   "explanation": "Apoenzim + kofaktor = holoenzim yang aktif. Kofaktor dapat anorganik (ion logam) atau organik (koenzim); yang terikat sangat erat disebut gugus prostetik. Koenzim seperti NAD⁺ ikut berubah dalam reaksi lalu diregenerasi."
+  },
+  {
+   "id": "bio.enzim.kofaktor_koenzim.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kofaktor_koenzim"
+   ],
+   "stem": "Sebuah enzim hanya aktif bila larutan mengandung ion Mg²⁺. Peneliti menambahkan EDTA, zat yang mengikat ion logam divalen seperti Mg²⁺ dengan sangat kuat, lalu aktivitas enzim turun tajam. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "EDTA menurunkan aktivitas enzim karena memutus ikatan peptida pada rantai protein enzim.",
+     "truth": false,
+     "atom": "bio.enzim.kofaktor_koenzim",
+     "why": "EDTA hanya mengikat ion logam; ia tidak menghidrolisis ikatan peptida.",
+     "true_version": "EDTA menurunkan aktivitas enzim dengan mengikat ion Mg²⁺ yang dibutuhkan enzim, tanpa merusak rantai proteinnya.",
+     "misconception": "Setiap zat penghambat enzim bekerja dengan merusak rantai protein enzim."
+    },
+    {
+     "text": "Menambahkan Mg²⁺ dalam jumlah jauh melebihi EDTA tidak dapat memulihkan aktivitas enzim karena enzim sudah rusak permanen.",
+     "truth": false,
+     "atom": "bio.enzim.kofaktor_koenzim",
+     "why": "Protein enzimnya tidak rusak; bila Mg²⁺ berlebih tersisa setelah semua EDTA terikat, enzim kembali mendapat kofaktornya.",
+     "true_version": "Menambahkan Mg²⁺ dalam jumlah jauh melebihi EDTA dapat memulihkan aktivitas enzim karena protein enzimnya tidak rusak.",
+     "misconception": "Kehilangan kofaktor membuat enzim rusak permanen."
+    },
+    {
+     "text": "Dalam reaksi ini Mg²⁺ berperan sebagai koenzim.",
+     "truth": false,
+     "atom": "bio.enzim.kofaktor_koenzim",
+     "why": "Mg²⁺ adalah ion logam anorganik, jadi kofaktor anorganik; koenzim adalah kofaktor organik seperti NAD⁺ atau koenzim A.",
+     "true_version": "Dalam reaksi ini Mg²⁺ berperan sebagai kofaktor anorganik, bukan koenzim.",
+     "misconception": "Semua kofaktor disebut koenzim."
+    },
+    {
+     "text": "Aktivitas enzim turun karena EDTA mengikat Mg²⁺ sehingga ion itu tidak lagi tersedia bagi enzim.",
+     "truth": true,
+     "atom": "bio.enzim.kofaktor_koenzim",
+     "why": "EDTA mengkelat Mg²⁺; tanpa kofaktor logam bebas, enzim tidak dapat bekerja."
+    }
+   ],
+   "explanation": "Mg²⁺ di sini adalah kofaktor anorganik. EDTA menghilangkan ion bebas itu dari larutan sehingga enzim tidak dapat bekerja, tetapi protein enzimnya utuh: Mg²⁺ berlebih dapat memulihkan aktivitasnya."
+  },
+  {
+   "id": "bio.enzim.kofaktor_koenzim.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.enzim.kofaktor_koenzim"
+   ],
+   "stem": "Pasangan kofaktor dan perannya dalam reaksi enzim yang benar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "koenzim A, membawa ion logam ke sisi aktif enzim",
+     "misconception": "Koenzim A membawa ion logam, padahal ia membawa gugus asil seperti asetil."
+    },
+    {
+     "text": "biotin, membawa elektron pada rantai transpor elektron",
+     "misconception": "Biotin adalah pembawa elektron, padahal ia membawa CO₂ (gugus karboksil)."
+    },
+    {
+     "text": "Zn²⁺, koenzim organik yang membawa gugus asetil",
+     "misconception": "Ion logam termasuk koenzim organik dan dapat membawa gugus asetil."
+    },
+    {
+     "text": "NAD⁺, membawa elektron dan hidrogen pada reaksi redoks"
+    },
+    {
+     "text": "FAD, membawa gugus fosfat untuk membentuk ATP",
+     "misconception": "FAD membawa gugus fosfat, padahal ia membawa elektron dan hidrogen."
+    }
+   ],
+   "answer": "D",
+   "explanation": "NAD⁺ menerima elektron dan hidrogen (menjadi NADH) pada reaksi redoks. FAD juga pembawa elektron, koenzim A membawa gugus asil seperti asetil, biotin membawa CO₂, sedangkan Zn²⁺ adalah kofaktor anorganik, bukan koenzim."
+  },
+  {
+   "id": "bio.enzim.suhu_enzim.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.suhu_enzim"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang pengaruh suhu terhadap laju reaksi enzim.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Suhu optimum semua enzim sama, yaitu sekitar 37 °C.",
+     "truth": false,
+     "atom": "bio.enzim.suhu_enzim",
+     "why": "Suhu optimum bergantung asal enzim; DNA polimerase Taq dari bakteri air panas bekerja paling baik sekitar 72–80 °C.",
+     "true_version": "Suhu optimum berbeda-beda: enzim manusia sekitar 37 °C, sedangkan enzim organisme air panas, misalnya DNA polimerase Taq, jauh lebih tinggi.",
+     "misconception": "Suhu tubuh manusia adalah suhu optimum semua enzim."
+    },
+    {
+     "text": "Di atas suhu optimum, panas memutus ikatan hidrogen dan interaksi lemah lain yang menjaga bentuk enzim, sehingga bentuk sisi aktif berubah.",
+     "truth": true,
+     "atom": "bio.enzim.suhu_enzim",
+     "why": "Itulah denaturasi: struktur tersier rusak, sisi aktif tidak lagi cocok dengan substrat."
+    },
+    {
+     "text": "Kurva laju reaksi enzim terhadap suhu biasanya tidak simetris: di atas suhu optimum laju turun jauh lebih curam daripada kenaikannya di bawah suhu optimum.",
+     "truth": true,
+     "atom": "bio.enzim.suhu_enzim",
+     "why": "Kenaikan laju di bawah optimum bertahap, sedangkan denaturasi di atas optimum cepat menghilangkan enzim aktif."
+    },
+    {
+     "text": "Di bawah suhu optimum, kenaikan suhu mempercepat reaksi enzim karena tumbukan enzim dengan substrat makin sering dan makin banyak molekul memiliki energi cukup untuk bereaksi.",
+     "truth": true,
+     "atom": "bio.enzim.suhu_enzim",
+     "why": "Suhu menaikkan energi kinetik molekul, sehingga frekuensi tumbukan dan bagian molekul berenergi cukup bertambah."
+    }
+   ],
+   "explanation": "Laju enzim naik dengan suhu karena tumbukan lebih sering dan lebih berenergi, sampai suhu optimum. Di atasnya, enzim terdenaturasi sehingga laju turun curam. Suhu optimum bergantung asal enzim."
+  },
+  {
+   "id": "bio.enzim.suhu_enzim.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.suhu_enzim"
+   ],
+   "stem": "Larutan amilase ludah dicampur pati dan diinkubasi 10 menit pada tiga suhu: 5 °C, 37 °C, dan 80 °C. Setelah diuji dengan iodin, campuran 37 °C tidak lagi berwarna biru-hitam, sedangkan campuran 5 °C dan 80 °C masih biru-hitam. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Data ini cukup untuk menyimpulkan bahwa suhu optimum amilase ludah tepat 37 °C.",
+     "truth": false,
+     "atom": "bio.enzim.suhu_enzim",
+     "why": "Hanya tiga suhu yang diuji; suhu optimum bisa sedikit di atas atau di bawah 37 °C.",
+     "true_version": "Data ini hanya menunjukkan bahwa di antara tiga suhu yang diuji, 37 °C paling baik; suhu optimum tepatnya perlu diuji pada banyak suhu di sekitar 37 °C.",
+     "misconception": "Suhu terbaik di antara beberapa perlakuan pasti sama dengan suhu optimum."
+    },
+    {
+     "text": "Campuran 5 °C dan 80 °C masih biru-hitam karena sebab yang sama, yaitu amilase di kedua campuran terdenaturasi.",
+     "truth": false,
+     "atom": "bio.enzim.suhu_enzim",
+     "why": "Pada 5 °C amilase hanya bekerja sangat lambat tanpa rusak; pada 80 °C amilase terdenaturasi.",
+     "true_version": "Pada 5 °C amilase utuh tetapi bekerja sangat lambat, sedangkan pada 80 °C amilase terdenaturasi; keduanya membuat pati belum terurai.",
+     "misconception": "Aktivitas rendah pada suhu rendah dan suhu tinggi disebabkan oleh kerusakan enzim yang sama."
+    },
+    {
+     "text": "Bila campuran 80 °C didinginkan ke 37 °C lalu diberi pati baru, pati umumnya tetap tidak terurai.",
+     "truth": true,
+     "atom": "bio.enzim.suhu_enzim",
+     "why": "Denaturasi amilase oleh panas 80 °C umumnya tidak dapat balik, sehingga pendinginan tidak memulihkan aktivitasnya."
+    },
+    {
+     "text": "Pada 37 °C pati terurai lebih cepat daripada pada 5 °C, antara lain karena molekul enzim dan substrat bergerak lebih cepat dan lebih sering bertumbukan.",
+     "truth": true,
+     "atom": "bio.enzim.suhu_enzim",
+     "why": "Di bawah suhu optimum, suhu lebih tinggi berarti tumbukan lebih sering dan lebih berenergi."
+    }
+   ],
+   "explanation": "Pada suhu rendah enzim melambat tetapi tidak rusak; pada suhu jauh di atas optimum enzim terdenaturasi dan umumnya tidak pulih. Tiga titik suhu saja belum cukup untuk menentukan suhu optimum secara tepat."
+  },
+  {
+   "id": "bio.enzim.suhu_enzim.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.enzim.suhu_enzim"
+   ],
+   "stem": "Pada PCR, campuran reaksi berulang kali dipanaskan sampai sekitar 95 °C. DNA polimerase yang dipakai adalah Taq, dari bakteri Thermus aquaticus yang hidup di sumber air panas. Alasan Taq cocok untuk PCR adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Taq tidak punya struktur tersier, jadi tidak dapat terdenaturasi",
+     "misconception": "Enzim tahan panas karena tidak punya struktur tiga dimensi."
+    },
+    {
+     "text": "strukturnya sangat stabil, tahan 95 °C, dan optimum sekitar 72 °C"
+    },
+    {
+     "text": "Taq terdenaturasi pada 95 °C, tetapi selalu pulih saat suhu turun",
+     "misconception": "Denaturasi oleh panas selalu dapat balik."
+    },
+    {
+     "text": "Taq bekerja tanpa sisi aktif, jadi bentuknya tidak berpengaruh",
+     "misconception": "Ada enzim yang tidak memerlukan sisi aktif berbentuk khusus."
+    },
+    {
+     "text": "pada 95 °C semua enzim bekerja paling cepat karena tumbukan sering",
+     "misconception": "Makin panas, makin cepat semua enzim, tanpa batas."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Taq berasal dari bakteri yang hidup di air panas, sehingga strukturnya tetap stabil walaupun berulang kali dipanaskan sampai 95 °C, dan suhu optimumnya tinggi (sekitar 72–80 °C). Enzim manusia akan terdenaturasi pada suhu itu."
+  },
+  {
+   "id": "bio.enzim.ph_enzim.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.ph_enzim"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang pengaruh pH terhadap aktivitas enzim.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sedikit saja di luar pH optimum, enzim langsung terdenaturasi secara permanen.",
+     "truth": false,
+     "atom": "bio.enzim.ph_enzim",
+     "why": "Penyimpangan pH kecil biasanya hanya mengubah ionisasi gugus dan menurunkan aktivitas secara dapat balik; pH ekstrem yang mendenaturasi.",
+     "true_version": "Sedikit di luar pH optimum, aktivitas enzim turun secara dapat balik; hanya pH yang ekstrem yang mendenaturasi enzim.",
+     "misconception": "Setiap penyimpangan dari pH optimum merusak enzim secara permanen."
+    },
+    {
+     "text": "Perubahan pH dapat mengubah muatan gugus R asam amino di sisi aktif, sehingga substrat tidak lagi terikat atau dikatalisis dengan baik.",
+     "truth": true,
+     "atom": "bio.enzim.ph_enzim",
+     "why": "Gugus seperti −COOH dan −NH₂ menerima atau melepas H⁺ bergantung pH; muatannya menentukan pengikatan dan katalisis."
+    },
+    {
+     "text": "Semua enzim pencernaan manusia bekerja paling baik pada pH sekitar 7.",
+     "truth": false,
+     "atom": "bio.enzim.ph_enzim",
+     "why": "Pepsin di lambung optimum sekitar pH 2 dan tripsin di usus halus sekitar pH 8.",
+     "true_version": "Enzim pencernaan manusia memiliki pH optimum berbeda: pepsin sekitar 2, amilase ludah sekitar 7, tripsin sekitar 8.",
+     "misconception": "pH netral adalah pH optimum semua enzim tubuh."
+    },
+    {
+     "text": "Pepsin hampir tidak aktif lagi setelah masuk duodenum karena isi lambung dinetralkan oleh bikarbonat dari pankreas.",
+     "truth": true,
+     "atom": "bio.enzim.ph_enzim",
+     "why": "Di duodenum pH naik mendekati netral, jauh dari pH optimum pepsin (sekitar 2)."
+    }
+   ],
+   "explanation": "pH mengatur muatan gugus di sisi aktif (dan substrat), sehingga tiap enzim punya pH optimum yang sesuai dengan tempat kerjanya. Penyimpangan kecil menurunkan aktivitas secara dapat balik; pH ekstrem mendenaturasi."
+  },
+  {
+   "id": "bio.enzim.ph_enzim.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.ph_enzim"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang pH optimum enzim di tubuh manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Amilase ludah bekerja paling baik pada pH mendekati netral, dan aktivitasnya sangat turun setelah bercampur dengan asam lambung.",
+     "truth": true,
+     "atom": "bio.enzim.ph_enzim",
+     "why": "Amilase ludah optimum sekitar pH 6,7–7; pH lambung sekitar 2 jauh di luar rentang kerjanya."
+    },
+    {
+     "text": "Pepsin bekerja paling baik pada pH sekitar 8, sedangkan tripsin pada pH sekitar 2.",
+     "truth": false,
+     "atom": "bio.enzim.ph_enzim",
+     "why": "Nilainya tertukar: pepsin bekerja di lambung yang sangat asam, tripsin di usus halus yang agak basa.",
+     "true_version": "Pepsin bekerja paling baik pada pH sekitar 2, sedangkan tripsin pada pH sekitar 8.",
+     "misconception": "Protease lambung dan protease usus bekerja pada pH yang tertukar."
+    },
+    {
+     "text": "Enzim hidrolitik di dalam lisosom bekerja paling baik pada pH sekitar 5, lebih asam daripada sitosol (sekitar 7,2).",
+     "truth": true,
+     "atom": "bio.enzim.ph_enzim",
+     "why": "Lisosom memompa H⁺ ke dalam sehingga isinya asam; enzimnya optimum pada pH asam itu dan kurang aktif bila bocor ke sitosol."
+    },
+    {
+     "text": "pH optimum suatu enzim biasanya sesuai dengan pH tempat enzim itu bekerja di dalam tubuh.",
+     "truth": true,
+     "atom": "bio.enzim.ph_enzim",
+     "why": "Contohnya pepsin (lambung, pH sekitar 2), tripsin (usus halus, sekitar 8), dan enzim lisosom (sekitar 5)."
+    }
+   ],
+   "explanation": "pH optimum enzim umumnya cocok dengan lingkungannya: lambung sangat asam (pepsin), usus halus agak basa (tripsin), mulut hampir netral (amilase ludah), lisosom asam (hidrolase lisosom)."
+  },
+  {
+   "id": "bio.enzim.ph_enzim.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.enzim.ph_enzim"
+   ],
+   "stem": "Pepsin dimasukkan ke dalam larutan protein ber-pH 7 pada 37 °C. Aktivitasnya sangat rendah dibandingkan pada pH 2. Penjelasan yang paling tepat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pada pH 7 ikatan peptida pepsin terputus sehingga rantainya terurai",
+     "misconception": "pH yang tidak sesuai memutus ikatan peptida enzim."
+    },
+    {
+     "text": "pada pH 7 terlalu banyak ion H⁺ menempel sehingga sisi aktif tertutup",
+     "misconception": "Larutan netral mengandung lebih banyak H⁺ daripada larutan asam."
+    },
+    {
+     "text": "pepsin hanya dapat bekerja di dalam lambung, tidak di tabung reaksi",
+     "misconception": "Enzim hanya bekerja di dalam tubuh, bukan di luar tubuh."
+    },
+    {
+     "text": "pada pH 7 suhu larutan turun sehingga tumbukan menjadi jarang",
+     "misconception": "Perubahan pH mengubah suhu larutan."
+    },
+    {
+     "text": "pada pH 7 muatan gugus di sisi aktif berubah, katalisis terganggu"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pepsin bekerja paling baik pada pH sekitar 2. Pada pH 7, gugus-gugus di sisi aktifnya kehilangan H⁺ sehingga muatannya berubah dan katalisis terganggu; pada pH netral strukturnya juga tidak stabil. Ikatan peptida enzim tidak putus karena pH, dan larutan pH 7 justru mengandung jauh lebih sedikit H⁺ daripada pH 2."
+  },
+  {
+   "id": "bio.enzim.konsentrasi_substrat.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.konsentrasi_substrat"
+   ],
+   "stem": "Grafik laju awal reaksi suatu enzim terhadap konsentrasi substrat (jumlah enzim tetap) naik lalu mendatar mendekati laju maksimum (Vmax). Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Grafik mendatar karena substrat yang sangat banyak merusak struktur enzim.",
+     "truth": false,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Grafik mendatar karena hampir semua sisi aktif selalu terisi (enzim jenuh), bukan karena enzim rusak.",
+     "true_version": "Grafik mendatar karena hampir semua sisi aktif enzim selalu terisi substrat, sehingga enzim sudah jenuh.",
+     "misconception": "Laju berhenti naik karena enzim rusak oleh substrat berlebih."
+    },
+    {
+     "text": "Pada konsentrasi substrat rendah, laju naik hampir sebanding dengan konsentrasi substrat karena banyak sisi aktif masih kosong.",
+     "truth": true,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Bila sebagian besar sisi aktif kosong, setiap tambahan substrat langsung menambah kompleks enzim–substrat."
+    },
+    {
+     "text": "Laju awal diukur di awal reaksi agar konsentrasi substrat belum banyak berkurang dan produk belum menumpuk.",
+     "truth": true,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Hanya di awal reaksi konsentrasi substrat masih sama dengan yang dimasukkan, sehingga laju dapat dikaitkan dengan konsentrasi itu."
+    },
+    {
+     "text": "Di bagian datar grafik, menaikkan suhu sedikit (masih di bawah suhu optimum) tidak dapat mengubah laju karena enzim sudah jenuh.",
+     "truth": false,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Vmax bergantung pada kecepatan tiap enzim mengubah substrat, dan kecepatan itu naik dengan suhu di bawah optimum.",
+     "true_version": "Di bagian datar grafik, menaikkan suhu sedikit (masih di bawah suhu optimum) menaikkan laju, karena tiap enzim mengubah substrat lebih cepat.",
+     "misconception": "Enzim yang jenuh tidak dapat dipercepat oleh faktor apa pun."
+    }
+   ],
+   "explanation": "Laju naik dengan konsentrasi substrat selama masih ada sisi aktif kosong; saat enzim jenuh, laju mendekati Vmax. Vmax ditentukan oleh jumlah enzim dan kecepatan tiap enzim, yang masih dipengaruhi suhu dan pH."
+  },
+  {
+   "id": "bio.enzim.konsentrasi_substrat.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.konsentrasi_substrat"
+   ],
+   "stem": "Potongan hati (mengandung katalase) dengan massa sama dimasukkan ke larutan H₂O₂ berbagai konsentrasi. Volume O₂ dalam 30 detik pertama: 0,5% → 4 mL; 1% → 8 mL; 2% → 14 mL; 4% → 18 mL; 8% → 19 mL. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena laju naik dua kali dari H₂O₂ 0,5% ke 1%, laju juga akan naik sekitar dua kali dari 4% ke 8%.",
+     "truth": false,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Hubungan hampir sebanding hanya berlaku pada substrat rendah; dari 4% ke 8% laju hanya naik dari 18 menjadi 19 mL karena enzim mendekati jenuh.",
+     "true_version": "Laju naik hampir dua kali dari 0,5% ke 1%, tetapi dari 4% ke 8% hampir tidak naik karena katalase mendekati jenuh.",
+     "misconception": "Hubungan sebanding antara substrat dan laju berlaku pada semua konsentrasi."
+    },
+    {
+     "text": "Pada H₂O₂ 8%, sebagian besar sisi aktif katalase masih kosong.",
+     "truth": false,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Laju sudah hampir tidak naik lagi, tanda hampir semua sisi aktif terisi.",
+     "true_version": "Pada H₂O₂ 8%, hampir semua sisi aktif katalase sudah terisi substrat.",
+     "misconception": "Laju yang tinggi berarti enzim masih punya banyak sisi aktif kosong."
+    },
+    {
+     "text": "Jika massa potongan hati digandakan pada H₂O₂ 8%, volume O₂ dalam 30 detik akan naik nyata.",
+     "truth": true,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Pada keadaan jenuh, yang membatasi laju adalah jumlah enzim; enzim dua kali lebih banyak menaikkan laju mendekati dua kali."
+    },
+    {
+     "text": "Laju 19 mL per 30 detik pada H₂O₂ 8% adalah tepat sama dengan Vmax katalase dalam percobaan ini.",
+     "truth": false,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Vmax hanya didekati; pada substrat lebih tinggi laju masih sedikit naik, sehingga 19 mL belum tepat Vmax.",
+     "true_version": "Laju 19 mL per 30 detik pada H₂O₂ 8% sudah mendekati Vmax, tetapi Vmax sedikit lebih tinggi dan hanya didekati bila substrat terus dinaikkan.",
+     "misconception": "Titik data tertinggi pada grafik adalah Vmax itu sendiri."
+    }
+   ],
+   "explanation": "Laju naik hampir sebanding pada substrat rendah, lalu kenaikannya mengecil saat katalase mendekati jenuh. Pada keadaan jenuh, menambah enzim (bukan substrat) yang menaikkan laju; Vmax hanya didekati, tidak tepat tercapai."
+  },
+  {
+   "id": "bio.enzim.konsentrasi_substrat.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.konsentrasi_substrat"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang hubungan konsentrasi substrat, jumlah enzim, dan laju reaksi enzim.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada konsentrasi substrat yang menjenuhkan, laju reaksi sebanding dengan jumlah enzim.",
+     "truth": true,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Saat semua sisi aktif terisi, tiap molekul enzim bekerja pada kecepatan maksimumnya, sehingga laju total bergantung pada banyaknya enzim."
+    },
+    {
+     "text": "Vmax hanya didekati: makin tinggi konsentrasi substrat, laju makin dekat ke Vmax tanpa benar-benar mencapainya.",
+     "truth": true,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Kurva laju terhadap substrat mendekati Vmax secara asimtotik; selalu ada bagian kecil sisi aktif yang sesaat kosong."
+    },
+    {
+     "text": "Di dalam sel, enzim selalu bekerja pada konsentrasi substrat yang menjenuhkan, sehingga lajunya tidak pernah dipengaruhi konsentrasi substrat.",
+     "truth": false,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Banyak enzim di sel bekerja pada konsentrasi substrat sekitar atau di bawah Km-nya, sehingga laju peka terhadap perubahan konsentrasi substrat.",
+     "true_version": "Banyak enzim di dalam sel bekerja pada konsentrasi substrat yang belum menjenuhkan, sehingga lajunya naik-turun mengikuti konsentrasi substrat.",
+     "misconception": "Enzim di dalam sel selalu jenuh substrat."
+    },
+    {
+     "text": "Bila jumlah produk diukur terhadap waktu, kurvanya lama-lama mendatar karena substrat habis terpakai, bukan karena enzim rusak.",
+     "truth": true,
+     "atom": "bio.enzim.konsentrasi_substrat",
+     "why": "Enzim tidak habis dalam reaksi; produk berhenti bertambah karena substrat yang tersisa makin sedikit."
+    }
+   ],
+   "explanation": "Pada substrat jenuh, laju ditentukan jumlah enzim dan mendekati Vmax secara asimtotik. Di sel, banyak enzim tidak jenuh sehingga laju mengikuti konsentrasi substrat. Kurva produk terhadap waktu mendatar karena substrat habis."
+  },
+  {
+   "id": "bio.enzim.km_vmax.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.km_vmax"
+   ],
+   "stem": "Enzim X mengikuti persamaan Michaelis–Menten, v = Vmax × [S] / (Km + [S]), dengan Vmax = 100 µmol/menit dan Km = 2 mM. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada konsentrasi substrat 2 mM, laju reaksi sekitar 50 µmol/menit.",
+     "truth": true,
+     "atom": "bio.enzim.km_vmax",
+     "why": "Pada [S] = Km, v = Vmax × 2 / (2 + 2) = ½Vmax = 50 µmol/menit."
+    },
+    {
+     "text": "Pada konsentrasi substrat 4 mM, laju reaksi sudah mencapai Vmax, yaitu 100 µmol/menit.",
+     "truth": false,
+     "atom": "bio.enzim.km_vmax",
+     "why": "v = 100 × 4 / (2 + 4) ≈ 67 µmol/menit; Vmax hanya didekati pada substrat jauh di atas Km.",
+     "true_version": "Pada konsentrasi substrat 4 mM, laju reaksi sekitar 67 µmol/menit, masih di bawah Vmax.",
+     "misconception": "Menggandakan substrat dari Km menggandakan laju dari ½Vmax menjadi Vmax."
+    },
+    {
+     "text": "Pada konsentrasi substrat 18 mM, laju reaksi sekitar 90 µmol/menit.",
+     "truth": true,
+     "atom": "bio.enzim.km_vmax",
+     "why": "v = 100 × 18 / (2 + 18) = 90 µmol/menit; pada [S] = 9Km, v = 0,9Vmax."
+    },
+    {
+     "text": "Jika jumlah enzim X dalam tabung digandakan, Km menjadi 4 mM.",
+     "truth": false,
+     "atom": "bio.enzim.km_vmax",
+     "why": "Km adalah sifat enzim terhadap substratnya dan tidak bergantung pada jumlah enzim; yang menjadi dua kali adalah Vmax.",
+     "true_version": "Jika jumlah enzim X digandakan, Km tetap 2 mM, sedangkan Vmax menjadi 200 µmol/menit.",
+     "misconception": "Km berubah bila jumlah enzim berubah."
+    }
+   ],
+   "explanation": "Masukkan nilai ke v = Vmax[S]/(Km + [S]): [S] = Km memberi ½Vmax, [S] = 2Km memberi ⅔Vmax, [S] = 9Km memberi 0,9Vmax. Jumlah enzim mengubah Vmax, bukan Km."
+  },
+  {
+   "id": "bio.enzim.km_vmax.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.km_vmax"
+   ],
+   "stem": "Glukosa difosforilasi oleh heksokinase di otak (Km untuk glukosa sekitar 0,1 mM) dan oleh glukokinase di hati (Km sekitar 10 mM). Kadar glukosa darah saat puasa sekitar 5 mM. Anggap keduanya mengikuti v = Vmax × [S] / (Km + [S]). Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Glukokinase memiliki afinitas lebih tinggi terhadap glukosa daripada heksokinase karena Km-nya lebih besar.",
+     "truth": false,
+     "atom": "bio.enzim.km_vmax",
+     "why": "Km besar berarti perlu glukosa lebih banyak untuk mencapai ½Vmax, tanda afinitas lebih rendah.",
+     "true_version": "Heksokinase memiliki afinitas lebih tinggi terhadap glukosa daripada glukokinase karena Km-nya jauh lebih kecil.",
+     "misconception": "Km yang lebih besar berarti afinitas yang lebih besar."
+    },
+    {
+     "text": "Pada glukosa darah 5 mM, heksokinase otak bekerja mendekati Vmax-nya.",
+     "truth": true,
+     "atom": "bio.enzim.km_vmax",
+     "why": "5 mM adalah 50 kali Km heksokinase: v = Vmax × 5 / 5,1 ≈ 98% Vmax."
+    },
+    {
+     "text": "Pada glukosa darah 5 mM, glukokinase hati bekerja pada lebih dari setengah Vmax-nya.",
+     "truth": false,
+     "atom": "bio.enzim.km_vmax",
+     "why": "5 mM di bawah Km glukokinase: v = Vmax × 5 / 15 ≈ ⅓Vmax.",
+     "true_version": "Pada glukosa darah 5 mM, glukokinase hati bekerja sekitar sepertiga Vmax-nya, karena konsentrasi glukosa masih di bawah Km.",
+     "misconception": "Enzim selalu bekerja di atas setengah Vmax pada kadar substrat normal."
+    },
+    {
+     "text": "Setelah makan, saat glukosa darah naik dari 5 mM menjadi 10 mM, laju heksokinase otak naik hampir dua kali lipat.",
+     "truth": false,
+     "atom": "bio.enzim.km_vmax",
+     "why": "Heksokinase sudah hampir jenuh: lajunya hanya naik dari sekitar 98% menjadi 99% Vmax. Yang naik nyata (dari sekitar ⅓ menjadi ½Vmax) adalah glukokinase.",
+     "true_version": "Saat glukosa darah naik dari 5 mM menjadi 10 mM, laju heksokinase otak hampir tidak berubah karena sudah hampir jenuh, sedangkan laju glukokinase hati naik nyata.",
+     "misconception": "Laju enzim selalu sebanding dengan konsentrasi substrat."
+    }
+   ],
+   "explanation": "Km kecil (heksokinase) berarti afinitas tinggi: otak tetap mendapat glukosa walau kadar darah rendah, dan enzim ini sudah hampir jenuh. Km besar (glukokinase) membuat hati menyerap glukosa terutama saat kadarnya tinggi setelah makan."
+  },
+  {
+   "id": "bio.enzim.km_vmax.03",
+   "kind": "mc",
+   "atoms": [
+    "bio.enzim.km_vmax"
+   ],
+   "stem": "Suatu enzim mengikuti v = Vmax × [S] / (Km + [S]) dengan Vmax = 80 µmol/menit. Pada konsentrasi substrat 6 mM, laju reaksi 60 µmol/menit. Km enzim ini adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,5 mM",
+     "misconception": "Km = [S] × (Vmax − v) / Vmax, membagi dengan Vmax alih-alih dengan v."
+    },
+    {
+     "text": "3 mM",
+     "misconception": "Laju ¾Vmax tercapai pada [S] = 2Km, sehingga Km = setengah [S]."
+    },
+    {
+     "text": "2 mM"
+    },
+    {
+     "text": "6 mM",
+     "misconception": "Km sama dengan konsentrasi substrat yang sedang dipakai."
+    },
+    {
+     "text": "4,5 mM",
+     "misconception": "Km = [S] × v / Vmax."
+    }
+   ],
+   "answer": "C",
+   "explanation": "v/Vmax = 60/80 = ¾. Dari v = Vmax[S]/(Km + [S]): ¾ = 6/(Km + 6), sehingga Km + 6 = 8 dan Km = 2 mM. Cara lain: Km = [S] × (Vmax − v)/v = 6 × 20/60 = 2 mM. Laju ¾Vmax selalu tercapai pada [S] = 3Km."
+  },
+  {
+   "id": "bio.enzim.inhibitor_kompetitif.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.inhibitor_kompetitif"
+   ],
+   "stem": "Malonat (⁻OOC–CH₂–COO⁻) mirip suksinat (⁻OOC–CH₂–CH₂–COO⁻) dan merupakan inhibitor kompetitif enzim suksinat dehidrogenase, yang mengubah suksinat menjadi fumarat. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Malonat dapat terikat pada sisi aktif suksinat dehidrogenase karena bentuk dan muatannya mirip suksinat.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Kedua molekul punya dua gugus karboksilat bermuatan negatif dengan jarak yang mirip, sehingga sama-sama cocok dengan sisi aktif."
+    },
+    {
+     "text": "Malonat diubah oleh suksinat dehidrogenase menjadi fumarat, sama seperti suksinat.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Pembentukan fumarat memerlukan dua gugus CH₂ berdampingan untuk membentuk ikatan rangkap C=C; malonat hanya punya satu, jadi ia menempati sisi aktif tanpa bereaksi.",
+     "true_version": "Malonat menempati sisi aktif suksinat dehidrogenase tetapi tidak diubah menjadi fumarat, karena tidak memiliki dua gugus CH₂ yang berdampingan.",
+     "misconception": "Setiap zat yang terikat pada sisi aktif pasti diubah menjadi produk."
+    },
+    {
+     "text": "Hambatan oleh malonat dapat diatasi dengan menaikkan konsentrasi suksinat jauh lebih tinggi.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Pada suksinat sangat tinggi, substrat menang dalam persaingan memperebutkan sisi aktif, sehingga laju tetap dapat mendekati Vmax."
+    },
+    {
+     "text": "Dengan adanya malonat, Km suksinat dehidrogenase untuk suksinat tampak lebih kecil.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Karena sebagian sisi aktif ditempati malonat, perlu suksinat lebih banyak untuk mencapai ½Vmax: Km tampak lebih besar.",
+     "true_version": "Dengan adanya malonat, Km suksinat dehidrogenase untuk suksinat tampak lebih besar, sedangkan Vmax tetap.",
+     "misconception": "Inhibitor kompetitif menurunkan Km."
+    }
+   ],
+   "explanation": "Inhibitor kompetitif mirip substrat dan bersaing di sisi aktif tanpa diubah. Substrat yang sangat pekat dapat mengalahkannya, sehingga Vmax tetap; tetapi Km tampak naik karena perlu substrat lebih banyak untuk mencapai ½Vmax."
+  },
+  {
+   "id": "bio.enzim.inhibitor_kompetitif.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.inhibitor_kompetitif"
+   ],
+   "stem": "Di hati, metanol diubah oleh enzim alkohol dehidrogenase menjadi formaldehida, lalu menjadi asam format yang beracun. Pasien keracunan metanol dapat diberi etanol, yang juga substrat alkohol dehidrogenase dan bersaing dengan metanol di sisi aktifnya. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dengan adanya etanol, Km alkohol dehidrogenase untuk metanol tampak naik, sedangkan Vmax untuk metanol tidak berubah.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Ini ciri hambatan kompetitif: perlu metanol lebih banyak untuk mencapai ½Vmax, tetapi pada metanol sangat tinggi laju tetap mencapai Vmax."
+    },
+    {
+     "text": "Etanol memperlambat pembentukan formaldehida karena sebagian sisi aktif alkohol dehidrogenase ditempati etanol.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Sisi aktif yang sedang mengikat etanol tidak dapat mengikat metanol pada saat yang sama."
+    },
+    {
+     "text": "Makin tinggi kadar etanol dibandingkan kadar metanol, makin kecil bagian enzim yang sedang mengolah metanol.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Dalam persaingan, peluang sisi aktif diisi oleh masing-masing zat bergantung pada perbandingan konsentrasinya (dan afinitasnya)."
+    },
+    {
+     "text": "Etanol bekerja dengan merusak alkohol dehidrogenase secara permanen, sehingga enzim itu baru berfungsi lagi setelah sel membuat enzim baru.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Etanol terikat secara reversibel di sisi aktif dan bahkan diolah enzim menjadi asetaldehida; begitu etanol habis, enzim yang sama berfungsi normal kembali.",
+     "true_version": "Etanol bersaing secara reversibel dengan metanol di sisi aktif alkohol dehidrogenase; enzimnya tidak rusak dan berfungsi normal lagi setelah etanol habis.",
+     "misconception": "Setiap penghambatan enzim berarti enzim dirusak secara permanen."
+    }
+   ],
+   "explanation": "Etanol berperan sebagai pesaing kompetitif metanol: ia menempati sisi aktif secara reversibel sehingga metanol lebih lambat diubah menjadi zat beracun. Km untuk metanol tampak naik, Vmax tetap."
+  },
+  {
+   "id": "bio.enzim.inhibitor_kompetitif.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.inhibitor_kompetitif"
+   ],
+   "stem": "Laju awal suatu enzim (µmol/menit) diukur tanpa dan dengan inhibitor I pada empat konsentrasi substrat. [S] = 1 mM: 50 dan 20; [S] = 2 mM: 67 dan 33; [S] = 10 mM: 91 dan 71; [S] = 100 mM: 99 dan 96 (angka pertama tanpa I, angka kedua dengan I). Inhibitor I adalah inhibitor kompetitif. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Inhibitor I menurunkan Vmax enzim menjadi sekitar 96 µmol/menit.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "96 µmol/menit hanyalah laju pada 100 mM; dengan substrat lebih tinggi lagi, laju dengan I terus mendekati Vmax yang sama (sekitar 100 µmol/menit).",
+     "true_version": "Inhibitor I tidak menurunkan Vmax; pada substrat yang makin tinggi, laju dengan I terus mendekati Vmax yang sama seperti tanpa I.",
+     "misconception": "Laju tertinggi yang terukur dengan inhibitor adalah Vmax barunya."
+    },
+    {
+     "text": "Struktur inhibitor I kemungkinan besar sangat berbeda dari struktur substrat.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Inhibitor kompetitif menempati sisi aktif, jadi biasanya mirip substrat dalam bentuk dan muatan.",
+     "true_version": "Struktur inhibitor I kemungkinan besar mirip struktur substrat, sehingga dapat menempati sisi aktif.",
+     "misconception": "Inhibitor kompetitif tidak perlu mirip substrat."
+    },
+    {
+     "text": "Dengan adanya inhibitor I, laju setengah Vmax (sekitar 50 µmol/menit) baru tercapai pada konsentrasi substrat di atas 2 mM.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Dengan I, laju pada 2 mM baru 33 µmol/menit; ½Vmax dicapai pada substrat lebih tinggi, artinya Km tampak naik."
+    },
+    {
+     "text": "Persentase hambatan oleh inhibitor I pada [S] = 1 mM lebih besar daripada pada [S] = 10 mM.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_kompetitif",
+     "why": "Pada 1 mM laju turun dari 50 ke 20 (hambatan 60%), pada 10 mM dari 91 ke 71 (sekitar 22%)."
+    }
+   ],
+   "explanation": "Hambatan kompetitif paling kuat pada substrat rendah dan hampir hilang pada substrat sangat tinggi. Km tampak naik (½Vmax tercapai pada substrat lebih tinggi), sedangkan Vmax tetap; inhibitornya biasanya mirip substrat."
+  },
+  {
+   "id": "bio.enzim.inhibitor_nonkompetitif.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.inhibitor_nonkompetitif"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang inhibitor nonkompetitif.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Inhibitor nonkompetitif membentuk ikatan kovalen dengan enzim sehingga tidak dapat lepas lagi.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Inhibitor nonkompetitif umumnya terikat nonkovalen dan reversibel; inhibitor yang berikatan kovalen dan tidak lepas disebut inhibitor ireversibel.",
+     "true_version": "Inhibitor nonkompetitif umumnya terikat secara nonkovalen dan dapat lepas kembali dari enzim.",
+     "misconception": "Nonkompetitif berarti inhibitor terikat permanen (disamakan dengan inhibitor ireversibel)."
+    },
+    {
+     "text": "Pada inhibisi nonkompetitif murni, nilai Km enzim tidak berubah.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Inhibitor tidak mengganggu pengikatan substrat, sehingga afinitas enzim yang masih bekerja terhadap substrat tetap dan Km tidak berubah."
+    },
+    {
+     "text": "Penambahan substrat dalam jumlah sangat besar dapat menghilangkan pengaruh inhibitor nonkompetitif.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Substrat dan inhibitor tidak memperebutkan tempat yang sama, jadi substrat berlebih tidak menggeser inhibitor; Vmax tetap rendah.",
+     "true_version": "Penambahan substrat dalam jumlah sangat besar tidak dapat menghilangkan pengaruh inhibitor nonkompetitif.",
+     "misconception": "Semua inhibisi enzim dapat diatasi dengan menambah substrat."
+    },
+    {
+     "text": "Inhibitor nonkompetitif terikat pada enzim di tempat selain sisi aktif.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Inhibitor nonkompetitif tidak bersaing dengan substrat untuk sisi aktif; ia terikat di tempat lain dan mengubah bentuk enzim."
+    }
+   ],
+   "explanation": "Inhibitor nonkompetitif terikat di luar sisi aktif dan mengurangi kemampuan katalisis enzim. Karena tidak bersaing dengan substrat, efeknya tidak hilang dengan menambah substrat: Vmax turun, Km tetap."
+  },
+  {
+   "id": "bio.enzim.inhibitor_nonkompetitif.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.inhibitor_nonkompetitif"
+   ],
+   "stem": "Suatu enzim tanpa inhibitor mempunyai Vmax = 100 µmol/menit dan Km = 2 mM. Setelah inhibitor X ditambahkan, Vmax menjadi 50 µmol/menit dan Km tetap 2 mM. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Data ini menunjukkan bahwa inhibitor X adalah inhibitor kompetitif.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Inhibitor kompetitif menaikkan Km tanpa mengubah Vmax; di sini justru Vmax turun dan Km tetap, ciri inhibitor nonkompetitif.",
+     "true_version": "Data ini menunjukkan bahwa inhibitor X adalah inhibitor nonkompetitif.",
+     "misconception": "Setiap inhibitor yang menurunkan laju disebut inhibitor kompetitif."
+    },
+    {
+     "text": "Inhibitor X mengurangi jumlah molekul enzim yang dapat bekerja, tetapi enzim yang masih bekerja mempunyai afinitas yang sama terhadap substrat.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Vmax yang turun mencerminkan berkurangnya enzim yang berfungsi; Km yang tetap menunjukkan afinitas tidak berubah."
+    },
+    {
+     "text": "Bila konsentrasi enzim dilipatduakan sementara konsentrasi inhibitor X tetap, Vmax tetap 50 µmol/menit.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Vmax sebanding dengan jumlah enzim yang berfungsi; dengan enzim dua kali lipat dan fraksi enzim yang terhambat sama, Vmax menjadi sekitar 100 µmol/menit.",
+     "true_version": "Bila konsentrasi enzim dilipatduakan sementara konsentrasi inhibitor X tetap, Vmax naik menjadi sekitar 100 µmol/menit.",
+     "misconception": "Vmax adalah sifat tetap enzim yang tidak bergantung pada jumlah enzim."
+    },
+    {
+     "text": "Pada konsentrasi substrat yang sangat tinggi, laju reaksi dengan inhibitor X akan mendekati 100 µmol/menit.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Inhibitor X tidak bersaing dengan substrat, sehingga pada [S] sangat tinggi laju hanya mendekati Vmax baru, yaitu 50 µmol/menit.",
+     "true_version": "Pada konsentrasi substrat yang sangat tinggi, laju reaksi dengan inhibitor X hanya mendekati 50 µmol/menit.",
+     "misconception": "Substrat berlebih selalu memulihkan laju maksimum semula."
+    }
+   ],
+   "explanation": "Vmax turun dan Km tetap adalah ciri inhibisi nonkompetitif: inhibitor mengurangi enzim yang berfungsi tanpa mengubah afinitas. Substrat berlebih tidak memulihkan Vmax semula, sedangkan menambah enzim menaikkan Vmax."
+  },
+  {
+   "id": "bio.enzim.inhibitor_nonkompetitif.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.inhibitor_nonkompetitif"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang cara kerja inhibitor nonkompetitif murni.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Inhibitor nonkompetitif murni dapat terikat baik pada enzim bebas maupun pada kompleks enzim–substrat.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Tempat pengikatannya bukan sisi aktif, sehingga keberadaan substrat di sisi aktif tidak menghalangi pengikatan inhibitor."
+    },
+    {
+     "text": "Karena Km tidak berubah, inhibitor nonkompetitif tidak mengurangi laju reaksi pada konsentrasi substrat rendah.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Km tetap hanya berarti afinitas tidak berubah; laju tetap turun pada semua konsentrasi substrat, termasuk yang rendah, karena sebagian enzim tidak bekerja.",
+     "true_version": "Walaupun Km tidak berubah, inhibitor nonkompetitif mengurangi laju reaksi pada semua konsentrasi substrat, termasuk yang rendah.",
+     "misconception": "Km tetap berarti laju tidak terpengaruh pada [S] rendah."
+    },
+    {
+     "text": "Struktur inhibitor nonkompetitif tidak harus mirip dengan struktur substrat enzim.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Karena tidak terikat di sisi aktif, inhibitor nonkompetitif tidak perlu meniru bentuk substrat."
+    },
+    {
+     "text": "Inhibitor nonkompetitif mengubah bentuk enzim sehingga enzim kurang mampu mengkatalisis reaksi, walaupun substrat masih dapat terikat.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_nonkompetitif",
+     "why": "Substrat tetap terikat (Km tetap), tetapi kompleks enzim–substrat–inhibitor tidak menghasilkan produk atau sangat lambat."
+    }
+   ],
+   "explanation": "Inhibitor nonkompetitif murni terikat di luar sisi aktif, pada enzim bebas maupun kompleks enzim–substrat, tanpa perlu mirip substrat. Ia mengurangi jumlah enzim yang bekerja sehingga laju turun pada setiap [S], walaupun Km tetap."
+  },
+  {
+   "id": "bio.enzim.alosterik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.alosterik"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang regulasi alosterik enzim.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pengatur alosterik terikat pada situs enzim yang berbeda dari sisi aktif.",
+     "truth": true,
+     "atom": "bio.enzim.alosterik",
+     "why": "Situs alosterik adalah tempat pengikatan pengatur yang terpisah dari sisi aktif."
+    },
+    {
+     "text": "Aktivator alosterik bekerja dengan membentuk ikatan kovalen dengan substrat sehingga substrat lebih reaktif.",
+     "truth": false,
+     "atom": "bio.enzim.alosterik",
+     "why": "Aktivator alosterik terikat nonkovalen pada enzim (bukan pada substrat) dan menstabilkan bentuk enzim yang aktif.",
+     "true_version": "Aktivator alosterik terikat secara nonkovalen pada situs alosterik enzim dan menstabilkan bentuk enzim yang aktif.",
+     "misconception": "Aktivator bekerja dengan mengubah substrat, bukan enzim."
+    },
+    {
+     "text": "Pengikatan inhibitor alosterik menstabilkan bentuk enzim yang kurang aktif.",
+     "truth": true,
+     "atom": "bio.enzim.alosterik",
+     "why": "Enzim alosterik berada di antara bentuk aktif dan kurang aktif; inhibitor alosterik menggeser keseimbangan ke bentuk kurang aktif."
+    },
+    {
+     "text": "Pengatur alosterik diubah secara kimia oleh enzim, sehingga pengatur itu habis terpakai seperti substrat.",
+     "truth": false,
+     "atom": "bio.enzim.alosterik",
+     "why": "Pengatur alosterik hanya terikat lalu lepas kembali tanpa diubah; yang diubah enzim hanyalah substrat di sisi aktif.",
+     "true_version": "Pengatur alosterik terikat dan lepas kembali tanpa diubah secara kimia oleh enzim.",
+     "misconception": "Pengatur alosterik dipakai habis seperti substrat."
+    }
+   ],
+   "explanation": "Regulasi alosterik: pengatur terikat nonkovalen di situs alosterik, terpisah dari sisi aktif, lalu menggeser enzim ke bentuk aktif (aktivator) atau kurang aktif (inhibitor). Pengatur tidak diubah oleh enzim."
+  },
+  {
+   "id": "bio.enzim.alosterik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.alosterik"
+   ],
+   "stem": "Fosfofruktokinase (PFK) mengkatalisis salah satu tahap awal glikolisis dengan ATP sebagai salah satu substratnya. Aktivitas PFK diatur secara alosterik oleh beberapa molekul, di antaranya ATP dan AMP. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ketika sel banyak memakai ATP sehingga kadar AMP naik, aktivitas PFK meningkat.",
+     "truth": true,
+     "atom": "bio.enzim.alosterik",
+     "why": "AMP adalah aktivator alosterik PFK; kenaikan AMP menandakan energi sel menipis sehingga glikolisis dipercepat."
+    },
+    {
+     "text": "Kenaikan kadar AMP di dalam sel menandakan bahwa cadangan energi sel sedang menipis.",
+     "truth": true,
+     "atom": "bio.enzim.alosterik",
+     "why": "AMP terbentuk ketika ATP banyak dipakai (ADP diubah menjadi ATP dan AMP), sehingga AMP tinggi berarti energi sel rendah."
+    },
+    {
+     "text": "Kadar ATP yang tinggi di dalam sel mempercepat kerja PFK karena salah satu substratnya melimpah.",
+     "truth": false,
+     "atom": "bio.enzim.alosterik",
+     "why": "Pada kadar tinggi, ATP juga terikat di situs alosterik PFK dan menghambatnya, sehingga glikolisis melambat ketika energi sel cukup.",
+     "true_version": "Kadar ATP yang tinggi di dalam sel menghambat PFK karena ATP juga terikat di situs alosterik PFK.",
+     "misconception": "Makin banyak substrat, enzim selalu makin cepat bekerja."
+    },
+    {
+     "text": "PFK mempunyai situs alosterik yang dapat mengikat aktivator maupun inhibitor, dan keduanya berlawanan pengaruhnya terhadap aktivitas PFK.",
+     "truth": true,
+     "atom": "bio.enzim.alosterik",
+     "why": "Aktivator (misalnya AMP) menstabilkan bentuk aktif PFK, inhibitor (misalnya ATP berkadar tinggi) menstabilkan bentuk kurang aktif."
+    }
+   ],
+   "explanation": "PFK adalah enzim alosterik: ATP tinggi menghambatnya lewat situs alosterik, AMP mengaktifkannya. Dengan cara ini laju glikolisis mengikuti kebutuhan energi sel."
+  },
+  {
+   "id": "bio.enzim.alosterik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.alosterik"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang enzim alosterik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Situs alosterik hanya dapat mengikat inhibitor, sedangkan aktivator selalu terikat di sisi aktif.",
+     "truth": false,
+     "atom": "bio.enzim.alosterik",
+     "why": "Aktivator alosterik juga terikat di situs alosterik; contohnya AMP pada fosfofruktokinase.",
+     "true_version": "Situs alosterik dapat mengikat inhibitor maupun aktivator.",
+     "misconception": "Alosterik selalu berarti penghambatan."
+    },
+    {
+     "text": "Perubahan bentuk akibat pengikatan pengatur di situs alosterik dapat diteruskan ke sisi aktif yang letaknya jauh.",
+     "truth": true,
+     "atom": "bio.enzim.alosterik",
+     "why": "Pengikatan pengatur mengubah konformasi protein secara keseluruhan, termasuk bentuk sisi aktif."
+    },
+    {
+     "text": "Efek pengatur alosterik bersifat permanen karena enzim tidak dapat kembali ke bentuk semula setelah pengatur terikat.",
+     "truth": false,
+     "atom": "bio.enzim.alosterik",
+     "why": "Pengatur alosterik terikat nonkovalen dan reversibel; bila kadarnya turun, pengatur lepas dan enzim kembali ke bentuk semula.",
+     "true_version": "Efek pengatur alosterik bersifat reversibel: bila pengatur lepas, enzim kembali ke bentuk semula.",
+     "misconception": "Perubahan bentuk enzim oleh pengatur sama dengan kerusakan enzim yang permanen."
+    },
+    {
+     "text": "Banyak enzim alosterik tersusun dari beberapa subunit polipeptida.",
+     "truth": true,
+     "atom": "bio.enzim.alosterik",
+     "why": "Enzim alosterik umumnya multisubunit; perubahan bentuk satu subunit dapat memengaruhi subunit lain."
+    }
+   ],
+   "explanation": "Enzim alosterik umumnya multisubunit. Aktivator maupun inhibitor terikat reversibel di situs alosterik, dan perubahan bentuknya diteruskan ke sisi aktif."
+  },
+  {
+   "id": "bio.enzim.umpan_balik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.umpan_balik"
+   ],
+   "stem": "Pada bakteri Escherichia coli, isoleusin dibuat dari treonin melalui beberapa reaksi berurutan. Enzim pertama jalur ini, treonin deaminase, dihambat oleh isoleusin. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila bakteri mendapat banyak isoleusin dari medium, bakteri mengubah lebih sedikit treonin menjadi isoleusin.",
+     "truth": true,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "Isoleusin dari medium menaikkan kadar isoleusin dalam sel, sehingga treonin deaminase terhambat dan jalur melambat."
+    },
+    {
+     "text": "Lebih hemat bila produk akhir menghambat enzim terakhir jalur, karena zat-zat antara tetap terbentuk dan dapat disimpan.",
+     "truth": false,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "Menghambat enzim terakhir membuat zat antara terus dibuat dan menumpuk sia-sia; menghambat enzim pertama menghentikan pemakaian bahan sejak awal.",
+     "true_version": "Lebih hemat bila produk akhir menghambat enzim awal jalur, karena zat-zat antara tidak dibuat sia-sia.",
+     "misconception": "Enzim yang paling dekat dengan produk akhir adalah titik pengaturan terbaik."
+    },
+    {
+     "text": "Isoleusin menghambat treonin deaminase dengan mengubah urutan asam amino enzim tersebut.",
+     "truth": false,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "Isoleusin terikat nonkovalen di situs alosterik dan hanya mengubah bentuk enzim; urutan asam aminonya tidak berubah.",
+     "true_version": "Isoleusin menghambat treonin deaminase dengan terikat di situs alosterik sehingga bentuk enzim berubah, tanpa mengubah urutan asam aminonya.",
+     "misconception": "Pengaturan enzim mengubah struktur primer enzim."
+    },
+    {
+     "text": "Penghambatan oleh isoleusin merusak treonin deaminase secara permanen, sehingga bakteri harus membuat enzim baru ketika isoleusin habis.",
+     "truth": false,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "Pengikatan isoleusin reversibel; ketika kadar isoleusin turun, isoleusin lepas dan enzim yang sama aktif kembali.",
+     "true_version": "Penghambatan oleh isoleusin bersifat reversibel, sehingga treonin deaminase aktif kembali ketika kadar isoleusin turun.",
+     "misconception": "Inhibisi umpan balik merusak enzim secara permanen."
+    }
+   ],
+   "explanation": "Isoleusin menghambat treonin deaminase secara alosterik dan reversibel. Karena yang dihambat adalah enzim pertama, jalur berhenti sejak awal ketika isoleusin cukup, sehingga bahan dan energi tidak terbuang."
+  },
+  {
+   "id": "bio.enzim.umpan_balik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.umpan_balik"
+   ],
+   "stem": "Suatu jalur metabolisme berjalan A → B → C → D → E dengan enzim 1 (A → B), enzim 2 (B → C), enzim 3 (C → D), dan enzim 4 (D → E). Produk akhir E menghambat enzim 1. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ketika E banyak dipakai sel dan kadarnya turun, aktivitas enzim 1 meningkat kembali.",
+     "truth": true,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "E lepas dari enzim 1 ketika kadarnya turun, sehingga enzim 1 aktif lagi dan jalur berjalan."
+    },
+    {
+     "text": "Bila kadar E tinggi, kadar A di dalam sel cenderung turun.",
+     "truth": false,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "Enzim 1 terhambat sehingga A lebih sedikit diubah menjadi B; A justru cenderung bertambah atau dipakai jalur lain.",
+     "true_version": "Bila kadar E tinggi, kadar A di dalam sel cenderung tetap atau naik karena A lebih sedikit diubah menjadi B.",
+     "misconception": "Menghambat suatu jalur membuat bahan awalnya ikut habis."
+    },
+    {
+     "text": "Penghambatan enzim 1 oleh E adalah contoh umpan balik positif, karena produk ikut mengatur jalurnya sendiri.",
+     "truth": false,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "Produk akhir yang memperlambat pembentukannya sendiri adalah umpan balik negatif; umpan balik positif justru memperkuat proses.",
+     "true_version": "Penghambatan enzim 1 oleh E adalah contoh umpan balik negatif, karena makin banyak E makin lambat E dibentuk.",
+     "misconception": "Setiap umpan balik dari produk disebut positif."
+    },
+    {
+     "text": "Bila kadar E tinggi, kadar zat antara B, C, dan D juga cenderung turun.",
+     "truth": true,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "Enzim 1 terhambat sehingga B dibuat lebih sedikit, sementara B, C, dan D terus diubah oleh enzim berikutnya."
+    }
+   ],
+   "explanation": "Inhibisi umpan balik adalah umpan balik negatif: produk akhir menghambat enzim awal, biasanya secara alosterik dan reversibel. Akibatnya bahan awal A tidak dipakai, dan seluruh jalur, termasuk zat antaranya, melambat ketika produk cukup dan berjalan lagi ketika produk dipakai."
+  },
+  {
+   "id": "bio.enzim.umpan_balik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.umpan_balik"
+   ],
+   "stem": "Pada bakteri Escherichia coli, sitidin trifosfat (CTP), produk akhir jalur sintesis nukleotida pirimidin, menghambat aspartat transkarbamoilase (ATCase), enzim yang mengkatalisis tahap awal jalur tersebut. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "CTP terikat pada ATCase di situs alosterik, bukan di sisi aktif.",
+     "truth": true,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "ATCase adalah enzim alosterik; CTP terikat pada subunit pengatur, terpisah dari subunit katalitik yang memuat sisi aktif."
+    },
+    {
+     "text": "Penghambatan ATCase oleh CTP mencegah sel memakai bahan dan energi untuk membuat nukleotida pirimidin yang sudah cukup.",
+     "truth": true,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "Jalur berhenti di tahap awal ketika CTP melimpah, sehingga tidak ada zat antara yang dibuat sia-sia."
+    },
+    {
+     "text": "CTP memperlambat jalur dengan menguraikan substrat ATCase sehingga substrat itu habis.",
+     "truth": false,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "CTP tidak bereaksi dengan substrat; CTP terikat pada ATCase dan menurunkan aktivitas enzimnya.",
+     "true_version": "CTP memperlambat jalur dengan terikat pada ATCase dan menurunkan aktivitas enzim tersebut.",
+     "misconception": "Produk akhir menghambat jalur dengan merusak bahan awalnya."
+    },
+    {
+     "text": "Inhibisi umpan balik bekerja cepat karena mengubah aktivitas enzim yang sudah ada, tanpa perlu membuat atau menguraikan enzim.",
+     "truth": true,
+     "atom": "bio.enzim.umpan_balik",
+     "why": "Pengikatan pengatur hanya mengubah bentuk enzim yang sudah ada, sehingga respons terjadi dalam hitungan detik."
+    }
+   ],
+   "explanation": "CTP menghambat ATCase, enzim awal jalurnya sendiri, lewat situs alosterik. Pengaturan ini cepat, reversibel, bekerja pada enzim (bukan pada substrat), dan mencegah pemborosan ketika nukleotida pirimidin sudah cukup."
+  },
+  {
+   "id": "bio.enzim.zimogen.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.zimogen"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang pepsinogen dan pepsin.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pepsinogen diubah menjadi pepsin dengan penambahan gugus fosfat oleh enzim kinase.",
+     "truth": false,
+     "atom": "bio.enzim.zimogen",
+     "why": "Pepsinogen diaktifkan dengan pemotongan sebagian rantai polipeptidanya, dipicu oleh pH rendah dari HCl lambung.",
+     "true_version": "Pepsinogen diubah menjadi pepsin dengan pemotongan sebagian rantai polipeptidanya, dipicu oleh HCl lambung.",
+     "misconception": "Semua enzim diaktifkan dengan fosforilasi."
+    },
+    {
+     "text": "Pepsinogen disekresikan oleh sel utama (chief cell) lambung dalam bentuk tidak aktif.",
+     "truth": true,
+     "atom": "bio.enzim.zimogen",
+     "why": "Sel utama lambung menghasilkan pepsinogen; HCl dihasilkan oleh sel parietal."
+    },
+    {
+     "text": "Rantai polipeptida pepsin lebih panjang daripada rantai pepsinogen karena mendapat tambahan asam amino saat diaktifkan.",
+     "truth": false,
+     "atom": "bio.enzim.zimogen",
+     "why": "Saat diaktifkan, sebagian asam amino pepsinogen dibuang, sehingga pepsin lebih pendek daripada pepsinogen.",
+     "true_version": "Rantai polipeptida pepsin lebih pendek daripada rantai pepsinogen karena sebagian asam amino dibuang saat diaktifkan.",
+     "misconception": "Pengaktifan enzim berarti menambah bagian baru pada enzim."
+    },
+    {
+     "text": "Pepsin yang sudah aktif dapat mengaktifkan molekul pepsinogen lain.",
+     "truth": true,
+     "atom": "bio.enzim.zimogen",
+     "why": "Pepsin memotong pepsinogen menjadi pepsin (autokatalisis), sehingga pengaktifan berlangsung makin cepat."
+    }
+   ],
+   "explanation": "Pepsinogen dari sel utama lambung diaktifkan oleh HCl dengan dipotong sebagian rantainya menjadi pepsin yang lebih pendek; pepsin aktif lalu mempercepat pengaktifan pepsinogen lain."
+  },
+  {
+   "id": "bio.enzim.zimogen.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.zimogen"
+   ],
+   "stem": "Pankreas menyekresikan enzim-enzim protease ke duodenum. Tentukan benar atau salah pernyataan berikut tentang pengaktifannya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pengaktifan zimogen dengan pemotongan bersifat ireversibel: enzim yang sudah aktif tidak kembali menjadi zimogen.",
+     "truth": true,
+     "atom": "bio.enzim.zimogen",
+     "why": "Ikatan peptida yang sudah dipotong tidak tersambung kembali; aktivitas enzim dihentikan dengan cara lain, misalnya oleh protein penghambat."
+    },
+    {
+     "text": "Tripsinogen diaktifkan di duodenum oleh enteropeptidase (enterokinase) yang dihasilkan sel usus halus.",
+     "truth": true,
+     "atom": "bio.enzim.zimogen",
+     "why": "Enteropeptidase pada permukaan sel usus halus memotong tripsinogen menjadi tripsin."
+    },
+    {
+     "text": "Tripsin yang terbentuk di duodenum mengaktifkan kimotripsinogen menjadi kimotripsin.",
+     "truth": true,
+     "atom": "bio.enzim.zimogen",
+     "why": "Tripsin adalah pengaktif umum zimogen pankreas, termasuk kimotripsinogen dan prokarboksipeptidase."
+    },
+    {
+     "text": "Pankreas menyimpan tripsin dalam bentuk aktif, tetapi tripsin tidak mencerna sel pankreas karena protein sel pankreas berbeda dari protein makanan.",
+     "truth": false,
+     "atom": "bio.enzim.zimogen",
+     "why": "Tripsin dapat mencerna protein sel pankreas; karena itu pankreas menyimpan dan menyekresikannya sebagai tripsinogen yang tidak aktif.",
+     "true_version": "Pankreas menyimpan dan menyekresikan tripsin dalam bentuk tidak aktif (tripsinogen) agar sel pankreas tidak tercerna.",
+     "misconception": "Protease tidak dapat mencerna protein tubuhnya sendiri."
+    }
+   ],
+   "explanation": "Zimogen pankreas diaktifkan di duodenum: enteropeptidase mengubah tripsinogen menjadi tripsin, lalu tripsin mengaktifkan zimogen lain. Pengaktifan dengan pemotongan tidak dapat dibalik, dan bentuk zimogen melindungi pankreas dari pencernaan diri."
+  },
+  {
+   "id": "bio.enzim.zimogen.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.zimogen"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang zimogen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tripsinogen diaktifkan oleh HCl lambung yang ikut masuk ke duodenum.",
+     "truth": false,
+     "atom": "bio.enzim.zimogen",
+     "why": "HCl memicu pengaktifan pepsinogen di lambung; tripsinogen diaktifkan di duodenum oleh enteropeptidase (dan oleh tripsin), sedangkan HCl di duodenum dinetralkan bikarbonat.",
+     "true_version": "Tripsinogen diaktifkan di duodenum oleh enteropeptidase, bukan oleh HCl lambung.",
+     "misconception": "HCl lambung adalah pengaktif semua zimogen pencernaan."
+    },
+    {
+     "text": "Zimogen adalah enzim aktif yang dihambat sementara oleh inhibitor yang terikat di situs alosterik.",
+     "truth": false,
+     "atom": "bio.enzim.zimogen",
+     "why": "Zimogen belum aktif karena rantai polipeptidanya belum dipotong; sisi aktifnya belum terbentuk atau masih tertutup.",
+     "true_version": "Zimogen adalah prekursor enzim yang belum aktif sampai sebagian rantai polipeptidanya dipotong.",
+     "misconception": "Zimogen sama dengan enzim yang dihambat secara alosterik."
+    },
+    {
+     "text": "Enzim pencernaan dibuat dalam bentuk zimogen agar tidak rusak oleh suhu tubuh selama disimpan di dalam sel.",
+     "truth": false,
+     "atom": "bio.enzim.zimogen",
+     "why": "Tujuan zimogen adalah mencegah enzim mencerna sel dan jaringan yang membuatnya, bukan melindungi enzim dari suhu.",
+     "true_version": "Enzim pencernaan dibuat dalam bentuk zimogen agar tidak mencerna sel dan jaringan yang membuatnya.",
+     "misconception": "Bentuk zimogen melindungi enzim, bukan melindungi sel."
+    },
+    {
+     "text": "Pada pankreatitis akut, tripsin aktif terlalu dini di dalam pankreas dan dapat ikut mencerna jaringan pankreas.",
+     "truth": true,
+     "atom": "bio.enzim.zimogen",
+     "why": "Pengaktifan tripsinogen yang seharusnya terjadi di duodenum berlangsung di pankreas, sehingga protease aktif merusak jaringan pankreas."
+    }
+   ],
+   "explanation": "Zimogen adalah prekursor tidak aktif yang diaktifkan dengan pemotongan, di tempat kerjanya: pepsinogen oleh HCl di lambung, zimogen pankreas oleh enteropeptidase dan tripsin di duodenum. Tujuannya melindungi sel pembuatnya; pankreatitis akut menunjukkan akibatnya bila tripsin aktif terlalu dini."
+  },
+  {
+   "id": "bio.enzim.redoks.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.redoks"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang reaksi oksidasi-reduksi (redoks).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada respirasi seluler, glukosa dioksidasi, sedangkan O₂ direduksi menjadi H₂O.",
+     "truth": true,
+     "atom": "bio.enzim.redoks",
+     "why": "Elektron (bersama hidrogen) dari glukosa akhirnya diterima O₂ sehingga terbentuk air."
+    },
+    {
+     "text": "Oksidator adalah zat yang mengalami oksidasi dalam suatu reaksi.",
+     "truth": false,
+     "atom": "bio.enzim.redoks",
+     "why": "Oksidator menerima elektron dari zat lain, sehingga oksidator sendiri direduksi.",
+     "true_version": "Oksidator adalah zat yang mengoksidasi zat lain dan dirinya sendiri mengalami reduksi.",
+     "misconception": "Nama oksidator berarti zat itu sendiri yang teroksidasi."
+    },
+    {
+     "text": "Oksidasi adalah reaksi suatu zat dengan oksigen, sehingga reaksi yang tidak memakai O₂ bukan reaksi redoks.",
+     "truth": false,
+     "atom": "bio.enzim.redoks",
+     "why": "Oksidasi adalah kehilangan elektron dan tidak harus melibatkan oksigen; banyak reaksi redoks dalam sel, misalnya reduksi NAD⁺, tidak memakai O₂.",
+     "true_version": "Oksidasi adalah kehilangan elektron dan dapat terjadi tanpa oksigen.",
+     "misconception": "Oksidasi berarti bereaksi dengan oksigen."
+    },
+    {
+     "text": "Pada fotosintesis, CO₂ direduksi menjadi gula, sedangkan H₂O dioksidasi menjadi O₂.",
+     "truth": true,
+     "atom": "bio.enzim.redoks",
+     "why": "Air melepas elektron (dan O₂ terbentuk), lalu elektron itu dibawa NADPH untuk mereduksi CO₂ menjadi gula."
+    }
+   ],
+   "explanation": "Oksidasi = kehilangan elektron, reduksi = penerimaan elektron, tidak harus melibatkan oksigen. Oksidator menerima elektron sehingga tereduksi. Pada respirasi, glukosa dioksidasi dan O₂ direduksi menjadi air; pada fotosintesis sebaliknya, H₂O dioksidasi dan CO₂ direduksi menjadi gula."
+  },
+  {
+   "id": "bio.enzim.redoks.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.redoks"
+   ],
+   "stem": "Enzim dehidrogenase memindahkan dua atom hidrogen (2 elektron dan 2 proton) dari suatu substrat ke koenzim NAD⁺. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Saat menerima elektron, NAD⁺ melepaskan energi, sehingga NADH berenergi lebih rendah daripada NAD⁺.",
+     "truth": false,
+     "atom": "bio.enzim.redoks",
+     "why": "Elektron berenergi tinggi dari substrat tersimpan dalam NADH; NADH adalah pembawa energi yang kemudian menyerahkan elektronnya ke rantai transpor elektron.",
+     "true_version": "NADH menyimpan energi dari elektron yang diterimanya, sehingga NADH berenergi lebih tinggi daripada NAD⁺.",
+     "misconception": "Menerima elektron selalu melepaskan energi dari penerimanya."
+    },
+    {
+     "text": "Substrat yang kehilangan dua atom hidrogen dalam reaksi dehidrogenase mengalami reduksi.",
+     "truth": false,
+     "atom": "bio.enzim.redoks",
+     "why": "Atom hidrogen membawa elektron; substrat yang kehilangan hidrogen kehilangan elektron, jadi dioksidasi.",
+     "true_version": "Substrat yang kehilangan dua atom hidrogen dalam reaksi dehidrogenase mengalami oksidasi.",
+     "misconception": "Kehilangan hidrogen dianggap reduksi karena zatnya berkurang."
+    },
+    {
+     "text": "NADH adalah bentuk teroksidasi koenzim ini, sedangkan NAD⁺ adalah bentuk tereduksinya.",
+     "truth": false,
+     "atom": "bio.enzim.redoks",
+     "why": "NAD⁺ menerima elektron menjadi NADH, jadi NADH adalah bentuk tereduksi dan NAD⁺ bentuk teroksidasi.",
+     "true_version": "NADH adalah bentuk tereduksi koenzim ini, sedangkan NAD⁺ adalah bentuk teroksidasinya.",
+     "misconception": "Tanda plus pada NAD⁺ berarti bentuk tereduksi, atau penambahan H berarti oksidasi."
+    },
+    {
+     "text": "Selain NADH, reaksi ini melepaskan satu ion H⁺ ke larutan.",
+     "truth": true,
+     "atom": "bio.enzim.redoks",
+     "why": "NAD⁺ hanya menerima dua elektron dan satu proton (setara ion hidrida); proton kedua lepas: substrat-H₂ + NAD⁺ → substrat + NADH + H⁺."
+    }
+   ],
+   "explanation": "Dehidrogenase mengoksidasi substrat dengan mengambil dua atom H. NAD⁺ menerima 2e⁻ dan satu H⁺ menjadi NADH (bentuk tereduksi, kaya energi), dan satu H⁺ lepas ke larutan."
+  },
+  {
+   "id": "bio.enzim.redoks.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.redoks"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang reaksi redoks di dalam sel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Atom hidrogen yang dipindahkan dari substrat ke koenzim tidak membawa elektron, sehingga pemindahan hidrogen bukan reaksi redoks.",
+     "truth": false,
+     "atom": "bio.enzim.redoks",
+     "why": "Atom hidrogen terdiri atas satu proton dan satu elektron; memindahkan atom H berarti memindahkan elektron, jadi termasuk redoks.",
+     "true_version": "Atom hidrogen membawa satu elektron, sehingga pemindahan hidrogen dari substrat ke koenzim adalah reaksi redoks.",
+     "misconception": "Hidrogen hanya proton, tanpa elektron."
+    },
+    {
+     "text": "Dalam reaksi redoks, oksidasi suatu zat selalu disertai reduksi zat lain, karena elektron yang dilepas harus diterima oleh zat lain.",
+     "truth": true,
+     "atom": "bio.enzim.redoks",
+     "why": "Elektron tidak dapat hilang begitu saja; setiap oksidasi berpasangan dengan reduksi."
+    },
+    {
+     "text": "Pada perubahan laktat menjadi piruvat dengan NAD⁺ sebagai penerima hidrogen, laktat dioksidasi.",
+     "truth": true,
+     "atom": "bio.enzim.redoks",
+     "why": "Laktat kehilangan dua atom hidrogen (elektron) ke NAD⁺, jadi laktat dioksidasi dan NAD⁺ direduksi menjadi NADH."
+    },
+    {
+     "text": "Pada perubahan Fe³⁺ menjadi Fe²⁺ dalam sitokrom, besi mengalami oksidasi.",
+     "truth": false,
+     "atom": "bio.enzim.redoks",
+     "why": "Fe³⁺ menjadi Fe²⁺ berarti besi menerima satu elektron, jadi besi direduksi.",
+     "true_version": "Pada perubahan Fe³⁺ menjadi Fe²⁺ dalam sitokrom, besi mengalami reduksi karena menerima satu elektron.",
+     "misconception": "Perubahan muatan ion apa pun disebut oksidasi."
+    }
+   ],
+   "explanation": "Kehilangan elektron atau atom hidrogen adalah oksidasi, penerimaan elektron adalah reduksi, dan keduanya selalu berpasangan. Laktat → piruvat adalah oksidasi; Fe³⁺ → Fe²⁺ adalah reduksi."
+  },
+  {
+   "id": "bio.enzim.grafik_enzim.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.grafik_enzim"
+   ],
+   "stem": "Seorang siswa mengukur laju reaksi suatu enzim (µmol produk per menit) pada berbagai suhu dengan kondisi lain tetap. Hasilnya: 10 °C: 4; 20 °C: 8; 30 °C: 15; 40 °C: 26; 50 °C: 12; 60 °C: 2. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Laju turun dari 40 °C ke 60 °C karena molekul substrat bergerak makin lambat pada suhu tinggi.",
+     "truth": false,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "Molekul bergerak makin cepat ketika suhu naik; laju turun karena enzim mulai terdenaturasi dan sisi aktifnya rusak.",
+     "true_version": "Laju turun dari 40 °C ke 60 °C karena enzim mulai terdenaturasi sehingga sisi aktifnya berubah bentuk.",
+     "misconception": "Suhu tinggi memperlambat gerak molekul."
+    },
+    {
+     "text": "Untuk menentukan suhu optimum dengan lebih tepat, percobaan perlu ditambah pada suhu-suhu di antara 30 °C dan 50 °C.",
+     "truth": true,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "Suhu optimum sebenarnya bisa terletak di mana saja antara 30 °C dan 50 °C, karena hanya diukur dengan selang 10 °C."
+    },
+    {
+     "text": "Di antara suhu yang diuji, laju tertinggi teramati pada 40 °C.",
+     "truth": true,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "Nilai terbesar pada tabel adalah 26 µmol/menit pada 40 °C."
+    },
+    {
+     "text": "Laju pada 50 °C kurang dari setengah laju pada 40 °C.",
+     "truth": true,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "Setengah dari 26 adalah 13, dan laju pada 50 °C hanya 12."
+    }
+   ],
+   "explanation": "Laju naik dengan suhu karena tumbukan makin sering, mencapai puncak di sekitar 40 °C, lalu turun karena denaturasi. Karena suhu diukur dengan selang 10 °C, optimum sebenarnya perlu dipastikan dengan pengukuran yang lebih rapat di sekitar puncak."
+  },
+  {
+   "id": "bio.enzim.grafik_enzim.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.grafik_enzim"
+   ],
+   "stem": "Laju reaksi suatu enzim (µmol/menit) diukur pada berbagai konsentrasi substrat [S], dengan jumlah enzim tetap. Hasilnya: [S] 0,5 mM: 20; 1 mM: 33; 2 mM: 50; 4 mM: 67; 8 mM: 80; 16 mM: 89. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Laju akan terus naik sebanding dengan [S], sehingga pada [S] 32 mM laju menjadi sekitar 178 µmol/menit.",
+     "truth": false,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "Kenaikan laju makin kecil ketika [S] naik karena enzim makin jenuh; laju tidak dapat melampaui Vmax (dari data, sekitar 100 µmol/menit).",
+     "true_version": "Laju makin mendekati nilai maksimum ketika [S] naik, sehingga pada [S] 32 mM laju hanya sedikit di atas 89 µmol/menit dan tetap di bawah Vmax.",
+     "misconception": "Laju enzim selalu sebanding lurus dengan konsentrasi substrat."
+    },
+    {
+     "text": "Menggandakan [S] dari 0,5 mM menjadi 1 mM menaikkan laju jauh lebih besar daripada menggandakan [S] dari 8 mM menjadi 16 mM.",
+     "truth": true,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "Dari 0,5 ke 1 mM laju naik 13 µmol/menit (sekitar 65%), sedangkan dari 8 ke 16 mM hanya naik 9 µmol/menit (sekitar 11%)."
+    },
+    {
+     "text": "Laju maksimum (Vmax) enzim ini lebih besar daripada 89 µmol/menit, walaupun nilai itu tidak teramati langsung pada data.",
+     "truth": true,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "Laju masih naik dari 8 ke 16 mM, jadi belum mencapai batasnya; Vmax adalah nilai yang didekati tetapi tidak dicapai pada [S] terbatas."
+    },
+    {
+     "text": "Kenaikan laju yang makin kecil pada [S] tinggi menunjukkan bahwa enzim mulai terdenaturasi.",
+     "truth": false,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "Pada [S] tinggi hampir semua sisi aktif sudah terisi substrat (jenuh); enzim tidak rusak.",
+     "true_version": "Kenaikan laju yang makin kecil pada [S] tinggi menunjukkan bahwa sisi aktif enzim hampir jenuh oleh substrat.",
+     "misconception": "Kurva yang mendatar selalu berarti enzim rusak."
+    }
+   ],
+   "explanation": "Pada [S] rendah laju sangat peka terhadap [S]; pada [S] tinggi enzim mendekati jenuh sehingga kenaikan laju makin kecil dan kurva mendekati Vmax. Pendataran ini akibat kejenuhan sisi aktif, bukan kerusakan enzim."
+  },
+  {
+   "id": "bio.enzim.grafik_enzim.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.grafik_enzim"
+   ],
+   "stem": "Seorang siswa mengukur aktivitas dua enzim protease, P dan Q, pada berbagai pH (suhu 37 °C). Aktivitas dinyatakan sebagai persen dari aktivitas tertinggi masing-masing enzim. pH 2: P 100%, Q 0%; pH 4: P 45%, Q 5%; pH 6: P 5%, Q 40%; pH 8: P 0%, Q 100%; pH 10: P 0%, Q 35%. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Enzim P lebih sesuai bekerja di lambung, sedangkan enzim Q lebih sesuai bekerja di usus halus.",
+     "truth": true,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "P aktif maksimum pada pH 2 (seperti isi lambung), Q pada pH 8 (seperti isi usus halus)."
+    },
+    {
+     "text": "Karena aktivitas P pada pH 2 dan aktivitas Q pada pH 8 sama-sama 100%, kedua enzim menghasilkan jumlah produk yang sama per menit pada pH optimumnya.",
+     "truth": false,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "Persen dihitung terhadap aktivitas tertinggi masing-masing enzim, jadi 100% pada P dan 100% pada Q dapat berarti laju yang sangat berbeda.",
+     "true_version": "Aktivitas relatif 100% hanya berarti aktivitas tertinggi masing-masing enzim; laju mutlak P dan Q pada pH optimumnya bisa berbeda.",
+     "misconception": "Aktivitas relatif (%) dua enzim berbeda dapat dibandingkan langsung."
+    },
+    {
+     "text": "Pada pH 5, kedua enzim diperkirakan tidak aktif sama sekali karena pH 5 jauh dari pH optimum keduanya.",
+     "truth": false,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "pH 5 terletak di antara titik-titik yang masih menunjukkan aktivitas (P 45% pada pH 4, Q 40% pada pH 6), sehingga kedua enzim kemungkinan masih cukup aktif.",
+     "true_version": "Pada pH 5, kedua enzim kemungkinan masih menunjukkan sebagian aktivitas, karena aktivitasnya pada pH 4 dan pH 6 belum nol.",
+     "misconception": "Di luar pH optimum, enzim langsung tidak aktif sama sekali."
+    },
+    {
+     "text": "Pada pH 6, aktivitas relatif Q kira-kira delapan kali aktivitas relatif P.",
+     "truth": true,
+     "atom": "bio.enzim.grafik_enzim",
+     "why": "Pada pH 6 nilai Q 40% dan P 5%; 40 : 5 = 8."
+    }
+   ],
+   "explanation": "Dari data pH, P beroptimum sekitar pH 2 (lambung) dan Q sekitar pH 8 (usus halus). Nilai di antara titik ukur diperkirakan dari titik di sekitarnya, dan aktivitas relatif dua enzim berbeda tidak menyatakan laju mutlak yang sama."
+  },
+  {
+   "id": "bio.enzim.inhibitor_ireversibel.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.inhibitor_ireversibel"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang inhibitor enzim ireversibel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Di dalam sel, aktivitas enzim yang dihambat secara ireversibel pulih terutama melalui sintesis molekul enzim baru.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Molekul enzim yang sudah termodifikasi tetap rusak, jadi sel harus membuat enzim baru."
+    },
+    {
+     "text": "Inhibitor ireversibel umumnya membentuk ikatan kovalen dengan gugus samping asam amino enzim, misalnya gugus −OH serin.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Ikatan kovalen sangat stabil, sehingga inhibitor tidak lepas lagi dari enzim."
+    },
+    {
+     "text": "Setiap inhibitor yang berikatan dengan sisi aktif enzim pasti merupakan inhibitor ireversibel.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Letak pengikatan tidak menentukan reversibilitas; yang menentukan adalah jenis ikatannya. Inhibitor kompetitif juga terikat di sisi aktif, tetapi secara nonkovalen dan reversibel.",
+     "true_version": "Inhibitor yang berikatan dengan sisi aktif dapat bersifat reversibel (terikat nonkovalen) atau ireversibel (terikat kovalen).",
+     "misconception": "Terikat di sisi aktif berarti inhibitor tidak dapat lepas lagi."
+    },
+    {
+     "text": "Aktivitas enzim yang telah dihambat inhibitor ireversibel dapat dipulihkan dengan dialisis untuk membuang inhibitor bebas.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Dialisis hanya membuang molekul yang tidak terikat; inhibitor ireversibel terikat kovalen pada enzim sehingga tetap menempel.",
+     "true_version": "Aktivitas enzim yang telah dihambat inhibitor ireversibel tidak pulih dengan dialisis, karena inhibitornya terikat kovalen pada enzim.",
+     "misconception": "Semua inhibitor dapat dilepas dari enzim dengan membuang inhibitor bebas dari larutan."
+    }
+   ],
+   "explanation": "Inhibitor ireversibel ditandai oleh ikatan kovalen dengan enzim. Karena itu inhibitor tidak lepas dengan dialisis atau pengenceran, dan sel memulihkan aktivitas dengan membuat enzim baru. Terikat di sisi aktif saja tidak berarti ireversibel."
+  },
+  {
+   "id": "bio.enzim.inhibitor_ireversibel.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.inhibitor_ireversibel"
+   ],
+   "stem": "Sarin (gas saraf) berikatan kovalen dengan residu serin di sisi aktif asetilkolinesterase, enzim yang menguraikan asetilkolin di sinaps. Tentukan benar atau salah pernyataan berikut tentang keracunan sarin.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penambahan asetilkolin dalam jumlah besar dapat menggeser sarin keluar dari sisi aktif asetilkolinesterase.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Substrat berlebih hanya dapat mengalahkan inhibitor yang terikat reversibel; sarin terikat kovalen sehingga tidak dapat digeser.",
+     "true_version": "Penambahan asetilkolin dalam jumlah besar tidak dapat menggeser sarin, karena sarin terikat kovalen pada serin sisi aktif asetilkolinesterase.",
+     "misconception": "Setiap inhibitor di sisi aktif dapat diatasi dengan menambah substrat, seperti inhibitor kompetitif."
+    },
+    {
+     "text": "Insektisida organofosfat meracuni serangga melalui mekanisme yang sama sekali berbeda dengan mekanisme kerja sarin.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Sarin adalah senyawa organofosfat; insektisida organofosfat juga mengikat kovalen serin sisi aktif asetilkolinesterase.",
+     "true_version": "Insektisida organofosfat meracuni serangga dengan mekanisme yang sama dengan sarin: mengikat kovalen serin di sisi aktif asetilkolinesterase.",
+     "misconception": "Gas saraf militer dan insektisida pertanian pasti bekerja dengan cara yang berbeda."
+    },
+    {
+     "text": "Keracunan sarin menyebabkan asetilkolin menumpuk di celah sinaps sehingga otot terus terangsang.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Asetilkolinesterase yang terhambat tidak lagi menguraikan asetilkolin, sehingga sinyal ke otot tidak berhenti."
+    },
+    {
+     "text": "Sarin menghambat asetilkolinesterase dengan mendenaturasi seluruh struktur tersier enzim, seperti yang terjadi pada pemanasan.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Sarin hanya memodifikasi satu residu serin di sisi aktif; lipatan enzim secara keseluruhan tetap utuh.",
+     "true_version": "Sarin menghambat asetilkolinesterase dengan memodifikasi secara kovalen satu residu serin di sisi aktif, tanpa mendenaturasi keseluruhan struktur enzim.",
+     "misconception": "Inhibitor ireversibel bekerja dengan merusak (mendenaturasi) seluruh bentuk enzim."
+    }
+   ],
+   "explanation": "Sarin adalah inhibitor ireversibel: ia memodifikasi secara kovalen serin di sisi aktif asetilkolinesterase. Enzim tidak lagi menguraikan asetilkolin, sehingga asetilkolin menumpuk dan otot terus terangsang. Substrat berlebih tidak dapat menggeser inhibitor kovalen, dan insektisida organofosfat bekerja dengan cara yang sama."
+  },
+  {
+   "id": "bio.enzim.inhibitor_ireversibel.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.inhibitor_ireversibel"
+   ],
+   "stem": "Penisilin membunuh bakteri yang sedang tumbuh dengan berikatan pada transpeptidase (protein pengikat penisilin), enzim yang membentuk ikatan silang peptidoglikan dinding sel. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penisilin bekerja sebagai inhibitor ireversibel karena cincin β-laktamnya membentuk ikatan kovalen dengan serin di sisi aktif transpeptidase.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Cincin β-laktam yang terbuka mengasilasi serin sisi aktif, sehingga enzim terikat kovalen dan tidak aktif lagi."
+    },
+    {
+     "text": "Bakteri yang terpapar penisilin dapat pecah karena dinding selnya lemah dan tidak mampu menahan tekanan osmotik.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Tanpa ikatan silang, peptidoglikan yang baru dibentuk lemah; air yang masuk secara osmosis memecahkan sel (lisis)."
+    },
+    {
+     "text": "Penisilin juga merusak dinding sel manusia, sehingga efek sampingnya terutama berupa kerusakan sel tubuh.",
+     "truth": false,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Sel manusia tidak memiliki dinding sel peptidoglikan dan tidak memiliki transpeptidase sasaran penisilin.",
+     "true_version": "Sel manusia tidak memiliki dinding sel peptidoglikan, sehingga enzim sasaran penisilin tidak ada pada sel manusia.",
+     "misconception": "Antibiotik menyerang semua sel, termasuk sel tubuh manusia, dengan cara yang sama."
+    },
+    {
+     "text": "Enzim β-laktamase memberikan resistensi terhadap penisilin dengan menghidrolisis cincin β-laktam penisilin.",
+     "truth": true,
+     "atom": "bio.enzim.inhibitor_ireversibel",
+     "why": "Cincin β-laktam yang sudah dihidrolisis tidak dapat lagi bereaksi dengan serin transpeptidase."
+    }
+   ],
+   "explanation": "Penisilin adalah inhibitor ireversibel transpeptidase bakteri: cincin β-laktamnya mengikat kovalen serin sisi aktif. Ikatan silang peptidoglikan tidak terbentuk, dinding melemah, dan sel pecah karena tekanan osmotik. Sel manusia tidak berdinding peptidoglikan, dan bakteri resisten memakai β-laktamase untuk merusak cincin β-laktam."
+  },
+  {
+   "id": "bio.enzim.kooperativitas.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kooperativitas"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang kooperativitas pengikatan substrat pada enzim.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kurva laju reaksi terhadap konsentrasi substrat untuk enzim dengan kooperativitas positif berbentuk sigmoid.",
+     "truth": true,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Pada [S] rendah afinitas masih rendah; setelah sebagian sisi terisi afinitas naik, sehingga kurva naik tajam lalu mendatar."
+    },
+    {
+     "text": "Pada enzim kooperatif, setiap sisi aktif mengikat substrat secara terpisah tanpa memengaruhi sisi aktif lainnya.",
+     "truth": false,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Kooperativitas justru berarti sisi-sisi pengikatan saling memengaruhi melalui perubahan bentuk subunit.",
+     "true_version": "Pada enzim kooperatif, pengikatan substrat pada satu sisi aktif mengubah bentuk subunit lain sehingga afinitas sisi aktif lainnya berubah.",
+     "misconception": "Subunit-subunit enzim bekerja sendiri-sendiri seperti enzim yang terpisah."
+    },
+    {
+     "text": "Pada bagian curam kurva sigmoid, kenaikan kecil konsentrasi substrat menghasilkan kenaikan laju yang besar.",
+     "truth": true,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Inilah keuntungan kooperativitas: enzim bekerja seperti sakelar yang peka terhadap perubahan kecil [S]."
+    },
+    {
+     "text": "Kooperativitas positif berarti pengikatan substrat pertama menurunkan afinitas sisi aktif lainnya terhadap substrat.",
+     "truth": false,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Yang dijelaskan adalah kooperativitas negatif; pada kooperativitas positif afinitas sisi lain naik.",
+     "true_version": "Kooperativitas positif berarti pengikatan substrat pertama menaikkan afinitas sisi aktif lainnya terhadap substrat.",
+     "misconception": "Setelah satu sisi terisi, enzim makin sulit mengikat substrat berikutnya."
+    }
+   ],
+   "explanation": "Pada kooperativitas positif, pengikatan substrat di satu subunit menaikkan afinitas subunit lain. Hasilnya kurva sigmoid dengan bagian curam, tempat perubahan kecil [S] memberi perubahan laju yang besar. Sisi-sisi pengikatan saling memengaruhi, tidak bekerja sendiri-sendiri."
+  },
+  {
+   "id": "bio.enzim.kooperativitas.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kooperativitas"
+   ],
+   "stem": "Kurva pengikatan O₂ hemoglobin (empat subunit) berbentuk sigmoid, sedangkan kurva pengikatan O₂ mioglobin (satu subunit) berbentuk hiperbola. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hemoglobin bukan enzim, tetapi prinsip kooperativitasnya sama dengan yang terjadi pada enzim alosterik seperti aspartat transkarbamoilase.",
+     "truth": true,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Baik hemoglobin maupun ATCase memiliki beberapa subunit yang saling memengaruhi dan memberi kurva sigmoid."
+    },
+    {
+     "text": "Bentuk sigmoid kurva hemoglobin muncul karena pengikatan O₂ pada satu subunit memudahkan subunit lain mengikat O₂.",
+     "truth": true,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Itulah kooperativitas positif: perubahan bentuk satu subunit menaikkan afinitas subunit lainnya."
+    },
+    {
+     "text": "Pada bagian curam kurva sigmoid hemoglobin, penurunan kecil tekanan parsial O₂ di jaringan melepaskan banyak O₂.",
+     "truth": true,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Bagian curam kurva berada pada kisaran tekanan parsial O₂ jaringan, sehingga sedikit penurunan tekanan sudah membuat banyak O₂ lepas ke jaringan."
+    },
+    {
+     "text": "Mioglobin tidak menunjukkan kooperativitas karena afinitasnya terhadap O₂ lebih rendah daripada hemoglobin.",
+     "truth": false,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Kooperativitas memerlukan beberapa sisi pengikatan yang saling memengaruhi; mioglobin hanya punya satu. Afinitas mioglobin terhadap O₂ justru lebih tinggi.",
+     "true_version": "Mioglobin tidak menunjukkan kooperativitas karena hanya memiliki satu tempat pengikatan O₂; afinitasnya terhadap O₂ justru lebih tinggi daripada hemoglobin.",
+     "misconception": "Kurva hiperbola menandakan afinitas yang rendah."
+    }
+   ],
+   "explanation": "Kurva sigmoid berasal dari kooperativitas antar subunit: satu sisi terisi memudahkan sisi berikutnya. Mioglobin hanya punya satu sisi pengikatan, sehingga kurvanya hiperbola walaupun afinitasnya tinggi. Prinsip yang sama berlaku pada enzim kooperatif seperti ATCase."
+  },
+  {
+   "id": "bio.enzim.kooperativitas.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kooperativitas"
+   ],
+   "stem": "Laju dua enzim, X dan Y, diukur pada berbagai konsentrasi substrat. Kurva enzim X berbentuk hiperbola, kurva enzim Y berbentuk sigmoid, dan keduanya mencapai Vmax yang sama. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Enzim Y pasti terdiri atas satu rantai polipeptida dengan satu sisi aktif.",
+     "truth": false,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Kurva sigmoid umumnya berasal dari enzim dengan beberapa subunit dan beberapa sisi pengikatan yang saling memengaruhi.",
+     "true_version": "Enzim Y umumnya terdiri atas beberapa subunit dengan beberapa sisi pengikatan substrat yang saling memengaruhi.",
+     "misconception": "Bentuk kurva tidak ada hubungannya dengan jumlah subunit enzim."
+    },
+    {
+     "text": "Konstanta Km enzim Y dapat dihitung dengan persamaan Michaelis–Menten, sama seperti untuk enzim X.",
+     "truth": false,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Enzim kooperatif tidak mengikuti persamaan Michaelis–Menten; konsentrasi substrat pada ½Vmax-nya disebut K0,5.",
+     "true_version": "Enzim Y tidak mengikuti persamaan Michaelis–Menten; konsentrasi substrat pada ½Vmax-nya disebut K0,5, bukan Km.",
+     "misconception": "Persamaan Michaelis–Menten berlaku untuk semua enzim."
+    },
+    {
+     "text": "Koefisien Hill enzim Y lebih besar dari 1.",
+     "truth": true,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Kurva sigmoid menunjukkan kooperativitas positif, yang ditandai koefisien Hill n > 1; enzim hiperbola seperti X memiliki n = 1."
+    },
+    {
+     "text": "Penambahan aktivator alosterik pada enzim Y biasanya menggeser kurva sigmoidnya ke kanan, sehingga dibutuhkan konsentrasi substrat lebih tinggi untuk mencapai ½Vmax.",
+     "truth": false,
+     "atom": "bio.enzim.kooperativitas",
+     "why": "Aktivator menstabilkan bentuk berafinitas tinggi, sehingga kurva bergeser ke kiri; inhibitor alosterik menggesernya ke kanan.",
+     "true_version": "Aktivator alosterik biasanya menggeser kurva sigmoid enzim Y ke kiri, sehingga ½Vmax tercapai pada konsentrasi substrat yang lebih rendah.",
+     "misconception": "Aktivator dan inhibitor alosterik menggeser kurva ke arah yang sama."
+    }
+   ],
+   "explanation": "Kurva sigmoid berarti kooperativitas positif (koefisien Hill > 1), biasanya pada enzim dengan beberapa subunit. Enzim seperti ini tidak mengikuti persamaan Michaelis–Menten, sehingga dipakai K0,5. Aktivator alosterik menggeser kurva ke kiri, inhibitor alosterik ke kanan."
+  },
+  {
+   "id": "bio.enzim.fosforilasi_regulasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.fosforilasi_regulasi"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang pengaturan enzim melalui fosforilasi dan defosforilasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Protein kinase memindahkan gugus fosfat dari ATP ke gugus hidroksil serin, treonin, atau tirosin pada protein sasaran.",
+     "truth": true,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Ketiga asam amino ini memiliki gugus −OH yang dapat menerima fosfat terminal ATP."
+    },
+    {
+     "text": "Defosforilasi oleh protein fosfatase merupakan kebalikan reaksi kinase sehingga menghasilkan kembali ATP.",
+     "truth": false,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Fosfatase menghidrolisis ikatan fosfoester dan melepas fosfat anorganik; tidak ada ATP yang terbentuk.",
+     "true_version": "Defosforilasi oleh protein fosfatase adalah reaksi hidrolisis yang melepas fosfat anorganik (Pi); tidak ada ATP yang terbentuk.",
+     "misconception": "Fosfatase menjalankan reaksi kinase secara terbalik."
+    },
+    {
+     "text": "Fosforilasi selalu mengaktifkan enzim, sedangkan defosforilasi selalu menonaktifkannya.",
+     "truth": false,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Efek fosforilasi bergantung pada enzimnya: glikogen fosforilase menjadi aktif, glikogen sintase menjadi kurang aktif.",
+     "true_version": "Fosforilasi dapat mengaktifkan enzim tertentu (misalnya glikogen fosforilase) dan menonaktifkan enzim lain (misalnya glikogen sintase).",
+     "misconception": "Menambah fosfat berarti menambah energi, jadi enzim pasti menjadi aktif."
+    },
+    {
+     "text": "Fosforilasi dapat mengubah aktivitas enzim karena gugus fosfat yang bermuatan negatif mengubah konformasi protein.",
+     "truth": true,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Muatan negatif fosfat membentuk atau memutus interaksi ionik dan ikatan hidrogen, sehingga bentuk sisi aktif berubah."
+    }
+   ],
+   "explanation": "Kinase memindahkan fosfat dari ATP ke Ser, Thr, atau Tyr; fosfatase melepasnya dengan hidrolisis tanpa membentuk ATP. Muatan fosfat mengubah bentuk enzim. Akibatnya bergantung pada enzim: sebagian menjadi aktif, sebagian menjadi tidak aktif."
+  },
+  {
+   "id": "bio.enzim.fosforilasi_regulasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.fosforilasi_regulasi"
+   ],
+   "stem": "Saat glukagon (di hati) atau adrenalin memberi sinyal, protein kinase A menjadi aktif dan memicu fosforilasi enzim-enzim metabolisme glikogen. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fosforilasi menyebabkan glikogen fosforilase menjadi aktif sehingga pemecahan glikogen meningkat.",
+     "truth": true,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Glikogen fosforilase bentuk terfosforilasi adalah bentuk aktif; glukosa-1-fosfat dilepas dari glikogen."
+    },
+    {
+     "text": "Glikogen sintase juga menjadi lebih aktif ketika difosforilasi, sehingga sintesis dan pemecahan glikogen berlangsung bersamaan.",
+     "truth": false,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Glikogen sintase justru kurang aktif dalam bentuk terfosforilasi, sehingga sintesis berhenti saat pemecahan berjalan.",
+     "true_version": "Glikogen sintase menjadi kurang aktif ketika difosforilasi, sehingga sintesis glikogen berhenti saat pemecahannya meningkat.",
+     "misconception": "Fosforilasi mengaktifkan semua enzim dalam satu jalur metabolisme."
+    },
+    {
+     "text": "Setelah sinyal hormon hilang, gugus fosfat pada enzim metabolisme glikogen lepas dengan sendirinya tanpa bantuan enzim.",
+     "truth": false,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Ikatan fosfoester pada protein stabil; pelepasannya dikatalisis oleh protein fosfatase.",
+     "true_version": "Setelah sinyal hormon hilang, gugus fosfat pada enzim metabolisme glikogen dilepas oleh protein fosfatase.",
+     "misconception": "Fosforilasi hanya bertahan sebentar dan hilang sendiri tanpa enzim."
+    },
+    {
+     "text": "Satu molekul kinase yang aktif hanya dapat memfosforilasi satu molekul enzim sasaran, sehingga sinyal hormon tidak diperkuat.",
+     "truth": false,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Kinase adalah enzim, jadi satu molekulnya bekerja berulang kali pada banyak molekul sasaran.",
+     "true_version": "Satu molekul kinase yang aktif dapat memfosforilasi banyak molekul enzim sasaran, sehingga sinyal hormon diperkuat secara bertingkat (kaskade).",
+     "misconception": "Kinase habis terpakai setelah memfosforilasi satu sasaran."
+    }
+   ],
+   "explanation": "Satu sinyal fosforilasi menyalakan pemecahan glikogen (fosforilase aktif) sekaligus mematikan sintesisnya (sintase kurang aktif). Kinase bekerja berulang sehingga sinyal diperkuat, dan fosfatase mengembalikan enzim ke keadaan semula setelah sinyal hilang."
+  },
+  {
+   "id": "bio.enzim.fosforilasi_regulasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.fosforilasi_regulasi"
+   ],
+   "stem": "Sebuah enzim hanya aktif bila satu residu serin tertentu pada enzim itu dalam keadaan terfosforilasi. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penghambat protein fosfatase membuat enzim tetap aktif lebih lama setelah difosforilasi.",
+     "truth": true,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Tanpa fosfatase, fosfat tidak dilepas, sehingga enzim bertahan dalam bentuk aktif."
+    },
+    {
+     "text": "Fosforilasi enzim ini tidak memerlukan energi, karena gugus fosfat diambil langsung dari fosfat anorganik di sitoplasma.",
+     "truth": false,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Kinase memakai ATP sebagai donor fosfat; energi hidrolisis ATP mendorong reaksi ini.",
+     "true_version": "Fosforilasi enzim ini memakai ATP: kinase memindahkan gugus fosfat terminal ATP ke serin.",
+     "misconception": "Kinase menempelkan fosfat anorganik bebas ke protein tanpa biaya energi."
+    },
+    {
+     "text": "Fosforilasi enzim ini merupakan modifikasi kovalen, berbeda dengan pengikatan efektor alosterik yang bersifat nonkovalen.",
+     "truth": true,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Fosfat terikat melalui ikatan ester kovalen, sedangkan efektor alosterik terikat dan lepas secara nonkovalen."
+    },
+    {
+     "text": "Mutasi yang mengganti serin yang difosforilasi itu dengan alanin (tanpa gugus −OH) membuat enzim tidak dapat diaktifkan oleh kinase.",
+     "truth": true,
+     "atom": "bio.enzim.fosforilasi_regulasi",
+     "why": "Kinase memerlukan gugus −OH sebagai tempat menempelkan fosfat; alanin tidak memilikinya."
+    }
+   ],
+   "explanation": "Fosforilasi adalah modifikasi kovalen yang dikerjakan kinase dengan ATP pada gugus −OH serin, treonin, atau tirosin. Tanpa gugus −OH tidak ada fosforilasi, dan tanpa fosfatase enzim tetap terfosforilasi. Ini berbeda dari regulasi alosterik yang nonkovalen."
+  },
+  {
+   "id": "bio.enzim.kelas_enzim.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kelas_enzim"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang penggolongan enzim menurut jenis reaksinya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ligase dan liase adalah dua nama untuk kelas enzim yang sama, yaitu enzim yang menggabungkan dua molekul.",
+     "truth": false,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Keduanya kelas berbeda: ligase menggabungkan dua molekul dengan energi ATP, liase memutus atau membentuk ikatan tanpa air dan tanpa redoks.",
+     "true_version": "Ligase menggabungkan dua molekul dengan energi hidrolisis ATP, sedangkan liase memutus (atau membentuk) ikatan tanpa air dan tanpa oksidasi-reduksi, sering dengan membentuk ikatan rangkap.",
+     "misconception": "Nama yang mirip berarti kelas yang sama."
+    },
+    {
+     "text": "Lipase, amilase, dan pepsin termasuk kelas hidrolase karena memutus ikatan dengan menambahkan air.",
+     "truth": true,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Ketiganya menghidrolisis ikatan ester, glikosida, dan peptida."
+    },
+    {
+     "text": "Dehidrogenase termasuk oksidoreduktase karena memindahkan atom hidrogen beserta elektronnya dari substrat ke penerima seperti NAD⁺.",
+     "truth": true,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Pelepasan hidrogen dan elektron adalah oksidasi substrat, jadi reaksinya redoks."
+    },
+    {
+     "text": "Kinase termasuk kelas transferase karena memindahkan gugus fosfat dari ATP ke molekul lain.",
+     "truth": true,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Transferase memindahkan gugus kimia dari donor ke akseptor; kinase memindahkan gugus fosfat."
+    }
+   ],
+   "explanation": "Kelas enzim ditentukan oleh jenis reaksinya. Kinase memindahkan fosfat (transferase), lipase, amilase, dan pepsin memakai air (hidrolase), dan dehidrogenase menjalankan redoks (oksidoreduktase). Ligase dan liase adalah dua kelas yang berbeda."
+  },
+  {
+   "id": "bio.enzim.kelas_enzim.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kelas_enzim"
+   ],
+   "stem": "Tentukan benar atau salah pasangan reaksi dan kelas enzim berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Piruvat dekarboksilase, yang melepas CO₂ dari piruvat, termasuk kelas hidrolase.",
+     "truth": false,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Pelepasan CO₂ terjadi tanpa air dan tanpa redoks; dekarboksilase termasuk liase.",
+     "true_version": "Piruvat dekarboksilase termasuk kelas liase, karena memutus ikatan C–C tanpa air dan tanpa oksidasi-reduksi.",
+     "misconception": "Semua enzim yang memutus ikatan adalah hidrolase."
+    },
+    {
+     "text": "Enzim yang menggabungkan piruvat dengan CO₂ menjadi oksaloasetat sambil menghidrolisis ATP termasuk kelas liase.",
+     "truth": false,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Penggabungan dua molekul yang ditenagai hidrolisis ATP adalah ciri ligase (piruvat karboksilase).",
+     "true_version": "Enzim yang menggabungkan piruvat dengan CO₂ menjadi oksaloasetat sambil menghidrolisis ATP termasuk kelas ligase.",
+     "misconception": "Setiap enzim yang melibatkan CO₂ pasti termasuk liase."
+    },
+    {
+     "text": "Enzim yang mengubah glukosa-6-fosfat menjadi fruktosa-6-fosfat (dua molekul dengan rumus molekul sama) termasuk kelas isomerase.",
+     "truth": true,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Reaksinya hanya mengubah susunan atom dalam satu molekul (aldosa menjadi ketosa)."
+    },
+    {
+     "text": "Enzim yang memindahkan gugus amino dari alanin ke α-ketoglutarat termasuk kelas transferase.",
+     "truth": true,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Gugus amino dipindahkan dari satu molekul ke molekul lain (aminotransferase)."
+    }
+   ],
+   "explanation": "Kunci penggolongan: lihat apa yang terjadi pada ikatan. Mengubah susunan dalam satu molekul adalah isomerase, memindahkan gugus adalah transferase, memutus ikatan tanpa air atau redoks (misalnya melepas CO₂) adalah liase, dan menggabungkan dua molekul dengan energi ATP adalah ligase."
+  },
+  {
+   "id": "bio.enzim.kelas_enzim.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.kelas_enzim"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang kelas-kelas enzim.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Aldolase, yang memecah fruktosa-1,6-bisfosfat menjadi dua triosa fosfat tanpa menggunakan air, termasuk kelas liase.",
+     "truth": true,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Pemutusan ikatan C–C tanpa air dan tanpa redoks adalah ciri liase."
+    },
+    {
+     "text": "Isomerase menggabungkan dua molekul berbeda menjadi satu molekul baru yang rumus molekulnya merupakan gabungan keduanya.",
+     "truth": false,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Isomerase bekerja pada satu molekul dan hanya menata ulang atomnya; menggabungkan dua molekul adalah tugas ligase.",
+     "true_version": "Isomerase mengubah susunan atom dalam satu molekul sehingga terbentuk isomernya, tanpa menambah atau mengurangi atom.",
+     "misconception": "Isomer terbentuk dengan menggabungkan dua molekul."
+    },
+    {
+     "text": "Kelas enzim ditentukan oleh jenis substratnya, sehingga semua enzim yang bekerja pada karbohidrat termasuk satu kelas.",
+     "truth": false,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Penggolongan EC didasarkan pada jenis reaksi; enzim karbohidrat tersebar di banyak kelas (misalnya amilase hidrolase, heksokinase transferase).",
+     "true_version": "Kelas enzim ditentukan oleh jenis reaksi yang dikatalisis, sehingga enzim yang bekerja pada karbohidrat dapat termasuk kelas yang berbeda-beda.",
+     "misconception": "Enzim digolongkan menurut jenis molekul yang diolahnya."
+    },
+    {
+     "text": "Hidrolase menggabungkan dua molekul menjadi satu dengan melepaskan molekul air.",
+     "truth": false,
+     "atom": "bio.enzim.kelas_enzim",
+     "why": "Yang dijelaskan adalah reaksi kondensasi (dehidrasi); hidrolase justru memutus ikatan dengan menambahkan air.",
+     "true_version": "Hidrolase memutus ikatan dengan menambahkan molekul air; penggabungan dua molekul dengan melepas air bukan reaksi hidrolase.",
+     "misconception": "Hidrolisis dan kondensasi (dehidrasi) adalah reaksi yang sama."
+    }
+   ],
+   "explanation": "Enzim digolongkan menurut jenis reaksi, bukan substratnya. Hidrolase memutus ikatan dengan menambahkan air, bukan menggabungkan molekul dengan melepas air. Aldolase memutus ikatan C–C tanpa air (liase), sedangkan isomerase hanya menata ulang atom dalam satu molekul."
+  },
+  {
+   "id": "bio.enzim.lineweaver_burk.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.lineweaver_burk"
+   ],
+   "stem": "Plot Lineweaver–Burk suatu enzim berupa garis lurus yang memotong sumbu-y (1/v) di 0,04 menit/µmol dan memotong sumbu-x (1/[S]) di −0,25 mM⁻¹. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kemiringan garis plot ini adalah 0,16 mM·menit/µmol.",
+     "truth": true,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Kemiringan = Km/Vmax = 4/25 = 0,16, sama dengan 0,04 dibagi 0,25."
+    },
+    {
+     "text": "Pada [S] = 8 mM, laju reaksi enzim ini sudah sama dengan Vmax.",
+     "truth": false,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Dengan Km = 4 mM, v = 25 × 8/(4 + 8) ≈ 16,7 µmol/menit, baru dua pertiga Vmax.",
+     "true_version": "Pada [S] = 8 mM (dua kali Km), laju reaksi enzim ini sekitar 16,7 µmol/menit, yaitu dua pertiga Vmax.",
+     "misconception": "Laju mencapai Vmax begitu [S] sedikit di atas Km."
+    },
+    {
+     "text": "Km enzim ini adalah 0,25 mM.",
+     "truth": false,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Titik potong sumbu-x adalah −1/Km, jadi Km = 1/0,25 = 4 mM.",
+     "true_version": "Km enzim ini adalah 4 mM, yaitu kebalikan dari 0,25 mM⁻¹ (titik potong sumbu-x = −1/Km).",
+     "misconception": "Angka titik potong sumbu-x dapat dibaca langsung sebagai Km."
+    },
+    {
+     "text": "Vmax enzim ini adalah 25 µmol/menit.",
+     "truth": true,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Titik potong sumbu-y = 1/Vmax, jadi Vmax = 1/0,04 = 25 µmol/menit."
+    }
+   ],
+   "explanation": "Pada plot Lineweaver–Burk, titik potong sumbu-y = 1/Vmax dan titik potong sumbu-x = −1/Km; balik nilainya untuk mendapat Vmax = 25 µmol/menit dan Km = 4 mM. Kemiringan = Km/Vmax. Laju hanya mendekati Vmax pada [S] yang jauh lebih besar daripada Km."
+  },
+  {
+   "id": "bio.enzim.lineweaver_burk.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.lineweaver_burk"
+   ],
+   "stem": "Plot Lineweaver–Burk suatu enzim dibuat tanpa inhibitor dan dengan inhibitor I. Garis dengan inhibitor I memotong sumbu-y di titik yang sama dengan garis tanpa inhibitor, tetapi kemiringannya lebih besar. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jarak vertikal antara kedua garis makin besar pada nilai 1/[S] yang besar (konsentrasi substrat rendah).",
+     "truth": true,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Dua garis dengan titik potong sumbu-y sama tetapi kemiringan berbeda makin menjauh ke kanan; hambatan paling terasa pada [S] rendah."
+    },
+    {
+     "text": "Jika garis dengan inhibitor I memotong sumbu-x di −0,1 mM⁻¹, Km semu dengan inhibitor I adalah 10 mM.",
+     "truth": true,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Titik potong sumbu-x = −1/Km semu, jadi Km semu = 1/0,1 = 10 mM."
+    },
+    {
+     "text": "Km semu enzim dengan inhibitor I lebih kecil daripada Km tanpa inhibitor.",
+     "truth": false,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Dengan titik potong sumbu-y tetap dan kemiringan lebih besar, garis memotong sumbu-x lebih dekat ke nol, artinya −1/Km lebih kecil nilai mutlaknya dan Km lebih besar.",
+     "true_version": "Km semu enzim dengan inhibitor I lebih besar daripada Km tanpa inhibitor.",
+     "misconception": "Garis yang lebih curam berarti Km lebih kecil."
+    },
+    {
+     "text": "Titik potong sumbu-y yang sama menunjukkan bahwa Vmax tidak diubah oleh inhibitor I.",
+     "truth": true,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Titik potong sumbu-y adalah 1/Vmax; nilainya sama, jadi Vmax sama."
+    }
+   ],
+   "explanation": "Garis-garis yang bertemu di sumbu-y berarti Vmax tetap, sedangkan kemiringan (Km/Vmax) yang lebih besar berarti Km semu naik. Ini pola inhibitor kompetitif: hambatan besar pada [S] rendah dan hilang pada [S] sangat tinggi."
+  },
+  {
+   "id": "bio.enzim.lineweaver_burk.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.lineweaver_burk"
+   ],
+   "stem": "Dua garis plot Lineweaver–Burk, satu tanpa inhibitor dan satu dengan inhibitor J, berpotongan tepat di sumbu-x. Garis dengan inhibitor J memotong sumbu-y lebih tinggi. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Garis dengan inhibitor J lebih landai (kemiringannya lebih kecil) daripada garis tanpa inhibitor.",
+     "truth": false,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Kedua garis berangkat dari titik yang sama di sumbu-x; garis yang memotong sumbu-y lebih tinggi pasti lebih curam.",
+     "true_version": "Garis dengan inhibitor J lebih curam (kemiringannya lebih besar) daripada garis tanpa inhibitor.",
+     "misconception": "Kemiringan tidak dipengaruhi titik potong sumbu-y."
+    },
+    {
+     "text": "Vmax enzim dengan inhibitor J lebih besar daripada tanpa inhibitor, karena titik potong sumbu-y-nya lebih tinggi.",
+     "truth": false,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Titik potong sumbu-y adalah 1/Vmax; nilai 1/Vmax yang lebih besar berarti Vmax lebih kecil.",
+     "true_version": "Vmax enzim dengan inhibitor J lebih kecil, karena titik potong sumbu-y adalah 1/Vmax dan nilai 1/Vmax yang lebih besar berarti Vmax lebih kecil.",
+     "misconception": "Titik potong yang lebih tinggi pada grafik berarti nilai yang lebih besar."
+    },
+    {
+     "text": "Pola ini sesuai dengan inhibitor nonkompetitif murni, yang terikat sama baiknya pada enzim bebas maupun pada kompleks enzim–substrat.",
+     "truth": true,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Inhibitor nonkompetitif murni menurunkan Vmax tanpa mengubah Km, sehingga garis-garis bertemu di sumbu-x."
+    },
+    {
+     "text": "Jika kedua garis memotong sumbu-x di −0,1 µM⁻¹, Km enzim adalah 10 µM, baik dengan maupun tanpa inhibitor J.",
+     "truth": true,
+     "atom": "bio.enzim.lineweaver_burk",
+     "why": "Titik potong sumbu-x = −1/Km, jadi Km = 1/0,1 = 10 µM, dan karena titiknya sama, Km tidak berubah."
+    }
+   ],
+   "explanation": "Garis-garis yang bertemu di sumbu-x berarti Km tetap (−1/Km sama). Titik potong sumbu-y yang lebih tinggi berarti 1/Vmax lebih besar, jadi Vmax lebih kecil, dan garis menjadi lebih curam. Ini pola inhibitor nonkompetitif murni."
+  },
+  {
+   "id": "bio.enzim.q10.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.q10"
+   ],
+   "stem": "Laju suatu reaksi enzim adalah 3 µmol/menit pada 20 °C dan 6 µmol/menit pada 30 °C. Anggap Q10 tetap pada rentang 10–40 °C (masih di bawah suhu optimum). Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Q10 menyatakan berapa kali laju reaksi naik untuk setiap kenaikan suhu 1 °C.",
+     "truth": false,
+     "atom": "bio.enzim.q10",
+     "why": "Q10 didefinisikan untuk kenaikan suhu 10 °C, sesuai namanya.",
+     "true_version": "Q10 menyatakan berapa kali laju reaksi naik untuk setiap kenaikan suhu 10 °C.",
+     "misconception": "Koefisien suhu dihitung per derajat."
+    },
+    {
+     "text": "Q10 reaksi ini adalah 2.",
+     "truth": true,
+     "atom": "bio.enzim.q10",
+     "why": "Q10 = laju pada 30 °C / laju pada 20 °C = 6/3 = 2."
+    },
+    {
+     "text": "Pada rentang suhu ini, laju naik antara lain karena makin banyak molekul substrat yang memiliki energi cukup untuk melampaui energi aktivasi.",
+     "truth": true,
+     "atom": "bio.enzim.q10",
+     "why": "Suhu lebih tinggi menaikkan energi kinetik molekul, sehingga tumbukan efektif dengan sisi aktif lebih sering terjadi."
+    },
+    {
+     "text": "Laju reaksi pada 40 °C diperkirakan 9 µmol/menit.",
+     "truth": false,
+     "atom": "bio.enzim.q10",
+     "why": "Q10 adalah faktor pengali, bukan penambah: 6 × 2 = 12 µmol/menit.",
+     "true_version": "Laju reaksi pada 40 °C diperkirakan 12 µmol/menit, karena laju dikalikan Q10 untuk setiap kenaikan 10 °C.",
+     "misconception": "Laju naik dengan jumlah tetap (bertambah 3) setiap kenaikan 10 °C."
+    }
+   ],
+   "explanation": "Q10 = R(T + 10)/R(T) = 6/3 = 2. Untuk meramal laju, kalikan dengan Q10 tiap naik 10 °C (40 °C: 12 µmol/menit) dan bagi dengan Q10 tiap turun 10 °C. Kenaikan ini terjadi karena lebih banyak molekul memiliki energi untuk melampaui energi aktivasi."
+  },
+  {
+   "id": "bio.enzim.q10.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.q10"
+   ],
+   "stem": "Laju konsumsi O₂ seekor kadal (hewan ektoterm) adalah 2 satuan pada 15 °C dan 18 satuan pada 35 °C. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Q10 laju konsumsi O₂ kadal ini adalah 9.",
+     "truth": false,
+     "atom": "bio.enzim.q10",
+     "why": "Rasio 18/2 = 9 berlaku untuk kenaikan 20 °C. Q10 = 9^(10/20) = 3.",
+     "true_version": "Q10 laju konsumsi O₂ kadal ini adalah 3, karena Q10 = (18/2)^(10/20) = 9^0,5 = 3.",
+     "misconception": "Perbandingan laju pada dua suhu apa pun langsung sama dengan Q10."
+    },
+    {
+     "text": "Laju konsumsi O₂ kadal ini naik ketika suhu lingkungan naik karena suhu tubuh hewan ektoterm mengikuti suhu lingkungannya.",
+     "truth": true,
+     "atom": "bio.enzim.q10",
+     "why": "Hewan ektoterm tidak mengatur suhu tubuhnya secara metabolik, sehingga enzim-enzimnya bekerja pada suhu lingkungan."
+    },
+    {
+     "text": "Nilai Q10 yang diperoleh menunjukkan bahwa konsumsi O₂ kadal terutama dibatasi oleh proses fisika seperti difusi, bukan oleh reaksi enzim.",
+     "truth": false,
+     "atom": "bio.enzim.q10",
+     "why": "Q10 sekitar 2–3 khas untuk proses yang dibatasi reaksi kimia atau enzim; proses fisika seperti difusi memiliki Q10 mendekati 1.",
+     "true_version": "Nilai Q10 sekitar 3 menunjukkan bahwa konsumsi O₂ kadal dibatasi oleh reaksi yang dikatalisis enzim; proses fisika seperti difusi memiliki Q10 mendekati 1.",
+     "misconception": "Semua proses biologis memiliki kepekaan suhu yang sama."
+    },
+    {
+     "text": "Q10 yang dihitung dari rentang 15–35 °C dapat dipakai untuk meramalkan laju konsumsi O₂ kadal pada 60 °C.",
+     "truth": false,
+     "atom": "bio.enzim.q10",
+     "why": "Q10 hanya berlaku di bawah suhu optimum; pada 60 °C protein terdenaturasi dan laju turun.",
+     "true_version": "Q10 yang dihitung dari rentang 15–35 °C tidak dapat dipakai pada 60 °C, karena di atas suhu optimum enzim terdenaturasi dan laju turun.",
+     "misconception": "Laju reaksi biologis naik terus tanpa batas seiring kenaikan suhu."
+    }
+   ],
+   "explanation": "Untuk selisih suhu yang bukan 10 °C, Q10 = (R₂/R₁)^(10/ΔT) = 9^(10/20) = 3; pada hewan ektoterm suhu tubuh mengikuti suhu lingkungan, jadi laju metabolismenya ikut naik. Q10 sekitar 2–3 menandakan proses yang dibatasi enzim. Q10 hanya berlaku di bawah suhu optimum."
+  },
+  {
+   "id": "bio.enzim.q10.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.q10"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang koefisien suhu Q10.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Nilai Q10 dapat diperoleh dari laju pada dua suhu apa saja cukup dengan membagi laju yang lebih tinggi dengan laju yang lebih rendah, tanpa memperhatikan selisih suhunya.",
+     "truth": false,
+     "atom": "bio.enzim.q10",
+     "why": "Pembagian langsung hanya memberi Q10 bila selisih suhunya tepat 10 °C; selain itu perlu pangkat 10/ΔT.",
+     "true_version": "Untuk selisih suhu ΔT yang bukan 10 °C, Q10 = (R₂/R₁)^(10/ΔT); pembagian langsung hanya benar bila ΔT = 10 °C.",
+     "misconception": "Selisih suhu tidak berpengaruh pada perhitungan Q10."
+    },
+    {
+     "text": "Pada rentang suhu di atas suhu optimum enzim, perbandingan laju untuk kenaikan suhu 10 °C dapat bernilai kurang dari 1.",
+     "truth": true,
+     "atom": "bio.enzim.q10",
+     "why": "Di atas suhu optimum enzim terdenaturasi sehingga laju justru turun ketika suhu naik."
+    },
+    {
+     "text": "Jika Q10 = 2, kenaikan suhu 20 °C menaikkan laju reaksi menjadi dua kali lipat.",
+     "truth": false,
+     "atom": "bio.enzim.q10",
+     "why": "Kenaikan 20 °C berarti dua kali kenaikan 10 °C, jadi lajunya 2 × 2 = 4 kali lipat.",
+     "true_version": "Jika Q10 = 2, kenaikan suhu 20 °C menaikkan laju reaksi menjadi 2² = 4 kali lipat.",
+     "misconception": "Pengaruh Q10 hanya dihitung sekali, berapa pun kenaikan suhunya."
+    },
+    {
+     "text": "Untuk sebagian besar reaksi yang dikatalisis enzim pada suhu di bawah optimum, Q10 bernilai sekitar 2 sampai 3.",
+     "truth": true,
+     "atom": "bio.enzim.q10",
+     "why": "Laju reaksi enzim umumnya naik dua sampai tiga kali untuk setiap kenaikan 10 °C sebelum mencapai suhu optimum."
+    }
+   ],
+   "explanation": "Q10 adalah faktor pengali per 10 °C: untuk ΔT lain pakai Q10 = (R₂/R₁)^(10/ΔT), dan kenaikan 20 °C dengan Q10 = 2 berarti laju 4 kali. Reaksi enzim umumnya ber-Q10 2–3 di bawah suhu optimum. Di atas optimum laju turun karena denaturasi."
+  },
+  {
+   "id": "bio.enzim.ribozim.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.ribozim"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang ribozim.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ribozim hanya ditemukan pada virus, tidak ditemukan pada sel prokariot maupun eukariot.",
+     "truth": false,
+     "atom": "bio.enzim.ribozim",
+     "why": "Setiap sel memiliki ribozim, misalnya rRNA ribosom yang mengkatalisis pembentukan ikatan peptida.",
+     "true_version": "Ribozim terdapat pada semua sel hidup, misalnya rRNA ribosom yang mengkatalisis pembentukan ikatan peptida.",
+     "misconception": "Katalis RNA hanyalah keanehan langka di luar sel."
+    },
+    {
+     "text": "Ribozim mempercepat reaksi dengan cara menggeser kesetimbangan reaksi ke arah produk.",
+     "truth": false,
+     "atom": "bio.enzim.ribozim",
+     "why": "Seperti semua katalis, ribozim hanya mempercepat tercapainya kesetimbangan dengan menurunkan energi aktivasi; posisi kesetimbangan tidak berubah.",
+     "true_version": "Ribozim mempercepat reaksi dengan menurunkan energi aktivasi, tanpa menggeser kesetimbangan reaksi.",
+     "misconception": "Katalis membuat reaksi menghasilkan lebih banyak produk pada kesetimbangan."
+    },
+    {
+     "text": "Ditemukannya ribozim mendukung hipotesis dunia RNA, yaitu bahwa pada awal kehidupan RNA berperan menyimpan informasi genetik sekaligus mengkatalisis reaksi.",
+     "truth": true,
+     "atom": "bio.enzim.ribozim",
+     "why": "RNA dapat menyimpan informasi (urutan basa) dan, sebagai ribozim, dapat mengkatalisis reaksi; jadi RNA purba mungkin melakukan keduanya."
+    },
+    {
+     "text": "Ribozim dapat bekerja sebagai katalis karena RNA beruntai tunggal dapat melipat membentuk struktur tiga dimensi yang memiliki sisi aktif.",
+     "truth": true,
+     "atom": "bio.enzim.ribozim",
+     "why": "Pasangan basa di dalam satu untai membuat RNA melipat menjadi bentuk tertentu, mirip protein, sehingga dapat mengikat substrat."
+    }
+   ],
+   "explanation": "Ribozim adalah RNA yang melipat membentuk sisi aktif dan mengkatalisis reaksi seperti enzim protein: menurunkan energi aktivasi tanpa mengubah kesetimbangan. Ribozim ada di semua sel (misalnya ribosom) dan mendukung hipotesis dunia RNA."
+  },
+  {
+   "id": "bio.enzim.ribozim.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.ribozim"
+   ],
+   "stem": "Struktur kristal subunit besar ribosom (tahun 2000) menunjukkan bahwa sisi aktif pembentukan ikatan peptida tersusun hampir seluruhnya oleh rRNA. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Aktivitas peptidil transferase ribosom dikerjakan oleh rRNA, sehingga ribosom dapat disebut ribozim.",
+     "truth": true,
+     "atom": "bio.enzim.ribozim",
+     "why": "Katalis pembentukan ikatan peptida adalah rRNA subunit besar, bukan protein ribosom."
+    },
+    {
+     "text": "Pada prokariot, rRNA yang membentuk sisi aktif peptidil transferase adalah rRNA 23S pada subunit besar.",
+     "truth": true,
+     "atom": "bio.enzim.ribozim",
+     "why": "Subunit besar (50S) prokariot berisi rRNA 23S dan 5S; sisi aktif peptidil transferase terletak pada rRNA 23S."
+    },
+    {
+     "text": "Antibiotik yang terikat pada rRNA di sekitar sisi aktif peptidil transferase, misalnya kloramfenikol, dapat menghambat sintesis protein bakteri.",
+     "truth": true,
+     "atom": "bio.enzim.ribozim",
+     "why": "Kloramfenikol terikat pada rRNA 23S di pusat peptidil transferase dan menghalangi pembentukan ikatan peptida."
+    },
+    {
+     "text": "Protein ribosom tetap penting, antara lain untuk menstabilkan lipatan rRNA dan untuk perakitan ribosom.",
+     "truth": true,
+     "atom": "bio.enzim.ribozim",
+     "why": "Walau katalisnya rRNA, protein ribosom membantu rRNA mempertahankan bentuk yang benar dan merakit subunit."
+    }
+   ],
+   "explanation": "Ribosom adalah ribozim: ikatan peptida dibentuk oleh rRNA subunit besar (23S pada prokariot, 28S pada eukariot). Antibiotik seperti kloramfenikol menyerang sisi aktif rRNA ini. Protein ribosom tidak mengkatalisis reaksi itu, tetapi menstabilkan struktur dan membantu perakitan."
+  },
+  {
+   "id": "bio.enzim.ribozim.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.enzim.ribozim"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang contoh-contoh ribozim.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Banyak ribozim memerlukan ion logam seperti Mg²⁺ untuk menstabilkan strukturnya dan membantu katalisis.",
+     "truth": true,
+     "atom": "bio.enzim.ribozim",
+     "why": "Ion Mg²⁺ menetralkan muatan negatif gugus fosfat RNA sehingga RNA dapat melipat rapat, dan sering ikut dalam reaksi."
+    },
+    {
+     "text": "rRNA 16S pada subunit kecil ribosom prokariot adalah ribozim yang membentuk ikatan peptida.",
+     "truth": false,
+     "atom": "bio.enzim.ribozim",
+     "why": "Ikatan peptida dibentuk di subunit besar oleh rRNA 23S; rRNA 16S di subunit kecil berperan mengenali mRNA dan memeriksa pasangan kodon–antikodon.",
+     "true_version": "Ikatan peptida dibentuk oleh rRNA 23S pada subunit besar; rRNA 16S pada subunit kecil berperan dalam pengikatan mRNA dan pemasangan kodon–antikodon.",
+     "misconception": "Semua rRNA ribosom sama-sama mengkatalisis pembentukan ikatan peptida."
+    },
+    {
+     "text": "RNase P, enzim yang memotong ujung 5′ prekursor tRNA, memiliki komponen RNA yang bersifat katalitik.",
+     "truth": true,
+     "atom": "bio.enzim.ribozim",
+     "why": "Altman menunjukkan bahwa komponen RNA dari RNase P bakteri dapat memotong prekursor tRNA."
+    },
+    {
+     "text": "Intron yang memotong dan menyambung dirinya sendiri (self-splicing) pada Tetrahymena memerlukan protein spliseosom untuk memotong dirinya.",
+     "truth": false,
+     "atom": "bio.enzim.ribozim",
+     "why": "Cech menemukan bahwa intron ini menyambung dirinya sendiri tanpa protein; RNA intron itulah katalisnya.",
+     "true_version": "Intron yang menyambung dirinya sendiri pada Tetrahymena memotong dan menyambung dirinya tanpa bantuan protein; RNA intron itu sendiri yang bersifat katalis.",
+     "misconception": "Pemotongan intron selalu memerlukan spliseosom yang tersusun dari protein."
+    }
+   ],
+   "explanation": "Contoh ribozim: RNase P (Altman), intron Tetrahymena yang menyambung dirinya sendiri tanpa protein (Cech), dan rRNA 23S subunit besar yang membentuk ikatan peptida. Banyak ribozim memerlukan Mg²⁺ untuk melipat dan bekerja."
+  }
+ ]
+}
