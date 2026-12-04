@@ -13,7 +13,7 @@ from rich.text import Text
 
 from . import attempts, genders, goals, grammar, repeats, resume, sentences, sfx, srs, ui, verbs
 from .answers import (ALMOST, CORRECT, WRONG, Check, capital_message, capital_slip, check_english, check_german,
-                      looks_random, normalize)
+                      normalize)
 from .config import DEFAULTS
 from .content import BANK_LABELS, Word, words_sharing_english
 from .sentences import Gap
@@ -148,19 +148,16 @@ def quiz(ctx, word: Word, direction: str, second_chance: bool = False) -> str:
         console.print(ui.umlaut_tip())
         answer = ui.ask_answer("German:")
         check = _synonym_check(ctx, answer, word, check_german(answer, word, ctx.content.real_de))
-        expected, cue = word.de, ", ".join(word.en[:2])
     else:
         ui.todo("type", what="Type what it means in English.")
         console.print(ui.german(word.de, "German → English", word=True))
         hear(ctx, word.de)
         answer = ui.ask_answer("English:")
         check = check_english(answer, word, ctx.content.real_en)
-        expected, cue = (word.en[0] if word.en else ""), word.de
     if ui.paste_count() > pastes:
         check = PASTED
         ctx.profile.count(ctx.today, caught=1)
-    return _result(ctx, word, answer, check, second_chance, word.de if direction == "en2de" else "", direction,
-                   expected, cue)
+    return _result(ctx, word, answer, check, second_chance, word.de if direction == "en2de" else "", direction)
 
 
 def gap_quiz(ctx, word: Word, gap: Gap, second_chance: bool = False) -> str:
@@ -176,7 +173,7 @@ def gap_quiz(ctx, word: Word, gap: Gap, second_chance: bool = False) -> str:
     if ui.paste_count() > pastes:
         check = PASTED
         ctx.profile.count(ctx.today, caught=1)
-    return _result(ctx, word, answer, check, second_chance, gap.sentence, "gap", gap.form)
+    return _result(ctx, word, answer, check, second_chance, gap.sentence, "gap")
 
 
 DICTATION_RIGHT, DICTATION_ALMOST = 0.6, 0.4  # share of the sentence's words right, with the word itself right
@@ -210,19 +207,17 @@ def dictation_quiz(ctx, word: Word, second_chance: bool = False) -> str:
             check = Check(ALMOST, "The word is right; some of the sentence isn't yet.", overridable=False)
         else:
             check = Check(WRONG, f"Listen for {gap.form if gap else word.de}.", overridable=False)
-    return _result(ctx, word, answer, check, second_chance, sentence, "dictation", sentence)
+    return _result(ctx, word, answer, check, second_chance, sentence, "dictation")
 
 
 # The last answer: was it skipped ("?") or a guess? The warm-up reads it to reward effort (warmup.run_warmup).
 LAST_TRY = {"skipped": False, "guessed": False}
 
 
-def _result(ctx, word: Word, answer: str, check: Check, second_chance: bool, say: str, task: str,
-            expected: str = "", cue: str = "") -> str:
+def _result(ctx, word: Word, answer: str, check: Check, second_chance: bool, say: str, task: str) -> str:
     """Show how it went and the word card, say `say` (if any), and ask to go on. Returns the outcome."""
     attempts.note(answer, check.outcome, check.message, task, pasted=check is PASTED)
-    guessed = check is PASTED or bool(answer and check.outcome == WRONG and looks_random(
-        answer, expected, cue, ctx.content.real_de | ctx.content.real_en))
+    guessed = check is PASTED  # every typed answer is a serious try; only a paste counts against effort
     LAST_TRY.update(skipped=not answer, guessed=guessed)
     if not answer:
         console.print("[hint]Here it is:[/]")
@@ -233,7 +228,7 @@ def _result(ctx, word: Word, answer: str, check: Check, second_chance: bool, say
         console.print(f"[{style}]{label}[/] {ui.escape(check.message)}")
         sfx.play(ctx.audio, {CORRECT: "right", ALMOST: "almost", WRONG: "wrong"}[check.outcome])
         if guessed and not second_chance:
-            console.print(f"[warn]That looked like a guess, so this word comes back once more. Guessing makes "
+            console.print(f"[warn]Pasted answers don't count, so this word comes back once more. Pasting makes "
                           f"the warm-up longer; {ui.DONT_KNOW} is fine when you really don't know.[/]")
     border = {"good": "green", "almost": "dark_orange", "bad": "red"}[style]
     console.print(Panel(word_details(word, hook_for(ctx, word) if check.outcome != CORRECT else ""),

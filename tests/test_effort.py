@@ -4,25 +4,9 @@ import unittest
 from unittest import mock
 
 from app import warmup
-from app.answers import CORRECT, WRONG, looks_random
+from app.answers import CORRECT, WRONG
 from app.ui import console
 from tests.test_flows import make_ctx
-
-
-class Guesses(unittest.TestCase):
-    def test_keyboard_mashing_and_lazy_answers_are_guesses(self):
-        for answer in ("asdf", "sdfghj", "xxxx", "qwrtz", "k", "dog"):
-            self.assertTrue(looks_random(answer, "der Hund" if answer != "dog" else "the house", cue="dog"), answer)
-
-    def test_honest_mistakes_are_not_guesses(self):
-        for answer, expected in (("der Hunt", "der Hund"), ("die Katze", "der Hund"), ("schwer", "leicht"),
-                                 ("house", "the dog"), ("tv", "der Fernseher"), ("", "der Hund"),
-                                 ("100", "hundred"), ("die Großstadt", "das Dorf"), ("das Fitnessstudio", "das Kino"),
-                                 ("die SMS", "der Brief"), ("bzw.", "oder"), ("shh", "quiet"), ("Pst!", "Ruhe")):
-            self.assertFalse(looks_random(answer, expected, cue="dog"), answer)
-        # A word from the word list is an honest try, even when it looks like mashing.
-        self.assertFalse(looks_random("Wert", "der Preis", real=frozenset({"wert", "der wert"})))
-        self.assertTrue(looks_random("wert", "der Preis"))
 
 
 class Effort(unittest.TestCase):

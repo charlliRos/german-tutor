@@ -27,7 +27,7 @@ DEFAULTS = {
     "min_new_words": 3,          # at least this many new words per day, when the due reviews leave room
     "new_word_max": 15,          # at most this many new words per day (more are forgotten before they stick)
     "bank_shares": {"daily": 0.6, "stem": 0.25, "admin": 0.15},  # mix of new words per word list
-    "units_per_day": 3,          # new book paragraphs per day before asking "another one?"
+    "units_per_day": 2,          # new book paragraphs per day before asking "another one?"
     "speak_chance": 0.25,        # how often a word must be said into the microphone
     # Exercises for looking back (0 = never): read out loud, translate either way, listen and type a sentence,
     # shadow (hear a sentence, say it straight after).

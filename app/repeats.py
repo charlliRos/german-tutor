@@ -17,8 +17,8 @@ from typing import Callable
 from . import ui
 from .ui import console
 
-MAX_ROUNDS = 5
-SHOW_FROM_ROUND = 3
+MAX_ROUNDS = 3
+SHOW_FROM_ROUND = 2
 REPEAT_MINUTES = 10
 
 

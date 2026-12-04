@@ -1,4 +1,4 @@
-"""The 'again until it sticks' rounds end: at most 5 rounds and about 10 minutes, then a closing screen."""
+"""The 'again until it sticks' rounds end: at most 3 rounds and about 10 minutes, then a closing screen."""
 import random
 import unittest
 from types import SimpleNamespace
@@ -18,7 +18,7 @@ class RepeatLimits(unittest.TestCase):
             left = repeats.run(ctx, items, ask, str)
         return left, out.get()
 
-    def test_ends_after_five_rounds_and_lists_what_is_left(self):
+    def test_ends_after_three_rounds_and_lists_what_is_left(self):
         rounds = []
         left, text = self.run_rounds(make_ctx(), ["a", "b"], lambda item, r, i, n: rounds.append(r) and False)
         self.assertEqual(max(rounds), repeats.MAX_ROUNDS)
@@ -50,26 +50,26 @@ class RepeatLimits(unittest.TestCase):
         left, _ = self.run_rounds(ctx, ["a"], lambda *a: asked.append(1) or True)
         self.assertEqual((asked, left), ([], ["a"]))
 
-    def test_rounds_are_numbered_one_to_five(self):
+    def test_rounds_are_numbered_one_to_three(self):
         shown = []
         ctx = make_ctx()
         with mock.patch("app.ui.keys", return_value=""), mock.patch("app.ui.clear"), console.capture():
             repeats.run(ctx, ["a"], lambda item, r, i, n: shown.append(r) or False, str)
-        self.assertEqual(shown, [1, 2, 3, 4, 5])
+        self.assertEqual(shown, [1, 2, 3])
 
 
 class RealLoop(unittest.TestCase):
-    def test_a_gender_that_never_sticks_ends_after_five_rounds_with_the_answer_shown_from_round_three(self):
+    def test_a_gender_that_never_sticks_ends_after_three_rounds_with_the_answer_shown_from_round_two(self):
         import tempfile
         from tests.test_drills import Typed, make_ctx as drills_ctx
         from app import genders
         with tempfile.TemporaryDirectory() as tmp:
             ctx = drills_ctx(tmp, genders_per_day=1)
             wrong = [a for a in ("1", "2", "3") if a != "3"]  # "das Wort" is das: 1 and 2 are always wrong
-            answers = [wrong[n % 2] for n in range(5)]
+            answers = [wrong[n % 2] for n in range(3)]
             with mock.patch("app.repeats.show_first") as peek, Typed(*answers) as typed:
                 genders.repeat_genders(ctx, ["w0"])
-            self.assertEqual(peek.call_count, 3)  # rounds 3, 4 and 5
+            self.assertEqual(peek.call_count, 2)  # rounds 2 and 3
             self.assertIn("Enough repeating", typed.capture.get())
 
 

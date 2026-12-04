@@ -15,7 +15,7 @@ from rich.table import Table
 from rich.text import Text
 
 from . import attempts, coverage, resume, sfx, ui
-from .answers import normalize, real_try
+from .answers import normalize
 from .config import DEFAULTS
 from .content import Book, Unit, balance_quotes, sentences
 from .speaking import hear, speak_and_compare, take_diagnostics
@@ -25,7 +25,7 @@ SELF_GRADES = {"1": "needs work", "2": "mostly right", "3": "nailed it"}
 NEEDS_WORK = SELF_GRADES["1"]
 REVIEW_SESSIONS = 2
 REVIEW_DAYS = (1, 3, 7, 16, 35)  # the same ladder as the words
-CAUGHT_EXTRA_SESSIONS = 2  # pasted or random answers: the paragraph comes back in this many more sessions
+CAUGHT_EXTRA_SESSIONS = 2  # pasted answers: the paragraph comes back in this many more sessions
 
 
 def book_coverage(ctx, book: Book) -> coverage.Coverage | None:
@@ -135,10 +135,11 @@ def _self_grade(ctx, german_text: str | None) -> str:
 
 
 def _not_a_try(pastes_before: int, answer: str, reference: str, source: str = "") -> str:
-    """Why an answer isn't a real try ('' if it is): something was pasted, or it's random or copied."""
+    """Why an answer isn't a real try ('' if it is): only pasting. Every typed answer counts as a serious try,
+    however wrong; a miss shows the right answer."""
     if ui.paste_count() > pastes_before:
         return "you pasted text in. Type it yourself!"
-    return real_try(answer, reference, source) if answer else ""
+    return ""
 
 
 def _caught(ctx, reason: str) -> None:
@@ -152,7 +153,7 @@ def _do_it_again(ctx, what: str) -> None:
     ui.clear()
     ui.title(f"{ctx.step}Once more, properly")
     console.print(Panel(Text.from_markup(
-        f"Pasted or random answers count as skipping, so {what} starts again now.\n"
+        f"Pasted answers count as skipping, so {what} starts again now.\n"
         f"It also comes back [bold]{CAUGHT_EXTRA_SESSIONS} extra times[/] in the next sessions.\n"
         f"[hint]Don't know something? Type {ui.DONT_KNOW}: that's always OK.[/]"),
         border_style="red", padding=(1, 2)))
@@ -161,7 +162,7 @@ def _do_it_again(ctx, what: str) -> None:
 
 def _translate(ctx, book: Book, unit: Unit, direction: str, heading: str, review: bool = False) -> dict:
     """One translation. The journal gets it as soon as it's typed, even if they stop at the self-grade.
-    entry["caught"] says why, if it wasn't a real try (pasted, random, or the given text copied).
+    entry["caught"] says why, if it wasn't a real try (pasted).
     A new paragraph's "prove it" isn't run here: entry["prove"] holds it for after the round is bookmarked."""
     to_english = direction == "de2en"
     reference = unit.en if to_english else unit.de
@@ -539,7 +540,7 @@ def _three_rounds(ctx, book: Book, unit: Unit, header: str, rounds_done: int = 0
 
 
 def _until_real(ctx, book: Book, entry: dict, again) -> dict:
-    """Pasted or random: that round again now (the rounds before it stay done), and the paragraph comes back
+    """Pasted: that round again now (the rounds before it stay done), and the paragraph comes back
     more often afterwards. Stopping here: the bookmark still has the rounds before, so it carries on there."""
     while entry.get("caught"):
         ctx.profile.book_state(book.id)["caught"] = True
@@ -724,7 +725,7 @@ def review(ctx, book: Book, unit: Unit, item: dict, i: int, total: int) -> None:
         ok, caught = _look_back_task(ctx, book, unit, task, heading)
         if not caught:
             break
-        # Pasted or random: this look back again now, and the paragraph comes back more often.
+        # Pasted: this look back again now, and the paragraph comes back more often.
         item["sessions_left"] += CAUGHT_EXTRA_SESSIONS
         item["caught"] = item.get("caught", 0) + 1
         ctx.profile.save()

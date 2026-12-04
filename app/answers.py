@@ -6,7 +6,6 @@ A spelling slip that is really another word (die Butter for die Mutter) is wrong
 """
 from __future__ import annotations
 
-import difflib
 import re
 import unicodedata
 from dataclasses import dataclass
@@ -305,65 +304,3 @@ def check_german(answer: str, word, real: frozenset[str] = frozenset()) -> Check
                     return Check(WRONG, OTHER_WORD)
                 return Check(ALMOST, "Small spelling mistake.")
     return Check(WRONG)
-
-
-# Not a real try: random keys, a word or two for a whole text, or the given text copied back.
-# Kept loose on purpose: an honest weak translation still shares plenty of words with the reference.
-COPIED_SOURCE = 0.85    # this similar to the text they were given = copied, not translated
-FITS_SIMILAR = 0.7      # a typed word this similar to a word of the text fits it (kuche/kueche, hort/hoert)
-
-
-def _fits(word: str, words: set[str]) -> bool:
-    """The word, a misspelling of it, or part of it (kuechentisch/kuechen); words of 4+ letters only."""
-    return word in words or len(word) >= 4 and any(
-        len(w) >= 4 and (word in w or w in word or difflib.SequenceMatcher(a=word, b=w).ratio() >= FITS_SIMILAR)
-        for w in words)
-
-
-KEYBOARD_ROWS = ("qwertzuiop", "qwertyuiop", "asdfghjkl", "yxcvbnm", "zxcvbnm", "1234567890")
-GUESS_SIMILAR = 0.5  # an answer at least this close to the right one is an honest try, never a guess
-
-
-def looks_random(answer: str, expected: str, cue: str = "", real: frozenset[str] = frozenset()) -> bool:
-    """A wrong answer that shows no effort: the cue typed back, one letter for a longer word, or keyboard
-    mashing (5+ letters without a vowel, a letter four times in a row, a run of keys like "asdf"). Honest
-    mistakes are never guesses: a real attempt, a word from the word list (`real`, normalised), a number."""
-    a, e = normalize(answer), normalize(expected)
-    if not a or a in real:
-        return False
-    if cue and a == normalize(cue) and a != e:
-        return True
-    if len(a.replace(" ", "")) == 1 and len(e.replace(" ", "")) > 3:
-        return True
-    if difflib.SequenceMatcher(a=a, b=e, autojunk=False).ratio() >= GUESS_SIMILAR:
-        return False
-    for t in a.split():
-        if any(c.isdigit() for c in t) or t in real:
-            continue
-        if len(t) >= 5 and not any(c in "aeiouy" for c in t):
-            return True
-        if re.search(r"(.)\1\1\1", t):
-            return True
-        if len(t) >= 4 and any(t in row or t[::-1] in row for row in KEYBOARD_ROWS):
-            return True
-    return False
-
-
-def real_try(answer: str, reference: str, source: str = "") -> str:
-    """'' if `answer` looks like a real try at `reference`, else what's wrong with it.
-    `source` is the text the kid was given (typing it back isn't translating)."""
-    given, ref = normalize(answer).split(), normalize(reference).split()
-    if not given or not ref:
-        return ""
-    if source and len(given) >= 3 and difflib.SequenceMatcher(
-            a=normalize(answer), b=normalize(source), autojunk=False).ratio() >= COPIED_SOURCE:
-        return "that's the text you were given, not a translation."
-    # Only clear junk is caught (idk, sss, asdf, an unrelated sentence): a weak, short or misspelt try is
-    # still a try (testers' "sie hort auf dem kuche" was caught before, and sent them back to round 1).
-    # A word fits if it's close to a word of the answer or of the given text ("Es war still" → "it was still").
-    words = set(ref) | set(normalize(source).split())
-    # Longer words only, when there are some: "the", "and", "is" fit any text.
-    content = [w for w in given if len(w) >= 4] or given
-    if not any(_fits(w, words) for w in content):
-        return "that doesn't match the text at all."
-    return ""

@@ -10,7 +10,7 @@ from types import SimpleNamespace
 from unittest import mock
 
 from app import profile as profile_module, reading, ui, verbs, warmup
-from app.answers import WRONG, check_english, real_try
+from app.answers import WRONG, check_english
 from app.config import load_settings
 from app.content import Book, Content, Unit, Verb, Word
 from app.profile import Profile
@@ -183,12 +183,12 @@ class RepeatUntilRight(unittest.TestCase):
         from app.answers import ALMOST
         asked, shown = self.run_repeats({"w1": [WRONG, ALMOST], "w2": [warmup.AUTO_NEXT]})
         self.assertEqual(asked, ["w1", "w1", "w2"])  # a small slip counts as stuck
-        self.assertEqual(shown, [])
+        self.assertEqual(shown, ["w1"])  # round 2: the answer is shown first
 
-    def test_from_round_three_the_answer_is_shown_first(self):
+    def test_from_round_two_the_answer_is_shown_first(self):
         asked, shown = self.run_repeats({"w1": [WRONG, WRONG, warmup.AUTO_NEXT]})
         self.assertEqual(asked, ["w1"] * 3)
-        self.assertEqual(shown, ["w1"])  # round 3: seen once more before typing it
+        self.assertEqual(shown, ["w1", "w1"])  # rounds 2 and 3: seen once more before typing it
 
 
 class ListenAndType(unittest.TestCase):
@@ -213,7 +213,7 @@ class ListenAndType(unittest.TestCase):
 
 
 class SentenceLookBack(unittest.TestCase):
-    def run_look_back(self, grades, typed="My answer.", check_try=False):
+    def run_look_back(self, grades, typed="My answer."):
         with tempfile.TemporaryDirectory() as tmp:
             ctx = make_ctx(tmp, look_back_sentences=2)
             pairs = [("Der Hund bellt laut.", "The dog barks loudly."), ("–", "–"),
@@ -221,7 +221,6 @@ class SentenceLookBack(unittest.TestCase):
             unit = Unit(n=1, de=" ".join(d for d, _ in pairs), en="…", part=1, sentence_pairs=pairs)
             grades = iter(grades)
             with mock.patch("app.ui._read", lambda *a, **k: typed), mock.patch("app.ui.clear", lambda: None), \
-                    mock.patch("app.reading.real_try", real_try if check_try else lambda *a: ""), \
                     mock.patch("app.ui.keys", lambda options: ""), \
                     mock.patch("app.reading._self_grade", lambda *a: next(grades)), console.capture():
                 ok = reading._sentence_look_back(ctx, ctx.content.books[0], unit, "de2en", "Look back")
@@ -238,11 +237,12 @@ class SentenceLookBack(unittest.TestCase):
         self.assertEqual(self.run_look_back(["nailed it", "needs work"])[0], (False, ""))
         self.assertEqual(self.run_look_back([], typed="?")[0], (False, ""))
 
-    def test_random_keys_are_caught(self):
-        (ok, caught), journal = self.run_look_back(["nailed it"], typed="asdf jkl", check_try=True)
+    def test_any_typed_answer_is_a_serious_try(self):
+        # 2026-12-04: no more "random" check: even keys like these are graded, never caught.
+        (ok, caught), journal = self.run_look_back(["needs work", "needs work"], typed="asdf jkl")
         self.assertFalse(ok)
-        self.assertTrue(caught)
-        self.assertTrue(journal[0]["caught"] and journal[0]["skipped"])
+        self.assertEqual(caught, "")
+        self.assertFalse(any(e.get("caught") or e.get("skipped") for e in journal))
 
     def test_no_sentence_pairs_falls_back_to_the_paragraph(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -547,42 +547,33 @@ class HeldEnter(unittest.TestCase):
         self.assertEqual(self.drain_with([(10.0, True), (10.03, True), (10.06, True), (10.09, True)]), 1)
 
 
+def pasted_check(pasted):
+    """Stands in for reading._not_a_try: the answers in `pasted` count as pasted in."""
+    return lambda pastes, answer, *a: "you pasted text in. Type it yourself!" if answer in pasted else ""
+
+
 class NoCheating(unittest.TestCase):
-    """Pasted or random answers: the work is redone at once and repeated extra."""
+    """Pasted answers: the work is redone at once and repeated extra. Typed answers are always a real try."""
 
-    def test_real_try(self):
-        en = "The old man walked slowly into the village and looked for his brother."
-        de = "Der alte Mann ging langsam ins Dorf und suchte seinen Bruder."
-        self.assertEqual(real_try(en, en, de), "")
-        self.assertEqual(real_try("The old man went into the village", en, de), "")  # half, honest
-        self.assertEqual(real_try("the old man walkd slowly into the vilage", en, de), "")  # typos
-        self.assertEqual(real_try("Der alte Mann geht in das Dorf", de, en), "")  # weak German
-        for junk in ("asdf jkl", "idk", "I like pizza and football very much", "sss"):
-            self.assertTrue(real_try(junk, en, de), junk)
-        self.assertIn("given", real_try(de, en, de))  # the German typed back as "English"
+    def test_wrong_typed_answers_are_never_caught(self):
+        # Testers' honest tries were called random (2026-12-03); now no typed answer is.
+        for typed in ("asdf jkl", "idk", "sie hort auf dem kuche", "Der alte Mann"):
+            self.assertEqual(reading._not_a_try(ui.paste_count(), typed, "The old man.", "Der alte Mann."), "", typed)
 
-    def test_short_or_misspelt_honest_tries_are_real(self):
-        # Real answers from testers that were wrongly called random (2026-12-03): one sentence of four,
-        # misspelt short words (hore = gehört, kuche = Küche), a word kept from the text (still).
-        de = ("„Ich habe auch was gehört. Aber es war wohl nichts.“ Sie stellte den Teller vom Tisch und "
-              "schnippte die Krümel von der Decke.")
-        en = "\"I heard something too. But it was probably nothing.\" She took the plate off the table."
-        for honest in ("ich hore etwas da aber es war somezing", "sie hort auf dem kuche", "teller"):
-            self.assertEqual(real_try(honest, de, en), "", honest)
-        self.assertEqual(real_try("it was still", "It was quiet.", "Es war still."), "")
-
-    def run_lesson(self, answers):
+    def run_lesson(self, answers, pasted=()):
+        """`pasted`: the answers that are treated as pasted in."""
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         ctx = make_ctx(tmp.name)
         with mock.patch("app.ui.ask_multiline", mock.Mock(side_effect=answers)) as asked, \
+                mock.patch("app.reading._not_a_try", pasted_check(pasted)), \
                 mock.patch("app.ui.clear", lambda: None), mock.patch("app.ui.keys", lambda options: ""), \
                 mock.patch("app.reading._self_grade", lambda *a: "nailed it"), console.capture():
             reading.lesson(ctx, ctx.content.books[0])
         return ctx, asked.call_count
 
-    def test_random_answer_means_that_round_again_and_extra_look_backs(self):
-        ctx, asked = self.run_lesson(["asdf", "Sentence one.", "Satz 1."])
+    def test_pasted_answer_means_that_round_again_and_extra_look_backs(self):
+        ctx, asked = self.run_lesson(["pasted", "Sentence one.", "Satz 1."], pasted={"pasted"})
         self.assertEqual(asked, 3)  # round 1 twice, then round 3
         item = ctx.profile.data["paragraph_reviews"]["b:1"]
         self.assertEqual(item["sessions_left"], reading.REVIEW_SESSIONS + reading.CAUGHT_EXTRA_SESSIONS)
@@ -590,16 +581,16 @@ class NoCheating(unittest.TestCase):
         self.assertEqual(ctx.profile.day(TODAY)["caught"], 1)
         self.assertNotIn("caught", ctx.profile.book_state("b"))
 
-    def test_random_last_round_keeps_rounds_one_and_two(self):
+    def test_pasted_last_round_keeps_rounds_one_and_two(self):
         # Tenzin, 2026-12-03: a rejected round 3 sent him back to round 1 of the paragraph.
-        ctx, asked = self.run_lesson(["Sentence one.", "asdf", "Satz 1."])
+        ctx, asked = self.run_lesson(["Sentence one.", "pasted", "Satz 1."], pasted={"pasted"})
         self.assertEqual(asked, 3)  # round 1 once, round 3 twice
         item = ctx.profile.data["paragraph_reviews"]["b:1"]
         self.assertEqual(item["sessions_left"], reading.REVIEW_SESSIONS + reading.CAUGHT_EXTRA_SESSIONS)
         self.assertEqual(ctx.profile.day(TODAY)["units"], 1)
 
     def test_honest_lesson_is_not_punished(self):
-        ctx, asked = self.run_lesson(["Sentence one.", "Satz 1."])
+        ctx, asked = self.run_lesson(["asdf", "Satz 1."])  # however wrong, a typed answer is honest
         self.assertEqual(asked, 2)
         self.assertEqual(ctx.profile.data["paragraph_reviews"]["b:1"]["sessions_left"], reading.REVIEW_SESSIONS)
         self.assertNotIn("caught", ctx.profile.day(TODAY))
@@ -608,12 +599,13 @@ class NoCheating(unittest.TestCase):
         ctx, _ = self.run_lesson(["Sentence one.", "Satz 1."])
         book = ctx.content.books[0]
         item = ctx.profile.data["paragraph_reviews"]["b:1"]
-        with mock.patch("app.ui.ask_multiline", mock.Mock(side_effect=["qwerty", "Sentence one."])), \
+        with mock.patch("app.ui.ask_multiline", mock.Mock(side_effect=["pasted", "Sentence one."])), \
+                mock.patch("app.reading._not_a_try", pasted_check({"pasted"})), \
                 mock.patch("app.reading._review_task", lambda ctx, last: "de2en"), \
                 mock.patch("app.ui.clear", lambda: None), mock.patch("app.ui.keys", lambda options: ""), \
                 mock.patch("app.reading._self_grade", lambda *a: "nailed it"), console.capture():
             reading.review(ctx, book, book.units[0], item, 1, 1)
-        # 2 extra for the random answer, 1 done by the honest redo
+        # 2 extra for the pasted answer, 1 done by the honest redo
         self.assertEqual(item["sessions_left"], reading.REVIEW_SESSIONS + reading.CAUGHT_EXTRA_SESSIONS - 1)
         self.assertEqual(item["caught"], 1)
 
@@ -664,10 +656,10 @@ class NoCheating(unittest.TestCase):
 
 
 class ReadingAmount(unittest.TestCase):
-    def test_a_session_reads_three_new_paragraphs(self):
+    def test_a_session_reads_two_new_paragraphs(self):
         from app.config import DEFAULTS
-        self.assertEqual(DEFAULTS["units_per_day"], 3)
-        self.assertEqual(load_settings()["units_per_day"], 3)
+        self.assertEqual(DEFAULTS["units_per_day"], 2)
+        self.assertEqual(load_settings()["units_per_day"], 2)
 
 
 if __name__ == "__main__":
