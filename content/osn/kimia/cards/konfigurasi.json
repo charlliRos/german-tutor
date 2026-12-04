@@ -1,0 +1,118 @@
+{
+ "cards": [
+  {
+   "atom": "kim.konfigurasi.prinsip_aufbau",
+   "title": "Prinsip Aufbau: isi dari energi terendah",
+   "body": "Prinsip Aufbau (bahasa Jerman: membangun): pada keadaan dasar, elektron mengisi subkulit berenergi paling rendah lebih dahulu, baru kemudian subkulit yang lebih tinggi. Pada atom berelektron banyak, urutan energinya tidak mengikuti nomor kulit saja, tetapi aturan n + l. Urutan pengisian: 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p 7s 5f 6d 7p. Kapasitas: s = 2, p = 6, d = 10, f = 14 elektron. Contoh: kalium (Z = 19) adalah 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹. Elektron ke-19 masuk ke 4s, bukan 3d, karena 4s berenergi lebih rendah. Jadi kulit n = 3 tidak harus penuh (18 elektron) sebelum kulit n = 4 mulai terisi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.larangan_pauli",
+   "title": "Larangan Pauli: paling banyak dua elektron per orbital",
+   "body": "Larangan Pauli: dalam satu atom tidak ada dua elektron yang keempat bilangan kuantumnya (n, l, m, s) sama. Elektron dalam satu orbital sudah sama n, l, dan m, sehingga hanya spin yang dapat membedakannya. Spin hanya punya dua nilai (+½ dan −½), jadi satu orbital memuat paling banyak dua elektron dengan spin berlawanan, digambar ↑↓. Akibatnya subkulit s (1 orbital) memuat 2 elektron, p (3 orbital) 6, d (5 orbital) 10, dan f (7 orbital) 14. Contoh: dua elektron helium di 1s adalah (1, 0, 0, +½) dan (1, 0, 0, −½). Diagram ↑↑ dalam satu kotak melanggar larangan Pauli. Elektron di orbital yang berbeda boleh mempunyai spin yang sama.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.aturan_hund",
+   "title": "Aturan Hund: sendiri-sendiri dulu, spin sejajar",
+   "body": "Aturan Hund berlaku untuk orbital-orbital setingkat (berenergi sama), yaitu orbital dalam satu subkulit. Elektron mengisi orbital-orbital itu satu per satu dengan spin sejajar (searah) lebih dahulu; baru setelah setiap orbital berisi satu elektron, elektron berikutnya berpasangan. Susunan ini berenergi lebih rendah karena elektron yang berada di orbital berbeda saling tolak lebih lemah. Contoh: nitrogen (Z = 7) 2p³ digambar [↑][↑][↑], bukan [↑↓][↑][ ]. Oksigen (Z = 8) 2p⁴ digambar [↑↓][↑][↑]. Aturan Hund tidak berlaku antarsubkulit yang berbeda energinya: boron (Z = 5) tetap 1s² 2s² 2p¹, bukan 2s¹ 2p².",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.diagram_orbital",
+   "title": "Diagram orbital dan elektron tak berpasangan",
+   "body": "Cara menggambar diagram orbital (kotak): 1) Tulis konfigurasi elektron menurut urutan Aufbau. 2) Gambar satu kotak untuk setiap orbital: s satu kotak, p tiga kotak, d lima kotak, f tujuh kotak. 3) Isi kotak dengan panah: paling banyak dua panah berlawanan arah per kotak (Pauli); dalam satu subkulit, isi tiap kotak dengan satu panah searah dulu sebelum berpasangan (Hund). 4) Hitung panah tunggal: itulah elektron tak berpasangan. Subkulit yang penuh tidak punya elektron tak berpasangan, jadi cukup periksa subkulit yang belum penuh. Contoh: belerang (Z = 16) = 1s² 2s² 2p⁶ 3s² 3p⁴; 3p⁴ = [↑↓][↑][↑], jadi ada 2 elektron tak berpasangan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.konfigurasi_golongan_utama",
+   "title": "Menulis konfigurasi unsur golongan utama",
+   "body": "Langkah menulis konfigurasi elektron keadaan dasar: 1) Tentukan jumlah elektron (atom netral: sama dengan nomor atom Z). 2) Isi subkulit menurut urutan 1s 2s 2p 3s 3p 4s 3d 4p 5s …, dengan kapasitas s = 2, p = 6, d = 10. 3) Subkulit terakhir berisi sisa elektron. 4) Periksa: jumlah semua pangkat harus sama dengan Z. Contoh: klorin (Z = 17) = 1s² 2s² 2p⁶ 3s² 3p⁵. Untuk unsur golongan utama periode 4 setelah kalsium, jangan lupa 3d¹⁰: brom (Z = 35) = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁵ (2 + 2 + 6 + 2 + 6 + 2 + 10 + 5 = 35). Kalsium (Z = 20) = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s², dengan 3d masih kosong.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.konfigurasi_gas_mulia",
+   "title": "Konfigurasi singkat dengan inti gas mulia",
+   "body": "Konfigurasi panjang dapat disingkat dengan menulis lambang gas mulia sebelumnya dalam kurung siku untuk elektron inti: [He] = 2, [Ne] = 10, [Ar] = 18, [Kr] = 36, [Xe] = 54, [Rn] = 86 elektron. Caranya: pilih gas mulia dengan nomor atom terbesar yang masih lebih kecil daripada Z unsur itu, lalu tulis sisa elektronnya menurut urutan Aufbau. Contoh: belerang (Z = 16) = [Ne] 3s² 3p⁴, karena 16 − 10 = 6 elektron di luar inti. Kalium (Z = 19) = [Ar] 4s¹, bukan [Kr]. Arsen (Z = 33) = [Ar] 3d¹⁰ 4s² 4p³: 33 − 18 = 15 elektron, termasuk 3d¹⁰ yang sering terlupa. Elektron inti tetap ada; hanya tidak ditulis satu per satu.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.elektron_valensi",
+   "title": "Elektron valensi dan golongan",
+   "body": "Elektron valensi adalah elektron pada kulit terluar (n terbesar) yang ikut dalam pembentukan ikatan. Untuk unsur golongan utama, elektron valensi = elektron ns + np pada kulit terluar; elektron subkulit d yang penuh di bawahnya tidak dihitung. Jumlahnya sama dengan nomor golongan A: golongan 1 (IA) punya 1, golongan 2 (IIA) punya 2, golongan 13–18 (IIIA–VIIIA) punya 3–8 (nomor golongan dikurangi 10). Pengecualian: helium hanya punya 2 elektron valensi, tetapi diletakkan di golongan 18 karena kulitnya penuh. Unsur segolongan punya elektron valensi sama, sehingga sifat kimianya mirip. Contoh: Br (Z = 35) = [Ar] 3d¹⁰ 4s² 4p⁵ → 7 elektron valensi (4s² 4p⁵), golongan 17 (VIIA).",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.konfigurasi_ion_utama",
+   "title": "Konfigurasi ion golongan utama",
+   "body": "Ion negatif (anion) menerima elektron: elektron tambahan mengisi subkulit kosong berikutnya menurut Aufbau, biasanya melengkapi subkulit p terluar. Ion positif (kation) melepas elektron dari kulit terluar (n terbesar) lebih dulu, bukan dari kulit dalam. Hasilnya sering sama dengan konfigurasi gas mulia. Contoh: S (Z = 16) [Ne] 3s² 3p⁴ + 2e⁻ → S²⁻ = [Ne] 3s² 3p⁶ = [Ar]. Al (Z = 13) [Ne] 3s² 3p¹ − 3e⁻ → Al³⁺ = 1s² 2s² 2p⁶ = [Ne]. Untuk unsur blok p periode 4 ke bawah, subkulit d penuh tetap tinggal: Ga (Z = 31) [Ar] 3d¹⁰ 4s² 4p¹ melepas 4p¹ dan 4s² → Ga³⁺ = [Ar] 3d¹⁰. Jumlah elektron ion = Z − muatan (muatan negatif berarti ditambah).",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.konfigurasi_transisi",
+   "title": "Konfigurasi logam transisi Sc–Zn",
+   "body": "Setelah argon, elektron mengisi 4s dulu (K, Ca), baru kemudian 3d. Dari skandium (Z = 21) sampai seng (Z = 30), elektron tambahan masuk ke subkulit 3d, sedangkan 4s tetap berisi 2: bentuk umumnya [Ar] 3d^x 4s², dengan x = Z − 20. Contoh: Fe (Z = 26) = [Ar] 3d⁶ 4s²; Zn (Z = 30) = [Ar] 3d¹⁰ 4s². Penulisan [Ar] 3d⁶ 4s² (urut kulit) dan [Ar] 4s² 3d⁶ (urut pengisian) menyatakan konfigurasi yang sama. Ingat: kulit terluar tetap n = 4 (berisi 2 elektron 4s), walaupun 3d diisi belakangan. Dua pengecualian, Cr dan Cu, memiliki 4s¹.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.pengecualian_cr_cu",
+   "title": "Pengecualian: kromium dan tembaga",
+   "body": "Menurut urutan Aufbau, kromium (Z = 24) seharusnya [Ar] 3d⁴ 4s² dan tembaga (Z = 29) [Ar] 3d⁹ 4s². Kenyataannya: Cr = [Ar] 3d⁵ 4s¹ dan Cu = [Ar] 3d¹⁰ 4s¹. Satu elektron 4s pindah ke 3d karena energi 3d dan 4s sangat berdekatan, dan subkulit d yang terisi setengah (d⁵) atau penuh (d¹⁰) memberi kestabilan tambahan. Akibatnya Cr punya 6 elektron tak berpasangan dan Cu hanya punya 1 elektron di kulit terluar. Unsur tetangganya (V, Mn, Ni, Zn) tetap mengikuti Aufbau dengan 4s². Unsur segolongan yang lebih berat, Mo dan Ag, juga memiliki ns¹.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.konfigurasi_ion_transisi",
+   "title": "Ion logam transisi: 4s lepas dulu",
+   "body": "Saat logam transisi membentuk kation, elektron 4s dilepas lebih dulu, baru elektron 3d, walaupun 4s diisi lebih dulu pada atom netral. Setelah 3d terisi, elektron 4s berada di kulit terluar (n = 4) dan lebih mudah dilepas. Contoh: Fe (Z = 26) = [Ar] 3d⁶ 4s² → Fe²⁺ = [Ar] 3d⁶ → Fe³⁺ = [Ar] 3d⁵. Cu = [Ar] 3d¹⁰ 4s¹ → Cu⁺ = [Ar] 3d¹⁰ → Cu²⁺ = [Ar] 3d⁹. Cara cepat untuk ion bermuatan +2 atau lebih: jumlah elektron 3d = (Z − 18) − muatan. Contoh: Mn²⁺ (Z = 25): 25 − 18 − 2 = 5 → [Ar] 3d⁵. Jadi ion yang jumlah elektronnya sama belum tentu sama konfigurasinya: Ti²⁺ = [Ar] 3d², bukan [Ar] 4s².",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.bilangan_kuantum_elektron_terakhir",
+   "title": "Bilangan kuantum elektron terakhir",
+   "body": "Elektron terakhir adalah elektron yang terakhir masuk menurut Aufbau. Langkah: 1) subkulit terakhir memberi n dan l (s = 0, p = 1, d = 2, f = 3); 2) orbitalnya berlabel m = −l … +l dari kiri ke kanan; 3) menurut Hund, setiap orbital diisi satu elektron spin +½ (↑) dari kiri, lalu spin −½ (↓) memasangkan dari kiri. (Konvensi lazim di Indonesia; ikuti konvensi soal bila berbeda.) Contoh: S (Z = 16), 3p⁴: ↑↓ ↑ ↑ → elektron ke-4 di m = −1, spin ↓: n = 3, l = 1, m = −1, s = −½. Sebaliknya, n = 3, l = 2, m = 0, s = +½ berarti 3d³ → [Ar] 3d³ 4s² → Z = 23 (V). Untuk Fe, elektron terakhir ada di 3d, bukan 4s.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.letak_unsur_dari_konfigurasi",
+   "title": "Periode, golongan dan blok dari konfigurasi",
+   "body": "Dari konfigurasi elektron keadaan dasar: periode = bilangan kuantum utama (n) terbesar; blok = subkulit terakhir yang diisi menurut urutan Aufbau (s, p, d atau f). Golongan (IUPAC 1–18): blok s → jumlah elektron ns (golongan 1 atau 2); blok p → 10 + elektron ns + np (golongan 13–18); blok d → elektron ns + (n−1)d (golongan 3–12). Dalam sistem A/B: blok s dan p golongan A = elektron ns + np; blok d golongan B. Contoh: [Ar] 3d¹⁰ 4s² 4p⁵ → n terbesar 4 → periode 4; terakhir 4p → blok p; 2 + 5 = 7 → golongan 17 (VIIA). [Ar] 3d⁶ 4s² → periode 4, blok d, 6 + 2 = 8 → golongan 8 (VIIIB).",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.paramagnetik_diamagnetik",
+   "title": "Paramagnetik dan diamagnetik",
+   "body": "Zat paramagnetik memiliki satu atau lebih elektron tak berpasangan; spin elektron tak berpasangan itu membuat zat tertarik ke dalam medan magnet. Zat diamagnetik semua elektronnya berpasangan; zat ini sedikit ditolak oleh medan magnet. Cara menentukan: tulis konfigurasi (untuk ion, lepas atau tambah elektron dulu), gambar diagram orbital subkulit yang belum penuh menurut aturan Hund, lalu hitung elektron tak berpasangan. Jumlah elektron ganjil → pasti paramagnetik. Jumlah elektron genap belum tentu diamagnetik: atom O (2p⁴) punya 2 elektron tak berpasangan. Contoh: Zn²⁺ = [Ar] 3d¹⁰ diamagnetik; Fe³⁺ = [Ar] 3d⁵ paramagnetik dengan 5 elektron tak berpasangan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.momen_magnet_spin",
+   "title": "Momen magnet spin-only: μ = √(n(n + 2)) BM",
+   "body": "Besarnya sifat paramagnetik dinyatakan dengan momen magnet. Rumus spin-only: μ = √(n(n + 2)) BM (magneton Bohr), dengan n = jumlah elektron tak berpasangan. Langkah: tulis konfigurasi ion (ion logam transisi melepas elektron 4s dulu), isi orbital d menurut aturan Hund, hitung n, lalu masukkan ke rumus. Nilai yang sering muncul: n = 1 → 1,73 BM; n = 2 → 2,83; n = 3 → 3,87; n = 4 → 4,90; n = 5 → 5,92. Zat diamagnetik (n = 0) memiliki μ = 0. Contoh: Fe³⁺ = [Ar] 3d⁵ → n = 5 → μ = √35 = 5,92 BM. Sebaliknya, μ terukur 3,87 BM berarti ion itu memiliki 3 elektron tak berpasangan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.spesies_isoelektronik",
+   "title": "Spesies isoelektronik",
+   "body": "Spesies isoelektronik adalah atom atau ion yang jumlah elektronnya sama, sehingga konfigurasi elektronnya sama. Jumlah elektron = Z − muatan (kation kehilangan elektron, anion mendapat elektron). Contoh deret 10 elektron: O²⁻, F⁻, Ne, Na⁺, Mg²⁺, Al³⁺, semuanya 1s² 2s² 2p⁶. Deret 18 elektron: S²⁻, Cl⁻, Ar, K⁺, Ca²⁺. Walaupun konfigurasinya sama, jumlah protonnya berbeda. Makin besar Z, makin kuat inti menarik elektron yang sama banyaknya, sehingga jari-jari makin kecil: O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺. Sifat kimia spesies isoelektronik juga berbeda, karena muatan dan intinya berbeda.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.keadaan_tereksitasi",
+   "title": "Keadaan dasar, tereksitasi, atau tidak mungkin",
+   "body": "Konfigurasi keadaan dasar mengikuti Aufbau, Pauli dan Hund: energinya paling rendah. Konfigurasi tereksitasi memiliki jumlah elektron yang sama dan tetap mematuhi kapasitas subkulit, tetapi ada elektron di subkulit yang lebih tinggi sementara subkulit yang lebih rendah belum penuh. Contoh: Na keadaan dasar 1s² 2s² 2p⁶ 3s¹, tereksitasi 1s² 2s² 2p⁶ 3p¹. Konfigurasi tidak mungkin jika melebihi kapasitas subkulit (s maks 2, p maks 6, d maks 10, f maks 14), misalnya 2p⁷ atau 1s³, atau memakai subkulit yang tidak ada: 1p, 2d, 3f (ℓ harus lebih kecil dari n). Contoh: 1s² 2s¹ 2p¹ adalah Be tereksitasi; 1s² 2s² 2d¹ tidak mungkin.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.konfigurasi_periode_5_6",
+   "title": "Konfigurasi unsur periode 5 dan 6",
+   "body": "Periode 5 (Rb sampai Xe, Z = 37–54) mengisi 5s → 4d → 5p dengan inti [Kr]. Periode 6 (Cs sampai Rn, Z = 55–86) mengisi 6s → 4f → 5d → 6p dengan inti [Xe]; subkulit 4f diisi setelah 6s. Contoh: Sn (Z = 50) = [Kr] 4d¹⁰ 5s² 5p²; Pb (Z = 82) = [Xe] 4f¹⁴ 5d¹⁰ 6s² 6p². Periksa jumlahnya: 54 + 14 + 10 + 2 + 2 = 82. Elektron valensi unsur blok p hanya elektron ns dan np (Pb: 4), bukan elektron 4f dan 5d yang sudah penuh. Seperti Cr dan Cu, beberapa logam transisi periode 5 dan 6 menyimpang dari urutan Aufbau, misalnya Ag = [Kr] 4d¹⁰ 5s¹.",
+   "picture": null
+  },
+  {
+   "atom": "kim.konfigurasi.konfigurasi_lantanida",
+   "title": "Konfigurasi lantanida dan pengecualiannya",
+   "body": "Lantanida (La, Z = 57 sampai Lu, Z = 71) mengisi subkulit 4f. Sebagian besar berkonfigurasi [Xe]4fⁿ6s², misalnya Pr [Xe]4f³6s², Eu [Xe]4f⁷6s², Yb [Xe]4f¹⁴6s². Energi 4f dan 5d sangat dekat, sehingga ada pengecualian: La [Xe]5d¹6s² (bukan 4f¹), Ce [Xe]4f¹5d¹6s², dan Gd [Xe]4f⁷5d¹6s² (bukan 4f⁸6s², karena 4f⁷ setengah penuh lebih stabil). Lu [Xe]4f¹⁴5d¹6s² mengisi 5d setelah 4f penuh.\nIon: elektron 6s dilepas lebih dahulu, lalu 5d, baru 4f. Ion Ln³⁺ yang umum berkonfigurasi [Xe]4fⁿ. Contoh: Gd = [Xe]4f⁷5d¹6s² → Gd³⁺ = [Xe]4f⁷. Konfigurasi 4f⁰, 4f⁷, 4f¹⁴ istimewa stabil: Ce⁴⁺ ([Xe]), Eu²⁺ (4f⁷), Yb²⁺ (4f¹⁴).",
+   "picture": null
+  }
+ ]
+}

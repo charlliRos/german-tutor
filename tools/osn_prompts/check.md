@@ -24,7 +24,6 @@ Only after step 1:
 - Study cards: every fact right, one screen, teaches the atom.
 - Level: K atoms at OSN-K depth; a K-atom question lists no P atom.
 - Indonesian: correct and natural; numbers in Indonesian style (`1.000`, `1,5`).
-- Not copied from past OSN papers or textbooks.
 - Shape: B/S has 4 statements; MC has 5 options with exactly one right; `why` on every statement.
 
 ## Output

@@ -1,0 +1,2174 @@
+{
+ "items": [
+  {
+   "id": "kim.konfigurasi.prinsip_aufbau.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.prinsip_aufbau"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang prinsip Aufbau berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada keadaan dasar atom natrium (Z = 11), elektron ke-11 menempati subkulit 3s karena subkulit 1s, 2s, dan 2p sudah penuh.",
+     "truth": true,
+     "atom": "kim.konfigurasi.prinsip_aufbau",
+     "why": "1s, 2s, dan 2p memuat 2 + 2 + 6 = 10 elektron; subkulit berikutnya menurut urutan Aufbau adalah 3s, jadi Na = 1s² 2s² 2p⁶ 3s¹."
+    },
+    {
+     "text": "Menurut prinsip Aufbau, pada keadaan dasar elektron mengisi subkulit berenergi lebih rendah lebih dahulu sebelum mengisi subkulit berenergi lebih tinggi.",
+     "truth": true,
+     "atom": "kim.konfigurasi.prinsip_aufbau",
+     "why": "Itulah isi prinsip Aufbau: atom pada keadaan dasar memiliki energi serendah mungkin, sehingga subkulit terendah diisi lebih dulu."
+    },
+    {
+     "text": "Menurut prinsip Aufbau, kulit n = 3 harus terisi penuh dengan 18 elektron sebelum elektron mulai mengisi kulit n = 4.",
+     "truth": false,
+     "atom": "kim.konfigurasi.prinsip_aufbau",
+     "why": "Subkulit 4s berenergi lebih rendah daripada 3d, sehingga 4s terisi sebelum 3d. Kalium (Z = 19) sudah memiliki elektron di 4s padahal kulit n = 3 baru berisi 8 elektron.",
+     "true_version": "Subkulit 4s terisi sebelum 3d, sehingga kulit n = 4 mulai terisi ketika kulit n = 3 baru berisi 8 elektron (3s² 3p⁶).",
+     "misconception": "Kulit diisi penuh satu per satu menurut nomor kulit sebelum kulit berikutnya dimulai."
+    },
+    {
+     "text": "Menurut urutan Aufbau, subkulit 5p terisi sebelum subkulit 4d.",
+     "truth": false,
+     "atom": "kim.konfigurasi.prinsip_aufbau",
+     "why": "Urutannya 5s, 4d, lalu 5p. Menurut aturan n + l, 4d (4 + 2 = 6) dan 5p (5 + 1 = 6) bernilai sama, dan yang n-nya lebih kecil (4d) terisi lebih dahulu.",
+     "true_version": "Menurut urutan Aufbau, subkulit 4d terisi sebelum subkulit 5p (urutannya 5s, 4d, 5p).",
+     "misconception": "Setelah subkulit s selalu langsung diisi subkulit p dari kulit yang sama, seperti pada periode 2 dan 3."
+    }
+   ],
+   "explanation": "Prinsip Aufbau: subkulit diisi menurut energinya, dari yang terendah. Urutannya 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p …, sehingga urutan ini tidak sama dengan urutan nomor kulit: 4s mendahului 3d, dan 4d mendahului 5p."
+  },
+  {
+   "id": "kim.konfigurasi.prinsip_aufbau.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.prinsip_aufbau"
+   ],
+   "stem": "Konfigurasi elektron keadaan dasar atom kalium (Z = 19) menurut prinsip Aufbau adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹",
+     "misconception": "Subkulit 3d terisi sebelum 4s karena nomor kulitnya lebih kecil."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁵ 4s²",
+     "misconception": "Subkulit 4s berenergi begitu rendah sehingga terisi penuh sebelum 3p penuh."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4p¹",
+     "misconception": "Setelah subkulit p penuh, elektron berikutnya masuk ke subkulit p pada kulit berikutnya."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹"
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁷",
+     "misconception": "Subkulit p dapat memuat lebih dari enam elektron jika kulitnya belum penuh."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Sesudah 1s² 2s² 2p⁶ 3s² 3p⁶ (18 elektron), subkulit berenergi terendah berikutnya adalah 4s, bukan 3d. Jadi elektron ke-19 masuk ke 4s: K = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹."
+  },
+  {
+   "id": "kim.konfigurasi.prinsip_aufbau.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.prinsip_aufbau"
+   ],
+   "stem": "Menurut prinsip Aufbau, setelah subkulit 4p terisi penuh, elektron berikutnya menempati subkulit …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4d",
+     "misconception": "Semua subkulit kulit n = 4 harus terisi sebelum kulit n = 5 dimulai."
+    },
+    {
+     "text": "5s"
+    },
+    {
+     "text": "4f",
+     "misconception": "Subkulit 4f terisi segera setelah 4p karena berada di kulit yang sama."
+    },
+    {
+     "text": "5p",
+     "misconception": "Setelah subkulit p penuh, elektron langsung masuk ke subkulit p kulit berikutnya."
+    },
+    {
+     "text": "3d",
+     "misconception": "Subkulit 3d baru terisi setelah subkulit 4p penuh."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Urutan pengisiannya … 4s 3d 4p 5s 4d 5p … Subkulit 5s (n + l = 5) berenergi lebih rendah daripada 4d (n + l = 6), sehingga setelah 4p penuh elektron berikutnya masuk ke 5s."
+  },
+  {
+   "id": "kim.konfigurasi.larangan_pauli.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.larangan_pauli"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang larangan Pauli berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larangan Pauli melarang dua elektron dalam satu atom memiliki bilangan kuantum spin yang sama.",
+     "truth": false,
+     "atom": "kim.konfigurasi.larangan_pauli",
+     "why": "Yang dilarang adalah kesamaan keempat bilangan kuantum sekaligus. Elektron di orbital berbeda boleh memiliki spin sama, misalnya tiga elektron 2p nitrogen [↑][↑][↑].",
+     "true_version": "Larangan Pauli melarang dua elektron dalam satu atom memiliki keempat bilangan kuantum (n, l, m, s) yang sama; elektron di orbital yang berbeda boleh memiliki spin yang sama.",
+     "misconception": "Setiap elektron dalam satu atom harus memiliki spin yang berbeda dari elektron lain."
+    },
+    {
+     "text": "Dalam satu atom, set bilangan kuantum (n, l, m, s) = (3, 1, −1, −½) hanya dapat dimiliki oleh satu elektron.",
+     "truth": true,
+     "atom": "kim.konfigurasi.larangan_pauli",
+     "why": "Larangan Pauli melarang dua elektron dalam satu atom memiliki keempat bilangan kuantum yang sama, jadi setiap set lengkap (n, l, m, s) paling banyak dimiliki satu elektron."
+    },
+    {
+     "text": "Larangan Pauli menentukan urutan pengisian subkulit, misalnya subkulit 4s terisi sebelum 3d.",
+     "truth": false,
+     "atom": "kim.konfigurasi.larangan_pauli",
+     "why": "Urutan pengisian ditentukan oleh energi subkulit (prinsip Aufbau). Larangan Pauli hanya membatasi isi satu orbital.",
+     "true_version": "Urutan pengisian subkulit (4s sebelum 3d) ditentukan oleh prinsip Aufbau; larangan Pauli membatasi satu orbital berisi paling banyak dua elektron dengan spin berlawanan.",
+     "misconception": "Larangan Pauli adalah aturan tentang urutan pengisian subkulit."
+    },
+    {
+     "text": "Pada keadaan dasar atom berilium (Z = 4), keempat elektron menempati orbital 1s karena orbital itu berenergi paling rendah.",
+     "truth": false,
+     "atom": "kim.konfigurasi.larangan_pauli",
+     "why": "Satu orbital hanya dapat memuat dua elektron (spin +½ dan −½). Setelah 1s penuh, dua elektron sisanya masuk ke 2s: Be = 1s² 2s².",
+     "true_version": "Pada keadaan dasar atom berilium, dua elektron menempati 1s dan dua elektron menempati 2s (1s² 2s²), karena satu orbital memuat paling banyak dua elektron.",
+     "misconception": "Semua elektron dapat menumpuk di orbital berenergi terendah."
+    }
+   ],
+   "explanation": "Larangan Pauli: tidak ada dua elektron dalam satu atom yang keempat bilangan kuantumnya sama. Karena elektron dalam satu orbital sudah sama n, l, dan m, satu orbital memuat paling banyak dua elektron dengan spin berlawanan. Aturan ini tidak mengatur urutan pengisian, dan tidak melarang spin yang sama pada orbital berbeda."
+  },
+  {
+   "id": "kim.konfigurasi.larangan_pauli.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.larangan_pauli"
+   ],
+   "stem": "Gambaran isi orbital berikut yang melanggar larangan Pauli adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2p: [↑↓] [↑] [ ]",
+     "misconception": "Susunan yang melanggar aturan Hund dianggap melanggar larangan Pauli."
+    },
+    {
+     "text": "2s: [↑↓]",
+     "misconception": "Dua elektron dalam satu orbital selalu melanggar larangan Pauli."
+    },
+    {
+     "text": "1s: [↑↑]"
+    },
+    {
+     "text": "2p: [↑] [↑] [↑]",
+     "misconception": "Dua elektron dalam satu atom tidak boleh mempunyai spin yang sama."
+    },
+    {
+     "text": "3d: [↑↓] [↑↓] [↑↓] [↑↓] [↑↓]",
+     "misconception": "Subkulit tidak boleh memuat lebih dari delapan elektron."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dua elektron dalam orbital 1s sudah sama n = 1, l = 0, m = 0. Jika spinnya juga sama (↑↑), keempat bilangan kuantumnya sama, dan itu dilarang Pauli. Susunan [↑↓] [↑] [ ] hanya melanggar aturan Hund, bukan larangan Pauli."
+  },
+  {
+   "id": "kim.konfigurasi.larangan_pauli.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.larangan_pauli"
+   ],
+   "stem": "Menurut larangan Pauli, berapa jumlah maksimum elektron dalam satu atom yang dapat memiliki bilangan kuantum n = 2 dan s = +½?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2",
+     "misconception": "Hanya satu elektron per subkulit yang dapat memiliki spin tertentu."
+    },
+    {
+     "text": "8",
+     "misconception": "Semua elektron kulit n = 2 dihitung, tanpa memperhatikan syarat s = +½."
+    },
+    {
+     "text": "1",
+     "misconception": "Dalam satu kulit hanya satu elektron yang boleh memiliki spin +½."
+    },
+    {
+     "text": "3",
+     "misconception": "Hanya orbital 2p yang dihitung dan orbital 2s terlupa."
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kulit n = 2 memiliki 4 orbital (satu 2s dan tiga 2p). Setiap orbital dapat berisi satu elektron dengan s = +½ dan satu dengan s = −½. Jadi paling banyak 4 elektron yang memiliki n = 2 dan s = +½."
+  },
+  {
+   "id": "kim.konfigurasi.aturan_hund.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.aturan_hund"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang aturan Hund berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Menurut aturan Hund, tiga elektron 2p atom nitrogen boleh digambar [↑] [↓] [↑], asalkan tidak ada yang berpasangan.",
+     "truth": false,
+     "atom": "kim.konfigurasi.aturan_hund",
+     "why": "Aturan Hund juga menuntut elektron-elektron tunggal itu memiliki spin sejajar (searah), jadi nitrogen digambar [↑] [↑] [↑].",
+     "true_version": "Menurut aturan Hund, tiga elektron 2p atom nitrogen menempati tiga orbital berbeda dengan spin sejajar: [↑] [↑] [↑].",
+     "misconception": "Aturan Hund hanya meminta elektron tidak berpasangan; arah spinnya bebas."
+    },
+    {
+     "text": "Pada keadaan dasar atom karbon (Z = 6), dua elektron 2p menempati dua orbital 2p yang berbeda.",
+     "truth": true,
+     "atom": "kim.konfigurasi.aturan_hund",
+     "why": "Menurut aturan Hund, elektron dalam orbital setingkat mengisi orbital sendiri-sendiri dulu, jadi 2p² karbon digambar [↑][↑][ ]."
+    },
+    {
+     "text": "Pada keadaan dasar atom boron (Z = 5), aturan Hund membuat elektron tersebar menjadi 2s¹ 2p² agar lebih banyak elektron tak berpasangan.",
+     "truth": false,
+     "atom": "kim.konfigurasi.aturan_hund",
+     "why": "Aturan Hund hanya berlaku untuk orbital yang energinya sama (satu subkulit). Subkulit 2s berenergi lebih rendah daripada 2p, jadi 2s terisi penuh dulu: B = 1s² 2s² 2p¹.",
+     "true_version": "Pada keadaan dasar atom boron konfigurasinya 1s² 2s² 2p¹, karena aturan Hund hanya berlaku untuk orbital setingkat dalam satu subkulit.",
+     "misconception": "Aturan Hund juga berlaku antarsubkulit yang energinya berbeda."
+    },
+    {
+     "text": "Elektron yang mengisi orbital-orbital setingkat secara sendiri-sendiri saling tolak lebih lemah, sehingga susunan itu berenergi lebih rendah daripada susunan berpasangan.",
+     "truth": true,
+     "atom": "kim.konfigurasi.aturan_hund",
+     "why": "Elektron di orbital berbeda rata-rata lebih berjauhan, sehingga tolakannya lebih kecil; inilah alasan susunan menurut aturan Hund lebih stabil."
+    }
+   ],
+   "explanation": "Aturan Hund: dalam satu subkulit (orbital setingkat), elektron mengisi setiap orbital satu per satu dengan spin sejajar sebelum berpasangan, karena susunan ini berenergi paling rendah. Aturan ini tidak memindahkan elektron ke subkulit yang energinya lebih tinggi."
+  },
+  {
+   "id": "kim.konfigurasi.aturan_hund.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.aturan_hund"
+   ],
+   "stem": "Diagram orbital subkulit 2p atom oksigen (Z = 8) pada keadaan dasar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[↑↓] [↑] [↑]"
+    },
+    {
+     "text": "[↑↓] [↑↓] [ ]",
+     "misconception": "Elektron berpasangan dulu dalam satu orbital sebelum mengisi orbital lain."
+    },
+    {
+     "text": "[↑↓] [↑] [↓]",
+     "misconception": "Elektron tunggal dalam orbital setingkat boleh memiliki spin berlawanan."
+    },
+    {
+     "text": "[↑↑] [↑] [↑]",
+     "misconception": "Dua elektron dalam satu orbital boleh memiliki spin yang sama."
+    },
+    {
+     "text": "[↑] [↑] [↑] [↑]",
+     "misconception": "Subkulit p memiliki empat orbital sehingga keempat elektron dapat sendiri-sendiri."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Oksigen = 1s² 2s² 2p⁴. Tiga elektron pertama mengisi ketiga orbital 2p sendiri-sendiri dengan spin sejajar (Hund), lalu elektron keempat berpasangan dengan spin berlawanan (Pauli): [↑↓] [↑] [↑]."
+  },
+  {
+   "id": "kim.konfigurasi.aturan_hund.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.aturan_hund"
+   ],
+   "stem": "Mengapa pada keadaan dasar atom nitrogen ketiga elektron 2p menempati tiga orbital 2p yang berbeda dengan spin sejajar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Karena ketiga orbital 2p memiliki energi yang berbeda-beda",
+     "misconception": "Orbital dalam satu subkulit p memiliki energi berbeda sehingga diisi satu per satu."
+    },
+    {
+     "text": "Karena larangan Pauli melarang dua elektron berada di satu orbital",
+     "misconception": "Larangan Pauli melarang dua elektron menempati satu orbital."
+    },
+    {
+     "text": "Karena susunan itu memberi tolakan antarelektron terkecil"
+    },
+    {
+     "text": "Karena atom nitrogen harus membentuk tiga ikatan kovalen",
+     "misconception": "Jumlah ikatan yang dibentuk atom menentukan susunan elektron atom bebas."
+    },
+    {
+     "text": "Karena subkulit 2p harus terisi bersamaan dengan subkulit 2s",
+     "misconception": "Subkulit 2s dan 2p terisi secara bersamaan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ketiga orbital 2p setingkat. Elektron yang menempati orbital berbeda dengan spin sejajar saling tolak paling lemah, sehingga susunan ini berenergi paling rendah. Itulah isi aturan Hund. Larangan Pauli justru membolehkan dua elektron berspin berlawanan dalam satu orbital."
+  },
+  {
+   "id": "kim.konfigurasi.diagram_orbital.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.diagram_orbital"
+   ],
+   "stem": "Berapa jumlah elektron tak berpasangan pada atom klorin (Z = 17) dalam keadaan dasar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0",
+     "misconception": "Subkulit 3p⁵ dianggap sudah penuh sehingga semua elektronnya berpasangan."
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "3",
+     "misconception": "Jumlah orbital 3p dianggap sama dengan jumlah elektron tak berpasangan."
+    },
+    {
+     "text": "5",
+     "misconception": "Semua elektron pada subkulit yang belum penuh dihitung sebagai elektron tak berpasangan."
+    },
+    {
+     "text": "7",
+     "misconception": "Semua elektron valensi dianggap tak berpasangan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Cl = 1s² 2s² 2p⁶ 3s² 3p⁵. Subkulit yang penuh tidak punya elektron tak berpasangan. Lima elektron 3p digambar [↑↓] [↑↓] [↑]: tiga mengisi sendiri-sendiri, dua berikutnya berpasangan, sehingga tersisa 1 elektron tak berpasangan."
+  },
+  {
+   "id": "kim.konfigurasi.diagram_orbital.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.diagram_orbital"
+   ],
+   "stem": "Suatu unsur periode 3 memiliki nomor atom Z = {Z}. Gambarlah diagram orbitalnya pada keadaan dasar. Berapa jumlah elektron tak berpasangan atom itu?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Z": [
+      13,
+      17,
+      0
+     ]
+    },
+    "answer": "3 - abs(3 - (Z - 12))",
+    "steps": [
+     {
+      "text": "Konfigurasi: 1s² 2s² 2p⁶ 3s² sudah memuat 12 elektron, jadi elektron di subkulit 3p = {Z} − 12",
+      "expr": "Z - 12"
+     },
+     {
+      "text": "1s, 2s, 2p, dan 3s penuh (semua berpasangan). Isi tiga kotak 3p satu per satu dengan spin sejajar, baru berpasangan: tak berpasangan = 3 − |3 − ({Z} − 12)|",
+      "expr": "3 - abs(3 - (Z - 12))"
+     }
+    ],
+    "unit": "elektron",
+    "tolerance": 0.01
+   },
+   "explanation": "Hanya subkulit yang belum penuh (di sini 3p) yang dapat memiliki elektron tak berpasangan. Menurut aturan Hund, elektron ke-1 sampai ke-3 di 3p mengisi tiga orbital sendiri-sendiri; elektron ke-4 sampai ke-6 berpasangan. Jadi 3p¹ dan 3p⁵ memiliki 1, 3p² dan 3p⁴ memiliki 2, dan 3p³ memiliki 3 elektron tak berpasangan."
+  },
+  {
+   "id": "kim.konfigurasi.diagram_orbital.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.diagram_orbital"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang diagram orbital (kotak) atom pada keadaan dasar berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Atom magnesium (Z = 12) memiliki dua elektron tak berpasangan karena mempunyai dua elektron valensi.",
+     "truth": false,
+     "atom": "kim.konfigurasi.diagram_orbital",
+     "why": "Mg = 1s² 2s² 2p⁶ 3s². Kedua elektron valensi berada di satu orbital 3s dengan spin berlawanan [↑↓], jadi tidak ada elektron tak berpasangan.",
+     "true_version": "Atom magnesium tidak memiliki elektron tak berpasangan, karena kedua elektron valensinya berpasangan di orbital 3s.",
+     "misconception": "Jumlah elektron tak berpasangan sama dengan jumlah elektron valensi."
+    },
+    {
+     "text": "Dalam diagram orbital, subkulit 3d digambar dengan lima kotak karena subkulit d memiliki lima orbital.",
+     "truth": true,
+     "atom": "kim.konfigurasi.diagram_orbital",
+     "why": "Subkulit d (l = 2) memiliki 2l + 1 = 5 orbital, dan setiap orbital digambar sebagai satu kotak."
+    },
+    {
+     "text": "Diagram orbital atom fosfor (Z = 15) menunjukkan tiga elektron tak berpasangan, semuanya pada subkulit 3p.",
+     "truth": true,
+     "atom": "kim.konfigurasi.diagram_orbital",
+     "why": "P = 1s² 2s² 2p⁶ 3s² 3p³; tiga elektron 3p mengisi tiga orbital sendiri-sendiri: [↑] [↑] [↑]."
+    },
+    {
+     "text": "Atom silikon (Z = 14) dan atom belerang (Z = 16) memiliki jumlah elektron tak berpasangan yang sama.",
+     "truth": true,
+     "atom": "kim.konfigurasi.diagram_orbital",
+     "why": "Si 3p² = [↑] [↑] [ ] dan S 3p⁴ = [↑↓] [↑] [↑]; keduanya memiliki 2 elektron tak berpasangan."
+    }
+   ],
+   "explanation": "Diagram orbital memakai satu kotak per orbital (s 1, p 3, d 5, f 7), diisi menurut Aufbau, Pauli, dan Hund. Elektron tak berpasangan adalah panah tunggal; jumlahnya bergantung pada pengisian subkulit yang belum penuh, bukan pada jumlah elektron valensi."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_golongan_utama.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_golongan_utama"
+   ],
+   "stem": "Konfigurasi elektron keadaan dasar atom brom (Z = 35) adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p⁶ 4d⁹",
+     "misconception": "Subkulit 3d dilewati dan kulit n = 4 diisi berurutan s, p, d."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p⁶ 3d⁹",
+     "misconception": "Subkulit 4p terisi sebelum subkulit 3d."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ 3d¹⁰ 4p⁶",
+     "misconception": "Subkulit 4p harus penuh (oktet), sehingga satu elektron diambil dari 4s."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁵"
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁴ 5s¹",
+     "misconception": "Subkulit 5s mulai terisi sebelum subkulit 4p penuh."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Isi menurut urutan 1s 2s 2p 3s 3p 4s 3d 4p: 2 + 2 + 6 + 2 + 6 + 2 + 10 = 30 elektron sampai 3d, sisa 35 − 30 = 5 elektron masuk 4p. Jadi Br = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁵. Untuk unsur golongan utama periode 4 setelah kalsium, 3d¹⁰ jangan terlupa."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_golongan_utama.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_golongan_utama"
+   ],
+   "stem": "Atom suatu unsur golongan utama periode 3 memiliki nomor atom Z = {Z}. Tuliskan konfigurasi elektronnya pada keadaan dasar. Berapa jumlah seluruh elektron yang menempati subkulit p (semua kulit)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Z": [
+      13,
+      18,
+      0
+     ]
+    },
+    "answer": "6 + (Z - 12)",
+    "steps": [
+     {
+      "text": "Konfigurasi: 1s² 2s² 2p⁶ 3s² (12 elektron), sisanya masuk 3p: {Z} − 12 elektron",
+      "expr": "Z - 12"
+     },
+     {
+      "text": "Elektron p = 6 (2p) + ({Z} − 12) (3p)",
+      "expr": "6 + (Z - 12)"
+     }
+    ],
+    "unit": "elektron",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk unsur periode 3 golongan 13 sampai 18, konfigurasinya 1s² 2s² 2p⁶ 3s² 3pˣ dengan x = Z − 12. Elektron p terdapat di 2p (selalu 6, penuh) dan di 3p, jadi jumlahnya 6 + (Z − 12) = Z − 6."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_golongan_utama.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_golongan_utama"
+   ],
+   "stem": "Berapa jumlah elektron pada kulit ketiga (n = 3) atom kalsium (Z = 20) dalam keadaan dasar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "2",
+     "misconception": "Hanya elektron subkulit 3s yang dihitung sebagai elektron kulit ketiga."
+    },
+    {
+     "text": "10",
+     "misconception": "Dua elektron terakhir kalsium masuk ke 3d, bukan 4s."
+    },
+    {
+     "text": "18",
+     "misconception": "Kulit ketiga selalu terisi penuh dengan 18 elektron sebelum kulit keempat terisi."
+    },
+    {
+     "text": "6",
+     "misconception": "Hanya elektron subkulit 3p yang dihitung sebagai elektron kulit ketiga."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Ca = 1s² 2s² 2p⁶ 3s² 3p⁶ 4s². Dua elektron terakhir masuk 4s karena 4s berenergi lebih rendah daripada 3d. Kulit n = 3 berisi 3s² 3p⁶ = 8 elektron, dan 3d masih kosong."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_gas_mulia.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_gas_mulia"
+   ],
+   "stem": "Konfigurasi elektron singkat atom selenium (Z = 34) pada keadaan dasar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[Ar] 4s² 4p⁴",
+     "misconception": "Elektron 3d¹⁰ tidak perlu ditulis karena unsur golongan utama tidak mempunyai elektron d."
+    },
+    {
+     "text": "[Kr] 4s² 4p⁴",
+     "misconception": "Inti yang dipakai adalah gas mulia pada periode yang sama dengan unsur itu."
+    },
+    {
+     "text": "[Ar] 4s² 4p⁶ 3d⁸",
+     "misconception": "Subkulit 4p terisi sebelum subkulit 3d."
+    },
+    {
+     "text": "[Ne] 3d¹⁰ 4s² 4p⁴",
+     "misconception": "Lambang [Ne] sudah mencakup semua elektron kulit pertama sampai ketiga."
+    },
+    {
+     "text": "[Ar] 3d¹⁰ 4s² 4p⁴"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Gas mulia sebelum selenium adalah argon (Z = 18), jadi ada 34 − 18 = 16 elektron di luar [Ar]. Menurut urutan 4s 3d 4p: 4s² (2), 3d¹⁰ (10), dan 4p⁴ (4), jumlahnya 16. Jadi Se = [Ar] 3d¹⁰ 4s² 4p⁴ (boleh juga ditulis [Ar] 4s² 3d¹⁰ 4p⁴)."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_gas_mulia.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_gas_mulia"
+   ],
+   "stem": "Atom unsur golongan utama periode 4 bernomor atom Z = {Z} ditulis dengan konfigurasi singkat berinti [Ar]. Berapa jumlah elektron yang ditulis di luar lambang [Ar]?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Z": [
+      31,
+      35,
+      0
+     ]
+    },
+    "answer": "Z - 18",
+    "steps": [
+     {
+      "text": "[Ar] mewakili 18 elektron: 1s² 2s² 2p⁶ 3s² 3p⁶",
+      "expr": "18"
+     },
+     {
+      "text": "Elektron di luar [Ar] = {Z} − 18, yaitu 3d¹⁰ 4s² dan 4p dengan {Z} − 30 elektron",
+      "expr": "Z - 18"
+     }
+    ],
+    "unit": "elektron",
+    "tolerance": 0.01
+   },
+   "explanation": "Lambang [Ar] menggantikan 18 elektron inti. Semua elektron selebihnya ditulis di belakangnya, termasuk 3d¹⁰ yang sudah terisi pada unsur golongan 13 sampai 17 periode 4. Contoh: Ga (Z = 31) = [Ar] 3d¹⁰ 4s² 4p¹, dengan 13 elektron di luar [Ar]."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_gas_mulia.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_gas_mulia"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang konfigurasi elektron singkat dengan inti gas mulia berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Konfigurasi singkat hanya menuliskan elektron di luar inti gas mulia; elektron inti tetap ada, hanya tidak ditulis satu per satu.",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_gas_mulia",
+     "why": "Lambang gas mulia dalam kurung siku adalah singkatan untuk seluruh susunan elektron gas mulia itu, misalnya [Ne] = 1s² 2s² 2p⁶."
+    },
+    {
+     "text": "Konfigurasi singkat atom kalium (Z = 19) ditulis [Kr] 4s¹, karena inti yang dipakai adalah gas mulia yang seperiode dengan kalium.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_gas_mulia",
+     "why": "Inti yang dipakai adalah gas mulia sebelumnya, yang nomor atomnya lebih kecil. Kripton (Z = 36) memiliki lebih banyak elektron daripada kalium, jadi kalium = [Ar] 4s¹.",
+     "true_version": "Konfigurasi singkat atom kalium adalah [Ar] 4s¹, karena inti yang dipakai adalah gas mulia sebelumnya (argon, Z = 18).",
+     "misconception": "Inti konfigurasi singkat adalah gas mulia yang seperiode dengan unsur itu."
+    },
+    {
+     "text": "Konfigurasi singkat atom aluminium (Z = 13) adalah [Ne] 3s² 3p¹.",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_gas_mulia",
+     "why": "[Ne] mewakili 10 elektron, dan 13 − 10 = 3 elektron sisanya mengisi 3s² 3p¹."
+    },
+    {
+     "text": "Konfigurasi [Ar] 4s² 4p³ menyatakan keadaan dasar atom arsen (Z = 33).",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_gas_mulia",
+     "why": "[Ar] 4s² 4p³ hanya memuat 18 + 5 = 23 elektron. Arsen memerlukan 33 − 18 = 15 elektron di luar [Ar], termasuk 3d¹⁰.",
+     "true_version": "Konfigurasi singkat keadaan dasar atom arsen adalah [Ar] 3d¹⁰ 4s² 4p³.",
+     "misconception": "Unsur golongan utama periode 4 tidak perlu menuliskan elektron 3d dalam konfigurasinya."
+    }
+   ],
+   "explanation": "Pada konfigurasi singkat, tuliskan lambang gas mulia sebelumnya (nomor atom terbesar yang masih lebih kecil daripada Z) lalu semua elektron sisanya. Periksa selalu: jumlah elektron inti ditambah elektron yang ditulis harus sama dengan Z; untuk unsur golongan 13 sampai 18 periode 4, 3d¹⁰ ikut ditulis."
+  },
+  {
+   "id": "kim.konfigurasi.elektron_valensi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.elektron_valensi"
+   ],
+   "exam_only": false,
+   "stem": "Berapa jumlah elektron valensi atom fosfor (Z = 15)?",
+   "options": [
+    {
+     "text": "3",
+     "misconception": "Hanya elektron pada subkulit p terluar (3p³) yang dihitung sebagai elektron valensi."
+    },
+    {
+     "text": "2",
+     "misconception": "Hanya elektron pada subkulit s terluar (3s²) yang dihitung sebagai elektron valensi."
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "15",
+     "misconception": "Semua elektron atom dianggap elektron valensi."
+    },
+    {
+     "text": "8",
+     "misconception": "Setiap atom dianggap memiliki 8 elektron valensi menurut aturan oktet."
+    }
+   ],
+   "answer": "C",
+   "explanation": "P = 1s² 2s² 2p⁶ 3s² 3p³. Kulit terluarnya n = 3 berisi 3s² 3p³, jadi elektron valensinya 2 + 3 = 5. Itu sebabnya fosfor berada di golongan 15 (VA)."
+  },
+  {
+   "id": "kim.konfigurasi.elektron_valensi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.elektron_valensi"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang elektron valensi berikut.",
+   "statements": [
+    {
+     "text": "Natrium (Z = 11) dan magnesium (Z = 12) memiliki jumlah elektron valensi yang sama karena keduanya berada di periode 3.",
+     "truth": false,
+     "atom": "kim.konfigurasi.elektron_valensi",
+     "why": "Periode yang sama berarti jumlah kulit sama, bukan elektron valensi sama: Na = [Ne] 3s¹ (1 elektron valensi), Mg = [Ne] 3s² (2 elektron valensi).",
+     "true_version": "Natrium (Z = 11) memiliki 1 elektron valensi dan magnesium (Z = 12) memiliki 2; yang sama dari keduanya adalah jumlah kulit, yaitu 3.",
+     "misconception": "Unsur seperiode memiliki jumlah elektron valensi yang sama."
+    },
+    {
+     "text": "Atom klorin (Z = 17) memiliki 17 elektron valensi, karena semua elektron atom dapat ikut dalam reaksi kimia.",
+     "truth": false,
+     "atom": "kim.konfigurasi.elektron_valensi",
+     "why": "Hanya elektron kulit terluar (3s² 3p⁵) yang menjadi elektron valensi; elektron kulit dalam terikat kuat dan tidak ikut berikatan.",
+     "true_version": "Atom klorin (Z = 17) memiliki 7 elektron valensi, yaitu 3s² 3p⁵ pada kulit terluarnya.",
+     "misconception": "Semua elektron dalam atom adalah elektron valensi."
+    },
+    {
+     "text": "Helium diletakkan di golongan 18 (VIIIA) walaupun atomnya hanya memiliki 2 elektron valensi.",
+     "truth": true,
+     "atom": "kim.konfigurasi.elektron_valensi",
+     "why": "He = 1s²: kulit n = 1 sudah penuh dengan 2 elektron, sehingga sifatnya stabil seperti gas mulia lain dan diletakkan di golongan 18."
+    },
+    {
+     "text": "Unsur-unsur dalam satu golongan utama memiliki jumlah elektron valensi yang sama, sehingga sifat kimianya mirip.",
+     "truth": true,
+     "atom": "kim.konfigurasi.elektron_valensi",
+     "why": "Sifat kimia terutama ditentukan oleh elektron valensi; unsur segolongan utama punya konfigurasi kulit terluar yang sama (mis. ns¹ untuk golongan 1)."
+    }
+   ],
+   "explanation": "Elektron valensi adalah elektron kulit terluar. Unsur segolongan utama punya elektron valensi yang sama (dan sifat mirip); unsur seperiode punya jumlah kulit yang sama. Helium (2 elektron valensi) adalah pengecualian penempatan di golongan 18."
+  },
+  {
+   "id": "kim.konfigurasi.elektron_valensi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.elektron_valensi"
+   ],
+   "exam_only": false,
+   "stem": "Unsur manakah yang sifat kimianya paling mirip dengan oksigen (Z = 8)?",
+   "options": [
+    {
+     "text": "Unsur dengan Z = 16"
+    },
+    {
+     "text": "Unsur dengan Z = 9",
+     "misconception": "Unsur yang nomor atomnya berdekatan (tetangga seperiode) dianggap paling mirip sifatnya."
+    },
+    {
+     "text": "Unsur dengan Z = 10",
+     "misconception": "Unsur dalam periode yang sama dianggap bersifat mirip karena jumlah kulitnya sama."
+    },
+    {
+     "text": "Unsur dengan Z = 18",
+     "misconception": "Unsur yang memiliki 8 elektron di kulit terluar dianggap mirip oksigen karena nomor atom oksigen 8."
+    },
+    {
+     "text": "Unsur dengan Z = 14",
+     "misconception": "Kemiripan sifat dianggap ditentukan oleh jumlah kulit atau besarnya atom, bukan oleh elektron valensi."
+    }
+   ],
+   "answer": "A",
+   "explanation": "O = 1s² 2s² 2p⁴ memiliki 6 elektron valensi. Unsur Z = 16 (belerang) = [Ne] 3s² 3p⁴ juga memiliki 6 elektron valensi, sehingga segolongan (golongan 16/VIA) dan sifatnya mirip. Z = 9 punya 7, Z = 10 dan Z = 18 punya 8, Z = 14 punya 4 elektron valensi."
+  },
+  {
+   "id": "kim.konfigurasi.elektron_valensi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.elektron_valensi"
+   ],
+   "exam_only": false,
+   "stem": "Atom brom (Z = 35) berkonfigurasi [Ar] 3d¹⁰ 4s² 4p⁵. Berapa jumlah elektron valensinya?",
+   "options": [
+    {
+     "text": "17",
+     "misconception": "Elektron 3d¹⁰ ikut dihitung sebagai elektron valensi karena ditulis di belakang [Ar]."
+    },
+    {
+     "text": "5",
+     "misconception": "Hanya elektron pada subkulit terakhir (4p⁵) yang dihitung sebagai elektron valensi."
+    },
+    {
+     "text": "35",
+     "misconception": "Semua elektron atom dianggap elektron valensi."
+    },
+    {
+     "text": "1",
+     "misconception": "Elektron valensi dianggap banyaknya elektron yang kurang untuk mencapai oktet."
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kulit terluar brom adalah n = 4: 4s² 4p⁵, jadi elektron valensinya 7 dan brom berada di golongan 17 (VIIA). Subkulit 3d¹⁰ yang penuh berada di kulit n = 3 dan tidak dihitung sebagai elektron valensi unsur golongan utama."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_ion_utama.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_ion_utama"
+   ],
+   "exam_only": false,
+   "stem": "Konfigurasi elektron ion Al³⁺ (Z Al = 13) adalah …",
+   "options": [
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁴",
+     "misconception": "Muatan positif dianggap berarti atom menerima elektron."
+    },
+    {
+     "text": "1s² 2s² 2p⁶"
+    },
+    {
+     "text": "1s² 2s² 2p³ 3s² 3p¹",
+     "misconception": "Kation dianggap melepas elektron dari kulit dalam (2p), bukan dari kulit terluar."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p¹",
+     "misconception": "Pembentukan ion dianggap tidak mengubah konfigurasi elektron; hanya muatannya yang berubah."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s²",
+     "misconception": "Kation dianggap hanya melepas elektron dari subkulit p terluar, sedangkan elektron s terluar tetap tinggal."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Al = 1s² 2s² 2p⁶ 3s² 3p¹ (13 elektron). Al³⁺ melepas 3 elektron dari kulit terluar n = 3 (3p¹ lalu 3s²), sehingga tersisa 10 elektron: 1s² 2s² 2p⁶, sama dengan neon."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_ion_utama.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_ion_utama"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang konfigurasi elektron ion berikut.",
+   "statements": [
+    {
+     "text": "Ion Mg²⁺ (Z Mg = 12) memiliki 14 elektron.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_ion_utama",
+     "why": "Muatan 2+ berarti atom melepas 2 elektron: 12 − 2 = 10 elektron (1s² 2s² 2p⁶).",
+     "true_version": "Ion Mg²⁺ (Z Mg = 12) memiliki 10 elektron, dengan konfigurasi 1s² 2s² 2p⁶.",
+     "misconception": "Muatan positif pada ion berarti atom menerima elektron."
+    },
+    {
+     "text": "Ion Ga³⁺ (Z Ga = 31) berkonfigurasi [Ar] 3d⁸ 4s², karena elektron dilepas dengan urutan kebalikan pengisian Aufbau: 4p dulu, lalu 3d.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_ion_utama",
+     "why": "Kation melepas elektron dari kulit terluar (n = 4): Ga = [Ar] 3d¹⁰ 4s² 4p¹ melepas 4p¹ dan 4s², sehingga Ga³⁺ = [Ar] 3d¹⁰.",
+     "true_version": "Ion Ga³⁺ (Z Ga = 31) berkonfigurasi [Ar] 3d¹⁰, karena ketiga elektron dilepas dari kulit terluar n = 4 (4p¹ dan 4s²).",
+     "misconception": "Kation melepas elektron dengan urutan kebalikan dari urutan pengisian Aufbau."
+    },
+    {
+     "text": "Ion F⁻ (Z F = 9) berkonfigurasi 1s² 2s² 2p⁵ 3s¹, karena elektron tambahan menempati kulit baru.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_ion_utama",
+     "why": "Subkulit 2p fluorin masih punya satu tempat kosong, jadi elektron tambahan masuk ke 2p: F⁻ = 1s² 2s² 2p⁶.",
+     "true_version": "Ion F⁻ (Z F = 9) berkonfigurasi 1s² 2s² 2p⁶, karena elektron tambahan melengkapi subkulit 2p.",
+     "misconception": "Elektron yang diterima anion selalu menempati kulit baru di luar kulit terluar atom."
+    },
+    {
+     "text": "Ion Ca²⁺ (Z Ca = 20) berkonfigurasi 1s² 2s² 2p⁶ 3s² 3p⁶, karena atom kalsium melepas kedua elektron 4s-nya.",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_ion_utama",
+     "why": "Ca = [Ar] 4s²; kedua elektron kulit terluar (4s²) dilepas sehingga Ca²⁺ = [Ar] = 1s² 2s² 2p⁶ 3s² 3p⁶."
+    }
+   ],
+   "explanation": "Anion: elektron tambahan mengisi tempat kosong berikutnya menurut Aufbau (biasanya melengkapi subkulit p terluar). Kation: elektron dilepas dari kulit dengan n terbesar lebih dulu; subkulit d penuh di kulit dalam tetap tinggal. Jumlah elektron ion = Z − muatan."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_ion_utama.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_ion_utama"
+   ],
+   "exam_only": false,
+   "stem": "Berapa mol elektron yang terdapat dalam {m} g ion sulfida, S²⁻? (Z S = 16; Ar S = 32; massa elektron tambahan diabaikan)",
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      20,
+      0
+     ]
+    },
+    "answer": "18 * m / 32",
+    "steps": [
+     {
+      "text": "Atom S punya 16 elektron; S²⁻ menerima 2 elektron: 16 + 2 = 18 elektron per ion (1s² 2s² 2p⁶ 3s² 3p⁶)",
+      "expr": "16 + 2"
+     },
+     {
+      "text": "Mol ion S²⁻ = {m} / 32 mol",
+      "expr": "m / 32"
+     },
+     {
+      "text": "Mol elektron = 18 × {m} / 32 mol",
+      "expr": "18 * m / 32"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "S = [Ne] 3s² 3p⁴. Sebagai anion 2−, belerang menerima 2 elektron yang melengkapi 3p menjadi 3p⁶, jadi setiap ion S²⁻ berisi 18 elektron (sama dengan argon). Mol elektron = 18 × mol ion."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_ion_utama.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_ion_utama"
+   ],
+   "exam_only": false,
+   "stem": "Konfigurasi elektron ion bromida, Br⁻ (Z Br = 35), adalah …",
+   "options": [
+    {
+     "text": "[Ar] 3d¹⁰ 4s² 4p⁵ 5s¹",
+     "misconception": "Elektron yang diterima anion selalu menempati kulit baru."
+    },
+    {
+     "text": "[Ar] 4s² 4p⁶",
+     "misconception": "Subkulit 3d dianggap hanya terisi pada logam transisi, sehingga tidak ditulis untuk unsur golongan utama."
+    },
+    {
+     "text": "[Ar] 3d¹⁰ 4s² 4p⁴",
+     "misconception": "Muatan negatif dianggap berarti atom melepas elektron."
+    },
+    {
+     "text": "[Ar] 3d¹⁰ 4s² 4p⁶"
+    },
+    {
+     "text": "[Ar] 3d¹⁰ 4s² 4p⁵",
+     "misconception": "Pembentukan ion dianggap tidak mengubah konfigurasi elektron atom."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Br = [Ar] 3d¹⁰ 4s² 4p⁵ (35 elektron). Br⁻ menerima 1 elektron yang melengkapi 4p, sehingga Br⁻ = [Ar] 3d¹⁰ 4s² 4p⁶ = [Kr] (36 elektron)."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_transisi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_transisi"
+   ],
+   "exam_only": false,
+   "stem": "Konfigurasi elektron atom kobalt (Z = 27) pada keadaan dasar adalah …",
+   "options": [
+    {
+     "text": "[Ar] 3d⁷ 4s²"
+    },
+    {
+     "text": "[Ar] 3d⁹",
+     "misconception": "Semua elektron sesudah argon dianggap masuk ke 3d karena kulit 3 lebih rendah daripada kulit 4."
+    },
+    {
+     "text": "[Ar] 4s² 4p⁶ 5s¹",
+     "misconception": "Sesudah 4s, elektron dianggap langsung mengisi 4p dan 5s, melewati subkulit 3d."
+    },
+    {
+     "text": "[Ar] 3d⁸ 4s¹",
+     "misconception": "Semua logam transisi dianggap memiliki 4s¹ seperti kromium dan tembaga."
+    },
+    {
+     "text": "[Ar] 3d⁵ 4s² 4p²",
+     "misconception": "Subkulit 3d dianggap berhenti di 3d⁵ (setengah penuh), lalu elektron berikutnya masuk 4p."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Sesudah [Ar], 4s diisi dulu (2 elektron), lalu 3d. Co punya 27 − 18 = 9 elektron di luar [Ar]: 2 di 4s dan 7 di 3d, jadi Co = [Ar] 3d⁷ 4s²."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_transisi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_transisi"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang konfigurasi elektron logam transisi baris pertama berikut.",
+   "statements": [
+    {
+     "text": "Atom nikel (Z = 28) berkonfigurasi [Ar] 3d¹⁰, karena subkulit 3d lebih rendah energinya sehingga diisi penuh sebelum 4s.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_transisi",
+     "why": "Pada atom netral, 4s terisi lebih dulu; Ni punya 10 elektron di luar [Ar]: 4s² dan 3d⁸.",
+     "true_version": "Atom nikel (Z = 28) berkonfigurasi [Ar] 3d⁸ 4s².",
+     "misconception": "Pada atom netral, subkulit 3d terisi penuh sebelum subkulit 4s."
+    },
+    {
+     "text": "Atom vanadium (Z = 23) memiliki 3 elektron pada kulit terluarnya.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_transisi",
+     "why": "V = [Ar] 3d³ 4s²: kulit terluar adalah n = 4 yang berisi 2 elektron (4s²); ketiga elektron 3d berada di kulit n = 3.",
+     "true_version": "Atom vanadium (Z = 23) memiliki 2 elektron pada kulit terluarnya (4s²); 3 elektronnya yang lain berada di subkulit 3d.",
+     "misconception": "Elektron 3d dianggap berada di kulit terluar karena diisi paling akhir."
+    },
+    {
+     "text": "Konfigurasi atom besi (Z = 26) dapat ditulis [Ar] 3d⁶ 4s² maupun [Ar] 4s² 3d⁶; keduanya menyatakan konfigurasi yang sama.",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_transisi",
+     "why": "Yang pertama diurutkan menurut kulit, yang kedua menurut urutan pengisian; isi setiap subkulit sama (3d⁶ dan 4s²)."
+    },
+    {
+     "text": "Pada atom skandium (Z = 21), subkulit 4s sudah terisi penuh sebelum elektron mulai menempati subkulit 3d.",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_transisi",
+     "why": "Sc = [Ar] 3d¹ 4s²: 4s (energi lebih rendah pada pengisian) terisi 2 elektron dulu, baru elektron ke-21 masuk 3d."
+    }
+   ],
+   "explanation": "Untuk Sc–Zn (kecuali Cr dan Cu), 4s terisi 2 elektron dulu, lalu 3d menampung Z − 20 elektron: [Ar] 3d^x 4s². Kulit terluar tetap n = 4, walaupun subkulit yang terakhir diisi adalah 3d."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_transisi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_transisi"
+   ],
+   "exam_only": false,
+   "stem": "Suatu unsur transisi periode 4 bernomor atom {Z} mengikuti urutan Aufbau biasa (bukan Cr atau Cu). Berapa elektron yang menempati subkulit 3d pada atomnya dalam keadaan dasar?",
+   "template": {
+    "vars": {
+     "Z": [
+      25,
+      28,
+      0
+     ]
+    },
+    "answer": "Z - 20",
+    "steps": [
+     {
+      "text": "Inti [Ar] berisi 18 elektron",
+      "expr": "18"
+     },
+     {
+      "text": "Subkulit 4s terisi lebih dulu: 2 elektron",
+      "expr": "2"
+     },
+     {
+      "text": "Elektron 3d = {Z} − 18 − 2",
+      "expr": "Z - 20"
+     }
+    ],
+    "unit": "elektron",
+    "tolerance": 0.01
+   },
+   "explanation": "Konfigurasi unsur ini berbentuk [Ar] 3d^x 4s²: 18 elektron di inti argon, 2 elektron di 4s, sisanya di 3d. Misalnya Mn (Z = 25) = [Ar] 3d⁵ 4s² dan Ni (Z = 28) = [Ar] 3d⁸ 4s²."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_transisi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_transisi"
+   ],
+   "exam_only": false,
+   "stem": "Berapa elektron yang menempati kulit ketiga (n = 3) pada atom besi (Z = 26)?",
+   "options": [
+    {
+     "text": "18",
+     "misconception": "Kulit ketiga dianggap terisi penuh (2n² = 18) sebelum kulit keempat mulai terisi."
+    },
+    {
+     "text": "8",
+     "misconception": "Kulit ketiga dianggap hanya terdiri atas 3s dan 3p, sehingga paling banyak berisi 8 elektron."
+    },
+    {
+     "text": "6",
+     "misconception": "Hanya elektron 3d yang dihitung, padahal 3s dan 3p juga termasuk kulit ketiga."
+    },
+    {
+     "text": "16",
+     "misconception": "Elektron 4s ikut dihitung sebagai bagian kulit ketiga karena terisi bersama 3d."
+    },
+    {
+     "text": "14"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Fe = 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s². Kulit n = 3 berisi 3s² + 3p⁶ + 3d⁶ = 14 elektron; 2 elektron 4s berada di kulit n = 4."
+  },
+  {
+   "id": "kim.konfigurasi.pengecualian_cr_cu.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.pengecualian_cr_cu"
+   ],
+   "exam_only": false,
+   "stem": "Pasangan konfigurasi elektron keadaan dasar yang benar untuk kromium (Z = 24) dan tembaga (Z = 29) adalah …",
+   "options": [
+    {
+     "text": "Cr: [Ar] 3d⁴ 4s²; Cu: [Ar] 3d⁹ 4s²",
+     "misconception": "Urutan Aufbau dianggap berlaku tanpa pengecualian."
+    },
+    {
+     "text": "Cr: [Ar] 3d⁵ 4s¹; Cu: [Ar] 3d⁹ 4s²",
+     "misconception": "Hanya subkulit d setengah penuh yang dianggap memberi kestabilan khusus, subkulit d penuh tidak."
+    },
+    {
+     "text": "Cr: [Ar] 3d⁴ 4s²; Cu: [Ar] 3d¹⁰ 4s¹",
+     "misconception": "Hanya subkulit d penuh yang dianggap memberi kestabilan khusus, subkulit d setengah penuh tidak."
+    },
+    {
+     "text": "Cr: [Ar] 3d⁵ 4s¹; Cu: [Ar] 3d¹⁰ 4s¹"
+    },
+    {
+     "text": "Cr: [Ar] 3d⁶; Cu: [Ar] 3d¹⁰ 4s¹",
+     "misconception": "Pada kromium kedua elektron 4s dianggap pindah ke 3d karena 3d berenergi lebih rendah."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada Cr dan Cu satu elektron 4s pindah ke 3d, karena energi 3d dan 4s sangat berdekatan dan subkulit d⁵ (setengah penuh) maupun d¹⁰ (penuh) lebih stabil. Jadi Cr = [Ar] 3d⁵ 4s¹ dan Cu = [Ar] 3d¹⁰ 4s¹."
+  },
+  {
+   "id": "kim.konfigurasi.pengecualian_cr_cu.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.pengecualian_cr_cu"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengecualian konfigurasi elektron pada logam transisi baris pertama berikut.",
+   "statements": [
+    {
+     "text": "Atom tembaga (Z = 29) hanya memiliki satu elektron pada kulit terluarnya (n = 4).",
+     "truth": true,
+     "atom": "kim.konfigurasi.pengecualian_cr_cu",
+     "why": "Cu = [Ar] 3d¹⁰ 4s¹: kulit n = 4 hanya berisi elektron 4s¹."
+    },
+    {
+     "text": "Seng (Z = 30) bukan pengecualian: konfigurasinya [Ar] 3d¹⁰ 4s² mengikuti urutan Aufbau biasa.",
+     "truth": true,
+     "atom": "kim.konfigurasi.pengecualian_cr_cu",
+     "why": "Zn punya 12 elektron di luar [Ar]; 4s² dan 3d¹⁰ keduanya penuh tanpa perlu memindahkan elektron."
+    },
+    {
+     "text": "Vanadium (Z = 23) juga merupakan pengecualian, dengan konfigurasi [Ar] 3d⁴ 4s¹.",
+     "truth": false,
+     "atom": "kim.konfigurasi.pengecualian_cr_cu",
+     "why": "Vanadium mengikuti Aufbau: [Ar] 3d³ 4s². Memindahkan satu elektron 4s tidak menghasilkan d⁵ atau d¹⁰, jadi tidak ada keuntungan kestabilan.",
+     "true_version": "Vanadium (Z = 23) mengikuti urutan Aufbau, dengan konfigurasi [Ar] 3d³ 4s².",
+     "misconception": "Unsur transisi di sekitar kromium juga memindahkan elektron 4s ke 3d, walaupun tidak menghasilkan d⁵ atau d¹⁰."
+    },
+    {
+     "text": "Kromium (Z = 24) berkonfigurasi [Ar] 3d⁵ 4s¹ karena energi 3d dan 4s sangat berdekatan dan subkulit 3d yang terisi setengah memberi kestabilan tambahan.",
+     "truth": true,
+     "atom": "kim.konfigurasi.pengecualian_cr_cu",
+     "why": "Memindahkan satu elektron 4s ke 3d hanya memerlukan sedikit energi, dan diimbangi oleh kestabilan subkulit 3d⁵ yang setengah penuh (lima elektron 3d dengan spin sejajar; bersama 4s¹ ada enam elektron tak berpasangan)."
+    }
+   ],
+   "explanation": "Di baris pertama logam transisi hanya Cr ([Ar] 3d⁵ 4s¹) dan Cu ([Ar] 3d¹⁰ 4s¹) yang menyimpang dari Aufbau, karena perpindahan satu elektron 4s menghasilkan subkulit d setengah penuh atau penuh. Unsur lain, termasuk V dan Zn, tetap memiliki 4s²."
+  },
+  {
+   "id": "kim.konfigurasi.pengecualian_cr_cu.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.pengecualian_cr_cu"
+   ],
+   "exam_only": false,
+   "stem": "Mengapa kromium (Z = 24) berkonfigurasi [Ar] 3d⁵ 4s¹, bukan [Ar] 3d⁴ 4s²?",
+   "options": [
+    {
+     "text": "Subkulit 4s selalu berenergi lebih tinggi daripada 3d, jadi 3d selalu diisi lebih dulu",
+     "misconception": "Orbital 4s dianggap selalu lebih tinggi energinya daripada 3d, sehingga 3d diisi sebelum 4s pada semua unsur."
+    },
+    {
+     "text": "Energi 3d dan 4s sangat dekat, dan subkulit 3d setengah penuh memberi kestabilan tambahan"
+    },
+    {
+     "text": "Orbital 4s pada logam transisi hanya dapat menampung satu elektron saja",
+     "misconception": "Daya tampung orbital s dianggap berubah pada logam transisi, padahal setiap orbital dapat berisi 2 elektron."
+    },
+    {
+     "text": "Konfigurasi 3d⁵ 4s¹ memiliki lebih sedikit elektron tak berpasangan sehingga lebih stabil",
+     "misconception": "Konfigurasi dengan lebih sedikit elektron tak berpasangan dianggap selalu lebih stabil (padahal 3d⁵ 4s¹ justru punya 6 elektron tak berpasangan)."
+    },
+    {
+     "text": "Inti kromium menarik elektron 4s terlalu kuat sehingga satu elektron 4s terlepas",
+     "misconception": "Konfigurasi atom netral dianggap bisa kehilangan elektron; padahal elektron itu hanya pindah dari 4s ke 3d."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada kromium, 3d dan 4s berenergi hampir sama. Memindahkan satu elektron 4s ke 3d menghasilkan 3d⁵ (setengah penuh, lima elektron dengan spin sejajar) yang lebih stabil. Jumlah elektron tetap 24."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_ion_transisi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_ion_transisi"
+   ],
+   "exam_only": false,
+   "stem": "Konfigurasi elektron ion Fe³⁺ (Z Fe = 26) adalah …",
+   "options": [
+    {
+     "text": "[Ar] 3d³ 4s²",
+     "misconception": "Kation logam transisi dianggap melepas elektron 3d lebih dulu karena 3d diisi paling akhir."
+    },
+    {
+     "text": "[Ar] 3d⁶ 4s² 4p³",
+     "misconception": "Muatan positif pada ion dianggap berarti atom menerima elektron."
+    },
+    {
+     "text": "[Ar] 3d⁵"
+    },
+    {
+     "text": "[Ar] 3d⁶",
+     "misconception": "Ion besi dianggap hanya bisa kehilangan elektron 4s; elektron 3d tidak pernah dilepas."
+    },
+    {
+     "text": "[Ar] 3d⁴ 4s¹",
+     "misconception": "Kation dianggap melepas elektron dari 4s dan 3d secara merata, sebagian dari masing-masing subkulit."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Fe = [Ar] 3d⁶ 4s². Untuk membentuk Fe³⁺, dua elektron 4s dilepas lebih dulu (Fe²⁺ = [Ar] 3d⁶), lalu satu elektron 3d: Fe³⁺ = [Ar] 3d⁵ (23 elektron)."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_ion_transisi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_ion_transisi"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang konfigurasi elektron ion logam transisi berikut.",
+   "statements": [
+    {
+     "text": "Ion Sc³⁺ (Z Sc = 21) tidak memiliki elektron pada subkulit 3d maupun 4s.",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_ion_transisi",
+     "why": "Sc = [Ar] 3d¹ 4s²; melepas 3 elektron berarti semua elektron di luar [Ar] hilang: Sc³⁺ = [Ar]."
+    },
+    {
+     "text": "Ion Ti²⁺ (Z Ti = 22) dan atom kalsium (Z = 20) memiliki konfigurasi elektron yang sama karena jumlah elektronnya sama.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_ion_transisi",
+     "why": "Keduanya memang punya 20 elektron, tetapi Ti²⁺ = [Ar] 3d² (elektron 4s Ti yang dilepas), sedangkan Ca = [Ar] 4s².",
+     "true_version": "Ion Ti²⁺ (Z Ti = 22) berkonfigurasi [Ar] 3d², berbeda dengan atom kalsium [Ar] 4s², walaupun keduanya memiliki 20 elektron.",
+     "misconception": "Spesies dengan jumlah elektron sama selalu memiliki konfigurasi elektron yang sama."
+    },
+    {
+     "text": "Ion Cu²⁺ (Z Cu = 29) berkonfigurasi [Ar] 3d⁸ 4s¹, karena kedua elektron dilepas dari subkulit 3d yang terakhir diisi.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_ion_transisi",
+     "why": "Cu = [Ar] 3d¹⁰ 4s¹; elektron 4s¹ dilepas dulu, lalu satu elektron 3d: Cu²⁺ = [Ar] 3d⁹.",
+     "true_version": "Ion Cu²⁺ (Z Cu = 29) berkonfigurasi [Ar] 3d⁹: elektron 4s dilepas lebih dulu, baru satu elektron 3d.",
+     "misconception": "Kation logam transisi melepas elektron 3d lebih dulu karena 3d diisi paling akhir."
+    },
+    {
+     "text": "Ion Zn²⁺ (Z Zn = 30) memiliki subkulit 3d yang terisi penuh.",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_ion_transisi",
+     "why": "Zn = [Ar] 3d¹⁰ 4s²; kedua elektron 4s dilepas sehingga Zn²⁺ = [Ar] 3d¹⁰."
+    }
+   ],
+   "explanation": "Saat atom logam transisi membentuk kation, elektron 4s dilepas lebih dulu, baru elektron 3d. Karena itu ion logam transisi bermuatan +2 atau lebih tidak memiliki elektron 4s, dan konfigurasinya bisa berbeda dari atom netral yang jumlah elektronnya sama."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_ion_transisi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_ion_transisi"
+   ],
+   "exam_only": false,
+   "stem": "Dalam suatu senyawa, mangan (Z = 25) memiliki bilangan oksidasi +{q}. Jika mangan dianggap sebagai ion bermuatan +{q}, berapa elektron yang terdapat pada subkulit 3d-nya?",
+   "template": {
+    "vars": {
+     "q": [
+      2,
+      6,
+      0
+     ]
+    },
+    "answer": "7 - q",
+    "steps": [
+     {
+      "text": "Mn = [Ar] 3d⁵ 4s²: elektron di luar [Ar] = 25 − 18",
+      "expr": "25 - 18"
+     },
+     {
+      "text": "Dua elektron 4s dilepas lebih dulu; sisanya, {q} − 2 elektron, dilepas dari 3d",
+      "expr": "q - 2"
+     },
+     {
+      "text": "Elektron 3d = 5 − ({q} − 2)",
+      "expr": "7 - q"
+     }
+    ],
+    "unit": "elektron",
+    "tolerance": 0.01
+   },
+   "explanation": "Kation logam transisi melepas elektron 4s lebih dulu. Untuk muatan +2 atau lebih, semua elektron di luar [Ar] yang tersisa berada di 3d: jumlah elektron 3d = (Z − 18) − muatan = 7 − muatan untuk mangan. Contoh: Mn²⁺ = [Ar] 3d⁵, Mn⁴⁺ (seperti dalam MnO₂) = [Ar] 3d³."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_ion_transisi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_ion_transisi"
+   ],
+   "exam_only": false,
+   "stem": "Mengapa ion Fe²⁺ (Z Fe = 26) berkonfigurasi [Ar] 3d⁶, bukan [Ar] 3d⁴ 4s²?",
+   "options": [
+    {
+     "text": "Setelah 3d terisi, elektron 4s berada di kulit terluar (n = 4) dan lebih mudah dilepas"
+    },
+    {
+     "text": "Elektron dilepas dari subkulit yang terakhir diisi, dan pada besi subkulit itu adalah 4s",
+     "misconception": "Subkulit 4s dianggap diisi setelah 3d, sehingga 4s menjadi subkulit yang terakhir diisi."
+    },
+    {
+     "text": "Subkulit 3d⁶ terisi setengah sehingga sangat stabil dan tidak mau kehilangan elektron",
+     "misconception": "Subkulit 3d⁶ dianggap setengah penuh, padahal setengah penuh untuk d adalah 3d⁵."
+    },
+    {
+     "text": "Elektron yang berpasangan selalu dilepas lebih dulu daripada elektron yang tidak berpasangan",
+     "misconception": "Urutan pelepasan elektron dianggap ditentukan oleh berpasangan atau tidaknya elektron, bukan oleh kulitnya."
+    },
+    {
+     "text": "Orbital 4s lebih dekat ke inti daripada 3d, sehingga elektronnya lebih mudah dilepas",
+     "misconception": "Elektron yang lebih dekat ke inti dianggap lebih mudah dilepas."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada atom besi, 3d dan 4s sudah terisi; elektron 4s berada di kulit n = 4, rata-rata lebih jauh dari inti daripada elektron 3d, dan energinya lebih tinggi. Karena itu kedua elektron 4s dilepas lebih dulu: Fe²⁺ = [Ar] 3d⁶."
+  },
+  {
+   "id": "kim.konfigurasi.bilangan_kuantum_elektron_terakhir.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.bilangan_kuantum_elektron_terakhir"
+   ],
+   "exam_only": false,
+   "stem": "Set bilangan kuantum (n, l, m, s) elektron terakhir atom klorin (Z = 17) adalah … (Orbital diisi dari m = −l ke m = +l; elektron pertama di setiap orbital ber-spin +½.)",
+   "options": [
+    {
+     "text": "(3, 1, +1, +½)",
+     "misconception": "Elektron dianggap memenuhi satu orbital berpasangan dulu sebelum mengisi orbital berikutnya, mengabaikan aturan Hund."
+    },
+    {
+     "text": "(3, 2, 0, −½)",
+     "misconception": "Subkulit p dianggap memiliki l = 2 (l disamakan dengan n − 1)."
+    },
+    {
+     "text": "(3, 1, +1, −½)",
+     "misconception": "Elektron terakhir dianggap selalu berada di orbital paling kanan (m = +l)."
+    },
+    {
+     "text": "(3, 0, 0, −½)",
+     "misconception": "Elektron terakhir dianggap selalu berada di subkulit s kulit terluar."
+    },
+    {
+     "text": "(3, 1, 0, −½)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Cl = [Ne] 3s² 3p⁵. Subkulit terakhir 3p: n = 3, l = 1. Menurut Hund, tiga elektron pertama mengisi m = −1, 0, +1 dengan spin +½; elektron ke-4 berpasangan di m = −1 dan elektron ke-5 berpasangan di m = 0 dengan spin −½. Jadi (3, 1, 0, −½)."
+  },
+  {
+   "id": "kim.konfigurasi.bilangan_kuantum_elektron_terakhir.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.bilangan_kuantum_elektron_terakhir"
+   ],
+   "exam_only": false,
+   "stem": "Gunakan konvensi: orbital dalam satu subkulit diisi dari m = −l ke m = +l, dan elektron pertama di setiap orbital ber-spin +½. Tentukan benar (B) atau salah (S) setiap pernyataan tentang elektron terakhir berikut.",
+   "statements": [
+    {
+     "text": "Elektron dengan n = 3, l = 1, m = +1, s = +½ merupakan elektron terakhir atom fosfor (Z = 15).",
+     "truth": true,
+     "atom": "kim.konfigurasi.bilangan_kuantum_elektron_terakhir",
+     "why": "P = [Ne] 3s² 3p³: ketiga elektron 3p mengisi m = −1, 0, +1 dengan spin +½, jadi elektron ke-3 ada di m = +1."
+    },
+    {
+     "text": "Elektron terakhir atom besi (Z = 26) berada pada subkulit 4s, sehingga n = 4 dan l = 0.",
+     "truth": false,
+     "atom": "kim.konfigurasi.bilangan_kuantum_elektron_terakhir",
+     "why": "Menurut urutan Aufbau, besi mengisi 4s dulu lalu 3d⁶; elektron terakhir adalah elektron 3d ke-6: n = 3, l = 2, m = −2, s = −½.",
+     "true_version": "Elektron terakhir atom besi (Z = 26) berada pada subkulit 3d, dengan n = 3, l = 2, m = −2, s = −½.",
+     "misconception": "Elektron terakhir adalah elektron yang ditulis paling akhir atau berada di kulit terluar, bukan yang terakhir diisi menurut Aufbau."
+    },
+    {
+     "text": "Elektron terakhir atom oksigen (Z = 8) memiliki n = 2, l = 1, m = −1, s = −½.",
+     "truth": true,
+     "atom": "kim.konfigurasi.bilangan_kuantum_elektron_terakhir",
+     "why": "O = 1s² 2s² 2p⁴: tiga elektron 2p pertama mengisi m = −1, 0, +1 (spin +½), elektron ke-4 berpasangan di m = −1 dengan spin −½."
+    },
+    {
+     "text": "Elektron terakhir atom natrium (Z = 11) memiliki n = 3, l = 0, m = 0, s = +½.",
+     "truth": true,
+     "atom": "kim.konfigurasi.bilangan_kuantum_elektron_terakhir",
+     "why": "Na = [Ne] 3s¹: satu-satunya elektron 3s berada di n = 3, l = 0, m = 0, dengan spin +½."
+    }
+   ],
+   "explanation": "Elektron terakhir adalah elektron yang terakhir diisi menurut Aufbau. Tentukan n dan l dari subkulit terakhir, lalu isi orbitalnya menurut aturan Hund (semua spin +½ dulu dari m = −l, lalu spin −½) untuk mendapat m dan s."
+  },
+  {
+   "id": "kim.konfigurasi.bilangan_kuantum_elektron_terakhir.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.bilangan_kuantum_elektron_terakhir"
+   ],
+   "exam_only": false,
+   "stem": "Elektron terakhir atom X memiliki bilangan kuantum n = 3, l = 1, m = {m}, s = −½. Orbital diisi dari m = −1 ke m = +1, dan elektron pertama di setiap orbital ber-spin +½. Berapa nomor atom X?",
+   "template": {
+    "vars": {
+     "m": [
+      -1,
+      1,
+      0
+     ]
+    },
+    "answer": "17 + m",
+    "steps": [
+     {
+      "text": "n = 3, l = 1 berarti subkulit 3p; sebelum 3p sudah terisi 1s² 2s² 2p⁶ 3s² = 12 elektron",
+      "expr": "12"
+     },
+     {
+      "text": "Tiga elektron 3p pertama ber-spin +½ (m = −1, 0, +1); elektron spin −½ mengisi mulai m = −1, jadi elektron dengan m = {m} dan s = −½ adalah elektron 3p ke-({m} + 5)",
+      "expr": "m + 5"
+     },
+     {
+      "text": "Z = 12 + ({m} + 5)",
+      "expr": "17 + m"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Spin −½ berarti orbital itu sudah berpasangan, jadi 3p sudah berisi lebih dari 3 elektron. Dengan m = −1, 0, +1 diperoleh 3p⁴, 3p⁵, 3p⁶, yaitu S (Z = 16), Cl (Z = 17), dan Ar (Z = 18)."
+  },
+  {
+   "id": "kim.konfigurasi.bilangan_kuantum_elektron_terakhir.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.bilangan_kuantum_elektron_terakhir"
+   ],
+   "exam_only": false,
+   "stem": "Elektron terakhir atom X memiliki bilangan kuantum n = 3, l = 2, m = −1, s = −½ (orbital diisi dari m = −l ke m = +l; elektron pertama di setiap orbital ber-spin +½). Nomor atom X adalah …",
+   "options": [
+    {
+     "text": "22",
+     "misconception": "Nilai spin diabaikan, sehingga elektron di m = −1 dianggap elektron 3d kedua."
+    },
+    {
+     "text": "27"
+    },
+    {
+     "text": "25",
+     "misconception": "Elektron 4s² lupa dihitung, sehingga Z dihitung sebagai 18 + 7."
+    },
+    {
+     "text": "29",
+     "misconception": "Elektron spin −½ dianggap mengisi orbital dari kanan (m = +2) ke kiri."
+    },
+    {
+     "text": "30",
+     "misconception": "Elektron terakhir dengan spin −½ dianggap berarti subkulit 3d sudah penuh."
+    }
+   ],
+   "answer": "B",
+   "explanation": "n = 3, l = 2 berarti 3d. Lima elektron pertama mengisi m = −2 … +2 dengan spin +½; elektron ke-6 berpasangan di m = −2 dan elektron ke-7 di m = −1 dengan spin −½. Jadi 3d⁷: X = [Ar] 3d⁷ 4s², Z = 18 + 2 + 7 = 27 (kobalt)."
+  },
+  {
+   "id": "kim.konfigurasi.letak_unsur_dari_konfigurasi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.letak_unsur_dari_konfigurasi"
+   ],
+   "exam_only": false,
+   "stem": "Unsur X memiliki konfigurasi elektron 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p³. Letak unsur X dalam sistem periodik adalah …",
+   "options": [
+    {
+     "text": "periode 3, golongan 15 (VA), blok p",
+     "misconception": "Periode sama dengan jumlah kulit yang sudah terisi penuh."
+    },
+    {
+     "text": "periode 4, golongan 15 (VA), blok p"
+    },
+    {
+     "text": "periode 4, golongan 13 (IIIA), blok p",
+     "misconception": "Golongan unsur blok p ditentukan dari jumlah elektron p saja (p³ dianggap golongan IIIA)."
+    },
+    {
+     "text": "periode 4, golongan 5 (VB), blok d",
+     "misconception": "Adanya subkulit 3d¹⁰ dalam konfigurasi membuat unsur termasuk blok d dan golongan B."
+    },
+    {
+     "text": "periode 5, golongan 15 (VA), blok p",
+     "misconception": "Nomor periode sama dengan jumlah elektron valensi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kulit terluar n = 4, jadi periode 4. Subkulit terakhir yang diisi menurut Aufbau adalah 4p, jadi blok p. Elektron valensi 4s² 4p³ = 5, jadi golongan VA (golongan 15). Subkulit 3d¹⁰ yang penuh tidak mengubah blok maupun golongan. Unsur ini adalah arsen (Z = 33)."
+  },
+  {
+   "id": "kim.konfigurasi.letak_unsur_dari_konfigurasi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.letak_unsur_dari_konfigurasi"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan tentang letak unsur dalam sistem periodik berdasarkan konfigurasi elektronnya.",
+   "statements": [
+    {
+     "text": "Unsur dengan konfigurasi [Ar] 3d⁶ 4s² terletak pada golongan 6 (VIB) karena subkulit 3d-nya berisi 6 elektron.",
+     "truth": false,
+     "atom": "kim.konfigurasi.letak_unsur_dari_konfigurasi",
+     "why": "Golongan unsur blok d dihitung dari elektron 4s + 3d = 2 + 6 = 8, jadi golongan 8 (VIIIB). Unsur ini adalah besi.",
+     "true_version": "Unsur dengan konfigurasi [Ar] 3d⁶ 4s² terletak pada golongan 8 (VIIIB) karena jumlah elektron 4s dan 3d-nya 8.",
+     "misconception": "Golongan unsur blok d ditentukan hanya dari jumlah elektron d."
+    },
+    {
+     "text": "Unsur dengan konfigurasi [Kr] 5s¹ terletak pada periode 5, golongan 1 (IA), blok s.",
+     "truth": true,
+     "atom": "kim.konfigurasi.letak_unsur_dari_konfigurasi",
+     "why": "n terbesar 5 → periode 5; elektron terakhir di 5s → blok s; satu elektron ns → golongan 1 (IA). Unsur ini adalah rubidium."
+    },
+    {
+     "text": "Unsur dengan konfigurasi [Ne] 3s² 3p⁴ terletak pada periode 3, golongan 16 (VIA), blok p.",
+     "truth": true,
+     "atom": "kim.konfigurasi.letak_unsur_dari_konfigurasi",
+     "why": "n terbesar 3 → periode 3; terakhir 3p → blok p; elektron valensi 2 + 4 = 6 → golongan VIA (16). Unsur ini adalah belerang."
+    },
+    {
+     "text": "Unsur dengan konfigurasi [Ar] 3d¹⁰ 4s² termasuk blok s karena elektron dengan n terbesarnya berada di subkulit 4s.",
+     "truth": false,
+     "atom": "kim.konfigurasi.letak_unsur_dari_konfigurasi",
+     "why": "Blok ditentukan oleh subkulit terakhir yang diisi menurut Aufbau. Urutannya 4s lalu 3d, jadi subkulit terakhir 3d → blok d, golongan 12 (IIB). Unsur ini adalah seng.",
+     "true_version": "Unsur dengan konfigurasi [Ar] 3d¹⁰ 4s² termasuk blok d (golongan 12, IIB) karena subkulit terakhir yang diisi menurut Aufbau adalah 3d.",
+     "misconception": "Blok unsur ditentukan oleh subkulit dengan bilangan kuantum utama terbesar."
+    }
+   ],
+   "explanation": "Periode = n terbesar. Blok = subkulit terakhir yang diisi menurut urutan Aufbau (untuk logam transisi itu (n−1)d, bukan ns). Golongan blok s dan p dari elektron ns + np; golongan blok d dari elektron ns + (n−1)d."
+  },
+  {
+   "id": "kim.konfigurasi.letak_unsur_dari_konfigurasi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.letak_unsur_dari_konfigurasi"
+   ],
+   "exam_only": false,
+   "stem": "Atom unsur X dalam keadaan dasar memiliki konfigurasi elektron [Ar] 3dˣ 4s² dengan x = {d}. Unsur X terletak pada golongan berapa menurut penomoran IUPAC (1–18)?",
+   "template": {
+    "vars": {
+     "d": [
+      5,
+      8,
+      0
+     ]
+    },
+    "answer": "2 + d",
+    "steps": [
+     {
+      "text": "Subkulit terakhir yang diisi adalah 3d, jadi X unsur blok d periode 4",
+      "expr": "4"
+     },
+     {
+      "text": "Golongan unsur blok d = elektron 4s + elektron 3d = 2 + {d}",
+      "expr": "2 + d"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk unsur blok d, nomor golongan IUPAC sama dengan jumlah elektron ns ditambah elektron (n−1)d. Misalnya [Ar] 3d⁵ 4s² (Mn) berada di golongan 7 dan [Ar] 3d⁸ 4s² (Ni) di golongan 10."
+  },
+  {
+   "id": "kim.konfigurasi.paramagnetik_diamagnetik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.paramagnetik_diamagnetik"
+   ],
+   "exam_only": false,
+   "stem": "Manakah spesies berikut yang bersifat diamagnetik? (Z: N = 7, O = 8, Fe = 26, Cu = 29, Zn = 30)",
+   "options": [
+    {
+     "text": "Atom O",
+     "misconception": "Spesies dengan jumlah elektron genap pasti diamagnetik."
+    },
+    {
+     "text": "Atom N",
+     "misconception": "Atom dengan subkulit setengah penuh (2p³) bersifat stabil sehingga diamagnetik."
+    },
+    {
+     "text": "Ion Fe²⁺",
+     "misconception": "Ion logam yang sudah melepas semua elektron 4s-nya tidak lagi memiliki elektron tak berpasangan."
+    },
+    {
+     "text": "Ion Zn²⁺"
+    },
+    {
+     "text": "Ion Cu²⁺",
+     "misconception": "Ion Cu²⁺ tetap memiliki subkulit 3d penuh seperti atom Cu."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Zn²⁺ = [Ar] 3d¹⁰: semua orbital terisi penuh, tidak ada elektron tak berpasangan, jadi diamagnetik. O (2p⁴) punya 2, N (2p³) punya 3, Fe²⁺ ([Ar] 3d⁶) punya 4, dan Cu²⁺ ([Ar] 3d⁹) punya 1 elektron tak berpasangan; semuanya paramagnetik."
+  },
+  {
+   "id": "kim.konfigurasi.paramagnetik_diamagnetik.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.paramagnetik_diamagnetik"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan tentang sifat magnet atom dan ion berikut.",
+   "statements": [
+    {
+     "text": "Setiap atom atau ion dengan jumlah elektron ganjil pasti bersifat paramagnetik.",
+     "truth": true,
+     "atom": "kim.konfigurasi.paramagnetik_diamagnetik",
+     "why": "Jika jumlah elektron ganjil, tidak semua elektron bisa berpasangan; minimal satu elektron tak berpasangan, jadi paramagnetik."
+    },
+    {
+     "text": "Zat diamagnetik tertarik kuat ke dalam medan magnet karena semua elektronnya berpasangan.",
+     "truth": false,
+     "atom": "kim.konfigurasi.paramagnetik_diamagnetik",
+     "why": "Zat yang semua elektronnya berpasangan (diamagnetik) justru sedikit ditolak oleh medan magnet; yang tertarik adalah zat paramagnetik.",
+     "true_version": "Zat diamagnetik, yang semua elektronnya berpasangan, sedikit ditolak oleh medan magnet; zat paramagnetiklah yang tertarik ke dalam medan magnet.",
+     "misconception": "Diamagnetik berarti tertarik oleh magnet."
+    },
+    {
+     "text": "Atom karbon (Z = 6) bersifat diamagnetik karena kedua elektron 2p-nya berpasangan dalam satu orbital.",
+     "truth": false,
+     "atom": "kim.konfigurasi.paramagnetik_diamagnetik",
+     "why": "Menurut aturan Hund, kedua elektron 2p menempati orbital yang berbeda dengan spin paralel, sehingga atom C memiliki 2 elektron tak berpasangan.",
+     "true_version": "Atom karbon (Z = 6) bersifat paramagnetik karena kedua elektron 2p-nya menempati orbital berbeda dan tidak berpasangan.",
+     "misconception": "Elektron dalam subkulit p berpasangan dulu sebelum mengisi orbital lain yang kosong."
+    },
+    {
+     "text": "Ion Sc³⁺ (Z Sc = 21) bersifat paramagnetik karena merupakan ion logam transisi.",
+     "truth": false,
+     "atom": "kim.konfigurasi.paramagnetik_diamagnetik",
+     "why": "Sc = [Ar] 3d¹ 4s²; Sc³⁺ melepas ketiga elektron itu sehingga konfigurasinya [Ar], semua berpasangan, jadi diamagnetik.",
+     "true_version": "Ion Sc³⁺ (Z Sc = 21) bersifat diamagnetik karena konfigurasinya [Ar] tanpa elektron tak berpasangan.",
+     "misconception": "Semua ion logam transisi bersifat paramagnetik."
+    }
+   ],
+   "explanation": "Sifat magnet ditentukan oleh ada tidaknya elektron tak berpasangan, yang dihitung dari diagram orbital menurut aturan Hund. Ada elektron tak berpasangan → paramagnetik (tertarik medan magnet); semua berpasangan → diamagnetik (sedikit ditolak)."
+  },
+  {
+   "id": "kim.konfigurasi.paramagnetik_diamagnetik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.paramagnetik_diamagnetik"
+   ],
+   "exam_only": false,
+   "stem": "Berapa banyak spesies paramagnetik di antara spesies berikut: Na, Mg, Cl, Ar dan K⁺? (Z: Na = 11, Mg = 12, Cl = 17, Ar = 18, K = 19)",
+   "options": [
+    {
+     "text": "0",
+     "misconception": "Hanya atom dan ion logam transisi yang dapat bersifat paramagnetik."
+    },
+    {
+     "text": "1",
+     "misconception": "Elektron 3p⁵ pada Cl dianggap berpasangan semua karena subkulitnya hampir penuh."
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3",
+     "misconception": "Elektron valensi 3s² pada Mg dihitung sebagai elektron tak berpasangan."
+    },
+    {
+     "text": "4",
+     "misconception": "Setiap spesies yang memiliki elektron di kulit terluar bersifat paramagnetik."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Na (3s¹) punya 1 elektron tak berpasangan dan Cl (3p⁵) punya 1 elektron tak berpasangan: keduanya paramagnetik. Mg (3s²), Ar (3p⁶) dan K⁺ ([Ar]) semua elektronnya berpasangan: diamagnetik. Jadi ada 2 spesies paramagnetik."
+  },
+  {
+   "id": "kim.konfigurasi.momen_magnet_spin.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.momen_magnet_spin"
+   ],
+   "exam_only": false,
+   "stem": "Sebuah ion logam transisi baris pertama dalam keadaan bebas memiliki konfigurasi elektron [Ar] 3dˣ dengan x = {d}. Hitung momen magnet spin-only ion tersebut.",
+   "template": {
+    "vars": {
+     "d": [
+      1,
+      5,
+      0
+     ]
+    },
+    "answer": "sqrt(d * (d + 2))",
+    "steps": [
+     {
+      "text": "Dengan 5 elektron d atau kurang, menurut aturan Hund setiap elektron menempati orbital d sendiri: n = {d} elektron tak berpasangan",
+      "expr": "d"
+     },
+     {
+      "text": "μ = √(n(n + 2)) = √({d} × ({d} + 2)) BM",
+      "expr": "sqrt(d * (d + 2))"
+     }
+    ],
+    "unit": "BM",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung dulu jumlah elektron tak berpasangan n dari diagram orbital (aturan Hund), lalu masukkan ke μ = √(n(n + 2)) BM. Untuk 3d¹ sampai 3d⁵, n sama dengan jumlah elektron d."
+  },
+  {
+   "id": "kim.konfigurasi.momen_magnet_spin.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.momen_magnet_spin"
+   ],
+   "exam_only": false,
+   "stem": "Suatu ion logam transisi baris pertama yang bebas memiliki konfigurasi elektron [Ar] 3dˣ dengan x = {d}. Hitung momen magnet spin-only ion tersebut.",
+   "template": {
+    "vars": {
+     "d": [
+      6,
+      9,
+      0
+     ]
+    },
+    "answer": "sqrt((10 - d) * (12 - d))",
+    "steps": [
+     {
+      "text": "Lima orbital 3d masing-masing diisi satu elektron dulu; sisanya {d} − 5 elektron menjadi pasangan. Elektron tak berpasangan n = 5 − ({d} − 5) = 10 − {d}",
+      "expr": "10 - d"
+     },
+     {
+      "text": "μ = √(n(n + 2)) = √((10 − {d}) × (12 − {d})) BM",
+      "expr": "sqrt((10 - d) * (12 - d))"
+     }
+    ],
+    "unit": "BM",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk lebih dari 5 elektron d, kelima orbital diisi satu-satu dulu (aturan Hund), lalu elektron berikutnya berpasangan. Jadi n = 10 − x, misalnya 3d⁶ → n = 4 (4,90 BM) dan 3d⁹ → n = 1 (1,73 BM)."
+  },
+  {
+   "id": "kim.konfigurasi.momen_magnet_spin.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.momen_magnet_spin"
+   ],
+   "exam_only": false,
+   "stem": "Momen magnet spin-only ion Mn²⁺ bebas (Z Mn = 25) adalah …",
+   "options": [
+    {
+     "text": "5,00 BM",
+     "misconception": "Momen magnet dalam BM sama dengan jumlah elektron tak berpasangan."
+    },
+    {
+     "text": "3,87 BM",
+     "misconception": "Ion logam transisi melepas elektron 3d lebih dulu, sehingga Mn²⁺ dianggap [Ar] 3d³ 4s²."
+    },
+    {
+     "text": "35,0 BM",
+     "misconception": "Momen magnet spin-only dihitung dengan μ = n(n + 2), tanpa diakarkan."
+    },
+    {
+     "text": "7,00 BM",
+     "misconception": "Momen magnet spin-only dihitung dengan μ = n + 2."
+    },
+    {
+     "text": "5,92 BM"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Mn = [Ar] 3d⁵ 4s²; Mn²⁺ melepas kedua elektron 4s sehingga menjadi [Ar] 3d⁵ dengan 5 elektron tak berpasangan. μ = √(5 × 7) = √35 = 5,92 BM."
+  },
+  {
+   "id": "kim.konfigurasi.spesies_isoelektronik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.spesies_isoelektronik"
+   ],
+   "exam_only": false,
+   "stem": "Spesies yang isoelektronik dengan ion Ca²⁺ (Z Ca = 20) adalah (Z: Na = 11, Mg = 12, S = 16, Cl = 17, K = 19)",
+   "options": [
+    {
+     "text": "Mg²⁺",
+     "misconception": "Ion dari unsur segolongan dengan muatan sama pasti isoelektronik."
+    },
+    {
+     "text": "K",
+     "misconception": "Unsur dengan nomor atom terdekat pasti isoelektronik."
+    },
+    {
+     "text": "Na⁺",
+     "misconception": "Semua kation yang berkonfigurasi gas mulia saling isoelektronik."
+    },
+    {
+     "text": "Cl⁺",
+     "misconception": "Muatan positif berarti menambah elektron, sehingga Cl⁺ dihitung punya 18 elektron."
+    },
+    {
+     "text": "S²⁻"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ca²⁺ memiliki 20 − 2 = 18 elektron. S²⁻ memiliki 16 + 2 = 18 elektron, jadi keduanya isoelektronik (konfigurasi [Ne] 3s² 3p⁶). Mg²⁺ dan Na⁺ punya 10 elektron, K punya 19, dan Cl⁺ punya 16."
+  },
+  {
+   "id": "kim.konfigurasi.spesies_isoelektronik.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.spesies_isoelektronik"
+   ],
+   "exam_only": false,
+   "stem": "Perhatikan spesies O²⁻, F⁻, Na⁺, Mg²⁺ dan Al³⁺ (Z: O = 8, F = 9, Na = 11, Mg = 12, Al = 13). Tentukan benar (B) atau salah (S) pernyataan berikut.",
+   "statements": [
+    {
+     "text": "Spesies O²⁻, F⁻, Na⁺, Mg²⁺ dan Al³⁺ semuanya memiliki konfigurasi elektron 1s² 2s² 2p⁶.",
+     "truth": true,
+     "atom": "kim.konfigurasi.spesies_isoelektronik",
+     "why": "Masing-masing punya 10 elektron (8 + 2, 9 + 1, 11 − 1, 12 − 2, 13 − 3), jadi konfigurasinya sama dengan neon."
+    },
+    {
+     "text": "Karena konfigurasi elektronnya sama, spesies O²⁻, F⁻, Na⁺, Mg²⁺ dan Al³⁺ memiliki jari-jari yang sama.",
+     "truth": false,
+     "atom": "kim.konfigurasi.spesies_isoelektronik",
+     "why": "Jumlah protonnya berbeda. Makin banyak proton, makin kuat 10 elektron yang sama ditarik inti, sehingga jari-jari makin kecil.",
+     "true_version": "Walaupun konfigurasinya sama, jari-jari spesies O²⁻, F⁻, Na⁺, Mg²⁺ dan Al³⁺ berbeda: makin kecil dengan bertambahnya nomor atom (O²⁻ > F⁻ > Na⁺ > Mg²⁺ > Al³⁺).",
+     "misconception": "Spesies dengan konfigurasi elektron sama pasti berukuran sama."
+    },
+    {
+     "text": "Ion O²⁻ memiliki 8 proton dan 10 elektron.",
+     "truth": true,
+     "atom": "kim.konfigurasi.spesies_isoelektronik",
+     "why": "Jumlah proton = Z = 8; muatan 2− berarti ada 2 elektron lebih banyak daripada proton, jadi 10 elektron."
+    },
+    {
+     "text": "Ion Na⁺ dan ion F⁻ memiliki sifat kimia yang sama seperti gas neon karena ketiganya isoelektronik.",
+     "truth": false,
+     "atom": "kim.konfigurasi.spesies_isoelektronik",
+     "why": "Isoelektronik hanya berarti jumlah elektron sama. Muatan dan jumlah proton berbeda, sehingga sifat kimianya berbeda; misalnya F⁻ bersifat basa lemah dan membentuk senyawa ionik, sedangkan neon praktis tidak bereaksi.",
+     "true_version": "Ion Na⁺, ion F⁻ dan neon isoelektronik, tetapi sifat kimianya berbeda karena muatan dan jumlah protonnya berbeda.",
+     "misconception": "Spesies dengan konfigurasi elektron sama juga memiliki sifat kimia yang sama."
+    }
+   ],
+   "explanation": "Isoelektronik berarti jumlah elektron (dan konfigurasi) sama. Yang membedakan adalah jumlah proton: makin besar Z, makin kecil jari-jari. Muatan dan inti yang berbeda juga membuat sifat kimianya berbeda."
+  },
+  {
+   "id": "kim.konfigurasi.spesies_isoelektronik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.spesies_isoelektronik"
+   ],
+   "exam_only": false,
+   "stem": "Urutan jari-jari spesies isoelektronik S²⁻, Cl⁻, K⁺ dan Ca²⁺ dari yang terbesar adalah (Z: S = 16, Cl = 17, K = 19, Ca = 20)",
+   "options": [
+    {
+     "text": "S²⁻ > Cl⁻ > K⁺ > Ca²⁺"
+    },
+    {
+     "text": "Ca²⁺ > K⁺ > Cl⁻ > S²⁻",
+     "misconception": "Makin besar nomor atom, makin besar jari-jari spesies isoelektronik."
+    },
+    {
+     "text": "K⁺ > Ca²⁺ > S²⁻ > Cl⁻",
+     "misconception": "Kation berasal dari atom logam yang besar, sehingga kation selalu lebih besar daripada anion."
+    },
+    {
+     "text": "Cl⁻ > S²⁻ > K⁺ > Ca²⁺",
+     "misconception": "Anion bermuatan 1− lebih besar daripada anion bermuatan 2−."
+    },
+    {
+     "text": "S²⁻ = Cl⁻ = K⁺ = Ca²⁺",
+     "misconception": "Spesies dengan jumlah elektron sama pasti berukuran sama."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Keempatnya punya 18 elektron. Jumlah proton naik dari S (16) ke Ca (20), sehingga tarikan inti pada 18 elektron makin kuat dan jari-jari makin kecil: S²⁻ > Cl⁻ > K⁺ > Ca²⁺."
+  },
+  {
+   "id": "kim.konfigurasi.keadaan_tereksitasi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.keadaan_tereksitasi"
+   ],
+   "exam_only": false,
+   "stem": "Konfigurasi elektron berikut yang menunjukkan atom dalam keadaan tereksitasi adalah …",
+   "options": [
+    {
+     "text": "1s² 2s² 2p⁶ 3s²",
+     "misconception": "Elektron yang berada di kulit ketiga berarti sudah naik, sehingga atomnya tereksitasi."
+    },
+    {
+     "text": "1s² 2s² 2p⁵ 3s¹"
+    },
+    {
+     "text": "1s² 2s² 2p⁷",
+     "misconception": "Konfigurasi yang tidak biasa pasti tereksitasi, walaupun subkulit p berisi lebih dari 6 elektron."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹",
+     "misconception": "Elektron di 4s sementara 3d masih kosong berarti atom tereksitasi."
+    },
+    {
+     "text": "1s² 2s² 2d¹",
+     "misconception": "Kulit kedua juga memiliki subkulit d."
+    }
+   ],
+   "answer": "B",
+   "explanation": "1s² 2s² 2p⁵ 3s¹ (10 elektron) adalah neon tereksitasi: satu elektron 2p naik ke 3s padahal 2p belum penuh, tetapi tidak ada aturan kapasitas yang dilanggar. 1s² 2s² 2p⁶ 3s² (Mg) dan 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ (K) adalah keadaan dasar, karena 4s memang diisi sebelum 3d. 2p⁷ melebihi kapasitas, dan subkulit 2d tidak ada."
+  },
+  {
+   "id": "kim.konfigurasi.keadaan_tereksitasi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.keadaan_tereksitasi"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan tentang konfigurasi elektron berikut.",
+   "statements": [
+    {
+     "text": "Konfigurasi 1s² 2s¹ 2p³ menyatakan atom karbon dalam keadaan tereksitasi.",
+     "truth": true,
+     "atom": "kim.konfigurasi.keadaan_tereksitasi",
+     "why": "Jumlah elektronnya 6 (karbon). Satu elektron 2s naik ke 2p padahal 2s belum penuh, tanpa melanggar kapasitas subkulit, jadi tereksitasi."
+    },
+    {
+     "text": "Konfigurasi 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹ menyatakan atom kalium (Z = 19) dalam keadaan tereksitasi.",
+     "truth": true,
+     "atom": "kim.konfigurasi.keadaan_tereksitasi",
+     "why": "Jumlah elektronnya 19. Keadaan dasar K adalah ...3p⁶ 4s¹; elektron di 3d yang energinya lebih tinggi dari 4s berarti tereksitasi."
+    },
+    {
+     "text": "Konfigurasi 1s² 2s³ 2p¹ tidak mungkin ada karena subkulit s hanya dapat menampung 2 elektron.",
+     "truth": true,
+     "atom": "kim.konfigurasi.keadaan_tereksitasi",
+     "why": "Subkulit s hanya punya satu orbital, maksimal 2 elektron (larangan Pauli). 2s³ melanggar kapasitas, jadi tidak mungkin."
+    },
+    {
+     "text": "Konfigurasi 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 3f² mungkin dimiliki suatu atom dalam keadaan tereksitasi.",
+     "truth": false,
+     "atom": "kim.konfigurasi.keadaan_tereksitasi",
+     "why": "Subkulit 3f tidak ada: untuk n = 3, ℓ hanya 0, 1, 2 (s, p, d). Konfigurasi dengan subkulit yang tidak ada tidak mungkin terjadi.",
+     "true_version": "Konfigurasi yang memuat subkulit 3f tidak mungkin ada, karena kulit n = 3 hanya memiliki subkulit 3s, 3p dan 3d.",
+     "misconception": "Setiap kulit memiliki subkulit s, p, d dan f."
+    }
+   ],
+   "explanation": "Tereksitasi: jumlah elektron benar dan kapasitas subkulit dipatuhi, tetapi ada elektron di subkulit lebih tinggi sementara subkulit lebih rendah belum penuh. Tidak mungkin: kapasitas subkulit dilanggar atau subkulit yang dipakai tidak ada (ℓ harus lebih kecil dari n)."
+  },
+  {
+   "id": "kim.konfigurasi.keadaan_tereksitasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.keadaan_tereksitasi"
+   ],
+   "exam_only": false,
+   "stem": "Atom natrium (Z = 11) menyerap energi sehingga tereksitasi. Konfigurasi elektron yang mungkin untuk atom natrium tereksitasi adalah …",
+   "options": [
+    {
+     "text": "1s² 2s² 2p⁶ 3s¹",
+     "misconception": "Konfigurasi dengan elektron di kulit terluar sudah merupakan keadaan tereksitasi."
+    },
+    {
+     "text": "1s² 2s² 2p⁶",
+     "misconception": "Eksitasi sama dengan pelepasan elektron dari atom (ionisasi)."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3p¹"
+    },
+    {
+     "text": "1s² 2s² 2p⁷",
+     "misconception": "Elektron yang tereksitasi boleh masuk ke subkulit yang sudah penuh."
+    },
+    {
+     "text": "1s² 2s² 2p⁶ 3s¹ 3p¹",
+     "misconception": "Saat tereksitasi, atom menerima tambahan elektron di subkulit yang lebih tinggi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Atom tereksitasi tetap memiliki 11 elektron. Pada 1s² 2s² 2p⁶ 3p¹, elektron 3s berpindah ke 3p yang energinya lebih tinggi, tanpa melanggar kapasitas subkulit. 1s² 2s² 2p⁶ 3s¹ adalah keadaan dasar, 1s² 2s² 2p⁶ adalah ion Na⁺, 2p⁷ melebihi kapasitas, dan ...3s¹ 3p¹ berisi 12 elektron."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_periode_5_6.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_periode_5_6"
+   ],
+   "exam_only": false,
+   "stem": "Konfigurasi elektron atom barium (Z = 56) dalam keadaan dasar adalah …",
+   "options": [
+    {
+     "text": "[Xe] 5d²",
+     "misconception": "Setelah inti [Xe], elektron masuk ke 5d karena kulit kelima lebih dalam daripada kulit keenam."
+    },
+    {
+     "text": "[Xe] 4f²",
+     "misconception": "Subkulit 4f diisi sebelum 6s."
+    },
+    {
+     "text": "[Kr] 4d¹⁰ 5s² 5p⁶ 5d²",
+     "misconception": "Kulit kelima diisi penuh (termasuk 5d) sebelum elektron masuk ke kulit keenam."
+    },
+    {
+     "text": "[Xe] 6s²"
+    },
+    {
+     "text": "[Xe] 6s¹ 6p¹",
+     "misconception": "Dua elektron valensi menempati subkulit berbeda agar tidak berpasangan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Xe memiliki 54 elektron; Ba memiliki 2 elektron lagi. Menurut Aufbau, sesudah 5p subkulit berikutnya adalah 6s, jadi Ba = [Xe] 6s², unsur golongan 2 periode 6. Subkulit 4f dan 5d baru diisi sesudah 6s penuh."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_periode_5_6.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_periode_5_6"
+   ],
+   "exam_only": false,
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan tentang konfigurasi elektron unsur periode 5 dan 6.",
+   "statements": [
+    {
+     "text": "Konfigurasi elektron atom iodin (Z = 53) adalah [Kr] 4d¹⁰ 5s² 5p⁵.",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_periode_5_6",
+     "why": "36 + 10 + 2 + 5 = 53; urutan pengisian sesudah [Kr] adalah 5s, 4d, lalu 5p."
+    },
+    {
+     "text": "Pada periode 6, subkulit 4f mulai diisi setelah subkulit 6s terisi.",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_periode_5_6",
+     "why": "Urutan Aufbau pada periode 6 adalah 6s, 4f, 5d, 6p; Cs dan Ba mengisi 6s dulu, baru kemudian lantanida mengisi 4f."
+    },
+    {
+     "text": "Atom stronsium (Z = 38) memiliki konfigurasi elektron [Kr] 4d².",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_periode_5_6",
+     "why": "Energi 5s lebih rendah daripada 4d, jadi 5s diisi dulu: Sr = [Kr] 5s², golongan 2.",
+     "true_version": "Atom stronsium (Z = 38) memiliki konfigurasi elektron [Kr] 5s².",
+     "misconception": "Subkulit 4d diisi sebelum 5s karena bilangan kuantum utamanya lebih kecil."
+    },
+    {
+     "text": "Atom timbal (Z = 82) dengan konfigurasi [Xe] 4f¹⁴ 5d¹⁰ 6s² 6p² memiliki 28 elektron valensi.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_periode_5_6",
+     "why": "Subkulit 4f¹⁴ dan 5d¹⁰ sudah penuh dan tidak dihitung sebagai elektron valensi unsur blok p. Elektron valensi Pb hanya 6s² 6p² = 4 (golongan 14).",
+     "true_version": "Atom timbal (Z = 82), [Xe] 4f¹⁴ 5d¹⁰ 6s² 6p², memiliki 4 elektron valensi, yaitu 6s² 6p².",
+     "misconception": "Semua elektron di luar inti gas mulia adalah elektron valensi."
+    }
+   ],
+   "explanation": "Periode 5 mengisi 5s → 4d → 5p dan periode 6 mengisi 6s → 4f → 5d → 6p. Elektron valensi unsur blok p hanya elektron ns dan np; subkulit (n−1)d dan (n−2)f yang penuh tidak dihitung."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_periode_5_6.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_periode_5_6"
+   ],
+   "exam_only": false,
+   "stem": "Unsur X adalah unsur blok p periode 6 dengan konfigurasi elektron [Xe] 4f¹⁴ 5d¹⁰ 6s² 6pˣ, dengan x = {p}. Berapa nomor atom X?",
+   "template": {
+    "vars": {
+     "p": [
+      1,
+      6,
+      0
+     ]
+    },
+    "answer": "54 + 14 + 10 + 2 + p",
+    "steps": [
+     {
+      "text": "Inti [Xe] berisi 54 elektron",
+      "expr": "54"
+     },
+     {
+      "text": "Tambah 4f¹⁴ dan 5d¹⁰: 54 + 14 + 10 = 78 elektron",
+      "expr": "54 + 14 + 10"
+     },
+     {
+      "text": "Tambah 6s² dan 6p: 78 + 2 + {p} elektron = nomor atom (atom netral)",
+      "expr": "78 + 2 + p"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada atom netral, nomor atom = jumlah elektron. Unsur blok p periode 6 sudah melewati pengisian 4f¹⁴ dan 5d¹⁰, jadi Z = 54 + 14 + 10 + 2 + x. Misalnya x = 2 memberi Z = 82 (Pb) dan x = 6 memberi Z = 86 (Rn)."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_lantanida.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_lantanida"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang konfigurasi elektron lantanida berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion lantanida Ln³⁺ selalu terbentuk dengan melepas tiga elektron dari subkulit 4f.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_lantanida",
+     "why": "Elektron terluar 6s dilepas lebih dahulu, kemudian elektron 5d (jika ada), baru elektron 4f; misalnya Pr [Xe]4f³6s² menjadi Pr³⁺ [Xe]4f² dengan hanya satu elektron 4f yang dilepas.",
+     "true_version": "Pada pembentukan ion Ln³⁺, elektron 6s dilepas lebih dahulu, lalu elektron 5d, baru elektron 4f, sehingga ion Ln³⁺ berkonfigurasi [Xe]4fⁿ.",
+     "misconception": "Karena 4f adalah subkulit yang sedang diisi, elektron 4f-lah yang pertama dilepas saat atom lantanida menjadi kation."
+    },
+    {
+     "text": "Konfigurasi elektron keadaan dasar gadolinium (Z = 64) adalah [Xe]4f⁷5d¹6s², bukan [Xe]4f⁸6s².",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_lantanida",
+     "why": "Satu elektron menempati 5d sehingga subkulit 4f tetap setengah penuh (4f⁷), yang lebih stabil; energi 4f dan 5d sangat dekat."
+    },
+    {
+     "text": "Ion Ce⁴⁺ (Z cerium = 58) berkonfigurasi sama dengan gas mulia xenon, sehingga cerium dapat stabil pada bilangan oksidasi +4.",
+     "truth": true,
+     "atom": "kim.konfigurasi.konfigurasi_lantanida",
+     "why": "Ce [Xe]4f¹5d¹6s² melepas empat elektron (6s², 5d¹, 4f¹) menjadi Ce⁴⁺ = [Xe] dengan subkulit 4f kosong; karena itu Ce(IV) dikenal, selain Ce(III)."
+    },
+    {
+     "text": "Lantanum (Z = 57) berkonfigurasi [Xe]4f¹6s² karena subkulit 4f diisi sebelum subkulit 5d.",
+     "truth": false,
+     "atom": "kim.konfigurasi.konfigurasi_lantanida",
+     "why": "Pada lantanum, energi 5d sedikit lebih rendah daripada 4f, sehingga elektron ke-57 masuk ke 5d: La = [Xe]5d¹6s².",
+     "true_version": "Lantanum (Z = 57) berkonfigurasi [Xe]5d¹6s²; elektron terakhirnya masuk ke subkulit 5d, bukan 4f.",
+     "misconception": "Urutan Aufbau 6s → 4f → 5d berlaku kaku untuk semua unsur, termasuk lantanum."
+    }
+   ],
+   "explanation": "Subkulit 4f dan 5d pada lantanida berenergi sangat dekat, sehingga ada pengecualian seperti La [Xe]5d¹6s² dan Gd [Xe]4f⁷5d¹6s² (4f⁷ setengah penuh). Saat membentuk kation, elektron 6s dilepas dulu, lalu 5d, baru 4f; konfigurasi 4f⁰, 4f⁷ dan 4f¹⁴ istimewa stabil, misalnya Ce⁴⁺ = [Xe]."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_lantanida.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_lantanida"
+   ],
+   "stem": "Gadolinium (Z = 64) berkonfigurasi [Xe]4f⁷5d¹6s². Konfigurasi elektron ion Gd³⁺ adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[Xe]4f⁴5d¹6s²",
+     "misconception": "Kation lantanida terbentuk dengan melepas elektron dari subkulit 4f lebih dahulu."
+    },
+    {
+     "text": "[Xe]4f⁶5d¹",
+     "misconception": "Setelah elektron 6s dilepas, elektron 4f dilepas sebelum elektron 5d."
+    },
+    {
+     "text": "[Xe]4f⁵6s²",
+     "misconception": "Gadolinium berkonfigurasi [Xe]4f⁸6s² seperti lantanida biasa, lalu melepas elektron dari 4f."
+    },
+    {
+     "text": "[Xe]4f⁷"
+    },
+    {
+     "text": "[Xe]4f⁶6s¹",
+     "misconception": "Saat membentuk kation, satu elektron dilepas dari setiap subkulit terluar (6s, 5d dan 4f) secara merata."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Gd³⁺ memiliki 64 − 3 = 61 elektron. Elektron dilepas dari 6s dulu (dua elektron), lalu 5d (satu elektron), sehingga Gd³⁺ = [Xe]4f⁷ dengan subkulit 4f setengah penuh."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_lantanida.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_lantanida"
+   ],
+   "stem": "Sebagian besar lantanida berkonfigurasi keadaan dasar [Xe]4fⁿ6s². Unsur manakah berikut yang merupakan pengecualian karena konfigurasi keadaan dasarnya memiliki satu elektron di subkulit 5d?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Europium (Z = 63)",
+     "misconception": "Europium memindahkan satu elektron 4f ke 5d, padahal konfigurasinya [Xe]4f⁷6s² sudah setengah penuh tanpa elektron 5d."
+    },
+    {
+     "text": "Gadolinium (Z = 64)"
+    },
+    {
+     "text": "Samarium (Z = 62)",
+     "misconception": "Samarium memindahkan elektron ke 5d agar mendekati 4f⁷, padahal konfigurasinya [Xe]4f⁶6s²."
+    },
+    {
+     "text": "Iterbium (Z = 70)",
+     "misconception": "Setelah 4f penuh, elektron iterbium mulai masuk 5d, padahal Yb [Xe]4f¹⁴6s² baru penuh 4f-nya; elektron 5d muncul pada Lu."
+    },
+    {
+     "text": "Terbium (Z = 65)",
+     "misconception": "Unsur sesudah gadolinium tetap mempertahankan satu elektron 5d, padahal Tb berkonfigurasi [Xe]4f⁹6s²."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Gadolinium berkonfigurasi [Xe]4f⁷5d¹6s², bukan [Xe]4f⁸6s², sebab dengan satu elektron di 5d subkulit 4f tetap setengah penuh (4f⁷) yang lebih stabil. Eu (4f⁷6s²), Sm (4f⁶6s²), Tb (4f⁹6s²) dan Yb (4f¹⁴6s²) tidak memiliki elektron 5d."
+  },
+  {
+   "id": "kim.konfigurasi.konfigurasi_lantanida.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.konfigurasi.konfigurasi_lantanida"
+   ],
+   "stem": "Berapa jumlah elektron tak berpasangan pada atom gadolinium (Z = 64) dalam keadaan dasar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0",
+     "misconception": "Atom dengan jumlah elektron genap pasti tidak memiliki elektron tak berpasangan."
+    },
+    {
+     "text": "1",
+     "misconception": "Elektron 4f termasuk kulit dalam sehingga tidak dihitung; hanya elektron 5d yang tak berpasangan."
+    },
+    {
+     "text": "6",
+     "misconception": "Gadolinium berkonfigurasi [Xe]4f⁸6s² seperti lantanida biasa, sehingga 4f⁸ memiliki 6 elektron tak berpasangan."
+    },
+    {
+     "text": "7",
+     "misconception": "Hanya elektron 4f yang dihitung; elektron tunggal di 5d dilupakan."
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Gd = [Xe]4f⁷5d¹6s². Ketujuh elektron 4f menempati tujuh orbital 4f sendiri-sendiri (7 tak berpasangan), elektron 5d juga tak berpasangan, dan 6s² berpasangan. Jumlahnya 7 + 1 = 8."
+  }
+ ]
+}
