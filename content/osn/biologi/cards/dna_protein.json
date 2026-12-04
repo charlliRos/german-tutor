@@ -1,0 +1,196 @@
+{
+ "cards": [
+  {
+   "atom": "bio.dna_protein.dogma_sentral",
+   "title": "Dogma sentral: DNA → RNA → protein",
+   "body": "Dogma sentral menggambarkan arah aliran informasi genetik. DNA disalin menjadi DNA baru melalui replikasi. Informasi pada DNA disalin menjadi RNA melalui transkripsi, lalu urutan kodon pada mRNA diterjemahkan menjadi urutan asam amino protein melalui translasi di ribosom. Pada sel eukariot, replikasi dan transkripsi gen inti berlangsung di nukleus, sedangkan translasi di sitoplasma. Informasi tidak pernah mengalir dari protein kembali ke asam nukleat: protein tidak dapat menjadi cetakan. Pengecualian terhadap arah DNA → RNA adalah transkripsi balik: retrovirus seperti HIV memakai enzim transkriptase balik untuk menyalin genom RNA-nya menjadi DNA. DNA itu lalu ditranskripsi dan ditranslasi oleh perangkat sel inang. Contoh: obat AZT menghambat transkriptase balik, sehingga langkah RNA → DNA pada HIV terhambat.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.griffith_avery",
+   "title": "Bukti bahwa DNA adalah bahan genetik",
+   "body": "Griffith (1928) memakai bakteri Streptococcus pneumoniae. Galur S (berkapsul) mematikan mencit, galur R (tanpa kapsul) tidak. Bakteri S yang dimatikan dengan pemanasan tidak mematikan mencit, tetapi campuran S mati + R hidup mematikan mencit, dan dari mencit itu ditemukan bakteri S hidup. Sebagian bakteri R berubah menjadi S secara menurun: transformasi. Griffith belum tahu zat pengubahnya. Avery, MacLeod dan McCarty (1944) mengolah ekstrak bakteri S dengan enzim: protease dan RNase tidak menghilangkan transformasi, sedangkan DNase menghilangkannya. Jadi zat pengubahnya DNA. Hershey dan Chase (1952) menandai protein fag T2 dengan ³⁵S dan DNA-nya dengan ³²P. Setelah infeksi, ³²P masuk ke sel bakteri, sedangkan ³⁵S sebagian besar tetap di luar bersama selubung fag. Yang masuk dan diwariskan adalah DNA.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.replikasi_semikonservatif",
+   "title": "Replikasi semikonservatif",
+   "body": "Saat replikasi, kedua untai heliks ganda DNA dipisahkan, dan masing-masing menjadi cetakan bagi untai baru yang komplementer (A dengan T, G dengan C). Hasilnya dua molekul DNA anak yang urutannya identik, dan masing-masing terdiri atas satu untai lama (induk) dan satu untai baru. Inilah arti semikonservatif: setiap molekul anak menyimpan separuh (satu untai) molekul induk. Model lain yang pernah diusulkan: konservatif (heliks induk tetap utuh, salinannya seluruhnya baru) dan dispersif (setiap untai berupa campuran potongan lama dan baru). Contoh: dari satu molekul DNA, setelah 2 kali replikasi terbentuk 4 molekul; hanya 2 yang mengandung untai induk asli, karena dua untai induk itu tetap utuh dan tidak terbagi.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.meselson_stahl",
+   "title": "Percobaan Meselson–Stahl",
+   "body": "E. coli ditumbuhkan lama dalam medium ¹⁵N sehingga DNA-nya berat (¹⁵N/¹⁵N), lalu dipindah ke medium ¹⁴N. DNA diambil tiap generasi dan dipisahkan menurut massa jenisnya dengan sentrifugasi gradien CsCl. Cara membaca hasil: hitung untai. Generasi 1: semua molekul ¹⁵N/¹⁴N, jadi satu pita hibrida (menolak model konservatif, yang meramalkan pita berat + ringan). Generasi 2: ½ hibrida + ½ ringan (menolak model dispersif, yang meramalkan satu pita saja). Generasi n: 2 dari 2ⁿ molekul hibrida, sisanya ringan; posisi pita tidak bergeser, hanya jumlahnya berubah. Pita berat tidak muncul lagi. Contoh: generasi 3 → ¼ hibrida, ¾ ringan. Jika arah dibalik (¹⁴N ke ¹⁵N), pola sama tetapi pita ringan diganti pita berat.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.enzim_replikasi",
+   "title": "Enzim dan protein replikasi",
+   "body": "Di garpu replikasi bekerja beberapa protein. Helikase membuka heliks ganda dengan memutus ikatan hidrogen antarbasa. Protein SSB (pengikat untai tunggal) menempel pada untai yang terpisah agar tidak berpasangan kembali. Topoisomerase (girase pada bakteri) bekerja di depan garpu: memotong dan menyambung kembali untai DNA untuk menghilangkan lilitan berlebih yang terbentuk saat heliks dibuka. Primase membuat primer RNA pendek. DNA polimerase memperpanjang primer dengan nukleotida DNA; pada E. coli DNA polimerase III membuat sebagian besar untai baru, sedangkan DNA polimerase I membuang primer RNA dan menggantinya dengan DNA. Terakhir, DNA ligase membentuk ikatan fosfodiester untuk menyambung potongan-potongan DNA (misalnya fragmen Okazaki). Contoh: tanpa ligase, fragmen Okazaki tetap terbentuk tetapi tidak tersambung.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.arah_5_3",
+   "title": "DNA polimerase: arah 5′→3′ dan perlu primer",
+   "body": "DNA polimerase hanya dapat menambahkan nukleotida pada gugus 3′-OH bebas di ujung untai yang sudah ada. Akibatnya ada dua aturan. Pertama, untai baru selalu tumbuh dengan arah 5′→3′, sementara cetakannya dibaca 3′→5′, karena kedua untai antiparalel. Kedua, DNA polimerase tidak dapat memulai untai dari nol; ia memerlukan primer yang berpasangan dengan cetakan. Di dalam sel primer berupa RNA buatan primase; di laboratorium (misalnya PCR) dipakai primer DNA, yang juga dapat diperpanjang. Energi pembentukan ikatan fosfodiester berasal dari nukleotida yang masuk (deoksinukleosida trifosfat), yang melepaskan pirofosfat. Contoh: cetakan 3′-TACGGA-5′ disalin menjadi untai baru 5′-ATGCCT-3′, yang tumbuh dari kiri ke kanan.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.leading_lagging",
+   "title": "Untai pengarah dan untai tertinggal",
+   "body": "Kedua untai cetakan antiparalel, tetapi DNA polimerase hanya bekerja 5′→3′. Karena itu di setiap garpu replikasi, satu untai baru tumbuh searah gerak garpu: untai pengarah (leading), dibuat kontinu dari satu primer. Untai baru yang lain juga tumbuh 5′→3′, tetapi arahnya menjauhi garpu, sehingga dibuat terputus-putus dalam potongan pendek bernama fragmen Okazaki: untai tertinggal (lagging). Setiap fragmen Okazaki diawali primer RNA sendiri; kemudian primer diganti DNA dan fragmen disambung oleh ligase. Kedua untai disintesis hampir bersamaan. Fragmen Okazaki ada pada prokariot (sekitar 1.000–2.000 nukleotida) maupun eukariot (sekitar 100–200 nukleotida). Contoh: dalam satu gelembung replikasi dengan dua garpu, satu untai induk menjadi cetakan untai pengarah di satu garpu dan cetakan untai tertinggal di garpu lainnya.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.proofreading",
+   "title": "Proofreading oleh DNA polimerase",
+   "picture": null,
+   "body": "DNA polimerase tidak hanya memasang nukleotida, tetapi juga memeriksa hasilnya. Jika nukleotida yang baru dipasang tidak cocok dengan basa cetakan (misalnya G berhadapan dengan T), ujung 3′ untai baru tidak berpasangan dengan baik, polimerase melambat, lalu ujung itu dipindahkan ke situs eksonuklease dan nukleotida yang salah dibuang. Aktivitas ini disebut eksonuklease 3′→5′: nukleotida dibuang dari ujung 3′, berlawanan dengan arah sintesis (5′→3′). Setelah itu polimerase memasang nukleotida yang benar dan melanjutkan sintesis. Proofreading terjadi seketika selama replikasi dan menurunkan kesalahan dari sekitar 1 per 10⁵ menjadi sekitar 1 per 10⁷ nukleotida. Kesalahan yang masih lolos diperbaiki oleh sistem perbaikan salah pasang setelah replikasi."
+  },
+  {
+   "atom": "bio.dna_protein.perbaikan_dna",
+   "title": "Sistem perbaikan DNA",
+   "picture": null,
+   "body": "Kesalahan dan kerusakan DNA yang lolos diperbaiki oleh beberapa sistem. (1) Perbaikan salah pasang (mismatch repair): setelah replikasi, protein mengenali basa yang salah pasang, membuang segmen untai baru yang mengandung kesalahan, lalu DNA polimerase mengisi celah dan DNA ligase menyambungnya. (2) Eksisi basa: satu basa rusak, misalnya urasil hasil deaminasi sitosin, dilepas oleh DNA glikosilase; celahnya kemudian diisi. (3) Eksisi nukleotida: kerusakan besar yang mengubah bentuk heliks, misalnya dimer timin akibat sinar UV, dipotong bersama belasan hingga puluhan nukleotida di sekitarnya, lalu diisi ulang dengan untai pasangan sebagai cetakan. Cacat eksisi nukleotida menyebabkan xeroderma pigmentosum: kulit sangat peka terhadap sinar matahari dan mudah terkena kanker kulit."
+  },
+  {
+   "atom": "bio.dna_protein.gen_struktur",
+   "title": "Struktur gen dan dua untainya",
+   "picture": null,
+   "body": "Gen yang ditranskripsi tersusun atas tiga bagian. Promotor, di hulu, adalah tempat RNA polimerase menempel dan memulai transkripsi; promotor umumnya tidak ikut ditranskripsi. Daerah yang ditranskripsi berisi urutan pengode protein (pada eukariot diselingi intron) dan daerah tak-ditranslasi (UTR) di kedua ujungnya. Terminator, di hilir, memberi sinyal akhir transkripsi. Dari dua untai DNA, hanya satu yang dibaca: untai cetakan (antisense). Untai lainnya, untai pengode (sense), urutannya sama dengan mRNA, hanya T diganti U. Contoh: untai pengode 5′-ATG GCA-3′, untai cetakan 3′-TAC CGT-5′, mRNA 5′-AUG GCA-3′. Gen yang berbeda pada satu kromosom dapat memakai untai yang berbeda sebagai cetakan."
+  },
+  {
+   "atom": "bio.dna_protein.transkripsi",
+   "title": "Transkripsi oleh RNA polimerase",
+   "picture": null,
+   "body": "Transkripsi menyalin satu gen menjadi RNA. RNA polimerase menempel pada promotor, membuka segmen pendek heliks DNA, lalu membaca untai cetakan dari arah 3′ ke 5′. RNA dibuat dengan arah 5′→3′: setiap ribonukleotida baru (ATP, UTP, GTP, CTP) disambungkan dengan ikatan fosfodiester ke ujung 3′ RNA yang sedang tumbuh, dan basanya komplementer dengan cetakan (A pada cetakan dipasangkan dengan U). Berbeda dengan DNA polimerase, RNA polimerase tidak memerlukan primer: ia dapat memulai rantai dari nukleotida pertama. Di belakang RNA polimerase, heliks DNA menutup kembali dan RNA terlepas sebagai untai tunggal. Contoh: cetakan 3′-TACGGA-5′ menghasilkan RNA 5′-AUGCCU-3′."
+  },
+  {
+   "atom": "bio.dna_protein.pemrosesan_mrna",
+   "title": "Pemrosesan pra-mRNA eukariot",
+   "picture": null,
+   "body": "Pada eukariot, hasil langsung transkripsi gen penyandi protein adalah pra-mRNA, yang diproses di dalam nukleus sebelum diekspor. (1) Tudung 5′: nukleotida guanin termodifikasi (7-metilguanosin) dipasang pada ujung 5′ segera setelah transkripsi dimulai. (2) Ekor poli-A: pra-mRNA dipotong sedikit di hilir sinyal AAUAAA, lalu enzim poli(A) polimerase menambahkan sekitar 50–250 nukleotida adenin ke ujung 3′ tanpa cetakan DNA. Tudung dan ekor membantu ekspor mRNA dari nukleus, melindunginya dari penguraian enzim, dan membantu ribosom menempel. (3) Penyambungan (splicing): intron dibuang dan ekson disambung. Hasilnya adalah mRNA matang. mRNA bakteri tidak diberi tudung 5′ dan umumnya tidak mengalami penyambungan."
+  },
+  {
+   "atom": "bio.dna_protein.intron_ekson",
+   "title": "Intron, ekson, dan spliseosom",
+   "picture": null,
+   "body": "Gen eukariot umumnya terputus-putus: ekson (urutan yang tetap ada pada mRNA matang) diselingi intron (urutan sisipan yang dibuang). Intron ikut ditranskripsi ke pra-mRNA, lalu dibuang melalui penyambungan (splicing) di nukleus. Pemotongan dilakukan spliseosom, kompleks besar dari snRNP (snRNA + protein) yang mengenali ujung-ujung intron; pada sebagian besar intron, ujung 5′ diawali GU dan ujung 3′ diakhiri AG. Intron dilepas berbentuk laso (lariat) lalu diuraikan, sedangkan ekson-ekson disambung. Ekson tidak selalu berarti pengode: ekson pertama dan terakhir juga memuat UTR. Beberapa intron dapat memotong dirinya sendiri karena RNA-nya bersifat katalitik (ribozim). Gen bakteri umumnya tidak mempunyai intron."
+  },
+  {
+   "atom": "bio.dna_protein.kode_genetik",
+   "title": "Sifat kode genetik",
+   "picture": null,
+   "body": "Kode genetik adalah aturan penerjemahan urutan basa mRNA menjadi asam amino. Setiap asam amino ditentukan oleh triplet basa yang disebut kodon. Dengan 4 basa ada 4³ = 64 kodon; kode dua basa hanya memberi 4² = 16, kurang untuk 20 asam amino. Dari 64 kodon, 61 menyandi asam amino dan 3 adalah kodon stop. Kode bersifat redundan (degenerate): sebagian besar asam amino punya lebih dari satu kodon (leusin punya 6), biasanya berbeda di basa ketiga; hanya metionin dan triptofan yang punya satu kodon. Namun kode tidak ambigu: satu kodon hanya menyandi satu asam amino. Kodon dibaca berurutan tanpa tumpang tindih dan tanpa jeda. Kode hampir universal: sama dari bakteri hingga manusia, dengan sedikit pengecualian, misalnya di mitokondria."
+  },
+  {
+   "atom": "bio.dna_protein.start_stop",
+   "title": "Kodon awal dan kodon stop",
+   "body": "Dari 64 kodon, 61 menyandikan asam amino dan 3 adalah kodon stop: UAA, UAG, dan UGA. Kodon awal adalah AUG, yang menyandikan metionin; pada bakteri, metionin pertama itu berupa formilmetionin (fMet). AUG juga dapat muncul di tengah daerah pengode dan di sana menyandikan metionin biasa. Kodon awal menetapkan kerangka baca: mulai dari AUG, mRNA dibaca per tiga basa tanpa jeda sampai bertemu kodon stop yang sekerangka. Pada kode standar, kodon stop tidak dipasangi tRNA; kodon stop dikenali oleh protein faktor pelepas, sehingga tidak ada asam amino yang ditambahkan untuknya. Pada untai pengode DNA, kodon-kodon ini tertulis ATG (awal) serta TAA, TAG, dan TGA (stop). Contoh: 5′-AUG GAA UGA-3′ menghasilkan dipeptida Met–Glu.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.membaca_kodon",
+   "title": "Membaca urutan dengan tabel kodon",
+   "body": "Langkahnya: (1) Ubah urutan DNA menjadi mRNA. Bila yang diberikan untai pengode, cukup ganti T dengan U. Bila yang diberikan untai cetakan, tulis komplemennya (A→U, T→A, G→C, C→G) dan ingat arahnya antiparalel: cetakan 3′→5′ menghasilkan mRNA 5′→3′. (2) Cari AUG pertama dari ujung 5′ mRNA; pembacaan tidak dimulai dari nukleotida pertama. (3) Bagi per tiga basa mulai dari AUG. (4) Cari setiap kodon di tabel: basa pertama di kiri, kedua di atas, ketiga di kanan. (5) Berhenti di kodon stop; kodon stop tidak menghasilkan asam amino. Asam amino dari AUG menjadi ujung N. Contoh: cetakan 3′-TAC CGA AAA ATT-5′ → mRNA 5′-AUG GCU UUU UAA-3′ → Met–Ala–Phe.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.trna",
+   "title": "tRNA: penghubung kodon dan asam amino",
+   "body": "tRNA adalah satu untai RNA pendek (sekitar 70–90 nukleotida) yang melipat dan berpasangan dengan dirinya sendiri, berbentuk daun semanggi bila digambar datar dan berbentuk L dalam tiga dimensi. Dua bagian pentingnya berada di ujung yang berlawanan: lengkung antikodon, berisi tiga basa yang berpasangan secara antiparalel dengan kodon mRNA, dan ujung 3′ (berakhir CCA) tempat asam amino terikat kovalen. Pengisian tRNA dilakukan aminoasil-tRNA sintetase dengan energi ATP; umumnya ada satu sintetase untuk setiap asam amino, dan ia mengisi semua tRNA untuk asam amino itu. Ribosom hanya memeriksa pasangan kodon–antikodon, bukan asam aminonya. Contoh: kodon 5′-UGG-3′ (Trp) dibaca antikodon 3′-ACC-5′, ditulis 5′-CCA-3′.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.ribosom_situs",
+   "title": "Situs A, P, dan E pada ribosom",
+   "body": "Ribosom terdiri atas subunit kecil (mengikat mRNA) dan subunit besar (membentuk ikatan peptida). Bersama-sama keduanya membentuk tiga situs pengikat tRNA. Situs A (aminoasil) menerima aminoasil-tRNA baru yang antikodonnya cocok dengan kodon. Situs P (peptidil) memegang tRNA yang membawa rantai polipeptida yang sedang tumbuh. Situs E (exit, keluar) menampung tRNA kosong sebelum meninggalkan ribosom. Pada mRNA, urutannya dari 5′ ke 3′ adalah E, P, A, karena ribosom bergerak ke arah 3′. tRNA biasa melewati A → P → E; pengecualiannya tRNA inisiator, yang langsung menempati situs P saat inisiasi. Contoh: ketika kodon ke-4 di situs A, tRNA di situs P membawa rantai tiga asam amino.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.translasi_tahap",
+   "title": "Tiga tahap translasi",
+   "body": "Inisiasi: subunit kecil mengikat mRNA dan tRNA inisiator (Met; fMet pada bakteri) lalu menemukan AUG; kemudian subunit besar bergabung. tRNA inisiator berada di situs P dan situs A masih kosong. Tahap ini dibantu faktor inisiasi dan GTP. Elongasi mengulang tiga langkah untuk setiap kodon: (1) aminoasil-tRNA yang cocok masuk situs A, dibantu faktor elongasi dan GTP; (2) ikatan peptida terbentuk: rantai pada tRNA di situs P dipindahkan ke asam amino pada tRNA di situs A, dikatalisis rRNA subunit besar; (3) translokasi: ribosom bergeser satu kodon ke arah 3′ (memakai GTP), tRNA berpindah A→P dan P→E. Terminasi: kodon stop masuk situs A, faktor pelepas terikat, ikatan antara polipeptida dan tRNA dihidrolisis, polipeptida lepas, dan subunit ribosom berpisah. Contoh: 5 kodon pengode → 5 asam amino, 4 ikatan peptida.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.retrovirus_rt",
+   "title": "Transkriptase balik: RNA → DNA",
+   "body": "Transkriptase balik adalah DNA polimerase yang memakai RNA sebagai cetakan, kebalikan dari transkripsi biasa. Retrovirus, misalnya HIV, membawa genom RNA untai tunggal dan beberapa molekul transkriptase balik di dalam partikelnya. Di sel inang, enzim ini membuat salinan DNA dari RNA virus lalu menjadikannya DNA untai ganda; integrase menyisipkan DNA itu ke kromosom inang sebagai provirus, yang kemudian ditranskripsi RNA polimerase II inang. Transkriptase balik tidak mengoreksi kesalahan, sehingga HIV cepat bermutasi. Telomerase juga merupakan transkriptase balik: ia memperpanjang telomer memakai cetakan RNA miliknya. Tidak semua virus RNA memakai enzim ini; influenza menyalin RNA langsung dari RNA. Di laboratorium, transkriptase balik membuat cDNA dari mRNA. Contoh: obat AZT tidak punya gugus 3′-OH, sehingga menghentikan rantai DNA yang dibuat transkriptase balik.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.replikasi_pro_eu",
+   "title": "Replikasi pada prokariot dan eukariot",
+   "body": "Kromosom bakteri (misalnya E. coli) sirkular dan direplikasi dari satu ori (oriC). Dari ori, dua garpu replikasi bergerak berlawanan arah (dua arah) dan bertemu di daerah terminus di seberangnya. Garpu bakteri cepat, sekitar 1.000 nukleotida per detik, sehingga 4,6 juta pb selesai dalam sekitar 40 menit. Kromosom eukariot linear, jauh lebih panjang, dan garpunya lebih lambat (sekitar 50 nukleotida per detik). Karena itu tiap kromosom memiliki banyak ori; gelembung replikasi dari ori-ori yang berdekatan membesar lalu menyatu. Ori dilisensi di fase G1 (ORC, Cdc6, Cdt1 memuat helikase MCM) dan ditembakkan bertahap selama fase S, masing-masing hanya sekali per siklus. Fragmen Okazaki eukariot (100–200 nukleotida) lebih pendek daripada bakteri (1.000–2.000 nukleotida).",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.promotor",
+   "title": "Promotor dan pengenalannya",
+   "body": "Promotor adalah urutan DNA di hulu titik awal transkripsi (+1) tempat RNA polimerase dirakit; promotor sendiri umumnya tidak ditranskripsi. Pada bakteri, enzim inti RNA polimerase memerlukan faktor σ untuk mengenali dua urutan: −10 (kotak Pribnow, mirip TATAAT) dan −35 (mirip TTGACA). Angka itu menyatakan jarak pasangan basa di hulu +1. Setelah inisiasi, σ biasanya lepas. Bakteri dapat memakai σ lain (misalnya σ kejutan panas) untuk menyalakan kelompok gen lain. Pada eukariot, banyak promotor gen RNA polimerase II memiliki kotak TATA (sekitar −25 sampai −30) yang dikenali TBP, bagian dari TFIID. Faktor transkripsi umum (TFIIB, TFIIF, TFIIE, TFIIH) lalu membawa RNA polimerase II; TFIIH membuka DNA dan memfosforilasi CTD. Urutan kaya A–T mudah dibuka.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.rna_polimerase_eu",
+   "title": "Tiga RNA polimerase eukariot",
+   "body": "Bakteri hanya punya satu jenis RNA polimerase inti untuk semua RNA. Eukariot memiliki tiga di nukleus. RNA polimerase I (di nukleolus) membuat prekursor rRNA besar (45S pada mamalia) yang dipotong menjadi rRNA 18S, 5,8S, dan 28S. RNA polimerase II membuat pra-mRNA semua gen penyandi protein, juga prekursor miRNA dan sebagian besar snRNA; hanya enzim ini yang memiliki CTD yang membantu penambahan tudung 5′, penyambungan, dan poliadenilasi. RNA polimerase III membuat tRNA, rRNA 5S, dan RNA kecil lain (misalnya snRNA U6); promotor gen tRNA dan 5S terletak di dalam gen. Contoh pembeda: α-amanitin (racun jamur Amanita) sangat menghambat polimerase II, hanya menghambat polimerase III pada kadar tinggi, dan tidak menghambat polimerase I.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.splicing_alternatif",
+   "title": "Splicing alternatif",
+   "body": "Pada splicing alternatif, pra-mRNA dari satu gen disambung dengan cara berbeda: ekson tertentu disertakan atau dilewati, dipilih salah satu dari dua ekson, atau dipakai situs sambung lain. Ekson yang terpilih tetap tersambung menurut urutannya pada gen, dan DNA gen tidak berubah. Pilihan ini diatur protein pengatur yang terikat pada urutan penguat atau peredam di pra-mRNA, sehingga pola splicing dapat berbeda antarjaringan. Hasilnya beberapa mRNA dan isoform protein yang bisa berbeda fungsi. Inilah salah satu sebab manusia menghasilkan jauh lebih banyak jenis protein daripada sekitar 20.000 gen penyandi proteinnya. Contoh: gen kalsitonin menghasilkan kalsitonin di tiroid tetapi peptida CGRP di neuron. Jika ekson yang dilewati panjangnya bukan kelipatan 3, kerangka baca sesudahnya bergeser.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.wobble",
+   "title": "Hipotesis goyangan (wobble)",
+   "body": "Kodon dan antikodon berpasangan antiparalel: basa ketiga kodon (ujung 3′) berpasangan dengan basa pertama antikodon (ujung 5′). Dua basa pertama kodon harus berpasangan Watson–Crick secara ketat, tetapi pasangan di basa ketiga boleh longgar (goyangan). Aturannya: G di posisi goyangan antikodon berpasangan dengan C atau U; U berpasangan dengan A atau G; inosin (I, hasil deaminasi adenosin pada tRNA) berpasangan dengan U, C, atau A; C hanya dengan G. Contoh: tRNA berantikodon 5′-GAA-3′ membaca UUU dan UUC (keduanya fenilalanin). Akibatnya satu tRNA dapat membaca beberapa kodon sinonim, dan sel cukup memiliki kurang dari 61 jenis tRNA. Goyangan tidak menggeser kerangka baca; pembacaan tetap per triplet.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.polisom",
+   "title": "Polisom (poliribosom)",
+   "body": "Satu mRNA dapat diterjemahkan oleh banyak ribosom sekaligus; rangkaian ini disebut polisom. Begitu ribosom pertama bergerak menjauh dari kodon awal, ribosom berikutnya dapat memulai. Semua ribosom bergerak dari ujung 5′ ke 3′ dan masing-masing membuat satu polipeptida lengkap yang identik, sehingga ribosom yang paling dekat ke ujung 3′ membawa rantai terpanjang. Polisom tidak mempercepat kerja tiap ribosom, tetapi melipatgandakan jumlah protein per mRNA per waktu. Polisom terdapat pada prokariot dan eukariot; pada eukariot ada polisom bebas di sitosol dan polisom pada RE kasar (protein sekresi dan membran). mRNA eukariot dapat melingkar melalui eIF4E, eIF4G, dan protein pengikat poli-A. Pada gradien sukrosa, mRNA yang aktif ditranslasi terdapat di fraksi berat.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.kopel_prokariot",
+   "title": "Transkripsi dan translasi bersamaan pada prokariot",
+   "body": "Sel prokariot tidak memiliki membran inti, sehingga DNA, RNA polimerase, dan ribosom berada di ruang yang sama (sitoplasma). mRNA disintesis dari ujung 5′ ke 3′, dan ribosom juga membaca mRNA dari 5′ ke 3′. Akibatnya, ribosom sudah dapat menempel pada ujung 5′ mRNA dan mulai menerjemahkan ketika RNA polimerase masih menyalin bagian hilir gen. Pada mikrograf elektron gen E. coli tampak untai mRNA yang masih terikat ke DNA dan sudah dipenuhi ribosom. Pada eukariot kedua proses terpisah: transkripsi dan pemrosesan pra-mRNA di nukleus, lalu mRNA diekspor melalui pori nukleus dan diterjemahkan di sitoplasma. Kopel ini dimanfaatkan dalam regulasi atenuasi operon trp.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.modifikasi_pascatranslasi",
+   "title": "Modifikasi pascatranslasi",
+   "body": "Polipeptida yang keluar dari ribosom sering belum berfungsi. Ia dimodifikasi: (1) pelipatan menjadi bentuk 3D, ditentukan urutan asam amino dan dibantu chaperon (HSP70, chaperonin); ikatan disulfida dibentuk di lumen RE; (2) pemotongan proteolitik: peptida sinyal dibuang di RE, proinsulin dipotong menjadi insulin (peptida C dibuang), tripsinogen diaktifkan menjadi tripsin; metionin awal sering dibuang; (3) fosforilasi oleh kinase pada serin, treonin, atau tirosin, dibalik oleh fosfatase; dapat mengaktifkan atau menonaktifkan protein; (4) glikosilasi: penambahan rantai gula, dimulai di RE (terkait-N pada asparagin) dan dilanjutkan di Golgi. Penempelan ubikuitin menandai protein untuk diuraikan proteasom. Semua ini mengubah protein, bukan mRNA.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.rna_nonkode",
+   "title": "RNA yang tidak mengode protein",
+   "body": "Banyak RNA berfungsi tanpa diterjemahkan. rRNA adalah RNA terbanyak di sel (sekitar 80%); rRNA membentuk kerangka ribosom dan rRNA subunit besar mengkatalisis ikatan peptida, jadi ribosom adalah ribozim. tRNA adalah adaptor yang melipat (daun semanggi, bentuk L) dan membawa asam amino. snRNA bergabung dengan protein menjadi snRNP, penyusun spliseosom yang mengenali batas intron. miRNA (sekitar 21–23 nukleotida) dipotong dari prekursor berbentuk jepit rambut oleh Dicer, masuk ke kompleks RISC, lalu berpasangan dengan mRNA target (pada hewan biasanya di 3′ UTR) sehingga translasi ditekan atau mRNA diurai. lncRNA (lebih dari 200 nukleotida) mengatur gen, contohnya Xist yang menginaktifkan satu kromosom X pada mamalia betina.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.shine_dalgarno",
+   "title": "Memilih kodon awal: Shine–Dalgarno dan Kozak",
+   "body": "Prokariot: beberapa nukleotida di hulu (sisi 5′) kodon awal AUG, mRNA memiliki urutan Shine–Dalgarno yang kaya purin (konsensus sekitar AGGAGG). Urutan ini berpasangan basa dengan ujung 3′ rRNA 16S subunit kecil, sehingga AUG tepat berada di situs P. Karena tiap gen dapat punya Shine–Dalgarno sendiri, ribosom bisa memulai di tengah mRNA polisistronik. Asam amino awal bakteri adalah N-formilmetionin. Eukariot: subunit kecil (bersama faktor inisiasi) menempel pada tudung 5′, lalu memindai ke arah 3′ sampai menemukan AUG pertama dalam konteks yang baik (urutan Kozak, misalnya purin di posisi −3 dan G di posisi +4). Asam amino awal eukariot adalah metionin biasa; mRNA eukariot umumnya monosistronik.",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.nonsense_decay",
+   "title": "Nonsense-mediated decay (NMD)",
+   "body": "Mutasi nonsense atau pergeseran kerangka dapat memunculkan kodon stop prematur. Sel punya kendali mutu, NMD, yang mengurai mRNA semacam itu sehingga protein terpotong tidak banyak dibuat. Pada mamalia, saat splicing dipasang kompleks sambungan ekson (EJC) sekitar 20–24 nukleotida di hulu tiap sambungan ekson–ekson. Ribosom pada putaran translasi pertama menyingkirkan EJC yang dilewatinya. Bila ribosom berhenti di kodon stop yang terletak lebih dari sekitar 50–55 nukleotida di hulu sambungan terakhir, masih ada EJC di hilir: protein UPF memicu penguraian mRNA. Jadi NMD bergantung pada translasi, dan kodon stop prematur di ekson terakhir umumnya lolos dari NMD (protein terpotong bisa dibuat).",
+   "picture": null
+  },
+  {
+   "atom": "bio.dna_protein.replikasi_ujung",
+   "title": "Masalah replikasi ujung kromosom",
+   "body": "DNA polimerase hanya memanjangkan ujung 3′-OH yang sudah ada (perlu primer) dan bekerja 5′→3′. Di ujung kromosom linear, untai baru yang terakhir disintesis sebagai untai tertinggal: setelah primer RNA paling ujung dibuang, celahnya tidak dapat diisi karena tidak ada ujung 3′-OH di depannya. Akibatnya ujung 3′ untai cetakan tidak tersalin penuh dan untai baru lebih pendek di ujung 5′-nya; kromosom memendek tiap putaran replikasi. Telomer (ulangan TTAGGG pada manusia, bukan gen) menjadi penyangga. Telomerase, transkriptase balik dengan cetakan RNA sendiri, memanjangkan ujung 3′ itu; aktif di sel germa, sel punca, dan banyak sel kanker, tetapi rendah di kebanyakan sel somatik. Kromosom sirkuler bakteri tidak mengalami masalah ini.",
+   "picture": null
+  }
+ ]
+}
