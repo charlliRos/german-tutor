@@ -183,7 +183,19 @@ class ExamPartDoneThenQuit(Base):
         done[exam.parts[0].id].update(best=0, score=0, last=TODAY.isoformat())
         done[exam.parts[1].id].update(best=1, score=1)
         ctx.profile.data["exams"] = {exam.id: done}
-        self.assertEqual(exam_practice.todays_part(ctx, exams)[1].id, exam.parts[1].id)
+        self.assertEqual(exam_practice.todays_part(ctx, [exam])[1].id, exam.parts[1].id)
+
+    def test_a_later_exam_of_the_same_level_comes_up_once_the_first_is_all_tried(self):
+        ctx = make_ctx(self.tmp)
+        exams = [e for e in exam_practice.load_exams()[0] if e.level == "A2"]
+        self.assertGreaterEqual(len(exams), 2)
+        ctx.profile.data["target"] = "A2"
+        later = "2099-01-01"
+        ctx.profile.data["exams"] = {exams[0].id: {p.id: {"score": 5, "max": 5, "best": 5, "last": "2026-01-01",
+                                                          "tries": 1, "due": later} for p in exams[0].parts}}
+        picked = exam_practice.todays_part(ctx, exams)
+        self.assertEqual(picked[0].id, exams[1].id)
+        self.assertEqual(picked[1].skill, "reading")
 
 
 class ExamTexts(Base):

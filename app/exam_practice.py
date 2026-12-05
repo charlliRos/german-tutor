@@ -392,21 +392,24 @@ def exam_for_goal(ctx, exams: list[Exam]) -> Exam | None:
 
 
 def todays_part(ctx, exams: list[Exam]) -> tuple[Exam, Part] | None:
-    """The exam part for today's lesson: one that's due again, else one not tried yet (reading and listening
-    before writing), else the one with the weakest best score."""
-    exam = exam_for_goal(ctx, exams)
-    if exam is None:
+    """The exam part for today's lesson, from every practice exam of the learner's level: one that's due
+    again, else one not tried yet (reading and listening before writing and speaking; the first exam
+    before the later ones), else the one with the weakest best score."""
+    first = exam_for_goal(ctx, exams)
+    if first is None:
         return None
-    due = [(e, p) for e, p in due_parts(ctx, [exam])]
+    level = [e for e in exams if e.level == first.level]
+    due = due_parts(ctx, level)
     if due:
         return due[0]
-    done = progress(ctx).get(exam.id, {})
-    fresh = [p for p in exam.parts if p.id not in done]
-    fresh.sort(key=lambda p: p.skill in ("writing", "speaking"))
+    fresh = [(e, p) for e in level for p in e.parts if p.id not in progress(ctx).get(e.id, {})]
+    fresh.sort(key=lambda ep: ep[1].skill in ("writing", "speaking"))  # stable: exam order is kept
     if fresh:
-        return exam, fresh[0]
-    return exam, min(exam.parts, key=lambda p: (done[p.id].get("last") == ctx.today.isoformat(),
-                                                done[p.id]["best"] / max(done[p.id]["max"], 1)))
+        return fresh[0]
+    tried = [(e, p) for e in level for p in e.parts]
+    return min(tried, key=lambda ep: (progress(ctx)[ep[0].id][ep[1].id].get("last") == ctx.today.isoformat(),
+                                      progress(ctx)[ep[0].id][ep[1].id]["best"]
+                                      / max(progress(ctx)[ep[0].id][ep[1].id]["max"], 1)))
 
 
 def run_daily(ctx) -> str | None:
