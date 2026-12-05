@@ -45,9 +45,7 @@ keanekaragaman_tumbuhan, keanekaragaman_hewan.
 The live list of what is left is always `python tools/osn_pipeline.py todo kimia` (or `biologi`).
 
 Other open items:
-- Sweep the released kimia atom topic for "1312" written without the thousands dot (Indonesian style is "1.312").
-- The released periodik topic uses +798 kJ/mol for the second electron affinity of oxygen, termokimia uses
-  +744. Both are literature values; make them agree if a student could compare them.
+- Done 2026-12-05: thousands dots added to quantities in released text (years left as they are); the oxygen second electron affinity is now noted as "+744 to +798 depending on the book" in both periodik and termokimia.
 - OSN-K is first priority, OSN-P is the stretch goal; both are in every topic's chunking already.
 - Next time we look at the tester logs (only when the owner asks): set the microphone `QUIET_PEAK`
   from the levels of turns that were heard, and tell testers to run `gtutor update`.

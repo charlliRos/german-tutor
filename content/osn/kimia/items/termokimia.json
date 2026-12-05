@@ -2225,7 +2225,7 @@
     }
    ],
    "answer": "D",
-   "explanation": "Δn_gas = 2 − 3 = −1. ΔH = ΔU + Δn RT = −1.364 + (−1)(8,314 × 298 / 1000) = −1.364 − 2,5 ≈ −1.366 kJ/mol."
+   "explanation": "Δn_gas = 2 − 3 = −1. ΔH = ΔU + Δn RT = −1.364 + (−1)(8,314 × 298 / 1.000) = −1.364 − 2,5 ≈ −1.366 kJ/mol."
   },
   {
    "id": "kim.termokimia.kapasitas_kalorimeter.01",
@@ -3885,7 +3885,7 @@
    "atoms": [
     "kim.termokimia.born_haber_divalen"
    ],
-   "stem": "Untuk MgO(s): ΔHf° = −602 kJ/mol; atomisasi Mg = +148; EI₁ Mg = +738; EI₂ Mg = +1451; ½O₂ → O = +249; AE₁ O = −141; AE₂ O = {ae2} kJ/mol (semua dalam kJ/mol). Hitung energi kisi MgO dalam kJ/mol.",
+   "stem": "Untuk MgO(s): ΔHf° = −602 kJ/mol; atomisasi Mg = +148; EI₁ Mg = +738; EI₂ Mg = +1.451; ½O₂ → O = +249; AE₁ O = −141; AE₂ O = {ae2} kJ/mol (semua dalam kJ/mol). Hitung energi kisi MgO dalam kJ/mol.",
    "exam_only": false,
    "template": {
     "vars": {
@@ -3992,7 +3992,7 @@
      "text": "Energi ionisasi kedua Mg lebih kecil daripada energi ionisasi pertamanya karena Mg⁺ lebih kecil dari atom Mg.",
      "truth": false,
      "atom": "kim.termokimia.born_haber_divalen",
-     "why": "EI₂ Mg (1451) jauh lebih besar dari EI₁ (738): elektron dilepas dari ion positif.",
+     "why": "EI₂ Mg (1.451) jauh lebih besar dari EI₁ (738): elektron dilepas dari ion positif.",
      "true_version": "Energi ionisasi kedua Mg lebih besar daripada energi ionisasi pertamanya.",
      "misconception": "Mengira ion yang lebih kecil lebih mudah melepas elektron."
     },
@@ -4014,7 +4014,7 @@
      "text": "Energi kisi MgO jauh lebih negatif daripada NaCl karena muatan ion lebih besar dan jari-jarinya lebih kecil.",
      "truth": true,
      "atom": "kim.termokimia.born_haber_divalen",
-     "why": "Gaya Coulomb ∝ q₁q₂/r; MgO (2+/2−) sekitar −3791 versus NaCl sekitar −787 kJ/mol."
+     "why": "Gaya Coulomb ∝ q₁q₂/r; MgO (2+/2−) sekitar −3.791 versus NaCl sekitar −787 kJ/mol."
     }
    ],
    "explanation": "Ion divalen: ionisasi berturut-turut makin sulit, AE kedua O endoterm, dan energi kisi sangat negatif yang membuat ΔHf° total tetap negatif."
@@ -4191,7 +4191,7 @@
     }
    ],
    "answer": "E",
-   "explanation": "Ca²⁺ (2+) paling negatif (≈ −1577 kJ/mol), lalu Li⁺ (−519), lalu Cs⁺ (≈ −264): muatan lebih besar dan jari-jari lebih kecil menaikkan rapat muatan."
+   "explanation": "Ca²⁺ (2+) paling negatif (≈ −1.577 kJ/mol), lalu Li⁺ (−519), lalu Cs⁺ (≈ −264): muatan lebih besar dan jari-jari lebih kecil menaikkan rapat muatan."
   },
   {
    "id": "kim.termokimia.entalpi_hidrasi_tren.02",
@@ -4214,7 +4214,7 @@
      "text": "Al³⁺ memiliki entalpi hidrasi jauh lebih negatif daripada Na⁺ karena muatannya lebih besar dan jari-jarinya lebih kecil.",
      "truth": true,
      "atom": "kim.termokimia.entalpi_hidrasi_tren",
-     "why": "Rapat muatan Al³⁺ jauh lebih besar (−4665 vs −406 kJ/mol)."
+     "why": "Rapat muatan Al³⁺ jauh lebih besar (−4.665 vs −406 kJ/mol)."
     },
     {
      "text": "Dari Li⁺ ke K⁺ entalpi hidrasi makin negatif karena ion makin besar dan lebih banyak air yang dapat mengelilinginya.",
@@ -4239,7 +4239,7 @@
    "atoms": [
     "kim.termokimia.entalpi_hidrasi_tren"
    ],
-   "stem": "Entalpi hidrasi Mg²⁺ (−1920 kJ/mol) jauh lebih negatif daripada Na⁺ (−406 kJ/mol). Penjelasan yang paling tepat adalah ...",
+   "stem": "Entalpi hidrasi Mg²⁺ (−1.920 kJ/mol) jauh lebih negatif daripada Na⁺ (−406 kJ/mol). Penjelasan yang paling tepat adalah ...",
    "exam_only": false,
    "options": [
     {
