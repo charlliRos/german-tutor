@@ -1,0 +1,166 @@
+{
+ "cards": [
+  {
+   "atom": "kim.gas.tekanan_satuan",
+   "title": "Satuan tekanan dan konversinya",
+   "body": "Tekanan = gaya per luas. Satuan SI: pascal (Pa) = N/m². Hubungan yang harus dihafal: 1 atm = 101.325 Pa = 760 mmHg = 760 torr, dan 1 bar = 10⁵ Pa (sedikit lebih kecil dari 1 atm). Cara mengonversi: kalikan dengan faktor yang membuat satuan lama habis. Contoh: 380 mmHg → atm: 380 mmHg × (1 atm / 760 mmHg) = 0,500 atm. Dalam Pa: 0,500 × 101.325 = 5,07 × 10⁴ Pa. Cek akal: satuan yang angkanya besar (mmHg, Pa) selalu memberi bilangan lebih besar daripada atm untuk tekanan yang sama.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.hukum_boyle",
+   "title": "Hukum Boyle",
+   "body": "Pada suhu dan jumlah mol gas tetap, tekanan berbanding terbalik dengan volume: PV = tetap, sehingga P₁V₁ = P₂V₂. Gas dimampatkan ke volume setengahnya → tekanan menjadi dua kali. Grafik V terhadap 1/P berupa garis lurus melalui titik asal; grafik P terhadap V berupa hiperbola. Satuan P (dan V) boleh bebas asalkan sama di kedua ruas, karena hanya perbandingan yang dipakai. Contoh: 6,0 L gas pada 1,0 atm ditekan sampai 3,0 atm: V₂ = (1,0 × 6,0)/3,0 = 2,0 L.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.hukum_charles",
+   "title": "Hukum Charles",
+   "body": "Pada tekanan dan jumlah mol tetap, volume gas berbanding lurus dengan suhu mutlak: V/T = tetap, sehingga V₁/T₁ = V₂/T₂. Suhu WAJIB dalam kelvin (T = °C + 273,15; di soal OSN cukup 273). Grafik V terhadap T (K) berupa garis lurus melalui titik asal. Contoh: 2,0 L gas pada 27 °C (300 K) dipanaskan ke 127 °C (400 K) pada P tetap: V₂ = 2,0 × 400/300 = 2,67 L. Jebakan: menggandakan °C tidak menggandakan volume.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.hukum_gay_lussac",
+   "title": "Hukum Gay-Lussac (tekanan-suhu)",
+   "body": "Pada volume dan jumlah mol tetap, tekanan berbanding lurus dengan suhu mutlak: P/T = tetap, sehingga P₁/T₁ = P₂/T₂. Wadah tertutup kaku (tabung, kaleng aerosol) yang dipanaskan mengalami kenaikan tekanan karena molekul bergerak lebih cepat dan menumbuk dinding lebih sering dan lebih keras. Suhu harus dalam kelvin. Contoh: 2,0 atm pada 300 K, dipanaskan sampai 450 K: P₂ = 2,0 × 450/300 = 3,0 atm.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.hukum_gabungan",
+   "title": "Hukum gas gabungan",
+   "body": "Untuk jumlah gas tetap, P₁V₁/T₁ = P₂V₂/T₂. Hukum ini menggabungkan Boyle (T tetap), Charles (P tetap), dan Gay-Lussac (V tetap): variabel yang tetap dicoret. Suhu dalam kelvin; P dan V bebas satuan asal sama di kedua sisi. Cara: tulis semua data keadaan 1 dan 2, ubah T ke kelvin, lalu V₂ = V₁ × (P₁/P₂) × (T₂/T₁). Tiap faktor bisa dicek arahnya: P naik → V turun; T naik → V naik.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.hukum_avogadro",
+   "title": "Hukum Avogadro",
+   "body": "Pada tekanan dan suhu yang sama, gas dengan volume sama mengandung jumlah molekul (jumlah mol) yang sama; V ∝ n, sehingga V₁/n₁ = V₂/n₂. Hukum ini berlaku untuk gas apa pun (ideal), tak peduli jenis atau massa molekulnya. Konsekuensinya, 1 L H₂ dan 1 L CO₂ pada P, T sama punya jumlah molekul sama tetapi massa berbeda (sebanding Mr). Volume molar: pada 0 °C dan 1 atm, 1 mol gas ideal = 22,4 L. Nilai ini hanya berlaku pada keadaan itu.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.gas_ideal",
+   "title": "Persamaan gas ideal PV = nRT",
+   "body": "PV = nRT, dengan P tekanan, V volume, n mol, T suhu dalam kelvin, R tetapan gas. Pilih R sesuai satuan: R = 0,08206 L atm/(mol K) bila P dalam atm dan V dalam liter; R = 8,314 J/(mol K) bila P dalam Pa dan V dalam m³. Contoh: 2,0 mol gas dalam 10 L pada 27 °C: P = nRT/V = 2,0 × 0,08206 × 300 / 10 = 4,9 atm. Cek: 0,08206 itu untuk atm dan L; memakai 8,314 dengan atm dan L memberi hasil kira-kira 100 kali terlalu besar.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.mr_gas_ideal",
+   "title": "Massa molar gas dari PV = (m/M)RT",
+   "body": "Karena n = m/M, persamaan gas ideal menjadi PV = (m/M)RT, sehingga M = mRT/(PV). Dengan m dalam gram, P dalam atm, V dalam liter, T dalam kelvin, dan R = 0,08206 L atm/(mol K), M keluar dalam g/mol. Contoh: 3,2 g gas menempati 2,0 L pada 1,0 atm dan 27 °C: M = 3,2 × 0,08206 × 300 / (1,0 × 2,0) = 39 g/mol (mendekati Ar). Syarat: gas berperilaku ideal.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.densitas_gas",
+   "title": "Densitas gas: ρ = PM / (RT)",
+   "body": "Dari PV = (m/M)RT, dengan ρ = m/V diperoleh ρ = PM / (RT). Dengan P dalam atm, M dalam g/mol, R = 0,08206 L atm/(mol K) dan T dalam K, ρ berada dalam g/L. Densitas gas sebanding dengan P dan M, dan berbanding terbalik dengan T. Contoh: CO₂ (M = 44) pada 1 atm dan 300 K: ρ = (1 × 44) / (0,08206 × 300) = 1,79 g/L. Pada P dan T yang sama, gas dengan M lebih besar selalu lebih rapat. Awas: pada wadah kaku tertutup, pemanasan tidak mengubah ρ karena massa dan volume tetap.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.stoikiometri_gas",
+   "title": "Stoikiometri reaksi gas dengan PV = nRT",
+   "body": "Langkah: (1) setarakan reaksi, (2) ubah data yang diketahui menjadi mol (dari massa: n = m/M; dari gas: n = PV/RT), (3) gunakan perbandingan koefisien, (4) ubah mol yang dicari menjadi volume dengan V = nRT/P. Jika semua gas diukur pada T dan P yang sama, perbandingan volume sama dengan perbandingan koefisien. Contoh: 2 H₂ + O₂ → 2 H₂O. 4 L H₂ memerlukan 2 L O₂ pada T dan P sama. Pada 0 °C dan 1 atm, 1 mol gas bervolume 22,4 L; pada 25 °C dan 1 atm sekitar 24,5 L.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.hukum_dalton",
+   "title": "Hukum Dalton: tekanan total = jumlah tekanan parsial",
+   "body": "Dalam campuran gas ideal yang tidak bereaksi, tiap gas berperilaku seolah-olah sendirian di seluruh wadah. Tekanan parsial gas i (Pᵢ) adalah tekanan yang ditimbulkan gas itu bila sendirian menempati wadah yang sama pada suhu yang sama. Hukum Dalton: P total = P₁ + P₂ + P₃ + .... Contoh: campuran N₂ 0,6 atm, O₂ 0,3 atm, dan Ar 0,1 atm memiliki tekanan total 1,0 atm. Menambah gas lain pada V dan T tetap tidak mengubah tekanan parsial gas yang sudah ada, tetapi menaikkan tekanan total.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.tekanan_parsial_fraksi_mol",
+   "title": "Tekanan parsial: Pᵢ = Xᵢ P total",
+   "body": "Pada V dan T tetap, tekanan sebanding dengan jumlah mol, sehingga Pᵢ / P total = nᵢ / n total = Xᵢ. Jadi Pᵢ = Xᵢ × P total. Fraksi mol Xᵢ = nᵢ / n total (bukan fraksi massa), dan jumlah semua Xᵢ = 1. Contoh: campuran 2 mol H₂ dan 6 mol He dengan P total 4 atm: X He = 6/8 = 0,75 sehingga P He = 0,75 × 4 = 3 atm dan P H₂ = 1 atm. Untuk data massa, ubah dahulu ke mol (n = m/M).",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.gas_di_atas_air",
+   "title": "Gas yang ditampung di atas air",
+   "body": "Gas yang ditampung di atas air jenuh dengan uap air. Tekanan di dalam tabung (setelah tinggi permukaan air di dalam dan di luar disamakan) sama dengan tekanan atmosfer, dan menurut Dalton: P atm = P gas + P uap air. Jadi P gas kering = P atm − P uap air. Tekanan uap air bergantung suhu: sekitar 17,5 mmHg pada 20 °C, 23,8 mmHg pada 25 °C, dan 31,8 mmHg pada 30 °C. Contoh: P atm 760 mmHg, 25 °C, maka P gas = 760 − 23,8 = 736,2 mmHg. Nilai inilah yang dipakai dalam n = PV/RT.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.pencampuran_gas_wadah",
+   "title": "Tekanan setelah dua wadah gas dihubungkan",
+   "body": "Bila dua wadah dihubungkan pada suhu sama dan gasnya tidak bereaksi, jumlah mol total tetap: n₁ + n₂ = n akhir. Karena n = PV/RT dan T tetap, P₁V₁ + P₂V₂ = P akhir (V₁ + V₂). Jadi P akhir = (P₁V₁ + P₂V₂) / (V₁ + V₂). Contoh: 2 L He 4 atm dan 3 L Ne 1 atm: P akhir = (8 + 3)/5 = 2,2 atm. Tekanan parsial tiap gas juga turun menurut hukum Boyle: P He = 4 × 2/5 = 1,6 atm dan P Ne = 1 × 3/5 = 0,6 atm; jumlahnya 2,2 atm.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.massa_molar_rata_campuran",
+   "title": "Massa molar rata-rata campuran gas",
+   "body": "Campuran gas dapat diperlakukan sebagai satu gas dengan massa molar rata-rata M̄ = Σ Xᵢ Mᵢ = (massa total)/(mol total), dengan Xᵢ fraksi mol (bukan fraksi massa). Contoh udara 80% N₂ dan 20% O₂ (mol): M̄ = 0,8 × 28 + 0,2 × 32 = 28,8 g/mol. M̄ selalu berada di antara Mᵢ terkecil dan terbesar; untuk campuran ekimol (fraksi mol sama), M̄ adalah rata-rata sederhana. Setelah M̄ diperoleh, densitas campuran = P M̄ /(RT).",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.perubahan_tekanan_reaksi",
+   "title": "Perubahan tekanan total wadah tertutup akibat reaksi gas",
+   "body": "Dalam wadah tertutup (V tetap) pada suhu tetap, P ∝ n total gas. Jadi tekanan berubah hanya bila jumlah mol gas berubah: P akhir / P awal = n akhir / n awal. Hitung mol gas sebelum dan sesudah reaksi dengan tabel mula-mula/bereaksi/sisa; zat padat dan cair tidak dihitung. Contoh: N₂ + 3 H₂ → 2 NH₃ dimulai dari 1 mol N₂ + 3 mol H₂ (n = 4). Bila semua bereaksi, n = 2 sehingga tekanan menjadi setengah tekanan awal. Jika n gas tetap (misal H₂ + I₂ → 2 HI), tekanan tidak berubah.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.teori_kinetik_gas",
+   "title": "Postulat teori kinetik gas ideal",
+   "body": "Gas ideal dibayangkan sebagai molekul-molekul titik yang (1) volumenya dapat diabaikan terhadap volume wadah, (2) bergerak acak lurus dengan kecepatan beragam, (3) tidak saling tarik atau tolak kecuali saat bertumbukan, (4) bertumbukan lenting sempurna dengan sesama molekul dan dinding (energi kinetik total tetap), dan (5) energi kinetik rata-rata sebanding dengan suhu mutlak. Tekanan gas muncul dari tumbukan molekul dengan dinding. Contoh: volume wadah diperkecil pada suhu tetap, molekul lebih sering menumbuk dinding per satuan luas sehingga tekanan naik.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.energi_kinetik_suhu",
+   "title": "Energi kinetik dan suhu",
+   "body": "Energi kinetik translasi rata-rata satu mol gas ideal adalah Ek = 3/2 RT, atau 3/2 kT per molekul. Besarnya hanya bergantung pada suhu mutlak (Kelvin), bukan pada jenis gas. Jadi pada suhu sama, H2 dan O2 memiliki Ek rata-rata yang sama, tetapi H2 bergerak lebih cepat karena massanya lebih kecil. Contoh: pada 300 K, Ek = 3/2 × 8,314 × 300 ≈ 3.741 J/mol. Jika T dilipatgandakan dalam Kelvin (300 K ke 600 K), Ek ikut menjadi dua kali. Selalu ubah °C ke K dahulu.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.kecepatan_rms",
+   "title": "Kecepatan rms: u = √(3RT/M)",
+   "body": "Kecepatan akar rata-rata kuadrat: u_rms = √(3RT/M). Pakai R = 8,314 J/(mol K), T dalam Kelvin, dan M dalam kg/mol (g/mol dibagi 1.000) agar hasil dalam m/s. Metode: (1) ubah T ke K, (2) ubah M ke kg/mol, (3) hitung 3RT/M, (4) tarik akar. Contoh: N2 (M = 28 g/mol) pada 298 K: 3 × 8,314 × 298 / 0,028 ≈ 2,65 × 10⁵, akarnya ≈ 515 m/s. Pada T sama, u_rms berbanding terbalik dengan √M; pada M sama, u_rms sebanding dengan √T.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.distribusi_maxwell",
+   "title": "Distribusi Maxwell-Boltzmann",
+   "body": "Pada suhu tertentu molekul gas tidak bergerak dengan kecepatan sama; kecepatannya tersebar dalam kurva tidak simetris dengan ekor panjang ke kanan. Luas di bawah kurva menyatakan seluruh molekul sehingga tetap. Jika suhu naik, puncak kurva bergeser ke kanan (kecepatan lebih besar), menjadi lebih rendah, dan lebih lebar, sehingga lebih banyak molekul bergerak cepat. Pada suhu sama, gas yang lebih ringan punya kurva yang lebih ke kanan dan lebih lebar daripada gas yang lebih berat. Kurva suhu rendah dan tinggi saling tumpang tindih.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.hukum_graham",
+   "title": "Hukum Graham tentang efusi",
+   "body": "Efusi adalah lolosnya gas melalui lubang sangat kecil. Pada T dan P sama, laju efusi berbanding terbalik dengan akar massa molar: laju₁/laju₂ = √(M₂/M₁). Waktu efusi untuk volume yang sama sebanding dengan √M: t₁/t₂ = √(M₁/M₂). Metode: tentukan gas mana yang lebih ringan (lebih cepat), pasang M di dalam akar dengan benar, lalu hitung. Contoh: H2 (M = 2) dan O2 (M = 32): laju H2/laju O2 = √(32/2) = 4, jadi H2 efusi 4 kali lebih cepat.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.gas_nyata",
+   "title": "Gas nyata menyimpang dari ideal",
+   "body": "Gas ideal mengabaikan volume molekul dan gaya antarmolekul. Pada gas nyata keduanya ada. Pada tekanan tinggi molekul berdesakan sehingga volume molekul tidak lagi dapat diabaikan. Pada suhu rendah molekul bergerak lambat sehingga gaya tarik antarmolekul berpengaruh (inilah yang membuat gas dapat mencair). Karena itu gas nyata paling mendekati ideal pada tekanan rendah dan suhu tinggi. Gas yang gaya antarmolekulnya lemah dan molekulnya kecil, seperti He dan H₂, paling mendekati ideal; NH₃ dan CO₂ menyimpang lebih besar.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.faktor_kompresibilitas",
+   "title": "Faktor kompresibilitas Z",
+   "body": "Z = PV/(nRT) mengukur penyimpangan gas dari ideal. Gas ideal: Z = 1. Z < 1: gas lebih mudah dimampatkan daripada ideal (volume lebih kecil), tanda gaya tarik antarmolekul dominan (biasanya tekanan sedang, suhu rendah). Z > 1: volume lebih besar daripada ideal, tanda tolakan atau volume molekul dominan (tekanan sangat tinggi, atau gas ringan seperti H2 dan He). Metode: hitung nRT dengan R = 0,08206 L atm/(mol K), lalu bagi PV dengan nRT. Contoh: 1,00 mol gas pada 300 K, 50 atm, V = 0,43 L: Z = 21,5/24,6 ≈ 0,87.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.van_der_waals",
+   "title": "Persamaan van der Waals",
+   "body": "Gas ideal mengabaikan gaya tarik antarmolekul dan volume molekul. Van der Waals memperbaikinya:\n\n(P + a·n²/V²)(V − n·b) = nRT\n\nUntuk menghitung tekanan: P = nRT/(V − nb) − a·n²/V².\n\nContoh: 1,00 mol CO₂ (a = 3,59 L² atm/mol², b = 0,0427 L/mol) dalam 1,0 L pada 300 K: nRT = 0,08206 × 300 = 24,6 L atm; V − nb = 0,957 L; P = 24,6/0,957 − 3,59/1,0² = 25,7 − 3,6 ≈ 22,1 atm. Gas ideal memberi 24,6 atm. Satuan V, a, b harus selaras dengan R yang dipakai.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.arti_a_b_vdw",
+   "title": "Arti tetapan a dan b",
+   "body": "a mengukur kekuatan gaya tarik antarmolekul. Makin besar a, makin kuat tarik-menarik, makin mudah gas dicairkan. Tarikan ini mengurangi tekanan yang terukur, sehingga a·n²/V² dikurangkan dari tekanan (P + an²/V²). Satuan a: L² atm mol⁻².\n\nb adalah volume yang tidak dapat dipakai molekul lain (volume terkecualikan) per mol; b kira-kira empat kali volume molekul sendiri per mol. Ia mengurangi volume bebas: V − nb. Satuan b: L mol⁻¹.\n\nContoh: NH₃ (a besar, ikatan hidrogen) jauh lebih mudah dicairkan daripada He (a sangat kecil).",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.kecepatan_paling_mungkin",
+   "title": "Tiga kecepatan rata-rata gas",
+   "body": "Dari distribusi Maxwell-Boltzmann (M dalam kg/mol, R = 8,314 J/(mol K)):\n\n• paling mungkin (puncak kurva): u_mp = √(2RT/M)\n• rata-rata: u_rata = √(8RT/(πM))\n• akar rata-rata kuadrat: u_rms = √(3RT/M)\n\nUrutannya selalu u_mp < u_rata < u_rms, dengan perbandingan 1 : 1,128 : 1,225. Ketiganya ∝ √(T/M).\n\nContoh: N₂ (M = 0,0280 kg/mol) pada 300 K: u_mp = √(2 × 8,314 × 300/0,0280) ≈ 422 m/s; u_rms ≈ 517 m/s.",
+   "picture": null
+  },
+  {
+   "atom": "kim.gas.tumbukan_frekuensi",
+   "title": "Jalan bebas rata-rata dan frekuensi tumbukan",
+   "body": "Molekul berdiameter d yang bergerak di antara molekul lain menempuh jalan bebas rata-rata\n\nλ = kT / (√2 · π d² · P) = 1 / (√2 · π d² · N/V)\n\n(k = R/N_A, P dalam Pa, d dalam m). Frekuensi tumbukan satu molekul: z = u_rata / λ.\n\nλ naik jika T naik (P tetap) dan turun jika P naik; pada volume tetap λ tidak bergantung T. Contoh: N₂ (d ≈ 0,37 nm) pada 298 K, 1 atm: λ ≈ 6,6 × 10⁻⁸ m (sekitar 66 nm), z ≈ 7 × 10⁹ s⁻¹.",
+   "picture": null
+  }
+ ]
+}

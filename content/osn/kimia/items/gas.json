@@ -1,0 +1,3528 @@
+{
+ "items": [
+  {
+   "id": "kim.gas.tekanan_satuan.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.tekanan_satuan"
+   ],
+   "stem": "Tekanan gas dalam sebuah wadah terbaca {P} mmHg. Berapa tekanan gas tersebut dalam atm?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "P": [
+      380,
+      1520,
+      0
+     ]
+    },
+    "answer": "P / 760",
+    "steps": [
+     {
+      "text": "1 atm = 760 mmHg",
+      "expr": "760"
+     },
+     {
+      "text": "P(atm) = {P} / 760",
+      "expr": "P / 760"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Faktor konversi: 1 atm = 760 mmHg, jadi tekanan dalam atm = tekanan mmHg dibagi 760."
+  },
+  {
+   "id": "kim.gas.tekanan_satuan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.tekanan_satuan"
+   ],
+   "stem": "Tekanan 2,00 atm sama dengan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "380 mmHg",
+     "misconception": "Membagi 760 dengan 2 (salah membalik arah konversi)."
+    },
+    {
+     "text": "0,00263 mmHg",
+     "misconception": "Membagi 2 dengan 760, seolah-olah mmHg adalah satuan yang lebih besar dari atm."
+    },
+    {
+     "text": "1.520 mmHg"
+    },
+    {
+     "text": "1,52 mmHg",
+     "misconception": "Salah menggeser koma; lupa bahwa 1 atm = 760 mmHg bukan 0,76 mmHg."
+    },
+    {
+     "text": "202,65 Pa",
+     "misconception": "Membaca 101.325 Pa sebagai 101,325 Pa (titik ribuan dikira koma desimal), sehingga 2 atm menjadi 202,65 Pa, padahal seharusnya 202.650 Pa."
+    }
+   ],
+   "answer": "C",
+   "explanation": "2,00 atm × 760 mmHg/atm = 1.520 mmHg. Satuan mmHg lebih kecil dari atm sehingga angkanya lebih besar."
+  },
+  {
+   "id": "kim.gas.tekanan_satuan.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.tekanan_satuan"
+   ],
+   "stem": "Perhatikan pernyataan tentang satuan tekanan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "1 bar tepat sama dengan 1 atm.",
+     "truth": false,
+     "atom": "kim.gas.tekanan_satuan",
+     "why": "1 bar = 10⁵ Pa, sedangkan 1 atm = 101.325 Pa.",
+     "true_version": "1 bar = 10⁵ Pa, sedikit lebih kecil dari 1 atm (101.325 Pa).",
+     "misconception": "Bar dan atm adalah dua nama untuk satuan yang sama."
+    },
+    {
+     "text": "1 pascal sama dengan 1 newton per meter persegi.",
+     "truth": true,
+     "atom": "kim.gas.tekanan_satuan",
+     "why": "Pa adalah satuan SI tekanan: N/m²."
+    },
+    {
+     "text": "1 atm = 760 mmHg = 760 torr.",
+     "truth": true,
+     "atom": "kim.gas.tekanan_satuan",
+     "why": "Torr didefinisikan sama dengan mmHg untuk keperluan praktis; 1 atm = 760 torr."
+    },
+    {
+     "text": "Untuk mengubah tekanan dari mmHg ke atm, angka dalam mmHg dikalikan 760.",
+     "truth": false,
+     "atom": "kim.gas.tekanan_satuan",
+     "why": "Karena 1 atm = 760 mmHg, angka dalam mmHg harus dibagi 760.",
+     "true_version": "Untuk mengubah mmHg ke atm, angka dalam mmHg dibagi 760.",
+     "misconception": "Konversi selalu dilakukan dengan mengalikan dengan 760."
+    }
+   ],
+   "explanation": "Hafalkan 1 atm = 760 mmHg = 101.325 Pa dan 1 bar = 10⁵ Pa. Dari satuan kecil ke besar angka dibagi, dari besar ke kecil dikalikan."
+  },
+  {
+   "id": "kim.gas.hukum_boyle.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.hukum_boyle"
+   ],
+   "stem": "Gas sebanyak {V1} L bertekanan {P1} atm dimampatkan pada suhu tetap hingga tekanannya {P2} atm. Berapa volume akhir gas?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V1": [
+      2,
+      10,
+      1
+     ],
+     "P1": [
+      1,
+      3,
+      1
+     ],
+     "P2": [
+      4,
+      8,
+      1
+     ]
+    },
+    "answer": "P1 * V1 / P2",
+    "steps": [
+     {
+      "text": "P₁V₁ = P₂V₂",
+      "expr": "P1 * V1"
+     },
+     {
+      "text": "V₂ = P₁V₁ / P₂ = {P1} × {V1} / {P2}",
+      "expr": "P1 * V1 / P2"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada T tetap PV konstan, sehingga V₂ = P₁V₁/P₂. Tekanan naik maka volume turun."
+  },
+  {
+   "id": "kim.gas.hukum_boyle.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.hukum_boyle"
+   ],
+   "stem": "Gas bervolume 12 L pada tekanan 1 atm dimampatkan pada suhu tetap hingga tekanannya 4 atm. Volume gas sekarang ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3 L"
+    },
+    {
+     "text": "48 L",
+     "misconception": "Menganggap V berbanding lurus dengan P (V₂ = V₁ × 4)."
+    },
+    {
+     "text": "8 L",
+     "misconception": "Mengurangi volume dengan 4 (selisih tekanan 3 atm dianggap mengurangi volume secara linear)."
+    },
+    {
+     "text": "12 L",
+     "misconception": "Menganggap volume tidak berubah karena suhu tetap."
+    },
+    {
+     "text": "16 L",
+     "misconception": "Menjumlahkan 12 dan 4 alih-alih memakai perbandingan P₁/P₂."
+    }
+   ],
+   "answer": "A",
+   "explanation": "P₁V₁ = P₂V₂ → V₂ = (1 × 12)/4 = 3 L."
+  },
+  {
+   "id": "kim.gas.hukum_boyle.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.hukum_boyle"
+   ],
+   "stem": "Sejumlah tertentu gas ideal berada pada suhu tetap. Tinjau pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tekanan gas berbanding lurus dengan volumenya.",
+     "truth": false,
+     "atom": "kim.gas.hukum_boyle",
+     "why": "Tekanan dan volume berbanding terbalik.",
+     "true_version": "Tekanan gas berbanding terbalik dengan volumenya.",
+     "misconception": "Volume yang lebih besar berarti tekanan lebih besar."
+    },
+    {
+     "text": "Grafik volume gas terhadap 1/P berupa garis lurus melalui titik asal.",
+     "truth": true,
+     "atom": "kim.gas.hukum_boyle",
+     "why": "V = (PV)/P = tetapan × (1/P), fungsi linear dari 1/P."
+    },
+    {
+     "text": "Persamaan P₁V₁ = P₂V₂ hanya boleh dipakai bila tekanan dinyatakan dalam atm.",
+     "truth": false,
+     "atom": "kim.gas.hukum_boyle",
+     "why": "Hanya perbandingan P dan V yang dipakai, sehingga satuan apa pun boleh asal sama di kedua ruas.",
+     "true_version": "P₁V₁ = P₂V₂ boleh dipakai dengan satuan tekanan apa pun asalkan sama di kedua ruas.",
+     "misconception": "Hukum Boyle hanya berlaku untuk satuan atm."
+    },
+    {
+     "text": "Hasil kali tekanan dan volume gas tidak berubah.",
+     "truth": true,
+     "atom": "kim.gas.hukum_boyle",
+     "why": "Inilah isi hukum Boyle: PV = tetap pada T dan n tetap."
+    }
+   ],
+   "explanation": "Boyle: PV tetap pada T tetap. Tekanan dan volume berbanding terbalik; satuan bebas asal konsisten."
+  },
+  {
+   "id": "kim.gas.hukum_charles.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.hukum_charles"
+   ],
+   "stem": "Gas bervolume {V1} L pada suhu {T1} °C dipanaskan pada tekanan tetap hingga {T2} °C. Berapa volume akhir gas? (T K = °C + 273)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V1": [
+      1,
+      5,
+      1
+     ],
+     "T1": [
+      20,
+      40,
+      0
+     ],
+     "T2": [
+      80,
+      120,
+      0
+     ]
+    },
+    "answer": "V1 * (T2 + 273) / (T1 + 273)",
+    "steps": [
+     {
+      "text": "T₁ = {T1} + 273 (K)",
+      "expr": "T1 + 273"
+     },
+     {
+      "text": "T₂ = {T2} + 273 (K)",
+      "expr": "T2 + 273"
+     },
+     {
+      "text": "V₂ = V₁ × T₂/T₁",
+      "expr": "V1 * (T2 + 273) / (T1 + 273)"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Ubah suhu ke kelvin lebih dulu, lalu V₂ = V₁ T₂/T₁. Suhu naik, volume naik."
+  },
+  {
+   "id": "kim.gas.hukum_charles.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.hukum_charles"
+   ],
+   "stem": "Gas bervolume 2,0 L pada 27 °C dipanaskan hingga 127 °C pada tekanan tetap. Volume gas menjadi ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "9,4 L",
+     "misconception": "Memakai suhu dalam °C (2,0 × 127/27)."
+    },
+    {
+     "text": "2,7 L"
+    },
+    {
+     "text": "1,5 L",
+     "misconception": "Membalik perbandingan suhu (V₂ = V₁ × T₁/T₂)."
+    },
+    {
+     "text": "2,0 L",
+     "misconception": "Menganggap volume tidak dipengaruhi suhu pada tekanan tetap."
+    },
+    {
+     "text": "0,43 L",
+     "misconception": "Membalik rasio dan memakai suhu dalam °C (2,0 × 27/127)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "T₁ = 300 K, T₂ = 400 K. V₂ = 2,0 × 400/300 = 2,67 ≈ 2,7 L."
+  },
+  {
+   "id": "kim.gas.hukum_charles.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.hukum_charles"
+   ],
+   "stem": "Gas ideal dalam silinder dengan piston bebas bergerak (tekanan tetap, jumlah gas tetap). Tinjau pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika suhu mutlak diturunkan menjadi setengahnya, volume gas bertambah menjadi dua kali.",
+     "truth": false,
+     "atom": "kim.gas.hukum_charles",
+     "why": "V berbanding lurus dengan T, sehingga T setengah menghasilkan V setengah.",
+     "true_version": "Jika suhu mutlak menjadi setengahnya, volume menjadi setengahnya.",
+     "misconception": "Suhu lebih rendah membuat gas mengembang."
+    },
+    {
+     "text": "Perbandingan V/T, dengan T dalam kelvin, tidak berubah ketika gas dipanaskan.",
+     "truth": true,
+     "atom": "kim.gas.hukum_charles",
+     "why": "Itulah isi hukum Charles."
+    },
+    {
+     "text": "Hukum Charles berlaku walaupun tekanan gas diubah-ubah selama jumlah mol tetap.",
+     "truth": false,
+     "atom": "kim.gas.hukum_charles",
+     "why": "V/T tetap hanya jika P tetap; bila P berubah harus dipakai hukum gabungan.",
+     "true_version": "Hukum Charles berlaku pada tekanan tetap.",
+     "misconception": "Tekanan tidak berpengaruh pada hubungan V dan T."
+    },
+    {
+     "text": "Jika suhu naik dari 20 °C menjadi 40 °C, volume gas menjadi dua kali.",
+     "truth": false,
+     "atom": "kim.gas.hukum_charles",
+     "why": "Perbandingannya dihitung dalam kelvin: 313 K / 293 K ≈ 1,07.",
+     "true_version": "Dari 20 °C ke 40 °C (293 K ke 313 K) volume hanya naik sekitar 7%.",
+     "misconception": "Volume sebanding dengan suhu dalam °C."
+    }
+   ],
+   "explanation": "Charles: V/T tetap pada P tetap, T dalam kelvin. Hubungannya lurus: suhu mutlak dua kali, volume dua kali."
+  },
+  {
+   "id": "kim.gas.hukum_gay_lussac.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.hukum_gay_lussac"
+   ],
+   "stem": "Gas dalam tabung baja tertutup bertekanan {P1} atm pada {T1} °C. Tabung dipanaskan sampai {T2} °C. Berapa tekanan gas sekarang? (T K = °C + 273)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "P1": [
+      1,
+      3,
+      1
+     ],
+     "T1": [
+      20,
+      30,
+      0
+     ],
+     "T2": [
+      100,
+      200,
+      0
+     ]
+    },
+    "answer": "P1 * (T2 + 273) / (T1 + 273)",
+    "steps": [
+     {
+      "text": "T₁ = {T1} + 273 (K)",
+      "expr": "T1 + 273"
+     },
+     {
+      "text": "T₂ = {T2} + 273 (K)",
+      "expr": "T2 + 273"
+     },
+     {
+      "text": "P₂ = P₁ × T₂/T₁",
+      "expr": "P1 * (T2 + 273) / (T1 + 273)"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Volume tetap sehingga P/T tetap; ubah ke kelvin dahulu, lalu P₂ = P₁T₂/T₁."
+  },
+  {
+   "id": "kim.gas.hukum_gay_lussac.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.hukum_gay_lussac"
+   ],
+   "stem": "Gas dalam wadah tertutup bertekanan 2,0 atm pada 300 K. Pada suhu berapa tekanannya menjadi 3,0 atm (volume tetap)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "200 K",
+     "misconception": "Membalik perbandingan tekanan (T₂ = T₁ × P₁/P₂)."
+    },
+    {
+     "text": "450 °C",
+     "misconception": "Hasil 450 benar dalam kelvin, tetapi satuannya salah ditulis °C."
+    },
+    {
+     "text": "301 K",
+     "misconception": "Menambah selisih tekanan 1 atm langsung ke suhu."
+    },
+    {
+     "text": "450 K"
+    },
+    {
+     "text": "600 K",
+     "misconception": "Mengalikan suhu dengan tekanan awal (300 × 2)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "T₂ = T₁ × P₂/P₁ = 300 × 3,0/2,0 = 450 K."
+  },
+  {
+   "id": "kim.gas.hukum_gay_lussac.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.hukum_gay_lussac"
+   ],
+   "stem": "Gas dalam tabung tertutup yang volumenya tetap dipanaskan. Tinjau pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perbandingan P/T, dengan T dalam kelvin, tetap konstan.",
+     "truth": true,
+     "atom": "kim.gas.hukum_gay_lussac",
+     "why": "Itulah isi hukum Gay-Lussac untuk V dan n tetap."
+    },
+    {
+     "text": "Pemanasan gas dalam wadah tertutup menurunkan tekanan karena molekul-molekul semakin berjauhan.",
+     "truth": false,
+     "atom": "kim.gas.hukum_gay_lussac",
+     "why": "Volume wadah tetap sehingga jarak rata-rata molekul tidak berubah; molekul bergerak lebih cepat dan tumbukannya pada dinding lebih sering, sehingga tekanan naik.",
+     "true_version": "Pemanasan gas dalam wadah tertutup menaikkan tekanan karena tumbukan pada dinding lebih sering dan lebih keras.",
+     "misconception": "Pemanasan membuat molekul berjauhan sehingga tekanan turun."
+    },
+    {
+     "text": "Jika suhu mutlak menjadi dua kali, tekanan gas juga menjadi dua kali.",
+     "truth": true,
+     "atom": "kim.gas.hukum_gay_lussac",
+     "why": "P sebanding dengan T mutlak."
+    },
+    {
+     "text": "Jika gas dipanaskan dari 27 °C menjadi 54 °C, tekanannya menjadi dua kali.",
+     "truth": false,
+     "atom": "kim.gas.hukum_gay_lussac",
+     "why": "Dalam kelvin: 327 K / 300 K ≈ 1,09, bukan 2.",
+     "true_version": "Dari 27 °C ke 54 °C tekanan hanya naik sekitar 9%.",
+     "misconception": "Tekanan sebanding dengan suhu dalam °C."
+    }
+   ],
+   "explanation": "Gay-Lussac: P/T tetap pada V tetap (T kelvin). Selalu hitung rasio suhu dalam kelvin."
+  },
+  {
+   "id": "kim.gas.hukum_gabungan.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.hukum_gabungan"
+   ],
+   "stem": "Gas bervolume {V1} L pada {P1} atm dan {T1} °C diubah keadaannya menjadi {P2} atm dan {T2} °C. Berapa volume gas akhir? (T K = °C + 273)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V1": [
+      2,
+      6,
+      1
+     ],
+     "P1": [
+      1,
+      2,
+      1
+     ],
+     "T1": [
+      20,
+      30,
+      0
+     ],
+     "P2": [
+      3,
+      5,
+      1
+     ],
+     "T2": [
+      50,
+      100,
+      0
+     ]
+    },
+    "answer": "P1 * V1 * (T2 + 273) / (P2 * (T1 + 273))",
+    "steps": [
+     {
+      "text": "T₁ = {T1} + 273 (K)",
+      "expr": "T1 + 273"
+     },
+     {
+      "text": "T₂ = {T2} + 273 (K)",
+      "expr": "T2 + 273"
+     },
+     {
+      "text": "V₂ = P₁V₁T₂ / (P₂T₁)",
+      "expr": "P1 * V1 * (T2 + 273) / (P2 * (T1 + 273))"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "P₁V₁/T₁ = P₂V₂/T₂, diselesaikan untuk V₂ dengan T dalam kelvin."
+  },
+  {
+   "id": "kim.gas.hukum_gabungan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.hukum_gabungan"
+   ],
+   "stem": "Sebuah balon cuaca berisi 6,0 L gas pada 1,0 atm dan 300 K. Di ketinggian tertentu tekanan 0,50 atm dan suhu 250 K. Volume balon di sana ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,5 L",
+     "misconception": "Membalik rasio tekanan (P₂/P₁ dipakai, bukan P₁/P₂)."
+    },
+    {
+     "text": "14 L",
+     "misconception": "Membalik rasio suhu (T₁/T₂ dipakai, bukan T₂/T₁)."
+    },
+    {
+     "text": "12 L",
+     "misconception": "Hanya memperhitungkan perubahan tekanan dan mengabaikan penurunan suhu."
+    },
+    {
+     "text": "5,0 L",
+     "misconception": "Hanya memperhitungkan penurunan suhu dan mengabaikan penurunan tekanan."
+    },
+    {
+     "text": "10 L"
+    }
+   ],
+   "answer": "E",
+   "explanation": "V₂ = V₁ × (P₁/P₂) × (T₂/T₁) = 6,0 × (1,0/0,50) × (250/300) = 10 L."
+  },
+  {
+   "id": "kim.gas.hukum_gabungan.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.hukum_gabungan"
+   ],
+   "stem": "Jumlah gas ideal tertentu mengalami perubahan keadaan. Tinjau pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika tekanan dinyatakan dalam atm, dalam kPa, atau mmHg, hasil V₂ tidak berubah selama satuan P₁ dan P₂ sama.",
+     "truth": true,
+     "atom": "kim.gas.hukum_gabungan",
+     "why": "Hanya rasio P₁/P₂ yang muncul sehingga satuan saling meniadakan."
+    },
+    {
+     "text": "Bila tekanan tetap, hukum gas gabungan menjadi V₁/T₁ = V₂/T₂.",
+     "truth": true,
+     "atom": "kim.gas.hukum_gabungan",
+     "why": "P yang sama di kedua sisi dicoret."
+    },
+    {
+     "text": "Dalam hukum gas gabungan, suhu boleh dimasukkan dalam °C asalkan kedua suhu memakai satuan yang sama.",
+     "truth": false,
+     "atom": "kim.gas.hukum_gabungan",
+     "why": "Rasio suhu hanya benar dalam kelvin karena skala °C tidak berawal dari nol mutlak.",
+     "true_version": "Suhu harus dalam kelvin walaupun kedua suhu memiliki satuan yang sama.",
+     "misconception": "Rasio suhu °C boleh dipakai karena satuannya saling meniadakan seperti pada tekanan."
+    },
+    {
+     "text": "Pada jumlah gas tetap, nilai PV/T sama untuk keadaan awal dan akhir.",
+     "truth": true,
+     "atom": "kim.gas.hukum_gabungan",
+     "why": "PV/T = nR, tetap bila n tetap."
+    }
+   ],
+   "explanation": "Hukum gabungan: PV/T tetap. Tekanan dan volume bebas satuan (selama konsisten); suhu wajib kelvin."
+  },
+  {
+   "id": "kim.gas.hukum_avogadro.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.hukum_avogadro"
+   ],
+   "stem": "Dua balon berisi gas ideal pada tekanan dan suhu yang sama. Balon A bervolume 2,0 L berisi 0,10 mol gas. Berapa mol gas dalam balon B yang bervolume 5,0 L?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,040 mol",
+     "misconception": "Membalik perbandingan volume (n sebanding dengan 1/V)."
+    },
+    {
+     "text": "0,50 mol",
+     "misconception": "Mengalikan 0,10 dengan volume 5,0 tanpa membandingkan dengan 2,0."
+    },
+    {
+     "text": "0,25 mol"
+    },
+    {
+     "text": "0,10 mol",
+     "misconception": "Menganggap jumlah mol sama karena P dan T sama, tanpa melihat volume."
+    },
+    {
+     "text": "5,0 mol",
+     "misconception": "Menyamakan angka jumlah mol dengan angka volume."
+    }
+   ],
+   "answer": "C",
+   "explanation": "V ∝ n pada P dan T tetap: n_B = 0,10 × 5,0/2,0 = 0,25 mol."
+  },
+  {
+   "id": "kim.gas.hukum_avogadro.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.hukum_avogadro"
+   ],
+   "stem": "Pada tekanan dan suhu yang sama, 1 L gas CH₄ dan 1 L gas CO₂ (keduanya dianggap ideal) memiliki ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "jumlah molekul yang sama"
+    },
+    {
+     "text": "massa yang sama",
+     "misconception": "Menganggap volume sama berarti massa sama."
+    },
+    {
+     "text": "jumlah atom yang sama",
+     "misconception": "Menyamakan jumlah molekul dengan jumlah atom; CH₄ memiliki 5 atom per molekul dan CO₂ hanya 3 atom."
+    },
+    {
+     "text": "jumlah mol CO₂ lebih banyak karena Mr-nya lebih besar",
+     "misconception": "Mengira molekul yang lebih berat mengisi lebih banyak mol dalam volume tertentu."
+    },
+    {
+     "text": "tekanan parsial yang berbeda",
+     "misconception": "Mengira jenis gas yang berbeda memberikan tekanan berbeda pada P dan T yang sama."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Menurut Avogadro volume sama pada P dan T sama berarti jumlah molekul (mol) sama; massa dan jumlah atom bergantung pada jenis gas."
+  },
+  {
+   "id": "kim.gas.hukum_avogadro.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.hukum_avogadro"
+   ],
+   "stem": "Gas-gas berikut dianggap ideal. Tinjau pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Volume molar gas ideal selalu 22,4 L/mol pada suhu dan tekanan berapa pun.",
+     "truth": false,
+     "atom": "kim.gas.hukum_avogadro",
+     "why": "22,4 L/mol hanya pada 0 °C dan 1 atm; pada 25 °C dan 1 atm sekitar 24,5 L/mol.",
+     "true_version": "Volume molar 22,4 L/mol hanya berlaku pada 0 °C dan 1 atm.",
+     "misconception": "Volume molar gas bernilai tetap 22,4 L/mol untuk semua keadaan."
+    },
+    {
+     "text": "Pada tekanan dan suhu yang sama, 1 L gas O₂ dan 1 L gas O₃ mengandung jumlah atom yang sama.",
+     "truth": false,
+     "atom": "kim.gas.hukum_avogadro",
+     "why": "Jumlah molekulnya sama, tetapi O₂ memiliki 2 atom dan O₃ memiliki 3 atom per molekul, sehingga jumlah atom O₃ lebih banyak.",
+     "true_version": "Pada P dan T sama, 1 L gas O₂ dan 1 L gas O₃ mengandung jumlah molekul sama, tetapi atom O₃ lebih banyak.",
+     "misconception": "Jumlah molekul yang sama dikira berarti jumlah atom yang sama."
+    },
+    {
+     "text": "Pada 0 °C dan 1 atm, 0,50 mol gas ideal menempati sekitar 11,2 L.",
+     "truth": true,
+     "atom": "kim.gas.hukum_avogadro",
+     "why": "Volume molar 22,4 L/mol dikali 0,50 mol."
+    },
+    {
+     "text": "Pada tekanan dan suhu yang sama, 2 L gas H₂ dan 2 L gas N₂ mengandung jumlah molekul yang sama.",
+     "truth": true,
+     "atom": "kim.gas.hukum_avogadro",
+     "why": "Volume sama pada P, T sama berarti n sama."
+    }
+   ],
+   "explanation": "Avogadro: V ∝ n pada P, T tetap. Jumlah molekul ditentukan oleh volume, bukan jenis gas; massa dan volume molar bergantung pada keadaan."
+  },
+  {
+   "id": "kim.gas.gas_ideal.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.gas_ideal"
+   ],
+   "stem": "Sebanyak {n} mol gas ideal berada dalam wadah {V} L pada suhu {T} °C. Berapa tekanan gas? (R = 0,08206 L atm/(mol K), T K = °C + 273)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.5,
+      2.0,
+      2
+     ],
+     "V": [
+      5,
+      20,
+      0
+     ],
+     "T": [
+      20,
+      100,
+      0
+     ]
+    },
+    "answer": "n * 0.08206 * (T + 273) / V",
+    "steps": [
+     {
+      "text": "T = {T} + 273 (K)",
+      "expr": "T + 273"
+     },
+     {
+      "text": "P = nRT / V",
+      "expr": "n * 0.08206 * (T + 273) / V"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Susun PV = nRT menjadi P = nRT/V dengan R = 0,08206 L atm/(mol K) dan T dalam kelvin."
+  },
+  {
+   "id": "kim.gas.gas_ideal.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.gas_ideal"
+   ],
+   "stem": "Sebanyak 2,0 mol gas ideal berada dalam wadah 10 L pada 27 °C. Tekanan gas adalah ... (R = 0,08206 L atm/(mol K))",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,44 atm",
+     "misconception": "Memakai suhu 27 (°C) langsung, bukan 300 K."
+    },
+    {
+     "text": "4,9 atm"
+    },
+    {
+     "text": "49 atm",
+     "misconception": "Lupa membagi dengan volume (P = nRT)."
+    },
+    {
+     "text": "499 atm",
+     "misconception": "Memakai R = 8,314 J/(mol K) dengan satuan atm dan L."
+    },
+    {
+     "text": "0,20 atm",
+     "misconception": "Memutar rumus menjadi P = V/(nRT)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "P = nRT/V = 2,0 × 0,08206 × 300 / 10 = 4,9 atm."
+  },
+  {
+   "id": "kim.gas.gas_ideal.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.gas_ideal"
+   ],
+   "stem": "Tinjau pernyataan tentang persamaan gas ideal PV = nRT berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila R = 8,314 J/(mol K), tekanan dalam Pa dan volume dalam m³.",
+     "truth": true,
+     "atom": "kim.gas.gas_ideal",
+     "why": "1 J = 1 Pa m³."
+    },
+    {
+     "text": "Nilai R = 8,314 dapat langsung dipakai dengan P dalam atm dan V dalam liter.",
+     "truth": false,
+     "atom": "kim.gas.gas_ideal",
+     "why": "8,314 berlaku untuk J/(mol K); untuk atm dan L dipakai 0,08206.",
+     "true_version": "Dengan P dalam atm dan V dalam liter dipakai R = 0,08206 L atm/(mol K).",
+     "misconception": "Angka R sama untuk semua satuan."
+    },
+    {
+     "text": "Bila suhu gas ideal dinaikkan dari 27 °C menjadi 54 °C pada V dan n tetap, tekanannya menjadi dua kali.",
+     "truth": false,
+     "atom": "kim.gas.gas_ideal",
+     "why": "Suhu harus dalam kelvin: 327 K / 300 K ≈ 1,09, jadi tekanan hanya naik sekitar 9%.",
+     "true_version": "Dari 27 °C ke 54 °C (300 K ke 327 K) pada V dan n tetap, tekanan naik sekitar 9%.",
+     "misconception": "Tekanan dikira sebanding dengan suhu dalam °C."
+    },
+    {
+     "text": "Bila R = 0,08206 L atm/(mol K), maka P harus dalam atm, V dalam liter, dan T dalam kelvin.",
+     "truth": true,
+     "atom": "kim.gas.gas_ideal",
+     "why": "Satuan R menentukan satuan P, V, dan T."
+    }
+   ],
+   "explanation": "Pilih R sesuai satuan P dan V, dan selalu gunakan kelvin. Rasio suhu hanya benar dalam kelvin."
+  },
+  {
+   "id": "kim.gas.mr_gas_ideal.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.mr_gas_ideal"
+   ],
+   "stem": "Sebanyak {m} g suatu gas menempati volume {V} L pada tekanan {P} atm dan suhu {T} °C. Berapa massa molar gas tersebut? (R = 0,08206 L atm/(mol K), T K = °C + 273)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      4,
+      2
+     ],
+     "V": [
+      1,
+      2,
+      1
+     ],
+     "P": [
+      1,
+      2,
+      1
+     ],
+     "T": [
+      27,
+      127,
+      0
+     ]
+    },
+    "answer": "m * 0.08206 * (T + 273) / (P * V)",
+    "steps": [
+     {
+      "text": "T = {T} + 273 (K)",
+      "expr": "T + 273"
+     },
+     {
+      "text": "n = PV / RT",
+      "expr": "P * V / (0.08206 * (T + 273))"
+     },
+     {
+      "text": "M = m / n = mRT / (PV)",
+      "expr": "m * 0.08206 * (T + 273) / (P * V)"
+     }
+    ],
+    "unit": "g/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari PV = (m/M)RT diperoleh M = mRT/(PV); n dicari dari PV/RT lalu M = m/n."
+  },
+  {
+   "id": "kim.gas.mr_gas_ideal.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.mr_gas_ideal"
+   ],
+   "stem": "Sebanyak 3,2 g gas menempati 2,0 L pada 1,0 atm dan 27 °C. Massa molar gas tersebut kira-kira ... (R = 0,08206 L atm/(mol K))",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "39 g/mol"
+    },
+    {
+     "text": "79 g/mol",
+     "misconception": "Lupa membagi dengan volume 2,0 L."
+    },
+    {
+     "text": "3,5 g/mol",
+     "misconception": "Memakai suhu 27 (°C) bukan 300 K."
+    },
+    {
+     "text": "3,99 × 10³ g/mol",
+     "misconception": "Memakai R = 8,314 dengan satuan atm dan L."
+    },
+    {
+     "text": "0,025 g/mol",
+     "misconception": "Membalik rumus menjadi M = PV/(mRT)."
+    }
+   ],
+   "answer": "A",
+   "explanation": "M = mRT/(PV) = 3,2 × 0,08206 × 300 / (1,0 × 2,0) ≈ 39 g/mol."
+  },
+  {
+   "id": "kim.gas.mr_gas_ideal.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.mr_gas_ideal"
+   ],
+   "stem": "Tinjau pernyataan tentang penentuan massa molar gas dari PV = (m/M)RT berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Massa molar gas dapat dihitung tanpa mengetahui suhu asalkan P, V, dan m diketahui.",
+     "truth": false,
+     "atom": "kim.gas.mr_gas_ideal",
+     "why": "T muncul dalam M = mRT/(PV); tanpa T nilai M tidak dapat dihitung.",
+     "true_version": "Suhu harus diketahui agar M dapat dihitung dari m, P, dan V.",
+     "misconception": "Suhu tidak ikut menentukan massa molar sehingga tidak perlu diketahui."
+    },
+    {
+     "text": "Bila massa dinyatakan dalam kg dengan R = 0,08206 L atm/(mol K), M tetap keluar dalam g/mol.",
+     "truth": false,
+     "atom": "kim.gas.mr_gas_ideal",
+     "why": "Dengan m dalam kg hasil M berada dalam kg/mol; faktor 1.000 harus dikoreksi.",
+     "true_version": "Massa harus dalam gram agar M dalam g/mol.",
+     "misconception": "Satuan massa tidak memengaruhi satuan M."
+    },
+    {
+     "text": "Massa molar gas dapat dihitung dengan M = mRT/(PV).",
+     "truth": true,
+     "atom": "kim.gas.mr_gas_ideal",
+     "why": "Susunan ulang PV = (m/M)RT."
+    },
+    {
+     "text": "Jumlah mol gas dihitung dengan n = m × M.",
+     "truth": false,
+     "atom": "kim.gas.mr_gas_ideal",
+     "why": "Jumlah mol = massa dibagi massa molar.",
+     "true_version": "n = m / M.",
+     "misconception": "Jumlah mol diperoleh dengan mengalikan massa dengan massa molar."
+    }
+   ],
+   "explanation": "M = mRT/(PV) dengan m gram, P atm, V liter, T kelvin. Suhu wajib diketahui dan satuan harus konsisten dengan R."
+  },
+  {
+   "id": "kim.gas.densitas_gas.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.densitas_gas"
+   ],
+   "stem": "Gas CO₂ (M = 44 g/mol) berada pada tekanan {P} atm dan suhu {T} K. Anggap gas ideal. Berapa densitas gas tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "P": [
+      0.8,
+      2.0,
+      2
+     ],
+     "T": [
+      280,
+      400,
+      0
+     ]
+    },
+    "answer": "P * 44 / (0.08206 * T)",
+    "steps": [
+     {
+      "text": "Gunakan ρ = P M / (R T) dengan M = 44, R = 0,08206",
+      "expr": "P * 44"
+     },
+     {
+      "text": "RT = 0,08206 × {T}",
+      "expr": "0.08206 * T"
+     },
+     {
+      "text": "ρ = P M / (R T)",
+      "expr": "P * 44 / (0.08206 * T)"
+     }
+    ],
+    "unit": "g/L",
+    "tolerance": 0.01
+   },
+   "explanation": "ρ = PM/(RT). Masukkan P dalam atm, M = 44 g/mol, R = 0,08206 L atm/(mol K) dan T dalam kelvin; hasilnya dalam g/L."
+  },
+  {
+   "id": "kim.gas.densitas_gas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.densitas_gas"
+   ],
+   "stem": "Pada tekanan dan suhu yang sama, gas manakah yang memiliki densitas terbesar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H₂ (M = 2)",
+     "misconception": "Gas yang paling cepat bergerak paling banyak menumbuk dinding sehingga dianggap paling rapat."
+    },
+    {
+     "text": "CH₄ (M = 16)",
+     "misconception": "Mengira bahwa senyawa dengan banyak atom pasti lebih rapat daripada gas lain, padahal yang menentukan adalah M."
+    },
+    {
+     "text": "N₂ (M = 28)",
+     "misconception": "Mengira gas di udara (N₂) memiliki densitas acuan terbesar tanpa membandingkan M."
+    },
+    {
+     "text": "Ar (M = 40)",
+     "misconception": "Mengira gas monoatomik selalu lebih ringan dari gas diatomik atau triatomik tanpa membandingkan M."
+    },
+    {
+     "text": "CO₂ (M = 44)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "ρ = PM/(RT): pada P dan T sama, densitas sebanding dengan M. M terbesar dimiliki CO₂ (44), maka ρ terbesar."
+  },
+  {
+   "id": "kim.gas.densitas_gas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.densitas_gas"
+   ],
+   "stem": "Suatu gas dalam wadah terbuka (tekanan tetap 1 atm) dipanaskan dari 300 K menjadi 600 K. Densitas gas menjadi ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "setengah dari semula"
+    },
+    {
+     "text": "dua kali semula",
+     "misconception": "Mengira pemanasan membuat gas lebih padat karena molekulnya lebih energetik."
+    },
+    {
+     "text": "tetap karena M tidak berubah",
+     "misconception": "Mengira densitas hanya ditentukan M dan tidak bergantung T."
+    },
+    {
+     "text": "seperempat dari semula",
+     "misconception": "Mengira ρ berbanding terbalik dengan T²."
+    },
+    {
+     "text": "empat kali semula",
+     "misconception": "Mengira ρ sebanding dengan T²."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada P tetap, ρ ∝ 1/T. Suhu dua kali lipat membuat ρ menjadi setengahnya (gas memuai sehingga lebih renggang)."
+  },
+  {
+   "id": "kim.gas.densitas_gas.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.densitas_gas"
+   ],
+   "stem": "Mengenai densitas gas ideal ρ = PM/(RT), tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gas dalam bejana baja tertutup yang dipanaskan tetap berdensitas sama.",
+     "truth": true,
+     "atom": "kim.gas.densitas_gas",
+     "why": "Massa dan volume tetap sehingga ρ = m/V tidak berubah, meskipun tekanan naik."
+    },
+    {
+     "text": "Pada P dan T yang sama, gas dengan massa molar lebih besar memiliki densitas lebih besar.",
+     "truth": true,
+     "atom": "kim.gas.densitas_gas",
+     "why": "ρ sebanding dengan M pada P dan T tetap."
+    },
+    {
+     "text": "Pada P dan T yang sama, densitas O₂ (M = 32) dua kali densitas CH₄ (M = 16).",
+     "truth": true,
+     "atom": "kim.gas.densitas_gas",
+     "why": "ρ sebanding dengan M, dan 32 adalah dua kali 16."
+    },
+    {
+     "text": "Pada tekanan tetap, menaikkan suhu gas menaikkan densitasnya.",
+     "truth": false,
+     "atom": "kim.gas.densitas_gas",
+     "why": "ρ ∝ 1/T, jadi suhu naik membuat gas memuai dan ρ turun.",
+     "true_version": "Pada tekanan tetap, menaikkan suhu gas menurunkan densitasnya.",
+     "misconception": "Gas yang lebih panas dikira lebih padat."
+    }
+   ],
+   "explanation": "Kuncinya ρ = PM/(RT): ρ naik dengan P dan M, turun dengan T, dan tidak berubah bila massa dan volume tetap."
+  },
+  {
+   "id": "kim.gas.stoikiometri_gas.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.stoikiometri_gas"
+   ],
+   "stem": "Sebanyak {m} g Mg (Ar = 24) direaksikan dengan HCl berlebih: Mg + 2 HCl → MgCl₂ + H₂. Gas H₂ yang terbentuk diukur pada {T} K dan {P} atm. Berapa volume H₂ tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1.2,
+      6,
+      1
+     ],
+     "T": [
+      290,
+      320,
+      0
+     ],
+     "P": [
+      0.9,
+      1.1,
+      2
+     ]
+    },
+    "answer": "(m / 24) * 0.08206 * T / P",
+    "steps": [
+     {
+      "text": "n Mg = {m} / 24 (mol)",
+      "expr": "m / 24"
+     },
+     {
+      "text": "n H₂ = n Mg (koefisien 1 : 1)",
+      "expr": "m / 24"
+     },
+     {
+      "text": "V = nRT/P",
+      "expr": "(m / 24) * 0.08206 * T / P"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol Mg = massa / 24, sama dengan mol H₂ (koefisien 1 : 1). Volume dihitung dari V = nRT/P pada T dan P yang diberikan."
+  },
+  {
+   "id": "kim.gas.stoikiometri_gas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.stoikiometri_gas"
+   ],
+   "stem": "Pada T dan P tetap, 10 L gas H₂ direaksikan sempurna dengan N₂ berlebih: N₂ + 3 H₂ → 2 NH₃. Volume NH₃ yang terbentuk adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3,33 L",
+     "misconception": "Memakai rasio 1 : 3 (N₂ : H₂) untuk NH₃ dan bukan rasio H₂ : NH₃."
+    },
+    {
+     "text": "6,67 L"
+    },
+    {
+     "text": "10 L",
+     "misconception": "Mengira volume produk sama dengan volume pereaksi."
+    },
+    {
+     "text": "15 L",
+     "misconception": "Membalik rasio menjadi 3 : 2 (H₂ : NH₃) sehingga 10 × 3/2."
+    },
+    {
+     "text": "20 L",
+     "misconception": "Memakai koefisien NH₃ saja (2 × 10) tanpa membagi koefisien H₂."
+    }
+   ],
+   "answer": "B",
+   "explanation": "H₂ : NH₃ = 3 : 2, sehingga V NH₃ = 10 × 2/3 = 6,67 L (T dan P sama sehingga rasio volume = rasio koefisien)."
+  },
+  {
+   "id": "kim.gas.stoikiometri_gas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.stoikiometri_gas"
+   ],
+   "stem": "Sebanyak 12,25 g KClO₃ (M = 122,5) dipanaskan sempurna: 2 KClO₃ → 2 KCl + 3 O₂. Volume O₂ yang dihasilkan pada 0 °C dan 1 atm (1 mol = 22,4 L) adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,49 L",
+     "misconception": "Membalik rasio menjadi 2/3 sehingga n O₂ = 0,1 × 2/3."
+    },
+    {
+     "text": "2,24 L",
+     "misconception": "Mengira 1 mol KClO₃ menghasilkan 1 mol O₂ (koefisien diabaikan)."
+    },
+    {
+     "text": "3,36 L"
+    },
+    {
+     "text": "4,48 L",
+     "misconception": "Salah menghitung mol KClO₃ (memakai M ≈ 61) sehingga memperoleh 0,2 mol."
+    },
+    {
+     "text": "6,72 L",
+     "misconception": "Mengira 1 mol KClO₃ menghasilkan 3 mol O₂ (memakai koefisien 3 tanpa membagi 2)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "n KClO₃ = 12,25/122,5 = 0,1 mol; n O₂ = 0,1 × 3/2 = 0,15 mol; V = 0,15 × 22,4 = 3,36 L."
+  },
+  {
+   "id": "kim.gas.stoikiometri_gas.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.stoikiometri_gas"
+   ],
+   "stem": "Mengenai stoikiometri reaksi gas, tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada 0 °C dan 1 atm, 4,48 L gas apa pun mengandung 0,2 mol.",
+     "truth": true,
+     "atom": "kim.gas.stoikiometri_gas",
+     "why": "4,48 / 22,4 = 0,2 mol, tidak bergantung jenis gas ideal."
+    },
+    {
+     "text": "Jika semua gas diukur pada T dan P yang sama, perbandingan volumenya sama dengan perbandingan koefisien reaksi.",
+     "truth": true,
+     "atom": "kim.gas.stoikiometri_gas",
+     "why": "V ∝ n pada T dan P tetap (Avogadro)."
+    },
+    {
+     "text": "Pada T dan P tetap, 2 L H₂ bereaksi dengan 1 L O₂ menghasilkan 3 L uap air.",
+     "truth": false,
+     "atom": "kim.gas.stoikiometri_gas",
+     "why": "2 H₂ + O₂ → 2 H₂O(g), maka volume uap air 2 L; volume tidak harus kekal.",
+     "true_version": "Pada T dan P tetap, 2 L H₂ bereaksi dengan 1 L O₂ menghasilkan 2 L uap air.",
+     "misconception": "Volume dikira kekal seperti massa."
+    },
+    {
+     "text": "Pada 25 °C dan 1 atm, 1 mol gas ideal bervolume 22,4 L.",
+     "truth": false,
+     "atom": "kim.gas.stoikiometri_gas",
+     "why": "22,4 L berlaku pada 0 °C dan 1 atm; pada 25 °C volume molar sekitar 24,5 L.",
+     "true_version": "Pada 25 °C dan 1 atm, 1 mol gas ideal bervolume sekitar 24,5 L.",
+     "misconception": "Volume molar 22,4 L dikira berlaku pada semua suhu."
+    }
+   ],
+   "explanation": "Pada gas, perbandingan koefisien sama dengan perbandingan mol, dan sama dengan perbandingan volume hanya bila T dan P sama. Volume molar bergantung pada T dan P."
+  },
+  {
+   "id": "kim.gas.hukum_dalton.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.hukum_dalton"
+   ],
+   "stem": "Campuran gas dalam wadah bertekanan total {Pt} atm mengandung N₂ dengan tekanan parsial {a} atm, O₂ dengan tekanan parsial {b} atm, dan sisanya Ar. Berapa tekanan parsial Ar?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Pt": [
+      1.0,
+      1.5,
+      2
+     ],
+     "a": [
+      0.3,
+      0.5,
+      2
+     ],
+     "b": [
+      0.2,
+      0.4,
+      2
+     ]
+    },
+    "answer": "Pt - a - b",
+    "steps": [
+     {
+      "text": "P total = P N₂ + P O₂ + P Ar",
+      "expr": "Pt"
+     },
+     {
+      "text": "P N₂ + P O₂ = {a} + {b}",
+      "expr": "a + b"
+     },
+     {
+      "text": "P Ar = P total − (P N₂ + P O₂)",
+      "expr": "Pt - a - b"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Hukum Dalton: P total = jumlah tekanan parsial, sehingga P Ar = P total − P N₂ − P O₂."
+  },
+  {
+   "id": "kim.gas.hukum_dalton.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.hukum_dalton"
+   ],
+   "stem": "Dalam suatu wadah bervolume 5 L pada suhu tetap terdapat He (0,4 atm), Ne (0,3 atm), dan Ar (0,5 atm). Seluruh Ar dikeluarkan tanpa mengubah V dan T. Tekanan total sekarang ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,2 atm",
+     "misconception": "Tidak mengurangkan tekanan Ar; memakai tekanan total semula."
+    },
+    {
+     "text": "0,35 atm",
+     "misconception": "Merata-ratakan tekanan He dan Ne, bukan menjumlahkan."
+    },
+    {
+     "text": "0,7 atm"
+    },
+    {
+     "text": "0,5 atm",
+     "misconception": "Mengira tekanan total tinggal tekanan gas yang dikeluarkan."
+    },
+    {
+     "text": "0,4 atm",
+     "misconception": "Mengira tekanan total sama dengan tekanan gas terbesar yang tersisa."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Tekanan parsial He dan Ne tidak terpengaruh gas lain. Hukum Dalton: P total = 0,4 + 0,3 = 0,7 atm."
+  },
+  {
+   "id": "kim.gas.hukum_dalton.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.hukum_dalton"
+   ],
+   "stem": "Pengertian tekanan parsial suatu gas dalam campuran gas yang tidak bereaksi adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tekanan total dibagi jumlah jenis gas",
+     "misconception": "Mengira tiap gas selalu mendapat bagian tekanan yang sama."
+    },
+    {
+     "text": "tekanan gas itu bila sendirian di wadah yang sama dan suhu sama"
+    },
+    {
+     "text": "tekanan gas itu pada volume yang sebanding dengan massanya",
+     "misconception": "Mengira volume yang ditempati tiap gas dibagi menurut massa."
+    },
+    {
+     "text": "tekanan gas itu setelah dikurangi tekanan atmosfer",
+     "misconception": "Mencampuradukkan dengan tekanan gauge."
+    },
+    {
+     "text": "tekanan gas terbesar dalam campuran",
+     "misconception": "Mengira tekanan parsial hanya milik gas yang dominan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tekanan parsial adalah tekanan yang akan ditimbulkan gas itu bila sendirian di seluruh wadah pada T yang sama; jumlahnya adalah tekanan total."
+  },
+  {
+   "id": "kim.gas.hukum_dalton.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.hukum_dalton"
+   ],
+   "stem": "Mengenai hukum Dalton untuk campuran gas ideal yang tidak bereaksi, tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tekanan total campuran selalu sama dengan tekanan parsial gas yang paling banyak.",
+     "truth": false,
+     "atom": "kim.gas.hukum_dalton",
+     "why": "Gas lain juga menyumbang tekanan, sehingga tekanan total lebih besar dari tekanan parsial tiap komponen.",
+     "true_version": "Tekanan total campuran lebih besar daripada tekanan parsial gas mana pun yang ada di dalamnya.",
+     "misconception": "Gas yang dominan dikira menentukan seluruh tekanan."
+    },
+    {
+     "text": "Tekanan parsial gas A turun bila gas B ditambahkan pada V dan T tetap.",
+     "truth": false,
+     "atom": "kim.gas.hukum_dalton",
+     "why": "Gas A tetap berperilaku seolah-olah sendirian; tekanan parsialnya tidak berubah.",
+     "true_version": "Tekanan parsial gas A tidak berubah bila gas B ditambahkan pada V dan T tetap.",
+     "misconception": "Gas lain dikira menggeser atau menekan gas A."
+    },
+    {
+     "text": "Tekanan total campuran sama dengan rata-rata tekanan parsial komponennya.",
+     "truth": false,
+     "atom": "kim.gas.hukum_dalton",
+     "why": "Tekanan total adalah jumlah, bukan rata-rata.",
+     "true_version": "Tekanan total campuran sama dengan jumlah tekanan parsial komponennya.",
+     "misconception": "Dikira tekanan total adalah rata-rata, seperti dalam menghitung nilai rata-rata."
+    },
+    {
+     "text": "Tekanan total campuran sama dengan jumlah tekanan parsial semua komponen.",
+     "truth": true,
+     "atom": "kim.gas.hukum_dalton",
+     "why": "Inilah isi hukum Dalton."
+    }
+   ],
+   "explanation": "Tiap gas ideal menyumbang tekanannya sendiri secara bebas; tekanan total adalah jumlahnya."
+  },
+  {
+   "id": "kim.gas.tekanan_parsial_fraksi_mol.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.tekanan_parsial_fraksi_mol"
+   ],
+   "stem": "Campuran gas berisi {nN} mol N₂ dan {nO} mol O₂ dengan tekanan total {P} atm. Berapa tekanan parsial O₂?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "nN": [
+      2,
+      4,
+      1
+     ],
+     "nO": [
+      1,
+      2,
+      1
+     ],
+     "P": [
+      1,
+      3,
+      2
+     ]
+    },
+    "answer": "P * nO / (nN + nO)",
+    "steps": [
+     {
+      "text": "n total = {nN} + {nO}",
+      "expr": "nN + nO"
+     },
+     {
+      "text": "X O₂ = n O₂ / n total",
+      "expr": "nO / (nN + nO)"
+     },
+     {
+      "text": "P O₂ = X O₂ × P total",
+      "expr": "P * nO / (nN + nO)"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung fraksi mol O₂ = nO/(nN + nO), lalu kalikan dengan tekanan total."
+  },
+  {
+   "id": "kim.gas.tekanan_parsial_fraksi_mol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.tekanan_parsial_fraksi_mol"
+   ],
+   "stem": "Campuran terdiri atas 0,5 mol H₂ dan 1,5 mol He dengan tekanan total 4 atm. Tekanan parsial He adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1 atm",
+     "misconception": "Memakai fraksi mol H₂ (tertukar gas)."
+    },
+    {
+     "text": "2 atm",
+     "misconception": "Mengira kedua gas membagi tekanan sama besar."
+    },
+    {
+     "text": "3 atm"
+    },
+    {
+     "text": "4 atm",
+     "misconception": "Mengira tekanan parsial sama dengan tekanan total."
+    },
+    {
+     "text": "0,75 atm",
+     "misconception": "Berhenti pada fraksi mol 3/4 tanpa mengalikan tekanan total."
+    }
+   ],
+   "answer": "C",
+   "explanation": "X He = 1,5 / 2,0 = 0,75; P He = 0,75 × 4 = 3 atm."
+  },
+  {
+   "id": "kim.gas.tekanan_parsial_fraksi_mol.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.tekanan_parsial_fraksi_mol"
+   ],
+   "stem": "Campuran gas berisi 14 g N₂ (M = 28) dan 8 g O₂ (M = 32) dengan tekanan total 3 atm. Tekanan parsial N₂ adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,0 atm",
+     "misconception": "Memakai fraksi mol O₂ (0,25 / 0,75 = 1/3) sehingga tertukar gas."
+    },
+    {
+     "text": "1,5 atm",
+     "misconception": "Mengira kedua gas sama banyak sehingga tiap gas separuh."
+    },
+    {
+     "text": "1,9 atm",
+     "misconception": "Memakai fraksi massa (14/22) sebagai ganti fraksi mol."
+    },
+    {
+     "text": "2,0 atm"
+    },
+    {
+     "text": "3,0 atm",
+     "misconception": "Mengira N₂ memegang seluruh tekanan karena massanya lebih besar."
+    }
+   ],
+   "answer": "D",
+   "explanation": "n N₂ = 14/28 = 0,5 mol; n O₂ = 8/32 = 0,25 mol; X N₂ = 0,5/0,75 = 2/3; P N₂ = 2/3 × 3 = 2 atm."
+  },
+  {
+   "id": "kim.gas.tekanan_parsial_fraksi_mol.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.tekanan_parsial_fraksi_mol"
+   ],
+   "stem": "Mengenai tekanan parsial dan fraksi mol gas ideal dalam campuran, tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada V dan T tetap, gas yang jumlah molnya lebih banyak memiliki tekanan parsial lebih besar.",
+     "truth": true,
+     "atom": "kim.gas.tekanan_parsial_fraksi_mol",
+     "why": "Pᵢ = nᵢRT/V sehingga sebanding dengan nᵢ."
+    },
+    {
+     "text": "Pada jumlah mol yang sama, gas bermassa molar lebih besar memiliki tekanan parsial lebih besar.",
+     "truth": false,
+     "atom": "kim.gas.tekanan_parsial_fraksi_mol",
+     "why": "Tekanan parsial bergantung pada mol, bukan pada jenis atau massa molar gas.",
+     "true_version": "Pada jumlah mol yang sama, tekanan parsial semua gas ideal dalam campuran sama besar.",
+     "misconception": "Gas yang lebih berat dikira menekan lebih kuat."
+    },
+    {
+     "text": "Menambahkan gas inert pada V dan T tetap mengubah tekanan parsial gas lain yang sudah ada.",
+     "truth": false,
+     "atom": "kim.gas.tekanan_parsial_fraksi_mol",
+     "why": "Tekanan parsial gas lain tidak berubah; hanya tekanan total yang naik.",
+     "true_version": "Menambahkan gas inert pada V dan T tetap tidak mengubah tekanan parsial gas lain, hanya menaikkan tekanan total.",
+     "misconception": "Gas tambahan dikira mendesak gas lain."
+    },
+    {
+     "text": "Dalam campuran 2 mol A dan 6 mol B, tekanan parsial A adalah seperempat tekanan total.",
+     "truth": true,
+     "atom": "kim.gas.tekanan_parsial_fraksi_mol",
+     "why": "X A = 2/8 = 1/4 sehingga P A = 1/4 P total."
+    }
+   ],
+   "explanation": "Pᵢ = Xᵢ P total, dengan Xᵢ dari perbandingan mol, bukan massa."
+  },
+  {
+   "id": "kim.gas.gas_di_atas_air.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.gas_di_atas_air"
+   ],
+   "stem": "Gas H₂ ditampung di atas air pada 25 °C (298 K); tekanan uap air pada suhu itu 23,8 mmHg. Volume gas dalam tabung {V} mL dan tekanan atmosfer {P} mmHg (permukaan air di dalam dan di luar tabung sama tinggi). Berapa mol H₂ yang terkumpul? Nyatakan dalam mmol (1 atm = 760 mmHg).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      50,
+      200,
+      0
+     ],
+     "P": [
+      740,
+      770,
+      0
+     ]
+    },
+    "answer": "((P - 23.8) / 760) * (V / 1000) / (0.08206 * 298) * 1000",
+    "steps": [
+     {
+      "text": "P H₂ = P atm − P uap air = {P} − 23,8 (mmHg)",
+      "expr": "P - 23.8"
+     },
+     {
+      "text": "P H₂ dalam atm = (P − 23,8)/760",
+      "expr": "(P - 23.8) / 760"
+     },
+     {
+      "text": "n = PV/RT (mol), V dalam liter",
+      "expr": "((P - 23.8) / 760) * (V / 1000) / (0.08206 * 298)"
+     },
+     {
+      "text": "n dalam mmol = n × 1000",
+      "expr": "((P - 23.8) / 760) * (V / 1000) / (0.08206 * 298) * 1000"
+     }
+    ],
+    "unit": "mmol",
+    "tolerance": 0.01
+   },
+   "explanation": "Kurangi tekanan uap air dari tekanan atmosfer untuk memperoleh tekanan H₂ kering, ubah ke atm, lalu pakai n = PV/RT dan nyatakan dalam mmol."
+  },
+  {
+   "id": "kim.gas.gas_di_atas_air.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.gas_di_atas_air"
+   ],
+   "stem": "Gas O₂ ditampung di atas air pada suhu yang tekanan uap airnya 24 mmHg. Tekanan atmosfer 760 mmHg dan permukaan air di dalam dan di luar tabung sama tinggi. Tekanan parsial O₂ adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "784 mmHg",
+     "misconception": "Menjumlahkan tekanan uap air dengan tekanan atmosfer, bukan mengurangi."
+    },
+    {
+     "text": "760 mmHg",
+     "misconception": "Mengira tekanan gas sama dengan tekanan atmosfer."
+    },
+    {
+     "text": "736 mmHg"
+    },
+    {
+     "text": "380 mmHg",
+     "misconception": "Membagi dua tekanan karena ada dua komponen (gas dan uap air)."
+    },
+    {
+     "text": "24 mmHg",
+     "misconception": "Mengira tekanan yang dihitung adalah tekanan uap air."
+    }
+   ],
+   "answer": "C",
+   "explanation": "P atm = P O₂ + P uap air, sehingga P O₂ = 760 − 24 = 736 mmHg."
+  },
+  {
+   "id": "kim.gas.gas_di_atas_air.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.gas_di_atas_air"
+   ],
+   "stem": "Seorang siswa menghitung massa gas dari volume yang ditampung di atas air memakai tekanan atmosfer penuh (tanpa mengurangi tekanan uap air). Massa gas yang dihitung ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "lebih besar dari massa sebenarnya, karena uap air ikut terhitung"
+    },
+    {
+     "text": "lebih kecil daripada massa sebenarnya, karena uap air mengambil sebagian volume",
+     "misconception": "Mengira kesalahan memperkecil mol karena volume gas berkurang."
+    },
+    {
+     "text": "sama dengan massa sebenarnya, karena uap air tidak ikut dihitung",
+     "misconception": "Mengira uap air tidak berpengaruh karena bukan gas yang ditampung."
+    },
+    {
+     "text": "sama dengan massa sebenarnya, karena volume sudah diukur langsung",
+     "misconception": "Mengira pengukuran volume langsung sudah cukup tanpa koreksi."
+    },
+    {
+     "text": "tidak dapat dibandingkan, karena bergantung pada jenis gas",
+     "misconception": "Mengira koreksi uap air bergantung jenis gas."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tekanan yang dipakai terlalu besar (seharusnya P atm − P uap), sehingga n = PV/RT dan massa yang dihitung terlalu besar."
+  },
+  {
+   "id": "kim.gas.gas_di_atas_air.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.gas_di_atas_air"
+   ],
+   "stem": "Mengenai gas yang ditampung di atas air, tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tekanan di dalam tabung merupakan jumlah tekanan gas dan tekanan uap air.",
+     "truth": true,
+     "atom": "kim.gas.gas_di_atas_air",
+     "why": "Menurut Dalton, P = P gas + P uap air."
+    },
+    {
+     "text": "Pada tekanan atmosfer tetap, kenaikan suhu air memperkecil tekanan parsial gas kering.",
+     "truth": true,
+     "atom": "kim.gas.gas_di_atas_air",
+     "why": "Tekanan uap air naik bersama suhu sehingga P gas = P atm − P uap turun."
+    },
+    {
+     "text": "Uap air tidak perlu diperhitungkan karena air berwujud cair.",
+     "truth": false,
+     "atom": "kim.gas.gas_di_atas_air",
+     "why": "Air menguap sehingga uapnya ikut memberi tekanan parsial pada campuran.",
+     "true_version": "Uap air harus diperhitungkan karena ikut memberi tekanan parsial pada campuran.",
+     "misconception": "Air dikira tidak menyumbang tekanan karena berwujud cair."
+    },
+    {
+     "text": "Tekanan gas dalam tabung selalu sama dengan tekanan atmosfer, berapa pun tinggi permukaan air.",
+     "truth": false,
+     "atom": "kim.gas.gas_di_atas_air",
+     "why": "Tekanan di dalam sama dengan tekanan atmosfer hanya bila permukaan air di dalam dan di luar tabung sama tinggi.",
+     "true_version": "Tekanan campuran di dalam tabung sama dengan tekanan atmosfer hanya bila permukaan air di dalam dan di luar sama tinggi.",
+     "misconception": "Dikira tekanan dalam selalu setara dengan luar tanpa menyamakan tinggi permukaan."
+    }
+   ],
+   "explanation": "Gas di atas air adalah campuran gas dan uap air jenuh; P gas kering = P atm − P uap air, dan P uap air naik dengan suhu."
+  },
+  {
+   "id": "kim.gas.pencampuran_gas_wadah.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.pencampuran_gas_wadah"
+   ],
+   "stem": "Wadah 1 (volume {V1} L) berisi gas He pada {P1} atm dan wadah 2 (volume {V2} L) berisi gas Ne pada {P2} atm; suhu sama. Kedua wadah dihubungkan dengan kran. Berapa tekanan total setelah bercampur pada suhu yang sama?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "P1": [
+      1,
+      3,
+      1
+     ],
+     "V1": [
+      2,
+      5,
+      1
+     ],
+     "P2": [
+      0.5,
+      2,
+      1
+     ],
+     "V2": [
+      3,
+      6,
+      1
+     ]
+    },
+    "answer": "(P1 * V1 + P2 * V2) / (V1 + V2)",
+    "steps": [
+     {
+      "text": "P₁V₁ = {P1} × {V1}",
+      "expr": "P1 * V1"
+     },
+     {
+      "text": "P₂V₂ = {P2} × {V2}",
+      "expr": "P2 * V2"
+     },
+     {
+      "text": "P akhir = (P₁V₁ + P₂V₂)/(V₁ + V₂)",
+      "expr": "(P1 * V1 + P2 * V2) / (V1 + V2)"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "T tetap sehingga mol total sebanding dengan jumlah PV. Bagi jumlah itu dengan volume total."
+  },
+  {
+   "id": "kim.gas.pencampuran_gas_wadah.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.pencampuran_gas_wadah"
+   ],
+   "stem": "Wadah 2 L berisi He 4 atm dihubungkan dengan wadah 3 L berisi Ne 1 atm pada suhu sama. Tekanan total setelah bercampur adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,5 atm",
+     "misconception": "Merata-ratakan kedua tekanan tanpa memperhatikan volume."
+    },
+    {
+     "text": "5,0 atm",
+     "misconception": "Menjumlahkan kedua tekanan awal."
+    },
+    {
+     "text": "2,2 atm"
+    },
+    {
+     "text": "3,7 atm",
+     "misconception": "Membagi jumlah PV dengan volume wadah kedua saja (3 L), bukan volume total."
+    },
+    {
+     "text": "3,0 atm",
+     "misconception": "Mengira tekanan akhir tinggal tekanan wadah terbesar dikurangi selisih volume."
+    }
+   ],
+   "answer": "C",
+   "explanation": "P akhir = (4 × 2 + 1 × 3)/(2 + 3) = 11/5 = 2,2 atm."
+  },
+  {
+   "id": "kim.gas.pencampuran_gas_wadah.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.pencampuran_gas_wadah"
+   ],
+   "stem": "Wadah 2 L berisi He 4 atm dihubungkan dengan wadah 3 L berisi Ne 1 atm pada suhu sama. Tekanan parsial He setelah bercampur adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4,0 atm",
+     "misconception": "Mengira tekanan He tetap karena jumlah molnya tetap."
+    },
+    {
+     "text": "2,2 atm",
+     "misconception": "Mengira tekanan parsial sama dengan tekanan total."
+    },
+    {
+     "text": "0,8 atm",
+     "misconception": "Membagi dengan 10 (2 + 3 salah dijumlah menjadi 10)."
+    },
+    {
+     "text": "2,0 atm",
+     "misconception": "Membagi tekanan awal dengan jumlah gas (2) saja."
+    },
+    {
+     "text": "1,6 atm"
+    }
+   ],
+   "answer": "E",
+   "explanation": "He mengembang dari 2 L menjadi 5 L pada T tetap: P = 4 × 2/5 = 1,6 atm."
+  },
+  {
+   "id": "kim.gas.pencampuran_gas_wadah.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.pencampuran_gas_wadah"
+   ],
+   "stem": "Dua wadah berisi gas yang tidak bereaksi dihubungkan pada suhu tetap. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tekanan akhir sama dengan jumlah tekanan awal kedua wadah.",
+     "truth": false,
+     "atom": "kim.gas.pencampuran_gas_wadah",
+     "why": "Volume gas bertambah sehingga tekanan akhir di antara kedua tekanan awal, bukan jumlahnya.",
+     "true_version": "Tekanan akhir adalah (P₁V₁ + P₂V₂)/(V₁ + V₂), yang berada di antara kedua tekanan awal.",
+     "misconception": "Tekanan dijumlahkan seperti massa."
+    },
+    {
+     "text": "Jumlah mol total gas tidak berubah setelah dihubungkan.",
+     "truth": true,
+     "atom": "kim.gas.pencampuran_gas_wadah",
+     "why": "Tidak ada gas yang bereaksi atau keluar."
+    },
+    {
+     "text": "Tekanan akhir berada di antara tekanan awal terkecil dan terbesar.",
+     "truth": true,
+     "atom": "kim.gas.pencampuran_gas_wadah",
+     "why": "Tekanan akhir adalah rata-rata tertimbang dari kedua tekanan awal."
+    },
+    {
+     "text": "Tekanan akhir selalu merupakan rata-rata sederhana kedua tekanan awal, apa pun volumenya.",
+     "truth": false,
+     "atom": "kim.gas.pencampuran_gas_wadah",
+     "why": "Rata-rata sederhana hanya berlaku bila kedua wadah bervolume sama.",
+     "true_version": "Tekanan akhir adalah rata-rata tertimbang volume; sama dengan rata-rata sederhana hanya bila kedua volume sama.",
+     "misconception": "Volume wadah dikira tidak berpengaruh."
+    }
+   ],
+   "explanation": "Pada T tetap, mol sebanding dengan PV. Tekanan akhir adalah jumlah PV dibagi volume total."
+  },
+  {
+   "id": "kim.gas.massa_molar_rata_campuran.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.massa_molar_rata_campuran"
+   ],
+   "stem": "Campuran gas CO₂ (M = 44) dan CH₄ (M = 16) memiliki fraksi mol CO₂ = {x}. Berapa massa molar rata-rata campuran?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      0.2,
+      0.8,
+      2
+     ]
+    },
+    "answer": "44 * x + 16 * (1 - x)",
+    "steps": [
+     {
+      "text": "X CH₄ = 1 − {x}",
+      "expr": "1 - x"
+     },
+     {
+      "text": "M rata-rata = X CO₂ × 44 + X CH₄ × 16",
+      "expr": "44 * x + 16 * (1 - x)"
+     }
+    ],
+    "unit": "g/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "M rata-rata adalah jumlah fraksi mol dikali massa molar tiap komponen; hasilnya selalu antara 16 dan 44."
+  },
+  {
+   "id": "kim.gas.massa_molar_rata_campuran.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.massa_molar_rata_campuran"
+   ],
+   "stem": "Udara dianggap 80% mol N₂ (M = 28) dan 20% mol O₂ (M = 32). Massa molar rata-rata udara adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "28,0 g/mol",
+     "misconception": "Mengabaikan O₂ dan hanya memakai gas yang dominan."
+    },
+    {
+     "text": "30,0 g/mol",
+     "misconception": "Memakai rata-rata sederhana (28 + 32)/2 tanpa fraksi mol."
+    },
+    {
+     "text": "31,2 g/mol",
+     "misconception": "Menukar fraksi mol kedua gas."
+    },
+    {
+     "text": "28,8 g/mol"
+    },
+    {
+     "text": "29,0 g/mol",
+     "misconception": "Memakai nilai M udara dari tabel (29) tanpa menghitung dari komposisi yang diberikan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "M̄ = 0,8 × 28 + 0,2 × 32 = 22,4 + 6,4 = 28,8 g/mol."
+  },
+  {
+   "id": "kim.gas.massa_molar_rata_campuran.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.massa_molar_rata_campuran"
+   ],
+   "stem": "Campuran He (M = 4) dan Ar (M = 40) memiliki massa molar rata-rata 13 g/mol. Fraksi mol Ar dalam campuran adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,75",
+     "misconception": "Menukar fraksi mol He dan Ar."
+    },
+    {
+     "text": "0,50",
+     "misconception": "Mengira M̄ di tengah sehingga fraksi sama."
+    },
+    {
+     "text": "0,325",
+     "misconception": "Membagi 13 dengan 40 saja."
+    },
+    {
+     "text": "0,25"
+    },
+    {
+     "text": "0,36",
+     "misconception": "Membagi 13 dengan 36 (selisih M)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "4(1 − x) + 40x = 13 sehingga 36x = 9 dan x = 0,25."
+  },
+  {
+   "id": "kim.gas.massa_molar_rata_campuran.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.massa_molar_rata_campuran"
+   ],
+   "stem": "Mengenai massa molar rata-rata campuran gas, tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam campuran gas, M rata-rata dihitung dengan fraksi massa dikali massa molar komponen.",
+     "truth": false,
+     "atom": "kim.gas.massa_molar_rata_campuran",
+     "why": "Bobot yang benar adalah fraksi mol, karena M = massa total / mol total.",
+     "true_version": "M rata-rata dihitung dengan fraksi mol dikali massa molar komponen.",
+     "misconception": "Fraksi massa dikira bobot yang sama baiknya dengan fraksi mol."
+    },
+    {
+     "text": "Densitas campuran gas ideal dapat dihitung dari ρ = P M̄ /(RT).",
+     "truth": true,
+     "atom": "kim.gas.massa_molar_rata_campuran",
+     "why": "Campuran diperlakukan sebagai satu gas dengan M̄."
+    },
+    {
+     "text": "Dalam campuran ekimol (jumlah mol sama), M rata-rata adalah rata-rata sederhana massa molar komponen.",
+     "truth": true,
+     "atom": "kim.gas.massa_molar_rata_campuran",
+     "why": "Fraksi mol sama sehingga bobot sama."
+    },
+    {
+     "text": "Massa molar rata-rata campuran berada di antara massa molar komponen terkecil dan terbesar.",
+     "truth": true,
+     "atom": "kim.gas.massa_molar_rata_campuran",
+     "why": "Ia adalah rata-rata berbobot dengan bobot fraksi mol."
+    }
+   ],
+   "explanation": "M̄ = Σ XᵢMᵢ = massa total / mol total."
+  },
+  {
+   "id": "kim.gas.perubahan_tekanan_reaksi.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.perubahan_tekanan_reaksi"
+   ],
+   "stem": "Dalam wadah tertutup bersuhu tetap terdapat campuran N₂ dan H₂ dengan perbandingan mol 1 : 3 pada tekanan {P0} atm. Reaksi N₂ + 3 H₂ → 2 NH₃ berlangsung hingga {pct}% N₂ bereaksi. Berapa tekanan total akhir?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "P0": [
+      2,
+      8,
+      1
+     ],
+     "pct": [
+      20,
+      90,
+      0
+     ]
+    },
+    "answer": "P0 * (4 - 2 * pct / 100) / 4",
+    "steps": [
+     {
+      "text": "Misal mula-mula 1 mol N₂ + 3 mol H₂ (n = 4); N₂ bereaksi = {pct}/100 mol",
+      "expr": "pct / 100"
+     },
+     {
+      "text": "n akhir = 4 − 2 × (N₂ bereaksi) karena tiap 1 mol N₂ mengurangi 2 mol gas",
+      "expr": "4 - 2 * pct / 100"
+     },
+     {
+      "text": "P akhir = P awal × n akhir / n awal",
+      "expr": "P0 * (4 - 2 * pct / 100) / 4"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap 1 mol N₂ yang bereaksi mengubah 4 mol gas (1 + 3) menjadi 2 mol sehingga n berkurang 2. Karena V dan T tetap, P sebanding dengan n."
+  },
+  {
+   "id": "kim.gas.perubahan_tekanan_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.perubahan_tekanan_reaksi"
+   ],
+   "stem": "Sebanyak 1 mol CH₄ dan 2 mol O₂ dibakar sempurna dalam wadah tertutup pada 150 °C: CH₄ + 2 O₂ → CO₂ + 2 H₂O. Pada 150 °C, H₂O berwujud gas. Dibanding tekanan awal pada suhu yang sama, tekanan setelah reaksi ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "naik menjadi 1,5 kali",
+     "misconception": "Mengira pembakaran selalu menaikkan tekanan karena melepas energi."
+    },
+    {
+     "text": "turun menjadi 2/3 kali",
+     "misconception": "Menghitung hanya produk CO₂ dan H₂O sebagai 2 mol, tanpa H₂O sebagai gas."
+    },
+    {
+     "text": "tetap sama"
+    },
+    {
+     "text": "turun menjadi setengahnya",
+     "misconception": "Mengira jumlah mol berkurang menjadi 1 mol."
+    },
+    {
+     "text": "naik menjadi dua kali",
+     "misconception": "Mengira produk (CO₂ dan H₂O) berjumlah 6 mol."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Mol gas sebelum: 1 + 2 = 3; sesudah: 1 CO₂ + 2 H₂O(g) = 3. n tetap, V dan T tetap, sehingga P tetap."
+  },
+  {
+   "id": "kim.gas.perubahan_tekanan_reaksi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.perubahan_tekanan_reaksi"
+   ],
+   "stem": "Campuran 2 mol SO₂ dan 1 mol O₂ dalam wadah tertutup bertekanan 3 atm bereaksi sempurna membentuk SO₃: 2 SO₂ + O₂ → 2 SO₃. Pada suhu yang sama, tekanan akhir adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,0 atm",
+     "misconception": "Mengira hanya 1 mol gas tersisa."
+    },
+    {
+     "text": "1,5 atm",
+     "misconception": "Membagi tekanan awal dengan 2 (hanya melihat koefisien pereaksi)."
+    },
+    {
+     "text": "3,0 atm",
+     "misconception": "Mengira kekekalan massa berarti tekanan tetap."
+    },
+    {
+     "text": "2,0 atm"
+    },
+    {
+     "text": "4,5 atm",
+     "misconception": "Mengira produk menambah jumlah mol gas."
+    }
+   ],
+   "answer": "D",
+   "explanation": "n awal = 3 mol; n akhir = 2 mol SO₃. P akhir = 3 × 2/3 = 2 atm."
+  },
+  {
+   "id": "kim.gas.perubahan_tekanan_reaksi.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.perubahan_tekanan_reaksi"
+   ],
+   "stem": "Mengenai perubahan tekanan wadah tertutup akibat reaksi gas pada suhu tetap, tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada CaCO₃(s) → CaO(s) + CO₂(g), CaO(s) ikut menambah tekanan total.",
+     "truth": false,
+     "atom": "kim.gas.perubahan_tekanan_reaksi",
+     "why": "Zat padat tidak memberi tekanan gas; hanya CO₂ yang menambah tekanan.",
+     "true_version": "Pada CaCO₃(s) → CaO(s) + CO₂(g), hanya CO₂ yang menambah tekanan total.",
+     "misconception": "Semua produk dikira memberi tekanan."
+    },
+    {
+     "text": "Tekanan total sebanding dengan jumlah mol gas di dalam wadah.",
+     "truth": true,
+     "atom": "kim.gas.perubahan_tekanan_reaksi",
+     "why": "P = nRT/V dengan V dan T tetap."
+    },
+    {
+     "text": "Karena massa kekal, tekanan wadah tertutup tidak pernah berubah oleh reaksi.",
+     "truth": false,
+     "atom": "kim.gas.perubahan_tekanan_reaksi",
+     "why": "Massa kekal, tetapi jumlah mol gas dapat berubah sehingga tekanan berubah.",
+     "true_version": "Massa kekal, tetapi tekanan berubah bila jumlah mol gas berubah.",
+     "misconception": "Kekekalan massa dikira berarti kekekalan mol."
+    },
+    {
+     "text": "Pada reaksi H₂ + I₂ → 2 HI (semua gas), tekanan turun karena dua pereaksi menjadi satu produk.",
+     "truth": false,
+     "atom": "kim.gas.perubahan_tekanan_reaksi",
+     "why": "Jumlah mol gas tetap (2 menjadi 2) sehingga tekanan tetap.",
+     "true_version": "Pada reaksi H₂ + I₂ → 2 HI, tekanan tetap karena jumlah mol gas sama.",
+     "misconception": "Jumlah jenis zat dikira sama dengan jumlah mol."
+    }
+   ],
+   "explanation": "Tekanan wadah tertutup mengikuti mol gas saja: zat padat dan cair tidak dihitung, dan koefisien gas menentukan arah perubahan."
+  },
+  {
+   "id": "kim.gas.teori_kinetik_gas.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.teori_kinetik_gas"
+   ],
+   "stem": "Berikut pernyataan tentang gas ideal menurut teori kinetik gas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Molekul gas ideal bergerak lurus secara acak dan arahnya hanya berubah saat bertumbukan.",
+     "truth": true,
+     "atom": "kim.gas.teori_kinetik_gas",
+     "why": "Salah satu postulat dasar: gerak acak lurus tanpa gaya antarmolekul di antara tumbukan."
+    },
+    {
+     "text": "Tekanan gas dalam wadah timbul karena molekul-molekulnya saling tarik-menarik.",
+     "truth": false,
+     "atom": "kim.gas.teori_kinetik_gas",
+     "why": "Tekanan berasal dari gaya tumbukan molekul pada dinding, bukan dari tarikan antarmolekul.",
+     "true_version": "Tekanan gas dalam wadah timbul karena molekul-molekulnya menumbuk dinding wadah.",
+     "misconception": "Tekanan gas berasal dari gaya tarik-menarik antarmolekul."
+    },
+    {
+     "text": "Tumbukan antarmolekul gas ideal bersifat lenting sempurna sehingga energi kinetik total tidak berkurang.",
+     "truth": true,
+     "atom": "kim.gas.teori_kinetik_gas",
+     "why": "Postulat tumbukan lenting: tidak ada energi kinetik yang hilang."
+    },
+    {
+     "text": "Volume molekul gas ideal cukup besar sehingga ikut menentukan volume yang ditempati gas.",
+     "truth": false,
+     "atom": "kim.gas.teori_kinetik_gas",
+     "why": "Pada model gas ideal molekul dianggap titik dengan volume dapat diabaikan terhadap wadah.",
+     "true_version": "Volume molekul gas ideal dapat diabaikan terhadap volume wadah.",
+     "misconception": "Molekul gas ideal memiliki volume yang berarti dibanding wadah."
+    }
+   ],
+   "explanation": "Gas ideal: molekul sangat kecil, tanpa gaya antarmolekul, tumbukan lenting; tekanan berasal dari tumbukan dengan dinding."
+  },
+  {
+   "id": "kim.gas.teori_kinetik_gas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.teori_kinetik_gas"
+   ],
+   "stem": "Manakah yang BUKAN merupakan postulat teori kinetik gas ideal?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Molekul gas bergerak acak dengan kecepatan yang beragam",
+     "misconception": "Menganggap semua molekul bergerak dengan satu kecepatan sama, padahal postulat justru menyatakan beragam."
+    },
+    {
+     "text": "Energi kinetik rata-rata molekul sebanding dengan suhu mutlak",
+     "misconception": "Mengira hubungan Ek-suhu bukan postulat; padahal ini inti teori kinetik."
+    },
+    {
+     "text": "Tumbukan molekul dengan dinding wadah bersifat lenting sempurna",
+     "misconception": "Mengira tumbukan pasti kehilangan energi; padahal postulat menyatakan lenting."
+    },
+    {
+     "text": "Volume molekul sangat kecil sehingga dapat diabaikan terhadap volume wadah",
+     "misconception": "Mengira molekul gas ideal punya volume berarti."
+    },
+    {
+     "text": "Gaya tarik lemah antarmolekul menjaga gas tetap bergerombol di dalam wadah"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Gas ideal dianggap tidak punya gaya tarik atau tolak antarmolekul di luar tumbukan. Pernyataan gaya tarik lemah justru ciri gas nyata."
+  },
+  {
+   "id": "kim.gas.teori_kinetik_gas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.teori_kinetik_gas"
+   ],
+   "stem": "Gas dalam wadah tertutup dimampatkan hingga volumenya setengah pada suhu tetap. Menurut teori kinetik, tekanan naik karena...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kecepatan rata-rata molekul bertambah karena ruang gerak menyempit",
+     "misconception": "Mengira memampatkan gas menaikkan kecepatan molekul, padahal pada T tetap kecepatan rata-rata tetap."
+    },
+    {
+     "text": "molekul lebih sering menumbuk dinding per satuan luas dalam selang waktu yang sama"
+    },
+    {
+     "text": "molekul menjadi lebih besar sehingga lebih banyak bertumbukan",
+     "misconception": "Mengira ukuran molekul berubah akibat pemampatan."
+    },
+    {
+     "text": "gaya tarik antarmolekul bertambah sehingga mendorong dinding",
+     "misconception": "Mengira tekanan berasal dari gaya tarik antarmolekul."
+    },
+    {
+     "text": "setiap tumbukan pada dinding menjadi jauh lebih kuat meski T tetap",
+     "misconception": "Mengira Ek per tumbukan naik walau suhu tetap."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Suhu tetap berarti energi kinetik rata-rata dan kecepatan rata-rata tetap. Volume lebih kecil membuat molekul lebih sering mengenai dinding, jadi P naik (hukum Boyle)."
+  },
+  {
+   "id": "kim.gas.energi_kinetik_suhu.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.energi_kinetik_suhu"
+   ],
+   "stem": "Gas H2 dan O2 berada pada suhu 300 K. Pernyataan yang benar tentang energi kinetik translasi rata-rata molekulnya adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H2 lebih besar karena molekulnya lebih ringan dan bergerak lebih cepat",
+     "misconception": "Mengira kecepatan lebih besar berarti Ek lebih besar, padahal massa H2 yang kecil mengimbangi."
+    },
+    {
+     "text": "O2 lebih besar karena massa molekulnya lebih besar",
+     "misconception": "Mengira Ek hanya ditentukan massa molekul."
+    },
+    {
+     "text": "sama besar, yaitu 3/2 kT per molekul, meski H2 bergerak lebih cepat"
+    },
+    {
+     "text": "H2 lebih besar karena jumlah molekulnya per gram lebih banyak",
+     "misconception": "Mencampurkan Ek per molekul dengan jumlah molekul per gram."
+    },
+    {
+     "text": "keduanya nol karena gas berada pada suhu kamar",
+     "misconception": "Mengira Ek bernilai nol pada suhu kamar atau di bawah titik didih."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ek rata-rata = 3/2 kT per molekul hanya bergantung pada T. Pada T sama Ek sama; kecepatan H2 lebih besar karena massanya lebih kecil."
+  },
+  {
+   "id": "kim.gas.energi_kinetik_suhu.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.energi_kinetik_suhu"
+   ],
+   "stem": "Gas helium dan argon berada pada suhu 300 K dalam wadah terpisah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Energi kinetik translasi rata-rata satu mol masing-masing gas sekitar 3,74 kJ.",
+     "truth": true,
+     "atom": "kim.gas.energi_kinetik_suhu",
+     "why": "Ek = 3/2 RT = 1,5 × 8,314 × 300 ≈ 3.741 J per mol untuk gas ideal mana pun."
+    },
+    {
+     "text": "Molekul helium memiliki energi kinetik rata-rata lebih besar daripada argon karena lebih ringan.",
+     "truth": false,
+     "atom": "kim.gas.energi_kinetik_suhu",
+     "why": "Ek hanya bergantung pada T; helium lebih cepat tetapi Ek-nya sama.",
+     "true_version": "Molekul helium dan argon memiliki energi kinetik rata-rata yang sama pada suhu yang sama.",
+     "misconception": "Gas lebih ringan memiliki Ek rata-rata lebih besar."
+    },
+    {
+     "text": "Jika suhu dinaikkan dari 27 °C menjadi 54 °C, energi kinetik rata-rata menjadi dua kali.",
+     "truth": false,
+     "atom": "kim.gas.energi_kinetik_suhu",
+     "why": "Ek sebanding dengan T dalam Kelvin: 300 K menjadi 327 K, kenaikan hanya sekitar 9%.",
+     "true_version": "Jika suhu dinaikkan dari 27 °C menjadi 54 °C, energi kinetik rata-rata naik sekitar 9% (300 K menjadi 327 K).",
+     "misconception": "Ek sebanding dengan suhu dalam skala Celsius."
+    },
+    {
+     "text": "Pada suhu 0 °C energi kinetik rata-rata molekul gas sama dengan nol.",
+     "truth": false,
+     "atom": "kim.gas.energi_kinetik_suhu",
+     "why": "0 °C = 273 K sehingga Ek = 3/2 RT tidak nol; Ek baru nol pada 0 K.",
+     "true_version": "Pada 0 °C (273 K) energi kinetik rata-rata molekul gas tidak nol; Ek nol hanya pada 0 K.",
+     "misconception": "0 °C adalah titik nol energi, seperti 0 K."
+    }
+   ],
+   "explanation": "Ek = 3/2 RT per mol, hanya bergantung pada suhu mutlak."
+  },
+  {
+   "id": "kim.gas.energi_kinetik_suhu.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.energi_kinetik_suhu"
+   ],
+   "stem": "Suhu suatu gas ideal dinaikkan dari 27 °C menjadi 327 °C. Energi kinetik rata-rata molekulnya menjadi...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "12 kali semula",
+     "misconception": "Memakai perbandingan suhu dalam °C (327/27) alih-alih Kelvin."
+    },
+    {
+     "text": "4 kali semula",
+     "misconception": "Mengira Ek sebanding dengan kuadrat suhu."
+    },
+    {
+     "text": "√2 kali semula",
+     "misconception": "Mengira Ek sebanding dengan akar suhu, seperti kecepatan rms."
+    },
+    {
+     "text": "2 kali semula"
+    },
+    {
+     "text": "1/2 kali semula",
+     "misconception": "Membalik perbandingan suhu."
+    }
+   ],
+   "answer": "D",
+   "explanation": "27 °C = 300 K dan 327 °C = 600 K. Ek sebanding dengan T (Kelvin), jadi menjadi 600/300 = 2 kali."
+  },
+  {
+   "id": "kim.gas.kecepatan_rms.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.kecepatan_rms"
+   ],
+   "stem": "Pada suhu yang sama, perbandingan u_rms H2 terhadap u_rms O2 (Ar H = 1, O = 16) adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "16 : 1",
+     "misconception": "Lupa menarik akar: memakai perbandingan Mr langsung."
+    },
+    {
+     "text": "4 : 1"
+    },
+    {
+     "text": "1 : 4",
+     "misconception": "Membalik perbandingan: mengira gas lebih ringan lebih lambat."
+    },
+    {
+     "text": "2 : 1",
+     "misconception": "Memakai akar dari perbandingan Ar atau akar dua kali."
+    },
+    {
+     "text": "1 : 1",
+     "misconception": "Mengira Ek sama berarti kecepatan sama."
+    }
+   ],
+   "answer": "B",
+   "explanation": "u_rms ∝ 1/√M, jadi u(H2)/u(O2) = √(32/2) = 4."
+  },
+  {
+   "id": "kim.gas.kecepatan_rms.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.kecepatan_rms"
+   ],
+   "stem": "Pada u_rms = √(3RT/M) dengan R = 8,314 J/(mol K), massa molar M harus dinyatakan dalam kg/mol karena...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "R dalam rumus ini hanya berlaku untuk massa dalam gram",
+     "misconception": "Mengira satuan M bebas tanpa memeriksa satuan R."
+    },
+    {
+     "text": "kecepatan molekul harus dinyatakan dalam km/s",
+     "misconception": "Mengira hasil berupa km/s."
+    },
+    {
+     "text": "gas ideal hanya dapat dihitung dengan satuan SI untuk massa, tidak untuk suhu",
+     "misconception": "Mengira hanya M yang perlu satuan khusus sedangkan T boleh °C."
+    },
+    {
+     "text": "1 J = 1 kg m²/s², sehingga hasil akar baru bersatuan m/s"
+    },
+    {
+     "text": "M dalam g/mol akan memberi hasil yang sama tetapi lebih kecil 1.000 kali",
+     "misconception": "Mengira perbedaan satuan hanya mengubah hasil secara linear (faktor √1000 yang benar)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dengan R dalam J/(mol K) = kg m²/(s² mol K), M harus kg/mol agar hasil m/s. Memakai g/mol membuat hasil salah dengan faktor √1000."
+  },
+  {
+   "id": "kim.gas.kecepatan_rms.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.kecepatan_rms"
+   ],
+   "stem": "Berapa kecepatan rms molekul metana, CH4 (M = 16 g/mol), pada suhu {T} K?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "T": [
+      250,
+      500,
+      0
+     ]
+    },
+    "answer": "sqrt(3 * R * T / (16 / 1000))",
+    "steps": [
+     {
+      "text": "M = 16 / 1000 (kg/mol)",
+      "expr": "16 / 1000"
+     },
+     {
+      "text": "3RT = 3 × 8,314 × {T}",
+      "expr": "3 * R * T"
+     },
+     {
+      "text": "u_rms = √(3RT/M)",
+      "expr": "sqrt(3 * R * T / (16 / 1000))"
+     }
+    ],
+    "unit": "m/s",
+    "tolerance": 0.01
+   },
+   "explanation": "Ubah M ke kg/mol (0,016), hitung 3RT/M lalu tarik akar; hasil dalam m/s."
+  },
+  {
+   "id": "kim.gas.distribusi_maxwell.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.distribusi_maxwell"
+   ],
+   "stem": "Suhu sejumlah gas dinaikkan dari 300 K ke 600 K. Pada kurva distribusi Maxwell-Boltzmann kecepatan molekul, perubahan yang terjadi adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "puncak bergeser ke kanan, menjadi lebih rendah dan lebih lebar, dengan luas total tetap"
+    },
+    {
+     "text": "puncak bergeser ke kanan dan menjadi lebih tinggi karena molekul lebih seragam",
+     "misconception": "Mengira kenaikan suhu membuat kecepatan lebih seragam."
+    },
+    {
+     "text": "puncak tetap di tempat sama tetapi luas kurva bertambah",
+     "misconception": "Mengira suhu menambah jumlah molekul."
+    },
+    {
+     "text": "puncak bergeser ke kiri karena molekul bergerak lebih lambat",
+     "misconception": "Membalik arah pengaruh suhu."
+    },
+    {
+     "text": "seluruh kurva bergeser ke kanan tanpa mengubah bentuk",
+     "misconception": "Mengira kurva hanya bergeser tanpa melebar dan merendah."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Suhu naik: kecepatan paling mungkin naik, sebaran melebar sehingga puncak lebih rendah, luas tetap karena jumlah molekul tetap."
+  },
+  {
+   "id": "kim.gas.distribusi_maxwell.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.distribusi_maxwell"
+   ],
+   "stem": "Berikut pernyataan tentang distribusi Maxwell-Boltzmann kecepatan molekul gas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Luas di bawah kurva bertambah ketika suhu dinaikkan karena molekul lebih aktif.",
+     "truth": false,
+     "atom": "kim.gas.distribusi_maxwell",
+     "why": "Luas kurva mewakili seluruh molekul, jumlahnya tetap meski T berubah.",
+     "true_version": "Luas di bawah kurva tetap ketika suhu dinaikkan karena jumlah molekul tidak berubah.",
+     "misconception": "Suhu lebih tinggi membuat luas kurva bertambah."
+    },
+    {
+     "text": "Pada satu suhu, kecepatan molekul gas beragam, ada yang sangat lambat dan ada yang sangat cepat.",
+     "truth": true,
+     "atom": "kim.gas.distribusi_maxwell",
+     "why": "Distribusi menunjukkan sebaran kecepatan, bukan satu nilai."
+    },
+    {
+     "text": "Pada suhu lebih tinggi, setiap molekul bergerak lebih cepat daripada molekul mana pun pada suhu lebih rendah.",
+     "truth": false,
+     "atom": "kim.gas.distribusi_maxwell",
+     "why": "Kurva dua suhu tumpang tindih: ada molekul lambat pada suhu tinggi yang lebih lambat daripada molekul cepat pada suhu rendah.",
+     "true_version": "Pada suhu lebih tinggi kecepatan rata-rata naik, tetapi kurva tumpang tindih sehingga sebagian molekul tetap lebih lambat daripada sebagian molekul pada suhu rendah.",
+     "misconception": "Suhu tinggi membuat semua molekul lebih cepat daripada semua molekul pada suhu rendah."
+    },
+    {
+     "text": "Kurva distribusi tidak simetris dan memiliki ekor yang memanjang ke arah kecepatan tinggi.",
+     "truth": true,
+     "atom": "kim.gas.distribusi_maxwell",
+     "why": "Kecepatan tidak bisa negatif, tetapi tidak ada batas atas tegas, sehingga ekor kanan panjang."
+    }
+   ],
+   "explanation": "Ingat: bentuk tidak simetris, luas tetap, dan kurva suhu berbeda saling tumpang tindih."
+  },
+  {
+   "id": "kim.gas.distribusi_maxwell.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.distribusi_maxwell"
+   ],
+   "stem": "Gas He dan gas N2 berada pada suhu yang sama. Dibandingkan kurva distribusi kecepatan N2, kurva He...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "puncaknya di kecepatan lebih kecil karena He bergerak lebih lambat",
+     "misconception": "Mengira gas ringan lebih lambat."
+    },
+    {
+     "text": "puncaknya di kecepatan sama karena suhu sama",
+     "misconception": "Mengira suhu yang sama berarti kurva sama; kecepatan juga bergantung M."
+    },
+    {
+     "text": "puncaknya di kecepatan lebih besar tetapi bentuk dan lebarnya sama",
+     "misconception": "Mengira hanya posisi puncak yang berubah."
+    },
+    {
+     "text": "puncaknya di kecepatan lebih besar, lebih rendah, dan lebih lebar"
+    },
+    {
+     "text": "puncaknya di kecepatan lebih besar, lebih tinggi, dan lebih sempit",
+     "misconception": "Mengira kecepatan lebih besar disertai sebaran lebih sempit."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada T sama Ek sama, tetapi He lebih ringan sehingga lebih cepat; sebarannya lebih lebar sehingga puncaknya lebih rendah. Luas kedua kurva sama bila jumlah molekul sama."
+  },
+  {
+   "id": "kim.gas.hukum_graham.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.hukum_graham"
+   ],
+   "stem": "Pada suhu dan tekanan sama, perbandingan laju efusi gas He (M = 4) terhadap gas CH4 (M = 16) adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4 : 1",
+     "misconception": "Lupa menarik akar: memakai perbandingan massa molar langsung."
+    },
+    {
+     "text": "1 : 2",
+     "misconception": "Membalik perbandingan: mengira gas ringan lebih lambat."
+    },
+    {
+     "text": "1 : 4",
+     "misconception": "Membalik dan lupa akar sekaligus."
+    },
+    {
+     "text": "√2 : 1",
+     "misconception": "Menarik akar dua kali atau memakai akar dari perbandingan akar."
+    },
+    {
+     "text": "2 : 1"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Laju ∝ 1/√M, jadi laju He/laju CH4 = √(16/4) = 2."
+  },
+  {
+   "id": "kim.gas.hukum_graham.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.hukum_graham"
+   ],
+   "stem": "Sebanyak 10 mL gas A (M = 16) efusi melalui lubang kecil dalam 20 detik, sedangkan 10 mL gas B pada T dan P sama memerlukan 40 detik. Massa molar gas B adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "32 g/mol",
+     "misconception": "Menyamakan perbandingan massa molar dengan perbandingan waktu tanpa dikuadratkan."
+    },
+    {
+     "text": "4 g/mol",
+     "misconception": "Membalik perbandingan dan salah mengkuadratkan (16/4)."
+    },
+    {
+     "text": "64 g/mol"
+    },
+    {
+     "text": "8 g/mol",
+     "misconception": "Membalik perbandingan waktu tanpa dikuadratkan (16/2)."
+    },
+    {
+     "text": "256 g/mol",
+     "misconception": "Mengkuadratkan massa molar A alih-alih perbandingan waktu."
+    }
+   ],
+   "answer": "C",
+   "explanation": "t ∝ √M: t_B/t_A = √(M_B/M_A) = 2, sehingga M_B/M_A = 4 dan M_B = 64 g/mol."
+  },
+  {
+   "id": "kim.gas.hukum_graham.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.hukum_graham"
+   ],
+   "stem": "Pada suhu dan tekanan sama, gas X efusi {r} kali lebih lambat daripada gas H2 (M = 2 g/mol). Berapa massa molar gas X?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "r": [
+      3,
+      6,
+      1
+     ]
+    },
+    "answer": "2 * r ** 2",
+    "steps": [
+     {
+      "text": "laju H2 / laju X = {r} = √(M_X / 2)",
+      "expr": "r"
+     },
+     {
+      "text": "M_X = 2 × {r}²",
+      "expr": "2 * r ** 2"
+     }
+    ],
+    "unit": "g/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "laju₁/laju₂ = √(M₂/M₁). Kuadratkan kedua sisi untuk mendapat M_X = 2 × r²."
+  },
+  {
+   "id": "kim.gas.gas_nyata.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.gas_nyata"
+   ],
+   "stem": "Penyimpangan gas nyata dari sifat ideal paling besar pada kondisi...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tekanan rendah dan suhu tinggi",
+     "misconception": "Membalik kondisi; itu justru kondisi paling mendekati ideal."
+    },
+    {
+     "text": "tekanan tinggi dan suhu rendah"
+    },
+    {
+     "text": "tekanan tinggi dan suhu tinggi",
+     "misconception": "Mengira hanya tekanan yang berpengaruh; suhu tinggi mengurangi pengaruh gaya tarik."
+    },
+    {
+     "text": "tekanan rendah dan suhu rendah",
+     "misconception": "Mengira suhu rendah saja cukup, padahal pada P rendah molekul berjauhan."
+    },
+    {
+     "text": "volume sangat besar pada suhu sangat rendah",
+     "misconception": "Mengira volume besar menyebabkan penyimpangan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "P tinggi: molekul berdesakan, volumenya berarti. T rendah: gaya tarik antarmolekul berpengaruh. Keduanya menjauhkan sifat gas dari ideal."
+  },
+  {
+   "id": "kim.gas.gas_nyata.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.gas.gas_nyata"
+   ],
+   "stem": "Berikut pernyataan tentang gas nyata.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gas nyata paling mendekati ideal pada suhu rendah di dekat titik didihnya.",
+     "truth": false,
+     "atom": "kim.gas.gas_nyata",
+     "why": "Dekat titik didih gaya tarik antarmolekul sangat berpengaruh; gas paling ideal pada T tinggi.",
+     "true_version": "Gas nyata paling mendekati ideal pada suhu tinggi, jauh di atas titik didihnya.",
+     "misconception": "Gas dingin bergerak teratur sehingga lebih ideal."
+    },
+    {
+     "text": "Pada tekanan sangat rendah, molekul gas nyata berjauhan sehingga sifatnya mendekati gas ideal.",
+     "truth": true,
+     "atom": "kim.gas.gas_nyata",
+     "why": "Pada P rendah volume molekul dan gaya tarik tak berpengaruh."
+    },
+    {
+     "text": "Pada suhu dan tekanan sama, NH₃ menyimpang lebih besar dari ideal daripada He.",
+     "truth": true,
+     "atom": "kim.gas.gas_nyata",
+     "why": "NH₃ punya gaya antarmolekul kuat (ikatan hidrogen), He sangat lemah dan kecil."
+    },
+    {
+     "text": "Pada tekanan sangat tinggi, volume molekul gas nyata tidak lagi dapat diabaikan terhadap volume wadah.",
+     "truth": true,
+     "atom": "kim.gas.gas_nyata",
+     "why": "Molekul berdesakan sehingga volume sendiri berarti; ini menyebabkan Z > 1."
+    }
+   ],
+   "explanation": "Gas nyata menyimpang karena volume molekul (P tinggi) dan gaya antarmolekul (T rendah)."
+  },
+  {
+   "id": "kim.gas.gas_nyata.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.gas_nyata"
+   ],
+   "stem": "Gas nyata dapat dicairkan pada suhu cukup rendah, sedangkan gas ideal tidak pernah mencair. Alasan yang tepat adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "molekul gas nyata memiliki volume sedangkan molekul gas ideal tidak",
+     "misconception": "Mengira volume molekul menyebabkan pencairan, padahal itu hanya membatasi pemampatan."
+    },
+    {
+     "text": "gas nyata memiliki gaya tarik antarmolekul, sedangkan gas ideal tidak"
+    },
+    {
+     "text": "tumbukan gas nyata tidak lenting sedangkan tumbukan gas ideal lenting",
+     "misconception": "Mengira ketidaklentingan tumbukan menyebabkan cair."
+    },
+    {
+     "text": "energi kinetik gas ideal selalu lebih besar daripada gas nyata",
+     "misconception": "Mengira Ek gas ideal berbeda dari gas nyata pada T sama."
+    },
+    {
+     "text": "gas ideal selalu berada pada tekanan lebih rendah daripada gas nyata",
+     "misconception": "Mengira gas ideal dan nyata berbeda tekanan, padahal berbeda sifat model."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tanpa gaya tarik antarmolekul, molekul tidak pernah saling melekat saat melambat, sehingga tidak bisa membentuk cairan."
+  },
+  {
+   "id": "kim.gas.faktor_kompresibilitas.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.faktor_kompresibilitas"
+   ],
+   "stem": "Gas memiliki Z = 0,85 pada suatu kondisi. Pernyataan yang benar adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tolakan antarmolekul dominan sehingga volume lebih besar daripada gas ideal",
+     "misconception": "Membalik arti Z < 1 dan Z > 1."
+    },
+    {
+     "text": "gas berperilaku ideal sempurna",
+     "misconception": "Mengira ideal berarti Z mendekati 1 tanpa memeriksa nilai 0,85 sebagai penyimpangan berarti."
+    },
+    {
+     "text": "gaya tarik antarmolekul dominan sehingga volume gas lebih kecil daripada gas ideal"
+    },
+    {
+     "text": "gas lebih sukar dimampatkan daripada gas ideal",
+     "misconception": "Mengira Z < 1 berarti lebih sukar dimampatkan."
+    },
+    {
+     "text": "volume molekul gas lebih berpengaruh daripada gaya tarik",
+     "misconception": "Mengira volume molekul menyebabkan Z < 1."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Z < 1 berarti PV < nRT: volume lebih kecil daripada ideal, tanda gaya tarik antarmolekul dominan."
+  },
+  {
+   "id": "kim.gas.faktor_kompresibilitas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.faktor_kompresibilitas"
+   ],
+   "stem": "Pada tekanan sangat tinggi (misalnya 1.000 atm), sebagian besar gas memiliki Z > 1. Penyebab utamanya adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "gaya tarik antarmolekul menjadi sangat kuat",
+     "misconception": "Mengira tekanan tinggi memperbesar gaya tarik, padahal tarikan memberi Z < 1."
+    },
+    {
+     "text": "molekul kehilangan energi kinetik",
+     "misconception": "Mengira Ek turun pada tekanan tinggi."
+    },
+    {
+     "text": "jumlah mol gas berkurang",
+     "misconception": "Mengira mol berubah karena pemampatan."
+    },
+    {
+     "text": "volume molekul menjadi berarti sehingga volume gas lebih besar daripada ideal"
+    },
+    {
+     "text": "suhu gas turun akibat pemampatan",
+     "misconception": "Mengira pemampatan selalu menurunkan suhu."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada P sangat tinggi, molekul berdesakan dan volume sendiri membatasi pemampatan, sehingga V > V ideal dan Z > 1."
+  },
+  {
+   "id": "kim.gas.faktor_kompresibilitas.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.faktor_kompresibilitas"
+   ],
+   "stem": "Sebanyak 1,00 mol metana pada 300 K dan 50,0 atm menempati volume {V} L. Hitung faktor kompresibilitas Z gas tersebut (R = 0,08206 L atm/(mol K)).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      0.43,
+      0.46,
+      2
+     ]
+    },
+    "answer": "50 * V / (1 * 0.08206 * 300)",
+    "steps": [
+     {
+      "text": "nRT = 1,00 × 0,08206 × 300 (L atm)",
+      "expr": "1 * 0.08206 * 300"
+     },
+     {
+      "text": "PV = 50,0 × {V} (L atm)",
+      "expr": "50 * V"
+     },
+     {
+      "text": "Z = PV / nRT",
+      "expr": "50 * V / (1 * 0.08206 * 300)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Z = PV/(nRT). Z < 1 berarti gaya tarik antarmolekul dominan; metana pada kondisi ini memang menyimpang ke bawah."
+  },
+  {
+   "id": "kim.gas.van_der_waals.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.van_der_waals"
+   ],
+   "stem": "Sebanyak 1,00 mol CO₂ (a = 3,59 L² atm mol⁻²; b = 0,0427 L mol⁻¹) berada dalam wadah {V} L pada {T} K. Berapa tekanan gas menurut persamaan van der Waals? (R = 0,08206 L atm mol⁻¹ K⁻¹)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      0.8,
+      2.0,
+      1
+     ],
+     "T": [
+      280,
+      350,
+      0
+     ]
+    },
+    "answer": "0.08206*T/(V-0.0427)-3.59/V**2",
+    "steps": [
+     {
+      "text": "nRT/(V − nb) = 0,08206 × {T}/({V} − 0,0427)",
+      "expr": "0.08206*T/(V-0.0427)"
+     },
+     {
+      "text": "an²/V² = 3,59/{V}²",
+      "expr": "3.59/V**2"
+     },
+     {
+      "text": "P = suku pertama − suku kedua",
+      "expr": "0.08206*T/(V-0.0427)-3.59/V**2"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Susun ulang (P + an²/V²)(V − nb) = nRT menjadi P = nRT/(V − nb) − an²/V², lalu masukkan n = 1,00 mol."
+  },
+  {
+   "id": "kim.gas.van_der_waals.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.van_der_waals"
+   ],
+   "stem": "Manakah bentuk persamaan van der Waals untuk n mol gas yang benar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "(P − an²/V²)(V + nb) = nRT",
+     "misconception": "Koreksi tekanan dan koreksi volume dibalik tandanya (menyangka tekanan harus dikurangi dan volume ditambah)."
+    },
+    {
+     "text": "(P + an²/V²)(V + nb) = nRT",
+     "misconception": "Menyangka volume molekul menambah volume yang tersedia."
+    },
+    {
+     "text": "(P + an²/V²)(V − nb) = nRT"
+    },
+    {
+     "text": "(P + a/V²)(V − b) = RT untuk n mol berapa pun",
+     "misconception": "Lupa bahwa koreksi bergantung pada jumlah mol; bentuk ini hanya untuk 1 mol."
+    },
+    {
+     "text": "(P + an/V)(V − nb) = nRT",
+     "misconception": "Menyangka koreksi tekanan sebanding dengan n/V, bukan (n/V)²."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Koreksi tekanan an²/V² ditambahkan ke P terukur (tarikan mengurangi tekanan), dan volume dikurangi nb (volume molekul tidak tersedia). Koreksi tekanan sebanding dengan kuadrat konsentrasi karena gaya tarik ∝ pasangan molekul."
+  },
+  {
+   "id": "kim.gas.van_der_waals.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.van_der_waals"
+   ],
+   "stem": "Sebanyak {n} mol Cl₂ (a = 6,49 L² atm mol⁻²; b = 0,0562 L mol⁻¹) berada dalam wadah {V} L pada {T} K. Hitung tekanan gas menurut persamaan van der Waals. (R = 0,08206 L atm mol⁻¹ K⁻¹)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      2,
+      0
+     ],
+     "V": [
+      8,
+      10,
+      1
+     ],
+     "T": [
+      290,
+      330,
+      0
+     ]
+    },
+    "answer": "n*0.08206*T/(V-n*0.0562)-6.49*n**2/V**2",
+    "steps": [
+     {
+      "text": "V − nb = {V} − {n} × 0,0562",
+      "expr": "V-n*0.0562"
+     },
+     {
+      "text": "nRT/(V − nb)",
+      "expr": "n*0.08206*T/(V-n*0.0562)"
+     },
+     {
+      "text": "an²/V² = 6,49 × {n}²/{V}²",
+      "expr": "6.49*n**2/V**2"
+     },
+     {
+      "text": "P = nRT/(V − nb) − an²/V²",
+      "expr": "n*0.08206*T/(V-n*0.0562)-6.49*n**2/V**2"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung volume bebas V − nb, tekanan 'tanpa tarikan', lalu kurangkan koreksi tarikan an²/V²."
+  },
+  {
+   "id": "kim.gas.van_der_waals.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.van_der_waals"
+   ],
+   "stem": "Pada volume yang sangat besar dan suhu tinggi, persamaan van der Waals mendekati persamaan gas ideal. Alasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "an²/V² dan nb menjadi sangat kecil dibandingkan P dan V, sehingga (P)(V) ≈ nRT"
+    },
+    {
+     "text": "tetapan a dan b menjadi nol pada suhu tinggi",
+     "misconception": "Menyangka a dan b bergantung pada suhu; padahal keduanya tetapan khas gas."
+    },
+    {
+     "text": "gaya tarik antarmolekul menjadi lebih kuat sehingga saling meniadakan dengan volume molekul",
+     "misconception": "Menyangka koreksi a dan b saling meniadakan, bukan mengecil."
+    },
+    {
+     "text": "molekul berhenti bergerak sehingga tidak bertumbukan",
+     "misconception": "Menyangka suhu tinggi menghentikan gerak molekul."
+    },
+    {
+     "text": "jumlah mol gas berkurang sehingga koreksi menjadi nol",
+     "misconception": "Menyangka volume besar mengubah n, padahal yang berubah adalah konsentrasi n/V."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Volume besar berarti n/V kecil: an²/V² ≪ P dan nb ≪ V, sehingga kedua koreksi dapat diabaikan dan PV ≈ nRT. Nilai a dan b tidak berubah."
+  },
+  {
+   "id": "kim.gas.arti_a_b_vdw.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.arti_a_b_vdw"
+   ],
+   "stem": "Di antara gas berikut pada suhu yang sama, yang memiliki tetapan a van der Waals terbesar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "He, karena atomnya paling kecil sehingga paling rapat",
+     "misconception": "Menyangka ukuran kecil berarti tarikan kuat; padahal a mengukur gaya tarik, dan He hampir tidak menarik."
+    },
+    {
+     "text": "H₂, karena paling ringan dan bergerak paling cepat",
+     "misconception": "Menyangka kecepatan atau massa menentukan a."
+    },
+    {
+     "text": "N₂, karena memiliki ikatan rangkap tiga yang kuat",
+     "misconception": "Mengacaukan kekuatan ikatan dalam molekul dengan gaya antarmolekul."
+    },
+    {
+     "text": "Ne, karena gas mulia bersifat stabil",
+     "misconception": "Mengira kestabilan elektron berarti tarikan antaratom kuat."
+    },
+    {
+     "text": "NH₃, karena molekulnya polar dan membentuk ikatan hidrogen"
+    }
+   ],
+   "answer": "E",
+   "explanation": "a mengukur kekuatan gaya tarik antarmolekul. NH₃ polar dan membentuk ikatan hidrogen, sehingga a-nya jauh lebih besar daripada He, H₂, atau Ne yang hanya memiliki gaya dispersi London lemah."
+  },
+  {
+   "id": "kim.gas.arti_a_b_vdw.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.arti_a_b_vdw"
+   ],
+   "stem": "Tetapan b dalam persamaan van der Waals menggambarkan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kekuatan gaya tarik antarmolekul",
+     "misconception": "Menukar arti b dengan arti a."
+    },
+    {
+     "text": "volume terkecualikan per mol, kira-kira empat kali volume molekul sendiri"
+    },
+    {
+     "text": "volume total wadah yang ditempati gas",
+     "misconception": "Menyangka b adalah volume wadah, bukan koreksi volume."
+    },
+    {
+     "text": "energi kinetik rata-rata molekul gas",
+     "misconception": "Mengacaukan tetapan van der Waals dengan besaran teori kinetik."
+    },
+    {
+     "text": "jumlah mol gas yang menyimpang dari ideal",
+     "misconception": "Menyangka b menyatakan banyaknya gas, bukan sifat molekul."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Molekul bukan titik: volume sendiri dan tolakan jarak dekat membuat sebagian ruang tak dapat dipakai molekul lain. Ruang bebas menjadi V − nb. Satuan b adalah L mol⁻¹."
+  },
+  {
+   "id": "kim.gas.arti_a_b_vdw.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.arti_a_b_vdw"
+   ],
+   "stem": "Pada tekanan sedang, tekanan gas nyata yang terukur lebih kecil daripada tekanan gas ideal dengan n, V, T sama. Penyebab utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "volume molekul mengurangi ruang bebas (pengaruh b)",
+     "misconception": "Menganggap volume molekul menurunkan tekanan; efek b justru menaikkan tekanan."
+    },
+    {
+     "text": "molekul gas nyata bergerak lebih lambat daripada gas ideal",
+     "misconception": "Menyangka gas nyata pada T sama memiliki energi kinetik rata-rata lebih rendah."
+    },
+    {
+     "text": "massa molekul gas nyata lebih besar daripada gas ideal",
+     "misconception": "Mengaitkan penyimpangan hanya dengan massa."
+    },
+    {
+     "text": "gaya tarik antarmolekul mengurangi kekuatan tumbukan pada dinding (pengaruh a)"
+    },
+    {
+     "text": "sebagian molekul gas nyata hilang karena bereaksi dengan dinding",
+     "misconception": "Menyangka jumlah mol berkurang."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Molekul di dekat dinding ditarik ke dalam oleh tetangganya, sehingga tumbukannya lebih lemah dan tekanan terukur lebih rendah. Itu ditangani suku an²/V². Volume molekul (b) justru menaikkan tekanan."
+  },
+  {
+   "id": "kim.gas.arti_a_b_vdw.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.arti_a_b_vdw"
+   ],
+   "stem": "Satuan yang tepat untuk tetapan a dan b van der Waals bila tekanan dalam atm dan volume dalam L adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "a: L² atm mol⁻²; b: L mol⁻¹"
+    },
+    {
+     "text": "a: L atm mol⁻¹; b: L² mol⁻²",
+     "misconception": "Menukar satuan a dan b."
+    },
+    {
+     "text": "a: atm mol⁻²; b: mol L⁻¹",
+     "misconception": "Mengira b adalah konsentrasi dan a hanya tekanan per mol²."
+    },
+    {
+     "text": "a: L mol⁻¹; b: L² atm mol⁻²",
+     "misconception": "Menukar satuan a dan b sepenuhnya."
+    },
+    {
+     "text": "a: atm L⁻²; b: L",
+     "misconception": "Mengabaikan faktor n² dan n pada koreksi."
+    }
+   ],
+   "answer": "A",
+   "explanation": "an²/V² harus bersatuan tekanan: a = atm × L²/mol². nb harus bersatuan volume: b = L/mol."
+  },
+  {
+   "id": "kim.gas.arti_a_b_vdw.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.arti_a_b_vdw"
+   ],
+   "stem": "Gas X memiliki a dan b dua kali lebih besar daripada gas Y. Pada suhu dan tekanan awal yang sama, pernyataan yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "X lebih sulit dicairkan daripada Y karena b-nya lebih besar",
+     "misconception": "Menyangka b besar menghambat pencairan, padahal pencairan terutama dikendalikan a."
+    },
+    {
+     "text": "X berperilaku lebih ideal daripada Y",
+     "misconception": "Menyangka tetapan koreksi besar berarti makin ideal."
+    },
+    {
+     "text": "X lebih mudah dicairkan daripada Y dan molekul X cenderung lebih besar"
+    },
+    {
+     "text": "X memiliki massa molar dua kali Y",
+     "misconception": "Menyangka a dan b sebanding langsung dengan massa molar."
+    },
+    {
+     "text": "X dan Y menyimpang sama besar karena a dan b saling meniadakan",
+     "misconception": "Menyangka a dan b selalu saling meniadakan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "a besar berarti tarikan kuat sehingga mudah dicairkan; b besar berarti molekul lebih besar. Penyimpangan dari ideal juga lebih besar, dan massa molar tidak berkaitan langsung dengan a atau b."
+  },
+  {
+   "id": "kim.gas.kecepatan_paling_mungkin.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.kecepatan_paling_mungkin"
+   ],
+   "stem": "Untuk satu sampel gas pada suhu tertentu, urutan yang benar dari kecepatan terkecil ke terbesar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "u_rms < u_rata-rata < u_mp",
+     "misconception": "Membalik urutan; menyangka kecepatan paling mungkin paling besar."
+    },
+    {
+     "text": "u_rata-rata < u_mp < u_rms",
+     "misconception": "Mengira rata-rata selalu terkecil."
+    },
+    {
+     "text": "u_mp = u_rata-rata = u_rms",
+     "misconception": "Menyangka ketiganya sama, seperti pada distribusi simetris."
+    },
+    {
+     "text": "u_mp < u_rms < u_rata-rata",
+     "misconception": "Mengira rms terletak di antara kedua besaran lain."
+    },
+    {
+     "text": "u_mp < u_rata-rata < u_rms"
+    }
+   ],
+   "answer": "E",
+   "explanation": "u_mp : u_rata : u_rms = √2 : √(8/π) : √3 = 1 : 1,128 : 1,225. Distribusi Maxwell tidak simetris (ekor panjang ke kanan), sehingga ketiganya berbeda."
+  },
+  {
+   "id": "kim.gas.kecepatan_paling_mungkin.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.kecepatan_paling_mungkin"
+   ],
+   "stem": "Hitung kecepatan paling mungkin molekul N₂ (M = 28,0 g/mol) pada {T} K. (R = 8,314 J mol⁻¹ K⁻¹)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "T": [
+      250,
+      400,
+      0
+     ]
+    },
+    "answer": "sqrt(2*R*T/0.028)",
+    "steps": [
+     {
+      "text": "M = 28,0 g/mol = 0,0280 kg/mol",
+      "expr": "0.028"
+     },
+     {
+      "text": "2RT/M = 2 × 8,314 × {T}/0,0280",
+      "expr": "2*R*T/0.028"
+     },
+     {
+      "text": "u_mp = √(2RT/M)",
+      "expr": "sqrt(2*R*T/0.028)"
+     }
+    ],
+    "unit": "m/s",
+    "tolerance": 0.01
+   },
+   "explanation": "Gunakan M dalam kg/mol agar hasil dalam m/s."
+  },
+  {
+   "id": "kim.gas.kecepatan_paling_mungkin.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.kecepatan_paling_mungkin"
+   ],
+   "stem": "Hitung kecepatan rata-rata molekul gas dengan massa molar {M} g/mol pada {T} K. (R = 8,314 J mol⁻¹ K⁻¹)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "M": [
+      4,
+      44,
+      1
+     ],
+     "T": [
+      280,
+      350,
+      0
+     ]
+    },
+    "answer": "sqrt(8*R*T/(pi*M/1000))",
+    "steps": [
+     {
+      "text": "M = {M}/1000 kg/mol",
+      "expr": "M/1000"
+     },
+     {
+      "text": "8RT/(πM) = 8 × 8,314 × {T}/(π × {M}/1000)",
+      "expr": "8*R*T/(pi*M/1000)"
+     },
+     {
+      "text": "u_rata-rata = √(8RT/(πM))",
+      "expr": "sqrt(8*R*T/(pi*M/1000))"
+     }
+    ],
+    "unit": "m/s",
+    "tolerance": 0.01
+   },
+   "explanation": "Kecepatan rata-rata = √(8RT/πM); M harus dalam kg/mol."
+  },
+  {
+   "id": "kim.gas.kecepatan_paling_mungkin.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.kecepatan_paling_mungkin"
+   ],
+   "stem": "Kecepatan paling mungkin suatu gas pada 300 K adalah 400 m/s. Kecepatan rms gas yang sama pada suhu itu kira-kira ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "451 m/s",
+     "misconception": "Memakai faktor kecepatan rata-rata (1,128) padahal yang ditanyakan rms."
+    },
+    {
+     "text": "490 m/s"
+    },
+    {
+     "text": "600 m/s",
+     "misconception": "Memakai faktor 3/2 tanpa akar."
+    },
+    {
+     "text": "327 m/s",
+     "misconception": "Membalik rasio sehingga rms lebih kecil dari u_mp."
+    },
+    {
+     "text": "693 m/s",
+     "misconception": "Memakai faktor √3 saja, melupakan pembagi √2 pada u_mp."
+    }
+   ],
+   "answer": "B",
+   "explanation": "u_rms/u_mp = √(3RT/M)/√(2RT/M) = √(3/2) = 1,225; 400 × 1,225 ≈ 490 m/s."
+  },
+  {
+   "id": "kim.gas.kecepatan_paling_mungkin.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.kecepatan_paling_mungkin"
+   ],
+   "stem": "Gas A (M = 4 g/mol) dan gas B (M = 16 g/mol) berada pada suhu yang sama. Perbandingan kecepatan paling mungkin A terhadap B adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 : 1"
+    },
+    {
+     "text": "4 : 1",
+     "misconception": "Menyangka kecepatan sebanding dengan 1/M, bukan 1/√M."
+    },
+    {
+     "text": "1 : 2",
+     "misconception": "Membalik perbandingan."
+    },
+    {
+     "text": "√2 : 1",
+     "misconception": "Menyangka faktor √2 pada rumus ikut menjadi rasio."
+    },
+    {
+     "text": "1 : 1",
+     "misconception": "Menyangka suhu sama berarti kecepatan sama (yang sama adalah energi kinetik)."
+    }
+   ],
+   "answer": "A",
+   "explanation": "u_mp ∝ 1/√M, sehingga u_A/u_B = √(16/4) = 2."
+  },
+  {
+   "id": "kim.gas.kecepatan_paling_mungkin.06",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.kecepatan_paling_mungkin"
+   ],
+   "stem": "Suhu suatu gas dinaikkan dari 300 K menjadi 1.200 K. Kecepatan paling mungkin molekulnya menjadi ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4 kali semula",
+     "misconception": "Menyangka kecepatan sebanding dengan T."
+    },
+    {
+     "text": "√2 kali semula",
+     "misconception": "Menaikkan hanya dengan akar dari 2 bukan dari 4."
+    },
+    {
+     "text": "16 kali semula",
+     "misconception": "Menyangka kecepatan sebanding dengan T²."
+    },
+    {
+     "text": "2 kali semula"
+    },
+    {
+     "text": "tetap, hanya jumlah molekul cepat yang bertambah",
+     "misconception": "Mengira suhu hanya mengubah proporsi, bukan posisi puncak."
+    }
+   ],
+   "answer": "D",
+   "explanation": "u_mp ∝ √T; T naik 4 kali sehingga u_mp naik √4 = 2 kali. Puncak kurva Maxwell bergeser ke kanan."
+  },
+  {
+   "id": "kim.gas.tumbukan_frekuensi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.tumbukan_frekuensi"
+   ],
+   "stem": "Jalan bebas rata-rata molekul gas pada suhu tetap berubah bagaimana bila tekanan dijadikan dua kali (d tetap)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "menjadi dua kali",
+     "misconception": "Menyangka tekanan tinggi memperpanjang jarak antartumbukan."
+    },
+    {
+     "text": "tetap",
+     "misconception": "Menyangka λ hanya bergantung pada ukuran molekul."
+    },
+    {
+     "text": "menjadi setengah kali"
+    },
+    {
+     "text": "menjadi seperempat kali",
+     "misconception": "Menyangka λ ∝ 1/P²."
+    },
+    {
+     "text": "menjadi √2 kali",
+     "misconception": "Mencampur dengan faktor √2 pada rumus λ."
+    }
+   ],
+   "answer": "C",
+   "explanation": "λ = kT/(√2 π d² P) ∝ 1/P pada T dan d tetap; P dua kali membuat λ setengah."
+  },
+  {
+   "id": "kim.gas.tumbukan_frekuensi.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.tumbukan_frekuensi"
+   ],
+   "stem": "Molekul N₂ (diameter tumbukan {d} nm) berada pada {T} K dan tekanan {P} atm. Hitung jalan bebas rata-rata dalam nm. (k = R/N_A; 1 atm = 101.325 Pa)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "d": [
+      0.3,
+      0.45,
+      2
+     ],
+     "T": [
+      280,
+      320,
+      0
+     ],
+     "P": [
+      0.5,
+      2.0,
+      1
+     ]
+    },
+    "answer": "(R/NA)*T/(sqrt(2)*pi*(d/1000000000)**2*P*101325)*1000000000",
+    "steps": [
+     {
+      "text": "d = {d} nm = {d} × 10⁻⁹ m; P = {P} × 101.325 Pa",
+      "expr": "d/1000000000"
+     },
+     {
+      "text": "kT = (R/N_A) × {T}",
+      "expr": "(R/NA)*T"
+     },
+     {
+      "text": "λ = kT/(√2 π d² P) dalam m",
+      "expr": "(R/NA)*T/(sqrt(2)*pi*(d/1000000000)**2*P*101325)"
+     },
+     {
+      "text": "λ dalam nm = λ × 10⁹",
+      "expr": "(R/NA)*T/(sqrt(2)*pi*(d/1000000000)**2*P*101325)*1000000000"
+     }
+    ],
+    "unit": "nm",
+    "tolerance": 0.02
+   },
+   "explanation": "Ubah semua besaran ke satuan SI (m, Pa) sebelum memakai λ = kT/(√2 π d² P)."
+  },
+  {
+   "id": "kim.gas.tumbukan_frekuensi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.gas.tumbukan_frekuensi"
+   ],
+   "stem": "Molekul N₂ (M = 28,0 g/mol, diameter tumbukan 0,37 nm) pada {T} K dan {P} atm. Hitung frekuensi tumbukan satu molekul z = u_rata-rata/λ, dalam satuan 10⁹ s⁻¹. (R = 8,314 J mol⁻¹ K⁻¹; 1 atm = 101.325 Pa)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "T": [
+      280,
+      350,
+      0
+     ],
+     "P": [
+      0.5,
+      2.0,
+      1
+     ]
+    },
+    "answer": "sqrt(8*R*T/(pi*0.028))/((R/NA)*T/(sqrt(2)*pi*(0.37/1000000000)**2*P*101325))/1000000000",
+    "steps": [
+     {
+      "text": "u_rata-rata = √(8RT/πM)",
+      "expr": "sqrt(8*R*T/(pi*0.028))"
+     },
+     {
+      "text": "λ = kT/(√2 π d² P) (dalam m)",
+      "expr": "(R/NA)*T/(sqrt(2)*pi*(0.37/1000000000)**2*P*101325)"
+     },
+     {
+      "text": "z = u_rata-rata/λ dalam 10⁹ s⁻¹",
+      "expr": "sqrt(8*R*T/(pi*0.028))/((R/NA)*T/(sqrt(2)*pi*(0.37/1000000000)**2*P*101325))/1000000000"
+     }
+    ],
+    "unit": "10⁹ s⁻¹",
+    "tolerance": 0.02
+   },
+   "explanation": "z = u/λ. Satuan: m/s dibagi m menghasilkan s⁻¹."
+  },
+  {
+   "id": "kim.gas.tumbukan_frekuensi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.tumbukan_frekuensi"
+   ],
+   "stem": "Gas dalam wadah tertutup bervolume tetap dipanaskan. Pernyataan yang benar tentang jalan bebas rata-rata (λ) dan frekuensi tumbukan satu molekul (z) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "λ naik, z naik",
+     "misconception": "Menyangka λ ∝ T tanpa memperhatikan bahwa N/V tetap."
+    },
+    {
+     "text": "λ turun, z naik",
+     "misconception": "Menyangka molekul lebih cepat berarti jarak antartumbukan lebih pendek."
+    },
+    {
+     "text": "λ tetap, z tetap",
+     "misconception": "Menyangka z hanya bergantung pada kerapatan."
+    },
+    {
+     "text": "λ naik, z tetap",
+     "misconception": "Mencampur efek kecepatan dan jarak tanpa menghitung z = u/λ."
+    },
+    {
+     "text": "λ tetap, z naik"
+    }
+   ],
+   "answer": "E",
+   "explanation": "λ = 1/(√2 π d² N/V) tidak bergantung pada T bila N dan V tetap. z = u_rata/λ naik karena u_rata ∝ √T."
+  },
+  {
+   "id": "kim.gas.tumbukan_frekuensi.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.gas.tumbukan_frekuensi"
+   ],
+   "stem": "Faktor √2 dalam rumus λ = 1/(√2 π d² N/V) muncul karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "molekul berbentuk bola berdiameter √2 d",
+     "misconception": "Menyangka faktor itu berasal dari koreksi bentuk molekul."
+    },
+    {
+     "text": "molekul lain juga bergerak, sehingga kecepatan relatif rata-rata √2 kali kecepatan rata-rata satu molekul"
+    },
+    {
+     "text": "tumbukan hanya terjadi pada separuh arah gerak",
+     "misconception": "Menyangka faktor itu berasal dari pembatasan arah."
+    },
+    {
+     "text": "diameter tumbukan sama dengan jari-jari molekul",
+     "misconception": "Mengacaukan d dengan r."
+    },
+    {
+     "text": "hanya setengah dari molekul yang bertumbukan dalam tiap detik",
+     "misconception": "Menyangka sebagian molekul tidak pernah bertumbukan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Bila molekul lain dianggap diam, tumbukan dihitung dengan u saja; karena semuanya bergerak, kecepatan relatif rata-rata menjadi √2 u, sehingga frekuensi tumbukan naik √2 kali dan λ turun √2 kali."
+  }
+ ]
+}
