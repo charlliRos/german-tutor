@@ -52,14 +52,18 @@ Other open items:
 
 ## German class: more practice exams (done 2026-12-05)
 
-Each level now has three practice exams: A2 (a2-01, a2-02, a2-03) and B1 (b1-01, b1-02, b1-03), in
+Each level has three practice exams: A2 (a2-01, a2-02, a2-03) and B1 (b1-01, b1-02, b1-03), in
 `content/exams/`. Exams 02 and 03 were written by AI and checked blind by a second AI (it answered every
-question from the text alone, then compared with the key; fixes applied). Listening answers are text, not
-pictures. The exam step of "Today's lesson" now picks from every exam of the learner's level: parts due
-again first, then parts not yet tried (reading and listening before writing and speaking, first exam
-before later ones), then the weakest. Still open if wanted: a smarter pick inside a part, and better
-feedback after a part. Helper files for writing more exams are in `tools/osn_workflow/` is for OSN only;
-the exam writer/checker briefs were in the scratch folder (see the git history of this note).
+question from the text alone, then compared with the key; fixes applied). The A2 listening parts 2 and 3
+have pictures (a2-02, a2-03; checked blind too); B1 listening answers are text. Prepared pronunciations
+(`content/phonemes_de.json.gz`) were rebuilt with `tools/phoneme_cache.py` (needs the voice from
+`tools/download_voice.py`). The exam step of "Today's lesson" picks from every exam of the learner's
+level: a due part (lowest last score first), else an untried part (reading and listening before
+writing and speaking, then the learner's weakest skill), else the weakest part.
+Helper files for writing more exams or pictures are in `tools/exam_workflow/` (they still mention the old
+scratch folder paths; `assemble.py` and `check_parts.py` need a scratch folder set up as in the briefs).
+Tested in a real terminal via tmux (2026-12-05): menus, exam list, pictures render as colour blocks.
+Still open if wanted: better feedback after a part; a screenshot-based check of B1 and writing parts.
 
 ## How to restart the OSN loop
 

@@ -197,6 +197,27 @@ class ExamPartDoneThenQuit(Base):
         self.assertEqual(picked[0].id, exams[1].id)
         self.assertEqual(picked[1].skill, "reading")
 
+    def test_the_due_part_scored_lowest_comes_first(self):
+        ctx = make_ctx(self.tmp)
+        exam = exam_practice.load_exams()[0][0]
+        ctx.profile.data["target"] = exam.level
+        a, b = exam.parts[0], exam.parts[1]
+        row = lambda score: {"score": score, "max": 5, "best": score, "last": "2026-01-01", "tries": 1, "due": "2026-01-02"}  # noqa: E731
+        ctx.profile.data["exams"] = {exam.id: {a.id: row(4), b.id: row(1)}}
+        self.assertEqual(exam_practice.todays_part(ctx, [exam])[1].id, b.id)
+
+    def test_a_fresh_part_comes_from_the_skill_the_learner_is_weakest_at(self):
+        ctx = make_ctx(self.tmp)
+        exam = exam_practice.load_exams()[0][0]
+        ctx.profile.data["target"] = exam.level
+        reading = next(p for p in exam.parts if p.skill == "reading")
+        listening = next(p for p in exam.parts if p.skill == "listening")
+        later = "2099-01-01"
+        ctx.profile.data["exams"] = {exam.id: {
+            reading.id: {"score": 5, "max": 5, "best": 5, "last": "2026-01-01", "tries": 1, "due": later},
+            listening.id: {"score": 0, "max": 5, "best": 0, "last": "2026-01-01", "tries": 1, "due": later}}}
+        self.assertEqual(exam_practice.todays_part(ctx, [exam])[1].skill, "listening")
+
 
 class ExamTexts(Base):
     def test_a_learner_below_every_exam_gets_the_lowest(self):

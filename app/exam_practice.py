@@ -391,21 +391,37 @@ def exam_for_goal(ctx, exams: list[Exam]) -> Exam | None:
     return min(exams, key=lambda e: order.index(e.level) if e.level in order else len(order), default=None)
 
 
+def _skill_accuracy(ctx, exams: list[Exam]) -> dict[str, float]:
+    """Share of points won so far per skill (reading, listening, ...), from the last try of each part."""
+    won: dict[str, list[int]] = {}
+    for e in exams:
+        for p in e.parts:
+            done = progress(ctx).get(e.id, {}).get(p.id)
+            if done:
+                w = won.setdefault(p.skill, [0, 0])
+                w[0] += done["score"]
+                w[1] += done["max"]
+    return {k: v[0] / v[1] for k, v in won.items() if v[1]}
+
+
 def todays_part(ctx, exams: list[Exam]) -> tuple[Exam, Part] | None:
-    """The exam part for today's lesson, from every practice exam of the learner's level: one that's due
-    again, else one not tried yet (reading and listening before writing and speaking; the first exam
-    before the later ones), else the one with the weakest best score."""
+    """The exam part for today's lesson, from every practice exam of the learner's level.
+    1. A part that's due again: the one scored lowest last time comes first.
+    2. Else a part not tried yet: reading and listening before writing and speaking, then the skill the
+       learner is weakest at so far (an untried skill counts as average), then the first exam.
+    3. Else the part with the weakest best score (never one already done today)."""
     first = exam_for_goal(ctx, exams)
     if first is None:
         return None
     level = [e for e in exams if e.level == first.level]
+    last = lambda ep: progress(ctx)[ep[0].id][ep[1].id]["score"] / max(progress(ctx)[ep[0].id][ep[1].id]["max"], 1)  # noqa: E731
     due = due_parts(ctx, level)
     if due:
-        return due[0]
+        return min(due, key=last)  # min keeps the first of equals: exam order
     fresh = [(e, p) for e in level for p in e.parts if p.id not in progress(ctx).get(e.id, {})]
-    fresh.sort(key=lambda ep: ep[1].skill in ("writing", "speaking"))  # stable: exam order is kept
     if fresh:
-        return fresh[0]
+        accuracy = _skill_accuracy(ctx, level)
+        return min(fresh, key=lambda ep: (ep[1].skill in ("writing", "speaking"), accuracy.get(ep[1].skill, 0.5)))
     tried = [(e, p) for e in level for p in e.parts]
     return min(tried, key=lambda ep: (progress(ctx)[ep[0].id][ep[1].id].get("last") == ctx.today.isoformat(),
                                       progress(ctx)[ep[0].id][ep[1].id]["best"]
@@ -557,7 +573,8 @@ def _speaking_try(ctx, exam: Exam, part: Part, task, checking: bool) -> int:
     if checking:
         enough = len(transcript.split()) >= task.min_words
         met = [said(transcript, g) for g in task.keywords]
-        key_ok = not task.keywords or sum(met) * 2 >= len(met)
+        # at least half of the key points; with four or more, more than half (a vague answer shouldn't pass)
+        key_ok = not task.keywords or sum(met) >= (len(met) // 2 + 1 if len(met) >= 4 else (len(met) + 1) // 2)
         points = int(enough) + int(key_ok)
         console.print((f"[good]{icon('ok')}[/]" if enough else f"[almost]{icon('almost')}[/]")
                       + f" {len(transcript.split())} words heard (aim for {task.min_words}+)")
