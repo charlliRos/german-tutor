@@ -1,0 +1,4019 @@
+{
+ "items": [
+  {
+   "id": "kim.stoikiometri.menyetarakan_persamaan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.menyetarakan_persamaan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang penyetaraan persamaan reaksi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada persamaan yang setara, jumlah atom setiap unsur di ruas kiri sama dengan di ruas kanan.",
+     "truth": true,
+     "why": "Itulah makna setara: akibat langsung hukum kekekalan massa, atom tidak hilang atau tercipta dalam reaksi kimia.",
+     "atom": "kim.stoikiometri.menyetarakan_persamaan"
+    },
+    {
+     "text": "Persamaan 2Al + 6HCl → 2AlCl₃ + 3H₂ sudah setara.",
+     "truth": true,
+     "why": "Al: 2 = 2; H: 6 = 6; Cl: 6 = 6. Ketiga unsur setara.",
+     "atom": "kim.stoikiometri.menyetarakan_persamaan"
+    },
+    {
+     "text": "Persamaan 2Fe + 3O₂ → 2Fe₂O₃ sudah setara karena jumlah atom O di kedua ruas sama-sama 6.",
+     "truth": false,
+     "why": "Jumlah atom O memang 6 = 6, tetapi Fe di kiri 2 dan di kanan 4, jadi belum setara. Semua unsur harus diperiksa.",
+     "true_version": "Persamaan yang setara adalah 4Fe + 3O₂ → 2Fe₂O₃.",
+     "misconception": "Cukup memeriksa satu unsur untuk menyatakan persamaan setara.",
+     "atom": "kim.stoikiometri.menyetarakan_persamaan"
+    },
+    {
+     "text": "Persamaan H₂ + O₂ → H₂O dapat disetarakan dengan mengubah rumus air menjadi H₂O₂.",
+     "truth": false,
+     "why": "H₂O₂ adalah senyawa lain (hidrogen peroksida), bukan air. Penyetaraan hanya boleh mengubah koefisien.",
+     "true_version": "Persamaan itu disetarakan menjadi 2H₂ + O₂ → 2H₂O tanpa mengubah rumus air.",
+     "misconception": "Subskrip pada rumus boleh diubah untuk menyamakan jumlah atom.",
+     "atom": "kim.stoikiometri.menyetarakan_persamaan"
+    }
+   ],
+   "explanation": "Setara berarti setiap unsur seimbang di kedua ruas, dicapai hanya dengan koefisien. Periksa semua unsur, jangan berhenti pada satu unsur."
+  },
+  {
+   "id": "kim.stoikiometri.menyetarakan_persamaan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.menyetarakan_persamaan"
+   ],
+   "stem": "Fe₂O₃ + CO → Fe + CO₂ disetarakan dengan koefisien bilangan bulat terkecil. Berapakah jumlah seluruh koefisiennya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "7",
+     "misconception": "Mengubah koefisien CO menjadi 3 tetapi tidak menyesuaikan koefisien CO₂, sehingga C dan O belum setara."
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "5",
+     "misconception": "Hanya menyetarakan Fe (2Fe) dan menganggap unsur lain otomatis setara."
+    },
+    {
+     "text": "8",
+     "misconception": "Menyamakan koefisien CO₂ dengan koefisien Fe (2) tanpa memeriksa C dan O."
+    },
+    {
+     "text": "18",
+     "misconception": "Berhenti pada 2Fe₂O₃ + 6CO → 4Fe + 6CO₂ yang setara tetapi bukan bilangan bulat terkecil."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Fe: 2Fe di kanan. O: 3 dari Fe₂O₃ dipasok oleh 3CO menjadi 3CO₂, sehingga C juga setara: Fe₂O₃ + 3CO → 2Fe + 3CO₂. Jumlah koefisien 1 + 3 + 2 + 3 = 9."
+  },
+  {
+   "id": "kim.stoikiometri.menyetarakan_persamaan.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.menyetarakan_persamaan"
+   ],
+   "stem": "Persamaan reaksi Ca(OH)₂ + H₃PO₄ → Ca₃(PO₄)₂ + H₂O disetarakan dengan koefisien bulat terkecil. Bila terbentuk {k} satuan rumus Ca₃(PO₄)₂, berapa molekul H₂O yang terbentuk?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k": [
+      1,
+      12,
+      0
+     ]
+    },
+    "answer": "k * 6",
+    "steps": [
+     {
+      "text": "Persamaan setara: 3Ca(OH)₂ + 2H₃PO₄ → Ca₃(PO₄)₂ + 6H₂O, sehingga H₂O : Ca₃(PO₄)₂ = 6 : 1",
+      "expr": "6 / 1"
+     },
+     {
+      "text": "Molekul H₂O = {k} × 6",
+      "expr": "k * 6"
+     }
+    ],
+    "unit": "molekul",
+    "tolerance": 0.01
+   },
+   "explanation": "Ca: 3 Ca(OH)₂; PO₄: 2 H₃PO₄; H: 6 + 6 = 12 sehingga 6 H₂O. Perbandingan H₂O terhadap Ca₃(PO₄)₂ adalah 6 : 1, jadi jumlahnya 6k."
+  },
+  {
+   "id": "kim.stoikiometri.setara_cara_aljabar.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.setara_cara_aljabar"
+   ],
+   "stem": "Persamaan reaksi a NH₃ + b O₂ → c NO + d H₂O disetarakan dengan cara aljabar. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sistem persamaan atom selalu menghasilkan nilai tunggal untuk setiap koefisien tanpa perlu memilih salah satu.",
+     "truth": false,
+     "why": "Persamaan hanya menentukan perbandingan koefisien, sehingga satu koefisien dipilih bebas (misalnya 1 atau 4) lalu yang lain mengikuti.",
+     "true_version": "Satu koefisien dipilih bebas (misalnya 1) karena persamaan atom hanya menentukan perbandingan koefisien.",
+     "misconception": "Sistem persamaan selalu punya solusi unik sehingga tidak ada koefisien yang dipilih.",
+     "atom": "kim.stoikiometri.setara_cara_aljabar"
+    },
+    {
+     "text": "Dari keseimbangan atom N diperoleh a = c.",
+     "truth": true,
+     "why": "Setiap NH₃ dan setiap NO mengandung tepat satu atom N.",
+     "atom": "kim.stoikiometri.setara_cara_aljabar"
+    },
+    {
+     "text": "Bila a = 4, maka d = 6.",
+     "truth": true,
+     "why": "Atom H: 3a = 2d, sehingga 12 = 2d dan d = 6.",
+     "atom": "kim.stoikiometri.setara_cara_aljabar"
+    },
+    {
+     "text": "Dari keseimbangan atom O diperoleh b = c + d.",
+     "truth": false,
+     "why": "Setiap O₂ mengandung dua atom O, sehingga ruas kiri 2b, bukan b.",
+     "true_version": "Dari keseimbangan atom O diperoleh 2b = c + d.",
+     "misconception": "Subskrip 2 pada O₂ tidak perlu dikalikan ke koefisien b.",
+     "atom": "kim.stoikiometri.setara_cara_aljabar"
+    }
+   ],
+   "explanation": "Tiap unsur memberi satu persamaan, dan jumlah persamaan lebih sedikit daripada jumlah koefisien. Karena itu satu koefisien dipilih, dan subskrip harus ikut dikalikan."
+  },
+  {
+   "id": "kim.stoikiometri.setara_cara_aljabar.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.setara_cara_aljabar"
+   ],
+   "stem": "Cu + HNO₃ → Cu(NO₃)₂ + NO + H₂O disetarakan dengan cara aljabar: a Cu + b HNO₃ → c Cu(NO₃)₂ + d NO + e H₂O. Bila c = 3, berapakah nilai b?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "6",
+     "misconception": "Menyamakan b dengan 2c, mengabaikan atom N dalam NO."
+    },
+    {
+     "text": "4",
+     "misconception": "Mengambil koefisien H₂O (e) sebagai b."
+    },
+    {
+     "text": "2",
+     "misconception": "Mengambil koefisien NO (d) sebagai b."
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "18",
+     "misconception": "Menyamakan b dengan jumlah atom O pada 3Cu(NO₃)₂, bukan memakai keseimbangan N."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Cu: a = c = 3. N: b = 2c + d = 6 + d. H: b = 2e. O: 3b = 6c + d + e. Substitusi memberi d = 2, sehingga b = 8 dan e = 4 (3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O)."
+  },
+  {
+   "id": "kim.stoikiometri.setara_cara_aljabar.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.setara_cara_aljabar"
+   ],
+   "stem": "Alkena CₙH₂ₙ dibakar sempurna: a CₙH₂ₙ + b O₂ → c CO₂ + d H₂O. Dengan a = 2 dan n = {n}, berapakah nilai b (koefisien O₂)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      2,
+      10,
+      0
+     ]
+    },
+    "answer": "3 * n",
+    "steps": [
+     {
+      "text": "C: c = a × n = 2 × {n}",
+      "expr": "2 * n"
+     },
+     {
+      "text": "H: 2d = a × 2n, sehingga d = 2 × {n}",
+      "expr": "2 * n"
+     },
+     {
+      "text": "O: 2b = 2c + d, sehingga b = (2c + d) / 2",
+      "expr": "(2 * (2 * n) + 2 * n) / 2"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Keseimbangan C: c = 2n; H: d = 2n; O: 2b = 2c + d = 6n, jadi b = 3n. Pola ini berlaku untuk semua alkena: CₙH₂ₙ + 1,5n O₂ → n CO₂ + n H₂O."
+  },
+  {
+   "id": "kim.stoikiometri.wujud_dalam_persamaan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.wujud_dalam_persamaan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang lambang wujud dalam persamaan reaksi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Lambang wujud tidak mengubah koefisien yang diperlukan untuk menyetarakan persamaan.",
+     "truth": true,
+     "why": "Penyetaraan hanya berdasarkan jumlah atom tiap unsur; wujud zat hanya keterangan tambahan.",
+     "atom": "kim.stoikiometri.wujud_dalam_persamaan"
+    },
+    {
+     "text": "Endapan yang terbentuk dari pencampuran dua larutan ditulis dengan lambang (s), misalnya AgCl(s).",
+     "truth": true,
+     "why": "Endapan adalah zat padat yang tidak larut dan terpisah dari larutan.",
+     "atom": "kim.stoikiometri.wujud_dalam_persamaan"
+    },
+    {
+     "text": "Gas yang dilepaskan dari suatu reaksi ditulis dengan lambang (g), misalnya CO₂(g).",
+     "truth": true,
+     "why": "(g) berarti zat berwujud gas.",
+     "atom": "kim.stoikiometri.wujud_dalam_persamaan"
+    },
+    {
+     "text": "Air murni yang terbentuk sebagai hasil reaksi ditulis H₂O(aq).",
+     "truth": false,
+     "why": "(aq) untuk zat yang terlarut dalam air. Air murni bukan zat terlarut, melainkan cairan, sehingga ditulis H₂O(l).",
+     "true_version": "Air murni sebagai hasil reaksi ditulis H₂O(l).",
+     "misconception": "(aq) berarti zat itu adalah air.",
+     "atom": "kim.stoikiometri.wujud_dalam_persamaan"
+    }
+   ],
+   "explanation": "Lambang (s), (l), (g) menyatakan wujud zat murni, sedangkan (aq) khusus untuk zat yang larut dalam air. Wujud hanya keterangan dan tidak mempengaruhi koefisien."
+  },
+  {
+   "id": "kim.stoikiometri.wujud_dalam_persamaan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.wujud_dalam_persamaan"
+   ],
+   "stem": "Seng berwujud padat bereaksi dengan larutan asam klorida menghasilkan larutan seng klorida dan gas hidrogen. Persamaan dengan lambang wujud yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)"
+    },
+    {
+     "text": "Zn(aq) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)",
+     "misconception": "Logam yang bereaksi dengan larutan ikut ditulis (aq)."
+    },
+    {
+     "text": "Zn(s) + 2HCl(g) → ZnCl₂(aq) + H₂(g)",
+     "misconception": "HCl dianggap gas, padahal di sini berupa larutan dalam air."
+    },
+    {
+     "text": "Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(aq)",
+     "misconception": "Semua hasil reaksi dalam larutan ditulis (aq), termasuk gas yang lepas."
+    },
+    {
+     "text": "Zn(s) + 2HCl(aq) → ZnCl₂(s) + H₂(g)",
+     "misconception": "Garam selalu berupa padat, padahal ZnCl₂ di sini larut dalam air."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Seng adalah padatan (s), HCl berupa larutan (aq), ZnCl₂ larut sehingga (aq), dan H₂ lepas sebagai gas (g)."
+  },
+  {
+   "id": "kim.stoikiometri.wujud_dalam_persamaan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.wujud_dalam_persamaan"
+   ],
+   "stem": "Pada persamaan AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq), informasi yang dapat dibaca dari lambang wujudnya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Kedua pereaksi berupa cairan murni sebelum dicampur.",
+     "misconception": "(aq) dikira cairan murni, bukan zat terlarut dalam air."
+    },
+    {
+     "text": "Semua zat dalam persamaan terlarut dalam air.",
+     "misconception": "Semua zat dianggap (aq) padahal AgCl bertanda (s)."
+    },
+    {
+     "text": "AgCl berupa endapan padat, sedangkan NaNO₃ tetap larut dalam air."
+    },
+    {
+     "text": "AgCl terlarut sebagai ion Ag⁺ dan Cl⁻ dalam air.",
+     "misconception": "(s) dianggap berarti zat terurai menjadi ion terlarut."
+    },
+    {
+     "text": "Keempat zat memiliki koefisien berbeda karena wujudnya berbeda.",
+     "misconception": "Wujud dianggap mempengaruhi koefisien penyetaraan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "(aq) berarti terlarut dalam air dan (s) berarti padat. Hanya AgCl yang bertanda (s), sehingga ia mengendap, sedangkan NaNO₃ tetap terlarut."
+  },
+  {
+   "id": "kim.stoikiometri.persamaan_ion_bersih.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.persamaan_ion_bersih"
+   ],
+   "stem": "Larutan CaCl₂ dicampur larutan Na₂CO₃ sehingga terbentuk endapan CaCO₃: CaCl₂(aq) + Na₂CO₃(aq) → CaCO₃(s) + 2NaCl(aq). Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada persamaan ion lengkap, CaCO₃ ditulis sebagai Ca²⁺ dan CO₃²⁻ karena CaCO₃ adalah garam.",
+     "truth": false,
+     "why": "CaCO₃ mengendap sebagai padatan, sehingga tetap ditulis CaCO₃(s). Hanya garam yang larut yang ditulis sebagai ion.",
+     "true_version": "Dalam persamaan ion lengkap, CaCO₃ tetap ditulis CaCO₃(s) karena berupa endapan.",
+     "misconception": "Semua garam dipecah menjadi ion dalam persamaan ion lengkap.",
+     "atom": "kim.stoikiometri.persamaan_ion_bersih"
+    },
+    {
+     "text": "Persamaan ion bersih boleh tidak setara muatannya asalkan jumlah atomnya setara.",
+     "truth": false,
+     "why": "Persamaan ion bersih harus setara dalam jumlah atom dan jumlah muatan.",
+     "true_version": "Persamaan ion bersih harus setara dalam jumlah atom dan muatan.",
+     "misconception": "Muatan tidak perlu diperiksa pada penyetaraan persamaan ion.",
+     "atom": "kim.stoikiometri.persamaan_ion_bersih"
+    },
+    {
+     "text": "Na⁺ dan Cl⁻ disebut ion penonton karena keduanya tidak larut dalam air.",
+     "truth": false,
+     "why": "Ion penonton justru tetap larut; disebut penonton karena tidak ikut berubah selama reaksi.",
+     "true_version": "Ion penonton tetap terlarut dan tidak berubah selama reaksi.",
+     "misconception": "Ion penonton adalah ion yang tidak larut.",
+     "atom": "kim.stoikiometri.persamaan_ion_bersih"
+    },
+    {
+     "text": "Ion Cl⁻ tidak termasuk dalam persamaan ion bersih reaksi ini.",
+     "truth": true,
+     "why": "Cl⁻ ada di kedua ruas dengan jumlah sama (2Cl⁻) dan tidak berubah, sehingga ia ion penonton.",
+     "atom": "kim.stoikiometri.persamaan_ion_bersih"
+    }
+   ],
+   "explanation": "Tulis ion untuk zat larut yang terionisasi, pertahankan rumus untuk endapan, lalu coret ion penonton. Hasilnya harus setara atom dan muatan."
+  },
+  {
+   "id": "kim.stoikiometri.persamaan_ion_bersih.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.persamaan_ion_bersih"
+   ],
+   "stem": "Larutan NaOH direaksikan dengan larutan HCl: NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l). Persamaan ion bersihnya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H⁺(aq) + OH⁻(aq) → H₂O(l)"
+    },
+    {
+     "text": "Na⁺(aq) + Cl⁻(aq) → NaCl(s)",
+     "misconception": "Menganggap ion penonton bergabung membentuk garam padat."
+    },
+    {
+     "text": "OH⁻(aq) + HCl(aq) → Cl⁻(aq) + H₂O(l)",
+     "misconception": "Menganggap HCl asam kuat tetap berupa molekul, padahal terionisasi sempurna."
+    },
+    {
+     "text": "NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)",
+     "misconception": "Menganggap persamaan molekul sama dengan persamaan ion bersih."
+    },
+    {
+     "text": "H⁺(aq) + OH⁻(aq) + Na⁺(aq) + Cl⁻(aq) → H₂O(l) + NaCl(aq)",
+     "misconception": "Menuliskan ion penonton dan NaCl yang tidak berubah di dalam ion bersih."
+    }
+   ],
+   "answer": "A",
+   "explanation": "NaOH, HCl, dan NaCl larut dan terionisasi sempurna. Na⁺ dan Cl⁻ muncul di kedua ruas sebagai penonton, sehingga yang tersisa H⁺ + OH⁻ → H₂O(l)."
+  },
+  {
+   "id": "kim.stoikiometri.persamaan_ion_bersih.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.persamaan_ion_bersih"
+   ],
+   "stem": "Larutan yang mengandung {x} mol BaCl₂ dicampur larutan Na₂SO₄ berlebih: BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq). Berapa mol ion Cl⁻ yang berperan sebagai ion penonton dalam larutan hasil?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      0.1,
+      2.5,
+      2
+     ]
+    },
+    "answer": "2 * x",
+    "steps": [
+     {
+      "text": "BaCl₂ → Ba²⁺ + 2Cl⁻, sehingga mol Cl⁻ per mol BaCl₂ = 2",
+      "expr": "2"
+     },
+     {
+      "text": "Cl⁻ tidak ikut bereaksi (penonton), mol Cl⁻ = 2 × {x}",
+      "expr": "2 * x"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Ion bersih hanya Ba²⁺ + SO₄²⁻ → BaSO₄(s), sehingga semua Cl⁻ tetap di larutan sebagai penonton. Tiap BaCl₂ melepas 2 Cl⁻, jadi 2x mol."
+  },
+  {
+   "id": "kim.stoikiometri.jenis_reaksi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.jenis_reaksi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang penggolongan reaksi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq) tergolong metatesis.",
+     "truth": true,
+     "why": "Kedua senyawa saling bertukar pasangan ion dan menghasilkan endapan BaSO₄.",
+     "atom": "kim.stoikiometri.jenis_reaksi"
+    },
+    {
+     "text": "Reaksi Zn + CuSO₄ → ZnSO₄ + Cu tergolong metatesis karena pasangan zat bertukar.",
+     "truth": false,
+     "why": "Reaksi ini melibatkan unsur bebas (Zn) yang menggantikan Cu dalam senyawa, sehingga penggantian tunggal. Metatesis melibatkan dua senyawa.",
+     "true_version": "Zn + CuSO₄ → ZnSO₄ + Cu adalah penggantian tunggal karena unsur bebas Zn menggantikan Cu.",
+     "misconception": "Setiap reaksi yang menukar pasangan zat adalah metatesis.",
+     "atom": "kim.stoikiometri.jenis_reaksi"
+    },
+    {
+     "text": "Reaksi pembakaran selalu menghasilkan CO₂ dan H₂O.",
+     "truth": false,
+     "why": "Pembakaran adalah reaksi dengan O₂. CO₂ dan H₂O hanya terbentuk bila zat mengandung C dan H; misalnya 2Mg + O₂ → 2MgO tidak menghasilkan keduanya.",
+     "true_version": "Pembakaran adalah reaksi dengan O₂; CO₂ dan H₂O terbentuk hanya bila zat itu mengandung C dan H.",
+     "misconception": "Pembakaran hanya berlaku untuk zat organik dengan hasil CO₂ dan H₂O.",
+     "atom": "kim.stoikiometri.jenis_reaksi"
+    },
+    {
+     "text": "Reaksi 2Mg + O₂ → 2MgO tergolong reaksi kombinasi karena dua pereaksi bergabung menjadi satu produk.",
+     "truth": true,
+     "why": "Pola A + B → AB adalah ciri reaksi kombinasi.",
+     "atom": "kim.stoikiometri.jenis_reaksi"
+    }
+   ],
+   "explanation": "Penggolongan ditentukan dari pola reaksi: jumlah zat sebelum dan sesudah, ada tidaknya unsur bebas, dan pertukaran pasangan ion."
+  },
+  {
+   "id": "kim.stoikiometri.jenis_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.jenis_reaksi"
+   ],
+   "stem": "Manakah reaksi yang tergolong penguraian?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CaO + H₂O → Ca(OH)₂",
+     "misconception": "Reaksi dengan air dianggap menguraikan zat, padahal dua pereaksi bergabung menjadi satu produk."
+    },
+    {
+     "text": "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂"
+    },
+    {
+     "text": "2H₂ + O₂ → 2H₂O",
+     "misconception": "Terbentuknya air dianggap penguraian, padahal ini kombinasi unsur."
+    },
+    {
+     "text": "Mg + 2HCl → MgCl₂ + H₂",
+     "misconception": "Terbentuknya gas dianggap penguraian, padahal ini penggantian tunggal."
+    },
+    {
+     "text": "NaOH + HCl → NaCl + H₂O",
+     "misconception": "Dua produk dianggap tanda penguraian, padahal ini metatesis dari dua pereaksi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Penguraian bercirikan satu pereaksi menghasilkan dua zat atau lebih. Hanya NaHCO₃ yang memenuhi pola AB → A + B + ... Reaksi lain memiliki dua pereaksi."
+  },
+  {
+   "id": "kim.stoikiometri.jenis_reaksi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.jenis_reaksi"
+   ],
+   "stem": "Reaksi termit 2Al + Fe₂O₃ → Al₂O₃ + 2Fe tergolong ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "penggantian tunggal, karena Al menggantikan Fe dalam senyawa"
+    },
+    {
+     "text": "pembakaran, karena Al mengambil oksigen",
+     "misconception": "Reaksi dianggap pembakaran padahal tidak ada O₂ bebas sebagai pereaksi."
+    },
+    {
+     "text": "metatesis, karena zat-zat bertukar pasangan",
+     "misconception": "Pertukaran dianggap metatesis padahal salah satu pereaksi adalah unsur bebas."
+    },
+    {
+     "text": "kombinasi, karena Al dan O bergabung",
+     "misconception": "Terbentuknya Al₂O₃ dianggap kombinasi padahal ada dua produk."
+    },
+    {
+     "text": "penguraian, karena Fe₂O₃ terpecah",
+     "misconception": "Fe₂O₃ dianggap terurai sendiri padahal ia diubah oleh pereaksi Al."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Al adalah unsur bebas yang lebih reaktif dan menggantikan Fe dalam Fe₂O₃: pola A + BC → AC + B, yaitu penggantian tunggal."
+  },
+  {
+   "id": "kim.stoikiometri.reaksi_pembakaran.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.reaksi_pembakaran"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang pembakaran sempurna.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembakaran sempurna 1 mol C₃H₈ memerlukan 5 mol O₂.",
+     "truth": true,
+     "why": "x + y/4 = 3 + 8/4 = 5. Persamaan: C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.",
+     "atom": "kim.stoikiometri.reaksi_pembakaran"
+    },
+    {
+     "text": "Dalam soal stoikiometri, pembakaran sempurna metilamina (CH₃NH₂) dituliskan menghasilkan CO₂, H₂O, dan N₂.",
+     "truth": true,
+     "why": "Atom N dalam senyawa menjadi gas nitrogen N₂, bukan oksida nitrogen.",
+     "atom": "kim.stoikiometri.reaksi_pembakaran"
+    },
+    {
+     "text": "Persamaan setara dengan koefisien bulat terkecil untuk pembakaran C₂H₆ adalah 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.",
+     "truth": true,
+     "why": "Produk 4CO₂ dan 6H₂O memuat 8 + 6 = 14 atom O, yaitu 7O₂.",
+     "atom": "kim.stoikiometri.reaksi_pembakaran"
+    },
+    {
+     "text": "Pada pembakaran sempurna etanol (C₂H₅OH), seluruh atom O dalam CO₂ dan H₂O berasal dari O₂.",
+     "truth": false,
+     "why": "Etanol sendiri mengandung satu atom O, jadi O produk berasal dari O₂ dan dari etanol.",
+     "true_version": "Atom O dalam produk berasal dari O₂ dan dari atom O yang ada dalam etanol.",
+     "misconception": "Atom O dalam senyawa pereaksi tidak ikut menyumbang O pada produk.",
+     "atom": "kim.stoikiometri.reaksi_pembakaran"
+    }
+   ],
+   "explanation": "Kebutuhan O₂ dihitung dari jumlah O pada produk dikurangi O yang sudah ada dalam senyawa. Atom N dalam senyawa menjadi N₂."
+  },
+  {
+   "id": "kim.stoikiometri.reaksi_pembakaran.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.reaksi_pembakaran"
+   ],
+   "stem": "Berapa mol O₂ yang diperlukan untuk membakar sempurna 1 mol propanol (C₃H₇OH)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4,5"
+    },
+    {
+     "text": "5",
+     "misconception": "Mengabaikan atom O dalam propanol, hanya memakai x + y/4."
+    },
+    {
+     "text": "5,5",
+     "misconception": "Menambahkan setengah atom O senyawa, bukan mengurangkannya."
+    },
+    {
+     "text": "9",
+     "misconception": "Memakai koefisien O₂ pada persamaan untuk 2 mol propanol, tanpa dibagi 2."
+    },
+    {
+     "text": "10",
+     "misconception": "Menghitung jumlah atom O pada produk, bukan jumlah molekul O₂."
+    }
+   ],
+   "answer": "A",
+   "explanation": "C₃H₈O: x = 3, y = 8, z = 1; mol O₂ = 3 + 8/4 − 1/2 = 4,5. Persamaan: 2C₃H₇OH + 9O₂ → 6CO₂ + 8H₂O."
+  },
+  {
+   "id": "kim.stoikiometri.reaksi_pembakaran.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.reaksi_pembakaran"
+   ],
+   "stem": "Alkohol jenuh CₙH₂ₙ₊₁OH dengan n = {n} sebanyak {a} mol dibakar sempurna menjadi CO₂ dan H₂O. Berapa mol O₂ yang diperlukan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      6,
+      0
+     ],
+     "a": [
+      0.5,
+      4,
+      1
+     ]
+    },
+    "answer": "a * (n + (2*n+2)/4 - 1/2)",
+    "steps": [
+     {
+      "text": "Rumus molekul alkohol CₙH₂ₙ₊₂O: x = {n}, y = 2n + 2, z = 1",
+      "expr": "n"
+     },
+     {
+      "text": "O₂ per mol alkohol = x + y/4 − z/2 = {n} + (2×{n} + 2)/4 − 1/2",
+      "expr": "n + (2*n+2)/4 - 1/2"
+     },
+     {
+      "text": "Mol O₂ = {a} × (O₂ per mol)",
+      "expr": "a * (n + (2*n+2)/4 - 1/2)"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Alkohol CₙH₂ₙ₊₂O memerlukan n + (2n + 2)/4 − 1/2 = 1,5n mol O₂ per mol, jadi total a × 1,5n."
+  },
+  {
+   "id": "kim.stoikiometri.massa_molekul_relatif.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.massa_molekul_relatif"
+   ],
+   "stem": "Gunakan Ar H = 1, N = 14, O = 16, Na = 23, S = 32, Cl = 35,5, Ca = 40. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mr NaCl tidak dapat ditentukan karena NaCl bukan molekul.",
+     "truth": false,
+     "why": "NaCl senyawa ion; massa rumus relatifnya dihitung dengan cara yang sama: 23 + 35,5 = 58,5.",
+     "true_version": "Mr (massa rumus relatif) NaCl dihitung dari Ar Na + Ar Cl = 58,5.",
+     "misconception": "Mr hanya berlaku untuk senyawa molekul, tidak untuk senyawa ion.",
+     "atom": "kim.stoikiometri.massa_molekul_relatif"
+    },
+    {
+     "text": "Mr Ca(NO₃)₂ adalah 164.",
+     "truth": true,
+     "why": "40 + 2 × (14 + 3 × 16) = 40 + 124 = 164.",
+     "atom": "kim.stoikiometri.massa_molekul_relatif"
+    },
+    {
+     "text": "Mr (NH₄)₂SO₄ adalah 114.",
+     "truth": false,
+     "why": "Angka 2 mengalikan seluruh NH₄: 2 × (14 + 4) + 32 + 64 = 132. Nilai 114 muncul bila angka 2 diabaikan.",
+     "true_version": "Mr (NH₄)₂SO₄ adalah 132.",
+     "misconception": "Angka di luar kurung boleh diabaikan atau hanya berlaku untuk satu atom.",
+     "atom": "kim.stoikiometri.massa_molekul_relatif"
+    },
+    {
+     "text": "Mr Ca(NO₃)₂ memiliki satuan g/mol.",
+     "truth": false,
+     "why": "Mr adalah perbandingan, jadi tanpa satuan. Satuan g/mol dimiliki massa molar, yang nilainya sama dengan Mr.",
+     "true_version": "Mr tanpa satuan; massa molar Ca(NO₃)₂ adalah 164 g/mol.",
+     "misconception": "Mr dan massa molar adalah besaran yang sama, keduanya bersatuan g/mol.",
+     "atom": "kim.stoikiometri.massa_molekul_relatif"
+    }
+   ],
+   "explanation": "Mr = jumlah Ar semua atom, dengan angka di luar kurung mengalikan seluruh isinya. Mr tanpa satuan; massa molar bersatuan g/mol."
+  },
+  {
+   "id": "kim.stoikiometri.massa_molekul_relatif.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.massa_molekul_relatif"
+   ],
+   "stem": "Berapakah Mr Fe₂(SO₄)₃? (Ar Fe = 56, S = 32, O = 16)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "208",
+     "misconception": "Mengabaikan angka 3 di luar kurung: 112 + 96."
+    },
+    {
+     "text": "272",
+     "misconception": "Mengalikan angka 3 hanya ke atom S, bukan ke seluruh SO₄."
+    },
+    {
+     "text": "344",
+     "misconception": "Mengabaikan angka 2 pada Fe: 56 + 288."
+    },
+    {
+     "text": "400"
+    },
+    {
+     "text": "688",
+     "misconception": "Mengalikan seluruh isi dengan 2 setelah menjumlahkan Fe dan sulfat."
+    }
+   ],
+   "answer": "D",
+   "explanation": "2 × 56 + 3 × (32 + 4 × 16) = 112 + 288 = 400."
+  },
+  {
+   "id": "kim.stoikiometri.massa_molekul_relatif.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.massa_molekul_relatif"
+   ],
+   "stem": "Berapakah Mr alkana CₙH₂ₙ₊₂ dengan n = {n}? (Ar C = 12, H = 1)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      20,
+      0
+     ]
+    },
+    "answer": "14 * n + 2",
+    "steps": [
+     {
+      "text": "Jumlah Ar C = 12 × {n}",
+      "expr": "12 * n"
+     },
+     {
+      "text": "Jumlah Ar H = 1 × (2 × {n} + 2)",
+      "expr": "2 * n + 2"
+     },
+     {
+      "text": "Mr = jumlah Ar C + jumlah Ar H",
+      "expr": "12 * n + 2 * n + 2"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Mr = 12n + (2n + 2) = 14n + 2. Misalnya metana (n = 1) memiliki Mr 16."
+  },
+  {
+   "id": "kim.stoikiometri.konsep_mol.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.konsep_mol"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang mol dan tetapan Avogadro.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mol hanya dapat dipakai untuk menyatakan jumlah molekul, bukan jumlah atom atau ion.",
+     "truth": false,
+     "why": "Mol menyatakan jumlah entitas apa pun: atom, molekul, ion, atau elektron.",
+     "true_version": "Mol dapat dipakai untuk atom, molekul, ion, maupun elektron.",
+     "misconception": "Mol khusus untuk molekul.",
+     "atom": "kim.stoikiometri.konsep_mol"
+    },
+    {
+     "text": "Satu mol besi dan satu mol air memiliki massa yang sama karena jumlah partikelnya sama.",
+     "truth": false,
+     "why": "Jumlah partikel sama, tetapi massa tiap partikel berbeda sehingga massa 1 mol berbeda (Fe sekitar 56 g, H₂O sekitar 18 g).",
+     "true_version": "Satu mol besi dan satu mol air memiliki jumlah partikel sama, tetapi massanya berbeda.",
+     "misconception": "Jumlah partikel yang sama berarti massa yang sama.",
+     "atom": "kim.stoikiometri.konsep_mol"
+    },
+    {
+     "text": "Satu mol zat apa pun mengandung jumlah entitas yang sama, yaitu 6,022 × 10²³.",
+     "truth": true,
+     "why": "Itu definisi mol; yang berbeda antarzat adalah massa 1 mol, bukan jumlah entitasnya.",
+     "atom": "kim.stoikiometri.konsep_mol"
+    },
+    {
+     "text": "Penyebutan satu mol oksigen ambigu karena belum jelas yang dimaksud atom O atau molekul O₂.",
+     "truth": true,
+     "why": "Atom O dan molekul O₂ adalah entitas berbeda dengan massa molar berbeda, sehingga jenis entitas perlu disebut.",
+     "atom": "kim.stoikiometri.konsep_mol"
+    }
+   ],
+   "explanation": "Mol adalah jumlah entitas: sama untuk semua zat, tetapi massanya bergantung pada jenis zat. Selalu sebutkan jenis entitas yang dimaksud."
+  },
+  {
+   "id": "kim.stoikiometri.konsep_mol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.konsep_mol"
+   ],
+   "stem": "Tetapan Avogadro (Nₐ) menyatakan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "banyak atom dalam 1 gram karbon-12",
+     "misconception": "Mengira 1 gram, padahal rujukannya 12 gram."
+    },
+    {
+     "text": "banyak entitas dalam 1 mol zat, sebesar 6,022 × 10²³ per mol"
+    },
+    {
+     "text": "massa 1 mol atom karbon-12 dalam satuan gram",
+     "misconception": "Mencampuradukkan Nₐ dengan massa molar karbon-12 (12 g/mol)."
+    },
+    {
+     "text": "banyak molekul dalam 1 liter gas pada 0 °C dan 1 atm",
+     "misconception": "Memakai 1 liter, padahal 6,022 × 10²³ molekul gas menempati 22,4 L pada 0 °C dan 1 atm."
+    },
+    {
+     "text": "banyak entitas dalam 1 mol, hanya untuk zat berwujud gas",
+     "misconception": "Mengira mol dan Nₐ hanya berlaku untuk gas."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Nₐ = 6,022 × 10²³ mol⁻¹ adalah banyak entitas per mol zat apa pun, tidak bergantung pada wujud atau jenisnya."
+  },
+  {
+   "id": "kim.stoikiometri.konsep_mol.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.konsep_mol"
+   ],
+   "stem": "Dibandingkan 1 mol O₂, 1 mol H₂O memiliki ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "massa yang sama karena jumlah molekulnya sama",
+     "misconception": "Jumlah molekul sama dianggap berarti massa sama."
+    },
+    {
+     "text": "jumlah atom yang sama karena jumlah molekulnya sama",
+     "misconception": "Molekul sama dianggap berarti atom sama, padahal H₂O memiliki 3 atom dan O₂ memiliki 2 atom per molekul."
+    },
+    {
+     "text": "jumlah molekul lebih sedikit karena O₂ lebih berat",
+     "misconception": "Zat lebih berat dianggap mengandung lebih sedikit molekul per mol."
+    },
+    {
+     "text": "jumlah molekul berbeda karena wujud keduanya berbeda",
+     "misconception": "Wujud zat dianggap mempengaruhi jumlah entitas dalam 1 mol."
+    },
+    {
+     "text": "jumlah molekul yang sama, tetapi massa yang berbeda"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Satu mol zat apa pun berisi 6,022 × 10²³ entitas. Massanya berbeda (H₂O sekitar 18 g, O₂ sekitar 32 g) dan jumlah atomnya juga berbeda (3 dan 2 per molekul)."
+  },
+  {
+   "id": "kim.stoikiometri.jumlah_partikel.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.jumlah_partikel"
+   ],
+   "stem": "Sebanyak {n} mol H₂SO₄ murni (dianggap seluruhnya berupa molekul). Berapa jumlah atom oksigen dalam sampel tersebut? (Nₐ = 6,022 × 10²³)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.2,
+      2,
+      2
+     ]
+    },
+    "answer": "n*4*NA/1e23",
+    "steps": [
+     {
+      "text": "Jumlah molekul = {n} × 6,022 × 10²³ (dalam satuan 10²³)",
+      "expr": "n*NA/1e23"
+     },
+     {
+      "text": "Tiap molekul punya 4 atom O, jadi atom O = 4 × jumlah molekul",
+      "expr": "n*4*NA/1e23"
+     }
+    ],
+    "unit": "× 10²³ atom",
+    "tolerance": 0.01
+   },
+   "explanation": "Jumlah molekul = n × Nₐ. Setiap molekul H₂SO₄ mengandung 4 atom O, sehingga jumlah atom O = 4 × n × Nₐ. Jawaban dinyatakan dalam satuan 10²³ atom."
+  },
+  {
+   "id": "kim.stoikiometri.jumlah_partikel.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.jumlah_partikel"
+   ],
+   "stem": "Berapa jumlah seluruh ion (kation dan anion) dalam 0,1 mol Al₂(SO₄)₃ yang terionisasi sempurna? (Nₐ = 6,022 × 10²³)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "6,022 × 10²²",
+     "misconception": "Menghitung hanya jumlah satuan rumus (0,1 mol), padahal tiap satuan rumus melepas 5 ion."
+    },
+    {
+     "text": "3,011 × 10²³"
+    },
+    {
+     "text": "1,204 × 10²³",
+     "misconception": "Menghitung hanya kation Al³⁺ (0,2 mol) dan melupakan anion sulfat."
+    },
+    {
+     "text": "1,807 × 10²³",
+     "misconception": "Menghitung hanya anion SO₄²⁻ (0,3 mol) dan melupakan kation."
+    },
+    {
+     "text": "1,024 × 10²⁴",
+     "misconception": "Menghitung semua atom (17 atom per satuan rumus), bukan ion."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Satu satuan rumus Al₂(SO₄)₃ menghasilkan 2 Al³⁺ + 3 SO₄²⁻ = 5 ion. Jumlah ion = 0,1 × 5 × 6,022 × 10²³ = 3,011 × 10²³."
+  },
+  {
+   "id": "kim.stoikiometri.jumlah_partikel.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.jumlah_partikel"
+   ],
+   "stem": "Sampel manakah yang mengandung atom paling banyak?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,35 mol C₂H₆"
+    },
+    {
+     "text": "1,0 mol O₂",
+     "misconception": "Memilih sampel dengan molekul terbanyak (1 mol) tanpa mengalikan atom per molekul; atomnya hanya 2 mol."
+    },
+    {
+     "text": "0,5 mol NH₃",
+     "misconception": "Mengira jumlah mol terbesar kedua sudah cukup; atom NH₃ hanya 4 × 0,5 = 2,0 mol."
+    },
+    {
+     "text": "0,2 mol C₃H₈",
+     "misconception": "Memilih molekul dengan atom terbanyak per molekul (11) tanpa memperhitungkan mol; atomnya hanya 2,2 mol."
+    },
+    {
+     "text": "0,4 mol CH₄",
+     "misconception": "Hanya menghitung jumlah mol, mengira 0,4 mol CH₄ lebih banyak atom; atomnya 5 × 0,4 = 2,0 mol."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Jumlah atom sebanding dengan mol atom = mol zat × atom per molekul. O₂ = 2,0; NH₃ = 2,0; C₂H₆ = 0,35 × 8 = 2,8; C₃H₈ = 0,2 × 11 = 2,2; CH₄ = 0,4 × 5 = 2,0 mol atom. Jadi C₂H₆ terbanyak."
+  },
+  {
+   "id": "kim.stoikiometri.jumlah_partikel.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.jumlah_partikel"
+   ],
+   "stem": "Tinjau jumlah partikel dalam sejumlah zat (Nₐ = 6,022 × 10²³).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satu mol O₂ dan 1 mol He mengandung jumlah atom yang sama.",
+     "truth": false,
+     "atom": "kim.stoikiometri.jumlah_partikel",
+     "why": "O₂ berupa molekul diatomik, He berupa atom tunggal.",
+     "true_version": "Satu mol O₂ mengandung 1,204 × 10²⁴ atom, dua kali atom dalam 1 mol He (6,022 × 10²³).",
+     "misconception": "Jumlah partikel sama berarti jumlah atom sama, tanpa melihat atom per molekul."
+    },
+    {
+     "text": "Satu mol H₂O mengandung 2 mol atom hidrogen.",
+     "truth": true,
+     "atom": "kim.stoikiometri.jumlah_partikel",
+     "why": "Setiap molekul H₂O memiliki 2 atom H, sehingga 1 mol molekul membawa 2 mol atom H."
+    },
+    {
+     "text": "Satu mol NaCl padat mengandung 6,022 × 10²³ ion.",
+     "truth": false,
+     "atom": "kim.stoikiometri.jumlah_partikel",
+     "why": "Tiap satuan rumus NaCl terdiri dari satu Na⁺ dan satu Cl⁻.",
+     "true_version": "Satu mol NaCl mengandung 6,022 × 10²³ ion Na⁺ dan 6,022 × 10²³ ion Cl⁻, total 1,204 × 10²⁴ ion.",
+     "misconception": "Satu satuan rumus dihitung sebagai satu ion saja."
+    },
+    {
+     "text": "Satu mol H₂O mengandung 6,022 × 10²³ atom.",
+     "truth": false,
+     "atom": "kim.stoikiometri.jumlah_partikel",
+     "why": "Yang berjumlah 6,022 × 10²³ adalah molekulnya; tiap molekul punya 3 atom.",
+     "true_version": "Satu mol H₂O mengandung 6,022 × 10²³ molekul, yaitu 1,807 × 10²⁴ atom (3 mol atom).",
+     "misconception": "Jumlah atom sama dengan jumlah molekul dalam 1 mol."
+    }
+   ],
+   "explanation": "Selalu tanyakan partikel apa yang dihitung: molekul, atom, atau ion. Jumlah atom dan ion didapat dengan mengalikan jumlah molekul atau satuan rumus dengan banyaknya atom atau ion per satuan itu."
+  },
+  {
+   "id": "kim.stoikiometri.mol_dari_massa.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.mol_dari_massa"
+   ],
+   "stem": "Sebanyak {m} g natrium karbonat, Na₂CO₃, dilarutkan dalam air. Berapa mol Na₂CO₃ tersebut? (Ar Na = 23; C = 12; O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5.3,
+      53,
+      1
+     ]
+    },
+    "answer": "m/106",
+    "steps": [
+     {
+      "text": "Mr Na₂CO₃ = 2(23) + 12 + 3(16) = 106",
+      "expr": "2*23+12+3*16"
+     },
+     {
+      "text": "n = {m} g / 106 g/mol",
+      "expr": "m/106"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung dulu Mr Na₂CO₃ = 106, lalu n = m / Mr."
+  },
+  {
+   "id": "kim.stoikiometri.mol_dari_massa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.mol_dari_massa"
+   ],
+   "stem": "Berapa mol glukosa, C₆H₁₂O₆, dalam 9 g glukosa? (Ar H = 1; C = 12; O = 16)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "20 mol",
+     "misconception": "Membagi terbalik: Mr dibagi massa (180/9), bukan massa dibagi Mr."
+    },
+    {
+     "text": "0,31 mol",
+     "misconception": "Menghitung Mr dengan menjumlahkan Ar tiap unsur sekali saja (12 + 1 + 16 = 29), tanpa subskrip."
+    },
+    {
+     "text": "0,05 mol"
+    },
+    {
+     "text": "0,375 mol",
+     "misconception": "Menganggap Mr sama dengan jumlah atom dalam rumus (6 + 12 + 6 = 24)."
+    },
+    {
+     "text": "1.620 mol",
+     "misconception": "Mengalikan massa dengan Mr (9 × 180), bukan membaginya."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Mr C₆H₁₂O₆ = 6(12) + 12(1) + 6(16) = 180. n = 9 / 180 = 0,05 mol."
+  },
+  {
+   "id": "kim.stoikiometri.mol_dari_massa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.mol_dari_massa"
+   ],
+   "stem": "Sampel manakah yang mengandung mol zat paling banyak? (Ar H = 1; C = 12; O = 16; S = 32; Fe = 56)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "44 g CO₂",
+     "misconception": "Menganggap massa yang besar berarti mol yang banyak; n CO₂ hanya 1 mol."
+    },
+    {
+     "text": "36 g H₂O"
+    },
+    {
+     "text": "160 g Fe₂O₃",
+     "misconception": "Memilih massa terbesar; Mr Fe₂O₃ juga besar (160) sehingga n hanya 1 mol."
+    },
+    {
+     "text": "98 g H₂SO₄",
+     "misconception": "Memilih massa besar; Mr H₂SO₄ = 98 sehingga n hanya 1 mol."
+    },
+    {
+     "text": "16 g CH₄",
+     "misconception": "Mengira Mr terkecil otomatis mol terbanyak; massa CH₄ hanya 16 g sehingga n = 1 mol."
+    }
+   ],
+   "answer": "B",
+   "explanation": "n = m / Mr: CO₂ 44/44 = 1; Fe₂O₃ 160/160 = 1; H₂SO₄ 98/98 = 1; H₂O 36/18 = 2; CH₄ 16/16 = 1 mol. H₂O terbanyak walaupun massanya kecil."
+  },
+  {
+   "id": "kim.stoikiometri.massa_satu_partikel.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.massa_satu_partikel"
+   ],
+   "stem": "Suatu molekul senyawa mempunyai Mr = {mr}. Berapa massa satu molekul senyawa itu? (Nₐ = 6,022 × 10²³ mol⁻¹)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "mr": [
+      30,
+      200,
+      0
+     ]
+    },
+    "answer": "mr/NA*1e23",
+    "steps": [
+     {
+      "text": "Massa 1 mol = {mr} g, berisi 6,022 × 10²³ molekul",
+      "expr": "mr"
+     },
+     {
+      "text": "Massa 1 molekul = {mr} / (6,022 × 10²³) g (dalam satuan 10⁻²³ g)",
+      "expr": "mr/NA*1e23"
+     }
+    ],
+    "unit": "× 10⁻²³ g",
+    "tolerance": 0.01
+   },
+   "explanation": "Massa satu molekul = Mr / Nₐ. Hasil dinyatakan dalam satuan 10⁻²³ g."
+  },
+  {
+   "id": "kim.stoikiometri.massa_satu_partikel.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.massa_satu_partikel"
+   ],
+   "stem": "Berapa massa satu atom tembaga (Ar Cu = 63,5) dalam gram? (Nₐ = 6,022 × 10²³ mol⁻¹)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3,82 × 10²⁵",
+     "misconception": "Mengalikan Ar dengan Nₐ, bukan membaginya."
+    },
+    {
+     "text": "9,48 × 10²¹",
+     "misconception": "Membagi Nₐ dengan Ar (terbalik)."
+    },
+    {
+     "text": "1,66 × 10⁻²⁴",
+     "misconception": "Menganggap massa atom selalu 1 sma (1,66 × 10⁻²⁴ g) tanpa melibatkan Ar."
+    },
+    {
+     "text": "1,05 × 10⁻²²"
+    },
+    {
+     "text": "1,05 × 10⁻²⁵",
+     "misconception": "Satuan keliru: angka itu adalah massa dalam kg, bukan gram."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Massa satu atom = Ar / Nₐ = 63,5 / (6,022 × 10²³) = 1,05 × 10⁻²² g."
+  },
+  {
+   "id": "kim.stoikiometri.massa_satu_partikel.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.massa_satu_partikel"
+   ],
+   "stem": "Manakah pernyataan yang benar tentang massa satu molekul air (Mr = 18)? (Nₐ = 6,022 × 10²³ mol⁻¹)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "18 g, sama dengan Mr",
+     "misconception": "Menyamakan Mr dengan massa satu molekul; 18 g adalah massa satu mol."
+    },
+    {
+     "text": "18 × 6,022 × 10²³ g",
+     "misconception": "Mengalikan Mr dengan Nₐ sehingga hasilnya sangat besar."
+    },
+    {
+     "text": "18 / (6,022 × 10²³) g ≈ 3,0 × 10⁻²³ g"
+    },
+    {
+     "text": "6,022 × 10²³ / 18 g",
+     "misconception": "Membagi Nₐ dengan Mr (terbalik)."
+    },
+    {
+     "text": "1,66 × 10⁻²⁴ g untuk semua molekul",
+     "misconception": "Menyamakan massa semua molekul dengan 1 sma tanpa memperhatikan Mr."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Satu mol air (18 g) berisi 6,022 × 10²³ molekul, jadi satu molekul bermassa 18 / (6,022 × 10²³) ≈ 3,0 × 10⁻²³ g."
+  },
+  {
+   "id": "kim.stoikiometri.volume_molar_stp.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.volume_molar_stp"
+   ],
+   "stem": "Berapa volume {m} g gas CO₂ pada 0 °C dan 1 atm? (Ar C = 12; O = 16; volume molar 22,4 L/mol)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      4.4,
+      88,
+      1
+     ]
+    },
+    "answer": "m/44*22.4",
+    "steps": [
+     {
+      "text": "n = {m} g / 44 g/mol",
+      "expr": "m/44"
+     },
+     {
+      "text": "V = n × 22,4 L/mol",
+      "expr": "m/44*22.4"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung mol dari massa (Mr CO₂ = 44), lalu kalikan dengan volume molar 22,4 L/mol pada STP."
+  },
+  {
+   "id": "kim.stoikiometri.volume_molar_stp.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.volume_molar_stp"
+   ],
+   "stem": "Sebuah wadah berisi {v} L gas NH₃ pada 25 °C dan 1 atm. Berapa massa gas tersebut? (Ar N = 14; H = 1; volume molar 24,5 L/mol)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "v": [
+      2.45,
+      49,
+      2
+     ]
+    },
+    "answer": "v/24.5*17",
+    "steps": [
+     {
+      "text": "n = {v} L / 24,5 L/mol",
+      "expr": "v/24.5"
+     },
+     {
+      "text": "m = n × 17 g/mol (Mr NH₃ = 17)",
+      "expr": "v/24.5*17"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada 25 °C dan 1 atm dipakai 24,5 L/mol, bukan 22,4. Mol = V / 24,5, massa = mol × Mr."
+  },
+  {
+   "id": "kim.stoikiometri.volume_molar_stp.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.volume_molar_stp"
+   ],
+   "stem": "Pada 0 °C dan 1 atm, sampel gas manakah yang bervolume paling besar? (Ar H = 1; C = 12; N = 14; O = 16)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "14 g N₂",
+     "misconception": "Memakai Ar N = 14 sebagai Mr N₂, mengira 14 g sama dengan 1 mol."
+    },
+    {
+     "text": "44 g CO₂",
+     "misconception": "Mengira massa terbesar memberi volume terbesar; padahal n CO₂ hanya 1 mol."
+    },
+    {
+     "text": "4 g H₂"
+    },
+    {
+     "text": "32 g O₂",
+     "misconception": "Menyamakan volume semua sampel karena kondisinya sama, tanpa menghitung mol dari massa."
+    },
+    {
+     "text": "16 g CH₄",
+     "misconception": "Mengira volume molar CH₄ lebih besar daripada gas lain; volume molar gas sama."
+    }
+   ],
+   "answer": "C",
+   "explanation": "V = n × 22,4 L. 4 g H₂ = 2 mol (44,8 L); 14 g N₂ = 0,5 mol; 44 g CO₂ = 1 mol; 32 g O₂ = 1 mol; 16 g CH₄ = 1 mol. Massa kecil dapat berarti mol besar bila Mr kecil."
+  },
+  {
+   "id": "kim.stoikiometri.volume_molar_stp.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.volume_molar_stp"
+   ],
+   "stem": "Tinjau volume gas pada berbagai kondisi (volume molar 22,4 L/mol pada 0 °C, 1 atm; 24,5 L/mol pada 25 °C, 1 atm).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satu mol gas pada 25 °C dan 1 atm bervolume lebih besar daripada 1 mol gas pada 0 °C dan 1 atm.",
+     "truth": true,
+     "atom": "kim.stoikiometri.volume_molar_stp",
+     "why": "Suhu lebih tinggi membuat gas memuai sehingga volumenya (24,5 L) melebihi 22,4 L."
+    },
+    {
+     "text": "Gas sebanyak 22,4 L pada 25 °C dan 1 atm tepat berjumlah 1 mol.",
+     "truth": false,
+     "atom": "kim.stoikiometri.volume_molar_stp",
+     "why": "Pada 25 °C volume molar 24,5 L/mol, bukan 22,4.",
+     "true_version": "Gas sebanyak 22,4 L pada 25 °C dan 1 atm berjumlah 22,4 / 24,5 ≈ 0,91 mol.",
+     "misconception": "Volume molar 22,4 L/mol berlaku pada semua suhu."
+    },
+    {
+     "text": "Pada 0 °C dan 1 atm, 1 mol gas apa pun menempati sekitar 22,4 L.",
+     "truth": true,
+     "atom": "kim.stoikiometri.volume_molar_stp",
+     "why": "Itu definisi volume molar gas pada STP."
+    },
+    {
+     "text": "Pada 0 °C dan 1 atm, 44 g CO₂ bervolume lebih besar daripada 2 g H₂.",
+     "truth": false,
+     "atom": "kim.stoikiometri.volume_molar_stp",
+     "why": "Keduanya sama-sama 1 mol (Mr CO₂ = 44; Mr H₂ = 2), sehingga volumenya sama.",
+     "true_version": "Pada 0 °C dan 1 atm, 44 g CO₂ dan 2 g H₂ bervolume sama, yaitu 22,4 L, karena sama-sama 1 mol.",
+     "misconception": "Massa yang lebih besar menghasilkan volume gas yang lebih besar."
+    }
+   ],
+   "explanation": "Volume gas = n × Vm, dengan Vm bergantung pada suhu dan tekanan, bukan pada jenis gas. Pada kondisi yang sama, mol yang sama berarti volume yang sama."
+  },
+  {
+   "id": "kim.stoikiometri.kadar_unsur.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.kadar_unsur"
+   ],
+   "stem": "Suatu alkana memiliki rumus CₙH₂ₙ₊₂ dengan n = {n}. Berapa persen massa karbon dalam alkana tersebut? (Ar C = 12; H = 1)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      10,
+      0
+     ]
+    },
+    "answer": "12*n/(14*n+2)*100",
+    "steps": [
+     {
+      "text": "Mr = n(12) + (2n + 2)(1) = 14n + 2",
+      "expr": "14*n+2"
+     },
+     {
+      "text": "Massa C dalam 1 mol = 12n",
+      "expr": "12*n"
+     },
+     {
+      "text": "% C = 12n / (14n + 2) × 100",
+      "expr": "12*n/(14*n+2)*100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Mr alkana = 14n + 2; massa C = 12n. Persen massa C = 12n / (14n + 2) × 100 %. Nilainya naik dari 75 % (metana) mendekati 85,7 % untuk rantai panjang."
+  },
+  {
+   "id": "kim.stoikiometri.kadar_unsur.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.kadar_unsur"
+   ],
+   "stem": "Berapa persen massa nitrogen dalam urea, CO(NH₂)₂? (Ar H = 1; C = 12; N = 14; O = 16)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "23,3 %",
+     "misconception": "Menghitung hanya satu atom N, padahal ada dua."
+    },
+    {
+     "text": "28 %",
+     "misconception": "Memakai massa N (28 g) sebagai persen, tanpa dibagi Mr dan dikali 100."
+    },
+    {
+     "text": "25,0 %",
+     "misconception": "Mencampur persen atom dengan persen massa: 2 dari 8 atom adalah N."
+    },
+    {
+     "text": "49,1 %",
+     "misconception": "Menghitung Mr salah (H dihitung 1 atom saja, Mr = 57)."
+    },
+    {
+     "text": "46,7 %"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Mr urea = 60; massa N dalam 1 mol = 2 × 14 = 28. % N = 28 / 60 × 100 % = 46,7 %."
+  },
+  {
+   "id": "kim.stoikiometri.kadar_unsur.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.kadar_unsur"
+   ],
+   "stem": "Pupuk manakah yang memiliki persen massa nitrogen terbesar? (Ar H = 1; C = 12; N = 14; O = 16; Na = 23; S = 32; Cl = 35,5)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CO(NH₂)₂"
+    },
+    {
+     "text": "(NH₄)₂SO₄",
+     "misconception": "Mengira jumlah atom N terbanyak per rumus (2) sudah menentukan persen terbesar tanpa membandingkan Mr (132, persen N = 21,2 %)."
+    },
+    {
+     "text": "NH₄NO₃",
+     "misconception": "Mengira dua sumber N (NH₄⁺ dan NO₃⁻) pasti menghasilkan persen terbesar; persen N-nya 35,0 %, lebih kecil dari urea."
+    },
+    {
+     "text": "NaNO₃",
+     "misconception": "Mengira anion nitrat yang kaya N membuat persennya tertinggi; Mr 85 sehingga persen N = 16,5 %."
+    },
+    {
+     "text": "NH₄Cl",
+     "misconception": "Mengira Mr terkecil (53,5) otomatis persen N terbesar; hanya satu N sehingga persen N = 26,2 %."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Persen N: urea 28/60 = 46,7 %; NH₄NO₃ 28/80 = 35,0 %; NH₄Cl 14/53,5 = 26,2 %; (NH₄)₂SO₄ 28/132 = 21,2 %; NaNO₃ 14/85 = 16,5 %. Urea tertinggi."
+  },
+  {
+   "id": "kim.stoikiometri.kadar_unsur.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.kadar_unsur"
+   ],
+   "stem": "Tinjau persen massa unsur dalam senyawa (Ar H = 1; C = 12; O = 16; Ca = 40).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Persen massa hidrogen dalam H₂O sekitar 66,7 % karena 2 dari 3 atomnya adalah hidrogen.",
+     "truth": false,
+     "atom": "kim.stoikiometri.kadar_unsur",
+     "why": "Persen massa memakai Ar, dan atom H jauh lebih ringan daripada atom O.",
+     "true_version": "Persen massa hidrogen dalam H₂O sekitar 11,1 % (2 / 18 × 100 %).",
+     "misconception": "Persen massa sama dengan persen jumlah atom."
+    },
+    {
+     "text": "Jumlah persen massa semua unsur dalam suatu senyawa murni adalah 100 %.",
+     "truth": true,
+     "atom": "kim.stoikiometri.kadar_unsur",
+     "why": "Seluruh massa senyawa berasal dari unsur-unsur penyusunnya."
+    },
+    {
+     "text": "Persen massa kalsium dalam CaCO₃ adalah 40 %.",
+     "truth": true,
+     "atom": "kim.stoikiometri.kadar_unsur",
+     "why": "Mr CaCO₃ = 100; 40 / 100 × 100 % = 40 %."
+    },
+    {
+     "text": "Persen massa karbon dalam CO₂ sekitar 27,3 %.",
+     "truth": true,
+     "atom": "kim.stoikiometri.kadar_unsur",
+     "why": "Mr CO₂ = 44; 12 / 44 × 100 % = 27,3 %."
+    }
+   ],
+   "explanation": "Persen massa dihitung dari massa (jumlah atom × Ar) dibagi Mr, bukan dari cacah atom, dan totalnya selalu 100 %."
+  },
+  {
+   "id": "kim.stoikiometri.massa_unsur_dalam_sampel.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.massa_unsur_dalam_sampel"
+   ],
+   "stem": "Sebanyak {m} g bijih hematit murni (Fe₂O₃) diolah. Berapa gram besi (Fe) yang terkandung di dalamnya? (Ar Fe = 56; O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      10,
+      200,
+      0
+     ]
+    },
+    "answer": "m*112/160",
+    "steps": [
+     {
+      "text": "Mr Fe₂O₃ = 2(56) + 3(16) = 160",
+      "expr": "2*56+3*16"
+     },
+     {
+      "text": "Massa Fe = (112 / 160) × {m} g",
+      "expr": "m*112/160"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Fraksi massa Fe dalam Fe₂O₃ = 112/160 = 0,70. Massa Fe = 0,70 × massa sampel."
+  },
+  {
+   "id": "kim.stoikiometri.massa_unsur_dalam_sampel.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.massa_unsur_dalam_sampel"
+   ],
+   "stem": "Berapa gram tembaga dalam {m} g kristal CuSO₄·5H₂O? (Ar Cu = 63,5; S = 32; O = 16; H = 1)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      100,
+      1
+     ]
+    },
+    "answer": "m*63.5/249.5",
+    "steps": [
+     {
+      "text": "Mr CuSO₄·5H₂O = 63,5 + 32 + 4(16) + 5(18) = 249,5",
+      "expr": "63.5+32+4*16+5*18"
+     },
+     {
+      "text": "Massa Cu = (63,5 / 249,5) × {m} g",
+      "expr": "m*63.5/249.5"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Air kristal ikut dihitung dalam Mr hidrat (249,5). Massa Cu = 63,5/249,5 × massa sampel."
+  },
+  {
+   "id": "kim.stoikiometri.massa_unsur_dalam_sampel.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.massa_unsur_dalam_sampel"
+   ],
+   "stem": "Berapa gram nitrogen dalam 66 g pupuk (NH₄)₂SO₄? (Ar H = 1; N = 14; O = 16; S = 32)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "7 g",
+     "misconception": "Menghitung hanya satu atom N (14/132 × 66), padahal ada dua."
+    },
+    {
+     "text": "21,2 g",
+     "misconception": "Mengambil angka persen massa N (21,2 %) sebagai gram."
+    },
+    {
+     "text": "14 g"
+    },
+    {
+     "text": "28 g",
+     "misconception": "Memakai massa N dalam 1 mol (28 g) tanpa menyesuaikan dengan massa sampel."
+    },
+    {
+     "text": "1.848 g",
+     "misconception": "Mengalikan massa sampel dengan massa N (66 × 28), lupa membagi dengan Mr."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Mr = 132. Massa N = 28 / 132 × 66 = 14 g."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_empiris.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.rumus_empiris"
+   ],
+   "stem": "Suatu hidrokarbon mengandung {pc} % karbon menurut massa (sisanya hidrogen). Rumus empirisnya CHᵧ. Berapa nilai y? (Ar C = 12; H = 1)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "pc": [
+      80,
+      92,
+      1
+     ]
+    },
+    "answer": "(100-pc)/1/(pc/12)",
+    "steps": [
+     {
+      "text": "Dalam 100 g: massa C = {pc} g, massa H = 100 − {pc} g",
+      "expr": "pc"
+     },
+     {
+      "text": "mol C = {pc}/12",
+      "expr": "pc/12"
+     },
+     {
+      "text": "mol H = (100 − {pc}) / 1",
+      "expr": "100-pc"
+     },
+     {
+      "text": "y = mol H / mol C",
+      "expr": "(100-pc)/(pc/12)"
+     }
+    ],
+    "unit": "tanpa satuan",
+    "tolerance": 0.01
+   },
+   "explanation": "y = mol H / mol C. Nilainya antara 1 (92 % C) dan 3 (80 % C), sesuai rumus empiris hidrokarbon seperti CH₃ (etana) atau CH₂ (alkena)."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_empiris.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.rumus_empiris"
+   ],
+   "stem": "Suatu senyawa mengandung 40 % C, 6,7 % H, dan 53,3 % O menurut massa. Rumus empirisnya adalah ... (Ar H = 1; C = 12; O = 16)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₂O"
+    },
+    {
+     "text": "C₆HO₈",
+     "misconception": "Memakai perbandingan massa (40 : 6,7 : 53,3 ≈ 6 : 1 : 8) langsung sebagai subskrip."
+    },
+    {
+     "text": "CH₂O₂",
+     "misconception": "Memakai nomor atom O (8) sebagai Ar, bukan 16."
+    },
+    {
+     "text": "C₃H₆O₃",
+     "misconception": "Perbandingan mol sudah benar tetapi belum disederhanakan sampai bilangan bulat terkecil."
+    },
+    {
+     "text": "CHO",
+     "misconception": "Memakai nomor atom (C = 6, O = 8) sebagai Ar, bukan massa atom relatif."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Mol C = 40/12 = 3,33; H = 6,7/1 = 6,7; O = 53,3/16 = 3,33. Dibagi 3,33 menjadi 1 : 2 : 1, jadi CH₂O."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_empiris.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.rumus_empiris"
+   ],
+   "stem": "Sebanyak 11,2 g besi bereaksi sempurna dengan oksigen membentuk 16,0 g oksida besi. Rumus empiris oksida tersebut adalah ... (Ar Fe = 56; O = 16)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "FeO",
+     "misconception": "Membulatkan perbandingan mol 1 : 1,5 menjadi 1 : 1."
+    },
+    {
+     "text": "Fe₃O₄",
+     "misconception": "Menebak oksida besi yang umum dikenal tanpa menghitung perbandingan mol."
+    },
+    {
+     "text": "Fe₃O₂",
+     "misconception": "Menukar perbandingan: mol O : mol Fe = 3 : 2 ditulis sebagai Fe₃O₂."
+    },
+    {
+     "text": "FeO₃",
+     "misconception": "Memakai 0,3 mol O sebagai subskrip tanpa memperhitungkan 0,2 mol Fe."
+    },
+    {
+     "text": "Fe₂O₃"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Massa O = 16,0 − 11,2 = 4,8 g. Mol Fe = 11,2/56 = 0,2; mol O = 4,8/16 = 0,3. Rasio 0,2 : 0,3 = 2 : 3, jadi Fe₂O₃."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_empiris.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.rumus_empiris"
+   ],
+   "stem": "Tinjau rumus empiris dan penentuannya (Ar H = 1; C = 12; N = 14; O = 16).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dua senyawa berbeda tidak mungkin memiliki rumus empiris yang sama.",
+     "truth": false,
+     "atom": "kim.stoikiometri.rumus_empiris",
+     "why": "Rumus empiris hanya memberi perbandingan atom, bukan jumlah atom sebenarnya.",
+     "true_version": "Dua senyawa berbeda dapat memiliki rumus empiris sama, misalnya HCHO dan C₆H₁₂O₆ sama-sama CH₂O.",
+     "misconception": "Setiap senyawa mempunyai rumus empiris yang unik."
+    },
+    {
+     "text": "Perbandingan massa C : H = 6 : 1 dalam suatu hidrokarbon berarti rumus empirisnya C₆H.",
+     "truth": false,
+     "atom": "kim.stoikiometri.rumus_empiris",
+     "why": "Subskrip ditentukan oleh perbandingan mol, bukan perbandingan massa.",
+     "true_version": "Perbandingan massa C : H = 6 : 1 berarti mol C : H = 0,5 : 1 = 1 : 2, jadi rumus empirisnya CH₂.",
+     "misconception": "Perbandingan massa dapat langsung dipakai sebagai subskrip."
+    },
+    {
+     "text": "Rumus empiris etana (C₂H₆) adalah CH₃.",
+     "truth": true,
+     "atom": "kim.stoikiometri.rumus_empiris",
+     "why": "Perbandingan atom C : H = 2 : 6 disederhanakan menjadi 1 : 3."
+    },
+    {
+     "text": "Senyawa yang mengandung 14 g N dan 32 g O memiliki rumus empiris NO₂.",
+     "truth": true,
+     "atom": "kim.stoikiometri.rumus_empiris",
+     "why": "Mol N = 1 dan mol O = 2, sehingga perbandingan N : O = 1 : 2."
+    }
+   ],
+   "explanation": "Rumus empiris dihitung dari perbandingan mol (massa dibagi Ar), disederhanakan menjadi bilangan bulat terkecil, dan tidak unik untuk satu senyawa."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_molekul.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.rumus_molekul"
+   ],
+   "stem": "Suatu senyawa berumus empiris CH₂O. Massa molekul relatif hasil pengukuran sekitar {mr}. Berapa jumlah atom karbon dalam satu molekul senyawa itu? (Ar C = 12; H = 1; O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "mr": [
+      178.0,
+      182.0,
+      1
+     ]
+    },
+    "answer": "round(mr/30)",
+    "steps": [
+     {
+      "text": "Mr rumus empiris CH₂O = 12 + 2(1) + 16 = 30",
+      "expr": "12+2+16"
+     },
+     {
+      "text": "n = {mr} / 30",
+      "expr": "mr/30"
+     },
+     {
+      "text": "Jumlah atom C = n (dibulatkan) × 1",
+      "expr": "round(mr/30)"
+     }
+    ],
+    "unit": "atom",
+    "tolerance": 0.01
+   },
+   "explanation": "n = Mr / Mr empiris harus berupa bilangan bulat; nilai Mr hasil pengukuran dibulatkan ke bilangan bulat terdekat. Jumlah atom C = n × 1."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_molekul.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.rumus_molekul"
+   ],
+   "stem": "Suatu hidrokarbon berumus empiris CH₂ dan memiliki Mr = 70. Rumus molekulnya adalah ... (Ar C = 12; H = 1)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₂",
+     "misconception": "Menyamakan rumus empiris dengan rumus molekul."
+    },
+    {
+     "text": "C₄H₈",
+     "misconception": "Memakai Mr rumus empiris CH₂ = 18 sehingga n ≈ 4."
+    },
+    {
+     "text": "C₆H₁₂",
+     "misconception": "Menghitung Mr empiris hanya dari karbon (12) sehingga n ≈ 6."
+    },
+    {
+     "text": "C₅H₁₀"
+    },
+    {
+     "text": "C₅H₁₂",
+     "misconception": "Mengira hidrokarbon selalu berbentuk CₙH₂ₙ₊₂ dan mengabaikan rumus empiris CH₂."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Mr CH₂ = 14. n = 70/14 = 5, sehingga rumus molekul (CH₂)₅ = C₅H₁₀."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_molekul.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.rumus_molekul"
+   ],
+   "stem": "Rumus empiris suatu oksida nitrogen adalah NO₂ dan Mr-nya 92. Rumus molekulnya adalah ... (Ar N = 14; O = 16)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NO₂",
+     "misconception": "Menyamakan rumus empiris dengan rumus molekul."
+    },
+    {
+     "text": "N₂O₂",
+     "misconception": "Mengalikan n hanya pada atom N, tidak pada atom O."
+    },
+    {
+     "text": "NO₄",
+     "misconception": "Mengalikan n hanya pada atom O, tidak pada atom N."
+    },
+    {
+     "text": "N₄O₈",
+     "misconception": "Memakai Mr empiris 23 (separuh dari 46) sehingga n = 4."
+    },
+    {
+     "text": "N₂O₄"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Mr NO₂ = 46. n = 92/46 = 2, sehingga rumus molekul (NO₂)₂ = N₂O₄."
+  },
+  {
+   "id": "kim.stoikiometri.analisis_pembakaran.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.analisis_pembakaran"
+   ],
+   "stem": "Pembakaran sempurna 0,30 g suatu hidrokarbon menghasilkan 0,88 g CO₂ dan 0,54 g H₂O (Ar H = 1, C = 12, O = 16). Rumus empiris hidrokarbon tersebut adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C₂H₆",
+     "misconception": "Rasio mol C : H = 1 : 3 dikalikan 2 dan dianggap rumus empiris; rumus empiris seharusnya perbandingan bilangan bulat paling sederhana."
+    },
+    {
+     "text": "CH₃"
+    },
+    {
+     "text": "CH₂",
+     "misconception": "Menebak rumus umum alkena (CₙH₂ₙ) tanpa menghitung perbandingan mol C dan H."
+    },
+    {
+     "text": "C₂H₃",
+     "misconception": "Mol H dianggap sama dengan mol H₂O (0,03 mol), lupa bahwa tiap H₂O mengandung 2 atom H."
+    },
+    {
+     "text": "CH₄",
+     "misconception": "Menebak metana sebagai hidrokarbon yang paling sederhana tanpa menghitung dari data."
+    }
+   ],
+   "answer": "B",
+   "explanation": "n C = n CO₂ = 0,88/44 = 0,02 mol. n H = 2 × n H₂O = 2 × 0,54/18 = 0,06 mol. Perbandingan C : H = 0,02 : 0,06 = 1 : 3, sehingga rumus empirisnya CH₃. (Cek: 0,24 g C + 0,06 g H = 0,30 g, sesuai massa sampel.)"
+  },
+  {
+   "id": "kim.stoikiometri.analisis_pembakaran.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.analisis_pembakaran"
+   ],
+   "stem": "Pembakaran sempurna 0,46 g senyawa yang mengandung C, H, dan O menghasilkan 0,88 g CO₂ dan 0,54 g H₂O (Ar H = 1, C = 12, O = 16). Rumus empiris senyawa tersebut adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C₂H₆O"
+    },
+    {
+     "text": "C₂H₆O₃",
+     "misconception": "Massa O sampel diambil dari O pada H₂O saja (0,03 mol), bukan dari selisih massa sampel dan massa C + H."
+    },
+    {
+     "text": "C₂H₆",
+     "misconception": "Senyawa dianggap hanya terdiri atas C dan H karena O tidak muncul sebagai produk yang ditimbang."
+    },
+    {
+     "text": "CH₃O",
+     "misconception": "Perbandingan 2 : 6 : 1 dibagi dua, lalu 0,5 dibulatkan menjadi 1 tanpa mengalikan ulang."
+    },
+    {
+     "text": "C₂H₃O",
+     "misconception": "Mol H dianggap sama dengan mol H₂O, tanpa dikali 2."
+    }
+   ],
+   "answer": "A",
+   "explanation": "n C = 0,88/44 = 0,02 mol (0,24 g); n H = 2 × 0,54/18 = 0,06 mol (0,06 g). m O = 0,46 − 0,24 − 0,06 = 0,16 g, n O = 0,16/16 = 0,01 mol. C : H : O = 0,02 : 0,06 : 0,01 = 2 : 6 : 1, jadi C₂H₆O."
+  },
+  {
+   "id": "kim.stoikiometri.analisis_pembakaran.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.analisis_pembakaran"
+   ],
+   "stem": "Sebanyak {m} g senyawa C, H, dan O dibakar sempurna dan menghasilkan {a} g CO₂ dan {b} g H₂O. Berapa massa oksigen dalam sampel itu? (Ar H = 1, C = 12, O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1.5,
+      2.5,
+      2
+     ],
+     "a": [
+      1.0,
+      3.0,
+      2
+     ],
+     "b": [
+      0.5,
+      1.8,
+      2
+     ]
+    },
+    "answer": "m - 12/44*a - 2/18*b",
+    "steps": [
+     {
+      "text": "m C = 12/44 × {a} g",
+      "expr": "12/44*a"
+     },
+     {
+      "text": "m H = 2/18 × {b} g",
+      "expr": "2/18*b"
+     },
+     {
+      "text": "m O = {m} − m C − m H",
+      "expr": "m - 12/44*a - 2/18*b"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.05
+   },
+   "explanation": "Seluruh C sampel ada di CO₂ (12 g C per 44 g CO₂) dan seluruh H ada di H₂O (2 g H per 18 g H₂O). Massa O adalah sisa massa sampel setelah massa C dan H dikurangkan."
+  },
+  {
+   "id": "kim.stoikiometri.air_kristal.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.air_kristal"
+   ],
+   "stem": "Sebanyak 2,46 g MgSO₄·xH₂O dipanaskan sampai massanya tetap, tersisa 1,20 g MgSO₄ (Mr MgSO₄ = 120, H₂O = 18). Nilai x adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5",
+     "misconception": "Mengira semua garam sulfat berair kristal 5, mengikuti CuSO₄·5H₂O, tanpa menghitung."
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "1",
+     "misconception": "Nilai x dihitung sebagai m air / m anhidrat = 1,26/1,20 ≈ 1, yaitu perbandingan massa, bukan perbandingan mol."
+    },
+    {
+     "text": "2",
+     "misconception": "Nilai x dihitung sebagai m hidrat / m anhidrat = 2,46/1,20 ≈ 2, yaitu perbandingan massa keseluruhan."
+    },
+    {
+     "text": "3",
+     "misconception": "Massa hidrat (2,46 g) dibagi Mr MgSO₄ untuk mol garam, sehingga mol garam terlalu besar dan x terlalu kecil."
+    }
+   ],
+   "answer": "B",
+   "explanation": "m air = 2,46 − 1,20 = 1,26 g, n H₂O = 1,26/18 = 0,070 mol. n MgSO₄ = 1,20/120 = 0,010 mol. x = 0,070 : 0,010 = 7, jadi MgSO₄·7H₂O."
+  },
+  {
+   "id": "kim.stoikiometri.air_kristal.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.air_kristal"
+   ],
+   "stem": "Garam hidrat Na₂CO₃·xH₂O memiliki Mr = 286 (Ar H = 1, C = 12, O = 16, Na = 23). Nilai x adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "3",
+     "misconception": "Mr hidrat dibagi Mr Na₂CO₃ (286/106 ≈ 3), padahal yang dicari adalah jumlah molekul air."
+    },
+    {
+     "text": "6",
+     "misconception": "Mr garam anhidrat (106) dibagi 18, padahal air kristal adalah selisih Mr hidrat dan Mr anhidrat."
+    },
+    {
+     "text": "16",
+     "misconception": "Seluruh Mr hidrat (286) dibagi 18, bagian garam anhidrat ikut dihitung sebagai air."
+    },
+    {
+     "text": "18",
+     "misconception": "Nilai x disamakan dengan Mr air."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Mr Na₂CO₃ = 2(23) + 12 + 3(16) = 106. Bagian air = 286 − 106 = 180, sehingga x = 180/18 = 10, yaitu Na₂CO₃·10H₂O."
+  },
+  {
+   "id": "kim.stoikiometri.air_kristal.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.air_kristal"
+   ],
+   "stem": "Hidrat tembaga(II) sulfat CuSO₄·xH₂O dipanaskan sampai semua air kristalnya menguap. Massa padatan berkurang {p} % dari massa semula. Berapa nilai x? (Mr CuSO₄ = 159,5; H₂O = 18; jawab dengan dua desimal)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "p": [
+      30,
+      45,
+      1
+     ]
+    },
+    "answer": "(p/18)/((100-p)/159.5)",
+    "steps": [
+     {
+      "text": "Dari 100 g hidrat: air = {p} g, sisa CuSO₄ = 100 − {p}",
+      "expr": "100-p"
+     },
+     {
+      "text": "n air = {p}/18",
+      "expr": "p/18"
+     },
+     {
+      "text": "n CuSO₄ = (100 − {p})/159,5",
+      "expr": "(100-p)/159.5"
+     },
+     {
+      "text": "x = n air / n CuSO₄",
+      "expr": "(p/18)/((100-p)/159.5)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.02
+   },
+   "explanation": "Ambil 100 g hidrat sebagai dasar hitung. Massa yang hilang adalah air, sisanya CuSO₄. Nilai x adalah perbandingan mol air terhadap mol CuSO₄."
+  },
+  {
+   "id": "kim.stoikiometri.perbandingan_mol_koefisien.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.perbandingan_mol_koefisien"
+   ],
+   "stem": "Propana terbakar sempurna menurut C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. Bila 0,20 mol C₃H₈ dibakar sempurna, jumlah H₂O yang terbentuk adalah ... mol.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,20",
+     "misconception": "Mol zat lain dianggap sama dengan mol zat yang diketahui (perbandingan 1 : 1) tanpa melihat koefisien."
+    },
+    {
+     "text": "0,60",
+     "misconception": "Memakai koefisien CO₂ (3) alih-alih koefisien H₂O (4)."
+    },
+    {
+     "text": "1,00",
+     "misconception": "Memakai koefisien O₂ (5), yaitu koefisien pereaksi lain, bukan H₂O."
+    },
+    {
+     "text": "0,05",
+     "misconception": "Perbandingan dibalik: 0,20 × 1/4, bukan 0,20 × 4/1."
+    },
+    {
+     "text": "0,80"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Perbandingan mol C₃H₈ : H₂O = 1 : 4, sehingga n H₂O = 4/1 × 0,20 = 0,80 mol."
+  },
+  {
+   "id": "kim.stoikiometri.perbandingan_mol_koefisien.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.perbandingan_mol_koefisien"
+   ],
+   "stem": "Logam aluminium bereaksi dengan asam klorida: Al + HCl → AlCl₃ + H₂ (belum setara). Bila 0,60 mol Al bereaksi sempurna, mol H₂ yang terbentuk adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,60",
+     "misconception": "Persamaan dipakai apa adanya (belum setara), sehingga Al : H₂ dianggap 1 : 1."
+    },
+    {
+     "text": "0,90"
+    },
+    {
+     "text": "0,40",
+     "misconception": "Perbandingan koefisien dibalik: 0,60 × 2/3 alih-alih 0,60 × 3/2."
+    },
+    {
+     "text": "1,80",
+     "misconception": "Mol Al dikalikan koefisien H₂ (3) tanpa dibagi koefisien Al (2)."
+    },
+    {
+     "text": "1,20",
+     "misconception": "Mol Al dikalikan koefisien Al (2); koefisien hanya bermakna sebagai perbandingan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Persamaan setara: 2Al + 6HCl → 2AlCl₃ + 3H₂. Perbandingan Al : H₂ = 2 : 3, sehingga n H₂ = 3/2 × 0,60 = 0,90 mol."
+  },
+  {
+   "id": "kim.stoikiometri.perbandingan_mol_koefisien.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.perbandingan_mol_koefisien"
+   ],
+   "stem": "Amonia dioksidasi menurut 4NH₃ + 5O₂ → 4NO + 6H₂O. Berapa mol H₂O yang terbentuk dari {n} mol NH₃ yang bereaksi sempurna?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.8,
+      4.0,
+      2
+     ]
+    },
+    "answer": "6/4*n",
+    "steps": [
+     {
+      "text": "Perbandingan NH₃ : H₂O = 4 : 6",
+      "expr": "6/4"
+     },
+     {
+      "text": "n H₂O = 6/4 × {n}",
+      "expr": "6/4*n"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Koefisien NH₃ = 4 dan H₂O = 6, sehingga setiap 4 mol NH₃ menghasilkan 6 mol H₂O: n H₂O = 6/4 × n NH₃."
+  },
+  {
+   "id": "kim.stoikiometri.massa_ke_massa.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.massa_ke_massa"
+   ],
+   "stem": "Sebanyak 6,0 g magnesium dibakar sempurna: 2Mg + O₂ → 2MgO (Ar Mg = 24, O = 16). Massa MgO yang terbentuk adalah ... g.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4,0",
+     "misconception": "Massa yang dihitung adalah massa O₂ yang bereaksi (0,125 mol × 32), bukan massa MgO."
+    },
+    {
+     "text": "6,0",
+     "misconception": "Massa produk dianggap sama dengan massa Mg karena koefisien keduanya 2, padahal O₂ ikut terikat."
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "12",
+     "misconception": "Massa Mg digandakan karena ada koefisien 2, padahal koefisien tidak dipakai pada massa."
+    },
+    {
+     "text": "20",
+     "misconception": "Mol MgO dikalikan 2 lagi (0,25 × 2 × 40), koefisien dihitung dua kali."
+    }
+   ],
+   "answer": "C",
+   "explanation": "n Mg = 6,0/24 = 0,25 mol. Mg : MgO = 2 : 2, sehingga n MgO = 0,25 mol. Mr MgO = 40, jadi massa MgO = 0,25 × 40 = 10 g (lebih besar dari 6,0 g karena O₂ ikut bereaksi)."
+  },
+  {
+   "id": "kim.stoikiometri.massa_ke_massa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.massa_ke_massa"
+   ],
+   "stem": "Metana terbakar: CH₄ + 2O₂ → CO₂ + 2H₂O. Dari 8,0 g CH₄ (Mr = 16), massa H₂O (Mr = 18) yang terbentuk adalah ... g.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "8,0",
+     "misconception": "Massa H₂O dianggap sama dengan massa CH₄."
+    },
+    {
+     "text": "9,0",
+     "misconception": "Koefisien 2 pada H₂O diabaikan: 0,5 mol × 18."
+    },
+    {
+     "text": "18"
+    },
+    {
+     "text": "22",
+     "misconception": "Massa CO₂ yang dihitung (0,5 mol × 44), bukan H₂O."
+    },
+    {
+     "text": "32",
+     "misconception": "Massa O₂ yang diperlukan yang dihitung (1,0 mol × 32), bukan H₂O."
+    }
+   ],
+   "answer": "C",
+   "explanation": "n CH₄ = 8,0/16 = 0,50 mol. CH₄ : H₂O = 1 : 2, sehingga n H₂O = 1,0 mol. Massa H₂O = 1,0 × 18 = 18 g."
+  },
+  {
+   "id": "kim.stoikiometri.massa_ke_massa.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.massa_ke_massa"
+   ],
+   "stem": "Kalium klorat terurai: 2KClO₃ → 2KCl + 3O₂. Dari {m} g KClO₃ yang terurai sempurna, berapa gram O₂ yang dihasilkan? (Ar K = 39, Cl = 35,5, O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5.0,
+      25.0,
+      1
+     ]
+    },
+    "answer": "m/122.5*3/2*32",
+    "steps": [
+     {
+      "text": "Mr KClO₃ = 39 + 35,5 + 48 = 122,5; n KClO₃ = {m}/122,5",
+      "expr": "m/122.5"
+     },
+     {
+      "text": "n O₂ = 3/2 × n KClO₃",
+      "expr": "m/122.5*3/2"
+     },
+     {
+      "text": "massa O₂ = n × 32",
+      "expr": "m/122.5*3/2*32"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Ubah massa KClO₃ ke mol dengan Mr = 122,5, kalikan 3/2 (perbandingan koefisien O₂ : KClO₃), lalu kalikan Mr O₂ = 32."
+  },
+  {
+   "id": "kim.stoikiometri.volume_gas_reaksi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.volume_gas_reaksi"
+   ],
+   "stem": "Sebanyak 10 g CaCO₃ (Mr = 100) direaksikan dengan HCl berlebih: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Volume CO₂ yang dihasilkan pada STP adalah ... L.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,12",
+     "misconception": "Mol CO₂ dibagi 2 karena ada koefisien 2 pada HCl, padahal CO₂ berkoefisien 1."
+    },
+    {
+     "text": "2,24"
+    },
+    {
+     "text": "2,45",
+     "misconception": "Memakai Vm 24,5 L/mol (25 °C) padahal soal menyatakan STP."
+    },
+    {
+     "text": "4,48",
+     "misconception": "Mol CO₂ dikalikan 2 karena koefisien HCl, bukan koefisien CO₂."
+    },
+    {
+     "text": "22,4",
+     "misconception": "Volume molar dipakai langsung tanpa dikalikan mol CO₂ (n dianggap 1 mol)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "n CaCO₃ = 10/100 = 0,10 mol; CaCO₃ : CO₂ = 1 : 1, jadi n CO₂ = 0,10 mol. V = 0,10 × 22,4 = 2,24 L."
+  },
+  {
+   "id": "kim.stoikiometri.volume_gas_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.volume_gas_reaksi"
+   ],
+   "stem": "Sebanyak 24,5 g KClO₃ (Mr = 122,5) terurai sempurna: 2KClO₃ → 2KCl + 3O₂. Volume O₂ yang dihasilkan pada 25 °C, 1 atm (Vm = 24,5 L/mol) adalah ... L.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3,27",
+     "misconception": "Perbandingan koefisien dibalik (2/3 × 0,20 mol) alih-alih 3/2."
+    },
+    {
+     "text": "4,90",
+     "misconception": "Mol O₂ dianggap sama dengan mol KClO₃ (0,20 mol), koefisien diabaikan."
+    },
+    {
+     "text": "6,72",
+     "misconception": "Memakai Vm 22,4 L/mol padahal suhunya 25 °C."
+    },
+    {
+     "text": "7,35"
+    },
+    {
+     "text": "14,7",
+     "misconception": "Mol KClO₃ dikalikan 3 tanpa dibagi 2 (0,60 mol)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "n KClO₃ = 24,5/122,5 = 0,20 mol. KClO₃ : O₂ = 2 : 3, jadi n O₂ = 0,30 mol. V = 0,30 × 24,5 = 7,35 L."
+  },
+  {
+   "id": "kim.stoikiometri.volume_gas_reaksi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.volume_gas_reaksi"
+   ],
+   "stem": "Aluminium bereaksi dengan asam klorida: 2Al + 6HCl → 2AlCl₃ + 3H₂. Dari {m} g Al (Ar = 27), berapa liter H₂ yang dihasilkan pada STP (Vm = 22,4 L/mol)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2.0,
+      15.0,
+      1
+     ]
+    },
+    "answer": "m/27*3/2*22.4",
+    "steps": [
+     {
+      "text": "n Al = {m}/27",
+      "expr": "m/27"
+     },
+     {
+      "text": "n H₂ = 3/2 × n Al",
+      "expr": "m/27*3/2"
+     },
+     {
+      "text": "V H₂ = n × 22,4",
+      "expr": "m/27*3/2*22.4"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol Al = m/27. Al : H₂ = 2 : 3, sehingga n H₂ = 3/2 × n Al. Pada STP V = n × 22,4 L/mol."
+  },
+  {
+   "id": "kim.stoikiometri.pereaksi_pembatas.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.pereaksi_pembatas"
+   ],
+   "stem": "Sebanyak 0,40 mol Al direaksikan dengan 0,45 mol Cl₂: 2Al + 3Cl₂ → 2AlCl₃. Jumlah AlCl₃ yang terbentuk adalah ... mol.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,15",
+     "misconception": "Hasil bagi mol/koefisien Cl₂ (0,15) dipakai sebagai mol produk, tanpa dikalikan koefisien AlCl₃."
+    },
+    {
+     "text": "0,20",
+     "misconception": "Al dianggap pembatas dan hasil bagi mol/koefisien (0,20) dipakai sebagai mol produk."
+    },
+    {
+     "text": "0,30"
+    },
+    {
+     "text": "0,40",
+     "misconception": "Al dianggap pembatas karena mol-nya paling kecil, dan mol AlCl₃ disamakan dengan mol Al."
+    },
+    {
+     "text": "0,45",
+     "misconception": "Mol AlCl₃ disamakan dengan mol Cl₂, mengabaikan perbandingan koefisien 3 : 2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Al: 0,40/2 = 0,20; Cl₂: 0,45/3 = 0,15. Hasil bagi terkecil milik Cl₂, jadi Cl₂ pembatas. n AlCl₃ = 2/3 × 0,45 = 0,30 mol. Al bereaksi 0,30 mol, tersisa 0,10 mol."
+  },
+  {
+   "id": "kim.stoikiometri.pereaksi_pembatas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.pereaksi_pembatas"
+   ],
+   "stem": "Dua pereaksi A dan B bereaksi menurut aA + bB → produk dengan jumlah mol awal yang diketahui. Cara yang benar menentukan pereaksi pembatas adalah memilih pereaksi yang ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "memiliki nilai mol awal dibagi koefisien yang paling kecil"
+    },
+    {
+     "text": "memiliki mol awal paling kecil",
+     "misconception": "Pereaksi pembatas dianggap yang jumlah molnya paling sedikit, tanpa memperhitungkan koefisien."
+    },
+    {
+     "text": "memiliki massa awal paling kecil",
+     "misconception": "Massa dibandingkan langsung, padahal reaksi berlangsung dalam perbandingan mol."
+    },
+    {
+     "text": "memiliki koefisien paling kecil",
+     "misconception": "Koefisien yang paling kecil dikira menandakan zat yang habis lebih dulu, padahal koefisien hanya perbandingan."
+    },
+    {
+     "text": "memiliki Mr paling kecil",
+     "misconception": "Mr dianggap menentukan zat yang cepat habis, padahal pembatas ditentukan oleh perbandingan mol terhadap koefisien."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Setiap pereaksi dibandingkan dengan kebutuhannya menurut koefisien. Nilai mol/koefisien terkecil menunjukkan zat yang habis lebih dulu. Mol, massa, koefisien, atau Mr terkecil saja tidak cukup."
+  },
+  {
+   "id": "kim.stoikiometri.pereaksi_pembatas.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.pereaksi_pembatas"
+   ],
+   "stem": "Gas nitrogen direaksikan dengan gas hidrogen: N₂ + 3H₂ → 2NH₃. Dicampurkan {a} mol N₂ dan {b} mol H₂. Setelah reaksi selesai (H₂ adalah pereaksi pembatas), berapa mol N₂ yang bersisa?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      2.0,
+      4.0,
+      1
+     ],
+     "b": [
+      3.0,
+      5.0,
+      1
+     ]
+    },
+    "answer": "a - b/3",
+    "steps": [
+     {
+      "text": "N₂ yang bereaksi = 1/3 × {b}",
+      "expr": "b/3"
+     },
+     {
+      "text": "sisa N₂ = {a} − {b}/3",
+      "expr": "a - b/3"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "H₂ habis, jadi N₂ yang bereaksi = 1/3 × n H₂. Sisa N₂ = mol awal − mol yang bereaksi."
+  },
+  {
+   "id": "kim.stoikiometri.rendemen.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.rendemen"
+   ],
+   "stem": "Pemanasan 20 g CaCO₃ (Mr = 100) menghasilkan 8,4 g CaO (Mr = 56): CaCO₃ → CaO + CO₂. Persen rendemen reaksi tersebut adalah ... %.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "25",
+     "misconception": "Yang dihitung adalah persen kehilangan (100 % − 75 %), bukan persen rendemen."
+    },
+    {
+     "text": "42",
+     "misconception": "Massa CaO dibagi massa CaCO₃ (8,4/20), bukan dibagi rendemen teoretis."
+    },
+    {
+     "text": "56",
+     "misconception": "Rendemen teoretis dibagi massa pereaksi (11,2/20), yaitu kadar CaO dalam CaCO₃."
+    },
+    {
+     "text": "75"
+    },
+    {
+     "text": "133",
+     "misconception": "Perbandingan dibalik: rendemen teoretis dibagi rendemen nyata (11,2/8,4)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "n CaCO₃ = 0,20 mol, rendemen teoretis CaO = 0,20 × 56 = 11,2 g. Persen rendemen = 8,4/11,2 × 100 % = 75 %."
+  },
+  {
+   "id": "kim.stoikiometri.rendemen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.rendemen"
+   ],
+   "stem": "Reaksi 2Mg + O₂ → 2MgO berlangsung dengan rendemen 80 %. Massa Mg (Ar = 24) yang diperlukan untuk memperoleh 16 g MgO (Mr = 40) adalah ... g.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "7,68",
+     "misconception": "Massa Mg tanpa rendemen (9,6 g) dikalikan lagi dengan 0,80, padahal rendemen kecil berarti perlu lebih banyak pereaksi."
+    },
+    {
+     "text": "9,6",
+     "misconception": "Rendemen diabaikan: 16 g MgO langsung dianggap rendemen teoretis."
+    },
+    {
+     "text": "12"
+    },
+    {
+     "text": "15",
+     "misconception": "Pembagian dengan 0,80 dilakukan dua kali (9,6/0,80/0,80)."
+    },
+    {
+     "text": "20",
+     "misconception": "Rendemen teoretis MgO (20 g) dianggap sebagai massa Mg."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Rendemen teoretis MgO = 16/0,80 = 20 g, yaitu 20/40 = 0,50 mol MgO. Mg : MgO = 1 : 1, jadi n Mg = 0,50 mol dan massa Mg = 0,50 × 24 = 12 g."
+  },
+  {
+   "id": "kim.stoikiometri.rendemen.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.rendemen"
+   ],
+   "stem": "Reaksi termit: 2Al + Fe₂O₃ → Al₂O₃ + 2Fe. Dari {m} g Al (Ar = 27) dengan Fe₂O₃ berlebih dan rendemen {p} %, berapa gram Fe (Ar = 56) yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5.0,
+      20.0,
+      1
+     ],
+     "p": [
+      70,
+      95,
+      0
+     ]
+    },
+    "answer": "m/27*56*p/100",
+    "steps": [
+     {
+      "text": "n Al = {m}/27",
+      "expr": "m/27"
+     },
+     {
+      "text": "Al : Fe = 2 : 2, jadi n Fe teoretis = n Al; massa teoretis = n × 56",
+      "expr": "m/27*56"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {p}/100",
+      "expr": "m/27*56*p/100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung rendemen teoretis dari Al (pembatas), lalu kalikan dengan persen rendemen untuk mendapat massa nyata."
+  },
+  {
+   "id": "kim.stoikiometri.kemurnian_sampel.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.kemurnian_sampel"
+   ],
+   "stem": "Sebanyak 50 g batu kapur yang mengandung 90 % CaCO₃ (Mr = 100) bereaksi dengan HCl berlebih: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Massa CO₂ (Mr = 44) yang dihasilkan adalah ... g.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,2",
+     "misconception": "Yang dihitung adalah pengotor (10 % × 50 g = 5 g) sebagai zat yang bereaksi."
+    },
+    {
+     "text": "9,9",
+     "misconception": "Mol dibagi 2 karena ada koefisien 2 pada HCl, padahal CO₂ berkoefisien 1."
+    },
+    {
+     "text": "19,8"
+    },
+    {
+     "text": "22,0",
+     "misconception": "Kemurnian diabaikan: seluruh 50 g sampel dianggap CaCO₃ murni."
+    },
+    {
+     "text": "24,4",
+     "misconception": "Massa dibagi dengan kemurnian (22,0/0,90) alih-alih dikalikan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Massa CaCO₃ murni = 0,90 × 50 = 45 g, n = 0,45 mol. CaCO₃ : CO₂ = 1 : 1, jadi n CO₂ = 0,45 mol dan massanya 0,45 × 44 = 19,8 g."
+  },
+  {
+   "id": "kim.stoikiometri.kemurnian_sampel.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.kemurnian_sampel"
+   ],
+   "stem": "Sebanyak 5,0 g sampel seng tidak murni direaksikan dengan HCl berlebih: Zn + 2HCl → ZnCl₂ + H₂, dan menghasilkan 1,12 L H₂ pada STP (Ar Zn = 65). Pengotor tidak bereaksi. Kadar Zn dalam sampel adalah ... %.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3,25",
+     "misconception": "Massa Zn (3,25 g) ditulis sebagai persen, tanpa dibagi massa sampel dan dikali 100 %."
+    },
+    {
+     "text": "22,4",
+     "misconception": "Volume H₂ dibagi massa sampel (1,12/5,0), padahal yang dicari adalah perbandingan massa Zn terhadap sampel."
+    },
+    {
+     "text": "32,5",
+     "misconception": "Mol Zn dibagi 2 karena ada koefisien 2 pada HCl, padahal Zn dan H₂ berkoefisien sama."
+    },
+    {
+     "text": "35",
+     "misconception": "Yang dihitung adalah persen pengotor (100 % − 65 %), bukan kadar Zn."
+    },
+    {
+     "text": "65"
+    }
+   ],
+   "answer": "E",
+   "explanation": "n H₂ = 1,12/22,4 = 0,050 mol. Zn : H₂ = 1 : 1, jadi n Zn = 0,050 mol, massa Zn = 0,050 × 65 = 3,25 g. Kadar = 3,25/5,0 × 100 % = 65 %."
+  },
+  {
+   "id": "kim.stoikiometri.kemurnian_sampel.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.kemurnian_sampel"
+   ],
+   "stem": "Sebanyak {m} g sampel besi dengan kadar Fe {p} % dilarutkan dalam HCl berlebih: Fe + 2HCl → FeCl₂ + H₂ (Ar Fe = 56). Berapa liter H₂ yang dihasilkan pada STP (Vm = 22,4 L/mol)? Pengotor tidak bereaksi.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5.0,
+      15.0,
+      1
+     ],
+     "p": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m*p/100/56*22.4",
+    "steps": [
+     {
+      "text": "massa Fe murni = {m} × {p}/100",
+      "expr": "m*p/100"
+     },
+     {
+      "text": "n Fe = n H₂ = massa/56",
+      "expr": "m*p/100/56"
+     },
+     {
+      "text": "V H₂ = n × 22,4",
+      "expr": "m*p/100/56*22.4"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Hanya Fe murni yang bereaksi. Fe : H₂ = 1 : 1, jadi n H₂ = n Fe, lalu volume = n × 22,4 L/mol pada STP."
+  },
+  {
+   "id": "kim.stoikiometri.reaksi_berurutan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.reaksi_berurutan"
+   ],
+   "stem": "Sebuah sintesis berlangsung dalam beberapa tahap berurutan, tiap tahap punya rendemen sendiri.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika tiga tahap dengan rendemen 90%, 80%, dan 70%, rendemen totalnya 80% (rata-rata ketiganya).",
+     "truth": false,
+     "atom": "kim.stoikiometri.reaksi_berurutan",
+     "why": "Rata-rata tidak dipakai; ketiganya dikalikan.",
+     "true_version": "Rendemen total = 0,90 × 0,80 × 0,70 = 50,4%.",
+     "misconception": "Rendemen total adalah rata-rata rendemen tiap tahap."
+    },
+    {
+     "text": "Jika tahap 1 dengan rendemen 80% dan tahap 2 dengan rendemen 50%, rendemen total sintesis dua tahap itu adalah 40%.",
+     "truth": true,
+     "atom": "kim.stoikiometri.reaksi_berurutan",
+     "why": "0,80 × 0,50 = 0,40; rendemen tahap dikalikan."
+    },
+    {
+     "text": "Jika 1 mol zat awal menghasilkan 1 mol zat antara dan 1 mol zat antara menghasilkan 2 mol produk akhir (rendemen 100%), maka 3 mol zat awal menghasilkan 6 mol produk akhir.",
+     "truth": true,
+     "atom": "kim.stoikiometri.reaksi_berurutan",
+     "why": "Rasio mol berantai: 1 x 2 = 2 mol produk per mol zat awal."
+    },
+    {
+     "text": "Jika tahap 1 memiliki rendemen 60% dan tahap 2 memiliki rendemen 100%, rendemen total sintesis itu 100%.",
+     "truth": false,
+     "atom": "kim.stoikiometri.reaksi_berurutan",
+     "why": "Tahap ke-2 hanya bekerja pada zat antara yang sudah terbentuk; kerugian tahap 1 tidak pulih.",
+     "true_version": "Rendemen total tetap 60%.",
+     "misconception": "Tahap yang sempurna dapat menutup kerugian tahap sebelumnya."
+    }
+   ],
+   "explanation": "Rendemen total adalah hasil kali rendemen tiap tahap, dan mol produk akhir diperoleh dari rasio mol berantai lewat zat antara."
+  },
+  {
+   "id": "kim.stoikiometri.reaksi_berurutan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.reaksi_berurutan"
+   ],
+   "stem": "Sebanyak 16 g belerang (Ar S = 32) diubah menjadi H2SO4 (Mr = 98) lewat tiga tahap berurutan: S + O2 → SO2; 2SO2 + O2 → 2SO3; SO3 + H2O → H2SO4. Rendemen total proses 80%. Massa H2SO4 yang diperoleh adalah ... g.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "49,0",
+     "misconception": "Mengabaikan rendemen total; mengira hasil teoretis sama dengan hasil nyata."
+    },
+    {
+     "text": "24,5",
+     "misconception": "Menganggap 2 mol SO2 hanya menghasilkan 1 mol SO3 dan membagi dua."
+    },
+    {
+     "text": "39,2"
+    },
+    {
+     "text": "25,1",
+     "misconception": "Mengalikan rendemen 80% pada setiap dari tiga tahap (0,8^3)."
+    },
+    {
+     "text": "61,3",
+     "misconception": "Membagi hasil teoretis dengan rendemen, bukan mengalikan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "n S = 16/32 = 0,5 mol; dengan perbandingan 1 : 1 : 1 : 1 teoretis terbentuk 0,5 mol H2SO4 = 49 g. Hasil nyata = 49 × 0,80 = 39,2 g."
+  },
+  {
+   "id": "kim.stoikiometri.reaksi_berurutan.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.reaksi_berurutan"
+   ],
+   "stem": "Sebanyak {m} g belerang (Ar S = 32) diubah menjadi H2SO4 (Mr = 98) lewat dua tahap: S menjadi SO3 (rendemen {ra}%), lalu SO3 + H2O menjadi H2SO4 (rendemen {rb}%). Hitung massa H2SO4 yang diperoleh.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      16,
+      64,
+      0
+     ],
+     "ra": [
+      80,
+      95,
+      0
+     ],
+     "rb": [
+      70,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 32 * 98 * (ra / 100) * (rb / 100)",
+    "steps": [
+     {
+      "text": "n S = {m} / 32",
+      "expr": "m / 32"
+     },
+     {
+      "text": "Massa H2SO4 teoretis = n × 98 (perbandingan S : H2SO4 = 1 : 1)",
+      "expr": "m / 32 * 98"
+     },
+     {
+      "text": "Rendemen total = ({ra}/100) × ({rb}/100)",
+      "expr": "(ra / 100) * (rb / 100)"
+     },
+     {
+      "text": "Massa H2SO4 nyata = teoretis × rendemen total",
+      "expr": "m / 32 * 98 * (ra / 100) * (rb / 100)"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Hubungkan S dengan H2SO4 lewat zat antara SO3 (rasio 1 : 1), hitung massa teoretis, lalu kalikan dengan hasil kali kedua rendemen."
+  },
+  {
+   "id": "kim.stoikiometri.campuran_dua_zat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.campuran_dua_zat"
+   ],
+   "stem": "Sebuah campuran padat NaHCO3 dan Na2CO3 dianalisis dengan pemanasan dan dengan HCl berlebih.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada pemanasan biasa, hanya NaHCO3 dalam campuran yang mengalami penurunan massa; Na2CO3 stabil.",
+     "truth": true,
+     "atom": "kim.stoikiometri.campuran_dua_zat",
+     "why": "NaHCO3 terurai melepas H2O dan CO2, Na2CO3 tidak."
+    },
+    {
+     "text": "Dengan HCl berlebih, 1 mol Na2CO3 menghasilkan 2 mol CO2 karena mengandung dua atom Na.",
+     "truth": false,
+     "atom": "kim.stoikiometri.campuran_dua_zat",
+     "why": "Jumlah CO2 mengikuti jumlah ion karbonat, bukan jumlah Na.",
+     "true_version": "1 mol Na2CO3 menghasilkan 1 mol CO2.",
+     "misconception": "Jumlah gas CO2 sama dengan jumlah atom Na dalam rumus."
+    },
+    {
+     "text": "Komposisi campuran dua zat dapat dihitung dari dua persamaan: satu dari jumlah massa, satu dari data reaksi seperti mol CO2.",
+     "truth": true,
+     "atom": "kim.stoikiometri.campuran_dua_zat",
+     "why": "Dua variabel butuh dua persamaan independen."
+    },
+    {
+     "text": "Pada massa yang sama, NaHCO3 menghasilkan lebih banyak mol CO2 dengan HCl berlebih dibandingkan Na2CO3.",
+     "truth": true,
+     "atom": "kim.stoikiometri.campuran_dua_zat",
+     "why": "Mr NaHCO3 (84) lebih kecil dari Na2CO3 (106), jadi mol per gram lebih besar."
+    }
+   ],
+   "explanation": "Komposisi campuran diperoleh dari sistem dua persamaan; perhatikan zat mana yang ikut bereaksi dan berapa mol gas per mol zat."
+  },
+  {
+   "id": "kim.stoikiometri.campuran_dua_zat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.campuran_dua_zat"
+   ],
+   "stem": "Campuran NaHCO3 dan Na2CO3 bermassa 9,5 g direaksikan dengan HCl berlebih dan menghasilkan 0,10 mol CO2. (Mr NaHCO3 = 84; Na2CO3 = 106.) Massa NaHCO3 dalam campuran adalah ... g.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5,3",
+     "misconception": "Menukar kedua zat: memberi massa Na2CO3 sebagai jawaban."
+    },
+    {
+     "text": "8,4",
+     "misconception": "Menganggap seluruh CO2 berasal dari NaHCO3."
+    },
+    {
+     "text": "2,1",
+     "misconception": "Menghitung dari 0,025 mol NaHCO3 karena salah memakai perbandingan mol."
+    },
+    {
+     "text": "4,2"
+    },
+    {
+     "text": "4,75",
+     "misconception": "Menganggap campuran terdiri dari dua zat dengan massa sama."
+    }
+   ],
+   "answer": "D",
+   "explanation": "x + y = 9,5 dan x/84 + y/106 = 0,10. Substitusi y = 9,5 − x: x(1/84 − 1/106) = 0,10 − 9,5/106, sehingga x = 4,2 g (0,05 mol), y = 5,3 g (0,05 mol)."
+  },
+  {
+   "id": "kim.stoikiometri.campuran_dua_zat.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.campuran_dua_zat"
+   ],
+   "stem": "Sebanyak {m} g campuran NaHCO3 dan Na2CO3 dipanaskan sampai massa konstan. Hanya NaHCO3 yang terurai: 2NaHCO3 → Na2CO3 + H2O + CO2. Massa campuran turun {d} g. Hitung kadar NaHCO3 dalam campuran. (Mr NaHCO3 = 84; H2O = 18; CO2 = 44.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      10,
+      30,
+      1
+     ],
+     "d": [
+      0.5,
+      3.0,
+      1
+     ]
+    },
+    "answer": "d * 168 / 62 / m * 100",
+    "steps": [
+     {
+      "text": "Tiap 2 mol NaHCO3 (168 g) melepas H2O + CO2 = 18 + 44 = 62 g",
+      "expr": "168 / 62"
+     },
+     {
+      "text": "Massa NaHCO3 = {d} × 168 / 62",
+      "expr": "d * 168 / 62"
+     },
+     {
+      "text": "Kadar = massa NaHCO3 / {m} × 100%",
+      "expr": "d * 168 / 62 / m * 100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Penurunan massa seluruhnya berasal dari NaHCO3, dengan 62 g hilang tiap 168 g NaHCO3 yang terurai."
+  },
+  {
+   "id": "kim.stoikiometri.logam_ekivalen_massa.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.logam_ekivalen_massa"
+   ],
+   "stem": "Sebuah logam L bereaksi habis dengan asam klorida berlebih dan melepaskan gas hidrogen. Volume gas diukur pada STP.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ar logam tetap dapat dihitung dari volume H2 walau asam yang dipakai kurang dari yang diperlukan.",
+     "truth": false,
+     "atom": "kim.stoikiometri.logam_ekivalen_massa",
+     "why": "Bila asam kurang, logam tersisa dan H2 hanya mencerminkan jumlah asam.",
+     "true_version": "Asam harus berlebih agar seluruh logam yang ditimbang habis bereaksi.",
+     "misconception": "Volume H2 selalu mencerminkan seluruh massa logam, berapa pun jumlah asam."
+    },
+    {
+     "text": "Satu mol Mg dan satu mol Al, masing-masing dengan HCl berlebih, menghasilkan volume H2 yang sama.",
+     "truth": false,
+     "atom": "kim.stoikiometri.logam_ekivalen_massa",
+     "why": "Mg (z = 2) menghasilkan 1 mol H2, Al (z = 3) menghasilkan 1,5 mol H2.",
+     "true_version": "Al menghasilkan 1,5 kali volume H2 yang dihasilkan Mg dari jumlah mol logam yang sama.",
+     "misconception": "Volume H2 hanya bergantung pada jumlah mol logam, bukan valensinya."
+    },
+    {
+     "text": "Untuk logam bervalensi z, jumlah mol H2 yang terbentuk sama dengan z/2 kali jumlah mol logam.",
+     "truth": true,
+     "atom": "kim.stoikiometri.logam_ekivalen_massa",
+     "why": "Tiap atom logam melepas z elektron; satu H2 menerima 2 elektron."
+    },
+    {
+     "text": "Satu mol logam natrium menghasilkan 1 mol H2 dengan asam berlebih, sama seperti satu mol logam lain.",
+     "truth": false,
+     "atom": "kim.stoikiometri.logam_ekivalen_massa",
+     "why": "Natrium bervalensi 1, sehingga hanya setengah mol H2 per mol logam.",
+     "true_version": "1 mol Na menghasilkan 0,5 mol H2.",
+     "misconception": "Setiap mol logam selalu menghasilkan 1 mol H2."
+    }
+   ],
+   "explanation": "Mol H2 = (z/2) × mol logam, sehingga valensi harus diketahui, dan asam harus berlebih agar seluruh logam bereaksi."
+  },
+  {
+   "id": "kim.stoikiometri.logam_ekivalen_massa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.logam_ekivalen_massa"
+   ],
+   "stem": "Sebanyak 5,4 g logam L bervalensi 3 bereaksi habis dengan asam berlebih dan menghasilkan 6,72 L H2 pada STP. Ar logam L adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "27"
+    },
+    {
+     "text": "9",
+     "misconception": "Menganggap logam bervalensi 1 sehingga n logam = 2 × n H2."
+    },
+    {
+     "text": "12",
+     "misconception": "Memakai kebalikan perbandingan mol (L : H2 = 3 : 2)."
+    },
+    {
+     "text": "18",
+     "misconception": "Menganggap 1 mol logam menghasilkan 1 mol H2."
+    },
+    {
+     "text": "54",
+     "misconception": "Membagi mol H2 dengan 3 padahal seharusnya dikali 2/3."
+    }
+   ],
+   "answer": "A",
+   "explanation": "n H2 = 6,72/22,4 = 0,30 mol; n L = 0,30 × 2/3 = 0,20 mol; Ar = 5,4/0,20 = 27."
+  },
+  {
+   "id": "kim.stoikiometri.logam_ekivalen_massa.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.logam_ekivalen_massa"
+   ],
+   "stem": "Sebanyak {m} g logam divalen L bereaksi habis dengan HCl berlebih: L + 2HCl → LCl2 + H2. Gas H2 yang dihasilkan bervolume {V} L pada STP (22,4 L/mol). Hitung Ar logam L.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1.0,
+      2.0,
+      1
+     ],
+     "V": [
+      0.7,
+      1.0,
+      2
+     ]
+    },
+    "answer": "m / (V / 22.4)",
+    "steps": [
+     {
+      "text": "n H2 = {V} / 22,4",
+      "expr": "V / 22.4"
+     },
+     {
+      "text": "n L = n H2 (perbandingan 1 : 1)",
+      "expr": "V / 22.4"
+     },
+     {
+      "text": "Ar = {m} / n L",
+      "expr": "m / (V / 22.4)"
+     }
+    ],
+    "unit": "g/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Logam divalen menghasilkan H2 satu mol per mol logam, jadi Ar = massa logam dibagi mol H2."
+  },
+  {
+   "id": "kim.stoikiometri.penurunan_massa_pemanasan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.penurunan_massa_pemanasan"
+   ],
+   "stem": "Sampel batu kapur (CaCO3 dengan pengotor yang tidak terurai) dipanaskan kuat sampai massa konstan menurut CaCO3 → CaO + CO2.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pemanasan 10 g CaCO3 murni sampai terurai sempurna meninggalkan 5,6 g CaO.",
+     "truth": true,
+     "atom": "kim.stoikiometri.penurunan_massa_pemanasan",
+     "why": "10 g = 0,1 mol; CaO 0,1 × 56 = 5,6 g."
+    },
+    {
+     "text": "Pemanasan cukup dihentikan begitu massa padatan mulai turun; massa tidak perlu konstan.",
+     "truth": false,
+     "atom": "kim.stoikiometri.penurunan_massa_pemanasan",
+     "why": "Selama belum konstan, penguraian belum selesai dan selisih belum mewakili seluruh CaCO3.",
+     "true_version": "Pemanasan dilanjutkan sampai massa konstan.",
+     "misconception": "Penguraian selesai begitu massa mulai berkurang."
+    },
+    {
+     "text": "Selisih massa sebelum dan sesudah pemanasan sama dengan massa CO2 yang lepas.",
+     "truth": true,
+     "atom": "kim.stoikiometri.penurunan_massa_pemanasan",
+     "why": "Hukum kekekalan massa: massa padatan berkurang sebesar gas yang keluar."
+    },
+    {
+     "text": "Kadar CaCO3 dalam sampel sama dengan (massa yang hilang ÷ massa sampel) × 100%.",
+     "truth": false,
+     "atom": "kim.stoikiometri.penurunan_massa_pemanasan",
+     "why": "Massa yang hilang adalah CO2, bukan CaCO3; harus dikonversi dengan 100/44.",
+     "true_version": "Kadar = (massa hilang × 100/44) ÷ massa sampel × 100%.",
+     "misconception": "Massa yang hilang sama dengan massa CaCO3 yang bereaksi."
+    }
+   ],
+   "explanation": "Selisih massa = massa CO2, lalu dikonversi ke massa karbonat lewat perbandingan Mr; syaratnya penguraian tuntas dan pengotor inert."
+  },
+  {
+   "id": "kim.stoikiometri.penurunan_massa_pemanasan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.penurunan_massa_pemanasan"
+   ],
+   "stem": "Sebanyak 25,0 g batu kapur (CaCO3 dan pengotor inert) dipanaskan sampai massa konstan; massanya turun 8,8 g. Kadar CaCO3 dalam batu kapur itu adalah ... (Mr CaCO3 = 100; CO2 = 44)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "35,2%",
+     "misconception": "Menganggap massa yang hilang adalah massa CaCO3."
+    },
+    {
+     "text": "20,0%",
+     "misconception": "Memberikan kadar pengotor, bukan kadar CaCO3."
+    },
+    {
+     "text": "64,8%",
+     "misconception": "Menganggap massa residu sebagai massa CaCO3."
+    },
+    {
+     "text": "44,8%",
+     "misconception": "Menghitung massa CaO (0,2 × 56) sebagai massa CaCO3."
+    },
+    {
+     "text": "80,0%"
+    }
+   ],
+   "answer": "E",
+   "explanation": "n CO2 = 8,8/44 = 0,20 mol = n CaCO3, massa CaCO3 = 20 g, kadar = 20/25 × 100% = 80%."
+  },
+  {
+   "id": "kim.stoikiometri.penurunan_massa_pemanasan.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.penurunan_massa_pemanasan"
+   ],
+   "stem": "Sebanyak {m} g batu kapur (CaCO3 dan pengotor inert) dipanaskan sampai massa konstan. Massa padatan berkurang {L} g karena CaCO3 → CaO + CO2. Hitung kadar CaCO3 dalam batu kapur. (Mr CaCO3 = 100; CO2 = 44)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      10,
+      20,
+      1
+     ],
+     "L": [
+      1.5,
+      4.0,
+      1
+     ]
+    },
+    "answer": "L / 44 * 100 / m * 100",
+    "steps": [
+     {
+      "text": "n CO2 = {L} / 44 (sama dengan n CaCO3)",
+      "expr": "L / 44"
+     },
+     {
+      "text": "Massa CaCO3 = n × 100",
+      "expr": "L / 44 * 100"
+     },
+     {
+      "text": "Kadar = massa CaCO3 / {m} × 100%",
+      "expr": "L / 44 * 100 / m * 100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Massa yang hilang adalah CO2; mol CO2 sama dengan mol CaCO3, lalu dikonversi ke massa dan dibagi massa sampel."
+  },
+  {
+   "id": "kim.stoikiometri.gravimetri_endapan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.gravimetri_endapan"
+   ],
+   "stem": "Kadar sulfat atau klorida dalam suatu sampel ditentukan dengan mengendapkannya sebagai BaSO4 atau AgCl lalu menimbang endapannya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satu mol CaCl2 dalam sampel menghasilkan 1 mol endapan AgCl dengan Ag+ berlebih.",
+     "truth": false,
+     "atom": "kim.stoikiometri.gravimetri_endapan",
+     "why": "CaCl2 mengandung dua ion Cl-.",
+     "true_version": "1 mol CaCl2 menghasilkan 2 mol AgCl.",
+     "misconception": "Satu satuan rumus garam klorida selalu memberi satu mol AgCl."
+    },
+    {
+     "text": "Dari 2,33 g endapan BaSO4 (Mr 233) diperoleh 0,010 mol ion sulfat.",
+     "truth": true,
+     "atom": "kim.stoikiometri.gravimetri_endapan",
+     "why": "2,33/233 = 0,010 mol BaSO4; satu SO4 2- per BaSO4."
+    },
+    {
+     "text": "Kadar zat dalam sampel sama dengan massa endapan dibagi massa sampel dikali 100%.",
+     "truth": false,
+     "atom": "kim.stoikiometri.gravimetri_endapan",
+     "why": "Endapan mengandung bagian lain (misalnya Ag+ pada AgCl); harus dikonversi ke zat yang dicari lewat mol.",
+     "true_version": "Kadar = (massa zat yang dicari dari konversi mol endapan) / massa sampel × 100%.",
+     "misconception": "Massa endapan sama dengan massa zat yang dicari."
+    },
+    {
+     "text": "Endapan perlu dicuci dan dikeringkan sampai massa konstan sebelum ditimbang agar massanya mencerminkan zat murni.",
+     "truth": true,
+     "atom": "kim.stoikiometri.gravimetri_endapan",
+     "why": "Pengotor atau air yang menempel membuat massa endapan terlalu besar."
+    }
+   ],
+   "explanation": "Konversi massa endapan ke mol, ke mol zat yang dicari lewat perbandingan rumus, lalu ke massa dan kadar."
+  },
+  {
+   "id": "kim.stoikiometri.gravimetri_endapan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.gravimetri_endapan"
+   ],
+   "stem": "Sebanyak 2,00 g sampel mengandung Na2SO4 dan pengotor inert dilarutkan, lalu ion sulfatnya diendapkan sempurna sebagai BaSO4 dengan BaCl2 berlebih. Endapan kering bermassa 2,33 g. Kadar Na2SO4 dalam sampel adalah ... (Mr BaSO4 = 233; Na2SO4 = 142)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "29,0%",
+     "misconception": "Memberikan persentase pengotor, bukan kadar Na2SO4."
+    },
+    {
+     "text": "71,0%"
+    },
+    {
+     "text": "35,5%",
+     "misconception": "Mengira 2 mol BaSO4 diperlukan untuk tiap mol Na2SO4."
+    },
+    {
+     "text": "48,0%",
+     "misconception": "Memakai massa ion SO4 2- (0,010 mol × 96) sebagai massa Na2SO4."
+    },
+    {
+     "text": "116,5%",
+     "misconception": "Membagi massa endapan langsung dengan massa sampel."
+    }
+   ],
+   "answer": "B",
+   "explanation": "n BaSO4 = 2,33/233 = 0,010 mol = n Na2SO4; massa = 0,010 × 142 = 1,42 g; kadar = 1,42/2,00 × 100% = 71,0%."
+  },
+  {
+   "id": "kim.stoikiometri.gravimetri_endapan.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.gravimetri_endapan"
+   ],
+   "stem": "Sebanyak {m} g sampel garam dapur (NaCl dengan pengotor yang tidak mengandung klorida) dilarutkan dan diberi AgNO3 berlebih. Endapan AgCl dikeringkan, massanya {p} g. Hitung kadar NaCl dalam sampel. (Mr AgCl = 143,5; NaCl = 58,5)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1.0,
+      2.0,
+      2
+     ],
+     "p": [
+      0.5,
+      2.0,
+      2
+     ]
+    },
+    "answer": "p / 143.5 * 58.5 / m * 100",
+    "steps": [
+     {
+      "text": "n AgCl = {p} / 143,5 (sama dengan n NaCl)",
+      "expr": "p / 143.5"
+     },
+     {
+      "text": "Massa NaCl = n × 58,5",
+      "expr": "p / 143.5 * 58.5"
+     },
+     {
+      "text": "Kadar = massa NaCl / {m} × 100%",
+      "expr": "p / 143.5 * 58.5 / m * 100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Tiap mol AgCl berasal dari satu mol Cl- (satu mol NaCl); konversi ke massa NaCl lalu bagi dengan massa sampel."
+  },
+  {
+   "id": "kim.stoikiometri.hukum_volume_gas_reaksi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.hukum_volume_gas_reaksi"
+   ],
+   "stem": "Reaksi 2H2(g) + O2(g) → 2H2O(g) berlangsung sempurna, semua gas diukur pada suhu dan tekanan yang sama.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembakaran 10 L O2 dengan H2 yang cukup menghasilkan 20 L uap air.",
+     "truth": true,
+     "atom": "kim.stoikiometri.hukum_volume_gas_reaksi",
+     "why": "O2 : H2O = 1 : 2."
+    },
+    {
+     "text": "Perbandingan massa H2 dan O2 yang bereaksi adalah 2 : 1.",
+     "truth": false,
+     "atom": "kim.stoikiometri.hukum_volume_gas_reaksi",
+     "why": "Koefisien menunjukkan perbandingan mol atau volume, bukan massa.",
+     "true_version": "Perbandingan massa H2 : O2 = 4 : 32 = 1 : 8.",
+     "misconception": "Perbandingan koefisien sama dengan perbandingan massa."
+    },
+    {
+     "text": "Bila 20 mL H2 dan 10 mL O2 habis bereaksi, volume gas sesudah reaksi (T dan P sama) 20 mL.",
+     "truth": true,
+     "atom": "kim.stoikiometri.hukum_volume_gas_reaksi",
+     "why": "Sebelum 30 mL; sesudah 20 mL uap air, volume berkurang."
+    },
+    {
+     "text": "Pembakaran sempurna 20 mL H2 memerlukan 10 mL O2.",
+     "truth": true,
+     "atom": "kim.stoikiometri.hukum_volume_gas_reaksi",
+     "why": "Perbandingan koefisien H2 : O2 = 2 : 1."
+    }
+   ],
+   "explanation": "Pada P dan T sama, perbandingan volume gas sama dengan perbandingan koefisien, sedangkan perbandingan massa harus dihitung dengan Mr."
+  },
+  {
+   "id": "kim.stoikiometri.hukum_volume_gas_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.hukum_volume_gas_reaksi"
+   ],
+   "stem": "Pada suhu dan tekanan yang sama, 10 mL gas X2 bereaksi sempurna dengan 30 mL gas Y2 menghasilkan 20 mL gas Z. Rumus Z adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "XY",
+     "misconception": "Mengira perbandingan reaksi 1 : 1."
+    },
+    {
+     "text": "X2Y3",
+     "misconception": "Tidak membagi jumlah atom dengan koefisien Z (2)."
+    },
+    {
+     "text": "XY3"
+    },
+    {
+     "text": "XY2",
+     "misconception": "Menyederhanakan rasio 1 : 3 : 2 menjadi X : Y = 1 : 2 tanpa menyetarakan atom."
+    },
+    {
+     "text": "X3Y",
+     "misconception": "Menukar posisi koefisien X2 dan Y2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Perbandingan volume 10 : 30 : 20 = 1 : 3 : 2, jadi X2 + 3Y2 → 2Z. Pada kedua sisi: 2 atom X dan 6 atom Y, sehingga 2Z = X2Y6 dan Z = XY3."
+  },
+  {
+   "id": "kim.stoikiometri.hukum_volume_gas_reaksi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.hukum_volume_gas_reaksi"
+   ],
+   "stem": "Pada suhu dan tekanan yang sama berlangsung N2(g) + 3H2(g) → 2NH3(g). Berapa liter gas H2 yang diperlukan agar terbentuk {V} L gas NH3?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      4,
+      20,
+      1
+     ]
+    },
+    "answer": "V * 3 / 2",
+    "steps": [
+     {
+      "text": "Perbandingan koefisien H2 : NH3 = 3 : 2",
+      "expr": "3 / 2"
+     },
+     {
+      "text": "V(H2) = {V} L × 3/2",
+      "expr": "V * 3 / 2"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Volume gas sebanding dengan koefisien: V(H2) = (3/2) × V(NH3)."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_hidrokarbon_dari_volume.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.rumus_hidrokarbon_dari_volume"
+   ],
+   "stem": "Suatu hidrokarbon CxHy dibakar sempurna dengan oksigen; semua gas diukur pada suhu dan tekanan yang sama.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Volume CO2 yang terbentuk dibagi volume hidrokarbon yang dibakar sama dengan x, jumlah atom C dalam rumusnya.",
+     "truth": true,
+     "atom": "kim.stoikiometri.rumus_hidrokarbon_dari_volume",
+     "why": "Koefisien CO2 = x, dan volume sebanding koefisien."
+    },
+    {
+     "text": "Jumlah atom H (y) sama dengan volume uap air yang terbentuk dibagi volume hidrokarbon.",
+     "truth": false,
+     "atom": "kim.stoikiometri.rumus_hidrokarbon_dari_volume",
+     "why": "Koefisien H2O adalah y/2, jadi y = 2 × rasio.",
+     "true_version": "y = 2 × (volume uap air / volume hidrokarbon).",
+     "misconception": "Koefisien H2O sama dengan y."
+    },
+    {
+     "text": "Pada pembakaran sempurna asetilena (C2H2), volume CO2 yang terbentuk sama dengan volume O2 yang terpakai.",
+     "truth": false,
+     "atom": "kim.stoikiometri.rumus_hidrokarbon_dari_volume",
+     "why": "C2H2 + 2,5 O2 → 2CO2 + H2O; O2 terpakai lebih banyak dari CO2.",
+     "true_version": "Dari 1 mL C2H2 terpakai 2,5 mL O2 dan terbentuk 2 mL CO2.",
+     "misconception": "Rasio CO2 : O2 selalu 1 : 1 pada pembakaran hidrokarbon."
+    },
+    {
+     "text": "Pembakaran sempurna 1 mL gas etena (C2H4) memerlukan 3 mL gas oksigen.",
+     "truth": true,
+     "atom": "kim.stoikiometri.rumus_hidrokarbon_dari_volume",
+     "why": "C2H4 + 3O2 → 2CO2 + 2H2O."
+    }
+   ],
+   "explanation": "Rasio volume CO2 memberi x, rasio O2 terpakai memberi x + y/4, dan rasio uap air memberi y/2."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_hidrokarbon_dari_volume.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.rumus_hidrokarbon_dari_volume"
+   ],
+   "stem": "Sebanyak 10 mL gas hidrokarbon CxHy dibakar dengan 70 mL O2 (berlebih). Setelah reaksi dan uap air diembunkan, tersisa 50 mL gas. Setelah dialirkan melalui larutan KOH, volume gas menjadi 20 mL. Semua gas diukur pada suhu dan tekanan yang sama. Rumus hidrokarbon itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C2H6",
+     "misconception": "Mengira CO2 = 20 mL (volume sisa akhir), jadi x = 2."
+    },
+    {
+     "text": "C3H4",
+     "misconception": "Memakai O2 terpakai = x + y/2 (lupa bahwa tiap H2O hanya butuh setengah O2)."
+    },
+    {
+     "text": "C3H6",
+     "misconception": "Menganggap volume H2O sama dengan volume CO2."
+    },
+    {
+     "text": "C3H8"
+    },
+    {
+     "text": "C4H8",
+     "misconception": "Menghitung CO2 sebagai 70 − 30 = 40 mL."
+    }
+   ],
+   "answer": "D",
+   "explanation": "CO2 = 50 − 20 = 30 mL, x = 3. O2 sisa 20 mL, jadi O2 terpakai = 50 mL, rasio 5 = 3 + y/4, y = 8. Rumus C3H8."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_hidrokarbon_dari_volume.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.rumus_hidrokarbon_dari_volume"
+   ],
+   "stem": "Sebanyak {v} mL gas hidrokarbon CxHy dibakar sempurna dengan O2 berlebih. Terbentuk CO2 sebanyak 3 kali volume hidrokarbon dan uap air 4 kali volume hidrokarbon (semua pada T dan P sama). Berapa mL O2 yang terpakai?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "v": [
+      10,
+      40,
+      0
+     ]
+    },
+    "answer": "v * 5",
+    "steps": [
+     {
+      "text": "x = 3 (rasio CO2) dan y = 2 × 4 = 8, jadi hidrokarbon C3H8",
+      "expr": "3"
+     },
+     {
+      "text": "O2 per volume hidrokarbon = x + y/4 = 3 + 8/4",
+      "expr": "3 + 8 / 4"
+     },
+     {
+      "text": "V(O2) = {v} mL × 5",
+      "expr": "v * 5"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari rasio CO2 dan uap air diperoleh C3H8; O2 terpakai 5 kali volume hidrokarbon (C3H8 + 5O2 → 3CO2 + 4H2O)."
+  },
+  {
+   "id": "kim.stoikiometri.ekivalen_dan_valensi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.ekivalen_dan_valensi"
+   ],
+   "stem": "Konsep ekivalen dipakai dalam perhitungan reaksi asam-basa dan redoks.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada titik setara penetralan, jumlah ekivalen asam sama dengan jumlah ekivalen basa.",
+     "truth": true,
+     "atom": "kim.stoikiometri.ekivalen_dan_valensi",
+     "why": "Satu ekivalen asam tepat menetralkan satu ekivalen basa."
+    },
+    {
+     "text": "Massa ekivalen Al(OH)3 (Mr 78) yang dinetralkan sempurna menjadi Al3+ adalah 26 g/ek.",
+     "truth": true,
+     "atom": "kim.stoikiometri.ekivalen_dan_valensi",
+     "why": "Valensi = 3 OH-, 78/3 = 26."
+    },
+    {
+     "text": "Massa ekivalen suatu zat selalu tetap, tidak bergantung pada reaksi yang dialaminya.",
+     "truth": false,
+     "atom": "kim.stoikiometri.ekivalen_dan_valensi",
+     "why": "Valensi berubah bila produk berbeda, misalnya KMnO4 menerima 5 e dalam asam tetapi 3 e dalam suasana netral.",
+     "true_version": "Massa ekivalen bergantung pada reaksi (valensi) yang dialami zat.",
+     "misconception": "Massa ekivalen adalah sifat tetap zat seperti Mr."
+    },
+    {
+     "text": "Dalam reaksi redoks, valensi suatu zat ditentukan oleh jumlah elektron yang dilepas atau diterima per satuan rumus.",
+     "truth": true,
+     "atom": "kim.stoikiometri.ekivalen_dan_valensi",
+     "why": "Satu ekivalen redoks sama dengan 1 mol elektron."
+    }
+   ],
+   "explanation": "Ekivalen adalah ukuran kemampuan bereaksi: 1 ekivalen = 1 mol H+ atau 1 mol elektron, dan valensi menentukan nilainya."
+  },
+  {
+   "id": "kim.stoikiometri.ekivalen_dan_valensi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.ekivalen_dan_valensi"
+   ],
+   "stem": "Massa ekivalen H3PO4 (Mr = 98) yang dinetralkan sempurna oleh NaOH menjadi Na3PO4 adalah ... g/ek.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "98,0",
+     "misconception": "Mengira valensi 1 sehingga massa ekivalen sama dengan Mr."
+    },
+    {
+     "text": "32,7"
+    },
+    {
+     "text": "49,0",
+     "misconception": "Menganggap hanya 2 H+ yang dinetralkan."
+    },
+    {
+     "text": "24,5",
+     "misconception": "Menghitung valensi 4 (jumlah semua atom H dan P)."
+    },
+    {
+     "text": "196",
+     "misconception": "Mengalikan Mr dengan valensi, bukan membaginya."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Penetralan menjadi PO4 3- melepas 3 H+, jadi valensi 3 dan massa ekivalen = 98/3 = 32,7 g/ek."
+  },
+  {
+   "id": "kim.stoikiometri.ekivalen_dan_valensi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.ekivalen_dan_valensi"
+   ],
+   "stem": "Massa ekivalen KMnO4 (Mr = 158) sebagai oksidator dalam suasana asam (MnO4- → Mn2+) adalah ... g/ek.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "158",
+     "misconception": "Menganggap valensi 1 karena hanya ada 1 ion K+."
+    },
+    {
+     "text": "52,7",
+     "misconception": "Memakai perubahan 3 elektron (MnO4- menjadi MnO2, suasana netral)."
+    },
+    {
+     "text": "79,0",
+     "misconception": "Memakai perubahan 2 elektron."
+    },
+    {
+     "text": "31,6"
+    },
+    {
+     "text": "39,5",
+     "misconception": "Memakai 4 elektron (selisih bilangan oksidasi dihitung salah)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Mn berubah dari +7 menjadi +2, menerima 5 elektron, valensi 5. Massa ekivalen = 158/5 = 31,6 g/ek."
+  },
+  {
+   "id": "kim.stoikiometri.stoikiometri_industri.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.stoikiometri_industri"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang neraca massa pabrik dengan daur ulang.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Adanya daur ulang menaikkan konversi per lintasan dalam reaktor.",
+     "truth": false,
+     "atom": "kim.stoikiometri.stoikiometri_industri",
+     "why": "Konversi per lintasan ditentukan oleh kondisi reaktor (suhu, tekanan, waktu tinggal), bukan oleh daur ulang. Daur ulang menaikkan konversi keseluruhan.",
+     "true_version": "Daur ulang menaikkan konversi keseluruhan, sedangkan konversi per lintasan ditentukan oleh reaktor.",
+     "misconception": "Daur ulang membuat reaktor mengubah lebih banyak pereaksi dalam sekali lintasan."
+    },
+    {
+     "text": "Jika batas sistem diambil mengelilingi seluruh pabrik, aliran daur ulang tidak melintasi batas itu sehingga tidak muncul dalam neraca keseluruhan.",
+     "truth": true,
+     "atom": "kim.stoikiometri.stoikiometri_industri",
+     "why": "Daur ulang hanya berputar di dalam pabrik; ia muncul pada neraca reaktor atau pencampur saja."
+    },
+    {
+     "text": "Memperbesar aliran purge selalu menambah jumlah produk yang dihasilkan.",
+     "truth": false,
+     "atom": "kim.stoikiometri.stoikiometri_industri",
+     "why": "Purge membuang inert sekaligus sebagian pereaksi yang belum bereaksi, sehingga pereaksi hilang dan produk tidak bertambah.",
+     "true_version": "Purge dibutuhkan untuk membuang inert, tetapi memperbesarnya membuang lebih banyak pereaksi dan tidak menambah produk.",
+     "misconception": "Membuang lebih banyak gas dari loop berarti reaksi berjalan lebih banyak."
+    },
+    {
+     "text": "Pada keadaan tunak tanpa akumulasi, massa seluruh umpan segar yang masuk pabrik sama dengan massa seluruh produk, purge, dan limbah yang keluar.",
+     "truth": true,
+     "atom": "kim.stoikiometri.stoikiometri_industri",
+     "why": "Hukum kekekalan massa untuk batas seluruh pabrik pada keadaan tunak."
+    }
+   ],
+   "explanation": "Gunakan batas sistem yang tepat: seluruh pabrik untuk neraca keseluruhan, reaktor untuk umpan reaktor."
+  },
+  {
+   "id": "kim.stoikiometri.stoikiometri_industri.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.stoikiometri_industri"
+   ],
+   "stem": "Sebuah reaktor mengubah 25% pereaksi A menjadi produk dalam satu lintasan. A yang tidak bereaksi dipisahkan sempurna dan didaur ulang seluruhnya; tidak ada purge dan tidak ada inert. Berapa konversi keseluruhan A pada pabrik ini?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "25%",
+     "misconception": "Konversi keseluruhan sama dengan konversi per lintasan."
+    },
+    {
+     "text": "100%"
+    },
+    {
+     "text": "75%",
+     "misconception": "Konversi keseluruhan adalah bagian yang tidak bereaksi pada satu lintasan (1 − 0,25)."
+    },
+    {
+     "text": "50%",
+     "misconception": "Daur ulang hanya menggandakan konversi 25% menjadi 50%."
+    },
+    {
+     "text": "Tidak dapat ditentukan tanpa laju daur ulang",
+     "misconception": "Konversi keseluruhan bergantung pada banyaknya daur ulang."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tanpa purge dan dengan pemisahan sempurna, A hanya bisa keluar sebagai produk. Pada keadaan tunak seluruh A segar akhirnya bereaksi, jadi konversi keseluruhan 100%."
+  },
+  {
+   "id": "kim.stoikiometri.stoikiometri_industri.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.stoikiometri_industri"
+   ],
+   "stem": "Dalam suatu proses, umpan segar mengandung sedikit gas inert yang tidak bereaksi dan tidak ikut produk. Seluruh gas sisa didaur ulang, dan tidak ada aliran lain yang membawa inert keluar. Apa yang terjadi pada keadaan tunak?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Inert menumpuk terus dalam loop sehingga keadaan tunak tidak tercapai tanpa purge"
+    },
+    {
+     "text": "Inert terurai menjadi pereaksi lagi di reaktor",
+     "misconception": "Inert yang didaur ulang akan terurai menjadi pereaksi."
+    },
+    {
+     "text": "Inert keluar bersama produk dalam jumlah yang sama dengan masuknya",
+     "misconception": "Pemisahan produk otomatis membawa semua inert."
+    },
+    {
+     "text": "Inert tidak berpengaruh karena tidak bereaksi",
+     "misconception": "Zat yang tidak bereaksi tidak memengaruhi neraca massa."
+    },
+    {
+     "text": "Konversi per lintasan naik karena inert menjadi katalis",
+     "misconception": "Inert dalam loop berfungsi sebagai katalis."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Inert tidak terpakai dan tidak punya jalan keluar, sehingga jumlahnya dalam loop terus bertambah. Karena itu dibuat purge: pada keadaan tunak laju inert masuk = laju inert keluar lewat purge."
+  },
+  {
+   "id": "kim.stoikiometri.stoikiometri_industri.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.stoikiometri_industri"
+   ],
+   "stem": "Pabrik amonia memakai umpan segar N₂ sebanyak {m} kg/jam. Reaktor mengubah N₂ menjadi NH₃ (N₂ + 3H₂ → 2NH₃) dengan konversi 25% per lintasan. Sisa gas dipisahkan sempurna dan didaur ulang seluruhnya, tanpa purge. Berapa kg NH₃ yang dihasilkan per jam? (Mr N₂ = 28; Mr NH₃ = 17)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      140,
+      560,
+      0
+     ]
+    },
+    "answer": "m / 28 * 2 * 17",
+    "steps": [
+     {
+      "text": "Tanpa purge, seluruh N₂ segar akhirnya bereaksi: n(N₂) = {m} / 28 kmol/jam",
+      "expr": "m / 28"
+     },
+     {
+      "text": "n(NH₃) = 2 × n(N₂) (perbandingan koefisien 2 : 1)",
+      "expr": "m / 28 * 2"
+     },
+     {
+      "text": "Massa NH₃ = n × 17",
+      "expr": "m / 28 * 2 * 17"
+     }
+    ],
+    "unit": "kg/jam",
+    "tolerance": 0.01
+   },
+   "explanation": "Konversi 25% per lintasan tidak memengaruhi hasil keseluruhan karena sisa N₂ terus didaur ulang. Semua N₂ segar menjadi NH₃: massa NH₃ = (m/28) × 2 × 17."
+  },
+  {
+   "id": "kim.stoikiometri.stoikiometri_industri.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.stoikiometri_industri"
+   ],
+   "stem": "Pada pabrik yang sama (konversi N₂ per lintasan {x}%, sisa N₂ didaur ulang seluruhnya, tanpa purge), umpan segar N₂ adalah {m} kg/jam. Berapa kg/jam N₂ yang didaur ulang? (Tinjau hanya N₂.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      100,
+      400,
+      0
+     ],
+     "x": [
+      20,
+      40,
+      0
+     ]
+    },
+    "answer": "m * (100 / x - 1)",
+    "steps": [
+     {
+      "text": "Pada keadaan tunak N₂ yang bereaksi per jam = umpan segar = {m} kg/jam",
+      "expr": "m"
+     },
+     {
+      "text": "Umpan ke reaktor = N₂ bereaksi / konversi per lintasan = {m} / ({x}/100)",
+      "expr": "m * 100 / x"
+     },
+     {
+      "text": "Daur ulang = umpan reaktor − umpan segar",
+      "expr": "m * 100 / x - m"
+     }
+    ],
+    "unit": "kg/jam",
+    "tolerance": 0.01
+   },
+   "explanation": "N₂ yang bereaksi dalam reaktor sama dengan umpan segar (tanpa purge). Umpan reaktor = umpan segar / konversi per lintasan, dan daur ulang adalah selisih umpan reaktor dengan umpan segar."
+  },
+  {
+   "id": "kim.stoikiometri.stoikiometri_industri.06",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.stoikiometri_industri"
+   ],
+   "stem": "Umpan segar suatu loop sintesis sebanyak {F} kmol/jam mengandung {f}% mol argon (inert). Agar tunak, sebagian gas dibuang sebagai purge yang mengandung {y}% mol argon. Berapa kmol/jam laju purge?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "F": [
+      80,
+      200,
+      0
+     ],
+     "f": [
+      0.5,
+      2.0,
+      1
+     ],
+     "y": [
+      4,
+      8,
+      0
+     ]
+    },
+    "answer": "F * f / y",
+    "steps": [
+     {
+      "text": "Argon masuk = {F} × {f}/100 kmol/jam",
+      "expr": "F * f / 100"
+     },
+     {
+      "text": "Pada keadaan tunak argon keluar = argon masuk, dan argon keluar = purge × {y}/100",
+      "expr": "F * f / 100"
+     },
+     {
+      "text": "Laju purge = argon masuk / ({y}/100)",
+      "expr": "F * f / y"
+     }
+    ],
+    "unit": "kmol/jam",
+    "tolerance": 0.01
+   },
+   "explanation": "Argon tidak bereaksi, jadi laju argon masuk harus sama dengan laju argon yang keluar lewat purge. Laju purge = (F × f) / y."
+  },
+  {
+   "id": "kim.stoikiometri.stoikiometri_industri.07",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.stoikiometri_industri"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang bijih tak murni dan pemurnian bertahap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bijih yang berkadar 80% suatu senyawa hanya 80% massanya yang dihitung sebagai pereaksi dalam perhitungan stoikiometri.",
+     "truth": true,
+     "atom": "kim.stoikiometri.stoikiometri_industri",
+     "why": "Sisa 20% adalah pengotor yang tidak ikut bereaksi."
+    },
+    {
+     "text": "Bila tiap tahap pemurnian hanya memperoleh kembali 90% zat target, makin banyak tahap makin kecil perolehan akhir.",
+     "truth": true,
+     "atom": "kim.stoikiometri.stoikiometri_industri",
+     "why": "Faktor 0,9 dikalikan pada tiap tahap, sehingga hasil akhir terus turun."
+    },
+    {
+     "text": "Pengotor inert dalam bijih ikut dihitung sebagai pereaksi karena ikut masuk ke reaktor.",
+     "truth": false,
+     "atom": "kim.stoikiometri.stoikiometri_industri",
+     "why": "Masuk ke reaktor tidak sama dengan bereaksi; pengotor inert tidak mengikuti persamaan reaksi.",
+     "true_version": "Pengotor inert tidak dihitung sebagai pereaksi walaupun masuk ke reaktor.",
+     "misconception": "Semua zat yang masuk ke reaktor dihitung sebagai pereaksi."
+    },
+    {
+     "text": "Bila dua tahap pemurnian berurutan masing-masing mengambil kembali 90% zat target, massa akhir adalah 81% dari massa awal.",
+     "truth": true,
+     "atom": "kim.stoikiometri.stoikiometri_industri",
+     "why": "Perolehan kembali dikalikan: 0,9 × 0,9 = 0,81."
+    }
+   ],
+   "explanation": "Hanya bagian murni yang masuk stoikiometri; perolehan kembali bertahap dikalikan; inert dibuang lewat purge."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_mineral_kompleks.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.rumus_mineral_kompleks"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang menentukan rumus mineral dari data analisis unsur.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Persen massa tiap unsur harus dibagi Ar-nya untuk mendapat perbandingan mol atom.",
+     "truth": true,
+     "atom": "kim.stoikiometri.rumus_mineral_kompleks",
+     "why": "Rumus menyatakan perbandingan atom (mol), bukan perbandingan massa."
+    },
+    {
+     "text": "Bila oksigen tidak dianalisis dan hanya unsur lain yang ada dalam senyawa, persen O dapat dihitung dari 100% dikurangi jumlah persen unsur lain.",
+     "truth": true,
+     "atom": "kim.stoikiometri.rumus_mineral_kompleks",
+     "why": "Total persen massa semua unsur adalah 100%."
+    },
+    {
+     "text": "Dalam menghitung Mr garam hidrat, massa air kristal tidak ikut dijumlahkan.",
+     "truth": false,
+     "atom": "kim.stoikiometri.rumus_mineral_kompleks",
+     "why": "Mr garam hidrat adalah Mr anhidrat ditambah x kali Mr H₂O.",
+     "true_version": "Mr garam hidrat = Mr anhidrat + x × 18.",
+     "misconception": "Air kristal hanya ikut terlarut sehingga massanya tidak dihitung dalam Mr."
+    },
+    {
+     "text": "Bila perbandingan mol terkecil menghasilkan 1 : 1,5, angka 1,5 boleh dibulatkan menjadi 2 sehingga rasionya 1 : 2.",
+     "truth": false,
+     "atom": "kim.stoikiometri.rumus_mineral_kompleks",
+     "why": "1,5 bukan pembulatan wajar; semua angka dikalikan 2 sehingga rasionya 2 : 3.",
+     "true_version": "Rasio 1 : 1,5 dikalikan 2 menjadi 2 : 3.",
+     "misconception": "Pecahan 0,5 boleh dibulatkan ke atas menjadi bilangan bulat."
+    }
+   ],
+   "explanation": "Bagi dengan Ar, sederhanakan ke bilangan bulat dengan mengalikan bila perlu, dan hitung air kristal tersendiri."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_mineral_kompleks.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.rumus_mineral_kompleks"
+   ],
+   "stem": "Analisis suatu mineral memberi 16,9% Mg, 38,0% Al, dan 45,1% O (Ar Mg = 24, Al = 27, O = 16). Rumus empiris mineral ini adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "MgAl₂O₃",
+     "misconception": "Mol O 2,82 dibulatkan ke 3."
+    },
+    {
+     "text": "Mg₂AlO₄",
+     "misconception": "Perbandingan Mg dan Al tertukar."
+    },
+    {
+     "text": "MgAl₂O₄"
+    },
+    {
+     "text": "MgAlO₂",
+     "misconception": "Rasio 1 : 1,41 : 2,82 dibulatkan menjadi 1 : 1 : 2 dengan membuang desimal."
+    },
+    {
+     "text": "MgAl₂O₂",
+     "misconception": "Massa O dibagi 32 (massa O₂), bukan Ar O = 16."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Mol: Mg = 16,9/24 = 0,704; Al = 38,0/27 = 1,41; O = 45,1/16 = 2,82. Dibagi 0,704 menjadi 1 : 2 : 4, jadi MgAl₂O₄."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_mineral_kompleks.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.rumus_mineral_kompleks"
+   ],
+   "stem": "Sebanyak 18,4 g mineral dolomit mengandung 4,0 g Ca dan 2,4 g Mg; sisanya adalah ion karbonat CO₃²⁻ (Ar Ca = 40, Mg = 24; Mr CO₃ = 60). Rumus mineral ini adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CaMg(CO₃)₂"
+    },
+    {
+     "text": "Ca₂Mg(CO₃)₃",
+     "misconception": "Ca dikira dua kali Mg, lalu jumlah karbonat disesuaikan menjadi tiga agar muatan seimbang, tanpa menghitung mol dari massa."
+    },
+    {
+     "text": "CaMgCO₃",
+     "misconception": "Karbonat dihitung sebagai satu gugus karena hanya ada satu jenis anion, padahal molnya dua kali Ca."
+    },
+    {
+     "text": "Ca₂Mg₂(CO₃)₂",
+     "misconception": "Rasio mol Ca : Mg dibuat 2 : 2 dengan mengira tiap unsur dikalikan dua."
+    },
+    {
+     "text": "Ca₂Mg(CO₃)₂",
+     "misconception": "Mol Ca dihitung 0,20 karena Ar Ca dipakai 20."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Mol Ca = 4,0/40 = 0,10; Mg = 2,4/24 = 0,10; karbonat = (18,4 − 4,0 − 2,4)/60 = 12,0/60 = 0,20. Rasio 1 : 1 : 2, jadi CaMg(CO₃)₂."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_mineral_kompleks.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.stoikiometri.rumus_mineral_kompleks"
+   ],
+   "stem": "Sebanyak 4,74 g tawas KAl(SO₄)₂·xH₂O dipanaskan hingga massanya tetap, tersisa 2,58 g garam anhidrat (Mr = 258; Mr H₂O = 18). Nilai x adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "24",
+     "misconception": "Rumus tawas rangkap dua kali, K₂SO₄·Al₂(SO₄)₃·24H₂O, dipakai untuk rumus KAl(SO₄)₂."
+    },
+    {
+     "text": "12"
+    },
+    {
+     "text": "22",
+     "misconception": "Mol anhidrat dihitung dengan Mr garam hidrat 474 bukan 258."
+    },
+    {
+     "text": "0,12",
+     "misconception": "Hanya mol air yang dipakai, tanpa membagi dengan mol anhidrat."
+    },
+    {
+     "text": "216",
+     "misconception": "Massa air dibagi mol anhidrat tanpa dibagi 18."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Air = 4,74 − 2,58 = 2,16 g = 0,12 mol; anhidrat = 2,58/258 = 0,010 mol; x = 0,12/0,010 = 12."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_mineral_kompleks.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.rumus_mineral_kompleks"
+   ],
+   "stem": "Garam rangkap KAl(SO₄)₂·xH₂O mengandung {p}% massa air. Tentukan nilai x (bulatkan ke bilangan bulat). (Ar K = 39, Al = 27, S = 32, O = 16, H = 1)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "p": [
+      45,
+      46,
+      1
+     ]
+    },
+    "answer": "round(258 * p / (100 - p) / 18)",
+    "steps": [
+     {
+      "text": "Mr KAl(SO₄)₂ = 39 + 27 + 2(32 + 64) = 258",
+      "expr": "39 + 27 + 2 * (32 + 4 * 16)"
+     },
+     {
+      "text": "Per 100 g: air = {p} g, mol H₂O = {p}/18",
+      "expr": "p / 18"
+     },
+     {
+      "text": "Anhidrat = 100 − {p} g, mol = (100 − {p})/258",
+      "expr": "(100 - p) / 258"
+     },
+     {
+      "text": "x = mol H₂O / mol anhidrat, dibulatkan",
+      "expr": "round(258 * p / (100 - p) / 18)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "x = mol H₂O : mol anhidrat. Dari persen massa air dan Mr anhidrat 258 diperoleh x mendekati bilangan bulat."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_mineral_kompleks.06",
+   "kind": "calc",
+   "atoms": [
+    "kim.stoikiometri.rumus_mineral_kompleks"
+   ],
+   "stem": "Suatu mineral tembaga-besi sulfida mengandung {a}% Cu dan 30,4% Fe; sisanya belerang. Rumus mineral ini CuFeS_x. Hitung x (bulatkan ke bilangan bulat). (Ar Cu = 63,5; Fe = 56; S = 32)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      34.4,
+      34.8,
+      1
+     ]
+    },
+    "answer": "round(((100 - a - 30.4) / 32) / (a / 63.5))",
+    "steps": [
+     {
+      "text": "Per 100 g: Cu = {a} g, mol Cu = {a}/63,5",
+      "expr": "a / 63.5"
+     },
+     {
+      "text": "S = 100 − {a} − 30,4 g, mol S = S/32",
+      "expr": "(100 - a - 30.4) / 32"
+     },
+     {
+      "text": "x = mol S / mol Cu",
+      "expr": "round(((100 - a - 30.4) / 32) / (a / 63.5))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol Fe = 30,4/56 = 0,543 hampir sama dengan mol Cu, sehingga Fe : Cu = 1 : 1. Nilai x = mol S : mol Cu, mendekati 2 (kalkopirit, CuFeS₂)."
+  },
+  {
+   "id": "kim.stoikiometri.rumus_mineral_kompleks.07",
+   "kind": "bs",
+   "atoms": [
+    "kim.stoikiometri.rumus_mineral_kompleks"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang dolomit CaMg(CO₃)₂ (Ar Ca = 40, Mg = 24, C = 12, O = 16).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Persen massa Ca dan Mg dalam dolomit sama karena keduanya berjumlah satu atom per rumus.",
+     "truth": false,
+     "atom": "kim.stoikiometri.rumus_mineral_kompleks",
+     "why": "Persen massa bergantung pada Ar: Ca = 40/184 ≈ 21,7%, Mg = 24/184 ≈ 13,0%.",
+     "true_version": "Persen massa Ca (≈ 21,7%) lebih besar daripada Mg (≈ 13,0%) karena Ar Ca lebih besar.",
+     "misconception": "Jumlah atom yang sama berarti persen massa sama."
+    },
+    {
+     "text": "Perbandingan mol Ca : Mg : C : O dalam dolomit adalah 1 : 1 : 2 : 6.",
+     "truth": true,
+     "atom": "kim.stoikiometri.rumus_mineral_kompleks",
+     "why": "Satu Ca, satu Mg, dua gugus CO₃ yang memiliki 2 C dan 6 O."
+    },
+    {
+     "text": "Mr CaMg(CO₃)₂ sama dengan 184.",
+     "truth": true,
+     "atom": "kim.stoikiometri.rumus_mineral_kompleks",
+     "why": "40 + 24 + 2 × (12 + 48) = 184."
+    },
+    {
+     "text": "Penulisan CaCO₃·MgCO₃ menyatakan perbandingan atom yang sama dengan CaMg(CO₃)₂.",
+     "truth": true,
+     "atom": "kim.stoikiometri.rumus_mineral_kompleks",
+     "why": "Keduanya memuat 1 Ca, 1 Mg, 2 C, 6 O."
+    }
+   ],
+   "explanation": "Persen massa mengikuti Ar dan jumlah atom; penulisan rangkap tidak mengubah perbandingan atom."
+  }
+ ]
+}

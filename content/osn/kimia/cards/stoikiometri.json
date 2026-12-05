@@ -1,0 +1,208 @@
+{
+ "cards": [
+  {
+   "atom": "kim.stoikiometri.menyetarakan_persamaan",
+   "title": "Menyetarakan persamaan reaksi dengan inspeksi",
+   "body": "Persamaan reaksi setara bila jumlah atom tiap unsur di ruas kiri sama dengan di ruas kanan (kekekalan massa). Yang boleh diubah hanya koefisien, bukan subskrip rumus. Mulai dari unsur yang muncul di satu zat pada tiap ruas, dan setarakan unsur bebas (O₂, H₂) paling akhir. Gugus ion seperti SO₄²⁻ atau OH⁻ yang utuh di kedua ruas dihitung sebagai satu kesatuan. Pecahan boleh dipakai sementara, lalu kalikan agar semua koefisien bulat terkecil.\nContoh: C₂H₆ + O₂ → CO₂ + H₂O. C: 2 CO₂. H: 3 H₂O. O: 4 + 3 = 7, jadi 7/2 O₂. Kalikan 2: 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.setara_cara_aljabar",
+   "title": "Menyetarakan persamaan dengan cara aljabar",
+   "body": "Untuk persamaan rumit (terutama redoks), beri koefisien huruf a, b, c, ... pada tiap zat. Tulis satu persamaan untuk setiap unsur: jumlah atom di kiri = di kanan. Pilih satu koefisien bebas (biasanya zat yang paling rumit) sama dengan 1, selesaikan yang lain, lalu kalikan semua dengan bilangan yang membuat koefisien bulat.\nContoh: a Al + b H₂SO₄ → c Al₂(SO₄)₃ + d H₂.\nAl: a = 2c. S: b = 3c. H: 2b = 2d. Pilih c = 1: a = 2, b = 3, d = 3.\nHasil: 2Al + 3H₂SO₄ → Al₂(SO₄)₃ + 3H₂. Persamaan O ikut benar sebagai pemeriksaan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.wujud_dalam_persamaan",
+   "title": "Lambang wujud dalam persamaan reaksi",
+   "body": "Lambang di belakang rumus menyatakan wujud zat: (s) padat (solid), (l) cair (liquid), (g) gas, dan (aq) terlarut dalam air (aqua), yaitu zat terlarut, bukan pelarutnya. Air murni ditulis H₂O(l). Endapan yang terbentuk dari pencampuran dua larutan ditulis (s), gas yang lepas ditulis (g). Lambang wujud tidak mengubah koefisien penyetaraan.\nContoh: AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq). AgCl mengendap sedangkan NaNO₃ tetap larut.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.persamaan_ion_bersih",
+   "title": "Persamaan ion lengkap dan ion bersih",
+   "body": "Persamaan ion lengkap menuliskan zat yang larut dan terionisasi sempurna (garam larut, asam kuat, basa kuat) sebagai ion. Endapan, gas, cairan murni, dan elektrolit lemah tetap ditulis dengan rumusnya. Ion yang sama di kedua ruas, tanpa berubah, adalah ion penonton dan dicoret. Sisanya adalah persamaan ion bersih, yang setara dalam atom dan muatan.\nContoh: BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s) + 2NaCl(aq).\nLengkap: Ba²⁺ + 2Cl⁻ + 2Na⁺ + SO₄²⁻ → BaSO₄(s) + 2Na⁺ + 2Cl⁻.\nBersih: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s). Penonton: Na⁺ dan Cl⁻.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.jenis_reaksi",
+   "title": "Jenis reaksi kimia",
+   "body": "Kombinasi (sintesis): dua zat atau lebih membentuk satu produk, A + B → AB. Penguraian: satu zat terpecah menjadi dua zat atau lebih, AB → A + B. Pembakaran: zat bereaksi dengan O₂ menghasilkan oksida dan kalor. Penggantian tunggal: unsur bebas menggantikan unsur dalam senyawa, A + BC → AC + B (logam lebih reaktif menggantikan logam yang kurang reaktif). Metatesis (penggantian ganda): dua senyawa bertukar pasangan ion, AB + CD → AD + CB, biasanya menghasilkan endapan, gas, atau air.\nContoh: Zn + CuSO₄ → ZnSO₄ + Cu (penggantian tunggal); AgNO₃ + NaCl → AgCl + NaNO₃ (metatesis).",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.reaksi_pembakaran",
+   "title": "Persamaan pembakaran sempurna",
+   "body": "Pembakaran sempurna senyawa dengan O₂ menghasilkan CO₂ dan H₂O. Untuk CₓHᵧO_z: CₓHᵧO_z + (x + y/4 − z/2) O₂ → x CO₂ + (y/2) H₂O. Untuk senyawa yang mengandung N (CₓHᵧN), nitrogen menjadi N₂ (1/2 N₂ per atom N).\nCara: setarakan C (menjadi CO₂), lalu H (menjadi H₂O), dan terakhir O. Atom O dalam senyawa mengurangi kebutuhan O₂. Bila koefisien O₂ pecahan, kalikan semua dengan 2.\nContoh: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O, karena 2 + 6/4 − 1/2 = 3.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.massa_molekul_relatif",
+   "title": "Massa molekul relatif (Mr)",
+   "body": "Mr suatu zat adalah jumlah massa atom relatif (Ar) semua atom dalam rumusnya. Mr tidak bersatuan (perbandingan terhadap 1/12 massa atom C-12). Untuk senyawa ion disebut massa rumus relatif, caranya sama. Angka di luar kurung mengalikan seluruh isi kurung.\nAr yang dipakai: H = 1; C = 12; N = 14; O = 16; Na = 23; Mg = 24; Al = 27; S = 32; Cl = 35,5; K = 39; Ca = 40; Fe = 56; Cu = 63,5.\nContoh: Al₂(SO₄)₃ = 2 × 27 + 3 × (32 + 4 × 16) = 54 + 288 = 342.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.konsep_mol",
+   "title": "Mol dan tetapan Avogadro",
+   "body": "Mol adalah satuan SI untuk jumlah zat. Satu mol berisi 6,022 × 10²³ entitas (atom, molekul, ion, atau elektron), sesuai nilai tetapan Avogadro, Nₐ = 6,022 × 10²³ mol⁻¹. Angka ini sama dengan banyak atom dalam 12 g karbon-12.\nSatu mol zat apa pun berisi jumlah entitas yang sama, tetapi massanya berbeda tergantung Ar atau Mr. Jenis entitas harus disebut: 1 mol O berbeda dari 1 mol O₂.\nContoh: 1 mol H₂O dan 1 mol Fe sama-sama berisi 6,022 × 10²³ entitas, tetapi massanya berbeda.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.jumlah_partikel",
+   "title": "Jumlah partikel: N = n × Nₐ",
+   "body": "Satu mol zat berisi 6,022 × 10²³ partikel (Nₐ). Jumlah partikel N = n × Nₐ. Namun \"partikel\" harus jelas: molekul, atom, atau ion. Jumlah atom = jumlah molekul × atom per molekul. Jumlah ion = jumlah satuan rumus × ion per satuan rumus.\n\nContoh: 0,5 mol CO₂ mengandung 0,5 × 6,022 × 10²³ = 3,011 × 10²³ molekul. Tiap molekul punya 3 atom, jadi atomnya 9,033 × 10²³, dan atom O saja 6,022 × 10²³. Untuk 1 mol Al₂(SO₄)₃: 2 mol Al³⁺ dan 3 mol SO₄²⁻, total 5 mol ion.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.mol_dari_massa",
+   "title": "Mol dari massa: n = m / Mr",
+   "body": "Mol suatu zat diperoleh dari massanya dibagi massa molarnya: n = m / Mr (m dalam gram, Mr numerik sama dengan massa molar dalam g/mol). Langkah: (1) hitung Mr dari rumus dan Ar tiap unsur, kalikan dengan subskripnya; (2) bagi massa dengan Mr.\n\nContoh: 9 g glukosa C₆H₁₂O₆ (Ar C = 12, H = 1, O = 16). Mr = 6(12) + 12(1) + 6(16) = 180. n = 9 / 180 = 0,05 mol. Massa terbesar belum tentu mol terbanyak, karena Mr tiap zat berbeda.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.massa_satu_partikel",
+   "title": "Massa satu atom atau molekul (gram)",
+   "body": "Satu mol zat bermassa Mr gram dan berisi Nₐ = 6,022 × 10²³ partikel. Maka massa satu partikel = Mr / Nₐ gram (Ar untuk atom, Mr untuk molekul).\n\nContoh: satu molekul H₂O (Mr = 18): 18 / (6,022 × 10²³) = 2,99 × 10⁻²³ g. Satu atom Cu (Ar = 63,5): 63,5 / (6,022 × 10²³) = 1,05 × 10⁻²² g.\n\nHati-hati: Mr adalah massa satu mol (gram), bukan massa satu molekul. Massa satu molekul sangat kecil, sekitar 10⁻²² sampai 10⁻²³ g.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.volume_molar_stp",
+   "title": "Volume molar gas",
+   "body": "Satu mol gas apa pun menempati volume yang sama bila suhu dan tekanannya sama. Pada 0 °C dan 1 atm (STP) volume molar = 22,4 L/mol. Pada 25 °C dan 1 atm volume molar = 24,5 L/mol (suhu lebih tinggi, volume lebih besar). Maka V = n × Vm.\n\nContoh: 11 g CO₂ (Mr 44) = 0,25 mol. Pada STP: V = 0,25 × 22,4 = 5,6 L. Pada 25 °C dan 1 atm: V = 0,25 × 24,5 = 6,125 L. Volume gas tidak bergantung pada jenis gasnya, hanya pada jumlah mol, suhu, dan tekanan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.kadar_unsur",
+   "title": "Persen massa unsur dalam senyawa",
+   "body": "Persen massa unsur = (jumlah atom × Ar unsur) / Mr senyawa × 100 %. Jumlah persen massa semua unsur dalam senyawa murni adalah 100 %.\n\nContoh: urea CO(NH₂)₂ (Ar C = 12, O = 16, N = 14, H = 1). Mr = 12 + 16 + 2(14) + 4(1) = 60. Persen N = (2 × 14) / 60 × 100 % = 46,7 %.\n\nPersen massa bukan persen atom: massa unsur dihitung dengan Ar, bukan hanya mencacah atom.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.massa_unsur_dalam_sampel",
+   "title": "Massa unsur dalam sejumlah senyawa",
+   "body": "Massa unsur dalam sampel = persen massa unsur × massa sampel, atau langsung: massa unsur = (jumlah atom × Ar) / Mr × massa sampel.\n\nContoh: berapa gram Fe dalam 80 g Fe₂O₃ (Ar Fe = 56, O = 16)? Mr = 160. Massa Fe per mol = 2 × 56 = 112. Massa Fe = 112 / 160 × 80 = 56 g.\n\nBentuk ini berguna untuk bijih, pupuk, atau garam hidrat. Hasilnya selalu lebih kecil daripada massa sampel, dan satuannya gram (bukan persen).",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.rumus_empiris",
+   "title": "Rumus empiris dari persen massa",
+   "body": "Rumus empiris menyatakan perbandingan mol atom paling sederhana. Langkah: (1) anggap sampel 100 g sehingga persen menjadi gram; (2) bagi tiap massa dengan Ar untuk mendapat mol; (3) bagi semua mol dengan mol terkecil; (4) kalikan bilangan bulat bila ada pecahan seperti 1,5 atau 2,33.\n\nContoh: 40 % C, 6,7 % H, 53,3 % O. Mol C = 3,33; H = 6,7; O = 3,33. Dibagi 3,33: C : H : O = 1 : 2 : 1. Rumus empiris CH₂O. Jangan memakai perbandingan massa langsung sebagai subskrip.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.rumus_molekul",
+   "title": "Rumus molekul dari rumus empiris dan Mr",
+   "body": "Rumus molekul = (rumus empiris)ₙ, dengan n = Mr senyawa / Mr rumus empiris. n harus bilangan bulat.\n\nContoh: rumus empiris CH₂O (Mr empiris = 30) dan Mr senyawa = 180. n = 180 / 30 = 6, jadi rumus molekul (CH₂O)₆ = C₆H₁₂O₆. Kalikan semua subskrip dengan n, bukan hanya satu unsur. Bila n = 1, rumus molekul sama dengan rumus empiris.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.analisis_pembakaran",
+   "title": "Rumus empiris dari hasil pembakaran",
+   "body": "Pembakaran sempurna senyawa C, H (dan O) menghasilkan CO₂ dan H₂O. Seluruh C sampel pindah ke CO₂ dan seluruh H pindah ke H₂O, jadi n C = n CO₂ dan n H = 2 × n H₂O. Oksigen tidak bisa dihitung dari produk karena sebagian O berasal dari O₂ udara; massa O diperoleh dari selisih: m O = m sampel − m C − m H. Contoh: 0,92 g senyawa menghasilkan 1,76 g CO₂ dan 1,08 g H₂O. n C = 1,76/44 = 0,04 mol (0,48 g); n H = 2 × 1,08/18 = 0,12 mol (0,12 g); m O = 0,92 − 0,60 = 0,32 g = 0,02 mol. C : H : O = 0,04 : 0,12 : 0,02 = 2 : 6 : 1, jadi rumus empirisnya C₂H₆O.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.air_kristal",
+   "title": "Air kristal dari pemanasan hidrat",
+   "body": "Garam hidrat mengikat air kristal, misalnya CuSO₄·xH₂O. Bila dipanaskan, air menguap dan tersisa garam anhidrat: CuSO₄·xH₂O → CuSO₄ + xH₂O. Selisih massa sebelum dan sesudah pemanasan adalah massa air. Langkah: (1) m air = m hidrat − m anhidrat; (2) ubah ke mol dengan n = m/Mr (Mr H₂O = 18, Mr CuSO₄ = 159,5); (3) x = n H₂O : n CuSO₄. Contoh: 2,495 g hidrat menjadi 1,595 g anhidrat. Air = 0,900 g = 0,050 mol; CuSO₄ = 1,595/159,5 = 0,0100 mol; x = 0,050/0,0100 = 5.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.perbandingan_mol_koefisien",
+   "title": "Koefisien = perbandingan mol",
+   "body": "Pada persamaan reaksi yang sudah setara, perbandingan koefisien sama dengan perbandingan mol zat-zat yang bereaksi atau terbentuk (bukan perbandingan massa). Jadi n zat B = (koefisien B / koefisien A) × n zat A. Contoh: N₂ + 3H₂ → 2NH₃. Bila 0,5 mol N₂ bereaksi, H₂ yang diperlukan = 3/1 × 0,5 = 1,5 mol dan NH₃ yang terbentuk = 2/1 × 0,5 = 1,0 mol. Selalu setarakan persamaan dulu: dengan koefisien yang salah, perbandingan molnya juga salah.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.massa_ke_massa",
+   "title": "Massa produk dari massa pereaksi",
+   "body": "Koefisien hanya menghubungkan mol, jadi massa harus lewat mol: massa zat A → mol A (m/Mr) → mol B (kali perbandingan koefisien) → massa B (mol × Mr). Contoh: CaCO₃ → CaO + CO₂. Dari 25 g CaCO₃ (Mr 100): n = 25/100 = 0,25 mol. Koefisien 1 : 1, maka n CaO = 0,25 mol. Massa CaO = 0,25 × 56 = 14 g. Jangan membandingkan massa langsung dengan koefisien; massa 25 g dan 14 g tidak berbanding 1 : 1.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.volume_gas_reaksi",
+   "title": "Volume gas dari mol",
+   "body": "Volume gas diperoleh dari mol: V = n × Vm. Pada STP (0 °C, 1 atm) Vm = 22,4 L/mol; pada 25 °C, 1 atm (keadaan kamar) Vm = 24,5 L/mol. Langkah: massa pereaksi → mol (m/Mr) → mol gas yang dicari (perbandingan koefisien) → volume (n × Vm). Contoh: Zn + 2HCl → ZnCl₂ + H₂. Dari 6,5 g Zn (Ar 65): n = 0,10 mol, n H₂ = 0,10 mol, V H₂ pada STP = 0,10 × 22,4 = 2,24 L. Periksa dulu suhu soal untuk memilih Vm yang benar.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.pereaksi_pembatas",
+   "title": "Pereaksi pembatas dan sisa",
+   "body": "Pereaksi pembatas adalah pereaksi yang habis lebih dulu, sehingga menentukan jumlah produk. Cara menemukannya: bagi mol tiap pereaksi dengan koefisiennya; hasil bagi terkecil adalah pereaksi pembatas (bukan yang mol-nya paling kecil). Produk dihitung dari pereaksi pembatas; sisa pereaksi lain = mol awal − mol yang bereaksi. Contoh: N₂ + 3H₂ → 2NH₃ dengan 2 mol N₂ dan 3 mol H₂. N₂: 2/1 = 2; H₂: 3/3 = 1. H₂ pembatas, NH₃ = 2 mol, N₂ bereaksi 1 mol sehingga bersisa 1 mol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.rendemen",
+   "title": "Rendemen teoretis dan persen rendemen",
+   "body": "Rendemen teoretis adalah massa produk maksimum yang dihitung secara stoikiometri dari pereaksi pembatas. Rendemen nyata (hasil percobaan) biasanya lebih kecil. Persen rendemen = (rendemen nyata / rendemen teoretis) × 100 %. Contoh: CaCO₃ → CaO + CO₂. Dari 10 g CaCO₃ (Mr 100) rendemen teoretis CaO = 0,10 × 56 = 5,6 g. Bila diperoleh 4,2 g CaO, persen rendemen = 4,2/5,6 × 100 % = 75 %. Untuk mendapat sejumlah produk nyata, bagi dulu dengan rendemen untuk memperoleh jumlah teoretisnya.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.kemurnian_sampel",
+   "title": "Kemurnian sampel dalam stoikiometri",
+   "body": "Sampel tidak murni mengandung zat yang bereaksi dan pengotor yang tidak ikut bereaksi. Massa zat murni = kemurnian × massa sampel; hanya zat murni ini yang dimasukkan ke perhitungan mol. Sebaliknya, dari produk dapat dihitung massa zat murni, lalu kemurnian (%) = massa zat murni / massa sampel × 100 %. Contoh: 10 g batu kapur dipanaskan menghasilkan 3,52 g CO₂ (0,080 mol). Maka CaCO₃ murni = 0,080 mol × 100 = 8,0 g, dan kadarnya 8,0/10 × 100 % = 80 %.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.reaksi_berurutan",
+   "title": "Reaksi berurutan dan rendemen total",
+   "body": "Pada sintesis bertahap, produk satu tahap menjadi pereaksi tahap berikutnya. Cara: (1) tulis tiap persamaan setara, (2) hubungkan zat awal dengan produk akhir lewat zat antara (zat antara dicoret), (3) hitung mol teoretis produk akhir, (4) kalikan dengan rendemen total. Rendemen total = hasil kali rendemen tiap tahap, bukan rata-ratanya. Contoh: S → SO3 → H2SO4 berlangsung 1 : 1 : 1. Jika tahap 1 rendemen 80% dan tahap 2 rendemen 50%, rendemen total = 0,80 × 0,50 = 40%. Dari 1 mol S hanya diperoleh 0,40 mol H2SO4.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.campuran_dua_zat",
+   "title": "Komposisi campuran dua zat",
+   "body": "Untuk campuran dua zat (misal x g NaHCO3 dan y g Na2CO3), buat dua persamaan dengan dua variabel. Persamaan 1: x + y = massa campuran. Persamaan 2: dari data reaksi, misalnya mol CO2 dengan HCl berlebih: x/84 + y/106 = n CO2 (tiap mol karbonat menghasilkan 1 mol CO2). Atau dari pemanasan: hanya NaHCO3 yang terurai, 2NaHCO3 → Na2CO3 + H2O + CO2, sehingga 168 g NaHCO3 menurunkan massa 62 g. Selesaikan kedua persamaan, lalu cek hasilnya (x dan y harus positif dan jumlahnya sesuai).",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.logam_ekivalen_massa",
+   "title": "Menentukan Ar logam dari volume H2",
+   "body": "Logam yang bereaksi dengan asam melepas H2. Logam bervalensi z (ion Mz+): mol H2 = (z/2) × mol logam. Contoh: Mg (z = 2): Mg + 2HCl → MgCl2 + H2, 1 mol Mg menghasilkan 1 mol H2. Al (z = 3): 2Al + 6HCl → 2AlCl3 + 3H2, 1 mol Al menghasilkan 1,5 mol H2. Langkah: n H2 = V / 22,4 (STP), n logam = n H2 × 2/z, Ar = massa logam / n logam. Asam harus berlebih agar logam habis bereaksi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.penurunan_massa_pemanasan",
+   "title": "Kehilangan massa pemanasan karbonat",
+   "body": "Karbonat logam terurai oleh panas melepas CO2: CaCO3 → CaO + CO2. Penurunan massa padatan = massa CO2 yang lepas. Karena Mr CaCO3 = 100 dan Mr CO2 = 44, tiap 44 g massa hilang berarti 100 g CaCO3 terurai. Jadi massa CaCO3 = selisih massa × 100/44. Kadar = massa CaCO3 / massa sampel × 100%. Syarat: pengotor tidak terurai (inert) dan pemanasan sampai massa konstan. Contoh: sampel 25 g turun 8,8 g, CaCO3 = 8,8 × 100/44 = 20 g, kadar 80%.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.gravimetri_endapan",
+   "title": "Gravimetri dari massa endapan",
+   "body": "Pada gravimetri, zat yang dicari diendapkan, endapan dicuci, dikeringkan sampai massa konstan, lalu ditimbang. Hitung mol endapan, lalu mol zat yang dicari dengan perbandingan rumus. Contoh: 1 mol BaSO4 mengandung 1 mol SO4 2- (jadi 1 mol Na2SO4 awal). Untuk klorida: Cl- + Ag+ → AgCl, 1 mol AgCl berasal dari 1 mol Cl-. Faktor gravimetri: Ba dalam BaSO4 = 137/233; Cl dalam AgCl = 35,5/143,5. Kadar = massa zat dalam sampel / massa sampel × 100%.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.hukum_volume_gas_reaksi",
+   "title": "Volume gas sebanding dengan koefisien",
+   "body": "Pada suhu dan tekanan yang sama, volume gas sebanding dengan jumlah mol (Avogadro). Karena itu, untuk gas-gas dalam satu reaksi, perbandingan volume = perbandingan koefisien. Contoh: N2(g) + 3H2(g) → 2NH3(g). Maka 1 L N2 bereaksi dengan 3 L H2 menghasilkan 2 L NH3. Untuk mencari volume gas B dari gas A: V(B) = (koefisien B / koefisien A) × V(A). Tidak perlu mengubah ke mol atau memakai 22,4 L/mol. Aturan ini hanya untuk gas; zat cair dan padat tidak ikut dihitung.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.rumus_hidrokarbon_dari_volume",
+   "title": "Rumus hidrokarbon dari volume gas",
+   "body": "Hidrokarbon CxHy dibakar: CxHy + (x + y/4) O2 → x CO2 + (y/2) H2O. Pada P dan T sama, rasio volume sama dengan koefisien. Langkah: x = V(CO2) / V(hidrokarbon). O2 terpakai per volume hidrokarbon = x + y/4, sehingga y = 4 × (rasio O2 − x). Atau y = 2 × rasio uap air. Jika uap air diembunkan, ia tak terhitung dalam volume gas; sisa gas O2 harus dikurangkan dari O2 awal. Contoh: 10 mL CxHy memakai 50 mL O2 dan membentuk 30 mL CO2: x = 3, 5 = 3 + y/4, y = 8, jadi C3H8.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.ekivalen_dan_valensi",
+   "title": "Massa ekivalen dan valensi",
+   "body": "Satu ekivalen adalah jumlah zat yang bereaksi dengan 1 mol H+ (asam-basa) atau 1 mol elektron (redoks). Valensi (z): jumlah H+ atau OH- yang dilepas atau diikat, atau jumlah elektron yang dilepas atau diterima per satuan rumus. Massa ekivalen = Mr / z, dan mol ekivalen = mol × z. Contoh: H2SO4 (z = 2 saat dinetralkan penuh) massa ekivalennya 98/2 = 49 g/ek. KMnO4 menerima 5 e (suasana asam, menjadi Mn2+): 158/5 = 31,6 g/ek. Valensi bergantung pada reaksi, bukan hanya pada zatnya. Titik setara: ekivalen asam = ekivalen basa.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.stoikiometri_industri",
+   "title": "Neraca massa pabrik dengan daur ulang dan purge",
+   "body": "Di pabrik, pereaksi yang belum bereaksi dipisahkan dari produk lalu dikembalikan ke reaktor (daur ulang). Pakai dua batas sistem. Batas seluruh pabrik: hanya umpan segar masuk, produk dan purge keluar; aliran daur ulang bersifat internal dan tidak muncul. Batas reaktor: umpan reaktor = umpan segar + daur ulang. Konversi per lintasan (hanya reaktor) berbeda dari konversi keseluruhan: bila pemisahan sempurna dan tanpa purge, seluruh umpan segar akhirnya terpakai (konversi keseluruhan 100%) walau tiap lintasan hanya 25%. Contoh: konversi 25% per lintasan, umpan segar 1 mol, maka umpan reaktor = 1/0,25 = 4 mol, daur ulang = 3 mol. Zat inert dalam umpan tidak bereaksi sehingga menumpuk; ia dibuang lewat purge (inert masuk = inert keluar). Untuk bijih atau sampel tak murni, hanya bagian yang murni dihitung secara stoikiometri.",
+   "picture": null
+  },
+  {
+   "atom": "kim.stoikiometri.rumus_mineral_kompleks",
+   "title": "Rumus mineral dan garam rangkap dari analisis unsur",
+   "body": "Langkahnya sama dengan rumus empiris, tetapi dengan banyak unsur. (1) Ambil massa tiap unsur (per 100 g bila diberi persen). (2) Bagi dengan Ar untuk mendapat mol. (3) Bagi semua mol dengan mol terkecil. (4) Bila ada angka seperti 1,5 atau 1,33, kalikan semua dengan bilangan bulat terkecil (2 atau 3) agar semuanya bulat. Jangan membulatkan 1,5 menjadi 2. Bila O tidak dianalisis, hitung dari selisih terhadap 100%. Untuk garam hidrat/rangkap, air dihitung sebagai H₂O tersendiri: x = mol H₂O : mol garam anhidrat. Contoh: 4,74 g KAl(SO₄)₂·xH₂O dipanaskan sehingga tersisa 2,58 g. Air = 2,16 g = 0,12 mol; anhidrat (Mr 258) = 0,01 mol; x = 12.",
+   "picture": null
+  }
+ ]
+}
