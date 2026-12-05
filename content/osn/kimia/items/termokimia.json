@@ -1,0 +1,5071 @@
+{
+ "items": [
+  {
+   "id": "kim.termokimia.sistem_lingkungan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.sistem_lingkungan"
+   ],
+   "stem": "Perhatikan jenis-jenis sistem dalam termokimia berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sistem terbuka dapat bertukar kalor dan materi dengan lingkungannya.",
+     "truth": true,
+     "atom": "kim.termokimia.sistem_lingkungan",
+     "why": "Itulah definisi sistem terbuka."
+    },
+    {
+     "text": "Sistem tertutup tidak dapat bertukar kalor maupun materi dengan lingkungannya.",
+     "truth": false,
+     "atom": "kim.termokimia.sistem_lingkungan",
+     "why": "Sistem tertutup tetap dapat bertukar kalor; hanya materi yang tidak keluar masuk.",
+     "true_version": "Sistem tertutup dapat bertukar kalor (energi) dengan lingkungan, tetapi tidak bertukar materi.",
+     "misconception": "Sistem tertutup berarti tidak ada pertukaran apa pun dengan lingkungan."
+    },
+    {
+     "text": "Segelas teh panas tanpa tutup merupakan sistem terbuka.",
+     "truth": true,
+     "atom": "kim.termokimia.sistem_lingkungan",
+     "why": "Uap air dapat lepas (materi) dan kalor merambat ke udara."
+    },
+    {
+     "text": "Sistem terisolasi hanya tidak dapat bertukar materi, sedangkan kalor tetap boleh keluar masuk.",
+     "truth": false,
+     "atom": "kim.termokimia.sistem_lingkungan",
+     "why": "Pada sistem terisolasi tidak ada pertukaran materi maupun kalor.",
+     "true_version": "Sistem terisolasi tidak bertukar kalor maupun materi dengan lingkungan.",
+     "misconception": "Sistem terisolasi sama dengan sistem tertutup: hanya materi yang tidak bertukar."
+    }
+   ],
+   "explanation": "Tiga jenis sistem dibedakan oleh apa yang dapat melintasi batas sistem: terbuka (kalor dan materi), tertutup (hanya kalor), terisolasi (tidak ada)."
+  },
+  {
+   "id": "kim.termokimia.sistem_lingkungan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.sistem_lingkungan"
+   ],
+   "stem": "Logam magnesium dimasukkan ke dalam larutan HCl dalam tabung reaksi yang tidak ditutup, sehingga gas hidrogen yang terbentuk lepas ke udara. Campuran dalam tabung termasuk sistem...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tertutup, karena seluruh zat pereaksi berada di dalam satu tabung",
+     "misconception": "Hanya melihat wadah tabung dan mengabaikan bahwa gas dapat lepas ke udara."
+    },
+    {
+     "text": "terisolasi, karena reaksi terjadi di dalam tabung kaca",
+     "misconception": "Menganggap wadah kaca menghalangi semua pertukaran, padahal kalor dan gas keluar."
+    },
+    {
+     "text": "terbuka, karena gas hidrogen dapat meninggalkan tabung dan kalor merambat ke udara"
+    },
+    {
+     "text": "tertutup, karena hanya kalor yang berpindah ke lingkungan",
+     "misconception": "Menganggap gas yang lepas bukan materi yang berpindah dari sistem."
+    },
+    {
+     "text": "terisolasi, karena tidak ada zat dari luar yang masuk",
+     "misconception": "Hanya memeriksa materi yang masuk, bukan materi yang keluar dari sistem."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Sistem disebut terbuka bila materi (di sini gas H2) maupun kalor dapat melintasi batasnya. Tabung tanpa tutup membiarkan gas lepas."
+  },
+  {
+   "id": "kim.termokimia.sistem_lingkungan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.sistem_lingkungan"
+   ],
+   "stem": "Sebuah es batu mencair di dalam gelas yang diletakkan di atas meja. Jika es dan air lelehannya dipilih sebagai sistem, maka yang termasuk lingkungan adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hanya udara di sekitar gelas",
+     "misconception": "Mengira lingkungan hanya zat yang bersentuhan langsung berupa fluida di sekitar."
+    },
+    {
+     "text": "air lelehan es, karena berada di luar bentuk es semula",
+     "misconception": "Menganggap hasil perubahan sistem berada di luar sistem; padahal ia bagian sistem."
+    },
+    {
+     "text": "gelas saja, karena hanya gelas yang bersentuhan langsung",
+     "misconception": "Mengira lingkungan hanya wadah yang kontak langsung dengan sistem."
+    },
+    {
+     "text": "tidak ada, sebab es dan gelas membentuk satu sistem tertutup",
+     "misconception": "Mencampuradukkan sistem dengan wadahnya sehingga tidak ada lingkungan."
+    },
+    {
+     "text": "gelas, meja, dan udara di sekitarnya"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Lingkungan adalah segala sesuatu di luar sistem. Es beserta air lelehannya adalah sistem; gelas, meja, dan udara adalah lingkungan."
+  },
+  {
+   "id": "kim.termokimia.energi_dalam.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.energi_dalam"
+   ],
+   "stem": "Perhatikan pernyataan tentang energi dalam (U) suatu sistem berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Energi dalam mencakup energi kinetik gerak molekul dan energi potensial interaksi antarmolekul.",
+     "truth": true,
+     "atom": "kim.termokimia.energi_dalam",
+     "why": "Itulah komponen penyusun U."
+    },
+    {
+     "text": "Nilai mutlak energi dalam suatu zat dapat diukur langsung dengan kalorimeter.",
+     "truth": false,
+     "atom": "kim.termokimia.energi_dalam",
+     "why": "Kalorimeter hanya mengukur perubahan energi (ΔU), bukan nilai mutlaknya.",
+     "true_version": "Hanya perubahan energi dalam (ΔU) yang dapat ditentukan; nilai mutlak U tidak dapat diukur.",
+     "misconception": "Kalorimeter mengukur U suatu zat secara langsung."
+    },
+    {
+     "text": "Untuk gas ideal dengan jumlah mol tetap, energi dalam hanya bergantung pada suhu.",
+     "truth": true,
+     "atom": "kim.termokimia.energi_dalam",
+     "why": "Gas ideal tidak memiliki interaksi antarmolekul, sehingga U hanya dari energi kinetik, yang ditentukan oleh T."
+    },
+    {
+     "text": "Sebuah balok yang meluncur cepat memiliki energi dalam lebih besar daripada balok identik yang diam pada suhu yang sama.",
+     "truth": false,
+     "atom": "kim.termokimia.energi_dalam",
+     "why": "Energi kinetik balok secara keseluruhan bukan bagian energi dalam; pada suhu sama U sama.",
+     "true_version": "Pada suhu yang sama, kedua balok memiliki energi dalam yang sama; gerak balok secara keseluruhan tidak termasuk U.",
+     "misconception": "Energi kinetik benda yang bergerak ikut menambah energi dalam."
+    }
+   ],
+   "explanation": "Energi dalam adalah energi mikroskopik partikel, bukan energi gerak atau posisi benda secara keseluruhan."
+  },
+  {
+   "id": "kim.termokimia.energi_dalam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.energi_dalam"
+   ],
+   "stem": "Manakah yang termasuk komponen energi dalam sejumlah air di dalam gelas?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "energi potensial gelas karena diletakkan di rak yang tinggi",
+     "misconception": "Mencampur energi potensial posisi benda dengan energi dalam."
+    },
+    {
+     "text": "energi kinetik gerak molekul air dan energi potensial interaksi antarmolekulnya"
+    },
+    {
+     "text": "energi kinetik air bila gelas digeser di atas meja",
+     "misconception": "Mencampur energi kinetik gerak benda keseluruhan dengan energi dalam."
+    },
+    {
+     "text": "kalor yang sedang berpindah dari tangan ke gelas",
+     "misconception": "Mengira kalor yang berpindah adalah isi energi yang tersimpan dalam sistem."
+    },
+    {
+     "text": "kerja yang dilakukan pengaduk saat air diaduk",
+     "misconception": "Menganggap kerja sebagai energi yang tersimpan dalam sistem."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Energi dalam adalah energi tersimpan pada tingkat partikel. Kalor dan kerja adalah energi yang berpindah, dan energi gerak atau posisi gelas bukan bagian dari U."
+  },
+  {
+   "id": "kim.termokimia.energi_dalam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.energi_dalam"
+   ],
+   "stem": "Satu mol gas ideal berekspansi secara isotermal (suhu tetap) dari 2 L menjadi 6 L. Perubahan energi dalamnya adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "positif, karena volume bertambah",
+     "misconception": "Mengira U bertambah ketika volume bertambah."
+    },
+    {
+     "text": "negatif, karena gas melakukan kerja",
+     "misconception": "Mengira gas yang melakukan kerja pasti kehilangan energi dalam."
+    },
+    {
+     "text": "sama dengan −PΔV",
+     "misconception": "Menyamakan ΔU dengan kerja ekspansi."
+    },
+    {
+     "text": "sama dengan kalor yang diserap, tanpa memandang kerja",
+     "misconception": "Mengira ΔU = q pada semua proses."
+    },
+    {
+     "text": "nol, karena U gas ideal hanya bergantung pada suhu"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pada gas ideal U hanya bergantung pada T. Suhu tetap berarti ΔU = 0; kalor yang diserap gas dipakai seluruhnya untuk kerja ekspansi."
+  },
+  {
+   "id": "kim.termokimia.hukum_pertama.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.hukum_pertama"
+   ],
+   "stem": "Suatu gas menyerap kalor {q} J dari lingkungannya dan melakukan kerja sebesar {w} J pada lingkungan. Berapa perubahan energi dalam gas tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "q": [
+      50,
+      200,
+      0
+     ],
+     "w": [
+      10,
+      40,
+      0
+     ]
+    },
+    "answer": "q - w",
+    "steps": [
+     {
+      "text": "ΔU = q + w, dengan w = −{w} J karena sistem melakukan kerja",
+      "expr": "q - w"
+     }
+    ],
+    "unit": "J",
+    "tolerance": 0.01
+   },
+   "explanation": "Kalor yang diserap bertanda positif, kerja yang dilakukan sistem bertanda negatif: ΔU = q + w = q − w."
+  },
+  {
+   "id": "kim.termokimia.hukum_pertama.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.hukum_pertama"
+   ],
+   "stem": "Reaksi eksoterm berlangsung dalam wadah terisolasi sempurna, sehingga suhu isinya naik. Pernyataan yang benar tentang ΔU sistem adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔU = 0, walaupun suhu naik, karena energi total tetap"
+    },
+    {
+     "text": "ΔU < 0, karena reaksi eksoterm melepas kalor",
+     "misconception": "Mengira reaksi eksoterm selalu menurunkan energi dalam, padahal tidak ada kalor yang keluar sistem."
+    },
+    {
+     "text": "ΔU > 0, karena suhu campuran naik",
+     "misconception": "Mengira kenaikan suhu berarti energi dalam total sistem bertambah."
+    },
+    {
+     "text": "ΔU = q, karena kalor reaksi dilepas ke lingkungan",
+     "misconception": "Mengira kalor keluar ke lingkungan meski sistem terisolasi."
+    },
+    {
+     "text": "ΔU = −w, karena kerja dilakukan pada sistem",
+     "misconception": "Mengira ada kerja yang dilakukan pada sistem, padahal tidak ada pertukaran energi."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Sistem terisolasi tidak bertukar kalor maupun kerja (q = 0, w = 0), jadi ΔU = 0. Energi kimia hanya berubah menjadi energi termal di dalam sistem itu sendiri."
+  },
+  {
+   "id": "kim.termokimia.hukum_pertama.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.hukum_pertama"
+   ],
+   "stem": "Perhatikan pernyataan tentang hukum I termodinamika berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Energi tidak dapat diciptakan atau dimusnahkan, hanya dapat berpindah atau berubah bentuk.",
+     "truth": true,
+     "atom": "kim.termokimia.hukum_pertama",
+     "why": "Itulah isi hukum kekekalan energi."
+    },
+    {
+     "text": "Untuk sistem tertutup, perubahan energi dalam sama dengan jumlah kalor dan kerja: ΔU = q + w.",
+     "truth": true,
+     "atom": "kim.termokimia.hukum_pertama",
+     "why": "Itulah rumus hukum I untuk sistem tertutup."
+    },
+    {
+     "text": "Jika sistem tidak menukar kalor (q = 0), maka ΔU pasti sama dengan nol.",
+     "truth": false,
+     "atom": "kim.termokimia.hukum_pertama",
+     "why": "Kerja yang dilakukan pada atau oleh sistem tetap mengubah U (proses adiabatik).",
+     "true_version": "Jika q = 0 maka ΔU = w; ΔU nol hanya bila w juga nol.",
+     "misconception": "Tanpa pertukaran kalor, energi dalam tidak dapat berubah."
+    },
+    {
+     "text": "Jika ΔU suatu proses sama dengan nol, maka q = −w.",
+     "truth": true,
+     "atom": "kim.termokimia.hukum_pertama",
+     "why": "Dari ΔU = q + w = 0 diperoleh q = −w."
+    }
+   ],
+   "explanation": "ΔU = q + w menghubungkan perubahan U dengan kedua jalur pertukaran energi, kalor dan kerja; tanpa kalor, kerja masih dapat mengubah U."
+  },
+  {
+   "id": "kim.termokimia.tanda_q_w.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.tanda_q_w"
+   ],
+   "stem": "Perhatikan konvensi tanda kalor (q) dan kerja (w) dari sudut pandang sistem berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kerja w = +30 J berarti sistem melakukan kerja 30 J pada lingkungan.",
+     "truth": false,
+     "atom": "kim.termokimia.tanda_q_w",
+     "why": "w positif berarti lingkungan melakukan kerja pada sistem.",
+     "true_version": "w = +30 J berarti lingkungan melakukan kerja 30 J pada sistem.",
+     "misconception": "w positif berarti sistem yang melakukan kerja."
+    },
+    {
+     "text": "Gas yang berekspansi melawan tekanan luar memiliki w < 0.",
+     "truth": true,
+     "atom": "kim.termokimia.tanda_q_w",
+     "why": "Sistem melakukan kerja pada lingkungan sehingga kehilangan energi: w negatif."
+    },
+    {
+     "text": "Proses endoterm pada tekanan tetap memiliki q < 0.",
+     "truth": false,
+     "atom": "kim.termokimia.tanda_q_w",
+     "why": "Proses endoterm menyerap kalor sehingga q > 0.",
+     "true_version": "Proses endoterm menyerap kalor, sehingga q > 0.",
+     "misconception": "Endoterm berarti sistem kehilangan energi sehingga q negatif."
+    },
+    {
+     "text": "Sistem yang melepaskan kalor ke lingkungan memiliki q > 0.",
+     "truth": false,
+     "atom": "kim.termokimia.tanda_q_w",
+     "why": "Kalor yang meninggalkan sistem bertanda negatif.",
+     "true_version": "Sistem yang melepaskan kalor memiliki q < 0.",
+     "misconception": "Tanda positif berarti kalor 'dikeluarkan' atau dilepas."
+    }
+   ],
+   "explanation": "Tanda diambil dari sudut pandang sistem: yang masuk ke sistem bertanda positif (q diserap, w dilakukan pada sistem), yang keluar bertanda negatif."
+  },
+  {
+   "id": "kim.termokimia.tanda_q_w.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.tanda_q_w"
+   ],
+   "stem": "Suatu gas menyerap kalor 150 J dan melakukan kerja 60 J pada lingkungannya. Nilai q dan w gas tersebut adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "q = +150 J dan w = +60 J",
+     "misconception": "Memberi tanda positif pada kerja walaupun dilakukan oleh sistem."
+    },
+    {
+     "text": "q = −150 J dan w = +60 J",
+     "misconception": "Membalik tanda kalor yang diserap dan salah tanda kerja."
+    },
+    {
+     "text": "q = +150 J dan w = −60 J"
+    },
+    {
+     "text": "q = −150 J dan w = −60 J",
+     "misconception": "Membalik tanda kalor yang diserap sistem."
+    },
+    {
+     "text": "q = +60 J dan w = −150 J",
+     "misconception": "Menukar nilai kalor dan kerja."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Kalor diserap sistem: q = +150 J. Sistem melakukan kerja pada lingkungan: w = −60 J. Maka ΔU = +90 J."
+  },
+  {
+   "id": "kim.termokimia.tanda_q_w.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.tanda_q_w"
+   ],
+   "stem": "Gas ditekan oleh lingkungan sehingga lingkungan melakukan kerja {w} kJ pada gas, sementara gas melepaskan kalor {q} kJ ke lingkungan. Berapa perubahan energi dalam gas?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "q": [
+      10,
+      40,
+      0
+     ],
+     "w": [
+      50,
+      120,
+      0
+     ]
+    },
+    "answer": "w - q",
+    "steps": [
+     {
+      "text": "Kerja dilakukan pada sistem: w = +{w} kJ",
+      "expr": "w"
+     },
+     {
+      "text": "Kalor dilepas sistem: q = −{q} kJ",
+      "expr": "-q"
+     },
+     {
+      "text": "ΔU = q + w = −{q} + {w}",
+      "expr": "w - q"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "Kerja pada sistem bertanda positif (+w), kalor yang dilepas bertanda negatif (−q): ΔU = w − q."
+  },
+  {
+   "id": "kim.termokimia.kerja_ekspansi.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kerja_ekspansi"
+   ],
+   "stem": "Gas berekspansi melawan tekanan luar tetap {P} atm dari volume {V1} L menjadi {V2} L. Berapa kerja yang dilakukan pada gas? (1 L atm = 101,3 J)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "P": [
+      1,
+      3,
+      1
+     ],
+     "V1": [
+      2,
+      5,
+      1
+     ],
+     "V2": [
+      6,
+      12,
+      1
+     ]
+    },
+    "answer": "-P * (V2 - V1) * 101.3",
+    "steps": [
+     {
+      "text": "ΔV = V2 − V1 = {V2} − {V1} L",
+      "expr": "V2 - V1"
+     },
+     {
+      "text": "w = −P ΔV = −{P} × ΔV (L atm)",
+      "expr": "-P * (V2 - V1)"
+     },
+     {
+      "text": "Ubah ke joule: 1 L atm = 101,3 J",
+      "expr": "-P * (V2 - V1) * 101.3"
+     }
+    ],
+    "unit": "J",
+    "tolerance": 0.01
+   },
+   "explanation": "w = −P ΔV. Volume bertambah sehingga w negatif (gas melakukan kerja). Hasil dalam L atm dikali 101,3 menjadi joule."
+  },
+  {
+   "id": "kim.termokimia.kerja_ekspansi.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kerja_ekspansi"
+   ],
+   "stem": "Gas dalam silinder bertutup piston berekspansi melawan tekanan luar tetap {P} kPa. Volumenya bertambah dari {V1} L menjadi {V2} L. Berapa kerja yang dilakukan pada gas, dalam joule? (1 kPa L = 1 J)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "P": [
+      100,
+      300,
+      0
+     ],
+     "V1": [
+      1,
+      4,
+      1
+     ],
+     "V2": [
+      5,
+      10,
+      1
+     ]
+    },
+    "answer": "-P * (V2 - V1)",
+    "steps": [
+     {
+      "text": "ΔV = V2 − V1 = {V2} − {V1} L",
+      "expr": "V2 - V1"
+     },
+     {
+      "text": "w = −P ΔV, dan kPa L = J",
+      "expr": "-P * (V2 - V1)"
+     }
+    ],
+    "unit": "J",
+    "tolerance": 0.01
+   },
+   "explanation": "Satuan kPa dikali L langsung memberi joule. Ekspansi sehingga w negatif."
+  },
+  {
+   "id": "kim.termokimia.kerja_ekspansi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kerja_ekspansi"
+   ],
+   "stem": "Gas ideal berekspansi dari 2 L menjadi 5 L ke dalam ruang vakum (tekanan luar = 0). Kerja yang dilakukan gas adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "negatif, sebesar −P gas × 3 L",
+     "misconception": "Memakai tekanan gas sebagai tekanan luar."
+    },
+    {
+     "text": "positif, karena volume sistem bertambah",
+     "misconception": "Mengira tanda w sama dengan tanda ΔV."
+    },
+    {
+     "text": "negatif, tetapi besarnya tidak dapat ditentukan",
+     "misconception": "Mengira ekspansi selalu menghasilkan kerja walau tidak ada tekanan luar."
+    },
+    {
+     "text": "nol, sebab tekanan luar nol sehingga −P ΔV = 0"
+    },
+    {
+     "text": "positif, sebab gas menerima kerja dari vakum",
+     "misconception": "Mengira vakum melakukan kerja pada gas."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kerja ekspansi dihitung dengan tekanan luar: w = −P luar ΔV. Karena P luar = 0, w = 0 walaupun volume bertambah."
+  },
+  {
+   "id": "kim.termokimia.kerja_ekspansi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kerja_ekspansi"
+   ],
+   "stem": "Gas dikompresi pada tekanan luar tetap 1 atm dari volume 5 L menjadi 2 L. Kerja yang dilakukan pada gas adalah sekitar... (1 L atm = 101,3 J)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+304 J"
+    },
+    {
+     "text": "−304 J",
+     "misconception": "Salah tanda: mengira kompresi menghasilkan w negatif."
+    },
+    {
+     "text": "+3,0 J",
+     "misconception": "Lupa mengalikan dengan 101,3 J per L atm."
+    },
+    {
+     "text": "+507 J",
+     "misconception": "Memakai volume awal 5 L sebagai ΔV, bukan selisih volume."
+    },
+    {
+     "text": "+0,304 J",
+     "misconception": "Salah konversi: membagi 1.000 padahal satuan sudah joule."
+    }
+   ],
+   "answer": "A",
+   "explanation": "ΔV = 2 − 5 = −3 L, maka w = −(1)(−3) = +3 L atm = +3 × 101,3 ≈ +304 J. Kompresi menghasilkan w positif."
+  },
+  {
+   "id": "kim.termokimia.kerja_reaksi_gas.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kerja_reaksi_gas"
+   ],
+   "stem": "Pada tekanan tetap dan suhu {T} K, satu mol N2(g) bereaksi dengan tiga mol H2(g) membentuk NH3(g): N2(g) + 3 H2(g) → 2 NH3(g). Anggap gas ideal. Berapa kerja yang dilakukan pada sistem? (R = 8,314 J mol⁻¹ K⁻¹)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "T": [
+      298,
+      500,
+      0
+     ]
+    },
+    "answer": "2 * R * T",
+    "steps": [
+     {
+      "text": "Δn_gas = 2 − (1 + 3) = −2",
+      "expr": "-2"
+     },
+     {
+      "text": "w = −Δn RT = −(−2) × 8,314 × {T}",
+      "expr": "2 * R * T"
+     }
+    ],
+    "unit": "J",
+    "tolerance": 0.01
+   },
+   "explanation": "Gas berkurang 2 mol, sehingga lingkungan menekan sistem dan w positif: w = +2RT."
+  },
+  {
+   "id": "kim.termokimia.kerja_reaksi_gas.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kerja_reaksi_gas"
+   ],
+   "stem": "Sebanyak {n} mol CaCO3(s) diuraikan pada tekanan tetap dan suhu {T} K: CaCO3(s) → CaO(s) + CO2(g). Anggap volume padatan diabaikan dan CO2 berperilaku sebagai gas ideal. Berapa kerja yang dilakukan pada sistem? (R = 8,314 J mol⁻¹ K⁻¹)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.5,
+      3,
+      1
+     ],
+     "T": [
+      800,
+      1200,
+      0
+     ]
+    },
+    "answer": "-n * R * T",
+    "steps": [
+     {
+      "text": "Δn_gas = mol CO2 = {n} mol",
+      "expr": "n"
+     },
+     {
+      "text": "w = −Δn RT = −{n} × 8,314 × {T}",
+      "expr": "-n * R * T"
+     }
+    ],
+    "unit": "J",
+    "tolerance": 0.01
+   },
+   "explanation": "Hanya CO2 yang berupa gas, sehingga Δn_gas = +n dan w = −nRT (negatif karena sistem berekspansi)."
+  },
+  {
+   "id": "kim.termokimia.kerja_reaksi_gas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kerja_reaksi_gas"
+   ],
+   "stem": "Pada tekanan dan suhu tetap, reaksi berikut yang menghasilkan kerja w < 0 pada sistem adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 SO2(g) + O2(g) → 2 SO3(g)",
+     "misconception": "Menganggap gas yang berkurang berarti sistem melakukan kerja."
+    },
+    {
+     "text": "H2(g) + Cl2(g) → 2 HCl(g)",
+     "misconception": "Menghitung hanya koefisien produk (2) sebagai Δn tanpa mengurangi pereaksi."
+    },
+    {
+     "text": "C(s) + O2(g) → CO2(g)",
+     "misconception": "Menghitung padatan C sebagai gas sehingga Δn tampak berubah."
+    },
+    {
+     "text": "2 H2(g) + O2(g) → 2 H2O(l)",
+     "misconception": "Salah tanda: mengira penyusutan gas menghasilkan w negatif."
+    },
+    {
+     "text": "CaCO3(s) → CaO(s) + CO2(g)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "w = −Δn_gas RT negatif bila Δn_gas > 0. Hanya penguraian CaCO3 yang menambah mol gas (+1). Pada dua reaksi lain Δn = 0 sehingga w = 0, dan dua lainnya berkurang gasnya sehingga w > 0."
+  },
+  {
+   "id": "kim.termokimia.kerja_reaksi_gas.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.kerja_reaksi_gas"
+   ],
+   "stem": "Perhatikan pernyataan tentang kerja reaksi yang melibatkan gas pada tekanan dan suhu tetap berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi N2(g) + 3 H2(g) → 2 NH3(g) menghasilkan w > 0, karena lingkungan melakukan kerja pada sistem.",
+     "truth": true,
+     "atom": "kim.termokimia.kerja_reaksi_gas",
+     "why": "Gas berkurang (Δn = −2), sistem menyusut, dan lingkungan melakukan kerja pada sistem."
+    },
+    {
+     "text": "Reaksi H2(g) + I2(g) → 2 HI(g) memiliki w ≠ 0 karena terbentuk gas.",
+     "truth": false,
+     "atom": "kim.termokimia.kerja_reaksi_gas",
+     "why": "Jumlah mol gas tidak berubah (Δn = 0) sehingga w = 0.",
+     "true_version": "Karena Δn_gas = 0, kerja reaksi H2 + I2 → 2 HI sama dengan nol.",
+     "misconception": "Terbentuknya gas produk selalu menghasilkan kerja."
+    },
+    {
+     "text": "Dalam menghitung Δn_gas, koefisien padatan dan cairan ikut dijumlahkan bersama gas.",
+     "truth": false,
+     "atom": "kim.termokimia.kerja_reaksi_gas",
+     "why": "Hanya zat berfasa gas yang dihitung; volume padatan dan cairan diabaikan.",
+     "true_version": "Δn_gas dihitung hanya dari koefisien zat berfasa gas.",
+     "misconception": "Semua zat dalam persamaan reaksi dihitung dalam Δn."
+    },
+    {
+     "text": "Satuan R yang menghasilkan w dalam joule adalah 8,314 J mol⁻¹ K⁻¹.",
+     "truth": true,
+     "atom": "kim.termokimia.kerja_reaksi_gas",
+     "why": "Nilai R ini bersatuan joule per mol per kelvin."
+    }
+   ],
+   "explanation": "Kerja reaksi ditentukan oleh perubahan mol gas, w = −Δn_gas RT. Zat padat dan cair tidak ikut dihitung."
+  },
+  {
+   "id": "kim.termokimia.fungsi_keadaan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.fungsi_keadaan"
+   ],
+   "stem": "Perhatikan pernyataan tentang fungsi keadaan dan fungsi jalan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kalor q dan kerja w tidak bergantung pada jalur selama keadaan awal dan akhir sama.",
+     "truth": false,
+     "atom": "kim.termokimia.fungsi_keadaan",
+     "why": "q dan w adalah fungsi jalan; hanya jumlahnya yang tetap.",
+     "true_version": "q dan w bergantung pada jalur; hanya jumlah q + w (= ΔU) yang tidak bergantung jalur.",
+     "misconception": "q dan w adalah fungsi keadaan seperti U."
+    },
+    {
+     "text": "Setelah satu siklus penuh yang kembali ke keadaan awal, ΔU sistem sama dengan nol.",
+     "truth": true,
+     "atom": "kim.termokimia.fungsi_keadaan",
+     "why": "Keadaan akhir sama dengan keadaan awal sehingga perubahan fungsi keadaan nol."
+    },
+    {
+     "text": "Karena H = U + PV mengandung kerja PV, entalpi bergantung pada jalur proses.",
+     "truth": false,
+     "atom": "kim.termokimia.fungsi_keadaan",
+     "why": "U, P, dan V semuanya fungsi keadaan sehingga H juga fungsi keadaan.",
+     "true_version": "Entalpi adalah fungsi keadaan karena U, P, dan V adalah fungsi keadaan.",
+     "misconception": "Besaran yang mengandung suku kerja menjadi fungsi jalan."
+    },
+    {
+     "text": "Perubahan energi dalam antara dua keadaan sama besarnya untuk semua jalur proses.",
+     "truth": true,
+     "atom": "kim.termokimia.fungsi_keadaan",
+     "why": "U adalah fungsi keadaan."
+    }
+   ],
+   "explanation": "Fungsi keadaan hanya bergantung pada keadaan awal dan akhir; q dan w satu-satunya yang bergantung pada jalur."
+  },
+  {
+   "id": "kim.termokimia.fungsi_keadaan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.fungsi_keadaan"
+   ],
+   "stem": "Gas ideal berubah dari keadaan 1 ke keadaan 2 lewat dua jalur. Jalur I: q = +300 J dan w = −120 J. Pada jalur II gas menyerap kalor 250 J. Kerja pada jalur II adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−120 J",
+     "misconception": "Mengira w sama untuk semua jalur karena keadaan awal dan akhir sama."
+    },
+    {
+     "text": "−70 J"
+    },
+    {
+     "text": "+70 J",
+     "misconception": "Salah tanda saat menyelesaikan ΔU = q + w."
+    },
+    {
+     "text": "−180 J",
+     "misconception": "Menyamakan w dengan ΔU."
+    },
+    {
+     "text": "+430 J",
+     "misconception": "Mengerjakan w = ΔU + q, bukan ΔU − q."
+    }
+   ],
+   "answer": "B",
+   "explanation": "ΔU fungsi keadaan, sama untuk kedua jalur: ΔU = 300 − 120 = +180 J. Jalur II: w = ΔU − q = 180 − 250 = −70 J. Karena q dan w fungsi jalan, keduanya berbeda antarjalur."
+  },
+  {
+   "id": "kim.termokimia.fungsi_keadaan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.fungsi_keadaan"
+   ],
+   "stem": "Pasangan besaran yang semuanya merupakan fungsi keadaan adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kalor q dan kerja w",
+     "misconception": "Mengira kalor dan kerja adalah sifat keadaan sistem."
+    },
+    {
+     "text": "energi dalam U, entalpi H, dan kalor q",
+     "misconception": "Memasukkan kalor ke dalam fungsi keadaan karena sering dikaitkan dengan ΔH."
+    },
+    {
+     "text": "entalpi H dan kerja w",
+     "misconception": "Mengira kerja PV adalah fungsi keadaan."
+    },
+    {
+     "text": "energi dalam U, entalpi H, entropi S, dan energi Gibbs G"
+    },
+    {
+     "text": "kerja w dan perubahan energi dalam ΔU",
+     "misconception": "Memandang kerja sebagai fungsi keadaan karena ΔU tidak bergantung jalur."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Fungsi keadaan: U, H, S, G. Kalor q dan kerja w bergantung pada jalur sehingga merupakan fungsi jalan."
+  },
+  {
+   "id": "kim.termokimia.entalpi_definisi.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.entalpi_definisi"
+   ],
+   "stem": "Suatu proses pada tekanan tetap {P} kPa memiliki ΔU = {U} kJ, dan volume sistem bertambah {dV} L. Berapa ΔH proses ini? (1 kPa L = 1 J)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "U": [
+      10,
+      50,
+      1
+     ],
+     "P": [
+      100,
+      200,
+      0
+     ],
+     "dV": [
+      10,
+      20,
+      1
+     ]
+    },
+    "answer": "U + P * dV / 1000",
+    "steps": [
+     {
+      "text": "PΔV = {P} × {dV} J, lalu bagi 1.000 menjadi kJ",
+      "expr": "P * dV / 1000"
+     },
+     {
+      "text": "ΔH = ΔU + PΔV",
+      "expr": "U + P * dV / 1000"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.005
+   },
+   "explanation": "ΔH = ΔU + PΔV. Satuan kPa × L = J, sehingga harus dibagi 1.000 untuk dijumlahkan dengan ΔU dalam kJ."
+  },
+  {
+   "id": "kim.termokimia.entalpi_definisi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_definisi"
+   ],
+   "stem": "Reaksi larutan dilakukan dalam kalorimeter gelas yang terbuka terhadap udara (tekanan atmosfer tetap). Kalor yang diukur dari perubahan suhu larutan sama dengan...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔU reaksi, karena kalor selalu sama dengan perubahan energi dalam",
+     "misconception": "Mengira q = ΔU berlaku pada semua kondisi."
+    },
+    {
+     "text": "ΔH reaksi, karena pada tekanan tetap q = ΔH"
+    },
+    {
+     "text": "ΔG reaksi, karena kalor menentukan kespontanan",
+     "misconception": "Mengira kalor reaksi sama dengan energi bebas Gibbs."
+    },
+    {
+     "text": "ΔS reaksi, karena kalor mencerminkan ketidakteraturan",
+     "misconception": "Mengacaukan kalor dengan entropi."
+    },
+    {
+     "text": "kerja w, karena sistem terbuka terhadap udara",
+     "misconception": "Mengira sistem yang terbuka hanya menghasilkan kerja, bukan kalor."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada tekanan tetap dengan hanya kerja ekspansi, ΔH = q_p. Karena itu kalorimeter tekanan tetap mengukur ΔH."
+  },
+  {
+   "id": "kim.termokimia.entalpi_definisi.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.entalpi_definisi"
+   ],
+   "stem": "Perhatikan pernyataan tentang entalpi berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada tekanan tetap dan hanya ada kerja ekspansi, ΔH sama dengan kalor yang diserap sistem.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_definisi",
+     "why": "ΔU = q − PΔV sehingga ΔH = ΔU + PΔV = q."
+    },
+    {
+     "text": "Entalpi didefinisikan sebagai H = U − PV.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_definisi",
+     "why": "Definisi yang benar adalah H = U + PV.",
+     "true_version": "Entalpi didefinisikan sebagai H = U + PV.",
+     "misconception": "Entalpi adalah energi dalam dikurangi kerja PV."
+    },
+    {
+     "text": "Kalor yang diukur pada volume tetap sama dengan ΔH, seperti pada tekanan tetap.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_definisi",
+     "why": "Pada volume tetap kalor sama dengan ΔU.",
+     "true_version": "Pada volume tetap, kalor sama dengan ΔU; ΔH = q hanya pada tekanan tetap.",
+     "misconception": "ΔH = q berlaku pada kondisi apa pun."
+    },
+    {
+     "text": "Pada tekanan tetap, ΔH selalu sama dengan ΔU.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_definisi",
+     "why": "Keduanya berbeda sebesar PΔV, kecuali bila volume tidak berubah.",
+     "true_version": "Pada tekanan tetap, ΔH = ΔU + PΔV; keduanya sama hanya bila ΔV = 0.",
+     "misconception": "Selisih PΔV selalu nol pada tekanan tetap."
+    }
+   ],
+   "explanation": "H = U + PV. Pada P tetap, ΔH = q_p; pada V tetap, q_v = ΔU."
+  },
+  {
+   "id": "kim.termokimia.entalpi_definisi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_definisi"
+   ],
+   "stem": "Pada tekanan tetap, suatu sistem menyerap kalor 60 kJ dan melakukan kerja ekspansi 15 kJ pada lingkungan. Nilai ΔU dan ΔH sistem adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔU = +60 kJ dan ΔH = +45 kJ",
+     "misconception": "Menukar peran: mengira kalor sama dengan ΔU, bukan ΔH."
+    },
+    {
+     "text": "ΔU = +45 kJ dan ΔH = +45 kJ",
+     "misconception": "Mengira ΔH = ΔU walaupun volume berubah."
+    },
+    {
+     "text": "ΔU = +75 kJ dan ΔH = +60 kJ",
+     "misconception": "Salah tanda kerja: memakai w = +15 kJ."
+    },
+    {
+     "text": "ΔU = +45 kJ dan ΔH = +60 kJ"
+    },
+    {
+     "text": "ΔU = +60 kJ dan ΔH = +60 kJ",
+     "misconception": "Mengabaikan kerja ekspansi pada ΔU."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ΔH = q_p = +60 kJ. ΔU = q + w = 60 + (−15) = +45 kJ. Selisihnya adalah kerja PΔV = 15 kJ."
+  },
+  {
+   "id": "kim.termokimia.hubungan_dh_du.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.hubungan_dh_du"
+   ],
+   "stem": "Pada suhu dan tekanan tetap, reaksi manakah yang memiliki ΔH ≈ ΔU?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "N₂(g) + 3H₂(g) → 2NH₃(g)",
+     "misconception": "Mengira semua reaksi gas mempunyai ΔH ≈ ΔU; lupa Δn_gas = −2."
+    },
+    {
+     "text": "CaCO₃(s) → CaO(s) + CO₂(g)",
+     "misconception": "Menghitung hanya zat yang berubah wujud menjadi gas dan menganggap Δn nol; padahal Δn_gas = +1."
+    },
+    {
+     "text": "H₂(g) + I₂(g) → 2HI(g)"
+    },
+    {
+     "text": "2SO₂(g) + O₂(g) → 2SO₃(g)",
+     "misconception": "Menganggap koefisien 2 di kedua ruas membuat Δn_gas nol; padahal Δn_gas = 2 − 3 = −1."
+    },
+    {
+     "text": "2H₂O(l) → 2H₂(g) + O₂(g)",
+     "misconception": "Mengira reaksi penguraian tidak mengubah jumlah gas; padahal Δn_gas = +3."
+    }
+   ],
+   "answer": "C",
+   "explanation": "ΔH ≈ ΔU bila Δn_gas = 0. H₂(g) + I₂(g) → 2HI(g): gas pereaksi 2 mol, gas produk 2 mol, Δn = 0. Reaksi lain mengubah jumlah mol gas."
+  },
+  {
+   "id": "kim.termokimia.hubungan_dh_du.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.hubungan_dh_du"
+   ],
+   "stem": "Perhatikan hubungan ΔH = ΔU + Δn_gas·RT pada suhu tetap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Untuk N₂(g) + 3H₂(g) → 2NH₃(g), ΔH lebih kecil (lebih negatif) daripada ΔU.",
+     "truth": true,
+     "atom": "kim.termokimia.hubungan_dh_du",
+     "why": "Δn_gas = −2 sehingga ΔH = ΔU − 2RT, lebih rendah dari ΔU."
+    },
+    {
+     "text": "Untuk reaksi yang hanya melibatkan zat padat dan cair, ΔH ≈ ΔU.",
+     "truth": true,
+     "atom": "kim.termokimia.hubungan_dh_du",
+     "why": "Tidak ada gas sehingga Δn_gas = 0 dan PΔV dapat diabaikan."
+    },
+    {
+     "text": "Untuk C(s) + O₂(g) → CO₂(g), ΔH lebih besar daripada ΔU karena zat yang terlibat bertambah.",
+     "truth": false,
+     "atom": "kim.termokimia.hubungan_dh_du",
+     "why": "Δn_gas = 1 − 1 = 0, sehingga ΔH = ΔU.",
+     "true_version": "Untuk C(s) + O₂(g) → CO₂(g), Δn_gas = 0 sehingga ΔH = ΔU.",
+     "misconception": "Menghitung Δn dari jumlah seluruh zat, bukan dari gas saja."
+    },
+    {
+     "text": "Dalam menghitung Δn_gas, koefisien zat padat dan cair ikut dijumlahkan karena semuanya zat yang bereaksi.",
+     "truth": false,
+     "atom": "kim.termokimia.hubungan_dh_du",
+     "why": "Perubahan volume zat padat dan cair sangat kecil sehingga PΔV hanya berasal dari gas.",
+     "true_version": "Dalam menghitung Δn_gas hanya koefisien zat berfasa gas yang dihitung.",
+     "misconception": "Mengira semua fasa dihitung dalam Δn."
+    }
+   ],
+   "explanation": "ΔH − ΔU = Δn_gas·RT; hanya perubahan mol gas yang menentukan selisihnya."
+  },
+  {
+   "id": "kim.termokimia.hubungan_dh_du.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.hubungan_dh_du"
+   ],
+   "stem": "Pada reaksi N₂(g) + 3H₂(g) → 2NH₃(g) pada {T} K, perubahan energi dalam ΔU = −{U} kJ. Hitung ΔH reaksi (kJ), R = 8,314 J/(mol·K).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "U": [
+      80,
+      100,
+      1
+     ],
+     "T": [
+      298,
+      500,
+      0
+     ]
+    },
+    "answer": "-U + (-2)*R*T/1000",
+    "steps": [
+     {
+      "text": "Δn_gas = 2 − (1 + 3) = −2",
+      "expr": "-2"
+     },
+     {
+      "text": "Δn·RT = −2 × 8,314 × {T} / 1.000 (kJ)",
+      "expr": "(-2)*R*T/1000"
+     },
+     {
+      "text": "ΔH = ΔU + Δn·RT",
+      "expr": "-U + (-2)*R*T/1000"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔH = ΔU + Δn_gas·RT dengan Δn_gas = −2. Suku RT diubah ke kJ, lalu dijumlahkan dengan ΔU (negatif)."
+  },
+  {
+   "id": "kim.termokimia.hubungan_dh_du.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.hubungan_dh_du"
+   ],
+   "stem": "Pada 298 K, reaksi 2C₂H₆(g) + 7O₂(g) → 4CO₂(g) + 6H₂O(l) memiliki ΔU = −3.100 kJ. Selisih ΔH − ΔU kira-kira ... (R = 8,314 J/(mol·K))",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+12,4 kJ",
+     "misconception": "Membalik pengurangan: Δn dihitung pereaksi − produk (= +5)."
+    },
+    {
+     "text": "+2,5 kJ",
+     "misconception": "Menganggap H₂O(l) sebagai gas sehingga Δn = (4 + 6) − 9 = +1."
+    },
+    {
+     "text": "−7,4 kJ",
+     "misconception": "Menghitung gas pereaksi hanya O₂ (7) sehingga Δn = 4 − 7 = −3."
+    },
+    {
+     "text": "−12,4 kJ"
+    },
+    {
+     "text": "−12.400 kJ",
+     "misconception": "Lupa mengubah J menjadi kJ (tidak dibagi 1.000)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Δn_gas = 4 − (2 + 7) = −5 (H₂O cair tidak dihitung). ΔH − ΔU = −5 × 8,314 × 298 J ≈ −12.388 J ≈ −12,4 kJ."
+  },
+  {
+   "id": "kim.termokimia.eksoterm_endoterm.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.eksoterm_endoterm"
+   ],
+   "stem": "Pada diagram tingkat energi sebuah reaksi A → B, entalpi pereaksi 50 kJ, entalpi puncak (keadaan transisi) 120 kJ, dan entalpi produk 80 kJ. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "reaksi eksoterm dengan ΔH = −30 kJ",
+     "misconception": "Mengira puncak yang lebih tinggi dari pereaksi berarti reaksi eksoterm / membalik tanda."
+    },
+    {
+     "text": "reaksi endoterm dengan ΔH = +70 kJ",
+     "misconception": "Mencampur ΔH dengan energi aktivasi (120 − 50)."
+    },
+    {
+     "text": "reaksi eksoterm dengan ΔH = −70 kJ",
+     "misconception": "Menghitung ΔH dari selisih puncak dan pereaksi lalu memberi tanda negatif."
+    },
+    {
+     "text": "reaksi endoterm dengan ΔH = +30 kJ"
+    },
+    {
+     "text": "reaksi endoterm dengan ΔH = +40 kJ",
+     "misconception": "Menghitung ΔH dari selisih puncak dan produk (120 − 80)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ΔH = H produk − H pereaksi = 80 − 50 = +30 kJ > 0, jadi endoterm. Energi aktivasi = 120 − 50 = 70 kJ, bukan ΔH."
+  },
+  {
+   "id": "kim.termokimia.eksoterm_endoterm.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.eksoterm_endoterm"
+   ],
+   "stem": "Tentukan kebenaran pernyataan tentang kalor dalam proses kimia dan fisika berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kondensasi uap air menjadi air cair adalah proses eksoterm.",
+     "truth": true,
+     "atom": "kim.termokimia.eksoterm_endoterm",
+     "why": "Pembentukan ikatan antarmolekul melepas kalor ke lingkungan."
+    },
+    {
+     "text": "Pada reaksi endoterm, entalpi produk lebih besar daripada entalpi pereaksi.",
+     "truth": true,
+     "atom": "kim.termokimia.eksoterm_endoterm",
+     "why": "ΔH = H produk − H pereaksi > 0 untuk endoterm."
+    },
+    {
+     "text": "Bila NH₄Cl dilarutkan dalam air, wadah terasa dingin karena pelarutannya endoterm.",
+     "truth": true,
+     "atom": "kim.termokimia.eksoterm_endoterm",
+     "why": "Sistem menyerap kalor dari air dan wadah, sehingga suhu lingkungan turun."
+    },
+    {
+     "text": "Setiap reaksi eksoterm berlangsung sendiri tanpa perlu pemanasan awal karena melepas kalor.",
+     "truth": false,
+     "atom": "kim.termokimia.eksoterm_endoterm",
+     "why": "Banyak reaksi eksoterm tetap membutuhkan energi aktivasi, mis. pembakaran kayu perlu dinyalakan.",
+     "true_version": "Reaksi eksoterm melepas kalor, tetapi banyak yang tetap memerlukan energi aktivasi (mis. pemantik untuk membakar kayu).",
+     "misconception": "Mengira tanda ΔH menentukan perlu tidaknya energi aktivasi."
+    }
+   ],
+   "explanation": "Tanda ΔH menunjukkan arah aliran kalor, bukan kecepatan atau perlunya energi aktivasi."
+  },
+  {
+   "id": "kim.termokimia.eksoterm_endoterm.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.eksoterm_endoterm"
+   ],
+   "stem": "Ke dalam gelas berisi air pada suhu kamar dilarutkan padatan X, dan termometer menunjukkan suhu turun. Kesimpulan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pelarutan X melepas kalor ke air; ΔH < 0",
+     "misconception": "Mengira suhu turun berarti sistem melepas kalor (sudut pandang larutan dipakai sebagai sistem)."
+    },
+    {
+     "text": "pelarutan X melepas kalor; ΔH > 0",
+     "misconception": "Menggabungkan arah kalor yang salah dengan tanda ΔH benar."
+    },
+    {
+     "text": "pelarutan X menyerap kalor dari air; ΔH > 0"
+    },
+    {
+     "text": "pelarutan X menyerap kalor dari air; ΔH < 0",
+     "misconception": "Mengira menyerap kalor memberi ΔH negatif."
+    },
+    {
+     "text": "tidak ada perubahan entalpi karena suhu air hanya berubah",
+     "misconception": "Mengira perubahan suhu bukan bukti ada kalor yang berpindah."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Suhu air turun berarti zat X mengambil kalor dari air: pelarutan endoterm, ΔH > 0, produk berentalpi lebih tinggi."
+  },
+  {
+   "id": "kim.termokimia.persamaan_termokimia.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.persamaan_termokimia"
+   ],
+   "stem": "Diketahui N₂(g) + 3H₂(g) → 2NH₃(g), ΔH = −{H} kJ. Hitung ΔH untuk reaksi NH₃(g) → ½N₂(g) + (3/2)H₂(g).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "H": [
+      80,
+      100,
+      0
+     ]
+    },
+    "answer": "H / 2",
+    "steps": [
+     {
+      "text": "Persamaan dibalik: ΔH berubah tanda menjadi +{H} kJ",
+      "expr": "H"
+     },
+     {
+      "text": "Koefisien NH₃ dari 2 menjadi 1 (dibagi 2): ΔH = {H} / 2",
+      "expr": "H / 2"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "Balik reaksi → tanda ΔH berbalik; kemudian bagi 2 karena koefisien NH₃ menjadi 1 mol. ΔH = +H/2."
+  },
+  {
+   "id": "kim.termokimia.persamaan_termokimia.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.persamaan_termokimia"
+   ],
+   "stem": "Diketahui 2SO₂(g) + O₂(g) → 2SO₃(g), ΔH = −198 kJ. Nilai ΔH untuk SO₃(g) → SO₂(g) + ½O₂(g) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−99 kJ",
+     "misconception": "Membagi dua tetapi lupa tanda berbalik pada reaksi yang dibalik."
+    },
+    {
+     "text": "+99 kJ"
+    },
+    {
+     "text": "+198 kJ",
+     "misconception": "Membalik tanda tetapi lupa membagi dua untuk koefisien SO₃ yang menjadi 1."
+    },
+    {
+     "text": "−198 kJ",
+     "misconception": "Menganggap ΔH reaksi tidak berubah walaupun persamaan diubah."
+    },
+    {
+     "text": "+396 kJ",
+     "misconception": "Mengalikan dua padahal koefisien diperkecil menjadi setengah."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Dibalik: ΔH = +198 kJ untuk 2SO₃ → 2SO₂ + O₂. Koefisien dibagi 2: ΔH = +99 kJ."
+  },
+  {
+   "id": "kim.termokimia.persamaan_termokimia.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.persamaan_termokimia"
+   ],
+   "stem": "Tentukan kebenaran pernyataan tentang persamaan termokimia berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila koefisien suatu persamaan dibagi dua, tanda ΔH berganti.",
+     "truth": false,
+     "atom": "kim.termokimia.persamaan_termokimia",
+     "why": "Pembagian koefisien hanya mengubah besar ΔH, tanda tetap.",
+     "true_version": "Bila koefisien dibagi dua, ΔH ikut dibagi dua dengan tanda tetap.",
+     "misconception": "Mengacaukan pengubahan koefisien dengan pembalikan reaksi."
+    },
+    {
+     "text": "Bila semua koefisien suatu persamaan termokimia dikalikan 2, nilai ΔH tetap karena ΔH sifat tetap suatu reaksi.",
+     "truth": false,
+     "atom": "kim.termokimia.persamaan_termokimia",
+     "why": "ΔH berbanding lurus dengan jumlah mol, sehingga ikut dikali 2.",
+     "true_version": "Bila semua koefisien dikalikan 2, nilai ΔH juga dikalikan 2.",
+     "misconception": "Menganggap ΔH tidak bergantung pada koefisien."
+    },
+    {
+     "text": "Persamaan reaksi yang dibalik memiliki ΔH sama besar dengan tanda berlawanan.",
+     "truth": true,
+     "atom": "kim.termokimia.persamaan_termokimia",
+     "why": "Jalur pembalikan mengembalikan energi yang sama sehingga ΔH berganti tanda."
+    },
+    {
+     "text": "Fasa zat tidak mempengaruhi ΔH sehingga pembentukan H₂O(g) dan H₂O(l) dari unsurnya memiliki ΔH sama.",
+     "truth": false,
+     "atom": "kim.termokimia.persamaan_termokimia",
+     "why": "Fasa menentukan entalpi zat; pembentukan H₂O(l) lebih eksoterm daripada H₂O(g).",
+     "true_version": "Fasa mempengaruhi ΔH: pembentukan H₂O(l) lebih eksoterm daripada pembentukan H₂O(g).",
+     "misconception": "Mengira fasa hanya keterangan tambahan."
+    }
+   ],
+   "explanation": "ΔH sebanding dengan koefisien, berbalik tanda bila dibalik, dan bergantung pada fasa."
+  },
+  {
+   "id": "kim.termokimia.persamaan_termokimia.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.persamaan_termokimia"
+   ],
+   "stem": "Diketahui 2H₂O(l) → 2H₂(g) + O₂(g), ΔH = +572 kJ. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H₂(g) + ½O₂(g) → H₂O(l) menyerap 286 kJ",
+     "misconception": "Lupa membalik tanda bagi reaksi pembentukan."
+    },
+    {
+     "text": "H₂(g) + ½O₂(g) → H₂O(l) melepas 286 kJ"
+    },
+    {
+     "text": "H₂(g) + ½O₂(g) → H₂O(l) melepas 572 kJ",
+     "misconception": "Membalik tanda tetapi lupa membagi dua."
+    },
+    {
+     "text": "H₂(g) + ½O₂(g) → H₂O(g) melepas 286 kJ",
+     "misconception": "Menganggap fasa produk tidak mempengaruhi ΔH."
+    },
+    {
+     "text": "4H₂O(l) → 4H₂(g) + 2O₂(g) menyerap 572 kJ",
+     "misconception": "Mengira ΔH tidak berubah saat koefisien digandakan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Dibalik dan dibagi 2: ΔH = −286 kJ, reaksi melepas 286 kJ. Hasil bukan untuk H₂O(g), karena fasa berbeda berarti ΔH berbeda."
+  },
+  {
+   "id": "kim.termokimia.kalor_reaksi_dari_mol.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kalor_reaksi_dari_mol"
+   ],
+   "stem": "Pembakaran sempurna CH₄ menurut CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −802 kJ. Berapa kalor (kJ) yang dilepas pada pembakaran {m} g CH₄? (Ar C = 12, H = 1)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      4,
+      64,
+      1
+     ]
+    },
+    "answer": "m / 16 * 802",
+    "steps": [
+     {
+      "text": "Mr CH₄ = 12 + 4 × 1 = 16",
+      "expr": "16"
+     },
+     {
+      "text": "n = {m} / 16",
+      "expr": "m / 16"
+     },
+     {
+      "text": "q = n × 802 (koefisien CH₄ = 1)",
+      "expr": "m / 16 * 802"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol CH₄ = m/16; koefisien CH₄ satu, sehingga kalor = mol × 802 kJ."
+  },
+  {
+   "id": "kim.termokimia.kalor_reaksi_dari_mol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kalor_reaksi_dari_mol"
+   ],
+   "stem": "Diketahui 2H₂(g) + O₂(g) → 2H₂O(l), ΔH = −572 kJ. Kalor yang dilepas pada pembentukan 9 g H₂O (Mr = 18) adalah ... kJ.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "286",
+     "misconception": "Mengalikan mol dengan ΔH langsung tanpa membagi koefisien 2."
+    },
+    {
+     "text": "572",
+     "misconception": "Menganggap ΔH reaksi berlaku berapa pun jumlah zatnya."
+    },
+    {
+     "text": "1.144",
+     "misconception": "Membagi 572 dengan 0,5 (membalik perbandingan mol terhadap koefisien)."
+    },
+    {
+     "text": "71,5",
+     "misconception": "Membagi dengan koefisien dua kali."
+    },
+    {
+     "text": "143"
+    }
+   ],
+   "answer": "E",
+   "explanation": "9 g H₂O = 0,5 mol. Untuk 2 mol H₂O dilepas 572 kJ, sehingga untuk 0,5 mol: 0,5/2 × 572 = 143 kJ."
+  },
+  {
+   "id": "kim.termokimia.kalor_reaksi_dari_mol.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.kalor_reaksi_dari_mol"
+   ],
+   "stem": "Diketahui CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ. (Ar C = 12, H = 1) Tentukan kebenaran pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembakaran 32 g CH₄ melepas kalor 1.780 kJ.",
+     "truth": true,
+     "atom": "kim.termokimia.kalor_reaksi_dari_mol",
+     "why": "32 g = 2 mol, kalor = 2 × 890 = 1.780 kJ."
+    },
+    {
+     "text": "Pembakaran 10 g dan 20 g CH₄ melepas kalor yang sama karena ΔH reaksi bernilai tetap, −890 kJ.",
+     "truth": false,
+     "atom": "kim.termokimia.kalor_reaksi_dari_mol",
+     "why": "ΔH berlaku per persamaan (1 mol CH₄); kalor yang dilepas sebanding dengan massa.",
+     "true_version": "Pembakaran 20 g CH₄ melepas kalor dua kali dari pembakaran 10 g.",
+     "misconception": "Mengira ΔH adalah jumlah kalor tiap percobaan."
+    },
+    {
+     "text": "Pembakaran 8 g CH₄ melepas kalor 7.120 kJ, yaitu 8 × 890 kJ.",
+     "truth": false,
+     "atom": "kim.termokimia.kalor_reaksi_dari_mol",
+     "why": "Massa harus diubah dahulu ke mol (8/16 = 0,5 mol).",
+     "true_version": "Pembakaran 8 g CH₄ (0,5 mol) melepas 445 kJ.",
+     "misconception": "Mengalikan massa langsung dengan ΔH tanpa mengubahnya ke mol."
+    },
+    {
+     "text": "Pembakaran 0,5 mol CH₄ melepas kalor setengah dari kalor pembakaran 1 mol CH₄.",
+     "truth": true,
+     "atom": "kim.termokimia.kalor_reaksi_dari_mol",
+     "why": "Kalor sebanding dengan jumlah mol zat yang bereaksi."
+    }
+   ],
+   "explanation": "Kalor yang dilepas = ΔH × (mol zat ÷ koefisien zat itu)."
+  },
+  {
+   "id": "kim.termokimia.kalor_reaksi_dari_mol.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kalor_reaksi_dari_mol"
+   ],
+   "stem": "Diketahui C(s) + O₂(g) → CO₂(g), ΔH = −394 kJ. Agar dilepas kalor 98,5 kJ, karbon yang harus dibakar sempurna sebanyak ... (Ar C = 12)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "12 g",
+     "misconception": "Mengira 1 mol C selalu dipakai sehingga massa = Ar."
+    },
+    {
+     "text": "0,25 g",
+     "misconception": "Memakai mol (0,25) sebagai massa dalam gram."
+    },
+    {
+     "text": "3 g"
+    },
+    {
+     "text": "1,5 g",
+     "misconception": "Membagi mol dengan dua karena koefisien O₂ dikira ikut menentukan banyak C."
+    },
+    {
+     "text": "11 g",
+     "misconception": "Memakai Mr CO₂ (44) sebagai pengganti Ar C."
+    }
+   ],
+   "answer": "C",
+   "explanation": "n = 98,5 / 394 = 0,25 mol; m = 0,25 × 12 = 3 g."
+  },
+  {
+   "id": "kim.termokimia.kalor_jenis.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kalor_jenis"
+   ],
+   "stem": "Sebanyak {m} g air (kalor jenis 4,18 J/g·°C) dipanaskan dari {Ti} °C menjadi {Tf} °C. Berapa kalor yang diserap air (dalam kJ)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      50,
+      500,
+      0
+     ],
+     "Ti": [
+      20,
+      30,
+      0
+     ],
+     "Tf": [
+      60,
+      90,
+      0
+     ]
+    },
+    "answer": "m * 4.18 * (Tf - Ti) / 1000",
+    "steps": [
+     {
+      "text": "ΔT = {Tf} − {Ti}",
+      "expr": "Tf - Ti"
+     },
+     {
+      "text": "q = m c ΔT = {m} × 4,18 × ΔT (J)",
+      "expr": "m * 4.18 * (Tf - Ti)"
+     },
+     {
+      "text": "q dalam kJ = q / 1.000",
+      "expr": "m * 4.18 * (Tf - Ti) / 1000"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "q = m·c·ΔT dalam joule, lalu dibagi 1.000 menjadi kJ."
+  },
+  {
+   "id": "kim.termokimia.kalor_jenis.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kalor_jenis"
+   ],
+   "stem": "Balok aluminium dan balok tembaga bermassa sama diberi kalor yang sama. Kalor jenis Al = 0,90 J/g·°C dan Cu = 0,385 J/g·°C. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kenaikan suhu aluminium lebih besar",
+     "misconception": "Mengira kalor jenis besar berarti mudah panas."
+    },
+    {
+     "text": "kenaikan suhu tembaga lebih besar"
+    },
+    {
+     "text": "kenaikan suhu keduanya sama karena massa dan kalornya sama",
+     "misconception": "Mengabaikan kalor jenis bahan."
+    },
+    {
+     "text": "kenaikan suhu hanya bergantung pada massa",
+     "misconception": "Lupa bahwa ΔT = q/(m c) juga bergantung pada kalor jenis."
+    },
+    {
+     "text": "suhu tembaga turun karena kalor jenisnya lebih kecil",
+     "misconception": "Mengira kalor jenis kecil berarti zat menolak kalor."
+    }
+   ],
+   "answer": "B",
+   "explanation": "ΔT = q/(m c): q dan m sama, c tembaga lebih kecil, maka ΔT tembaga lebih besar."
+  },
+  {
+   "id": "kim.termokimia.kalor_jenis.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.kalor_jenis"
+   ],
+   "stem": "Tentukan kebenaran pernyataan tentang kalor jenis (c) dan kapasitas kalor (C).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Benda 200 g dengan kalor jenis 0,50 J/g·°C memiliki kapasitas kalor 100 J/°C.",
+     "truth": true,
+     "atom": "kim.termokimia.kalor_jenis",
+     "why": "C = m·c = 200 × 0,50 = 100 J/°C."
+    },
+    {
+     "text": "Kalor yang diserap dihitung dengan q = m·c·T dengan T suhu akhir benda.",
+     "truth": false,
+     "atom": "kim.termokimia.kalor_jenis",
+     "why": "Yang dipakai adalah perubahan suhu ΔT = T akhir − T awal.",
+     "true_version": "q = m·c·ΔT dengan ΔT = T akhir − T awal.",
+     "misconception": "Memakai suhu akhir dan bukan selisih suhu."
+    },
+    {
+     "text": "Kenaikan suhu 1 °C sama besar dengan kenaikan suhu 1 K, sehingga ΔT dalam °C dan K bernilai sama.",
+     "truth": true,
+     "atom": "kim.termokimia.kalor_jenis",
+     "why": "Skala celsius dan kelvin memiliki besar derajat yang sama."
+    },
+    {
+     "text": "Jika massa suatu zat digandakan, kalor jenisnya juga menjadi dua kali.",
+     "truth": false,
+     "atom": "kim.termokimia.kalor_jenis",
+     "why": "Kalor jenis adalah sifat zat, tidak bergantung pada jumlah zat.",
+     "true_version": "Jika massa digandakan, kalor jenis tetap; yang menjadi dua kali adalah kapasitas kalor.",
+     "misconception": "Mencampur kalor jenis (per gram) dengan kapasitas kalor (seluruh benda)."
+    }
+   ],
+   "explanation": "c adalah sifat zat per gram; C = m·c bergantung massa; q = m·c·ΔT memakai selisih suhu."
+  },
+  {
+   "id": "kim.termokimia.kapasitas_kalor_molar.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kapasitas_kalor_molar"
+   ],
+   "stem": "Suatu gas ideal memiliki Cv = {cv} J/(mol·K). Berapa Cp gas tersebut (J/(mol·K))? (R = 8,314 J/(mol·K))",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "cv": [
+      12,
+      30,
+      1
+     ]
+    },
+    "answer": "cv + R",
+    "steps": [
+     {
+      "text": "Gas ideal: Cp − Cv = R = 8,314",
+      "expr": "R"
+     },
+     {
+      "text": "Cp = Cv + R = {cv} + 8,314",
+      "expr": "cv + R"
+     }
+    ],
+    "unit": "J/(mol·K)",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk gas ideal Cp = Cv + R."
+  },
+  {
+   "id": "kim.termokimia.kapasitas_kalor_molar.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kapasitas_kalor_molar"
+   ],
+   "stem": "Sebanyak {n} mol gas ideal dengan Cv = 20,8 J/(mol·K) dipanaskan pada tekanan tetap sehingga suhu naik {dT} K. Berapa kalor yang diserap gas (J)? (R = 8,314 J/(mol·K))",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.5,
+      3,
+      1
+     ],
+     "dT": [
+      10,
+      100,
+      0
+     ]
+    },
+    "answer": "n * (20.8 + R) * dT",
+    "steps": [
+     {
+      "text": "Cp = Cv + R = 20,8 + 8,314",
+      "expr": "20.8 + R"
+     },
+     {
+      "text": "q = n × Cp × ΔT",
+      "expr": "n * (20.8 + R) * dT"
+     }
+    ],
+    "unit": "J",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada tekanan tetap kalor dihitung dengan Cp = Cv + R, bukan Cv."
+  },
+  {
+   "id": "kim.termokimia.kapasitas_kalor_molar.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kapasitas_kalor_molar"
+   ],
+   "stem": "Sebanyak 2 mol gas ideal dipanaskan sebesar 50 K. Berapa selisih kalor yang diperlukan pada tekanan tetap dan pada volume tetap? (R = 8,314 J/(mol·K))",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "416 J",
+     "misconception": "Lupa mengalikan dengan jumlah mol (memakai n = 1)."
+    },
+    {
+     "text": "16,6 J",
+     "misconception": "Lupa mengalikan dengan ΔT."
+    },
+    {
+     "text": "8,31 J",
+     "misconception": "Hanya memakai nilai R tanpa n maupun ΔT."
+    },
+    {
+     "text": "831 J"
+    },
+    {
+     "text": "831 kJ",
+     "misconception": "Salah satuan: nilai joule dituliskan sebagai kilojoule."
+    }
+   ],
+   "answer": "D",
+   "explanation": "q_p − q_v = n(Cp − Cv)ΔT = nRΔT = 2 × 8,314 × 50 ≈ 831 J."
+  },
+  {
+   "id": "kim.termokimia.kapasitas_kalor_molar.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.kapasitas_kalor_molar"
+   ],
+   "stem": "Tentukan kebenaran pernyataan tentang Cp dan Cv.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hubungan Cp − Cv = R juga berlaku tepat untuk padatan dan cairan.",
+     "truth": false,
+     "atom": "kim.termokimia.kapasitas_kalor_molar",
+     "why": "Padatan dan cairan hampir tidak berubah volume, sehingga Cp ≈ Cv.",
+     "true_version": "Rumus Cp − Cv = R hanya untuk gas ideal; untuk padatan dan cairan Cp ≈ Cv.",
+     "misconception": "Menyamaratakan hubungan gas ideal ke semua fasa."
+    },
+    {
+     "text": "Cp gas ideal lebih besar daripada Cv karena pada tekanan tetap gas mengembang dan melakukan kerja.",
+     "truth": true,
+     "atom": "kim.termokimia.kapasitas_kalor_molar",
+     "why": "Sebagian kalor dipakai sebagai kerja, sehingga diperlukan lebih banyak kalor per kenaikan suhu."
+    },
+    {
+     "text": "Untuk gas ideal, Cp − Cv = R.",
+     "truth": true,
+     "atom": "kim.termokimia.kapasitas_kalor_molar",
+     "why": "Pada tekanan tetap kalor tambahan sebesar R per mol per K dipakai untuk kerja ekspansi."
+    },
+    {
+     "text": "Untuk gas ideal monoatomik dengan Cv = 12,47 J/(mol·K), nilai Cp = 20,78 J/(mol·K).",
+     "truth": true,
+     "atom": "kim.termokimia.kapasitas_kalor_molar",
+     "why": "Cp = Cv + R = 12,47 + 8,31."
+    }
+   ],
+   "explanation": "Cp − Cv = R berlaku untuk gas ideal karena selisihnya berasal dari kerja ekspansi."
+  },
+  {
+   "id": "kim.termokimia.kesetimbangan_termal.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kesetimbangan_termal"
+   ],
+   "stem": "Sebanyak {m1} g air bersuhu {T1} °C dicampur dengan {m2} g air bersuhu {T2} °C dalam wadah terisolasi. Berapa suhu akhir campuran (°C)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m1": [
+      50,
+      200,
+      0
+     ],
+     "T1": [
+      60,
+      90,
+      0
+     ],
+     "m2": [
+      100,
+      300,
+      0
+     ],
+     "T2": [
+      20,
+      30,
+      0
+     ]
+    },
+    "answer": "(m1*T1 + m2*T2) / (m1 + m2)",
+    "steps": [
+     {
+      "text": "Massa total = {m1} + {m2} g",
+      "expr": "m1 + m2"
+     },
+     {
+      "text": "Dari m₁(T₁ − Tf) = m₂(Tf − T₂) (c air dicoret): Tf = ({m1}×{T1} + {m2}×{T2}) / ({m1} + {m2})",
+      "expr": "(m1*T1 + m2*T2) / (m1 + m2)"
+     }
+    ],
+    "unit": "°C",
+    "tolerance": 0.01
+   },
+   "explanation": "Karena zat sama, c dicoret; suhu akhir adalah rata-rata berbobot massa."
+  },
+  {
+   "id": "kim.termokimia.kesetimbangan_termal.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kesetimbangan_termal"
+   ],
+   "stem": "Sebongkah tembaga {mm} g (c = 0,385 J/g·°C) bersuhu 100 °C dimasukkan ke dalam {mw} g air (c = 4,18 J/g·°C) bersuhu {Tw} °C dalam wadah terisolasi. Berapa suhu akhir (°C)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "mm": [
+      100,
+      300,
+      0
+     ],
+     "mw": [
+      100,
+      300,
+      0
+     ],
+     "Tw": [
+      20,
+      30,
+      0
+     ]
+    },
+    "answer": "(mm*0.385*100 + mw*4.18*Tw) / (mm*0.385 + mw*4.18)",
+    "steps": [
+     {
+      "text": "Kapasitas kalor tembaga = {mm} × 0,385",
+      "expr": "mm*0.385"
+     },
+     {
+      "text": "Kapasitas kalor air = {mw} × 4,18",
+      "expr": "mw*4.18"
+     },
+     {
+      "text": "Tf = (C_Cu × 100 + C_air × {Tw}) / (C_Cu + C_air)",
+      "expr": "(mm*0.385*100 + mw*4.18*Tw) / (mm*0.385 + mw*4.18)"
+     }
+    ],
+    "unit": "°C",
+    "tolerance": 0.01
+   },
+   "explanation": "Kalor lepas tembaga = kalor serap air; suhu akhir adalah rata-rata berbobot kapasitas kalor."
+  },
+  {
+   "id": "kim.termokimia.kesetimbangan_termal.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kesetimbangan_termal"
+   ],
+   "stem": "Sebanyak 100 g air 80 °C dicampur dengan 100 g air 20 °C dalam wadah terisolasi. Suhu akhir campuran adalah ... °C.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "100",
+     "misconception": "Menjumlahkan suhu awal kedua air."
+    },
+    {
+     "text": "60",
+     "misconception": "Menganggap suhu akhir mengikuti zat yang suhunya lebih tinggi."
+    },
+    {
+     "text": "40",
+     "misconception": "Menganggap hasil lebih dekat ke suhu rendah karena kalor hilang ke lingkungan."
+    },
+    {
+     "text": "30",
+     "misconception": "Mengambil selisih suhu dibagi dua, tanpa menambah suhu rendah."
+    },
+    {
+     "text": "50"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Massa dan c sama: Tf = (100 × 80 + 100 × 20)/200 = 50 °C."
+  },
+  {
+   "id": "kim.termokimia.kesetimbangan_termal.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.kesetimbangan_termal"
+   ],
+   "stem": "Dua benda dengan suhu berbeda dicampur dalam wadah terisolasi hingga mencapai kesetimbangan termal. Tentukan kebenaran pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Suhu akhir selalu sama dengan rata-rata aritmetika kedua suhu awal.",
+     "truth": false,
+     "atom": "kim.termokimia.kesetimbangan_termal",
+     "why": "Rata-rata sederhana hanya berlaku bila m·c kedua benda sama.",
+     "true_version": "Suhu akhir adalah rata-rata berbobot m·c; ia sama dengan rata-rata biasa hanya bila m·c sama.",
+     "misconception": "Mengira kedua benda selalu berkontribusi sama."
+    },
+    {
+     "text": "Suhu akhir selalu terletak di antara suhu awal kedua benda.",
+     "truth": true,
+     "atom": "kim.termokimia.kesetimbangan_termal",
+     "why": "Benda panas turun suhunya dan benda dingin naik, tidak melewati suhu awal pihak lain."
+    },
+    {
+     "text": "Penurunan suhu benda panas selalu sama besar dengan kenaikan suhu benda dingin.",
+     "truth": false,
+     "atom": "kim.termokimia.kesetimbangan_termal",
+     "why": "Kalor yang berpindah sama, tetapi ΔT = q/(m c); sama hanya bila m·c sama.",
+     "true_version": "Kalor yang dilepas sama dengan yang diserap; ΔT sama besar hanya bila m·c kedua benda sama.",
+     "misconception": "Menyamakan kalor yang berpindah dengan perubahan suhu."
+    },
+    {
+     "text": "Bila massa sama, benda dengan kalor jenis lebih kecil mengalami perubahan suhu lebih kecil.",
+     "truth": false,
+     "atom": "kim.termokimia.kesetimbangan_termal",
+     "why": "ΔT = q/(m c): kalor jenis lebih kecil memberi ΔT lebih besar.",
+     "true_version": "Bila massa sama, benda dengan kalor jenis lebih kecil mengalami perubahan suhu lebih besar.",
+     "misconception": "Mengira kalor jenis kecil berarti suhu sulit berubah."
+    }
+   ],
+   "explanation": "Kalor lepas = kalor serap; suhu akhir bergantung pada m·c masing-masing benda."
+  },
+  {
+   "id": "kim.termokimia.kalorimeter_tekanan_tetap.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kalorimeter_tekanan_tetap"
+   ],
+   "stem": "Sebanyak {V} mL HCl 1,0 M dicampur dengan {V} mL NaOH 1,0 M dalam kalorimeter gelas kopi, dan suhu naik {dT} °C. Anggap massa jenis larutan 1,00 g/mL, c = 4,18 J/g·°C, dan kalor yang diserap kalorimeter diabaikan. Hitung ΔH netralisasi per mol air (kJ/mol).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      50,
+      100,
+      0
+     ],
+     "dT": [
+      6.3,
+      7.0,
+      1
+     ]
+    },
+    "answer": "-(2*V*4.18*dT/1000)/(V/1000)",
+    "steps": [
+     {
+      "text": "Massa larutan = 2 × {V} g",
+      "expr": "2*V"
+     },
+     {
+      "text": "q_larutan = m c ΔT (kJ)",
+      "expr": "2*V*4.18*dT/1000"
+     },
+     {
+      "text": "n = {V} mL × 1,0 M / 1.000 (mol)",
+      "expr": "V/1000"
+     },
+     {
+      "text": "ΔH = −q/n",
+      "expr": "-(2*V*4.18*dT/1000)/(V/1000)"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Kalor reaksi = −kalor larutan; dibagi mol air yang terbentuk (= mol pereaksi pembatas)."
+  },
+  {
+   "id": "kim.termokimia.kalorimeter_tekanan_tetap.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kalorimeter_tekanan_tetap"
+   ],
+   "stem": "Sebanyak 8,0 g NH₄NO₃ (Mr = 80) dilarutkan dalam 100 g air dalam kalorimeter gelas kopi, dan suhu turun {dT} °C. Anggap c larutan = 4,18 J/g·°C dan kalor yang diserap kalorimeter diabaikan. Hitung ΔH pelarutan per mol NH₄NO₃ (kJ/mol).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "dT": [
+      5.0,
+      6.5,
+      1
+     ]
+    },
+    "answer": "(108*4.18*dT/1000)/0.1",
+    "steps": [
+     {
+      "text": "Massa larutan = 100 + 8,0 = 108 g",
+      "expr": "108"
+     },
+     {
+      "text": "n = 8,0 / 80 = 0,10 mol",
+      "expr": "0.1"
+     },
+     {
+      "text": "q_larutan = 108 × 4,18 × {dT} / 1.000 (kJ)",
+      "expr": "108*4.18*dT/1000"
+     },
+     {
+      "text": "ΔH = +q/n (suhu turun → endoterm)",
+      "expr": "(108*4.18*dT/1000)/0.1"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Larutan melepas kalor sehingga suhunya turun; reaksi menyerap kalor sebanyak itu. ΔH positif."
+  },
+  {
+   "id": "kim.termokimia.kalorimeter_tekanan_tetap.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kalorimeter_tekanan_tetap"
+   ],
+   "stem": "Dalam kalorimeter gelas kopi, suhu larutan naik setelah suatu reaksi. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "reaksi endoterm karena larutan menyerap kalor, ΔH > 0",
+     "misconception": "Menganggap kalor yang diserap larutan adalah kalor yang diserap reaksi."
+    },
+    {
+     "text": "reaksi eksoterm, tetapi ΔH > 0 karena kalor masuk ke larutan",
+     "misconception": "Memberi tanda ΔH dari sudut pandang larutan."
+    },
+    {
+     "text": "reaksi eksoterm, q_reaksi = −q_larutan, ΔH < 0"
+    },
+    {
+     "text": "reaksi endoterm dan q_reaksi = q_larutan",
+     "misconception": "Mengira kalor reaksi sama tanda dengan kalor larutan."
+    },
+    {
+     "text": "tidak bisa disimpulkan karena tekanan tidak konstan",
+     "misconception": "Mengira kalorimeter terbuka tidak memberi q = ΔH."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Suhu naik: larutan menerima kalor yang dilepas reaksi, jadi reaksi eksoterm dan ΔH negatif."
+  },
+  {
+   "id": "kim.termokimia.kalorimeter_tekanan_tetap.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.kalorimeter_tekanan_tetap"
+   ],
+   "stem": "Pada kalorimeter gelas kopi (tekanan tetap), tentukan kebenaran pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kalor reaksi dihitung dengan q_reaksi = +m·c·ΔT, tanda sama dengan q larutan.",
+     "truth": false,
+     "atom": "kim.termokimia.kalorimeter_tekanan_tetap",
+     "why": "Kalor yang diterima larutan berasal dari reaksi, sehingga tandanya berlawanan.",
+     "true_version": "q_reaksi = −m·c·ΔT.",
+     "misconception": "Menganggap q reaksi dan q larutan bertanda sama."
+    },
+    {
+     "text": "Nilai q = m·c·ΔT yang dihitung dari larutan sudah merupakan ΔH reaksi dalam kJ/mol.",
+     "truth": false,
+     "atom": "kim.termokimia.kalorimeter_tekanan_tetap",
+     "why": "q masih harus dibagi mol dan diberi tanda berlawanan.",
+     "true_version": "ΔH (kJ/mol) = −q_larutan dibagi jumlah mol pereaksi pembatas.",
+     "misconception": "Melewatkan pembagian dengan mol."
+    },
+    {
+     "text": "Jika suhu larutan naik, reaksi bersifat eksoterm sehingga ΔH bernilai negatif.",
+     "truth": true,
+     "atom": "kim.termokimia.kalorimeter_tekanan_tetap",
+     "why": "Larutan menerima kalor dari reaksi."
+    },
+    {
+     "text": "Kalor reaksi yang diukur pada kalorimeter ini sama dengan perubahan entalpi reaksi.",
+     "truth": true,
+     "atom": "kim.termokimia.kalorimeter_tekanan_tetap",
+     "why": "Pada tekanan tetap q = ΔH."
+    }
+   ],
+   "explanation": "Kalor reaksi = −m c ΔT dari larutan, dibagi mol untuk ΔH per mol."
+  },
+  {
+   "id": "kim.termokimia.kalorimeter_bom.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kalorimeter_bom"
+   ],
+   "stem": "Sampel dibakar sempurna dalam kalorimeter bom yang tertutup rapat dan bervolume tetap. Besaran termodinamika yang langsung diperoleh dari kenaikan suhu kalorimeter adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔU reaksi pembakaran"
+    },
+    {
+     "text": "ΔH reaksi pembakaran",
+     "misconception": "Mengira kalor reaksi yang terukur selalu ΔH, padahal pada volume tetap yang terukur adalah ΔU."
+    },
+    {
+     "text": "ΔG reaksi pembakaran",
+     "misconception": "Kalor yang diukur dianggap sama dengan energi bebas yang tersedia untuk kerja."
+    },
+    {
+     "text": "ΔS reaksi pembakaran",
+     "misconception": "Kenaikan suhu dianggap langsung menunjukkan perubahan entropi."
+    },
+    {
+     "text": "kerja ekspansi gas hasil pembakaran",
+     "misconception": "Kenaikan tekanan dalam bom dianggap menghasilkan kerja yang terukur sebagai kalor."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Volume bom tetap sehingga w = −PΔV = 0. Maka q_V = ΔU. ΔH baru diperoleh dengan koreksi ΔH = ΔU + Δn_gas RT."
+  },
+  {
+   "id": "kim.termokimia.kalorimeter_bom.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kalorimeter_bom"
+   ],
+   "stem": "Sebanyak {m} g glukosa (C6H12O6, Mr = 180) dibakar sempurna dalam kalorimeter bom. Kapasitas kalor total kalorimeter (bom dan air) adalah {C} kJ/K dan suhu naik sebesar {dT} K. Berapakah ΔU pembakaran glukosa per mol (kJ/mol)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.9,
+      1.1,
+      2
+     ],
+     "C": [
+      9.5,
+      10.5,
+      1
+     ],
+     "dT": [
+      1.4,
+      1.7,
+      2
+     ]
+    },
+    "answer": "-(C*dT)/(m/180)",
+    "steps": [
+     {
+      "text": "q = C × ΔT = {C} × {dT} (kJ)",
+      "expr": "C*dT"
+     },
+     {
+      "text": "n = {m} / 180 (mol)",
+      "expr": "m/180"
+     },
+     {
+      "text": "ΔU = −q / n",
+      "expr": "-(C*dT)/(m/180)"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Kalor yang diserap kalorimeter sama dengan kalor yang dilepas pembakaran. Pada volume tetap q_V = ΔU, jadi ΔU = −C ΔT / n. Tanda negatif karena pembakaran melepas kalor."
+  },
+  {
+   "id": "kim.termokimia.kalorimeter_bom.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.kalorimeter_bom"
+   ],
+   "stem": "Pembakaran suatu zat berlangsung dalam kalorimeter bom (volume tetap). Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada reaksi pembakaran dengan Δn_gas = 0, nilai ΔH berbeda jauh dari ΔU.",
+     "truth": false,
+     "atom": "kim.termokimia.kalorimeter_bom",
+     "why": "ΔH = ΔU + Δn_gas RT; bila Δn_gas = 0, suku RT hilang sehingga ΔH = ΔU.",
+     "true_version": "Pada reaksi dengan Δn_gas = 0, ΔH sama dengan ΔU.",
+     "misconception": "ΔH dan ΔU selalu berbeda karena H = U + PV."
+    },
+    {
+     "text": "Kalor yang dilepas dalam bom volume tetap sama dengan perubahan energi dalam reaksi (ΔU).",
+     "truth": true,
+     "atom": "kim.termokimia.kalorimeter_bom",
+     "why": "Pada volume tetap tidak ada kerja ekspansi, sehingga q_V = ΔU."
+    },
+    {
+     "text": "Selama reaksi dalam bom, tidak ada kerja ekspansi (w = 0) karena volume tidak berubah.",
+     "truth": true,
+     "atom": "kim.termokimia.kalorimeter_bom",
+     "why": "Volume bom tetap, jadi ΔV = 0 dan w = −PΔV = 0."
+    },
+    {
+     "text": "Kalor yang diukur kalorimeter bom sama dengan ΔH reaksi, bagaimanapun jumlah mol gasnya berubah.",
+     "truth": false,
+     "atom": "kim.termokimia.kalorimeter_bom",
+     "why": "Kalor bom adalah ΔU; ΔH sama dengan ΔU hanya bila Δn_gas = 0.",
+     "true_version": "Kalor yang diukur kalorimeter bom sama dengan ΔU; ΔH = ΔU + Δn_gas RT.",
+     "misconception": "Kalorimeter bom langsung mengukur ΔH karena reaksinya melepas kalor."
+    }
+   ],
+   "explanation": "Kalorimeter bom mengukur ΔU karena volume tetap. ΔH dan ΔU hanya berbeda oleh suku Δn_gas RT."
+  },
+  {
+   "id": "kim.termokimia.kalorimeter_bom.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kalorimeter_bom"
+   ],
+   "stem": "Pembakaran etanol cair pada 298 K dalam kalorimeter bom: C2H5OH(l) + 3O2(g) → 2CO2(g) + 3H2O(l) memberi ΔU = −1.364 kJ/mol. Berapakah ΔH reaksi ini? (R = 8,314 J/mol K)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−1.362 kJ/mol",
+     "misconception": "Tanda Δn_gas salah (dianggap +1), sehingga suku Δn RT ditambahkan dengan tanda terbalik."
+    },
+    {
+     "text": "−1.364 kJ/mol",
+     "misconception": "ΔH sama dengan ΔU karena kalorimeter bom mengukur kalor reaksi."
+    },
+    {
+     "text": "−1.371 kJ/mol",
+     "misconception": "Δn_gas dianggap −3 (hanya mol gas pereaksi O₂ yang dihitung, CO₂ hasil diabaikan), padahal Δn_gas = 2 − 3 = −1."
+    },
+    {
+     "text": "−1.366 kJ/mol"
+    },
+    {
+     "text": "−3.842 kJ/mol",
+     "misconception": "Suku Δn RT = −2.478 dipakai tanpa mengubah satuan J menjadi kJ."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Δn_gas = 2 − 3 = −1. ΔH = ΔU + Δn RT = −1.364 + (−1)(8,314 × 298 / 1000) = −1.364 − 2,5 ≈ −1.366 kJ/mol."
+  },
+  {
+   "id": "kim.termokimia.kapasitas_kalorimeter.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kapasitas_kalorimeter"
+   ],
+   "stem": "Untuk kalibrasi kalorimeter bom, {m} g asam benzoat (C6H5COOH, Mr = 122; ΔU pembakaran = −3.227 kJ/mol) dibakar sempurna dan suhu naik {dT} K. Berapakah kapasitas kalor total kalorimeter (kJ/K)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.8,
+      1.2,
+      2
+     ],
+     "dT": [
+      2.0,
+      3.2,
+      2
+     ]
+    },
+    "answer": "(m/122*3227)/dT",
+    "steps": [
+     {
+      "text": "n = {m} / 122 (mol)",
+      "expr": "m/122"
+     },
+     {
+      "text": "q = n × 3.227 (kJ)",
+      "expr": "m/122*3227"
+     },
+     {
+      "text": "C = q / ΔT",
+      "expr": "(m/122*3227)/dT"
+     }
+    ],
+    "unit": "kJ/K",
+    "tolerance": 0.01
+   },
+   "explanation": "Kalor yang dilepas asam benzoat diserap seluruhnya oleh kalorimeter: q = n × |ΔU|. Kapasitas kalor C = q / ΔT."
+  },
+  {
+   "id": "kim.termokimia.kapasitas_kalorimeter.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.kapasitas_kalorimeter"
+   ],
+   "stem": "Kalorimeter dikalibrasi dengan pemanas listrik 12 V yang dialiri arus {I} A selama {t} detik (energi listrik semuanya diserap kalorimeter). Suhu naik {dT} K. Berapakah kapasitas kalor kalorimeter (J/K)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "I": [
+      1.0,
+      2.0,
+      1
+     ],
+     "t": [
+      100,
+      200,
+      0
+     ],
+     "dT": [
+      2.0,
+      5.0,
+      1
+     ]
+    },
+    "answer": "12*I*t/dT",
+    "steps": [
+     {
+      "text": "q = V × I × t = 12 × {I} × {t} (J)",
+      "expr": "12*I*t"
+     },
+     {
+      "text": "C = q / ΔT = q / {dT}",
+      "expr": "12*I*t/dT"
+     }
+    ],
+    "unit": "J/K",
+    "tolerance": 0.01
+   },
+   "explanation": "Energi listrik (V I t, dalam joule) menjadi kalor yang diserap kalorimeter. C = q / ΔT dalam J/K."
+  },
+  {
+   "id": "kim.termokimia.kapasitas_kalorimeter.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.kapasitas_kalorimeter"
+   ],
+   "stem": "Kapasitas kalor bom adalah 1,50 kJ/K dan bom berisi 1.000 g air (c = 4,18 J/g K). Setelah pembakaran sampel, suhu naik 2,00 K. Berapakah kalor yang dilepas sampel?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "8,36 kJ",
+     "misconception": "Hanya kalor yang diserap air yang dihitung; kapasitas kalor bom diabaikan."
+    },
+    {
+     "text": "11,36 kJ"
+    },
+    {
+     "text": "3,00 kJ",
+     "misconception": "Hanya kalor yang diserap bom yang dihitung; air diabaikan."
+    },
+    {
+     "text": "5,68 kJ",
+     "misconception": "Kapasitas kalor total (1,50 + 4,18) dipakai sebagai kalor tanpa dikalikan ΔT."
+    },
+    {
+     "text": "11.360 kJ",
+     "misconception": "Hasil 11,36 kJ ditulis sebagai 11.360 (salah satuan: nilai dalam joule dituliskan sebagai kilojoule)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kapasitas total = 1,50 + (1.000 × 4,18 / 1.000) = 5,68 kJ/K. q = 5,68 × 2,00 = 11,36 kJ."
+  },
+  {
+   "id": "kim.termokimia.entalpi_standar.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_standar"
+   ],
+   "stem": "Menurut keadaan standar (1 bar), zat yang berada dalam bentuk standarnya pada 298 K adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Hg(g)",
+     "misconception": "Raksa dianggap gas karena logam mudah menguap pada suhu kamar."
+    },
+    {
+     "text": "I2(g)",
+     "misconception": "Semua halogen berbentuk gas pada suhu kamar."
+    },
+    {
+     "text": "Br2(l)"
+    },
+    {
+     "text": "C (berlian)",
+     "misconception": "Berlian dianggap bentuk standar karena paling keras dan murni."
+    },
+    {
+     "text": "H2(l)",
+     "misconception": "Zat yang tidak bereaksi dianggap berupa cairan pada keadaan standar."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Bentuk standar adalah bentuk paling stabil pada 1 bar dan suhu tertentu. Pada 298 K: Br2 cair, Hg cair, I2 padat, karbon = grafit, H2 gas."
+  },
+  {
+   "id": "kim.termokimia.entalpi_standar.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.entalpi_standar"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang keadaan standar dan ΔH°.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Keadaan standar air pada 298 K dan 1 bar adalah uap air.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_standar",
+     "why": "Pada 298 K dan 1 bar bentuk paling stabil air adalah cairan.",
+     "true_version": "Keadaan standar air pada 298 K dan 1 bar adalah H2O(l).",
+     "misconception": "Zat murni pada keadaan standar selalu gas."
+    },
+    {
+     "text": "Untuk gas, keadaan standar berarti tekanan parsial 1 bar.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_standar",
+     "why": "Keadaan standar gas ditetapkan pada tekanan 1 bar."
+    },
+    {
+     "text": "Bentuk standar karbon pada 1 bar adalah grafit.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_standar",
+     "why": "Grafit lebih stabil daripada berlian pada 1 bar."
+    },
+    {
+     "text": "Keadaan standar mengharuskan suhu tepat 298 K.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_standar",
+     "why": "Definisi keadaan standar tidak menetapkan suhu; 298 K hanya suhu yang lazim dipakai pada tabel.",
+     "true_version": "Keadaan standar tidak menetapkan suhu; ΔH° biasanya diberikan pada 298 K tetapi dapat pada suhu lain.",
+     "misconception": "Keadaan standar sama dengan suhu 298 K dan 1 atm saja."
+    }
+   ],
+   "explanation": "Keadaan standar = 1 bar, zat murni bentuk paling stabil, larutan 1 M. Suhu tidak termasuk dalam definisi."
+  },
+  {
+   "id": "kim.termokimia.entalpi_standar.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_standar"
+   ],
+   "stem": "Superskrip ° pada ΔH° 2H2(g) + O2(g) → 2H2O(l) = −572 kJ menyatakan bahwa ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "reaksi berlangsung tepat pada 298 K saja",
+     "misconception": "Tanda ° berarti suhu harus 298 K."
+    },
+    {
+     "text": "kalor diukur pada volume tetap",
+     "misconception": "Tanda ° berarti volume tetap."
+    },
+    {
+     "text": "jumlah mol selalu satu",
+     "misconception": "Tanda ° berarti nilainya per 1 mol zat, bukan per persamaan."
+    },
+    {
+     "text": "semua zat berada pada keadaan standar dan nilainya untuk koefisien persamaan"
+    },
+    {
+     "text": "reaksi berjalan sempurna",
+     "misconception": "Tanda ° berarti reaksi berjalan hingga sempurna."
+    }
+   ],
+   "answer": "D",
+   "explanation": "° berarti semua pereaksi dan hasil dalam keadaan standar. Nilai −572 kJ berlaku untuk jumlah mol sesuai koefisien persamaan."
+  },
+  {
+   "id": "kim.termokimia.entalpi_pembentukan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_pembentukan"
+   ],
+   "stem": "Persamaan yang menyatakan entalpi pembentukan standar CO2(g) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C(g) + O2(g) → CO2(g)",
+     "misconception": "Karbon dianggap berupa atom gas."
+    },
+    {
+     "text": "2C(grafit) + 2O2(g) → 2CO2(g)",
+     "misconception": "Pembentukan dituliskan dengan 2 mol senyawa."
+    },
+    {
+     "text": "CO(g) + ½O2(g) → CO2(g)",
+     "misconception": "Senyawa boleh dipakai sebagai pereaksi pembentukan."
+    },
+    {
+     "text": "C(grafit) + O2(g) → CO2(g)"
+    },
+    {
+     "text": "C(berlian) + O2(g) → CO2(g)",
+     "misconception": "Karbon boleh dalam bentuk apa saja; berlian dipakai karena paling stabil."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ΔHf° = 1 mol senyawa dari unsur bentuk standar. Karbon standar adalah grafit."
+  },
+  {
+   "id": "kim.termokimia.entalpi_pembentukan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_pembentukan"
+   ],
+   "stem": "Zat berikut ini memiliki ΔHf° ≠ 0 pada 298 K dan 1 bar, yaitu ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C (berlian)"
+    },
+    {
+     "text": "Cl2(g)",
+     "misconception": "Semua gas bernilai nol, yang tidak nol hanya senyawa."
+    },
+    {
+     "text": "Br2(l)",
+     "misconception": "Zat cair diatomik pasti tidak nol."
+    },
+    {
+     "text": "Hg(l)",
+     "misconception": "Logam cair tidak termasuk unsur bentuk standar."
+    },
+    {
+     "text": "S (rombik)",
+     "misconception": "Belerang padat tidak nol karena atomnya banyak (S8)."
+    }
+   ],
+   "answer": "A",
+   "explanation": "ΔHf° = 0 hanya untuk unsur bentuk standar. Berlian bukan bentuk paling stabil karbon (ΔHf° = +1,9 kJ/mol)."
+  },
+  {
+   "id": "kim.termokimia.entalpi_pembentukan.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.entalpi_pembentukan"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang entalpi pembentukan standar.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Untuk 2H2(g) + O2(g) → 2H2O(l) dengan ΔH = −572 kJ, ΔHf° H2O(l) = −572 kJ/mol.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_pembentukan",
+     "why": "Persamaan membentuk 2 mol H2O; ΔHf° per mol = −572 / 2.",
+     "true_version": "ΔHf° H2O(l) = −286 kJ/mol.",
+     "misconception": "ΔHf° sama dengan ΔH persamaan apa pun yang menghasilkan senyawa itu."
+    },
+    {
+     "text": "ΔHf° O3(g) sama dengan nol karena O3 tersusun dari unsur oksigen.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_pembentukan",
+     "why": "Bentuk standar oksigen adalah O2; O3 bukan bentuk standar sehingga ΔHf° ≈ +143 kJ/mol.",
+     "true_version": "ΔHf° O3(g) ≈ +143 kJ/mol karena bentuk standar oksigen adalah O2(g).",
+     "misconception": "Semua zat yang terdiri dari satu jenis atom memiliki ΔHf° = 0."
+    },
+    {
+     "text": "ΔHf° NaCl(s) adalah ΔH reaksi Na(g) + Cl(g) → NaCl(s).",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_pembentukan",
+     "why": "Pereaksi pembentukan adalah unsur bentuk standar: Na(s) dan Cl2(g).",
+     "true_version": "ΔHf° NaCl(s) adalah ΔH untuk Na(s) + ½Cl2(g) → NaCl(s).",
+     "misconception": "Pembentukan selalu dimulai dari atom-atom gas."
+    },
+    {
+     "text": "ΔHf° Cl2(g) pada 298 K sama dengan nol.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_pembentukan",
+     "why": "Cl2(g) adalah bentuk standar unsur klor."
+    }
+   ],
+   "explanation": "ΔHf° = 1 mol senyawa dari unsur bentuk standar; unsur bentuk standar bernilai 0."
+  },
+  {
+   "id": "kim.termokimia.entalpi_pembakaran_netralisasi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_pembakaran_netralisasi"
+   ],
+   "stem": "Persamaan yang menyatakan entalpi pembakaran standar etana adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2C2H6(g) + 7O2(g) → 4CO2(g) + 6H2O(l)",
+     "misconception": "Pembakaran dituliskan untuk 2 mol bahan bakar."
+    },
+    {
+     "text": "C2H6(g) + 7/2 O2(g) → 2CO2(g) + 3H2O(g)",
+     "misconception": "Hasil air standar dianggap berupa uap."
+    },
+    {
+     "text": "2C(grafit) + 3H2(g) → C2H6(g)",
+     "misconception": "Pembakaran sama dengan pembentukan senyawa itu."
+    },
+    {
+     "text": "C2H6(g) → 2C(grafit) + 3H2(g)",
+     "misconception": "Pembakaran adalah penguraian senyawa menjadi unsurnya."
+    },
+    {
+     "text": "C2H6(g) + 7/2 O2(g) → 2CO2(g) + 3H2O(l)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "ΔHc°: 1 mol zat dibakar sempurna dengan O2; hasil CO2(g) dan H2O(l)."
+  },
+  {
+   "id": "kim.termokimia.entalpi_pembakaran_netralisasi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.entalpi_pembakaran_netralisasi"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "ΔH penguraian standar H2O(l) menjadi H2 dan O2 sama dengan ΔHf° H2O(l), yaitu −286 kJ/mol.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_pembakaran_netralisasi",
+     "why": "Penguraian adalah kebalikan pembentukan sehingga tandanya berlawanan.",
+     "true_version": "ΔH penguraian H2O(l) = +286 kJ/mol.",
+     "misconception": "Penguraian dan pembentukan memiliki ΔH yang sama."
+    },
+    {
+     "text": "Pada netralisasi 2 mol HCl dengan 2 mol NaOH, entalpi netralisasi menjadi sekitar −114 kJ/mol.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_pembakaran_netralisasi",
+     "why": "Entalpi netralisasi didefinisikan per mol H2O; nilainya tetap ≈ −57 kJ/mol (kalor reaksinya −114 kJ).",
+     "true_version": "Entalpi netralisasi tetap ≈ −57 kJ per mol H2O.",
+     "misconception": "Entalpi netralisasi bertambah sebanding dengan mol asam dan basa."
+    },
+    {
+     "text": "Entalpi pembakaran sempurna suatu zat selalu bernilai negatif.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_pembakaran_netralisasi",
+     "why": "Pembakaran selalu melepas kalor."
+    },
+    {
+     "text": "Entalpi atomisasi standar unsur bernilai positif.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_pembakaran_netralisasi",
+     "why": "Memutus ikatan/gaya antaratom perlu energi."
+    }
+   ],
+   "explanation": "ΔHc selalu negatif, atomisasi positif, netralisasi ≈ −57 kJ per mol H2O, penguraian = −ΔHf°."
+  },
+  {
+   "id": "kim.termokimia.entalpi_pembakaran_netralisasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_pembakaran_netralisasi"
+   ],
+   "stem": "Persamaan yang menyatakan entalpi atomisasi standar klorin adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Cl2(g) → 2Cl(g)",
+     "misconception": "Atomisasi dihitung per mol molekul."
+    },
+    {
+     "text": "½Cl2(g) → Cl(g)"
+    },
+    {
+     "text": "Cl(g) + e⁻ → Cl⁻(g)",
+     "misconception": "Atomisasi sama dengan afinitas elektron."
+    },
+    {
+     "text": "Cl2(l) → Cl2(g)",
+     "misconception": "Atomisasi adalah penguapan unsur."
+    },
+    {
+     "text": "Cl(g) → Cl⁺(g) + e⁻",
+     "misconception": "Atomisasi sama dengan ionisasi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Atomisasi: terbentuk 1 mol atom gas dari unsur bentuk standar, jadi ½Cl2(g) → Cl(g), ΔH ≈ +121 kJ/mol."
+  },
+  {
+   "id": "kim.termokimia.dh_dari_dhf.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.dh_dari_dhf"
+   ],
+   "stem": "Metana dibakar: CH4(g) + 2O2(g) → CO2(g) + 2H2O(l). Dengan ΔHf° CH4 = −74,8; CO2 = −393,5; H2O(l) = −285,8 kJ/mol, berapakah kalor yang dilepas pada pembakaran sempurna {m} g CH4 (Mr = 16)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      4.0,
+      32.0,
+      1
+     ]
+    },
+    "answer": "-(m/16)*((-393.5)+2*(-285.8)-(-74.8))",
+    "steps": [
+     {
+      "text": "ΔH = [−393,5 + 2(−285,8)] − [−74,8] = −890,3 kJ/mol",
+      "expr": "(-393.5)+2*(-285.8)-(-74.8)"
+     },
+     {
+      "text": "n = {m} / 16 (mol)",
+      "expr": "m/16"
+     },
+     {
+      "text": "Kalor dilepas = n × 890,3",
+      "expr": "-(m/16)*((-393.5)+2*(-285.8)-(-74.8))"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔH = Σ ΔHf° produk − Σ ΔHf° pereaksi = −890,3 kJ per mol CH4. Kalor yang dilepas = mol × 890,3."
+  },
+  {
+   "id": "kim.termokimia.dh_dari_dhf.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.dh_dari_dhf"
+   ],
+   "stem": "Propana dibakar: C3H8(g) + 5O2(g) → 3CO2(g) + 4H2O(l). Jika ΔHf° C3H8 = {x} kJ/mol, CO2 = −393,5 kJ/mol, dan H2O(l) = −285,8 kJ/mol, berapakah ΔH reaksi (kJ)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      -106.0,
+      -102.0,
+      1
+     ]
+    },
+    "answer": "3*(-393.5)+4*(-285.8)-x",
+    "steps": [
+     {
+      "text": "Σ produk = 3(−393,5) + 4(−285,8)",
+      "expr": "3*(-393.5)+4*(-285.8)"
+     },
+     {
+      "text": "ΔH = Σ produk − ΔHf° C3H8",
+      "expr": "3*(-393.5)+4*(-285.8)-x"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔH = Σ n ΔHf° produk − Σ n ΔHf° pereaksi. O2 adalah unsur sehingga ΔHf° = 0."
+  },
+  {
+   "id": "kim.termokimia.dh_dari_dhf.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.dh_dari_dhf"
+   ],
+   "stem": "Reaksi termit: Fe2O3(s) + 2Al(s) → Al2O3(s) + 2Fe(s). ΔHf° Fe2O3 = −824,2 dan Al2O3 = −1.675,7 kJ/mol. ΔH reaksinya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+851,5 kJ",
+     "misconception": "Dihitung Σ pereaksi − Σ produk."
+    },
+    {
+     "text": "−2.499,9 kJ",
+     "misconception": "Semua ΔHf° dijumlahkan tanpa dikurangkan."
+    },
+    {
+     "text": "−1.675,7 kJ",
+     "misconception": "Pereaksi Fe2O3 diabaikan, hanya produk yang dihitung."
+    },
+    {
+     "text": "−851,5 kJ"
+    },
+    {
+     "text": "+2.499,9 kJ",
+     "misconception": "Semua ΔHf° dijumlahkan dan tandanya dibalik."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ΔH = ΔHf°(Al2O3) − ΔHf°(Fe2O3) = −1.675,7 − (−824,2) = −851,5 kJ. Al dan Fe unsur sehingga 0."
+  },
+  {
+   "id": "kim.termokimia.dhf_dari_pembakaran.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.dhf_dari_pembakaran"
+   ],
+   "stem": "Entalpi pembakaran etanol C2H5OH(l) adalah {c} kJ/mol (hasil CO2(g) dan H2O(l)). Dengan ΔHf° CO2 = −393,5 dan H2O(l) = −285,8 kJ/mol, berapakah ΔHf° etanol (kJ/mol)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      -1372.0,
+      -1362.0,
+      1
+     ]
+    },
+    "answer": "2*(-393.5)+3*(-285.8)-c",
+    "steps": [
+     {
+      "text": "C2H5OH + 3O2 → 2CO2 + 3H2O",
+      "expr": "2*(-393.5)+3*(-285.8)"
+     },
+     {
+      "text": "ΔHf° = Σ produk − ΔHc",
+      "expr": "2*(-393.5)+3*(-285.8)-c"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔHc = Σ ΔHf° produk − ΔHf°(etanol), sehingga ΔHf°(etanol) = Σ produk − ΔHc. O2 bernilai 0."
+  },
+  {
+   "id": "kim.termokimia.dhf_dari_pembakaran.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.dhf_dari_pembakaran"
+   ],
+   "stem": "Entalpi pembakaran glukosa C6H12O6(s) adalah {c} kJ/mol. Dengan ΔHf° CO2 = −393,5 dan H2O(l) = −285,8 kJ/mol, berapakah ΔHf° glukosa (kJ/mol)? (C6H12O6 + 6O2 → 6CO2 + 6H2O)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      -2810.0,
+      -2796.0,
+      0
+     ]
+    },
+    "answer": "6*(-393.5)+6*(-285.8)-c",
+    "steps": [
+     {
+      "text": "Σ produk = 6(−393,5) + 6(−285,8)",
+      "expr": "6*(-393.5)+6*(-285.8)"
+     },
+     {
+      "text": "ΔHf° = Σ produk − ΔHc",
+      "expr": "6*(-393.5)+6*(-285.8)-c"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Pembakaran menghasilkan 6 mol CO2 dan 6 mol H2O. ΔHf°(glukosa) = Σ produk − ΔHc."
+  },
+  {
+   "id": "kim.termokimia.dhf_dari_pembakaran.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.dhf_dari_pembakaran"
+   ],
+   "stem": "Asetilena dibakar: C2H2(g) + 5/2 O2(g) → 2CO2(g) + H2O(l), ΔHc = −1.300 kJ/mol. Dengan ΔHf° CO2 = −393,5 dan H2O(l) = −285,8 kJ/mol, ΔHf° C2H2 adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−1.072,8 kJ/mol",
+     "misconception": "ΔHc diabaikan, hanya jumlah ΔHf° produk yang dipakai."
+    },
+    {
+     "text": "−227,2 kJ/mol",
+     "misconception": "Tanda hasil dibalik karena ΔHc negatif."
+    },
+    {
+     "text": "−1.300 kJ/mol",
+     "misconception": "ΔHf° senyawa sama dengan ΔHc."
+    },
+    {
+     "text": "+227,2 kJ/mol"
+    },
+    {
+     "text": "+1.300 kJ/mol",
+     "misconception": "ΔHf° dianggap kebalikan ΔHc."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ΔHf° = Σ produk − ΔHc = [2(−393,5) + (−285,8)] − (−1.300) = −1.072,8 + 1.300 = +227,2 kJ/mol."
+  },
+  {
+   "id": "kim.termokimia.dhf_dari_pembakaran.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.dhf_dari_pembakaran"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "ΔHc karbon grafit sama dengan ΔHf° CO2(g).",
+     "truth": true,
+     "atom": "kim.termokimia.dhf_dari_pembakaran",
+     "why": "Pembakaran 1 mol C grafit menghasilkan 1 mol CO2 dari unsur."
+    },
+    {
+     "text": "ΔHf° CH4(g) sama dengan ΔHc CH4(g).",
+     "truth": false,
+     "atom": "kim.termokimia.dhf_dari_pembakaran",
+     "why": "ΔHc CH4 = −890 kJ/mol, sedangkan ΔHf° CH4 = −75 kJ/mol; reaksinya berbeda.",
+     "true_version": "ΔHf° CH4 = Σ ΔHf° produk pembakaran − ΔHc CH4 = −74,8 kJ/mol.",
+     "misconception": "ΔHf° senyawa organik sama dengan ΔHc-nya."
+    },
+    {
+     "text": "ΔHf° suatu senyawa organik dapat dihitung dari ΔHc senyawa itu dan ΔHf° CO2 serta H2O hasil pembakarannya.",
+     "truth": true,
+     "atom": "kim.termokimia.dhf_dari_pembakaran",
+     "why": "Hukum Hess: pembakaran = pembentukan produk − pembentukan senyawa."
+    },
+    {
+     "text": "ΔHc H2(g) sama dengan ΔHf° H2O(l).",
+     "truth": true,
+     "atom": "kim.termokimia.dhf_dari_pembakaran",
+     "why": "Pembakaran 1 mol H2 menghasilkan 1 mol H2O(l) dari unsur."
+    }
+   ],
+   "explanation": "Rumus: ΔHf°(senyawa) = Σ ΔHf° produk pembakaran − ΔHc. Pembakaran unsur sama dengan pembentukan oksidanya."
+  },
+  {
+   "id": "kim.termokimia.hukum_hess.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.hukum_hess"
+   ],
+   "stem": "Diketahui: C(grafit) + O2(g) → CO2(g), ΔH = {a1} kJ; CO(g) + ½O2(g) → CO2(g), ΔH = {b1} kJ. Berapakah ΔH untuk C(grafit) + ½O2(g) → CO(g) (kJ)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a1": [
+      -395.0,
+      -392.0,
+      1
+     ],
+     "b1": [
+      -285.0,
+      -281.0,
+      1
+     ]
+    },
+    "answer": "a1-b1",
+    "steps": [
+     {
+      "text": "Persamaan kedua dibalik: ΔH = −({b1})",
+      "expr": "-b1"
+     },
+     {
+      "text": "ΔH = {a1} + (−({b1}))",
+      "expr": "a1-b1"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "Balik persamaan kedua (ΔH berganti tanda), lalu jumlahkan dengan persamaan pertama: ΔH = a1 − b1."
+  },
+  {
+   "id": "kim.termokimia.hukum_hess.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.hukum_hess"
+   ],
+   "stem": "Diketahui: (1) N2(g) + O2(g) → 2NO(g), ΔH = {x} kJ; (2) 2NO(g) + O2(g) → 2NO2(g), ΔH = {y} kJ. Berapakah ΔH untuk N2(g) + 2O2(g) → 2NO2(g) (kJ)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      170.0,
+      190.0,
+      0
+     ],
+     "y": [
+      -120.0,
+      -108.0,
+      0
+     ]
+    },
+    "answer": "x+y",
+    "steps": [
+     {
+      "text": "Jumlahkan (1) dan (2): NO saling menghilang",
+      "expr": "x+y"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "Kedua persamaan dijumlahkan langsung; 2NO di kiri dan kanan saling menghilang, sehingga ΔH = x + y."
+  },
+  {
+   "id": "kim.termokimia.hukum_hess.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.hukum_hess"
+   ],
+   "stem": "Diketahui ΔHc: C(grafit) = −394; H2(g) = −286; CH3OH(l) = −726 kJ/mol. ΔH reaksi C(grafit) + 2H2(g) + ½O2(g) → CH3OH(l) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−1.692 kJ",
+     "misconception": "Semua ΔHc dijumlahkan (H2 dikali 2) tanpa membalik persamaan CH3OH."
+    },
+    {
+     "text": "+240 kJ",
+     "misconception": "Tanda hasil dibalik."
+    },
+    {
+     "text": "−240 kJ"
+    },
+    {
+     "text": "+46 kJ",
+     "misconception": "Persamaan H2 tidak dikalikan 2."
+    },
+    {
+     "text": "−1.406 kJ",
+     "misconception": "Semua ΔHc dijumlahkan tanpa membalik persamaan CH3OH dan tanpa mengalikan H2 dengan 2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Jumlahkan: C + O2 → CO2 (−394); 2H2 + O2 → 2H2O (2 × −286); CO2 + 2H2O → CH3OH + 3/2 O2 (+726). ΔH = −394 − 572 + 726 = −240 kJ."
+  },
+  {
+   "id": "kim.termokimia.siklus_hess_diagram.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.siklus_hess_diagram"
+   ],
+   "stem": "Pada sebuah diagram siklus Hess, P → Q memiliki ΔH₁ = −120 kJ dan Q → R memiliki ΔH₂ = +45 kJ. Berapa ΔH untuk reaksi R → P?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−75 kJ",
+     "misconception": "Lupa membalik tanda: mengira ΔH reaksi balik sama dengan ΔH jalur P → R."
+    },
+    {
+     "text": "+165 kJ",
+     "misconception": "Menjumlahkan harga mutlak kedua ΔH tanpa memperhatikan tanda."
+    },
+    {
+     "text": "+75 kJ"
+    },
+    {
+     "text": "−165 kJ",
+     "misconception": "Menjumlahkan kedua ΔH sebagai angka negatif, mengabaikan tanda +45 kJ."
+    },
+    {
+     "text": "+45 kJ",
+     "misconception": "Hanya memakai langkah terakhir (Q → R) dan mengira langkah pertama tidak ikut menentukan ΔH."
+    }
+   ],
+   "answer": "C",
+   "explanation": "ΔH(P→R) = ΔH₁ + ΔH₂ = −120 + 45 = −75 kJ. R → P adalah arah sebaliknya, jadi tandanya dibalik: +75 kJ."
+  },
+  {
+   "id": "kim.termokimia.siklus_hess_diagram.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.siklus_hess_diagram"
+   ],
+   "stem": "Zat A dapat berubah menjadi zat C secara langsung (ΔH₃) atau lewat zat B (A → B: ΔH₁; B → C: ΔH₂). Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "ΔH₃ = ΔH₁ + ΔH₂.",
+     "truth": true,
+     "atom": "kim.termokimia.siklus_hess_diagram",
+     "why": "ΔH adalah fungsi keadaan, jadi jalur langsung dan jalur bertahap memberi nilai sama."
+    },
+    {
+     "text": "Pada diagram tingkat energi, panah yang menuju tingkat lebih rendah menunjukkan ΔH negatif.",
+     "truth": true,
+     "atom": "kim.termokimia.siklus_hess_diagram",
+     "why": "Entalpi produk lebih kecil daripada entalpi pereaksi, jadi kalor dilepas (eksoterm)."
+    },
+    {
+     "text": "Reaksi lewat B memerlukan ΔH total lebih besar daripada jalur langsung karena langkahnya lebih banyak.",
+     "truth": false,
+     "atom": "kim.termokimia.siklus_hess_diagram",
+     "why": "Jumlah langkah tidak mengubah ΔH total; hanya keadaan awal dan akhir yang menentukan.",
+     "true_version": "ΔH total lewat B sama dengan ΔH jalur langsung, berapa pun jumlah langkahnya.",
+     "misconception": "Semakin banyak tahap reaksi, semakin banyak energi yang terlibat sehingga ΔH total membesar."
+    },
+    {
+     "text": "Untuk reaksi C → A (arah dibalik), ΔH tetap bernilai ΔH₃ dan hanya arah panahnya yang berubah.",
+     "truth": false,
+     "atom": "kim.termokimia.siklus_hess_diagram",
+     "why": "Membalik arah reaksi membalik tanda ΔH.",
+     "true_version": "ΔH untuk C → A sama dengan −ΔH₃.",
+     "misconception": "Panah dibalik hanya mengubah arah gambar, sedangkan nilai ΔH tidak berubah."
+    }
+   ],
+   "explanation": "Siklus Hess bertumpu pada ΔH sebagai fungsi keadaan: nilai tidak bergantung jalur, dan membalik arah membalik tanda."
+  },
+  {
+   "id": "kim.termokimia.siklus_hess_diagram.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.siklus_hess_diagram"
+   ],
+   "stem": "Pada diagram siklus: C(s) → CO₂(g) memiliki ΔH = −{x} kJ, dan C(s) → CO(g) memiliki ΔH = −{y} kJ. Hitung ΔH untuk CO(g) + ½O₂(g) → CO₂(g) dalam kJ (tanda negatif untuk eksoterm).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      390,
+      397,
+      1
+     ],
+     "y": [
+      105,
+      115,
+      1
+     ]
+    },
+    "answer": "y - x",
+    "steps": [
+     {
+      "text": "ΔH(C→CO₂) = ΔH(C→CO) + ΔH(CO→CO₂), sehingga ΔH(CO→CO₂) = (−{x}) − (−{y})",
+      "expr": "y - x"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "Jalur langsung C → CO₂ sama dengan jalur lewat CO. Jadi ΔH(CO → CO₂) = ΔH(C → CO₂) − ΔH(C → CO) = −x + y."
+  },
+  {
+   "id": "kim.termokimia.entalpi_ikatan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.entalpi_ikatan"
+   ],
+   "stem": "Perhatikan konsep energi ikatan rata-rata berikut. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Energi ikatan C=C sama dengan energi ikatan C–C karena keduanya ikatan antara dua atom karbon.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_ikatan",
+     "why": "Ikatan rangkap dua lebih kuat daripada ikatan tunggal (≈614 berbanding ≈348 kJ/mol), meski kurang dari dua kali lipat.",
+     "true_version": "Energi C=C (≈614 kJ/mol) lebih besar daripada C–C (≈348 kJ/mol) tetapi kurang dari dua kalinya.",
+     "misconception": "Jenis atom yang berikatan menentukan energi ikatan, sedangkan jumlah pasangan elektron ikatan tidak berpengaruh."
+    },
+    {
+     "text": "Pada CH₄, setiap tahap pemutusan ikatan C–H berurutan memerlukan energi yang persis sama dengan energi ikatan C–H rata-rata.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_ikatan",
+     "why": "Setelah satu H lepas, lingkungan atom C berubah, sehingga energi tiap tahap berbeda; tabel hanya memberi rata-ratanya.",
+     "true_version": "Energi tiap tahap pemutusan C–H pada CH₄ berbeda-beda; energi ikatan C–H hanyalah rata-ratanya.",
+     "misconception": "Seluruh ikatan C–H diputus dengan energi yang persis sama, sama dengan nilai tabel."
+    },
+    {
+     "text": "Energi ikatan C–H rata-rata diperoleh dengan merata-ratakan energi pemutusan ikatan C–H pada banyak senyawa gas yang berbeda.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_ikatan",
+     "why": "Nilai tabel adalah rata-rata karena lingkungan tiap ikatan berbeda antarsenyawa."
+    },
+    {
+     "text": "Memutus ikatan melepas energi, sehingga energi ikatan diberi tanda negatif.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_ikatan",
+     "why": "Memutus ikatan menyerap energi; yang melepas energi adalah pembentukan ikatan.",
+     "true_version": "Memutus ikatan menyerap energi, sehingga energi ikatan bernilai positif.",
+     "misconception": "Pemutusan ikatan melepaskan energi sehingga energi ikatan negatif."
+    }
+   ],
+   "explanation": "Energi ikatan selalu positif dan merupakan nilai rata-rata; makin banyak pasangan elektron ikatan antara atom yang sama, makin besar energinya."
+  },
+  {
+   "id": "kim.termokimia.entalpi_ikatan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_ikatan"
+   ],
+   "stem": "Energi ikatan hidrogen halida fasa gas paling besar dimiliki oleh …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H–I",
+     "misconception": "Atom yang lebih besar memiliki lebih banyak elektron sehingga ikatannya paling kuat."
+    },
+    {
+     "text": "H–Br",
+     "misconception": "Menganggap ikatan terkuat berada di tengah golongan."
+    },
+    {
+     "text": "H–Cl",
+     "misconception": "Mengira HCl paling kuat karena paling umum dijumpai."
+    },
+    {
+     "text": "H–F"
+    },
+    {
+     "text": "Semuanya sama",
+     "misconception": "Semua ikatan tunggal H–X dianggap sama kuat, tanpa melihat ukuran atom X."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dari F ke I jari-jari atom X membesar, ikatan makin panjang dan makin lemah: H–F 567, H–Cl 431, H–Br 366, H–I 299 kJ/mol."
+  },
+  {
+   "id": "kim.termokimia.entalpi_ikatan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_ikatan"
+   ],
+   "stem": "Urutan energi ikatan antara dua atom nitrogen yang benar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "N–N > N=N > N≡N",
+     "misconception": "Membalik urutan: mengira ikatan tunggal paling kuat karena paling stabil."
+    },
+    {
+     "text": "N≡N > N=N > N–N"
+    },
+    {
+     "text": "N=N > N≡N > N–N",
+     "misconception": "Mengira ikatan rangkap dua adalah yang paling kuat."
+    },
+    {
+     "text": "N–N = N=N = N≡N",
+     "misconception": "Energi ikatan hanya bergantung pada jenis atom, bukan pada jumlah pasangan elektron ikatan."
+    },
+    {
+     "text": "N≡N > N–N > N=N",
+     "misconception": "Mengira ikatan rangkap dua paling lemah dari ketiganya karena berada di tengah."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Makin banyak pasangan elektron ikatan, ikatan makin pendek dan makin kuat: N–N ≈ 163, N=N ≈ 418, N≡N ≈ 945 kJ/mol."
+  },
+  {
+   "id": "kim.termokimia.dh_dari_energi_ikatan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.dh_dari_energi_ikatan"
+   ],
+   "stem": "Diketahui energi ikatan H–H = 436, Cl–Cl = 243, H–Cl = 431 kJ/mol. ΔH reaksi H₂(g) + Cl₂(g) → 2HCl(g) adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+248 kJ",
+     "misconception": "Hanya menghitung satu ikatan H–Cl, lupa bahwa 2 mol HCl memiliki 2 ikatan."
+    },
+    {
+     "text": "+183 kJ",
+     "misconception": "Membalik rumus: ikatan terbentuk dikurangi ikatan diputus."
+    },
+    {
+     "text": "+1.541 kJ",
+     "misconception": "Menjumlahkan semua energi ikatan tanpa membedakan putus dan terbentuk."
+    },
+    {
+     "text": "−679 kJ",
+     "misconception": "Hanya memakai energi ikatan pereaksi lalu memberi tanda negatif karena reaksi eksoterm."
+    },
+    {
+     "text": "−183 kJ"
+    }
+   ],
+   "answer": "E",
+   "explanation": "ΔH = (436 + 243) − 2(431) = 679 − 862 = −183 kJ."
+  },
+  {
+   "id": "kim.termokimia.dh_dari_energi_ikatan.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.dh_dari_energi_ikatan"
+   ],
+   "stem": "Reaksi gas dihitung dengan energi ikatan rata-rata. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika energi total ikatan yang terbentuk lebih besar daripada energi total ikatan yang diputus, reaksinya eksoterm.",
+     "truth": true,
+     "atom": "kim.termokimia.dh_dari_energi_ikatan",
+     "why": "Kalor yang dilepas pembentukan ikatan melebihi kalor yang diserap pemutusan."
+    },
+    {
+     "text": "Ikatan yang ada di pereaksi dan tetap utuh di produk boleh dicoret dari perhitungan.",
+     "truth": true,
+     "atom": "kim.termokimia.dh_dari_energi_ikatan",
+     "why": "Ikatan itu tidak diputus sehingga tidak ikut menyumbang ΔH."
+    },
+    {
+     "text": "Koefisien reaksi tidak perlu diperhitungkan; setiap jenis ikatan cukup dihitung satu kali.",
+     "truth": false,
+     "atom": "kim.termokimia.dh_dari_energi_ikatan",
+     "why": "Jumlah ikatan yang diputus atau terbentuk bergantung pada koefisien dan jumlah ikatan per molekul.",
+     "true_version": "Energi tiap jenis ikatan dikalikan jumlah ikatan itu, yaitu koefisien × jumlah ikatan per molekul.",
+     "misconception": "Satu jenis ikatan cukup dihitung sekali, berapa pun koefisiennya."
+    },
+    {
+     "text": "ΔH reaksi = Σ energi ikatan pereaksi − Σ energi ikatan produk.",
+     "truth": true,
+     "atom": "kim.termokimia.dh_dari_energi_ikatan",
+     "why": "Pereaksi memutus ikatan (menyerap), produk membentuk ikatan (melepas)."
+    }
+   ],
+   "explanation": "ΔH = Σ putus − Σ terbentuk, dengan tiap ikatan dikalikan jumlahnya."
+  },
+  {
+   "id": "kim.termokimia.dh_dari_energi_ikatan.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.dh_dari_energi_ikatan"
+   ],
+   "stem": "CH₄(g) + Cl₂(g) → CH₃Cl(g) + HCl(g). Energi ikatan (kJ/mol): C–H = {a}, Cl–Cl = {b}, C–Cl = 328, H–Cl = 431. Hitung ΔH reaksi (kJ).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      410,
+      416,
+      0
+     ],
+     "b": [
+      240,
+      246,
+      0
+     ]
+    },
+    "answer": "a + b - 328 - 431",
+    "steps": [
+     {
+      "text": "Diputus: 1 C–H + 1 Cl–Cl = {a} + {b}",
+      "expr": "a + b"
+     },
+     {
+      "text": "Terbentuk: 1 C–Cl + 1 H–Cl = 328 + 431",
+      "expr": "328 + 431"
+     },
+     {
+      "text": "ΔH = (diputus) − (terbentuk)",
+      "expr": "a + b - 328 - 431"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu C–H dan satu Cl–Cl diputus; satu C–Cl dan satu H–Cl terbentuk. ΔH = (a + b) − (328 + 431)."
+  },
+  {
+   "id": "kim.termokimia.energi_ikatan_dari_dh.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.energi_ikatan_dari_dh"
+   ],
+   "stem": "Untuk reaksi H₂(g) + Cl₂(g) → 2HCl(g) dengan ΔH = −184 kJ, diketahui energi ikatan H–H = 436 dan Cl–Cl = 242 kJ/mol. Energi ikatan H–Cl adalah … kJ/mol.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "862",
+     "misconception": "Lupa membagi 2 karena terbentuk 2 ikatan H–Cl."
+    },
+    {
+     "text": "247",
+     "misconception": "Memasukkan ΔH sebagai +184 (tanda terbalik)."
+    },
+    {
+     "text": "339",
+     "misconception": "Mengabaikan ΔH reaksi."
+    },
+    {
+     "text": "431"
+    },
+    {
+     "text": "216",
+     "misconception": "Membagi dengan 4 bukan 2."
+    }
+   ],
+   "answer": "D",
+   "explanation": "2x = 436 + 242 − (−184) = 862, sehingga x = 431 kJ/mol. Terbentuk 2 ikatan H–Cl."
+  },
+  {
+   "id": "kim.termokimia.energi_ikatan_dari_dh.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.energi_ikatan_dari_dh"
+   ],
+   "stem": "Untuk N₂(g) + 3H₂(g) → 2NH₃(g), ΔH = −92 kJ, energi ikatan N–H dicari dari energi ikatan N≡N dan H–H. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "ΔH = −92 kJ boleh dimasukkan sebagai +92 karena energi ikatan selalu positif.",
+     "truth": false,
+     "atom": "kim.termokimia.energi_ikatan_dari_dh",
+     "why": "Tanda ΔH harus dipertahankan; yang selalu positif adalah energi ikatan, bukan ΔH reaksi.",
+     "true_version": "ΔH dimasukkan dengan tandanya, yaitu −92 kJ.",
+     "misconception": "Karena energi ikatan positif, ΔH juga harus dimasukkan sebagai bilangan positif."
+    },
+    {
+     "text": "Dari persamaan ΔH = Σ putus − Σ terbentuk, yang diperoleh mula-mula adalah energi total seluruh ikatan N–H yang terbentuk, sehingga masih harus dibagi jumlah ikatan itu.",
+     "truth": true,
+     "atom": "kim.termokimia.energi_ikatan_dari_dh",
+     "why": "Persamaan memberi jumlah energi semua ikatan yang terbentuk; energi satu ikatan = jumlah ÷ banyak ikatan."
+    },
+    {
+     "text": "Dengan energi ikatan lain tetap, jika energi N–H sebenarnya lebih besar, ΔH reaksi menjadi lebih negatif.",
+     "truth": true,
+     "atom": "kim.termokimia.energi_ikatan_dari_dh",
+     "why": "Ikatan terbentuk yang lebih kuat melepas lebih banyak energi."
+    },
+    {
+     "text": "Hanya 2 ikatan N–H yang terbentuk, sama dengan koefisien NH₃.",
+     "truth": false,
+     "atom": "kim.termokimia.energi_ikatan_dari_dh",
+     "why": "Tiap molekul NH₃ memiliki 3 ikatan N–H, sehingga 2 NH₃ memiliki 6 ikatan.",
+     "true_version": "Terbentuk 6 ikatan N–H (2 NH₃ × 3 ikatan).",
+     "misconception": "Jumlah ikatan yang terbentuk sama dengan koefisien produk."
+    }
+   ],
+   "explanation": "Hitung semua ikatan, pertahankan tanda ΔH, lalu bagi dengan jumlah ikatan yang dicari."
+  },
+  {
+   "id": "kim.termokimia.energi_ikatan_dari_dh.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.energi_ikatan_dari_dh"
+   ],
+   "stem": "Untuk N₂(g) + 3H₂(g) → 2NH₃(g), ΔH = −{d} kJ. Energi ikatan N≡N = {nn} kJ/mol dan H–H = 436 kJ/mol. Hitung energi ikatan rata-rata N–H (kJ/mol).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "d": [
+      80,
+      110,
+      0
+     ],
+     "nn": [
+      930,
+      960,
+      0
+     ]
+    },
+    "answer": "(nn + 3 * 436 + d) / 6",
+    "steps": [
+     {
+      "text": "Diputus: 1 N≡N + 3 H–H = {nn} + 3 × 436",
+      "expr": "nn + 3 * 436"
+     },
+     {
+      "text": "−{d} = (diputus) − 6x, sehingga 6x = (diputus) + {d}",
+      "expr": "nn + 3 * 436 + d"
+     },
+     {
+      "text": "x = 6x / 6",
+      "expr": "(nn + 3 * 436 + d) / 6"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.002
+   },
+   "explanation": "Enam ikatan N–H terbentuk. ΔH = (nn + 3×436) − 6x, sehingga x = (nn + 1.308 + d)/6."
+  },
+  {
+   "id": "kim.termokimia.energi_ikatan_fasa.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.energi_ikatan_fasa"
+   ],
+   "stem": "Perhitungan ΔH dengan energi ikatan untuk reaksi yang melibatkan air. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi dengan grafit padat dapat langsung dihitung dengan energi ikatan tanpa tahap tambahan.",
+     "truth": false,
+     "atom": "kim.termokimia.energi_ikatan_fasa",
+     "why": "Grafit padat harus disublimasi lebih dahulu menjadi C(g) sebelum energi ikatan dapat dipakai.",
+     "true_version": "Grafit perlu entalpi sublimasi (≈ +717 kJ/mol) untuk menjadi C(g) sebelum ikatannya dihitung.",
+     "misconception": "Zat padat juga memiliki energi ikatan sehingga tidak perlu tahap ubah fasa."
+    },
+    {
+     "text": "Untuk mengubah produk H₂O(g) menjadi H₂O(l), kalor yang ditambahkan adalah +44 kJ per mol.",
+     "truth": false,
+     "atom": "kim.termokimia.energi_ikatan_fasa",
+     "why": "Pengembunan melepas kalor, jadi tandanya −44 kJ/mol.",
+     "true_version": "Pengembunan H₂O(g) menjadi H₂O(l) bernilai −44 kJ/mol.",
+     "misconception": "Pengembunan adalah proses yang menyerap kalor, sama seperti penguapan."
+    },
+    {
+     "text": "ΔH reaksi 2H₂(g) + O₂(g) → 2H₂O(l) yang dihitung dari energi ikatan sudah langsung tepat tanpa koreksi apa pun.",
+     "truth": false,
+     "atom": "kim.termokimia.energi_ikatan_fasa",
+     "why": "Energi ikatan memberi ΔH untuk produk gas; air cair memerlukan koreksi pengembunan.",
+     "true_version": "Hasil perhitungan adalah untuk 2H₂O(g); untuk 2H₂O(l) tambahkan 2 × (−44) kJ akibat pengembunan.",
+     "misconception": "Ikatan O–H sama pada uap dan cairan, sehingga hasilnya sama."
+    },
+    {
+     "text": "Energi ikatan berlaku untuk molekul fasa gas karena dalam gas molekul berjauhan sehingga gaya tarik antarmolekul dapat diabaikan.",
+     "truth": true,
+     "atom": "kim.termokimia.energi_ikatan_fasa",
+     "why": "Itu sebabnya nilai tabel mengacu pada molekul gas yang terisolasi."
+    }
+   ],
+   "explanation": "Energi ikatan hanya bekerja untuk zat gas; zat cair atau padat butuh entalpi penguapan atau sublimasi."
+  },
+  {
+   "id": "kim.termokimia.energi_ikatan_fasa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.energi_ikatan_fasa"
+   ],
+   "stem": "Diketahui energi ikatan H–H = 436, O=O = 498, O–H = 463 kJ/mol dan ΔH penguapan H₂O = +44 kJ/mol. ΔH reaksi H₂(g) + ½O₂(g) → H₂O(l) adalah … kJ.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−285"
+    },
+    {
+     "text": "−241",
+     "misconception": "Mengabaikan fasa cair produk dan memakai hasil untuk uap."
+    },
+    {
+     "text": "−197",
+     "misconception": "Mengoreksi dengan tanda terbalik (+44), seolah-olah pengembunan menyerap kalor."
+    },
+    {
+     "text": "−570",
+     "misconception": "Memakai koefisien 2, bukan 1."
+    },
+    {
+     "text": "−482",
+     "misconception": "Memakai koefisien 2 dan fasa gas."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Uap: 436 + ½(498) − 2(463) = −241 kJ. Pengembunan 1 mol uap melepas 44 kJ, jadi ΔH = −241 − 44 = −285 kJ."
+  },
+  {
+   "id": "kim.termokimia.energi_ikatan_fasa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.energi_ikatan_fasa"
+   ],
+   "stem": "Mengapa energi ikatan tidak dapat dipakai langsung untuk menghitung ΔH reaksi yang melibatkan zat cair?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Energi ikatan hanya diukur untuk ikatan kovalen polar",
+     "misconception": "Menganggap nilai tabel hanya untuk ikatan polar."
+    },
+    {
+     "text": "Ikatan kovalen dalam zat cair tidak sama dengan ikatan dalam gas",
+     "misconception": "Mengira ikatan kovalen di dalam molekul berubah saat zat berpindah ke fasa cair."
+    },
+    {
+     "text": "Pada fasa cair juga harus diperhitungkan gaya antarmolekul yang diputus atau dibentuk"
+    },
+    {
+     "text": "Zat cair tidak mengandung ikatan kovalen",
+     "misconception": "Mengira ikatan kovalen hanya ada pada zat gas."
+    },
+    {
+     "text": "Energi ikatan bergantung pada suhu dan tidak pada fasa",
+     "misconception": "Mengira fasa tidak berpengaruh sama sekali."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Nilai tabel mengacu pada molekul gas. Pada cairan, gaya antarmolekul juga berubah, sehingga diperlukan entalpi penguapan atau sublimasi."
+  },
+  {
+   "id": "kim.termokimia.entalpi_atomisasi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_atomisasi"
+   ],
+   "stem": "Diketahui energi ikatan C–H = 413 dan C–C = 348 kJ/mol. ΔH reaksi C₂H₆(g) → 2C(g) + 6H(g) adalah … kJ.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2.826"
+    },
+    {
+     "text": "2.478",
+     "misconception": "Lupa memasukkan ikatan C–C yang juga ikut putus."
+    },
+    {
+     "text": "3.174",
+     "misconception": "Menghitung ikatan C–C dua kali."
+    },
+    {
+     "text": "3.239",
+     "misconception": "Salah menghitung 7 ikatan C–H pada etana."
+    },
+    {
+     "text": "1.413",
+     "misconception": "Membagi dengan 2 untuk satu atom C padahal reaksi menghasilkan 2 atom C."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Etana punya 6 ikatan C–H dan 1 ikatan C–C: 6(413) + 348 = 2.826 kJ."
+  },
+  {
+   "id": "kim.termokimia.entalpi_atomisasi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.entalpi_atomisasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang atomisasi dan sublimasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Atomisasi Na(s) menjadi Na(g) sama dengan entalpi sublimasi natrium dan bernilai positif.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_atomisasi",
+     "why": "Natrium padat monoatomik; mengubahnya menjadi atom gas adalah sublimasi, yang menyerap kalor."
+    },
+    {
+     "text": "Pembentukan 1 mol atom H(g) dari H₂(g) memerlukan ½ × energi ikatan H–H, yaitu sekitar 218 kJ.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_atomisasi",
+     "why": "Satu mol H₂ menghasilkan 2 mol atom H, jadi per mol atom hanya setengah dari energi ikatan."
+    },
+    {
+     "text": "Atomisasi H₂O(g) menjadi O(g) dan 2H(g) memerlukan energi satu ikatan O–H saja.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_atomisasi",
+     "why": "Kedua ikatan O–H harus diputus untuk memperoleh atom bebas.",
+     "true_version": "Atomisasi H₂O(g) memerlukan energi dua ikatan O–H (≈ 926 kJ).",
+     "misconception": "Molekul air hanya kehilangan satu ikatan O–H saat atomisasi."
+    },
+    {
+     "text": "Atomisasi I₂(s) menjadi I(g) cukup dengan memutus ikatan I–I tanpa tahap sublimasi.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_atomisasi",
+     "why": "Iodium padat harus berubah menjadi gas lebih dahulu sebelum ikatan I–I dapat dihitung.",
+     "true_version": "Atomisasi I₂(s) memerlukan sublimasi I₂(s) → I₂(g) ditambah pemutusan ikatan I–I.",
+     "misconception": "Energi ikatan I–I sudah mencakup perubahan fasa padat ke gas."
+    }
+   ],
+   "explanation": "Atomisasi selalu endoterm dan per mol atom gas; zat padat memerlukan tahap sublimasi."
+  },
+  {
+   "id": "kim.termokimia.entalpi_atomisasi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.entalpi_atomisasi"
+   ],
+   "stem": "Entalpi pembentukan standar CH₄(g) = −{f} kJ/mol. Atomisasi C(grafit) → C(g) memerlukan 717 kJ/mol, dan H₂(g) → 2H(g) memerlukan 436 kJ/mol. Hitung ΔH reaksi CH₄(g) → C(g) + 4H(g) (kJ).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "f": [
+      73,
+      77,
+      0
+     ]
+    },
+    "answer": "717 + 2 * 436 + f",
+    "steps": [
+     {
+      "text": "Balik pembentukan: CH₄(g) → C(s) + 2H₂(g), ΔH = +{f}",
+      "expr": "f"
+     },
+     {
+      "text": "C(s) → C(g) = +717; 2H₂(g) → 4H(g) = 2 × 436",
+      "expr": "717 + 2 * 436"
+     },
+     {
+      "text": "ΔH total = {f} + 717 + 872",
+      "expr": "717 + 2 * 436 + f"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.0005
+   },
+   "explanation": "Atomisasi CH₄ = −ΔHf + ΔH sublimasi C + 2 × energi ikatan H–H = f + 717 + 872."
+  },
+  {
+   "id": "kim.termokimia.born_haber_tahap.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.born_haber_tahap"
+   ],
+   "stem": "Siklus Born-Haber pembentukan NaCl(s) dari Na(s) dan Cl₂(g). Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mengubah Na(s) menjadi Na(g) adalah tahap endoterm.",
+     "truth": true,
+     "atom": "kim.termokimia.born_haber_tahap",
+     "why": "Sublimasi memutus gaya antaratom logam, sehingga menyerap kalor."
+    },
+    {
+     "text": "Pembentukan 1 mol NaCl memerlukan atomisasi ½ mol Cl₂ menjadi 1 mol Cl(g).",
+     "truth": true,
+     "atom": "kim.termokimia.born_haber_tahap",
+     "why": "Satu mol NaCl hanya memerlukan 1 mol atom Cl, yaitu ½ mol Cl₂."
+    },
+    {
+     "text": "Afinitas elektron pertama Cl, yaitu Cl(g) + e⁻ → Cl⁻(g), melepas energi.",
+     "truth": true,
+     "atom": "kim.termokimia.born_haber_tahap",
+     "why": "Atom klor menjadi lebih stabil setelah menerima elektron."
+    },
+    {
+     "text": "Perubahan Na(g) menjadi Na⁺(g) bersifat eksoterm karena atom melepas elektron.",
+     "truth": false,
+     "atom": "kim.termokimia.born_haber_tahap",
+     "why": "Melepas elektron dari atom netral memerlukan energi (energi ionisasi), jadi endoterm.",
+     "true_version": "Energi ionisasi Na(g) → Na⁺(g) + e⁻ adalah endoterm (≈ +496 kJ/mol).",
+     "misconception": "Karena elektron dilepaskan, energi juga dilepaskan sehingga ionisasi eksoterm."
+    }
+   ],
+   "explanation": "Atomisasi, sublimasi, dan ionisasi menyerap kalor; afinitas elektron pertama Cl dan pembentukan kisi melepas kalor."
+  },
+  {
+   "id": "kim.termokimia.born_haber_tahap.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.born_haber_tahap"
+   ],
+   "stem": "Dalam siklus Born-Haber NaCl(s), tahap yang paling eksoterm adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "sublimasi Na(s)",
+     "misconception": "Mengira tahap pertama adalah yang paling besar energinya, tanpa memperhatikan tanda."
+    },
+    {
+     "text": "ionisasi Na(g)",
+     "misconception": "Memilih tahap bernilai besar tanpa memperhatikan bahwa tandanya positif."
+    },
+    {
+     "text": "atomisasi ½Cl₂(g)",
+     "misconception": "Mengira pemutusan ikatan Cl–Cl melepas energi."
+    },
+    {
+     "text": "afinitas elektron Cl(g)",
+     "misconception": "Memilih afinitas elektron karena bertanda negatif, padahal energi kisi jauh lebih negatif."
+    },
+    {
+     "text": "pembentukan kisi dari Na⁺(g) dan Cl⁻(g)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Gaya tarik elektrostatik antar ion dalam kisi sangat kuat sehingga pembentukannya (≈ −787 kJ/mol) paling eksoterm, lebih dari afinitas elektron Cl (≈ −349 kJ/mol)."
+  },
+  {
+   "id": "kim.termokimia.born_haber_tahap.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.born_haber_tahap"
+   ],
+   "stem": "Persamaan yang menyatakan tahap pembentukan kisi kristal NaCl dalam siklus Born-Haber adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Na(s) + ½Cl₂(g) → NaCl(s)",
+     "misconception": "Mencampuradukkan tahap pembentukan kisi dengan reaksi pembentukan standar."
+    },
+    {
+     "text": "Na(g) + Cl(g) → NaCl(s)",
+     "misconception": "Melewatkan tahap ionisasi dan afinitas elektron, mengira atom netral langsung membentuk kisi."
+    },
+    {
+     "text": "Na⁺(g) + Cl⁻(g) → NaCl(s)"
+    },
+    {
+     "text": "Na⁺(aq) + Cl⁻(aq) → NaCl(s)",
+     "misconception": "Mengira kisi terbentuk dari ion dalam larutan, bukan dari ion gas."
+    },
+    {
+     "text": "NaCl(s) → Na(s) + ½Cl₂(g)",
+     "misconception": "Mengira tahap kisi adalah penguraian senyawa menjadi unsurnya."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pembentukan kisi dimulai dari ion-ion berfasa gas: Na⁺(g) + Cl⁻(g) → NaCl(s)."
+  },
+  {
+   "id": "kim.termokimia.born_haber_hitung.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.born_haber_hitung"
+   ],
+   "stem": "Untuk pembentukan KCl(s): ΔHf° = −437 kJ/mol; atomisasi K(s) = +89 kJ/mol; energi ionisasi pertama K = {ie} kJ/mol; ½Cl₂(g) → Cl(g) = +122 kJ/mol; afinitas elektron Cl = −349 kJ/mol. Hitung energi kisi KCl (pembentukan kisi dari ion gas) dalam kJ/mol.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "ie": [
+      400,
+      440,
+      0
+     ]
+    },
+    "answer": "-437 - (89 + ie + 122 - 349)",
+    "steps": [
+     {
+      "text": "Jumlah tahap selain kisi = 89 + {ie} + 122 − 349",
+      "expr": "89 + ie + 122 - 349"
+     },
+     {
+      "text": "U = −437 − (jumlah tahap)",
+      "expr": "-437 - (89 + ie + 122 - 349)"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Hukum Hess: ΔHf° = atomisasi K + EI + atomisasi Cl + AE + U. Maka U = ΔHf° − (jumlah tahap lain). Hasil negatif karena pembentukan kisi dari ion gas melepas energi."
+  },
+  {
+   "id": "kim.termokimia.born_haber_hitung.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.born_haber_hitung"
+   ],
+   "stem": "Energi kisi KCl (pembentukan kisi dari ion gas) = {u} kJ/mol. Data lain: ΔHf° KCl = −437 kJ/mol; atomisasi K = +89 kJ/mol; EI pertama K = +419 kJ/mol; ½Cl₂ → Cl = +122 kJ/mol. Hitung afinitas elektron Cl dalam kJ/mol.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "u": [
+      -740,
+      -700,
+      0
+     ]
+    },
+    "answer": "-437 - 89 - 419 - 122 - u",
+    "steps": [
+     {
+      "text": "AE = ΔHf° − atomisasi K − EI − atomisasi Cl − U",
+      "expr": "-437 - 89 - 419 - 122 - u"
+     },
+     {
+      "text": "AE = −437 − 89 − 419 − 122 − ({u})",
+      "expr": "-437 - 89 - 419 - 122 - u"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Susun ulang persamaan hukum Hess: AE = ΔHf° − (atomisasi K + EI + atomisasi Cl + U). Mengurangkan U yang negatif membuat suku itu positif; hasil AE tetap negatif (eksoterm) sekitar −349."
+  },
+  {
+   "id": "kim.termokimia.born_haber_hitung.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.born_haber_hitung"
+   ],
+   "stem": "Data LiCl (kJ/mol): ΔHf° = −408; atomisasi Li = +159; EI Li = +520; energi ikat Cl–Cl = 244; AE Cl = −349. Energi kisi LiCl (pembentukan kisi dari ion gas) adalah ... kJ/mol.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−738",
+     "misconception": "Lupa tahap atomisasi Cl (159 + 520 − 349 = 330), sehingga U = −408 − 330"
+    },
+    {
+     "text": "+860",
+     "misconception": "Mengira pembentukan kisi dari ion gas bersifat endoterm; yang positif adalah pemutusan kisi"
+    },
+    {
+     "text": "−860"
+    },
+    {
+     "text": "−982",
+     "misconception": "Memakai seluruh energi ikat Cl–Cl (244) padahal 1 mol LiCl hanya memerlukan ½ mol Cl₂"
+    },
+    {
+     "text": "−1.558",
+     "misconception": "Memberi tanda positif pada afinitas elektron Cl (+349) seolah menyerap energi"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Per mol LiCl diperlukan ½ mol Cl₂, jadi atomisasi Cl = 244/2 = +122. Jumlah tahap lain = 159 + 520 + 122 − 349 = +452. U = −408 − 452 = −860 kJ/mol."
+  },
+  {
+   "id": "kim.termokimia.born_haber_hitung.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.born_haber_hitung"
+   ],
+   "stem": "Siklus Born-Haber untuk NaCl(s) dari Na(s) dan Cl₂(g) dipakai menghitung energi kisi. Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jumlah semua tahap siklus (tanpa energi kisi) harus sama dengan ΔHf° NaCl.",
+     "truth": false,
+     "atom": "kim.termokimia.born_haber_hitung",
+     "why": "Menurut hukum Hess, ΔHf° = jumlah semua tahap termasuk energi kisi.",
+     "true_version": "Jumlah semua tahap siklus termasuk energi kisi sama dengan ΔHf° NaCl.",
+     "misconception": "Lupa memasukkan energi kisi sebagai salah satu tahap."
+    },
+    {
+     "text": "Tahap atomisasi Cl dalam siklus NaCl adalah setengah energi ikat Cl–Cl karena hanya ½ mol Cl₂ yang diperlukan per mol NaCl.",
+     "truth": true,
+     "atom": "kim.termokimia.born_haber_hitung",
+     "why": "Cl₂ → 2Cl memerlukan 244 kJ; untuk 1 mol Cl cukup ½ × 244 = 122 kJ."
+    },
+    {
+     "text": "Afinitas elektron pertama Cl bernilai positif karena atom Cl harus menyerap energi untuk menerima elektron.",
+     "truth": false,
+     "atom": "kim.termokimia.born_haber_hitung",
+     "why": "AE Cl = −349 kJ/mol; Cl melepas energi saat menerima elektron.",
+     "true_version": "Afinitas elektron pertama Cl bernilai negatif karena atom Cl melepas energi saat menerima elektron.",
+     "misconception": "Menyangka menambah elektron selalu memerlukan energi."
+    },
+    {
+     "text": "Energi kisi pembentukan NaCl bernilai negatif karena ion-ion gas yang bergabung menjadi kristal melepas energi.",
+     "truth": true,
+     "atom": "kim.termokimia.born_haber_hitung",
+     "why": "Pembentukan kristal dari ion gas eksoterm, jadi U negatif."
+    }
+   ],
+   "explanation": "ΔHf° adalah jumlah seluruh tahap, termasuk energi kisi. AE Cl negatif dan atomisasi Cl memakai ½ energi ikat Cl–Cl."
+  },
+  {
+   "id": "kim.termokimia.born_haber_divalen.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.born_haber_divalen"
+   ],
+   "stem": "Untuk MgO(s): ΔHf° = −602 kJ/mol; atomisasi Mg = +148; EI₁ Mg = +738; EI₂ Mg = +1451; ½O₂ → O = +249; AE₁ O = −141; AE₂ O = {ae2} kJ/mol (semua dalam kJ/mol). Hitung energi kisi MgO dalam kJ/mol.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "ae2": [
+      700,
+      800,
+      0
+     ]
+    },
+    "answer": "-602 - (148 + 738 + 1451 + 249 - 141 + ae2)",
+    "steps": [
+     {
+      "text": "Jumlah tahap selain kisi = 148 + 738 + 1451 + 249 − 141 + {ae2}",
+      "expr": "148 + 738 + 1451 + 249 - 141 + ae2"
+     },
+     {
+      "text": "U = −602 − (jumlah tahap)",
+      "expr": "-602 - (148 + 738 + 1451 + 249 - 141 + ae2)"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "U = ΔHf° − (atomisasi Mg + EI₁ + EI₂ + atomisasi O + AE₁ + AE₂). AE₂ positif, jadi ikut menambah jumlah tahap endoterm. Hasil sekitar −3.800 kJ/mol."
+  },
+  {
+   "id": "kim.termokimia.born_haber_divalen.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.born_haber_divalen"
+   ],
+   "stem": "Untuk CaCl₂(s): ΔHf° = −795 kJ/mol; atomisasi Ca = +178; EI₁ Ca = +590; EI₂ Ca = {ie2}; energi ikat Cl–Cl = 244; AE Cl = −349 (semua dalam kJ/mol). Hitung energi kisi CaCl₂ dalam kJ/mol.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "ie2": [
+      1130,
+      1160,
+      0
+     ]
+    },
+    "answer": "-795 - (178 + 590 + ie2 + 244 - 698)",
+    "steps": [
+     {
+      "text": "Atomisasi 2 Cl = 2 × (244/2) = 244; AE 2 Cl = 2 × (−349) = −698",
+      "expr": "244 - 698"
+     },
+     {
+      "text": "Jumlah tahap selain kisi = 178 + 590 + {ie2} + 244 − 698",
+      "expr": "178 + 590 + ie2 + 244 - 698"
+     },
+     {
+      "text": "U = −795 − (jumlah tahap)",
+      "expr": "-795 - (178 + 590 + ie2 + 244 - 698)"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Dua atom Cl per CaCl₂: atomisasi Cl total = 1 × energi ikat 244, dan AE dikali 2. Ca memerlukan EI₁ + EI₂. U ≈ −2.250 kJ/mol."
+  },
+  {
+   "id": "kim.termokimia.born_haber_divalen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.born_haber_divalen"
+   ],
+   "stem": "Dalam siklus Born-Haber untuk pembentukan 1 mol CaCl₂(s) dari Ca(s) dan Cl₂(g), tahap yang mencakup Cl harus ditulis ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1 × atomisasi Cl dan 1 × AE Cl",
+     "misconception": "Mengira cukup satu atom Cl karena kation hanya satu"
+    },
+    {
+     "text": "2 × AE Cl dan atomisasi Cl setara 1 × energi ikat Cl–Cl"
+    },
+    {
+     "text": "2 × energi ikat Cl–Cl dan 2 × AE Cl",
+     "misconception": "Mengira setiap Cl memerlukan seluruh energi ikat Cl–Cl"
+    },
+    {
+     "text": "1 × AE Cl dan EI₂ Cl",
+     "misconception": "Mencampur EI kedua dengan anion; EI adalah sifat kation/logam"
+    },
+    {
+     "text": "1 × energi ikat Cl–Cl dan AE₂ Cl",
+     "misconception": "Menganggap Cl²⁻ terbentuk seperti O²⁻; Cl hanya menjadi Cl⁻"
+    }
+   ],
+   "answer": "B",
+   "explanation": "CaCl₂ mengandung 2 Cl⁻: perlu 1 mol Cl₂ (1 × energi ikat Cl–Cl = 244, atau 2 × 122) dan 2 × AE Cl = −698 kJ."
+  },
+  {
+   "id": "kim.termokimia.born_haber_divalen.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.born_haber_divalen"
+   ],
+   "stem": "Pembentukan MgO(s) dari Mg(s) dan O₂(g) dianalisis dengan siklus Born-Haber. Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Energi ionisasi kedua Mg lebih kecil daripada energi ionisasi pertamanya karena Mg⁺ lebih kecil dari atom Mg.",
+     "truth": false,
+     "atom": "kim.termokimia.born_haber_divalen",
+     "why": "EI₂ Mg (1451) jauh lebih besar dari EI₁ (738): elektron dilepas dari ion positif.",
+     "true_version": "Energi ionisasi kedua Mg lebih besar daripada energi ionisasi pertamanya.",
+     "misconception": "Mengira ion yang lebih kecil lebih mudah melepas elektron."
+    },
+    {
+     "text": "Karena ΔHf° MgO negatif, setiap tahap dalam siklusnya juga eksoterm.",
+     "truth": false,
+     "atom": "kim.termokimia.born_haber_divalen",
+     "why": "Atomisasi, kedua ionisasi, dan AE₂ endoterm; hanya energi kisi (dan AE₁) eksoterm cukup besar.",
+     "true_version": "ΔHf° MgO negatif karena energi kisi yang sangat negatif menutupi tahap-tahap endoterm.",
+     "misconception": "Menyamakan tanda total dengan tanda tiap tahap."
+    },
+    {
+     "text": "Afinitas elektron kedua oksigen (O⁻ → O²⁻) bernilai positif karena elektron ditambahkan ke ion yang sudah bermuatan negatif sehingga terjadi tolakan.",
+     "truth": true,
+     "atom": "kim.termokimia.born_haber_divalen",
+     "why": "Tolakan antara O⁻ dan elektron baru membuat tahap ini endoterm."
+    },
+    {
+     "text": "Energi kisi MgO jauh lebih negatif daripada NaCl karena muatan ion lebih besar dan jari-jarinya lebih kecil.",
+     "truth": true,
+     "atom": "kim.termokimia.born_haber_divalen",
+     "why": "Gaya Coulomb ∝ q₁q₂/r; MgO (2+/2−) sekitar −3791 versus NaCl sekitar −787 kJ/mol."
+    }
+   ],
+   "explanation": "Ion divalen: ionisasi berturut-turut makin sulit, AE kedua O endoterm, dan energi kisi sangat negatif yang membuat ΔHf° total tetap negatif."
+  },
+  {
+   "id": "kim.termokimia.entalpi_pelarutan_siklus.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.entalpi_pelarutan_siklus"
+   ],
+   "stem": "Energi yang diperlukan untuk memutus kisi NaCl menjadi ion gas = {u} kJ/mol. Entalpi hidrasi Na⁺ = −406 kJ/mol dan Cl⁻ = −377 kJ/mol. Hitung ΔH pelarutan NaCl dalam kJ/mol.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "u": [
+      785,
+      795,
+      0
+     ]
+    },
+    "answer": "u - 406 - 377",
+    "steps": [
+     {
+      "text": "ΔH pelarutan = kisi + hidrasi Na⁺ + hidrasi Cl⁻",
+      "expr": "u - 406 - 377"
+     },
+     {
+      "text": "= {u} − 406 − 377",
+      "expr": "u - 406 - 377"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔH pelarutan = ΔH pemutusan kisi + Σ ΔH hidrasi ion. Hasilnya kecil dan positif (sedikit endoterm) karena dua besaran besar saling mengurangi."
+  },
+  {
+   "id": "kim.termokimia.entalpi_pelarutan_siklus.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.entalpi_pelarutan_siklus"
+   ],
+   "stem": "LiCl: energi pemutusan kisi = +853 kJ/mol; entalpi hidrasi Li⁺ = −519 kJ/mol; Cl⁻ = −377 kJ/mol. Berapa kJ kalor yang dilepas bila {m} g LiCl (Mr = 42,4) dilarutkan dalam air?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      10,
+      1
+     ]
+    },
+    "answer": "m / 42.4 * -(853 - 519 - 377)",
+    "steps": [
+     {
+      "text": "ΔH pelarutan = 853 − 519 − 377 = −43 kJ/mol",
+      "expr": "853 - 519 - 377"
+     },
+     {
+      "text": "n = {m} / 42,4",
+      "expr": "m / 42.4"
+     },
+     {
+      "text": "kalor dilepas = n × 43",
+      "expr": "m / 42.4 * -(853 - 519 - 377)"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔH pelarutan LiCl = −43 kJ/mol (eksoterm). Kalor yang dilepas = mol × 43 kJ/mol."
+  },
+  {
+   "id": "kim.termokimia.entalpi_pelarutan_siklus.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_pelarutan_siklus"
+   ],
+   "stem": "Untuk KCl diketahui energi pemutusan kisi = +717 kJ/mol, entalpi hidrasi K⁺ = −322 kJ/mol, dan Cl⁻ = −377 kJ/mol. ΔH pelarutan KCl adalah ... kJ/mol.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+1.416",
+     "misconception": "Menjumlahkan nilai mutlak semua suku, mengabaikan tanda negatif hidrasi"
+    },
+    {
+     "text": "−18",
+     "misconception": "Membalik tanda hasil, mengira pelarutan KCl eksoterm"
+    },
+    {
+     "text": "−699",
+     "misconception": "Hanya menjumlahkan hidrasi dan melupakan tahap pemutusan kisi"
+    },
+    {
+     "text": "+18"
+    },
+    {
+     "text": "−1.416",
+     "misconception": "Memakai energi kisi pembentukan (−717) lalu menjumlahkannya dengan hidrasi"
+    }
+   ],
+   "answer": "D",
+   "explanation": "ΔH = +717 − 322 − 377 = +18 kJ/mol. Kisi dipakai sebagai +717 karena pelarutan dimulai dari memutus kisi."
+  },
+  {
+   "id": "kim.termokimia.entalpi_pelarutan_siklus.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.entalpi_pelarutan_siklus"
+   ],
+   "stem": "Pelarutan suatu garam ionik dalam air dianalisis dengan tahap pemutusan kisi dan hidrasi ion. Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "ΔH pelarutan sama dengan jumlah entalpi pemutusan kisi (positif) dan entalpi hidrasi kedua ion (negatif).",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_pelarutan_siklus",
+     "why": "Itu definisi siklus pelarutan menurut hukum Hess."
+    },
+    {
+     "text": "Semua garam ionik melarut secara eksoterm karena ion terhidrasi lebih stabil daripada kristal.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_pelarutan_siklus",
+     "why": "NaCl (+4 kJ/mol) dan KCl melarut sedikit endoterm; tanda bergantung selisih kisi dan hidrasi.",
+     "true_version": "Garam melarut eksoterm hanya bila jumlah |hidrasi| lebih besar daripada energi kisi; sebagian garam melarut endoterm.",
+     "misconception": "Menganggap hidrasi selalu mengalahkan energi kisi."
+    },
+    {
+     "text": "Entalpi hidrasi ion bernilai positif karena memisahkan ion dari kristal memerlukan energi.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_pelarutan_siklus",
+     "why": "Hidrasi adalah pembentukan ikatan ion–dipol air sehingga melepas energi; pemisahan kisi yang positif.",
+     "true_version": "Entalpi hidrasi ion bernilai negatif karena interaksi ion–dipol air melepas energi.",
+     "misconception": "Mencampuradukkan tahap pemutusan kisi dengan tahap hidrasi."
+    },
+    {
+     "text": "Bila jumlah entalpi hidrasi ion lebih negatif daripada energi pemutusan kisi, pelarutan garam bersifat endoterm.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_pelarutan_siklus",
+     "why": "Hidrasi total yang lebih besar membuat hasil jumlah negatif, yaitu eksoterm.",
+     "true_version": "Bila jumlah entalpi hidrasi ion lebih negatif daripada energi pemutusan kisi, pelarutan bersifat eksoterm.",
+     "misconception": "Terbalik dalam membaca tanda jumlah ΔH."
+    }
+   ],
+   "explanation": "ΔH pelarutan = kisi (pemutusan, +) + hidrasi (−). Garam bisa endoterm atau eksoterm tergantung besar kedua suku."
+  },
+  {
+   "id": "kim.termokimia.entalpi_hidrasi_tren.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_hidrasi_tren"
+   ],
+   "stem": "Urutan entalpi hidrasi dari yang paling negatif ke yang paling kurang negatif untuk Li⁺, Cs⁺, dan Ca²⁺ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Cs⁺ > Li⁺ > Ca²⁺",
+     "misconception": "Mengira ion besar lebih kuat dihidrasi dan mengabaikan muatan."
+    },
+    {
+     "text": "Li⁺ > Ca²⁺ > Cs⁺",
+     "misconception": "Mengabaikan efek muatan 2+."
+    },
+    {
+     "text": "Ca²⁺ > Cs⁺ > Li⁺",
+     "misconception": "Membalik efek jari-jari ion."
+    },
+    {
+     "text": "Li⁺ > Cs⁺ > Ca²⁺",
+     "misconception": "Mengira muatan besar membuat hidrasi lebih lemah."
+    },
+    {
+     "text": "Ca²⁺ > Li⁺ > Cs⁺"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ca²⁺ (2+) paling negatif (≈ −1577 kJ/mol), lalu Li⁺ (−519), lalu Cs⁺ (≈ −264): muatan lebih besar dan jari-jari lebih kecil menaikkan rapat muatan."
+  },
+  {
+   "id": "kim.termokimia.entalpi_hidrasi_tren.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.entalpi_hidrasi_tren"
+   ],
+   "stem": "Entalpi hidrasi ion gas dalam air dibandingkan antar ion. Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hidrasi ion bersifat endoterm karena molekul air harus diatur ulang di sekeliling ion.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_hidrasi_tren",
+     "why": "Interaksi ion–dipol yang terbentuk melepas energi lebih besar daripada yang diperlukan untuk menata air.",
+     "true_version": "Hidrasi ion bersifat eksoterm (ΔH negatif) karena terbentuk interaksi ion–dipol dengan air.",
+     "misconception": "Menyangka penataan air memerlukan energi bersih."
+    },
+    {
+     "text": "Al³⁺ memiliki entalpi hidrasi jauh lebih negatif daripada Na⁺ karena muatannya lebih besar dan jari-jarinya lebih kecil.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_hidrasi_tren",
+     "why": "Rapat muatan Al³⁺ jauh lebih besar (−4665 vs −406 kJ/mol)."
+    },
+    {
+     "text": "Dari Li⁺ ke K⁺ entalpi hidrasi makin negatif karena ion makin besar dan lebih banyak air yang dapat mengelilinginya.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_hidrasi_tren",
+     "why": "Ion yang makin besar punya rapat muatan lebih kecil sehingga hidrasi makin kurang negatif (−519, −406, −322).",
+     "true_version": "Dari Li⁺ ke K⁺ entalpi hidrasi makin kurang negatif karena rapat muatan makin kecil.",
+     "misconception": "Mengira ion besar lebih banyak mengikat air sehingga lebih stabil."
+    },
+    {
+     "text": "Anion F⁻ memiliki entalpi hidrasi lebih negatif daripada I⁻ karena jari-jari F⁻ lebih kecil.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_hidrasi_tren",
+     "why": "Rapat muatan F⁻ lebih besar sehingga menarik air lebih kuat."
+    }
+   ],
+   "explanation": "Hidrasi eksoterm; makin besar rapat muatan (muatan besar, jari-jari kecil) makin negatif ΔH hidrasi."
+  },
+  {
+   "id": "kim.termokimia.entalpi_hidrasi_tren.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_hidrasi_tren"
+   ],
+   "stem": "Entalpi hidrasi Mg²⁺ (−1920 kJ/mol) jauh lebih negatif daripada Na⁺ (−406 kJ/mol). Penjelasan yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Mg²⁺ memiliki jari-jari lebih besar sehingga lebih banyak molekul air dapat mengelilinginya",
+     "misconception": "Mengira ion yang lebih besar hidrasinya lebih kuat"
+    },
+    {
+     "text": "Mg²⁺ lebih berat sehingga menarik air dengan gaya gravitasi lebih besar",
+     "misconception": "Mengaitkan hidrasi dengan massa ion"
+    },
+    {
+     "text": "Mg²⁺ memiliki lebih banyak elektron sehingga tolakan elektron dengan air lebih besar",
+     "misconception": "Mengira Mg²⁺ memiliki lebih banyak elektron; padahal kedua ion berelektron 10"
+    },
+    {
+     "text": "Hidrasi hanya bergantung pada jumlah ion, bukan sifat ionnya",
+     "misconception": "Menganggap hidrasi tidak terpengaruh muatan dan ukuran"
+    },
+    {
+     "text": "Mg²⁺ memiliki muatan lebih besar dan jari-jari lebih kecil sehingga rapat muatannya jauh lebih besar"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Mg²⁺ dan Na⁺ sama-sama 10 elektron, tetapi muatan 2+ dan jari-jari lebih kecil membuat rapat muatan Mg²⁺ jauh lebih besar dan interaksi ion–dipol air lebih kuat."
+  },
+  {
+   "id": "kim.termokimia.entalpi_netralisasi_asam_lemah.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_netralisasi_asam_lemah"
+   ],
+   "stem": "Netralisasi HCl 1 M dengan NaOH 1 M melepas sekitar 57 kJ per mol air, sedangkan HCN dengan NaOH jauh lebih kecil. Penyebabnya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaOH yang dipakai pada HCN lebih encer sehingga lebih sedikit bereaksi",
+     "misconception": "Mengira basa berbeda konsentrasi padahal basa sama"
+    },
+    {
+     "text": "Sebagian kalor dipakai untuk mengionkan HCN yang lemah sebelum H⁺ dapat bereaksi dengan OH⁻"
+    },
+    {
+     "text": "HCN tidak mengandung H⁺ sehingga tidak dapat dinetralkan",
+     "misconception": "Mengira asam lemah tidak bereaksi dengan basa"
+    },
+    {
+     "text": "Jumlah mol air yang terbentuk dari HCN lebih sedikit",
+     "misconception": "Mengira stoikiometri berubah; mol air per mol H⁺ tetap sama"
+    },
+    {
+     "text": "Reaksi H⁺ dengan OH⁻ pada HCN bersifat endoterm",
+     "misconception": "Mengira reaksi H⁺ + OH⁻ itu sendiri berbeda pada asam lemah"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Reaksi H⁺ + OH⁻ → H₂O tetap −57 kJ/mol, tetapi ionisasi asam lemah menyerap kalor, sehingga kalor netto yang dilepas lebih kecil."
+  },
+  {
+   "id": "kim.termokimia.entalpi_netralisasi_asam_lemah.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.entalpi_netralisasi_asam_lemah"
+   ],
+   "stem": "Entalpi netralisasi beberapa asam dengan basa kuat dibandingkan dengan nilai standar −57 kJ/mol. Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada asam lemah, ionisasi asam menyerap kalor sehingga mengurangi kalor netralisasi.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_netralisasi_asam_lemah",
+     "why": "ΔH netralisasi = −57 + ΔH ionisasi, dengan ΔH ionisasi positif."
+    },
+    {
+     "text": "Semua asam, termasuk asam lemah, memberi entalpi netralisasi tepat −57 kJ/mol karena H⁺ dan OH⁻ yang bereaksi selalu sama.",
+     "truth": false,
+     "atom": "kim.termokimia.entalpi_netralisasi_asam_lemah",
+     "why": "Pada asam lemah ada tahap ionisasi tambahan yang menyerap kalor.",
+     "true_version": "Hanya asam kuat dengan basa kuat yang memberi sekitar −57 kJ/mol; asam lemah kurang eksoterm.",
+     "misconception": "Mengabaikan tahap ionisasi asam lemah."
+    },
+    {
+     "text": "Netralisasi HCN dengan NaOH melepas kalor per mol jauh lebih kecil (sekitar −12 kJ/mol) daripada asam kuat.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_netralisasi_asam_lemah",
+     "why": "Ionisasi HCN yang sangat lemah menyerap kalor hampir sebesar kalor netralisasi H⁺ + OH⁻."
+    },
+    {
+     "text": "Netralisasi HNO₃ dengan KOH dan HCl dengan NaOH memberi entalpi netralisasi hampir sama (sekitar −57 kJ/mol) karena reaksi bersihnya sama.",
+     "truth": true,
+     "atom": "kim.termokimia.entalpi_netralisasi_asam_lemah",
+     "why": "Keduanya asam dan basa kuat terionisasi penuh: H⁺ + OH⁻ → H₂O."
+    }
+   ],
+   "explanation": "−57 kJ/mol khusus asam kuat + basa kuat; asam lemah kurang eksoterm karena ionisasinya menyerap kalor."
+  },
+  {
+   "id": "kim.termokimia.entalpi_netralisasi_asam_lemah.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.entalpi_netralisasi_asam_lemah"
+   ],
+   "stem": "Netralisasi suatu asam lemah HA dengan NaOH memberi ΔH = −50 kJ/mol H₂O, sedangkan asam kuat memberi −57 kJ/mol. Entalpi ionisasi HA adalah ... kJ/mol.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−107",
+     "misconception": "Menjumlahkan kedua nilai ΔH netralisasi"
+    },
+    {
+     "text": "+7"
+    },
+    {
+     "text": "−7",
+     "misconception": "Terbalik tanda: mengurangkan −57 dari −50 secara terbalik"
+    },
+    {
+     "text": "+107",
+     "misconception": "Menjumlahkan nilai mutlak lalu memberi tanda positif"
+    },
+    {
+     "text": "0",
+     "misconception": "Menganggap ionisasi tidak berkaitan dengan selisih ΔH"
+    }
+   ],
+   "answer": "B",
+   "explanation": "ΔH netralisasi (HA) = −57 + ΔH ionisasi → ΔH ionisasi = −50 − (−57) = +7 kJ/mol (endoterm)."
+  },
+  {
+   "id": "kim.termokimia.energi_bahan_bakar.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.energi_bahan_bakar"
+   ],
+   "stem": "Pembakaran sempurna 1 mol CH₄ melepas 890 kJ (ΔHc° = −890 kJ/mol; Mr CH₄ = 16,04). Berapa kJ kalor yang dilepas bila {m} g CH₄ dibakar sempurna?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      10,
+      100,
+      1
+     ]
+    },
+    "answer": "m / 16.04 * 890",
+    "steps": [
+     {
+      "text": "n = {m} / 16,04",
+      "expr": "m / 16.04"
+     },
+     {
+      "text": "q = n × 890",
+      "expr": "m / 16.04 * 890"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "q = (m / Mr) × |ΔHc°|. Mol CH₄ dikali kalor per mol."
+  },
+  {
+   "id": "kim.termokimia.energi_bahan_bakar.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.energi_bahan_bakar"
+   ],
+   "stem": "Entalpi pembakaran standar etanol (C₂H₅OH, Mr = 46) adalah −{h} kJ/mol. Hitung nilai kalor etanol dalam kJ per gram.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "h": [
+      1360,
+      1375,
+      0
+     ]
+    },
+    "answer": "h / 46",
+    "steps": [
+     {
+      "text": "nilai kalor = |ΔHc°| / Mr = {h} / 46",
+      "expr": "h / 46"
+     }
+    ],
+    "unit": "kJ/g",
+    "tolerance": 0.01
+   },
+   "explanation": "Nilai kalor per gram = kalor per mol dibagi massa molar. Hasilnya sekitar 29,7 kJ/g."
+  },
+  {
+   "id": "kim.termokimia.energi_bahan_bakar.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.energi_bahan_bakar"
+   ],
+   "stem": "Propana (C₃H₈, Mr = 44) memiliki ΔHc° = −2.220 kJ/mol. Berapa gram propana yang harus dibakar sempurna agar melepas {q} kJ?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "q": [
+      500,
+      5000,
+      0
+     ]
+    },
+    "answer": "q / 2220 * 44",
+    "steps": [
+     {
+      "text": "n = {q} / 2.220",
+      "expr": "q / 2220"
+     },
+     {
+      "text": "m = n × 44",
+      "expr": "q / 2220 * 44"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "mol = q / |ΔHc°|, lalu massa = mol × Mr."
+  },
+  {
+   "id": "kim.termokimia.energi_bahan_bakar.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.energi_bahan_bakar"
+   ],
+   "stem": "Entalpi pembakaran (kJ/mol; Mr): CH₄ −890 (16); C₂H₆ −1.560 (30); C₃H₈ −2.220 (44); C₄H₁₀ −2.877 (58). Bahan bakar yang memberikan kalor per gram terbesar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C₄H₁₀",
+     "misconception": "Memilih ΔHc° per mol paling negatif tanpa membagi dengan Mr"
+    },
+    {
+     "text": "C₃H₈",
+     "misconception": "Memilih yang di tengah, mengira per gram sebanding dengan jumlah atom C"
+    },
+    {
+     "text": "CH₄"
+    },
+    {
+     "text": "C₂H₆",
+     "misconception": "Memilih berdasarkan hitungan setengah-setengah tanpa membagi tiap Mr"
+    },
+    {
+     "text": "Semuanya sama",
+     "misconception": "Mengira kalor per gram sama untuk semua alkana"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Per gram: CH₄ 55,6; C₂H₆ 52,0; C₃H₈ 50,5; C₄H₁₀ 49,6 kJ/g. Perlu membagi dengan Mr, bukan membandingkan kJ/mol."
+  },
+  {
+   "id": "kim.termokimia.energi_bahan_bakar.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.energi_bahan_bakar"
+   ],
+   "stem": "Nilai kalor bahan bakar dibandingkan per mol dan per gram. Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hidrogen melepas kalor per gram jauh lebih besar daripada metana karena massa molarnya sangat kecil.",
+     "truth": true,
+     "atom": "kim.termokimia.energi_bahan_bakar",
+     "why": "286/2 ≈ 142 kJ/g versus 890/16 ≈ 56 kJ/g."
+    },
+    {
+     "text": "Membakar 2 mol propana melepas kalor yang sama dengan membakar 1 mol propana karena ΔHc° adalah sifat zat.",
+     "truth": false,
+     "atom": "kim.termokimia.energi_bahan_bakar",
+     "why": "ΔHc° berlaku per mol; kalor total sebanding dengan jumlah mol.",
+     "true_version": "Membakar 2 mol propana melepas kalor dua kali kalor 1 mol propana.",
+     "misconception": "Mencampur ΔHc° per mol dengan kalor total."
+    },
+    {
+     "text": "Bahan bakar dengan ΔHc° per mol paling negatif pasti memberi kalor per gram terbesar.",
+     "truth": false,
+     "atom": "kim.termokimia.energi_bahan_bakar",
+     "why": "Massa molar ikut menentukan; bahan bakar berat dapat kalah per gram.",
+     "true_version": "Kalor per gram bergantung pada ΔHc° dibagi massa molar, bukan hanya ΔHc° per mol.",
+     "misconception": "Membandingkan kJ/mol seakan kJ/g."
+    },
+    {
+     "text": "Nilai kalor per gram diperoleh dengan membagi besar entalpi pembakaran per mol dengan massa molar bahan bakar.",
+     "truth": true,
+     "atom": "kim.termokimia.energi_bahan_bakar",
+     "why": "kJ/mol ÷ g/mol = kJ/g."
+    }
+   ],
+   "explanation": "Kalor total = mol × |ΔHc°|; per gram = |ΔHc°| / Mr."
+  },
+  {
+   "id": "kim.termokimia.pembakaran_tak_sempurna.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.pembakaran_tak_sempurna"
+   ],
+   "stem": "Gas propana dibakar dengan pasokan udara yang sangat terbatas. Produk yang paling mungkin terbentuk adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CO₂ dan H₂O saja",
+     "misconception": "Mengira produk pembakaran tidak bergantung pada jumlah O₂"
+    },
+    {
+     "text": "CO, C (jelaga), dan H₂O"
+    },
+    {
+     "text": "CO₂ dan H₂ karena O₂ habis lebih dulu",
+     "misconception": "Mengira O₂ hanya bereaksi dengan karbon sehingga H terlepas sebagai H₂"
+    },
+    {
+     "text": "C₃H₆ dan O₂ tidak bereaksi",
+     "misconception": "Mengira pembakaran tak sempurna tidak menghasilkan oksida"
+    },
+    {
+     "text": "CO₂ dan C₃H₈ yang tak terbakar saja",
+     "misconception": "Mengira tak sempurna hanya berarti sebagian bahan bakar tersisa"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Oksigen terbatas menghasilkan oksidasi parsial: C menjadi CO atau C, dan hidrogen menjadi H₂O."
+  },
+  {
+   "id": "kim.termokimia.pembakaran_tak_sempurna.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.pembakaran_tak_sempurna"
+   ],
+   "stem": "Pembakaran bahan bakar hidrokarbon dalam pasokan oksigen terbatas. Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gas CO hasil pembakaran tak sempurna beracun karena mengikat hemoglobin dan menghalangi pengangkutan O₂.",
+     "truth": true,
+     "atom": "kim.termokimia.pembakaran_tak_sempurna",
+     "why": "CO terikat pada hemoglobin lebih kuat daripada O₂."
+    },
+    {
+     "text": "Pembakaran tak sempurna melepas kalor lebih besar karena menghasilkan lebih banyak jenis produk.",
+     "truth": false,
+     "atom": "kim.termokimia.pembakaran_tak_sempurna",
+     "why": "Karbon yang berhenti di CO memiliki ΔH = −110,5 kJ/mol, jauh kurang eksoterm daripada −393,5 kJ/mol menjadi CO₂.",
+     "true_version": "Pembakaran tak sempurna melepas kalor lebih kecil daripada pembakaran sempurna.",
+     "misconception": "Mengira jenis produk lebih banyak berarti kalor lebih banyak."
+    },
+    {
+     "text": "Nyala kuning berjelaga pada kompor menandakan pasokan udara berlebih.",
+     "truth": false,
+     "atom": "kim.termokimia.pembakaran_tak_sempurna",
+     "why": "Jelaga terbentuk saat oksigen kurang sehingga C tidak teroksidasi penuh.",
+     "true_version": "Nyala kuning berjelaga menandakan pasokan oksigen kurang.",
+     "misconception": "Menyamakan api besar dengan oksigen berlebih."
+    },
+    {
+     "text": "CO tidak dapat dibakar lagi sehingga seluruh energinya terbuang.",
+     "truth": false,
+     "atom": "kim.termokimia.pembakaran_tak_sempurna",
+     "why": "CO + ½O₂ → CO₂ memiliki ΔH sekitar −283 kJ/mol (melepas 283 kJ per mol).",
+     "true_version": "CO masih dapat dibakar menjadi CO₂ dan melepas kalor tambahan.",
+     "misconception": "Mengira CO sudah produk akhir yang inert."
+    }
+   ],
+   "explanation": "Oksigen terbatas membuat CO atau C terbentuk dan kalor yang dilepas lebih kecil; CO beracun dan masih dapat dibakar."
+  },
+  {
+   "id": "kim.termokimia.pembakaran_tak_sempurna.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.pembakaran_tak_sempurna"
+   ],
+   "stem": "Pembakaran 1 mol C(s) menjadi CO melepas 110,5 kJ, sedangkan menjadi CO₂ melepas 393,5 kJ. Kalor yang belum dilepas bila karbon hanya terbakar menjadi CO adalah ... kJ per mol C.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "504",
+     "misconception": "Menjumlahkan kedua nilai kalor"
+    },
+    {
+     "text": "110,5",
+     "misconception": "Mengira selisih sama dengan kalor pembakaran ke CO"
+    },
+    {
+     "text": "393,5",
+     "misconception": "Mengira seluruh kalor pembakaran sempurna belum dilepas"
+    },
+    {
+     "text": "142",
+     "misconception": "Membagi dua selisih tanpa dasar stoikiometri"
+    },
+    {
+     "text": "283"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Selisih = 393,5 − 110,5 = 283 kJ/mol, sama dengan kalor CO + ½O₂ → CO₂."
+  },
+  {
+   "id": "kim.termokimia.hukum_kirchhoff.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.hukum_kirchhoff"
+   ],
+   "stem": "Reaksi N₂(g) + 3H₂(g) → 2NH₃(g) memiliki ΔH = −92,2 kJ pada 298 K. Kapasitas kalor molar (J/mol·K): N₂ 29,1; H₂ 28,8; NH₃ 35,1 (anggap tetap). Hitung ΔH reaksi pada {T} K dalam kJ.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "T": [
+      350,
+      700,
+      0
+     ]
+    },
+    "answer": "-92.2 + (2*35.1 - 29.1 - 3*28.8)*(T - 298)/1000",
+    "steps": [
+     {
+      "text": "ΔCp = 2(35,1) − 29,1 − 3(28,8) = −45,3 J/K",
+      "expr": "2*35.1 - 29.1 - 3*28.8"
+     },
+     {
+      "text": "ΔT = {T} − 298",
+      "expr": "T - 298"
+     },
+     {
+      "text": "ΔH = −92,2 + ΔCp·ΔT/1000",
+      "expr": "-92.2 + (2*35.1 - 29.1 - 3*28.8)*(T - 298)/1000"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "Kirchhoff: ΔH(T₂) = ΔH(T₁) + ΔCp(T₂ − T₁). ΔCp = Σ produk − Σ pereaksi dengan koefisien, lalu ubah J ke kJ."
+  },
+  {
+   "id": "kim.termokimia.hukum_kirchhoff.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.hukum_kirchhoff"
+   ],
+   "stem": "Reaksi memiliki ΔH = −200 kJ pada 298 K dan ΔCp = +20 J/K (tetap). ΔH reaksi pada 348 K adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+800 kJ",
+     "misconception": "Lupa mengubah J ke kJ: 20 × 50 = 1.000 dijumlahkan langsung sebagai kJ."
+    },
+    {
+     "text": "−201,0 kJ",
+     "misconception": "Mengurangkan suku ΔCp·ΔT, bukan menambahkannya."
+    },
+    {
+     "text": "−199,98 kJ",
+     "misconception": "Lupa mengalikan dengan ΔT; hanya memakai ΔCp/1.000."
+    },
+    {
+     "text": "−199,0 kJ"
+    },
+    {
+     "text": "−180 kJ",
+     "misconception": "Menambahkan ΔCp (20) langsung tanpa ΔT dan tanpa konversi satuan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ΔH = −200 + (20 J/K)(50 K)/1.000 = −200 + 1,0 = −199,0 kJ. ΔCp dalam J, ΔH dalam kJ."
+  },
+  {
+   "id": "kim.termokimia.hukum_kirchhoff.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.hukum_kirchhoff"
+   ],
+   "stem": "Perhatikan pernyataan tentang ΔH reaksi pada berbagai suhu.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila ΔCp reaksi negatif, menaikkan suhu membuat ΔH menjadi lebih positif.",
+     "truth": false,
+     "atom": "kim.termokimia.hukum_kirchhoff",
+     "why": "ΔH naik sebesar ΔCp·ΔT; ΔCp negatif dan ΔT positif memberi tambahan negatif.",
+     "true_version": "Bila ΔCp negatif, menaikkan suhu membuat ΔH lebih negatif.",
+     "misconception": "Tanda ΔCp tidak mempengaruhi arah perubahan ΔH ketika suhu naik."
+    },
+    {
+     "text": "Karena entalpi adalah fungsi keadaan, ΔH suatu reaksi bernilai sama pada semua suhu.",
+     "truth": false,
+     "atom": "kim.termokimia.hukum_kirchhoff",
+     "why": "Fungsi keadaan hanya berarti ΔH tidak bergantung pada jalur; ΔH tetap berubah dengan suhu bila ΔCp ≠ 0.",
+     "true_version": "ΔH tidak bergantung jalur, tetapi bergantung suhu bila ΔCp ≠ 0.",
+     "misconception": "Fungsi keadaan berarti nilainya tidak bergantung suhu."
+    },
+    {
+     "text": "ΔCp reaksi dihitung dengan menjumlahkan n·Cp produk lalu dikurangi jumlah n·Cp pereaksi, n adalah koefisien reaksi.",
+     "truth": true,
+     "atom": "kim.termokimia.hukum_kirchhoff",
+     "why": "Itulah definisi ΔCp dalam hukum Kirchhoff."
+    },
+    {
+     "text": "Rumus ΔH(T₂) = ΔH(T₁) + ΔCp(T₂ − T₁) mengandaikan ΔCp tetap pada rentang suhu itu.",
+     "truth": true,
+     "atom": "kim.termokimia.hukum_kirchhoff",
+     "why": "Rumus berasal dari integrasi ΔCp dT; hasilnya sederhana bila ΔCp konstan."
+    }
+   ],
+   "explanation": "ΔH bergantung suhu lewat ΔCp. Hanya bila ΔCp = 0 ΔH tidak berubah."
+  },
+  {
+   "id": "kim.termokimia.hukum_kirchhoff.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.hukum_kirchhoff"
+   ],
+   "stem": "Untuk reaksi H₂(g) + Cl₂(g) → 2HCl(g), Cp (J/mol·K): H₂ 28,8; Cl₂ 33,9; HCl 29,1. Nilai ΔCp reaksi adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+4,5 J/K",
+     "misconception": "Mengurangkan dengan arah terbalik: pereaksi dikurangi produk."
+    },
+    {
+     "text": "−4,5 J/K"
+    },
+    {
+     "text": "−33,6 J/K",
+     "misconception": "Lupa mengalikan Cp HCl dengan koefisien 2."
+    },
+    {
+     "text": "+120,9 J/K",
+     "misconception": "Menjumlahkan Cp semua zat tanpa mengurangkan."
+    },
+    {
+     "text": "−62,7 J/K",
+     "misconception": "Hanya memakai jumlah Cp pereaksi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "ΔCp = 2(29,1) − (28,8 + 33,9) = 58,2 − 62,7 = −4,5 J/K. Nilainya kecil, sehingga ΔH reaksi ini hampir tidak berubah dengan suhu."
+  },
+  {
+   "id": "kim.termokimia.suhu_nyala_adiabatik.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.suhu_nyala_adiabatik"
+   ],
+   "stem": "Metana dibakar adiabatik dengan udara berlebih, ΔH = −802 kJ per mol CH₄ (produk H₂O berupa gas). Gas hasil terdiri atas 1 mol CO₂ (Cp 37,1 J/mol·K), 2 mol H₂O (Cp 33,6 J/mol·K) dan {n} mol N₂ (Cp 29,1 J/mol·K; sisa udara dianggap N₂). Suhu awal 298 K. Hitung suhu nyala adiabatik (K), anggap Cp tetap.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      12,
+      20,
+      0
+     ]
+    },
+    "answer": "298 + 802000/(37.1 + 2*33.6 + n*29.1)",
+    "steps": [
+     {
+      "text": "Σ n·Cp = 37,1 + 2(33,6) + {n}(29,1) J/K",
+      "expr": "37.1 + 2*33.6 + n*29.1"
+     },
+     {
+      "text": "ΔT = 802.000 / Σ n·Cp",
+      "expr": "802000/(37.1 + 2*33.6 + n*29.1)"
+     },
+     {
+      "text": "Tf = 298 + ΔT",
+      "expr": "298 + 802000/(37.1 + 2*33.6 + n*29.1)"
+     }
+    ],
+    "unit": "K",
+    "tolerance": 0.01
+   },
+   "explanation": "Seluruh kalor reaksi (802.000 J) memanaskan semua produk, termasuk N₂. Tf = Ti + (−ΔH)/Σ n·Cp."
+  },
+  {
+   "id": "kim.termokimia.suhu_nyala_adiabatik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.suhu_nyala_adiabatik"
+   ],
+   "stem": "Pembakaran adiabatik melepas 600 kJ; jumlah n·Cp seluruh produk = 300 J/K; suhu awal 300 K. Suhu nyala adiabatik adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2.300 K"
+    },
+    {
+     "text": "2.000 K",
+     "misconception": "Lupa menambahkan suhu awal."
+    },
+    {
+     "text": "302 K",
+     "misconception": "Tidak mengubah kJ menjadi J sebelum dibagi 300."
+    },
+    {
+     "text": "−1.700 K",
+     "misconception": "Memakai ΔH bertanda negatif sehingga ΔT negatif."
+    },
+    {
+     "text": "2.273 K",
+     "misconception": "Memakai 273 K sebagai suhu awal, padahal soal memberi 300 K."
+    }
+   ],
+   "answer": "A",
+   "explanation": "ΔT = 600.000/300 = 2.000 K; Tf = 300 + 2.000 = 2.300 K."
+  },
+  {
+   "id": "kim.termokimia.suhu_nyala_adiabatik.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.suhu_nyala_adiabatik"
+   ],
+   "stem": "Perhatikan pernyataan tentang suhu nyala adiabatik suatu pembakaran.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dengan produk yang sama, reaksi yang lebih eksoterm menghasilkan suhu nyala yang lebih tinggi.",
+     "truth": true,
+     "atom": "kim.termokimia.suhu_nyala_adiabatik",
+     "why": "ΔT sebanding dengan −ΔH bila Σ n·Cp sama."
+    },
+    {
+     "text": "Kapasitas kalor yang dipakai adalah jumlah n·Cp semua gas hasil, termasuk N₂ yang tidak ikut bereaksi.",
+     "truth": true,
+     "atom": "kim.termokimia.suhu_nyala_adiabatik",
+     "why": "N₂ ikut menjadi panas; ia menyerap sebagian kalor reaksi."
+    },
+    {
+     "text": "Memakai udara yang sangat berlebih menaikkan suhu nyala karena jumlah gas pembakar bertambah.",
+     "truth": false,
+     "atom": "kim.termokimia.suhu_nyala_adiabatik",
+     "why": "Gas berlebih menambah Σ n·Cp sehingga kalor yang sama dibagi ke lebih banyak mol dan ΔT mengecil.",
+     "true_version": "Udara berlebih menurunkan suhu nyala karena Σ n·Cp bertambah.",
+     "misconception": "Menganggap tambahan gas ikut menambah kalor, padahal ia hanya menyerap kalor."
+    },
+    {
+     "text": "Dalam nyala adiabatik, seluruh kalor yang dilepas reaksi dipakai menaikkan suhu produk.",
+     "truth": true,
+     "atom": "kim.termokimia.suhu_nyala_adiabatik",
+     "why": "Adiabatik berarti tidak ada kalor yang keluar ke lingkungan."
+    }
+   ],
+   "explanation": "Tf = Ti + (−ΔH)/Σ n·Cp: gas inert menurunkan Tf, reaksi lebih eksoterm menaikkannya."
+  },
+  {
+   "id": "kim.termokimia.suhu_nyala_adiabatik.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.suhu_nyala_adiabatik"
+   ],
+   "stem": "Suhu nyala adiabatik hasil hitungan biasanya lebih tinggi daripada suhu nyala yang terukur. Alasan yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Hukum Hess tidak berlaku pada suhu tinggi sehingga ΔH tidak dapat dipakai.",
+     "misconception": "Menganggap ΔH tidak dapat dipakai pada suhu tinggi; padahal ΔH bisa dikoreksi dengan Kirchhoff."
+    },
+    {
+     "text": "Cp produk justru turun pada suhu tinggi sehingga kalor lebih mudah naik.",
+     "misconception": "Cp gas pada umumnya naik terhadap suhu, bukan turun."
+    },
+    {
+     "text": "Pembakaran nyata bersifat adiabatik sempurna sedangkan hitungan tidak.",
+     "misconception": "Membalik makna adiabatik: hitungan itulah yang mengandaikan tanpa kehilangan kalor."
+    },
+    {
+     "text": "Termometer selalu membaca suhu lebih rendah daripada suhu sebenarnya sebesar 273.",
+     "misconception": "Mencampur skala °C dengan K sebagai sumber selisih."
+    },
+    {
+     "text": "Sebagian kalor hilang ke sekitar dan sebagian produk terdisosiasi sambil menyerap kalor."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Hitungan mengandaikan tanpa kalor hilang dan tanpa disosiasi; dalam kenyataan kedua hal itu menurunkan suhu."
+  },
+  {
+   "id": "kim.termokimia.proses_isotermal_adiabatik.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termokimia.proses_isotermal_adiabatik"
+   ],
+   "stem": "{n} mol gas ideal memuai isotermal reversibel pada {T} K hingga volumenya menjadi {r} kali volume awal. Hitung kerja w (J) pada sistem (tanda negatif bila gas melakukan kerja).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.5,
+      3,
+      2
+     ],
+     "T": [
+      280,
+      350,
+      0
+     ],
+     "r": [
+      2,
+      5,
+      1
+     ]
+    },
+    "answer": "-n*R*T*ln(r)",
+    "steps": [
+     {
+      "text": "V₂/V₁ = {r}; ln(V₂/V₁)",
+      "expr": "ln(r)"
+     },
+     {
+      "text": "n R T = {n} × 8,314 × {T}",
+      "expr": "n*R*T"
+     },
+     {
+      "text": "w = −n R T ln(V₂/V₁)",
+      "expr": "-n*R*T*ln(r)"
+     }
+    ],
+    "unit": "J",
+    "tolerance": 0.01
+   },
+   "explanation": "Isotermal reversibel: w = −nRT ln(V₂/V₁). Ekspansi memberi w negatif; pakai logaritma natural."
+  },
+  {
+   "id": "kim.termokimia.proses_isotermal_adiabatik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.proses_isotermal_adiabatik"
+   ],
+   "stem": "Satu mol gas ideal memuai isotermal reversibel pada 300 K dari 1 L menjadi 10 L (ln 10 = 2,303; R = 8,314 J/mol·K). Kalor q yang diserap gas adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0",
+     "misconception": "Menyamakan isotermal dengan adiabatik."
+    },
+    {
+     "text": "−5,74 kJ",
+     "misconception": "Salah tanda: mengira gas melepas kalor."
+    },
+    {
+     "text": "+5,74 kJ"
+    },
+    {
+     "text": "+2,49 kJ",
+     "misconception": "Memakai log 10 = 1, bukan ln."
+    },
+    {
+     "text": "+24,9 kJ",
+     "misconception": "Mengalikan nRT dengan rasio volume 10, bukan ln rasio."
+    }
+   ],
+   "answer": "C",
+   "explanation": "ΔU = 0 (gas ideal, T tetap) maka q = −w = nRT ln(V₂/V₁) = 8,314 × 300 × 2,303 ≈ 5.743 J = +5,74 kJ."
+  },
+  {
+   "id": "kim.termokimia.proses_isotermal_adiabatik.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termokimia.proses_isotermal_adiabatik"
+   ],
+   "stem": "Perhatikan pernyataan tentang proses gas ideal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada ekspansi adiabatik gas ideal, suhu gas tetap karena tidak ada kalor yang masuk.",
+     "truth": false,
+     "atom": "kim.termokimia.proses_isotermal_adiabatik",
+     "why": "q = 0 tetapi gas melakukan kerja dengan mengorbankan energi dalam sehingga suhu turun.",
+     "true_version": "Pada ekspansi adiabatik, ΔU = w < 0 sehingga suhu gas turun.",
+     "misconception": "Tidak ada kalor masuk berarti suhu tidak berubah."
+    },
+    {
+     "text": "Kerja ekspansi isotermal reversibel dihitung dengan w = −PΔV memakai tekanan awal gas.",
+     "truth": false,
+     "atom": "kim.termokimia.proses_isotermal_adiabatik",
+     "why": "Tekanan turun selama ekspansi, sehingga perlu integrasi: w = −nRT ln(V₂/V₁).",
+     "true_version": "Kerja isotermal reversibel w = −nRT ln(V₂/V₁), bukan −P₁ΔV.",
+     "misconception": "Tekanan dianggap tetap sama dengan tekanan awal."
+    },
+    {
+     "text": "Besar kerja ekspansi isotermal reversibel tidak bergantung pada suhu, hanya pada rasio volume.",
+     "truth": false,
+     "atom": "kim.termokimia.proses_isotermal_adiabatik",
+     "why": "w sebanding dengan T pada n dan V₂/V₁ yang sama.",
+     "true_version": "Kerja isotermal reversibel sebanding dengan T dan ln(V₂/V₁).",
+     "misconception": "Hanya rasio volume yang menentukan w."
+    },
+    {
+     "text": "Pada ekspansi isotermal gas ideal, ΔU = 0 sehingga q = −w.",
+     "truth": true,
+     "atom": "kim.termokimia.proses_isotermal_adiabatik",
+     "why": "Energi dalam gas ideal hanya bergantung pada suhu."
+    }
+   ],
+   "explanation": "Isotermal: ΔU = 0 dan q = −w; adiabatik: q = 0 dan ΔU = w."
+  },
+  {
+   "id": "kim.termokimia.proses_isotermal_adiabatik.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termokimia.proses_isotermal_adiabatik"
+   ],
+   "stem": "Satu mol gas ideal monoatomik (Cv = 3/2 R) mengalami ekspansi adiabatik hingga suhunya turun 50 K (R = 8,314 J/mol·K). Kerja w pada gas adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−624 J"
+    },
+    {
+     "text": "+624 J",
+     "misconception": "Salah tanda: gas yang memuai dianggap menerima kerja."
+    },
+    {
+     "text": "−1.039 J",
+     "misconception": "Memakai Cp = 5/2 R, bukan Cv."
+    },
+    {
+     "text": "0",
+     "misconception": "Menganggap q = 0 berarti w = 0."
+    },
+    {
+     "text": "−416 J",
+     "misconception": "Memakai R saja, bukan Cv."
+    }
+   ],
+   "answer": "A",
+   "explanation": "q = 0 maka w = ΔU = nCvΔT = 1 × 1,5 × 8,314 × (−50) ≈ −624 J."
+  }
+ ]
+}

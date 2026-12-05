@@ -1,0 +1,250 @@
+{
+ "cards": [
+  {
+   "atom": "kim.termokimia.sistem_lingkungan",
+   "title": "Sistem dan lingkungan",
+   "body": "Dalam termokimia, sistem adalah bagian alam semesta yang kita amati (misalnya zat-zat yang bereaksi di dalam gelas); semua yang lain disebut lingkungan. Ada tiga jenis sistem menurut pertukarannya dengan lingkungan: sistem terbuka dapat bertukar kalor dan materi; sistem tertutup hanya bertukar kalor (energi), materi tidak; sistem terisolasi tidak bertukar kalor maupun materi. Contoh: teh dalam gelas tanpa tutup adalah sistem terbuka, air dalam botol tertutup rapat adalah sistem tertutup, dan termos ideal mendekati sistem terisolasi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.energi_dalam",
+   "title": "Energi dalam (U)",
+   "body": "Energi dalam U adalah jumlah seluruh energi kinetik (gerak translasi, rotasi, getaran) dan energi potensial (ikatan dan gaya antarpartikel) dari partikel-partikel penyusun sistem. U tidak mencakup energi kinetik atau potensial benda secara keseluruhan (misalnya gelas yang bergerak atau berada di tempat tinggi). Nilai mutlak U tidak dapat diukur; yang dapat ditentukan hanya perubahannya, ΔU = U akhir − U awal. U adalah fungsi keadaan. Untuk gas ideal, U hanya bergantung pada suhu (dan jumlah mol), tidak pada volume atau tekanan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.hukum_pertama",
+   "title": "Hukum I termodinamika",
+   "body": "Energi tidak dapat diciptakan atau dimusnahkan, hanya berpindah atau berubah bentuk. Bagi sistem tertutup: ΔU = q + w, dengan q kalor yang diterima sistem dan w kerja yang dilakukan pada sistem. Pada sistem terisolasi tidak ada q dan w, sehingga ΔU = 0. Contoh: sistem menyerap kalor 50 J (q = +50 J) dan melakukan kerja 20 J pada lingkungan (w = −20 J), maka ΔU = 50 + (−20) = +30 J.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.tanda_q_w",
+   "title": "Konvensi tanda q dan w",
+   "body": "Tanda dilihat dari sudut pandang sistem. Kalor diserap sistem: q > 0 (endoterm); kalor dilepas sistem: q < 0 (eksoterm). Kerja dilakukan pada sistem (misalnya gas ditekan, dikompresi): w > 0; kerja dilakukan oleh sistem pada lingkungan (misalnya gas berekspansi): w < 0. Dengan konvensi ini, ΔU = q + w. Contoh: gas menyerap 200 J dan berekspansi melakukan kerja 80 J: q = +200 J, w = −80 J, ΔU = +120 J. Tanda positif berarti sistem menerima energi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.kerja_ekspansi",
+   "title": "Kerja ekspansi: w = −P ΔV",
+   "body": "Gas yang berekspansi melawan tekanan luar tetap P melakukan kerja w = −P ΔV, dengan ΔV = V akhir − V awal dan P tekanan luar. Ekspansi (ΔV > 0) memberi w < 0; kompresi (ΔV < 0) memberi w > 0. Jika P luar = 0 (ekspansi ke vakum), w = 0. Satuan: P dalam Pa dan V dalam m³ memberi joule; P dalam kPa dan V dalam L juga memberi joule; P dalam atm dan V dalam L memberi L atm, dengan 1 L atm = 101,3 J. Contoh: 1 atm, ΔV = +2 L: w = −2 L atm = −203 J.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.kerja_reaksi_gas",
+   "title": "Kerja reaksi yang melibatkan gas",
+   "body": "Pada tekanan dan suhu tetap, volume zat padat dan cair dapat diabaikan, sehingga perubahan volume hanya berasal dari gas: PΔV = Δn_gas RT. Maka w = −Δn_gas RT, dengan Δn_gas = mol gas produk − mol gas pereaksi dan R = 8,314 J mol⁻¹ K⁻¹. Jika Δn_gas > 0 (gas bertambah) w < 0; jika Δn_gas < 0, w > 0; jika Δn_gas = 0, w = 0. Contoh: CaCO₃(s) → CaO(s) + CO₂(g) pada 1.000 K, Δn = +1, w = −8,314 × 1.000 ≈ −8,3 kJ per mol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.fungsi_keadaan",
+   "title": "Fungsi keadaan dan fungsi jalan",
+   "body": "Fungsi keadaan adalah besaran yang nilainya hanya bergantung pada keadaan sistem saat ini (T, P, V, jumlah zat), bukan pada cara mencapainya: U, H, S, G. Perubahannya hanya bergantung pada keadaan awal dan akhir. Kalor q dan kerja w adalah fungsi jalan: nilainya bergantung pada jalur proses, meskipun jumlahnya q + w = ΔU tidak bergantung jalur. Analogi: ketinggian puncak dari kaki gunung (fungsi keadaan) sama untuk semua jalur, sedangkan jarak tempuh (fungsi jalan) berbeda-beda. Untuk satu siklus penuh, ΔU = 0 dan ΔH = 0.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.entalpi_definisi",
+   "title": "Entalpi H",
+   "body": "Entalpi didefinisikan H = U + PV; ia fungsi keadaan. Perubahannya pada tekanan tetap: ΔH = ΔU + PΔV. Karena ΔU = q + w dan, bila hanya ada kerja ekspansi, w = −PΔV, maka ΔH = q_p. Jadi kalor yang diserap atau dilepas pada tekanan tetap (misalnya reaksi dalam gelas terbuka) sama dengan ΔH. Pada volume tetap, kalor sama dengan ΔU (bukan ΔH). Contoh: reaksi pada tekanan tetap menyerap 50 kJ dan sistem melakukan kerja 8 kJ: ΔU = +42 kJ, ΔH = +50 kJ.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.hubungan_dh_du",
+   "title": "ΔH = ΔU + Δn_gas·RT",
+   "body": "Pada tekanan tetap, ΔH = ΔU + PΔV. Bila hanya gas yang mengubah volume dan gas dianggap ideal, PΔV = Δn_gas·RT, sehingga ΔH = ΔU + Δn_gas·RT.\n\nΔn_gas = jumlah mol gas produk − jumlah mol gas pereaksi (hanya fasa gas; padat dan cair tidak dihitung).\n\nContoh: N₂(g) + 3H₂(g) → 2NH₃(g) memiliki Δn_gas = 2 − 4 = −2, jadi ΔH = ΔU − 2RT (ΔH lebih negatif dari ΔU). Bila Δn_gas = 0, ΔH = ΔU. Pakai R = 8,314 J/(mol·K) dan ubah ke kJ (÷ 1.000) agar satuannya sama dengan ΔH.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.eksoterm_endoterm",
+   "title": "Eksoterm dan endoterm",
+   "body": "Reaksi eksoterm melepas kalor ke lingkungan: ΔH < 0, entalpi produk lebih rendah daripada pereaksi, suhu lingkungan naik (contoh: pembakaran, netralisasi, kondensasi).\n\nReaksi endoterm menyerap kalor dari lingkungan: ΔH > 0, entalpi produk lebih tinggi, suhu lingkungan turun (contoh: penguraian CaCO₃, fotosintesis, pelarutan NH₄Cl).\n\nPada diagram tingkat energi, ΔH = H produk − H pereaksi (panah turun = eksoterm, naik = endoterm). Energi aktivasi Ea = puncak − tingkat pereaksi dan tidak menentukan tanda ΔH.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.persamaan_termokimia",
+   "title": "Persamaan termokimia dan ΔH",
+   "body": "Persamaan termokimia memuat fasa zat dan ΔH untuk jumlah mol sesuai koefisien. Contoh: 2H₂(g) + O₂(g) → 2H₂O(l), ΔH = −572 kJ.\n\n1. Dikali n: ΔH ikut dikali n (ΔH berbanding lurus dengan koefisien).\n2. Dibalik: ΔH sama besar, tanda berlawanan.\n3. Fasa berpengaruh: H₂O(g) dan H₂O(l) memiliki ΔH berbeda.\n\nContoh: H₂(g) + ½O₂(g) → H₂O(l) memiliki ΔH = −286 kJ (dibagi 2); 2H₂O(l) → 2H₂(g) + O₂(g) memiliki ΔH = +572 kJ (dibalik).",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.kalor_reaksi_dari_mol",
+   "title": "Kalor dari jumlah mol atau massa",
+   "body": "Persamaan termokimia memberi ΔH untuk jumlah mol sesuai koefisien. Kalor untuk jumlah zat lain = ΔH × (mol zat diketahui ÷ koefisiennya).\n\nLangkah: (1) ubah massa jadi mol (n = m/Mr); (2) bandingkan dengan koefisien pada persamaan; (3) kalikan dengan ΔH.\n\nContoh: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ. Pembakaran 8 g CH₄ (Mr 16) berarti 0,5 mol, sehingga kalor yang dilepas = 0,5 × 890 = 445 kJ.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.kalor_jenis",
+   "title": "q = m c ΔT dan kapasitas kalor",
+   "body": "Kalor yang diserap atau dilepas benda tanpa perubahan fasa: q = m · c · ΔT, dengan ΔT = T akhir − T awal.\n\nKalor jenis c = kalor untuk menaikkan 1 g zat sebesar 1 °C (J/g·°C); sifat zat, tidak tergantung massa. Kapasitas kalor C = m·c (J/°C) = kalor untuk menaikkan suhu seluruh benda 1 °C; bergantung pada massa. q = C·ΔT.\n\nContoh: 100 g air (c = 4,18 J/g·°C) dipanaskan dari 25 °C ke 35 °C: q = 100 × 4,18 × 10 = 4.180 J. Selisih 1 °C sama dengan selisih 1 K.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.kapasitas_kalor_molar",
+   "title": "Cp, Cv, dan Cp − Cv = R",
+   "body": "Kapasitas kalor molar adalah kalor untuk menaikkan suhu 1 mol zat sebesar 1 K: Cv pada volume tetap, Cp pada tekanan tetap. q = n·C·ΔT.\n\nPada tekanan tetap sebagian kalor dipakai gas untuk mengembang melakukan kerja, sehingga Cp > Cv. Untuk gas ideal berlaku Cp − Cv = R = 8,314 J/(mol·K).\n\nContoh: gas ideal monoatomik memiliki Cv = (3/2)R ≈ 12,47 J/(mol·K) dan Cp = (5/2)R ≈ 20,79 J/(mol·K); selisihnya R. Untuk padatan dan cairan, Cp ≈ Cv.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.kesetimbangan_termal",
+   "title": "Suhu akhir pencampuran",
+   "body": "Bila dua benda atau cairan dicampur dan tidak ada kalor hilang, kalor yang dilepas benda panas sama dengan kalor yang diserap benda dingin: m₁c₁(T₁ − Tf) = m₂c₂(Tf − T₂).\n\nHasilnya Tf = (m₁c₁T₁ + m₂c₂T₂)/(m₁c₁ + m₂c₂). Bila zat sama (c sama), Tf = (m₁T₁ + m₂T₂)/(m₁ + m₂). Tf selalu di antara T₁ dan T₂, lebih dekat ke benda yang kapasitas kalornya (m·c) lebih besar.\n\nContoh: 100 g air 90 °C + 100 g air 30 °C menghasilkan Tf = 60 °C.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.kalorimeter_tekanan_tetap",
+   "title": "Kalorimeter gelas kopi",
+   "body": "Kalorimeter tekanan tetap (gelas kopi) terbuka ke udara, sehingga kalor reaksi = ΔH. Kalor reaksi diserap atau dilepas larutan: q_reaksi = −q_larutan = −m·c·ΔT (m = massa total larutan, c ≈ 4,18 J/g·°C).\n\nΔH per mol = q_reaksi ÷ mol pereaksi pembatas. Suhu naik berarti reaksi eksoterm (ΔH negatif); suhu turun berarti endoterm (ΔH positif).\n\nContoh: 100 g larutan naik 6,8 °C: q_larutan = 100 × 4,18 × 6,8 ≈ 2.842 J. Bila 0,05 mol bereaksi: ΔH = −2,842/0,05 ≈ −57 kJ/mol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.kalorimeter_bom",
+   "title": "Kalorimeter bom: kalor pada volume tetap",
+   "body": "Kalorimeter bom adalah wadah baja tertutup berisi sampel dan oksigen berlebih, direndam dalam air. Karena volumenya tetap, tidak ada kerja ekspansi (w = 0), sehingga kalor yang dilepas sama dengan perubahan energi dalam: q_V = ΔU. Jadi bom mengukur ΔU, bukan ΔH.\n\nKalor yang dilepas diserap air dan bom: q = C × ΔT, dengan C kapasitas kalor total (air + bom). Maka ΔU = −C ΔT / n.\n\nContoh: 0,50 mol sampel dibakar, C = 10 kJ/K, ΔT = 1,5 K. Kalor yang diserap = 15 kJ, jadi ΔU = −15 / 0,50 = −30 kJ/mol. Untuk mengubah ke ΔH: ΔH = ΔU + Δn_gas RT.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.kapasitas_kalorimeter",
+   "title": "Kapasitas kalor kalorimeter dari kalibrasi",
+   "body": "Kalorimeter sendiri ikut menyerap kalor, sehingga kapasitas kalornya C (kJ/K atau J/K) harus diketahui. C ditentukan dengan kalibrasi: membakar zat yang kalor pembakarannya diketahui (misalnya asam benzoat, ΔU = −3.227 kJ/mol, Mr = 122) atau memanaskan dengan listrik (q = V × I × t).\n\nMetode: kalor yang dilepas = kalor yang diserap, jadi C = q / ΔT.\n\nContoh: pemanasan listrik 12 V, 1,0 A, 100 s memberi q = 12 × 1,0 × 100 = 1.200 J. Jika suhu naik 4,0 K, maka C = 1.200 / 4,0 = 300 J/K. Setelah C diketahui, kalorimeter dipakai untuk mengukur reaksi lain.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.entalpi_standar",
+   "title": "Keadaan standar dan ΔH°",
+   "body": "Superskrip ° pada ΔH° berarti semua zat berada dalam keadaan standar: gas bertekanan 1 bar, zat murni (padat atau cair) dalam bentuk paling stabil pada tekanan itu, dan zat terlarut berkonsentrasi 1 M. Keadaan standar tidak menetapkan suhu; data tabel biasanya diberikan pada 298 K.\n\nContoh bentuk standar pada 298 K dan 1 bar: karbon = grafit, oksigen = O2(g), brom = Br2(l), raksa = Hg(l), belerang = S rombik, air = H2O(l).\n\nΔH° adalah entalpi reaksi bila pereaksi dan hasil reaksi sama-sama dalam keadaan standar, dinyatakan untuk persamaan sesuai koefisiennya (kJ per mol reaksi).",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.entalpi_pembentukan",
+   "title": "Entalpi pembentukan standar ΔHf°",
+   "body": "ΔHf° adalah perubahan entalpi pada pembentukan 1 mol senyawa dari unsur-unsurnya dalam bentuk standar (paling stabil) pada 1 bar. Koefisien pecahan diperbolehkan agar senyawanya tepat 1 mol.\n\nContoh: ½N2(g) + 3/2 H2(g) → NH3(g), ΔHf° = −46 kJ/mol. C(grafit) + O2(g) → CO2(g), ΔHf° = −393,5 kJ/mol.\n\nUnsur dalam bentuk standarnya memiliki ΔHf° = 0 (O2(g), Cl2(g), Br2(l), Hg(l), C grafit). Bentuk lain tidak nol: C(berlian) = +1,9 kJ/mol, O3(g) = +143 kJ/mol, Br2(g) ≠ 0. Pereaksinya harus unsur, bukan senyawa atau atom gas.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.entalpi_pembakaran_netralisasi",
+   "title": "Entalpi pembakaran, netralisasi, atomisasi, penguraian",
+   "body": "Semua didefinisikan per 1 mol zat tertentu:\n• Pembakaran (ΔHc°): 1 mol zat dibakar sempurna dengan O2; hasil CO2(g) dan H2O(l). Selalu negatif.\n• Netralisasi (ΔHn°): terbentuk 1 mol H2O dari asam dan basa; asam kuat + basa kuat ≈ −57 kJ/mol.\n• Atomisasi (ΔHatom°): terbentuk 1 mol atom gas dari unsurnya, mis. ½Cl2(g) → Cl(g). Selalu positif.\n• Penguraian (ΔHd°): 1 mol senyawa terurai menjadi unsur-unsurnya; kebalikan pembentukan, tandanya berlawanan dengan ΔHf°.\n\nContoh: ΔHf°(H2O(l)) = −286 kJ/mol, maka ΔH penguraian H2O(l) = +286 kJ/mol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.dh_dari_dhf",
+   "title": "ΔH reaksi dari ΔHf°",
+   "body": "Entalpi reaksi dapat dihitung dari data ΔHf° (dikalikan koefisien reaksi):\n\nΔH° = Σ n ΔHf°(produk) − Σ n ΔHf°(pereaksi)\n\nLangkah: (1) tulis persamaan setara, (2) kalikan tiap ΔHf° dengan koefisiennya, (3) jumlahkan produk, (4) kurangi jumlah pereaksi. Unsur bentuk standar bernilai 0.\n\nContoh: CH4 + 2O2 → CO2 + 2H2O(l), dengan ΔHf° CH4 = −74,8; CO2 = −393,5; H2O(l) = −285,8 kJ/mol.\nΔH = [−393,5 + 2(−285,8)] − [−74,8 + 0] = −965,1 + 74,8 = −890,3 kJ.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.dhf_dari_pembakaran",
+   "title": "ΔHf° senyawa organik dari ΔHc°",
+   "body": "ΔHf° senyawa organik sulit diukur langsung, tetapi ΔHc°-nya mudah. Tulis reaksi pembakarannya, lalu pakai rumus ΔH = Σ produk − Σ pereaksi dengan ΔHf° senyawa sebagai yang dicari:\n\nΔHc = [n ΔHf°(CO2) + m ΔHf°(H2O)] − ΔHf°(senyawa)\nΔHf°(senyawa) = [n ΔHf°(CO2) + m ΔHf°(H2O)] − ΔHc\n\nContoh: etanol, ΔHc = −1.367 kJ/mol; C2H5OH + 3O2 → 2CO2 + 3H2O(l). Dengan ΔHf° CO2 = −393,5 dan H2O(l) = −285,8:\nΔHf° = [2(−393,5) + 3(−285,8)] − (−1.367) = −1.644,4 + 1.367 = −277,4 kJ/mol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.hukum_hess",
+   "title": "Hukum Hess",
+   "body": "Perubahan entalpi suatu reaksi hanya bergantung pada keadaan awal dan akhir, tidak pada jalannya, karena H fungsi keadaan. Reaksi yang dicari dapat diperoleh dengan menjumlahkan persamaan-persamaan yang diketahui.\n\nAturan: (1) persamaan dibalik, ΔH berganti tanda; (2) persamaan dikali n, ΔH dikali n; (3) jumlahkan persamaan dan ΔH; zat yang sama di kiri dan kanan saling menghilang.\n\nContoh: C + O2 → CO2, ΔH = −393,5; CO + ½O2 → CO2, ΔH = −283,0. Balik persamaan kedua: CO2 → CO + ½O2, ΔH = +283,0. Jumlahkan: C + ½O2 → CO, ΔH = −393,5 + 283,0 = −110,5 kJ.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.siklus_hess_diagram",
+   "title": "Diagram siklus Hess dan tingkat energi",
+   "body": "Karena ΔH fungsi keadaan, ΔH dari zat awal ke zat akhir sama untuk setiap jalur. Pada diagram siklus, jalur langsung A → C dan jalur bertahap A → B → C memberi ΔH yang sama: ΔH(A→C) = ΔH₁ + ΔH₂. Pada diagram tingkat energi, tingkat lebih tinggi berarti entalpi lebih besar; panah turun berarti ΔH negatif (eksoterm), panah naik berarti ΔH positif. Panah dibalik, tanda ΔH ikut dibalik. Contoh: C → CO (−110,5 kJ) lalu CO → CO₂ (−283,0 kJ) memberi C → CO₂ = −393,5 kJ. Metode: tulis semua panah, cari satu jalur dari zat awal ke zat yang ditanyakan, jumlahkan ΔH tiap panah dan balik tandanya untuk panah yang dilewati berlawanan arah.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.entalpi_ikatan",
+   "title": "Energi ikatan rata-rata",
+   "body": "Energi ikatan adalah kalor yang diperlukan untuk memutus 1 mol ikatan tertentu dalam molekul fasa gas, sehingga atom-atomnya terpisah. Memutus ikatan selalu menyerap energi, jadi energi ikatan selalu positif. Nilai tabel adalah rata-rata dari banyak senyawa, misalnya C–H ≈ 413 kJ/mol, sebab energi memutus tiap ikatan C–H berurutan pada CH₄ tidak persis sama. Untuk atom yang sama, ikatan yang lebih banyak lebih kuat dan lebih pendek: C–C 348 < C=C 614 < C≡C 839 kJ/mol, tetapi ikatan rangkap dua kurang dari dua kali ikatan tunggal. Pada hidrogen halida, energi ikatan turun dari H–F (567) ke H–Cl (431), H–Br (366), dan H–I (299).",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.dh_dari_energi_ikatan",
+   "title": "ΔH reaksi dari energi ikatan",
+   "body": "Untuk reaksi yang semua zatnya gas: ΔH = Σ energi ikatan yang diputus (pereaksi) − Σ energi ikatan yang terbentuk (produk). Pemutusan menyerap energi (+), pembentukan melepas energi (−). Kalikan tiap energi ikatan dengan jumlah ikatan tersebut, termasuk koefisien reaksi. Ikatan yang tetap utuh boleh dicoret. Contoh: H₂ + Cl₂ → 2HCl dengan H–H 436, Cl–Cl 243, H–Cl 431 kJ/mol: ΔH = (436 + 243) − 2(431) = −183 kJ. Hasil negatif berarti ikatan yang terbentuk lebih kuat dari yang diputus, jadi reaksi eksoterm. Hasil ini perkiraan karena memakai energi ikatan rata-rata.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.energi_ikatan_dari_dh",
+   "title": "Mencari energi ikatan dari ΔH reaksi",
+   "body": "Rumus ΔH = Σ putus − Σ terbentuk dapat dibalik untuk mencari satu energi ikatan yang tidak diketahui. Langkah: (1) gambar struktur dan hitung jumlah tiap ikatan yang putus dan terbentuk; (2) masukkan ΔH dengan tandanya; (3) selesaikan untuk energi yang dicari, lalu bagi dengan jumlah ikatannya. Contoh: N₂ + 3H₂ → 2NH₃, ΔH = −92 kJ; N≡N = 945, H–H = 436. Diputus: 945 + 3(436) = 2.253. Terbentuk: 6 ikatan N–H (2 NH₃ × 3). Maka −92 = 2.253 − 6x, sehingga x = 2.345/6 ≈ 391 kJ/mol. Kesalahan umum: salah menghitung jumlah ikatan dan salah tanda ΔH.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.energi_ikatan_fasa",
+   "title": "Energi ikatan hanya untuk fasa gas",
+   "body": "Energi ikatan didefinisikan untuk molekul gas, karena dalam gas molekul berjauhan sehingga gaya antarmolekul dapat diabaikan. Perhitungan ΔH dengan energi ikatan karena itu langsung berlaku untuk reaksi dengan semua zat gas. Jika ada zat cair atau padat, ubah dahulu ke gas dengan entalpi penguapan atau sublimasi. Contoh: 2H₂ + O₂ → 2H₂O(g): ΔH = 2(436) + 498 − 4(463) = −482 kJ. Untuk H₂O cair, uap diembunkan: ΔH = −482 + 2(−44) = −570 kJ (ΔH penguapan air +44 kJ/mol). Unsur padat seperti C(grafit) memerlukan sublimasi dahulu (+717 kJ/mol) sebelum ikatannya dihitung.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.entalpi_atomisasi",
+   "title": "Entalpi atomisasi dan sublimasi",
+   "body": "Entalpi atomisasi adalah ΔH untuk membentuk 1 mol atom gas dari zatnya dalam keadaan standar; nilainya selalu positif (endoterm). Untuk unsur logam padat seperti Na(s) dan untuk C grafit, atomisasi sama dengan sublimasi: C(s) → C(g), ΔH ≈ +717 kJ/mol. Untuk unsur diatom gas, atomisasi per mol atom adalah setengah energi ikatan: ½H₂ → H, ΔH = ½ × 436 = 218 kJ/mol. Untuk senyawa gas, jumlahkan energi semua ikatan: CH₄(g) → C(g) + 4H(g) memerlukan 4 × 413 = 1.652 kJ. Atomisasi dari unsur padat atau cair perlu entalpi sublimasi atau penguapan terlebih dahulu.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.born_haber_tahap",
+   "title": "Tahap siklus Born-Haber",
+   "body": "Siklus Born-Haber menguraikan pembentukan senyawa ion padat dari unsurnya menjadi tahap yang diukur terpisah. Untuk NaCl(s) dari Na(s) + ½Cl₂(g): (1) sublimasi Na(s) → Na(g), +107 kJ; (2) atomisasi ½Cl₂(g) → Cl(g), +122; (3) ionisasi Na(g) → Na⁺(g) + e⁻, +496; (4) afinitas elektron Cl(g) + e⁻ → Cl⁻(g), −349; (5) pembentukan kisi Na⁺(g) + Cl⁻(g) → NaCl(s), −787. Jumlah kelima tahap sama dengan ΔHf NaCl = −411 kJ/mol (hukum Hess). Pemutusan menyerap kalor; hanya afinitas elektron pertama dan pembentukan kisi yang melepas kalor, dan pembentukan kisi adalah tahap yang paling eksoterm.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.born_haber_hitung",
+   "title": "Menghitung energi kisi dari siklus Born-Haber",
+   "body": "Menurut hukum Hess, ΔHf° senyawa ionik = jumlah semua tahap siklus: atomisasi logam, ionisasi logam (EI), atomisasi nonlogam, afinitas elektron (AE), dan energi kisi (U, pembentukan kisi dari ion gas, bernilai negatif). Jadi U = ΔHf° − (ΔH atomisasi logam + EI + ΔH atomisasi nonlogam + AE). Contoh NaCl: ΔHf° = −411, Na(s)→Na(g) = +107, EI Na = +496, ½Cl₂→Cl = +122 (setengah energi ikat 244), AE Cl = −349 (kJ/mol). Jumlah tahap selain kisi = +376, maka U = −411 − 376 = −787 kJ/mol. Langkah yang sama dipakai untuk mencari AE atau EI yang tidak diketahui: isolasi suku itu, lalu perhatikan tanda.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.born_haber_divalen",
+   "title": "Born-Haber untuk senyawa dengan ion bermuatan 2",
+   "body": "Untuk ion divalen, semua suku dikali sesuai jumlah mol dan ionisasi dua kali. MgO: ΔHf° = atomisasi Mg + EI₁ + EI₂ + atomisasi O (½O₂ → O) + AE₁ (O) + AE₂ (O⁻ → O²⁻) + U. Nilai (kJ/mol): ΔHf° −602; Mg +148; EI₁ +738; EI₂ +1451; ½O=O +249; AE₁ −141; AE₂ +744 (positif: elektron ditambahkan ke ion yang sudah negatif); U = −3791. CaCl₂: ada 2 Cl sehingga atomisasi Cl ditulis 2 × 122 dan AE 2 × (−349); logam Ca memakai EI₁ + EI₂. Energi kisi sangat negatif karena muatan besar dan jari-jari kecil.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.entalpi_pelarutan_siklus",
+   "title": "ΔH pelarutan dari energi kisi dan hidrasi",
+   "body": "Melarutkan garam ionik dapat dibayangkan dalam dua tahap: (1) kristal dipisah menjadi ion gas (pemutusan kisi, endoterm, +U dengan U = |energi kisi|); (2) ion gas dihidrasi oleh air (eksoterm, ΔH hidrasi negatif). ΔH pelarutan = ΔH kisi (pemutusan) + ΔH hidrasi kation + ΔH hidrasi anion. Contoh NaCl: +787 + (−406) + (−377) = +4 kJ/mol (sedikit endoterm). Perhatikan tanda: energi kisi dalam siklus ini dipakai sebagai nilai positif (pemutusan). Bila |hidrasi| total lebih besar daripada energi kisi, pelarutan eksoterm; bila lebih kecil, endoterm.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.entalpi_hidrasi_tren",
+   "title": "Tren entalpi hidrasi ion",
+   "body": "Hidrasi ion gas menjadi ion berair melepas energi karena terbentuk interaksi ion–dipol dengan molekul air; ΔH hidrasi negatif. Makin besar rapat muatan ion (muatan/jari-jari), makin kuat tarikan ke air dan makin negatif ΔH hidrasi. Jadi ion kecil dan bermuatan besar paling negatif. Contoh (kJ/mol): Li⁺ −519, Na⁺ −406, K⁺ −322 (muatan sama, makin besar makin kurang negatif); Na⁺ −406, Mg²⁺ −1920, Al³⁺ −4665 (jari-jari serupa atau lebih kecil, muatan naik). Pada anion berlaku hal yang sama: F⁻ lebih negatif daripada Cl⁻, Br⁻, dan I⁻.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.entalpi_netralisasi_asam_lemah",
+   "title": "Netralisasi asam lemah",
+   "body": "Netralisasi asam kuat dengan basa kuat (HCl + NaOH, HNO₃ + KOH) selalu sekitar −57 kJ/mol H₂O, karena reaksi bersihnya sama: H⁺ + OH⁻ → H₂O. Pada asam lemah (HA), sebagian asam masih berbentuk molekul. Sebelum H⁺ dapat bereaksi, HA harus terionisasi: HA → H⁺ + A⁻, yang menyerap kalor (ΔH ionisasi, umumnya positif). Maka ΔH netralisasi asam lemah = −57 + ΔH ionisasi, yaitu kurang eksoterm. Makin lemah asamnya, makin kecil kalor yang dilepas; HCN dengan NaOH hanya sekitar −12 kJ/mol. (Pengecualian: HF sedikit lebih eksoterm karena hidrasi F⁻ sangat kuat.)",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.energi_bahan_bakar",
+   "title": "Nilai kalor bahan bakar",
+   "body": "Nilai kalor menyatakan kalor yang dilepas pembakaran sempurna bahan bakar: per mol (= |ΔHc°|) atau per gram (= |ΔHc°| / Mr). Untuk m gram: q = (m / Mr) × |ΔHc°|. Contoh metana, ΔHc° = −890 kJ/mol, Mr = 16: per gram = 890/16 ≈ 55,6 kJ/g; 32 g metana melepas 2 × 890 = 1.780 kJ. Membandingkan bahan bakar harus dengan satuan sama: ΔHc° per mol yang besar belum tentu besar per gram, karena Mr juga berbeda. Hidrogen (ΔHc° = −286 kJ/mol, Mr = 2) ≈ 142 kJ/g, tertinggi per gram.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.pembakaran_tak_sempurna",
+   "title": "Pembakaran tak sempurna",
+   "body": "Bila oksigen kurang, hidrokarbon terbakar tak sempurna: produknya CO (gas beracun) dan/atau C (jelaga) selain H₂O. Contoh: CH₄ + 3/2 O₂ → CO + 2 H₂O. Kalor yang dilepas lebih kecil karena karbon belum teroksidasi penuh: C → CO memiliki ΔH = −110,5 kJ/mol, sedangkan C → CO₂ memiliki ΔH = −393,5 kJ/mol; CO masih dapat terbakar (CO + ½O₂ → CO₂, ΔH = −283 kJ/mol). Tanda di nyala: api kuning berjelaga menandakan oksigen kurang, api biru menandakan pembakaran lebih sempurna. CO berbahaya karena terikat pada hemoglobin sehingga mengganggu pengangkutan O₂.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.hukum_kirchhoff",
+   "title": "Hukum Kirchhoff: ΔH pada suhu lain",
+   "body": "ΔH reaksi diberikan pada suhu tertentu (umumnya 298 K). Pada suhu lain, nilainya berubah sebesar selisih kapasitas kalor produk dan pereaksi:\n\nΔH(T₂) = ΔH(T₁) + ΔCp (T₂ − T₁)\n\ndengan ΔCp = Σ n·Cp (produk) − Σ n·Cp (pereaksi), n = koefisien reaksi. Rumus ini mengandaikan ΔCp tetap pada rentang suhu tersebut.\n\nContoh: N₂ + 3H₂ → 2NH₃, ΔCp = 2(35,1) − 29,1 − 3(28,8) = −45,3 J/K. Karena ΔCp negatif, menaikkan suhu membuat ΔH lebih negatif. Awas satuan: ΔCp dalam J/K, ΔH biasanya dalam kJ, jadi bagi dengan 1.000.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.suhu_nyala_adiabatik",
+   "title": "Suhu nyala adiabatik",
+   "body": "Dalam nyala adiabatik, tidak ada kalor yang hilang ke lingkungan: seluruh kalor reaksi dipakai menaikkan suhu produk (termasuk gas inert seperti N₂ dari udara). Dengan Ti suhu awal:\n\nTf = Ti + (−ΔH) / Σ n·Cp(produk)\n\n−ΔH dalam J (kJ × 1.000), dan jumlahkan n·Cp semua produk, juga gas yang tidak bereaksi.\n\nContoh: ΔH = −450 kJ, Σ n·Cp = 250 J/K, Ti = 300 K → ΔT = 450.000/250 = 1.800 K, Tf = 2.100 K. Makin banyak gas inert, Tf makin rendah. Hasil hitungan ini batas atas; nyala sebenarnya lebih dingin karena kalor hilang dan disosiasi produk.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termokimia.proses_isotermal_adiabatik",
+   "title": "Kerja isotermal reversibel dan proses adiabatik",
+   "body": "Ekspansi isotermal reversibel gas ideal (T tetap, tekanan menyesuaikan terus):\n\nw = −n R T ln(V₂/V₁)\n\nKarena ΔU gas ideal hanya bergantung pada T, ΔU = 0 sehingga q = −w: kerja yang dilakukan gas diganti kalor dari lingkungan.\n\nProses adiabatik: q = 0, jadi ΔU = w = n Cv ΔT. Ekspansi adiabatik: w < 0, gas mendingin; kompresi adiabatik: gas memanas. Gas monoatomik: Cv = 3/2 R. Pakai ln (bukan log) dan R = 8,314 J/mol·K, hasil dalam joule.",
+   "picture": null
+  }
+ ]
+}
