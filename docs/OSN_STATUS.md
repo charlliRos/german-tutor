@@ -50,14 +50,16 @@ Other open items:
 - Next time we look at the tester logs (only when the owner asks): set the microphone `QUIET_PEAK`
   from the levels of turns that were heard, and tell testers to run `gtutor update`.
 
-## German class: the next idea the owner chose
+## German class: more practice exams (done 2026-12-05)
 
-Only one practice exam exists per level (A2 has 13 parts, B1 has 15), so after about two weeks the same
-questions come back in the daily "exam practice" step. The owner picked: write a second and third
-practice exam for A2 and B1 (reading, listening, writing, speaking), each fact-checked by a second AI
-like the OSN content. Not started. Content lives in `content/exams/a2_01.json` and `b1_01.json`,
-code in `app/exams.py` and `app/exam_practice.py`. Two lesser ideas were offered and not chosen:
-a smarter daily pick of the exam part, and better feedback after a part.
+Each level now has three practice exams: A2 (a2-01, a2-02, a2-03) and B1 (b1-01, b1-02, b1-03), in
+`content/exams/`. Exams 02 and 03 were written by AI and checked blind by a second AI (it answered every
+question from the text alone, then compared with the key; fixes applied). Listening answers are text, not
+pictures. The exam step of "Today's lesson" now picks from every exam of the learner's level: parts due
+again first, then parts not yet tried (reading and listening before writing and speaking, first exam
+before later ones), then the weakest. Still open if wanted: a smarter pick inside a part, and better
+feedback after a part. Helper files for writing more exams are in `tools/osn_workflow/` is for OSN only;
+the exam writer/checker briefs were in the scratch folder (see the git history of this note).
 
 ## How to restart the OSN loop
 
