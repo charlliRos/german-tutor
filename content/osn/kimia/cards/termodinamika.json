@@ -1,0 +1,160 @@
+{
+ "cards": [
+  {
+   "atom": "kim.termodinamika.spontan_konsep",
+   "title": "Proses spontan: terjadi sendiri, belum tentu cepat",
+   "body": "Proses spontan adalah proses yang dapat berlangsung sendiri pada kondisi tertentu tanpa dorongan terus-menerus dari luar. Contoh: es mencair pada 25 °C, kalor mengalir dari benda panas ke benda dingin, garam larut dalam air. Kebalikan proses spontan pada kondisi yang sama tidak spontan. Penting: spontan hanya menjawab apakah proses MUNGKIN berlangsung sendiri, bukan seberapa cepat. Campuran H2 dan O2 pada suhu kamar dapat disimpan lama karena lajunya sangat kecil, padahal pembentukan air spontan. Proses endoterm pun dapat spontan, jadi eksoterm bukan syarat.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termodinamika.entropi_konsep",
+   "title": "Entropi: banyaknya cara menata partikel dan energi",
+   "body": "Entropi (S) mengukur banyaknya susunan mikroskopik (W) yang sesuai dengan satu keadaan makroskopik: S = k ln W, dengan k tetapan Boltzmann (1,38 × 10⁻²³ J/K). Makin banyak cara menata partikel dan membagi energi, makin besar W dan S. Karena itu entropi sering disebut ukuran ketidakteraturan. Contoh: gas yang diberi volume dua kali lebih besar memiliki lebih banyak posisi yang mungkin bagi molekulnya, sehingga entropinya naik. Jika W dikalikan 2, S naik sebesar k ln 2.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termodinamika.entropi_wujud",
+   "title": "Entropi: gas > cair > padat, naik dengan suhu",
+   "body": "Pada suhu yang sama, entropi molar gas jauh lebih besar daripada cairan, dan cairan lebih besar daripada padatan: S(g) > S(l) > S(s). Pada gas, molekul dapat menempati ruang sangat luas sehingga banyak sekali susunan. Entropi juga naik bila suhu naik, karena energi tersebar ke lebih banyak keadaan gerak. Pada titik leleh dan titik didih, entropi melonjak tajam (lonjakan saat mendidih jauh lebih besar). Contoh: H2O(g) pada 298 K memiliki S° = 188,8 J/mol·K, H2O(l) 69,9 J/mol·K.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termodinamika.tanda_ds_reaksi",
+   "title": "Menebak tanda ΔS reaksi dari mol gas",
+   "body": "Karena gas memiliki entropi jauh lebih besar daripada padatan dan cairan, tanda ΔS reaksi biasanya ditentukan oleh perubahan jumlah mol gas (Δn gas = mol gas produk − mol gas pereaksi). Δn gas > 0: ΔS positif. Δn gas < 0: ΔS negatif. Δn gas = 0: ΔS kecil, tandanya tidak pasti. Contoh: N2(g) + 3H2(g) → 2NH3(g): Δn = 2 − 4 = −2, jadi ΔS < 0. CaCO3(s) → CaO(s) + CO2(g): Δn = +1, jadi ΔS > 0. Jika tidak ada gas, lihat padat, cair dan ion.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termodinamika.entropi_kompleksitas",
+   "title": "Entropi molar naik dengan massa dan kompleksitas",
+   "body": "Untuk wujud dan suhu yang sama, zat dengan massa molar lebih besar atau molekul lebih rumit memiliki entropi molar lebih besar. Atom/molekul yang lebih berat dan lebih banyak atom memiliki lebih banyak cara bergetar, berotasi, dan menyimpan energi. Contoh gas pada 298 K (S° dalam J/mol·K): He 126,2 < Ne 146,3 < Ar 154,8; CH4 186,3 < C2H6 229,6 < C3H8 270,3; NO 210,8 < NO2 240,1 < N2O4 304,3. Pada padatan, ikatan yang kaku menurunkan entropi: intan (2,4) < grafit (5,7).",
+   "picture": null
+  },
+  {
+   "atom": "kim.termodinamika.hukum_kedua",
+   "title": "Hukum II: ΔS semesta > 0 untuk proses spontan",
+   "body": "Hukum II Termodinamika: untuk proses spontan, entropi semesta (sistem + lingkungan) bertambah: ΔS semesta = ΔS sistem + ΔS lingkungan > 0. Jika ΔS semesta = 0, proses berada dalam kesetimbangan (reversibel); jika < 0, proses tidak spontan (arah sebaliknya yang spontan). Entropi SISTEM boleh turun asalkan entropi lingkungan naik lebih besar. Contoh: air membeku pada −10 °C. ΔS sistem negatif, tetapi kalor yang dilepas menaikkan entropi lingkungan lebih besar, sehingga ΔS semesta positif.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termodinamika.hukum_ketiga",
+   "title": "Hukum III: entropi kristal sempurna pada 0 K = 0",
+   "body": "Hukum III Termodinamika: entropi kristal murni yang sempurna pada 0 K sama dengan nol, karena hanya ada satu susunan (W = 1, S = k ln 1 = 0). Dengan titik acuan ini, entropi dapat dihitung secara mutlak dari kapasitas kalor, sehingga ada nilai entropi standar absolut S° (J/mol·K, biasanya pada 298 K dan 1 bar). Berbeda dengan ΔHf°, S° unsur tidak nol: H2(g) 130,7; O2(g) 205,1; C(grafit) 5,7 J/mol·K. Zat tak sempurna (kaca, campuran) tetap punya entropi sisa pada 0 K.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termodinamika.ds_reaksi_dari_s",
+   "title": "ΔS° reaksi = Σ S° produk − Σ S° pereaksi",
+   "body": "ΔS° reaksi dihitung dari entropi standar absolut: ΔS° = Σ n S°(produk) − Σ m S°(pereaksi), dengan n dan m koefisien reaksi. Semua zat diikutkan, termasuk unsur (S° unsur tidak nol). Contoh: N2 + 3H2 → 2NH3 dengan S° (J/mol·K) N2 191,6; H2 130,7; NH3 192,8. ΔS° = 2(192,8) − [191,6 + 3(130,7)] = 385,6 − 583,7 = −198,1 J/K. Hasilnya negatif sesuai prakiraan (mol gas turun dari 4 menjadi 2). Satuan ΔS° adalah J/K per reaksi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.termodinamika.ds_lingkungan",
+   "title": "ΔS lingkungan = −ΔH sistem / T",
+   "picture": null,
+   "body": "Pada tekanan dan suhu tetap, kalor yang dilepas atau diserap sistem berpindah dari atau ke lingkungan. Entropi lingkungan berubah sebesar ΔS_lingkungan = −ΔH_sistem / T, dengan T dalam kelvin dan ΔH dalam joule (ubah kJ menjadi J lebih dulu). Reaksi eksoterm (ΔH < 0) memberi ΔS lingkungan positif; reaksi endoterm (ΔH > 0) memberi ΔS lingkungan negatif. Karena T ada di penyebut, kalor yang sama berdampak lebih besar pada suhu rendah. Contoh: reaksi melepas 60 kJ pada 300 K, maka ΔS lingkungan = +60.000 / 300 = +200 J K⁻¹."
+  },
+  {
+   "atom": "kim.termodinamika.ds_perubahan_fasa",
+   "title": "ΔS perubahan wujud: ΔS = ΔH / T pada titik transisi",
+   "picture": null,
+   "body": "Pada titik transisi (titik leleh atau titik didih) dua fasa berada dalam kesetimbangan, sehingga ΔG = 0 dan ΔS_sistem = ΔH_transisi / T_transisi. Pakai T dalam kelvin dan ΔH dalam J mol⁻¹. Contoh: peleburan es pada 273,15 K dengan ΔH_fus = 6,01 kJ mol⁻¹ memberi ΔS = 6010 / 273,15 ≈ 22,0 J mol⁻¹ K⁻¹. Penguapan air pada 373,15 K dengan ΔH_vap = 40,7 kJ mol⁻¹ memberi ΔS ≈ 109 J mol⁻¹ K⁻¹. Peleburan dan penguapan bernilai positif; pembekuan dan pengembunan memiliki nilai sama besar dengan tanda berlawanan. Rumus ini hanya berlaku di titik transisi."
+  },
+  {
+   "atom": "kim.termodinamika.energi_gibbs",
+   "title": "Energi Gibbs: G = H − TS",
+   "picture": null,
+   "body": "Energi Gibbs didefinisikan G = H − TS. Pada suhu dan tekanan tetap, ΔG = ΔH − TΔS. Hubungannya dengan hukum II: ΔG = −TΔS_semesta, sehingga ΔS_semesta > 0 sama dengan ΔG < 0. Jadi syarat proses spontan pada T dan P tetap adalah ΔG < 0; ΔG = 0 berarti kesetimbangan; ΔG > 0 berarti proses tidak spontan ke arah itu (kebalikannya spontan). Keuntungannya, kriteria ini hanya memakai besaran sistem. Contoh: ΔH negatif membantu, ΔS positif membantu. ΔG hanya menyatakan kecenderungan, bukan laju reaksi."
+  },
+  {
+   "atom": "kim.termodinamika.dg_dari_dh_ds",
+   "title": "ΔG° = ΔH° − TΔS°",
+   "picture": null,
+   "body": "Untuk menghitung ΔG° dari data entalpi dan entropi: ΔG° = ΔH° − TΔS°. Hati-hati dengan satuan: ΔH° biasanya dalam kJ, sedangkan ΔS° dalam J K⁻¹. Ubah ΔS° menjadi kJ K⁻¹ (bagi 1000) atau ΔH° menjadi J. T dalam kelvin. Contoh: ΔH° = −92 kJ, ΔS° = −199 J K⁻¹ pada 298 K. TΔS° = 298 × (−0,199) = −59,3 kJ. ΔG° = −92 − (−59,3) = −32,7 kJ. Perhatikan tanda minus ganda: ΔS° negatif membuat −TΔS° bernilai positif."
+  },
+  {
+   "atom": "kim.termodinamika.empat_kasus_spontan",
+   "title": "Empat kombinasi tanda ΔH dan ΔS",
+   "picture": null,
+   "body": "Dari ΔG = ΔH − TΔS, tanda ΔH dan ΔS menentukan spontanitas pada berbagai suhu. (1) ΔH < 0, ΔS > 0: ΔG selalu negatif, spontan pada semua suhu. (2) ΔH > 0, ΔS < 0: ΔG selalu positif, tidak spontan pada suhu berapa pun. (3) ΔH < 0, ΔS < 0: spontan pada suhu rendah (|ΔH| > T|ΔS|). (4) ΔH > 0, ΔS > 0: spontan pada suhu tinggi (TΔS > ΔH). Contoh (3): air membeku di bawah 0 °C. Contoh (4): CaCO₃ terurai menjadi CaO dan CO₂ pada suhu tinggi."
+  },
+  {
+   "atom": "kim.termodinamika.suhu_peralihan",
+   "title": "Suhu saat reaksi mulai spontan: T = ΔH / ΔS",
+   "picture": null,
+   "body": "Untuk reaksi dengan ΔH dan ΔS bertanda sama, ada suhu tempat ΔG = 0: ΔH − TΔS = 0, sehingga T = ΔH / ΔS. Pada ΔH > 0 dan ΔS > 0, reaksi spontan di atas suhu itu. Pada ΔH < 0 dan ΔS < 0, reaksi spontan di bawahnya. Ubah ΔH ke J atau ΔS ke kJ K⁻¹ agar satuan sepadan, dan hasilnya dalam K (kurangi 273,15 untuk °C). Contoh: CaCO₃ → CaO + CO₂ dengan ΔH° = +178 kJ dan ΔS° = +161 J K⁻¹: T = 178.000 / 161 ≈ 1.106 K, yaitu sekitar 833 °C."
+  },
+  {
+   "atom": "kim.termodinamika.dg_dari_dgf",
+   "title": "ΔG° reaksi dari ΔGf°",
+   "picture": null,
+   "body": "Energi Gibbs pembentukan standar ΔGf° adalah ΔG° untuk membentuk 1 mol senyawa dari unsur-unsurnya pada keadaan standar. Nilai ΔGf° unsur dalam bentuk paling stabil (mis. O₂(g), H₂(g), C grafit) = 0. Maka ΔG° reaksi = Σ n ΔGf°(produk) − Σ n ΔGf°(pereaksi), dengan n koefisien reaksi. Contoh: N₂ + 3 H₂ → 2 NH₃ dengan ΔGf° NH₃ = −16,4 kJ mol⁻¹: ΔG° = 2(−16,4) − 0 = −32,8 kJ. Nilai ΔG° ikut dikalikan bila persamaan reaksi dikalikan."
+  },
+  {
+   "atom": "kim.termodinamika.titik_didih_dari_dh_ds",
+   "title": "Titik didih normal dari ΔHvap dan ΔSvap",
+   "picture": null,
+   "body": "Pada titik didih normal, cairan dan uapnya setimbang pada 1 atm, sehingga ΔG penguapan = 0. Dari ΔG = ΔH − TΔS didapat 0 = ΔHvap − Tb·ΔSvap, jadi Tb = ΔHvap / ΔSvap. Samakan satuan: ΔHvap (kJ/mol) dikalikan 1.000 agar menjadi J/mol, karena ΔSvap dalam J/(mol K). Contoh: ΔHvap = 30,8 kJ/mol dan ΔSvap = 87 J/(mol K) memberi Tb = 30.800 / 87 ≈ 354 K, yaitu sekitar 81 °C. Banyak cairan nonpolar memiliki ΔSvap sekitar 85–90 J/(mol K) (aturan Trouton), sehingga Tb hampir sebanding dengan ΔHvap."
+  },
+  {
+   "atom": "kim.termodinamika.dg_dan_q",
+   "title": "ΔG = ΔG° + RT ln Q",
+   "picture": null,
+   "body": "ΔG° berlaku untuk keadaan standar, sedangkan ΔG berlaku untuk campuran yang sebenarnya: ΔG = ΔG° + RT ln Q, dengan R = 8,314 J/(mol K), T dalam K, dan Q kuosien reaksi. Ubah ΔG° dari kJ ke J agar satuannya sama dengan R. Jika Q < K maka ΔG < 0 dan reaksi bergerak ke arah produk; jika Q = K maka ΔG = 0 (kesetimbangan); jika Q > K maka ΔG > 0. Contoh: N₂O₄ ⇌ 2NO₂ pada 298 K memiliki ΔG° = +4,7 kJ/mol. Untuk Q = 0,011: ΔG = 4,7 + (8,314 × 298 × ln 0,011) / 1.000 ≈ 4,7 − 11,2 = −6,5 kJ/mol, sehingga reaksi maju berlangsung walaupun ΔG° positif."
+  },
+  {
+   "atom": "kim.termodinamika.dg_dan_k",
+   "title": "ΔG° = −RT ln K",
+   "picture": null,
+   "body": "Pada kesetimbangan ΔG = 0 dan Q = K, sehingga ΔG° = −RT ln K, atau K = exp(−ΔG° / RT). Pakai R = 8,314 J/(mol K), T dalam K, dan ΔG° dalam J/mol (kJ dikalikan 1.000). ln adalah logaritma natural; bila memakai log10 gunakan ΔG° = −2,303 RT log K. K hanya bergantung pada ΔG° dan T, tidak pada konsentrasi awal. Contoh: ΔG° = −20 kJ/mol pada 298 K memberi ln K = 20.000 / (8,314 × 298) = 8,07, sehingga K ≈ 3,2 × 10³. Pada 298 K, setiap penurunan ΔG° sebesar 5,7 kJ/mol menaikkan K sepuluh kali lipat."
+  },
+  {
+   "atom": "kim.termodinamika.k_dari_dh_ds",
+   "title": "K dari ΔH° dan ΔS°",
+   "picture": null,
+   "body": "Gabungkan ΔG° = ΔH° − TΔS° dengan ΔG° = −RT ln K: ln K = −ΔH°/(RT) + ΔS°/R. Langkah: (1) hitung ΔG° = ΔH° − TΔS° dengan satuan sama (ΔS° dalam J dibagi 1.000 menjadi kJ); (2) hitung ln K = −ΔG°/RT dengan ΔG° dalam J; (3) K = e^(ln K). Contoh: N₂ + 3H₂ → 2NH₃ memiliki ΔH° = −92,2 kJ dan ΔS° = −198,8 J/K. Pada 298 K: ΔG° = −92,2 + 298 × 0,1988 = −33,0 kJ, ln K = 33.000 / 2.477,6 = 13,3, sehingga K ≈ 6 × 10⁵. ΔH° dan ΔS° dianggap tetap terhadap suhu."
+  },
+  {
+   "atom": "kim.termodinamika.k_tanda_dg",
+   "title": "Tanda ΔG° dan besar K",
+   "picture": null,
+   "body": "Dari ln K = −ΔG°/RT: jika ΔG° < 0 maka ln K > 0 sehingga K > 1 (produk dominan pada kesetimbangan); jika ΔG° = 0 maka K = 1; jika ΔG° > 0 maka ln K < 0 sehingga K < 1 (pereaksi dominan). Ini hanya menyatakan posisi kesetimbangan, bukan kecepatan reaksi. K < 1 tidak berarti tidak ada produk sama sekali. Contoh: ΔG° = +10 kJ/mol pada 298 K memberi K = e^(−4,04) ≈ 0,018, jadi produk terbentuk sedikit. Makin negatif ΔG°, makin besar K."
+  },
+  {
+   "atom": "kim.termodinamika.vant_hoff_suhu",
+   "title": "Persamaan van 't Hoff",
+   "picture": null,
+   "body": "Pengaruh suhu pada K: ln(K₂/K₁) = −(ΔH°/R)(1/T₂ − 1/T₁). Pakai T dalam kelvin, ΔH° dalam J/mol, R = 8,314 J/(mol K), dan ΔH° dianggap tetap. Reaksi endoterm (ΔH° > 0): T naik, K naik. Reaksi eksoterm (ΔH° < 0): T naik, K turun. Contoh: ΔH° = −92,2 kJ/mol, K₁ = 6,0 × 10⁵ pada 298 K. Pada 500 K: 1/500 − 1/298 = −1,356 × 10⁻³, ln(K₂/K₁) = −(−92.200/8,314) × (−1,356 × 10⁻³) = −15,0, sehingga K₂ = 6,0 × 10⁵ × e^(−15,0) ≈ 0,18."
+  },
+  {
+   "atom": "kim.termodinamika.reaksi_terkopel",
+   "title": "Reaksi terkopel",
+   "picture": null,
+   "body": "Reaksi dengan ΔG > 0 dapat berlangsung bila dikopel dengan reaksi ber-ΔG sangat negatif yang berbagi zat antara. ΔG kedua reaksi dijumlahkan; kopelnya spontan bila ΔG total < 0. Contoh dalam sel: glukosa + Pi → glukosa-6-fosfat + H₂O memiliki ΔG°' = +13,8 kJ/mol, hidrolisis ATP + H₂O → ADP + Pi memiliki ΔG°' = −30,5 kJ/mol; jumlahnya −16,7 kJ/mol. Contoh industri: reduksi oksida logam oleh karbon pada suhu tinggi, karena pembentukan CO makin spontan bila suhu naik. Pengopelan tidak mengubah ΔG reaksi pertama; hanya ΔG total yang negatif."
+  },
+  {
+   "atom": "kim.termodinamika.diagram_ellingham",
+   "title": "Diagram Ellingham",
+   "picture": null,
+   "body": "Diagram Ellingham memplot ΔG° pembentukan oksida (per mol O₂) terhadap suhu. Karena ΔG° = ΔH° − TΔS°, kemiringan garis = −ΔS°. Oksidasi logam menghabiskan gas O₂ (ΔS < 0), sehingga garisnya naik. Reaksi 2C + O₂ → 2CO menambah mol gas (ΔS > 0), sehingga garisnya turun; C + O₂ → CO₂ hampir datar.\n\nAturan baca: garis yang lebih bawah berarti oksida lebih stabil. Unsur yang garisnya lebih bawah dapat mereduksi oksida dari garis di atasnya, karena ΔG° reaksi redoksnya negatif. Titik potong garis C→CO dengan garis oksida logam menunjukkan suhu minimum reduksi dengan karbon. Oksida yang sangat stabil, misalnya Al₂O₃, tidak dapat direduksi karbon pada suhu tanur biasa, sehingga dielektrolisis."
+  },
+  {
+   "atom": "kim.termodinamika.entropi_ekspansi_gas",
+   "title": "ΔS ekspansi gas ideal isotermal",
+   "picture": null,
+   "body": "Pada gas ideal, entropi bertambah bila volume membesar, karena molekul punya lebih banyak posisi yang mungkin. Untuk n mol gas ideal pada suhu tetap:\n\nΔS = nR ln(V₂/V₁) = nR ln(P₁/P₂)\n\ndengan R = 8,314 J/(mol·K). ΔS adalah fungsi keadaan, jadi nilainya sama untuk jalur reversibel maupun ekspansi bebas.\n\nContoh: 1 mol gas ideal memuai isotermal dari 2 L menjadi 4 L: ΔS = 1 × 8,314 × ln 2 = 5,76 J/K.\n\nPerbedaan jalur ada pada lingkungan: pada ekspansi reversibel ΔS lingkungan = −ΔS sistem (ΔS semesta = 0), sedangkan pada ekspansi bebas ke vakum ΔS lingkungan = 0 sehingga ΔS semesta > 0."
+  },
+  {
+   "atom": "kim.termodinamika.entropi_pencampuran",
+   "title": "Entropi pencampuran gas ideal",
+   "picture": null,
+   "body": "Bila gas ideal yang berbeda jenis dicampur pada T dan P tetap, tiap gas memuai ke seluruh volume campuran. Entropinya naik:\n\nΔS = −nR Σ xᵢ ln xᵢ\n\nn = mol total, xᵢ = fraksi mol komponen i. Karena xᵢ < 1, ln xᵢ negatif, jadi ΔS selalu positif. ΔH pencampuran gas ideal = 0, sehingga ΔG = −TΔS < 0 dan pencampuran spontan.\n\nContoh: 1 mol A + 1 mol B, n = 2, xA = xB = 0,5: ΔS = −2 × 8,314 × (2 × 0,5 × ln 0,5) = 2R ln 2 = 11,5 J/K.\n\nΔS hanya bergantung pada fraksi mol dan n (bukan massa molar), dan maksimum bila fraksi mol sama besar. Mencampur gas yang identik pada T dan P sama tidak mengubah entropi (ΔS = 0)."
+  },
+  {
+   "atom": "kim.termodinamika.potensial_kimia",
+   "title": "Potensial kimia μ",
+   "picture": null,
+   "body": "Potensial kimia komponen i adalah energi Gibbs molar parsial: μᵢ = (∂G/∂nᵢ) pada T, P, dan nⱼ tetap. Ia menyatakan seberapa besar G campuran berubah bila 1 mol komponen i ditambahkan.\n\nμ = μ° + RT ln a\n\na adalah aktivitas: gas ideal a = P/P° (P° = 1 bar), zat terlarut ideal a = c/c°, zat padat atau cair murni a = 1.\n\nZat berpindah dari fasa dengan μ tinggi ke fasa dengan μ rendah. Pada kesetimbangan fasa, μ zat itu sama di kedua fasa. Pada kesetimbangan reaksi, Σνᵢμᵢ = 0 (produk minus pereaksi, dengan koefisien), dan dari sini diperoleh ΔG° = −RT ln K.\n\nContoh: gas ideal dari 1 bar ke 10 bar pada 298 K, μ naik RT ln 10 = 5,7 kJ/mol."
+  }
+ ]
+}

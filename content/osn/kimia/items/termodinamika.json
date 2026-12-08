@@ -1,0 +1,3514 @@
+{
+ "items": [
+  {
+   "id": "kim.termodinamika.spontan_konsep.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.spontan_konsep"
+   ],
+   "stem": "Perhatikan pernyataan tentang proses spontan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika suatu proses spontan pada kondisi tertentu, kebalikannya pada kondisi yang sama tidak spontan.",
+     "truth": true,
+     "atom": "kim.termodinamika.spontan_konsep",
+     "why": "Arah spontan hanya satu pada kondisi yang sama; arah sebaliknya memerlukan campur tangan luar."
+    },
+    {
+     "text": "Garam dapur melarut dalam air pada suhu kamar merupakan proses spontan.",
+     "truth": true,
+     "atom": "kim.termodinamika.spontan_konsep",
+     "why": "Garam melarut sendiri tanpa dorongan terus-menerus dari luar."
+    },
+    {
+     "text": "Proses spontan selalu berlangsung cepat.",
+     "truth": false,
+     "atom": "kim.termodinamika.spontan_konsep",
+     "why": "Spontan tidak menyatakan laju.",
+     "true_version": "Proses spontan dapat berlangsung sangat lambat; spontan hanya berarti dapat terjadi sendiri.",
+     "misconception": "Spontan berarti cepat."
+    },
+    {
+     "text": "Proses endoterm tidak mungkin spontan.",
+     "truth": false,
+     "atom": "kim.termodinamika.spontan_konsep",
+     "why": "Banyak proses endoterm spontan, misalnya melarutnya NH4NO3 dalam air.",
+     "true_version": "Proses endoterm dapat spontan; tanda ΔH saja tidak menentukan spontanitas.",
+     "misconception": "Hanya proses eksoterm yang dapat spontan."
+    }
+   ],
+   "explanation": "Spontan berarti dapat terjadi sendiri pada kondisi tertentu. Laju dan tanda ΔH tidak menentukannya."
+  },
+  {
+   "id": "kim.termodinamika.spontan_konsep.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.spontan_konsep"
+   ],
+   "stem": "Campuran gas H2 dan O2 dalam wadah pada suhu kamar dapat disimpan bertahun-tahun tanpa membentuk air, padahal reaksi pembentukan air secara termodinamika spontan. Penjelasan yang tepat adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "reaksi itu sebenarnya tidak spontan, sebab reaksi spontan pasti berlangsung cepat",
+     "misconception": "Spontan disamakan dengan cepat."
+    },
+    {
+     "text": "reaksi itu bersifat endoterm sehingga terus membutuhkan kalor dari luar",
+     "misconception": "Menganggap pembentukan air endoterm; padahal sangat eksoterm, dan endoterm bukan penghalang spontan."
+    },
+    {
+     "text": "reaksi spontan, tetapi energi aktivasinya tinggi sehingga lajunya sangat kecil"
+    },
+    {
+     "text": "campuran itu telah mencapai kesetimbangan sehingga tidak ada perubahan lagi",
+     "misconception": "Tidak adanya perubahan dianggap tanda kesetimbangan, padahal reaksi belum berlangsung."
+    },
+    {
+     "text": "reaksi spontan selalu memerlukan katalis agar dapat terjadi sama sekali",
+     "misconception": "Spontan dianggap harus dibantu katalis; katalis hanya mempercepat, tidak mengubah spontanitas."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Spontanitas (termodinamika) dan laju (kinetika) adalah dua hal berbeda. Reaksi spontan dapat sangat lambat karena penghalang energi aktivasi."
+  },
+  {
+   "id": "kim.termodinamika.spontan_konsep.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.spontan_konsep"
+   ],
+   "stem": "Manakah proses berikut yang spontan pada 25 °C dan 1 atm?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Gas dalam sebuah wadah berkumpul sendiri di satu sudut wadah dan mengosongkan sisi lainnya",
+     "misconception": "Menganggap gas cenderung menggumpal menuju keadaan lebih teratur."
+    },
+    {
+     "text": "Air murni di dalam gelas membeku sendiri pada suhu 25 °C",
+     "misconception": "Menganggap pembekuan selalu spontan tanpa memperhatikan suhu."
+    },
+    {
+     "text": "Karat Fe2O3 pada sebuah paku berubah sendiri menjadi besi dan gas oksigen",
+     "misconception": "Menganggap reaksi dapat berbalik arah sendiri pada kondisi yang sama."
+    },
+    {
+     "text": "Es batu mencair sendiri dalam gelas di ruangan bersuhu 25 °C"
+    },
+    {
+     "text": "Kalor mengalir sendiri dari benda bersuhu 0 °C ke benda bersuhu 50 °C",
+     "misconception": "Menganggap kalor dapat mengalir ke arah mana saja."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada 25 °C, es mencair sendiri. Pembekuan air, penggumpalan gas, penguraian karat, dan aliran kalor dari dingin ke panas tidak terjadi sendiri."
+  },
+  {
+   "id": "kim.termodinamika.entropi_konsep.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.entropi_konsep"
+   ],
+   "stem": "Entropi (S) suatu sistem paling tepat dinyatakan sebagai...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "jumlah kalor yang tersimpan di dalam sistem pada suhu tertentu",
+     "misconception": "Entropi disamakan dengan energi atau kalor."
+    },
+    {
+     "text": "ukuran banyaknya susunan mikroskopik partikel dan energi dalam sistem"
+    },
+    {
+     "text": "energi minimum yang diperlukan agar suatu reaksi dapat mulai berlangsung",
+     "misconception": "Entropi dicampur dengan energi aktivasi."
+    },
+    {
+     "text": "jumlah partikel yang menyusun sistem tersebut",
+     "misconception": "Entropi dikira hanya bergantung pada banyaknya partikel."
+    },
+    {
+     "text": "laju perubahan sistem menuju keadaan setimbang",
+     "misconception": "Entropi dikira ukuran laju, bukan ukuran jumlah susunan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Entropi terkait banyaknya susunan (W) lewat S = k ln W, bukan kalor, energi aktivasi, jumlah partikel, atau laju."
+  },
+  {
+   "id": "kim.termodinamika.entropi_konsep.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.entropi_konsep"
+   ],
+   "stem": "Perhatikan hubungan entropi dengan banyaknya susunan partikel berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam S = k ln W, k adalah tetapan gas R.",
+     "truth": false,
+     "atom": "kim.termodinamika.entropi_konsep",
+     "why": "k adalah tetapan Boltzmann, k = R/NA, bukan R.",
+     "true_version": "k adalah tetapan Boltzmann (1,38 × 10⁻²³ J/K), yang sama dengan R dibagi bilangan Avogadro.",
+     "misconception": "Tetapan k sama dengan tetapan gas R."
+    },
+    {
+     "text": "Dalam persamaan S = k ln W, W adalah banyaknya mikrokeadaan yang sesuai dengan keadaan makroskopik yang sama.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_konsep",
+     "why": "Itulah arti W dalam persamaan Boltzmann."
+    },
+    {
+     "text": "Satu mol gas yang menempati volume dua kali lebih besar pada suhu sama memiliki entropi lebih besar.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_konsep",
+     "why": "Posisi yang mungkin bagi molekul lebih banyak sehingga W naik."
+    },
+    {
+     "text": "Jika banyaknya mikrokeadaan W suatu sistem menjadi dua kali lipat, entropinya naik sebesar k ln 2.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_konsep",
+     "why": "ΔS = k ln(2W) − k ln W = k ln 2."
+    }
+   ],
+   "explanation": "Entropi mengukur banyaknya susunan: S = k ln W dengan k = R/NA."
+  },
+  {
+   "id": "kim.termodinamika.entropi_konsep.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.entropi_konsep"
+   ],
+   "stem": "Banyaknya mikrokeadaan suatu sistem naik dari W1 menjadi W2 = 3 W1. Perubahan entropinya adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔS = 3k",
+     "misconception": "Faktor kenaikan W dianggap langsung menjadi pengali k."
+    },
+    {
+     "text": "ΔS = 2 k W1",
+     "misconception": "Entropi dianggap sebanding langsung dengan W, bukan dengan ln W."
+    },
+    {
+     "text": "ΔS = −k ln 3",
+     "misconception": "Menganggap makin banyak susunan berarti entropi turun."
+    },
+    {
+     "text": "ΔS = k ln 3"
+    },
+    {
+     "text": "ΔS = k ln W1 / 3",
+     "misconception": "Faktor 3 diperlakukan sebagai pembagi, bukan pengali di dalam logaritma."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ΔS = k ln W2 − k ln W1 = k ln(W2/W1) = k ln 3. Entropi naik dan bergantung pada logaritma W."
+  },
+  {
+   "id": "kim.termodinamika.entropi_wujud.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.entropi_wujud"
+   ],
+   "stem": "Urutan entropi molar air pada suhu dan tekanan yang sama, dari yang terbesar, adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H2O(g) > H2O(l) > H2O(s)"
+    },
+    {
+     "text": "H2O(s) > H2O(l) > H2O(g)",
+     "misconception": "Menganggap padatan paling tinggi entropinya, urutan dibalik."
+    },
+    {
+     "text": "H2O(l) > H2O(g) > H2O(s)",
+     "misconception": "Menganggap cairan paling bebas karena dapat mengalir, gas dikira lebih teratur."
+    },
+    {
+     "text": "H2O(g) > H2O(s) > H2O(l)",
+     "misconception": "Menganggap es mengandung ruang kosong sehingga entropinya melebihi air cair."
+    },
+    {
+     "text": "H2O(g) = H2O(l) > H2O(s)",
+     "misconception": "Menganggap gas dan cairan sama karena keduanya dapat mengalir."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Makin bebas gerak partikel, makin banyak susunannya: gas > cair > padat."
+  },
+  {
+   "id": "kim.termodinamika.entropi_wujud.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.entropi_wujud"
+   ],
+   "stem": "Perhatikan pernyataan tentang entropi dan wujud zat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Entropi molar CO2 gas pada 300 K sama dengan pada 500 K asalkan tekanannya sama.",
+     "truth": false,
+     "atom": "kim.termodinamika.entropi_wujud",
+     "why": "Entropi naik dengan suhu.",
+     "true_version": "Entropi molar CO2 gas pada 500 K lebih besar daripada pada 300 K.",
+     "misconception": "Entropi hanya bergantung pada wujud, bukan suhu."
+    },
+    {
+     "text": "Memanaskan sepotong tembaga padat dari 300 K menjadi 400 K menaikkan entropinya.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_wujud",
+     "why": "Entropi naik dengan suhu karena energi tersebar ke lebih banyak keadaan."
+    },
+    {
+     "text": "Ketika air cair menguap pada titik didihnya, entropi sistem turun karena air menyerap kalor.",
+     "truth": false,
+     "atom": "kim.termodinamika.entropi_wujud",
+     "why": "Penguapan menaikkan entropi karena molekul menjadi gas.",
+     "true_version": "Ketika air menguap, entropi sistem naik besar karena molekul menjadi gas.",
+     "misconception": "Penyerapan kalor dianggap menurunkan entropi."
+    },
+    {
+     "text": "Pada suhu yang sama, 1 mol H2O cair memiliki entropi lebih besar daripada 1 mol H2O gas.",
+     "truth": false,
+     "atom": "kim.termodinamika.entropi_wujud",
+     "why": "Gas jauh lebih bebas bergerak.",
+     "true_version": "Pada suhu yang sama, entropi H2O gas lebih besar daripada H2O cair.",
+     "misconception": "Cairan lebih tinggi entropinya karena lebih padat dan banyak interaksi."
+    }
+   ],
+   "explanation": "Entropi naik dari padat ke cair ke gas dan naik dengan suhu."
+  },
+  {
+   "id": "kim.termodinamika.entropi_wujud.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.entropi_wujud"
+   ],
+   "stem": "Perubahan manakah yang menurunkan entropi sistem?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CO2 padat (es kering) menyublim menjadi CO2 gas",
+     "misconception": "Menganggap perubahan yang menyerap kalor menurunkan entropi."
+    },
+    {
+     "text": "es mencair menjadi air cair",
+     "misconception": "Menganggap perubahan wujud selalu menurunkan entropi karena mengubah susunan."
+    },
+    {
+     "text": "uap air mengembun menjadi air cair"
+    },
+    {
+     "text": "gula pasir melarut dalam air",
+     "misconception": "Menganggap zat yang bercampur menjadi lebih teratur."
+    },
+    {
+     "text": "air dipanaskan dari 20 °C hingga 80 °C",
+     "misconception": "Menganggap makin panas partikel makin teratur."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pengembunan membuat molekul gas menjadi cair sehingga susunan yang mungkin berkurang dan entropi turun."
+  },
+  {
+   "id": "kim.termodinamika.tanda_ds_reaksi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.tanda_ds_reaksi"
+   ],
+   "stem": "Reaksi manakah yang memiliki ΔS positif?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "N2(g) + 3H2(g) → 2NH3(g)",
+     "misconception": "Hanya melihat koefisien produk (2) tanpa membandingkan dengan pereaksi (4 mol gas)."
+    },
+    {
+     "text": "2H2(g) + O2(g) → 2H2O(l)",
+     "misconception": "Menganggap terbentuknya cairan yang mengalir menambah ketidakteraturan."
+    },
+    {
+     "text": "CaCO3(s) → CaO(s) + CO2(g)"
+    },
+    {
+     "text": "2NO2(g) → N2O4(g)",
+     "misconception": "Menganggap molekul produk yang lebih kompleks menaikkan entropi, padahal mol gas berkurang."
+    },
+    {
+     "text": "2SO2(g) + O2(g) → 2SO3(g)",
+     "misconception": "Menganggap reaksi eksoterm selalu menaikkan entropi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hanya reaksi penguraian CaCO3 yang menambah mol gas (0 menjadi 1), jadi ΔS positif. Empat reaksi lain mengurangi mol gas."
+  },
+  {
+   "id": "kim.termodinamika.tanda_ds_reaksi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.tanda_ds_reaksi"
+   ],
+   "stem": "Perkirakan tanda ΔS pada reaksi-reaksi berikut dari perubahan jumlah mol gas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi 2H2(g) + O2(g) → 2H2O(g) memiliki ΔS positif karena produknya berwujud gas.",
+     "truth": false,
+     "atom": "kim.termodinamika.tanda_ds_reaksi",
+     "why": "Mol gas turun dari 3 menjadi 2.",
+     "true_version": "Reaksi 2H2(g) + O2(g) → 2H2O(g) memiliki ΔS negatif karena mol gas berkurang dari 3 menjadi 2.",
+     "misconception": "Produk berwujud gas pasti memberi ΔS positif."
+    },
+    {
+     "text": "Reaksi CaO(s) + CO2(g) → CaCO3(s) memiliki ΔS positif karena produk padat lebih stabil.",
+     "truth": false,
+     "atom": "kim.termodinamika.tanda_ds_reaksi",
+     "why": "Gas hilang, jadi mol gas turun dan ΔS negatif.",
+     "true_version": "Reaksi CaO(s) + CO2(g) → CaCO3(s) memiliki ΔS negatif karena satu mol gas hilang.",
+     "misconception": "Produk yang lebih stabil berarti entropi naik."
+    },
+    {
+     "text": "Penguraian N2O4(g) → 2NO2(g) memiliki ΔS positif.",
+     "truth": true,
+     "atom": "kim.termodinamika.tanda_ds_reaksi",
+     "why": "Mol gas naik dari 1 menjadi 2."
+    },
+    {
+     "text": "Penguraian 2KClO3(s) → 2KCl(s) + 3O2(g) memiliki ΔS positif.",
+     "truth": true,
+     "atom": "kim.termodinamika.tanda_ds_reaksi",
+     "why": "Mol gas naik dari 0 menjadi 3."
+    }
+   ],
+   "explanation": "Hitung Δn gas = mol gas produk − mol gas pereaksi: positif berarti ΔS naik, negatif berarti ΔS turun."
+  },
+  {
+   "id": "kim.termodinamika.tanda_ds_reaksi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.tanda_ds_reaksi"
+   ],
+   "stem": "Pada reaksi N2(g) + 3H2(g) → 2NH3(g), {x} mol N2 bereaksi sempurna dengan H2 secukupnya. Berapa perubahan jumlah mol gas (mol gas produk dikurangi mol gas pereaksi)? Nilai negatif berarti ΔS reaksi negatif.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      1,
+      5,
+      1
+     ]
+    },
+    "answer": "2 * x - (x + 3 * x)",
+    "steps": [
+     {
+      "text": "Mol N2 bereaksi = {x} mol; mol H2 bereaksi = 3 × {x}",
+      "expr": "3 * x"
+     },
+     {
+      "text": "Mol NH3 terbentuk = 2 × {x}",
+      "expr": "2 * x"
+     },
+     {
+      "text": "Δn gas = mol produk − mol pereaksi = 2 × {x} − ({x} + 3 × {x})",
+      "expr": "2 * x - (x + 3 * x)"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol gas berkurang sebesar 2 untuk tiap mol N2, sehingga ΔS reaksi negatif."
+  },
+  {
+   "id": "kim.termodinamika.tanda_ds_reaksi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.tanda_ds_reaksi"
+   ],
+   "stem": "Pada reaksi H2(g) + Cl2(g) → 2HCl(g), pernyataan yang paling tepat tentang ΔS adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔS kecil karena jumlah mol gas pereaksi dan produk sama (2 mol)"
+    },
+    {
+     "text": "ΔS positif besar karena 1 mol pereaksi masing-masing menjadi 2 mol produk",
+     "misconception": "Menghitung koefisien produk terhadap satu pereaksi saja, bukan total mol gas."
+    },
+    {
+     "text": "ΔS negatif besar karena dua molekul pereaksi bergabung menjadi satu jenis zat",
+     "misconception": "Menganggap penggabungan dua pereaksi menurunkan entropi."
+    },
+    {
+     "text": "ΔS tepat sama dengan nol karena tidak ada perubahan wujud",
+     "misconception": "Menganggap tanpa perubahan wujud berarti ΔS tepat nol."
+    },
+    {
+     "text": "ΔS tidak dapat diperkirakan sama sekali tanpa menghitung ΔH",
+     "misconception": "Menganggap entropi tergantung pada kalor reaksi."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Jumlah mol gas tetap (2 menjadi 2), sehingga ΔS kecil dan tandanya perlu data S° untuk dipastikan."
+  },
+  {
+   "id": "kim.termodinamika.entropi_kompleksitas.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.entropi_kompleksitas"
+   ],
+   "stem": "Urutan entropi molar standar gas mulia pada 298 K, dari yang terkecil, adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "He < Ne < Ar"
+    },
+    {
+     "text": "Ar < Ne < He",
+     "misconception": "Menganggap atom yang lebih berat lebih teratur sehingga entropinya lebih rendah."
+    },
+    {
+     "text": "Ne < He < Ar",
+     "misconception": "Urutan diacak, tidak mengikuti kenaikan massa atom."
+    },
+    {
+     "text": "He = Ne = Ar",
+     "misconception": "Menganggap semua gas monoatomik entropinya sama karena sama-sama gas."
+    },
+    {
+     "text": "He < Ar < Ne",
+     "misconception": "Menganggap kenaikan entropi tidak mengikuti massa atom."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada wujud dan suhu sama, makin besar massa atom makin besar S°: He (126,2) < Ne (146,3) < Ar (154,8)."
+  },
+  {
+   "id": "kim.termodinamika.entropi_kompleksitas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.entropi_kompleksitas"
+   ],
+   "stem": "Di antara zat berikut pada 298 K dan 1 atm, yang memiliki entropi molar standar terbesar adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH4(g)",
+     "misconception": "Menganggap molekul paling kecil bergerak paling bebas sehingga entropi tertinggi."
+    },
+    {
+     "text": "C2H6(g)",
+     "misconception": "Menganggap molekul sedang sudah cukup karena sudah gas."
+    },
+    {
+     "text": "H2(g)",
+     "misconception": "Menganggap gas yang paling ringan bergerak paling cepat sehingga entropinya tertinggi."
+    },
+    {
+     "text": "He(g)",
+     "misconception": "Menganggap gas mulia paling tidak teratur karena atomnya tunggal."
+    },
+    {
+     "text": "C3H8(g)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "C3H8 (270,3 J/mol·K) paling berat dan paling kompleks sehingga S°-nya paling besar; CH4 186,3, H2 130,7, He 126,2."
+  },
+  {
+   "id": "kim.termodinamika.entropi_kompleksitas.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.entropi_kompleksitas"
+   ],
+   "stem": "Perhatikan pernyataan tentang entropi molar standar (S°) berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada keadaan gas, S° molekul NO2 lebih besar daripada S° molekul NO.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_kompleksitas",
+     "why": "NO2 lebih kompleks dan lebih berat (240,1 berbanding 210,8 J/mol·K)."
+    },
+    {
+     "text": "S° grafit lebih besar daripada S° intan pada 298 K.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_kompleksitas",
+     "why": "Ikatan intan lebih kaku sehingga getaran atom terbatas (2,4 berbanding 5,7 J/mol·K)."
+    },
+    {
+     "text": "Besi padat memiliki S° jauh lebih kecil daripada gas H2 pada 298 K.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_kompleksitas",
+     "why": "Gas memiliki entropi jauh lebih besar (27,3 berbanding 130,7 J/mol·K)."
+    },
+    {
+     "text": "CH4(g) dan C3H8(g) memiliki S° yang sama karena keduanya berwujud gas.",
+     "truth": false,
+     "atom": "kim.termodinamika.entropi_kompleksitas",
+     "why": "Molekul lebih besar memiliki entropi lebih besar.",
+     "true_version": "S° C3H8(g) (270,3) lebih besar daripada S° CH4(g) (186,3) karena molekulnya lebih besar dan rumit.",
+     "misconception": "Entropi hanya ditentukan oleh wujud zat."
+    }
+   ],
+   "explanation": "Wujud, suhu, massa, dan kompleksitas molekul semuanya memengaruhi S°."
+  },
+  {
+   "id": "kim.termodinamika.hukum_kedua.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.hukum_kedua"
+   ],
+   "stem": "Perhatikan pernyataan tentang Hukum II Termodinamika berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Entropi semesta tetap konstan pada semua proses spontan, seperti kekekalan energi.",
+     "truth": false,
+     "atom": "kim.termodinamika.hukum_kedua",
+     "why": "Energi kekal, entropi semesta tidak; pada proses spontan entropi semesta bertambah.",
+     "true_version": "Entropi semesta bertambah pada proses spontan, tidak tetap.",
+     "misconception": "Entropi dianggap kekal seperti energi."
+    },
+    {
+     "text": "Jika ΔS semesta suatu proses sama dengan nol, proses itu berada dalam kesetimbangan.",
+     "truth": true,
+     "atom": "kim.termodinamika.hukum_kedua",
+     "why": "Tidak ada kecenderungan ke arah mana pun; proses reversibel."
+    },
+    {
+     "text": "Jika ΔS semesta suatu proses negatif, proses itu spontan dalam arah yang ditinjau.",
+     "truth": false,
+     "atom": "kim.termodinamika.hukum_kedua",
+     "why": "ΔS semesta negatif berarti arah sebaliknya yang spontan.",
+     "true_version": "Jika ΔS semesta negatif, proses itu tidak spontan; kebalikannya yang spontan.",
+     "misconception": "Tanda ΔS semesta dibalik: negatif dianggap spontan."
+    },
+    {
+     "text": "Pada proses spontan, entropi semesta (sistem ditambah lingkungan) bertambah.",
+     "truth": true,
+     "atom": "kim.termodinamika.hukum_kedua",
+     "why": "Itulah isi Hukum II untuk proses spontan."
+    }
+   ],
+   "explanation": "Kriteria spontan: ΔS semesta > 0. Nol berarti setimbang, negatif berarti tidak spontan."
+  },
+  {
+   "id": "kim.termodinamika.hukum_kedua.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.hukum_kedua"
+   ],
+   "stem": "Air murni membeku sendiri pada −10 °C dan 1 atm. Pernyataan yang benar adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔS sistem positif dan ΔS lingkungan negatif, karena pembekuan menambah ruang gerak",
+     "misconception": "Menganggap pembekuan menaikkan entropi sistem."
+    },
+    {
+     "text": "ΔS sistem negatif dan ΔS lingkungan negatif, tetapi spontan karena prosesnya eksoterm",
+     "misconception": "Menganggap proses eksoterm cukup spontan walau entropi semesta turun."
+    },
+    {
+     "text": "ΔS sistem negatif, ΔS lingkungan positif dan lebih besar, sehingga ΔS semesta positif"
+    },
+    {
+     "text": "ΔS sistem negatif dan ΔS lingkungan nol karena lingkungan jauh lebih besar",
+     "misconception": "Menganggap entropi lingkungan tidak berubah."
+    },
+    {
+     "text": "ΔS sistem negatif sehingga pembekuan pada −10 °C tidak mungkin spontan",
+     "misconception": "Menganggap entropi sistem harus naik agar spontan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Kalor yang dilepas ke lingkungan menaikkan entropi lingkungan lebih besar daripada penurunan entropi sistem, sehingga ΔS semesta > 0."
+  },
+  {
+   "id": "kim.termodinamika.hukum_kedua.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.hukum_kedua"
+   ],
+   "stem": "Suatu proses pada suhu tetap memiliki ΔS sistem = −50 J/K dan ΔS lingkungan = +80 J/K. Nilai ΔS semesta dan kesimpulannya adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+30 J/K; proses spontan"
+    },
+    {
+     "text": "−30 J/K; proses tidak spontan",
+     "misconception": "Salah tanda saat menjumlahkan entropi sistem dan lingkungan."
+    },
+    {
+     "text": "+130 J/K; proses spontan",
+     "misconception": "Mengabaikan tanda negatif pada ΔS sistem."
+    },
+    {
+     "text": "+30 J/K; proses tidak spontan karena ΔS sistem negatif",
+     "misconception": "Menganggap proses spontan harus menaikkan entropi sistem."
+    },
+    {
+     "text": "−50 J/K; proses tidak spontan",
+     "misconception": "Hanya melihat ΔS sistem dan mengabaikan lingkungan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "ΔS semesta = −50 + 80 = +30 J/K > 0, jadi proses spontan walaupun ΔS sistem negatif."
+  },
+  {
+   "id": "kim.termodinamika.hukum_ketiga.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.hukum_ketiga"
+   ],
+   "stem": "Hukum III Termodinamika menyatakan bahwa...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "entropi semua zat pada 0 °C bernilai nol",
+     "misconception": "Menyamakan 0 °C dengan 0 K."
+    },
+    {
+     "text": "entalpi pembentukan unsur dalam keadaan standar bernilai nol",
+     "misconception": "Mencampur Hukum III dengan konvensi ΔHf° unsur = 0."
+    },
+    {
+     "text": "entropi semesta tidak pernah berkurang pada proses spontan",
+     "misconception": "Mencampur dengan Hukum II."
+    },
+    {
+     "text": "entropi kristal murni yang sempurna pada 0 K bernilai nol"
+    },
+    {
+     "text": "entropi zat apa pun, termasuk kaca dan campuran, nol pada 0 K",
+     "misconception": "Mengabaikan syarat kristal murni sempurna."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hukum III memerlukan kristal murni sempurna dan suhu 0 K (bukan 0 °C), sehingga hanya satu susunan yang mungkin."
+  },
+  {
+   "id": "kim.termodinamika.hukum_ketiga.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.hukum_ketiga"
+   ],
+   "stem": "Perhatikan pernyataan tentang entropi standar absolut (S°).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satuan S° adalah kJ/mol, sama seperti satuan ΔHf°.",
+     "truth": false,
+     "atom": "kim.termodinamika.hukum_ketiga",
+     "why": "S° dinyatakan dalam J/(mol·K).",
+     "true_version": "Satuan S° adalah J/(mol·K), karena entropi dinyatakan per kelvin.",
+     "misconception": "Satuan entropi dianggap sama dengan entalpi."
+    },
+    {
+     "text": "Nilai S° suatu zat sama pada semua suhu karena disebut standar.",
+     "truth": false,
+     "atom": "kim.termodinamika.hukum_ketiga",
+     "why": "S° naik dengan suhu; standar hanya menetapkan tekanan dan suhu acuan.",
+     "true_version": "S° bergantung pada suhu dan biasanya dikutip pada 298 K.",
+     "misconception": "Kata standar dianggap membuat nilainya tetap pada semua suhu."
+    },
+    {
+     "text": "S° gas H2 pada 298 K bernilai 130,7 J/mol·K, bukan nol.",
+     "truth": true,
+     "atom": "kim.termodinamika.hukum_ketiga",
+     "why": "Pada 298 K ada banyak susunan, sehingga entropi positif."
+    },
+    {
+     "text": "S° unsur dalam bentuk paling stabilnya sama dengan nol pada 298 K, seperti ΔHf°.",
+     "truth": false,
+     "atom": "kim.termodinamika.hukum_ketiga",
+     "why": "Konvensi nol hanya untuk ΔHf°, bukan S°.",
+     "true_version": "S° unsur tidak nol; yang nol hanya pada kristal sempurna 0 K.",
+     "misconception": "S° unsur dianggap nol seperti ΔHf° unsur."
+    }
+   ],
+   "explanation": "S° adalah entropi absolut, bernilai positif untuk zat pada suhu di atas 0 K, dan berubah dengan suhu."
+  },
+  {
+   "id": "kim.termodinamika.hukum_ketiga.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.hukum_ketiga"
+   ],
+   "stem": "Entropi absolut zat dapat ditentukan, sedangkan entalpi absolut tidak, karena...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "entropi dapat diukur langsung dengan termometer pada suhu kamar",
+     "misconception": "Menganggap entropi sebuah besaran yang terbaca langsung."
+    },
+    {
+     "text": "Hukum III memberi acuan nol sehingga entropi dapat dihitung mutlak"
+    },
+    {
+     "text": "entropi unsur pada keadaan standar ditetapkan nol, seperti entalpi pembentukan",
+     "misconception": "Mencampur dengan konvensi ΔHf° unsur = 0."
+    },
+    {
+     "text": "entropi hanya bergantung pada wujud sehingga cukup dicari dari tabel wujud",
+     "misconception": "Menganggap wujud saja menentukan entropi."
+    },
+    {
+     "text": "entropi reaksi selalu dapat diukur langsung dengan kalorimeter",
+     "misconception": "Menganggap kalorimeter mengukur entropi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Titik acuan S = 0 pada 0 K dari Hukum III membuat entropi bisa dihitung secara absolut."
+  },
+  {
+   "id": "kim.termodinamika.ds_reaksi_dari_s.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.ds_reaksi_dari_s"
+   ],
+   "stem": "Diketahui S° (J/mol·K): SO2(g) 248,2; O2(g) 205,1; SO3(g) 256,8. ΔS° reaksi 2SO2(g) + O2(g) → 2SO3(g) adalah...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+187,9 J/K",
+     "misconception": "Mengurangkan produk dari pereaksi (urutan terbalik)."
+    },
+    {
+     "text": "−196,5 J/K",
+     "misconception": "Lupa mengalikan S° dengan koefisien reaksi."
+    },
+    {
+     "text": "+60,3 J/K",
+     "misconception": "Koefisien 2 pada SO2 pereaksi tidak diikutkan."
+    },
+    {
+     "text": "+17,2 J/K",
+     "misconception": "Mengabaikan O2 karena menganggap S° unsur nol."
+    },
+    {
+     "text": "−187,9 J/K"
+    }
+   ],
+   "answer": "E",
+   "explanation": "ΔS° = 2(256,8) − [2(248,2) + 205,1] = 513,6 − 701,5 = −187,9 J/K. Mol gas turun dari 3 menjadi 2, jadi negatif."
+  },
+  {
+   "id": "kim.termodinamika.ds_reaksi_dari_s.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.ds_reaksi_dari_s"
+   ],
+   "stem": "Pada 298 K, S° (J/mol·K): N2(g) = 191,6; H2(g) = 130,7; NH3(g) = {s}. Hitung ΔS° reaksi N2(g) + 3H2(g) → 2NH3(g).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "s": [
+      191,
+      194,
+      1
+     ]
+    },
+    "answer": "2 * s - (191.6 + 3 * 130.7)",
+    "steps": [
+     {
+      "text": "Σ S° produk = 2 × {s}",
+      "expr": "2 * s"
+     },
+     {
+      "text": "Σ S° pereaksi = 191,6 + 3 × 130,7",
+      "expr": "191.6 + 3 * 130.7"
+     },
+     {
+      "text": "ΔS° = Σ S° produk − Σ S° pereaksi",
+      "expr": "2 * s - (191.6 + 3 * 130.7)"
+     }
+    ],
+    "unit": "J/K",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔS° = 2 S°(NH3) − [S°(N2) + 3 S°(H2)]. Hasilnya negatif karena mol gas berkurang."
+  },
+  {
+   "id": "kim.termodinamika.ds_reaksi_dari_s.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.ds_reaksi_dari_s"
+   ],
+   "stem": "Pada 298 K, S° (J/mol·K): CH4(g) = 186,3; O2(g) = 205,1; CO2(g) = 213,8; H2O(l) = 69,9. Hitung perubahan entropi (J/K) pembakaran {x} mol CH4 menurut CH4(g) + 2O2(g) → CO2(g) + 2H2O(l).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      0.5,
+      4,
+      1
+     ]
+    },
+    "answer": "x * (213.8 + 2 * 69.9 - (186.3 + 2 * 205.1))",
+    "steps": [
+     {
+      "text": "Σ S° produk per mol CH4 = 213,8 + 2 × 69,9",
+      "expr": "213.8 + 2 * 69.9"
+     },
+     {
+      "text": "Σ S° pereaksi per mol CH4 = 186,3 + 2 × 205,1",
+      "expr": "186.3 + 2 * 205.1"
+     },
+     {
+      "text": "ΔS = {x} × (Σ S° produk − Σ S° pereaksi)",
+      "expr": "x * (213.8 + 2 * 69.9 - (186.3 + 2 * 205.1))"
+     }
+    ],
+    "unit": "J/K",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔS° per mol CH4 = 353,6 − 596,5 = −242,9 J/K, dikalikan jumlah mol CH4. Negatif karena mol gas turun dari 3 menjadi 1."
+  },
+  {
+   "id": "kim.termodinamika.ds_reaksi_dari_s.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.ds_reaksi_dari_s"
+   ],
+   "stem": "Perhatikan cara menghitung ΔS° reaksi dari entropi standar berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Untuk C(grafit) + O2(g) → CO2(g), ΔS° = 213,8 − 5,7 − 205,1 = +3,0 J/K, kecil karena mol gas tetap.",
+     "truth": true,
+     "atom": "kim.termodinamika.ds_reaksi_dari_s",
+     "why": "Satu mol gas pada kedua sisi, sehingga ΔS° kecil."
+    },
+    {
+     "text": "ΔS° reaksi dihitung dengan mengalikan setiap S° dengan koefisien reaksinya.",
+     "truth": true,
+     "atom": "kim.termodinamika.ds_reaksi_dari_s",
+     "why": "Setiap zat berkontribusi sebanyak mol yang terlibat."
+    },
+    {
+     "text": "ΔS° reaksi = Σ S° pereaksi − Σ S° produk.",
+     "truth": false,
+     "atom": "kim.termodinamika.ds_reaksi_dari_s",
+     "why": "Urutannya produk dikurangi pereaksi.",
+     "true_version": "ΔS° reaksi = Σ S° produk − Σ S° pereaksi.",
+     "misconception": "Urutan pengurangan dibalik."
+    },
+    {
+     "text": "O2 tidak perlu diikutkan karena S° unsur bernilai nol seperti ΔHf° unsur.",
+     "truth": false,
+     "atom": "kim.termodinamika.ds_reaksi_dari_s",
+     "why": "S° unsur tidak nol (O2: 205,1 J/mol·K).",
+     "true_version": "Semua zat, termasuk unsur, diikutkan karena S° unsur tidak nol.",
+     "misconception": "S° unsur dianggap nol."
+    }
+   ],
+   "explanation": "ΔS° = Σ S°(produk) − Σ S°(pereaksi) dengan koefisien; unsur tetap diikutkan."
+  },
+  {
+   "id": "kim.termodinamika.ds_lingkungan.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.ds_lingkungan"
+   ],
+   "stem": "Suatu reaksi pada tekanan tetap melepas kalor sebesar {h} kJ ke lingkungan pada suhu {T} K. Berapa perubahan entropi lingkungan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "h": [
+      50,
+      200,
+      0
+     ],
+     "T": [
+      298,
+      400,
+      0
+     ]
+    },
+    "answer": "h * 1000 / T",
+    "steps": [
+     {
+      "text": "ΔH sistem = −{h} kJ = −{h} × 1000 J",
+      "expr": "-h * 1000"
+     },
+     {
+      "text": "ΔS lingkungan = −ΔH / T = {h} × 1000 / {T}",
+      "expr": "h * 1000 / T"
+     }
+    ],
+    "unit": "J K⁻¹",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔS lingkungan = −ΔH sistem / T. Kalor dilepas sistem sehingga ΔH negatif dan ΔS lingkungan positif. Ingat mengubah kJ menjadi J sebelum dibagi T."
+  },
+  {
+   "id": "kim.termodinamika.ds_lingkungan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.ds_lingkungan"
+   ],
+   "stem": "Suatu reaksi pada 300 K dan tekanan tetap memiliki ΔH sistem = +40 kJ. Berapa ΔS lingkungan?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+133 J K⁻¹",
+     "misconception": "Tanda ΔS lingkungan dianggap sama dengan tanda ΔH; padahal lingkungan kehilangan kalor pada reaksi endoterm."
+    },
+    {
+     "text": "−133 J K⁻¹"
+    },
+    {
+     "text": "−0,133 J K⁻¹",
+     "misconception": "Tidak mengubah kJ menjadi J sehingga angka 0,133 kJ K⁻¹ ditulis dengan satuan J K⁻¹."
+    },
+    {
+     "text": "−1,2 × 10⁷ J K⁻¹",
+     "misconception": "Mengalikan ΔH dengan T, bukan membaginya."
+    },
+    {
+     "text": "−40 J K⁻¹",
+     "misconception": "Menganggap ΔS lingkungan sama dengan ΔH tanpa dibagi T."
+    }
+   ],
+   "answer": "B",
+   "explanation": "ΔS lingkungan = −ΔH/T = −40.000 J / 300 K = −133 J K⁻¹. Reaksi endoterm mengambil kalor dari lingkungan sehingga entropi lingkungan turun."
+  },
+  {
+   "id": "kim.termodinamika.ds_lingkungan.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.ds_lingkungan"
+   ],
+   "stem": "Perhatikan reaksi pada tekanan dan suhu tetap serta hubungan ΔS lingkungan = −ΔH sistem / T. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi eksoterm yang sama menaikkan entropi lingkungan lebih kecil pada 250 K daripada pada 500 K.",
+     "truth": false,
+     "atom": "kim.termodinamika.ds_lingkungan",
+     "why": "Suhu berada di penyebut, jadi kenaikan entropi lingkungan lebih besar pada suhu lebih rendah.",
+     "true_version": "Reaksi eksoterm yang sama menaikkan entropi lingkungan lebih besar pada 250 K daripada pada 500 K.",
+     "misconception": "Suhu tinggi dianggap selalu menghasilkan entropi lebih besar, padahal T membagi ΔH."
+    },
+    {
+     "text": "Untuk menghitung ΔS lingkungan dalam J K⁻¹, nilai ΔH boleh langsung dipakai dalam kJ.",
+     "truth": false,
+     "atom": "kim.termodinamika.ds_lingkungan",
+     "why": "ΔH harus dalam joule agar satuan hasilnya J K⁻¹; kJ membuat nilai 1000 kali terlalu kecil.",
+     "true_version": "Untuk menghitung ΔS lingkungan dalam J K⁻¹, ΔH harus diubah dari kJ menjadi J lebih dulu.",
+     "misconception": "Satuan kJ dan J dianggap tidak mempengaruhi hasil."
+    },
+    {
+     "text": "Reaksi yang melepas kalor 100 kJ pada 500 K menaikkan entropi lingkungan sebesar 200 J K⁻¹.",
+     "truth": true,
+     "atom": "kim.termodinamika.ds_lingkungan",
+     "why": "100.000 J / 500 K = 200 J K⁻¹, bertanda positif karena lingkungan menerima kalor."
+    },
+    {
+     "text": "Reaksi endoterm pada tekanan tetap memiliki ΔS lingkungan negatif.",
+     "truth": true,
+     "atom": "kim.termodinamika.ds_lingkungan",
+     "why": "Sistem menyerap kalor dari lingkungan (ΔH > 0), sehingga −ΔH/T bernilai negatif."
+    }
+   ],
+   "explanation": "Entropi lingkungan ditentukan oleh kalor yang diterimanya (−ΔH sistem) dibagi suhu mutlak, dengan satuan yang konsisten."
+  },
+  {
+   "id": "kim.termodinamika.ds_perubahan_fasa.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.ds_perubahan_fasa"
+   ],
+   "stem": "Suatu zat padat meleleh pada {T} K dengan entalpi peleburan {h} kJ mol⁻¹. Berapa ΔS peleburan zat itu?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "h": [
+      3,
+      20,
+      1
+     ],
+     "T": [
+      200,
+      500,
+      0
+     ]
+    },
+    "answer": "h * 1000 / T",
+    "steps": [
+     {
+      "text": "ΔH peleburan = {h} kJ mol⁻¹ = {h} × 1000 J mol⁻¹",
+      "expr": "h * 1000"
+     },
+     {
+      "text": "ΔS = ΔH / T = {h} × 1000 / {T}",
+      "expr": "h * 1000 / T"
+     }
+    ],
+    "unit": "J mol⁻¹ K⁻¹",
+    "tolerance": 0.01
+   },
+   "explanation": "Di titik leleh fasa padat dan cair setimbang, sehingga ΔS = ΔH_fus / T_leleh. ΔH harus dalam J agar hasil dalam J mol⁻¹ K⁻¹."
+  },
+  {
+   "id": "kim.termodinamika.ds_perubahan_fasa.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.ds_perubahan_fasa"
+   ],
+   "stem": "Sebanyak {n} mol air diuapkan pada titik didih normalnya, 373,15 K, dengan ΔH penguapan = 40,7 kJ mol⁻¹. Berapa perubahan entropi sistem?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.5,
+      5,
+      1
+     ]
+    },
+    "answer": "n * 40.7 * 1000 / 373.15",
+    "steps": [
+     {
+      "text": "Kalor penguapan = {n} × 40,7 kJ = {n} × 40,7 × 1000 J",
+      "expr": "n * 40.7 * 1000"
+     },
+     {
+      "text": "ΔS = ΔH / T = (kalor penguapan) / 373,15",
+      "expr": "n * 40.7 * 1000 / 373.15"
+     }
+    ],
+    "unit": "J K⁻¹",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔS = n × ΔH_vap / T_didih. Untuk 1 mol air nilainya sekitar 109 J K⁻¹, lalu dikalikan jumlah mol."
+  },
+  {
+   "id": "kim.termodinamika.ds_perubahan_fasa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.ds_perubahan_fasa"
+   ],
+   "stem": "Es melebur pada 0 °C dan 1 atm dengan ΔH_fus = 6,01 kJ mol⁻¹. Berapa ΔS peleburan 1 mol es pada kondisi ini?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+20,2 J mol⁻¹ K⁻¹",
+     "misconception": "Memakai suhu kamar (298 K) padahal rumus harus memakai suhu titik transisi."
+    },
+    {
+     "text": "+22,0 J mol⁻¹ K⁻¹"
+    },
+    {
+     "text": "−22,0 J mol⁻¹ K⁻¹",
+     "misconception": "Mengira peleburan membuat susunan lebih teratur sehingga entropi turun."
+    },
+    {
+     "text": "+6,01 × 10³ J mol⁻¹ K⁻¹",
+     "misconception": "Memakai nilai ΔH dalam joule sebagai ΔS tanpa dibagi T."
+    },
+    {
+     "text": "+2,2 × 10⁻² J mol⁻¹ K⁻¹",
+     "misconception": "Membagi ΔH dalam kJ dengan T lalu menganggapnya joule, sehingga nilai 1000 kali terlalu kecil."
+    }
+   ],
+   "answer": "B",
+   "explanation": "T leleh = 273,15 K, jadi ΔS = 6010 J mol⁻¹ / 273,15 K ≈ +22,0 J mol⁻¹ K⁻¹. Tanda positif karena cairan lebih tak teratur daripada padatan."
+  },
+  {
+   "id": "kim.termodinamika.ds_perubahan_fasa.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.ds_perubahan_fasa"
+   ],
+   "stem": "Perhatikan perubahan wujud air dengan ΔH_fus = 6,01 kJ mol⁻¹ (273,15 K) dan ΔH_vap = 40,7 kJ mol⁻¹ (373,15 K). Tentukan B atau S.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada titik didih normal, ΔS penguapan = ΔH_vap / T_didih karena fasa cair dan gas setimbang.",
+     "truth": true,
+     "atom": "kim.termodinamika.ds_perubahan_fasa",
+     "why": "Pada kesetimbangan ΔG = 0 sehingga ΔH = TΔS."
+    },
+    {
+     "text": "ΔS penguapan air pada 25 °C dapat dihitung dengan ΔH_vap / 298 K karena rumus itu berlaku pada suhu mana pun.",
+     "truth": false,
+     "atom": "kim.termodinamika.ds_perubahan_fasa",
+     "why": "Rumus ΔS = ΔH/T hanya berlaku pada titik transisi, ketika kedua fasa setimbang.",
+     "true_version": "Rumus ΔS = ΔH/T hanya berlaku pada titik transisi (mis. 373,15 K pada 1 atm), bukan pada suhu sembarang.",
+     "misconception": "Rumus ΔS = ΔH/T dianggap berlaku di semua suhu."
+    },
+    {
+     "text": "ΔS penguapan 1 mol air (sekitar 109 J K⁻¹) jauh lebih besar daripada ΔS peleburan 1 mol es (sekitar 22 J K⁻¹).",
+     "truth": true,
+     "atom": "kim.termodinamika.ds_perubahan_fasa",
+     "why": "Perubahan cair ke gas menambah ketidakteraturan jauh lebih banyak daripada padat ke cair."
+    },
+    {
+     "text": "Pembekuan air pada 273,15 K memiliki ΔS sistem sekitar −22 J mol⁻¹ K⁻¹.",
+     "truth": true,
+     "atom": "kim.termodinamika.ds_perubahan_fasa",
+     "why": "Pembekuan adalah kebalikan peleburan, nilainya sama besar dengan tanda berlawanan."
+    }
+   ],
+   "explanation": "Di titik transisi ΔS = ΔH/T. Penguapan memberi ΔS lebih besar daripada peleburan, dan proses kebalikannya bertanda negatif."
+  },
+  {
+   "id": "kim.termodinamika.energi_gibbs.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.energi_gibbs"
+   ],
+   "stem": "Pada suhu dan tekanan tetap, kriteria sebuah proses berlangsung spontan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔG > 0",
+     "misconception": "Tanda kriteria dibalik."
+    },
+    {
+     "text": "ΔS sistem > 0",
+     "misconception": "Hanya melihat entropi sistem dan mengabaikan kalor yang berpindah ke lingkungan."
+    },
+    {
+     "text": "ΔH < 0",
+     "misconception": "Hanya melihat sisi energi (eksoterm) dan mengabaikan entropi."
+    },
+    {
+     "text": "ΔG = 0",
+     "misconception": "Menyamakan spontan dengan kesetimbangan."
+    },
+    {
+     "text": "ΔG < 0"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pada T dan P tetap proses spontan bila ΔG < 0, yang ekuivalen dengan ΔS semesta > 0. ΔG = 0 adalah kesetimbangan."
+  },
+  {
+   "id": "kim.termodinamika.energi_gibbs.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.energi_gibbs"
+   ],
+   "stem": "Suatu reaksi pada suhu dan tekanan tetap memiliki ΔG = 0. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "reaksi berhenti karena energinya telah habis",
+     "misconception": "Mengira ΔG = 0 berarti energi habis, padahal sistem berada dalam kesetimbangan."
+    },
+    {
+     "text": "reaksi spontan ke arah produk sampai pereaksi habis",
+     "misconception": "Mengira ΔG = 0 sama dengan spontan penuh."
+    },
+    {
+     "text": "sistem berada dalam kesetimbangan"
+    },
+    {
+     "text": "reaksi tidak dapat terjadi sama sekali",
+     "misconception": "Mengira ΔG = 0 sama dengan tidak spontan."
+    },
+    {
+     "text": "reaksi spontan tetapi sangat lambat",
+     "misconception": "Mengira ΔG tidak negatif berarti reaksi lambat; ΔG tidak menyatakan laju."
+    }
+   ],
+   "answer": "C",
+   "explanation": "ΔG = 0 berarti ΔS semesta = 0: sistem setimbang, tidak ada kecenderungan netto ke arah produk maupun pereaksi."
+  },
+  {
+   "id": "kim.termodinamika.energi_gibbs.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.energi_gibbs"
+   ],
+   "stem": "Perhatikan energi Gibbs G = H − TS untuk proses pada tekanan dan suhu tetap. Tentukan B atau S.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada tekanan dan suhu tetap, ΔG = −TΔS_semesta, sehingga ΔG < 0 ekuivalen dengan ΔS_semesta > 0.",
+     "truth": true,
+     "atom": "kim.termodinamika.energi_gibbs",
+     "why": "Mengalikan ΔS_semesta = ΔS_sistem − ΔH/T dengan −T memberi ΔG = ΔH − TΔS_sistem."
+    },
+    {
+     "text": "Reaksi dengan ΔG negatif pasti berlangsung cepat.",
+     "truth": false,
+     "atom": "kim.termodinamika.energi_gibbs",
+     "why": "ΔG hanya menyatakan arah spontan, bukan laju; laju ditentukan energi aktivasi.",
+     "true_version": "Reaksi dengan ΔG negatif berpotensi spontan, tetapi lajunya bisa sangat lambat.",
+     "misconception": "Spontan dianggap sama dengan cepat."
+    },
+    {
+     "text": "Reaksi dengan ΔH positif tidak mungkin memiliki ΔG negatif.",
+     "truth": false,
+     "atom": "kim.termodinamika.energi_gibbs",
+     "why": "Bila TΔS lebih besar daripada ΔH (ΔS positif, T cukup tinggi), ΔG tetap negatif.",
+     "true_version": "Reaksi dengan ΔH positif tetap dapat memiliki ΔG negatif bila ΔS positif dan suhu cukup tinggi.",
+     "misconception": "Hanya reaksi eksoterm yang dianggap bisa spontan."
+    },
+    {
+     "text": "Pada tekanan dan suhu tetap, ΔG < 0 berarti entropi sistem pasti bertambah.",
+     "truth": false,
+     "atom": "kim.termodinamika.energi_gibbs",
+     "why": "Yang harus naik adalah entropi semesta; ΔS sistem bisa negatif bila reaksi cukup eksoterm.",
+     "true_version": "ΔG < 0 berarti entropi semesta bertambah; entropi sistem sendiri bisa turun bila reaksi cukup eksoterm.",
+     "misconception": "ΔG < 0 dianggap sama dengan ΔS sistem > 0."
+    }
+   ],
+   "explanation": "Energi Gibbs menggabungkan ΔH dan ΔS sistem dan menjadi kriteria spontan pada T dan P tetap, tanpa informasi tentang laju."
+  },
+  {
+   "id": "kim.termodinamika.energi_gibbs.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.energi_gibbs"
+   ],
+   "stem": "Pada suhu dan tekanan tetap, hubungan yang benar antara ΔG sistem dan ΔS semesta adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔG = TΔS_semesta",
+     "misconception": "Tanda minus hilang, sehingga ΔG positif untuk proses spontan."
+    },
+    {
+     "text": "ΔG = −ΔS_semesta / T",
+     "misconception": "T dibagi, bukan dikalikan."
+    },
+    {
+     "text": "ΔG = ΔS_semesta − ΔH / T",
+     "misconception": "Mencampur rumus ΔS_semesta dengan ΔG."
+    },
+    {
+     "text": "ΔG = −TΔS_semesta"
+    },
+    {
+     "text": "ΔG = ΔH + TΔS_sistem",
+     "misconception": "Tanda TΔS salah; seharusnya dikurangkan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ΔS_semesta = ΔS_sistem − ΔH/T. Dikalikan −T menjadi −TΔS_semesta = ΔH − TΔS_sistem = ΔG."
+  },
+  {
+   "id": "kim.termodinamika.dg_dari_dh_ds.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.dg_dari_dh_ds"
+   ],
+   "stem": "Suatu reaksi memiliki ΔH° = −{h} kJ dan ΔS° = −{s} J K⁻¹. Berapa ΔG° reaksi pada {T} K?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "h": [
+      150,
+      300,
+      0
+     ],
+     "s": [
+      100,
+      250,
+      0
+     ],
+     "T": [
+      298,
+      350,
+      0
+     ]
+    },
+    "answer": "-h - (-s * T / 1000)",
+    "steps": [
+     {
+      "text": "ΔS° = −{s} J K⁻¹ = −{s} / 1000 kJ K⁻¹",
+      "expr": "-s / 1000"
+     },
+     {
+      "text": "TΔS° = {T} × (−{s} / 1000) kJ",
+      "expr": "T * (-s / 1000)"
+     },
+     {
+      "text": "ΔG° = ΔH° − TΔS° = −{h} − TΔS°",
+      "expr": "-h - T * (-s / 1000)"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔG° = ΔH° − TΔS° dengan ΔS° diubah ke kJ K⁻¹. Karena ΔS° negatif, suku −TΔS° bernilai positif dan mengurangi besarnya ΔG° negatif."
+  },
+  {
+   "id": "kim.termodinamika.dg_dari_dh_ds.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.dg_dari_dh_ds"
+   ],
+   "stem": "Penguraian suatu karbonat bersifat endoterm dengan ΔH° = +{h} kJ dan ΔS° = +{s} J K⁻¹. Berapa ΔG° pada {T} K?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "h": [
+      100,
+      200,
+      0
+     ],
+     "s": [
+      150,
+      200,
+      0
+     ],
+     "T": [
+      298,
+      400,
+      0
+     ]
+    },
+    "answer": "h - T * s / 1000",
+    "steps": [
+     {
+      "text": "ΔS° = {s} J K⁻¹ = {s} / 1000 kJ K⁻¹",
+      "expr": "s / 1000"
+     },
+     {
+      "text": "TΔS° = {T} × {s} / 1000 kJ",
+      "expr": "T * s / 1000"
+     },
+     {
+      "text": "ΔG° = ΔH° − TΔS° = {h} − TΔS°",
+      "expr": "h - T * s / 1000"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔG° = ΔH° − TΔS°. Pada suhu rendah suku TΔS° masih lebih kecil daripada ΔH° sehingga ΔG° positif (tidak spontan)."
+  },
+  {
+   "id": "kim.termodinamika.dg_dari_dh_ds.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.dg_dari_dh_ds"
+   ],
+   "stem": "Sintesis amonia memiliki ΔH° = −92 kJ dan ΔS° = −199 J K⁻¹ pada 298 K. Berapa ΔG° reaksi ini?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−151 kJ",
+     "misconception": "Menjumlahkan TΔS° dengan ΔH° memakai besar nilai TΔS° (mengabaikan tanda minus ΔS°)."
+    },
+    {
+     "text": "+5,9 × 10⁴ kJ",
+     "misconception": "Tidak menyamakan satuan: ΔS° dalam J dikurangkan langsung dari ΔH° dalam kJ."
+    },
+    {
+     "text": "+107 kJ",
+     "misconception": "Lupa mengalikan ΔS° dengan T."
+    },
+    {
+     "text": "−32,7 kJ"
+    },
+    {
+     "text": "+32,7 kJ",
+     "misconception": "Memakai ΔG° = TΔS° − ΔH°, tanda terbalik."
+    }
+   ],
+   "answer": "D",
+   "explanation": "TΔS° = 298 × (−0,199) = −59,3 kJ; ΔG° = −92 − (−59,3) = −32,7 kJ. Reaksi spontan pada 298 K."
+  },
+  {
+   "id": "kim.termodinamika.dg_dari_dh_ds.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.dg_dari_dh_ds"
+   ],
+   "stem": "Suatu reaksi pada 298 K memiliki ΔH° = −20 kJ dan ΔS° = −100 J K⁻¹. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔG° = −49,8 kJ; spontan",
+     "misconception": "Mengabaikan tanda minus pada ΔS° sehingga TΔS° ditambahkan."
+    },
+    {
+     "text": "ΔG° = −20 kJ; spontan karena ΔH° negatif",
+     "misconception": "Mengira reaksi eksoterm selalu spontan dan mengabaikan suku entropi."
+    },
+    {
+     "text": "ΔG° = +9,8 kJ; tidak spontan"
+    },
+    {
+     "text": "ΔG° = +2,98 × 10⁴ kJ; tidak spontan",
+     "misconception": "Tidak mengubah J menjadi kJ pada ΔS°."
+    },
+    {
+     "text": "ΔG° = +49,8 kJ; tidak spontan",
+     "misconception": "Menghitung TΔS° dengan benar tetapi menjumlahkan besarnya dengan ΔH° (mengabaikan tanda)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "TΔS° = 298 × (−0,100) = −29,8 kJ. ΔG° = −20 − (−29,8) = +9,8 kJ. Walaupun eksoterm, reaksi tidak spontan pada 298 K karena penurunan entropi."
+  },
+  {
+   "id": "kim.termodinamika.empat_kasus_spontan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.empat_kasus_spontan"
+   ],
+   "stem": "Penguraian 2 N₂O(g) → 2 N₂(g) + O₂(g) bersifat eksoterm (ΔH° = −164 kJ) dan jumlah mol gas bertambah dari 2 menjadi 3. Secara termodinamika, reaksi ini ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "spontan pada semua suhu"
+    },
+    {
+     "text": "spontan hanya pada suhu rendah",
+     "misconception": "Mengira reaksi eksoterm hanya spontan pada suhu rendah, padahal ΔS positif membantu pada semua suhu."
+    },
+    {
+     "text": "spontan hanya pada suhu tinggi",
+     "misconception": "Mengira pembentukan gas selalu memerlukan suhu tinggi."
+    },
+    {
+     "text": "tidak spontan pada suhu berapa pun",
+     "misconception": "Mengira reaksi tidak spontan karena N₂O adalah gas stabil di udara (mencampur kinetika dan termodinamika)."
+    },
+    {
+     "text": "spontan hanya pada satu suhu tertentu",
+     "misconception": "Mengira ΔG = 0 pada satu suhu saja yang membuat reaksi berjalan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "ΔH < 0 dan ΔS > 0 (mol gas naik), sehingga ΔG = ΔH − TΔS selalu negatif. Spontan pada semua suhu."
+  },
+  {
+   "id": "kim.termodinamika.empat_kasus_spontan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.empat_kasus_spontan"
+   ],
+   "stem": "Penguraian CaCO₃(s) → CaO(s) + CO₂(g) tidak spontan pada 298 K tetapi spontan pada suhu tinggi. Tanda ΔH° dan ΔS° reaksi tersebut adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔH° negatif dan ΔS° negatif",
+     "misconception": "Membalik arah: kombinasi ini justru spontan pada suhu rendah."
+    },
+    {
+     "text": "ΔH° negatif dan ΔS° positif",
+     "misconception": "Kombinasi ini spontan pada semua suhu, tidak ada kondisi tak spontan."
+    },
+    {
+     "text": "ΔH° positif dan ΔS° negatif",
+     "misconception": "Kombinasi ini tidak spontan pada semua suhu."
+    },
+    {
+     "text": "ΔH° nol dan ΔS° positif",
+     "misconception": "Mengira reaksi hanya digerakkan oleh entropi dan ΔH tidak ikut berperan."
+    },
+    {
+     "text": "ΔH° positif dan ΔS° positif"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Tak spontan pada suhu rendah berarti ΔH > 0 dominan; spontan pada suhu tinggi berarti −TΔS menjadi cukup negatif, jadi ΔS > 0. Kombinasi (+, +)."
+  },
+  {
+   "id": "kim.termodinamika.empat_kasus_spontan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.empat_kasus_spontan"
+   ],
+   "stem": "Air cair membeku spontan di bawah 0 °C tetapi tidak di atas 0 °C pada 1 atm. Penjelasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔH pembekuan berubah dari negatif menjadi positif saat suhu naik",
+     "misconception": "Mengira ΔH berganti tanda terhadap suhu."
+    },
+    {
+     "text": "pembekuan memiliki ΔH < 0 dan ΔS < 0, jadi spontan hanya pada suhu rendah"
+    },
+    {
+     "text": "pada suhu tinggi ΔS sistem pembekuan menjadi positif",
+     "misconception": "Mengira tanda ΔS sistem berubah menurut suhu."
+    },
+    {
+     "text": "pembekuan memiliki ΔH > 0 dan ΔS > 0, jadi hanya spontan pada suhu rendah",
+     "misconception": "Menggabungkan tanda yang salah (+, +) dengan kesimpulan spontan pada suhu rendah."
+    },
+    {
+     "text": "pembekuan memiliki ΔH < 0 dan ΔS > 0, jadi spontan pada semua suhu",
+     "misconception": "Mengira membeku menambah entropi karena molekul diam."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pembekuan melepas kalor (ΔH < 0) dan menurunkan entropi (ΔS < 0). ΔG = ΔH − TΔS negatif hanya bila |ΔH| > T|ΔS|, yaitu di bawah titik beku."
+  },
+  {
+   "id": "kim.termodinamika.empat_kasus_spontan.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.empat_kasus_spontan"
+   ],
+   "stem": "Perhatikan hubungan tanda ΔH, ΔS dan spontanitas menurut ΔG = ΔH − TΔS. Tentukan B atau S.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Menaikkan suhu dapat membuat reaksi dengan ΔH° negatif dan ΔS° positif menjadi tidak spontan.",
+     "truth": false,
+     "atom": "kim.termodinamika.empat_kasus_spontan",
+     "why": "Kedua suku mendukung ΔG negatif sehingga reaksi tetap spontan pada semua suhu.",
+     "true_version": "Reaksi dengan ΔH° negatif dan ΔS° positif tetap spontan pada semua suhu.",
+     "misconception": "Kenaikan suhu dianggap selalu merusak kespontanan reaksi eksoterm."
+    },
+    {
+     "text": "Reaksi dengan ΔH° positif dan ΔS° negatif tidak spontan pada suhu berapa pun.",
+     "truth": true,
+     "atom": "kim.termodinamika.empat_kasus_spontan",
+     "why": "ΔH positif dan −TΔS positif, sehingga ΔG selalu positif."
+    },
+    {
+     "text": "Reaksi dengan ΔH° positif dan ΔS° positif dapat menjadi spontan bila suhu cukup tinggi sehingga TΔS° melebihi ΔH°.",
+     "truth": true,
+     "atom": "kim.termodinamika.empat_kasus_spontan",
+     "why": "ΔG = ΔH − TΔS menjadi negatif bila TΔS > ΔH."
+    },
+    {
+     "text": "Reaksi dengan ΔH° negatif dan ΔS° negatif spontan pada suhu tinggi karena reaksi eksoterm.",
+     "truth": false,
+     "atom": "kim.termodinamika.empat_kasus_spontan",
+     "why": "Pada suhu tinggi suku −TΔS bernilai positif besar dan mengalahkan ΔH negatif; reaksi spontan pada suhu rendah.",
+     "true_version": "Reaksi dengan ΔH° negatif dan ΔS° negatif spontan pada suhu rendah.",
+     "misconception": "Suhu tinggi dianggap selalu memudahkan reaksi berlangsung."
+    }
+   ],
+   "explanation": "Tanda ΔH dan ΔS menentukan apakah spontanitas bergantung pada suhu: (−,+) selalu, (+,−) tidak pernah, (−,−) suhu rendah, (+,+) suhu tinggi."
+  },
+  {
+   "id": "kim.termodinamika.suhu_peralihan.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.suhu_peralihan"
+   ],
+   "stem": "Suatu reaksi memiliki ΔH° = +{h} kJ dan ΔS° = +{s} J K⁻¹ (anggap tidak berubah terhadap suhu). Pada suhu minimum berapa reaksi mulai spontan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "h": [
+      50,
+      200,
+      0
+     ],
+     "s": [
+      80,
+      200,
+      0
+     ]
+    },
+    "answer": "h * 1000 / s",
+    "steps": [
+     {
+      "text": "ΔH° = +{h} kJ = {h} × 1000 J",
+      "expr": "h * 1000"
+     },
+     {
+      "text": "ΔG° = 0 saat T = ΔH° / ΔS° = {h} × 1000 / {s}",
+      "expr": "h * 1000 / s"
+     }
+    ],
+    "unit": "K",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔG° = ΔH° − TΔS° = 0 memberi T = ΔH°/ΔS°. Karena ΔH dan ΔS sama-sama positif, reaksi spontan di atas suhu ini."
+  },
+  {
+   "id": "kim.termodinamika.suhu_peralihan.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.suhu_peralihan"
+   ],
+   "stem": "Penguraian suatu oksida logam memiliki ΔH° = +{h} kJ dan ΔS° = +{s} J K⁻¹. Pada suhu minimum berapa dalam °C reaksi mulai spontan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "h": [
+      100,
+      200,
+      0
+     ],
+     "s": [
+      100,
+      180,
+      0
+     ]
+    },
+    "answer": "h * 1000 / s - 273.15",
+    "steps": [
+     {
+      "text": "T = ΔH° / ΔS° = {h} × 1000 / {s} (dalam K)",
+      "expr": "h * 1000 / s"
+     },
+     {
+      "text": "Suhu dalam °C = T − 273,15",
+      "expr": "h * 1000 / s - 273.15"
+     }
+    ],
+    "unit": "°C",
+    "tolerance": 0.01
+   },
+   "explanation": "T peralihan = ΔH°/ΔS° dalam kelvin, lalu dikurangi 273,15 untuk mendapat °C."
+  },
+  {
+   "id": "kim.termodinamika.suhu_peralihan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.suhu_peralihan"
+   ],
+   "stem": "Penguraian CaCO₃ memiliki ΔH° = +178 kJ dan ΔS° = +161 J K⁻¹. Suhu minimum agar penguraian spontan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,11 K",
+     "misconception": "Tidak mengubah kJ menjadi J sebelum membagi."
+    },
+    {
+     "text": "9,0 × 10⁻⁴ K",
+     "misconception": "Membalik pembagian: ΔS° dibagi ΔH°."
+    },
+    {
+     "text": "1,11 × 10³ K"
+    },
+    {
+     "text": "8,3 × 10² K",
+     "misconception": "Mengurangi 273 dari hasil yang sudah dalam kelvin."
+    },
+    {
+     "text": "1,11 × 10³ °C",
+     "misconception": "Menganggap hasil kelvin sebagai °C."
+    }
+   ],
+   "answer": "C",
+   "explanation": "T = 178.000 J / 161 J K⁻¹ ≈ 1.106 K, atau sekitar 833 °C. Di atas suhu ini ΔG° negatif."
+  },
+  {
+   "id": "kim.termodinamika.suhu_peralihan.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.suhu_peralihan"
+   ],
+   "stem": "Perhatikan suhu peralihan T = ΔH / ΔS untuk reaksi dengan ΔG = ΔH − TΔS. Tentukan B atau S.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi dengan ΔH° = +60 kJ dan ΔS° = +200 J K⁻¹ memiliki suhu peralihan 0,3 K.",
+     "truth": false,
+     "atom": "kim.termodinamika.suhu_peralihan",
+     "why": "60.000 J / 200 J K⁻¹ = 300 K; kJ harus diubah ke J terlebih dulu.",
+     "true_version": "Reaksi dengan ΔH° = +60 kJ dan ΔS° = +200 J K⁻¹ memiliki suhu peralihan 300 K.",
+     "misconception": "Satuan kJ dan J tidak disamakan."
+    },
+    {
+     "text": "Reaksi dengan ΔH° = −50 kJ dan ΔS° = −100 J K⁻¹ memiliki suhu peralihan 500 K dan spontan di bawah suhu itu.",
+     "truth": true,
+     "atom": "kim.termodinamika.suhu_peralihan",
+     "why": "T = −50.000 / −100 = 500 K; kombinasi (−,−) spontan pada suhu rendah."
+    },
+    {
+     "text": "Pada suhu T = ΔH/ΔS, ΔG° = 0 dan reaksi berada dalam kesetimbangan.",
+     "truth": true,
+     "atom": "kim.termodinamika.suhu_peralihan",
+     "why": "Menyamakan ΔH − TΔS = 0 memberi T = ΔH/ΔS."
+    },
+    {
+     "text": "Reaksi dengan ΔH° negatif dan ΔS° positif memiliki suhu peralihan positif; di bawah suhu itu reaksi tidak spontan.",
+     "truth": false,
+     "atom": "kim.termodinamika.suhu_peralihan",
+     "why": "Pada kombinasi (−,+) T = ΔH/ΔS bernilai negatif, tidak bermakna; reaksi spontan pada semua suhu.",
+     "true_version": "Reaksi dengan ΔH° negatif dan ΔS° positif tidak memiliki suhu peralihan bermakna karena spontan pada semua suhu.",
+     "misconception": "Setiap reaksi dianggap punya suhu peralihan positif."
+    }
+   ],
+   "explanation": "T = ΔH/ΔS hanya bermakna bila ΔH dan ΔS bertanda sama; arah spontan bergantung pada tandanya, dan satuan harus disamakan."
+  },
+  {
+   "id": "kim.termodinamika.dg_dari_dgf.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.dg_dari_dgf"
+   ],
+   "stem": "Untuk reaksi 2 NO(g) + O₂(g) → 2 NO₂(g), ΔGf° NO = +{a} kJ mol⁻¹, ΔGf° NO₂ = +{b} kJ mol⁻¹, dan ΔGf° O₂ = 0. Berapa ΔG° reaksi?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      80,
+      90,
+      1
+     ],
+     "b": [
+      50,
+      53,
+      1
+     ]
+    },
+    "answer": "2 * b - (2 * a + 0)",
+    "steps": [
+     {
+      "text": "Σ ΔGf° produk = 2 × {b}",
+      "expr": "2 * b"
+     },
+     {
+      "text": "Σ ΔGf° pereaksi = 2 × {a} + 0",
+      "expr": "2 * a"
+     },
+     {
+      "text": "ΔG° = produk − pereaksi",
+      "expr": "2 * b - 2 * a"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔG° = Σ n ΔGf°(produk) − Σ n ΔGf°(pereaksi). O₂ unsur sehingga ΔGf° = 0, dan koefisien 2 mengalikan tiap nilai."
+  },
+  {
+   "id": "kim.termodinamika.dg_dari_dgf.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.dg_dari_dgf"
+   ],
+   "stem": "Berapa ΔG° penguraian {n} mol CaCO₃(s) menjadi CaO(s) dan CO₂(g)? Data ΔGf° (kJ mol⁻¹): CaCO₃ = −1.128,8; CaO = −603,3; CO₂ = −394,4.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.5,
+      4,
+      1
+     ]
+    },
+    "answer": "n * ((-603.3) + (-394.4) - (-1128.8))",
+    "steps": [
+     {
+      "text": "ΔG° per mol = ΔGf°(CaO) + ΔGf°(CO₂) − ΔGf°(CaCO₃) = −603,3 − 394,4 + 1.128,8",
+      "expr": "-603.3 - 394.4 + 1128.8"
+     },
+     {
+      "text": "ΔG° untuk {n} mol = {n} × ΔG° per mol",
+      "expr": "n * (-603.3 - 394.4 + 1128.8)"
+     }
+    ],
+    "unit": "kJ",
+    "tolerance": 0.01
+   },
+   "explanation": "Per mol CaCO₃, ΔG° = +131,1 kJ (tidak spontan pada 298 K); dikalikan jumlah mol."
+  },
+  {
+   "id": "kim.termodinamika.dg_dari_dgf.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.dg_dari_dgf"
+   ],
+   "stem": "Berapa ΔG° reaksi C(grafit) + O₂(g) → CO₂(g) bila ΔGf° CO₂ = −394,4 kJ mol⁻¹?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+394,4 kJ",
+     "misconception": "Mengurangkan produk dari pereaksi (urutan terbalik)."
+    },
+    {
+     "text": "0 kJ",
+     "misconception": "Mengira reaksi dari unsur-unsur selalu memiliki ΔG° nol."
+    },
+    {
+     "text": "−788,8 kJ",
+     "misconception": "Menghitung nilai CO₂ dua kali karena ada dua atom O."
+    },
+    {
+     "text": "−197,2 kJ",
+     "misconception": "Membagi nilai CO₂ dengan 2 karena O₂ memiliki 2 atom."
+    },
+    {
+     "text": "−394,4 kJ"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pereaksi adalah unsur dalam bentuk standar (ΔGf° = 0), jadi ΔG° = 1 × (−394,4) − 0 = −394,4 kJ."
+  },
+  {
+   "id": "kim.termodinamika.dg_dari_dgf.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.dg_dari_dgf"
+   ],
+   "stem": "Untuk reaksi CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(g), ΔGf° (kJ mol⁻¹): CH₄ = −50,7; CO₂ = −394,4; H₂O(g) = −228,6. Berapa ΔG° reaksi?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−572,3 kJ",
+     "misconception": "Tidak mengalikan ΔGf° H₂O dengan koefisien 2."
+    },
+    {
+     "text": "−851,6 kJ",
+     "misconception": "Mengabaikan ΔGf° CH₄ (menganggap senyawa pereaksi nol)."
+    },
+    {
+     "text": "+800,9 kJ",
+     "misconception": "Memakai pereaksi dikurangi produk."
+    },
+    {
+     "text": "−902,3 kJ",
+     "misconception": "Menambahkan ΔGf° CH₄ ke produk, bukan mengurangkannya."
+    },
+    {
+     "text": "−800,9 kJ"
+    }
+   ],
+   "answer": "E",
+   "explanation": "ΔG° = [−394,4 + 2(−228,6)] − [−50,7 + 2(0)] = −851,6 + 50,7 = −800,9 kJ."
+  },
+  {
+   "id": "kim.termodinamika.dg_dari_dgf.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.dg_dari_dgf"
+   ],
+   "stem": "Perhatikan energi Gibbs pembentukan standar ΔGf° dan perhitungan ΔG° reaksi. Tentukan B atau S.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Senyawa dengan ΔGf° positif, seperti NO(g), tidak dapat dibuat dari unsur-unsurnya.",
+     "truth": false,
+     "atom": "kim.termodinamika.dg_dari_dgf",
+     "why": "ΔGf° positif hanya berarti pembentukan tidak spontan pada keadaan standar; senyawa itu tetap dapat dibuat (mis. pada suhu tinggi).",
+     "true_version": "ΔGf° positif berarti pembentukan dari unsur tidak spontan pada keadaan standar, tetapi senyawa itu tetap dapat dibuat pada kondisi lain.",
+     "misconception": "Tidak spontan dianggap sama dengan mustahil."
+    },
+    {
+     "text": "Bila persamaan reaksi dikalikan 2, ΔG° reaksi juga menjadi dua kali lipat.",
+     "truth": true,
+     "atom": "kim.termodinamika.dg_dari_dgf",
+     "why": "ΔG° dihitung dengan koefisien stoikiometri sebagai pengali."
+    },
+    {
+     "text": "ΔGf° C(intan) bernilai nol karena intan adalah unsur karbon.",
+     "truth": false,
+     "atom": "kim.termodinamika.dg_dari_dgf",
+     "why": "Hanya bentuk paling stabil (grafit) yang nol; intan memiliki ΔGf° sekitar +2,9 kJ mol⁻¹.",
+     "true_version": "ΔGf° C(grafit) = 0, sedangkan C(intan) bernilai sekitar +2,9 kJ mol⁻¹.",
+     "misconception": "Semua alotrop suatu unsur dianggap bernilai nol."
+    },
+    {
+     "text": "ΔGf° unsur dalam bentuk paling stabilnya pada keadaan standar, seperti O₂(g) dan C grafit, bernilai nol.",
+     "truth": true,
+     "atom": "kim.termodinamika.dg_dari_dgf",
+     "why": "Pembentukan unsur dari dirinya sendiri tidak mengubah energi."
+    }
+   ],
+   "explanation": "ΔG° reaksi dihitung dari ΔGf° produk dikurangi pereaksi dengan koefisien; unsur stabil bernilai nol."
+  },
+  {
+   "id": "kim.termodinamika.titik_didih_dari_dh_ds.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.titik_didih_dari_dh_ds"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang titik didih normal dan ΔHvap serta ΔSvap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Titik didih normal dihitung dengan Tb = ΔHvap × ΔSvap.",
+     "truth": false,
+     "atom": "kim.termodinamika.titik_didih_dari_dh_ds",
+     "why": "Dari 0 = ΔH − TΔS didapat T = ΔH / ΔS, hasil bagi, bukan hasil kali.",
+     "true_version": "Titik didih normal dihitung dengan Tb = ΔHvap / ΔSvap.",
+     "misconception": "Suhu didih adalah perkalian entalpi dan entropi penguapan."
+    },
+    {
+     "text": "Untuk ΔSvap yang sama, zat dengan ΔHvap lebih besar memiliki titik didih normal lebih tinggi.",
+     "truth": true,
+     "atom": "kim.termodinamika.titik_didih_dari_dh_ds",
+     "why": "Tb sebanding dengan ΔHvap bila ΔSvap tetap."
+    },
+    {
+     "text": "Jika ΔHvap = 40,0 kJ/mol dan ΔSvap = 100 J/(mol K), maka Tb = 0,40 K.",
+     "truth": false,
+     "atom": "kim.termodinamika.titik_didih_dari_dh_ds",
+     "why": "ΔHvap harus diubah ke J/mol (40.000) sebelum dibagi 100, sehingga Tb = 400 K.",
+     "true_version": "Tb = 40.000 J/mol dibagi 100 J/(mol K) = 400 K.",
+     "misconception": "Angka kJ dan J boleh dibagi langsung tanpa penyamaan satuan."
+    },
+    {
+     "text": "Pada titik didih normal, ΔG penguapan sama dengan nol.",
+     "truth": true,
+     "atom": "kim.termodinamika.titik_didih_dari_dh_ds",
+     "why": "Cair dan uap berada dalam kesetimbangan, jadi tidak ada kecenderungan berpindah ke arah mana pun (ΔG = 0)."
+    }
+   ],
+   "explanation": "Titik didih normal adalah suhu saat ΔG penguapan = 0, sehingga Tb = ΔHvap / ΔSvap. Perhatikan satuan kJ dan J."
+  },
+  {
+   "id": "kim.termodinamika.titik_didih_dari_dh_ds.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.titik_didih_dari_dh_ds"
+   ],
+   "stem": "Suatu cairan memiliki ΔHvap = 29,0 kJ/mol dan ΔSvap = 88 J/(mol K). Titik didih normalnya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "56,4 °C"
+    },
+    {
+     "text": "329,5 °C",
+     "misconception": "Hasil perhitungan dalam kelvin langsung dibaca sebagai °C."
+    },
+    {
+     "text": "−272,8 °C",
+     "misconception": "ΔHvap dibagi ΔSvap tanpa mengubah kJ menjadi J, lalu hasil 0,33 dikurangi 273."
+    },
+    {
+     "text": "602,7 °C",
+     "misconception": "Hasil kelvin ditambah 273 untuk mendapat °C, padahal harus dikurangi."
+    },
+    {
+     "text": "−270,1 °C",
+     "misconception": "Perbandingan dibalik (ΔSvap / ΔHvap dengan angka 88/29) dan dianggap sebagai suhu dalam kelvin."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tb = 29.000 / 88 = 329,5 K. Dalam °C: 329,5 − 273,15 = 56,4 °C."
+  },
+  {
+   "id": "kim.termodinamika.titik_didih_dari_dh_ds.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.titik_didih_dari_dh_ds"
+   ],
+   "stem": "Alasan penurunan rumus Tb = ΔHvap / ΔSvap adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔHvap sama dengan nol pada titik didih, sehingga ΔG = −TΔS",
+     "misconception": "Entalpi penguapan dianggap hilang pada titik didih."
+    },
+    {
+     "text": "penguapan paling spontan pada titik didih, sehingga ΔG paling negatif",
+     "misconception": "Spontanitas terbesar terjadi tepat di titik didih."
+    },
+    {
+     "text": "cair dan uap setimbang, sehingga ΔG = ΔH − TΔS = 0"
+    },
+    {
+     "text": "ΔS lingkungan sama dengan nol pada titik didih, sehingga ΔS sistem = ΔH / T",
+     "misconception": "Lingkungan tidak berubah entropinya selama proses di titik didih."
+    },
+    {
+     "text": "ΔHvap dan ΔSvap secara numerik sama pada titik didih, sehingga T = 1",
+     "misconception": "Pada titik didih nilai ΔH dan ΔS dianggap sama besar."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Di titik didih sistem berada dalam kesetimbangan fasa, ΔG = 0, sehingga ΔH = TΔS dan T = ΔH / ΔS."
+  },
+  {
+   "id": "kim.termodinamika.titik_didih_dari_dh_ds.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.titik_didih_dari_dh_ds"
+   ],
+   "stem": "Suatu zat memiliki ΔHvap = {H} kJ/mol dan ΔSvap = {S} J/(mol K). Hitung titik didih normalnya (dalam K).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "H": [
+      25,
+      45,
+      1
+     ],
+     "S": [
+      80,
+      110,
+      0
+     ]
+    },
+    "answer": "H * 1000 / S",
+    "steps": [
+     {
+      "text": "ΔHvap = {H} kJ/mol = {H} × 1000 J/mol",
+      "expr": "H * 1000"
+     },
+     {
+      "text": "Tb = ΔHvap / ΔSvap = (ΔHvap dalam J) / {S}",
+      "expr": "H * 1000 / S"
+     }
+    ],
+    "unit": "K",
+    "tolerance": 0.01
+   },
+   "explanation": "Ubah kJ ke J, lalu Tb = ΔHvap / ΔSvap."
+  },
+  {
+   "id": "kim.termodinamika.dg_dan_q.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.dg_dan_q"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang ΔG = ΔG° + RT ln Q.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika Q < K, ΔG bernilai negatif dan reaksi berlangsung ke arah produk.",
+     "truth": true,
+     "atom": "kim.termodinamika.dg_dan_q",
+     "why": "Karena ΔG = RT ln(Q/K) dan ln(Q/K) negatif bila Q < K."
+    },
+    {
+     "text": "Bila Q = 1, maka ΔG sama dengan ΔG°.",
+     "truth": true,
+     "atom": "kim.termodinamika.dg_dan_q",
+     "why": "Karena ln 1 = 0, suku RT ln Q hilang."
+    },
+    {
+     "text": "Pada suhu tertentu, ΔG° suatu reaksi berubah bila konsentrasi campuran diubah.",
+     "truth": false,
+     "atom": "kim.termodinamika.dg_dan_q",
+     "why": "ΔG° hanya bergantung pada reaksi dan suhu; konsentrasi mengubah Q dan ΔG, bukan ΔG°.",
+     "true_version": "Pada suhu tertentu ΔG° tetap; konsentrasi hanya mengubah Q dan ΔG.",
+     "misconception": "Mengubah konsentrasi mengubah ΔG°."
+    },
+    {
+     "text": "Pada kesetimbangan, ΔG° sama dengan nol.",
+     "truth": false,
+     "atom": "kim.termodinamika.dg_dan_q",
+     "why": "Pada kesetimbangan yang bernilai nol adalah ΔG (Q = K); ΔG° = −RT ln K, yang nol hanya bila K = 1.",
+     "true_version": "Pada kesetimbangan ΔG = 0 dan Q = K; ΔG° = −RT ln K, yang tidak nol kecuali K = 1.",
+     "misconception": "Kesetimbangan berarti ΔG° = 0."
+    }
+   ],
+   "explanation": "ΔG° tetap pada suhu tertentu; ΔG berubah mengikuti Q dan bernilai 0 saat Q = K."
+  },
+  {
+   "id": "kim.termodinamika.dg_dan_q.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.dg_dan_q"
+   ],
+   "stem": "Pada 298 K, reaksi A ⇌ B memiliki ΔG° = +5,0 kJ/mol. Dalam suatu campuran Q = 0,010. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔG = +5,0 kJ/mol, sehingga tidak terjadi reaksi karena ΔG° positif",
+     "misconception": "ΔG sama dengan ΔG° pada kondisi apa pun."
+    },
+    {
+     "text": "ΔG = 0, karena Q yang sangat kecil berarti campuran sudah setimbang",
+     "misconception": "Q kecil dianggap sama dengan kesetimbangan."
+    },
+    {
+     "text": "ΔG ≈ +16,4 kJ/mol, sehingga reaksi tidak spontan ke arah produk",
+     "misconception": "Tanda ln Q diabaikan (ln 0,010 dianggap positif)."
+    },
+    {
+     "text": "ΔG ≈ −6,4 kJ/mol, sehingga reaksi berlangsung ke arah pereaksi",
+     "misconception": "ΔG negatif berarti reaksi bergerak balik ke pereaksi."
+    },
+    {
+     "text": "ΔG ≈ −6,4 kJ/mol; reaksi ke arah produk berlangsung"
+    }
+   ],
+   "answer": "E",
+   "explanation": "ΔG = 5.000 + 8,314 × 298 × ln 0,010 = 5.000 − 11.410 ≈ −6.400 J/mol. ΔG negatif: reaksi bergerak ke arah produk."
+  },
+  {
+   "id": "kim.termodinamika.dg_dan_q.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.dg_dan_q"
+   ],
+   "stem": "Untuk 2A(g) → B(g) dengan P(A) = 4,0 bar dan P(B) = 2,0 bar (P° = 1 bar), nilai Q yang dipakai dalam ΔG = ΔG° + RT ln Q adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,50",
+     "misconception": "Koefisien reaksi diabaikan (P(B) / P(A))."
+    },
+    {
+     "text": "0,125"
+    },
+    {
+     "text": "8,0",
+     "misconception": "Kuosien dibalik (produk dan pereaksi tertukar)."
+    },
+    {
+     "text": "0,25",
+     "misconception": "Koefisien 2 dikalikan pada tekanan, bukan dipangkatkan."
+    },
+    {
+     "text": "1,0",
+     "misconception": "Rasio P(B) / P(A) dikalikan dengan koefisien 2."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Q = P(B) / P(A)² = 2,0 / 4,0² = 0,125. Koefisien menjadi pangkat."
+  },
+  {
+   "id": "kim.termodinamika.dg_dan_q.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.dg_dan_q"
+   ],
+   "stem": "Reaksi N₂O₄(g) ⇌ 2NO₂(g) pada 298 K memiliki ΔG° = +4,7 kJ/mol. Hitung ΔG (dalam kJ/mol) untuk campuran dengan Q = {Q}. Gunakan R = 8,314 J/(mol K).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Q": [
+      0.01,
+      0.08,
+      3
+     ]
+    },
+    "answer": "4.7 + R * 298 * ln(Q) / 1000",
+    "steps": [
+     {
+      "text": "RT = 8,314 × 298 = 2.477,6 J/mol",
+      "expr": "R * 298"
+     },
+     {
+      "text": "RT ln Q = 2.477,6 × ln {Q} (dalam J/mol)",
+      "expr": "R * 298 * ln(Q)"
+     },
+     {
+      "text": "ΔG = 4.700 + RT ln Q, lalu dibagi 1.000 menjadi kJ/mol",
+      "expr": "4.7 + R * 298 * ln(Q) / 1000"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Samakan satuan ke J: ΔG = ΔG° + RT ln Q, kemudian ubah hasil ke kJ/mol."
+  },
+  {
+   "id": "kim.termodinamika.dg_dan_k.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.dg_dan_k"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang hubungan ΔG° dan tetapan kesetimbangan K.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "ΔG° = −RT log K, dengan log berbasis 10, tanpa faktor lain.",
+     "truth": false,
+     "atom": "kim.termodinamika.dg_dan_k",
+     "why": "Rumus dengan R memakai ln; untuk log10 harus ada faktor 2,303.",
+     "true_version": "ΔG° = −RT ln K = −2,303 RT log K.",
+     "misconception": "Logaritma natural dan logaritma basis 10 dapat dipertukarkan."
+    },
+    {
+     "text": "Nilai K suatu reaksi pada suhu tetap berubah bila konsentrasi awal pereaksi diubah.",
+     "truth": false,
+     "atom": "kim.termodinamika.dg_dan_k",
+     "why": "K hanya bergantung pada ΔG° dan T; konsentrasi awal mengubah Q, bukan K.",
+     "true_version": "K pada suhu tetap tidak berubah walaupun konsentrasi awal diubah.",
+     "misconception": "Konsentrasi awal yang berbeda menghasilkan K yang berbeda."
+    },
+    {
+     "text": "ΔG° = −RT ln K, dengan K tetapan kesetimbangan pada suhu T.",
+     "truth": true,
+     "atom": "kim.termodinamika.dg_dan_k",
+     "why": "Inilah hubungan antara ΔG° dan K yang diturunkan dari ΔG = 0 pada kesetimbangan."
+    },
+    {
+     "text": "Pada 298 K, penurunan ΔG° sebesar sekitar 5,7 kJ/mol menaikkan K sepuluh kali lipat.",
+     "truth": true,
+     "atom": "kim.termodinamika.dg_dan_k",
+     "why": "RT ln 10 = 8,314 × 298 × 2,303 ≈ 5.700 J/mol."
+    }
+   ],
+   "explanation": "K ditentukan oleh ΔG° dan suhu lewat ΔG° = −RT ln K; konsentrasi awal tidak mengubahnya."
+  },
+  {
+   "id": "kim.termodinamika.dg_dan_k.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.dg_dan_k"
+   ],
+   "stem": "Pada 298 K suatu reaksi memiliki ΔG° = −17,1 kJ/mol. Tetapan kesetimbangannya kira-kira ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,0 × 10⁻³",
+     "misconception": "Tanda negatif pada ΔG° tidak diperhitungkan sehingga eksponen terbalik."
+    },
+    {
+     "text": "1,0 × 10³"
+    },
+    {
+     "text": "6,9",
+     "misconception": "Nilai ln K dianggap sebagai K."
+    },
+    {
+     "text": "1,007",
+     "misconception": "ΔG° dalam kJ dibagi RT dalam J tanpa penyamaan satuan."
+    },
+    {
+     "text": "3,0",
+     "misconception": "Nilai log K dianggap sebagai K."
+    }
+   ],
+   "answer": "B",
+   "explanation": "ln K = 17.100 / (8,314 × 298) = 6,90, sehingga K = e^6,90 ≈ 1,0 × 10³ (log K = 3,0)."
+  },
+  {
+   "id": "kim.termodinamika.dg_dan_k.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.dg_dan_k"
+   ],
+   "stem": "Pada 298 K reaksi I memiliki ΔG° = −8,6 kJ/mol (K₁ ≈ 32) dan reaksi II memiliki ΔG° = −17,2 kJ/mol. Tetapan kesetimbangan reaksi II adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "dua kali K₁, sekitar 64",
+     "misconception": "K berbanding lurus dengan ΔG°, sehingga ΔG° dua kali memberi K dua kali."
+    },
+    {
+     "text": "akar kuadrat K₁, sekitar 5,7",
+     "misconception": "Dua kali ΔG° dikira membuat K menjadi akar."
+    },
+    {
+     "text": "sama dengan K₁, karena keduanya ΔG° negatif",
+     "misconception": "Tanda ΔG° dianggap menentukan K, bukan besarnya."
+    },
+    {
+     "text": "kuadrat K₁, sekitar 1,0 × 10³"
+    },
+    {
+     "text": "setengah K₁, sekitar 16",
+     "misconception": "Makin negatif ΔG° dianggap membuat K makin kecil."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ln K sebanding dengan ΔG°, jadi ΔG° dua kali memberi ln K dua kali dan K menjadi kuadrat: 32² ≈ 1,0 × 10³."
+  },
+  {
+   "id": "kim.termodinamika.dg_dan_k.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.dg_dan_k"
+   ],
+   "stem": "Suatu reaksi memiliki ΔG° = {G} kJ/mol pada 298 K. Hitung tetapan kesetimbangan K. Gunakan R = 8,314 J/(mol K).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "G": [
+      -40,
+      -10,
+      1
+     ]
+    },
+    "answer": "exp(-G * 1000 / (R * 298))",
+    "steps": [
+     {
+      "text": "ΔG° = {G} kJ/mol = {G} × 1000 J/mol",
+      "expr": "G * 1000"
+     },
+     {
+      "text": "ln K = −ΔG° / RT = −({G} × 1000) / (8,314 × 298)",
+      "expr": "-G * 1000 / (R * 298)"
+     },
+     {
+      "text": "K = e^(ln K)",
+      "expr": "exp(-G * 1000 / (R * 298))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.02
+   },
+   "explanation": "K = exp(−ΔG° / RT) dengan ΔG° dalam J/mol."
+  },
+  {
+   "id": "kim.termodinamika.k_dari_dh_ds.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.k_dari_dh_ds"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang menghitung K dari ΔH° dan ΔS° standar.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi eksoterm selalu memiliki K > 1 pada semua suhu.",
+     "truth": false,
+     "atom": "kim.termodinamika.k_dari_dh_ds",
+     "why": "Jika ΔS° negatif, ΔG° menjadi positif pada suhu cukup tinggi; untuk ΔH° = −92 kJ/mol dan ΔS° = −199 J/(mol K) hal itu terjadi di atas sekitar 462 K.",
+     "true_version": "Reaksi eksoterm bisa memiliki K < 1 pada suhu tinggi bila ΔS° negatif.",
+     "misconception": "ΔH° negatif sudah cukup untuk menjamin K > 1."
+    },
+    {
+     "text": "Untuk reaksi dengan ΔH° = −92 kJ/mol dan ΔS° = −199 J/(mol K), ΔG° pada 298 K dihitung −92 − 298 × (−199) kJ/mol.",
+     "truth": false,
+     "atom": "kim.termodinamika.k_dari_dh_ds",
+     "why": "ΔS° harus dalam kJ/(mol K): ΔG° = −92 + 298 × 0,199 = −32,7 kJ/mol.",
+     "true_version": "ΔG° = −92 − 298 × (−0,199) = −32,7 kJ/mol.",
+     "misconception": "Nilai ΔS° dalam J boleh langsung dikurangkan dari ΔH° dalam kJ."
+    },
+    {
+     "text": "K reaksi dapat ditentukan dari ΔH° saja karena ΔS° hanya memengaruhi laju reaksi.",
+     "truth": false,
+     "atom": "kim.termodinamika.k_dari_dh_ds",
+     "why": "ΔS° ikut menentukan ΔG° dan karenanya K.",
+     "true_version": "K bergantung pada ΔH° dan ΔS° sekaligus, lewat ΔG° = ΔH° − TΔS°.",
+     "misconception": "ΔS° tidak diperlukan untuk menghitung K."
+    },
+    {
+     "text": "Harga K pada suhu T dapat dihitung dari K = exp(−ΔG°/RT) dengan ΔG° = ΔH° − TΔS°.",
+     "truth": true,
+     "atom": "kim.termodinamika.k_dari_dh_ds",
+     "why": "Gabungan dua hubungan ΔG° menghasilkan K dari ΔH°, ΔS°, dan T."
+    }
+   ],
+   "explanation": "K dihitung dari ΔG° = ΔH° − TΔS°; satuan harus sama dan ΔS° tidak boleh diabaikan."
+  },
+  {
+   "id": "kim.termodinamika.k_dari_dh_ds.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.k_dari_dh_ds"
+   ],
+   "stem": "Suatu reaksi memiliki ΔH° = +50 kJ/mol dan ΔS° = +150 J/(mol K). Pada 298 K nilai K-nya kira-kira ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,12"
+    },
+    {
+     "text": "8,5",
+     "misconception": "Tanda ΔG° dibalik: K = e^(+ΔG°/RT)."
+    },
+    {
+     "text": "2,5 × 10⁻¹⁷",
+     "misconception": "ΔG° dihitung dengan ΔH° + TΔS°."
+    },
+    {
+     "text": "1,0",
+     "misconception": "ΔG° dalam kJ dibagi RT dalam J tanpa penyamaan satuan."
+    },
+    {
+     "text": "1,7 × 10⁻⁹",
+     "misconception": "ΔS° diabaikan, ΔG° dianggap sama dengan ΔH°."
+    }
+   ],
+   "answer": "A",
+   "explanation": "ΔG° = 50 − 298 × 0,150 = +5,3 kJ/mol; ln K = −5.300 / 2.477,6 = −2,14; K = 0,12."
+  },
+  {
+   "id": "kim.termodinamika.k_dari_dh_ds.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.k_dari_dh_ds"
+   ],
+   "stem": "Untuk N₂ + 3H₂ → 2NH₃ dengan ΔH° = −92,2 kJ dan ΔS° = −198,8 J/K (dianggap tetap), nilai K pada 500 K kira-kira ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5,7",
+     "misconception": "Tanda ΔG° dibalik (K = e^(ΔG°/RT))."
+    },
+    {
+     "text": "0,18"
+    },
+    {
+     "text": "6 × 10⁵",
+     "misconception": "K pada 298 K dipakai karena reaksi eksoterm dikira selalu memiliki K besar."
+    },
+    {
+     "text": "1,0 × 10²⁰",
+     "misconception": "ΔG° dihitung dengan ΔH° + TΔS°."
+    },
+    {
+     "text": "1,0",
+     "misconception": "Suhu 500 K dianggap tepat sebagai suhu ΔG° = 0."
+    }
+   ],
+   "answer": "B",
+   "explanation": "ΔG° = −92,2 + 500 × 0,1988 = +7,2 kJ/mol; ln K = −7.200 / (8,314 × 500) = −1,73; K = 0,18 (K < 1 karena ΔG° positif)."
+  },
+  {
+   "id": "kim.termodinamika.k_dari_dh_ds.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.k_dari_dh_ds"
+   ],
+   "stem": "Suatu reaksi memiliki ΔH° = {H} kJ/mol dan ΔS° = {S} J/(mol K) (dianggap tetap). Hitung K pada {T} K. Gunakan R = 8,314 J/(mol K).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "H": [
+      -95,
+      -85,
+      1
+     ],
+     "S": [
+      -205,
+      -190,
+      0
+     ],
+     "T": [
+      298,
+      350,
+      0
+     ]
+    },
+    "answer": "exp(-(H - T * S / 1000) * 1000 / (R * T))",
+    "steps": [
+     {
+      "text": "ΔG° = ΔH° − TΔS° = {H} − {T} × {S}/1000 (kJ/mol)",
+      "expr": "H - T * S / 1000"
+     },
+     {
+      "text": "ln K = −ΔG° × 1000 / (R T)",
+      "expr": "-(H - T * S / 1000) * 1000 / (R * T)"
+     },
+     {
+      "text": "K = e^(ln K)",
+      "expr": "exp(-(H - T * S / 1000) * 1000 / (R * T))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.05
+   },
+   "explanation": "Hitung ΔG° dengan satuan kJ, ubah ke J, lalu K = exp(−ΔG°/RT)."
+  },
+  {
+   "id": "kim.termodinamika.k_tanda_dg.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.k_tanda_dg"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang tanda ΔG° dan nilai K.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika K > 1, maka ΔG° bernilai positif.",
+     "truth": false,
+     "atom": "kim.termodinamika.k_tanda_dg",
+     "why": "K > 1 berarti ln K > 0, sehingga ΔG° = −RT ln K negatif.",
+     "true_version": "Jika K > 1, ΔG° bernilai negatif.",
+     "misconception": "Tanda ΔG° searah dengan besar K (K besar, ΔG° positif)."
+    },
+    {
+     "text": "Reaksi dengan ΔG° > 0 tidak menghasilkan produk sama sekali.",
+     "truth": false,
+     "atom": "kim.termodinamika.k_tanda_dg",
+     "why": "K kecil tetapi tidak nol, jadi produk tetap terbentuk dalam jumlah kecil.",
+     "true_version": "Reaksi dengan ΔG° > 0 memiliki K < 1; pada kesetimbangan produk ada tetapi sedikit.",
+     "misconception": "ΔG° positif berarti reaksi sama sekali tidak berjalan."
+    },
+    {
+     "text": "Reaksi dengan ΔG° < 0 pasti berlangsung cepat.",
+     "truth": false,
+     "atom": "kim.termodinamika.k_tanda_dg",
+     "why": "ΔG° hanya menentukan posisi kesetimbangan; laju ditentukan oleh energi aktivasi.",
+     "true_version": "ΔG° < 0 berarti K > 1, tetapi lajunya bisa sangat lambat.",
+     "misconception": "Reaksi dengan K > 1 selalu cepat."
+    },
+    {
+     "text": "Reaksi dengan ΔG° = 0 pada suhu T memiliki K = 1 pada suhu itu.",
+     "truth": true,
+     "atom": "kim.termodinamika.k_tanda_dg",
+     "why": "ln K = 0 berarti K = 1."
+    }
+   ],
+   "explanation": "ΔG° negatif berarti K > 1, nol berarti K = 1, positif berarti K < 1; tidak ada kaitan langsung dengan laju."
+  },
+  {
+   "id": "kim.termodinamika.k_tanda_dg.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.k_tanda_dg"
+   ],
+   "stem": "Pada 298 K reaksi X ⇌ Y memiliki K = 2,0 × 10⁻⁵. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔG° negatif; pada kesetimbangan produk dominan",
+     "misconception": "K kecil dianggap berarti ΔG° kecil dan negatif."
+    },
+    {
+     "text": "ΔG° nol; pada kesetimbangan jumlah X dan Y sama",
+     "misconception": "Kesetimbangan dianggap selalu berarti ΔG° = 0."
+    },
+    {
+     "text": "ΔG° positif; Y tidak terbentuk sama sekali",
+     "misconception": "K kecil dianggap berarti reaksi tidak pernah berjalan."
+    },
+    {
+     "text": "ΔG° ≈ +27 kJ/mol; X dominan saat setimbang"
+    },
+    {
+     "text": "ΔG° negatif; reaksi berjalan sangat lambat",
+     "misconception": "K kecil dianggap menandakan laju lambat, bukan ΔG° positif."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ΔG° = −RT ln K = −2,4776 × ln(2,0 × 10⁻⁵) ≈ +26,8 kJ/mol; karena K < 1, X dominan dan Y hanya sedikit."
+  },
+  {
+   "id": "kim.termodinamika.k_tanda_dg.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.k_tanda_dg"
+   ],
+   "stem": "Pada 298 K, tiga reaksi memiliki ΔG° berikut: I = −20 kJ/mol, II = +5 kJ/mol, III = −2 kJ/mol. Urutan K dari terbesar ke terkecil adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "II > III > I",
+     "misconception": "ΔG° yang lebih positif dianggap memberi K lebih besar."
+    },
+    {
+     "text": "I > II > III",
+     "misconception": "Urutan memakai nilai mutlak ΔG°, tanpa melihat tanda."
+    },
+    {
+     "text": "I > III > II"
+    },
+    {
+     "text": "III > I > II",
+     "misconception": "ΔG° yang paling dekat nol dianggap memberi K terbesar."
+    },
+    {
+     "text": "tidak dapat dibandingkan tanpa konsentrasi awal",
+     "misconception": "K dianggap bergantung pada konsentrasi awal."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Makin negatif ΔG°, makin besar K: I (K ≈ 3 × 10³) > III (K ≈ 2,2) > II (K ≈ 0,13)."
+  },
+  {
+   "id": "kim.termodinamika.k_tanda_dg.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.k_tanda_dg"
+   ],
+   "stem": "Pada 298 K reaksi A ⇌ B memiliki ΔG° = −2,0 kJ/mol. Dalam campuran kesetimbangan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[A] sama dengan [B], karena ΔG° sangat kecil",
+     "misconception": "ΔG° dekat nol dianggap berarti konsentrasi sama."
+    },
+    {
+     "text": "[A] habis seluruhnya",
+     "misconception": "K > 1 dianggap berarti reaksi berlangsung tuntas."
+    },
+    {
+     "text": "[A] lebih besar daripada [B]",
+     "misconception": "ΔG° negatif dianggap berarti reaktan dominan."
+    },
+    {
+     "text": "[B] sama dengan 2,0 kali [A], sesuai angka ΔG°",
+     "misconception": "Nilai K dianggap sama dengan angka ΔG° dalam kJ."
+    },
+    {
+     "text": "[B] sekitar 2,2 kali [A], dan [A] masih ada"
+    }
+   ],
+   "answer": "E",
+   "explanation": "K = exp(2.000 / (8,314 × 298)) = 2,24; jadi [B]/[A] = 2,24 pada kesetimbangan, bukan tuntas."
+  },
+  {
+   "id": "kim.termodinamika.vant_hoff_suhu.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.vant_hoff_suhu"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang persamaan van 't Hoff.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila ΔH° dianggap tetap dan bernilai nol, K tidak berubah terhadap suhu.",
+     "truth": true,
+     "atom": "kim.termodinamika.vant_hoff_suhu",
+     "why": "ln(K₂/K₁) = 0, jadi K₂ = K₁."
+    },
+    {
+     "text": "Jika R = 8,314 J/(mol K), ΔH° harus dimasukkan dalam kJ/mol.",
+     "truth": false,
+     "atom": "kim.termodinamika.vant_hoff_suhu",
+     "why": "R dalam J, jadi ΔH° harus dalam J/mol (kalikan kJ dengan 1.000).",
+     "true_version": "Jika R = 8,314 J/(mol K), ΔH° dimasukkan dalam J/mol.",
+     "misconception": "ΔH° dalam kJ dapat dipakai langsung bersama R dalam J."
+    },
+    {
+     "text": "Untuk reaksi endoterm, kenaikan suhu menaikkan tetapan kesetimbangan.",
+     "truth": true,
+     "atom": "kim.termodinamika.vant_hoff_suhu",
+     "why": "Dengan ΔH° > 0 dan T₂ > T₁, ruas kanan positif sehingga K₂ > K₁."
+    },
+    {
+     "text": "Dalam persamaan van 't Hoff suhu boleh dimasukkan dalam °C asalkan kedua suhu memakai satuan yang sama.",
+     "truth": false,
+     "atom": "kim.termodinamika.vant_hoff_suhu",
+     "why": "Suhu muncul sebagai 1/T, sehingga harus dalam kelvin; °C memberi hasil yang salah.",
+     "true_version": "Suhu harus dimasukkan dalam kelvin.",
+     "misconception": "Selisih 1/T sama saja untuk °C dan K."
+    }
+   ],
+   "explanation": "Suhu naik menaikkan K untuk reaksi endoterm dan menurunkannya untuk reaksi eksoterm; gunakan kelvin dan J/mol."
+  },
+  {
+   "id": "kim.termodinamika.vant_hoff_suhu.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.vant_hoff_suhu"
+   ],
+   "stem": "Reaksi endoterm N₂O₄ ⇌ 2NO₂ memiliki ΔH° = +57 kJ/mol (dianggap tetap) dan K = 0,15 pada 298 K. Nilai K pada 350 K kira-kira ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4,9 × 10⁻³",
+     "misconception": "Tanda dibalik: dianggap K turun bila suhu naik untuk reaksi endoterm."
+    },
+    {
+     "text": "0,15",
+     "misconception": "ΔH° dalam kJ dipakai langsung tanpa diubah ke J."
+    },
+    {
+     "text": "4,6"
+    },
+    {
+     "text": "0,18",
+     "misconception": "K dianggap sebanding dengan T (0,15 × 350/298)."
+    },
+    {
+     "text": "31",
+     "misconception": "Faktor eksponensial saja tanpa dikalikan K₁."
+    }
+   ],
+   "answer": "C",
+   "explanation": "ln(K₂/K₁) = −(57.000/8,314)(1/350 − 1/298) = +3,42, K₂ = 0,15 × 30,5 ≈ 4,6."
+  },
+  {
+   "id": "kim.termodinamika.vant_hoff_suhu.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.vant_hoff_suhu"
+   ],
+   "stem": "Suatu reaksi memiliki K = 1,0 × 10⁻³ pada 300 K dan K = 4,0 × 10⁻² pada 400 K. Entalpi reaksinya kira-kira ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔH° = −36,8 kJ/mol",
+     "misconception": "Tanda ΔH° dibalik: K yang naik dengan T dianggap tanda eksoterm."
+    },
+    {
+     "text": "ΔH° = +36,8 kJ/mol"
+    },
+    {
+     "text": "ΔH° = +16,0 kJ/mol",
+     "misconception": "Logaritma basis 10 dipakai sebagai ln."
+    },
+    {
+     "text": "ΔH° = +1,05 kJ/mol",
+     "misconception": "Suhu dalam °C dipakai dalam 1/T."
+    },
+    {
+     "text": "ΔH° = +0,31 J/mol",
+     "misconception": "Selisih T (400 − 300) dipakai sebagai pengganti selisih 1/T."
+    }
+   ],
+   "answer": "B",
+   "explanation": "ΔH° = R ln(K₂/K₁) / (1/T₁ − 1/T₂) = 8,314 × 3,69 / 8,33 × 10⁻⁴ ≈ 3,68 × 10⁴ J/mol. K naik dengan T, jadi reaksi endoterm."
+  },
+  {
+   "id": "kim.termodinamika.vant_hoff_suhu.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.vant_hoff_suhu"
+   ],
+   "stem": "Suatu reaksi endoterm memiliki ΔH° = {H} kJ/mol (dianggap tetap) dan K = {K1} pada 298 K. Hitung K pada {T} K. Gunakan R = 8,314 J/(mol K).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "H": [
+      40,
+      80,
+      0
+     ],
+     "K1": [
+      1,
+      5,
+      1
+     ],
+     "T": [
+      320,
+      400,
+      0
+     ]
+    },
+    "answer": "K1 * exp(-H * 1000 / R * (1 / T - 1 / 298))",
+    "steps": [
+     {
+      "text": "1/T₂ − 1/T₁ = 1/{T} − 1/298",
+      "expr": "1 / T - 1 / 298"
+     },
+     {
+      "text": "ln(K₂/K₁) = −(ΔH° × 1000 / R) × (1/T₂ − 1/T₁)",
+      "expr": "-H * 1000 / R * (1 / T - 1 / 298)"
+     },
+     {
+      "text": "K₂ = K₁ × e^(ln(K₂/K₁))",
+      "expr": "K1 * exp(-H * 1000 / R * (1 / T - 1 / 298))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.02
+   },
+   "explanation": "Pakai persamaan van 't Hoff dengan ΔH° dalam J/mol dan suhu dalam K."
+  },
+  {
+   "id": "kim.termodinamika.reaksi_terkopel.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.reaksi_terkopel"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang reaksi terkopel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila dua reaksi berbagi zat antara, ΔG total reaksi terkopel sama dengan jumlah ΔG kedua reaksi.",
+     "truth": true,
+     "atom": "kim.termodinamika.reaksi_terkopel",
+     "why": "ΔG adalah fungsi keadaan sehingga dapat dijumlahkan seperti hukum Hess."
+    },
+    {
+     "text": "Hidrolisis ATP mendorong reaksi lain terutama karena ATP bekerja sebagai katalis yang menurunkan energi aktivasi.",
+     "truth": false,
+     "atom": "kim.termodinamika.reaksi_terkopel",
+     "why": "Pengopelan adalah soal ΔG (termodinamika); enzim menangani laju, ATP menyumbang ΔG negatif.",
+     "true_version": "Hidrolisis ATP menyumbang ΔG negatif sehingga ΔG total negatif; laju diatur enzim.",
+     "misconception": "Pengopelan sama dengan katalisis."
+    },
+    {
+     "text": "Pengopelan membuat ΔG reaksi tak spontan itu sendiri menjadi negatif.",
+     "truth": false,
+     "atom": "kim.termodinamika.reaksi_terkopel",
+     "why": "ΔG reaksi pertama tidak berubah; hanya ΔG total yang menjadi negatif.",
+     "true_version": "ΔG reaksi tak spontan tetap positif; yang negatif adalah ΔG total reaksi terkopel.",
+     "misconception": "Reaksi pendorong mengubah ΔG reaksi yang didorong."
+    },
+    {
+     "text": "Reaksi ber-ΔG = +20 kJ/mol dikopel dengan reaksi ber-ΔG = −15 kJ/mol: ΔG total = +5 kJ/mol, sehingga kopel itu tidak spontan.",
+     "truth": true,
+     "atom": "kim.termodinamika.reaksi_terkopel",
+     "why": "Jumlah +20 + (−15) = +5 > 0, jadi reaksi pendorong tidak cukup kuat."
+    }
+   ],
+   "explanation": "Reaksi terkopel spontan bila jumlah ΔG-nya negatif; ΔG reaksi tak spontan itu sendiri tetap positif."
+  },
+  {
+   "id": "kim.termodinamika.reaksi_terkopel.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.reaksi_terkopel"
+   ],
+   "stem": "Reaksi P → Q memiliki ΔG = +31 kJ/mol. Reaksi berikut dikopel dengan P → Q lewat zat antara yang sama. Reaksi yang membuat kopelnya spontan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "R → S dengan ΔG = −25 kJ/mol",
+     "misconception": "Asal ΔG-nya negatif dianggap cukup (total +6)."
+    },
+    {
+     "text": "R → S dengan ΔG = −31 kJ/mol",
+     "misconception": "Besar yang sama dianggap cukup (total 0, setimbang, bukan spontan)."
+    },
+    {
+     "text": "R → S dengan ΔG = −45 kJ/mol"
+    },
+    {
+     "text": "R → S dengan ΔG = +45 kJ/mol",
+     "misconception": "Hanya besar ΔG yang dilihat, bukan tandanya."
+    },
+    {
+     "text": "R → S dengan ΔG = −10 kJ/mol",
+     "misconception": "Asal ΔG-nya negatif dianggap cukup (total +21)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "ΔG total harus negatif: +31 + (−45) = −14 kJ/mol. Dengan −25 hasilnya +6, dengan −31 hasilnya 0."
+  },
+  {
+   "id": "kim.termodinamika.reaksi_terkopel.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.reaksi_terkopel"
+   ],
+   "stem": "Dalam sel, sintesis suatu senyawa yang tak spontan dapat berlangsung dengan hidrolisis ATP karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "jumlah ΔG sintesis dan ΔG hidrolisis ATP bernilai negatif"
+    },
+    {
+     "text": "pemutusan ikatan P–O pada ATP melepaskan energi yang langsung dipindahkan",
+     "misconception": "Pemutusan ikatan dianggap melepaskan energi."
+    },
+    {
+     "text": "ATP menurunkan ΔG reaksi sintesis seperti katalis",
+     "misconception": "Pengopelan dikira sama dengan katalisis."
+    },
+    {
+     "text": "hidrolisis ATP mengubah ΔG° sintesis menjadi negatif",
+     "misconception": "ΔG reaksi yang didorong dianggap ikut berubah."
+    },
+    {
+     "text": "hidrolisis ATP menaikkan suhu sel sehingga −TΔS sintesis negatif",
+     "misconception": "Pengopelan dikira hanya efek kenaikan suhu."
+    }
+   ],
+   "answer": "A",
+   "explanation": "ΔG hidrolisis ATP (≈ −30,5 kJ/mol) lebih negatif daripada ΔG sintesis yang positif, sehingga jumlahnya negatif."
+  },
+  {
+   "id": "kim.termodinamika.reaksi_terkopel.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.reaksi_terkopel"
+   ],
+   "stem": "Pada suhu tinggi, ZnO dapat direduksi karbon menjadi Zn dan CO. Penjelasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "karbon bertindak sebagai katalis yang menurunkan ΔG penguraian ZnO",
+     "misconception": "Zat pereduksi dianggap katalis."
+    },
+    {
+     "text": "suhu tinggi mengubah ΔG° penguraian ZnO menjadi negatif tanpa karbon",
+     "misconception": "Suhu saja dianggap cukup untuk menguraikan oksida."
+    },
+    {
+     "text": "karbon lebih reaktif karena ikatan C–O lebih lemah daripada ikatan Zn–O",
+     "misconception": "Spontanitas dianggap hanya soal kekuatan ikatan."
+    },
+    {
+     "text": "ΔG total penguraian ZnO dan pembentukan CO negatif pada suhu tinggi"
+    },
+    {
+     "text": "suhu tinggi hanya mempercepat reaksi, ΔG tidak berperan",
+     "misconception": "Suhu dianggap tidak memengaruhi ΔG."
+    }
+   ],
+   "answer": "D",
+   "explanation": "ZnO → Zn + ½O₂ tak spontan; C + ½O₂ → CO makin spontan bila T naik (ΔS positif). Jumlahnya negatif pada suhu tinggi."
+  },
+  {
+   "id": "kim.termodinamika.diagram_ellingham.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.diagram_ellingham"
+   ],
+   "stem": "Perhatikan diagram Ellingham (ΔG° pembentukan oksida per mol O₂ terhadap suhu).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Garis oksidasi suatu logam padat umumnya naik ke kanan karena reaksinya mengurangi mol gas, sehingga ΔS° < 0.",
+     "truth": true,
+     "atom": "kim.termodinamika.diagram_ellingham",
+     "why": "Kemiringan garis = −ΔS°. O₂ gas hilang, ΔS° negatif, kemiringan positif."
+    },
+    {
+     "text": "Garis reaksi 2C + O₂ → 2CO naik ke kanan seperti garis oksidasi logam.",
+     "truth": false,
+     "atom": "kim.termodinamika.diagram_ellingham",
+     "why": "Satu mol O₂ menghasilkan dua mol CO, mol gas bertambah, ΔS° > 0, sehingga garisnya turun.",
+     "true_version": "Garis 2C + O₂ → 2CO turun ke kanan karena mol gas bertambah (ΔS° > 0).",
+     "misconception": "Semua garis oksidasi pada diagram Ellingham pasti naik ke kanan."
+    },
+    {
+     "text": "Unsur yang garisnya berada di bawah garis suatu oksida dapat mereduksi oksida tersebut pada suhu itu.",
+     "truth": true,
+     "atom": "kim.termodinamika.diagram_ellingham",
+     "why": "Reaksi redoks gabungan memiliki ΔG° = selisih kedua garis, bernilai negatif bila garis reduktor di bawah."
+    },
+    {
+     "text": "Oksida yang garisnya di bagian paling atas diagram adalah oksida yang paling stabil.",
+     "truth": false,
+     "atom": "kim.termodinamika.diagram_ellingham",
+     "why": "ΔG° yang lebih negatif (garis lebih bawah) berarti pembentukan oksida lebih spontan dan oksida lebih stabil.",
+     "true_version": "Oksida yang garisnya di bagian paling bawah adalah yang paling stabil.",
+     "misconception": "Makin tinggi letak garis, makin stabil oksidanya."
+    }
+   ],
+   "explanation": "Kemiringan garis Ellingham = −ΔS°, dan letak garis menunjukkan kestabilan oksida: makin bawah, makin stabil. Garis C → CO unik karena turun."
+  },
+  {
+   "id": "kim.termodinamika.diagram_ellingham.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.diagram_ellingham"
+   ],
+   "stem": "Pada diagram Ellingham, garis 2C + O₂ → 2CO turun ke kanan, sedangkan garis kebanyakan oksida logam naik. Apa akibat utamanya bagi penggunaan karbon sebagai reduktor?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Karbon selalu berada di bawah semua garis oksida logam pada setiap suhu, sehingga dapat mereduksi semuanya.",
+     "misconception": "Karbon dianggap mampu mereduksi semua oksida pada suhu berapa pun."
+    },
+    {
+     "text": "Pada suhu cukup tinggi garis karbon berada di bawah garis oksida logam, sehingga ΔG° reduksi negatif."
+    },
+    {
+     "text": "Garis karbon turun karena reaksinya melepaskan kalor lebih banyak pada suhu tinggi, sehingga ΔH° makin negatif.",
+     "misconception": "Kemiringan garis dianggap ditentukan oleh ΔH°, bukan oleh −ΔS°."
+    },
+    {
+     "text": "Garis karbon turun karena mol gas berkurang, sehingga karbon makin stabil pada suhu tinggi.",
+     "misconception": "Salah menghitung perubahan mol gas: 1 mol O₂ menjadi 2 mol CO, mol gas bertambah, bukan berkurang."
+    },
+    {
+     "text": "Karbon hanya dapat mereduksi oksida pada suhu rendah, tempat garis karbon berada paling atas.",
+     "misconception": "Arah penurunan garis dibalik: karbon justru makin kuat sebagai reduktor pada suhu tinggi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Karena ΔS° > 0, garis C → CO turun dan memotong garis oksida logam pada suhu tertentu. Di atas suhu itu ΔG° reduksi negatif, itulah dasar penggunaan karbon (kokas) pada suhu tinggi."
+  },
+  {
+   "id": "kim.termodinamika.diagram_ellingham.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.diagram_ellingham"
+   ],
+   "stem": "Garis pembentukan Al₂O₃ berada di bawah garis 2C + O₂ → 2CO pada suhu tanur tiup (sekitar 1.500 °C). Bagaimana aluminium diperoleh dari Al₂O₃?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Dipanaskan dengan karbon dalam tanur tiup, sebab karbon tetap reduktor terkuat pada suhu tinggi.",
+     "misconception": "Karbon dianggap dapat mereduksi semua oksida pada suhu tinggi."
+    },
+    {
+     "text": "Dipanaskan saja sampai terurai menjadi Al dan O₂, sebab ΔG° pembentukannya mendekati nol.",
+     "misconception": "Penguraian termal (seperti Ag₂O atau HgO) dikira berlaku untuk semua oksida."
+    },
+    {
+     "text": "Direduksi dengan CO, sebab CO lebih kuat daripada C pada suhu itu.",
+     "misconception": "Dikira CO reduktor lebih kuat; padahal pada suhu tinggi garis CO berada di atas garis karbon."
+    },
+    {
+     "text": "Elektrolisis lelehan Al₂O₃, sebab karbon bukan reduktor yang cukup kuat pada suhu itu."
+    },
+    {
+     "text": "Direduksi dengan tembaga, sebab garis Cu berada di bawah garis Al.",
+     "misconception": "Posisi garis dibalik: garis Cu berada jauh di atas garis Al, sehingga Cu tidak dapat mereduksi Al₂O₃."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Garis Al₂O₃ di bawah garis karbon berarti reduksi oleh karbon memiliki ΔG° positif. Oksida yang sangat stabil seperti Al₂O₃ diolah dengan elektrolisis (proses Hall-Héroult)."
+  },
+  {
+   "id": "kim.termodinamika.diagram_ellingham.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.diagram_ellingham"
+   ],
+   "stem": "Pada diagram Ellingham, kemiringan garis oksidasi suatu logam menjadi lebih curam (lebih positif) tepat di atas titik leleh logam itu. Apa penyebabnya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔH° reaksi menjadi lebih negatif karena peleburan melepaskan kalor, dan kemiringan = ΔH°.",
+     "misconception": "Kemiringan garis dikira sama dengan ΔH°, padahal kemiringan = −ΔS°."
+    },
+    {
+     "text": "ΔS° reaksi menjadi lebih positif karena logam cair lebih teratur daripada logam padat.",
+     "misconception": "Dikira cairan lebih teratur daripada padatan; padahal entropi cairan lebih besar."
+    },
+    {
+     "text": "Oksida ikut meleleh sehingga O₂ tidak lagi berwujud gas.",
+     "misconception": "O₂ tetap gas; yang berubah adalah wujud logam."
+    },
+    {
+     "text": "ΔG° melonjak naik pada titik leleh karena peleburan memerlukan energi.",
+     "misconception": "Garis dianggap putus atau melompat; padahal ΔG° kontinu dan hanya kemiringannya yang berubah."
+    },
+    {
+     "text": "ΔS° reaksi lebih negatif karena entropi logam cair lebih besar, dan kemiringan = −ΔS°."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Setelah logam meleleh, reaktan memiliki entropi lebih besar, sehingga ΔS° = S(oksida) − S(logam) − S(O₂) lebih negatif. Kemiringan −ΔS° naik, jadi garis menjadi lebih curam; ΔG° tetap kontinu."
+  },
+  {
+   "id": "kim.termodinamika.entropi_ekspansi_gas.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.entropi_ekspansi_gas"
+   ],
+   "stem": "{n} mol gas ideal memuai secara isotermal dari {v1} L menjadi {v2} L. Berapa ΔS sistem?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      3,
+      1
+     ],
+     "v1": [
+      2,
+      5,
+      1
+     ],
+     "v2": [
+      10,
+      20,
+      1
+     ]
+    },
+    "answer": "n * R * ln(v2 / v1)",
+    "steps": [
+     {
+      "text": "ΔS = nR ln(V₂/V₁) = {n} × 8,314 × ln({v2}/{v1})",
+      "expr": "n * R * ln(v2 / v1)"
+     }
+    ],
+    "unit": "J/K",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada suhu tetap ΔS = nR ln(V₂/V₁). Nilainya positif karena volume bertambah."
+  },
+  {
+   "id": "kim.termodinamika.entropi_ekspansi_gas.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.entropi_ekspansi_gas"
+   ],
+   "stem": "{n} mol gas ideal diekspansikan secara isotermal dari tekanan {p1} bar menjadi {p2} bar. Berapa ΔS gas?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.5,
+      2,
+      1
+     ],
+     "p1": [
+      4,
+      10,
+      1
+     ],
+     "p2": [
+      1,
+      2,
+      1
+     ]
+    },
+    "answer": "n * R * ln(p1 / p2)",
+    "steps": [
+     {
+      "text": "Pada T tetap V₂/V₁ = P₁/P₂, jadi ΔS = nR ln(P₁/P₂) = {n} × 8,314 × ln({p1}/{p2})",
+      "expr": "n * R * ln(p1 / p2)"
+     }
+    ],
+    "unit": "J/K",
+    "tolerance": 0.01
+   },
+   "explanation": "Karena PV = nRT, pada suhu tetap V₂/V₁ = P₁/P₂, sehingga ΔS = nR ln(P₁/P₂). Tekanan turun berarti entropi naik."
+  },
+  {
+   "id": "kim.termodinamika.entropi_ekspansi_gas.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.entropi_ekspansi_gas"
+   ],
+   "stem": "Satu mol gas ideal berekspansi secara isotermal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila volume gas menjadi dua kali semula, ΔS = R ln 2 ≈ 5,76 J/K.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_ekspansi_gas",
+     "why": "ΔS = nR ln(V₂/V₁) = 8,314 × 0,693 = 5,76 J/K."
+    },
+    {
+     "text": "Karena suhu tetap, entropi gas ideal tidak berubah selama ekspansi isotermal.",
+     "truth": false,
+     "atom": "kim.termodinamika.entropi_ekspansi_gas",
+     "why": "Entropi gas ideal bergantung pada suhu dan volume; volume yang bertambah menaikkan entropi walaupun suhu tetap.",
+     "true_version": "Walaupun T tetap, ΔS = nR ln(V₂/V₁) > 0 bila V₂ > V₁.",
+     "misconception": "Suhu tetap berarti ΔS = 0."
+    },
+    {
+     "text": "Bila tekanan turun dari 4 bar menjadi 1 bar, ΔS = nR ln(1/4) sehingga bernilai negatif.",
+     "truth": false,
+     "atom": "kim.termodinamika.entropi_ekspansi_gas",
+     "why": "Rasio yang benar adalah P₁/P₂ = 4, bukan P₂/P₁. Penurunan tekanan berarti volume membesar, entropi naik.",
+     "true_version": "ΔS = nR ln(P₁/P₂) = nR ln 4 > 0.",
+     "misconception": "Rumus tekanan memakai P₂/P₁ sehingga penurunan tekanan menurunkan entropi."
+    },
+    {
+     "text": "Nilai ΔS sistem yang dihitung dengan nR ln(V₂/V₁) berlaku untuk jalur reversibel maupun ireversibel antara keadaan awal dan akhir yang sama.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_ekspansi_gas",
+     "why": "Entropi fungsi keadaan, nilainya hanya bergantung pada keadaan awal dan akhir."
+    }
+   ],
+   "explanation": "ΔS = nR ln(V₂/V₁) = nR ln(P₁/P₂), positif untuk ekspansi, dan sama untuk semua jalur."
+  },
+  {
+   "id": "kim.termodinamika.entropi_ekspansi_gas.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.entropi_ekspansi_gas"
+   ],
+   "stem": "n mol gas ideal dalam wadah terisolasi berekspansi bebas ke ruang vakum, volumenya naik dari V menjadi 2V dan suhunya tetap. Manakah yang benar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔS sistem = nR ln 2; ΔS lingkungan = 0; ΔS semesta = nR ln 2."
+    },
+    {
+     "text": "ΔS sistem = 0; ΔS lingkungan = 0; ΔS semesta = 0.",
+     "misconception": "Karena q = 0, dikira ΔS = q/T = 0, padahal q/T hanya berlaku untuk jalur reversibel."
+    },
+    {
+     "text": "ΔS sistem = nR ln 2; ΔS lingkungan = −nR ln 2; ΔS semesta = 0.",
+     "misconception": "Semua ekspansi isotermal dikira reversibel sehingga lingkungan melepas entropi yang sama."
+    },
+    {
+     "text": "ΔS sistem = nR ln 2; ΔS lingkungan = +nR ln 2; ΔS semesta = 2nR ln 2.",
+     "misconception": "Dikira lingkungan juga memperoleh entropi, padahal tidak ada kalor yang berpindah."
+    },
+    {
+     "text": "ΔS sistem = nR ln 2; ΔS lingkungan = 0; ΔS semesta = 0.",
+     "misconception": "Dikira ΔS semesta selalu nol pada proses isotermal."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada ekspansi bebas q = 0 dan w = 0, lingkungan tidak berubah (ΔS = 0). ΔS sistem dihitung dari keadaan awal dan akhir, yaitu nR ln 2. ΔS semesta > 0, sesuai proses spontan ireversibel."
+  },
+  {
+   "id": "kim.termodinamika.entropi_pencampuran.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.entropi_pencampuran"
+   ],
+   "stem": "{a} mol gas ideal A dan {b} mol gas ideal B (berbeda jenis, T dan P sama) dicampur pada suhu dan tekanan tetap. Berapa ΔS pencampuran?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      1,
+      3,
+      1
+     ],
+     "b": [
+      1,
+      3,
+      1
+     ]
+    },
+    "answer": "-R * (a * ln(a / (a + b)) + b * ln(b / (a + b)))",
+    "steps": [
+     {
+      "text": "n = {a} + {b}, xA = {a}/n, xB = {b}/n",
+      "expr": "a + b"
+     },
+     {
+      "text": "ΔS = −R (nA ln xA + nB ln xB)",
+      "expr": "-R * (a * ln(a / (a + b)) + b * ln(b / (a + b)))"
+     }
+    ],
+    "unit": "J/K",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔS = −nR Σ xᵢ ln xᵢ = −R Σ nᵢ ln xᵢ. Nilainya positif karena setiap xᵢ < 1."
+  },
+  {
+   "id": "kim.termodinamika.entropi_pencampuran.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.entropi_pencampuran"
+   ],
+   "stem": "Sebanyak {n} mol campuran gas ideal terbentuk dari tiga gas berbeda dengan fraksi mol {x1} dan {x2} untuk dua gas pertama, dan sisanya gas ketiga. Berapa ΔS pencampuran dari gas-gas murni (T dan P sama)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      4,
+      1
+     ],
+     "x1": [
+      0.2,
+      0.5,
+      2
+     ],
+     "x2": [
+      0.2,
+      0.3,
+      2
+     ]
+    },
+    "answer": "-n * R * (x1 * ln(x1) + x2 * ln(x2) + (1 - x1 - x2) * ln(1 - x1 - x2))",
+    "steps": [
+     {
+      "text": "x₃ = 1 − {x1} − {x2}",
+      "expr": "1 - x1 - x2"
+     },
+     {
+      "text": "ΔS = −nR (x₁ ln x₁ + x₂ ln x₂ + x₃ ln x₃)",
+      "expr": "-n * R * (x1 * ln(x1) + x2 * ln(x2) + (1 - x1 - x2) * ln(1 - x1 - x2))"
+     }
+    ],
+    "unit": "J/K",
+    "tolerance": 0.01
+   },
+   "explanation": "Fraksi mol gas ketiga = 1 − x₁ − x₂, lalu masukkan ke ΔS = −nR Σ xᵢ ln xᵢ."
+  },
+  {
+   "id": "kim.termodinamika.entropi_pencampuran.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.entropi_pencampuran"
+   ],
+   "stem": "Satu mol campuran dua gas ideal berbeda, A dan B, terbentuk dari pencampuran gas murni pada T dan P tetap. Pada fraksi mol A berapa ΔS pencampuran paling besar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,10",
+     "misconception": "Dikira makin sedikit satu komponen, makin besar ketidakteraturan."
+    },
+    {
+     "text": "0,25",
+     "misconception": "Dikira maksimum bergeser ke komponen yang lebih sedikit."
+    },
+    {
+     "text": "0,50"
+    },
+    {
+     "text": "0,75",
+     "misconception": "Dikira maksimum bergeser ke komponen yang lebih banyak."
+    },
+    {
+     "text": "0,90",
+     "misconception": "Dikira gas yang makin dominan memberi ΔS makin besar."
+    }
+   ],
+   "answer": "C",
+   "explanation": "−Σ xᵢ ln xᵢ maksimum bila fraksi mol sama besar: pada xA = 0,5, ΔS = R ln 2 per mol campuran = 5,76 J/(mol·K). Pada 0,10 nilainya hanya sekitar 0,325R."
+  },
+  {
+   "id": "kim.termodinamika.entropi_pencampuran.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.entropi_pencampuran"
+   ],
+   "stem": "Perhatikan pencampuran gas ideal pada suhu dan tekanan tetap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena setiap fraksi mol kurang dari 1, ln xᵢ negatif sehingga ΔS pencampuran gas-gas berbeda selalu positif.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_pencampuran",
+     "why": "−nR Σ xᵢ ln xᵢ terdiri dari suku-suku positif."
+    },
+    {
+     "text": "Pencampuran 1 mol He dengan 1 mol Ar memberi ΔS yang sama dengan pencampuran 1 mol Ne dengan 1 mol Kr.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_pencampuran",
+     "why": "ΔS pencampuran gas ideal hanya bergantung pada fraksi mol dan jumlah mol total, bukan pada jenis atau massa molarnya; keduanya 2R ln 2."
+    },
+    {
+     "text": "Mencampur dua porsi gas argon murni pada T dan P yang sama juga memberi ΔS = 2R ln 2 karena volumenya bergabung.",
+     "truth": false,
+     "atom": "kim.termodinamika.entropi_pencampuran",
+     "why": "Tidak ada perubahan makroskopik: keadaan awal dan akhir identik (densitas sama), sehingga ΔS = 0.",
+     "true_version": "Mencampur gas identik pada T dan P sama tidak mengubah entropi (ΔS = 0).",
+     "misconception": "Setiap pencampuran dua wadah gas menaikkan entropi."
+    },
+    {
+     "text": "Pencampuran gas ideal berbeda pada T dan P tetap bersifat spontan walaupun ΔH pencampurannya nol.",
+     "truth": true,
+     "atom": "kim.termodinamika.entropi_pencampuran",
+     "why": "ΔG = ΔH − TΔS = −TΔS < 0 karena ΔS > 0."
+    }
+   ],
+   "explanation": "ΔS pencampuran = −nR Σ xᵢ ln xᵢ, hanya bergantung pada fraksi mol dan n; gas identik tidak 'bercampur' secara entropi."
+  },
+  {
+   "id": "kim.termodinamika.potensial_kimia.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.potensial_kimia"
+   ],
+   "stem": "Apa arti potensial kimia μᵢ komponen i dalam suatu campuran pada T dan P tetap?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Energi total (kinetik dan potensial) satu molekul komponen i.",
+     "misconception": "Kata 'potensial' dikira energi potensial mekanik molekul."
+    },
+    {
+     "text": "Energi Gibbs pembentukan standar komponen i dari unsur-unsurnya.",
+     "misconception": "μ disamakan dengan ΔGf°."
+    },
+    {
+     "text": "Tekanan parsial komponen i dikalikan volume campuran.",
+     "misconception": "Dikira μ sama dengan pV parsial."
+    },
+    {
+     "text": "Energi Gibbs molar parsial komponen i, (∂G/∂nᵢ) pada T, P, nⱼ tetap."
+    },
+    {
+     "text": "Kalor yang diserap komponen i per mol pada tekanan tetap.",
+     "misconception": "μ dikira entalpi molar parsial (ΔH)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "μᵢ = (∂G/∂nᵢ)T,P,nⱼ, yaitu energi Gibbs molar parsial. Ia menentukan arah perpindahan zat: dari μ tinggi ke μ rendah."
+  },
+  {
+   "id": "kim.termodinamika.potensial_kimia.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.potensial_kimia"
+   ],
+   "stem": "Satu mol gas ideal pada 298 K dinaikkan tekanannya secara isotermal dari 1 bar menjadi 10 bar. Berapa perubahan potensial kimianya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Tetap, karena μ hanya bergantung pada suhu",
+     "misconception": "Dikira μ tidak bergantung pada tekanan."
+    },
+    {
+     "text": "Naik sekitar 5,7 kJ/mol"
+    },
+    {
+     "text": "Turun sekitar 5,7 kJ/mol",
+     "misconception": "Tanda dibalik: tekanan naik dikira menurunkan μ."
+    },
+    {
+     "text": "Naik sekitar 24,8 kJ/mol",
+     "misconception": "Memakai RT × (P₂/P₁) bukan RT ln(P₂/P₁)."
+    },
+    {
+     "text": "Naik sekitar 2,5 kJ/mol",
+     "misconception": "Memakai log basis 10 (RT log 10 = RT) pada rumus yang memerlukan ln."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Δμ = RT ln(P₂/P₁) = 8,314 × 298 × ln 10 = 5.705 J/mol ≈ 5,7 kJ/mol. Naik karena a = P/P° membesar."
+  },
+  {
+   "id": "kim.termodinamika.potensial_kimia.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.termodinamika.potensial_kimia"
+   ],
+   "stem": "Perhatikan sifat potensial kimia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Nilai μ° gas ideal naik bila tekanan gas yang sebenarnya dinaikkan.",
+     "truth": false,
+     "atom": "kim.termodinamika.potensial_kimia",
+     "why": "μ° adalah nilai pada keadaan standar (P° = 1 bar) dan hanya bergantung pada suhu; tekanan nyata masuk ke suku RT ln a.",
+     "true_version": "μ° tidak bergantung pada tekanan nyata; yang berubah adalah μ lewat suku RT ln(P/P°).",
+     "misconception": "μ° ikut naik dengan tekanan."
+    },
+    {
+     "text": "Pada kesetimbangan es dan air cair di 0 °C dan 1 atm, potensial kimia air di kedua fasa sama besar.",
+     "truth": true,
+     "atom": "kim.termodinamika.potensial_kimia",
+     "why": "Pada kesetimbangan fasa tidak ada kecenderungan zat berpindah, jadi μ sama."
+    },
+    {
+     "text": "Suatu zat berpindah secara spontan dari fasa dengan μ lebih rendah ke fasa dengan μ lebih tinggi.",
+     "truth": false,
+     "atom": "kim.termodinamika.potensial_kimia",
+     "why": "Perpindahan spontan menurunkan G total, yaitu dari μ tinggi ke μ rendah.",
+     "true_version": "Zat berpindah spontan dari fasa dengan μ lebih tinggi ke fasa dengan μ lebih rendah.",
+     "misconception": "Zat berpindah menuju μ yang lebih tinggi."
+    },
+    {
+     "text": "Pada kesetimbangan reaksi 2A ⇌ B, potensial kimia A sama dengan potensial kimia B.",
+     "truth": false,
+     "atom": "kim.termodinamika.potensial_kimia",
+     "why": "Syarat kesetimbangan adalah jumlah berbobot koefisien: 2μA = μB (Σνᵢμᵢ = 0), bukan μA = μB.",
+     "true_version": "Pada kesetimbangan 2A ⇌ B berlaku 2μA = μB, bukan μA = μB.",
+     "misconception": "Syarat kesetimbangan kimia: μ semua zat harus sama."
+    }
+   ],
+   "explanation": "μ sama di antara fasa pada kesetimbangan fasa; kesetimbangan kimia memerlukan Σνμ = 0, bukan μ yang sama."
+  },
+  {
+   "id": "kim.termodinamika.potensial_kimia.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.termodinamika.potensial_kimia"
+   ],
+   "stem": "Untuk reaksi gas A ⇌ B pada T dan P tetap, kesetimbangan dicapai bila μB = μA. Dengan μ = μ° + RT ln a, hubungan yang benar antara ΔG° = μ°B − μ°A dan K adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ΔG° = −RT ln K"
+    },
+    {
+     "text": "ΔG° = RT ln K",
+     "misconception": "Tanda terbalik."
+    },
+    {
+     "text": "ΔG° = 0, karena μB = μA",
+     "misconception": "Dikira ΔG° nol saat kesetimbangan; yang nol adalah ΔG."
+    },
+    {
+     "text": "ΔG° = −RT ln Q",
+     "misconception": "Quotient reaksi Q dikira pengganti K pada kesetimbangan."
+    },
+    {
+     "text": "ΔG° = −RT K",
+     "misconception": "Lupa logaritma natural."
+    }
+   ],
+   "answer": "A",
+   "explanation": "μ°B + RT ln aB = μ°A + RT ln aA → μ°B − μ°A = −RT ln(aB/aA) = −RT ln K. Maka ΔG° = −RT ln K."
+  },
+  {
+   "id": "kim.termodinamika.potensial_kimia.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.termodinamika.potensial_kimia"
+   ],
+   "stem": "Berapa selisih potensial kimia gas ideal (μ − μ°) pada tekanan {p} bar dan suhu {t} K?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "p": [
+      2,
+      10,
+      1
+     ],
+     "t": [
+      280,
+      350,
+      0
+     ]
+    },
+    "answer": "R * t * ln(p) / 1000",
+    "steps": [
+     {
+      "text": "μ − μ° = RT ln(P/P°) = 8,314 × {t} × ln({p}) J/mol, dibagi 1.000 menjadi kJ/mol",
+      "expr": "R * t * ln(p) / 1000"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Gas ideal: a = P/P° dengan P° = 1 bar, sehingga μ − μ° = RT ln P (P dalam bar)."
+  }
+ ]
+}
