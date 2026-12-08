@@ -1,0 +1,5488 @@
+{
+ "items": [
+  {
+   "id": "kim.asam_basa.arrhenius.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.arrhenius"
+   ],
+   "stem": "Perhatikan pernyataan tentang teori asam-basa Arrhenius berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "NaOH adalah basa Arrhenius karena dalam air melepaskan ion OH⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.arrhenius",
+     "why": "NaOH → Na⁺ + OH⁻ dalam air."
+    },
+    {
+     "text": "Zat yang mengandung atom hidrogen, seperti CH4, merupakan asam Arrhenius.",
+     "truth": false,
+     "atom": "kim.asam_basa.arrhenius",
+     "why": "CH4 tidak melepaskan H⁺ dalam air.",
+     "true_version": "Asam Arrhenius adalah zat yang melepaskan ion H⁺ dalam air; adanya atom H saja tidak cukup.",
+     "misconception": "Setiap zat yang mengandung atom hidrogen adalah asam."
+    },
+    {
+     "text": "CH3OH adalah basa Arrhenius karena memiliki gugus –OH.",
+     "truth": false,
+     "atom": "kim.asam_basa.arrhenius",
+     "why": "CH3OH tidak melepaskan OH⁻; gugus –OH terikat kovalen pada karbon.",
+     "true_version": "CH3OH bukan basa Arrhenius karena tidak melepaskan ion OH⁻ dalam air.",
+     "misconception": "Setiap zat yang memiliki gugus –OH adalah basa."
+    },
+    {
+     "text": "Teori Arrhenius berlaku untuk larutan dalam pelarut apa pun.",
+     "truth": false,
+     "atom": "kim.asam_basa.arrhenius",
+     "why": "Definisi Arrhenius bergantung pada pelepasan H⁺ atau OH⁻ dalam air.",
+     "true_version": "Teori Arrhenius hanya berlaku untuk larutan dalam air.",
+     "misconception": "Teori Arrhenius tidak bergantung pada jenis pelarut."
+    }
+   ],
+   "explanation": "Asam Arrhenius melepaskan H⁺ dan basa Arrhenius melepaskan OH⁻ dalam air; yang menentukan adalah ion yang dilepas, bukan sekadar adanya atom H atau gugus –OH."
+  },
+  {
+   "id": "kim.asam_basa.arrhenius.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.arrhenius"
+   ],
+   "stem": "Zat berikut yang tergolong asam menurut teori Arrhenius adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH4, karena mengandung atom hidrogen",
+     "misconception": "Menganggap semua zat berhidrogen adalah asam."
+    },
+    {
+     "text": "C2H5OH, karena melepaskan H⁺ dari gugus OH",
+     "misconception": "Menganggap alkohol terionisasi seperti asam dalam air."
+    },
+    {
+     "text": "H2SO4, yang melepaskan ion H⁺ dalam air"
+    },
+    {
+     "text": "NaCl, karena terionisasi menjadi ion dalam air",
+     "misconception": "Menganggap setiap elektrolit adalah asam."
+    },
+    {
+     "text": "KOH, karena melepaskan ion dalam air",
+     "misconception": "Mengacaukan ion OH⁻ pada basa dengan ciri asam."
+    }
+   ],
+   "answer": "C",
+   "explanation": "H2SO4 dalam air melepaskan H⁺ sehingga asam Arrhenius. CH4 dan C2H5OH tidak melepaskan H⁺, NaCl adalah garam netral, dan KOH melepaskan OH⁻ sehingga basa."
+  },
+  {
+   "id": "kim.asam_basa.arrhenius.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.arrhenius"
+   ],
+   "stem": "Keterbatasan teori asam-basa Arrhenius yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tidak dapat menjelaskan sifat asam HCl dalam air",
+     "misconception": "Mengira HCl dalam air tidak memenuhi definisi Arrhenius."
+    },
+    {
+     "text": "tidak dapat menjelaskan sifat basa NaOH dalam air",
+     "misconception": "Mengira NaOH dalam air tidak memenuhi definisi Arrhenius."
+    },
+    {
+     "text": "hanya berlaku bagi asam lemah dan basa lemah",
+     "misconception": "Mengira teori Arrhenius hanya untuk elektrolit lemah."
+    },
+    {
+     "text": "hanya berlaku bagi zat yang tidak mengandung hidrogen",
+     "misconception": "Mengacaukan syarat adanya H dengan batas berlakunya teori."
+    },
+    {
+     "text": "tidak mencakup reaksi asam-basa di luar pelarut air"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Arrhenius mendefinisikan asam dan basa lewat ion H⁺ dan OH⁻ dalam air, sehingga reaksi di luar air, misalnya HCl(g) + NH3(g), tidak tercakup. HCl dan NaOH justru contoh yang cocok."
+  },
+  {
+   "id": "kim.asam_basa.bronsted_lowry.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.bronsted_lowry"
+   ],
+   "stem": "Perhatikan reaksi NH3 + H2O ⇌ NH4⁺ + OH⁻ dan pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "NH4⁺ memiliki satu proton lebih banyak daripada NH3 dan dapat melepaskannya kembali.",
+     "truth": true,
+     "atom": "kim.asam_basa.bronsted_lowry",
+     "why": "Pada reaksi ke kiri NH4⁺ melepas proton sehingga menjadi asam."
+    },
+    {
+     "text": "Basa Brønsted-Lowry harus mengandung gugus OH.",
+     "truth": false,
+     "atom": "kim.asam_basa.bronsted_lowry",
+     "why": "NH3 adalah basa tanpa gugus OH.",
+     "true_version": "Basa Brønsted-Lowry adalah akseptor proton dan tidak harus mengandung gugus OH.",
+     "misconception": "Basa selalu mengandung gugus OH."
+    },
+    {
+     "text": "H2O berperan sebagai basa karena menghasilkan ion OH⁻.",
+     "truth": false,
+     "atom": "kim.asam_basa.bronsted_lowry",
+     "why": "H2O melepas proton sehingga menjadi asam; OH⁻ adalah hasil pelepasan proton itu.",
+     "true_version": "H2O berperan sebagai asam karena melepas proton kepada NH3.",
+     "misconception": "Zat yang menghasilkan OH⁻ adalah basa (cara pandang Arrhenius)."
+    },
+    {
+     "text": "NH3 berperan sebagai basa Brønsted-Lowry karena menerima proton.",
+     "truth": true,
+     "atom": "kim.asam_basa.bronsted_lowry",
+     "why": "N pada NH3 mengikat H⁺ dan membentuk NH4⁺."
+    }
+   ],
+   "explanation": "Brønsted-Lowry memandang asam sebagai donor proton dan basa sebagai akseptor proton. Pada reaksi ini NH3 dan OH⁻ menerima proton, sedangkan H2O dan NH4⁺ melepaskannya."
+  },
+  {
+   "id": "kim.asam_basa.bronsted_lowry.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.bronsted_lowry"
+   ],
+   "stem": "Pada reaksi ke kanan HCl + H2O → H3O⁺ + Cl⁻, spesies yang berperan sebagai basa Brønsted-Lowry adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HCl, karena menghasilkan ion H⁺",
+     "misconception": "Mengacaukan donor proton (asam) dengan basa."
+    },
+    {
+     "text": "H2O, karena menerima proton dari HCl"
+    },
+    {
+     "text": "H3O⁺, karena mengandung banyak atom hidrogen",
+     "misconception": "Menganggap jumlah atom H menentukan sifat basa."
+    },
+    {
+     "text": "Cl⁻, karena bermuatan negatif",
+     "misconception": "Menganggap setiap ion negatif otomatis menjadi basa dalam reaksi."
+    },
+    {
+     "text": "tidak ada, karena tidak terbentuk ion OH⁻",
+     "misconception": "Memakai ciri basa Arrhenius (pembentuk OH⁻) pada reaksi Brønsted-Lowry."
+    }
+   ],
+   "answer": "B",
+   "explanation": "H2O menerima proton dari HCl membentuk H3O⁺, jadi H2O adalah basa dan HCl asam. Tidak perlu ada OH⁻ pada teori Brønsted-Lowry."
+  },
+  {
+   "id": "kim.asam_basa.bronsted_lowry.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.bronsted_lowry"
+   ],
+   "stem": "Perhatikan pernyataan tentang teori asam-basa Brønsted-Lowry berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam Brønsted-Lowry dapat berupa ion, misalnya NH4⁺.",
+     "truth": true,
+     "atom": "kim.asam_basa.bronsted_lowry",
+     "why": "NH4⁺ melepas proton menjadi NH3."
+    },
+    {
+     "text": "Teori ini berlaku juga untuk reaksi tanpa air, mis. HCl(g) + NH3(g) → NH4Cl(s).",
+     "truth": true,
+     "atom": "kim.asam_basa.bronsted_lowry",
+     "why": "HCl menyerahkan proton kepada NH3."
+    },
+    {
+     "text": "Dalam air, proton yang dilepas asam diterima H2O membentuk H3O⁺.",
+     "truth": true,
+     "atom": "kim.asam_basa.bronsted_lowry",
+     "why": "H2O bertindak sebagai basa terhadap asam yang melepas proton."
+    },
+    {
+     "text": "Zat yang bersifat asam dalam satu reaksi tidak mungkin bersifat basa dalam reaksi lain.",
+     "truth": false,
+     "atom": "kim.asam_basa.bronsted_lowry",
+     "why": "Sifat bergantung pada pasangan reaksinya; H2O adalah asam terhadap NH3 dan basa terhadap HCl.",
+     "true_version": "Satu zat dapat bersifat asam pada satu reaksi dan basa pada reaksi lain, tergantung pasangannya.",
+     "misconception": "Sifat asam atau basa suatu zat tetap dan tidak bergantung pada pereaksi."
+    }
+   ],
+   "explanation": "Asam dan basa Brønsted-Lowry ditentukan oleh peran dalam perpindahan proton, bukan oleh jenis pelarut atau muatan, sehingga satu zat dapat berganti peran."
+  },
+  {
+   "id": "kim.asam_basa.bronsted_lowry.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.bronsted_lowry"
+   ],
+   "stem": "Pada reaksi CO3²⁻ + H2O ⇌ HCO3⁻ + OH⁻, ion CO3²⁻ berperan sebagai ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam, karena melepas proton kepada H2O",
+     "misconception": "Membalik arah perpindahan proton."
+    },
+    {
+     "text": "asam, karena hasil reaksinya mengandung OH⁻",
+     "misconception": "Menganggap pembentukan OH⁻ berarti zat awal adalah asam."
+    },
+    {
+     "text": "asam dan basa sekaligus, karena mengandung oksigen",
+     "misconception": "Mengira adanya atom O membuat zat bersifat amfoter."
+    },
+    {
+     "text": "basa, karena menerima proton dari H2O"
+    },
+    {
+     "text": "bukan asam maupun basa, karena merupakan ion",
+     "misconception": "Mengira ion tidak ikut dalam reaksi asam-basa."
+    }
+   ],
+   "answer": "D",
+   "explanation": "CO3²⁻ mengikat satu proton dari H2O menjadi HCO3⁻, jadi CO3²⁻ adalah basa Brønsted-Lowry dan H2O adalah asam."
+  },
+  {
+   "id": "kim.asam_basa.pasangan_konjugasi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.pasangan_konjugasi"
+   ],
+   "stem": "Asam konjugat dari ion HPO4²⁻ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H2PO4⁻"
+    },
+    {
+     "text": "PO4³⁻",
+     "misconception": "Mengurangi proton, padahal itu basa konjugat."
+    },
+    {
+     "text": "H3PO4",
+     "misconception": "Menambah dua proton, padahal pasangan konjugasi hanya beda satu proton."
+    },
+    {
+     "text": "H2PO4²⁻",
+     "misconception": "Menambah H tanpa mengubah muatan."
+    },
+    {
+     "text": "HPO4⁻",
+     "misconception": "Mengubah muatan tanpa menambah atom H."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Asam konjugat diperoleh dengan menambah satu H⁺: HPO4²⁻ + H⁺ → H2PO4⁻. Muatan naik dari 2− menjadi 1−."
+  },
+  {
+   "id": "kim.asam_basa.pasangan_konjugasi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.pasangan_konjugasi"
+   ],
+   "stem": "Perhatikan pernyataan tentang pasangan asam-basa konjugasi berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam konjugat dari NH3 adalah NH2⁻.",
+     "truth": false,
+     "atom": "kim.asam_basa.pasangan_konjugasi",
+     "why": "NH2⁻ muncul bila NH3 melepas proton, yaitu basa konjugatnya.",
+     "true_version": "Asam konjugat NH3 adalah NH4⁺; NH2⁻ adalah basa konjugatnya.",
+     "misconception": "Asam konjugat diperoleh dengan melepas proton dari basa."
+    },
+    {
+     "text": "Dua spesies bermuatan sama dapat membentuk pasangan asam-basa konjugasi.",
+     "truth": false,
+     "atom": "kim.asam_basa.pasangan_konjugasi",
+     "why": "Beda satu proton berarti muatan berbeda satu satuan.",
+     "true_version": "Pasangan konjugasi harus berbeda satu proton, sehingga muatannya berbeda satu satuan.",
+     "misconception": "Muatan tidak berubah ketika proton berpindah."
+    },
+    {
+     "text": "Basa konjugat dari HSO4⁻ adalah SO4²⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.pasangan_konjugasi",
+     "why": "HSO4⁻ melepas satu proton menjadi SO4²⁻."
+    },
+    {
+     "text": "H3O⁺ dan OH⁻ merupakan pasangan asam-basa konjugasi.",
+     "truth": false,
+     "atom": "kim.asam_basa.pasangan_konjugasi",
+     "why": "H3O⁺ dan OH⁻ berbeda dua proton; H3O⁺ berpasangan dengan H2O dan OH⁻ berpasangan dengan H2O.",
+     "true_version": "Pasangan konjugasi H3O⁺ adalah H2O, dan pasangan konjugasi OH⁻ adalah H2O.",
+     "misconception": "Asam dan basa yang bereaksi dalam air selalu berpasangan konjugasi."
+    }
+   ],
+   "explanation": "Pasangan konjugasi berbeda tepat satu H⁺: asam = basa + H⁺. Karena itu muatan keduanya berbeda satu satuan."
+  },
+  {
+   "id": "kim.asam_basa.pasangan_konjugasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.pasangan_konjugasi"
+   ],
+   "stem": "Pada reaksi HSO4⁻ + CN⁻ ⇌ SO4²⁻ + HCN, pasangan asam-basa konjugasinya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HSO4⁻/CN⁻ dan SO4²⁻/HCN",
+     "misconception": "Memasangkan pereaksi dengan pereaksi dan hasil dengan hasil."
+    },
+    {
+     "text": "HSO4⁻/HCN dan CN⁻/SO4²⁻",
+     "misconception": "Memasangkan dua asam dan dua basa."
+    },
+    {
+     "text": "H2SO4/HSO4⁻ dan HCN/CN⁻",
+     "misconception": "Memakai spesies H2SO4 yang tidak ada dalam reaksi."
+    },
+    {
+     "text": "HSO4⁻/SO4²⁻ dan HCN/CN⁻"
+    },
+    {
+     "text": "HSO4⁻/SO4²⁻ dan CN⁻/SO4²⁻",
+     "misconception": "Memakai satu basa dalam dua pasangan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "HSO4⁻ melepas H⁺ menjadi SO4²⁻, dan CN⁻ menerima H⁺ menjadi HCN. Tiap pasangan hanya berbeda satu proton."
+  },
+  {
+   "id": "kim.asam_basa.pasangan_konjugasi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.pasangan_konjugasi"
+   ],
+   "stem": "Sebanyak {m} g NH3 (Mr = 17) direaksikan dengan HCl berlebih sehingga seluruh NH3 menerima proton menjadi asam konjugatnya, NH4⁺ (Mr = 18). Berapa massa NH4⁺ yang terbentuk?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1.7,
+      17,
+      1
+     ]
+    },
+    "answer": "m / 17 * 18",
+    "steps": [
+     {
+      "text": "n NH3 = {m} / 17 (mol)",
+      "expr": "m / 17"
+     },
+     {
+      "text": "n NH4⁺ = n NH3 (satu proton per molekul)",
+      "expr": "m / 17"
+     },
+     {
+      "text": "massa NH4⁺ = n × 18",
+      "expr": "m / 17 * 18"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Asam konjugat NH3 adalah NH4⁺, satu proton ditambahkan per molekul sehingga mol NH4⁺ sama dengan mol NH3. Massa = mol × 18."
+  },
+  {
+   "id": "kim.asam_basa.amfiprotik.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.amfiprotik"
+   ],
+   "stem": "Perhatikan pernyataan tentang zat amfiprotik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "NH4⁺ amfiprotik karena mengandung atom hidrogen.",
+     "truth": false,
+     "atom": "kim.asam_basa.amfiprotik",
+     "why": "NH4⁺ tidak punya pasangan elektron bebas untuk menerima proton lagi.",
+     "true_version": "NH4⁺ hanya dapat melepas proton sehingga hanya bersifat asam.",
+     "misconception": "Setiap spesies yang mengandung H bersifat amfiprotik."
+    },
+    {
+     "text": "HCO3⁻ amfiprotik: basa konjugat dari H2CO3 sekaligus asam konjugat dari CO3²⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.amfiprotik",
+     "why": "HCO3⁻ dapat menerima proton menjadi H2CO3 dan melepas proton menjadi CO3²⁻."
+    },
+    {
+     "text": "H2O dapat melepas proton menjadi OH⁻ dan menerima proton menjadi H3O⁺.",
+     "truth": true,
+     "atom": "kim.asam_basa.amfiprotik",
+     "why": "Kedua peran itu membuat H2O amfiprotik."
+    },
+    {
+     "text": "Ion Cl⁻ bersifat amfiprotik karena bermuatan negatif.",
+     "truth": false,
+     "atom": "kim.asam_basa.amfiprotik",
+     "why": "Cl⁻ tidak punya atom H, sehingga tidak dapat melepas proton.",
+     "true_version": "Cl⁻ hanya dapat menerima proton (basa sangat lemah) dan tidak amfiprotik.",
+     "misconception": "Setiap anion dapat melepas dan menerima proton."
+    }
+   ],
+   "explanation": "Spesies amfiprotik harus bisa melepas proton (punya H) dan menerima proton (punya pasangan elektron bebas). Muatan negatif atau adanya H saja belum cukup."
+  },
+  {
+   "id": "kim.asam_basa.amfiprotik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.amfiprotik"
+   ],
+   "stem": "Spesies berikut yang bersifat amfiprotik adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NH4⁺ (ion amonium, kation)",
+     "misconception": "Menganggap adanya atom H sudah cukup untuk amfiprotik."
+    },
+    {
+     "text": "H2PO4⁻ (dihidrogen fosfat)"
+    },
+    {
+     "text": "CO3²⁻ (ion karbonat, anion)",
+     "misconception": "Menganggap anion poliatom selalu dapat melepas dan menerima proton."
+    },
+    {
+     "text": "SO4²⁻ (ion sulfat, anion)",
+     "misconception": "Menganggap anion poliatom selalu dapat melepas dan menerima proton."
+    },
+    {
+     "text": "Cl⁻ (ion klorida, anion)",
+     "misconception": "Menganggap setiap ion negatif amfiprotik."
+    }
+   ],
+   "answer": "B",
+   "explanation": "H2PO4⁻ dapat melepas proton menjadi HPO4²⁻ dan menerima proton menjadi H3PO4. NH4⁺ hanya melepas proton, sedangkan CO3²⁻, SO4²⁻, dan Cl⁻ tidak punya H sehingga hanya menerima proton."
+  },
+  {
+   "id": "kim.asam_basa.amfiprotik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.amfiprotik"
+   ],
+   "stem": "Pada reaksi HCO3⁻ + OH⁻ → CO3²⁻ + H2O, ion HCO3⁻ berperan sebagai ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "basa, karena menerima proton dari OH⁻",
+     "misconception": "Membalik arah perpindahan proton."
+    },
+    {
+     "text": "basa, karena bermuatan negatif",
+     "misconception": "Menganggap muatan negatif menentukan peran basa."
+    },
+    {
+     "text": "asam dan basa sekaligus pada reaksi ini",
+     "misconception": "Mengira zat amfiprotik berperan ganda dalam satu langkah."
+    },
+    {
+     "text": "pelarut, karena menghasilkan air",
+     "misconception": "Mengacaukan pembentukan air dengan peran pelarut."
+    },
+    {
+     "text": "asam, karena melepas proton kepada OH⁻"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pada reaksi ini HCO3⁻ melepas satu proton kepada OH⁻ sehingga bertindak sebagai asam. Dengan asam kuat, HCO3⁻ yang sama bertindak sebagai basa; itulah sifat amfiprotik, tetapi pada satu langkah hanya satu peran."
+  },
+  {
+   "id": "kim.asam_basa.amfiprotik.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.amfiprotik"
+   ],
+   "stem": "Perhatikan pernyataan tentang ion fosfat dan air berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "H2PO4⁻ dapat menerima proton menjadi H3PO4.",
+     "truth": true,
+     "atom": "kim.asam_basa.amfiprotik",
+     "why": "H2PO4⁻ memiliki pasangan elektron bebas pada oksigen yang mengikat H⁺."
+    },
+    {
+     "text": "H2PO4⁻ dapat melepas proton menjadi HPO4²⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.amfiprotik",
+     "why": "H2PO4⁻ bertindak sebagai asam."
+    },
+    {
+     "text": "PO4³⁻ amfiprotik seperti H2PO4⁻.",
+     "truth": false,
+     "atom": "kim.asam_basa.amfiprotik",
+     "why": "PO4³⁻ tidak punya atom H, sehingga hanya dapat menerima proton.",
+     "true_version": "PO4³⁻ hanya dapat menerima proton (basa) dan tidak amfiprotik.",
+     "misconception": "Semua ion fosfat sama-sama amfiprotik."
+    },
+    {
+     "text": "Terhadap HCl, H2O bertindak sebagai basa; terhadap NH3, H2O bertindak sebagai asam.",
+     "truth": true,
+     "atom": "kim.asam_basa.amfiprotik",
+     "why": "H2O amfiprotik, peran bergantung pada pasangan reaksinya."
+    }
+   ],
+   "explanation": "Ion yang masih punya H dan pasangan elektron bebas (H2PO4⁻, HPO4²⁻) amfiprotik. PO4³⁻ tanpa H hanya dapat menjadi basa."
+  },
+  {
+   "id": "kim.asam_basa.lewis_asam_basa.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.lewis_asam_basa"
+   ],
+   "stem": "Perhatikan pernyataan tentang teori asam-basa Lewis berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam Lewis harus mengandung atom hidrogen yang dapat dilepas.",
+     "truth": false,
+     "atom": "kim.asam_basa.lewis_asam_basa",
+     "why": "BF3 dan Fe³⁺ adalah asam Lewis tanpa atom H.",
+     "true_version": "Asam Lewis tidak harus mengandung H; yang menentukan adalah kemampuan menerima pasangan elektron.",
+     "misconception": "Asam Lewis sama dengan zat yang melepas H⁺."
+    },
+    {
+     "text": "NH3 adalah basa Lewis karena atom N-nya memiliki pasangan elektron bebas.",
+     "truth": true,
+     "atom": "kim.asam_basa.lewis_asam_basa",
+     "why": "Pasangan bebas itu dapat didonorkan."
+    },
+    {
+     "text": "Asam Lewis adalah akseptor pasangan elektron, basa Lewis adalah donor pasangan elektron.",
+     "truth": true,
+     "atom": "kim.asam_basa.lewis_asam_basa",
+     "why": "Itulah definisi Lewis."
+    },
+    {
+     "text": "Ikatan yang terbentuk antara asam Lewis dan basa Lewis adalah ikatan kovalen koordinasi.",
+     "truth": true,
+     "atom": "kim.asam_basa.lewis_asam_basa",
+     "why": "Kedua elektron ikatan berasal dari basa."
+    }
+   ],
+   "explanation": "Teori Lewis berpusat pada pasangan elektron, bukan proton. Karena itu asam Lewis dapat berupa BF3 atau kation logam tanpa atom H."
+  },
+  {
+   "id": "kim.asam_basa.lewis_asam_basa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.lewis_asam_basa"
+   ],
+   "stem": "Spesies berikut yang dapat bertindak sebagai basa Lewis adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Al³⁺",
+     "misconception": "Menganggap kation logam dapat mendonorkan elektron."
+    },
+    {
+     "text": "BF3",
+     "misconception": "Mengira atom F yang berpasangan bebas membuat BF3 donor."
+    },
+    {
+     "text": "Cl⁻"
+    },
+    {
+     "text": "H⁺",
+     "misconception": "Menganggap H⁺ pemberi pasangan elektron karena paling kecil."
+    },
+    {
+     "text": "Zn²⁺",
+     "misconception": "Menganggap kation logam dapat mendonorkan elektron."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Basa Lewis memerlukan pasangan elektron bebas, dan Cl⁻ memilikinya. Al³⁺, Zn²⁺, dan H⁺ tidak punya pasangan bebas, sedangkan BF3 kekurangan elektron di atom B sehingga menjadi asam Lewis."
+  },
+  {
+   "id": "kim.asam_basa.lewis_asam_basa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.lewis_asam_basa"
+   ],
+   "stem": "BF3 tergolong asam Lewis karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "atom B hanya memiliki 6 elektron di kulit valensi"
+    },
+    {
+     "text": "atom B memiliki pasangan elektron bebas",
+     "misconception": "Mengira B pada BF3 punya pasangan bebas untuk didonorkan."
+    },
+    {
+     "text": "BF3 melepaskan ion H⁺ ketika larut dalam air",
+     "misconception": "Memakai kriteria Arrhenius atau Brønsted untuk BF3."
+    },
+    {
+     "text": "BF3 melepaskan ion F⁻ ketika larut dalam air",
+     "misconception": "Mengira asam Lewis harus melepas ion sebagai tanda asam."
+    },
+    {
+     "text": "molekul BF3 bersifat polar sehingga mengikat proton",
+     "misconception": "Menganggap kepolaran menentukan sifat asam; BF3 sebenarnya nonpolar."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Atom B pada BF3 hanya dikelilingi enam elektron, sehingga punya orbital kosong yang dapat menerima pasangan elektron dari basa seperti NH3."
+  },
+  {
+   "id": "kim.asam_basa.lewis_asam_basa.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.lewis_asam_basa"
+   ],
+   "stem": "Teori asam-basa Lewis lebih luas daripada teori Brønsted-Lowry karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hanya membahas zat yang mengandung atom hidrogen",
+     "misconception": "Mengira teori Lewis terbatas pada zat berhidrogen."
+    },
+    {
+     "text": "hanya berlaku untuk larutan berair",
+     "misconception": "Menyamakan batas teori Lewis dengan teori Arrhenius."
+    },
+    {
+     "text": "tidak mensyaratkan adanya perpindahan proton"
+    },
+    {
+     "text": "menganggap asam sebagai donor pasangan elektron",
+     "misconception": "Membalik peran asam dan basa Lewis."
+    },
+    {
+     "text": "mensyaratkan adanya gugus OH pada basa",
+     "misconception": "Menyamakan syarat basa Lewis dengan syarat Arrhenius."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Lewis memandang reaksi asam-basa sebagai pemakaian pasangan elektron bersama, jadi reaksi tanpa H⁺ (BF3 + NH3) pun tercakup. Asam Lewis adalah akseptor, bukan donor."
+  },
+  {
+   "id": "kim.asam_basa.identifikasi_lewis.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.identifikasi_lewis"
+   ],
+   "stem": "Perhatikan reaksi BF3 + NH3 → F3B–NH3 dan pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "BF3 berperan sebagai asam Lewis dan NH3 sebagai basa Lewis.",
+     "truth": true,
+     "atom": "kim.asam_basa.identifikasi_lewis",
+     "why": "NH3 mendonorkan pasangan elektron ke B."
+    },
+    {
+     "text": "Ikatan B–N terbentuk dari pasangan elektron milik atom N saja.",
+     "truth": true,
+     "atom": "kim.asam_basa.identifikasi_lewis",
+     "why": "Ini ikatan kovalen koordinasi."
+    },
+    {
+     "text": "Pada pembentukan [Cu(NH3)4]²⁺, ion Cu²⁺ berperan sebagai basa Lewis.",
+     "truth": false,
+     "atom": "kim.asam_basa.identifikasi_lewis",
+     "why": "Cu²⁺ menerima pasangan elektron dari NH3.",
+     "true_version": "Cu²⁺ adalah asam Lewis (akseptor), dan NH3 sebagai ligan adalah basa Lewis.",
+     "misconception": "Ion pusat kompleks yang menarik ligan adalah donor elektron."
+    },
+    {
+     "text": "Reaksi ini asam-basa menurut Brønsted-Lowry karena ada perpindahan proton.",
+     "truth": false,
+     "atom": "kim.asam_basa.identifikasi_lewis",
+     "why": "Tidak ada proton yang berpindah; yang berpindah adalah pasangan elektron.",
+     "true_version": "Reaksi ini asam-basa Lewis, bukan Brønsted-Lowry, karena tidak ada perpindahan proton.",
+     "misconception": "Semua reaksi asam-basa melibatkan perpindahan proton."
+    }
+   ],
+   "explanation": "Tentukan siapa yang memberi dan siapa yang menerima pasangan elektron. Di sini N memberi, B menerima, tanpa proton yang berpindah."
+  },
+  {
+   "id": "kim.asam_basa.identifikasi_lewis.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.identifikasi_lewis"
+   ],
+   "stem": "Pada reaksi CaO + SO2 → CaSO3, spesies yang berperan sebagai asam Lewis adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CaO, karena melepaskan ion O²⁻ ke SO2",
+     "misconception": "Menganggap pelepas anion adalah asam."
+    },
+    {
+     "text": "Ca²⁺, karena bermuatan positif (kation)",
+     "misconception": "Menganggap setiap kation merupakan asam Lewis dalam reaksi apa pun."
+    },
+    {
+     "text": "CaSO3, karena merupakan hasil reaksi berupa garam",
+     "misconception": "Menganggap hasil reaksi garam adalah asam."
+    },
+    {
+     "text": "tidak ada, karena tidak ada H⁺ yang berpindah",
+     "misconception": "Mengira reaksi asam-basa selalu memerlukan H⁺."
+    },
+    {
+     "text": "SO2, karena atom S menerima pasangan elektron"
+    }
+   ],
+   "answer": "E",
+   "explanation": "O²⁻ dari CaO menyumbang pasangan elektron (basa Lewis) kepada atom S pada SO2 (asam Lewis) membentuk SO3²⁻."
+  },
+  {
+   "id": "kim.asam_basa.identifikasi_lewis.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.identifikasi_lewis"
+   ],
+   "stem": "Pada pembentukan ion kompleks [Fe(CN)6]³⁻ dari Fe³⁺ dan CN⁻, peran kedua spesies adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Fe³⁺ basa Lewis dan CN⁻ asam Lewis",
+     "misconception": "Membalik peran donor dan akseptor."
+    },
+    {
+     "text": "Fe³⁺ asam Lewis dan CN⁻ basa Lewis"
+    },
+    {
+     "text": "keduanya asam Lewis karena bermuatan",
+     "misconception": "Menganggap muatan menentukan jenis asam atau basa."
+    },
+    {
+     "text": "keduanya basa Lewis karena membentuk ikatan",
+     "misconception": "Menganggap pembentukan ikatan berarti keduanya donor."
+    },
+    {
+     "text": "bukan reaksi asam-basa karena tidak ada H⁺",
+     "misconception": "Mengira reaksi asam-basa selalu memerlukan H⁺."
+    }
+   ],
+   "answer": "B",
+   "explanation": "CN⁻ mendonorkan pasangan elektron ke orbital kosong Fe³⁺. Penerima adalah asam Lewis, pemberi adalah basa Lewis."
+  },
+  {
+   "id": "kim.asam_basa.identifikasi_lewis.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.identifikasi_lewis"
+   ],
+   "stem": "Reaksi berikut yang bukan reaksi asam-basa Lewis adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "BF3 + F⁻ → BF4⁻",
+     "misconception": "Mengira reaksi tanpa H⁺ bukan asam-basa."
+    },
+    {
+     "text": "Ag⁺ + 2 NH3 → [Ag(NH3)2]⁺",
+     "misconception": "Mengira pembentukan kompleks bukan asam-basa."
+    },
+    {
+     "text": "AlCl3 + Cl⁻ → AlCl4⁻",
+     "misconception": "Mengira reaksi tanpa H⁺ bukan asam-basa."
+    },
+    {
+     "text": "Zn + 2 H⁺ → Zn²⁺ + H2"
+    },
+    {
+     "text": "SO3 + O²⁻ → SO4²⁻",
+     "misconception": "Mengira reaksi oksida bukan asam-basa."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Zn + 2 H⁺ adalah redoks: elektron berpindah sepenuhnya dari Zn ke H⁺. Reaksi lain membentuk ikatan koordinasi dari pasangan elektron yang didonorkan."
+  },
+  {
+   "id": "kim.asam_basa.identifikasi_lewis.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.identifikasi_lewis"
+   ],
+   "stem": "Sebanyak {m} g BF3 (Mr = 67,8) bereaksi sempurna dengan NH3 berlebih membentuk adduk F3B–NH3 (Mr = 84,8). Berapa massa adduk yang terbentuk?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      30,
+      1
+     ]
+    },
+    "answer": "m / 67.8 * 84.8",
+    "steps": [
+     {
+      "text": "n BF3 = {m} / 67,8 (mol)",
+      "expr": "m / 67.8"
+     },
+     {
+      "text": "n adduk = n BF3 (perbandingan 1 : 1)",
+      "expr": "m / 67.8"
+     },
+     {
+      "text": "massa adduk = n × 84,8",
+      "expr": "m / 67.8 * 84.8"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "BF3 dan NH3 bereaksi 1 : 1 membentuk F3B–NH3 sehingga mol adduk sama dengan mol BF3. Massa adduk = mol × 84,8."
+  },
+  {
+   "id": "kim.asam_basa.autoionisasi_air.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.autoionisasi_air"
+   ],
+   "stem": "Perhatikan pernyataan tentang air dan tetapan Kw pada 25 °C berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Air murni mengandung ion H3O⁺ dan OH⁻ dalam jumlah yang sama.",
+     "truth": true,
+     "atom": "kim.asam_basa.autoionisasi_air",
+     "why": "Setiap ionisasi menghasilkan satu H3O⁺ dan satu OH⁻."
+    },
+    {
+     "text": "Hasil kali [H⁺][OH⁻] = 1,0×10⁻¹⁴ berlaku juga dalam larutan encer asam atau basa.",
+     "truth": true,
+     "atom": "kim.asam_basa.autoionisasi_air",
+     "why": "Kw bergantung pada suhu, bukan pada zat terlarut."
+    },
+    {
+     "text": "Bila [H⁺] suatu larutan naik, [OH⁻] larutan itu turun.",
+     "truth": true,
+     "atom": "kim.asam_basa.autoionisasi_air",
+     "why": "Hasil kali keduanya harus tetap sama dengan Kw."
+    },
+    {
+     "text": "Air murni sama sekali tidak mengandung ion sehingga tidak menghantarkan listrik.",
+     "truth": false,
+     "atom": "kim.asam_basa.autoionisasi_air",
+     "why": "Ada sedikit ion (1,0×10⁻⁷ M), sehingga konduktivitasnya sangat kecil tetapi tidak nol.",
+     "true_version": "Air murni mengandung sangat sedikit ion, sehingga daya hantarnya sangat kecil.",
+     "misconception": "Air adalah nonelektrolit mutlak tanpa ion sama sekali."
+    }
+   ],
+   "explanation": "Air terionisasi sedikit: [H⁺] = [OH⁻] = 1,0×10⁻⁷ M pada 25 °C. Hasil kali keduanya tetap 1,0×10⁻¹⁴ pada suhu itu dalam larutan berair."
+  },
+  {
+   "id": "kim.asam_basa.autoionisasi_air.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.autoionisasi_air"
+   ],
+   "stem": "Pada 25 °C, suatu larutan memiliki [H⁺] = 1×10⁻³ M. Konsentrasi [OH⁻] larutan itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1×10⁻¹¹ M"
+    },
+    {
+     "text": "1×10⁻³ M",
+     "misconception": "Menganggap [OH⁻] selalu sama dengan [H⁺]."
+    },
+    {
+     "text": "1×10⁻⁷ M",
+     "misconception": "Menganggap [OH⁻] tetap seperti pada air murni."
+    },
+    {
+     "text": "1×10⁻¹⁴ M",
+     "misconception": "Menyamakan [OH⁻] dengan nilai Kw."
+    },
+    {
+     "text": "1×10⁻¹⁷ M",
+     "misconception": "Mengalikan Kw dengan [H⁺] alih-alih membaginya."
+    }
+   ],
+   "answer": "A",
+   "explanation": "[OH⁻] = Kw / [H⁺] = 1×10⁻¹⁴ / 1×10⁻³ = 1×10⁻¹¹ M."
+  },
+  {
+   "id": "kim.asam_basa.autoionisasi_air.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.autoionisasi_air"
+   ],
+   "stem": "Persamaan ionisasi diri air yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 H2O → 2 H2 + O2",
+     "misconception": "Mengacaukan ionisasi dengan elektrolisis air."
+    },
+    {
+     "text": "H2O → H⁺ + OH⁻ berlangsung tuntas",
+     "misconception": "Mengira air terionisasi sempurna."
+    },
+    {
+     "text": "2 H2O ⇌ H3O⁻ + OH⁺",
+     "misconception": "Menukar muatan ion yang terbentuk."
+    },
+    {
+     "text": "2 H2O ⇌ H3O⁺ + OH⁻"
+    },
+    {
+     "text": "H2O ⇌ H2 + O",
+     "misconception": "Mengira air terurai menjadi unsur-unsurnya."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Satu molekul H2O melepas proton kepada molekul H2O lain, menghasilkan H3O⁺ dan OH⁻ dalam kesetimbangan; hanya sebagian kecil air yang terionisasi."
+  },
+  {
+   "id": "kim.asam_basa.autoionisasi_air.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.autoionisasi_air"
+   ],
+   "stem": "Pada 25 °C (Kw = 1,0×10⁻¹⁴), suatu larutan memiliki [H⁺] = {h} × 10⁻³ M. Berapa [OH⁻] larutan itu, dalam satuan 10⁻¹² M?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "h": [
+      1,
+      9.5,
+      1
+     ]
+    },
+    "answer": "10 / h",
+    "steps": [
+     {
+      "text": "[OH⁻] = Kw / [H⁺] = 1,0×10⁻¹⁴ / ({h}×10⁻³)",
+      "expr": "1e-14 / (h * 1e-3)"
+     },
+     {
+      "text": "dinyatakan dalam 10⁻¹² M: [OH⁻] / 10⁻¹²",
+      "expr": "1e-14 / (h * 1e-3) / 1e-12"
+     }
+    ],
+    "unit": "× 10⁻¹² M",
+    "tolerance": 0.01
+   },
+   "explanation": "[OH⁻] = Kw / [H⁺] = (1,0×10⁻¹⁴) / (h×10⁻³) = (10 / h) × 10⁻¹² M."
+  },
+  {
+   "id": "kim.asam_basa.kw_suhu.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.kw_suhu"
+   ],
+   "stem": "Perhatikan pernyataan tentang Kw dan suhu berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada 100 °C air murni tetap netral walaupun pH-nya kurang dari 7.",
+     "truth": true,
+     "atom": "kim.asam_basa.kw_suhu",
+     "why": "[H⁺] = [OH⁻] sekitar 7×10⁻⁷ M, pH ≈ 6,1."
+    },
+    {
+     "text": "Pada 0 °C nilai Kw lebih besar daripada 1,0×10⁻¹⁴.",
+     "truth": false,
+     "atom": "kim.asam_basa.kw_suhu",
+     "why": "Suhu rendah menggeser kesetimbangan ke arah air; Kw ≈ 1,1×10⁻¹⁵.",
+     "true_version": "Pada 0 °C nilai Kw lebih kecil daripada 1,0×10⁻¹⁴.",
+     "misconception": "Air dingin terionisasi lebih banyak daripada air panas."
+    },
+    {
+     "text": "Ionisasi diri air bersifat endoterm, sehingga Kw naik jika suhu naik.",
+     "truth": true,
+     "atom": "kim.asam_basa.kw_suhu",
+     "why": "Kenaikan suhu menggeser kesetimbangan ke arah ion."
+    },
+    {
+     "text": "Air murni bersifat netral hanya jika pH-nya 7, pada suhu berapa pun.",
+     "truth": false,
+     "atom": "kim.asam_basa.kw_suhu",
+     "why": "Netral berarti [H⁺] = [OH⁻]; pH netral = ½ pKw bergantung suhu.",
+     "true_version": "Air murni netral bila [H⁺] = [OH⁻]; pH netral berubah mengikuti suhu.",
+     "misconception": "Netral berarti pH = 7 pada semua suhu."
+    }
+   ],
+   "explanation": "Kw bergantung suhu dan naik pada suhu tinggi. Netral berarti [H⁺] = [OH⁻], sedangkan pH netral = ½ pKw sehingga bergeser dari 7."
+  },
+  {
+   "id": "kim.asam_basa.kw_suhu.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kw_suhu"
+   ],
+   "stem": "Pada 60 °C, Kw air murni = 9,6×10⁻¹⁴. Pernyataan yang benar tentang air murni pada suhu itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[H⁺] = [OH⁻] = 1,0×10⁻⁷ M, pH tepat 7 (netral)",
+     "misconception": "Menganggap [H⁺] air murni selalu 1,0×10⁻⁷ M."
+    },
+    {
+     "text": "[H⁺] = [OH⁻] ≈ 3,1×10⁻⁷ M, pH ≈ 6,5 (netral)"
+    },
+    {
+     "text": "[H⁺] ≈ 3,1×10⁻⁷ M, pH ≈ 6,5 (bersifat asam)",
+     "misconception": "Mengira pH di bawah 7 selalu berarti asam."
+    },
+    {
+     "text": "[OH⁻] > [H⁺], pH ≈ 6,5 (bersifat basa)",
+     "misconception": "Mengira naiknya Kw membuat air menjadi basa."
+    },
+    {
+     "text": "[H⁺] = [OH⁻] = 9,6×10⁻¹⁴ M, pH ≈ 13",
+     "misconception": "Menyamakan konsentrasi ion dengan nilai Kw."
+    }
+   ],
+   "answer": "B",
+   "explanation": "[H⁺] = [OH⁻] = √Kw = √(9,6×10⁻¹⁴) ≈ 3,1×10⁻⁷ M, pH = −log(3,1×10⁻⁷) ≈ 6,5. Karena [H⁺] = [OH⁻], air netral."
+  },
+  {
+   "id": "kim.asam_basa.kw_suhu.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kw_suhu"
+   ],
+   "stem": "Pada 100 °C pH air murni sekitar 6,1, bukan 7. Penjelasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "air menjadi asam karena [H⁺] melebihi [OH⁻]",
+     "misconception": "Mengira pH di bawah 7 selalu berarti asam."
+    },
+    {
+     "text": "alat pH kurang teliti pada suhu tinggi, nilai asli 7",
+     "misconception": "Mengira pH air murni selalu 7 dan selisih adalah galat alat."
+    },
+    {
+     "text": "ionisasi air eksoterm sehingga Kw turun saat panas",
+     "misconception": "Salah mengira arah perubahan Kw terhadap suhu."
+    },
+    {
+     "text": "air murni hanya bisa netral pada suhu 25 °C saja",
+     "misconception": "Mengira kenetralan hanya terjadi pada satu suhu."
+    },
+    {
+     "text": "Kw naik sehingga [H⁺] naik, dengan [H⁺] = [OH⁻]"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pemanasan menaikkan Kw sehingga [H⁺] dan [OH⁻] sama-sama naik; karena tetap sama, air netral, tetapi pH = −log[H⁺] menjadi lebih kecil dari 7."
+  },
+  {
+   "id": "kim.asam_basa.kw_suhu.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.kw_suhu"
+   ],
+   "stem": "Pada suatu suhu, Kw air murni = {k} × 10⁻¹⁴. Berapa pH air murni (netral) pada suhu itu?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k": [
+      1,
+      55,
+      1
+     ]
+    },
+    "answer": "7 - 0.5 * log(k)",
+    "steps": [
+     {
+      "text": "[H⁺] = √Kw = √({k}×10⁻¹⁴)",
+      "expr": "sqrt(k * 1e-14)"
+     },
+     {
+      "text": "pH = −log[H⁺] = 7 − ½ log {k}",
+      "expr": "7 - 0.5 * log(k)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Air murni netral: [H⁺] = √Kw, jadi pH = ½ pKw = ½(14 − log k) = 7 − ½ log k. Untuk k = 1 pH = 7, dan makin kecil bila k makin besar (suhu naik)."
+  },
+  {
+   "id": "kim.asam_basa.ph_poh.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_poh"
+   ],
+   "stem": "Pada 25 °C, suatu larutan memiliki [H⁺] = {x} × 10⁻³ M. Berapakah pH larutan tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      1,
+      9,
+      1
+     ]
+    },
+    "answer": "-log(x * 10**-3)",
+    "steps": [
+     {
+      "text": "[H⁺] = {x} × 10⁻³ M",
+      "expr": "x * 10**-3"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-log(x * 10**-3)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "pH = −log[H⁺]. Dengan [H⁺] = x × 10⁻³ M, pH = 3 − log x."
+  },
+  {
+   "id": "kim.asam_basa.ph_poh.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_poh"
+   ],
+   "stem": "Pada 25 °C, suatu larutan memiliki [OH⁻] = {y} × 10⁻⁴ M. Berapakah pH larutan tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "y": [
+      1,
+      9,
+      1
+     ]
+    },
+    "answer": "14 + log(y * 10**-4)",
+    "steps": [
+     {
+      "text": "pOH = −log({y} × 10⁻⁴)",
+      "expr": "-log(y * 10**-4)"
+     },
+     {
+      "text": "pH = 14 − pOH",
+      "expr": "14 + log(y * 10**-4)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung pOH = −log[OH⁻] lebih dulu, lalu pH = 14 − pOH (25 °C)."
+  },
+  {
+   "id": "kim.asam_basa.ph_poh.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_poh"
+   ],
+   "stem": "Pada 25 °C, larutan P memiliki pH 3 dan larutan Q memiliki pH 5. Perbandingan [H⁺] dalam P : Q adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3 : 5",
+     "misconception": "Membandingkan angka pH langsung seolah [H⁺] sebanding dengan nilai pH."
+    },
+    {
+     "text": "5 : 3",
+     "misconception": "Membalik angka pH sebagai perbandingan [H⁺]."
+    },
+    {
+     "text": "2 : 1",
+     "misconception": "Memakai selisih pH (2) sebagai perbandingan [H⁺], padahal skalanya logaritmik."
+    },
+    {
+     "text": "100 : 1"
+    },
+    {
+     "text": "1 : 100",
+     "misconception": "Mengira pH lebih kecil berarti [H⁺] lebih kecil, padahal sebaliknya."
+    }
+   ],
+   "answer": "D",
+   "explanation": "[H⁺] P = 10⁻³ M dan [H⁺] Q = 10⁻⁵ M, sehingga perbandingannya 10⁻³ : 10⁻⁵ = 100 : 1. Selisih 2 satuan pH berarti 10² kali."
+  },
+  {
+   "id": "kim.asam_basa.ph_poh.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_poh"
+   ],
+   "stem": "Pada 25 °C, perhatikan pernyataan berikut tentang pH dan pOH larutan berair.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan pH 2 memiliki [H⁺] dua kali lebih besar daripada larutan pH 4.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_poh",
+     "why": "Selisih 2 satuan pH berarti 10² = 100 kali.",
+     "true_version": "Larutan pH 2 memiliki [H⁺] 100 kali lebih besar daripada larutan pH 4.",
+     "misconception": "Mengira selisih pH dapat dipakai langsung sebagai faktor pengali konsentrasi."
+    },
+    {
+     "text": "Larutan dengan pOH = 4 memiliki pH = 10.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_poh",
+     "why": "pH = 14 − pOH = 14 − 4 = 10."
+    },
+    {
+     "text": "Larutan dengan pH 12 memiliki [OH⁻] = 10⁻² M.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_poh",
+     "why": "pOH = 14 − 12 = 2, sehingga [OH⁻] = 10⁻² M."
+    },
+    {
+     "text": "Larutan dengan [OH⁻] = 10⁻⁵ M memiliki pH = 5.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_poh",
+     "why": "Dari [OH⁻] diperoleh pOH = 5, lalu pH = 14 − 5 = 9.",
+     "true_version": "Larutan dengan [OH⁻] = 10⁻⁵ M memiliki pOH = 5 dan pH = 9.",
+     "misconception": "Menganggap pH = −log[OH⁻] sehingga pOH dan pH tertukar."
+    }
+   ],
+   "explanation": "pH = −log[H⁺], pOH = −log[OH⁻], dan pH + pOH = 14 pada 25 °C. Skala logaritmik: tiap satu satuan pH setara dengan faktor 10 pada konsentrasi."
+  },
+  {
+   "id": "kim.asam_basa.asam_kuat_daftar.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.asam_kuat_daftar"
+   ],
+   "stem": "Kelompok senyawa yang seluruhnya merupakan asam kuat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HF, HCl, dan HBr",
+     "misconception": "Mengira HF kuat karena fluor paling elektronegatif, padahal HF asam lemah."
+    },
+    {
+     "text": "HCl, HNO₃, dan CH₃COOH",
+     "misconception": "Menganggap asam cuka kuat karena umum dipakai sehari-hari."
+    },
+    {
+     "text": "HNO₃, H₂SO₄, dan HClO₄"
+    },
+    {
+     "text": "HNO₂, H₂SO₄, dan HClO₄",
+     "misconception": "Menyamakan HNO₂ dengan HNO₃, padahal HNO₂ asam lemah."
+    },
+    {
+     "text": "HCl, H₃PO₄, dan HI",
+     "misconception": "Mengira H₃PO₄ kuat karena memiliki tiga atom H asam."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Asam kuat: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄. HF, CH₃COOH, HNO₂, dan H₃PO₄ asam lemah."
+  },
+  {
+   "id": "kim.asam_basa.asam_kuat_daftar.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.asam_kuat_daftar"
+   ],
+   "stem": "Senyawa berikut yang termasuk basa kuat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Be(OH)₂",
+     "misconception": "Menganggap semua hidroksida golongan 2 kuat; Be(OH)₂ amfoter dan lemah."
+    },
+    {
+     "text": "Al(OH)₃",
+     "misconception": "Mengira semua senyawa berumus M(OH)ₙ adalah basa kuat."
+    },
+    {
+     "text": "NH₃",
+     "misconception": "Mengira NH₃ kuat karena baunya menyengat dan sifatnya basa."
+    },
+    {
+     "text": "Fe(OH)₃",
+     "misconception": "Mengira hidroksida logam transisi terdisosiasi penuh."
+    },
+    {
+     "text": "Ba(OH)₂"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Basa kuat: hidroksida golongan 1 dan Ca(OH)₂, Sr(OH)₂, Ba(OH)₂. Be(OH)₂, Al(OH)₃, Fe(OH)₃, dan NH₃ bukan basa kuat."
+  },
+  {
+   "id": "kim.asam_basa.asam_kuat_daftar.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.asam_kuat_daftar"
+   ],
+   "stem": "Perhatikan pernyataan tentang asam dan basa kuat berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "HF merupakan asam kuat karena fluor adalah unsur paling elektronegatif.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_kuat_daftar",
+     "why": "HF terionisasi sebagian kecil; ikatan H–F sangat kuat.",
+     "true_version": "HF merupakan asam lemah.",
+     "misconception": "Mengira keelektronegatifan tinggi otomatis membuat asam kuat."
+    },
+    {
+     "text": "Semua hidroksida golongan 2, dari Be(OH)₂ sampai Ba(OH)₂, adalah basa kuat.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_kuat_daftar",
+     "why": "Hanya Ca(OH)₂, Sr(OH)₂, dan Ba(OH)₂ yang termasuk basa kuat; Be(OH)₂ amfoter dan Mg(OH)₂ bukan basa kuat.",
+     "true_version": "Hanya hidroksida Ca, Sr, dan Ba di golongan 2 yang termasuk basa kuat.",
+     "misconception": "Menggeneralisasi seluruh golongan 2 sebagai basa kuat."
+    },
+    {
+     "text": "Sr(OH)₂ termasuk basa kuat.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_kuat_daftar",
+     "why": "Hidroksida Sr terdisosiasi sempurna dalam air."
+    },
+    {
+     "text": "HClO₄ termasuk asam kuat.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_kuat_daftar",
+     "why": "HClO₄ terionisasi sempurna dalam air."
+    }
+   ],
+   "explanation": "Daftar asam kuat: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄. Basa kuat: hidroksida golongan 1 serta Ca, Sr, Ba. Selain itu lemah."
+  },
+  {
+   "id": "kim.asam_basa.asam_kuat_daftar.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.asam_kuat_daftar"
+   ],
+   "stem": "Perhatikan pernyataan berikut tentang kekuatan asam dan basa.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "HNO₂ terionisasi sempurna karena rumusnya mirip dengan HNO₃.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_kuat_daftar",
+     "why": "HNO₂ adalah asam lemah (Ka sekitar 4 × 10⁻⁴).",
+     "true_version": "HNO₂ merupakan asam lemah yang hanya terionisasi sebagian.",
+     "misconception": "Menyamakan kekuatan asam yang rumusnya mirip."
+    },
+    {
+     "text": "HCl terionisasi sempurna dalam larutan air.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_kuat_daftar",
+     "why": "HCl asam kuat."
+    },
+    {
+     "text": "NaOH terdisosiasi sempurna dalam air.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_kuat_daftar",
+     "why": "NaOH basa kuat, tidak ada NaOH yang tersisa."
+    },
+    {
+     "text": "HBr dan HI keduanya termasuk asam kuat.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_kuat_daftar",
+     "why": "Hidrohalida HCl, HBr, dan HI adalah asam kuat."
+    }
+   ],
+   "explanation": "Kekuatan ditentukan oleh sempurna atau tidaknya ionisasi. HNO₃ kuat, HNO₂ lemah."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_kuat.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_kuat"
+   ],
+   "stem": "Larutan HCl memiliki konsentrasi {c} M. Berapakah pH larutan tersebut pada 25 °C?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.001,
+      0.1,
+      3
+     ]
+    },
+    "answer": "-log(c)",
+    "steps": [
+     {
+      "text": "HCl asam kuat: [H⁺] = {c} M",
+      "expr": "c"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-log(c)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Asam kuat terionisasi sempurna, jadi [H⁺] = [HCl]. pH = −log[H⁺]."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_kuat.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_kuat"
+   ],
+   "stem": "Sebanyak {m} g HNO₃ (Mr = 63) dilarutkan dalam air hingga volume larutan {V} mL. Berapakah pH larutan tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.63,
+      6.3,
+      2
+     ],
+     "V": [
+      500,
+      1000,
+      0
+     ]
+    },
+    "answer": "-log((m / 63) / (V / 1000))",
+    "steps": [
+     {
+      "text": "n = {m} / 63 (mol)",
+      "expr": "m / 63"
+     },
+     {
+      "text": "[H⁺] = n / ({V} / 1000) (M)",
+      "expr": "(m / 63) / (V / 1000)"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-log((m / 63) / (V / 1000))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "HNO₃ asam kuat bervalensi 1, jadi [H⁺] = molaritas HNO₃ = mol / volume (L)."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_kuat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_kuat"
+   ],
+   "stem": "Pada 25 °C, larutan HBr 0,02 M memiliki pH sebesar ... (log 2 = 0,30)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,7"
+    },
+    {
+     "text": "2,0",
+     "misconception": "Mengabaikan koefisien 2 pada 2 × 10⁻² dan hanya memakai pangkatnya."
+    },
+    {
+     "text": "1,3",
+     "misconception": "Membaca 0,02 sebagai 5 × 10⁻² sehingga memakai log 5."
+    },
+    {
+     "text": "2,3",
+     "misconception": "Menambahkan log 2 ke pangkat (2 + 0,3) padahal harus dikurangkan."
+    },
+    {
+     "text": "12,3",
+     "misconception": "Memakai pH = 14 − 1,7 sehingga pH dan pOH tertukar."
+    }
+   ],
+   "answer": "A",
+   "explanation": "[H⁺] = 0,02 = 2 × 10⁻² M, pH = 2 − log 2 = 2 − 0,30 = 1,7."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_kuat.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_asam_kuat"
+   ],
+   "stem": "Pada 25 °C, perhatikan pernyataan berikut tentang pH larutan asam kuat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan HNO₃ 0,01 M memiliki pH = 2.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_asam_kuat",
+     "why": "[H⁺] = 10⁻² M, sehingga pH = 2."
+    },
+    {
+     "text": "Larutan HCl 0,1 M memiliki pH = 0,1.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_asam_kuat",
+     "why": "[H⁺] = 10⁻¹ M, sehingga pH = 1.",
+     "true_version": "Larutan HCl 0,1 M memiliki pH = 1.",
+     "misconception": "Menyamakan nilai pH dengan nilai konsentrasi."
+    },
+    {
+     "text": "Larutan HClO₄ 0,05 M memiliki pH = 2.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_asam_kuat",
+     "why": "0,05 = 5 × 10⁻², pH = 2 − log 5 = 1,3.",
+     "true_version": "Larutan HClO₄ 0,05 M memiliki pH sekitar 1,3.",
+     "misconception": "Mengabaikan koefisien 5 pada 5 × 10⁻²."
+    },
+    {
+     "text": "Larutan HI 10⁻³ M memiliki pOH = 3.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_asam_kuat",
+     "why": "pH = 3, sehingga pOH = 14 − 3 = 11.",
+     "true_version": "Larutan HI 10⁻³ M memiliki pH = 3 dan pOH = 11.",
+     "misconception": "Menyamakan pOH dengan pH untuk larutan asam."
+    }
+   ],
+   "explanation": "Asam kuat bervalensi 1: [H⁺] = M, pH = −log M. Perhatikan koefisien, dan pOH = 14 − pH."
+  },
+  {
+   "id": "kim.asam_basa.ph_basa_kuat.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_basa_kuat"
+   ],
+   "stem": "Larutan NaOH memiliki konsentrasi {c} M. Berapakah pH larutan tersebut pada 25 °C?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.001,
+      0.1,
+      3
+     ]
+    },
+    "answer": "14 + log(c)",
+    "steps": [
+     {
+      "text": "NaOH basa kuat: [OH⁻] = {c} M",
+      "expr": "c"
+     },
+     {
+      "text": "pOH = −log[OH⁻]",
+      "expr": "-log(c)"
+     },
+     {
+      "text": "pH = 14 − pOH",
+      "expr": "14 + log(c)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "NaOH terdisosiasi sempurna: [OH⁻] = [NaOH]. pH = 14 − pOH."
+  },
+  {
+   "id": "kim.asam_basa.ph_basa_kuat.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_basa_kuat"
+   ],
+   "stem": "Sebanyak {m} g Ba(OH)₂ (Mr = 171) dilarutkan dalam air hingga volume {V} mL. Berapakah pH larutan pada 25 °C?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.171,
+      1.71,
+      3
+     ],
+     "V": [
+      250,
+      1000,
+      0
+     ]
+    },
+    "answer": "14 + log(2 * (m / 171) / (V / 1000))",
+    "steps": [
+     {
+      "text": "n = {m} / 171 (mol)",
+      "expr": "m / 171"
+     },
+     {
+      "text": "[OH⁻] = 2 × n / ({V} / 1000) (M)",
+      "expr": "2 * (m / 171) / (V / 1000)"
+     },
+     {
+      "text": "pOH = −log[OH⁻]",
+      "expr": "-log(2 * (m / 171) / (V / 1000))"
+     },
+     {
+      "text": "pH = 14 − pOH",
+      "expr": "14 + log(2 * (m / 171) / (V / 1000))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Ba(OH)₂ menghasilkan 2 OH⁻ per rumus, jadi [OH⁻] = 2 × molaritas. Lalu pOH dan pH = 14 − pOH."
+  },
+  {
+   "id": "kim.asam_basa.ph_basa_kuat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_basa_kuat"
+   ],
+   "stem": "Pada 25 °C, pH larutan Ba(OH)₂ 0,005 M adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "11,7",
+     "misconception": "Mengabaikan koefisien 2 pada OH⁻ sehingga [OH⁻] = 0,005 M."
+    },
+    {
+     "text": "12,0"
+    },
+    {
+     "text": "2,0",
+     "misconception": "Berhenti pada pOH dan tidak mengubahnya menjadi pH."
+    },
+    {
+     "text": "2,3",
+     "misconception": "Mengabaikan koefisien 2 dan berhenti pada pOH."
+    },
+    {
+     "text": "12,3",
+     "misconception": "Mengalikan koefisien 2 dua kali sehingga [OH⁻] dianggap 0,02 M."
+    }
+   ],
+   "answer": "B",
+   "explanation": "[OH⁻] = 2 × 0,005 = 0,01 M, pOH = 2, pH = 14 − 2 = 12,0."
+  },
+  {
+   "id": "kim.asam_basa.ph_basa_kuat.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_basa_kuat"
+   ],
+   "stem": "Pada 25 °C, perhatikan pernyataan berikut tentang pH basa kuat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan NaOH 0,01 M memiliki pH = 12.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_basa_kuat",
+     "why": "[OH⁻] = 10⁻² M, pOH = 2, pH = 12."
+    },
+    {
+     "text": "Larutan Ca(OH)₂ 0,01 M memiliki pH yang sama dengan larutan NaOH 0,01 M.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_basa_kuat",
+     "why": "Ca(OH)₂ menghasilkan 2 OH⁻, sehingga [OH⁻] = 0,02 M dan pH ≈ 12,3.",
+     "true_version": "Larutan Ca(OH)₂ 0,01 M memiliki pH ≈ 12,3, lebih tinggi daripada NaOH 0,01 M.",
+     "misconception": "Mengira molaritas sama berarti [OH⁻] sama, tanpa memperhitungkan 2 OH⁻."
+    },
+    {
+     "text": "Larutan KOH 10⁻³ M memiliki pOH = 11.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_basa_kuat",
+     "why": "[OH⁻] = 10⁻³ M, pOH = 3, sehingga pH = 11.",
+     "true_version": "Larutan KOH 10⁻³ M memiliki pOH = 3 dan pH = 11.",
+     "misconception": "Menukar pOH dengan pH."
+    },
+    {
+     "text": "Larutan Sr(OH)₂ 0,005 M memiliki [OH⁻] = 0,01 M.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_basa_kuat",
+     "why": "Sr(OH)₂ menghasilkan 2 OH⁻ per rumus: 2 × 0,005 = 0,01 M."
+    }
+   ],
+   "explanation": "Untuk basa kuat: [OH⁻] = b × M, lalu pOH = −log[OH⁻], pH = 14 − pOH."
+  },
+  {
+   "id": "kim.asam_basa.ph_campuran_kuat.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_campuran_kuat"
+   ],
+   "stem": "Sebanyak 50 mL HCl 0,2 M dicampur dengan 50 mL NaOH {b} M. Berapakah pH campuran pada 25 °C?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "b": [
+      0.02,
+      0.15,
+      2
+     ]
+    },
+    "answer": "-log((50 * 0.2 - 50 * b) / 100)",
+    "steps": [
+     {
+      "text": "mmol H⁺ = 50 × 0,2 = 10",
+      "expr": "50 * 0.2"
+     },
+     {
+      "text": "mmol OH⁻ = 50 × {b}",
+      "expr": "50 * b"
+     },
+     {
+      "text": "mmol H⁺ sisa = 10 − 50 × {b}",
+      "expr": "50 * 0.2 - 50 * b"
+     },
+     {
+      "text": "[H⁺] = sisa / 100 mL",
+      "expr": "(50 * 0.2 - 50 * b) / 100"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-log((50 * 0.2 - 50 * b) / 100)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol H⁺ (10 mmol) lebih besar daripada mol OH⁻, jadi H⁺ sisa. Bagi sisa dengan volume total 100 mL, lalu pH = −log[H⁺]."
+  },
+  {
+   "id": "kim.asam_basa.ph_campuran_kuat.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_campuran_kuat"
+   ],
+   "stem": "Sebanyak 100 mL NaOH 0,1 M dicampur dengan {V} mL HCl 0,05 M. Berapakah pH campuran pada 25 °C?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      50,
+      150,
+      0
+     ]
+    },
+    "answer": "14 + log((100 * 0.1 - V * 0.05) / (100 + V))",
+    "steps": [
+     {
+      "text": "mmol OH⁻ = 100 × 0,1 = 10",
+      "expr": "100 * 0.1"
+     },
+     {
+      "text": "mmol H⁺ = {V} × 0,05",
+      "expr": "V * 0.05"
+     },
+     {
+      "text": "mmol OH⁻ sisa",
+      "expr": "100 * 0.1 - V * 0.05"
+     },
+     {
+      "text": "[OH⁻] = sisa / (100 + {V}) mL",
+      "expr": "(100 * 0.1 - V * 0.05) / (100 + V)"
+     },
+     {
+      "text": "pH = 14 − pOH = 14 + log[OH⁻]",
+      "expr": "14 + log((100 * 0.1 - V * 0.05) / (100 + V))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "OH⁻ berlebih (10 mmol melawan paling banyak 7,5 mmol H⁺). Sisa dibagi volume total, lalu pOH dan pH = 14 − pOH."
+  },
+  {
+   "id": "kim.asam_basa.ph_campuran_kuat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_campuran_kuat"
+   ],
+   "stem": "Sebanyak 100 mL HCl 0,1 M dicampur dengan 100 mL Ba(OH)₂ 0,05 M pada 25 °C. pH campuran adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,0",
+     "misconception": "Hanya menghitung HCl awal tanpa reaksi netralisasi dan tanpa pengenceran."
+    },
+    {
+     "text": "1,3",
+     "misconception": "Mengabaikan basa dan hanya memperhitungkan pengenceran HCl menjadi 0,05 M."
+    },
+    {
+     "text": "7,0"
+    },
+    {
+     "text": "12,7",
+     "misconception": "Mengabaikan asam dan hanya memperhitungkan pengenceran basa menjadi 0,05 M OH⁻."
+    },
+    {
+     "text": "13,0",
+     "misconception": "Menghitung basa saja tanpa reaksi dan tanpa pengenceran."
+    }
+   ],
+   "answer": "C",
+   "explanation": "H⁺ = 100 × 0,1 = 10 mmol. OH⁻ = 100 × 0,05 × 2 = 10 mmol. Keduanya habis tepat, sehingga larutan netral (pH 7,0 pada 25 °C)."
+  },
+  {
+   "id": "kim.asam_basa.ph_campuran_kuat.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_campuran_kuat"
+   ],
+   "stem": "Pada 25 °C, perhatikan pernyataan berikut tentang campuran asam kuat dan basa kuat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "pH campuran asam kuat dan basa kuat dapat dihitung dari rata-rata pH kedua larutan awal.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_campuran_kuat",
+     "why": "pH dihitung dari konsentrasi sisa: mol sisa dibagi volume total.",
+     "true_version": "pH dihitung dari mol H⁺ atau OH⁻ yang tersisa dibagi volume total.",
+     "misconception": "Mengira skala pH linear sehingga dapat dirata-ratakan."
+    },
+    {
+     "text": "Campuran 50 mL HCl 0,1 M dan 100 mL NaOH 0,1 M bersifat netral karena konsentrasi keduanya sama.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_campuran_kuat",
+     "why": "Mol OH⁻ (10 mmol) lebih besar daripada mol H⁺ (5 mmol), sehingga bersifat basa.",
+     "true_version": "Campuran tersebut bersifat basa karena OH⁻ tersisa 5 mmol.",
+     "misconception": "Menyimpulkan netral dari konsentrasi yang sama tanpa membandingkan mol."
+    },
+    {
+     "text": "Campuran 100 mL HCl 0,1 M dan 50 mL KOH 0,2 M memiliki pH = 7.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_campuran_kuat",
+     "why": "HCl 10 mmol dan OH⁻ 10 mmol habis tepat, tersisa air."
+    },
+    {
+     "text": "Campuran 20 mL HCl 0,1 M dan 10 mL NaOH 0,1 M bersifat asam.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_campuran_kuat",
+     "why": "H⁺ 2 mmol, OH⁻ 1 mmol, sehingga H⁺ sisa 1 mmol."
+    }
+   ],
+   "explanation": "Bandingkan mol H⁺ dan mol OH⁻, bukan konsentrasi. Yang berlebih menentukan sifat dan pH campuran."
+  },
+  {
+   "id": "kim.asam_basa.ph_pengenceran.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_pengenceran"
+   ],
+   "stem": "Sebanyak {V1} mL larutan HCl 0,1 M diencerkan dengan air hingga volume akhir {V2} mL. Berapakah pH larutan setelah pengenceran?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V1": [
+      10,
+      50,
+      0
+     ],
+     "V2": [
+      100,
+      500,
+      0
+     ]
+    },
+    "answer": "-log(0.1 * V1 / V2)",
+    "steps": [
+     {
+      "text": "M₂ = M₁V₁/V₂ = 0,1 × {V1} / {V2}",
+      "expr": "0.1 * V1 / V2"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-log(0.1 * V1 / V2)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol HCl tetap, jadi M₂ = M₁V₁/V₂. HCl asam kuat, [H⁺] = M₂."
+  },
+  {
+   "id": "kim.asam_basa.ph_pengenceran.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_pengenceran"
+   ],
+   "stem": "Larutan HCl dengan pH {x} diencerkan {n} kali volume awalnya dengan air. Berapakah pH setelah pengenceran?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      1,
+      3,
+      1
+     ],
+     "n": [
+      10,
+      500,
+      0
+     ]
+    },
+    "answer": "x + log(n)",
+    "steps": [
+     {
+      "text": "pH awal = {x}; [H⁺] turun {n} kali",
+      "expr": "10**(-x) / n"
+     },
+     {
+      "text": "pH baru = {x} + log {n}",
+      "expr": "x + log(n)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Pengenceran n kali menurunkan [H⁺] n kali, jadi pH naik sebesar log n."
+  },
+  {
+   "id": "kim.asam_basa.ph_pengenceran.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_pengenceran"
+   ],
+   "stem": "Sebanyak 10 mL HCl yang memiliki pH 2 ditambah air hingga volume 1.000 mL. pH larutan sekarang adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0",
+     "misconception": "Mengira pengenceran menurunkan pH (2 − 2) padahal [H⁺] menurun."
+    },
+    {
+     "text": "3",
+     "misconception": "Menganggap pengenceran 100 kali hanya menaikkan pH 1 satuan."
+    },
+    {
+     "text": "5",
+     "misconception": "Memakai log 1.000 (volume akhir) bukan faktor pengenceran 100."
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "7",
+     "misconception": "Mengira asam yang sangat encer menjadi netral seperti air."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Volume 10 mL menjadi 1.000 mL: faktor 100. [H⁺] dari 10⁻² M menjadi 10⁻⁴ M, pH = 4."
+  },
+  {
+   "id": "kim.asam_basa.ph_pengenceran.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_pengenceran"
+   ],
+   "stem": "Pada 25 °C, perhatikan pernyataan berikut tentang pengenceran larutan asam kuat dengan air.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mengencerkan larutan HNO₃ pH 2 sebanyak 10 kali menghasilkan pH 3.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_pengenceran",
+     "why": "[H⁺] turun 10 kali, pH naik 1."
+    },
+    {
+     "text": "Mengencerkan larutan HCl 0,01 M hingga 100 kali volume awal menghasilkan pH 4.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_pengenceran",
+     "why": "[H⁺] menjadi 10⁻⁴ M."
+    },
+    {
+     "text": "Mengencerkan larutan HCl pH 2 menjadi dua kali volume awalnya menghasilkan pH 4.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_pengenceran",
+     "why": "Faktor 2 menaikkan pH sebesar log 2 = 0,3, sehingga pH ≈ 2,3.",
+     "true_version": "Larutan tersebut memiliki pH ≈ 2,3.",
+     "misconception": "Mengira faktor pengenceran langsung ditambahkan ke pH."
+    },
+    {
+     "text": "Pengenceran larutan HCl tidak mengubah jumlah mol H⁺, hanya konsentrasinya.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_pengenceran",
+     "why": "Mol zat terlarut tetap, volume bertambah."
+    }
+   ],
+   "explanation": "Pengenceran n kali pada asam kuat menaikkan pH sebesar log n (selama [H⁺] masih jauh di atas 10⁻⁶ M)."
+  },
+  {
+   "id": "kim.asam_basa.ph_sangat_encer.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_sangat_encer"
+   ],
+   "stem": "Larutan HCl dibuat dengan konsentrasi {a} × 10⁻⁸ M pada 25 °C (Kw = 1,0 × 10⁻¹⁴). Dengan memperhitungkan ionisasi air, berapakah pH larutan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      1,
+      5,
+      1
+     ]
+    },
+    "answer": "-log((a * 10**-8 + sqrt((a * 10**-8)**2 + 4 * Kw)) / 2)",
+    "steps": [
+     {
+      "text": "c = {a} × 10⁻⁸ M",
+      "expr": "a * 10**-8"
+     },
+     {
+      "text": "[H⁺] = (c + √(c² + 4Kw)) / 2",
+      "expr": "(a * 10**-8 + sqrt((a * 10**-8)**2 + 4 * Kw)) / 2"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-log((a * 10**-8 + sqrt((a * 10**-8)**2 + 4 * Kw)) / 2)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari [H⁺] = c + Kw/[H⁺] diperoleh [H⁺]² − c[H⁺] − Kw = 0. Akar positifnya dipakai; pH sedikit di bawah 7."
+  },
+  {
+   "id": "kim.asam_basa.ph_sangat_encer.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_sangat_encer"
+   ],
+   "stem": "Larutan HNO₃ dibuat dengan konsentrasi {k} × 10⁻⁷ M pada 25 °C (Kw = 1,0 × 10⁻¹⁴). Dengan memperhitungkan ionisasi air, berapakah pH larutan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k": [
+      1,
+      3,
+      1
+     ]
+    },
+    "answer": "-log((k * 10**-7 + sqrt((k * 10**-7)**2 + 4 * Kw)) / 2)",
+    "steps": [
+     {
+      "text": "c = {k} × 10⁻⁷ M",
+      "expr": "k * 10**-7"
+     },
+     {
+      "text": "[H⁺] = (c + √(c² + 4Kw)) / 2",
+      "expr": "(k * 10**-7 + sqrt((k * 10**-7)**2 + 4 * Kw)) / 2"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-log((k * 10**-7 + sqrt((k * 10**-7)**2 + 4 * Kw)) / 2)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada konsentrasi sekitar 10⁻⁷ M, kontribusi air sebanding dengan asam, jadi persamaan kuadrat dipakai."
+  },
+  {
+   "id": "kim.asam_basa.ph_sangat_encer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_sangat_encer"
+   ],
+   "stem": "Pada 25 °C (Kw = 1,0 × 10⁻¹⁴), pH larutan HCl 1,0 × 10⁻⁸ M, dihitung eksak dengan memperhitungkan ionisasi air, adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "6,98"
+    },
+    {
+     "text": "8,00",
+     "misconception": "Memakai pH = −log c dan mengabaikan H⁺ dari air, sehingga asam tampak basa."
+    },
+    {
+     "text": "7,00",
+     "misconception": "Menganggap air netral mendominasi sehingga asam tidak berpengaruh."
+    },
+    {
+     "text": "6,96",
+     "misconception": "Menjumlahkan 10⁻⁸ dan 10⁻⁷ langsung tanpa memperhitungkan penurunan ionisasi air."
+    },
+    {
+     "text": "6,00",
+     "misconception": "Mengira 10⁻⁸ M HCl menggeser pH 7 tepat satu satuan ke bawah."
+    }
+   ],
+   "answer": "A",
+   "explanation": "[H⁺] = (10⁻⁸ + √(10⁻¹⁶ + 4 × 10⁻¹⁴)) / 2 = 1,05 × 10⁻⁷ M, pH = 6,98. Penjumlahan langsung 1,1 × 10⁻⁷ M (pH 6,96) mengabaikan bahwa HCl menekan ionisasi air."
+  },
+  {
+   "id": "kim.asam_basa.ph_sangat_encer.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_sangat_encer"
+   ],
+   "stem": "Pada 25 °C, perhatikan pernyataan berikut tentang larutan asam kuat yang sangat encer.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada larutan HCl 10⁻⁸ M, H⁺ yang berasal dari air jauh lebih banyak daripada H⁺ dari HCl.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_sangat_encer",
+     "why": "Air menyumbang sekitar 10⁻⁷ M, HCl hanya 10⁻⁸ M."
+    },
+    {
+     "text": "Larutan HCl pH 3 yang diencerkan 10⁶ kali menjadi basa dengan pH 9.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_sangat_encer",
+     "why": "Asam tidak menjadi basa karena diencerkan; pH mendekati 7 dari bawah.",
+     "true_version": "Setelah diencerkan 10⁶ kali, pH mendekati 7 (sedikit di bawah 7).",
+     "misconception": "Menerapkan pH = 3 + log n tanpa memperhitungkan ionisasi air."
+    },
+    {
+     "text": "Larutan HCl 10⁻⁸ M memiliki pH 8 karena [H⁺] = 10⁻⁸ M.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_sangat_encer",
+     "why": "H⁺ dari air ikut dihitung; asam tidak mungkin menghasilkan pH di atas 7.",
+     "true_version": "Larutan HCl 10⁻⁸ M memiliki pH ≈ 6,98.",
+     "misconception": "Mengabaikan ionisasi air sehingga asam dianggap bersifat basa."
+    },
+    {
+     "text": "Larutan HCl 10⁻⁷ M memiliki pH sekitar 6,8, bukan 7.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_sangat_encer",
+     "why": "[H⁺] = (10⁻⁷ + √(5 × 10⁻¹⁴)) / 2 = 1,6 × 10⁻⁷ M, pH = 6,8."
+    }
+   ],
+   "explanation": "Pada konsentrasi di bawah sekitar 10⁻⁶ M, ionisasi air harus dihitung. Hasilnya, asam encer selalu pH < 7."
+  },
+  {
+   "id": "kim.asam_basa.ka_kb.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ka_kb"
+   ],
+   "stem": "Persamaan tetapan ionisasi asam (Ka) bagi HCN ⇌ H⁺ + CN⁻ dalam air yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ka = [HCN] / ([H⁺][CN⁻])",
+     "misconception": "Membalik pembilang dan penyebut, seperti kebalikan tetapan pembentukan."
+    },
+    {
+     "text": "Ka = [H⁺][CN⁻] / [HCN]"
+    },
+    {
+     "text": "Ka = [H⁺][CN⁻] / ([HCN][H₂O])",
+     "misconception": "Memasukkan [H₂O] pelarut ke penyebut tetapan."
+    },
+    {
+     "text": "Ka = [HCN][OH⁻] / [CN⁻]",
+     "misconception": "Mencampur dengan ekspresi Kb untuk basa konjugat CN⁻."
+    },
+    {
+     "text": "Ka = [H⁺]² / [HCN]",
+     "misconception": "Memakai pendekatan [H⁺] = [CN⁻] seolah-olah rumus umum, padahal hanya hampiran."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ka = hasil kali konsentrasi produk dibagi konsentrasi asam yang tidak terionisasi; air tidak dimasukkan. [H⁺]² hanya berlaku sebagai hampiran bila [H⁺] ≈ [CN⁻]."
+  },
+  {
+   "id": "kim.asam_basa.ka_kb.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ka_kb"
+   ],
+   "stem": "Asam lemah HX memiliki pKa = 3 dan asam lemah HY memiliki pKa = 5. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HY lebih kuat karena pKa-nya lebih besar",
+     "misconception": "Mengira pKa besar berarti asam kuat."
+    },
+    {
+     "text": "HX lebih kuat, Ka HX = 2 × Ka HY",
+     "misconception": "Memakai selisih pKa sebagai faktor pengali Ka."
+    },
+    {
+     "text": "HX dan HY sama kuat karena keduanya asam lemah",
+     "misconception": "Mengira semua asam lemah memiliki kekuatan sama."
+    },
+    {
+     "text": "HX lebih kuat, Ka HX = 3/5 × Ka HY",
+     "misconception": "Memakai perbandingan angka pKa sebagai perbandingan Ka."
+    },
+    {
+     "text": "HX lebih kuat, Ka HX = 100 × Ka HY"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ka = 10⁻ᵖᴷᵃ. Ka HX = 10⁻³ dan Ka HY = 10⁻⁵, sehingga Ka HX = 100 × Ka HY dan HX lebih kuat."
+  },
+  {
+   "id": "kim.asam_basa.ka_kb.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ka_kb"
+   ],
+   "stem": "Perhatikan pernyataan berikut tentang tetapan ionisasi asam dan basa lemah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hubungan pKa dengan Ka dinyatakan sebagai pKa = log Ka.",
+     "truth": false,
+     "atom": "kim.asam_basa.ka_kb",
+     "why": "pKa = −log Ka, nilainya positif untuk Ka < 1.",
+     "true_version": "pKa = −log Ka.",
+     "misconception": "Melupakan tanda negatif pada definisi p-fungsi."
+    },
+    {
+     "text": "Ka asam lemah menjadi lebih besar ketika larutannya diencerkan, karena lebih banyak asam yang terionisasi.",
+     "truth": false,
+     "atom": "kim.asam_basa.ka_kb",
+     "why": "Ka hanya bergantung pada suhu. Yang naik saat pengenceran adalah derajat ionisasi.",
+     "true_version": "Ka asam lemah tetap pada suhu tetap, sedangkan derajat ionisasinya naik.",
+     "misconception": "Menyamakan tetapan ionisasi dengan derajat ionisasi."
+    },
+    {
+     "text": "Makin kecil nilai pKb suatu basa lemah, makin kuat basa tersebut.",
+     "truth": true,
+     "atom": "kim.asam_basa.ka_kb",
+     "why": "pKb kecil berarti Kb besar, ionisasi lebih banyak."
+    },
+    {
+     "text": "Tetapan ionisasi basa NH₃ dalam air dinyatakan Kb = [NH₄⁺][OH⁻] / [NH₃].",
+     "truth": true,
+     "atom": "kim.asam_basa.ka_kb",
+     "why": "Air pelarut tidak dimasukkan."
+    }
+   ],
+   "explanation": "Ka dan Kb adalah tetapan kesetimbangan yang hanya bergantung pada suhu; pKa = −log Ka dan pKb = −log Kb, sehingga nilai p yang kecil berarti lebih kuat."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_asam_dari_ka.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.kekuatan_asam_dari_ka"
+   ],
+   "stem": "Data Ka pada 25 °C: HF = 6,8 × 10⁻⁴; CH₃COOH = 1,8 × 10⁻⁵; HCN = 4,9 × 10⁻¹⁰. Tentukan setiap pernyataan berikut benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion CH₃COO⁻ lebih kuat sebagai basa daripada ion F⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.kekuatan_asam_dari_ka",
+     "why": "CH₃COOH lebih lemah daripada HF (Ka lebih kecil), maka basa konjugasinya CH₃COO⁻ lebih kuat daripada F⁻."
+    },
+    {
+     "text": "Pada konsentrasi yang sama, persentase HF yang terionisasi paling besar di antara ketiga asam.",
+     "truth": true,
+     "atom": "kim.asam_basa.kekuatan_asam_dari_ka",
+     "why": "Ka HF paling besar, sehingga HF paling banyak terionisasi pada konsentrasi yang sama."
+    },
+    {
+     "text": "CH₃COOH adalah asam paling kuat di antara ketiganya karena memiliki atom H paling banyak per molekul.",
+     "truth": false,
+     "atom": "kim.asam_basa.kekuatan_asam_dari_ka",
+     "why": "Kekuatan asam ditentukan oleh Ka (kemudahan melepas satu proton), bukan oleh jumlah atom H.",
+     "true_version": "CH₃COOH bukan yang terkuat: Ka-nya lebih kecil daripada Ka HF; jumlah atom H tidak menentukan kekuatan asam.",
+     "misconception": "Asam dengan atom H lebih banyak pasti lebih kuat."
+    },
+    {
+     "text": "Karena Ka HCN paling kecil, ion CN⁻ adalah basa konjugasi paling lemah di antara F⁻, CH₃COO⁻, dan CN⁻.",
+     "truth": false,
+     "atom": "kim.asam_basa.kekuatan_asam_dari_ka",
+     "why": "Asam yang paling lemah memiliki basa konjugasi yang paling kuat.",
+     "true_version": "Karena Ka HCN paling kecil, CN⁻ adalah basa konjugasi paling kuat di antara ketiga ion itu.",
+     "misconception": "Asam yang lemah berarti basa konjugasinya juga lemah."
+    }
+   ],
+   "explanation": "Ka besar berarti asam kuat dan basa konjugasi lemah; Ka kecil berarti asam lemah dan basa konjugasi relatif kuat. Jumlah atom H tidak menentukan."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_asam_dari_ka.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kekuatan_asam_dari_ka"
+   ],
+   "stem": "Dua asam lemah HA dan HB memiliki Ka HA = 3 × 10⁻⁴ dan Ka HB = 2 × 10⁻⁶ pada suhu yang sama. Pernyataan yang benar mengenai basa konjugasinya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "A⁻ lebih kuat sebagai basa daripada B⁻, sebab HA asam lebih kuat",
+     "misconception": "Asam yang lebih kuat memiliki basa konjugasi yang lebih kuat."
+    },
+    {
+     "text": "A⁻ dan B⁻ sama kuat sebagai basa, sebab muatan keduanya −1",
+     "misconception": "Kekuatan basa ditentukan oleh muatan ion saja, bukan oleh kekuatan asam asalnya."
+    },
+    {
+     "text": "A⁻ lebih lemah sebagai basa daripada B⁻, sebab HA asam lebih kuat"
+    },
+    {
+     "text": "B⁻ tidak bersifat basa sama sekali, sebab HB hanyalah asam lemah",
+     "misconception": "Basa konjugasi dari asam lemah tidak punya sifat basa."
+    },
+    {
+     "text": "A⁻ dan B⁻ tidak bisa dibandingkan tanpa konsentrasi HA dan HB",
+     "misconception": "Perbandingan kekuatan asam atau basa konjugasi bergantung pada konsentrasi larutan, bukan pada Ka."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ka HA (3 × 10⁻⁴) lebih besar daripada Ka HB (2 × 10⁻⁶), jadi HA asam lebih kuat. Asam yang lebih kuat memiliki basa konjugasi yang lebih lemah, sehingga A⁻ lebih lemah daripada B⁻."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_asam_dari_ka.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kekuatan_asam_dari_ka"
+   ],
+   "stem": "Data Ka (25 °C): HNO₂ = 4,5 × 10⁻⁴; HCOOH = 1,8 × 10⁻⁴; HOCl = 3,0 × 10⁻⁸; C₆H₅OH = 1,3 × 10⁻¹⁰. Urutan kekuatan basa konjugasi dari yang terlemah ke terkuat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C₆H₅O⁻ < OCl⁻ < HCOO⁻ < NO₂⁻",
+     "misconception": "Urutan kekuatan basa konjugasi sama dengan urutan kekuatan asam asalnya."
+    },
+    {
+     "text": "HCOO⁻ < NO₂⁻ < OCl⁻ < C₆H₅O⁻",
+     "misconception": "Ka 1,8 × 10⁻⁴ dibaca lebih besar daripada 4,5 × 10⁻⁴ karena angka koefisiennya lebih kecil (salah membandingkan Ka)."
+    },
+    {
+     "text": "NO₂⁻ < HCOO⁻ < C₆H₅O⁻ < OCl⁻",
+     "misconception": "Eksponen −10 dibaca sebagai asam lebih kuat daripada −8 karena angka 10 lebih besar (mengabaikan tanda minus)."
+    },
+    {
+     "text": "NO₂⁻ < HCOO⁻ < OCl⁻ < C₆H₅O⁻"
+    },
+    {
+     "text": "OCl⁻ < C₆H₅O⁻ < NO₂⁻ < HCOO⁻",
+     "misconception": "Asam yang lebih kuat dianggap punya basa konjugasi yang lebih kuat (HNO₂ dan HCOOH paling kuat sebagai asam, jadi NO₂⁻ dan HCOO⁻ dianggap paling kuat sebagai basa)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Urutan Ka: HNO₂ > HCOOH > HOCl > C₆H₅OH, jadi kekuatan asam turun dalam urutan itu. Basa konjugasi berlawanan: NO₂⁻ paling lemah, lalu HCOO⁻, OCl⁻, dan C₆H₅O⁻ paling kuat."
+  },
+  {
+   "id": "kim.asam_basa.ka_kb_kw.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ka_kb_kw"
+   ],
+   "stem": "Pada 25 °C, Ka HCN = 4,9 × 10⁻¹⁰. Nilai Kb ion CN⁻ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4,9 × 10⁻²⁴",
+     "misconception": "Kb diperoleh dari perkalian Ka dengan Kw."
+    },
+    {
+     "text": "2,0 × 10⁻⁴",
+     "misconception": "Eksponen −14 − (−10) = −4 dipakai langsung, sedangkan koefisien 1 / 4,9 tidak ikut menurunkan eksponen."
+    },
+    {
+     "text": "4,9 × 10⁻⁴",
+     "misconception": "Kb diperoleh dengan mengurangkan eksponen saja dan koefisien Ka dipertahankan."
+    },
+    {
+     "text": "1,0 × 10⁻⁴",
+     "misconception": "Kb sama dengan Kw dibagi 10 pangkat eksponen Ka, koefisien Ka diabaikan."
+    },
+    {
+     "text": "2,0 × 10⁻⁵"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kb = Kw / Ka = 1,0 × 10⁻¹⁴ / 4,9 × 10⁻¹⁰ ≈ 2,0 × 10⁻⁵. Hasilnya wajar: HCN asam sangat lemah, sehingga CN⁻ basa lemah yang cukup berarti."
+  },
+  {
+   "id": "kim.asam_basa.ka_kb_kw.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ka_kb_kw"
+   ],
+   "stem": "Suatu asam lemah HA memiliki Ka = {a} × 10⁻⁵ pada 25 °C. Berapa Kb basa konjugasinya A⁻? (Nyatakan dalam satuan × 10⁻¹⁰.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      1.0,
+      9.0,
+      1
+     ]
+    },
+    "answer": "10 / a",
+    "steps": [
+     {
+      "text": "Kb = Kw / Ka = 1,0 × 10⁻¹⁴ / ({a} × 10⁻⁵)",
+      "expr": "Kw / (a * 10**-5)"
+     },
+     {
+      "text": "Kb = (10 / {a}) × 10⁻¹⁰",
+      "expr": "10 / a"
+     }
+    ],
+    "unit": "× 10⁻¹⁰",
+    "tolerance": 0.01
+   },
+   "explanation": "Kb = Kw / Ka. Bagi 10⁻¹⁴ dengan Ka (× 10⁻⁵) menghasilkan (10 / a) × 10⁻¹⁰."
+  },
+  {
+   "id": "kim.asam_basa.ka_kb_kw.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ka_kb_kw"
+   ],
+   "stem": "Pada 25 °C, Ka CH₃COOH = 1,8 × 10⁻⁵ dan Kb NH₃ = 1,8 × 10⁻⁵. Tentukan setiap pernyataan berikut benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kb ion CH₃COO⁻ membesar jika ke dalam larutan ditambahkan CH₃COOH pada suhu tetap.",
+     "truth": false,
+     "atom": "kim.asam_basa.ka_kb_kw",
+     "why": "Tetapan kesetimbangan hanya bergantung pada suhu.",
+     "true_version": "Kb CH₃COO⁻ tidak berubah pada suhu tetap, walaupun CH₃COOH ditambahkan; hanya posisi kesetimbangan yang bergeser.",
+     "misconception": "Tetapan ionisasi berubah bila konsentrasi zat ditambah."
+    },
+    {
+     "text": "pKa ion NH₄⁺ sekitar 9,3.",
+     "truth": true,
+     "atom": "kim.asam_basa.ka_kb_kw",
+     "why": "pKb NH₃ = 4,74, sehingga pKa NH₄⁺ = 14 − 4,74 ≈ 9,3."
+    },
+    {
+     "text": "Hasil kali Ka CH₃COOH dengan Kb NH₃ sama dengan Kw.",
+     "truth": false,
+     "atom": "kim.asam_basa.ka_kb_kw",
+     "why": "Ka × Kb = Kw hanya berlaku untuk pasangan asam-basa konjugasi; CH₃COOH dan NH₃ bukan pasangan konjugasi.",
+     "true_version": "Ka CH₃COOH × Kb NH₃ = 3,2 × 10⁻¹⁰, bukan Kw; Kw hanya untuk pasangan konjugasi (misalnya Ka CH₃COOH × Kb CH₃COO⁻).",
+     "misconception": "Ka × Kb = Kw berlaku untuk dua spesies asam dan basa mana saja."
+    },
+    {
+     "text": "Ion CH₃COO⁻ lebih lemah sebagai basa daripada NH₃.",
+     "truth": true,
+     "atom": "kim.asam_basa.ka_kb_kw",
+     "why": "Kb CH₃COO⁻ = Kw / Ka = 5,6 × 10⁻¹⁰, jauh lebih kecil daripada Kb NH₃ = 1,8 × 10⁻⁵."
+    }
+   ],
+   "explanation": "Ka × Kb = Kw hanya untuk satu pasangan konjugasi, dan tetapannya hanya bergantung pada suhu. Basa konjugasi dari asam lemah (Ka 10⁻⁵) lebih lemah daripada NH₃."
+  },
+  {
+   "id": "kim.asam_basa.ka_kb_kw.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ka_kb_kw"
+   ],
+   "stem": "Suatu basa lemah B memiliki Kb = {b} × 10⁻⁴ pada 25 °C (misalnya sebuah amina). Berapa Ka asam konjugasinya BH⁺? (Nyatakan dalam satuan × 10⁻¹¹.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "b": [
+      1.0,
+      9.0,
+      1
+     ]
+    },
+    "answer": "10 / b",
+    "steps": [
+     {
+      "text": "Ka = Kw / Kb = 1,0 × 10⁻¹⁴ / ({b} × 10⁻⁴)",
+      "expr": "Kw / (b * 10**-4)"
+     },
+     {
+      "text": "Ka = (10 / {b}) × 10⁻¹¹",
+      "expr": "10 / b"
+     }
+    ],
+    "unit": "× 10⁻¹¹",
+    "tolerance": 0.01
+   },
+   "explanation": "Ka asam konjugasi = Kw / Kb. Kw dibagi (b × 10⁻⁴) sama dengan (10 / b) × 10⁻¹¹."
+  },
+  {
+   "id": "kim.asam_basa.arah_reaksi_asam_basa.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.arah_reaksi_asam_basa"
+   ],
+   "stem": "Tentukan setiap pernyataan berikut benar atau salah. Data Ka (25 °C): CH₃COOH = 1,8 × 10⁻⁵; HCN = 4,9 × 10⁻¹⁰; NH₄⁺ = 5,6 × 10⁻¹⁰.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi HCN + H₂O ⇌ CN⁻ + H₃O⁺ condong ke kanan karena air bersifat basa.",
+     "truth": false,
+     "atom": "kim.asam_basa.arah_reaksi_asam_basa",
+     "why": "H₃O⁺ asam jauh lebih kuat daripada HCN dan CN⁻ basa lebih kuat daripada H₂O, sehingga reaksi condong ke kiri.",
+     "true_version": "Reaksi HCN + H₂O ⇌ CN⁻ + H₃O⁺ condong ke kiri; HCN hanya sedikit terionisasi dalam air.",
+     "misconception": "Air cukup basa untuk menerima proton dari asam lemah sehingga reaksi condong ke kanan."
+    },
+    {
+     "text": "Reaksi NH₄⁺ + OH⁻ ⇌ NH₃ + H₂O condong ke kiri karena NH₄⁺ asam yang lemah.",
+     "truth": false,
+     "atom": "kim.asam_basa.arah_reaksi_asam_basa",
+     "why": "NH₄⁺ asam lebih kuat daripada H₂O, dan OH⁻ basa lebih kuat daripada NH₃, jadi reaksi condong ke kanan.",
+     "true_version": "Reaksi NH₄⁺ + OH⁻ ⇌ NH₃ + H₂O condong ke kanan; walaupun NH₄⁺ asam lemah, H₂O jauh lebih lemah sebagai asam.",
+     "misconception": "Asam lemah tidak dapat memberi proton kepada basa kuat sampai reaksi condong ke kanan."
+    },
+    {
+     "text": "Reaksi CH₃COOH + CN⁻ ⇌ CH₃COO⁻ + HCN condong ke kanan.",
+     "truth": true,
+     "atom": "kim.asam_basa.arah_reaksi_asam_basa",
+     "why": "Ka CH₃COOH jauh lebih besar daripada Ka HCN, jadi CH₃COOH asam lebih kuat dan reaksi condong ke sisi HCN."
+    },
+    {
+     "text": "Kesetimbangan asam-basa selalu condong ke sisi yang berisi asam dan basa yang lebih kuat.",
+     "truth": false,
+     "atom": "kim.asam_basa.arah_reaksi_asam_basa",
+     "why": "Reaksi spontan memindahkan proton dari asam kuat ke basa kuat, menghasilkan asam dan basa yang lebih lemah.",
+     "true_version": "Kesetimbangan asam-basa condong ke sisi yang berisi asam dan basa yang lebih lemah.",
+     "misconception": "Kesetimbangan condong ke arah asam dan basa yang lebih kuat."
+    }
+   ],
+   "explanation": "Arah ditentukan dengan membandingkan kekuatan asam di dua sisi: kesetimbangan condong ke sisi yang asam dan basanya lebih lemah. Asam lemah dalam air hanya sedikit terionisasi."
+  },
+  {
+   "id": "kim.asam_basa.arah_reaksi_asam_basa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.arah_reaksi_asam_basa"
+   ],
+   "stem": "Data Ka (25 °C): HF = 6,8 × 10⁻⁴; HNO₂ = 4,5 × 10⁻⁴; CH₃COOH = 1,8 × 10⁻⁵; HCN = 4,9 × 10⁻¹⁰. Reaksi yang kesetimbangannya condong ke kanan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃COOH + F⁻ ⇌ CH₃COO⁻ + HF",
+     "misconception": "Reaksi selalu condong ke kanan bila kiri berisi asam dan basa, tanpa membandingkan Ka."
+    },
+    {
+     "text": "HCN + CH₃COO⁻ ⇌ CN⁻ + CH₃COOH",
+     "misconception": "Ka asam di sisi kanan dibandingkan secara terbalik: asam yang lebih lemah dianggap yang melepas proton."
+    },
+    {
+     "text": "HNO₂ + F⁻ ⇌ NO₂⁻ + HF",
+     "misconception": "Ka HNO₂ dengan eksponen sama dengan Ka HF dianggap menghasilkan arah kanan (selisih koefisien diabaikan)."
+    },
+    {
+     "text": "HF + CN⁻ ⇌ F⁻ + HCN"
+    },
+    {
+     "text": "HCN + F⁻ ⇌ CN⁻ + HF",
+     "misconception": "F⁻ dianggap basa lebih kuat karena F paling elektronegatif."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Reaksi condong ke kanan bila asam di kiri lebih kuat daripada asam di kanan. Hanya HF (6,8 × 10⁻⁴) lebih kuat daripada HCN (4,9 × 10⁻¹⁰). Pada opsi lain asam di kiri justru lebih lemah."
+  },
+  {
+   "id": "kim.asam_basa.arah_reaksi_asam_basa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.arah_reaksi_asam_basa"
+   ],
+   "stem": "Di antara basa berikut, yang menerima proton dari CH₃COOH paling lengkap (reaksi condong ke kanan paling jauh) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "OH⁻"
+    },
+    {
+     "text": "Cl⁻",
+     "misconception": "Setiap anion adalah basa kuat karena bermuatan negatif."
+    },
+    {
+     "text": "NO₃⁻",
+     "misconception": "Anion dari asam kuat adalah basa kuat."
+    },
+    {
+     "text": "F⁻",
+     "misconception": "F⁻ basa kuat karena fluor paling elektronegatif."
+    },
+    {
+     "text": "H₂O",
+     "misconception": "Air basa kuat sebab jumlahnya paling banyak dalam larutan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Reaksi condong ke kanan bila basa penerima lebih kuat daripada CH₃COO⁻. OH⁻ adalah basa terkuat dalam air; Cl⁻, NO₃⁻ (basa konjugasi asam kuat), F⁻ (Ka HF lebih besar daripada Ka CH₃COOH), dan H₂O semuanya lebih lemah daripada CH₃COO⁻."
+  },
+  {
+   "id": "kim.asam_basa.k_reaksi_asam_basa.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.k_reaksi_asam_basa"
+   ],
+   "stem": "Pada 25 °C, Ka CH₃COOH = 1,8 × 10⁻⁵ dan Ka HCN = 4,9 × 10⁻¹⁰. Nilai K reaksi CH₃COOH + CN⁻ ⇌ CH₃COO⁻ + HCN adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,7 × 10⁻⁵",
+     "misconception": "Ka asam di kanan dibagi Ka asam di kiri (pembilang dan penyebut tertukar)."
+    },
+    {
+     "text": "8,8 × 10⁻¹⁵",
+     "misconception": "K reaksi diperoleh dari perkalian kedua Ka."
+    },
+    {
+     "text": "3,7 × 10⁴"
+    },
+    {
+     "text": "3,7 × 10⁵",
+     "misconception": "Koefisien 1,8 / 4,9 = 0,37 ditulis 3,7 tanpa menurunkan eksponennya."
+    },
+    {
+     "text": "1,8 × 10⁻⁵",
+     "misconception": "K reaksi sama dengan Ka asam di sisi kiri saja."
+    }
+   ],
+   "answer": "C",
+   "explanation": "K = Ka(CH₃COOH) / Ka(HCN) = 1,8 × 10⁻⁵ / 4,9 × 10⁻¹⁰ ≈ 3,7 × 10⁴. Karena K ≫ 1, reaksi condong ke kanan."
+  },
+  {
+   "id": "kim.asam_basa.k_reaksi_asam_basa.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.k_reaksi_asam_basa"
+   ],
+   "stem": "Suatu asam HA memiliki Ka = {a} × 10⁻⁴. Berapa nilai K untuk reaksi HA + CN⁻ ⇌ A⁻ + HCN? (Ka HCN = 4,9 × 10⁻¹⁰.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      1.0,
+      9.0,
+      1
+     ]
+    },
+    "answer": "a * 10**-4 / (4.9 * 10**-10)",
+    "steps": [
+     {
+      "text": "K = Ka(HA) / Ka(HCN)",
+      "expr": "a * 10**-4 / (4.9 * 10**-10)"
+     },
+     {
+      "text": "Ka(HA) = {a} × 10⁻⁴",
+      "expr": "a * 10**-4"
+     },
+     {
+      "text": "K = {a} × 10⁻⁴ / 4,9 × 10⁻¹⁰",
+      "expr": "a * 10**-4 / (4.9 * 10**-10)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "K = Ka(asam di kiri) / Ka(asam di kanan) = Ka(HA) / Ka(HCN)."
+  },
+  {
+   "id": "kim.asam_basa.k_reaksi_asam_basa.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.k_reaksi_asam_basa"
+   ],
+   "stem": "Reaksi HOCl + NH₃ ⇌ OCl⁻ + NH₄⁺ berlangsung pada 25 °C. Ka HOCl = 3,0 × 10⁻⁸ dan Kb NH₃ = {k} × 10⁻⁵. Berapa nilai K reaksi tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k": [
+      1.0,
+      2.5,
+      1
+     ]
+    },
+    "answer": "3.0 * 10**-8 * (k * 10**-5) / Kw",
+    "steps": [
+     {
+      "text": "Ka NH₄⁺ = Kw / Kb = 1,0 × 10⁻¹⁴ / ({k} × 10⁻⁵)",
+      "expr": "Kw / (k * 10**-5)"
+     },
+     {
+      "text": "K = Ka(HOCl) / Ka(NH₄⁺)",
+      "expr": "3.0 * 10**-8 / (Kw / (k * 10**-5))"
+     },
+     {
+      "text": "K = 3,0 × 10⁻⁸ × {k} × 10⁻⁵ / 1,0 × 10⁻¹⁴",
+      "expr": "3.0 * 10**-8 * (k * 10**-5) / Kw"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Asam di kanan adalah NH₄⁺, sehingga Ka-nya dicari dari Kw / Kb. Lalu K = Ka(HOCl) / Ka(NH₄⁺) = Ka(HOCl) × Kb / Kw."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_lemah.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_lemah"
+   ],
+   "stem": "Berapa pH larutan CH₃COOH 0,10 M (Ka = 1,8 × 10⁻⁵ pada 25 °C)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,00",
+     "misconception": "Asam asetat 0,10 M dianggap terionisasi sempurna, sehingga pH = −log 0,10."
+    },
+    {
+     "text": "2,37",
+     "misconception": "[H⁺] = √Ka, konsentrasi asam tidak ikut dikalikan."
+    },
+    {
+     "text": "2,87"
+    },
+    {
+     "text": "4,74",
+     "misconception": "pH asam lemah sama dengan pKa-nya."
+    },
+    {
+     "text": "5,74",
+     "misconception": "[H⁺] = Ka × C, tanpa mengambil akar."
+    }
+   ],
+   "answer": "C",
+   "explanation": "[H⁺] = √(Ka · C) = √(1,8 × 10⁻⁵ × 0,10) = √(1,8 × 10⁻⁶) ≈ 1,34 × 10⁻³ M, pH = −log(1,34 × 10⁻³) ≈ 2,87."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_lemah.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_lemah"
+   ],
+   "stem": "Asam lemah HA memiliki Ka = {a} × 10⁻⁵ (25 °C). Hitung pH larutan HA {C} M. (Gunakan pendekatan [H⁺] = √(Ka C).)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      1.0,
+      9.0,
+      1
+     ],
+     "C": [
+      0.05,
+      0.5,
+      2
+     ]
+    },
+    "answer": "-log(sqrt(a * 10**-5 * C))",
+    "steps": [
+     {
+      "text": "Ka = {a} × 10⁻⁵",
+      "expr": "a * 10**-5"
+     },
+     {
+      "text": "[H⁺] = √(Ka · C)",
+      "expr": "sqrt(a * 10**-5 * C)"
+     },
+     {
+      "text": "pH = −log [H⁺]",
+      "expr": "-log(sqrt(a * 10**-5 * C))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "[H⁺] = √(Ka C), lalu pH = −log [H⁺]. Pendekatan sah karena Ka ≪ C pada rentang konsentrasi ini."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_lemah.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_lemah"
+   ],
+   "stem": "Asam format (HCOOH) memiliki Ka = 1,8 × 10⁻⁴ pada 25 °C. Hitung pH larutan HCOOH {C} M. (Gunakan pendekatan [H⁺] = √(Ka C).)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "C": [
+      0.1,
+      1.0,
+      2
+     ]
+    },
+    "answer": "-log(sqrt(1.8 * 10**-4 * C))",
+    "steps": [
+     {
+      "text": "[H⁺] = √(Ka · C)",
+      "expr": "sqrt(1.8 * 10**-4 * C)"
+     },
+     {
+      "text": "pH = −log [H⁺]",
+      "expr": "-log(sqrt(1.8 * 10**-4 * C))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "[H⁺] = √(1,8 × 10⁻⁴ × C), lalu pH = −log [H⁺]. Derajat ionisasi masih di bawah sekitar 5%, jadi pendekatan dapat dipakai."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_lemah_kuadrat.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_lemah_kuadrat"
+   ],
+   "stem": "Pasangan Ka dan konsentrasi asam lemah HA berikut: pada pilihan manakah pH sebaiknya dihitung dengan persamaan kuadrat, bukan √(Ka C)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ka = 1,8 × 10⁻⁵ ; C = 0,50 M",
+     "misconception": "Konsentrasi tinggi membuat asam terionisasi lebih banyak, sehingga perlu persamaan kuadrat."
+    },
+    {
+     "text": "Ka = 6,8 × 10⁻⁴ ; C = 0,0010 M"
+    },
+    {
+     "text": "Ka = 4,9 × 10⁻¹⁰ ; C = 0,10 M",
+     "misconception": "Asam yang sangat lemah selalu memerlukan persamaan kuadrat."
+    },
+    {
+     "text": "Ka = 1,8 × 10⁻⁵ ; C = 0,10 M",
+     "misconception": "Semua asam lemah harus memakai persamaan kuadrat."
+    },
+    {
+     "text": "Ka = 6,8 × 10⁻⁴ ; C = 0,50 M",
+     "misconception": "Ka yang besar saja sudah cukup; perbandingan C terhadap Ka tidak dilihat."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pendekatan sah bila C / Ka lebih dari sekitar 400. Hanya Ka 6,8 × 10⁻⁴ dengan C = 0,0010 M yang rasionya sangat kecil (≈ 1,5), sehingga ionisasinya besar. Pada pilihan lain C / Ka mencapai ratusan hingga miliaran."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_lemah_kuadrat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_lemah_kuadrat"
+   ],
+   "stem": "Untuk HF 0,0100 M (Ka = 6,8 × 10⁻⁴), pH dengan pendekatan √(Ka C) ≈ 2,58 dan dengan persamaan kuadrat ≈ 2,64. Penyebab pH pendekatan lebih rendah adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pendekatan mengabaikan ionisasi air, sehingga [H⁺] terhitung terlalu besar",
+     "misconception": "Ionisasi air menyumbang H⁺ yang menentukan selisih pada larutan ini."
+    },
+    {
+     "text": "persamaan kuadrat menambah F⁻ dari luar, sehingga [H⁺] terhitung jauh lebih kecil",
+     "misconception": "Persamaan kuadrat memperhitungkan ion senama yang ditambahkan."
+    },
+    {
+     "text": "pendekatan menganggap HF asam kuat, sehingga [H⁺] terhitung terlalu besar",
+     "misconception": "Pendekatan √(Ka C) sama dengan memperlakukan asam sebagai terionisasi sempurna."
+    },
+    {
+     "text": "pendekatan mengabaikan berkurangnya [HA], sehingga [H⁺] terhitung terlalu besar"
+    },
+    {
+     "text": "akar kuadrat selalu menurunkan nilai pH, sehingga hasilnya terhitung terlalu rendah",
+     "misconception": "Mengambil akar selalu membuat pH lebih rendah, tidak bergantung pada konsentrasi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pendekatan memakai [HA] ≈ C, padahal sekitar 23% HF terionisasi sehingga [HA] sebenarnya lebih kecil. Akibatnya x terhitung terlalu besar (2,61 × 10⁻³ dibanding 2,29 × 10⁻³) dan pH terlalu rendah."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_lemah_kuadrat.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_lemah_kuadrat"
+   ],
+   "stem": "Asam lemah HA memiliki Ka = {a} × 10⁻⁴ (25 °C). Hitung pH larutan HA {C} M dengan persamaan kuadrat x² + Ka x − Ka C = 0.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      3.0,
+      9.0,
+      1
+     ],
+     "C": [
+      0.005,
+      0.02,
+      3
+     ]
+    },
+    "answer": "-log((-(a * 10**-4) + sqrt((a * 10**-4)**2 + 4 * a * 10**-4 * C)) / 2)",
+    "steps": [
+     {
+      "text": "Ka = {a} × 10⁻⁴",
+      "expr": "a * 10**-4"
+     },
+     {
+      "text": "Diskriminan: Ka² + 4 Ka C",
+      "expr": "(a * 10**-4)**2 + 4 * a * 10**-4 * C"
+     },
+     {
+      "text": "x = [H⁺] = (−Ka + √diskriminan) / 2",
+      "expr": "(-(a * 10**-4) + sqrt((a * 10**-4)**2 + 4 * a * 10**-4 * C)) / 2"
+     },
+     {
+      "text": "pH = −log x",
+      "expr": "-log((-(a * 10**-4) + sqrt((a * 10**-4)**2 + 4 * a * 10**-4 * C)) / 2)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Selesaikan x² + Ka x − Ka C = 0 dengan rumus kuadrat dan ambil akar positif sebagai [H⁺]. Lalu pH = −log x."
+  },
+  {
+   "id": "kim.asam_basa.derajat_ionisasi_asam.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.derajat_ionisasi_asam"
+   ],
+   "stem": "Larutan CH₃COOH 0,10 M (α ≈ 1,34%) diencerkan dengan air hingga volumenya menjadi 4 kali semula pada suhu tetap. Derajat ionisasi asam menjadi ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tetap, sekitar 1,3%",
+     "misconception": "α hanya bergantung pada Ka, sehingga tidak berubah saat diencerkan."
+    },
+    {
+     "text": "2 kali semula, sekitar 2,7%"
+    },
+    {
+     "text": "4 kali semula, sekitar 5,4%",
+     "misconception": "α berbanding terbalik dengan konsentrasi (α ∝ 1 / C)."
+    },
+    {
+     "text": "setengah semula, sekitar 0,7%",
+     "misconception": "Pengenceran mengurangi jumlah ion sehingga α ikut turun."
+    },
+    {
+     "text": "seperempat semula, sekitar 0,3%",
+     "misconception": "α sebanding dengan konsentrasi asam."
+    }
+   ],
+   "answer": "B",
+   "explanation": "α = √(Ka / C). Bila C turun 4 kali, α naik √4 = 2 kali: 1,34% menjadi sekitar 2,7%."
+  },
+  {
+   "id": "kim.asam_basa.derajat_ionisasi_asam.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.derajat_ionisasi_asam"
+   ],
+   "stem": "Asam lemah HA memiliki Ka = {a} × 10⁻⁵ (25 °C). Berapa persen derajat ionisasi larutan HA {C} M? (Gunakan α = √(Ka / C).)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      1.0,
+      9.0,
+      1
+     ],
+     "C": [
+      0.05,
+      0.5,
+      2
+     ]
+    },
+    "answer": "sqrt(a * 10**-5 / C) * 100",
+    "steps": [
+     {
+      "text": "α = √(Ka / C)",
+      "expr": "sqrt(a * 10**-5 / C)"
+     },
+     {
+      "text": "α dalam persen = α × 100",
+      "expr": "sqrt(a * 10**-5 / C) * 100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "α = √(Ka / C), lalu kalikan 100 untuk persen. Nilainya di bawah 5% sehingga pendekatan sah."
+  },
+  {
+   "id": "kim.asam_basa.derajat_ionisasi_asam.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.derajat_ionisasi_asam"
+   ],
+   "stem": "Larutan asam lemah HA 0,10 M (Ka = 1,0 × 10⁻⁵) diencerkan dengan air hingga volumenya menjadi 4 kali semula pada suhu tetap. Tentukan setiap pernyataan berikut benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jumlah mol ion H⁺ di dalam larutan bertambah.",
+     "truth": true,
+     "atom": "kim.asam_basa.derajat_ionisasi_asam",
+     "why": "Mol H⁺ = α × mol HA total; mol HA tetap dan α naik 2 kali, sehingga mol H⁺ naik 2 kali."
+    },
+    {
+     "text": "Konsentrasi H⁺ ikut naik karena derajat ionisasinya naik.",
+     "truth": false,
+     "atom": "kim.asam_basa.derajat_ionisasi_asam",
+     "why": "[H⁺] = √(Ka C) turun karena C turun, walaupun α naik.",
+     "true_version": "Konsentrasi H⁺ turun menjadi setengah semula (dari 1,0 × 10⁻³ M menjadi 5,0 × 10⁻⁴ M); yang naik hanya persentase yang terionisasi.",
+     "misconception": "α naik berarti [H⁺] juga naik."
+    },
+    {
+     "text": "Derajat ionisasi HA naik menjadi 2 kali semula.",
+     "truth": true,
+     "atom": "kim.asam_basa.derajat_ionisasi_asam",
+     "why": "α = √(Ka / C); C turun 4 kali, jadi α naik 2 kali."
+    },
+    {
+     "text": "Nilai Ka HA tidak berubah.",
+     "truth": true,
+     "atom": "kim.asam_basa.derajat_ionisasi_asam",
+     "why": "Ka hanya bergantung pada suhu, bukan pada konsentrasi."
+    }
+   ],
+   "explanation": "Pengenceran menaikkan α dan jumlah mol H⁺, tetapi menurunkan konsentrasi H⁺ karena volume bertambah; Ka tetap."
+  },
+  {
+   "id": "kim.asam_basa.ka_dari_ph.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ka_dari_ph"
+   ],
+   "stem": "Larutan asam lemah HA 0,20 M memiliki pH 3,00. Nilai Ka HA adalah ... (anggap ionisasi sangat kecil)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,0 × 10⁻³",
+     "misconception": "Ka sama dengan [H⁺]."
+    },
+    {
+     "text": "1,0 × 10⁻⁶",
+     "misconception": "Ka = [H⁺]², tanpa membagi dengan konsentrasi asam."
+    },
+    {
+     "text": "2,0 × 10⁻⁷",
+     "misconception": "Ka = [H⁺]² × C, konsentrasi asam dikalikan."
+    },
+    {
+     "text": "5,0 × 10⁻³",
+     "misconception": "Ka = [H⁺] / C, tanpa mengkuadratkan [H⁺]."
+    },
+    {
+     "text": "5,0 × 10⁻⁶"
+    }
+   ],
+   "answer": "E",
+   "explanation": "[H⁺] = 10⁻³ M, Ka = [H⁺]² / C = (10⁻³)² / 0,20 = 5,0 × 10⁻⁶."
+  },
+  {
+   "id": "kim.asam_basa.ka_dari_ph.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ka_dari_ph"
+   ],
+   "stem": "Larutan asam lemah HA {C} M memiliki pH {p}. Berapa Ka asam tersebut? (Anggap ionisasi sangat kecil, sehingga [HA] ≈ C. Nyatakan dalam satuan × 10⁻⁷.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "C": [
+      0.1,
+      0.5,
+      2
+     ],
+     "p": [
+      3.0,
+      3.6,
+      2
+     ]
+    },
+    "answer": "((10**-p)**2 / C) / 10**-7",
+    "steps": [
+     {
+      "text": "[H⁺] = 10⁻ᵖᴴ",
+      "expr": "10**-p"
+     },
+     {
+      "text": "Ka = [H⁺]² / C",
+      "expr": "(10**-p)**2 / C"
+     },
+     {
+      "text": "Ka dalam satuan × 10⁻⁷",
+      "expr": "((10**-p)**2 / C) / 10**-7"
+     }
+    ],
+    "unit": "× 10⁻⁷",
+    "tolerance": 0.01
+   },
+   "explanation": "[H⁺] = 10⁻ᵖᴴ, lalu Ka = [H⁺]² / C. Bagi hasilnya dengan 10⁻⁷ untuk mendapat angka dalam satuan × 10⁻⁷."
+  },
+  {
+   "id": "kim.asam_basa.ka_dari_ph.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ka_dari_ph"
+   ],
+   "stem": "Larutan asam lemah HA {C} M memiliki pH {p}. Berapa pKa asam tersebut? (Anggap ionisasi sangat kecil, sehingga [HA] ≈ C.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "C": [
+      0.1,
+      0.5,
+      2
+     ],
+     "p": [
+      3.0,
+      3.6,
+      2
+     ]
+    },
+    "answer": "2 * p + log(C)",
+    "steps": [
+     {
+      "text": "[H⁺] = 10⁻ᵖᴴ",
+      "expr": "10**-p"
+     },
+     {
+      "text": "Ka = [H⁺]² / C",
+      "expr": "(10**-p)**2 / C"
+     },
+     {
+      "text": "pKa = −log Ka = 2 pH + log C",
+      "expr": "2 * p + log(C)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Ka = [H⁺]² / C, sehingga pKa = −log Ka = 2 pH + log C."
+  },
+  {
+   "id": "kim.asam_basa.ph_basa_lemah.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_basa_lemah"
+   ],
+   "stem": "Basa lemah B (Kb = {kb} × 10⁻⁵) dilarutkan dalam air hingga konsentrasinya {c} M pada 25 °C. Berapa pH larutan tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "kb": [
+      1.0,
+      5.0,
+      1
+     ],
+     "c": [
+      0.05,
+      0.5,
+      2
+     ]
+    },
+    "answer": "14 + log(sqrt(kb * 0.00001 * c))",
+    "steps": [
+     {
+      "text": "[OH⁻] = √(Kb × C) = √({kb} × 10⁻⁵ × {c})",
+      "expr": "sqrt(kb * 0.00001 * c)"
+     },
+     {
+      "text": "pOH = −log[OH⁻]",
+      "expr": "-log(sqrt(kb * 0.00001 * c))"
+     },
+     {
+      "text": "pH = 14 − pOH",
+      "expr": "14 + log(sqrt(kb * 0.00001 * c))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada basa lemah [OH⁻] = √(Kb C). Setelah itu pOH = −log[OH⁻] dan pH = 14 − pOH. Pendekatan sah karena Kb jauh lebih kecil daripada C."
+  },
+  {
+   "id": "kim.asam_basa.ph_basa_lemah.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_basa_lemah"
+   ],
+   "stem": "Larutan basa lemah B 0,1 M mempunyai Kb = 1,0 × 10⁻⁵ pada 25 °C. Berapa pH larutan tersebut?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pH = 13",
+     "misconception": "Menganggap basa lemah terionisasi sempurna sehingga [OH⁻] = 0,1 M."
+    },
+    {
+     "text": "pH = 8",
+     "misconception": "Memakai [OH⁻] = Kb × C tanpa akar, lalu mengubah pOH menjadi pH."
+    },
+    {
+     "text": "pH = 5",
+     "misconception": "Menyamakan pOH dengan pKb dan lupa mengubahnya menjadi pH."
+    },
+    {
+     "text": "pH = 3",
+     "misconception": "Berhenti pada pOH dan menganggapnya sebagai pH."
+    },
+    {
+     "text": "pH = 11"
+    }
+   ],
+   "answer": "E",
+   "explanation": "[OH⁻] = √(1,0 × 10⁻⁵ × 0,1) = 1,0 × 10⁻³ M, maka pOH = 3 dan pH = 14 − 3 = 11."
+  },
+  {
+   "id": "kim.asam_basa.ph_basa_lemah.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_basa_lemah"
+   ],
+   "stem": "Konsentrasi larutan basa lemah dinaikkan 100 kali (Kb tetap, pendekatan √(Kb C) tetap berlaku). Bagaimana pH-nya berubah?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Naik 1 satuan"
+    },
+    {
+     "text": "Naik 2 satuan",
+     "misconception": "Menganggap [OH⁻] naik 100 kali, bukan 10 kali, sehingga pOH turun 2."
+    },
+    {
+     "text": "Naik 0,5 satuan",
+     "misconception": "Salah menerapkan akar pada pH, bukan pada [OH⁻]."
+    },
+    {
+     "text": "Naik 10 satuan",
+     "misconception": "Menganggap pH berbanding lurus dengan konsentrasi."
+    },
+    {
+     "text": "Tidak berubah",
+     "misconception": "Menganggap pH basa lemah hanya ditentukan oleh Kb."
+    }
+   ],
+   "answer": "A",
+   "explanation": "[OH⁻] ∝ √C, jadi C naik 100 kali membuat [OH⁻] naik 10 kali. pOH turun 1, pH naik 1 satuan."
+  },
+  {
+   "id": "kim.asam_basa.ph_basa_lemah.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_basa_lemah"
+   ],
+   "stem": "Tinjau larutan amonia (NH3) 0,1 M dengan Kb = 1,8 × 10⁻⁵ pada 25 °C. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "pH larutan NH3 tersebut lebih rendah daripada pH larutan NaOH 0,1 M.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_basa_lemah",
+     "why": "NaOH basa kuat dengan [OH⁻] = 0,1 M (pH 13), sedangkan NH3 hanya terionisasi sebagian (pH ≈ 11,1)."
+    },
+    {
+     "text": "Konsentrasi OH⁻ dalam larutan tersebut sekitar 1,3 × 10⁻³ M.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_basa_lemah",
+     "why": "[OH⁻] = √(1,8 × 10⁻⁵ × 0,1) ≈ 1,3 × 10⁻³ M."
+    },
+    {
+     "text": "Jika konsentrasi NH3 dijadikan 4 kali, [OH⁻] menjadi 4 kali.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_basa_lemah",
+     "why": "[OH⁻] sebanding dengan √C, sehingga hanya menjadi 2 kali.",
+     "true_version": "Jika konsentrasi NH3 dijadikan 4 kali, [OH⁻] menjadi 2 kali.",
+     "misconception": "Menganggap [OH⁻] berbanding lurus dengan konsentrasi basa."
+    },
+    {
+     "text": "pH larutan tersebut sama dengan −log √(Kb C).",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_basa_lemah",
+     "why": "Nilai −log √(Kb C) adalah pOH, bukan pH; pH = 14 − pOH.",
+     "true_version": "pOH larutan sama dengan −log √(Kb C), dan pH = 14 − pOH.",
+     "misconception": "Menganggap rumus akar pada basa lemah langsung memberi pH."
+    }
+   ],
+   "explanation": "Basa lemah: [OH⁻] = √(Kb C), lalu pOH dan pH = 14 − pOH. Ionisasi sebagian membuat pH jauh di bawah basa kuat sekonsentrasi."
+  },
+  {
+   "id": "kim.asam_basa.asam_poliprotik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.asam_poliprotik"
+   ],
+   "stem": "Pada asam diprotik H2A, nilai Ka2 selalu jauh lebih kecil daripada Ka1. Apa penyebab utamanya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ion HA⁻ bermuatan negatif sehingga menahan H⁺ lebih kuat dan H⁺ kedua sulit lepas."
+    },
+    {
+     "text": "H⁺ kedua terikat pada atom lain yang keelektronegatifannya lebih rendah daripada yang pertama.",
+     "misconception": "Mengira kedua H⁺ terikat pada atom berbeda sehingga kekuatannya berbeda."
+    },
+    {
+     "text": "Konsentrasi H⁺ hasil tahap pertama menurunkan nilai Ka2 secara langsung.",
+     "misconception": "Mengira Ka berubah karena konsentrasi H⁺, padahal Ka hanya bergantung pada suhu."
+    },
+    {
+     "text": "H⁺ kedua baru dapat lepas setelah ionisasi pertama berhenti sepenuhnya.",
+     "misconception": "Mengira ionisasi bertahap berarti tahap kedua baru mulai setelah tahap pertama selesai."
+    },
+    {
+     "text": "Jumlah atom H yang tersisa lebih sedikit sehingga peluang terlepasnya lebih kecil.",
+     "misconception": "Mengira kekuatan asam ditentukan oleh jumlah H yang tersisa."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Melepas H⁺ dari ion bermuatan negatif melawan tarikan elektrostatik yang lebih besar daripada dari molekul netral. Karena itu Ka2 ≪ Ka1."
+  },
+  {
+   "id": "kim.asam_basa.asam_poliprotik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.asam_poliprotik"
+   ],
+   "stem": "Dalam larutan H3PO4 dalam air (Ka1 ≈ 10⁻³, Ka2 ≈ 10⁻⁸, Ka3 ≈ 10⁻¹³), manakah urutan konsentrasi anion yang benar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[HPO4²⁻] > [H2PO4⁻] > [PO4³⁻]",
+     "misconception": "Mengira ion yang sudah melepas lebih banyak H⁺ selalu lebih melimpah."
+    },
+    {
+     "text": "[PO4³⁻] > [HPO4²⁻] > [H2PO4⁻]",
+     "misconception": "Mengira ionisasi makin sempurna pada tahap berikutnya."
+    },
+    {
+     "text": "[H2PO4⁻] > [HPO4²⁻] > [PO4³⁻]"
+    },
+    {
+     "text": "[H2PO4⁻] > [PO4³⁻] > [HPO4²⁻]",
+     "misconception": "Melewatkan urutan tahap ionisasi sehingga PO4³⁻ dikira terbentuk lebih dulu."
+    },
+    {
+     "text": "[H2PO4⁻] = [HPO4²⁻] = [PO4³⁻]",
+     "misconception": "Mengira satu molekul asam menghasilkan ketiga anion dalam jumlah sama."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ionisasi bertahap dengan Ka1 ≫ Ka2 ≫ Ka3: H2PO4⁻ terbentuk paling banyak, HPO4²⁻ jauh lebih sedikit (≈ Ka2), PO4³⁻ paling sedikit."
+  },
+  {
+   "id": "kim.asam_basa.asam_poliprotik.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.asam_poliprotik"
+   ],
+   "stem": "Tinjau asam fosfat (H3PO4), asam triprotik dengan Ka1 ≈ 7 × 10⁻³, Ka2 ≈ 6 × 10⁻⁸ dan Ka3 ≈ 4 × 10⁻¹³ pada 25 °C. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satu mol H3PO4 yang dilarutkan dalam air melepas tiga mol H⁺ secara sempurna.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_poliprotik",
+     "why": "Hanya tahap pertama yang cukup berarti; tahap kedua dan ketiga sangat sedikit.",
+     "true_version": "Satu mol H3PO4 dalam air melepas H⁺ hanya sebagian kecil, terutama dari tahap pertama.",
+     "misconception": "Mengira jumlah atom H asam menentukan jumlah H⁺ yang dilepas."
+    },
+    {
+     "text": "Dalam larutan H3PO4, konsentrasi H2PO4⁻ jauh lebih besar daripada konsentrasi PO4³⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_poliprotik",
+     "why": "Tahap ketiga sangat tidak mendukung (Ka3 sangat kecil), sehingga PO4³⁻ hampir tidak ada."
+    },
+    {
+     "text": "Ion H2PO4⁻ melepas H⁺ lebih mudah daripada molekul H3PO4 karena sudah bermuatan negatif.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_poliprotik",
+     "why": "Muatan negatif menahan H⁺ lebih kuat; Ka2 < Ka1.",
+     "true_version": "Ion H2PO4⁻ melepas H⁺ lebih sulit daripada molekul H3PO4 karena sudah bermuatan negatif.",
+     "misconception": "Mengira ion negatif lebih mudah melepas H⁺."
+    },
+    {
+     "text": "Nilai Ka1, Ka2, dan Ka3 H3PO4 berubah bila konsentrasi H3PO4 diubah.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_poliprotik",
+     "why": "Tetapan kesetimbangan hanya bergantung pada suhu.",
+     "true_version": "Ka1, Ka2, dan Ka3 H3PO4 tidak berubah selama suhu tetap, berapa pun konsentrasinya.",
+     "misconception": "Mengira tetapan ionisasi berubah mengikuti konsentrasi."
+    }
+   ],
+   "explanation": "Asam poliprotik terionisasi bertahap dan Ka1 ≫ Ka2 ≫ Ka3, karena melepas H⁺ dari ion makin negatif makin sulit. Ka tidak bergantung pada konsentrasi."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_poliprotik.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_poliprotik"
+   ],
+   "stem": "Asam diprotik H2A mempunyai Ka1 = {ka} × 10⁻⁶ dan Ka2 = 1 × 10⁻¹⁰. Berapa pH larutan H2A {c} M? (Abaikan ionisasi tahap kedua.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "ka": [
+      1.0,
+      9.0,
+      1
+     ],
+     "c": [
+      0.05,
+      0.5,
+      2
+     ]
+    },
+    "answer": "-log(sqrt(ka * 0.000001 * c))",
+    "steps": [
+     {
+      "text": "Ka2 ≪ Ka1, jadi hanya tahap pertama yang dihitung",
+      "expr": "ka * 0.000001"
+     },
+     {
+      "text": "[H⁺] = √(Ka1 × C) = √({ka} × 10⁻⁶ × {c})",
+      "expr": "sqrt(ka * 0.000001 * c)"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-log(sqrt(ka * 0.000001 * c))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Karena Ka2 sangat kecil dibanding Ka1, [H⁺] ≈ √(Ka1 C), lalu pH = −log[H⁺]."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_poliprotik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_poliprotik"
+   ],
+   "stem": "Larutan asam diprotik H2A 0,1 M mempunyai Ka1 = 1,0 × 10⁻⁵ dan Ka2 = 1,0 × 10⁻⁹. Berapa pH larutan tersebut?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pH = 5",
+     "misconception": "Menyamakan pH dengan pKa1, padahal pH tergantung juga pada konsentrasi."
+    },
+    {
+     "text": "pH = 3"
+    },
+    {
+     "text": "pH = 7",
+     "misconception": "Mengambil rata-rata pKa1 dan pKa2 seperti pada garam amfiprotik."
+    },
+    {
+     "text": "pH = 1",
+     "misconception": "Menganggap asam lemah terionisasi sempurna menjadi 0,1 M H⁺."
+    },
+    {
+     "text": "pH = 0,7",
+     "misconception": "Menganggap H2A melepas dua H⁺ sempurna sehingga [H⁺] = 0,2 M."
+    }
+   ],
+   "answer": "B",
+   "explanation": "[H⁺] = √(Ka1 C) = √(10⁻⁵ × 0,1) = 10⁻³ M, maka pH = 3. Tahap kedua diabaikan."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_poliprotik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_asam_poliprotik"
+   ],
+   "stem": "Larutan H2A murni 0,1 M mempunyai Ka1 = 1,0 × 10⁻⁶ dan Ka2 = 1,0 × 10⁻¹⁰. Berapa [A²⁻] dalam larutan tersebut?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3,2 × 10⁻⁴ M",
+     "misconception": "Mengira A²⁻ sama banyak dengan H⁺ hasil tahap pertama."
+    },
+    {
+     "text": "1,0 × 10⁻⁶ M",
+     "misconception": "Mengambil Ka1 sebagai konsentrasi A²⁻."
+    },
+    {
+     "text": "1,0 × 10⁻¹¹ M",
+     "misconception": "Mengalikan Ka2 dengan konsentrasi awal asam."
+    },
+    {
+     "text": "1,0 × 10⁻¹⁶ M",
+     "misconception": "Mengalikan Ka1 dengan Ka2."
+    },
+    {
+     "text": "1,0 × 10⁻¹⁰ M"
+    }
+   ],
+   "answer": "E",
+   "explanation": "[H⁺] ≈ [HA⁻] dari tahap pertama, jadi Ka2 = [H⁺][A²⁻]/[HA⁻] ≈ [A²⁻]. Maka [A²⁻] ≈ Ka2 = 1,0 × 10⁻¹⁰ M."
+  },
+  {
+   "id": "kim.asam_basa.ph_asam_poliprotik.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_asam_poliprotik"
+   ],
+   "stem": "Tinjau larutan asam diprotik H2A 0,1 M dengan Ka1 = 1,0 × 10⁻⁵ dan Ka2 = 1,0 × 10⁻⁹ pada 25 °C. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Konsentrasi H⁺ diperoleh dengan menjumlahkan √(Ka1 C) dan √(Ka2 C).",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_asam_poliprotik",
+     "why": "Tahap kedua jauh lebih kecil sehingga tidak perlu dijumlahkan.",
+     "true_version": "Konsentrasi H⁺ cukup dihitung dari √(Ka1 C); tahap kedua diabaikan.",
+     "misconception": "Mengira tiap tahap ionisasi harus dijumlahkan ke [H⁺]."
+    },
+    {
+     "text": "Konsentrasi H⁺ dalam larutan tersebut sekitar 1,0 × 10⁻³ M.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_asam_poliprotik",
+     "why": "[H⁺] = √(Ka1 C) = √(10⁻⁶) = 10⁻³ M."
+    },
+    {
+     "text": "Konsentrasi A²⁻ dalam larutan tersebut mendekati nilai Ka2.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_asam_poliprotik",
+     "why": "Karena [H⁺] ≈ [HA⁻], Ka2 = [H⁺][A²⁻]/[HA⁻] ≈ [A²⁻]."
+    },
+    {
+     "text": "Jika konsentrasi H2A dinaikkan 100 kali, [H⁺] ikut naik 100 kali.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_asam_poliprotik",
+     "why": "[H⁺] sebanding dengan √C, sehingga hanya naik 10 kali.",
+     "true_version": "Jika konsentrasi H2A dinaikkan 100 kali, [H⁺] naik 10 kali.",
+     "misconception": "Mengira [H⁺] berbanding lurus dengan konsentrasi asam lemah."
+    }
+   ],
+   "explanation": "Untuk asam diprotik dengan Ka1 ≫ Ka2, [H⁺] ≈ √(Ka1 C) dan [A²⁻] ≈ Ka2."
+  },
+  {
+   "id": "kim.asam_basa.spesiasi_poliprotik.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.spesiasi_poliprotik"
+   ],
+   "stem": "Asam diprotik H2A mempunyai pKa2 = 10,3. Pada pH = {ph}, berapa persen A²⁻ dibandingkan jumlah HA⁻ dan A²⁻? (Abaikan H2A.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "ph": [
+      9.5,
+      11.5,
+      1
+     ]
+    },
+    "answer": "100 / (1 + 10 ** (10.3 - ph))",
+    "steps": [
+     {
+      "text": "[A²⁻]/[HA⁻] = 10^(pH − pKa2) = 10^({ph} − 10,3)",
+      "expr": "10 ** (ph - 10.3)"
+     },
+     {
+      "text": "Fraksi A²⁻ = r / (1 + r)",
+      "expr": "10 ** (ph - 10.3) / (1 + 10 ** (ph - 10.3))"
+     },
+     {
+      "text": "Persen A²⁻ = 100 × fraksi",
+      "expr": "100 / (1 + 10 ** (10.3 - ph))"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari Henderson–Hasselbalch, [A²⁻]/[HA⁻] = 10^(pH − pKa2). Fraksi A²⁻ = r/(1 + r), lalu dikalikan 100%."
+  },
+  {
+   "id": "kim.asam_basa.spesiasi_poliprotik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.spesiasi_poliprotik"
+   ],
+   "stem": "Asam diprotik H2A mempunyai pKa1 = 4,0. Berapa perbandingan [HA⁻] : [H2A] pada pH 5,0?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1 : 10",
+     "misconception": "Membalik perbandingan, mengira makin basa makin banyak H2A."
+    },
+    {
+     "text": "1 : 1",
+     "misconception": "Menganggap perbandingan sama dengan satu pada pH di dekat pKa."
+    },
+    {
+     "text": "5 : 4",
+     "misconception": "Membagi nilai pH dengan nilai pKa."
+    },
+    {
+     "text": "100 : 1",
+     "misconception": "Menggandakan selisih pH dan pKa pada pangkat."
+    },
+    {
+     "text": "10 : 1"
+    }
+   ],
+   "answer": "E",
+   "explanation": "[HA⁻]/[H2A] = 10^(pH − pKa1) = 10^(5,0 − 4,0) = 10, jadi perbandingannya 10 : 1."
+  },
+  {
+   "id": "kim.asam_basa.spesiasi_poliprotik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.spesiasi_poliprotik"
+   ],
+   "stem": "Asam fosfat H3PO4 mempunyai pKa1 = 2,1; pKa2 = 7,2; pKa3 = 12,3. Spesies fosfat apa yang paling banyak pada pH 9,0?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H3PO4",
+     "misconception": "Mengira asam utuh selalu paling banyak."
+    },
+    {
+     "text": "H2PO4⁻",
+     "misconception": "Mengira spesies bermuatan satu dominan pada pH di bawah 14."
+    },
+    {
+     "text": "HPO4²⁻"
+    },
+    {
+     "text": "PO4³⁻",
+     "misconception": "Mengira pH tinggi berarti basa paling terionisasi paling banyak."
+    },
+    {
+     "text": "H2PO4⁻ = HPO4²⁻",
+     "misconception": "Mengira pH 9 sama dengan pKa antara dua spesies."
+    }
+   ],
+   "answer": "C",
+   "explanation": "pH 9,0 berada di antara pKa2 (7,2) dan pKa3 (12,3), jadi HPO4²⁻ dominan."
+  },
+  {
+   "id": "kim.asam_basa.spesiasi_poliprotik.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.spesiasi_poliprotik"
+   ],
+   "stem": "Tinjau diagram distribusi spesies asam diprotik H2A dengan pKa1 dan pKa2 yang berbeda jauh. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada pH berapa pun, jumlah fraksi H2A, HA⁻, dan A²⁻ sama dengan 1.",
+     "truth": true,
+     "atom": "kim.asam_basa.spesiasi_poliprotik",
+     "why": "Fraksi adalah bagian dari total, sehingga totalnya selalu 1."
+    },
+    {
+     "text": "Jika pH dinaikkan, fraksi H2A bertambah besar.",
+     "truth": false,
+     "atom": "kim.asam_basa.spesiasi_poliprotik",
+     "why": "Kenaikan pH menggeser kesetimbangan ke spesies yang telah melepas H⁺.",
+     "true_version": "Jika pH dinaikkan, fraksi H2A makin kecil.",
+     "misconception": "Membalik arah tren: mengira pH naik memperbanyak spesies asam utuh."
+    },
+    {
+     "text": "Pada pH sama dengan pKa2, konsentrasi H2A sama dengan konsentrasi A²⁻.",
+     "truth": false,
+     "atom": "kim.asam_basa.spesiasi_poliprotik",
+     "why": "Pada pH = pKa2 yang sama banyak adalah HA⁻ dan A²⁻.",
+     "true_version": "Pada pH sama dengan pKa2, konsentrasi HA⁻ sama dengan konsentrasi A²⁻.",
+     "misconception": "Mengira titik potong pKa2 menghubungkan spesies pertama dan terakhir."
+    },
+    {
+     "text": "Pada pH sama dengan pKa1, konsentrasi H2A sama dengan konsentrasi HA⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.spesiasi_poliprotik",
+     "why": "[HA⁻]/[H2A] = 10^(pH − pKa1) = 1 saat pH = pKa1."
+    }
+   ],
+   "explanation": "Pada pH = pKa, kedua spesies yang bersangkutan sama banyak. pH naik memindahkan fraksi ke spesies yang lebih terdeprotonasi, dan jumlah fraksi selalu 1."
+  },
+  {
+   "id": "kim.asam_basa.ph_h2so4.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_h2so4"
+   ],
+   "stem": "H2SO4 {c} M (ionisasi pertama sempurna, Ka2 HSO4⁻ = 1,0 × 10⁻²). Berapa pH larutan pada 25 °C?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.01,
+      0.2,
+      2
+     ]
+    },
+    "answer": "-log(c + (-(c + 0.01) + sqrt((c + 0.01) ** 2 + 4 * 0.01 * c)) / 2)",
+    "steps": [
+     {
+      "text": "x = [SO4²⁻] dari x² + (C + Ka2) x − Ka2 C = 0, dengan C = {c}",
+      "expr": "(-(c + 0.01) + sqrt((c + 0.01) ** 2 + 4 * 0.01 * c)) / 2"
+     },
+     {
+      "text": "[H⁺] = C + x",
+      "expr": "c + (-(c + 0.01) + sqrt((c + 0.01) ** 2 + 4 * 0.01 * c)) / 2"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-log(c + (-(c + 0.01) + sqrt((c + 0.01) ** 2 + 4 * 0.01 * c)) / 2)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Ionisasi pertama sempurna memberi [H⁺] = C. Ionisasi kedua dihitung dengan Ka2 = (C + x) x / (C − x), lalu [H⁺] = C + x."
+  },
+  {
+   "id": "kim.asam_basa.ph_h2so4.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_h2so4"
+   ],
+   "stem": "Larutan H2SO4 0,1 M. Ka2 HSO4⁻ = 1,0 × 10⁻² dan ionisasi pertama sempurna. Berapa pH larutan tersebut?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,70",
+     "misconception": "Menganggap kedua H⁺ terlepas sempurna sehingga [H⁺] = 0,2 M."
+    },
+    {
+     "text": "1,00",
+     "misconception": "Menganggap hanya H⁺ pertama yang terlepas sehingga [H⁺] = 0,1 M."
+    },
+    {
+     "text": "2,00",
+     "misconception": "Memakai pKa2 sebagai pH larutan."
+    },
+    {
+     "text": "1,30",
+     "misconception": "Menganggap [H⁺] hanya setengah dari konsentrasi asam."
+    },
+    {
+     "text": "0,96"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Dari Ka2 = (0,1 + x) x / (0,1 − x), x ≈ 0,0084 M, sehingga [H⁺] ≈ 0,108 M dan pH ≈ 0,96."
+  },
+  {
+   "id": "kim.asam_basa.ph_h2so4.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_h2so4"
+   ],
+   "stem": "Pernyataan yang tepat tentang H2SO4 dalam air dengan konsentrasi awal C adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Kedua ionisasi sempurna, sehingga [H⁺] tepat 2C.",
+     "misconception": "Menganggap kedua H⁺ H2SO4 terlepas sempurna."
+    },
+    {
+     "text": "Ionisasi pertama sempurna dan kedua sebagian, sehingga C < [H⁺] < 2C."
+    },
+    {
+     "text": "Ionisasi pertama lemah dan kedua sempurna, sehingga [H⁺] kurang dari C.",
+     "misconception": "Membalik urutan kekuatan kedua tahap ionisasi."
+    },
+    {
+     "text": "Kedua ionisasi lemah, sehingga [H⁺] dihitung dari √(Ka1 C).",
+     "misconception": "Menganggap H2SO4 asam lemah seperti H3PO4 atau H2CO3."
+    },
+    {
+     "text": "HSO4⁻ tidak terionisasi, sehingga [H⁺] tepat sama dengan C.",
+     "misconception": "Menganggap HSO4⁻ sama sekali tidak melepas H⁺."
+    }
+   ],
+   "answer": "B",
+   "explanation": "H2SO4 terionisasi sempurna pada tahap pertama (memberi C). HSO4⁻ (Ka2 ≈ 10⁻²) terionisasi sebagian dan menambah H⁺, jadi C < [H⁺] < 2C."
+  },
+  {
+   "id": "kim.asam_basa.ph_h2so4.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_h2so4"
+   ],
+   "stem": "Tinjau larutan H2SO4 0,1 M pada 25 °C (ionisasi pertama sempurna, Ka2 HSO4⁻ = 1,0 × 10⁻²). Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Konsentrasi SO4²⁻ jauh lebih kecil daripada konsentrasi HSO4⁻ dalam larutan tersebut.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_h2so4",
+     "why": "x ≈ 0,008 M sedangkan [HSO4⁻] ≈ 0,092 M."
+    },
+    {
+     "text": "Jika larutan diencerkan, bagian HSO4⁻ yang terionisasi menjadi lebih besar.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_h2so4",
+     "why": "Seperti asam lemah lain, derajat ionisasi naik saat diencerkan."
+    },
+    {
+     "text": "pH larutan tersebut sedikit lebih rendah daripada pH larutan HCl 0,1 M.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_h2so4",
+     "why": "[H⁺] H2SO4 ≈ 0,108 M, lebih besar daripada 0,1 M pada HCl."
+    },
+    {
+     "text": "Ion HSO4⁻ adalah asam yang lebih lemah daripada CH3COOH (Ka = 1,8 × 10⁻⁵).",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_h2so4",
+     "why": "Ka2 = 1,0 × 10⁻² jauh lebih besar daripada Ka CH3COOH.",
+     "true_version": "Ion HSO4⁻ adalah asam yang jauh lebih kuat daripada CH3COOH.",
+     "misconception": "Mengira ion bermuatan negatif selalu asam yang sangat lemah."
+    }
+   ],
+   "explanation": "H2SO4 melepas H⁺ pertama sempurna dan H⁺ kedua sebagian (Ka2 ≈ 10⁻²). Karena itu [H⁺] sedikit lebih besar dari C."
+  },
+  {
+   "id": "kim.asam_basa.ph_campuran_asam.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_campuran_asam"
+   ],
+   "stem": "Sebanyak 50 mL HCl {a} M dicampur dengan 50 mL CH3COOH 0,1 M (Ka = 1,8 × 10⁻⁵). Perkirakan pH campuran dengan mengabaikan ionisasi CH3COOH.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.01,
+      0.1,
+      2
+     ]
+    },
+    "answer": "-log(a * 50 / 100)",
+    "steps": [
+     {
+      "text": "[HCl] setelah dicampur = {a} × 50/100",
+      "expr": "a * 50 / 100"
+     },
+     {
+      "text": "Ion senama menekan ionisasi CH3COOH, jadi [H⁺] ≈ [HCl]",
+      "expr": "a * 50 / 100"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-log(a * 50 / 100)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.02
+   },
+   "explanation": "Volume campuran 100 mL, jadi HCl terencerkan setengahnya. Ion senama menekan ionisasi CH3COOH sehingga [H⁺] ≈ [HCl], lalu pH = −log[H⁺]."
+  },
+  {
+   "id": "kim.asam_basa.ph_campuran_asam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_campuran_asam"
+   ],
+   "stem": "Larutan mengandung HCl 0,01 M dan CH3COOH 0,1 M (Ka = 1,8 × 10⁻⁵). Berapa pH larutan secara perkiraan?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,87",
+     "misconception": "Menghitung pH hanya dari asam lemah dan mengabaikan HCl."
+    },
+    {
+     "text": "0,96",
+     "misconception": "Menganggap CH3COOH ikut terionisasi sempurna menjadi H⁺."
+    },
+    {
+     "text": "2,44",
+     "misconception": "Merata-ratakan pH HCl (2,00) dan pH CH3COOH (2,87)."
+    },
+    {
+     "text": "2,00"
+    },
+    {
+     "text": "4,74",
+     "misconception": "Menyamakan pH dengan pKa asam asetat seperti pada larutan penyangga."
+    }
+   ],
+   "answer": "D",
+   "explanation": "HCl memberi [H⁺] = 0,01 M dan menekan ionisasi CH3COOH, sehingga sumbangan CH3COOH sangat kecil. pH ≈ 2."
+  },
+  {
+   "id": "kim.asam_basa.ph_campuran_asam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_campuran_asam"
+   ],
+   "stem": "Ke dalam larutan CH3COOH 0,1 M ditambahkan HCl. Perubahan manakah yang terjadi pada suhu tetap?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ka CH3COOH menurun karena kehadiran ion H⁺ tambahan dalam larutan itu.",
+     "misconception": "Mengira tetapan kesetimbangan berubah karena penambahan ion."
+    },
+    {
+     "text": "CH3COOH habis bereaksi dengan HCl membentuk senyawa CH3COOCl.",
+     "misconception": "Mengira kedua asam bereaksi satu sama lain."
+    },
+    {
+     "text": "[CH3COO⁻] naik karena H⁺ tambahan memicu ionisasi lebih banyak.",
+     "misconception": "Mengira penambahan H⁺ mendorong ionisasi asam lemah."
+    },
+    {
+     "text": "Ionisasi CH3COOH berkurang karena kesetimbangan bergeser ke kiri."
+    },
+    {
+     "text": "pH ditentukan CH3COOH karena molekul asam lemah jauh lebih banyak.",
+     "misconception": "Mengira jumlah molekul, bukan konsentrasi H⁺, yang menentukan pH."
+    }
+   ],
+   "answer": "D",
+   "explanation": "H⁺ dari HCl adalah ion senama: kesetimbangan CH3COOH ⇌ H⁺ + CH3COO⁻ bergeser ke kiri, [CH3COO⁻] dan derajat ionisasi turun. Ka tetap."
+  },
+  {
+   "id": "kim.asam_basa.ph_campuran_asam.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_campuran_asam"
+   ],
+   "stem": "Tinjau campuran HCl 0,01 M dan CH3COOH 0,1 M (Ka = 1,8 × 10⁻⁵) pada 25 °C. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "CH3COOH dalam campuran tetap terionisasi seperti dalam larutan murninya, sehingga [CH3COO⁻] ≈ 1,3 × 10⁻³ M.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_campuran_asam",
+     "why": "Ion senama H⁺ menekan ionisasi; [CH3COO⁻] ≈ Ka C/[H⁺] ≈ 1,8 × 10⁻⁴ M.",
+     "true_version": "Dalam campuran, ionisasi CH3COOH ditekan sehingga [CH3COO⁻] hanya sekitar 1,8 × 10⁻⁴ M.",
+     "misconception": "Mengira ionisasi asam lemah tidak terpengaruh adanya asam kuat."
+    },
+    {
+     "text": "pH campuran tersebut kira-kira 2.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_campuran_asam",
+     "why": "[H⁺] hampir seluruhnya berasal dari HCl, yaitu 0,01 M."
+    },
+    {
+     "text": "Bila HCl dan CH3COOH 0,1 M dicampur volume sama, pH campuran sama dengan rata-rata pH kedua larutan awal.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_campuran_asam",
+     "why": "pH adalah logaritma [H⁺]; campuran ditentukan oleh [H⁺] HCl yang menekan CH3COOH, bukan rata-rata pH.",
+     "true_version": "pH campuran ditentukan oleh [H⁺] asam kuat setelah pengenceran, bukan oleh rata-rata pH kedua larutan.",
+     "misconception": "Merata-ratakan nilai pH seperti merata-ratakan konsentrasi."
+    },
+    {
+     "text": "Nilai Ka CH3COOH dalam campuran sama dengan Ka dalam larutan CH3COOH murni.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_campuran_asam",
+     "why": "Ka hanya bergantung pada suhu, bukan pada ion lain yang ada."
+    }
+   ],
+   "explanation": "Asam kuat menyumbang hampir seluruh H⁺ dan menekan ionisasi asam lemah (ion senama), sehingga pH ≈ −log [H⁺] asam kuat."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_hidrohalida.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kekuatan_hidrohalida"
+   ],
+   "stem": "Manakah urutan kekuatan asam yang benar untuk hidrohalida dalam air?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HF > HCl > HBr > HI",
+     "misconception": "Mengira F paling elektronegatif sehingga HF paling kuat."
+    },
+    {
+     "text": "HCl > HBr > HI > HF",
+     "misconception": "Menganggap HF lemah dan sisanya naik menurut keelektronegatifan."
+    },
+    {
+     "text": "HI > HBr > HCl > HF"
+    },
+    {
+     "text": "HI > HBr > HF > HCl",
+     "misconception": "Menganggap ikatan hidrogen menjadikan HF asam kuat."
+    },
+    {
+     "text": "HF = HCl = HBr = HI",
+     "misconception": "Menganggap semua hidrohalida sama kuat karena segolongan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Kekuatan asam mengikuti panjang dan lemahnya ikatan H–X: makin ke bawah golongan ikatan makin lemah, sehingga HI > HBr > HCl > HF."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_hidrohalida.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kekuatan_hidrohalida"
+   ],
+   "stem": "Apa penyebab utama HI lebih kuat daripada HCl sebagai asam dalam air?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Atom I lebih elektronegatif daripada Cl sehingga ikatan H–I lebih polar.",
+     "misconception": "Mengira keelektronegatifan makin besar ke bawah golongan."
+    },
+    {
+     "text": "Ikatan H–I lebih panjang dan lemah sehingga H⁺ lebih mudah terlepas."
+    },
+    {
+     "text": "Massa molar HI lebih besar sehingga HI terionisasi lebih sempurna.",
+     "misconception": "Mengira massa molar menentukan kekuatan asam."
+    },
+    {
+     "text": "Ikatan H–I lebih kuat sehingga HI lebih stabil dan lebih asam.",
+     "misconception": "Membalik hubungan antara kekuatan ikatan dan kekuatan asam."
+    },
+    {
+     "text": "Ion I⁻ memiliki muatan lebih besar daripada Cl⁻ sehingga lebih stabil.",
+     "misconception": "Mengira muatan ion halida berbeda."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Jari-jari I lebih besar, ikatan H–I lebih panjang dan lebih lemah (≈ 299 kJ/mol dibanding ≈ 431 kJ/mol H–Cl), sehingga H⁺ lebih mudah terlepas."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_hidrohalida.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.kekuatan_hidrohalida"
+   ],
+   "stem": "Tinjau hidrohalida HF, HCl, HBr, dan HI pada 25 °C. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "HF adalah hidrohalida yang paling kuat karena F paling elektronegatif.",
+     "truth": false,
+     "atom": "kim.asam_basa.kekuatan_hidrohalida",
+     "why": "Kekuatan asam hidrohalida ditentukan oleh kekuatan ikatan H–X; ikatan H–F terkuat sehingga HF asam paling lemah.",
+     "true_version": "HF adalah hidrohalida yang paling lemah karena ikatan H–F paling kuat.",
+     "misconception": "Mengira makin elektronegatif atom X, makin kuat asamnya pada satu golongan."
+    },
+    {
+     "text": "Ikatan H–I lebih panjang daripada ikatan H–Br.",
+     "truth": true,
+     "atom": "kim.asam_basa.kekuatan_hidrohalida",
+     "why": "Jari-jari I lebih besar daripada Br."
+    },
+    {
+     "text": "Dalam air HF terionisasi sempurna sama seperti HCl.",
+     "truth": false,
+     "atom": "kim.asam_basa.kekuatan_hidrohalida",
+     "why": "HF hanya terionisasi sebagian (Ka ≈ 7 × 10⁻⁴).",
+     "true_version": "Dalam air HF terionisasi sebagian saja, sedangkan HCl terionisasi sempurna.",
+     "misconception": "Mengira semua hidrohalida asam kuat."
+    },
+    {
+     "text": "Energi ikatan H–Cl (≈ 431 kJ/mol) lebih besar daripada energi ikatan H–Br (≈ 366 kJ/mol).",
+     "truth": true,
+     "atom": "kim.asam_basa.kekuatan_hidrohalida",
+     "why": "Ikatan melemah ke bawah golongan."
+    }
+   ],
+   "explanation": "Pada satu golongan, kekuatan asam hidrohalida ditentukan oleh kekuatan ikatan H–X: makin lemah ikatannya, makin kuat asamnya."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_hidrida_periode.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kekuatan_hidrida_periode"
+   ],
+   "stem": "Manakah urutan keasaman hidrida periode 2 yang benar, dari yang paling lemah ke paling kuat?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HF < H2O < NH3 < CH4",
+     "misconception": "Membalik arah tren keelektronegatifan."
+    },
+    {
+     "text": "CH4 < NH3 < H2O < HF"
+    },
+    {
+     "text": "NH3 < CH4 < H2O < HF",
+     "misconception": "Mengira CH4 lebih asam daripada NH3 karena CH4 mempunyai lebih banyak atom H."
+    },
+    {
+     "text": "H2O < HF < CH4 < NH3",
+     "misconception": "Mengacak urutan tanpa memakai keelektronegatifan atom pusat."
+    },
+    {
+     "text": "CH4 < H2O < NH3 < HF",
+     "misconception": "Menukar posisi NH3 dan H2O, mengira N lebih elektronegatif daripada O."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Keasaman naik dengan keelektronegatifan atom pusat: C < N < O < F, jadi CH4 < NH3 < H2O < HF."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_hidrida_periode.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kekuatan_hidrida_periode"
+   ],
+   "stem": "Mengapa HF lebih asam daripada H2O walaupun keduanya berada pada periode yang sama?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "F lebih elektronegatif sehingga F⁻ lebih stabil dan H⁺ lebih mudah lepas."
+    },
+    {
+     "text": "F lebih besar daripada O sehingga ikatan H–F lebih panjang dan lemah.",
+     "misconception": "Memakai alasan ukuran atom padahal ukuran F lebih kecil daripada O."
+    },
+    {
+     "text": "HF memiliki lebih banyak pasangan elektron bebas yang menarik H⁺ keluar.",
+     "misconception": "Mengira banyaknya pasangan elektron bebas menentukan kekuatan asam."
+    },
+    {
+     "text": "HF bermassa molar lebih besar daripada H2O sehingga lebih mudah terionisasi.",
+     "misconception": "Mengira massa molar menentukan kekuatan asam."
+    },
+    {
+     "text": "H2O memiliki dua atom H sehingga H⁺-nya lebih sulit lepas dibanding HF.",
+     "misconception": "Mengira jumlah H dalam molekul menentukan kekuatan asam."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada periode yang sama, keelektronegatifan menentukan: F (3,98) > O (3,44), sehingga F⁻ lebih stabil daripada OH⁻ dan HF lebih mudah melepas H⁺."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_hidrida_periode.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kekuatan_hidrida_periode"
+   ],
+   "stem": "Di antara CH3⁻, NH2⁻, OH⁻, dan F⁻, manakah basa terkuat?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "F⁻",
+     "misconception": "Mengira basa konjugat dari asam terkuat adalah yang terkuat."
+    },
+    {
+     "text": "OH⁻",
+     "misconception": "Mengira basa yang paling dikenal adalah yang terkuat."
+    },
+    {
+     "text": "NH2⁻",
+     "misconception": "Mengira NH2⁻ paling kuat karena NH3 dikenal luas sebagai basa."
+    },
+    {
+     "text": "CH3⁻"
+    },
+    {
+     "text": "Keempatnya sama kuat",
+     "misconception": "Mengira semua basa konjugat dari hidrida periode 2 sama kuat."
+    }
+   ],
+   "answer": "D",
+   "explanation": "CH4 adalah asam paling lemah, jadi basa konjugatnya CH3⁻ paling kuat. Makin lemah asam, makin kuat basa konjugatnya."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_hidrida_periode.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.kekuatan_hidrida_periode"
+   ],
+   "stem": "Tinjau hidrida periode 2: CH4, NH3, H2O, dan HF. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perbedaan keasaman CH4, NH3, H2O, dan HF terutama ditentukan oleh massa molar atom pusat.",
+     "truth": false,
+     "atom": "kim.asam_basa.kekuatan_hidrida_periode",
+     "why": "Penentunya keelektronegatifan atom pusat, bukan massa molar.",
+     "true_version": "Perbedaan keasaman hidrida periode 2 terutama ditentukan oleh keelektronegatifan atom pusat.",
+     "misconception": "Mengira massa atom pusat menentukan kekuatan asam."
+    },
+    {
+     "text": "CH4 lebih asam daripada NH3 karena CH4 mempunyai lebih banyak atom H.",
+     "truth": false,
+     "atom": "kim.asam_basa.kekuatan_hidrida_periode",
+     "why": "Jumlah H tidak menentukan; keelektronegatifan N (3,04) lebih besar daripada C (2,55), sehingga NH3 lebih asam.",
+     "true_version": "NH3 lebih asam daripada CH4 karena N lebih elektronegatif daripada C, bukan karena jumlah atom H.",
+     "misconception": "Mengira makin banyak atom H makin asam."
+    },
+    {
+     "text": "Di antara F⁻, OH⁻, NH2⁻, dan CH3⁻, basa konjugat paling lemah adalah F⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.kekuatan_hidrida_periode",
+     "why": "F⁻ berasal dari asam terkuat (HF), jadi basa konjugatnya paling lemah."
+    },
+    {
+     "text": "HF lebih mudah melepas H⁺ daripada H2O.",
+     "truth": true,
+     "atom": "kim.asam_basa.kekuatan_hidrida_periode",
+     "why": "F lebih elektronegatif daripada O sehingga F⁻ lebih stabil."
+    }
+   ],
+   "explanation": "Dalam satu periode, makin elektronegatif atom pusat, makin stabil basa konjugatnya dan makin asam hidridanya: CH4 < NH3 < H2O < HF."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_asam_okso.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.kekuatan_asam_okso"
+   ],
+   "stem": "Perhatikan pernyataan tentang kekuatan asam okso klor dan belerang berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Muatan negatif ion ClO₄⁻ tersebar ke empat atom O, sedangkan pada ion ClO⁻ hanya pada satu atom O.",
+     "truth": true,
+     "atom": "kim.asam_basa.kekuatan_asam_okso",
+     "why": "Delokalisasi muatan ke lebih banyak O menstabilkan anion dan menaikkan keasaman."
+    },
+    {
+     "text": "HClO₂ dan HClO₃ sama kuat karena keduanya hanya memiliki satu atom H yang dapat terionisasi.",
+     "truth": false,
+     "atom": "kim.asam_basa.kekuatan_asam_okso",
+     "why": "Yang menentukan adalah jumlah O tanpa H, bukan jumlah H.",
+     "true_version": "HClO₃ lebih kuat daripada HClO₂ karena memiliki satu atom O tanpa H lebih banyak, walaupun jumlah H-nya sama.",
+     "misconception": "Kekuatan asam okso ditentukan oleh jumlah atom H dalam rumusnya."
+    },
+    {
+     "text": "H₂SO₃ lebih kuat daripada H₂SO₄ karena atom O tambahan pada H₂SO₄ memperkuat ikatan O–H.",
+     "truth": false,
+     "atom": "kim.asam_basa.kekuatan_asam_okso",
+     "why": "O tambahan menarik elektron sehingga ikatan O–H justru lebih mudah putus; H₂SO₄ asam kuat, H₂SO₃ asam lemah.",
+     "true_version": "H₂SO₄ lebih kuat daripada H₂SO₃ karena atom O tambahan menarik elektron dan melemahkan ikatan O–H.",
+     "misconception": "Atom O tambahan memperkuat ikatan O–H sehingga H sukar dilepas."
+    },
+    {
+     "text": "HClO₄ merupakan asam yang lebih kuat daripada HClO₃.",
+     "truth": true,
+     "atom": "kim.asam_basa.kekuatan_asam_okso",
+     "why": "HClO₄ memiliki tiga atom O tanpa H, HClO₃ hanya dua, sehingga HClO₄ lebih kuat."
+    }
+   ],
+   "explanation": "Pada asam okso dengan atom pusat sama, kekuatan naik dengan jumlah atom O tanpa H karena ikatan O–H melemah dan anion lebih stabil. Jumlah atom H tidak menentukan."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_asam_okso.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kekuatan_asam_okso"
+   ],
+   "stem": "Urutan kekuatan asam okso klor dari yang terlemah ke yang terkuat adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HClO < HClO₃ < HClO₂ < HClO₄",
+     "misconception": "Asam dengan jumlah O ganjil lebih lemah daripada yang genap."
+    },
+    {
+     "text": "HClO₄ < HClO₃ < HClO₂ < HClO",
+     "misconception": "Makin banyak atom O, asam makin lemah."
+    },
+    {
+     "text": "HClO < HClO₂ < HClO₃ < HClO₄"
+    },
+    {
+     "text": "HClO₂ < HClO < HClO₃ < HClO₄",
+     "misconception": "HClO dianggap lebih kuat daripada HClO₂ karena bilangan oksidasi Cl yang lebih rendah membuat H lebih mudah lepas."
+    },
+    {
+     "text": "HClO < HClO₂ < HClO₄ < HClO₃",
+     "misconception": "Cl bilangan oksidasi +5 paling stabil sehingga HClO₃ paling kuat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dari HClO sampai HClO₄ jumlah O tanpa H naik dari 0 sampai 3, sehingga keasaman naik pada urutan yang sama."
+  },
+  {
+   "id": "kim.asam_basa.kekuatan_asam_okso.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.kekuatan_asam_okso"
+   ],
+   "stem": "HNO₃ jauh lebih kuat daripada HNO₂. Penyebab utamanya adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "muatan negatif anion NO₃⁻ tersebar pada lebih banyak atom O"
+    },
+    {
+     "text": "HNO₃ memiliki lebih banyak atom H yang dapat dilepas ke air",
+     "misconception": "Kekuatan asam ditentukan oleh jumlah atom H."
+    },
+    {
+     "text": "ikatan O–H pada HNO₃ lebih panjang karena O-nya lebih banyak",
+     "misconception": "Lebih banyak O membuat ikatan O–H lebih panjang tanpa menarik elektron."
+    },
+    {
+     "text": "massa molekul HNO₃ lebih besar sehingga lebih mudah terurai",
+     "misconception": "Massa molekul yang besar menentukan kekuatan asam."
+    },
+    {
+     "text": "atom N dalam HNO₃ kurang elektronegatif sehingga H mudah lepas",
+     "misconception": "Atom pusat kurang elektronegatif membuat asam lebih kuat."
+    }
+   ],
+   "answer": "A",
+   "explanation": "NO₃⁻ memiliki tiga O terhadap dua pada NO₂⁻. O tambahan menarik elektron dan menyebarkan muatan, sehingga HNO₃ lebih mudah melepas H⁺."
+  },
+  {
+   "id": "kim.asam_basa.asam_okso_berbagai_pusat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.asam_okso_berbagai_pusat"
+   ],
+   "stem": "Perhatikan pernyataan tentang asam HOCl, HOBr, dan HOI berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "HOI paling kuat karena atom I paling besar sehingga ikatan O–H paling mudah putus.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_okso_berbagai_pusat",
+     "why": "Pada asam okso yang berperan adalah keelektronegatifan atom pusat, bukan ukuran atom.",
+     "true_version": "HOI justru paling lemah di antara ketiganya karena I paling kurang elektronegatif.",
+     "misconception": "Atom pusat yang lebih besar membuat asam okso lebih kuat."
+    },
+    {
+     "text": "Karena jumlah atom O sama, ketiga asam memiliki kekuatan yang sama.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_okso_berbagai_pusat",
+     "why": "Dengan jumlah O sama, kekuatan dibedakan oleh keelektronegatifan atom pusat; Ka-nya berbeda hingga ribuan kali.",
+     "true_version": "HOCl, HOBr, dan HOI berbeda kekuatan: HOCl > HOBr > HOI.",
+     "misconception": "Jumlah atom O yang sama berarti kekuatan asam sama."
+    },
+    {
+     "text": "Ka HOBr lebih besar daripada Ka HOCl karena keelektronegatifan Br lebih rendah daripada Cl.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_okso_berbagai_pusat",
+     "why": "Keelektronegatifan lebih rendah membuat ikatan O–H kurang tertarik elektron sehingga asam lebih lemah.",
+     "true_version": "Ka HOBr lebih kecil daripada Ka HOCl karena Br kurang elektronegatif daripada Cl.",
+     "misconception": "Atom pusat yang kurang elektronegatif membuat asam okso lebih kuat."
+    },
+    {
+     "text": "Ion ClO⁻ merupakan basa yang lebih lemah daripada ion IO⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_okso_berbagai_pusat",
+     "why": "HOCl lebih kuat daripada HOI, sehingga basa konjugatnya ClO⁻ lebih lemah daripada IO⁻."
+    }
+   ],
+   "explanation": "Pada asam okso dengan jumlah O sama, makin elektronegatif atom pusat makin kuat asamnya: HOCl > HOBr > HOI."
+  },
+  {
+   "id": "kim.asam_basa.asam_okso_berbagai_pusat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.asam_okso_berbagai_pusat"
+   ],
+   "stem": "Ka HOCl, HOBr, dan HOI berturut-turut sekitar 3×10⁻⁸, 2×10⁻⁹, dan 2×10⁻¹¹. Urutan ini terutama disebabkan oleh ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kenaikan jari-jari atom halogen dari Cl menuju I",
+     "misconception": "Atom pusat yang lebih besar melepas H lebih mudah."
+    },
+    {
+     "text": "kenaikan jumlah atom O tanpa H dari HOCl ke HOI",
+     "misconception": "Jumlah atom O tanpa H bertambah dari HOCl ke HOI."
+    },
+    {
+     "text": "kenaikan kemudahan terpolarisasi halogen dari Cl ke I",
+     "misconception": "Atom yang mudah terpolarisasi membuat asam lebih kuat."
+    },
+    {
+     "text": "penurunan keelektronegatifan halogen dari Cl ke I"
+    },
+    {
+     "text": "penurunan massa molekul dari HOCl hingga HOI",
+     "misconception": "Asam yang lebih ringan otomatis lebih kuat."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ketiganya memiliki satu O tanpa H, jadi yang berbeda hanya keelektronegatifan X: Cl 3,16 > Br 2,96 > I 2,66."
+  },
+  {
+   "id": "kim.asam_basa.asam_okso_berbagai_pusat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.asam_okso_berbagai_pusat"
+   ],
+   "stem": "Di antara asam berikut, yang paling lemah adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HClO₃",
+     "misconception": "Penambahan atom O melemahkan asam okso."
+    },
+    {
+     "text": "HNO₂",
+     "misconception": "Asam okso nitrogen selalu lemah sehingga paling lemah."
+    },
+    {
+     "text": "H₂SO₃",
+     "misconception": "Asam dengan dua atom H terlemah karena H kedua sukar lepas."
+    },
+    {
+     "text": "HOBr",
+     "misconception": "Asam dengan atom pusat kurang elektronegatif daripada Cl pasti paling lemah."
+    },
+    {
+     "text": "HOI"
+    }
+   ],
+   "answer": "E",
+   "explanation": "HOI (Ka ≈ 2×10⁻¹¹) tidak punya O tanpa H dan atom pusatnya paling kurang elektronegatif. HOBr lebih kuat darinya, sedangkan HNO₂ dan H₂SO₃ (Ka ≈ 10⁻² sampai 10⁻³) serta HClO₃ (asam kuat) jauh lebih kuat."
+  },
+  {
+   "id": "kim.asam_basa.ion_logam_asam.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ion_logam_asam"
+   ],
+   "stem": "Perhatikan pernyataan tentang larutan garam dalam air berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan AlCl₃ bersifat asam karena ion [Al(H₂O)₆]³⁺ dapat melepas H⁺.",
+     "truth": true,
+     "atom": "kim.asam_basa.ion_logam_asam",
+     "why": "Al³⁺ terhidrasi mempolarisasi air sehingga ikatan O–H melemah dan H⁺ lepas."
+    },
+    {
+     "text": "Larutan Fe³⁺ terhidrasi lebih asam daripada larutan Fe²⁺ terhidrasi pada konsentrasi sama.",
+     "truth": true,
+     "atom": "kim.asam_basa.ion_logam_asam",
+     "why": "Muatan kation lebih tinggi memperkuat polarisasi air, sehingga Fe³⁺ lebih asam."
+    },
+    {
+     "text": "Larutan AlCl₃ bersifat asam karena ion Cl⁻ bereaksi dengan air menghasilkan H⁺.",
+     "truth": false,
+     "atom": "kim.asam_basa.ion_logam_asam",
+     "why": "Cl⁻ adalah basa konjugat asam kuat HCl dan tidak bereaksi dengan air; sumber H⁺ adalah Al³⁺ terhidrasi.",
+     "true_version": "Larutan AlCl₃ asam karena Al³⁺ terhidrasi melepas H⁺, sedangkan Cl⁻ tidak bereaksi dengan air.",
+     "misconception": "Anion Cl⁻ penyebab keasaman larutan garam klorida."
+    },
+    {
+     "text": "Larutan NaCl bersifat netral karena Na⁺ besar dan bermuatan +1 sehingga hampir tidak mempolarisasi air.",
+     "truth": true,
+     "atom": "kim.asam_basa.ion_logam_asam",
+     "why": "Na⁺ tidak melepas H⁺ secara berarti dan Cl⁻ tidak bereaksi dengan air."
+    }
+   ],
+   "explanation": "Keasaman kation logam dalam air bergantung pada kerapatan muatan: makin kecil dan makin tinggi muatannya, makin asam."
+  },
+  {
+   "id": "kim.asam_basa.ion_logam_asam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ion_logam_asam"
+   ],
+   "stem": "Larutan garam berikut dengan konsentrasi 0,1 M yang memiliki pH paling rendah adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaNO₃",
+     "misconception": "Larutan garam nitrat dari logam golongan 1 bersifat asam."
+    },
+    {
+     "text": "Mg(NO₃)₂",
+     "misconception": "Kation divalen terhidrasi sama asamnya dengan kation trivalen."
+    },
+    {
+     "text": "Ca(NO₃)₂",
+     "misconception": "Kation bermuatan 2+ yang besar bersifat asam kuat."
+    },
+    {
+     "text": "Al(NO₃)₃"
+    },
+    {
+     "text": "KNO₃",
+     "misconception": "Garam dari asam kuat NO₃⁻ otomatis bersifat asam."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Al³⁺ kecil dan bermuatan +3 sehingga terhidrasinya asam (Ka ≈ 10⁻⁵). Na⁺, K⁺, Ca²⁺ tidak asam, dan Mg²⁺ jauh lebih lemah. NO₃⁻ tidak bereaksi dengan air."
+  },
+  {
+   "id": "kim.asam_basa.ion_logam_asam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ion_logam_asam"
+   ],
+   "stem": "Ion Al³⁺ terhidrasi bersifat asam, sedangkan Na⁺ terhidrasi tidak. Alasan yang tepat adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Al³⁺ kecil dan bermuatan tinggi sehingga mempolarisasi O–H air"
+    },
+    {
+     "text": "Al³⁺ lebih besar dari Na⁺ sehingga lebih mudah melepas H⁺",
+     "misconception": "Ion yang lebih besar lebih asam."
+    },
+    {
+     "text": "Al³⁺ bereaksi dengan air membentuk Al(OH)₃ dan gas H₂",
+     "misconception": "Ion Al³⁺ bereaksi seperti logam aluminium dengan air."
+    },
+    {
+     "text": "Na⁺ membentuk NaOH kuat yang menetralkan H⁺ air",
+     "misconception": "Kation golongan 1 menghasilkan NaOH yang menetralkan keasaman."
+    },
+    {
+     "text": "Al³⁺ memiliki lebih banyak elektron untuk didonorkan ke air",
+     "misconception": "Ion bermuatan tinggi mendonorkan elektronnya kepada air."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Kerapatan muatan Al³⁺ yang tinggi menarik elektron air kuat: [Al(H₂O)₆]³⁺ melepas H⁺. Na⁺ besar dan bermuatan +1 sehingga pengaruhnya sangat kecil."
+  },
+  {
+   "id": "kim.asam_basa.oksida_asam_basa.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.oksida_asam_basa"
+   ],
+   "stem": "Perhatikan pernyataan tentang oksida berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Na₂O bereaksi dengan air membentuk larutan NaOH.",
+     "truth": true,
+     "atom": "kim.asam_basa.oksida_asam_basa",
+     "why": "Na₂O oksida basa: Na₂O + H₂O → 2NaOH."
+    },
+    {
+     "text": "Al₂O₃ dapat bereaksi dengan larutan HCl maupun larutan NaOH.",
+     "truth": true,
+     "atom": "kim.asam_basa.oksida_asam_basa",
+     "why": "Al₂O₃ bersifat amfoter: bereaksi dengan asam menjadi AlCl₃ dan dengan basa kuat menjadi aluminat."
+    },
+    {
+     "text": "SiO₂ bereaksi dengan air membentuk H₂SiO₃ sehingga pasir dalam air bersifat asam.",
+     "truth": false,
+     "atom": "kim.asam_basa.oksida_asam_basa",
+     "why": "SiO₂ oksida asam, tetapi tidak larut dan tidak bereaksi dengan air pada kondisi biasa.",
+     "true_version": "SiO₂ adalah oksida asam yang tidak bereaksi dengan air, namun bereaksi dengan basa kuat pekat.",
+     "misconception": "Semua oksida asam bereaksi dengan air membentuk asam."
+    },
+    {
+     "text": "CO tergolong oksida asam karena unsurnya nonlogam, sehingga membentuk asam dengan air.",
+     "truth": false,
+     "atom": "kim.asam_basa.oksida_asam_basa",
+     "why": "CO oksida netral: tidak bereaksi dengan air maupun dengan asam atau basa biasa.",
+     "true_version": "CO adalah oksida netral dan tidak membentuk asam dengan air.",
+     "misconception": "Semua oksida nonlogam adalah oksida asam."
+    }
+   ],
+   "explanation": "Oksida logam rendah umumnya basa, oksida nonlogam umumnya asam, dan beberapa lainnya amfoter atau netral. Tidak semua oksida asam larut dalam air."
+  },
+  {
+   "id": "kim.asam_basa.oksida_asam_basa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.oksida_asam_basa"
+   ],
+   "stem": "Persamaan reaksi oksida dengan air yang benar adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "SO₃ + H₂O → H₂SO₃",
+     "misconception": "SO₃ menghasilkan H₂SO₃ yang bilangan oksidasi S-nya lebih rendah."
+    },
+    {
+     "text": "Al₂O₃ + 3H₂O → 2Al(OH)₃",
+     "misconception": "Oksida amfoter larut dalam air membentuk hidroksidanya."
+    },
+    {
+     "text": "SiO₂ + H₂O → H₂SiO₃",
+     "misconception": "Oksida asam nonlogam selalu larut dalam air."
+    },
+    {
+     "text": "CO + H₂O → HCOOH",
+     "misconception": "CO oksida asam yang membentuk asam dengan air."
+    },
+    {
+     "text": "P₄O₁₀ + 6H₂O → 4H₃PO₄"
+    }
+   ],
+   "answer": "E",
+   "explanation": "P₄O₁₀ adalah anhidrida asam fosfat. SO₃ menghasilkan H₂SO₄, sedangkan Al₂O₃, SiO₂, dan CO tidak bereaksi dengan air pada kondisi biasa."
+  },
+  {
+   "id": "kim.asam_basa.oksida_asam_basa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.oksida_asam_basa"
+   ],
+   "stem": "Oksida yang bereaksi dengan larutan HCl maupun larutan NaOH adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "MgO",
+     "misconception": "Semua oksida logam bersifat amfoter."
+    },
+    {
+     "text": "Na₂O",
+     "misconception": "Oksida logam golongan 1 dapat bereaksi dengan basa kuat."
+    },
+    {
+     "text": "SiO₂",
+     "misconception": "Oksida asam dapat bereaksi dengan HCl karena SiO₂ amfoter."
+    },
+    {
+     "text": "Al₂O₃"
+    },
+    {
+     "text": "SO₂",
+     "misconception": "Unsur dengan bilangan oksidasi menengah (+4) bersifat amfoter."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Al₂O₃ amfoter. MgO dan Na₂O hanya bereaksi dengan asam, SiO₂ dan SO₂ hanya dengan basa."
+  },
+  {
+   "id": "kim.asam_basa.indikator_konsep.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.indikator_konsep"
+   ],
+   "stem": "Indikator HIn memiliki pKa = 5,0; HIn berwarna merah dan In⁻ berwarna kuning. Perhatikan pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada pH 3,0 hampir semua indikator berada sebagai HIn, sehingga larutan tampak merah.",
+     "truth": true,
+     "atom": "kim.asam_basa.indikator_konsep",
+     "why": "Pada pH 3,0, [In⁻]/[HIn] = 10⁻² sehingga HIn mendominasi."
+    },
+    {
+     "text": "Indikator ini berubah warna mulai pH 5,0 hingga pH 7,0.",
+     "truth": false,
+     "atom": "kim.asam_basa.indikator_konsep",
+     "why": "Trayek berpusat di pKa: kira-kira pH 4,0 sampai 6,0.",
+     "true_version": "Trayek indikator ini kira-kira pH 4,0 sampai 6,0, yaitu pKa ± 1.",
+     "misconception": "Trayek dimulai dari pKa dan meluas ke pH yang lebih tinggi."
+    },
+    {
+     "text": "Pada pH 5,0 konsentrasi HIn sama dengan konsentrasi In⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.indikator_konsep",
+     "why": "Pada pH = pKa, [In⁻]/[HIn] = Ka/[H⁺] = 1."
+    },
+    {
+     "text": "Indikator lain dengan Ka lebih besar memiliki trayek pada pH yang lebih tinggi.",
+     "truth": false,
+     "atom": "kim.asam_basa.indikator_konsep",
+     "why": "Ka lebih besar berarti pKa lebih kecil, sehingga trayeknya pada pH lebih rendah.",
+     "true_version": "Indikator dengan Ka lebih besar memiliki pKa lebih kecil, sehingga trayeknya pada pH lebih rendah.",
+     "misconception": "Ka yang lebih besar menggeser trayek ke pH yang lebih tinggi."
+    }
+   ],
+   "explanation": "Indikator adalah asam lemah: pH = pKa memberi [HIn] = [In⁻], dan trayek warnanya sekitar pKa ± 1."
+  },
+  {
+   "id": "kim.asam_basa.indikator_konsep.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.indikator_konsep"
+   ],
+   "stem": "Indikator asam lemah HIn memiliki Ka = 1,0×10⁻⁶. Trayek perubahan warnanya kira-kira pada pH ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4 sampai 6",
+     "misconception": "pKa dihitung dari eksponen dikurangi 1, yaitu 5."
+    },
+    {
+     "text": "5 sampai 7"
+    },
+    {
+     "text": "6 sampai 8",
+     "misconception": "Trayek dimulai dari pKa dan naik sejauh 2 satuan pH."
+    },
+    {
+     "text": "6 sampai 7",
+     "misconception": "Trayek hanya selebar 1 satuan pH dimulai dari pKa."
+    },
+    {
+     "text": "5,5 sampai 6,5",
+     "misconception": "Trayek hanya pKa ± 0,5."
+    }
+   ],
+   "answer": "B",
+   "explanation": "pKa = −log(1,0×10⁻⁶) = 6, sehingga trayeknya pKa ± 1 = pH 5 sampai 7."
+  },
+  {
+   "id": "kim.asam_basa.indikator_konsep.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.indikator_konsep"
+   ],
+   "stem": "Indikator asam-basa berubah warna ketika pH larutan berubah karena ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kesetimbangan HIn ⇌ H⁺ + In⁻ bergeser dan mengubah perbandingan kedua bentuk"
+    },
+    {
+     "text": "indikator bereaksi netralisasi dengan asam atau basa sampai habis seluruhnya",
+     "misconception": "Indikator bereaksi dengan asam atau basa seperti titrasi."
+    },
+    {
+     "text": "indikator mengalami oksidasi oleh air ketika pH larutan berubah",
+     "misconception": "Perubahan warna adalah reaksi redoks indikator dengan air."
+    },
+    {
+     "text": "molekul indikator terurai secara permanen menjadi senyawa lain",
+     "misconception": "Indikator terurai secara permanen oleh asam atau basa."
+    },
+    {
+     "text": "indikator selalu bersifat basa kuat sehingga mengikat semua H⁺",
+     "misconception": "Indikator adalah basa kuat sehingga pH tetap ditentukannya."
+    }
+   ],
+   "answer": "A",
+   "explanation": "HIn dan In⁻ memiliki warna berbeda. Perubahan [H⁺] menggeser kesetimbangan, sehingga warna dominan berubah."
+  },
+  {
+   "id": "kim.asam_basa.indikator_umum.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.indikator_umum"
+   ],
+   "stem": "Perhatikan pernyataan tentang warna indikator berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Metil merah berwarna merah dalam larutan dengan pH 8.",
+     "truth": false,
+     "atom": "kim.asam_basa.indikator_umum",
+     "why": "pH 8 di atas trayek metil merah (4,4–6,2); indikator ini kuning di sana.",
+     "true_version": "Dalam larutan pH 8 metil merah berwarna kuning; merah hanya di bawah pH sekitar 4,4.",
+     "misconception": "Warna indikator pada pH tinggi sesuai dengan namanya, jadi metil merah merah dalam larutan basa."
+    },
+    {
+     "text": "Fenolftalein tidak berwarna dalam larutan dengan pH 5.",
+     "truth": true,
+     "atom": "kim.asam_basa.indikator_umum",
+     "why": "pH 5 jauh di bawah trayek PP (8,3–10,0), sehingga PP berada dalam bentuk asam yang tak berwarna."
+    },
+    {
+     "text": "Bromtimol biru berwarna biru dalam larutan dengan pH 8.",
+     "truth": true,
+     "atom": "kim.asam_basa.indikator_umum",
+     "why": "pH 8 di atas trayek BTB (6,0–7,6), sehingga BTB berwarna biru."
+    },
+    {
+     "text": "Fenolftalein berwarna merah muda dalam larutan asam kuat.",
+     "truth": false,
+     "atom": "kim.asam_basa.indikator_umum",
+     "why": "PP baru merah muda di atas pH sekitar 8,3.",
+     "true_version": "Dalam larutan asam kuat fenolftalein tak berwarna.",
+     "misconception": "Fenolftalein menjadi merah muda dalam larutan asam."
+    }
+   ],
+   "explanation": "Di bawah trayek indikator memiliki warna bentuk asam, di atas trayek warna bentuk basa. Hafalkan trayeknya, jangan mengira dari nama."
+  },
+  {
+   "id": "kim.asam_basa.indikator_umum.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.indikator_umum"
+   ],
+   "stem": "Indikator yang berwarna kuning pada pH rendah dan biru pada pH tinggi adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "metil jingga",
+     "misconception": "Metil jingga berubah dari jingga ke kuning."
+    },
+    {
+     "text": "metil merah",
+     "misconception": "Metil merah berubah dari kuning ke biru."
+    },
+    {
+     "text": "bromtimol biru"
+    },
+    {
+     "text": "fenolftalein",
+     "misconception": "Fenolftalein berubah dari kuning ke biru."
+    },
+    {
+     "text": "lakmus",
+     "misconception": "Lakmus berubah dari kuning ke biru."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Bromtimol biru (6,0–7,6) kuning di bawah trayek dan biru di atasnya. Metil jingga dan metil merah merah → kuning, fenolftalein tak berwarna → merah muda, lakmus merah → biru."
+  },
+  {
+   "id": "kim.asam_basa.indikator_umum.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.indikator_umum"
+   ],
+   "stem": "Trayek pH dan perubahan warna fenolftalein adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3,1–4,4; merah menjadi kuning",
+     "misconception": "Trayek fenolftalein sama dengan metil jingga."
+    },
+    {
+     "text": "4,4–6,2; merah menjadi kuning",
+     "misconception": "Trayek fenolftalein sama dengan metil merah."
+    },
+    {
+     "text": "6,0–7,6; kuning menjadi biru",
+     "misconception": "Trayek fenolftalein sama dengan bromtimol biru."
+    },
+    {
+     "text": "8,3–10,0; tak berwarna menjadi merah muda"
+    },
+    {
+     "text": "8,3–10,0; merah muda menjadi tak berwarna",
+     "misconception": "Warna fenolftalein pada pH rendah merah muda."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Fenolftalein tak berwarna pada pH di bawah sekitar 8,3 dan merah muda di atas sekitar 10,0, dengan peralihan di antaranya."
+  },
+  {
+   "id": "kim.asam_basa.ph_dari_indikator.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_dari_indikator"
+   ],
+   "stem": "Larutan X memberi warna: metil jingga kuning, metil merah jingga, bromtimol biru kuning, dan fenolftalein tak berwarna. Perhatikan pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena fenolftalein tak berwarna, pH larutan X tepat 7.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_dari_indikator",
+     "why": "Tak berwarna hanya berarti pH di bawah sekitar 8,3, bukan netral.",
+     "true_version": "Fenolftalein tak berwarna hanya menunjukkan pH < 8,3; pH larutan X diperkirakan 4,4 sampai 6,0.",
+     "misconception": "Fenolftalein tak berwarna berarti larutan netral dengan pH 7."
+    },
+    {
+     "text": "pH larutan X lebih besar dari 4,4.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_dari_indikator",
+     "why": "Metil jingga kuning berarti pH di atas trayeknya (4,4)."
+    },
+    {
+     "text": "Metil merah jingga menunjukkan pH larutan X lebih besar dari 6,2.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_dari_indikator",
+     "why": "Jingga ada di dalam trayek metil merah, yaitu pH 4,4 sampai 6,2.",
+     "true_version": "Metil merah jingga menunjukkan pH di dalam trayeknya, yaitu 4,4 sampai 6,2.",
+     "misconception": "Warna peralihan dibaca sebagai warna bentuk basa."
+    },
+    {
+     "text": "pH larutan X lebih besar dari 6,0.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_dari_indikator",
+     "why": "Bromtimol biru kuning adalah warna bentuk asam, jadi pH di bawah 6,0.",
+     "true_version": "pH larutan X lebih kecil dari 6,0 karena bromtimol biru kuning.",
+     "misconception": "Kuning pada indikator selalu menunjukkan pH tinggi."
+    }
+   ],
+   "explanation": "Setiap warna memberi satu selang pH, dan perkiraan pH adalah irisannya: 4,4 sampai 6,0."
+  },
+  {
+   "id": "kim.asam_basa.ph_dari_indikator.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_dari_indikator"
+   ],
+   "stem": "Larutan Y berwarna kuning dengan metil jingga, kuning dengan metil merah, biru dengan bromtimol biru, dan tak berwarna dengan fenolftalein. Perkiraan pH larutan Y adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "7,6 < pH < 8,3"
+    },
+    {
+     "text": "pH < 4,4",
+     "misconception": "Warna kuning dibaca sebagai warna bentuk asam."
+    },
+    {
+     "text": "6,2 < pH < 7,6",
+     "misconception": "Warna biru bromtimol biru dibaca sebagai warna peralihan."
+    },
+    {
+     "text": "pH > 8,3",
+     "misconception": "Fenolftalein tak berwarna dibaca sebagai bentuk basa."
+    },
+    {
+     "text": "pH ≈ 7",
+     "misconception": "Larutan dengan fenolftalein tak berwarna pasti netral."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Kuning pada MM berarti pH > 6,2, biru pada BTB berarti pH > 7,6, dan PP tak berwarna berarti pH < 8,3. Irisannya 7,6 sampai 8,3."
+  },
+  {
+   "id": "kim.asam_basa.ph_dari_indikator.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_dari_indikator"
+   ],
+   "stem": "Larutan Z berwarna jingga dengan metil jingga dan merah dengan metil merah. Perkiraan pH larutan Z adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pH < 3,1",
+     "misconception": "Metil merah merah berarti pH sangat rendah dan jingga diabaikan."
+    },
+    {
+     "text": "4,4 < pH < 6,2",
+     "misconception": "Metil merah merah dibaca sebagai warna peralihan."
+    },
+    {
+     "text": "3,1 < pH < 4,4"
+    },
+    {
+     "text": "6,0 < pH < 7,6",
+     "misconception": "Jingga pada metil jingga dibaca sebagai bentuk basa."
+    },
+    {
+     "text": "pH > 6,2",
+     "misconception": "Metil merah merah dibaca sebagai warna bentuk basa."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Jingga pada metil jingga berarti pH 3,1 sampai 4,4, dan merah pada metil merah berarti pH < 4,4. Irisannya 3,1 sampai 4,4."
+  },
+  {
+   "id": "kim.asam_basa.ph_dari_indikator.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_dari_indikator"
+   ],
+   "stem": "Indikator HIn memiliki pKa = {pKa}. Dalam suatu larutan perbandingan [In⁻]/[HIn] = {r}. Berapa pH larutan tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "pKa": [
+      4.0,
+      6.0,
+      1
+     ],
+     "r": [
+      0.1,
+      10.0,
+      1
+     ]
+    },
+    "answer": "pKa + log(r)",
+    "steps": [
+     {
+      "text": "pH = pKa + log([In⁻]/[HIn]) = {pKa} + log({r})",
+      "expr": "pKa + log(r)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari Ka = [H⁺][In⁻]/[HIn] diperoleh pH = pKa + log([In⁻]/[HIn])."
+  },
+  {
+   "id": "kim.asam_basa.ph_dari_indikator.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_dari_indikator"
+   ],
+   "stem": "Indikator HIn memiliki pKa = {pKa}. Berapa persen indikator berada dalam bentuk HIn pada larutan dengan pH {pH}?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "pKa": [
+      4.0,
+      6.0,
+      1
+     ],
+     "pH": [
+      4.5,
+      6.5,
+      1
+     ]
+    },
+    "answer": "100 / (1 + 10 ** (pH - pKa))",
+    "steps": [
+     {
+      "text": "[In⁻]/[HIn] = 10^(pH − pKa) = 10^({pH} − {pKa})",
+      "expr": "10 ** (pH - pKa)"
+     },
+     {
+      "text": "% HIn = 100 / (1 + [In⁻]/[HIn])",
+      "expr": "100 / (1 + 10 ** (pH - pKa))"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan In⁻ terhadap HIn adalah 10^(pH − pKa). Fraksi HIn = 1/(1 + perbandingan itu)."
+  },
+  {
+   "id": "kim.asam_basa.asam_basa_keras_lunak.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.asam_basa_keras_lunak"
+   ],
+   "stem": "Pengelompokan asam dan basa Lewis menurut Pearson (HSAB):",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "I⁻ tergolong basa lunak karena besar dan mudah terpolarisasi.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_basa_keras_lunak",
+     "why": "Awan elektron I⁻ besar dan mudah berubah bentuk, jadi lunak."
+    },
+    {
+     "text": "F⁻ tergolong basa lunak karena paling elektronegatif.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_basa_keras_lunak",
+     "why": "F⁻ sangat kecil dan sukar terpolarisasi, jadi keras.",
+     "true_version": "F⁻ tergolong basa keras karena sangat kecil dan sukar terpolarisasi.",
+     "misconception": "Elektronegativitas tinggi berarti basa lunak."
+    },
+    {
+     "text": "Hg²⁺ tergolong asam lunak karena besar dan mudah terpolarisasi.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_basa_keras_lunak",
+     "why": "Hg²⁺ ion logam berat yang mudah terpolarisasi, lunak."
+    },
+    {
+     "text": "Al³⁺ tergolong asam keras karena kecil dan bermuatan tinggi.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_basa_keras_lunak",
+     "why": "Ion kecil bermuatan besar sukar terpolarisasi, sehingga keras."
+    }
+   ],
+   "explanation": "Keras: kecil, muatan tinggi, sukar terpolarisasi. Lunak: besar, muatan rendah, mudah terpolarisasi. Elektronegativitas tinggi justru ciri spesies keras."
+  },
+  {
+   "id": "kim.asam_basa.asam_basa_keras_lunak.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.asam_basa_keras_lunak"
+   ],
+   "stem": "Menurut prinsip HSAB, di antara pilihan berikut, basa mana yang paling kuat berikatan dengan Hg²⁺ (asam lunak)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "F⁻, karena paling elektronegatif sehingga mengikat kuat",
+     "misconception": "Elektronegativitas tinggi menjamin ikatan terkuat dengan semua kation."
+    },
+    {
+     "text": "OH⁻, karena bermuatan negatif dan berukuran kecil",
+     "misconception": "Muatan negatif dan ukuran kecil selalu memberi ikatan terkuat."
+    },
+    {
+     "text": "S²⁻, karena besar dan mudah terpolarisasi (lunak)"
+    },
+    {
+     "text": "H₂O, karena polar dan jumlahnya melimpah dalam larutan",
+     "misconception": "Kepolaran pelarut yang menentukan basa mana yang berikatan terkuat."
+    },
+    {
+     "text": "SO₄²⁻, karena bermuatan 2− dan mengandung banyak O",
+     "misconception": "Muatan terbesar dan banyaknya atom O memberi ikatan terkuat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hg²⁺ asam lunak, sehingga paling cocok dengan basa lunak S²⁻. Itu sebabnya Hg di alam berupa HgS (sinabar)."
+  },
+  {
+   "id": "kim.asam_basa.asam_basa_keras_lunak.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.asam_basa_keras_lunak"
+   ],
+   "stem": "AgF mudah larut dalam air, sedangkan AgI sangat sukar larut. Penjelasan HSAB yang paling tepat:",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "I⁻ lebih elektronegatif daripada F⁻ sehingga ikatan Ag–I lebih polar",
+     "misconception": "Elektronegativitas lebih besar membuat ikatan lebih kuat."
+    },
+    {
+     "text": "Ag⁺ lunak berpasangan dengan I⁻ lunak, bukan dengan F⁻ keras"
+    },
+    {
+     "text": "Ion I⁻ lebih kecil daripada F⁻ sehingga rapat muatannya lebih besar",
+     "misconception": "I⁻ lebih kecil daripada F⁻ (ukuran halida dibalik)."
+    },
+    {
+     "text": "Ag⁺ asam keras sehingga lebih suka basa keras F⁻ daripada I⁻",
+     "misconception": "Ag⁺ adalah asam keras karena logam."
+    },
+    {
+     "text": "Fluor halogen paling reaktif sehingga garam peraknya paling mudah larut",
+     "misconception": "Reaktivitas unsur menentukan kelarutan garamnya."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pasangan lunak-lunak (Ag⁺ dan I⁻) membentuk ikatan kovalen kuat dan endapan stabil. Pasangan Ag⁺ dan F⁻ kurang cocok, sehingga AgF larut."
+  },
+  {
+   "id": "kim.asam_basa.asam_basa_keras_lunak.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.asam_basa_keras_lunak"
+   ],
+   "stem": "Tentang konsep keras dan lunak pada asam dan basa Lewis:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam keras selalu berarti asam kuat (Ka besar), dan asam lunak selalu asam lemah.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_basa_keras_lunak",
+     "why": "Keras/lunak menyangkut ukuran dan polarisabilitas, bukan kekuatan asam.",
+     "true_version": "Keras atau lunak tidak berkaitan dengan kuat atau lemahnya asam; keduanya menyatakan ukuran dan polarisabilitas.",
+     "misconception": "Keras sama dengan kuat dan lunak sama dengan lemah."
+    },
+    {
+     "text": "Kelunakan basa halida bertambah dari F⁻ ke Cl⁻, Br⁻, dan I⁻.",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_basa_keras_lunak",
+     "why": "Ukuran naik ke bawah golongan, polarisabilitas naik."
+    },
+    {
+     "text": "Fe³⁺ lebih lunak daripada Fe²⁺ karena muatannya lebih besar.",
+     "truth": false,
+     "atom": "kim.asam_basa.asam_basa_keras_lunak",
+     "why": "Muatan besar dan ukuran kecil menambah kekerasan.",
+     "true_version": "Fe³⁺ lebih keras daripada Fe²⁺ karena muatannya lebih besar dan ukurannya lebih kecil.",
+     "misconception": "Muatan kation yang lebih besar membuatnya lebih lunak."
+    },
+    {
+     "text": "Ikatan antara asam keras dan basa keras terutama bersifat elektrostatik (ionik).",
+     "truth": true,
+     "atom": "kim.asam_basa.asam_basa_keras_lunak",
+     "why": "Spesies keras tidak mudah terpolarisasi, sehingga tarikan muatan mendominasi."
+    }
+   ],
+   "explanation": "HSAB mengukur ukuran dan polarisabilitas, bukan Ka. Muatan naik dan ukuran turun membuat spesies lebih keras."
+  },
+  {
+   "id": "kim.asam_basa.efek_penyetaraan_pelarut.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.efek_penyetaraan_pelarut"
+   ],
+   "stem": "Larutan HCl, HBr, dan HClO₄ 0,10 M dalam air semuanya memberikan pH sekitar 1. Penyebab utamanya:",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ketiganya memiliki Ka yang persis sama sehingga kekuatannya identik",
+     "misconception": "Ketiga asam secara intrinsik sama kuat."
+    },
+    {
+     "text": "Ketiganya memberi proton sempurna ke H₂O, sehingga hanya H₃O⁺ tersisa"
+    },
+    {
+     "text": "Air bersifat asam sehingga menekan ionisasi ketiganya dengan cara yang sama",
+     "misconception": "Air menekan ionisasi asam seperti ion senama."
+    },
+    {
+     "text": "Ketiganya hanya terionisasi sebagian dalam air dengan derajat ionisasi sama",
+     "misconception": "Asam kuat hanya terionisasi sebagian dan kebetulan derajatnya sama."
+    },
+    {
+     "text": "Konsentrasi 0,10 M terlalu kecil sehingga perbedaan kekuatan tidak muncul",
+     "misconception": "Perbedaan kekuatan asam hilang hanya karena konsentrasi kecil."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Asam yang lebih kuat daripada H₃O⁺ memberikan semua protonnya ke air, sehingga [H₃O⁺] sama dengan konsentrasi asam. Ini efek penyetaraan pelarut."
+  },
+  {
+   "id": "kim.asam_basa.efek_penyetaraan_pelarut.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.efek_penyetaraan_pelarut"
+   ],
+   "stem": "Tentang efek penyetaraan pelarut:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam terkuat yang dapat bertahan dalam air adalah H₃O⁺; asam yang lebih kuat bereaksi sempurna dengan air.",
+     "truth": true,
+     "atom": "kim.asam_basa.efek_penyetaraan_pelarut",
+     "why": "H₃O⁺ adalah asam konjugat air."
+    },
+    {
+     "text": "Dalam air, HClO₄ 0,10 M menghasilkan [H₃O⁺] lebih besar daripada HCl 0,10 M karena HClO₄ intrinsik lebih kuat.",
+     "truth": false,
+     "atom": "kim.asam_basa.efek_penyetaraan_pelarut",
+     "why": "Keduanya terionisasi sempurna dalam air.",
+     "true_version": "Dalam air keduanya terionisasi sempurna, sehingga [H₃O⁺] keduanya sama, sekitar 0,10 M.",
+     "misconception": "Asam yang intrinsik lebih kuat selalu memberi [H⁺] lebih besar dalam air."
+    },
+    {
+     "text": "Dalam asam asetat glasial, yang basa lebih lemah daripada air, HClO₄ terukur lebih kuat daripada HCl.",
+     "truth": true,
+     "atom": "kim.asam_basa.efek_penyetaraan_pelarut",
+     "why": "Pelarut yang kurang basa tidak menyetarakan, sehingga perbedaan tampak."
+    },
+    {
+     "text": "Larutan NaNH₂ 0,10 M dalam air memiliki pH lebih tinggi daripada NaOH 0,10 M karena NH₂⁻ basa lebih kuat daripada OH⁻.",
+     "truth": false,
+     "atom": "kim.asam_basa.efek_penyetaraan_pelarut",
+     "why": "NH₂⁻ bereaksi sempurna dengan air menjadi OH⁻.",
+     "true_version": "Larutan NaNH₂ 0,10 M menghasilkan [OH⁻] = 0,10 M (NH₂⁻ + H₂O → NH₃ + OH⁻), sehingga pH-nya sama dengan NaOH 0,10 M.",
+     "misconception": "Basa yang lebih kuat selalu memberikan pH lebih tinggi dalam air."
+    }
+   ],
+   "explanation": "Pelarut menyetarakan zat yang lebih kuat daripada asam atau basa konjugat pelarut itu. Dalam air batasnya H₃O⁺ dan OH⁻."
+  },
+  {
+   "id": "kim.asam_basa.efek_penyetaraan_pelarut.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.efek_penyetaraan_pelarut"
+   ],
+   "stem": "Pelarut mana yang dapat dipakai untuk membedakan kekuatan HCl dan HClO₄ (efek diferensiasi)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Air, karena sifatnya yang amfoter dan sangat polar",
+     "misconception": "Air membedakan semua asam kuat karena polar."
+    },
+    {
+     "text": "Amonia cair, karena basa kuat dan banyak menerima proton",
+     "misconception": "Pelarut yang lebih basa lebih baik membedakan asam kuat."
+    },
+    {
+     "text": "Larutan NaOH encer, karena OH⁻ memisahkan kekuatan kedua asam",
+     "misconception": "OH⁻ dapat membedakan kekuatan asam kuat."
+    },
+    {
+     "text": "Asam asetat glasial, karena kebasaannya lebih lemah daripada air"
+    },
+    {
+     "text": "Air yang sangat encer, karena pengenceran membedakan kekuatan asam",
+     "misconception": "Pengenceran dapat membedakan kekuatan asam kuat dalam air."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pelarut yang kurang basa daripada air tidak mampu menerima proton dari kedua asam secara sempurna, jadi HClO₄ tampak lebih kuat daripada HCl. NH₃ cair justru menyetarakan keduanya."
+  },
+  {
+   "id": "kim.asam_basa.efek_penyetaraan_pelarut.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.efek_penyetaraan_pelarut"
+   ],
+   "stem": "Natrium amida (NaNH₂) dilarutkan dalam air. Basa terkuat yang tersisa setelah reaksi selesai adalah:",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NH₂⁻, karena basa yang lebih kuat tetap utuh dalam air",
+     "misconception": "Basa yang sangat kuat tetap utuh dalam air."
+    },
+    {
+     "text": "NH₃, karena NH₂⁻ menerima proton dari air menjadi NH₃",
+     "misconception": "Hasil protonasi NH₂⁻ (NH₃) adalah basa terkuat yang tersisa."
+    },
+    {
+     "text": "OH⁻, karena NH₂⁻ lebih kuat dan habis bereaksi dengan air"
+    },
+    {
+     "text": "Na⁺, karena kation logam alkali bersifat basa kuat",
+     "misconception": "Kation logam alkali bersifat basa kuat."
+    },
+    {
+     "text": "H₂O, karena amfiprotik dan jumlahnya paling banyak",
+     "misconception": "Zat dengan jumlah terbanyak adalah basa terkuat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "NH₂⁻ (basa konjugat NH₃, asam yang sangat lemah) mengambil proton dari air: NH₂⁻ + H₂O → NH₃ + OH⁻. Basa terkuat yang bertahan dalam air adalah OH⁻."
+  },
+  {
+   "id": "kim.asam_basa.ph_lengkap_neraca.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_lengkap_neraca"
+   ],
+   "stem": "Untuk larutan HCl C M dalam air, [OH⁻] diganti Kw/[H⁺] dan [Cl⁻] = C dimasukkan ke neraca muatan. Persamaan yang diperoleh:",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[H⁺]² + C[H⁺] − Kw = 0",
+     "misconception": "Tanda C salah: [Cl⁻] dianggap menambah sisi kiri neraca muatan."
+    },
+    {
+     "text": "[H⁺]² − C[H⁺] − Kw = 0"
+    },
+    {
+     "text": "[H⁺]² − C[H⁺] + Kw = 0",
+     "misconception": "Tanda Kw salah: [OH⁻] dikurangkan sebagai muatan, bukan ditambahkan di sisi anion."
+    },
+    {
+     "text": "[H⁺]² − Kw = 0",
+     "misconception": "Konsentrasi Cl⁻ diabaikan dalam neraca muatan."
+    },
+    {
+     "text": "[H⁺]² + [Cl⁻][H⁺] = Kw",
+     "misconception": "Menjumlahkan [Cl⁻] dan [OH⁻] di sisi kation."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Neraca muatan [H⁺] = [Cl⁻] + [OH⁻] = C + Kw/[H⁺]. Dikalikan [H⁺]: [H⁺]² = C[H⁺] + Kw, jadi [H⁺]² − C[H⁺] − Kw = 0."
+  },
+  {
+   "id": "kim.asam_basa.ph_lengkap_neraca.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_basa.ph_lengkap_neraca"
+   ],
+   "stem": "Larutan asam HA sangat lemah, Ka = 1,0×10⁻¹⁰ dan C = 1,0×10⁻³ M, pada 25 °C. Dengan neraca muatan dan massa, pH-nya mendekati (Kw = 1,0×10⁻¹⁴):",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "7,00, karena air menentukan sehingga larutan netral",
+     "misconception": "Asam lemah sangat encer pasti menghasilkan larutan netral."
+    },
+    {
+     "text": "6,50, karena [H⁺] = √(Ka·C) tanpa memperhitungkan air",
+     "misconception": "Ionisasi air selalu boleh diabaikan."
+    },
+    {
+     "text": "6,48, karena [H⁺] = √(Ka·C + Kw), air ikut dihitung"
+    },
+    {
+     "text": "6,38, karena [H⁺] dari asam dan dari air dijumlahkan",
+     "misconception": "[H⁺] dari air (1,0×10⁻⁷) cukup dijumlahkan dengan [H⁺] dari asam."
+    },
+    {
+     "text": "10,00, karena pH sama dengan pKa asam",
+     "misconception": "pH asam lemah sama dengan pKa-nya."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Neraca muatan: [H⁺] = [A⁻] + [OH⁻], dengan [A⁻] = Ka·C/[H⁺]. Maka [H⁺]² = Ka·C + Kw = 1,1×10⁻¹³, [H⁺] = 3,3×10⁻⁷ M, pH = 6,48."
+  },
+  {
+   "id": "kim.asam_basa.ph_lengkap_neraca.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_basa.ph_lengkap_neraca"
+   ],
+   "stem": "Tentang perhitungan pH eksak dengan neraca muatan dan neraca massa:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Untuk HCl 1,0×10⁻⁷ M, pH eksak sekitar 6,79.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_lengkap_neraca",
+     "why": "[H⁺] = (1,0×10⁻⁷ + √(5,0×10⁻¹⁴))/2 = 1,6×10⁻⁷ M."
+    },
+    {
+     "text": "Untuk HCl 1,0×10⁻⁸ M, pH-nya 8 karena [H⁺] = C.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_lengkap_neraca",
+     "why": "Asam tidak pernah menghasilkan larutan basa; air ikut menyumbang H⁺.",
+     "true_version": "Untuk HCl 1,0×10⁻⁸ M, pH eksak sekitar 6,98, tetap di bawah 7.",
+     "misconception": "[H⁺] sama dengan C meskipun sangat encer."
+    },
+    {
+     "text": "Pada HCl yang sangat encer, [H⁺] selalu lebih besar daripada C karena ada [OH⁻] dari air.",
+     "truth": true,
+     "atom": "kim.asam_basa.ph_lengkap_neraca",
+     "why": "[H⁺] = C + [OH⁻], dan [OH⁻] > 0."
+    },
+    {
+     "text": "Neraca massa HCl dalam air adalah [H⁺] = C.",
+     "truth": false,
+     "atom": "kim.asam_basa.ph_lengkap_neraca",
+     "why": "Neraca massa menyangkut klorin: [Cl⁻] = C; H⁺ juga berasal dari air.",
+     "true_version": "Neraca massa HCl adalah [Cl⁻] = C; [H⁺] ditentukan oleh neraca muatan.",
+     "misconception": "Neraca massa berlaku untuk H⁺ karena HCl melepaskan H⁺."
+    }
+   ],
+   "explanation": "Neraca massa mencatat Cl⁻ (sama dengan C). Neraca muatan menambahkan [OH⁻] dari air, sehingga [H⁺] lebih besar daripada C."
+  },
+  {
+   "id": "kim.asam_basa.ph_lengkap_neraca.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_lengkap_neraca"
+   ],
+   "stem": "Hitung pH larutan HCl {x} × 10⁻⁸ M pada 25 °C dengan neraca muatan eksak (Kw = 1,0×10⁻¹⁴).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      1,
+      9,
+      1
+     ]
+    },
+    "answer": "-log((x*1e-8+sqrt((x*1e-8)**2+4*Kw))/2)",
+    "steps": [
+     {
+      "text": "C = {x} × 10⁻⁸ M",
+      "expr": "x*1e-8"
+     },
+     {
+      "text": "√(C² + 4Kw) dengan C = {x} × 10⁻⁸ M",
+      "expr": "sqrt((x*1e-8)**2+4*Kw)"
+     },
+     {
+      "text": "[H⁺] = (C + √(C² + 4Kw))/2",
+      "expr": "(x*1e-8+sqrt((x*1e-8)**2+4*Kw))/2"
+     },
+     {
+      "text": "pH = −log [H⁺]",
+      "expr": "-log((x*1e-8+sqrt((x*1e-8)**2+4*Kw))/2)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari [H⁺] = C + Kw/[H⁺] diperoleh [H⁺]² − C[H⁺] − Kw = 0, yaitu [H⁺] = (C + √(C² + 4Kw))/2."
+  },
+  {
+   "id": "kim.asam_basa.ph_lengkap_neraca.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_lengkap_neraca"
+   ],
+   "stem": "Hitung pH larutan NaOH {x} × 10⁻⁸ M pada 25 °C dengan neraca muatan eksak (Kw = 1,0×10⁻¹⁴).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      1,
+      9,
+      1
+     ]
+    },
+    "answer": "14 + log((x*1e-8+sqrt((x*1e-8)**2+4*Kw))/2)",
+    "steps": [
+     {
+      "text": "C = {x} × 10⁻⁸ M",
+      "expr": "x*1e-8"
+     },
+     {
+      "text": "[OH⁻] = (C + √(C² + 4Kw))/2",
+      "expr": "(x*1e-8+sqrt((x*1e-8)**2+4*Kw))/2"
+     },
+     {
+      "text": "pOH = −log [OH⁻]",
+      "expr": "-log((x*1e-8+sqrt((x*1e-8)**2+4*Kw))/2)"
+     },
+     {
+      "text": "pH = 14 − pOH",
+      "expr": "14 + log((x*1e-8+sqrt((x*1e-8)**2+4*Kw))/2)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Neraca muatan: [Na⁺] + [H⁺] = [OH⁻], dengan [Na⁺] = C dan [H⁺] = Kw/[OH⁻], sehingga [OH⁻]² − C[OH⁻] − Kw = 0. pH-nya sedikit di atas 7."
+  },
+  {
+   "id": "kim.asam_basa.ph_lengkap_neraca.06",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_basa.ph_lengkap_neraca"
+   ],
+   "stem": "Asam HA sangat lemah dengan Ka = {a} × 10⁻¹⁰ memiliki konsentrasi {c} × 10⁻³ M pada 25 °C. Hitung pH-nya dengan memperhitungkan ionisasi air (Kw = 1,0×10⁻¹⁴, anggap [HA] ≈ C).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      1,
+      9,
+      1
+     ],
+     "c": [
+      1,
+      9,
+      1
+     ]
+    },
+    "answer": "-log(sqrt(a*1e-10*c*1e-3+Kw))",
+    "steps": [
+     {
+      "text": "Ka·C = {a} × 10⁻¹⁰ × {c} × 10⁻³",
+      "expr": "a*1e-10*c*1e-3"
+     },
+     {
+      "text": "[H⁺]² = Ka·C + Kw",
+      "expr": "a*1e-10*c*1e-3+Kw"
+     },
+     {
+      "text": "[H⁺] = √(Ka·C + Kw)",
+      "expr": "sqrt(a*1e-10*c*1e-3+Kw)"
+     },
+     {
+      "text": "pH = −log [H⁺]",
+      "expr": "-log(sqrt(a*1e-10*c*1e-3+Kw))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Neraca muatan [H⁺] = [A⁻] + [OH⁻] dengan [A⁻] = Ka·C/[H⁺] dan [OH⁻] = Kw/[H⁺] memberi [H⁺]² = Ka·C + Kw."
+  }
+ ]
+}
