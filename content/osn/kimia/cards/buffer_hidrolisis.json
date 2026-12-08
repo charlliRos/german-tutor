@@ -1,0 +1,124 @@
+{
+ "cards": [
+  {
+   "atom": "kim.buffer_hidrolisis.hidrolisis_konsep",
+   "title": "Hidrolisis: ion garam bereaksi dengan air",
+   "body": "Hidrolisis garam adalah reaksi ion garam dengan air. Hanya ion yang berasal dari asam lemah atau basa lemah yang terhidrolisis. Anion asam lemah bertindak sebagai basa konjugat: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ (larutan menjadi basa). Kation basa lemah bertindak sebagai asam konjugat: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺ (larutan menjadi asam). Ion dari asam kuat (Cl⁻, NO₃⁻, Br⁻) atau basa kuat (Na⁺, K⁺, Ca²⁺) hanya menjadi penonton: pasangan konjugatnya sangat lemah sehingga tidak mengubah [H⁺] atau [OH⁻] air. Contoh: dalam larutan NaCl, tidak ada ion yang bereaksi dengan air.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.sifat_garam",
+   "title": "Sifat larutan garam dari asam dan basa asalnya",
+   "body": "Sifat larutan garam ditentukan oleh kekuatan asam dan basa pembentuknya. Asam kuat + basa kuat: netral (NaCl, KNO₃), pH = 7. Asam lemah + basa kuat: basa (CH₃COONa, Na₂CO₃), karena anionnya terhidrolisis. Asam kuat + basa lemah: asam (NH₄Cl, NH₄NO₃), karena kationnya terhidrolisis. Asam lemah + basa lemah: bergantung pada perbandingan Ka dan Kb. Jika Ka > Kb larutan asam, jika Ka < Kb basa, jika Ka = Kb netral. Prinsipnya: garam mengikuti sifat induk yang lebih kuat. Contoh: NH₄CN basa, karena Kb NH₃ (1,8 × 10⁻⁵) jauh lebih besar daripada Ka HCN (4,9 × 10⁻¹⁰).",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.ph_garam_basa",
+   "title": "pH garam asam lemah-basa kuat (CH₃COONa)",
+   "body": "Garam dari asam lemah HA dan basa kuat (CH₃COONa, NaCN) bersifat basa. Anion A⁻ terhidrolisis: A⁻ + H₂O ⇌ HA + OH⁻ dengan Kh = Kb = Kw/Ka. Dengan pendekatan, [OH⁻] = √(Kh × C) = √(Kw/Ka × C), lalu pOH = −log[OH⁻] dan pH = 14 − pOH. Contoh: CH₃COONa 0,1 M (Ka = 1,8 × 10⁻⁵): Kh = 5,6 × 10⁻¹⁰, [OH⁻] = √(5,6 × 10⁻¹¹) = 7,5 × 10⁻⁶ M, pOH = 5,13, pH = 8,87. Semakin kecil Ka (asam makin lemah) dan semakin pekat garam, semakin tinggi pH.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.ph_garam_asam",
+   "title": "pH garam asam kuat-basa lemah (NH₄Cl)",
+   "body": "Garam dari asam kuat dan basa lemah B (NH₄Cl) bersifat asam. Kation BH⁺ terhidrolisis: BH⁺ + H₂O ⇌ B + H₃O⁺ dengan Kh = Ka = Kw/Kb. Dengan pendekatan, [H⁺] = √(Kw/Kb × C), lalu pH = −log[H⁺]. Contoh: NH₄Cl 0,1 M (Kb NH₃ = 1,8 × 10⁻⁵): [H⁺] = √(5,6 × 10⁻¹⁰ × 0,1) = 7,5 × 10⁻⁶ M, pH = 5,13. Perhatikan: yang dipakai adalah Kb basa lemahnya, bukan Ka, dan pH garam jauh di atas pH asam kuat sekonsentrasi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.ph_garam_lemah_lemah",
+   "title": "pH garam asam lemah-basa lemah",
+   "body": "Pada garam dari asam lemah HA dan basa lemah B (CH₃COONH₄, NH₄CN), kation dan anion sama-sama terhidrolisis: BH⁺ menghasilkan H₃O⁺, A⁻ menghasilkan OH⁻. Hasilnya, dengan pendekatan, [H⁺] = √(Kw × Ka/Kb), atau pH ≈ ½(pKw + pKa − pKb), dan konsentrasi garam hilang dari rumus: pH hampir tidak bergantung pada C. Ka dan Kb adalah tetapan asam lemah HA dan basa lemah B asalnya. Jika Ka = Kb, pH ≈ 7 (CH₃COONH₄). Jika Ka > Kb asam, jika Ka < Kb basa. Contoh: NH₄CN, pKa HCN 9,3 dan pKb NH₃ 4,75: pH = ½(14 + 9,3 − 4,75) ≈ 9,3.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.ph_garam_amfiprotik",
+   "title": "pH garam amfiprotik (NaHCO₃)",
+   "body": "Ion amfiprotik dapat melepas dan menerima H⁺. HCO₃⁻ dapat melepas H⁺ menjadi CO₃²⁻ (tetapan Ka2) dan menerima H⁺ menjadi H₂CO₃ (kebalikan Ka1). Dengan pendekatan, pH larutan garam amfiprotik ≈ ½(pKa1 + pKa2), hampir tidak bergantung pada konsentrasi. Untuk NaHCO₃: pKa1 = 6,35 dan pKa2 = 10,33 sehingga pH ≈ 8,34 (basa lemah). Untuk NaH₂PO₄ pakai pKa1 dan pKa2 (pH ≈ 4,7); untuk Na₂HPO₄ pakai pKa2 dan pKa3 (pH ≈ 9,8). Pasangan yang dipakai adalah dua tetapan yang mengapit ion amfiprotik tersebut.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.derajat_hidrolisis",
+   "title": "Derajat hidrolisis garam",
+   "body": "Derajat hidrolisis (h) adalah bagian garam yang terhidrolisis: h = jumlah garam terhidrolisis ÷ jumlah garam mula-mula. Untuk garam A⁻ (asam lemah): Kh = Kw/Ka, h = √(Kh/C) = √(Kw/(Ka × C)), dan [OH⁻] = h × C. Untuk garam BH⁺ (basa lemah): h = √(Kw/(Kb × C)). Semakin encer larutan, semakin besar h; semakin lemah asam/basa asal, semakin besar h. Contoh: CH₃COONa 0,1 M (Ka = 1,8 × 10⁻⁵): Kh = 5,6 × 10⁻¹⁰, h = √(5,6 × 10⁻⁹) = 7,5 × 10⁻⁵ (0,0075%).",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.buffer_konsep",
+   "title": "Larutan penyangga (buffer)",
+   "body": "Larutan penyangga menahan perubahan pH ketika ditambah sedikit asam, basa, atau diencerkan. Komponennya selalu sepasang: asam lemah dan basa konjugasinya (misalnya CH3COOH dan CH3COO⁻ dari CH3COONa), atau basa lemah dan asam konjugasinya (misalnya NH3 dan NH4⁺ dari NH4Cl). Kedua komponen harus ada bersamaan dalam jumlah yang sebanding. Asam kuat (HCl) dan garamnya (NaCl) bukan penyangga, sebab Cl⁻ hampir tidak bersifat basa. Contoh: 50 mL CH3COOH 0,1 M + 50 mL CH3COONa 0,1 M adalah penyangga asam; NH3 + NH4Cl adalah penyangga basa.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.cara_kerja_buffer",
+   "title": "Cara kerja penyangga",
+   "body": "Penyangga punya 'penetral' untuk asam dan untuk basa. Pada CH3COOH/CH3COO⁻: bila ditambah H⁺, basa konjugasi bereaksi: CH3COO⁻ + H⁺ → CH3COOH. Bila ditambah OH⁻, asam lemah bereaksi: CH3COOH + OH⁻ → CH3COO⁻ + H2O. Pada NH3/NH4⁺: NH3 + H⁺ → NH4⁺ dan NH4⁺ + OH⁻ → NH3 + H2O. Hasilnya hanya perbandingan [basa]/[asam] yang bergeser sedikit, sehingga pH hampir tetap. Daya penahan terbatas: bila H⁺ atau OH⁻ yang ditambahkan melebihi komponen penetralnya, penyangga habis dan pH berubah tajam.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.henderson_hasselbalch",
+   "title": "Persamaan Henderson-Hasselbalch",
+   "body": "Untuk penyangga asam lemah HA dan basa konjugasi A⁻: pH = pKa + log([A⁻]/[HA]), dengan pKa = −log Ka. Bila [A⁻] = [HA], log 1 = 0 sehingga pH = pKa. Rasio 10 : 1 (A⁻ lebih banyak) menaikkan pH 1 satuan di atas pKa; rasio 1 : 10 menurunkannya 1 satuan. Karena kedua zat berada dalam volume yang sama, rasio konsentrasi sama dengan rasio mol. Contoh: CH3COOH 0,2 M dan CH3COONa 0,1 M, pKa = 4,74: pH = 4,74 + log 0,5 = 4,74 − 0,30 = 4,44.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.ph_buffer_basa",
+   "title": "pH penyangga basa",
+   "body": "Penyangga basa terdiri dari basa lemah B dan asam konjugasinya BH⁺ (garamnya), misalnya NH3/NH4Cl. Hitung dulu pOH: pOH = pKb + log([BH⁺]/[B]), lalu pH = 14 − pOH. Perhatikan: garam (asam konjugasi) berada di pembilang. Bila [B] = [BH⁺], pOH = pKb. Contoh (pKb NH3 = 4,74): NH3 0,2 M dan NH4Cl 0,1 M: pOH = 4,74 + log 0,5 = 4,44; pH = 14 − 4,44 = 9,56. Ion Cl⁻ tidak ikut dalam rumus.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.buffer_dari_reaksi",
+   "title": "Penyangga dari reaksi asam lemah dan basa kuat",
+   "body": "Penyangga juga dibuat dengan mereaksikan asam lemah yang berlebih dengan basa kuat: HA + OH⁻ → A⁻ + H2O. Langkah: (1) hitung mol tiap pereaksi (M × mL = mmol); (2) basa kuat habis, sisa HA = mol HA awal − mol OH⁻, dan A⁻ = mol OH⁻; (3) masukkan mol ke pH = pKa + log(mol A⁻/mol HA sisa). Syarat: asam lemah harus tersisa. Untuk basa lemah berlebih dengan asam kuat: NH3 + H⁺ → NH4⁺, sisa NH3 dan NH4⁺ = mol H⁺. Contoh: 60 mmol HA + 20 mmol OH⁻ memberi sisa HA 40 mmol, A⁻ 20 mmol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.buffer_tambah_asam_basa",
+   "title": "pH penyangga setelah ditambah asam atau basa kuat",
+   "body": "Tambah n mmol asam kuat pada penyangga HA/A⁻: A⁻ berkurang n dan HA bertambah n, jadi pH = pKa + log((mol A⁻ − n)/(mol HA + n)). Tambah n mmol basa kuat: HA berkurang n dan A⁻ bertambah n. Hitung mol baru lebih dulu, baru pakai Henderson-Hasselbalch. Contoh: 10 mmol CH3COOH + 10 mmol CH3COONa (pKa 4,74), ditambah 1 mmol HCl: A⁻ 9, HA 11, pH = 4,74 + log(9/11) = 4,65 (turun hanya 0,09). Pada 100 mL air murni, 1 mmol HCl membuat pH turun dari 7 ke 2.",
+   "picture": null
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.membuat_buffer",
+   "title": "Membuat penyangga dengan pH tertentu",
+   "picture": null,
+   "body": "Langkah: (1) pilih asam lemah dengan pKa dekat pH target; (2) hitung rasio dari pH = pKa + log (n basa konjugat / n asam), jadi n basa / n asam = 10^(pH − pKa); (3) ubah rasio mol menjadi massa (mol × Mr) atau volume (mol ÷ M). Contoh: CH3COOH (pKa 4,74) untuk pH 5,74 butuh rasio CH3COO⁻ : CH3COOH = 10 : 1. Jika 0,10 mol CH3COOH dipakai, garamnya 1,0 mol CH3COONa (Mr 82) = 82 g. Bila pH = pKa, mol keduanya dibuat sama. Bila dua larutan dengan molaritas sama dicampur, rasio mol sama dengan rasio volume."
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.buffer_poliprotik",
+   "title": "Penyangga dari asam poliprotik: pilih Ka yang tepat",
+   "picture": null,
+   "body": "Asam poliprotik punya beberapa Ka. Untuk suatu pasangan penyangga, pakai Ka dari anggota pasangan yang berperan sebagai asam (yang punya satu H lebih banyak). H2CO3/HCO3⁻: Ka1 (pKa ≈ 6,35). HCO3⁻/CO3²⁻: Ka2 (pKa ≈ 10,33). H3PO4/H2PO4⁻: Ka1 (pKa ≈ 2,1). H2PO4⁻/HPO4²⁻: Ka2 (pKa ≈ 7,2). HPO4²⁻/PO4³⁻: Ka3 (pKa ≈ 12,3). Contoh: penyangga HCO3⁻/CO3²⁻ memakai pH = pKa2 + log([CO3²⁻]/[HCO3⁻]), bukan pKa1. Pilih pasangan yang pKa-nya dekat pH target."
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.kapasitas_buffer",
+   "title": "Kapasitas penyangga",
+   "picture": null,
+   "body": "Kapasitas penyangga adalah jumlah asam atau basa kuat yang dapat ditahan sebelum pH berubah banyak. Kapasitas terbesar bila [HA] = [A⁻] (pH = pKa) dan makin besar bila konsentrasi total makin tinggi. Penyangga efektif pada pH = pKa ± 1. Contoh: 1 L penyangga asetat 0,10 M + 0,10 M ditambah 0,005 mol HCl: pH turun hanya sekitar 0,04 (4,74 menjadi 4,70). Pada penyangga 0,010 M + 0,010 M, penambahan yang sama menurunkan pH sekitar 0,48. Pengenceran pH tetap, tetapi kapasitas turun."
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.pemilihan_buffer",
+   "title": "Memilih pasangan penyangga",
+   "picture": null,
+   "body": "Pilih asam lemah yang pKa-nya paling dekat dengan pH target, idealnya dalam pKa ± 1. Dengan begitu rasio [A⁻]/[HA] berada antara 1/10 dan 10 dan kapasitas besar. Contoh pKa: HCOOH ≈ 3,7; C6H5COOH ≈ 4,2; CH3COOH ≈ 4,7; H2CO3 ≈ 6,35; H2PO4⁻ ≈ 7,2; NH4⁺ ≈ 9,25; HCO3⁻ ≈ 10,3. Untuk pH 7,4 dipilih H2PO4⁻/HPO4²⁻, bukan asetat. Kekuatan asam yang lebih tinggi tidak membuat penyangga lebih baik; yang menentukan hanya jarak pKa ke pH. Menambah konsentrasi tidak menolong bila pKa jauh dari pH."
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.buffer_pengenceran",
+   "title": "Pengenceran penyangga",
+   "picture": null,
+   "body": "pH = pKa + log([A⁻]/[HA]). Saat penyangga diencerkan, [A⁻] dan [HA] turun dengan faktor yang sama, sehingga rasionya tetap dan pH hampir tidak berubah. Contoh: 50 mL penyangga CH3COOH 0,1 M + CH3COONa 0,1 M (pH 4,74) diencerkan menjadi 500 mL: keduanya 0,01 M, rasio tetap 1, pH tetap 4,74. Larutan asam lemah saja berbeda: diencerkan 10 kali, pH naik sekitar 0,5. Catatan: kapasitas penyangga turun saat diencerkan, dan bila terlalu encer pendekatan gagal."
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.buffer_darah",
+   "title": "Penyangga dalam darah dan sel",
+   "picture": null,
+   "body": "pH darah dijaga 7,35 sampai 7,45. Penyangga utama darah adalah H2CO3/HCO3⁻ (CO2 + H2O ⇌ H2CO3 ⇌ H⁺ + HCO3⁻). Pada pH 7,4 dengan pKa efektif 6,1, rasio [HCO3⁻]/[H2CO3] ≈ 20 : 1. HCO3⁻ menetralkan asam (H⁺ + HCO3⁻ → H2CO3 → CO2 + H2O), sedangkan paru-paru membuang CO2 dan ginjal mengatur HCO3⁻. Di dalam sel, penyangga utama adalah H2PO4⁻/HPO4²⁻ (pKa ≈ 7,2) karena pH sel sekitar 7."
+  },
+  {
+   "atom": "kim.buffer_hidrolisis.kapasitas_buffer_hitung",
+   "title": "Menghitung kapasitas penyangga (β)",
+   "body": "Kapasitas penyangga β = dC_b/dpH adalah jumlah mol basa kuat per liter yang diperlukan untuk menaikkan pH sebesar satu satuan (nilai sesaat, satuan mol L⁻¹ per satuan pH). Dalam rentang penyangga: β = 2,303 × [HA][A⁻]/([HA] + [A⁻]) = 2,303 × C × Ka[H⁺]/(Ka + [H⁺])², dengan C = [HA] + [A⁻]. β maksimum saat pH = pKa, yaitu β = 2,303 C/4 ≈ 0,576 C. Contoh: [HA] = [A⁻] = 0,10 M (C = 0,20 M) memberi β = 2,303 × 0,010/0,20 ≈ 0,115. Untuk perubahan kecil: ΔpH ≈ ΔC_b/β.",
+   "picture": null
+  }
+ ]
+}

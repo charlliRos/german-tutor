@@ -1,0 +1,2757 @@
+{
+ "items": [
+  {
+   "id": "kim.buffer_hidrolisis.hidrolisis_konsep.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.hidrolisis_konsep"
+   ],
+   "stem": "Tinjau hidrolisis garam dalam larutan air. Tentukan benar atau salah setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion CH₃COO⁻ bereaksi dengan air menghasilkan CH₃COOH dan OH⁻.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.hidrolisis_konsep",
+     "why": "CH₃COO⁻ adalah basa konjugat asam lemah CH₃COOH, sehingga menerima H⁺ dari air dan melepas OH⁻."
+    },
+    {
+     "text": "Ion Na⁺ tidak terhidrolisis karena merupakan asam konjugat yang sangat lemah dari basa kuat NaOH.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.hidrolisis_konsep",
+     "why": "Basa kuat punya asam konjugat yang sangat lemah, jadi Na⁺ tidak melepas H⁺ ke air."
+    },
+    {
+     "text": "Ion Cl⁻ terhidrolisis menjadi HCl dan OH⁻ karena setiap anion bereaksi dengan air.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.hidrolisis_konsep",
+     "why": "Cl⁻ adalah basa konjugat asam kuat HCl; basa konjugat itu terlalu lemah untuk menarik H⁺ dari air.",
+     "true_version": "Ion Cl⁻ tidak terhidrolisis karena HCl asam kuat; hanya anion dari asam lemah yang terhidrolisis.",
+     "misconception": "Semua anion bereaksi dengan air membentuk asam dan OH⁻."
+    },
+    {
+     "text": "Hidrolisis ion NH₄⁺ menghasilkan OH⁻ karena NH₄⁺ berasal dari basa NH₃.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.hidrolisis_konsep",
+     "why": "NH₄⁺ adalah asam konjugat NH₃ dan melepas H⁺ ke air membentuk H₃O⁺, bukan OH⁻.",
+     "true_version": "Hidrolisis NH₄⁺ menghasilkan H₃O⁺ (NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺), sehingga larutan bersifat asam.",
+     "misconception": "Kation dari basa lemah menghasilkan OH⁻ karena asalnya basa."
+    }
+   ],
+   "explanation": "Hanya ion dari asam lemah (anion) atau basa lemah (kation) yang terhidrolisis; anion menghasilkan OH⁻, kation menghasilkan H₃O⁺."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.hidrolisis_konsep.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.hidrolisis_konsep"
+   ],
+   "stem": "Di antara ion berikut, yang bereaksi dengan air (terhidrolisis) dalam larutan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "K⁺",
+     "misconception": "Semua kation logam terhidrolisis dan menghasilkan H⁺."
+    },
+    {
+     "text": "Br⁻",
+     "misconception": "Semua anion menarik H⁺ dari air dan menghasilkan OH⁻."
+    },
+    {
+     "text": "F⁻"
+    },
+    {
+     "text": "NO₃⁻",
+     "misconception": "Ion poliatom lebih reaktif terhadap air daripada ion tunggal."
+    },
+    {
+     "text": "Ca²⁺",
+     "misconception": "Kation bermuatan 2+ cukup kuat untuk menarik OH⁻ dari air."
+    }
+   ],
+   "answer": "C",
+   "explanation": "F⁻ adalah basa konjugat asam lemah HF, sehingga terhidrolisis: F⁻ + H₂O ⇌ HF + OH⁻. K⁺ dan Ca²⁺ berasal dari basa kuat, Br⁻ dan NO₃⁻ dari asam kuat, sehingga tidak terhidrolisis."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.hidrolisis_konsep.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.hidrolisis_konsep"
+   ],
+   "stem": "Persamaan reaksi hidrolisis yang benar dan setara untuk larutan NH₄Cl adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺"
+    },
+    {
+     "text": "NH₄⁺ + H₂O ⇌ NH₃ + OH⁻",
+     "misconception": "NH₃ adalah basa sehingga hidrolisis NH₄⁺ pasti menghasilkan OH⁻ (muatan tidak diperiksa)."
+    },
+    {
+     "text": "Cl⁻ + H₂O ⇌ HCl + OH⁻",
+     "misconception": "Anion garam selalu terhidrolisis, termasuk anion dari asam kuat."
+    },
+    {
+     "text": "NH₄Cl ⇌ NH₃ + HCl",
+     "misconception": "Hidrolisis berarti garam terurai menjadi molekul asam dan basa asalnya."
+    },
+    {
+     "text": "NH₄⁺ + OH⁻ ⇌ NH₃ + H₂O",
+     "misconception": "Hidrolisis adalah reaksi kation dengan OH⁻ yang sudah ada, bukan dengan air."
+    }
+   ],
+   "answer": "A",
+   "explanation": "NH₄⁺ adalah asam konjugat NH₃: ia memberikan satu H⁺ kepada H₂O membentuk NH₃ dan H₃O⁺. Persamaan ini setara dalam atom dan muatan; Cl⁻ tidak bereaksi."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.sifat_garam.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.sifat_garam"
+   ],
+   "stem": "Larutan garam berikut yang bersifat basa (pH > 7) pada 25 °C adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaCl",
+     "misconception": "Na berasal dari NaOH (basa), sehingga garamnya basa."
+    },
+    {
+     "text": "KNO₃",
+     "misconception": "Garam asam kuat dan basa kuat bersifat basa karena basa kuat lebih dominan."
+    },
+    {
+     "text": "NH₄Cl",
+     "misconception": "Garam ini berasal dari NH₃ (basa) sehingga larutannya basa."
+    },
+    {
+     "text": "CH₃COOK"
+    },
+    {
+     "text": "CaCl₂",
+     "misconception": "Ion Ca²⁺ dari basa Ca(OH)₂ menjadikan larutan basa."
+    }
+   ],
+   "answer": "D",
+   "explanation": "CH₃COOK berasal dari asam lemah CH₃COOH dan basa kuat KOH. Ion CH₃COO⁻ terhidrolisis menghasilkan OH⁻, sehingga pH > 7. NaCl, KNO₃, dan CaCl₂ netral; NH₄Cl asam."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.sifat_garam.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.sifat_garam"
+   ],
+   "stem": "Tinjau sifat larutan garam berikut pada 25 °C. Tentukan benar atau salah setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan NH₄CN bersifat netral karena berasal dari asam lemah dan basa lemah.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.sifat_garam",
+     "why": "Garam asam lemah-basa lemah netral hanya bila Ka = Kb; di sini Kb CN⁻ jauh lebih besar daripada Ka NH₄⁺.",
+     "true_version": "Larutan NH₄CN bersifat basa karena Kb CN⁻ (≈ 2 × 10⁻⁵) lebih besar daripada Ka NH₄⁺ (≈ 5,6 × 10⁻¹⁰).",
+     "misconception": "Garam dari asam lemah dan basa lemah selalu netral."
+    },
+    {
+     "text": "Larutan KCl bersifat asam karena berasal dari asam kuat HCl.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.sifat_garam",
+     "why": "K⁺ dan Cl⁻ sama-sama berasal dari elektrolit kuat sehingga tidak ada yang terhidrolisis.",
+     "true_version": "Larutan KCl netral (pH = 7) karena kedua ionnya tidak terhidrolisis.",
+     "misconception": "Garam mewarisi sifat asam dari asam kuat pembentuknya."
+    },
+    {
+     "text": "Larutan Na₂CO₃ bersifat basa karena berasal dari asam lemah H₂CO₃ dan basa kuat NaOH.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.sifat_garam",
+     "why": "Anion CO₃²⁻ dari asam lemah terhidrolisis menghasilkan OH⁻, sedangkan Na⁺ tidak bereaksi."
+    },
+    {
+     "text": "Larutan NH₄NO₃ bersifat asam karena berasal dari asam kuat HNO₃ dan basa lemah NH₃.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.sifat_garam",
+     "why": "NH₄⁺ terhidrolisis menghasilkan H₃O⁺, sedangkan NO₃⁻ tidak bereaksi."
+    }
+   ],
+   "explanation": "Garam mengikuti sifat induk yang lebih kuat; asam kuat dan basa kuat menghasilkan garam netral, dan garam asam lemah-basa lemah ditentukan oleh Ka dan Kb."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.sifat_garam.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.sifat_garam"
+   ],
+   "stem": "Sebanyak 50 mL larutan CH₃COOH {c} M dinetralkan tepat habis dengan larutan NaOH 0,1 M. Berapa konsentrasi CH₃COONa yang terbentuk (volume dianggap bersifat aditif)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.05,
+      0.5,
+      2
+     ]
+    },
+    "answer": "50*c/(50 + 50*c/0.1)",
+    "steps": [
+     {
+      "text": "n CH₃COOH = 50 × {c} (mmol) = n CH₃COONa",
+      "expr": "50*c"
+     },
+     {
+      "text": "V NaOH = n / 0,1 (mL)",
+      "expr": "50*c/0.1"
+     },
+     {
+      "text": "[CH₃COONa] = n / (50 + V NaOH)",
+      "expr": "50*c/(50 + 50*c/0.1)"
+     }
+    ],
+    "unit": "M",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada titik ekuivalen mol garam sama dengan mol asam mula-mula. Konsentrasi garam = mol / volume total larutan. Larutan CH₃COONa ini bersifat basa karena CH₃COO⁻ terhidrolisis."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.sifat_garam.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.sifat_garam"
+   ],
+   "stem": "Ka HF = 6,8 × 10⁻⁴ dan Kb NH₃ = 1,8 × 10⁻⁵. Sifat larutan NH₄F dan alasannya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "netral, karena garam asam lemah dan basa lemah",
+     "misconception": "Garam asam lemah-basa lemah pasti netral."
+    },
+    {
+     "text": "basa, karena garam mengikuti induk yang lebih lemah (NH₃)",
+     "misconception": "Garam mengikuti sifat induk yang lebih lemah."
+    },
+    {
+     "text": "basa, karena F⁻ sebagai basa konjugat menghasilkan OH⁻",
+     "misconception": "Anion asam lemah selalu menentukan sifat garam, kation diabaikan."
+    },
+    {
+     "text": "netral, karena H₃O⁺ dan OH⁻ hasil hidrolisis saling menetralkan",
+     "misconception": "Produk hidrolisis kation dan anion saling menghilangkan secara tuntas."
+    },
+    {
+     "text": "asam, karena Ka HF lebih besar daripada Kb NH₃"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pada garam asam lemah-basa lemah, bandingkan Ka dan Kb. Ka HF (6,8 × 10⁻⁴) > Kb NH₃ (1,8 × 10⁻⁵), sehingga HF induk yang lebih kuat dan NH₄⁺ yang terhidrolisis lebih dominan: larutan bersifat asam."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_basa.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_basa"
+   ],
+   "stem": "Pada 25 °C, Ka CH₃COOH = 1,8 × 10⁻⁵. Berapa pH larutan CH₃COONa {c} M?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.01,
+      0.5,
+      2
+     ]
+    },
+    "answer": "14 + 0.5*log(Kw/(1.8/100000)*c)",
+    "steps": [
+     {
+      "text": "[OH⁻] = √(Kw/Ka × {c})",
+      "expr": "sqrt(Kw/(1.8/100000)*c)"
+     },
+     {
+      "text": "pOH = −log[OH⁻]",
+      "expr": "-log(sqrt(Kw/(1.8/100000)*c))"
+     },
+     {
+      "text": "pH = 14 − pOH",
+      "expr": "14 + 0.5*log(Kw/(1.8/100000)*c)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "CH₃COO⁻ terhidrolisis: [OH⁻] = √(Kw/Ka × C). Setelah pOH diperoleh, pH = 14 − pOH."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_basa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_basa"
+   ],
+   "stem": "Pada 25 °C, Ka CH₃COOH = 1,0 × 10⁻⁵. pH larutan CH₃COONa 0,1 M adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5",
+     "misconception": "Hasil perhitungan pOH langsung dilaporkan sebagai pH."
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "3",
+     "misconception": "Garam diperlakukan sebagai asam lemah: [H⁺] = √(Ka × C) = 10⁻³."
+    },
+    {
+     "text": "11",
+     "misconception": "Ka dipakai sebagai Kb tanpa konversi: [OH⁻] = √(Ka × C) = 10⁻³, pOH = 3."
+    },
+    {
+     "text": "4",
+     "misconception": "Akar lupa diambil: [OH⁻] = Kw/Ka × C = 10⁻¹⁰, pOH = 10, pH = 4."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kh = Kw/Ka = 10⁻⁹, [OH⁻] = √(10⁻⁹ × 0,1) = 10⁻⁵ M, pOH = 5, pH = 14 − 5 = 9."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_basa.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_basa"
+   ],
+   "stem": "Tinjau larutan CH₃COONa pada 25 °C. Tentukan benar atau salah setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan CH₃COONa 0,1 M mempunyai pH lebih tinggi daripada larutan CH₃COONa 0,01 M.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_garam_basa",
+     "why": "[OH⁻] sebanding dengan √C, sehingga larutan lebih pekat memberi [OH⁻] lebih besar dan pH lebih tinggi."
+    },
+    {
+     "text": "Jika konsentrasi CH₃COONa dinaikkan 100 kali, pH naik 2 satuan.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.ph_garam_basa",
+     "why": "[OH⁻] sebanding dengan √C: naik 100 kali pada C hanya menaikkan [OH⁻] 10 kali.",
+     "true_version": "pH hanya naik 1 satuan, sebab [OH⁻] naik 10 kali (sebanding dengan √C).",
+     "misconception": "[OH⁻] sebanding dengan C sehingga pH ikut berubah 2 satuan (akar terlupa)."
+    },
+    {
+     "text": "Pada konsentrasi sama, semakin besar Ka asam asal garam natrium, semakin tinggi pH larutan garamnya.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.ph_garam_basa",
+     "why": "Kh = Kw/Ka: Ka makin besar membuat Kh dan [OH⁻] makin kecil.",
+     "true_version": "Semakin besar Ka, semakin rendah pH garam natriumnya, sebab Kh = Kw/Ka mengecil.",
+     "misconception": "Asam yang lebih kuat menghasilkan garam yang lebih basa."
+    },
+    {
+     "text": "Dalam larutan CH₃COONa, ion OH⁻ berasal dari hidrolisis ion CH₃COO⁻.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_garam_basa",
+     "why": "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ adalah satu-satunya sumber OH⁻ berlebih; Na⁺ tidak bereaksi."
+    }
+   ],
+   "explanation": "[OH⁻] = √(Kw/Ka × C): bergantung pada akar konsentrasi dan berbanding terbalik dengan akar Ka."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_basa.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_basa"
+   ],
+   "stem": "Sebanyak {m} g CH₃COONa (Mr = 82) dilarutkan dalam air hingga volume 500 mL. Jika Ka CH₃COOH = 1,8 × 10⁻⁵, berapa pH larutan pada 25 °C?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      20,
+      1
+     ]
+    },
+    "answer": "14 + 0.5*log(Kw/(1.8/100000)*(m/82/0.5))",
+    "steps": [
+     {
+      "text": "C = ({m} / 82) / 0,5 (M)",
+      "expr": "m/82/0.5"
+     },
+     {
+      "text": "[OH⁻] = √(Kw/Ka × C)",
+      "expr": "sqrt(Kw/(1.8/100000)*(m/82/0.5))"
+     },
+     {
+      "text": "pH = 14 − (−log[OH⁻])",
+      "expr": "14 + 0.5*log(Kw/(1.8/100000)*(m/82/0.5))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung dulu konsentrasi garam dari massa dan volume, lalu pakai [OH⁻] = √(Kw/Ka × C) dan pH = 14 − pOH."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_asam.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_asam"
+   ],
+   "stem": "Pada 25 °C, Kb NH₃ = 1,8 × 10⁻⁵. Berapa pH larutan NH₄Cl {c} M?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.01,
+      0.5,
+      2
+     ]
+    },
+    "answer": "-0.5*log(Kw/(1.8/100000)*c)",
+    "steps": [
+     {
+      "text": "[H⁺] = √(Kw/Kb × {c})",
+      "expr": "sqrt(Kw/(1.8/100000)*c)"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-0.5*log(Kw/(1.8/100000)*c)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "NH₄⁺ terhidrolisis menghasilkan H⁺: [H⁺] = √(Kw/Kb × C), kemudian pH = −log[H⁺]."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_asam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_asam"
+   ],
+   "stem": "Pada 25 °C, Kb NH₃ = 1,0 × 10⁻⁵. pH larutan NH₄Cl 0,1 M adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3",
+     "misconception": "Kb dipakai langsung sebagai Ka: [H⁺] = √(Kb × C) = 10⁻³."
+    },
+    {
+     "text": "9",
+     "misconception": "NH₄Cl diperlakukan sebagai garam basa: [OH⁻] = 10⁻⁵ lalu pH = 14 − 5."
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "7",
+     "misconception": "Garam asam kuat dan basa lemah dianggap netral."
+    },
+    {
+     "text": "10",
+     "misconception": "Akar lupa diambil: [H⁺] = Kw/Kb × C = 10⁻¹⁰, pH = 10."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Kh = Kw/Kb = 10⁻⁹, [H⁺] = √(10⁻⁹ × 0,1) = 10⁻⁵ M, pH = 5. Larutan asam, sehingga pH < 7."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_asam.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_asam"
+   ],
+   "stem": "Tinjau larutan NH₄Cl pada 25 °C (Kb NH₃ = 1,8 × 10⁻⁵). Tentukan benar atau salah setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "[H⁺] larutan NH₄Cl dihitung dengan √(Kw/Kb × C), dengan Kb adalah tetapan basa NH₃.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_garam_asam",
+     "why": "Ka NH₄⁺ = Kw/Kb sehingga [H⁺] = √(Ka × C) = √(Kw/Kb × C)."
+    },
+    {
+     "text": "Larutan NH₄Cl bersifat asam karena NH₄⁺ terhidrolisis membentuk NH₃ dan H₃O⁺.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_garam_asam",
+     "why": "NH₄⁺ asam konjugat basa lemah NH₃, melepas H⁺ ke air; Cl⁻ tidak bereaksi."
+    },
+    {
+     "text": "Larutan NH₄Cl 0,1 M mempunyai pH yang sama dengan larutan HCl 0,1 M karena keduanya mengandung Cl⁻ dari asam kuat.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.ph_garam_asam",
+     "why": "HCl terion sempurna (pH = 1), sedangkan NH₄⁺ hanya terhidrolisis sedikit sekali.",
+     "true_version": "pH NH₄Cl 0,1 M ≈ 5,1, jauh di atas pH HCl 0,1 M (pH 1), sebab hanya sebagian sangat kecil NH₄⁺ yang terhidrolisis.",
+     "misconception": "Garam dari asam kuat seasam asam kuat itu sendiri."
+    },
+    {
+     "text": "Mengencerkan larutan NH₄Cl 100 kali menaikkan pH sekitar 1 satuan.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_garam_asam",
+     "why": "[H⁺] sebanding dengan √C: pengenceran 100 kali menurunkan [H⁺] 10 kali, pH naik 1."
+    }
+   ],
+   "explanation": "Untuk garam asam kuat-basa lemah: [H⁺] = √(Kw/Kb × C). Asam, tetapi jauh lebih lemah daripada asam kuat sekonsentrasi."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_asam.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_asam"
+   ],
+   "stem": "Sebanyak {m} g NH₄Cl (Mr = 53,5) dilarutkan dalam air hingga volume 250 mL. Jika Kb NH₃ = 1,8 × 10⁻⁵, berapa pH larutan pada 25 °C?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      10,
+      1
+     ]
+    },
+    "answer": "-0.5*log(Kw/(1.8/100000)*(m/53.5/0.25))",
+    "steps": [
+     {
+      "text": "C = ({m} / 53,5) / 0,25 (M)",
+      "expr": "m/53.5/0.25"
+     },
+     {
+      "text": "[H⁺] = √(Kw/Kb × C)",
+      "expr": "sqrt(Kw/(1.8/100000)*(m/53.5/0.25))"
+     },
+     {
+      "text": "pH = −log[H⁺]",
+      "expr": "-0.5*log(Kw/(1.8/100000)*(m/53.5/0.25))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Konsentrasi garam dari massa dan volume, kemudian [H⁺] = √(Kw/Kb × C) dan pH = −log[H⁺]."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_lemah_lemah.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_lemah_lemah"
+   ],
+   "stem": "Suatu garam terbentuk dari asam lemah HA (pKa = {a}) dan basa lemah BOH (pKb = {b}) pada 25 °C. Berapa pH larutan garam tersebut (pendekatan)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      3,
+      6,
+      1
+     ],
+     "b": [
+      4,
+      7,
+      1
+     ]
+    },
+    "answer": "0.5*(14 + a - b)",
+    "steps": [
+     {
+      "text": "pH = ½(pKw + pKa − pKb)",
+      "expr": "0.5*(14 + a - b)"
+     },
+     {
+      "text": "pH = ½(14 + {a} − {b})",
+      "expr": "0.5*(14 + a - b)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk garam asam lemah-basa lemah, pH ≈ ½(pKw + pKa − pKb), tidak bergantung pada konsentrasi."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_lemah_lemah.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_lemah_lemah"
+   ],
+   "stem": "Garam BA terbentuk dari asam lemah HA (pKa = 8,0) dan basa lemah BOH (pKb = 5,0) pada 25 °C. pH larutan garam tersebut sekitar ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5,5",
+     "misconception": "pKa dan pKb tertukar: ½(14 + 5 − 8) = 5,5."
+    },
+    {
+     "text": "7,0",
+     "misconception": "Garam asam lemah dan basa lemah dianggap netral."
+    },
+    {
+     "text": "10,0",
+     "misconception": "Hanya pKw yang dibagi dua: 7 + (8 − 5) = 10."
+    },
+    {
+     "text": "8,5"
+    },
+    {
+     "text": "13,5",
+     "misconception": "pKb dijumlahkan, bukan dikurangkan: ½(14 + 8 + 5) = 13,5."
+    }
+   ],
+   "answer": "D",
+   "explanation": "pH ≈ ½(pKw + pKa − pKb) = ½(14 + 8,0 − 5,0) = 8,5. Larutan basa karena asam HA lebih lemah (pKa lebih besar) daripada basa BOH."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_lemah_lemah.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_lemah_lemah"
+   ],
+   "stem": "Tinjau garam dari asam lemah dan basa lemah pada 25 °C. Tentukan benar atau salah setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada garam asam lemah-basa lemah, hanya kationnya yang terhidrolisis karena anionnya berasal dari asam lemah.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.ph_garam_lemah_lemah",
+     "why": "Kation menghasilkan H₃O⁺ dan anion menghasilkan OH⁻; kedua hidrolisis terjadi bersamaan.",
+     "true_version": "Kedua ion terhidrolisis: kation menghasilkan H₃O⁺ dan anion menghasilkan OH⁻.",
+     "misconception": "Anion asam lemah bersifat stabil sehingga tidak bereaksi dengan air."
+    },
+    {
+     "text": "Garam dari asam lemah (pKa = 4) dan basa lemah (pKb = 6) bersifat asam dengan pH sekitar 6.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_garam_lemah_lemah",
+     "why": "pH ≈ ½(14 + 4 − 6) = 6; asam lebih kuat daripada basa sehingga larutan asam."
+    },
+    {
+     "text": "Larutan CH₃COONH₄ hampir netral karena Ka CH₃COOH dan Kb NH₃ sama-sama sekitar 1,8 × 10⁻⁵.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_garam_lemah_lemah",
+     "why": "Jika Ka = Kb maka pKa = pKb dan pH ≈ ½ × 14 = 7."
+    },
+    {
+     "text": "Mengencerkan larutan NH₄CN dari 0,1 M menjadi 0,001 M menurunkan pH sekitar 1 satuan.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.ph_garam_lemah_lemah",
+     "why": "Konsentrasi hilang dari rumus pH ≈ ½(pKw + pKa − pKb), sehingga pH hampir tidak berubah.",
+     "true_version": "pH larutan NH₄CN hampir tidak berubah (≈ 9,3) saat diencerkan, karena C tidak muncul dalam rumus.",
+     "misconception": "pH garam asam lemah-basa lemah bergantung pada konsentrasi seperti garam biasa."
+    }
+   ],
+   "explanation": "pH garam asam lemah-basa lemah ≈ ½(pKw + pKa − pKb): bergantung pada selisih pKa dan pKb, bukan pada konsentrasi."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_lemah_lemah.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_lemah_lemah"
+   ],
+   "stem": "Larutan NH₄CN dibuat dari HCN (Ka = {a} × 10⁻¹⁰) dan NH₃ (Kb = 1,8 × 10⁻⁵) pada 25 °C. Berapa pH larutan garam tersebut (pendekatan)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      2,
+      8,
+      1
+     ]
+    },
+    "answer": "0.5*(14 - log(a/10000000000) + log(1.8/100000))",
+    "steps": [
+     {
+      "text": "pKa = −log({a} × 10⁻¹⁰)",
+      "expr": "-log(a/10000000000)"
+     },
+     {
+      "text": "pKb = −log(1,8 × 10⁻⁵)",
+      "expr": "-log(1.8/100000)"
+     },
+     {
+      "text": "pH = ½(14 + pKa − pKb)",
+      "expr": "0.5*(14 - log(a/10000000000) + log(1.8/100000))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Ubah Ka dan Kb menjadi pKa dan pKb lalu pakai pH ≈ ½(pKw + pKa − pKb). Hasil di atas 7 karena Kb NH₃ lebih besar daripada Ka HCN."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_amfiprotik.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_amfiprotik"
+   ],
+   "stem": "Untuk H₂CO₃ pada 25 °C, pKa1 = {a} dan pKa2 = {b}. Berapa pH larutan NaHCO₃ (pendekatan amfiprotik)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      6.2,
+      6.5,
+      2
+     ],
+     "b": [
+      10.2,
+      10.4,
+      2
+     ]
+    },
+    "answer": "0.5*(a + b)",
+    "steps": [
+     {
+      "text": "pH ≈ ½(pKa1 + pKa2)",
+      "expr": "0.5*(a + b)"
+     },
+     {
+      "text": "pH = ½({a} + {b})",
+      "expr": "0.5*(a + b)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "HCO₃⁻ bersifat amfiprotik, sehingga pH ≈ ½(pKa1 + pKa2), yaitu rata-rata dua nilai pKa yang mengapitnya."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_amfiprotik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_amfiprotik"
+   ],
+   "stem": "NaH₂PO₄ dilarutkan dalam air. Diketahui Ka1 H₃PO₄ = 1,0 × 10⁻² dan Ka2 = 1,0 × 10⁻⁷ (ion H₂PO₄⁻ bersifat amfiprotik). pH larutan sekitar ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4,5"
+    },
+    {
+     "text": "2,5",
+     "misconception": "Selisih yang dipakai: ½(pKa2 − pKa1) = 2,5."
+    },
+    {
+     "text": "2,0",
+     "misconception": "H₂PO₄⁻ hanya melepas H⁺ pertamanya, sehingga pH = pKa1."
+    },
+    {
+     "text": "7,0",
+     "misconception": "Garam amfiprotik dianggap netral karena dapat bersifat asam dan basa."
+    },
+    {
+     "text": "9,0",
+     "misconception": "Jumlah pKa tidak dibagi dua: pKa1 + pKa2 = 9,0."
+    }
+   ],
+   "answer": "A",
+   "explanation": "pKa1 = 2 dan pKa2 = 7, sehingga pH ≈ ½(pKa1 + pKa2) = ½(2 + 7) = 4,5. H₂PO₄⁻ lebih cenderung melepas H⁺ daripada menerimanya, maka larutan asam lemah."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_amfiprotik.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_amfiprotik"
+   ],
+   "stem": "Tinjau larutan garam NaHCO₃ pada 25 °C (H₂CO₃: pKa1 = 6,35; pKa2 = 10,33). Tentukan benar atau salah setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion HCO₃⁻ bersifat amfiprotik: dapat melepas H⁺ menjadi CO₃²⁻ dan menerima H⁺ menjadi H₂CO₃.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_garam_amfiprotik",
+     "why": "HCO₃⁻ ada di antara H₂CO₃ dan CO₃²⁻, sehingga dapat berperan sebagai asam maupun basa."
+    },
+    {
+     "text": "Dengan pendekatan, pH larutan NaHCO₃ hampir tidak bergantung pada konsentrasinya.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_garam_amfiprotik",
+     "why": "pH ≈ ½(pKa1 + pKa2) ≈ 8,34: tidak ada C dalam rumus."
+    },
+    {
+     "text": "Larutan Na₂CO₃ 0,1 M mempunyai pH lebih tinggi daripada larutan NaHCO₃ 0,1 M.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_garam_amfiprotik",
+     "why": "CO₃²⁻ basa jauh lebih kuat (basa konjugat asam yang sangat lemah HCO₃⁻) sehingga pH Na₂CO₃ (≈ 11,7) melebihi NaHCO₃ (≈ 8,3)."
+    },
+    {
+     "text": "Larutan NaHCO₃ bersifat asam karena HCO₃⁻ masih mengandung atom H yang dapat dilepas.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.ph_garam_amfiprotik",
+     "why": "Kecenderungan HCO₃⁻ menerima H⁺ (Kb = Kw/Ka1 ≈ 2 × 10⁻⁸) lebih besar daripada melepas H⁺ (Ka2 ≈ 5 × 10⁻¹¹).",
+     "true_version": "Larutan NaHCO₃ bersifat basa lemah (pH ≈ 8,3) karena HCO₃⁻ lebih cenderung menerima H⁺ daripada melepasnya.",
+     "misconception": "Ion yang masih mengandung H selalu membuat larutan asam."
+    }
+   ],
+   "explanation": "Untuk garam amfiprotik pH ≈ ½(pKa1 + pKa2); NaHCO₃ basa lemah karena pKa1 dan pKa2 rata-ratanya 8,3."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_garam_amfiprotik.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_garam_amfiprotik"
+   ],
+   "stem": "Larutan Na₂HPO₄ bersifat amfiprotik. Untuk H₃PO₄: pKa1 = 2,15; pKa2 = 7,20; pKa3 = 12,35. pH larutan ini diperkirakan dengan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "½(pKa₁ + pKa₂) = 4,68",
+     "misconception": "Semua garam amfiprotik fosfat memakai pKa1 dan pKa2."
+    },
+    {
+     "text": "½(pKa₂ + pKa₃) = 9,78"
+    },
+    {
+     "text": "½(pKa₁ + pKa₃) = 7,25",
+     "misconception": "Dipakai pKa pertama dan terakhir dari asam."
+    },
+    {
+     "text": "pKa₂ = 7,20",
+     "misconception": "HPO₄²⁻ dianggap hanya melepas H⁺, jadi pH sama dengan pKa terdekat."
+    },
+    {
+     "text": "pKa₃ = 12,35",
+     "misconception": "HPO₄²⁻ dianggap hanya terion menjadi PO₄³⁻, jadi pH = pKa3."
+    }
+   ],
+   "answer": "B",
+   "explanation": "HPO₄²⁻ berada di antara H₂PO₄⁻ (tetapan Ka2) dan PO₄³⁻ (tetapan Ka3), sehingga pH ≈ ½(pKa2 + pKa3) = ½(7,20 + 12,35) ≈ 9,78."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.derajat_hidrolisis.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.derajat_hidrolisis"
+   ],
+   "stem": "CH₃COONa {c} M (Ka CH₃COOH = 1,8 × 10⁻⁵) berada pada 25 °C. Berapa persen ion CH₃COO⁻ yang terhidrolisis (derajat hidrolisis dalam %)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.001,
+      0.01,
+      3
+     ]
+    },
+    "answer": "100*sqrt(Kw/(1.8/100000)/c)",
+    "steps": [
+     {
+      "text": "Kh = Kw/Ka",
+      "expr": "Kw/(1.8/100000)"
+     },
+     {
+      "text": "h = √(Kh/{c})",
+      "expr": "sqrt(Kw/(1.8/100000)/c)"
+     },
+     {
+      "text": "h dalam % = h × 100",
+      "expr": "100*sqrt(Kw/(1.8/100000)/c)"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "h = √(Kh/C) dengan Kh = Kw/Ka, kemudian dikali 100 untuk persen."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.derajat_hidrolisis.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.derajat_hidrolisis"
+   ],
+   "stem": "Larutan CH₃COONa 0,1 M diencerkan menjadi 0,001 M pada suhu tetap (Kh tetap). Derajat hidrolisisnya ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "turun 10 kali",
+     "misconception": "Makin encer garam makin sedikit sehingga hidrolisis berkurang."
+    },
+    {
+     "text": "naik 100 kali",
+     "misconception": "h berbanding terbalik dengan C (akar terlupa)."
+    },
+    {
+     "text": "tidak berubah",
+     "misconception": "Kh tetap sehingga h juga tetap."
+    },
+    {
+     "text": "turun 100 kali",
+     "misconception": "h sebanding dengan C."
+    },
+    {
+     "text": "naik 10 kali"
+    }
+   ],
+   "answer": "E",
+   "explanation": "h = √(Kh/C). Pengenceran 100 kali menurunkan C seratus kali, sehingga h naik √100 = 10 kali."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.derajat_hidrolisis.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.derajat_hidrolisis"
+   ],
+   "stem": "Tinjau derajat hidrolisis garam pada 25 °C. Tentukan benar atau salah setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada CH₃COONa 0,1 M dengan h = 7,5 × 10⁻⁵, [OH⁻] = h ÷ C = 7,5 × 10⁻⁴ M.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.derajat_hidrolisis",
+     "why": "[OH⁻] adalah jumlah yang terhidrolisis per liter: h × C.",
+     "true_version": "[OH⁻] = h × C = 7,5 × 10⁻⁵ × 0,1 = 7,5 × 10⁻⁶ M.",
+     "misconception": "[OH⁻] diperoleh dengan membagi h dengan C."
+    },
+    {
+     "text": "Semakin kecil Ka asam asal garam natrium, semakin kecil derajat hidrolisis garam itu.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.derajat_hidrolisis",
+     "why": "Kh = Kw/Ka: Ka kecil membuat Kh dan h besar.",
+     "true_version": "Semakin kecil Ka, semakin besar h, sebab Kh = Kw/Ka bertambah.",
+     "misconception": "Asam yang lebih lemah menghasilkan garam yang lebih stabil terhadap air."
+    },
+    {
+     "text": "Derajat hidrolisis adalah perbandingan jumlah garam yang terhidrolisis dengan jumlah garam mula-mula.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.derajat_hidrolisis",
+     "why": "Itu definisi h: bagian garam yang bereaksi dengan air."
+    },
+    {
+     "text": "Semakin pekat larutan CH₃COONa, semakin besar derajat hidrolisisnya.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.derajat_hidrolisis",
+     "why": "h = √(Kh/C): C besar membuat h kecil, walaupun jumlah ion yang terhidrolisis bertambah.",
+     "true_version": "Semakin pekat larutan, semakin kecil h, sebab h = √(Kh/C).",
+     "misconception": "Garam lebih banyak berarti hidrolisis lebih besar (jumlah dikira sama dengan fraksi)."
+    }
+   ],
+   "explanation": "h = √(Kh/C) naik saat larutan makin encer dan saat asam/basa asal makin lemah; [OH⁻] atau [H⁺] = h × C."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.derajat_hidrolisis.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.derajat_hidrolisis"
+   ],
+   "stem": "NH₄Cl {c} M (Kb NH₃ = {kb} × 10⁻⁵) berada pada 25 °C. Berapa persen ion NH₄⁺ yang terhidrolisis (derajat hidrolisis dalam %)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.05,
+      0.5,
+      2
+     ],
+     "kb": [
+      1.0,
+      2.0,
+      1
+     ]
+    },
+    "answer": "100*sqrt(Kw/(kb/100000)/c)",
+    "steps": [
+     {
+      "text": "Kh = Kw/Kb",
+      "expr": "Kw/(kb/100000)"
+     },
+     {
+      "text": "h = √(Kh/{c})",
+      "expr": "sqrt(Kw/(kb/100000)/c)"
+     },
+     {
+      "text": "h dalam % = h × 100",
+      "expr": "100*sqrt(Kw/(kb/100000)/c)"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk kation basa lemah, Kh = Kw/Kb dan h = √(Kh/C); kalikan 100 untuk persen."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_konsep.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_konsep"
+   ],
+   "stem": "Lima campuran berikut masing-masing bervolume total 100 mL. Campuran manakah yang merupakan larutan penyangga?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "50 mL HCl 0,1 M + 50 mL NaCl 0,1 M",
+     "misconception": "Suatu asam dan garamnya selalu membentuk penyangga, padahal HCl asam kuat dan Cl⁻ tidak dapat menetralkan H⁺."
+    },
+    {
+     "text": "50 mL CH3COOH 0,1 M + 50 mL CH3COONa 0,1 M"
+    },
+    {
+     "text": "50 mL NaOH 0,1 M + 50 mL NaCl 0,1 M",
+     "misconception": "Suatu basa dan garamnya selalu membentuk penyangga, padahal NaOH basa kuat dan Na⁺ tidak dapat menetralkan OH⁻."
+    },
+    {
+     "text": "50 mL CH3COOH 0,1 M + 50 mL NaOH 0,1 M",
+     "misconception": "Asam lemah yang dicampur basa kuat selalu menjadi penyangga, padahal dengan mol sama keduanya habis dan hanya tersisa CH3COONa."
+    },
+    {
+     "text": "50 mL NaCl 0,1 M + 50 mL CH3COONa 0,1 M",
+     "misconception": "Campuran dua garam sudah cukup sebagai penyangga, padahal tidak ada asam lemah CH3COOH di dalamnya."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Penyangga memerlukan asam lemah (CH3COOH) bersama basa konjugasinya (CH3COO⁻) dalam larutan yang sama. HCl dan NaOH adalah elektrolit kuat; campuran CH3COOH + NaOH sama mol menghasilkan hanya garam; dua garam tidak memuat asam lemah."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_konsep.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_konsep"
+   ],
+   "stem": "Perhatikan pernyataan tentang komposisi larutan penyangga berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Campuran NH3 dan NH4Cl dalam jumlah sebanding merupakan penyangga basa.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_konsep",
+     "why": "NH3 adalah basa lemah dan NH4⁺ asam konjugasinya."
+    },
+    {
+     "text": "Campuran HCOOH dan HCOONa dapat membentuk larutan penyangga.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_konsep",
+     "why": "HCOOH asam lemah dan HCOO⁻ basa konjugasinya."
+    },
+    {
+     "text": "Campuran HCl dan NaCl membentuk penyangga karena NaCl adalah garam dari HCl.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.buffer_konsep",
+     "why": "HCl asam kuat dan Cl⁻ hampir tidak bersifat basa sehingga tidak ada pasangan penetral.",
+     "true_version": "Campuran HCl dan NaCl bukan penyangga karena HCl asam kuat dan Cl⁻ bukan basa konjugasi yang berarti.",
+     "misconception": "Asam dan garamnya, apa pun asamnya, selalu menjadi penyangga."
+    },
+    {
+     "text": "Penyangga terbentuk dari asam lemah dan basa kuat yang sama-sama masih utuh dalam larutan.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.buffer_konsep",
+     "why": "Asam lemah dan basa kuat saling bereaksi; komponen penyangga adalah asam lemah dan basa konjugasinya.",
+     "true_version": "Penyangga berisi asam lemah bersama basa konjugasinya (atau basa lemah bersama asam konjugasinya), bukan basa kuat.",
+     "misconception": "Penyangga adalah campuran asam lemah dan basa kuat yang masih sama-sama tersisa."
+    }
+   ],
+   "explanation": "Penyangga = pasangan asam lemah/basa konjugasi (atau basa lemah/asam konjugasi). Pasangan asam kuat dengan garamnya, atau asam lemah dengan basa kuat bebas, bukan komponen penyangga."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_konsep.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_konsep"
+   ],
+   "stem": "Campuran CH3COOH dan CH3COONa dapat menahan perubahan pH, sedangkan campuran HCl dan NaCl tidak. Alasan yang tepat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "campuran pertama mengandung ion lebih banyak sehingga ion-ion itu menyerap perubahan pH",
+     "misconception": "Banyaknya ion total menentukan daya penahan pH, bukan adanya pasangan asam-basa konjugasi."
+    },
+    {
+     "text": "CH3COONa adalah basa kuat yang menetralkan asam yang ditambahkan berapa pun jumlahnya",
+     "misconception": "CH3COONa dianggap basa kuat tak terbatas; padahal CH3COO⁻ basa lemah dan jumlahnya terbatas."
+    },
+    {
+     "text": "ion Na⁺ pada CH3COONa menetralkan asam yang ditambahkan, sedangkan Na⁺ pada NaCl tidak",
+     "misconception": "Ion Na⁺ dianggap bersifat basa; padahal Na⁺ ion penonton yang ada di kedua campuran."
+    },
+    {
+     "text": "NaCl bersifat asam yang menetralkan HCl sehingga campurannya menjadi netral",
+     "misconception": "Garam NaCl menetralkan HCl; padahal NaCl netral dan tidak bereaksi dengan HCl."
+    },
+    {
+     "text": "CH3COO⁻ adalah basa konjugasi asam lemah CH3COOH, sedangkan Cl⁻ hampir bukan basa"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Penyangga memerlukan asam lemah dan basa konjugasinya: CH3COO⁻ dapat mengikat H⁺, CH3COOH dapat melepas H⁺ untuk menetralkan OH⁻. Cl⁻ adalah basa konjugasi asam kuat sehingga tak berarti sebagai basa; Na⁺ adalah ion penonton."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.cara_kerja_buffer.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.cara_kerja_buffer"
+   ],
+   "stem": "Ke dalam penyangga CH3COOH/CH3COONa ditambahkan sedikit HCl. Reaksi yang utama menahan kenaikan [H⁺] adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH3COOH + H⁺ → CH3COOH2⁺",
+     "misconception": "Asam lemah ikut mengikat H⁺ yang ditambahkan; padahal yang mengikat H⁺ adalah basa konjugasinya."
+    },
+    {
+     "text": "CH3COO⁻ + H⁺ → CH3COOH"
+    },
+    {
+     "text": "CH3COOH + OH⁻ → CH3COO⁻ + H2O",
+     "misconception": "Reaksi penetral basa dikira juga menetralkan asam; padahal itu reaksi saat OH⁻ ditambahkan."
+    },
+    {
+     "text": "CH3COOH → CH3COO⁻ + H⁺ makin banyak",
+     "misconception": "CH3COOH terionisasi lebih banyak untuk menyerap H⁺; padahal ionisasi melepas, bukan mengikat, H⁺."
+    },
+    {
+     "text": "H⁺ + H2O → H3O⁺ sehingga air saja yang menahan",
+     "misconception": "Air pelarut yang menahan perubahan pH; padahal pembentukan H3O⁺ justru menjaga [H⁺] naik."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Basa konjugasi CH3COO⁻ mengikat H⁺ menjadi CH3COOH. Akibatnya CH3COO⁻ sedikit berkurang dan CH3COOH sedikit bertambah, tetapi [H⁺] hampir tetap."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.cara_kerja_buffer.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.cara_kerja_buffer"
+   ],
+   "stem": "Perhatikan pernyataan tentang cara kerja penyangga berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setelah sedikit HCl ditambahkan ke penyangga CH3COOH/CH3COONa, mol CH3COOH bertambah dan mol CH3COO⁻ berkurang.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.cara_kerja_buffer",
+     "why": "CH3COO⁻ + H⁺ → CH3COOH."
+    },
+    {
+     "text": "Pada penyangga CH3COOH/CH3COONa yang ditambah sedikit NaOH, OH⁻ dinetralkan oleh CH3COO⁻.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.cara_kerja_buffer",
+     "why": "OH⁻ adalah basa; yang menetralkan adalah komponen asam, yaitu CH3COOH.",
+     "true_version": "OH⁻ dinetralkan oleh CH3COOH: CH3COOH + OH⁻ → CH3COO⁻ + H2O.",
+     "misconception": "Basa konjugasi CH3COO⁻ menetralkan OH⁻ yang ditambahkan."
+    },
+    {
+     "text": "Pada penyangga NH3/NH4Cl, ion NH4⁺ menetralkan sedikit OH⁻ yang ditambahkan: NH4⁺ + OH⁻ → NH3 + H2O.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.cara_kerja_buffer",
+     "why": "NH4⁺ adalah asam konjugasi yang melepas H⁺ kepada OH⁻."
+    },
+    {
+     "text": "Penyangga menahan pH benar-benar tidak berubah berapa pun jumlah asam kuat yang ditambahkan.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.cara_kerja_buffer",
+     "why": "Daya penyangga terbatas; bila asam melebihi basa konjugasi, komponen penetral habis.",
+     "true_version": "Penyangga hanya menjaga pH hampir tetap untuk penambahan sedikit asam atau basa; bila melebihi komponen penetral, pH berubah tajam.",
+     "misconception": "Penyangga menjaga pH tetap tanpa batas jumlah asam yang ditambahkan."
+    }
+   ],
+   "explanation": "Komponen asam penyangga menetralkan basa yang ditambahkan, komponen basa menetralkan asam. Kemampuannya terbatas pada jumlah komponen tersebut."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.cara_kerja_buffer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.cara_kerja_buffer"
+   ],
+   "stem": "Pada penyangga asam lemah, pH berubah hanya sedikit setelah penambahan sedikit asam kuat karena …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam kuat yang ditambahkan tidak terionisasi dalam larutan penyangga",
+     "misconception": "Asam kuat tidak terionisasi dalam penyangga; padahal asam kuat tetap terionisasi penuh lalu H⁺ nya diikat A⁻."
+    },
+    {
+     "text": "seluruh H⁺ yang ditambahkan diserap oleh air pelarut sehingga [H⁺] tidak berubah",
+     "misconception": "Air pelarut menyerap H⁺ tambahan; padahal yang menahan adalah basa konjugasi, bukan air."
+    },
+    {
+     "text": "rasio [A⁻]/[HA] hanya berubah sedikit sehingga [H⁺] hampir tetap"
+    },
+    {
+     "text": "pH hanya ditentukan oleh volume larutan, bukan oleh komposisi komponennya",
+     "misconception": "Volume menentukan pH penyangga; padahal pH ditentukan oleh pKa dan rasio komponen."
+    },
+    {
+     "text": "basa konjugasi bereaksi dengan H⁺ membentuk garam netral sehingga pH menjadi 7",
+     "misconception": "Reaksi dengan H⁺ menghasilkan garam netral; padahal hasilnya adalah asam lemah HA dan pH tidak menjadi 7."
+    }
+   ],
+   "answer": "C",
+   "explanation": "pH = pKa + log([A⁻]/[HA]). Sedikit H⁺ mengubah A⁻ menjadi HA sehingga rasio bergeser sedikit; karena pH bergantung pada logaritma rasio, perubahannya kecil."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.henderson_hasselbalch.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.henderson_hasselbalch"
+   ],
+   "stem": "Sebanyak 100 mL CH3COOH {a} M dicampur dengan 100 mL CH3COONa {b} M (Ka CH3COOH = 1,8 × 10⁻⁵). Hitung pH campuran tersebut.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.1,
+      0.4,
+      2
+     ],
+     "b": [
+      0.1,
+      0.4,
+      2
+     ]
+    },
+    "answer": "-log(1.8/100000)+log(b/a)",
+    "steps": [
+     {
+      "text": "pKa = −log(1,8 × 10⁻⁵)",
+      "expr": "-log(1.8/100000)"
+     },
+     {
+      "text": "[A⁻]/[HA] = {b} / {a} (volume sama, rasio mol = rasio konsentrasi)",
+      "expr": "b/a"
+     },
+     {
+      "text": "pH = pKa + log([A⁻]/[HA])",
+      "expr": "-log(1.8/100000)+log(b/a)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.005
+   },
+   "explanation": "Campuran asam lemah dan garamnya adalah penyangga. Pakai pH = pKa + log([CH3COO⁻]/[CH3COOH]); volume kedua larutan sama sehingga konsentrasi awal langsung dapat dibandingkan."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.henderson_hasselbalch.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.henderson_hasselbalch"
+   ],
+   "stem": "Suatu penyangga mengandung CH3COOH dan CH3COO⁻ dengan [CH3COO⁻] : [CH3COOH] = 10 : 1. Jika pKa = 4,74, pH penyangga adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3,74",
+     "misconception": "Rasio dibalik menjadi [HA]/[A⁻] sehingga log 0,1 = −1 dikurangkan dari pKa."
+    },
+    {
+     "text": "4,74",
+     "misconception": "pH selalu sama dengan pKa untuk penyangga, apa pun rasio komponennya."
+    },
+    {
+     "text": "5,74"
+    },
+    {
+     "text": "14,74",
+     "misconception": "Rasio 10 langsung ditambahkan ke pKa tanpa mengambil logaritma."
+    },
+    {
+     "text": "7,04",
+     "misconception": "Memakai logaritma natural: ln 10 = 2,30 ditambahkan ke pKa."
+    }
+   ],
+   "answer": "C",
+   "explanation": "pH = pKa + log([A⁻]/[HA]) = 4,74 + log 10 = 4,74 + 1 = 5,74."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.henderson_hasselbalch.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.henderson_hasselbalch"
+   ],
+   "stem": "Perhatikan pernyataan tentang persamaan Henderson-Hasselbalch untuk penyangga asam lemah HA/A⁻.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penyangga dengan [HA] lebih besar daripada [A⁻] memiliki pH di atas pKa.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.henderson_hasselbalch",
+     "why": "Bila [HA] > [A⁻], rasio < 1 sehingga log bernilai negatif.",
+     "true_version": "Penyangga dengan [HA] lebih besar daripada [A⁻] memiliki pH di bawah pKa.",
+     "misconception": "Komponen yang lebih banyak menaikkan pH di atas pKa."
+    },
+    {
+     "text": "Harga pKa dihitung dengan pKa = log Ka.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.henderson_hasselbalch",
+     "why": "Seperti pH, pKa memakai tanda minus: pKa = −log Ka.",
+     "true_version": "pKa = −log Ka.",
+     "misconception": "pKa = log Ka, tanpa tanda minus."
+    },
+    {
+     "text": "Bila [A⁻] = [HA], pH penyangga sama dengan pKa asam lemahnya.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.henderson_hasselbalch",
+     "why": "log 1 = 0."
+    },
+    {
+     "text": "Bila kedua komponen berada dalam volume larutan yang sama, rasio [A⁻]/[HA] sama dengan rasio mol A⁻ terhadap mol HA.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.henderson_hasselbalch",
+     "why": "Volume yang sama saling meniadakan dalam pembagian konsentrasi."
+    }
+   ],
+   "explanation": "pH = pKa + log([A⁻]/[HA]): basa konjugasi lebih banyak berarti pH di atas pKa; asam lemah lebih banyak berarti di bawah pKa; sama banyak berarti pH = pKa."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_buffer_basa.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_buffer_basa"
+   ],
+   "stem": "Sebanyak 100 mL NH3 {a} M dicampur dengan 100 mL NH4Cl {b} M (Kb NH3 = 1,8 × 10⁻⁵). Hitung pH campuran tersebut.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.1,
+      0.5,
+      2
+     ],
+     "b": [
+      0.1,
+      0.5,
+      2
+     ]
+    },
+    "answer": "14-(-log(1.8/100000)+log(b/a))",
+    "steps": [
+     {
+      "text": "pKb = −log(1,8 × 10⁻⁵)",
+      "expr": "-log(1.8/100000)"
+     },
+     {
+      "text": "[NH4⁺]/[NH3] = {b} / {a}",
+      "expr": "b/a"
+     },
+     {
+      "text": "pOH = pKb + log([NH4⁺]/[NH3])",
+      "expr": "-log(1.8/100000)+log(b/a)"
+     },
+     {
+      "text": "pH = 14 − pOH",
+      "expr": "14-(-log(1.8/100000)+log(b/a))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.005
+   },
+   "explanation": "Campuran NH3 dan NH4Cl adalah penyangga basa. Hitung pOH = pKb + log([NH4⁺]/[NH3]), lalu pH = 14 − pOH."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_buffer_basa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_buffer_basa"
+   ],
+   "stem": "Suatu penyangga mengandung NH3 0,5 M dan NH4⁺ 0,05 M. Jika pKb NH3 = 4,74, pH penyangga adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3,74",
+     "misconception": "pOH hasil hitung dilaporkan sebagai pH tanpa mengurangkan dari 14."
+    },
+    {
+     "text": "9,26",
+     "misconception": "Rasio diabaikan: pOH dianggap sama dengan pKb sehingga pH = 14 − 4,74."
+    },
+    {
+     "text": "8,26",
+     "misconception": "Rasio dibalik menjadi [NH3]/[NH4⁺] sehingga pOH menjadi 5,74 dan pH 8,26."
+    },
+    {
+     "text": "10,26"
+    },
+    {
+     "text": "5,74",
+     "misconception": "Rasio dibalik menjadi [NH3]/[NH4⁺] dan pOH 5,74 dilaporkan sebagai pH."
+    }
+   ],
+   "answer": "D",
+   "explanation": "pOH = pKb + log([NH4⁺]/[NH3]) = 4,74 + log 0,1 = 3,74; pH = 14 − 3,74 = 10,26."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.ph_buffer_basa.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.ph_buffer_basa"
+   ],
+   "stem": "Perhatikan pernyataan tentang penyangga basa NH3/NH4Cl dengan rumus pOH = pKb + log([NH4⁺]/[NH3]).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila [NH3] = [NH4⁺], pOH larutan sama dengan pKb.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.ph_buffer_basa",
+     "why": "log 1 = 0."
+    },
+    {
+     "text": "Dalam rumus, [NH4⁺] sebagian besar berasal dari ionisasi NH3 dalam air.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.ph_buffer_basa",
+     "why": "Ionisasi NH3 sangat sedikit; NH4⁺ terutama berasal dari garam NH4Cl yang larut.",
+     "true_version": "[NH4⁺] dalam rumus terutama berasal dari NH4Cl yang dilarutkan, bukan dari ionisasi NH3.",
+     "misconception": "NH4⁺ pada penyangga berasal dari ionisasi NH3 sendiri."
+    },
+    {
+     "text": "Bila [NH3] lebih besar daripada [NH4⁺], pH penyangga lebih rendah daripada 14 − pKb.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.ph_buffer_basa",
+     "why": "NH3 lebih banyak membuat rasio < 1, pOH di bawah pKb, sehingga pH di atas 14 − pKb.",
+     "true_version": "Bila [NH3] lebih besar daripada [NH4⁺], pH penyangga lebih tinggi daripada 14 − pKb.",
+     "misconception": "Basa lebih banyak membuat larutan kurang basa (pH lebih rendah)."
+    },
+    {
+     "text": "Ion Cl⁻ dari NH4Cl ikut dihitung dalam rumus pOH penyangga.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.ph_buffer_basa",
+     "why": "Cl⁻ adalah ion penonton yang tidak terlibat dalam kesetimbangan NH3/NH4⁺.",
+     "true_version": "Ion Cl⁻ tidak masuk rumus; hanya NH3 dan NH4⁺ yang menentukan pOH.",
+     "misconception": "Semua ion dari garam ikut dalam rumus pOH."
+    }
+   ],
+   "explanation": "Pada penyangga basa, garam (NH4⁺) di pembilang dan basa (NH3) di penyebut. Lebih banyak NH3 berarti pOH lebih kecil, pH lebih besar; Cl⁻ tidak berperan."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_dari_reaksi.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_dari_reaksi"
+   ],
+   "stem": "Sebanyak {V} mL CH3COOH 0,20 M dicampur dengan 50 mL NaOH 0,10 M (Ka CH3COOH = 1,8 × 10⁻⁵). Hitung pH campuran setelah bereaksi.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      60,
+      200,
+      0
+     ]
+    },
+    "answer": "-log(1.8/100000)+log(5/(V*0.2-5))",
+    "steps": [
+     {
+      "text": "n CH3COOH awal = {V} × 0,20 (mmol)",
+      "expr": "V*0.2"
+     },
+     {
+      "text": "n NaOH = 50 × 0,10 = 5 mmol; NaOH habis, CH3COO⁻ terbentuk = 5 mmol",
+      "expr": "50*0.1"
+     },
+     {
+      "text": "n CH3COOH sisa = n awal − 5 (mmol)",
+      "expr": "V*0.2-5"
+     },
+     {
+      "text": "pH = pKa + log(5 / sisa CH3COOH), pKa = −log(1,8 × 10⁻⁵)",
+      "expr": "-log(1.8/100000)+log(5/(V*0.2-5))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.005
+   },
+   "explanation": "NaOH habis bereaksi: CH3COOH + OH⁻ → CH3COO⁻ + H2O. Sisa CH3COOH dan CH3COO⁻ yang terbentuk menjadi penyangga; pakai mol karena volume akhir sama untuk keduanya."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_dari_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_dari_reaksi"
+   ],
+   "stem": "Sebanyak 100 mL NH3 0,1 M dicampur dengan 40 mL HCl 0,1 M. Jika pKb NH3 = 4,74, pH campuran adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "9,44"
+    },
+    {
+     "text": "9,08",
+     "misconception": "Rasio dibalik: NH3 sisa dijadikan pembilang dan NH4⁺ penyebut dalam pOH, sehingga pOH 4,92."
+    },
+    {
+     "text": "9,26",
+     "misconception": "Reaksi diabaikan dan pOH disamakan dengan pKb sehingga pH = 14 − 4,74."
+    },
+    {
+     "text": "4,56",
+     "misconception": "pOH hasil hitung dilaporkan sebagai pH tanpa dikurangkan dari 14."
+    },
+    {
+     "text": "9,66",
+     "misconception": "Mol NH3 tidak dikurangi oleh HCl: dipakai NH3 10 mmol dan NH4⁺ 4 mmol."
+    }
+   ],
+   "answer": "A",
+   "explanation": "NH3 10 mmol + H⁺ 4 mmol → NH4⁺ 4 mmol, sisa NH3 6 mmol. pOH = 4,74 + log(4/6) = 4,56; pH = 14 − 4,56 = 9,44."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_dari_reaksi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_dari_reaksi"
+   ],
+   "stem": "Campuran manakah yang menghasilkan larutan penyangga setelah bereaksi sempurna?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "50 mL CH3COOH 0,1 M + 50 mL NaOH 0,1 M",
+     "misconception": "Reaksi yang menghasilkan garam selalu memberi penyangga; padahal dengan mol sama CH3COOH habis dan sisanya hanya CH3COONa."
+    },
+    {
+     "text": "40 mL CH3COOH 0,1 M + 60 mL NaOH 0,1 M",
+     "misconception": "Basa kuat berlebih tetap memberi penyangga; padahal CH3COOH habis dan sisa NaOH membuat larutan basa kuat."
+    },
+    {
+     "text": "60 mL CH3COOH 0,1 M + 40 mL NaOH 0,1 M"
+    },
+    {
+     "text": "50 mL HCl 0,1 M + 50 mL NaOH 0,1 M",
+     "misconception": "Reaksi asam dan basa dengan mol sama membentuk penyangga; padahal hasilnya hanya NaCl dan air."
+    },
+    {
+     "text": "60 mL HCl 0,1 M + 40 mL CH3COONa 0,1 M",
+     "misconception": "Asam kuat dan garam asetat selalu menjadi penyangga; padahal CH3COO⁻ habis dan HCl berlebih."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Penyangga terbentuk bila asam lemah tersisa bersama basa konjugasinya: 6 mmol CH3COOH + 4 mmol OH⁻ → sisa 2 mmol CH3COOH dan 4 mmol CH3COO⁻. Pilihan lain tidak menyisakan pasangan asam lemah/basa konjugasi."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_tambah_asam_basa.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_tambah_asam_basa"
+   ],
+   "stem": "Sebanyak 100 mL penyangga mengandung 20 mmol CH3COOH dan 20 mmol CH3COONa (Ka CH3COOH = 1,8 × 10⁻⁵). Ke dalamnya ditambahkan {b} mmol HCl (volume dianggap tetap). Hitung pH akhir.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "b": [
+      1,
+      10,
+      1
+     ]
+    },
+    "answer": "-log(1.8/100000)+log((20-b)/(20+b))",
+    "steps": [
+     {
+      "text": "CH3COO⁻ + H⁺ → CH3COOH: mol CH3COO⁻ = 20 − {b}",
+      "expr": "20-b"
+     },
+     {
+      "text": "mol CH3COOH = 20 + {b}",
+      "expr": "20+b"
+     },
+     {
+      "text": "pH = pKa + log(mol CH3COO⁻ / mol CH3COOH), pKa = −log(1,8 × 10⁻⁵)",
+      "expr": "-log(1.8/100000)+log((20-b)/(20+b))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.005
+   },
+   "explanation": "HCl mengubah CH3COO⁻ menjadi CH3COOH. Hitung mol baru, lalu pakai persamaan Henderson-Hasselbalch dengan rasio mol."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_tambah_asam_basa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_tambah_asam_basa"
+   ],
+   "stem": "Sebanyak 100 mL penyangga berisi 10 mmol CH3COOH dan 10 mmol CH3COONa (pKa = 4,74). Ke dalamnya ditambahkan 2 mmol NaOH padat (volume dianggap tetap). pH akhir adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4,56",
+     "misconception": "NaOH dianggap menambah asam: CH3COO⁻ dikurangi 2 dan CH3COOH ditambah 2, sehingga rasio 8/12."
+    },
+    {
+     "text": "4,74",
+     "misconception": "Penyangga dianggap tidak berubah pH sama sekali setelah penambahan basa."
+    },
+    {
+     "text": "12,30",
+     "misconception": "Penyangga diabaikan: pH dihitung dari [OH⁻] = 2 mmol / 100 mL seolah-olah larutan hanya berisi NaOH."
+    },
+    {
+     "text": "4,82",
+     "misconception": "Hanya CH3COO⁻ yang ditambah (12 mmol), sedangkan CH3COOH lupa dikurangi 2 mmol (tetap 10)."
+    },
+    {
+     "text": "4,92"
+    }
+   ],
+   "answer": "E",
+   "explanation": "CH3COOH + OH⁻ → CH3COO⁻ + H2O: CH3COOH = 10 − 2 = 8 mmol dan CH3COO⁻ = 10 + 2 = 12 mmol. pH = 4,74 + log(12/8) = 4,74 + 0,18 = 4,92."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_tambah_asam_basa.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_tambah_asam_basa"
+   ],
+   "stem": "Perhatikan pernyataan tentang penambahan asam atau basa kuat ke penyangga CH3COOH/CH3COONa.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "pH penyangga setelah penambahan HCl dihitung dari konsentrasi H⁺ yang ditambahkan saja.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.buffer_tambah_asam_basa",
+     "why": "Sebagian besar H⁺ diikat CH3COO⁻; pH dihitung dari rasio mol baru lewat persamaan Henderson-Hasselbalch.",
+     "true_version": "pH setelah penambahan HCl dihitung dengan memperbarui mol CH3COO⁻ dan CH3COOH, lalu memakai Henderson-Hasselbalch.",
+     "misconception": "Penyangga diabaikan dan pH dihitung dari H⁺ yang ditambahkan."
+    },
+    {
+     "text": "Bila HCl yang ditambahkan melebihi mol CH3COO⁻, komponen basa konjugasi habis dan penyangga tidak lagi bekerja.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_tambah_asam_basa",
+     "why": "Tanpa CH3COO⁻ tidak ada penetral untuk H⁺."
+    },
+    {
+     "text": "Penambahan sedikit HCl menurunkan pH penyangga, tetapi penurunannya jauh lebih kecil daripada penurunan pH air murni dengan jumlah HCl yang sama.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_tambah_asam_basa",
+     "why": "H⁺ diikat CH3COO⁻ sehingga rasio hanya bergeser sedikit."
+    },
+    {
+     "text": "Penambahan NaOH ke penyangga ini menambah mol CH3COOH.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.buffer_tambah_asam_basa",
+     "why": "OH⁻ bereaksi dengan CH3COOH sehingga CH3COOH berkurang dan CH3COO⁻ bertambah.",
+     "true_version": "Penambahan NaOH mengurangi mol CH3COOH dan menambah mol CH3COO⁻.",
+     "misconception": "Basa yang ditambahkan justru menambah komponen asam."
+    }
+   ],
+   "explanation": "Tambah asam: basa konjugasi berkurang, asam lemah bertambah. Tambah basa: kebalikannya. Setelah itu pH dihitung dari rasio mol baru."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.membuat_buffer.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.membuat_buffer"
+   ],
+   "stem": "Berapa gram CH3COONa (Mr = 82) yang harus dilarutkan ke dalam {V} mL larutan CH3COOH 0,10 M agar diperoleh penyangga dengan pH = {ph}? (Ka CH3COOH = 1,8 × 10⁻⁵; perubahan volume diabaikan.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      100,
+      500,
+      0
+     ],
+     "ph": [
+      5.0,
+      5.5,
+      2
+     ]
+    },
+    "answer": "0.1*V/1000*10**(ph+log(1.8/100000))*82",
+    "steps": [
+     {
+      "text": "pKa = −log(1,8 × 10⁻⁵)",
+      "expr": "-log(1.8/100000)"
+     },
+     {
+      "text": "[CH3COO⁻]/[CH3COOH] = 10^(pH − pKa) dengan pH = {ph}",
+      "expr": "10**(ph+log(1.8/100000))"
+     },
+     {
+      "text": "n CH3COOH = 0,10 × {V}/1000",
+      "expr": "0.1*V/1000"
+     },
+     {
+      "text": "n CH3COONa = rasio × n CH3COOH",
+      "expr": "0.1*V/1000*10**(ph+log(1.8/100000))"
+     },
+     {
+      "text": "massa = n × 82",
+      "expr": "0.1*V/1000*10**(ph+log(1.8/100000))*82"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.03
+   },
+   "explanation": "Rasio basa/asam = 10^(pH − pKa); mol asam dari molaritas × volume; massa garam = mol garam × Mr."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.membuat_buffer.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.membuat_buffer"
+   ],
+   "stem": "Penyangga format dibuat dari {V} mL HCOOH 0,20 M. Berapa mL larutan HCOONa 0,20 M yang harus ditambahkan agar pH campuran = {ph}? (Ka HCOOH = 1,8 × 10⁻⁴.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      50,
+      200,
+      0
+     ],
+     "ph": [
+      3.5,
+      4.0,
+      2
+     ]
+    },
+    "answer": "V*10**(ph+log(1.8/10000))",
+    "steps": [
+     {
+      "text": "pKa = −log(1,8 × 10⁻⁴)",
+      "expr": "-log(1.8/10000)"
+     },
+     {
+      "text": "[HCOO⁻]/[HCOOH] = 10^(pH − pKa) dengan pH = {ph}",
+      "expr": "10**(ph+log(1.8/10000))"
+     },
+     {
+      "text": "Molaritas sama, maka rasio mol = rasio volume: V garam = rasio × {V} mL",
+      "expr": "V*10**(ph+log(1.8/10000))"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.03
+   },
+   "explanation": "Karena kedua larutan 0,20 M, rasio mol sama dengan rasio volume, sehingga V garam = V asam × 10^(pH − pKa)."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.membuat_buffer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.membuat_buffer"
+   ],
+   "stem": "Penyangga pH 5,00 dibuat dari CH3COOH (pKa = 4,74) dan CH3COONa. Campuran mol manakah yang tepat?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,10 mol CH3COOH dan 0,10 mol CH3COONa",
+     "misconception": "Mengira pH 5,00 yang dekat pKa dicapai dengan mol sama; mol sama hanya memberi pH = pKa = 4,74."
+    },
+    {
+     "text": "0,10 mol CH3COOH dan 0,18 mol CH3COONa"
+    },
+    {
+     "text": "0,10 mol CH3COOH dan 0,026 mol CH3COONa",
+     "misconception": "Menyamakan rasio basa/asam dengan selisih pH − pKa = 0,26 tanpa antilog; pH sebenarnya 4,74 + log 0,26 = 4,15."
+    },
+    {
+     "text": "0,18 mol CH3COOH dan 0,10 mol CH3COONa",
+     "misconception": "Membalik rasio (asam/basa, bukan basa/asam); pH sebenarnya 4,74 − 0,26 = 4,48."
+    },
+    {
+     "text": "0,10 mol CH3COOH dan 1,0 mol CH3COONa",
+     "misconception": "Membulatkan pKa 4,74 menjadi 4 sehingga selisih dianggap 1 dan rasio 10 : 1; pH sebenarnya 5,74."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Rasio = 10^(5,00 − 4,74) = 10^0,26 ≈ 1,8, jadi mol CH3COONa ≈ 1,8 × mol CH3COOH = 0,18 mol untuk 0,10 mol asam."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.membuat_buffer.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.membuat_buffer"
+   ],
+   "stem": "CH3COOH memiliki pKa = 4,74. Tentukan benar atau salah pernyataan tentang pembuatan penyangga asetat berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Untuk menaikkan pH penyangga dari 4,74 menjadi 5,74, rasio mol CH3COONa/CH3COOH cukup digandakan.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.membuat_buffer",
+     "why": "Naik 1 satuan pH berarti rasio berubah 10 kali (log 10 = 1), bukan 2 kali.",
+     "true_version": "Untuk menaikkan pH penyangga dari 4,74 menjadi 5,74, rasio mol CH3COONa/CH3COOH harus dikalikan 10.",
+     "misconception": "Mengira kenaikan 1 satuan pH hanya memerlukan rasio dua kali lipat; padahal hubungannya logaritmik."
+    },
+    {
+     "text": "Campuran 1,0 mol CH3COOH dan 0,10 mol CH3COONa memiliki pH 5,74.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.membuat_buffer",
+     "why": "Asam lebih banyak 10 kali dari garam: pH = 4,74 + log 0,1 = 3,74.",
+     "true_version": "Campuran 1,0 mol CH3COOH dan 0,10 mol CH3COONa memiliki pH 3,74.",
+     "misconception": "Menukar posisi asam dan basa konjugat dalam rasio log([A⁻]/[HA])."
+    },
+    {
+     "text": "Jika CH3COOH 0,10 M dan CH3COONa 0,10 M dicampur dengan volume berbeda, rasio mol sama dengan rasio volume kedua larutan.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.membuat_buffer",
+     "why": "Mol = M × V; dengan M sama, mol berbanding lurus dengan volume."
+    },
+    {
+     "text": "Penyangga asetat dengan pH = 4,74 dibuat dari mol CH3COOH dan CH3COONa yang sama banyak.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.membuat_buffer",
+     "why": "pH = pKa + log 1, sehingga pH = pKa."
+    }
+   ],
+   "explanation": "Kunci: pH = pKa + log(n basa/n asam). Rasio 1 memberi pH = pKa, setiap faktor 10 pada rasio menggeser pH 1 satuan, dan asam yang lebih banyak menurunkan pH."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_poliprotik.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_poliprotik"
+   ],
+   "stem": "Penyangga fosfat dibuat dengan melarutkan Na2HPO4 (Mr = 142) ke dalam {V} mL larutan NaH2PO4 0,10 M. Berapa gram Na2HPO4 agar pH = {ph}? (Ka1, Ka2, Ka3 H3PO4 = 7,5 × 10⁻³; 6,2 × 10⁻⁸; 4,8 × 10⁻¹³; perubahan volume diabaikan.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      100,
+      250,
+      0
+     ],
+     "ph": [
+      6.9,
+      7.5,
+      1
+     ]
+    },
+    "answer": "0.1*V/1000*10**(ph+log(6.2/100000000))*142",
+    "steps": [
+     {
+      "text": "Pasangan H2PO4⁻/HPO4²⁻ memakai Ka2: pKa2 = −log(6,2 × 10⁻⁸)",
+      "expr": "-log(6.2/100000000)"
+     },
+     {
+      "text": "[HPO4²⁻]/[H2PO4⁻] = 10^(pH − pKa2) dengan pH = {ph}",
+      "expr": "10**(ph+log(6.2/100000000))"
+     },
+     {
+      "text": "n H2PO4⁻ = 0,10 × {V}/1000",
+      "expr": "0.1*V/1000"
+     },
+     {
+      "text": "n HPO4²⁻ = rasio × n H2PO4⁻",
+      "expr": "0.1*V/1000*10**(ph+log(6.2/100000000))"
+     },
+     {
+      "text": "massa Na2HPO4 = n × 142",
+      "expr": "0.1*V/1000*10**(ph+log(6.2/100000000))*142"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.03
+   },
+   "explanation": "Pasangan H2PO4⁻/HPO4²⁻ memakai Ka2 (bukan Ka1 atau Ka3); rasio basa/asam = 10^(pH − pKa2)."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_poliprotik.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_poliprotik"
+   ],
+   "stem": "Penyangga karbonat dibuat dari {V} mL larutan Na2CO3 0,10 M. Berapa gram NaHCO3 (Mr = 84) yang harus ditambahkan agar pH = {ph}? (Ka1 dan Ka2 H2CO3 = 4,5 × 10⁻⁷ dan 4,7 × 10⁻¹¹; perubahan volume diabaikan.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      100,
+      500,
+      0
+     ],
+     "ph": [
+      9.8,
+      10.6,
+      1
+     ]
+    },
+    "answer": "0.1*V/1000/10**(ph+log(4.7/100000000000))*84",
+    "steps": [
+     {
+      "text": "Pasangan HCO3⁻/CO3²⁻ memakai Ka2: pKa2 = −log(4,7 × 10⁻¹¹)",
+      "expr": "-log(4.7/100000000000)"
+     },
+     {
+      "text": "[CO3²⁻]/[HCO3⁻] = 10^(pH − pKa2) dengan pH = {ph}",
+      "expr": "10**(ph+log(4.7/100000000000))"
+     },
+     {
+      "text": "n CO3²⁻ = 0,10 × {V}/1000",
+      "expr": "0.1*V/1000"
+     },
+     {
+      "text": "n HCO3⁻ = n CO3²⁻ ÷ rasio",
+      "expr": "0.1*V/1000/10**(ph+log(4.7/100000000000))"
+     },
+     {
+      "text": "massa NaHCO3 = n × 84",
+      "expr": "0.1*V/1000/10**(ph+log(4.7/100000000000))*84"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.03
+   },
+   "explanation": "HCO3⁻ adalah asam dan CO3²⁻ basa konjugatnya, jadi dipakai Ka2. n HCO3⁻ = n CO3²⁻ ÷ 10^(pH − pKa2)."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_poliprotik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_poliprotik"
+   ],
+   "stem": "Penyangga dengan pH sekitar 7,2 akan dibuat dari asam fosfat (pKa1 = 2,12; pKa2 = 7,21; pKa3 = 12,32). Pasangan manakah yang tepat?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H3PO4/H2PO4⁻, karena H3PO4 adalah asam yang paling kuat dalam sistem ini",
+     "misconception": "Memakai Ka1 untuk semua penyangga fosfat dan memilih asam terkuat; pKa1 = 2,12 menghasilkan pH sekitar 2."
+    },
+    {
+     "text": "HPO4²⁻/PO4³⁻, karena pasangan ini memiliki basa konjugat yang paling kuat",
+     "misconception": "Memilih pasangan berdasar basa terkuat; pKa3 = 12,32 menghasilkan pH sekitar 12."
+    },
+    {
+     "text": "H2PO4⁻/HPO4²⁻, karena pKa2 pasangan ini paling dekat dengan 7,2"
+    },
+    {
+     "text": "H3PO4/HPO4²⁻, karena kedua spesies ini berada di kedua sisi pH 7,2",
+     "misconception": "Menganggap dua spesies fosfat mana pun membentuk pasangan; keduanya tidak berbeda satu H sehingga bukan pasangan konjugat."
+    },
+    {
+     "text": "H2PO4⁻/PO4³⁻, karena rata-rata pKa-nya mendekati 7,2",
+     "misconception": "Mengambil pasangan tidak berurutan dan merata-ratakan pKa; keduanya tidak berbeda satu H sehingga bukan pasangan konjugat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pasangan asam-basa konjugat harus berbeda satu H⁺. H2PO4⁻/HPO4²⁻ memakai Ka2 (pKa2 = 7,21), paling dekat dengan pH 7,2."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_poliprotik.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_poliprotik"
+   ],
+   "stem": "Penyangga karbonat dibuat dari Na2CO3 dan NaHCO3 pada pH 10,00. Berapa perbandingan [CO3²⁻]/[HCO3⁻]? (Ka1 = 4,5 × 10⁻⁷; Ka2 = 4,7 × 10⁻¹¹.)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,47"
+    },
+    {
+     "text": "2,1",
+     "misconception": "Membalik rasio menjadi [HCO3⁻]/[CO3²⁻] = 1/0,47."
+    },
+    {
+     "text": "4,5 × 10³",
+     "misconception": "Memakai Ka1 untuk pasangan HCO3⁻/CO3²⁻: rasio = Ka1/[H⁺] = 4,5 × 10⁻⁷/10⁻¹⁰."
+    },
+    {
+     "text": "0,33",
+     "misconception": "Memakai selisih |pH − pKa2| = 0,33 langsung sebagai rasio tanpa antilog."
+    },
+    {
+     "text": "1,0",
+     "misconception": "Mengira pH 10,00 sudah sama dengan pKa2 (dibulatkan 10), sehingga kedua komponen sama banyak."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pasangan HCO3⁻/CO3²⁻ memakai Ka2: pKa2 = 10,33. Rasio = 10^(10,00 − 10,33) = 10^(−0,33) ≈ 0,47."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_poliprotik.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_poliprotik"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang pemilihan Ka untuk penyangga dari asam poliprotik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pasangan HCO3⁻/CO3²⁻ dihitung dengan Ka1 asam karbonat.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.buffer_poliprotik",
+     "why": "Asam dalam pasangan ini adalah HCO3⁻, dan pelepasan H⁺ keduanya dinyatakan oleh Ka2.",
+     "true_version": "Pasangan HCO3⁻/CO3²⁻ dihitung dengan Ka2 asam karbonat.",
+     "misconception": "Mengira Ka1 selalu dipakai untuk setiap penyangga dari asam poliprotik."
+    },
+    {
+     "text": "Pasangan HPO4²⁻/PO4³⁻ dihitung dengan Ka3 asam fosfat.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_poliprotik",
+     "why": "HPO4²⁻ melepas H⁺ ketiga menjadi PO4³⁻."
+    },
+    {
+     "text": "Pasangan H2CO3/HCO3⁻ dihitung dengan Ka1 asam karbonat.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_poliprotik",
+     "why": "H2CO3 adalah asam dan HCO3⁻ basa konjugatnya; yang melepas H⁺ pertama adalah Ka1."
+    },
+    {
+     "text": "Pasangan H2PO4⁻/HPO4²⁻ dihitung dengan Ka2 asam fosfat.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_poliprotik",
+     "why": "H2PO4⁻ melepas H⁺ menjadi HPO4²⁻, itulah tahap kedua ionisasi H3PO4."
+    }
+   ],
+   "explanation": "Ka yang dipakai adalah Ka dari anggota pasangan yang berperan sebagai asam, bukan selalu Ka1."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer"
+   ],
+   "stem": "Manakah penyangga asetat berikut (semuanya 1 L) yang memiliki kapasitas terbesar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,05 mol CH3COOH dan 0,05 mol CH3COONa",
+     "misconception": "Mengira rasio 1 : 1 saja sudah menjamin kapasitas terbesar; konsentrasi total yang kecil membuat kapasitas rendah."
+    },
+    {
+     "text": "0,45 mol CH3COOH dan 0,05 mol CH3COONa",
+     "misconception": "Mengira komponen asam lemah yang banyak sudah cukup karena jumlah totalnya besar; rasio jauh dari 1 menurunkan kapasitas."
+    },
+    {
+     "text": "0,50 mol CH3COOH tanpa CH3COONa",
+     "misconception": "Mengira larutan asam lemah yang pekat bisa menahan basa dan asam; tanpa basa konjugat tidak ada yang menahan asam, jadi bukan penyangga."
+    },
+    {
+     "text": "0,25 mol CH3COOH dan 0,25 mol CH3COONa"
+    },
+    {
+     "text": "0,05 mol CH3COOH dan 0,45 mol CH3COONa",
+     "misconception": "Mengira basa konjugat yang banyak membuat pH paling stabil; rasio jauh dari 1 menurunkan kapasitas terhadap basa."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kapasitas terbesar bila [HA] = [A⁻] dan jumlah total besar. Hanya 0,25 mol + 0,25 mol yang memenuhi keduanya dengan total 0,50 mol."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang kapasitas penyangga asam lemah HA/A⁻ berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kapasitas penyangga hanya ditentukan oleh rasio [A⁻]/[HA], bukan oleh konsentrasi totalnya.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer",
+     "why": "Rasio menentukan pH, sedangkan banyaknya asam/basa yang dapat ditahan juga bergantung pada jumlah HA dan A⁻.",
+     "true_version": "Kapasitas penyangga ditentukan oleh rasio [A⁻]/[HA] dan juga oleh konsentrasi totalnya.",
+     "misconception": "Mengira karena rumus pH hanya memuat rasio, kapasitas juga hanya bergantung pada rasio."
+    },
+    {
+     "text": "Kapasitas penyangga terbesar bila pH larutan sama dengan pKa asam lemahnya.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer",
+     "why": "Pada pH = pKa, [HA] = [A⁻], sehingga penyangga dapat menahan penambahan asam maupun basa."
+    },
+    {
+     "text": "Setelah semua asam lemah dalam penyangga habis bereaksi dengan basa kuat yang ditambahkan, pH hanya naik sedikit.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer",
+     "why": "Setelah HA habis, kelebihan basa kuat bebas dan pH melonjak tajam; kapasitas sudah terlampaui.",
+     "true_version": "Setelah semua asam lemah dalam penyangga habis bereaksi dengan basa kuat yang ditambahkan, pH naik tajam.",
+     "misconception": "Mengira penyangga menahan pH tanpa batas berapa pun basa kuat yang ditambahkan."
+    },
+    {
+     "text": "Penyangga dengan pKa 4,74 efektif kira-kira pada pH 3,74 hingga 5,74.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer",
+     "why": "Rasio [A⁻]/[HA] antara 1/10 dan 10 setara pH = pKa ± 1."
+    }
+   ],
+   "explanation": "Kapasitas bergantung pada rasio (terbesar bila 1 : 1) dan pada konsentrasi total, serta punya batas."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer"
+   ],
+   "stem": "Mengapa kapasitas penyangga HA/A⁻ terbesar saat [HA] = [A⁻]?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Karena pH larutan pada rasio itu tepat 7 dan larutan netral paling stabil",
+     "misconception": "Mengira rasio sama berarti larutan netral; pH sebenarnya sama dengan pKa, bukan 7."
+    },
+    {
+     "text": "Karena HA dan A⁻ sama banyak, sehingga siap menahan asam maupun basa"
+    },
+    {
+     "text": "Karena Ka menjadi 1 pada rasio itu dan HA terionisasi penuh",
+     "misconception": "Mengira pH = pKa berarti Ka = 1; Ka tetap, hanya pH-nya yang sama dengan pKa."
+    },
+    {
+     "text": "Karena HA dan A⁻ saling menetralkan sehingga larutan tidak bereaksi lagi",
+     "misconception": "Mengira asam dan basa konjugat saling menetralkan; keduanya berdampingan tanpa bereaksi dan siap menahan asam atau basa."
+    },
+    {
+     "text": "Karena pada rasio itu [H⁺] sama dengan [OH⁻] sehingga air ikut menahan",
+     "misconception": "Mengira [H⁺] = [OH⁻] pada rasio sama; yang sama hanyalah [HA] dan [A⁻]."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada [HA] = [A⁻], penyangga memiliki cadangan asam dan basa konjugat yang seimbang, sehingga kemampuan menahan asam dan basa sama-sama besar."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.pemilihan_buffer.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.pemilihan_buffer"
+   ],
+   "stem": "Penyangga pH 9,2 akan dibuat. Pasangan manakah yang paling cocok? (Ka: HCOOH 1,8 × 10⁻⁴; CH3COOH 1,8 × 10⁻⁵; H2CO3 4,5 × 10⁻⁷; H2PO4⁻ 6,2 × 10⁻⁸; NH4⁺ 5,6 × 10⁻¹⁰; HCO3⁻ 4,7 × 10⁻¹¹.)",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HCOOH/HCOO⁻",
+     "misconception": "Memilih asam yang paling kuat; pKa 3,74 sangat jauh dari 9,2."
+    },
+    {
+     "text": "CH3COOH/CH3COO⁻",
+     "misconception": "Memilih pasangan yang paling umum dipakai di laboratorium; pKa 4,74 jauh dari 9,2."
+    },
+    {
+     "text": "H2PO4⁻/HPO4²⁻",
+     "misconception": "Mengira pasangan dengan pKa dekat netral cocok untuk semua pH; pKa 7,21 selisih hampir 2 dari 9,2."
+    },
+    {
+     "text": "HCO3⁻/CO3²⁻",
+     "misconception": "Menganggap selisih sekitar 1 satuan masih cukup dekat; pKa 10,33 berselisih 1,13, di luar rentang pKa ± 1."
+    },
+    {
+     "text": "NH4⁺/NH3"
+    }
+   ],
+   "answer": "E",
+   "explanation": "pKa NH4⁺ = −log(5,6 × 10⁻¹⁰) ≈ 9,25 sangat dekat dengan 9,2 (selisih 0,05), sedangkan pasangan lain berselisih lebih dari 1 satuan."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.pemilihan_buffer.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.pemilihan_buffer"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang pemilihan pasangan penyangga berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam benzoat (pKa 4,20) tidak dapat dipakai untuk penyangga pH 4,5 karena pKa harus sama persis dengan pH.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.pemilihan_buffer",
+     "why": "Penyangga efektif pada pKa ± 1, dan selisihnya hanya 0,3.",
+     "true_version": "Asam benzoat (pKa 4,20) dapat dipakai untuk penyangga pH 4,5 dengan rasio basa/asam sekitar 2.",
+     "misconception": "Mengira pKa harus sama persis dengan pH target."
+    },
+    {
+     "text": "Penyangga dengan pKa 7,21 dapat menyangga pH 11 dengan baik asalkan konsentrasinya diperbesar.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.pemilihan_buffer",
+     "why": "Pada pH 11 rasio basa/asam mencapai sekitar 6.000, sehingga hampir tidak ada asam yang menahan basa; memperbesar konsentrasi tidak menolong.",
+     "true_version": "Penyangga dengan pKa 7,21 tidak cocok untuk pH 11, berapa pun konsentrasinya.",
+     "misconception": "Mengira konsentrasi besar dapat mengganti pKa yang jauh dari pH target."
+    },
+    {
+     "text": "Untuk penyangga pH 5,0, asam yang paling kuat (pKa terkecil) selalu menjadi pilihan terbaik.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.pemilihan_buffer",
+     "why": "Yang menentukan adalah kedekatan pKa dengan pH 5,0 (asetat, pKa 4,74), bukan kekuatan asam.",
+     "true_version": "Untuk penyangga pH 5,0, dipilih asam dengan pKa paling dekat dengan 5,0, bukan asam terkuat.",
+     "misconception": "Mengira asam yang lebih kuat membuat penyangga yang lebih baik."
+    },
+    {
+     "text": "Untuk mempertahankan pH sekitar 7,4, H2PO4⁻/HPO4²⁻ (pKa 7,21) lebih cocok daripada CH3COOH/CH3COO⁻ (pKa 4,74).",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.pemilihan_buffer",
+     "why": "Selisih pKa ke pH hanya 0,2 untuk fosfat, tetapi 2,7 untuk asetat."
+    }
+   ],
+   "explanation": "Pilih pKa terdekat dengan pH target (dalam pKa ± 1); kekuatan asam dan konsentrasi tidak menggantikan syarat ini."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.pemilihan_buffer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.pemilihan_buffer"
+   ],
+   "stem": "Rentang pH di mana penyangga asam lemah dengan pKa 4,74 efektif (rasio basa/asam antara 1/10 dan 10) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,74 sampai 6,74",
+     "misconception": "Menganggap rentang pKa ± 2; itu berarti rasio 1/100 sampai 100."
+    },
+    {
+     "text": "4,24 sampai 5,24",
+     "misconception": "Menganggap rentang pKa ± 0,5; itu hanya rasio sekitar 1/3 sampai 3."
+    },
+    {
+     "text": "3,74 sampai 5,74"
+    },
+    {
+     "text": "4,74 sampai 7,00",
+     "misconception": "Menganggap penyangga bekerja dari pKa sampai pH netral; rentang selalu simetris di sekitar pKa."
+    },
+    {
+     "text": "1,00 sampai 4,74",
+     "misconception": "Menganggap penyangga asam hanya bekerja pada pH di bawah pKa; rentang meliputi kedua sisi pKa."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Rasio 1/10 memberi pH = pKa − 1 = 3,74 dan rasio 10 memberi pH = pKa + 1 = 5,74."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_pengenceran.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_pengenceran"
+   ],
+   "stem": "Sebanyak 50 mL penyangga CH3COOH 0,1 M + CH3COONa 0,1 M (pKa 4,74) diencerkan dengan air hingga 500 mL. pH larutan sekarang kira-kira ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5,74",
+     "misconception": "Mengira pengenceran 10 kali menambah log 10 = 1 pada pH; padahal rasio tidak berubah."
+    },
+    {
+     "text": "4,74"
+    },
+    {
+     "text": "5,24",
+     "misconception": "Memakai rumus asam lemah saja (pH naik 0,5 saat diencerkan 10 kali) dan mengabaikan basa konjugat."
+    },
+    {
+     "text": "7,00",
+     "misconception": "Mengira air pengencer membawa pH ke netral; air hanya menurunkan konsentrasi kedua komponen sama banyak."
+    },
+    {
+     "text": "3,74",
+     "misconception": "Mengira hanya garam yang menjadi 10 kali lebih encer sedangkan asam lemah tetap, sehingga rasio menjadi 1/10."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kedua komponen sama-sama menjadi 0,01 M, rasio [A⁻]/[HA] tetap 1, jadi pH = pKa = 4,74."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_pengenceran.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_pengenceran"
+   ],
+   "stem": "Penyangga asetat CH3COOH 0,1 M + CH3COONa 0,1 M diencerkan dengan air. Tentukan benar atau salah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pengenceran penyangga hingga 100 kali menaikkan pH sekitar 2 satuan.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.buffer_pengenceran",
+     "why": "Rasio tetap, sehingga pH hampir tidak berubah.",
+     "true_version": "Pengenceran penyangga hingga 100 kali hampir tidak mengubah pH.",
+     "misconception": "Mengira log 100 = 2 harus menambah pH, seperti pada pengenceran larutan asam atau basa tunggal."
+    },
+    {
+     "text": "Jika diencerkan hingga sangat encer (misalnya 10⁻⁶ M), pH penyangga tidak lagi tetap karena pendekatan pH = pKa + log([A⁻]/[HA]) tidak berlaku lagi.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_pengenceran",
+     "why": "Pada konsentrasi sangat kecil [H⁺] dari air tidak lagi dapat diabaikan dibanding komponen penyangga."
+    },
+    {
+     "text": "Kapasitas penyangga tidak berubah setelah pengenceran karena pH-nya tetap.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.buffer_pengenceran",
+     "why": "Konsentrasi komponen turun sehingga jumlah asam atau basa yang dapat ditahan per volume juga turun.",
+     "true_version": "Kapasitas penyangga turun setelah pengenceran meskipun pH-nya hampir tetap.",
+     "misconception": "Menyamakan pH yang tetap dengan kapasitas yang tetap."
+    },
+    {
+     "text": "Pada pengenceran penyangga dengan air, jumlah mol CH3COOH dan CH3COO⁻ tidak berubah; hanya volume larutan yang bertambah.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_pengenceran",
+     "why": "Air pengencer tidak mengandung kedua zat dan tidak bereaksi dengan keduanya; mol tetap, konsentrasi turun."
+    }
+   ],
+   "explanation": "Pengenceran tidak mengubah rasio sehingga pH hampir tetap, tetapi kapasitas turun dan pendekatan gagal bila terlalu encer."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_pengenceran.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_pengenceran"
+   ],
+   "stem": "Larutan mana yang pH-nya paling sedikit berubah bila diencerkan 10 kali dengan air?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH3COOH 0,1 M",
+     "misconception": "Mengira asam lemah tidak terpengaruh pengenceran karena hanya sedikit terionisasi; pH-nya naik sekitar 0,5."
+    },
+    {
+     "text": "HCl 0,1 M",
+     "misconception": "Mengira asam kuat tidak berubah karena terionisasi sempurna; [H⁺] turun 10 kali sehingga pH naik 1."
+    },
+    {
+     "text": "CH3COOH 0,1 M + CH3COONa 0,1 M"
+    },
+    {
+     "text": "NaOH 0,1 M",
+     "misconception": "Mengira basa kuat tidak berubah pH-nya karena terionisasi sempurna; [OH⁻] turun 10 kali sehingga pH turun 1."
+    },
+    {
+     "text": "CH3COONa 0,1 M",
+     "misconception": "Mengira garam bersifat netral sehingga pH tidak berubah; larutan ini basa dan pH-nya turun sekitar 0,5."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pada penyangga rasio [A⁻]/[HA] tetap saat diencerkan, sehingga pH hampir tidak berubah; keempat larutan lain berubah 0,5 sampai 1 satuan."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_darah.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_darah"
+   ],
+   "stem": "Pasangan manakah yang merupakan penyangga utama dalam darah?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH3COOH/CH3COO⁻",
+     "misconception": "Menganggap penyangga asetat, yang umum di laboratorium, juga terdapat di darah."
+    },
+    {
+     "text": "H2PO4⁻/HPO4²⁻",
+     "misconception": "Menukar penyangga darah dengan penyangga sel; fosfat adalah penyangga utama di dalam sel."
+    },
+    {
+     "text": "NH4⁺/NH3",
+     "misconception": "Mengira amonia, yang terbentuk dari metabolisme protein, adalah penyangga utama darah."
+    },
+    {
+     "text": "HCO3⁻/CO3²⁻",
+     "misconception": "Mengira pasangan bikarbonat/karbonat yang dipakai; pasangan ini memiliki pKa 10,3, jauh dari pH 7,4."
+    },
+    {
+     "text": "H2CO3/HCO3⁻"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Penyangga utama darah adalah H2CO3/HCO3⁻, terhubung dengan CO2 terlarut yang diatur paru-paru."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_darah.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_darah"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang penyangga dalam darah dan sel berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion H⁺ yang masuk ke darah dinetralkan oleh HCO3⁻ membentuk H2CO3, yang dapat terurai menjadi CO2 dan H2O.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_darah",
+     "why": "Reaksi H⁺ + HCO3⁻ → H2CO3 ⇌ CO2 + H2O menahan penurunan pH."
+    },
+    {
+     "text": "Penyangga utama plasma darah adalah H2PO4⁻/HPO4²⁻.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.buffer_darah",
+     "why": "Fosfat adalah penyangga di dalam sel; plasma darah terutama disangga oleh bikarbonat.",
+     "true_version": "Penyangga utama plasma darah adalah H2CO3/HCO3⁻, sedangkan H2PO4⁻/HPO4²⁻ berperan di dalam sel.",
+     "misconception": "Menukar peran penyangga darah dengan penyangga sel."
+    },
+    {
+     "text": "Pada pH darah 7,4, konsentrasi HCO3⁻ jauh lebih besar daripada H2CO3 (sekitar 20 kali).",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_darah",
+     "why": "Dengan pKa efektif 6,1, rasio = 10^(7,4 − 6,1) ≈ 20."
+    },
+    {
+     "text": "Di dalam sel, pasangan H2PO4⁻/HPO4²⁻ (pKa ≈ 7,2) cocok sebagai penyangga karena pH sel sekitar 7.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.buffer_darah",
+     "why": "pKa fosfat kedua dekat dengan pH sel sehingga kapasitasnya besar."
+    }
+   ],
+   "explanation": "Darah disangga terutama oleh H2CO3/HCO3⁻ (rasio sekitar 20 : 1), sedangkan sel oleh H2PO4⁻/HPO4²⁻."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.buffer_darah.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.buffer_darah"
+   ],
+   "stem": "Pada suhu tubuh, pKa efektif sistem CO2/HCO3⁻ adalah 6,1. Berapa perbandingan [HCO3⁻]/[H2CO3] dalam darah dengan pH 7,4?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "20"
+    },
+    {
+     "text": "1,3",
+     "misconception": "Memakai selisih pH − pKa = 1,3 langsung sebagai rasio tanpa antilog."
+    },
+    {
+     "text": "10",
+     "misconception": "Membulatkan selisih 1,3 menjadi 1 sehingga rasio dianggap 10."
+    },
+    {
+     "text": "1",
+     "misconception": "Mengira darah hampir netral sehingga kedua komponen sama banyak."
+    },
+    {
+     "text": "0,05",
+     "misconception": "Membalik rasio menjadi [H2CO3]/[HCO3⁻] = 1/20."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Rasio = 10^(7,4 − 6,1) = 10^1,3 ≈ 20, jadi [HCO3⁻] sekitar 20 kali [H2CO3]."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer_hitung.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer_hitung"
+   ],
+   "stem": "Larutan penyangga mengandung asam lemah HA {a} M dan basa konjugasinya A⁻ {b} M. Hitung kapasitas penyangganya β (dalam mol L⁻¹ per satuan pH), dengan mengabaikan sumbangan H⁺ dan OH⁻ dari air.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.05,
+      0.5,
+      2
+     ],
+     "b": [
+      0.05,
+      0.5,
+      2
+     ]
+    },
+    "answer": "ln(10) * a * b / (a + b)",
+    "steps": [
+     {
+      "text": "C = [HA] + [A⁻] = {a} + {b}",
+      "expr": "a + b"
+     },
+     {
+      "text": "[HA][A⁻] = {a} × {b}",
+      "expr": "a * b"
+     },
+     {
+      "text": "β = 2,303 × [HA][A⁻]/C",
+      "expr": "ln(10) * a * b / (a + b)"
+     }
+    ],
+    "unit": "mol L⁻¹ per satuan pH",
+    "tolerance": 0.01
+   },
+   "explanation": "Dalam rentang penyangga, β = 2,303 × [HA][A⁻]/([HA] + [A⁻]). Faktor 2,303 = ln 10 muncul karena pH dihitung dengan logaritma basis 10."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer_hitung.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer_hitung"
+   ],
+   "stem": "Penyangga asetat dengan konsentrasi total (asam + basa konjugasi) {C} M berada tepat pada pH = pKa. Berapa kapasitas penyangga maksimumnya (mol L⁻¹ per satuan pH)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "C": [
+      0.1,
+      1,
+      2
+     ]
+    },
+    "answer": "ln(10) * C / 4",
+    "steps": [
+     {
+      "text": "Pada pH = pKa: [HA] = [A⁻] = C/2 = {C}/2",
+      "expr": "C / 2"
+     },
+     {
+      "text": "β = 2,303 × (C/2)(C/2)/C = 2,303 × C/4",
+      "expr": "ln(10) * C / 4"
+     }
+    ],
+    "unit": "mol L⁻¹ per satuan pH",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada pH = pKa, [HA] = [A⁻] = C/2 sehingga β = 2,303 × (C/2)²/C = 2,303 C/4 ≈ 0,576 C. Ini nilai β terbesar untuk C tertentu."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer_hitung.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer_hitung"
+   ],
+   "stem": "Ke dalam {V} mL larutan penyangga ditambahkan {n} mmol NaOH padat (volume dianggap tetap), dan pH naik sebesar {d}. Perkirakan kapasitas penyangga β = ΔC_b/ΔpH (mol L⁻¹ per satuan pH).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      100,
+      200,
+      0
+     ],
+     "n": [
+      1,
+      5,
+      1
+     ],
+     "d": [
+      0.05,
+      0.2,
+      2
+     ]
+    },
+    "answer": "n / V / d",
+    "steps": [
+     {
+      "text": "ΔC_b = {n} mmol / {V} mL (mol/L)",
+      "expr": "n / V"
+     },
+     {
+      "text": "β = ΔC_b/ΔpH = (ΔC_b)/{d}",
+      "expr": "n / V / d"
+     }
+    ],
+    "unit": "mol L⁻¹ per satuan pH",
+    "tolerance": 0.01
+   },
+   "explanation": "mmol/mL sama dengan mol/L, jadi ΔC_b = n/V. β dihampiri dengan ΔC_b/ΔpH karena penambahan basa kecil."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer_hitung.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer_hitung"
+   ],
+   "stem": "Larutan asam asetat/natrium asetat (Ka = 1,8 × 10⁻⁵) memiliki konsentrasi total C = {C} M dan pH {pH}. Hitung β dengan rumus β = 2,303 × C × Ka[H⁺]/(Ka + [H⁺])² (mol L⁻¹ per satuan pH).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "C": [
+      0.1,
+      0.5,
+      2
+     ],
+     "pH": [
+      4,
+      5.5,
+      1
+     ]
+    },
+    "answer": "ln(10) * C * (1.8 * 10 ** (-5)) * 10 ** (-pH) / ((1.8 * 10 ** (-5)) + 10 ** (-pH)) ** 2",
+    "steps": [
+     {
+      "text": "[H⁺] = 10^(-{pH}) M",
+      "expr": "10 ** (-pH)"
+     },
+     {
+      "text": "Ka + [H⁺]",
+      "expr": "(1.8 * 10 ** (-5)) + 10 ** (-pH)"
+     },
+     {
+      "text": "β = 2,303 × C × Ka[H⁺]/(Ka + [H⁺])²",
+      "expr": "ln(10) * C * (1.8 * 10 ** (-5)) * 10 ** (-pH) / ((1.8 * 10 ** (-5)) + 10 ** (-pH)) ** 2"
+     }
+    ],
+    "unit": "mol L⁻¹ per satuan pH",
+    "tolerance": 0.02
+   },
+   "explanation": "Substitusikan [H⁺] = 10^(-pH) dan Ka ke rumus Van Slyke. Hasilnya terbesar bila pH dekat pKa (4,74) dan mengecil bila pH menjauh."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer_hitung.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer_hitung"
+   ],
+   "stem": "Manakah larutan berikut (HA = asam lemah, A⁻ = basa konjugasinya) yang memiliki kapasitas penyangga terbesar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,00 M HA dan 0,10 M A⁻",
+     "misconception": "Menganggap konsentrasi total terbesar selalu menang, padahal rasio 10:1 membuat β jauh lebih kecil daripada rasio 1:1."
+    },
+    {
+     "text": "0,05 M HA dan 0,05 M A⁻",
+     "misconception": "Menganggap rasio 1:1 saja cukup untuk kapasitas terbesar, padahal konsentrasi yang rendah membuat β kecil."
+    },
+    {
+     "text": "0,40 M HA dan 0,40 M A⁻"
+    },
+    {
+     "text": "0,10 M HA dan 0,90 M A⁻",
+     "misconception": "Menganggap total 1,00 M pasti lebih besar daripada total 0,80 M, padahal rasio yang timpang menurunkan β."
+    },
+    {
+     "text": "0,80 M HA tanpa A⁻",
+     "misconception": "Mengira makin banyak asam lemah makin besar penyangganya, padahal tanpa basa konjugasi larutan tidak menyangga penambahan basa."
+    }
+   ],
+   "answer": "C",
+   "explanation": "β = 2,303 [HA][A⁻]/([HA]+[A⁻]). Nilainya: 0,21; 0,058; 0,46; 0,21; ≈ 0. Kapasitas terbesar diperoleh bila rasio [HA]:[A⁻] mendekati 1:1 dan konsentrasi tinggi."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer_hitung.06",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer_hitung"
+   ],
+   "stem": "Penyangga HA/A⁻ dengan konsentrasi total 0,20 M berada pada pH = pKa. Berapa kapasitas penyangga β (mol L⁻¹ per satuan pH)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,050",
+     "misconception": "Lupa faktor 2,303 (ln 10) sehingga memakai β = C/4."
+    },
+    {
+     "text": "0,115"
+    },
+    {
+     "text": "0,230",
+     "misconception": "Memakai 0,20 M sebagai konsentrasi masing-masing komponen, bukan total, sehingga [HA][A⁻]/C menjadi 0,10."
+    },
+    {
+     "text": "0,460",
+     "misconception": "Lupa membagi 4 sehingga memakai β = 2,303 × C."
+    },
+    {
+     "text": "0,200",
+     "misconception": "Mengira β sama dengan konsentrasi total penyangga."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada pH = pKa, β = 2,303 C/4 = 2,303 × 0,20/4 ≈ 0,115 mol L⁻¹ per satuan pH."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer_hitung.07",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer_hitung"
+   ],
+   "stem": "Suatu penyangga memiliki β = 0,10 mol L⁻¹ per satuan pH. Berapa mol NaOH padat yang perlu ditambahkan ke 1,0 L larutan ini untuk menaikkan pH sebesar 0,05 satuan (pendekatan linear)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,10 mol",
+     "misconception": "Menganggap jumlah basa sama dengan β, mengabaikan besar kenaikan pH."
+    },
+    {
+     "text": "2,0 mol",
+     "misconception": "Membagi β dengan ΔpH padahal ΔC_b = β × ΔpH."
+    },
+    {
+     "text": "0,15 mol",
+     "misconception": "Menjumlahkan β dan ΔpH, bukan mengalikannya."
+    },
+    {
+     "text": "0,0050 mol"
+    },
+    {
+     "text": "0,050 mol",
+     "misconception": "Salah membaca ΔpH sebagai 0,5 dan bukan 0,05."
+    }
+   ],
+   "answer": "D",
+   "explanation": "β = ΔC_b/ΔpH sehingga ΔC_b = β × ΔpH = 0,10 × 0,05 = 0,0050 mol per liter, jadi 0,0050 mol untuk 1,0 L."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer_hitung.08",
+   "kind": "mc",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer_hitung"
+   ],
+   "stem": "Penyangga HA/A⁻ dengan konsentrasi total tetap dibuat pada pH = pKa, lalu dibuat lagi pada pH = pKa + 1. Bandingkan β di pH = pKa + 1 dengan β maksimum.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Sekitar sepertiganya"
+    },
+    {
+     "text": "Sama besar, karena C total tetap",
+     "misconception": "Mengira β hanya bergantung pada konsentrasi total, tidak pada rasio komponen."
+    },
+    {
+     "text": "Sekitar 0,9 kali",
+     "misconception": "Memakai fraksi A⁻ (10/11) sebagai faktor pengurang, bukan hasil kali [HA][A⁻]/C."
+    },
+    {
+     "text": "Sekitar sepersepuluhnya",
+     "misconception": "Mengira β berbanding lurus dengan rasio 10:1 sehingga turun sepuluh kali."
+    },
+    {
+     "text": "Nol, karena di luar pKa",
+     "misconception": "Mengira penyangga hanya bekerja persis pada pH = pKa."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada pH = pKa + 1: [A⁻] = 10/11 C dan [HA] = 1/11 C, sehingga β = 2,303 × 10C/121 ≈ 0,19 C, kira-kira sepertiga dari β maksimum 0,576 C. Kapasitas menurun bertahap, tidak hilang."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer_hitung.09",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer_hitung"
+   ],
+   "stem": "Tentang kapasitas penyangga (β) larutan asam lemah HA dan basa konjugasinya A⁻:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "β = dC_b/dpH, dan untuk penyangga yang sama nilainya juga sama dengan −dC_a/dpH, dengan C_a jumlah asam kuat yang ditambahkan per liter.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer_hitung",
+     "why": "Basa kuat menaikkan pH dan asam kuat menurunkannya; besar β pada pH yang sama berlaku untuk kedua arah."
+    },
+    {
+     "text": "Untuk konsentrasi total tetap, β terbesar bila [HA] jauh lebih besar daripada [A⁻], karena asam lemah yang banyak menetralkan basa yang ditambahkan.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer_hitung",
+     "why": "β ∝ [HA][A⁻]/([HA]+[A⁻]) maksimum bila kedua komponen sama banyak.",
+     "true_version": "Untuk konsentrasi total tetap, β terbesar bila [HA] = [A⁻], yaitu pada pH = pKa.",
+     "misconception": "Mengira hanya komponen yang bereaksi dengan zat yang ditambahkan yang menentukan kapasitas."
+    },
+    {
+     "text": "Pada pH = pKa, β = 2,303 × C/4 ≈ 0,576 C, dengan C konsentrasi total HA dan A⁻.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer_hitung",
+     "why": "[HA] = [A⁻] = C/2, sehingga 2,303 × (C/2)²/C = 2,303 C/4."
+    },
+    {
+     "text": "Penyangga diencerkan 10 kali dengan air pada rasio [A⁻]/[HA] yang sama. pH hampir tidak berubah, sehingga β juga hampir tidak berubah.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer_hitung",
+     "why": "β sebanding dengan konsentrasi total, jadi pengenceran 10 kali menurunkan β menjadi sepersepuluhnya meski pH tetap.",
+     "true_version": "Pengenceran 10 kali pada rasio yang sama mempertahankan pH tetapi menurunkan β menjadi sekitar sepersepuluhnya.",
+     "misconception": "Menyamakan pH yang tidak berubah dengan kapasitas yang tidak berubah."
+    }
+   ],
+   "explanation": "β bergantung pada rasio komponen (maksimum pada 1:1) dan pada konsentrasi total, tidak hanya pada pH."
+  },
+  {
+   "id": "kim.buffer_hidrolisis.kapasitas_buffer_hitung.10",
+   "kind": "bs",
+   "atoms": [
+    "kim.buffer_hidrolisis.kapasitas_buffer_hitung"
+   ],
+   "stem": "Perhatikan sifat kapasitas penyangga berikut:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan HCl 0,10 M tidak memiliki kapasitas penyangga sama sekali (β = 0) karena tidak mengandung pasangan asam-basa konjugasi.",
+     "truth": false,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer_hitung",
+     "why": "H⁺ sendiri menyumbang β = 2,303 [H⁺] ≈ 0,23 mol L⁻¹ per satuan pH pada pH 1, karena pH berubah kecil bila H⁺ ditambah atau dinetralkan dalam jumlah kecil.",
+     "true_version": "Larutan HCl 0,10 M memiliki β ≈ 2,303 [H⁺] ≈ 0,23 mol L⁻¹ per satuan pH akibat H⁺ itu sendiri.",
+     "misconception": "Mengira kapasitas penyangga hanya milik pasangan asam-basa konjugasi lemah."
+    },
+    {
+     "text": "Penyangga 0,20 M pada pH = pKa menaikkan pH sekitar 0,087 bila 0,010 mol NaOH ditambahkan ke 1,0 L.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer_hitung",
+     "why": "β ≈ 0,115; [HA] 0,10→0,09 M dan [A⁻] 0,10→0,11 M, sehingga ΔpH = log(0,11/0,09) ≈ 0,087."
+    },
+    {
+     "text": "Dalam penyangga yang sama, makin besar β makin kecil perubahan pH akibat sejumlah basa kuat yang sama.",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer_hitung",
+     "why": "ΔpH ≈ ΔC_b/β."
+    },
+    {
+     "text": "Rumus β = 2,303 [HA][A⁻]/([HA]+[A⁻]) berlaku bila [H⁺] dan [OH⁻] jauh lebih kecil daripada [HA] dan [A⁻].",
+     "truth": true,
+     "atom": "kim.buffer_hidrolisis.kapasitas_buffer_hitung",
+     "why": "Rumus lengkap menambahkan 2,303([H⁺]+[OH⁻]); suku itu dapat diabaikan dalam rentang penyangga."
+    }
+   ],
+   "explanation": "β menentukan seberapa kecil ΔpH. Pada penyangga yang baik, suku air dapat diabaikan, tetapi H⁺ dan OH⁻ sendiri menyumbang β ketika pH sangat rendah atau tinggi."
+  }
+ ]
+}
