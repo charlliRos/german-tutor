@@ -75,12 +75,13 @@ class Gate(unittest.TestCase):
 
 
 class ShippedReaders(unittest.TestCase):
-    def test_three_graded_readers_come_first_for_a_new_kid(self):
+    def test_the_graded_readers_come_first_for_a_new_kid(self):
         from app.content import load_content
         content = load_content()
         readers = [b for b in content.books if b.original]
         self.assertEqual([(b.id, b.level, b.parts) for b in readers],
-                         [("reader-a1", "A1", 60), ("reader-a2", "A2", 60), ("reader-b1", "B1", 60)])
+                         [("reader-a1", "A1", 60), ("reader-a2", "A2", 60), ("reader-a2-koeln", "A2", 24),
+                          ("reader-b1", "B1", 60), ("reader-b1-probezeit", "B1", 24)])
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         ctx = make_ctx(tmp.name)

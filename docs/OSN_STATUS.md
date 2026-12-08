@@ -109,3 +109,12 @@ What the checkers kept finding, so writers can avoid it:
 - Always push after a commit. Deploy to the server only when the owner asks. SSH, deleting and deploying
   each need the owner's explicit OK. Never copy the analytics database; read it only through the
   read-only query described in the memory notes. Check logs only when the owner commands it.
+
+## German class: life-in-Germany content (added 2026-12-08)
+
+- Warm-up vocabulary: `content/vocab/daily_life_01..03.json` (about 580 words: housing, offices, money, work,
+  training, transport, shopping, health, culture and spoken phrases), fact-checked by a second AI.
+- Two original modern readers (24 paragraphs each, checked by a second AI): `00_reader_a2_koeln.json`
+  (A2, "Ein Jahr in Köln") and `00_reader_b1_probezeit.json` (B1, "Probezeit").
+- Copyrighted contemporary novels are not copied; the stories are written for the app. Writer briefs:
+  `tools/exam_workflow/` has the exam ones; the life briefs were in the scratch folder (same idea).
