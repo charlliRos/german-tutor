@@ -25,7 +25,13 @@ DEFAULTS = {
     "warmup_growth": 0.52,       # more questions per day practised (45 -> 200 in about 10 months of daily practice)
     "new_word_share": 0.25,      # part of the day's first warm-up that is new words
     "min_new_words": 3,          # at least this many new words per day, when the due reviews leave room
-    "new_word_max": 15,          # at most this many new words per day (more are forgotten before they stick)
+    "new_word_max": 10,          # at most this many new words per day (more are forgotten before they stick)
+    # Slow start (spaced-repetition practice for typed recall: begin low, the review load arrives a week later):
+    # day 1 has `new_word_start` new words, one more every `new_word_ramp_days` days practised, up to the max.
+    "new_word_start": 5,
+    "new_word_ramp_days": 3,
+    # New words, new verb cards and new der/die/das cards share this many new items a day.
+    "new_item_budget": 18,
     "bank_shares": {"daily": 0.6, "stem": 0.25, "admin": 0.15},  # mix of new words per word list
     "units_per_day": 2,          # new book paragraphs per day before asking "another one?"
     "speak_chance": 0.25,        # how often a word must be said into the microphone
@@ -37,7 +43,7 @@ DEFAULTS = {
     "paragraph_reviews_per_session": 6,  # most earlier paragraphs to look back at in one session (oldest first)
     "verbs_per_day": 2,          # new irregular verbs (past + perfect) from the books, in the first warm-up
     "reading_words_per_day": 16,  # key words of read paragraphs added to the day's first warm-up (new or known)
-    "genders_per_day": 8,        # new der/die/das cards per day (nouns already started), plus the due ones
+    "genders_per_day": 5,        # most new der/die/das cards per day (nouns already started), plus the due ones
     "grammar_per_day": 6,        # grammar questions from real sentences in the day's first warm-up
     # Some warm-up questions about words already met use the word's example sentence instead:
     # fill the gap, or listen and type the sentence (shares of those questions; 0 = never).

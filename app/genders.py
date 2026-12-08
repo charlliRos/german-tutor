@@ -81,7 +81,11 @@ def plan(ctx, first_today: bool) -> list[str]:
     if first_today:
         started = [w for wid, s in vocab.items() if s.get("box", 0) >= 1 and wid not in states
                    and (w := words.get(wid)) and eligible(w)]
-        new = [w.id for w in sorted(started, key=lambda w: (w.rank, w.id))][: int(ctx.settings["genders_per_day"])]
+        room = int(ctx.settings["genders_per_day"])
+        if ctx.settings.get("new_item_budget"):  # new words and new verb cards use the day's budget first
+            used = ctx.profile.day(ctx.today).get("new", 0) + 2 * int(ctx.settings.get("verbs_per_day", 0))
+            room = min(room, max(1, int(ctx.settings["new_item_budget"]) - used))
+        new = [w.id for w in sorted(started, key=lambda w: (w.rank, w.id))][:room]
     return due + new
 
 

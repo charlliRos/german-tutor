@@ -94,6 +94,15 @@ class Genders(unittest.TestCase):
             self.assertEqual(ctx.profile.day(TODAY)["genders"], 2)
             self.assertEqual(set(ctx.profile.data["genders"]), {"w0", "w1"})
 
+    def test_new_cards_share_the_days_new_item_budget_with_new_words(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ctx = self.ctx_with_started_nouns(tmp)
+            ctx.settings.update(genders_per_day=3, new_item_budget=10, verbs_per_day=2)
+            ctx.profile.count(TODAY, new=5)     # 5 new words + 2 verbs (4 cards) = 9 of 10 used
+            self.assertEqual(len(genders.plan(ctx, first_today=True)), 1)
+            ctx.profile.data["days"][TODAY.isoformat()]["new"] = 0
+            self.assertEqual(len(genders.plan(ctx, first_today=True)), 3)
+
 
 class Grammar(unittest.TestCase):
     def test_article_gaps_with_a_case_tip(self):

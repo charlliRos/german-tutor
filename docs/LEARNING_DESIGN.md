@@ -158,7 +158,8 @@ Result: an estimated band (A1 / A2 / B1 / B2) and a **seed**, never a guess writ
 | Signal (from the log, last 7 practice days) | Rule |
 |---|---|
 | Review accuracy < 70% | New words per day −2 (min 3); the wrap-up says "consolidating" |
-| Review accuracy > 90% and time under budget | New words +2 (max 15) |
+| Review accuracy > 90% and time under budget | New words +2 (max 10) |
+| First weeks (slow start) | 5 new words on day 1, +1 every 3 practised days up to the max 10; new words, verb cards and der/die/das cards share 18 new items a day (genders at most 5) |
 | Leeches > 10 active | New words −3 until under 10 |
 | Practice days < 3 in a week | Budget unchanged; reviews only, no new words, until due count is under one session |
 | Target level A2 | New words only from level ≤ A2 plus the next 200 by rank; `bank_shares` daily 0.9 / admin 0.05 / stem 0.05 |

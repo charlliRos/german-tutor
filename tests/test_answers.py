@@ -221,10 +221,19 @@ class SpacedRepetition(unittest.TestCase):
         self.assertIn("catching up", why)
         self.assertEqual(srs.new_words_today(settings, size, days(30, practised=2), {}, today, due=5)[0], 10)
 
+    def test_new_words_start_slowly_and_ramp_up(self):
+        settings = {**self.SETTINGS, "new_word_max": 10, "new_word_start": 5, "new_word_ramp_days": 3}
+        today = date(2026, 3, 1)
+        def practised(n):
+            return {f"2026-02-{28 - i:02d}": {"warmups": 1} for i in range(n)}
+        self.assertEqual(srs.new_words_today(settings, 45, practised(0), {}, today, 0)[0], 5)   # day 1
+        self.assertEqual(srs.new_words_today(settings, 45, practised(6), {}, today, 0)[0], 7)   # +1 per 3 days
+        self.assertEqual(srs.new_words_today(settings, 200, practised(25), {}, today, 0)[0], 10)  # then the max
+
     def test_new_words_per_day_are_capped(self):
         self.assertEqual(srs.new_word_cap(self.SETTINGS, 10), 3)
         self.assertEqual(srs.new_word_cap(self.SETTINGS, 40), 10)
-        self.assertEqual(srs.new_word_cap(self.SETTINGS, 200), 15)  # not 50
+        self.assertEqual(srs.new_word_cap(self.SETTINGS, 200), 10)  # not 50
 
     def test_a_year_of_practice_keeps_the_backlog_small(self):
         """Simulated daily warm-ups (right 85% of the time): due words don't pile up unreviewed."""

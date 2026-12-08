@@ -104,15 +104,18 @@ def practised_days(days: dict, today: date) -> int:
 
 def new_word_cap(settings: dict, size: int) -> int:
     cap = max(int(settings["min_new_words"]), round(size * float(settings["new_word_share"])))
-    return min(cap, int(settings.get("new_word_max", 15)))
+    return min(cap, int(settings.get("new_word_max", 10)))
 
 
 def new_words_today(settings: dict, size: int, days: dict, states: dict, today: date, due: int) -> tuple[int, str]:
     """How many new words today, and why if it isn't the usual number (docs/LEARNING_DESIGN.md 3.2):
     fewer while reviews go badly or many words keep slipping, a couple more while it goes very well, and
     none while a kid who skipped days catches up on a full session of due words."""
-    top, bottom = int(settings.get("new_word_max", 15)), int(settings["min_new_words"])
+    top, bottom = int(settings.get("new_word_max", 10)), int(settings["min_new_words"])
     cap, reason = new_word_cap(settings, size), ""
+    if settings.get("new_word_ramp_days"):  # slow start: begin low, one more every few practised days
+        ramp = int(settings.get("new_word_start", bottom)) + practised_days(days, today) // int(settings["new_word_ramp_days"])
+        cap = min(cap, ramp)
     week_start = (today - timedelta(days=7)).isoformat()
     practised = [d for d, c in days.items() if week_start <= d < today.isoformat() and (c.get("warmups") or c.get("units"))]
     if len(practised) < 3 and due >= size:
