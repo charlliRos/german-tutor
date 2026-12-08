@@ -1,0 +1,4461 @@
+{
+ "items": [
+  {
+   "id": "kim.kesetimbangan.reaksi_reversibel.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.reaksi_reversibel"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang kesetimbangan dinamis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika laju reaksi maju sama dengan laju reaksi balik, konsentrasi pereaksi sama dengan konsentrasi produk.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.reaksi_reversibel",
+     "why": "Laju yang sama tidak menjamin konsentrasi yang sama; konsentrasi bergantung pada besar tetapan laju dan koefisien.",
+     "true_version": "Laju maju sama dengan laju balik; konsentrasi pereaksi dan produk umumnya berbeda, hanya saja tidak berubah lagi.",
+     "misconception": "Laju maju = laju balik berarti jumlah pereaksi = jumlah produk."
+    },
+    {
+     "text": "Pada kesetimbangan dinamis, laju reaksi maju sama dengan laju reaksi balik.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.reaksi_reversibel",
+     "why": "Itulah syarat kesetimbangan dinamis: dua laju yang berlawanan sama besar."
+    },
+    {
+     "text": "Panah ganda ⇌ dipakai karena produk dapat bereaksi kembali membentuk pereaksi.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.reaksi_reversibel",
+     "why": "Panah ganda menandai reaksi yang berlangsung ke dua arah."
+    },
+    {
+     "text": "Pada kesetimbangan N₂ + 3H₂ ⇌ 2NH₃ dalam wadah tertutup, reaksi berhenti karena konsentrasi semua zat tidak berubah lagi.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.reaksi_reversibel",
+     "why": "Konsentrasi tetap karena perubahan bersihnya nol, bukan karena reaksi berhenti.",
+     "true_version": "Reaksi maju dan reaksi balik tetap berlangsung dengan laju sama, sehingga konsentrasi semua zat tetap.",
+     "misconception": "Konsentrasi yang tetap berarti reaksi sudah berhenti."
+    }
+   ],
+   "explanation": "Kesetimbangan dinamis ditandai laju maju = laju balik. Reaksi tetap berjalan, dan yang tetap hanyalah konsentrasi, bukan nilainya yang sama."
+  },
+  {
+   "id": "kim.kesetimbangan.reaksi_reversibel.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.reaksi_reversibel"
+   ],
+   "stem": "Dalam wadah tertutup bersuhu tetap, N₂O₄(g) ⇌ 2NO₂(g) sudah mencapai kesetimbangan. Pernyataan yang benar tentang keadaan itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Molekul N₂O₄ tidak lagi terurai menjadi NO₂ dan molekul NO₂ tidak lagi bergabung menjadi N₂O₄.",
+     "misconception": "Pada kesetimbangan reaksi dianggap berhenti."
+    },
+    {
+     "text": "Laju penguraian N₂O₄ sudah menjadi nol karena seluruh N₂O₄ telah habis bereaksi.",
+     "misconception": "Kesetimbangan tercapai bila pereaksi habis."
+    },
+    {
+     "text": "Laju reaksi maju lebih besar daripada laju reaksi balik, tetapi selisih keduanya tidak berubah lagi.",
+     "misconception": "Kesetimbangan berarti selisih laju maju dan balik konstan, bukan nol."
+    },
+    {
+     "text": "Laju penguraian N₂O₄ menjadi NO₂ sama dengan laju pembentukan N₂O₄ dari NO₂, sehingga konsentrasi keduanya tetap."
+    },
+    {
+     "text": "Konsentrasi N₂O₄ sama dengan konsentrasi NO₂ karena laju kedua reaksi berlawanan itu sama besar.",
+     "misconception": "Laju maju = laju balik berarti konsentrasi pereaksi = konsentrasi produk."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada kesetimbangan dinamis kedua reaksi tetap berlangsung dengan laju sama; akibatnya konsentrasi N₂O₄ dan NO₂ tidak berubah, tetapi nilainya tidak harus sama."
+  },
+  {
+   "id": "kim.kesetimbangan.reaksi_reversibel.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.reaksi_reversibel"
+   ],
+   "stem": "Reaksi reversibel mencapai kesetimbangan dinamis apabila ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "reaksi berlangsung dalam sistem tertutup bersuhu tetap sampai laju maju sama dengan laju balik"
+    },
+    {
+     "text": "salah satu pereaksi telah habis bereaksi sehingga produk tidak terbentuk lagi dalam sistem",
+     "misconception": "Kesetimbangan baru tercapai ketika pereaksi habis."
+    },
+    {
+     "text": "katalis ditambahkan sehingga reaksi maju dan reaksi balik berlangsung jauh lebih cepat lagi",
+     "misconception": "Katalis merupakan syarat tercapainya kesetimbangan."
+    },
+    {
+     "text": "konsentrasi seluruh pereaksi dan produk sudah menjadi sama besar satu dengan yang lain",
+     "misconception": "Kesetimbangan berarti konsentrasi pereaksi = konsentrasi produk."
+    },
+    {
+     "text": "suhu sistem terus dinaikkan sampai produk dapat bereaksi kembali menjadi pereaksi semula",
+     "misconception": "Reaksi balik hanya terjadi bila suhu dinaikkan terus-menerus."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Syarat kesetimbangan: sistem tertutup (tidak ada zat keluar atau masuk), suhu tetap, dan waktu cukup hingga laju maju sama dengan laju balik. Pereaksi tidak harus habis dan katalis tidak diperlukan."
+  },
+  {
+   "id": "kim.kesetimbangan.ciri_kesetimbangan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.ciri_kesetimbangan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang ciri kesetimbangan dalam wadah tertutup bersuhu tetap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kesetimbangan baru tercapai bila salah satu pereaksi sudah habis.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.ciri_kesetimbangan",
+     "why": "Pada kesetimbangan semua zat, pereaksi maupun produk, masih ada dalam campuran.",
+     "true_version": "Pada kesetimbangan semua pereaksi dan produk tetap ada; tidak ada pereaksi yang habis.",
+     "misconception": "Reaksi harus berjalan sampai pereaksi habis agar setimbang."
+    },
+    {
+     "text": "Pada kesetimbangan, konsentrasi semua zat dalam campuran sama besar.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.ciri_kesetimbangan",
+     "why": "Yang berlaku adalah konsentrasi tetap; nilainya ditentukan oleh posisi kesetimbangan dan biasanya berbeda-beda.",
+     "true_version": "Pada kesetimbangan, konsentrasi tiap zat tidak berubah lagi, tetapi nilainya tidak harus sama.",
+     "misconception": "Tetap berarti sama besar."
+    },
+    {
+     "text": "Karena sifat makroskopisnya tetap, pada kesetimbangan tidak ada lagi perubahan apa pun pada tingkat molekul.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.ciri_kesetimbangan",
+     "why": "Pada tingkat molekul, reaksi maju dan balik terus terjadi; hanya laju keduanya sama sehingga hasil bersihnya nol.",
+     "true_version": "Sifat makroskopis tetap, tetapi pada tingkat molekul reaksi maju dan balik terus berlangsung dengan laju sama.",
+     "misconception": "Sifat tetap berarti molekul tidak lagi bereaksi."
+    },
+    {
+     "text": "Kesetimbangan H₂ + I₂ ⇌ 2HI dapat dicapai, baik dimulai dari H₂ dan I₂ maupun dimulai dari HI saja.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.ciri_kesetimbangan",
+     "why": "Reaksi reversibel dapat menuju kesetimbangan dari dua arah."
+    }
+   ],
+   "explanation": "Ciri kesetimbangan: konsentrasi dan sifat makroskopis tetap (bukan sama), reaksi terus berlangsung di tingkat molekul, dan dapat dicapai dari dua arah."
+  },
+  {
+   "id": "kim.kesetimbangan.ciri_kesetimbangan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.ciri_kesetimbangan"
+   ],
+   "stem": "Dalam wadah tertutup bersuhu tetap, N₂O₄(g) ⇌ 2NO₂(g) diamati. Konsentrasi N₂O₄ tiap 2 menit: 0 menit 0,100 M; 2 menit 0,072 M; 4 menit 0,058 M; 6 menit 0,052 M; 8 menit 0,052 M; 10 menit 0,052 M. Berdasarkan data tersebut, sistem mulai berada dalam keadaan setimbang sejak menit ke-...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2",
+     "misconception": "Perubahan konsentrasi paling besar (laju maju paling besar) berarti sistem sudah setimbang."
+    },
+    {
+     "text": "4",
+     "misconception": "Konsentrasi yang sudah hampir tidak berubah dianggap sudah setimbang."
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "8",
+     "misconception": "Kesetimbangan baru terbukti setelah konsentrasi tetap pada dua pengamatan berturut-turut."
+    },
+    {
+     "text": "10",
+     "misconception": "Kesetimbangan hanya dapat dipastikan pada pengamatan terakhir."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Konsentrasi N₂O₄ mulai tetap pada 0,052 M sejak menit ke-6 (nilai sama pada menit 8 dan 10). Selama 0 sampai 4 menit konsentrasi masih berubah, jadi sistem belum setimbang."
+  },
+  {
+   "id": "kim.kesetimbangan.ciri_kesetimbangan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.ciri_kesetimbangan"
+   ],
+   "stem": "Dua wadah tertutup identik bersuhu sama. Wadah I diisi 1 mol H₂ dan 1 mol I₂; wadah II diisi 2 mol HI. Keduanya dibiarkan mencapai kesetimbangan H₂(g) + I₂(g) ⇌ 2HI(g). Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Wadah II tidak dapat setimbang karena reaksi dimulai dari produk, bukan dari pereaksi.",
+     "misconception": "Kesetimbangan hanya dapat dicapai bila dimulai dari pereaksi."
+    },
+    {
+     "text": "Wadah I berisi HI lebih banyak daripada wadah II karena reaksi maju lebih dahulu berlangsung.",
+     "misconception": "Arah awal reaksi menentukan komposisi akhir."
+    },
+    {
+     "text": "Wadah II berisi H₂ dan I₂ lebih banyak karena seluruh HI harus terurai dahulu.",
+     "misconception": "Reaksi balik harus tuntas sebelum kesetimbangan tercapai."
+    },
+    {
+     "text": "Wadah I dan wadah II mencapai kesetimbangan dengan komposisi berbeda karena zat awalnya berbeda.",
+     "misconception": "Zat awal yang berbeda selalu menghasilkan campuran setimbang berbeda."
+    },
+    {
+     "text": "Kedua wadah mencapai komposisi setimbang yang sama, karena jumlah atom H dan I serta suhunya sama."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Jumlah atom H dan I pada kedua wadah sama (2 mol H dan 2 mol I) dan suhu sama, sehingga keduanya menuju campuran setimbang yang sama dari arah berlawanan."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_homogen_heterogen.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_homogen_heterogen"
+   ],
+   "stem": "Kesetimbangan yang termasuk heterogen adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "N₂O₄(g) ⇌ 2NO₂(g)",
+     "misconception": "Reaksi yang mengubah satu zat menjadi dua zat berarti heterogen."
+    },
+    {
+     "text": "Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq)",
+     "misconception": "Ion-ion yang berbeda jenis dianggap berada dalam fasa yang berbeda."
+    },
+    {
+     "text": "CaCO₃(s) ⇌ CaO(s) + CO₂(g)"
+    },
+    {
+     "text": "2NO(g) + O₂(g) ⇌ 2NO₂(g)",
+     "misconception": "Zat yang berbeda jenis dianggap fasa yang berbeda meskipun sama-sama gas."
+    },
+    {
+     "text": "2HI(g) ⇌ H₂(g) + I₂(g)",
+     "misconception": "Penguraian suatu zat menjadi unsur-unsurnya selalu menghasilkan fasa berbeda."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hanya reaksi ini yang mengandung lebih dari satu fasa (dua padatan dan satu gas). Reaksi lain hanya melibatkan gas atau zat terlarut dalam satu fasa."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_homogen_heterogen.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_homogen_heterogen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang jenis kesetimbangan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kesetimbangan 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) termasuk homogen karena semua zatnya berfasa gas.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_homogen_heterogen",
+     "why": "Semua zat gas bercampur menjadi satu fasa."
+    },
+    {
+     "text": "Kesetimbangan Cu(s) + 2Ag⁺(aq) ⇌ Cu²⁺(aq) + 2Ag(s) termasuk heterogen.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_homogen_heterogen",
+     "why": "Ada padatan dan larutan, yaitu lebih dari satu fasa."
+    },
+    {
+     "text": "Kesetimbangan H₂O(l) ⇌ H₂O(g) dalam wadah tertutup termasuk heterogen karena ada fasa cair dan fasa gas.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_homogen_heterogen",
+     "why": "Air cair dan uap air adalah dua fasa yang berbeda."
+    },
+    {
+     "text": "Kesetimbangan C(s) + CO₂(g) ⇌ 2CO(g) termasuk homogen karena semua zatnya berada dalam satu wadah.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_homogen_heterogen",
+     "why": "Karbon padat dan gas membentuk dua fasa; berada dalam satu wadah tidak membuatnya satu fasa.",
+     "true_version": "Kesetimbangan C(s) + CO₂(g) ⇌ 2CO(g) termasuk heterogen karena ada fasa padat dan fasa gas.",
+     "misconception": "Zat yang berada dalam satu wadah otomatis satu fasa."
+    }
+   ],
+   "explanation": "Homogen: semua zat satu fasa. Heterogen: ada lebih dari satu fasa (misalnya padat dengan gas, atau cair dengan uap), tidak peduli semuanya berada dalam satu wadah."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_homogen_heterogen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_homogen_heterogen"
+   ],
+   "stem": "Berapa jumlah fasa dalam wadah tertutup pada kesetimbangan CaCO₃(s) ⇌ CaO(s) + CO₂(g)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1 fasa, karena ketiga zat berada dalam satu wadah tertutup",
+     "misconception": "Zat dalam satu wadah dianggap satu fasa."
+    },
+    {
+     "text": "3 fasa, yaitu CaCO₃ padat, CaO padat, dan CO₂ gas"
+    },
+    {
+     "text": "2 fasa, yaitu fasa padat dan fasa gas",
+     "misconception": "Semua padatan dihitung sebagai satu fasa walaupun jenisnya berbeda."
+    },
+    {
+     "text": "2 fasa, yaitu fasa pereaksi dan fasa produk",
+     "misconception": "Fasa sama dengan ruas pereaksi atau produk pada persamaan reaksi."
+    },
+    {
+     "text": "4 fasa, yaitu tiga zat dan satu wadah",
+     "misconception": "Wadah ikut dihitung sebagai fasa."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Dua padatan berbeda tidak bercampur, jadi masing-masing satu fasa, ditambah satu fasa gas: 3 fasa."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kc.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kc"
+   ],
+   "stem": "Ungkapan Kc untuk reaksi 4NH₃(g) + 5O₂(g) ⇌ 4NO(g) + 6H₂O(g) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[NO]⁴[H₂O]⁶ / ([NH₃]⁴[O₂]⁵)"
+    },
+    {
+     "text": "[NH₃]⁴[O₂]⁵ / ([NO]⁴[H₂O]⁶)",
+     "misconception": "Pereaksi diletakkan di pembilang dan produk di penyebut."
+    },
+    {
+     "text": "[NO]⁶[H₂O]⁴ / ([NH₃]⁵[O₂]⁴)",
+     "misconception": "Pangkat tertukar: koefisien zat lain dipakai sebagai pangkat."
+    },
+    {
+     "text": "[NO][H₂O] / ([NH₃][O₂])",
+     "misconception": "Koefisien reaksi tidak diperhitungkan sebagai pangkat."
+    },
+    {
+     "text": "([NO]⁴ + [H₂O]⁶) / ([NH₃]⁴ + [O₂]⁵)",
+     "misconception": "Konsentrasi zat dijumlahkan, bukan dikalikan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Produk di atas, pereaksi di bawah, tiap konsentrasi dipangkatkan koefisiennya, dan antar-zat dikalikan."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kc.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kc"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap ungkapan Kc berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Untuk H₂(g) + I₂(g) ⇌ 2HI(g): Kc = [HI]² / ([H₂][I₂]).",
+     "truth": true,
+     "atom": "kim.kesetimbangan.tetapan_kc",
+     "why": "Koefisien 2 pada HI menjadi pangkat; koefisien pereaksi 1 tidak ditulis."
+    },
+    {
+     "text": "Untuk N₂(g) + 3H₂(g) ⇌ 2NH₃(g): Kc = 2[NH₃] / ([N₂] × 3[H₂]).",
+     "truth": false,
+     "atom": "kim.kesetimbangan.tetapan_kc",
+     "why": "Koefisien berfungsi sebagai pangkat, bukan pengali konsentrasi.",
+     "true_version": "Untuk N₂(g) + 3H₂(g) ⇌ 2NH₃(g): Kc = [NH₃]² / ([N₂][H₂]³).",
+     "misconception": "Koefisien reaksi dikalikan dengan konsentrasi."
+    },
+    {
+     "text": "Untuk 2SO₂(g) + O₂(g) ⇌ 2SO₃(g): Kc = [SO₃]² / ([SO₂]²[O₂]).",
+     "truth": true,
+     "atom": "kim.kesetimbangan.tetapan_kc",
+     "why": "Produk di atas, pereaksi di bawah, koefisien menjadi pangkat."
+    },
+    {
+     "text": "Untuk PCl₅(g) ⇌ PCl₃(g) + Cl₂(g): Kc = [PCl₅] / ([PCl₃][Cl₂]).",
+     "truth": false,
+     "atom": "kim.kesetimbangan.tetapan_kc",
+     "why": "Pereaksi harus berada di penyebut, bukan di pembilang.",
+     "true_version": "Untuk PCl₅(g) ⇌ PCl₃(g) + Cl₂(g): Kc = [PCl₃][Cl₂] / [PCl₅].",
+     "misconception": "Pereaksi berada di pembilang dan produk di penyebut."
+    }
+   ],
+   "explanation": "Kc = hasil kali konsentrasi produk berpangkat koefisien dibagi hasil kali konsentrasi pereaksi berpangkat koefisien."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kc.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kc"
+   ],
+   "stem": "Pada kesetimbangan N₂(g) + 3H₂(g) ⇌ 2NH₃(g) dalam suatu wadah, konsentrasi N₂ = {a} M, H₂ = {b} M, dan NH₃ = {c} M. Berapa nilai Kc?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.1,
+      0.5,
+      2
+     ],
+     "b": [
+      0.1,
+      0.5,
+      2
+     ],
+     "c": [
+      0.05,
+      0.4,
+      2
+     ]
+    },
+    "answer": "c**2 / (a * b**3)",
+    "steps": [
+     {
+      "text": "Kc = [NH₃]² / ([N₂][H₂]³)",
+      "expr": "c**2 / (a * b**3)"
+     },
+     {
+      "text": "[NH₃]² = {c}²",
+      "expr": "c**2"
+     },
+     {
+      "text": "[N₂][H₂]³ = {a} × {b}³",
+      "expr": "a * b**3"
+     },
+     {
+      "text": "Kc = pembilang / penyebut",
+      "expr": "c**2 / (a * b**3)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Tulis Kc = [NH₃]²/([N₂][H₂]³), masukkan konsentrasi setimbang, lalu hitung. Koefisien 3 pada H₂ menjadi pangkat tiga."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kc.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kc"
+   ],
+   "stem": "Pada kesetimbangan 2NO₂(g) ⇌ N₂O₄(g), konsentrasi NO₂ = 0,020 M dan N₂O₄ = 0,080 M. Berapa nilai Kc?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5,0 × 10⁻³",
+     "misconception": "Pereaksi diletakkan di pembilang dan produk di penyebut."
+    },
+    {
+     "text": "0,25",
+     "misconception": "Pereaksi di pembilang dan koefisien tidak dipangkatkan."
+    },
+    {
+     "text": "2,0",
+     "misconception": "Koefisien 2 dipakai sebagai pengali pada konsentrasi NO₂ (0,080 / (2 × 0,020))."
+    },
+    {
+     "text": "4,0",
+     "misconception": "Koefisien tidak dipangkatkan: 0,080 / 0,020."
+    },
+    {
+     "text": "200"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kc = [N₂O₄] / [NO₂]² = 0,080 / (0,020)² = 0,080 / 0,00040 = 200."
+  },
+  {
+   "id": "kim.kesetimbangan.padatan_cairan_murni.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.padatan_cairan_murni"
+   ],
+   "stem": "Ungkapan Kc untuk reaksi 3Fe(s) + 4H₂O(g) ⇌ Fe₃O₄(s) + 4H₂(g) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[Fe₃O₄][H₂]⁴ / ([Fe]³[H₂O]⁴)",
+     "misconception": "Semua zat, termasuk padatan, ditulis dalam Kc."
+    },
+    {
+     "text": "[H₂]⁴",
+     "misconception": "H₂O selalu dianggap konstan sehingga tidak pernah ditulis, termasuk bila berwujud gas."
+    },
+    {
+     "text": "[Fe₃O₄] / [Fe]³",
+     "misconception": "Hanya padatan yang ditulis dalam Kc."
+    },
+    {
+     "text": "[H₂]⁴ / [H₂O]⁴"
+    },
+    {
+     "text": "[H₂O]⁴ / [H₂]⁴",
+     "misconception": "Pereaksi di pembilang dan produk di penyebut."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Fe dan Fe₃O₄ padat tidak ditulis, tetapi H₂O dan H₂ berwujud gas sehingga keduanya ditulis: Kc = [H₂]⁴/[H₂O]⁴."
+  },
+  {
+   "id": "kim.kesetimbangan.padatan_cairan_murni.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.padatan_cairan_murni"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang ungkapan K.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Untuk CaCO₃(s) ⇌ CaO(s) + CO₂(g): Kc = [CO₂].",
+     "truth": true,
+     "atom": "kim.kesetimbangan.padatan_cairan_murni",
+     "why": "Kedua padatan tidak ditulis, tersisa hanya gas CO₂."
+    },
+    {
+     "text": "Untuk Ag⁺(aq) + Cl⁻(aq) ⇌ AgCl(s): Kc = 1 / ([Ag⁺][Cl⁻]).",
+     "truth": true,
+     "atom": "kim.kesetimbangan.padatan_cairan_murni",
+     "why": "AgCl padat tidak ditulis, sehingga pembilangnya 1."
+    },
+    {
+     "text": "Untuk CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g): Kc = [CO₂][H₂] / [CO], karena air tidak pernah ditulis dalam K.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.padatan_cairan_murni",
+     "why": "Hanya cairan murni atau pelarut yang tidak ditulis; H₂O yang berwujud gas tetap ditulis.",
+     "true_version": "Untuk CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g): Kc = [CO₂][H₂] / ([CO][H₂O]).",
+     "misconception": "Air tidak pernah masuk ungkapan K, apa pun wujudnya."
+    },
+    {
+     "text": "Padatan tidak ditulis dalam K karena padatan tidak ikut bereaksi.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.padatan_cairan_murni",
+     "why": "Padatan ikut bereaksi; alasan tidak ditulis adalah konsentrasinya tetap.",
+     "true_version": "Padatan ikut bereaksi, tetapi tidak ditulis karena konsentrasinya tetap (ditentukan massa jenis).",
+     "misconception": "Padatan tidak ditulis karena tidak ikut bereaksi."
+    }
+   ],
+   "explanation": "Padatan murni, cairan murni, dan pelarut tidak ditulis karena konsentrasinya tetap; gas dan zat terlarut ditulis, termasuk H₂O bila berwujud gas."
+  },
+  {
+   "id": "kim.kesetimbangan.padatan_cairan_murni.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.padatan_cairan_murni"
+   ],
+   "stem": "Ungkapan Kc untuk reaksi NH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[NH₄⁺][OH⁻] / [NH₃]"
+    },
+    {
+     "text": "[NH₄⁺][OH⁻] / ([NH₃][H₂O])",
+     "misconception": "Air cair sebagai pelarut ikut ditulis dalam Kc."
+    },
+    {
+     "text": "[NH₃] / ([NH₄⁺][OH⁻])",
+     "misconception": "Pereaksi di pembilang dan produk di penyebut."
+    },
+    {
+     "text": "[NH₄⁺][OH⁻]",
+     "misconception": "Semua zat di ruas pereaksi tidak ditulis karena dianggap berada dalam pelarut."
+    },
+    {
+     "text": "[NH₄⁺][OH⁻] / [H₂O]",
+     "misconception": "Hanya air yang dimasukkan sebagai pereaksi, sedangkan NH₃ dilewatkan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "H₂O(l) sebagai pelarut tidak ditulis; NH₃(aq), NH₄⁺(aq), dan OH⁻(aq) adalah zat terlarut sehingga ditulis."
+  },
+  {
+   "id": "kim.kesetimbangan.padatan_cairan_murni.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.padatan_cairan_murni"
+   ],
+   "stem": "Dalam wadah tertutup terdapat 12 g karbon padat dan gas CO₂ yang setimbang dengan CO menurut C(s) + CO₂(g) ⇌ 2CO(g). Pada kesetimbangan [CO] = {co} M dan [CO₂] = {c} M. Berapa nilai Kc?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "co": [
+      0.05,
+      0.5,
+      2
+     ],
+     "c": [
+      0.1,
+      0.5,
+      2
+     ]
+    },
+    "answer": "co**2 / c",
+    "steps": [
+     {
+      "text": "Karbon padat tidak ditulis: Kc = [CO]² / [CO₂]",
+      "expr": "co**2 / c"
+     },
+     {
+      "text": "[CO]² = {co}²",
+      "expr": "co**2"
+     },
+     {
+      "text": "Kc = [CO]² / {c}",
+      "expr": "co**2 / c"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Massa karbon padat tidak mempengaruhi Kc; hanya gas yang ditulis: Kc = [CO]²/[CO₂]."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kp.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kp"
+   ],
+   "stem": "Ungkapan Kp untuk reaksi C(s) + 2H₂(g) ⇌ CH₄(g) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "P(CH₄) / (P(C) × P(H₂)²)",
+     "misconception": "Padatan karbon ikut ditulis dalam Kp."
+    },
+    {
+     "text": "P(CH₄) / P(H₂)²"
+    },
+    {
+     "text": "P(CH₄) / P(H₂)",
+     "misconception": "Koefisien 2 pada H₂ tidak dijadikan pangkat."
+    },
+    {
+     "text": "P(H₂)² / P(CH₄)",
+     "misconception": "Pereaksi di pembilang dan produk di penyebut."
+    },
+    {
+     "text": "P(CH₄) / (2 × P(H₂))",
+     "misconception": "Koefisien dipakai sebagai pengali tekanan, bukan pangkat."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Hanya gas yang ditulis: CH₄ di pembilang, H₂ di penyebut berpangkat 2."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kp.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kp"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang Kp.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam Kp, tekanan parsial tiap gas diganti dengan tekanan total campuran.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.tetapan_kp",
+     "why": "Kp memakai tekanan parsial masing-masing gas, yang bergantung pada fraksi mol.",
+     "true_version": "Dalam Kp dipakai tekanan parsial tiap gas, yaitu fraksi mol dikali tekanan total.",
+     "misconception": "Tekanan total dapat dipakai sebagai pengganti tekanan parsial."
+    },
+    {
+     "text": "Untuk C(s) + CO₂(g) ⇌ 2CO(g): Kp = P(CO)² / (P(C) × P(CO₂)).",
+     "truth": false,
+     "atom": "kim.kesetimbangan.tetapan_kp",
+     "why": "Karbon padat tidak mempunyai tekanan parsial dan tidak ditulis.",
+     "true_version": "Untuk C(s) + CO₂(g) ⇌ 2CO(g): Kp = P(CO)² / P(CO₂).",
+     "misconception": "Padatan ikut ditulis dalam Kp."
+    },
+    {
+     "text": "Pada campuran gas yang terdiri atas 2 mol N₂ dan 3 mol H₂ dengan tekanan total 5 atm, tekanan parsial N₂ adalah 2 atm.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.tetapan_kp",
+     "why": "P(N₂) = (2/5) × 5 atm = 2 atm."
+    },
+    {
+     "text": "Kesetimbangan Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) dapat dinyatakan dengan Kp memakai tekanan parsial tiap ion.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.tetapan_kp",
+     "why": "Tekanan parsial hanya ada untuk gas; kesetimbangan zat terlarut dinyatakan dengan Kc.",
+     "true_version": "Kesetimbangan zat terlarut dinyatakan dengan Kc, karena tekanan parsial hanya berlaku untuk gas.",
+     "misconception": "Tekanan parsial dapat dipakai untuk semua zat dalam reaksi."
+    }
+   ],
+   "explanation": "Kp hanya melibatkan gas dan memakai tekanan parsial tiap gas (fraksi mol × tekanan total); koefisien menjadi pangkat."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kp.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kp"
+   ],
+   "stem": "Pada kesetimbangan N₂O₄(g) ⇌ 2NO₂(g), tekanan parsial NO₂ = {a} atm dan N₂O₄ = {b} atm. Berapa Kp?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.2,
+      1.0,
+      2
+     ],
+     "b": [
+      0.2,
+      1.0,
+      2
+     ]
+    },
+    "answer": "a**2 / b",
+    "steps": [
+     {
+      "text": "Kp = P(NO₂)² / P(N₂O₄)",
+      "expr": "a**2 / b"
+     },
+     {
+      "text": "P(NO₂)² = {a}²",
+      "expr": "a**2"
+     },
+     {
+      "text": "Kp = pembilang / {b}",
+      "expr": "a**2 / b"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Kp = P(NO₂)²/P(N₂O₄); tekanan NO₂ dipangkatkan dua sesuai koefisiennya."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kp.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kp"
+   ],
+   "stem": "Pada kesetimbangan 2NO₂(g) ⇌ N₂O₄(g) dengan tekanan total 1,5 atm, fraksi mol NO₂ = 0,60 dan fraksi mol N₂O₄ = 0,40. Berapa Kp (dalam atm⁻¹)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,33",
+     "misconception": "Koefisien 2 dipakai sebagai pengali: 0,60 / (2 × 0,90)."
+    },
+    {
+     "text": "0,67",
+     "misconception": "Koefisien tidak dipangkatkan: 0,60 / 0,90."
+    },
+    {
+     "text": "0,74"
+    },
+    {
+     "text": "1,11",
+     "misconception": "Fraksi mol dipakai langsung sebagai pengganti tekanan parsial: 0,40 / 0,60²."
+    },
+    {
+     "text": "1,35",
+     "misconception": "Terbalik: pereaksi di pembilang dan produk di penyebut: 0,90² / 0,60."
+    }
+   ],
+   "answer": "C",
+   "explanation": "P(NO₂) = 0,60 × 1,5 = 0,90 atm; P(N₂O₄) = 0,40 × 1,5 = 0,60 atm. Kp = 0,60 / 0,90² = 0,74 atm⁻¹."
+  },
+  {
+   "id": "kim.kesetimbangan.hubungan_kp_kc.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.hubungan_kp_kc"
+   ],
+   "stem": "Reaksi manakah yang memiliki nilai Kp sama dengan Kc?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)",
+     "misconception": "Menganggap Δn = 0, padahal 4 mol gas pereaksi menjadi 2 mol gas produk (Δn = −2)."
+    },
+    {
+     "text": "C(s) + O₂(g) ⇌ CO₂(g)"
+    },
+    {
+     "text": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g)",
+     "misconception": "Menganggap Δn = 0, padahal 3 mol gas pereaksi menjadi 2 mol gas produk (Δn = −1)."
+    },
+    {
+     "text": "N₂O₄(g) ⇌ 2NO₂(g)",
+     "misconception": "Menganggap Δn = 0, padahal 1 mol gas pereaksi menjadi 2 mol gas produk (Δn = +1)."
+    },
+    {
+     "text": "CaCO₃(s) ⇌ CaO(s) + CO₂(g)",
+     "misconception": "Menghitung CaCO₃ padat sebagai 1 mol pereaksi dan CO₂ sebagai 1 mol produk sehingga Δn = 0; padahal padatan tidak dihitung dan Δn = +1."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Δn hanya menghitung gas. Pada C(s) + O₂(g) ⇌ CO₂(g), gas pereaksi 1 mol dan gas produk 1 mol sehingga Δn = 0 dan Kp = Kc."
+  },
+  {
+   "id": "kim.kesetimbangan.hubungan_kp_kc.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.hubungan_kp_kc"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang hubungan Kp dan Kc (Kc dalam M, Kp dalam atm).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Untuk N₂(g) + 3H₂(g) ⇌ 2NH₃(g), Δn = −2.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.hubungan_kp_kc",
+     "why": "Gas produk 2 mol dikurangi gas pereaksi 4 mol = −2."
+    },
+    {
+     "text": "Pada suhu kamar, untuk reaksi gas dengan Δn > 0 nilai Kp lebih besar daripada Kc.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.hubungan_kp_kc",
+     "why": "RT (dalam L atm mol⁻¹) pada suhu kamar sekitar 24, lebih dari 1, sehingga (RT)^Δn > 1."
+    },
+    {
+     "text": "Bila Δn = 0, maka Kp dan Kc sama-sama bernilai 1.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.hubungan_kp_kc",
+     "why": "Δn = 0 hanya berarti Kp = Kc; nilai keduanya tetap bergantung pada reaksi dan suhu.",
+     "true_version": "Bila Δn = 0, Kp sama dengan Kc, tetapi nilainya tidak harus 1.",
+     "misconception": "Kp = Kc berarti nilainya 1."
+    },
+    {
+     "text": "Untuk CaCO₃(s) ⇌ CaO(s) + CO₂(g), Δn = +2 karena ada dua zat produk.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.hubungan_kp_kc",
+     "why": "Hanya gas yang dihitung; produk gas hanya CO₂ (1 mol) dan tidak ada pereaksi gas.",
+     "true_version": "Untuk CaCO₃(s) ⇌ CaO(s) + CO₂(g), Δn = +1 karena hanya CO₂ yang berwujud gas.",
+     "misconception": "Semua zat produk, termasuk padatan, dihitung dalam Δn."
+    }
+   ],
+   "explanation": "Kp = Kc(RT)^Δn dengan Δn dari koefisien gas saja. Bila Δn = 0 keduanya sama; bila Δn > 0 dan RT > 1 (suhu biasa), Kp > Kc."
+  },
+  {
+   "id": "kim.kesetimbangan.hubungan_kp_kc.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.hubungan_kp_kc"
+   ],
+   "stem": "Pada suhu {T} K, reaksi N₂O₄(g) ⇌ 2NO₂(g) memiliki Kc = {kc} (konsentrasi dalam mol L⁻¹). Berapa Kp-nya dalam atm? (R = 0,0821 L atm mol⁻¹ K⁻¹)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "T": [
+      298,
+      350,
+      0
+     ],
+     "kc": [
+      0.004,
+      0.02,
+      4
+     ]
+    },
+    "answer": "kc * 0.0821 * T",
+    "steps": [
+     {
+      "text": "Δn = 2 − 1 = +1",
+      "expr": "1"
+     },
+     {
+      "text": "RT = 0,0821 × {T}",
+      "expr": "0.0821 * T"
+     },
+     {
+      "text": "Kp = Kc × (RT)¹",
+      "expr": "kc * 0.0821 * T"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Δn = +1, jadi Kp = Kc·RT. Suhu harus dalam kelvin dan R = 0,0821 agar Kp dalam atm."
+  },
+  {
+   "id": "kim.kesetimbangan.hubungan_kp_kc.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.hubungan_kp_kc"
+   ],
+   "stem": "Pada {T} K, reaksi N₂(g) + 3H₂(g) ⇌ 2NH₃(g) memiliki Kp = {k} × 10⁻⁵ atm⁻². Berapa Kc-nya (dalam M⁻²)? (R = 0,0821 L atm mol⁻¹ K⁻¹)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "T": [
+      700,
+      800,
+      0
+     ],
+     "k": [
+      1.0,
+      3.0,
+      1
+     ]
+    },
+    "answer": "k / 100000 * (0.0821 * T)**2",
+    "steps": [
+     {
+      "text": "Δn = 2 − 4 = −2, sehingga Kc = Kp × (RT)²",
+      "expr": "-2"
+     },
+     {
+      "text": "RT = 0,0821 × {T}",
+      "expr": "0.0821 * T"
+     },
+     {
+      "text": "Kp = {k} × 10⁻⁵",
+      "expr": "k / 100000"
+     },
+     {
+      "text": "Kc = Kp × (RT)²",
+      "expr": "k / 100000 * (0.0821 * T)**2"
+     }
+    ],
+    "unit": "M⁻²",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari Kp = Kc(RT)^Δn dengan Δn = −2 diperoleh Kc = Kp(RT)². Kc lebih besar daripada Kp karena RT > 1."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kx.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kx"
+   ],
+   "stem": "Untuk reaksi 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) dengan P tekanan total campuran gas, hubungan Kp dan Kx adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Kp = Kx × P",
+     "misconception": "Tanda Δn terbalik: Δn dianggap +1, padahal Δn = 2 − 3 = −1."
+    },
+    {
+     "text": "Kp = Kx",
+     "misconception": "Kp = Kx berlaku umum untuk semua reaksi gas, padahal hanya untuk Δn = 0."
+    },
+    {
+     "text": "Kp = Kx × P²",
+     "misconception": "Pangkat P diambil dari koefisien produk (2), bukan dari Δn."
+    },
+    {
+     "text": "Kp = Kx / P"
+    },
+    {
+     "text": "Kp = Kx / P²",
+     "misconception": "Pangkat P diambil dari koefisien SO₂ (2), bukan dari Δn."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Δn = 2 − 3 = −1, jadi Kp = Kx · P⁻¹ = Kx / P."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kx.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kx"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang Kx dan Kp. P adalah tekanan total campuran gas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jumlah fraksi mol semua gas dalam suatu campuran sama dengan 1.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.tetapan_kx",
+     "why": "x(i) = n(i)/n total, jumlah seluruhnya n total/n total = 1."
+    },
+    {
+     "text": "Untuk N₂O₄(g) ⇌ 2NO₂(g): Kp = Kx × P.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.tetapan_kx",
+     "why": "Δn = 2 − 1 = +1, sehingga P berpangkat 1."
+    },
+    {
+     "text": "Untuk 2NH₃(g) ⇌ N₂(g) + 3H₂(g): Kp = Kx / P².",
+     "truth": false,
+     "atom": "kim.kesetimbangan.tetapan_kx",
+     "why": "Δn = 4 − 2 = +2, sehingga Kp = Kx × P², bukan dibagi.",
+     "true_version": "Untuk 2NH₃(g) ⇌ N₂(g) + 3H₂(g): Kp = Kx × P².",
+     "misconception": "Tanda pangkat P dibalik: reaksi dengan Δn positif dianggap dibagi P."
+    },
+    {
+     "text": "Untuk H₂(g) + I₂(g) ⇌ 2HI(g): Kp = Kx pada tekanan total berapa pun.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.tetapan_kx",
+     "why": "Δn = 0 sehingga P⁰ = 1."
+    }
+   ],
+   "explanation": "Kp = Kx · P^Δn; Δn dihitung dari koefisien gas (produk − pereaksi). Bila Δn = 0, Kp = Kx."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kx.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kx"
+   ],
+   "stem": "Pada suhu tertentu, reaksi N₂O₄(g) ⇌ 2NO₂(g) memiliki Kp = {kp} atm. Berapa Kx pada tekanan total {P} atm?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "kp": [
+      0.1,
+      0.3,
+      2
+     ],
+     "P": [
+      0.5,
+      4.0,
+      1
+     ]
+    },
+    "answer": "kp / P",
+    "steps": [
+     {
+      "text": "Δn = 2 − 1 = +1, sehingga Kp = Kx × P",
+      "expr": "1"
+     },
+     {
+      "text": "Kx = Kp / P = {kp} / {P}",
+      "expr": "kp / P"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari Kp = Kx·P^Δn dengan Δn = +1 diperoleh Kx = Kp/P."
+  },
+  {
+   "id": "kim.kesetimbangan.tetapan_kx.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.tetapan_kx"
+   ],
+   "stem": "Pada kesetimbangan 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) dalam campuran gas dengan tekanan total {P} atm, fraksi mol SO₃ = {x3} dan fraksi mol SO₂ = {x1}; sisanya O₂. Berapa Kp (dalam atm⁻¹)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "P": [
+      1.0,
+      5.0,
+      1
+     ],
+     "x3": [
+      0.4,
+      0.7,
+      2
+     ],
+     "x1": [
+      0.1,
+      0.2,
+      2
+     ]
+    },
+    "answer": "x3**2 / (x1**2 * (1 - x3 - x1)) / P",
+    "steps": [
+     {
+      "text": "Fraksi mol O₂ = 1 − {x3} − {x1}",
+      "expr": "1 - x3 - x1"
+     },
+     {
+      "text": "Kx = x(SO₃)² / (x(SO₂)² · x(O₂))",
+      "expr": "x3**2 / (x1**2 * (1 - x3 - x1))"
+     },
+     {
+      "text": "Δn = −1, sehingga Kp = Kx / P",
+      "expr": "x3**2 / (x1**2 * (1 - x3 - x1)) / P"
+     }
+    ],
+    "unit": "atm⁻¹",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung x(O₂) dari 1 dikurangi fraksi lain, susun Kx, lalu Kp = Kx/P karena Δn = −1."
+  },
+  {
+   "id": "kim.kesetimbangan.manipulasi_k.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.manipulasi_k"
+   ],
+   "stem": "Pada suhu tertentu, reaksi A ⇌ 2B memiliki K = 4. Tentukan benar (B) atau salah (S) untuk tiap pernyataan tentang tetapan kesetimbangan reaksi lain pada suhu yang sama.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Untuk reaksi 2A ⇌ 4B, K = 8.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.manipulasi_k",
+     "why": "Persamaan dikali 2, jadi K dipangkatkan 2, bukan dikali 2.",
+     "true_version": "Untuk 2A ⇌ 4B, K = 4² = 16.",
+     "misconception": "Jika persamaan dikali n, K ikut dikali n."
+    },
+    {
+     "text": "Untuk reaksi ½A ⇌ B, K = 2.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.manipulasi_k",
+     "why": "Persamaan dikali ½, jadi K = 4^½ = 2."
+    },
+    {
+     "text": "Untuk reaksi 2B ⇌ A, K = 0,25.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.manipulasi_k",
+     "why": "Reaksi dibalik, K menjadi 1/4 = 0,25."
+    },
+    {
+     "text": "Jika A ⇌ 2B dijumlahkan dengan 2B ⇌ C yang ber-K = 3, maka K untuk A ⇌ C adalah 12.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.manipulasi_k",
+     "why": "Reaksi dijumlahkan, K dikalikan: 4 × 3 = 12."
+    }
+   ],
+   "explanation": "Membalik reaksi memberi 1/K, mengalikan koefisien dengan n memberi Kⁿ, dan menjumlahkan reaksi mengalikan K-nya."
+  },
+  {
+   "id": "kim.kesetimbangan.manipulasi_k.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.manipulasi_k"
+   ],
+   "stem": "Diketahui pada suhu tertentu: (1) 2NO(g) + O₂(g) ⇌ 2NO₂(g), tetapan K₁; (2) 2NO₂(g) ⇌ N₂O₄(g), tetapan K₂. Tetapan kesetimbangan untuk reaksi 4NO(g) + 2O₂(g) ⇌ 2N₂O₄(g) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "K₁ × K₂",
+     "misconception": "Persamaan akhir adalah dua kali jumlah reaksi (1) dan (2), tetapi pangkat 2 dilupakan."
+    },
+    {
+     "text": "2 × (K₁ + K₂)",
+     "misconception": "Reaksi dijumlahkan berarti K dijumlahkan, dan dikali 2 berarti K dikali 2."
+    },
+    {
+     "text": "K₁² × K₂",
+     "misconception": "Hanya reaksi (1) yang dikali 2, padahal seluruh persamaan akhir dua kali lipat jumlahnya."
+    },
+    {
+     "text": "(K₁ × K₂)²"
+    },
+    {
+     "text": "(K₁ × K₂) / 2",
+     "misconception": "Persamaan dikali 2 berarti K dibagi 2."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Persamaan akhir = 2 × [(1) + (2)]. Penjumlahan memberi K₁K₂; dikali 2 memberi pangkat 2, sehingga (K₁K₂)²."
+  },
+  {
+   "id": "kim.kesetimbangan.manipulasi_k.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.manipulasi_k"
+   ],
+   "stem": "Pada suhu tertentu: (1) N₂(g) + O₂(g) ⇌ 2NO(g) dengan K₁ = {k1}; (2) 2NO(g) + O₂(g) ⇌ 2NO₂(g) dengan K₂ = {k2}. Hitung K untuk reaksi NO₂(g) ⇌ ½N₂(g) + O₂(g).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k1": [
+      0.1,
+      0.9,
+      2
+     ],
+     "k2": [
+      2,
+      9,
+      1
+     ]
+    },
+    "answer": "1 / sqrt(k1 * k2)",
+    "steps": [
+     {
+      "text": "Jumlah (1) + (2): N₂ + 2O₂ ⇌ 2NO₂, K = {k1} × {k2}",
+      "expr": "k1 * k2"
+     },
+     {
+      "text": "Dibalik dan dibagi 2 (pangkat −½): K = 1/√(K₁K₂)",
+      "expr": "1 / sqrt(k1 * k2)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Jumlah (1) dan (2) menghasilkan N₂ + 2O₂ ⇌ 2NO₂ dengan K₁K₂. Reaksi yang ditanyakan adalah kebalikannya dibagi 2, sehingga K = (K₁K₂)^(−½)."
+  },
+  {
+   "id": "kim.kesetimbangan.arti_besar_k.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.arti_besar_k"
+   ],
+   "stem": "Suatu reaksi A ⇌ B pada suhu tertentu memiliki K = 5 × 10⁴. Tentukan benar (B) atau salah (S) untuk tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada keadaan setimbang, [B] jauh lebih besar daripada [A].",
+     "truth": true,
+     "atom": "kim.kesetimbangan.arti_besar_k",
+     "why": "K = [B]/[A] sangat besar, sehingga produk dominan."
+    },
+    {
+     "text": "Karena K sangat besar, setimbang tercapai dalam hitungan detik.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.arti_besar_k",
+     "why": "K hanya menunjukkan komposisi pada setimbang; kecepatan mencapainya ditentukan oleh laju reaksi.",
+     "true_version": "K yang besar tidak menunjukkan seberapa cepat setimbang tercapai.",
+     "misconception": "K besar berarti reaksi berlangsung cepat."
+    },
+    {
+     "text": "Pada setimbang, [A] sama dengan nol.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.arti_besar_k",
+     "why": "Reaksi reversibel; A tetap ada dalam jumlah kecil, [A] = [B]/(5 × 10⁴).",
+     "true_version": "[A] sangat kecil tetapi tidak nol.",
+     "misconception": "K sangat besar berarti pereaksi habis sama sekali."
+    },
+    {
+     "text": "Bila ditulis terbalik, B ⇌ A, K = 2 × 10⁻⁵ sehingga pada setimbang A lebih banyak daripada B.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.arti_besar_k",
+     "why": "Nilai K = 2 × 10⁻⁵ benar, tetapi artinya [A]/[B] sangat kecil; B tetap dominan, komposisi campuran tidak berubah.",
+     "true_version": "Bila ditulis terbalik, K = 2 × 10⁻⁵ dan B (kini pereaksi) tetap jauh lebih banyak daripada A.",
+     "misconception": "Menulis reaksi terbalik membalik komposisi campuran setimbang."
+    }
+   ],
+   "explanation": "K besar berarti produk dominan pada setimbang, tetapi tidak berarti cepat atau tuntas mutlak, dan menulis reaksi terbalik hanya membalik K menjadi 1/K tanpa mengubah campuran."
+  },
+  {
+   "id": "kim.kesetimbangan.arti_besar_k.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.arti_besar_k"
+   ],
+   "stem": "Pada 298 K, reaksi N₂(g) + O₂(g) ⇌ 2NO(g) memiliki Kc sangat kecil, sekitar 10⁻³⁰. Kesimpulan yang dapat ditarik hanya dari nilai Kc tersebut adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pembentukan NO pasti berlangsung sangat lambat",
+     "misconception": "K kecil berarti reaksi lambat."
+    },
+    {
+     "text": "setimbang tidak pernah tercapai pada suhu tersebut",
+     "misconception": "K kecil berarti reaksi tidak berlangsung sama sekali."
+    },
+    {
+     "text": "pada setimbang, campuran hampir seluruhnya terdiri atas N₂ dan O₂"
+    },
+    {
+     "text": "laju reaksi maju jauh lebih kecil daripada laju reaksi balik pada setimbang",
+     "misconception": "K kecil berarti laju maju lebih kecil daripada laju balik walau sudah setimbang."
+    },
+    {
+     "text": "reaksi sebaliknya, 2NO ⇌ N₂ + O₂, juga memiliki Kc sangat kecil",
+     "misconception": "K reaksi dibalik tetap sama (kecil)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Kc ≪ 1 berarti pereaksi dominan pada setimbang. Pada setimbang laju maju sama dengan laju balik, dan K reaksi sebaliknya adalah 1/K, yang sangat besar. Kecepatan tidak dapat disimpulkan dari K."
+  },
+  {
+   "id": "kim.kesetimbangan.arti_besar_k.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.arti_besar_k"
+   ],
+   "stem": "Tiga reaksi berjenis A ⇌ B dimulai dari 1 M A tanpa B pada 300 K, dengan K: (I) 2 × 10⁻³, (II) 5, (III) 8 × 10². Urutan persentase A yang berubah menjadi B dari yang paling kecil adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "I < II < III"
+    },
+    {
+     "text": "III < II < I",
+     "misconception": "K kecil berarti lebih banyak A berubah menjadi B."
+    },
+    {
+     "text": "II < I < III",
+     "misconception": "Bilangan berpangkat negatif dianggap lebih besar daripada bilangan tanpa pangkat."
+    },
+    {
+     "text": "I < III < II",
+     "misconception": "Menganggap K = 5 (yang \"seimbang\") menghasilkan konversi terbesar, dan K sangat besar (8 × 10²) dianggap menyisakan lebih banyak A."
+    },
+    {
+     "text": "ketiganya sama karena konsentrasi awal sama",
+     "misconception": "Persentase konversi hanya ditentukan konsentrasi awal, bukan K."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Untuk A ⇌ B dengan stoikiometri sama, K = [B]/[A] makin besar berarti makin banyak produk: I sekitar 0,2%, II sekitar 83%, III sekitar 99,9%."
+  },
+  {
+   "id": "kim.kesetimbangan.kuosien_reaksi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.kuosien_reaksi"
+   ],
+   "stem": "Pada reaksi N₂O₄(g) ⇌ 2NO₂(g) tetapan Kc = 0,36 pada suhu tertentu. Suatu campuran memiliki [N₂O₄] = 0,50 M dan [NO₂] = 0,60 M pada suhu itu. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Campuran sudah setimbang karena kedua zat hadir di dalamnya.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kuosien_reaksi",
+     "why": "Keadaan setimbang menuntut Q = K, bukan sekadar semua zat hadir.",
+     "true_version": "Campuran belum setimbang karena Q (0,72) tidak sama dengan K (0,36).",
+     "misconception": "Asal semua zat ada, campuran sudah setimbang."
+    },
+    {
+     "text": "Reaksi netto berjalan ke arah N₂O₄ sampai Q turun menjadi 0,36.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kuosien_reaksi",
+     "why": "Q > K berarti produk berlebih sehingga NO₂ berkurang dan N₂O₄ bertambah."
+    },
+    {
+     "text": "Pada saat setimbang tercapai, nilai K berubah menjadi 0,72 mengikuti Q awal.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kuosien_reaksi",
+     "why": "K hanya bergantung pada suhu; yang menyesuaikan diri adalah konsentrasi hingga Q = K.",
+     "true_version": "K tetap 0,36 selama suhu tetap; konsentrasi berubah sampai Q = 0,36.",
+     "misconception": "K ikut berubah mengikuti nilai Q campuran."
+    },
+    {
+     "text": "Kuosien reaksi campuran tersebut adalah 0,72.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kuosien_reaksi",
+     "why": "Q = [NO₂]²/[N₂O₄] = 0,36/0,50 = 0,72."
+    }
+   ],
+   "explanation": "Q dihitung dari konsentrasi sesaat; bila Q > K reaksi netto mundur, dan K sendiri tidak berubah oleh konsentrasi."
+  },
+  {
+   "id": "kim.kesetimbangan.kuosien_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kuosien_reaksi"
+   ],
+   "stem": "Pada suhu tertentu 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) memiliki Kc = 280. Dalam suatu wadah terdapat [SO₂] = 0,20 M, [O₂] = 0,10 M dan [SO₃] = 0,50 M. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Q = 62,5; reaksi netto bergeser ke kiri",
+     "misconception": "Q < K berarti reaksi bergeser ke kiri."
+    },
+    {
+     "text": "Q = 62,5; reaksi netto bergeser ke kanan"
+    },
+    {
+     "text": "Q = 25; reaksi netto bergeser ke kanan",
+     "misconception": "Koefisien diabaikan; [SO₃], [SO₂] tidak dipangkatkan."
+    },
+    {
+     "text": "Q = 62,5; campuran sudah setimbang karena semua zat ada",
+     "misconception": "Semua zat ada berarti sudah setimbang."
+    },
+    {
+     "text": "Q tidak dapat dihitung karena volume wadah tidak diketahui",
+     "misconception": "Menghitung Q selalu butuh volume, padahal konsentrasi sudah diberikan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Q = (0,50)²/((0,20)² × 0,10) = 0,25/0,004 = 62,5. Karena Q < K (280), produk masih kurang sehingga reaksi netto bergeser ke kanan."
+  },
+  {
+   "id": "kim.kesetimbangan.kuosien_reaksi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.kuosien_reaksi"
+   ],
+   "stem": "Pada reaksi H₂(g) + I₂(g) ⇌ 2HI(g), suatu campuran memiliki [H₂] = {h} M, [I₂] = {i} M dan [HI] = {j} M. Berapakah kuosien reaksi Q campuran ini?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "h": [
+      0.05,
+      0.5,
+      2
+     ],
+     "i": [
+      0.05,
+      0.5,
+      2
+     ],
+     "j": [
+      0.1,
+      1,
+      2
+     ]
+    },
+    "answer": "j**2 / (h * i)",
+    "steps": [
+     {
+      "text": "Q = [HI]²/([H₂][I₂]) = {j}² / ({h} × {i})",
+      "expr": "j**2 / (h * i)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Q dihitung dengan rumus K: [HI] dipangkatkan koefisiennya (2) dibagi hasil kali [H₂] dan [I₂]. Q ini kemudian dibandingkan dengan K untuk menentukan arah reaksi."
+  },
+  {
+   "id": "kim.kesetimbangan.tabel_ices.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.tabel_ices"
+   ],
+   "stem": "Pada reaksi 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), mula-mula terdapat 4 mol SO₂ dan 3 mol O₂ dalam wadah 2 L. Pada setimbang terbentuk 2 mol SO₃. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mol SO₂ yang bereaksi adalah 2 mol.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.tabel_ices",
+     "why": "Koefisien SO₂ sama dengan SO₃ (2 : 2), sehingga berubah sama banyak."
+    },
+    {
+     "text": "Total mol gas pada setimbang tetap 7 mol karena massa kekal.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.tabel_ices",
+     "why": "Massa kekal, tetapi jumlah mol tidak; Δn gas = −1 per reaksi sehingga total mol berkurang.",
+     "true_version": "Total mol gas berkurang dari 7 mol menjadi 6 mol.",
+     "misconception": "Hukum kekekalan massa berarti jumlah mol total juga tetap."
+    },
+    {
+     "text": "Mol O₂ yang bereaksi adalah 2 mol, sama dengan mol SO₃.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.tabel_ices",
+     "why": "Perubahan mol sebanding koefisien; koefisien O₂ 1 dan SO₃ 2, jadi O₂ bereaksi 1 mol.",
+     "true_version": "Mol O₂ yang bereaksi adalah 1 mol.",
+     "misconception": "Semua zat berubah dengan jumlah mol yang sama."
+    },
+    {
+     "text": "Total mol gas pada setimbang adalah 6 mol.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.tabel_ices",
+     "why": "SO₂ 2 mol, O₂ 2 mol, SO₃ 2 mol; total 6 mol (lebih sedikit daripada 7 mol mula-mula)."
+    }
+   ],
+   "explanation": "Baris reaksi memakai perbandingan koefisien: SO₂ −2, O₂ −1, SO₃ +2. Total mol tidak harus tetap karena jumlah mol gas pereaksi dan produk berbeda."
+  },
+  {
+   "id": "kim.kesetimbangan.tabel_ices.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.tabel_ices"
+   ],
+   "stem": "Sebanyak 2 mol N₂ dan 6 mol H₂ direaksikan dalam suatu wadah: N₂(g) + 3H₂(g) ⇌ 2NH₃(g). Pada setimbang terdapat 0,8 mol NH₃. Mol H₂ pada setimbang adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5,2 mol",
+     "misconception": "H₂ berkurang sama banyak dengan NH₃ yang terbentuk (0,8 mol)."
+    },
+    {
+     "text": "5,6 mol",
+     "misconception": "H₂ berkurang sama dengan N₂ (0,4 mol)."
+    },
+    {
+     "text": "3,6 mol",
+     "misconception": "Koefisien H₂ (3) dikali mol NH₃ (0,8), bukan memakai perbandingan 3 : 2."
+    },
+    {
+     "text": "1,2 mol",
+     "misconception": "Yang dihitung hanya mol H₂ yang bereaksi, bukan yang tersisa."
+    },
+    {
+     "text": "4,8 mol"
+    }
+   ],
+   "answer": "E",
+   "explanation": "NH₃ bertambah 0,8, N₂ berkurang 0,4, H₂ berkurang 0,8 × 3/2 = 1,2. Mol H₂ setimbang = 6 − 1,2 = 4,8 mol."
+  },
+  {
+   "id": "kim.kesetimbangan.tabel_ices.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.tabel_ices"
+   ],
+   "stem": "Pada reaksi 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), mula-mula terdapat {a} mol SO₂ dan {b} mol O₂. Setelah setimbang terbentuk {c} mol SO₃. Berapa mol O₂ pada keadaan setimbang?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      4,
+      8,
+      0
+     ],
+     "b": [
+      4,
+      8,
+      0
+     ],
+     "c": [
+      1,
+      3,
+      1
+     ]
+    },
+    "answer": "b - c / 2",
+    "steps": [
+     {
+      "text": "O₂ bereaksi = ½ × mol SO₃ = {c} / 2",
+      "expr": "c / 2"
+     },
+     {
+      "text": "O₂ setimbang = mula-mula − bereaksi = {b} − {c}/2",
+      "expr": "b - c / 2"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan koefisien O₂ : SO₃ = 1 : 2, jadi O₂ yang bereaksi setengah dari SO₃ yang terbentuk. Mol setimbang = mula-mula dikurangi yang bereaksi."
+  },
+  {
+   "id": "kim.kesetimbangan.k_dari_data_setimbang.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.k_dari_data_setimbang"
+   ],
+   "stem": "Pada reaksi N₂O₄(g) ⇌ 2NO₂(g), dalam wadah 2 L pada keadaan setimbang terdapat 0,2 mol N₂O₄ dan 0,4 mol NO₂. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Konsentrasi N₂O₄ pada setimbang adalah 0,1 M.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.k_dari_data_setimbang",
+     "why": "[N₂O₄] = 0,2 mol / 2 L = 0,1 M."
+    },
+    {
+     "text": "Kc = 0,8, diperoleh dari (0,4)²/0,2 memakai mol langsung.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.k_dari_data_setimbang",
+     "why": "Ungkapan K memakai konsentrasi; di sini Δn = +1 sehingga volume tidak saling meniadakan.",
+     "true_version": "Kc = (0,2)²/0,1 = 0,4 memakai konsentrasi.",
+     "misconception": "Mol setimbang boleh langsung dimasukkan ke rumus Kc."
+    },
+    {
+     "text": "Satuan Kc pada reaksi ini adalah mol L⁻¹.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.k_dari_data_setimbang",
+     "why": "Kc = M²/M = M karena koefisien produk lebih besar satu daripada pereaksi."
+    },
+    {
+     "text": "Untuk reaksi gas apa pun, Kc tidak dapat dihitung bila volume wadah tidak diketahui.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.k_dari_data_setimbang",
+     "why": "Bila Δn gas = 0, mis. H₂ + I₂ ⇌ 2HI, volume saling meniadakan sehingga mol langsung dapat dipakai.",
+     "true_version": "Bila Δn gas = 0, Kc dapat dihitung dari mol tanpa volume.",
+     "misconception": "Volume wadah selalu diperlukan untuk menghitung Kc."
+    }
+   ],
+   "explanation": "Ubah mol menjadi konsentrasi sebelum memakai Kc, kecuali pada reaksi dengan Δn gas = 0 di mana V habis terbagi."
+  },
+  {
+   "id": "kim.kesetimbangan.k_dari_data_setimbang.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.k_dari_data_setimbang"
+   ],
+   "stem": "Sebanyak 1,0 mol H₂ dan 1,0 mol I₂ dimasukkan ke wadah 2 L: H₂(g) + I₂(g) ⇌ 2HI(g). Pada setimbang terdapat 1,2 mol HI. Nilai Kc adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "7,5",
+     "misconception": "[HI] tidak dipangkatkan dua."
+    },
+    {
+     "text": "4,0",
+     "misconception": "Mol yang bereaksi (0,6) dipakai sebagai mol setimbang H₂ dan I₂."
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "0,11",
+     "misconception": "Pembilang dan penyebut tertukar."
+    },
+    {
+     "text": "1,44",
+     "misconception": "Mol mula-mula H₂ dan I₂ (1,0) dipakai sebagai nilai setimbang."
+    }
+   ],
+   "answer": "C",
+   "explanation": "HI 1,2 mol berarti H₂ dan I₂ masing-masing bereaksi 0,6 mol, sisa 0,4 mol. Kc = (1,2)²/(0,4 × 0,4) = 9; volume saling meniadakan karena Δn = 0."
+  },
+  {
+   "id": "kim.kesetimbangan.k_dari_data_setimbang.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.k_dari_data_setimbang"
+   ],
+   "stem": "Pada reaksi N₂O₄(g) ⇌ 2NO₂(g), dalam wadah {v} L pada setimbang terdapat {a} mol N₂O₄ dan {b} mol NO₂. Hitung Kc.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.5,
+      3,
+      1
+     ],
+     "b": [
+      0.2,
+      2,
+      1
+     ],
+     "v": [
+      2,
+      10,
+      0
+     ]
+    },
+    "answer": "b**2 / (a * v)",
+    "steps": [
+     {
+      "text": "[N₂O₄] = {a}/{v} dan [NO₂] = {b}/{v}; Kc = [NO₂]²/[N₂O₄]",
+      "expr": "(b / v)**2 / (a / v)"
+     },
+     {
+      "text": "Disederhanakan: Kc = b² / (a × V) = {b}² / ({a} × {v})",
+      "expr": "b**2 / (a * v)"
+     }
+    ],
+    "unit": "M",
+    "tolerance": 0.01
+   },
+   "explanation": "Konsentrasi diperoleh dengan membagi mol dengan volume. Karena Δn = +1, satu faktor V tersisa pada penyebut: Kc = b²/(aV)."
+  },
+  {
+   "id": "kim.kesetimbangan.konsentrasi_setimbang.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.konsentrasi_setimbang"
+   ],
+   "stem": "Pada reaksi H₂(g) + I₂(g) ⇌ 2HI(g), Kc = 36. Mula-mula [H₂] = [I₂] = 0,50 M dan [HI] = 0. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika persamaan kuadrat menghasilkan dua akar, akar yang membuat suatu konsentrasi negatif dibuang.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.konsentrasi_setimbang",
+     "why": "Konsentrasi tidak dapat negatif, sehingga akar seperti itu tidak bermakna fisik."
+    },
+    {
+     "text": "Bila x adalah [H₂] yang bereaksi, [H₂] pada setimbang = 0,50 − x.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.konsentrasi_setimbang",
+     "why": "H₂ berkoefisien 1, sehingga berkurang sebanyak x."
+    },
+    {
+     "text": "Karena K = 36 besar, reaksi berjalan sampai seluruh H₂ habis.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.konsentrasi_setimbang",
+     "why": "Reaksi reversibel; setimbang tercapai dengan H₂ masih tersisa. Di sini x = 0,375 sehingga [H₂] = 0,125 M.",
+     "true_version": "[H₂] setimbang masih 0,125 M, tidak habis.",
+     "misconception": "K besar berarti pereaksi habis sepenuhnya."
+    },
+    {
+     "text": "Persamaan dapat diselesaikan dengan menarik akar kedua sisi karena ungkapan K berbentuk kuadrat sempurna.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.konsentrasi_setimbang",
+     "why": "K = (2x)²/(0,50 − x)² = [2x/(0,50 − x)]², sehingga akar K = 6 = 2x/(0,50 − x)."
+    }
+   ],
+   "explanation": "Susun MRS dengan x, masukkan ke K, selesaikan, buang akar yang memberi konsentrasi negatif; K besar tidak berarti tuntas."
+  },
+  {
+   "id": "kim.kesetimbangan.konsentrasi_setimbang.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.konsentrasi_setimbang"
+   ],
+   "stem": "Pada reaksi H₂(g) + I₂(g) ⇌ 2HI(g), Kc = 64. Mula-mula [H₂] = [I₂] = 0,50 M tanpa HI. Konsentrasi H₂ pada setimbang adalah ... M.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,056",
+     "misconception": "Koefisien 2 pada HI dilupakan: dipakai x/(0,50 − x) = 8 sehingga [H₂] terlalu kecil."
+    },
+    {
+     "text": "0,40",
+     "misconception": "Yang diambil adalah nilai x (H₂ yang bereaksi), bukan sisa H₂."
+    },
+    {
+     "text": "0,80",
+     "misconception": "Yang diambil adalah [HI] setimbang."
+    },
+    {
+     "text": "0,10"
+    },
+    {
+     "text": "0,25",
+     "misconception": "Dianggap tepat setengah pereaksi bereaksi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Akar K = 8 = 2x/(0,50 − x) → x = 0,40. [H₂] = 0,50 − 0,40 = 0,10 M; [HI] = 0,80 M. Periksa: 0,80²/0,10² = 64."
+  },
+  {
+   "id": "kim.kesetimbangan.konsentrasi_setimbang.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.konsentrasi_setimbang"
+   ],
+   "stem": "Pada reaksi N₂O₄(g) ⇌ 2NO₂(g), Kc = {k} M. Mula-mula hanya ada N₂O₄ dengan konsentrasi {c} M. Hitung [NO₂] pada setimbang.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k": [
+      0.1,
+      0.8,
+      2
+     ],
+     "c": [
+      0.1,
+      1,
+      2
+     ]
+    },
+    "answer": "(-k + sqrt(k**2 + 16 * k * c)) / 4",
+    "steps": [
+     {
+      "text": "Kc = 4x²/({c} − x) menjadi 4x² + {k}x − ({k} × {c}) = 0; suku tetapnya",
+      "expr": "k * c"
+     },
+     {
+      "text": "x = (−K + √(K² + 16Kc)) / 8",
+      "expr": "(-k + sqrt(k**2 + 16 * k * c)) / 8"
+     },
+     {
+      "text": "[NO₂] = 2x",
+      "expr": "(-k + sqrt(k**2 + 16 * k * c)) / 4"
+     }
+    ],
+    "unit": "M",
+    "tolerance": 0.01
+   },
+   "explanation": "Kc = 4x²/(c − x) diubah menjadi 4x² + Kx − Kc = 0 lalu diselesaikan dengan rumus abc (akar positif); [NO₂] = 2x."
+  },
+  {
+   "id": "kim.kesetimbangan.pendekatan_x_kecil.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.pendekatan_x_kecil"
+   ],
+   "stem": "Pada reaksi AB(g) ⇌ A(g) + B(g), Kc = 1,0 × 10⁻⁶. Mula-mula hanya ada AB dengan [AB] = 0,25 M. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena K sangat kecil, [AB] setimbang jauh lebih kecil daripada 0,25 M.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.pendekatan_x_kecil",
+     "why": "K kecil berarti pereaksi dominan: [AB] setimbang ≈ 0,25 M.",
+     "true_version": "[AB] setimbang hampir tetap 0,25 M.",
+     "misconception": "K kecil berarti pereaksi hampir habis."
+    },
+    {
+     "text": "Dengan pendekatan 0,25 − x ≈ 0,25, diperoleh x ≈ 5,0 × 10⁻⁴ M.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.pendekatan_x_kecil",
+     "why": "x = √(1,0 × 10⁻⁶ × 0,25) = √(2,5 × 10⁻⁷) ≈ 5,0 × 10⁻⁴ M."
+    },
+    {
+     "text": "Pendekatan diterima bila x kurang dari 5% konsentrasi awal.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.pendekatan_x_kecil",
+     "why": "Itu syarat uji 5%: bila x/c₀ < 5%, kesalahan akibat c₀ − x ≈ c₀ dianggap kecil."
+    },
+    {
+     "text": "Bila konsentrasi awal AB hanya 1,0 × 10⁻⁶ M, pendekatan yang sama tetap sah karena K tetap kecil.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.pendekatan_x_kecil",
+     "why": "Untuk c₀ sekecil K, x sebanding dengan c₀ (sekitar 62%), sehingga persamaan kuadrat penuh harus dipakai.",
+     "true_version": "Untuk c₀ = 1,0 × 10⁻⁶ M, x lebih dari 5% c₀ sehingga pendekatan tidak sah.",
+     "misconception": "Pendekatan sah selama K kecil, berapa pun c₀."
+    }
+   ],
+   "explanation": "Pendekatan x kecil cocok bila K kecil dan c₀ besar, dan selalu diuji setelah x didapat dengan syarat x/c₀ < 5%."
+  },
+  {
+   "id": "kim.kesetimbangan.pendekatan_x_kecil.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.pendekatan_x_kecil"
+   ],
+   "stem": "Pada reaksi AB(g) ⇌ A(g) + B(g), Kc = 4,0 × 10⁻⁴ dan [AB] mula-mula 0,010 M. Dengan pendekatan 0,010 − x ≈ 0,010 diperoleh x ≈ 2,0 × 10⁻³ M. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pendekatan sah karena Kc jauh lebih kecil daripada 1",
+     "misconception": "K kecil saja sudah menjamin pendekatan sah."
+    },
+    {
+     "text": "pendekatan tidak sah karena x sekitar 20% dari 0,010 M, sehingga persamaan kuadrat harus dipakai"
+    },
+    {
+     "text": "pendekatan sah karena x jauh lebih kecil daripada 1",
+     "misconception": "x dibandingkan dengan 1, bukan dengan konsentrasi awal."
+    },
+    {
+     "text": "pendekatan tidak sah karena x lebih besar daripada Kc",
+     "misconception": "x dibandingkan dengan K, bukan dengan konsentrasi awal."
+    },
+    {
+     "text": "pendekatan sah karena syaratnya x kurang dari 50% konsentrasi awal",
+     "misconception": "Batas uji diingat 50%, padahal 5%."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Uji: x/c₀ = 2,0 × 10⁻³/0,010 = 20% > 5%, jadi pendekatan ditolak. Persamaan kuadrat x² + 4,0 × 10⁻⁴x − 4,0 × 10⁻⁶ = 0 memberi x ≈ 1,8 × 10⁻³ M."
+  },
+  {
+   "id": "kim.kesetimbangan.pendekatan_x_kecil.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.pendekatan_x_kecil"
+   ],
+   "stem": "Pada reaksi AB(g) ⇌ A(g) + B(g), Kc = {k} × 10⁻⁶. Mula-mula hanya ada AB dengan [AB] = {c} M. Gunakan pendekatan x kecil untuk menghitung [A] pada setimbang.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k": [
+      1,
+      9,
+      1
+     ],
+     "c": [
+      0.1,
+      1,
+      2
+     ]
+    },
+    "answer": "sqrt(k * 0.000001 * c)",
+    "steps": [
+     {
+      "text": "Kc = x²/({c} − x) ≈ x²/{c}",
+      "expr": "k * 0.000001"
+     },
+     {
+      "text": "x = √(Kc × c₀) = [A]",
+      "expr": "sqrt(k * 0.000001 * c)"
+     }
+    ],
+    "unit": "M",
+    "tolerance": 0.01
+   },
+   "explanation": "Dengan c₀ − x ≈ c₀, Kc ≈ x²/c₀ sehingga x = √(Kc × c₀). Hasilnya kurang dari 1% dari c₀ sehingga pendekatan sah."
+  },
+  {
+   "id": "kim.kesetimbangan.derajat_disosiasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.derajat_disosiasi"
+   ],
+   "stem": "Sebanyak 2,0 mol PCl₅ dimasukkan ke wadah 4 L dan terdisosiasi: PCl₅(g) ⇌ PCl₃(g) + Cl₂(g), dengan derajat disosiasi α = 0,25. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mol PCl₅ yang terurai adalah 0,50 mol.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.derajat_disosiasi",
+     "why": "Terurai = α × mol mula-mula = 0,25 × 2,0 = 0,50 mol."
+    },
+    {
+     "text": "Pada setimbang, 25% dari total mol campuran adalah PCl₃.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.derajat_disosiasi",
+     "why": "α adalah fraksi dari PCl₅ mula-mula, bukan fraksi campuran akhir. PCl₃ 0,50 mol dari total 2,5 mol = 20%.",
+     "true_version": "PCl₃ merupakan 20% dari total mol campuran setimbang.",
+     "misconception": "α sama dengan fraksi mol produk dalam campuran setimbang."
+    },
+    {
+     "text": "Kc ≈ 0,083, diperoleh dengan memasukkan 0,25 sebagai konsentrasi PCl₃ dan Cl₂ dan 0,75 sebagai konsentrasi PCl₅.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.derajat_disosiasi",
+     "why": "Konsentrasi didapat dari mol/V: [PCl₃] = [Cl₂] = 0,125 M dan [PCl₅] = 0,375 M, sehingga Kc ≈ 0,042.",
+     "true_version": "Kc = (0,125)²/0,375 ≈ 0,042.",
+     "misconception": "α dapat langsung dipakai sebagai konsentrasi dalam ungkapan Kc."
+    },
+    {
+     "text": "Total mol gas pada setimbang adalah 2,5 mol.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.derajat_disosiasi",
+     "why": "PCl₅ 1,5 + PCl₃ 0,5 + Cl₂ 0,5 = 2,5 mol = n(1 + α)."
+    }
+   ],
+   "explanation": "α menyatakan fraksi zat mula-mula yang terurai; mol setimbang dihitung dengan tabel MRS dan dibagi volume sebelum masuk ke Kc."
+  },
+  {
+   "id": "kim.kesetimbangan.derajat_disosiasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.derajat_disosiasi"
+   ],
+   "stem": "Sebanyak 1,0 mol N₂O₄ dalam wadah 2 L terdisosiasi sesuai N₂O₄(g) ⇌ 2NO₂(g) dengan derajat disosiasi 0,2. Konsentrasi NO₂ pada setimbang adalah ... M.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,40",
+     "misconception": "Yang dihitung mol NO₂ (0,4 mol) tanpa dibagi volume."
+    },
+    {
+     "text": "0,10",
+     "misconception": "Koefisien 2 pada NO₂ dilupakan: nα/V = 0,2/2."
+    },
+    {
+     "text": "0,80",
+     "misconception": "Dipakai mol N₂O₄ sisa (0,8 mol) bukan NO₂."
+    },
+    {
+     "text": "0,05",
+     "misconception": "Mol NO₂ dibagi volume dua kali."
+    },
+    {
+     "text": "0,20"
+    }
+   ],
+   "answer": "E",
+   "explanation": "N₂O₄ terurai 0,2 mol, sehingga NO₂ = 2 × 0,2 = 0,4 mol. [NO₂] = 0,4 mol / 2 L = 0,20 M."
+  },
+  {
+   "id": "kim.kesetimbangan.derajat_disosiasi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.derajat_disosiasi"
+   ],
+   "stem": "Sebanyak {n} mol N₂O₄ dimasukkan ke wadah {v} L dan terdisosiasi: N₂O₄(g) ⇌ 2NO₂(g), dengan derajat disosiasi {al}. Hitung Kc.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      4,
+      1
+     ],
+     "v": [
+      2,
+      10,
+      0
+     ],
+     "al": [
+      0.1,
+      0.6,
+      2
+     ]
+    },
+    "answer": "4 * n * al**2 / (v * (1 - al))",
+    "steps": [
+     {
+      "text": "Mol N₂O₄ setimbang = n(1 − α) = {n} × (1 − {al})",
+      "expr": "n * (1 - al)"
+     },
+     {
+      "text": "[NO₂] = 2nα/V = 2 × {n} × {al} / {v}",
+      "expr": "2 * n * al / v"
+     },
+     {
+      "text": "Kc = (2nα/V)² / (n(1 − α)/V) = 4nα² / (V(1 − α))",
+      "expr": "4 * n * al**2 / (v * (1 - al))"
+     }
+    ],
+    "unit": "M",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari tabel MRS: N₂O₄ = n(1 − α), NO₂ = 2nα. Substitusi ke Kc dan sederhanakan menjadi 4nα²/(V(1 − α))."
+  },
+  {
+   "id": "kim.kesetimbangan.disosiasi_dari_densitas.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.disosiasi_dari_densitas"
+   ],
+   "stem": "N₂O₄(g) ⇌ 2NO₂(g). Sebanyak 1 mol N₂O₄ terdisosiasi dengan derajat disosiasi α = 0,25 pada T dan P tetap (Ar N = 14; O = 16). Berapa massa molar rata-rata campuran gas pada keadaan setimbang (g/mol)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "69,0",
+     "misconception": "Mengalikan Mr dengan fraksi yang tersisa (1 − α), padahal massa molar rata-rata dibagi jumlah mol total."
+    },
+    {
+     "text": "115,0",
+     "misconception": "Mengalikan Mr dengan (1 + α); seharusnya massa tetap dan dibagi jumlah mol total (1 + α)."
+    },
+    {
+     "text": "73,6"
+    },
+    {
+     "text": "61,3",
+     "misconception": "Memakai jumlah mol total 1 + 2α = 1,5; padahal untuk A ⇌ 2B jumlah mol total = 1 + α."
+    },
+    {
+     "text": "92,0",
+     "misconception": "Menganggap massa molar rata-rata tetap karena massa total tetap, padahal jumlah mol berubah."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Mol total = (1 − 0,25) + 2(0,25) = 1,25 mol. Massa = 92 g, jadi M̄ = 92/1,25 = 73,6 g/mol."
+  },
+  {
+   "id": "kim.kesetimbangan.disosiasi_dari_densitas.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.disosiasi_dari_densitas"
+   ],
+   "stem": "N₂O₄(g) ⇌ 2NO₂(g) mula-mula berisi N₂O₄ murni (Mr = 92) yang kemudian terdisosiasi sebagian dalam wadah tertutup.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada T dan P yang sama, densitas campuran setimbang lebih besar daripada densitas N₂O₄ murni karena ada dua jenis gas.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.disosiasi_dari_densitas",
+     "why": "d sebanding dengan M̄; M̄ campuran lebih kecil dari 92, jadi densitasnya lebih kecil.",
+     "true_version": "Pada T dan P yang sama, densitas campuran setimbang lebih kecil daripada densitas N₂O₄ murni.",
+     "misconception": "Campuran dua jenis gas pasti lebih rapat daripada gas tunggal."
+    },
+    {
+     "text": "Jika seluruh N₂O₄ terdisosiasi (α = 1), massa molar rata-rata campuran menjadi 46 g/mol.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.disosiasi_dari_densitas",
+     "why": "Jumlah mol menjadi dua kali lipat sedangkan massa tetap, sehingga M̄ = 92/2 = 46."
+    },
+    {
+     "text": "Jika wadah bervolume tetap, densitas campuran gas naik ketika N₂O₄ terdisosiasi.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.disosiasi_dari_densitas",
+     "why": "Densitas = massa/volume; massa dan volume sama, jadi densitas tetap (tekanan yang berubah).",
+     "true_version": "Dalam wadah bervolume tetap densitas campuran tidak berubah karena massa dan volume tetap.",
+     "misconception": "Densitas selalu ikut berubah dengan banyaknya molekul gas."
+    },
+    {
+     "text": "Massa total gas bertambah selama disosiasi karena jumlah molekul bertambah.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.disosiasi_dari_densitas",
+     "why": "Massa kekal; yang bertambah hanya jumlah mol.",
+     "true_version": "Massa total gas tidak berubah selama disosiasi; yang bertambah adalah jumlah molnya.",
+     "misconception": "Jumlah molekul bertambah berarti massa juga bertambah."
+    }
+   ],
+   "explanation": "Disosiasi menambah jumlah mol pada massa tetap, sehingga M̄ turun; densitas sebanding dengan M̄ hanya bila T dan P tetap."
+  },
+  {
+   "id": "kim.kesetimbangan.disosiasi_dari_densitas.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.disosiasi_dari_densitas"
+   ],
+   "stem": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). Sejumlah PCl₅ terdisosiasi sebagian. Pada T dan P tetap, massa molar rata-rata campuran setimbang adalah {m} g/mol (Ar P = 31; Cl = 35,5). Berapa derajat disosiasi PCl₅?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      120,
+      190,
+      1
+     ]
+    },
+    "answer": "208.5 / m - 1",
+    "steps": [
+     {
+      "text": "Mr PCl₅ = 31 + 5 × 35,5 = 208,5; perbandingan Mr / M̄ = 208,5 / {m}",
+      "expr": "208.5 / m"
+     },
+     {
+      "text": "α = Mr / M̄ − 1 (jumlah mol total = 1 + α)",
+      "expr": "208.5 / m - 1"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol total = 1 + α, M̄ = 208,5/(1 + α), sehingga α = 208,5/M̄ − 1."
+  },
+  {
+   "id": "kim.kesetimbangan.disosiasi_dari_densitas.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.disosiasi_dari_densitas"
+   ],
+   "stem": "Pada T dan P tertentu, densitas N₂O₄ jika tidak terdisosiasi sama sekali adalah 3,76 g/L. Setelah sebagian terdisosiasi menurut N₂O₄ ⇌ 2NO₂ pada T dan P yang sama, densitas campuran menjadi {d} g/L. Berapa derajat disosiasinya?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "d": [
+      2.6,
+      3.5,
+      2
+     ]
+    },
+    "answer": "3.76 / d - 1",
+    "steps": [
+     {
+      "text": "d(awal) / d(setimbang) = 3,76 / {d} = 1 + α",
+      "expr": "3.76 / d"
+     },
+     {
+      "text": "α = 3,76 / {d} − 1",
+      "expr": "3.76 / d - 1"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada T dan P tetap, densitas berbanding terbalik dengan jumlah mol: d(awal)/d(setimbang) = 1 + α."
+  },
+  {
+   "id": "kim.kesetimbangan.kp_dari_tekanan_total.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.kp_dari_tekanan_total"
+   ],
+   "stem": "Sebanyak 1 mol N₂O₄ terdisosiasi menurut N₂O₄(g) ⇌ 2NO₂(g) dengan derajat disosiasi {a}. Tekanan total campuran setimbang {p} atm. Hitung Kp (dalam atm).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.1,
+      0.5,
+      2
+     ],
+     "p": [
+      0.5,
+      4,
+      1
+     ]
+    },
+    "answer": "4 * a**2 * p / (1 - a**2)",
+    "steps": [
+     {
+      "text": "Mol total = 1 + {a}; P(N₂O₄) = (1 − {a})/(1 + {a}) × {p}",
+      "expr": "(1 - a) / (1 + a) * p"
+     },
+     {
+      "text": "P(NO₂) = 2 × {a}/(1 + {a}) × {p}",
+      "expr": "2 * a / (1 + a) * p"
+     },
+     {
+      "text": "Kp = P(NO₂)² / P(N₂O₄)",
+      "expr": "(2 * a / (1 + a) * p)**2 / ((1 - a) / (1 + a) * p)"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Kp = P(NO₂)²/P(N₂O₄) = 4α²P/(1 − α²)."
+  },
+  {
+   "id": "kim.kesetimbangan.kp_dari_tekanan_total.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.kp_dari_tekanan_total"
+   ],
+   "stem": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g) memiliki Kp = {k} atm pada suhu tertentu. Berapa derajat disosiasi PCl₅ pada tekanan total {p} atm? (mula-mula hanya PCl₅)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k": [
+      0.5,
+      3,
+      1
+     ],
+     "p": [
+      0.5,
+      3,
+      1
+     ]
+    },
+    "answer": "sqrt(k / (k + p))",
+    "steps": [
+     {
+      "text": "Kp = α²P/(1 − α²) → α² = Kp/(Kp + P) = {k}/({k} + {p})",
+      "expr": "k / (k + p)"
+     },
+     {
+      "text": "α = √(α²)",
+      "expr": "sqrt(k / (k + p))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari Kp = α²P/(1 − α²) diperoleh α² = Kp/(Kp + P)."
+  },
+  {
+   "id": "kim.kesetimbangan.kp_dari_tekanan_total.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kp_dari_tekanan_total"
+   ],
+   "stem": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). Mula-mula 1 mol PCl₅. Pada tekanan total 3 atm, PCl₅ terdisosiasi 50% (α = 0,5). Berapa Kp (atm)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,33",
+     "misconception": "Lupa mengalikan dengan tekanan total P; memakai α²/(1 − α²) saja."
+    },
+    {
+     "text": "1,5",
+     "misconception": "Memakai Kp = α · P tanpa memperhitungkan fraksi mol dan pangkat."
+    },
+    {
+     "text": "0,75",
+     "misconception": "Memakai α²P tanpa membagi dengan (1 − α²)."
+    },
+    {
+     "text": "1,0"
+    },
+    {
+     "text": "3,0",
+     "misconception": "Memakai Kp = α/(1 − α) × P tanpa mengkuadratkan α."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Mol: PCl₅ 0,5; PCl₃ 0,5; Cl₂ 0,5; total 1,5. Tiap tekanan parsial = (1/3) × 3 = 1 atm. Kp = (1 × 1)/1 = 1,0 atm; sesuai α²P/(1 − α²) = 0,25 × 3/0,75."
+  },
+  {
+   "id": "kim.kesetimbangan.kp_dari_tekanan_total.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.kp_dari_tekanan_total"
+   ],
+   "stem": "Sebanyak 1 mol N₂O₄ terdisosiasi dengan derajat α menurut N₂O₄(g) ⇌ 2NO₂(g) pada suhu tetap, tekanan total P.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kp = 4α²P / (1 − α²).",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kp_dari_tekanan_total",
+     "why": "Hasil substitusi tekanan parsial: [2α/(1+α) P]² / [(1−α)/(1+α) P]."
+    },
+    {
+     "text": "Jumlah mol total gas pada keadaan setimbang adalah (1 − α) mol karena N₂O₄ berkurang.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kp_dari_tekanan_total",
+     "why": "Satu mol N₂O₄ menghasilkan dua mol NO₂, jadi total = (1 − α) + 2α = 1 + α.",
+     "true_version": "Jumlah mol total gas pada keadaan setimbang adalah (1 + α) mol.",
+     "misconception": "Total mol hanya dihitung dari zat yang tersisa."
+    },
+    {
+     "text": "Jika tekanan total dinaikkan pada suhu tetap, α menurun sedangkan Kp tidak berubah.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kp_dari_tekanan_total",
+     "why": "Kp hanya bergantung pada suhu; agar Kp = 4α²P/(1 − α²) tetap, P naik harus diimbangi α turun."
+    },
+    {
+     "text": "Tekanan parsial NO₂ sama dengan 2α × P.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kp_dari_tekanan_total",
+     "why": "Tekanan parsial memakai fraksi mol: 2α/(1 + α), bukan jumlah mol.",
+     "true_version": "Tekanan parsial NO₂ = 2α/(1 + α) × P.",
+     "misconception": "Tekanan parsial = jumlah mol × tekanan total."
+    }
+   ],
+   "explanation": "Tekanan parsial dihitung dari fraksi mol, bukan jumlah mol; Kp hanya berubah oleh suhu."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier"
+   ],
+   "stem": "Sistem yang sedang setimbang diberi gangguan (konsentrasi, tekanan, atau suhu diubah). Menurut asas Le Chatelier, apa yang terjadi?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Sistem bergeser ke arah yang memperkuat gangguan itu sampai tercapai kesetimbangan baru.",
+     "misconception": "Mengira sistem mengikuti gangguan, bukan melawannya."
+    },
+    {
+     "text": "Reaksi berhenti sampai gangguan dihentikan, lalu reaksi berjalan kembali.",
+     "misconception": "Mengira kesetimbangan dinamis berhenti saat diganggu."
+    },
+    {
+     "text": "Sistem bergeser ke arah yang mengurangi pengaruh gangguan itu sampai tercapai kesetimbangan baru."
+    },
+    {
+     "text": "Sistem bergeser sampai gangguan hilang seluruhnya dan semua konsentrasi pulih seperti semula.",
+     "misconception": "Mengira pergeseran menghapus gangguan sepenuhnya."
+    },
+    {
+     "text": "Sistem tidak bergeser karena laju reaksi maju dan balik selalu tetap sama.",
+     "misconception": "Mengira kesetimbangan dinamis tidak pernah terpengaruh gangguan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Sistem melawan gangguan dengan bergeser ke arah yang mengurangi efeknya, tetapi tidak menghilangkannya sepenuhnya."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier"
+   ],
+   "stem": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) berada dalam wadah tertutup pada suhu tetap. Ke dalam kesetimbangan ini ditambahkan sejumlah N₂.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setelah kesetimbangan baru tercapai, seluruh N₂ yang ditambahkan sudah bereaksi menjadi NH₃.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.le_chatelier",
+     "why": "Pergeseran hanya mengurangi gangguan; sebagian N₂ tambahan tetap tersisa.",
+     "true_version": "Hanya sebagian N₂ yang ditambahkan yang bereaksi; sebagian tetap tersisa pada kesetimbangan baru.",
+     "misconception": "Pergeseran menghilangkan gangguan sepenuhnya."
+    },
+    {
+     "text": "Segera setelah N₂ ditambahkan, laju reaksi maju lebih besar daripada laju reaksi balik, hingga kedua laju kembali sama.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.le_chatelier",
+     "why": "Konsentrasi N₂ yang lebih tinggi menaikkan laju maju, lalu laju balik naik hingga keduanya sama."
+    },
+    {
+     "text": "Asas Le Chatelier dapat dipakai untuk memperkirakan berapa lama kesetimbangan baru tercapai.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.le_chatelier",
+     "why": "Asas ini hanya meramalkan arah pergeseran, bukan waktunya.",
+     "true_version": "Asas Le Chatelier hanya meramalkan arah pergeseran, bukan kecepatannya.",
+     "misconception": "Asas ini juga memberi informasi tentang laju."
+    },
+    {
+     "text": "Jumlah mol NH₃ pada kesetimbangan baru lebih banyak daripada semula.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.le_chatelier",
+     "why": "Sistem bergeser ke kanan sehingga NH₃ bertambah."
+    }
+   ],
+   "explanation": "Pergeseran bersifat mengurangi (bukan menghapus) gangguan, dan asas ini hanya memberi arah, bukan waktu."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier"
+   ],
+   "stem": "Asas Le Chatelier TIDAK dapat dipakai untuk meramalkan perubahan pada ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "sistem tertutup berisi gas yang sudah setimbang, saat volume diubah",
+     "misconception": "Mengira asas tidak berlaku bila sistem tertutup."
+    },
+    {
+     "text": "larutan yang sudah setimbang, saat konsentrasi salah satu zat diubah",
+     "misconception": "Mengira asas hanya berlaku untuk fase gas."
+    },
+    {
+     "text": "sistem setimbang eksoterm, saat suhunya dinaikkan",
+     "misconception": "Mengira asas hanya berlaku untuk konsentrasi dan tekanan, tidak untuk suhu."
+    },
+    {
+     "text": "sistem setimbang heterogen, saat gas hasil reaksi ditambahkan",
+     "misconception": "Mengira kesetimbangan heterogen tidak mengikuti asas ini."
+    },
+    {
+     "text": "campuran pereaksi yang masih bereaksi menuju satu arah dan belum setimbang"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Asas ini hanya berlaku untuk sistem yang sudah setimbang; campuran yang masih bereaksi ke satu arah belum setimbang. Asas berlaku untuk gas, larutan, homogen maupun heterogen, dan untuk perubahan suhu."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_konsentrasi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_konsentrasi"
+   ],
+   "stem": "Pada N₂(g) + 3H₂(g) ⇌ 2NH₃(g) dalam wadah tertutup bervolume tetap dan suhu tetap, sebagian NH₃ dikeluarkan dari campuran setimbang. Pernyataan yang benar tepat setelah NH₃ dikeluarkan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Q > K, sehingga reaksi bergeser ke kiri.",
+     "misconception": "Terbalik: mengira pengurangan produk membuat Q lebih besar dari K."
+    },
+    {
+     "text": "Q = K, sehingga tidak ada pergeseran karena suhu tetap.",
+     "misconception": "Mengira suhu tetap berarti Q selalu sama dengan K."
+    },
+    {
+     "text": "Q < K, dan nilai K ikut turun karena konsentrasi NH₃ turun.",
+     "misconception": "Mengira K bergantung pada konsentrasi."
+    },
+    {
+     "text": "Q < K, sehingga reaksi bergeser ke kanan sampai Q = K lagi."
+    },
+    {
+     "text": "Q < K, sehingga reaksi bergeser ke kiri untuk mengisi kembali N₂ dan H₂.",
+     "misconception": "Mengira sistem menambah pereaksi untuk menggantikan produk yang hilang."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pengurangan [NH₃] membuat Q = [NH₃]²/([N₂][H₂]³) lebih kecil dari K. Agar Q naik kembali ke K, reaksi bergeser ke kanan; K tidak berubah."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_konsentrasi.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_konsentrasi"
+   ],
+   "stem": "H₂(g) + I₂(g) ⇌ 2HI(g) pada suhu tetap. Pada keadaan setimbang [H₂] = 0,10 M, [I₂] = 0,10 M, dan [HI] = 0,70 M. Seketika setelah H₂ ditambahkan hingga [H₂] menjadi {h} M (konsentrasi lain belum berubah), berapa nilai Q?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "h": [
+      0.2,
+      0.6,
+      2
+     ]
+    },
+    "answer": "0.7**2 / (h * 0.1)",
+    "steps": [
+     {
+      "text": "Kc = 0,70² / (0,10 × 0,10) = 49",
+      "expr": "0.7**2 / (0.1 * 0.1)"
+     },
+     {
+      "text": "Q = 0,70² / ({h} × 0,10)",
+      "expr": "0.7**2 / (h * 0.1)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Q lebih kecil daripada K = 49, sehingga kesetimbangan bergeser ke kanan."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_konsentrasi.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_konsentrasi"
+   ],
+   "stem": "CaCO₃(s) ⇌ CaO(s) + CO₂(g) berada dalam wadah tertutup pada suhu tetap dan dalam keadaan setimbang.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika sebagian CO₂ dikeluarkan, kesetimbangan bergeser ke kanan.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.le_chatelier_konsentrasi",
+     "why": "[CO₂] turun sehingga Q < K; reaksi ke kanan."
+    },
+    {
+     "text": "Jika CaO padat ditambahkan, kesetimbangan bergeser ke kiri karena produk bertambah.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.le_chatelier_konsentrasi",
+     "why": "Padatan tidak masuk ungkapan K sehingga penambahannya tidak mengubah Q.",
+     "true_version": "Penambahan CaO padat tidak menggeser kesetimbangan.",
+     "misconception": "Menambah jumlah zat apa pun, termasuk padatan, menggeser kesetimbangan menjauhinya."
+    },
+    {
+     "text": "Jika CO₂ ditambahkan, kesetimbangan bergeser ke kiri dan massa CaCO₃ bertambah.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.le_chatelier_konsentrasi",
+     "why": "Q = [CO₂] menjadi lebih besar dari K sehingga reaksi bergeser ke kiri."
+    },
+    {
+     "text": "Setelah gangguan dan kesetimbangan baru tercapai pada suhu yang sama, [CO₂] sama dengan semula.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.le_chatelier_konsentrasi",
+     "why": "K = [CO₂] dan K hanya bergantung pada suhu, jadi [CO₂] kembali ke nilai semula."
+    }
+   ],
+   "explanation": "Hanya zat yang konsentrasi/tekanannya muncul dalam K yang menggeser kesetimbangan; karena K = [CO₂], [CO₂] setimbang hanya ditentukan suhu."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_konsentrasi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_konsentrasi"
+   ],
+   "stem": "Pada H₂(g) + I₂(g) ⇌ 2HI(g) yang setimbang pada suhu tetap, ditambahkan H₂. Setelah kesetimbangan baru tercapai, dibandingkan dengan keadaan semula ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[I₂] tetap dan [HI] bertambah.",
+     "misconception": "Mengira zat yang tidak ditambahkan tidak berubah konsentrasinya."
+    },
+    {
+     "text": "[I₂] dan [HI] sama-sama bertambah.",
+     "misconception": "Mengira penambahan satu pereaksi menaikkan semua konsentrasi."
+    },
+    {
+     "text": "[I₂] berkurang dan [HI] bertambah."
+    },
+    {
+     "text": "[I₂] dan [HI] sama-sama berkurang.",
+     "misconception": "Mengira pergeseran ke kanan mengurangi semua zat."
+    },
+    {
+     "text": "[I₂] bertambah dan [HI] berkurang.",
+     "misconception": "Mengira penambahan pereaksi menggeser ke kiri."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pergeseran ke kanan memakai I₂ (turun) dan membentuk HI (naik); K tetap."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_tekanan_volume.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_tekanan_volume"
+   ],
+   "stem": "Pada N₂(g) + 3H₂(g) ⇌ 2NH₃(g) yang setimbang, volume wadah diperkecil menjadi 1/{f} volume semula pada suhu tetap. Seketika setelah itu, berapa perbandingan Q/K?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "f": [
+      1.5,
+      4,
+      1
+     ]
+    },
+    "answer": "1 / f**2",
+    "steps": [
+     {
+      "text": "Semua konsentrasi menjadi {f} kali lebih besar",
+      "expr": "f"
+     },
+     {
+      "text": "Q/K = {f}² / {f}⁴ (2 mol produk, 4 mol pereaksi) = 1/{f}²",
+      "expr": "1 / f**2"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Q/K = f^(2 − 4) = f⁻² < 1, sehingga kesetimbangan bergeser ke kanan (ke arah mol gas lebih sedikit)."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_tekanan_volume.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_tekanan_volume"
+   ],
+   "stem": "Pada 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) yang setimbang, volume wadah diperbesar pada suhu tetap. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Bergeser ke kanan karena tekanan turun, sehingga SO₃ lebih banyak.",
+     "misconception": "Mengira tekanan turun selalu menggeser ke kanan."
+    },
+    {
+     "text": "Bergeser ke kiri karena ruas kiri memiliki jumlah mol gas lebih banyak (3 mol dibanding 2 mol)."
+    },
+    {
+     "text": "Tidak bergeser karena suhu tetap dan K tidak berubah.",
+     "misconception": "Mengira K tetap berarti tidak ada pergeseran."
+    },
+    {
+     "text": "Tidak bergeser karena jumlah atom di kedua ruas sama.",
+     "misconception": "Mengira jumlah atom, bukan jumlah mol gas, yang menentukan."
+    },
+    {
+     "text": "Bergeser ke kanan karena konsentrasi semua zat turun sehingga K naik.",
+     "misconception": "Mengira K naik bila konsentrasi turun."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Volume diperbesar → tekanan turun → sistem memperbesar jumlah mol gas, yaitu ke kiri (3 mol gas)."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_tekanan_volume.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_tekanan_volume"
+   ],
+   "stem": "Pengaruh perubahan volume wadah (suhu tetap) pada beberapa kesetimbangan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada C(s) + CO₂(g) ⇌ 2CO(g), memperkecil volume tidak menggeser kesetimbangan karena jumlah koefisien kedua ruas sama (masing-masing 2).",
+     "truth": false,
+     "atom": "kim.kesetimbangan.le_chatelier_tekanan_volume",
+     "why": "Padatan tidak dihitung: kiri 1 mol gas, kanan 2 mol gas; ditekan menggeser ke kiri.",
+     "true_version": "Memperkecil volume menggeser kesetimbangan ke kiri, karena hanya gas yang dihitung (1 mol di kiri, 2 mol di kanan).",
+     "misconception": "Padatan ikut dihitung dalam jumlah koefisien."
+    },
+    {
+     "text": "Pada 2NO₂(g) ⇌ N₂O₄(g), memperbesar volume menggeser kesetimbangan ke kanan.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.le_chatelier_tekanan_volume",
+     "why": "Volume besar menggeser ke ruas dengan mol gas lebih banyak, yaitu NO₂ (kiri).",
+     "true_version": "Memperbesar volume menggeser kesetimbangan ke kiri (ke 2 mol NO₂).",
+     "misconception": "Tekanan turun selalu menggeser ke ruas dengan mol gas lebih sedikit."
+    },
+    {
+     "text": "Pada H₂(g) + I₂(g) ⇌ 2HI(g), memperkecil volume tidak menggeser kesetimbangan.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.le_chatelier_tekanan_volume",
+     "why": "Jumlah mol gas kedua ruas sama (2 mol)."
+    },
+    {
+     "text": "Pada CaCO₃(s) ⇌ CaO(s) + CO₂(g), memperkecil volume menggeser kesetimbangan ke kiri.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.le_chatelier_tekanan_volume",
+     "why": "Hanya gas yang dihitung: 0 mol di kiri, 1 mol di kanan; ditekan → ke kiri."
+    }
+   ],
+   "explanation": "Hitung hanya mol gas; tekanan naik menggeser ke mol gas lebih sedikit, tekanan turun ke mol gas lebih banyak."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_tekanan_volume.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_tekanan_volume"
+   ],
+   "stem": "Pada kesetimbangan manakah penurunan volume wadah (suhu tetap) menggeser kesetimbangan ke kanan?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "N₂O₄(g) ⇌ 2NO₂(g)",
+     "misconception": "Mengira produk dengan koefisien lebih besar yang dihasilkan saat ditekan."
+    },
+    {
+     "text": "H₂(g) + I₂(g) ⇌ 2HI(g)",
+     "misconception": "Mengira penekanan selalu menggeser ke kanan."
+    },
+    {
+     "text": "CaCO₃(s) ⇌ CaO(s) + CO₂(g)",
+     "misconception": "Menganggap CO₂ satu-satunya gas sehingga ke kanan."
+    },
+    {
+     "text": "2NO(g) + O₂(g) ⇌ 2NO₂(g)"
+    },
+    {
+     "text": "2CO₂(g) ⇌ 2CO(g) + O₂(g)",
+     "misconception": "Mengira ruas dengan lebih banyak jenis zat lebih disukai saat ditekan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ke kanan saat ditekan bila mol gas ruas kanan lebih sedikit: 3 mol → 2 mol hanya pada 2NO + O₂ ⇌ 2NO₂."
+  },
+  {
+   "id": "kim.kesetimbangan.gas_inert.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.gas_inert"
+   ],
+   "stem": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) setimbang dalam bejana tertutup bervolume tetap pada suhu tetap. Ke dalamnya ditambahkan gas He. Akibatnya ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tidak bergeser, sebab konsentrasi dan tekanan parsial tiap zat yang bereaksi tidak berubah"
+    },
+    {
+     "text": "bergeser ke kanan, sebab tekanan total naik sehingga sistem menuju mol gas lebih sedikit",
+     "misconception": "Mengira tekanan total, bukan tekanan parsial, yang menentukan."
+    },
+    {
+     "text": "bergeser ke kiri, sebab He menempati ruang sehingga ruang N₂ dan H₂ berkurang",
+     "misconception": "Mengira gas inert mengurangi volume yang tersedia bagi pereaksi."
+    },
+    {
+     "text": "bergeser ke kanan, sebab He mengencerkan NH₃ sehingga NH₃ perlu dibentuk lagi",
+     "misconception": "Mengira gas inert mengencerkan campuran pada volume tetap."
+    },
+    {
+     "text": "bergeser ke kiri, sebab tekanan total naik sehingga Kp ikut turun",
+     "misconception": "Mengira Kp bergantung pada tekanan total."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Volume tetap: jumlah mol dan volume tiap zat sama, [zat] tidak berubah, Q = K. Tekanan total naik tetapi tidak berpengaruh."
+  },
+  {
+   "id": "kim.kesetimbangan.gas_inert.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.gas_inert"
+   ],
+   "stem": "N₂O₄(g) ⇌ 2NO₂(g) setimbang dalam silinder dengan piston yang bebas bergerak (tekanan total dan suhu tetap). Ke dalamnya ditambahkan gas Ar. Akibatnya ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tidak bergeser, karena Ar tidak ikut bereaksi",
+     "misconception": "Mengira gas inert tidak pernah berpengaruh."
+    },
+    {
+     "text": "bergeser ke kanan, karena volume membesar sehingga tekanan parsial turun dan ruas kanan memiliki mol gas lebih banyak"
+    },
+    {
+     "text": "bergeser ke kiri, karena Ar menambah jumlah mol gas total",
+     "misconception": "Mengira bertambahnya mol total gas menggeser ke mol gas lebih sedikit."
+    },
+    {
+     "text": "bergeser ke kiri, karena volume membesar sehingga konsentrasi turun dan sistem menuju mol gas lebih sedikit",
+     "misconception": "Membalik arah pergeseran saat tekanan parsial turun."
+    },
+    {
+     "text": "bergeser ke kanan, karena Ar menyerap kalor sehingga suhu turun",
+     "misconception": "Mengira gas inert mengubah suhu sistem."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tekanan total tetap → volume naik → tekanan parsial tiap gas turun → bergeser ke ruas dengan mol gas lebih banyak (2 mol NO₂)."
+  },
+  {
+   "id": "kim.kesetimbangan.gas_inert.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.gas_inert"
+   ],
+   "stem": "Suatu gas inert (He atau Ar) ditambahkan ke kesetimbangan fase gas pada suhu tetap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada volume tetap, penambahan He ke 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) tidak mengubah Q.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.gas_inert",
+     "why": "Konsentrasi tiap zat sama, jadi Q sama."
+    },
+    {
+     "text": "Pada volume tetap, penambahan He ke N₂O₄(g) ⇌ 2NO₂(g) menaikkan tekanan total sehingga bergeser ke kiri.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.gas_inert",
+     "why": "Tekanan parsial NO₂ dan N₂O₄ tidak berubah, jadi tidak ada pergeseran.",
+     "true_version": "Pada volume tetap, penambahan He tidak menggeser kesetimbangan.",
+     "misconception": "Kenaikan tekanan total oleh gas inert sama dengan menekan sistem."
+    },
+    {
+     "text": "Pada tekanan tetap, penambahan Ar ke H₂(g) + I₂(g) ⇌ 2HI(g) tidak menggeser kesetimbangan.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.gas_inert",
+     "why": "Δn gas = 0, sehingga perubahan volume tidak menggeser."
+    },
+    {
+     "text": "Pada tekanan tetap, penambahan Ar ke 2NH₃(g) ⇌ N₂(g) + 3H₂(g) menggeser kesetimbangan ke kanan.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.gas_inert",
+     "why": "Volume membesar; bergeser ke ruas dengan mol gas lebih banyak (4 mol di kanan)."
+    }
+   ],
+   "explanation": "Yang menentukan adalah tekanan parsial/konsentrasi zat yang bereaksi, bukan tekanan total."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_suhu.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_suhu"
+   ],
+   "stem": "Pada N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ, suhu campuran setimbang dinaikkan. Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "bergeser ke kanan dan nilai K naik",
+     "misconception": "Mengira kalor menambah hasil reaksi apa pun."
+    },
+    {
+     "text": "bergeser ke kiri tetapi nilai K tidak berubah",
+     "misconception": "Mengira K hanya berubah oleh konsentrasi."
+    },
+    {
+     "text": "bergeser ke kiri dan nilai K turun"
+    },
+    {
+     "text": "bergeser ke kanan tetapi nilai K tidak berubah",
+     "misconception": "Mengira K tetap karena pergeseran hanya mengubah konsentrasi."
+    },
+    {
+     "text": "tidak bergeser dan nilai K turun",
+     "misconception": "Mengira K bisa berubah tanpa pergeseran."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Naik suhu → arah endoterm = reaksi balik (ke kiri); K = [NH₃]²/([N₂][H₂]³) turun."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_suhu.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_suhu"
+   ],
+   "stem": "Untuk suatu reaksi A(g) ⇌ B(g), K = 0,5 pada 300 K dan K = 2,0 pada 400 K. Simpulan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "reaksi eksoterm, dan kenaikan suhu menggeser ke kanan",
+     "misconception": "Mengira K naik berarti reaksi eksoterm."
+    },
+    {
+     "text": "reaksi eksoterm, dan kenaikan suhu menggeser ke kiri",
+     "misconception": "Salah menyimpulkan sifat reaksi dari data K."
+    },
+    {
+     "text": "reaksi endoterm, dan kenaikan suhu menggeser ke kiri",
+     "misconception": "Menyimpulkan benar sifatnya tetapi membalik arah pergeseran."
+    },
+    {
+     "text": "reaksi tidak bergantung pada suhu, dan tidak ada pergeseran",
+     "misconception": "Mengira K bukan fungsi suhu."
+    },
+    {
+     "text": "reaksi endoterm, dan kenaikan suhu menggeser ke kanan"
+    }
+   ],
+   "answer": "E",
+   "explanation": "K naik saat suhu naik berarti produk lebih disukai pada suhu tinggi: reaksi endoterm, bergeser ke kanan."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_suhu.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_suhu"
+   ],
+   "stem": "Reaksi eksoterm A(g) ⇌ B(g) memiliki ΔH = −{dh} kJ/mol dan K = 100 pada 300 K. Berapa K pada {t} K? (ln(K₂/K₁) = −ΔH/R × (1/T₂ − 1/T₁); R = 8,314 J/mol K)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "dh": [
+      30,
+      80,
+      0
+     ],
+     "t": [
+      310,
+      400,
+      0
+     ]
+    },
+    "answer": "100 * exp(dh * 1000 / R * (1 / t - 1 / 300))",
+    "steps": [
+     {
+      "text": "−ΔH = +{dh} × 1000 J/mol; selisih 1/T₂ − 1/T₁ = 1/{t} − 1/300",
+      "expr": "1 / t - 1 / 300"
+     },
+     {
+      "text": "ln(K₂/K₁) = {dh} × 1000 / 8,314 × (1/{t} − 1/300)",
+      "expr": "dh * 1000 / R * (1 / t - 1 / 300)"
+     },
+     {
+      "text": "K₂ = 100 × exp(ln(K₂/K₁))",
+      "expr": "100 * exp(dh * 1000 / R * (1 / t - 1 / 300))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.02
+   },
+   "explanation": "Karena ΔH negatif dan suhu naik, ln(K₂/K₁) negatif sehingga K turun."
+  },
+  {
+   "id": "kim.kesetimbangan.le_chatelier_suhu.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.le_chatelier_suhu"
+   ],
+   "stem": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −198 kJ. Suhu campuran setimbang dinaikkan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Konsentrasi SO₃ pada kesetimbangan baru lebih kecil daripada semula.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.le_chatelier_suhu",
+     "why": "Kenaikan suhu menggeser ke arah endoterm (ke kiri)."
+    },
+    {
+     "text": "Laju reaksi maju turun karena reaksi maju bersifat eksoterm, sedangkan laju reaksi balik naik.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.le_chatelier_suhu",
+     "why": "Kenaikan suhu menaikkan laju kedua arah; laju balik (endoterm) naik lebih besar.",
+     "true_version": "Kenaikan suhu menaikkan laju kedua arah, dengan laju reaksi balik yang endoterm naik lebih besar.",
+     "misconception": "Reaksi eksoterm diperlambat oleh kenaikan suhu."
+    },
+    {
+     "text": "Reaksi 2SO₃(g) ⇌ 2SO₂(g) + O₂(g) memiliki ΔH = +198 kJ dan bergeser ke kanan pada kenaikan suhu.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.le_chatelier_suhu",
+     "why": "Reaksi balik memiliki ΔH berlawanan tanda dan endoterm."
+    },
+    {
+     "text": "Nilai K tidak berubah karena tidak ada zat yang ditambah atau dikurangi.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.le_chatelier_suhu",
+     "why": "Suhu mengubah K; K turun untuk reaksi eksoterm bila suhu naik.",
+     "true_version": "Nilai K turun karena suhu naik pada reaksi eksoterm.",
+     "misconception": "K tetap bila konsentrasi tidak diubah, apa pun suhunya."
+    }
+   ],
+   "explanation": "Naik suhu menggeser ke arah endoterm dan mengubah K; kedua laju reaksi naik."
+  },
+  {
+   "id": "kim.kesetimbangan.katalis_kesetimbangan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.katalis_kesetimbangan"
+   ],
+   "stem": "Besi ditambahkan sebagai katalis pada kesetimbangan N₂(g) + 3H₂(g) ⇌ 2NH₃(g). Akibatnya ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "campuran setimbang berisi NH₃ lebih banyak, karena katalis mempercepat reaksi maju",
+     "misconception": "Mengira katalis hanya mempercepat reaksi maju."
+    },
+    {
+     "text": "nilai K naik, karena energi aktivasi turun",
+     "misconception": "Mengira penurunan energi aktivasi menaikkan K."
+    },
+    {
+     "text": "komposisi campuran setimbang dan nilai K tidak berubah, hanya laju kedua arah naik sama besar"
+    },
+    {
+     "text": "kesetimbangan bergeser ke kiri, karena katalis mempercepat reaksi balik",
+     "misconception": "Mengira katalis memihak satu arah."
+    },
+    {
+     "text": "kesetimbangan tidak pernah tercapai, karena katalis mengubah mekanisme reaksi",
+     "misconception": "Mengira mekanisme baru menghalangi kesetimbangan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Katalis menurunkan Ea maju dan balik sama besar; posisi setimbang dan K tetap, hanya lebih cepat tercapai."
+  },
+  {
+   "id": "kim.kesetimbangan.katalis_kesetimbangan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.katalis_kesetimbangan"
+   ],
+   "stem": "Dua percobaan identik pada suhu sama dimulai dari A(g) murni dengan A(g) ⇌ B(g). Tanpa katalis, kesetimbangan tercapai setelah 40 menit dengan 40% A telah berubah menjadi B. Bila ditambah katalis, ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kesetimbangan tercapai lebih cepat dan lebih dari 40% A berubah menjadi B",
+     "misconception": "Mengira katalis menambah hasil reaksi."
+    },
+    {
+     "text": "kesetimbangan tercapai setelah 40 menit juga dan tetap 40% A berubah",
+     "misconception": "Mengira katalis tidak berpengaruh sama sekali."
+    },
+    {
+     "text": "kesetimbangan tercapai lebih cepat dan kurang dari 40% A berubah karena reaksi balik ikut dipercepat",
+     "misconception": "Mengira percepatan reaksi balik menurunkan hasil."
+    },
+    {
+     "text": "kesetimbangan tercapai lebih lama karena katalis menghalangi reaksi balik",
+     "misconception": "Mengira katalis memperlambat kesetimbangan."
+    },
+    {
+     "text": "kesetimbangan tercapai lebih cepat dan tetap 40% A berubah menjadi B"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Katalis hanya mempercepat; komposisi akhir ditentukan oleh K, yang tidak berubah."
+  },
+  {
+   "id": "kim.kesetimbangan.katalis_kesetimbangan.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.katalis_kesetimbangan"
+   ],
+   "stem": "Katalis besi ditambahkan ke N₂(g) + 3H₂(g) ⇌ 2NH₃(g) yang bersuhu tetap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Nilai tetapan kesetimbangan K naik.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.katalis_kesetimbangan",
+     "why": "K hanya bergantung pada suhu.",
+     "true_version": "Nilai K tidak berubah karena suhu tetap.",
+     "misconception": "Katalis mengubah K."
+    },
+    {
+     "text": "Konsentrasi NH₃ pada keadaan setimbang menjadi lebih besar.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.katalis_kesetimbangan",
+     "why": "Katalis tidak mengubah posisi kesetimbangan.",
+     "true_version": "Konsentrasi NH₃ pada keadaan setimbang tidak berubah.",
+     "misconception": "Katalis menambah hasil reaksi."
+    },
+    {
+     "text": "Energi aktivasi reaksi maju dan reaksi balik sama-sama turun dengan jumlah yang sama.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.katalis_kesetimbangan",
+     "why": "Inilah alasan kesetimbangan tidak bergeser."
+    },
+    {
+     "text": "Laju reaksi maju naik, sedangkan laju reaksi balik tidak berubah.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.katalis_kesetimbangan",
+     "why": "Katalis mempercepat kedua arah sama besar.",
+     "true_version": "Katalis menaikkan laju reaksi maju dan laju reaksi balik sama besar.",
+     "misconception": "Katalis hanya membantu pembentukan produk."
+    }
+   ],
+   "explanation": "Katalis mempercepat kedua arah sama besar; K dan komposisi setimbang tetap."
+  },
+  {
+   "id": "kim.kesetimbangan.k_hanya_suhu.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.k_hanya_suhu"
+   ],
+   "stem": "Reaksi 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) bersifat eksoterm. Tinjau pengaruh gangguan berikut terhadap tetapan Kc.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Menambahkan katalis V₂O₅ memperbesar Kc karena SO₃ terbentuk lebih banyak.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.k_hanya_suhu",
+     "why": "Katalis mempercepat reaksi maju dan balik sama besar, sehingga Kc dan komposisi setimbang tidak berubah.",
+     "true_version": "Katalis V₂O₅ mempercepat tercapainya kesetimbangan tanpa mengubah Kc.",
+     "misconception": "Katalis membuat hasil lebih banyak sehingga K naik."
+    },
+    {
+     "text": "Menaikkan suhu campuran menurunkan nilai Kc untuk reaksi ini.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.k_hanya_suhu",
+     "why": "Reaksi eksoterm: kenaikan suhu menggeser ke kiri, sehingga Kc mengecil."
+    },
+    {
+     "text": "Menambah SO₂ ke dalam wadah pada suhu tetap menggeser kesetimbangan ke kanan, tetapi Kc tidak berubah.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.k_hanya_suhu",
+     "why": "Penambahan zat hanya mengubah jumlah zat saat setimbang; Kc ditentukan oleh suhu."
+    },
+    {
+     "text": "Memperkecil volume wadah pada suhu tetap menggeser kesetimbangan ke kanan sehingga Kc membesar.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.k_hanya_suhu",
+     "why": "Pergeseran ke kanan memang terjadi, tetapi Kc tidak ikut berubah.",
+     "true_version": "Memperkecil volume pada suhu tetap menggeser kesetimbangan ke kanan, tetapi Kc tetap.",
+     "misconception": "Jika posisi kesetimbangan bergeser, nilai K ikut berubah."
+    }
+   ],
+   "explanation": "Hanya suhu yang mengubah K. Konsentrasi, volume, dan katalis tidak mengubahnya; pada reaksi eksoterm kenaikan suhu menurunkan K."
+  },
+  {
+   "id": "kim.kesetimbangan.k_hanya_suhu.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.k_hanya_suhu"
+   ],
+   "stem": "Pada reaksi N₂(g) + 3H₂(g) ⇌ 2NH₃(g) dengan ΔH = −92 kJ, perubahan yang mengubah nilai Kc adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "penambahan H₂ ke dalam wadah pada suhu tetap",
+     "misconception": "Penambahan pereaksi menggeser kesetimbangan, jadi dianggap mengubah K."
+    },
+    {
+     "text": "penaikan tekanan dengan memperkecil volume pada suhu tetap",
+     "misconception": "Pergeseran ke arah mol gas lebih sedikit dianggap mengubah K."
+    },
+    {
+     "text": "penambahan katalis besi pada suhu tetap",
+     "misconception": "Katalis dianggap membuat produk lebih banyak sehingga K naik."
+    },
+    {
+     "text": "penaikan suhu dari 400 °C menjadi 500 °C"
+    },
+    {
+     "text": "pengeluaran NH₃ dari campuran secara terus-menerus pada suhu tetap",
+     "misconception": "Pengurangan produk dianggap mengubah nilai K."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hanya suhu yang mengubah K. Reaksi ini eksoterm, jadi kenaikan suhu menurunkan Kc; opsi lain hanya mengubah jumlah zat atau laju."
+  },
+  {
+   "id": "kim.kesetimbangan.k_hanya_suhu.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.k_hanya_suhu"
+   ],
+   "stem": "Pada suhu tetap, penambahan suatu pereaksi menggeser kesetimbangan, tetapi nilai K tidak berubah. Penjelasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "K bergantung pada jumlah mol total gas yang ada dalam wadah.",
+     "misconception": "K dianggap bergantung pada jumlah zat total."
+    },
+    {
+     "text": "Setelah bergeser, perbandingan konsentrasi kembali memenuhi K yang sama."
+    },
+    {
+     "text": "zat tambahan segera bereaksi habis sehingga tidak berpengaruh",
+     "misconception": "Zat yang ditambahkan dianggap habis bereaksi dan karena itu tidak berdampak."
+    },
+    {
+     "text": "pergeseran hanya mengubah laju reaksi maju, bukan laju balik",
+     "misconception": "Pergeseran dianggap hanya mengubah satu arah laju."
+    },
+    {
+     "text": "K ditentukan oleh katalis yang dipakai dalam reaksi tersebut",
+     "misconception": "K dianggap ditentukan oleh katalis, bukan suhu."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Gangguan konsentrasi membuat Q ≠ K sesaat; sistem bergeser sampai Q = K lagi. K sendiri hanya bergantung pada suhu."
+  },
+  {
+   "id": "kim.kesetimbangan.k_hanya_suhu.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.k_hanya_suhu"
+   ],
+   "stem": "Reaksi N₂O₄(g) ⇌ 2NO₂(g) bersifat endoterm (ΔH = +57 kJ). Tinjau pernyataan tentang Kc-nya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penambahan N₂O₄ pada suhu tetap memperbesar Kc karena NO₂ yang terbentuk bertambah.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.k_hanya_suhu",
+     "why": "Penambahan N₂O₄ menggeser ke kanan, tetapi sesudah setimbang kembali Kc sama seperti semula.",
+     "true_version": "Penambahan N₂O₄ pada suhu tetap menambah NO₂ tetapi Kc tidak berubah.",
+     "misconception": "Lebih banyak produk berarti K lebih besar."
+    },
+    {
+     "text": "Penambahan gas helium pada volume tetap tidak mengubah Kc.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.k_hanya_suhu",
+     "why": "Helium tidak mengubah konsentrasi zat yang bereaksi dan bukan perubahan suhu."
+    },
+    {
+     "text": "Pada suhu tetap, memperbesar volume wadah menggeser kesetimbangan ke kanan tetapi tidak mengubah Kc.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.k_hanya_suhu",
+     "why": "Volume lebih besar menggeser ke arah mol gas lebih banyak; K hanya bergantung pada suhu."
+    },
+    {
+     "text": "Kenaikan suhu memperbesar nilai Kc reaksi ini.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.k_hanya_suhu",
+     "why": "Reaksi endoterm: kenaikan suhu menggeser ke kanan dan K naik."
+    }
+   ],
+   "explanation": "K bergantung pada suhu saja. Reaksi endoterm memiliki K yang naik bersama suhu; gangguan lain hanya menggeser posisi atau tidak berpengaruh."
+  },
+  {
+   "id": "kim.kesetimbangan.grafik_konsentrasi_waktu.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.grafik_konsentrasi_waktu"
+   ],
+   "stem": "Grafik konsentrasi-waktu reaksi N₂ + 3H₂ ⇌ 2NH₃ pada kesetimbangan menunjukkan bahwa pada menit ke-10 garis [H₂] naik tegak, sedangkan [N₂] dan [NH₃] tidak berubah pada saat itu. Sesudahnya [H₂] dan [N₂] turun landai, [NH₃] naik landai, lalu semuanya mendatar. Gangguan yang terjadi adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pengurangan NH₃ dari wadah",
+     "misconception": "[NH₃] naik sesudah gangguan sehingga dikira NH₃ yang dikurangi, padahal yang melonjak adalah H₂."
+    },
+    {
+     "text": "penaikan suhu campuran",
+     "misconception": "Perubahan yang diikuti pergeseran dianggap karena suhu, padahal suhu tidak menghasilkan lonjakan tegak."
+    },
+    {
+     "text": "penambahan H₂ ke dalam wadah"
+    },
+    {
+     "text": "pengecilan volume wadah",
+     "misconception": "Semua garis akan melonjak serentak pada pengecilan volume, bukan hanya H₂."
+    },
+    {
+     "text": "penambahan katalis",
+     "misconception": "Katalis tidak menyebabkan lonjakan dan tidak menggeser posisi kesetimbangan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Lonjakan tegak hanya pada satu garis berarti zat itu ditambah. Pergeseran ke kanan sesudahnya (H₂ dan N₂ turun, NH₃ naik) sesuai Le Chatelier."
+  },
+  {
+   "id": "kim.kesetimbangan.grafik_konsentrasi_waktu.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.grafik_konsentrasi_waktu"
+   ],
+   "stem": "Pada grafik N₂O₄(g) ⇌ 2NO₂(g) pada suhu tetap, di menit ke-15 kedua garis [N₂O₄] dan [NO₂] naik tegak serentak, lalu [NO₂] turun dan [N₂O₄] naik landai sampai mendatar lagi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gangguan ini sesuai dengan pengecilan volume wadah.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.grafik_konsentrasi_waktu",
+     "why": "Pengecilan volume menaikkan semua konsentrasi sekaligus; pergeseran ke arah mol gas lebih sedikit (N₂O₄) menyusul."
+    },
+    {
+     "text": "Kedua garis naik serentak berarti N₂O₄ dan NO₂ ditambahkan dalam jumlah mol yang sama.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.grafik_konsentrasi_waktu",
+     "why": "Penambahan zat hanya menaikkan garis zat yang ditambah; kenaikan serentak disebabkan perubahan volume.",
+     "true_version": "Kenaikan serentak semua garis menunjukkan perubahan volume, bukan penambahan zat dalam jumlah sama.",
+     "misconception": "Garis yang naik bersama berarti zat-zatnya ditambah bersama."
+    },
+    {
+     "text": "Pada plateau baru, [NO₂] lebih kecil daripada nilainya sebelum gangguan.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.grafik_konsentrasi_waktu",
+     "why": "Pergeseran hanya mengurangi efek pemampatan, tidak membalikkannya, sehingga [NO₂] baru tetap lebih besar daripada semula.",
+     "true_version": "Pada plateau baru, [NO₂] masih lebih besar daripada sebelum gangguan.",
+     "misconception": "Pergeseran kesetimbangan memulihkan konsentrasi ke nilai awal atau di bawahnya."
+    },
+    {
+     "text": "Nilai Kc pada plateau baru lebih besar karena garis [N₂O₄] berada lebih tinggi.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.grafik_konsentrasi_waktu",
+     "why": "Kc hanya bergantung pada suhu, dan suhu tidak berubah.",
+     "true_version": "Nilai Kc pada plateau baru sama dengan sebelum gangguan.",
+     "misconception": "K ditentukan oleh tinggi garis pada grafik."
+    }
+   ],
+   "explanation": "Garis yang naik serentak menandakan perubahan volume. Pergeseran mengurangi, tidak menghapus, efek gangguan, dan K tetap karena suhu tetap."
+  },
+  {
+   "id": "kim.kesetimbangan.grafik_konsentrasi_waktu.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.grafik_konsentrasi_waktu"
+   ],
+   "stem": "Grafik konsentrasi-waktu N₂O₄(g) ⇌ 2NO₂(g) pada suhu tetap menunjukkan plateau pertama dengan [N₂O₄] = {a} M dan [NO₂] = {b} M. Pada menit ke-20, N₂O₄ ditambahkan sehingga [N₂O₄] melonjak seketika menjadi {c} M, sedangkan [NO₂] belum berubah. Berapa kuosien reaksi Q sesaat setelah penambahan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.4,
+      0.6,
+      2
+     ],
+     "b": [
+      0.08,
+      0.12,
+      2
+     ],
+     "c": [
+      0.7,
+      1.0,
+      2
+     ]
+    },
+    "answer": "b ** 2 / c",
+    "steps": [
+     {
+      "text": "Kc = [NO₂]² / [N₂O₄] dari plateau pertama = {b}² / {a}",
+      "expr": "b ** 2 / a"
+     },
+     {
+      "text": "Q = [NO₂]² / [N₂O₄] dengan [N₂O₄] = {c}",
+      "expr": "b ** 2 / c"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Q dihitung dari konsentrasi sesaat sesudah lonjakan. Karena Q < Kc, sistem bergeser ke kanan (NO₂ bertambah) sampai Q = Kc lagi."
+  },
+  {
+   "id": "kim.kesetimbangan.grafik_konsentrasi_waktu.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.grafik_konsentrasi_waktu"
+   ],
+   "stem": "Pada grafik yang sama (N₂O₄ ⇌ 2NO₂, suhu tetap), plateau pertama memiliki [N₂O₄] = {a} M dan [NO₂] = {b} M. Setelah gangguan, plateau kedua memiliki [N₂O₄] = {d} M. Berapa [NO₂] pada plateau kedua?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.4,
+      0.6,
+      2
+     ],
+     "b": [
+      0.08,
+      0.12,
+      2
+     ],
+     "d": [
+      0.65,
+      0.9,
+      2
+     ]
+    },
+    "answer": "sqrt(b ** 2 / a * d)",
+    "steps": [
+     {
+      "text": "Kc = {b}² / {a}",
+      "expr": "b ** 2 / a"
+     },
+     {
+      "text": "[NO₂]² = Kc × [N₂O₄] = Kc × {d}",
+      "expr": "b ** 2 / a * d"
+     },
+     {
+      "text": "[NO₂] = akar dari hasil itu",
+      "expr": "sqrt(b ** 2 / a * d)"
+     }
+    ],
+    "unit": "M",
+    "tolerance": 0.01
+   },
+   "explanation": "Suhu tetap, maka Kc plateau kedua sama dengan plateau pertama; dari Kc dan [N₂O₄] baru dihitung [NO₂] baru."
+  },
+  {
+   "id": "kim.kesetimbangan.grafik_konsentrasi_waktu.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.grafik_konsentrasi_waktu"
+   ],
+   "stem": "Pada kesetimbangan N₂ + 3H₂ ⇌ 2NH₃, sesudah suatu gangguan [N₂] pada grafik turun 0,10 M sampai mencapai plateau baru. Perubahan [NH₃] pada rentang yang sama adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "naik 0,20 M"
+    },
+    {
+     "text": "naik 0,10 M",
+     "misconception": "Perubahan semua zat dianggap sama besar tanpa memperhatikan koefisien."
+    },
+    {
+     "text": "turun 0,20 M",
+     "misconception": "Salah arah: N₂ berkurang berarti reaksi ke kanan, sehingga NH₃ bertambah."
+    },
+    {
+     "text": "naik 0,05 M",
+     "misconception": "Koefisien terbalik: dianggap NH₃ berubah separuh dari N₂."
+    },
+    {
+     "text": "naik 0,30 M",
+     "misconception": "Dipakai koefisien H₂ (3) bukan NH₃ (2)."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Perubahan berbanding koefisien: N₂ : NH₃ = 1 : 2, jadi N₂ turun 0,10 M berarti NH₃ naik 0,20 M."
+  },
+  {
+   "id": "kim.kesetimbangan.proses_haber.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.proses_haber"
+   ],
+   "stem": "Kondisi yang digunakan pada proses Haber industri untuk membuat amonia adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tekanan sekitar 1 atm, suhu 25 °C, katalis platina",
+     "misconception": "Dikira kesetimbangan eksoterm paling baik pada kondisi ringan tanpa memperhitungkan laju."
+    },
+    {
+     "text": "tekanan sekitar 200 atm, suhu sekitar 450 °C, katalis besi"
+    },
+    {
+     "text": "tekanan sekitar 1–2 atm, suhu 450 °C, katalis V₂O₅",
+     "misconception": "Tertukar dengan proses kontak untuk H₂SO₄."
+    },
+    {
+     "text": "tekanan sekitar 200 atm, suhu sekitar 1.000 °C, katalis besi",
+     "misconception": "Dikira suhu setinggi mungkin menaikkan rendemen, padahal reaksi eksoterm."
+    },
+    {
+     "text": "tekanan sekitar 10 atm, suhu 100 °C, katalis nikel",
+     "misconception": "Kondisi acak; katalis nikel dikaitkan dengan hidrogenasi, bukan sintesis amonia."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Proses Haber memakai tekanan tinggi (sekitar 200 atm), suhu sekitar 400–500 °C, dan katalis besi."
+  },
+  {
+   "id": "kim.kesetimbangan.proses_haber.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.proses_haber"
+   ],
+   "stem": "Tinjau proses Haber: N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Suhu sekitar 400–500 °C adalah kompromi: suhu lebih rendah menaikkan rendemen kesetimbangan tetapi lajunya terlalu kecil.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.proses_haber",
+     "why": "Eksoterm menguntungkan suhu rendah, tetapi laju harus cukup untuk ekonomi."
+    },
+    {
+     "text": "Suhu dipilih setinggi mungkin karena kenaikan suhu menaikkan jumlah NH₃ pada kesetimbangan.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.proses_haber",
+     "why": "Reaksi eksoterm, sehingga kenaikan suhu menggeser ke kiri dan menurunkan rendemen.",
+     "true_version": "Karena reaksi eksoterm, suhu yang makin tinggi mengurangi NH₃ pada kesetimbangan.",
+     "misconception": "Suhu tinggi selalu menaikkan hasil reaksi."
+    },
+    {
+     "text": "Katalis besi dipakai agar rendemen NH₃ pada kesetimbangan lebih tinggi.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.proses_haber",
+     "why": "Katalis hanya mempercepat tercapainya kesetimbangan.",
+     "true_version": "Katalis besi mempercepat reaksi tanpa menaikkan rendemen kesetimbangan.",
+     "misconception": "Katalis menggeser kesetimbangan ke arah produk."
+    },
+    {
+     "text": "NH₃ didinginkan hingga cair dan dipisahkan, sedangkan N₂ dan H₂ yang tidak bereaksi dialirkan kembali ke reaktor.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.proses_haber",
+     "why": "Pengambilan NH₃ menggeser kesetimbangan ke kanan dan daur ulang meningkatkan hasil total."
+    }
+   ],
+   "explanation": "Proses Haber adalah kompromi laju dan rendemen. Katalis hanya mempercepat; suhu tinggi menurunkan rendemen."
+  },
+  {
+   "id": "kim.kesetimbangan.proses_haber.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.proses_haber"
+   ],
+   "stem": "Tekanan tinggi (sekitar 200 atm) dipakai pada proses Haber terutama karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tekanan tinggi menaikkan K karena reaksi bersifat eksoterm",
+     "misconception": "K dianggap dipengaruhi tekanan."
+    },
+    {
+     "text": "tekanan tinggi menurunkan energi aktivasi reaksi pembentukan NH₃",
+     "misconception": "Tekanan dianggap berfungsi sebagai katalis."
+    },
+    {
+     "text": "reaksi mengurangi mol gas dari 4 menjadi 2, sehingga tekanan tinggi menggeser kesetimbangan ke arah NH₃"
+    },
+    {
+     "text": "tekanan tinggi menjaga N₂ tetap berwujud cair di dalam reaktor",
+     "misconception": "N₂ dianggap dicairkan di reaktor."
+    },
+    {
+     "text": "tekanan tinggi mengubah reaksi menjadi endoterm",
+     "misconception": "Tekanan dianggap mengubah sifat termal reaksi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Jumlah mol gas pereaksi (1 + 3 = 4) lebih banyak daripada produk (2), jadi penaikan tekanan menggeser ke kanan."
+  },
+  {
+   "id": "kim.kesetimbangan.proses_haber.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.proses_haber"
+   ],
+   "stem": "Pada suhu 25 °C posisi kesetimbangan sintesis NH₃ sebenarnya sangat menguntungkan produk, tetapi industri memakai sekitar 450 °C. Alasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pada suhu 25 °C laju reaksi terlalu kecil walaupun ada katalis"
+    },
+    {
+     "text": "pada suhu 25 °C K reaksi menjadi lebih kecil dari 1",
+     "misconception": "Dikira kenaikan suhu menaikkan K padahal reaksi eksoterm."
+    },
+    {
+     "text": "pada suhu 25 °C amonia terurai kembali menjadi N₂ dan H₂",
+     "misconception": "Amonia dianggap tidak stabil pada suhu rendah."
+    },
+    {
+     "text": "pada suhu 450 °C katalis besi mengubah posisi kesetimbangan ke kanan",
+     "misconception": "Katalis dianggap menggeser kesetimbangan."
+    },
+    {
+     "text": "pada suhu 450 °C jumlah mol gas pereaksi bertambah",
+     "misconception": "Suhu dianggap mengubah jumlah mol gas."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Suhu rendah menguntungkan rendemen (eksoterm), tetapi laju reaksi terlalu lambat; 400–500 °C adalah kompromi laju dan rendemen."
+  },
+  {
+   "id": "kim.kesetimbangan.proses_kontak.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.proses_kontak"
+   ],
+   "stem": "Kondisi yang dipakai pada oksidasi SO₂ menjadi SO₃ dalam proses kontak adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tekanan 200 atm, suhu 450 °C, katalis besi",
+     "misconception": "Tertukar dengan proses Haber."
+    },
+    {
+     "text": "tekanan 1–2 atm, suhu 25 °C, katalis V₂O₅",
+     "misconception": "Dikira suhu rendah dipakai karena reaksi eksoterm tanpa memperhitungkan laju."
+    },
+    {
+     "text": "tekanan 1–2 atm, suhu 400–450 °C, katalis V₂O₅"
+    },
+    {
+     "text": "tekanan 200 atm, suhu 450 °C, katalis V₂O₅",
+     "misconception": "Dikira tekanan tinggi wajib karena mol gas berkurang; konversi pada 1–2 atm sudah sekitar 99%."
+    },
+    {
+     "text": "tekanan 1–2 atm, suhu 1.000 °C, katalis platina",
+     "misconception": "Dikira suhu tinggi menaikkan rendemen padahal reaksi eksoterm."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Proses kontak memakai V₂O₅, 400–450 °C, dan tekanan 1–2 atm."
+  },
+  {
+   "id": "kim.kesetimbangan.proses_kontak.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.proses_kontak"
+   ],
+   "stem": "Tinjau reaksi 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) pada proses kontak.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi ini eksoterm, sehingga campuran gas didinginkan di antara lapisan katalis.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.proses_kontak",
+     "why": "Suhu naik oleh kalor reaksi, dan suhu tinggi menurunkan rendemen."
+    },
+    {
+     "text": "Reaksi ini mengurangi jumlah mol gas, sehingga tekanan tinggi sebenarnya menaikkan rendemen SO₃.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.proses_kontak",
+     "why": "3 mol gas menjadi 2 mol gas, jadi tekanan tinggi menggeser ke kanan."
+    },
+    {
+     "text": "Suhu yang terlalu rendah membuat laju reaksi sangat kecil walaupun rendemen kesetimbangan tinggi.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.proses_kontak",
+     "why": "Suhu 400–450 °C dipilih agar V₂O₅ bekerja dengan laju memadai."
+    },
+    {
+     "text": "SO₃ dilarutkan langsung ke dalam air karena reaksi dengan air berlangsung paling cepat.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.proses_kontak",
+     "why": "Reaksi langsung menghasilkan kabut asam yang sukar diserap; dipakai H₂SO₄ pekat.",
+     "true_version": "SO₃ diserap H₂SO₄ pekat menjadi oleum (H₂S₂O₇), lalu diencerkan dengan air.",
+     "misconception": "Pelarutan langsung ke air adalah cara paling efisien."
+    }
+   ],
+   "explanation": "Proses kontak berlangsung pada tekanan rendah karena rendemennya sudah tinggi, bukan karena tekanan tidak berpengaruh."
+  },
+  {
+   "id": "kim.kesetimbangan.proses_kontak.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.proses_kontak"
+   ],
+   "stem": "Urutan zat dari bahan baku hingga asam sulfat dalam proses kontak yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "S → SO₂ → SO₃ → H₂SO₃ → H₂SO₄",
+     "misconception": "Dikira SO₃ berubah lebih dulu menjadi asam sulfit."
+    },
+    {
+     "text": "S → SO₃ → SO₂ → H₂S₂O₇ → H₂SO₄",
+     "misconception": "Urutan oksidasi terbalik."
+    },
+    {
+     "text": "SO₂ → S → SO₃ → H₂SO₄ → H₂S₂O₇",
+     "misconception": "Oleum dianggap hasil dari asam sulfat."
+    },
+    {
+     "text": "S → SO₂ → SO₃ → H₂S₂O₇ → H₂SO₄"
+    },
+    {
+     "text": "S → SO₂ → H₂SO₃ → SO₃ → H₂SO₄",
+     "misconception": "SO₂ dianggap dilarutkan ke air sebelum dioksidasi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "S dibakar menjadi SO₂, dioksidasi menjadi SO₃, diserap H₂SO₄ menjadi oleum H₂S₂O₇, lalu diencerkan menjadi H₂SO₄."
+  },
+  {
+   "id": "kim.kesetimbangan.proses_kontak.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.proses_kontak"
+   ],
+   "stem": "Pada proses kontak, campuran gas dialirkan melalui beberapa lapisan katalis V₂O₅ dan didinginkan di antara lapisan-lapisan itu. Tujuannya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "membuat SO₂ mengembun menjadi cairan sebelum dioksidasi",
+     "misconception": "Pendinginan dianggap mencairkan pereaksi."
+    },
+    {
+     "text": "mempercepat reaksi karena suhu rendah menurunkan energi aktivasi",
+     "misconception": "Suhu yang lebih rendah dianggap menurunkan energi aktivasi sehingga reaksi lebih cepat."
+    },
+    {
+     "text": "mengaktifkan katalis V₂O₅ yang hanya bekerja pada suhu rendah",
+     "misconception": "Katalis dianggap aktif pada suhu rendah."
+    },
+    {
+     "text": "mengurangi tekanan gas sehingga rendemen naik",
+     "misconception": "Pendinginan dianggap menurunkan tekanan menguntungkan produk."
+    },
+    {
+     "text": "menjaga suhu agar kesetimbangan eksoterm tetap menguntungkan pembentukan SO₃"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Reaksi eksoterm menaikkan suhu campuran; pendinginan menjaga kesetimbangan tetap bergeser ke arah SO₃ sehingga konversi mencapai sekitar 99%."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_warna.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_warna"
+   ],
+   "stem": "Pada suhu kamar, tabung tertutup berisi kesetimbangan 2NO₂(g) ⇌ N₂O₄(g), ΔH = −57 kJ. NO₂ berwarna cokelat, N₂O₄ tidak berwarna.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tabung yang direndam air es menjadi lebih pucat.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_warna",
+     "why": "Pendinginan menggeser ke arah eksoterm (N₂O₄), sehingga NO₂ berkurang."
+    },
+    {
+     "text": "Bila volume tabung diperkecil, campuran sesaat tampak lebih gelap, lalu perlahan sedikit memudar.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_warna",
+     "why": "Konsentrasi NO₂ naik seketika, lalu bergeser ke arah mol gas lebih sedikit (N₂O₄)."
+    },
+    {
+     "text": "Penambahan katalis membuat warna cokelat lebih pekat.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_warna",
+     "why": "Katalis tidak menggeser kesetimbangan, sehingga warna tidak berubah.",
+     "true_version": "Katalis tidak mengubah komposisi dan warna campuran setimbang.",
+     "misconception": "Katalis menggeser kesetimbangan ke arah NO₂."
+    },
+    {
+     "text": "Tabung yang dipanaskan menjadi lebih pucat karena lebih banyak N₂O₄ terbentuk.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_warna",
+     "why": "Pemanasan menggeser ke arah endoterm (ke kiri), sehingga NO₂ cokelat bertambah.",
+     "true_version": "Pemanasan membuat campuran makin cokelat karena kesetimbangan bergeser ke NO₂.",
+     "misconception": "Panas menggeser kesetimbangan ke arah produk (kanan)."
+    }
+   ],
+   "explanation": "Warna adalah petunjuk posisi kesetimbangan: suhu menggeser ke arah endoterm, tekanan menggeser ke arah mol gas lebih sedikit, katalis tidak menggeser."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_warna.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_warna"
+   ],
+   "stem": "Larutan [Co(H₂O)₆]²⁺ (merah muda) berada dalam kesetimbangan [Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ (biru) + 6H₂O, ΔH > 0. Larutan akan berubah menjadi biru apabila ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ditambahkan banyak air",
+     "misconception": "Air dianggap mengencerkan sehingga ion kompleks berwarna lebih pekat; padahal air adalah produk."
+    },
+    {
+     "text": "didinginkan dalam es",
+     "misconception": "Pendinginan dianggap menguntungkan produk, padahal ke kanan endoterm."
+    },
+    {
+     "text": "ditambahkan HCl pekat"
+    },
+    {
+     "text": "ditambahkan larutan AgNO₃",
+     "misconception": "Ag⁺ dianggap menambah Cl⁻, padahal mengendapkan Cl⁻ sebagai AgCl."
+    },
+    {
+     "text": "ditambahkan katalis",
+     "misconception": "Katalis dianggap menggeser kesetimbangan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "HCl pekat menambah Cl⁻ sehingga kesetimbangan bergeser ke kanan membentuk [CoCl₄]²⁻ (biru); Ag⁺ mengendapkan Cl⁻ dan menggeser ke kiri."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_warna.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_warna"
+   ],
+   "stem": "Larutan Fe³⁺ + SCN⁻ ⇌ [Fe(SCN)]²⁺ (merah) berwarna merah. Perlakuan yang membuat warna merah memudar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "penambahan beberapa tetes Fe(NO₃)₃ pekat",
+     "misconception": "Fe³⁺ adalah pereaksi sehingga dianggap menurunkan warna produk."
+    },
+    {
+     "text": "penambahan beberapa kristal KSCN",
+     "misconception": "SCN⁻ dianggap tidak berpengaruh pada warna produk."
+    },
+    {
+     "text": "penambahan beberapa kristal KNO₃",
+     "misconception": "Ion K⁺ dan NO₃⁻ dianggap ikut bergeser, padahal ion penonton."
+    },
+    {
+     "text": "penambahan larutan NaOH setetes demi setetes"
+    },
+    {
+     "text": "penambahan katalis ke dalam larutan",
+     "misconception": "Katalis dianggap mengubah posisi kesetimbangan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "OH⁻ mengendapkan Fe³⁺ sebagai Fe(OH)₃, sehingga kesetimbangan bergeser ke kiri dan warna merah memudar."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_warna.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_warna"
+   ],
+   "stem": "Tinjau pengaruh gangguan pada kesetimbangan berwarna berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada Fe³⁺ + SCN⁻ ⇌ [Fe(SCN)]²⁺, penambahan Ag⁺ yang mengendapkan SCN⁻ sebagai AgSCN memudarkan warna merah.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_warna",
+     "why": "SCN⁻ berkurang sehingga kesetimbangan bergeser ke kiri."
+    },
+    {
+     "text": "Pada Fe³⁺ + SCN⁻ ⇌ [Fe(SCN)]²⁺, penambahan kristal KNO₃ memperdalam warna merah karena jumlah ion total bertambah.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_warna",
+     "why": "K⁺ dan NO₃⁻ adalah ion penonton yang tidak ikut kesetimbangan.",
+     "true_version": "Penambahan KNO₃ tidak mengubah warna karena K⁺ dan NO₃⁻ tidak ikut kesetimbangan.",
+     "misconception": "Penambahan ion apa pun menggeser kesetimbangan."
+    },
+    {
+     "text": "Larutan biru [CoCl₄]²⁻ yang didinginkan menjadi makin biru karena reaksi ke kanan bersifat endoterm.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_warna",
+     "why": "Reaksi ke kanan endoterm, jadi pendinginan menggeser ke kiri dan larutan menjadi merah muda.",
+     "true_version": "Pendinginan menggeser ke kiri sehingga [Co(H₂O)₆]²⁺ merah muda bertambah.",
+     "misconception": "Pendinginan menggeser kesetimbangan ke arah endoterm."
+    },
+    {
+     "text": "Penambahan air ke larutan [CoCl₄]²⁻ biru membuat larutan makin biru karena air menambah kompleks.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_warna",
+     "why": "Air adalah produk pada reaksi ke kanan, sehingga penambahan air menggeser ke kiri dan larutan memerah muda.",
+     "true_version": "Penambahan air menggeser kesetimbangan ke kiri menuju [Co(H₂O)₆]²⁺ merah muda.",
+     "misconception": "Penambahan zat apa pun memperkuat warna kompleks yang ada."
+    }
+   ],
+   "explanation": "Penambahan zat menggeser arah menurut Le Chatelier; ion penonton tidak berpengaruh dan arah pergeseran akibat suhu ditentukan oleh tanda ΔH."
+  },
+  {
+   "id": "kim.kesetimbangan.k_dari_laju.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.k_dari_laju"
+   ],
+   "stem": "Reaksi elementer A ⇌ B memiliki tetapan laju maju k₁ = {kf} s⁻¹ dan tetapan laju balik k₋₁ = {kb} s⁻¹ pada suhu tertentu. Hitung nilai tetapan kesetimbangan K.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "kf": [
+      0.5,
+      5,
+      1
+     ],
+     "kb": [
+      0.1,
+      2,
+      1
+     ]
+    },
+    "answer": "kf / kb",
+    "steps": [
+     {
+      "text": "Pada kesetimbangan k₁[A] = k₋₁[B], jadi K = [B]/[A] = k₁/k₋₁ = {kf} / {kb}",
+      "expr": "kf / kb"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk reaksi elementer, K = k_maju / k_balik karena laju maju = laju balik pada kesetimbangan."
+  },
+  {
+   "id": "kim.kesetimbangan.k_dari_laju.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.k_dari_laju"
+   ],
+   "stem": "Dimerisasi 2NO₂ ⇌ N₂O₄ dianggap reaksi elementer dengan k_maju = {kf} × 10⁸ M⁻¹ s⁻¹ dan k_balik = {kb} × 10⁶ s⁻¹. Pada kesetimbangan [NO₂] = {c} M. Hitung [N₂O₄].",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "kf": [
+      2,
+      8,
+      1
+     ],
+     "kb": [
+      2,
+      5,
+      1
+     ],
+     "c": [
+      0.01,
+      0.03,
+      3
+     ]
+    },
+    "answer": "kf * 100 / kb * c ** 2",
+    "steps": [
+     {
+      "text": "K = k_maju / k_balik = ({kf} × 10⁸) / ({kb} × 10⁶)",
+      "expr": "kf * 100 / kb"
+     },
+     {
+      "text": "[N₂O₄] = K × [NO₂]² = K × {c}²",
+      "expr": "kf * 100 / kb * c ** 2"
+     }
+    ],
+    "unit": "M",
+    "tolerance": 0.01
+   },
+   "explanation": "Elementer: k_maju[NO₂]² = k_balik[N₂O₄], sehingga [N₂O₄] = (k_maju / k_balik)[NO₂]²."
+  },
+  {
+   "id": "kim.kesetimbangan.k_dari_laju.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.k_dari_laju"
+   ],
+   "stem": "Suatu katalis menaikkan tetapan laju maju reaksi elementer A ⇌ B sebesar 100 kali. Akibatnya pada suhu tetap ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "K naik 100 kali karena k_maju naik 100 kali",
+     "misconception": "K dianggap hanya ditentukan oleh k maju."
+    },
+    {
+     "text": "K turun karena k_balik menjadi relatif lebih kecil",
+     "misconception": "Kenaikan k maju dianggap menurunkan K."
+    },
+    {
+     "text": "K tidak berubah karena k_balik juga naik 100 kali"
+    },
+    {
+     "text": "K tidak berubah karena katalis tidak mengubah k_maju maupun k_balik",
+     "misconception": "Katalis dianggap tidak mengubah tetapan laju sama sekali."
+    },
+    {
+     "text": "K naik 10 kali karena kenaikan dibagi dua arah",
+     "misconception": "Dikira kenaikan dibagi antara dua arah (akar)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Katalis menurunkan energi aktivasi kedua arah sama besar, sehingga k_maju dan k_balik naik dengan faktor sama dan K = k_maju / k_balik tetap."
+  },
+  {
+   "id": "kim.kesetimbangan.k_dari_laju.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.k_dari_laju"
+   ],
+   "stem": "Reaksi A ⇌ B dan 2A ⇌ C masing-masing berlangsung dalam satu tahap (elementer). Tinjau pernyataan tentang tetapan lajunya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada kesetimbangan A ⇌ B berlaku k_maju[A] = k_balik[B].",
+     "truth": true,
+     "atom": "kim.kesetimbangan.k_dari_laju",
+     "why": "Pada kesetimbangan laju maju sama dengan laju balik."
+    },
+    {
+     "text": "Reaksi dengan k_maju = 10 s⁻¹ selalu memiliki K lebih besar daripada reaksi dengan k_maju = 1 s⁻¹ pada suhu yang sama.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.k_dari_laju",
+     "why": "K = k_maju / k_balik, jadi bergantung juga pada k_balik.",
+     "true_version": "K ditentukan oleh perbandingan k_maju terhadap k_balik, bukan k_maju saja.",
+     "misconception": "K ditentukan oleh besar k_maju saja."
+    },
+    {
+     "text": "Pada reaksi elementer eksoterm, kenaikan suhu menaikkan k_maju lebih banyak daripada k_balik sehingga K naik.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.k_dari_laju",
+     "why": "Pada reaksi eksoterm energi aktivasi balik lebih besar, jadi k_balik naik lebih banyak dan K turun.",
+     "true_version": "Kenaikan suhu menaikkan k_balik lebih banyak daripada k_maju sehingga K turun.",
+     "misconception": "Kenaikan suhu selalu menaikkan K."
+    },
+    {
+     "text": "Untuk 2A ⇌ C elementer, K = [C]/[A]² sama dengan k_maju / k_balik.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.k_dari_laju",
+     "why": "k_maju[A]² = k_balik[C] pada kesetimbangan."
+    }
+   ],
+   "explanation": "K = k_maju / k_balik hanya untuk reaksi elementer; K ditentukan oleh perbandingan kedua tetapan, dan suhu mengubahnya lewat energi aktivasi masing-masing arah."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_simultan.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_simultan"
+   ],
+   "stem": "Dalam wadah tertutup terjadi dua kesetimbangan gas sekaligus: X ⇌ Y dengan K₁ = {k1} dan Y ⇌ Z dengan K₂ = {k2}. Mula-mula hanya ada X sebesar {c} M. Hitung [Z] saat kedua kesetimbangan tercapai.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k1": [
+      0.5,
+      4,
+      1
+     ],
+     "k2": [
+      0.5,
+      3,
+      1
+     ],
+     "c": [
+      0.5,
+      2,
+      2
+     ]
+    },
+    "answer": "k1 * k2 * c / (1 + k1 + k1 * k2)",
+    "steps": [
+     {
+      "text": "[Y] = K₁[X] dan [Z] = K₂[Y] = K₁K₂[X]",
+      "expr": "k1 * k2"
+     },
+     {
+      "text": "Neraca massa: {c} = [X](1 + K₁ + K₁K₂), jadi [X] = {c} / (1 + {k1} + K₁K₂)",
+      "expr": "c / (1 + k1 + k1 * k2)"
+     },
+     {
+      "text": "[Z] = K₁K₂ × [X]",
+      "expr": "k1 * k2 * c / (1 + k1 + k1 * k2)"
+     }
+    ],
+    "unit": "M",
+    "tolerance": 0.01
+   },
+   "explanation": "Zat Y dipakai bersama oleh dua kesetimbangan; semua konsentrasi dinyatakan dengan [X] lalu dijumlahkan sesuai neraca massa."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_simultan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_simultan"
+   ],
+   "stem": "Dalam satu wadah berlangsung X ⇌ Y (K₁ = 3) dan Y ⇌ Z (K₂ = 2) pada suhu tetap. Bila pada kesetimbangan [X] = 0,10 M, maka [Z] sama dengan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,30 M",
+     "misconception": "Dihitung hanya [Y] dan dianggap [Z] = [Y]."
+    },
+    {
+     "text": "0,50 M",
+     "misconception": "K dijumlahkan (3 + 2) bukan dikalikan."
+    },
+    {
+     "text": "0,60 M"
+    },
+    {
+     "text": "0,20 M",
+     "misconception": "K₂ dipakai langsung pada [X], melewati zat Y."
+    },
+    {
+     "text": "0,017 M",
+     "misconception": "K dikalikan lalu dipakai sebagai pembagi, bukan pengali."
+    }
+   ],
+   "answer": "C",
+   "explanation": "[Y] = K₁[X] = 0,30 M dan [Z] = K₂[Y] = 0,60 M, atau [Z] = K₁K₂[X]."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_simultan.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_simultan"
+   ],
+   "stem": "Dalam satu wadah gas terjadi X ⇌ Y (K₁) dan Y ⇌ Z (K₂) sekaligus pada suhu tetap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Zat Y muncul di kedua kesetimbangan, sehingga satu nilai [Y] harus memenuhi kedua ungkapan K sekaligus.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_simultan",
+     "why": "Konsentrasi zat bersama hanya satu pada campuran setimbang."
+    },
+    {
+     "text": "Konsentrasi awal X harus dibagi dua: separuh untuk kesetimbangan pertama dan separuh untuk kedua.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_simultan",
+     "why": "Neraca massa berlaku untuk seluruh spesies, tanpa pembagian awal.",
+     "true_version": "Tidak ada pembagian awal; jumlah [X] + [Y] + [Z] sama dengan konsentrasi total semula.",
+     "misconception": "Setiap reaksi memakai bagian zat sendiri-sendiri."
+    },
+    {
+     "text": "Penambahan X pada suhu tetap juga menambah [Z] setelah kesetimbangan baru tercapai.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_simultan",
+     "why": "X yang ditambahkan bergeser menjadi Y, lalu sebagian Y menjadi Z."
+    },
+    {
+     "text": "Untuk perubahan keseluruhan X ⇌ Z, tetapan kesetimbangannya sama dengan K₁ × K₂.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_simultan",
+     "why": "[Z]/[X] = ([Y]/[X])([Z]/[Y]) = K₁K₂."
+    }
+   ],
+   "explanation": "Spesies bersama menghubungkan kedua kesetimbangan; hubungan itu menghasilkan K gabungan K₁K₂ dan efek yang menjalar dari satu reaksi ke yang lain."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_fasa_uap.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_fasa_uap"
+   ],
+   "stem": "Tetapan kesetimbangan tekanan untuk CaCO₃(s) ⇌ CaO(s) + CO₂(g) dinyatakan sebagai ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Kp = P(CaO) × P(CO₂) / P(CaCO₃)",
+     "misconception": "Padatan dimasukkan seolah punya tekanan parsial."
+    },
+    {
+     "text": "Kp = P(CO₂)"
+    },
+    {
+     "text": "Kp = 1 / P(CO₂)",
+     "misconception": "Dikira Kp memakai kebalikan produk."
+    },
+    {
+     "text": "Kp = P(CO₂) × n(CaCO₃)",
+     "misconception": "Jumlah padatan dianggap ikut memengaruhi Kp."
+    },
+    {
+     "text": "Kp = P(CaO) / P(CaCO₃)",
+     "misconception": "Dikira hanya padatan yang diungkapkan, tanpa gas."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Padatan murni tidak muncul dalam Kp; yang tersisa hanya tekanan gas CO₂."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_fasa_uap.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_fasa_uap"
+   ],
+   "stem": "Padatan NH₄HS dimasukkan ke dalam wadah hampa dan terurai: NH₄HS(s) ⇌ NH₃(g) + H₂S(g). Pada kesetimbangan suhu tertentu, tekanan total gas = {pt} atm. Hitung Kp reaksi tersebut.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "pt": [
+      0.4,
+      1.2,
+      2
+     ]
+    },
+    "answer": "(pt / 2) ** 2",
+    "steps": [
+     {
+      "text": "Hanya NH₃ dan H₂S yang terbentuk dengan mol sama, jadi P(NH₃) = P(H₂S) = {pt}/2",
+      "expr": "pt / 2"
+     },
+     {
+      "text": "Kp = P(NH₃) × P(H₂S) = ({pt}/2)²",
+      "expr": "(pt / 2) ** 2"
+     }
+    ],
+    "unit": "atm²",
+    "tolerance": 0.01
+   },
+   "explanation": "Gas yang terbentuk berasal dari satu padatan dengan mol sama, sehingga masing-masing separuh tekanan total."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_fasa_uap.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_fasa_uap"
+   ],
+   "stem": "Kp untuk NH₄HS(s) ⇌ NH₃(g) + H₂S(g) pada suatu suhu adalah {kp} atm². Padatan murni NH₄HS dalam wadah hampa terurai sampai setimbang. Hitung tekanan total gas.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "kp": [
+      0.08,
+      0.2,
+      2
+     ]
+    },
+    "answer": "2 * sqrt(kp)",
+    "steps": [
+     {
+      "text": "P(NH₃) = P(H₂S) = x, jadi Kp = x² dan x = akar Kp",
+      "expr": "sqrt(kp)"
+     },
+     {
+      "text": "Tekanan total = 2x",
+      "expr": "2 * sqrt(kp)"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "Karena Kp = x², x = √Kp, dan tekanan total adalah 2x."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_fasa_uap.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_fasa_uap"
+   ],
+   "stem": "Pada suhu yang Kp-nya {kp} atm², NH₃ murni dengan tekanan {a} atm lebih dulu dimasukkan ke dalam wadah hampa, kemudian padatan NH₄HS ditambahkan sehingga terurai: NH₄HS(s) ⇌ NH₃(g) + H₂S(g). Hitung tekanan H₂S pada kesetimbangan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "kp": [
+      0.08,
+      0.2,
+      2
+     ],
+     "a": [
+      0.2,
+      0.8,
+      2
+     ]
+    },
+    "answer": "(-a + sqrt(a ** 2 + 4 * kp)) / 2",
+    "steps": [
+     {
+      "text": "Misalkan P(H₂S) = x, maka P(NH₃) = {a} + x, sehingga Kp = x({a} + x); x² + {a}x − Kp = 0, jadi x = (−{a} + √({a}² + 4Kp)) / 2",
+      "expr": "(-a + sqrt(a ** 2 + 4 * kp)) / 2"
+     }
+    ],
+    "unit": "atm",
+    "tolerance": 0.01
+   },
+   "explanation": "NH₃ awal membuat P(NH₃) ≠ P(H₂S); persamaan kuadrat x(a + x) = Kp memberi tekanan H₂S."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_fasa_uap.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_fasa_uap"
+   ],
+   "stem": "Tinjau kesetimbangan CaCO₃(s) ⇌ CaO(s) + CO₂(g) (ΔH > 0) dalam wadah tertutup dengan padatan CaCO₃ masih tersisa. Kecuali pernyataan menyebut perubahan suhu, suhu dianggap tetap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Memperkecil volume lalu menunggu kesetimbangan baru menaikkan tekanan CO₂ setimbang.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_fasa_uap",
+     "why": "Kp = P(CO₂) tetap pada suhu tetap; sebagian CO₂ bergabung kembali menjadi CaCO₃ sampai tekanan kembali sama.",
+     "true_version": "Setelah setimbang kembali, tekanan CO₂ sama seperti semula; yang berkurang adalah jumlah mol CO₂.",
+     "misconception": "Pemampatan selalu menaikkan tekanan gas setimbang."
+    },
+    {
+     "text": "Kenaikan suhu menurunkan tekanan CO₂ setimbang karena CaCO₃ lebih stabil pada suhu tinggi.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_fasa_uap",
+     "why": "Penguraian CaCO₃ endoterm, jadi kenaikan suhu menaikkan Kp dan tekanan CO₂.",
+     "true_version": "Kenaikan suhu menaikkan tekanan CO₂ setimbang karena penguraian bersifat endoterm.",
+     "misconception": "Zat padat lebih stabil bila dipanaskan."
+    },
+    {
+     "text": "Menambah CaO(s) ke dalam wadah menurunkan tekanan CO₂ setimbang karena CaO adalah produk.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_fasa_uap",
+     "why": "Padatan tidak memengaruhi posisi kesetimbangan karena konsentrasinya tetap.",
+     "true_version": "Penambahan CaO padat tidak mengubah tekanan CO₂ setimbang.",
+     "misconception": "Setiap produk, termasuk padatan, menggeser kesetimbangan bila ditambah."
+    },
+    {
+     "text": "Selama masih ada sisa CaCO₃, tekanan CO₂ setimbang sama besar walaupun jumlah CaCO₃ yang dimasukkan berbeda.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_fasa_uap",
+     "why": "Kp = P(CO₂); padatan murni tidak masuk ungkapan, jadi hanya suhu yang menentukan P(CO₂)."
+    }
+   ],
+   "explanation": "Pada dekomposisi padatan, Kp = tekanan gas; padatan tidak berpengaruh dan hanya suhu yang mengubah tekanan setimbang."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_aktivitas.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_aktivitas"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) untuk setiap pernyataan tentang tetapan kesetimbangan dan aktivitas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Menurut termodinamika, tetapan K untuk N₂O₄ ⇌ 2NO₂ dalam larutan memiliki satuan mol L⁻¹.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_aktivitas",
+     "why": "K disusun dari aktivitas yang tak berdimensi; satuan hanya muncul bila c° dibuang dari penulisan.",
+     "true_version": "K termodinamika tak berdimensi; satuan mol L⁻¹ pada Kc hanya muncul karena c° tidak ditulis.",
+     "misconception": "K selalu membawa satuan sesuai selisih koefisien."
+    },
+    {
+     "text": "Bila keadaan standar gas diganti dari 1 bar menjadi 1 atm, nilai K reaksi gas dengan Δn ≠ 0 tetap sama persis.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_aktivitas",
+     "why": "p° berubah (1 atm = 1,01325 bar), sehingga a = p/p° berubah dan K berubah sedikit bila Δn ≠ 0.",
+     "true_version": "K reaksi gas dengan Δn ≠ 0 berubah sedikit bila p° diganti, karena K bergantung pada pilihan keadaan standar; hanya untuk Δn = 0 nilainya sama.",
+     "misconception": "Nilai K tidak bergantung pada pilihan keadaan standar."
+    },
+    {
+     "text": "Pada reaksi dalam larutan encer dengan air sebagai pelarut, aktivitas air ≈ 1 sehingga air tidak muncul dalam K.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_aktivitas",
+     "why": "Pelarut yang hampir murni memiliki aktivitas mendekati 1."
+    },
+    {
+     "text": "Aktivitas zat terlarut ideal didefinisikan a = [X]/c° dengan c° = 1 mol L⁻¹, sehingga a tak berdimensi.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_aktivitas",
+     "why": "Pembagian dengan keadaan standar c° menghilangkan satuan konsentrasi."
+    }
+   ],
+   "explanation": "K sejati dibentuk dari aktivitas relatif terhadap keadaan standar, sehingga tak berdimensi, dan nilainya bergantung pada keadaan standar yang dipilih."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_aktivitas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_aktivitas"
+   ],
+   "stem": "Ungkapan K termodinamika yang benar untuk CaCO₃(s) ⇌ CaO(s) + CO₂(g), dengan p° = 1 bar, adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "K = [CaO] · p(CO₂) / [CaCO₃]",
+     "misconception": "Padatan ikut ditulis dengan konsentrasinya."
+    },
+    {
+     "text": "K = p(CO₂) · p°",
+     "misconception": "Keadaan standar p° dikalikan, bukan membagi tekanan."
+    },
+    {
+     "text": "K = p(CO₂) / p°"
+    },
+    {
+     "text": "K = 1, karena kedua padatan beraktivitas 1",
+     "misconception": "Adanya padatan membuat seluruh K bernilai 1; gas diabaikan."
+    },
+    {
+     "text": "K = p(CO₂) / [CaCO₃]",
+     "misconception": "Hanya padatan di penyebut yang ditulis."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Padatan murni a = 1 dan gas a = p/p°, jadi K = p(CO₂)/p°; K tak berdimensi."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_aktivitas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_aktivitas"
+   ],
+   "stem": "Pada suhu tetap, Kc (hanya konsentrasi) suatu reaksi ion dalam larutan elektrolit pekat tampak berubah-ubah ketika kekuatan ionik berubah, padahal K (aktivitas) konstan. Penyebab utamanya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "koefisien aktivitas γ menyimpang dari 1 sehingga a ≠ konsentrasi relatif"
+    },
+    {
+     "text": "kekuatan ionik mengubah ΔH° reaksi dan karenanya mengubah K",
+     "misconception": "Garam terlarut mengubah K lewat suhu reaksi."
+    },
+    {
+     "text": "aktivitas air berubah menjadi nol di larutan pekat",
+     "misconception": "Aktivitas pelarut menjadi nol dalam larutan pekat."
+    },
+    {
+     "text": "K hanya berlaku bagi gas, bukan bagi zat terlarut",
+     "misconception": "K tidak berlaku untuk zat dalam larutan."
+    },
+    {
+     "text": "c° harus diganti dari 1 mol L⁻¹ menjadi konsentrasi larutan",
+     "misconception": "Keadaan standar mengikuti konsentrasi larutan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "K dari aktivitas konstan pada suhu tetap; Kc ≈ K hanya bila γ ≈ 1 (larutan encer). Pada larutan pekat γ menyimpang sehingga Kc berubah."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_aktivitas.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_aktivitas"
+   ],
+   "stem": "Reaksi gas A ⇌ B pada {T} K memiliki K = {K} (tak berdimensi). Berapa ΔG° reaksi itu? (R = 8,314 J mol⁻¹ K⁻¹)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "K": [
+      10,
+      1000,
+      0
+     ],
+     "T": [
+      298,
+      400,
+      0
+     ]
+    },
+    "answer": "-R * T * ln(K) / 1000",
+    "steps": [
+     {
+      "text": "ΔG° = −RT ln K = −8,314 × {T} × ln {K} (dalam J mol⁻¹)",
+      "expr": "-R * T * ln(K)"
+     },
+     {
+      "text": "Ubah ke kJ mol⁻¹ (÷ 1000)",
+      "expr": "-R * T * ln(K) / 1000"
+     }
+    ],
+    "unit": "kJ mol⁻¹",
+    "tolerance": 0.01
+   },
+   "explanation": "ΔG° = −RT ln K. K > 1 menghasilkan ΔG° negatif; ln diambil dari K tak berdimensi."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_kompleks_multi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_kompleks_multi"
+   ],
+   "stem": "Zat A mula-mula c₀ mol L⁻¹ berubah menurut A ⇌ B (K₁ = [B]/[A]) dan B ⇌ C (K₂ = [C]/[B]) dalam satu wadah. Konsentrasi A pada kesetimbangan adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "c₀ / (1 + K₁ + K₂)",
+     "misconception": "[C] dianggap K₂[A], padahal C terbentuk dari B."
+    },
+    {
+     "text": "c₀ / (K₁ + K₁K₂)",
+     "misconception": "Suku [A] sendiri dilupakan dalam neraca massa."
+    },
+    {
+     "text": "c₀ / (1 + K₁K₂)",
+     "misconception": "Spesi antara B dilupakan dalam neraca massa."
+    },
+    {
+     "text": "c₀ / (1 + K₁ + K₁K₂)"
+    },
+    {
+     "text": "c₀ (1 + K₁ + K₁K₂)",
+     "misconception": "Neraca massa diselesaikan dengan mengalikan, bukan membagi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "[B] = K₁[A] dan [C] = K₂[B] = K₁K₂[A]. Neraca massa [A]+[B]+[C] = c₀ memberi [A] = c₀/(1 + K₁ + K₁K₂)."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_kompleks_multi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_kompleks_multi"
+   ],
+   "stem": "Larutan berisi Ag⁺ dan NH₃ membentuk Ag(NH₃)⁺ (tetapan K₁) lalu Ag(NH₃)₂⁺ (tetapan K₂). Tentukan benar (B) atau salah (S) tentang kesetimbangan bertingkat ini.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Neraca massa perak cukup ditulis [Ag⁺] + [Ag(NH₃)₂⁺] = total perak, sebab Ag(NH₃)⁺ hanya zat antara.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_kompleks_multi",
+     "why": "Zat antara juga memiliki konsentrasi setimbang yang tidak nol dan harus masuk neraca.",
+     "true_version": "Neraca massa perak: [Ag⁺] + [Ag(NH₃)⁺] + [Ag(NH₃)₂⁺] = total perak.",
+     "misconception": "Spesi antara tidak perlu dihitung dalam neraca massa."
+    },
+    {
+     "text": "Konsentrasi NH₃ bebas pada kesetimbangan lebih kecil daripada NH₃ yang dimasukkan, karena sebagian terikat dalam kedua kompleks.",
+     "truth": true,
+     "atom": "kim.kesetimbangan.kesetimbangan_kompleks_multi",
+     "why": "Neraca NH₃: total = [NH₃] + [Ag(NH₃)⁺] + 2[Ag(NH₃)₂⁺]."
+    },
+    {
+     "text": "Tetapan pembentukan keseluruhan Ag⁺ + 2NH₃ ⇌ Ag(NH₃)₂⁺ sama dengan K₁ + K₂.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_kompleks_multi",
+     "why": "Reaksi dijumlahkan, maka tetapannya dikalikan.",
+     "true_version": "Tetapan keseluruhan β₂ = K₁ × K₂.",
+     "misconception": "Menjumlahkan reaksi berarti menjumlahkan tetapannya."
+    },
+    {
+     "text": "Menambah NH₃ tidak mengubah [Ag⁺] karena K₁ dan K₂ tidak berubah pada suhu tetap.",
+     "truth": false,
+     "atom": "kim.kesetimbangan.kesetimbangan_kompleks_multi",
+     "why": "K tetap, tetapi Q menjadi lebih kecil sehingga kesetimbangan bergeser ke kompleks dan [Ag⁺] turun.",
+     "true_version": "Penambahan NH₃ menurunkan [Ag⁺] walaupun K₁ dan K₂ tetap.",
+     "misconception": "K tetap berarti konsentrasi setiap spesi juga tetap."
+    }
+   ],
+   "explanation": "Dalam kesetimbangan bertingkat semua spesi yang mengandung perak masuk neraca massa; tetapan keseluruhan adalah hasil kali tetapan bertahap."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_kompleks_multi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_kompleks_multi"
+   ],
+   "stem": "Dalam wadah tertutup, A ⇌ B dengan K₁ = {K1} dan B ⇌ C dengan K₂ = {K2} (K = konsentrasi produk / konsentrasi pereaksi, keduanya pada suhu yang sama). Mula-mula hanya ada A sebanyak {c} mol L⁻¹. Berapa [C] pada kesetimbangan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "K1": [
+      1,
+      5,
+      1
+     ],
+     "K2": [
+      0.5,
+      3,
+      1
+     ],
+     "c": [
+      0.5,
+      2,
+      2
+     ]
+    },
+    "answer": "c * K1 * K2 / (1 + K1 + K1 * K2)",
+    "steps": [
+     {
+      "text": "[B] = K₁[A], [C] = K₁K₂[A]; neraca: [A](1 + K₁ + K₁K₂) = c. Penyebut = 1 + {K1} + {K1} × {K2}",
+      "expr": "1 + K1 + K1 * K2"
+     },
+     {
+      "text": "[A] = c / penyebut",
+      "expr": "c / (1 + K1 + K1 * K2)"
+     },
+     {
+      "text": "[C] = K₁K₂[A]",
+      "expr": "c * K1 * K2 / (1 + K1 + K1 * K2)"
+     }
+    ],
+    "unit": "mol L⁻¹",
+    "tolerance": 0.01
+   },
+   "explanation": "Semua konsentrasi dinyatakan dengan [A] lewat K₁ dan K₂, lalu neraca massa A + B + C = c menentukan [A] dan [C]."
+  },
+  {
+   "id": "kim.kesetimbangan.kesetimbangan_kompleks_multi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.kesetimbangan.kesetimbangan_kompleks_multi"
+   ],
+   "stem": "Perak total dalam larutan {C} M terdistribusi sebagai Ag⁺, Ag(NH₃)⁺ (K₁ = 2,0 × 10³) dan Ag(NH₃)₂⁺ (K₂ = 8,0 × 10³ untuk Ag(NH₃)⁺ + NH₃ ⇌ Ag(NH₃)₂⁺). Pada kesetimbangan [NH₃] bebas = {L} M. Berapa [Ag⁺]?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "C": [
+      0.005,
+      0.05,
+      3
+     ],
+     "L": [
+      0.3,
+      2,
+      2
+     ]
+    },
+    "answer": "C / (1 + 2000 * L + 2000 * 8000 * L ** 2)",
+    "steps": [
+     {
+      "text": "[Ag(NH₃)⁺] = K₁[Ag⁺][NH₃] dan [Ag(NH₃)₂⁺] = K₁K₂[Ag⁺][NH₃]². Penyebut = 1 + K₁[NH₃] + K₁K₂[NH₃]² dengan [NH₃] = {L}",
+      "expr": "1 + 2000 * L + 2000 * 8000 * L ** 2"
+     },
+     {
+      "text": "[Ag⁺] = C / penyebut",
+      "expr": "C / (1 + 2000 * L + 2000 * 8000 * L ** 2)"
+     }
+    ],
+    "unit": "M",
+    "tolerance": 0.01
+   },
+   "explanation": "Neraca perak: C = [Ag⁺](1 + K₁[NH₃] + K₁K₂[NH₃]²); hampir semua perak berada sebagai kompleks diamin, sehingga [Ag⁺] sangat kecil."
+  }
+ ]
+}
