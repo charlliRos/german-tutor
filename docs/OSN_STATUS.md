@@ -20,7 +20,7 @@ newly released topics.
 **Biologi (11):** biomolekul, struktur_sel, membran, enzim, respirasi_sel, siklus_sel, dna_protein,
 regulasi_gen, sinyal_sel, bioteknologi, mikroba_virus.
 
-**Kimia (18):** dasar, atom, kuantum, konfigurasi, periodik, ikatan, lewis, vsepr, orbital_molekul,
+**Kimia (20):** dasar, atom, kuantum, konfigurasi, periodik, ikatan, lewis, vsepr, orbital_molekul,
 antarmolekul, stoikiometri, larutan, gas, termokimia, kinetika, kesetimbangan, termodinamika, asam_basa, buffer_hidrolisis, titrasi.
 
 Each topic contains OSN-K atoms and the OSN-P (provincial) atoms that belong to it, all checked.
