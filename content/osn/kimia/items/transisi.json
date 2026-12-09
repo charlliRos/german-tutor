@@ -1,0 +1,3241 @@
+{
+ "items": [
+  {
+   "id": "kim.transisi.ciri_logam_transisi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.ciri_logam_transisi"
+   ],
+   "stem": "Perhatikan sifat logam transisi dan ionnya. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Logam transisi mudah membentuk kompleks karena orbital d-nya terisi penuh sehingga logam menyumbangkan pasangan elektron kepada ligan.",
+     "truth": false,
+     "atom": "kim.transisi.ciri_logam_transisi",
+     "why": "Ligan adalah donor pasangan elektron dan logam pusat akseptornya. Ikatan koordinasi memakai orbital kosong logam, bukan orbital yang terisi penuh.",
+     "true_version": "Logam transisi mudah membentuk kompleks karena memiliki orbital kosong yang dapat menerima pasangan elektron dari ligan.",
+     "misconception": "Peran dibalik: logam dikira donor pasangan elektron dan ligan akseptor."
+    },
+    {
+     "text": "Logam transisi sering menjadi katalis karena biloksnya dapat berubah-ubah dan orbital d-nya dapat berikatan sementara dengan pereaksi.",
+     "truth": true,
+     "atom": "kim.transisi.ciri_logam_transisi",
+     "why": "Perubahan biloks dan ikatan sementara dengan pereaksi membuka jalur reaksi lain yang berenergi aktivasi lebih rendah."
+    },
+    {
+     "text": "Ion Fe³⁺ ([Ar]3d⁵) bersifat diamagnetik karena subkulit 3d-nya setengah penuh.",
+     "truth": false,
+     "atom": "kim.transisi.ciri_logam_transisi",
+     "why": "Setengah penuh berarti tiap orbital d berisi satu elektron (aturan Hund), jadi kelima elektron tak berpasangan.",
+     "true_version": "Fe³⁺ bersifat paramagnetik: pada 3d⁵ ada lima elektron tak berpasangan, masing-masing menempati satu orbital d.",
+     "misconception": "Subkulit setengah penuh dikira berarti elektron-elektronnya sudah berpasangan."
+    },
+    {
+     "text": "Ion Zn²⁺ ([Ar]3d¹⁰) bersifat diamagnetik.",
+     "truth": true,
+     "atom": "kim.transisi.ciri_logam_transisi",
+     "why": "Subkulit 3d penuh, sehingga semua elektron berpasangan dan tidak ada yang membuat ion bersifat paramagnetik."
+    }
+   ],
+   "explanation": "Sifat khas logam transisi berasal dari subkulit d yang belum penuh: elektron tak berpasangan (paramagnetik), orbital kosong (kompleks), dan biloks yang dapat berubah (katalis). Ion d¹⁰ tidak memiliki sifat itu."
+  },
+  {
+   "id": "kim.transisi.ciri_logam_transisi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.ciri_logam_transisi"
+   ],
+   "stem": "Di antara ion bebas fase gas berikut, ion yang paling banyak memiliki elektron tak berpasangan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Cr³⁺ ([Ar]3d³)",
+     "misconception": "Dikira 3d⁵ yang setengah penuh sudah berpasangan, sehingga dipilih ion lain."
+    },
+    {
+     "text": "Fe²⁺ ([Ar]3d⁶)",
+     "misconception": "Dikira makin banyak elektron d (6 lebih dari 5) berarti makin banyak yang tak berpasangan, padahal elektron keenam berpasangan."
+    },
+    {
+     "text": "Fe³⁺ ([Ar]3d⁵)"
+    },
+    {
+     "text": "Ni²⁺ ([Ar]3d⁸)",
+     "misconception": "Jumlah elektron d (8) disamakan dengan jumlah elektron tak berpasangan."
+    },
+    {
+     "text": "Zn²⁺ ([Ar]3d¹⁰)",
+     "misconception": "Subkulit d yang penuh dikira memiliki elektron tak berpasangan paling banyak."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Elektron mengisi orbital d satu per satu lebih dulu (aturan Hund). Jumlah elektron tak berpasangan: 3d³ = 3, 3d⁶ = 4, 3d⁵ = 5, 3d⁸ = 2, 3d¹⁰ = 0. Jadi Fe³⁺ paling banyak."
+  },
+  {
+   "id": "kim.transisi.ciri_logam_transisi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.ciri_logam_transisi"
+   ],
+   "stem": "Biloks logam transisi beragam terutama karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hanya elektron 4s yang dapat dilepas, jadi biloksnya selalu +2",
+     "misconception": "Dikira logam transisi hanya melepas elektron 4s seperti logam alkali."
+    },
+    {
+     "text": "jari-jari atomnya sangat besar, sehingga banyak elektron valensi dilepas",
+     "misconception": "Dikira sifat banyak biloks berasal dari jari-jari atom yang besar."
+    },
+    {
+     "text": "subkulit 3d sudah penuh, jadi elektronnya dilepas satu per satu",
+     "misconception": "Dikira subkulit d pada logam transisi sudah terisi penuh."
+    },
+    {
+     "text": "tingkat energi 4s dan 3d hampir sama, jadi elektron 3d ikut dilepas"
+    },
+    {
+     "text": "orbital 4p ikut terisi, sehingga elektron valensinya bertambah",
+     "misconception": "Dikira orbital p ikut berperan dalam menentukan jumlah elektron yang dilepas."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Karena energi 4s dan 3d berdekatan, selain 2 elektron 4s, elektron 3d juga dapat dilepas satu per satu, sehingga muncul banyak biloks (Mn misalnya dari +2 sampai +7)."
+  },
+  {
+   "id": "kim.transisi.ciri_logam_transisi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.ciri_logam_transisi"
+   ],
+   "stem": "Larutan Ni²⁺ berwarna hijau karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ion Ni²⁺ memancarkan cahaya hijau ketika elektron 4s turun ke 3d",
+     "misconception": "Warna dikira berasal dari pemancaran cahaya, bukan penyerapan cahaya."
+    },
+    {
+     "text": "elektron d menyerap cahaya tampak dan naik ke tingkat d lain"
+    },
+    {
+     "text": "ion Ni²⁺ memantulkan cahaya hijau seperti permukaan logam nikel",
+     "misconception": "Warna ion dikira berasal dari pantulan permukaan logam padat."
+    },
+    {
+     "text": "ion Ni²⁺ paramagnetik sehingga menyerap cahaya hijau",
+     "misconception": "Sifat paramagnetik dikira langsung menyebabkan warna."
+    },
+    {
+     "text": "ion Ni²⁺ menghamburkan cahaya hijau ketika bergerak dalam air",
+     "misconception": "Warna dikira berasal dari hamburan cahaya oleh partikel."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Warna ion transisi berasal dari serapan cahaya tampak oleh elektron d yang berpindah antar tingkat d; warna yang terlihat ialah komplemen cahaya yang diserap."
+  },
+  {
+   "id": "kim.transisi.biloks_transisi_umum.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.biloks_transisi_umum"
+   ],
+   "stem": "Tentukan benar atau salah untuk biloks logam transisi berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam HgCl₂ biloks Hg adalah +2.",
+     "truth": true,
+     "atom": "kim.transisi.biloks_transisi_umum",
+     "why": "x + 2(−1) = 0, sehingga x = +2. Biloks +1 hanya pada merkuri(I), misalnya Hg₂Cl₂."
+    },
+    {
+     "text": "Dalam Cr₂O₃ biloks Cr adalah +3.",
+     "truth": true,
+     "atom": "kim.transisi.biloks_transisi_umum",
+     "why": "2x + 3(−2) = 0, sehingga x = +3."
+    },
+    {
+     "text": "Dalam MnO₂ biloks Mn adalah +4.",
+     "truth": true,
+     "atom": "kim.transisi.biloks_transisi_umum",
+     "why": "x + 2(−2) = 0, sehingga x = +4."
+    },
+    {
+     "text": "Dalam Fe₂O₃ biloks Fe adalah +2.",
+     "truth": false,
+     "atom": "kim.transisi.biloks_transisi_umum",
+     "why": "2x + 3(−2) = 0 memberi x = +3, bukan +2.",
+     "true_version": "Dalam Fe₂O₃ biloks Fe adalah +3.",
+     "misconception": "Biloks besi dianggap +2 (yang paling dikenal dari garam Fe²⁺) tanpa menghitung dari rumus."
+    }
+   ],
+   "explanation": "Biloks dihitung dari rumus: jumlah biloks sama dengan muatan spesies, O = −2 dan Cl = −1. Jangan menebak dari biloks yang paling dikenal."
+  },
+  {
+   "id": "kim.transisi.biloks_transisi_umum.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.biloks_transisi_umum"
+   ],
+   "stem": "Magnetit, Fe₃O₄, mengandung besi dalam dua biloks. Pernyataan yang benar tentang Fe dalam Fe₃O₄ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ketiga atom Fe berbiloks +2",
+     "misconception": "Besi dalam oksida dianggap hanya +2, seperti pada FeO."
+    },
+    {
+     "text": "ketiga atom Fe berbiloks +3",
+     "misconception": "Besi dalam oksida dianggap +3 seperti pada Fe₂O₃, tanpa mencocokkan muatan total +8."
+    },
+    {
+     "text": "satu atom Fe(II) dan dua atom Fe(III)"
+    },
+    {
+     "text": "dua atom Fe(II) dan satu atom Fe(III)",
+     "misconception": "Perbandingan dibalik, atau angka 2 pada Fe²⁺ dianggap jumlah atom."
+    },
+    {
+     "text": "ketiga atom Fe berbiloks +8/3",
+     "misconception": "Biloks rata-rata dianggap biloks nyata tiap atom."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Total muatan 3 atom Fe adalah +8 (empat O = −8). Dengan a atom Fe(II) dan b atom Fe(III): a + b = 3 dan 2a + 3b = 8, sehingga a = 1, b = 2 (Fe₃O₄ = FeO·Fe₂O₃)."
+  },
+  {
+   "id": "kim.transisi.biloks_transisi_umum.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.biloks_transisi_umum"
+   ],
+   "stem": "Biloks Mn dalam K₂MnO₄ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+2",
+     "misconception": "Biloks Mn yang paling umum (+2) diambil tanpa menghitung dari rumus."
+    },
+    {
+     "text": "+4",
+     "misconception": "Disamakan dengan MnO₂, biloks Mn yang sudah dikenal, tanpa menghitung."
+    },
+    {
+     "text": "+5",
+     "misconception": "Jumlah biloks disetarakan dengan −1 (seperti permanganat) padahal senyawa netral: x + 2 − 8 = −1."
+    },
+    {
+     "text": "+6"
+    },
+    {
+     "text": "+7",
+     "misconception": "Hanya satu atom K (+1) yang dihitung: x + 1 − 8 = 0."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Senyawa netral: 2(+1) + x + 4(−2) = 0, sehingga x = +6."
+  },
+  {
+   "id": "kim.transisi.biloks_transisi_umum.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.biloks_transisi_umum"
+   ],
+   "stem": "Di antara logam berikut, yang dalam senyawa umumnya hanya berbiloks +1 adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Cu",
+     "misconception": "Tembaga dianggap hanya +1 karena segolongan dengan perak."
+    },
+    {
+     "text": "Hg",
+     "misconception": "Merkuri dianggap hanya +1 karena yang paling dikenal ialah kalomel."
+    },
+    {
+     "text": "Ag"
+    },
+    {
+     "text": "Ni",
+     "misconception": "Nikel disamakan dengan Cu dan Ag sebagai logam koin sehingga dianggap +1."
+    },
+    {
+     "text": "Zn",
+     "misconception": "Seng dianggap hanya melepas satu elektron 4s menjadi +1."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Perak umumnya hanya +1 (Ag⁺). Cu dan Hg memiliki +1 dan +2, sedangkan Ni dan Zn umumnya +2."
+  },
+  {
+   "id": "kim.transisi.warna_ion_transisi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.warna_ion_transisi"
+   ],
+   "stem": "Tentukan benar atau salah untuk warna ion logam transisi dalam larutan berair.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan yang mengandung Co²⁺ berwarna biru tua.",
+     "truth": false,
+     "atom": "kim.transisi.warna_ion_transisi",
+     "why": "Co²⁺ terhidrat berwarna merah muda, bukan biru.",
+     "true_version": "Larutan Co²⁺ berwarna merah muda.",
+     "misconception": "Warna kobalt dikira biru karena pigmen dan kaca kobalt yang biru."
+    },
+    {
+     "text": "Larutan yang mengandung Fe²⁺ berwarna kuning-coklat.",
+     "truth": false,
+     "atom": "kim.transisi.warna_ion_transisi",
+     "why": "Fe²⁺ terhidrat berwarna hijau pucat; kuning-coklat adalah warna Fe³⁺.",
+     "true_version": "Larutan Fe²⁺ berwarna hijau pucat.",
+     "misconception": "Warna kedua ion besi dipertukarkan."
+    },
+    {
+     "text": "Larutan yang mengandung Mn²⁺ berwarna merah muda pucat.",
+     "truth": true,
+     "atom": "kim.transisi.warna_ion_transisi",
+     "why": "Mn²⁺ terhidrat hanya menyerap lemah sehingga tampak merah muda sangat pucat."
+    },
+    {
+     "text": "Larutan yang mengandung Ni²⁺ berwarna hijau.",
+     "truth": true,
+     "atom": "kim.transisi.warna_ion_transisi",
+     "why": "Ni²⁺ terhidrat menyerap sebagian cahaya tampak dan tampak hijau."
+    }
+   ],
+   "explanation": "Hafalkan pasangan ion dan warnanya; jangan menukar Fe²⁺ (hijau pucat) dengan Fe³⁺ (kuning-coklat) dan jangan mengira Co²⁺ biru."
+  },
+  {
+   "id": "kim.transisi.warna_ion_transisi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.warna_ion_transisi"
+   ],
+   "stem": "Ion logam transisi yang larutan encer berairnya berwarna kuning-coklat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Cr³⁺",
+     "misconception": "Cr³⁺ dikira kuning karena mengacaukannya dengan kromat, CrO₄²⁻, yang kuning."
+    },
+    {
+     "text": "Mn²⁺",
+     "misconception": "Mn²⁺ dikira coklat karena mengacaukannya dengan endapan MnO₂ yang coklat."
+    },
+    {
+     "text": "Fe²⁺",
+     "misconception": "Warna kedua ion besi dipertukarkan."
+    },
+    {
+     "text": "Fe³⁺"
+    },
+    {
+     "text": "Cu²⁺",
+     "misconception": "Cu²⁺ dikira coklat karena logam tembaga berwarna kemerahan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Fe³⁺ dalam air berwarna kuning-coklat. Cr³⁺ ungu atau hijau, Mn²⁺ merah muda pucat, Fe²⁺ hijau pucat, dan Cu²⁺ biru."
+  },
+  {
+   "id": "kim.transisi.warna_ion_transisi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.warna_ion_transisi"
+   ],
+   "stem": "Larutan garam yang tidak berwarna mengandung ion ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Co²⁺",
+     "misconception": "Warna merah muda dianggap sangat pucat sehingga dikira tak berwarna."
+    },
+    {
+     "text": "Zn²⁺"
+    },
+    {
+     "text": "Cr³⁺",
+     "misconception": "Ion bermuatan +3 dikira tak berwarna seperti Al³⁺."
+    },
+    {
+     "text": "Fe²⁺",
+     "misconception": "Warna hijau pucat dianggap hampir tak berwarna."
+    },
+    {
+     "text": "Ni²⁺",
+     "misconception": "Konfigurasi d⁸ yang hampir penuh dikira membuat ion tak berwarna."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Zn²⁺ berkonfigurasi d¹⁰, tidak ada transisi d–d, sehingga larutannya tak berwarna. Ion lainnya memiliki orbital d yang terisi sebagian sehingga berwarna."
+  },
+  {
+   "id": "kim.transisi.warna_oksianion.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.warna_oksianion"
+   ],
+   "stem": "Tentukan benar atau salah untuk warna dan biloks berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan K₂Cr₂O₇ berwarna hijau.",
+     "truth": false,
+     "atom": "kim.transisi.warna_oksianion",
+     "why": "Ion Cr₂O₇²⁻ berwarna jingga; hijau adalah warna Cr³⁺ yang biloksnya lebih rendah.",
+     "true_version": "Larutan K₂Cr₂O₇ berwarna jingga.",
+     "misconception": "Semua senyawa kromium dikira hijau."
+    },
+    {
+     "text": "Larutan KMnO₄ berwarna ungu karena ion permanganat, MnO₄⁻.",
+     "truth": true,
+     "atom": "kim.transisi.warna_oksianion",
+     "why": "Ion MnO₄⁻ (Mn +7) berwarna ungu pekat."
+    },
+    {
+     "text": "MnO₂ berupa padatan berwarna ungu.",
+     "truth": false,
+     "atom": "kim.transisi.warna_oksianion",
+     "why": "MnO₂ adalah padatan coklat hitam yang tak larut dalam air.",
+     "true_version": "MnO₂ berupa padatan berwarna coklat hitam.",
+     "misconception": "Warna MnO₂ disamakan dengan permanganat karena sama-sama mengandung mangan."
+    },
+    {
+     "text": "Kromium dalam CrO₄²⁻ dan Cr₂O₇²⁻ berbiloks sama, yaitu +6.",
+     "truth": true,
+     "atom": "kim.transisi.warna_oksianion",
+     "why": "CrO₄²⁻: x − 8 = −2 sehingga x = +6; Cr₂O₇²⁻: 2x − 14 = −2 sehingga x = +6."
+    }
+   ],
+   "explanation": "Setiap oksianion punya warna khas: kromat kuning, dikromat jingga, permanganat ungu, manganat hijau, dan MnO₂ coklat hitam. Cr dalam kromat dan dikromat sama-sama +6."
+  },
+  {
+   "id": "kim.transisi.warna_oksianion.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.warna_oksianion"
+   ],
+   "stem": "Ion CrO₄²⁻ dan MnO₄⁻ berwarna pekat padahal Cr(VI) dan Mn(VII) tidak memiliki elektron d. Penyebab warnanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pemancaran cahaya oleh elektron yang kembali ke keadaan dasar",
+     "misconception": "Warna dikira berasal dari emisi (pemancaran) cahaya, bukan penyerapan."
+    },
+    {
+     "text": "perpindahan muatan dari atom oksigen ke logam pusat"
+    },
+    {
+     "text": "transisi elektron antar orbital d milik logam pusat",
+     "misconception": "Transisi d–d tetap dipakai walaupun tidak ada elektron d."
+    },
+    {
+     "text": "elektron 4s yang naik ke orbital 4p pada logam pusat",
+     "misconception": "Dikira elektron s dan p yang terlibat, padahal keduanya sudah dilepas pada biloks tinggi."
+    },
+    {
+     "text": "pelepasan elektron bebas ketika oksianion terionisasi",
+     "misconception": "Dikira warna berasal dari elektron bebas hasil ionisasi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada ion d⁰ tidak ada transisi d–d. Cahaya tampak diserap karena elektron berpindah dari atom O ke logam (transfer muatan), sehingga warnanya pekat."
+  },
+  {
+   "id": "kim.transisi.warna_oksianion.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.warna_oksianion"
+   ],
+   "stem": "Larutan yang mengandung ion manganat, MnO₄²⁻, berwarna ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ungu",
+     "misconception": "Manganat disamakan dengan permanganat, MnO₄⁻."
+    },
+    {
+     "text": "hijau"
+    },
+    {
+     "text": "jingga",
+     "misconception": "Manganat disamakan dengan dikromat."
+    },
+    {
+     "text": "kuning",
+     "misconception": "Manganat disamakan dengan kromat karena sama-sama bermuatan 2−."
+    },
+    {
+     "text": "coklat hitam",
+     "misconception": "Manganat disamakan dengan padatan MnO₂ karena sama-sama mengandung Mn."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Mn(VI) dalam MnO₄²⁻ berwarna hijau, berbeda dari MnO₄⁻ yang ungu dan MnO₂ yang coklat hitam."
+  },
+  {
+   "id": "kim.transisi.hg_i_dimer.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.hg_i_dimer"
+   ],
+   "stem": "Perhatikan sifat ion merkuri. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Biloks tiap atom Hg dalam Hg₂²⁺ adalah +2 sesuai muatan ion.",
+     "truth": false,
+     "atom": "kim.transisi.hg_i_dimer",
+     "why": "Muatan total +2 dibagi dua atom Hg, sehingga tiap atom +1.",
+     "true_version": "Biloks tiap atom Hg dalam Hg₂²⁺ adalah +1.",
+     "misconception": "Biloks disamakan dengan muatan ion tanpa membaginya pada dua atom."
+    },
+    {
+     "text": "Ion Hg₂²⁺ bersifat paramagnetik karena tiap atom Hg masih memiliki satu elektron tak berpasangan.",
+     "truth": false,
+     "atom": "kim.transisi.hg_i_dimer",
+     "why": "Elektron 6s¹ kedua atom berpasangan membentuk ikatan Hg–Hg, sehingga tidak ada elektron tak berpasangan.",
+     "true_version": "Ion Hg₂²⁺ bersifat diamagnetik karena elektron 6s¹ kedua atom berpasangan dalam ikatan Hg–Hg.",
+     "misconception": "Tiap atom Hg dihitung sendiri-sendiri (6s¹ tak berpasangan) tanpa memperhitungkan ikatan Hg–Hg."
+    },
+    {
+     "text": "Dalam ion Hg₂²⁺ kedua atom Hg terikat langsung satu sama lain.",
+     "truth": true,
+     "atom": "kim.transisi.hg_i_dimer",
+     "why": "Ion Hg₂²⁺ berstruktur ⁺Hg–Hg⁺ dengan ikatan Hg–Hg."
+    },
+    {
+     "text": "Merkuri(II) juga berupa ion dimer, yaitu Hg₂⁴⁺, seperti merkuri(I).",
+     "truth": false,
+     "atom": "kim.transisi.hg_i_dimer",
+     "why": "Merkuri(II) berupa ion monomer Hg²⁺ tanpa ikatan Hg–Hg.",
+     "true_version": "Merkuri(II) berupa ion monomer Hg²⁺; hanya merkuri(I) yang berupa dimer.",
+     "misconception": "Kedua biloks merkuri dikira sama-sama membentuk dimer."
+    }
+   ],
+   "explanation": "Merkuri(I) berupa dimer Hg₂²⁺ (diamagnetik, tiap Hg +1). Merkuri(II) berupa monomer Hg²⁺."
+  },
+  {
+   "id": "kim.transisi.hg_i_dimer.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.hg_i_dimer"
+   ],
+   "stem": "Rumus merkuri(I) nitrat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HgNO₃",
+     "misconception": "Merkuri(I) ditulis sebagai ion Hg⁺ tunggal."
+    },
+    {
+     "text": "Hg(NO₃)₂",
+     "misconception": "Merkuri(I) disamakan dengan merkuri(II)."
+    },
+    {
+     "text": "Hg₂NO₃",
+     "misconception": "Dimer Hg₂ dipakai tetapi muatannya dikira +1."
+    },
+    {
+     "text": "Hg₂(NO₃)₂"
+    },
+    {
+     "text": "Hg₂(NO₃)₄",
+     "misconception": "Muatan dimer dikira +4 (dua atom × +2)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ion merkuri(I) adalah Hg₂²⁺ bermuatan +2, sehingga memerlukan dua ion NO₃⁻: Hg₂(NO₃)₂."
+  },
+  {
+   "id": "kim.transisi.hg_i_dimer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.hg_i_dimer"
+   ],
+   "stem": "Sebanyak 0,10 mol Hg₂(NO₃)₂ larut sempurna dalam air. Jumlah mol seluruh ion dalam larutan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,10 mol",
+     "misconception": "Hanya ion Hg₂²⁺ yang dihitung, ion NO₃⁻ diabaikan."
+    },
+    {
+     "text": "0,20 mol",
+     "misconception": "Hanya ion NO₃⁻ yang dihitung."
+    },
+    {
+     "text": "0,30 mol"
+    },
+    {
+     "text": "0,40 mol",
+     "misconception": "Hg₂²⁺ dianggap pecah menjadi dua ion Hg⁺ sehingga 0,20 + 0,20."
+    },
+    {
+     "text": "0,60 mol",
+     "misconception": "Rumus dikira mengandung dua ion Hg²⁺ dan empat NO₃⁻."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hg₂(NO₃)₂ → Hg₂²⁺ + 2NO₃⁻. Dari 0,10 mol dihasilkan 0,10 mol Hg₂²⁺ dan 0,20 mol NO₃⁻, total 0,30 mol."
+  },
+  {
+   "id": "kim.transisi.cu_i_disproporsionasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.cu_i_disproporsionasi"
+   ],
+   "stem": "Perhatikan sifat tembaga(I). Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Disproporsionasi 2Cu⁺ → Cu + Cu²⁺ spontan pada kondisi standar karena E°sel-nya positif.",
+     "truth": true,
+     "atom": "kim.transisi.cu_i_disproporsionasi",
+     "why": "E°sel = E°Cu⁺/Cu − E°Cu²⁺/Cu⁺ = +0,36 V > 0."
+    },
+    {
+     "text": "Pembentukan kompleks seperti [CuCl₂]⁻ dapat menstabilkan Cu(I) dalam larutan.",
+     "truth": true,
+     "atom": "kim.transisi.cu_i_disproporsionasi",
+     "why": "Cu⁺ terikat dalam kompleks sehingga tidak tersedia sebagai Cu⁺ bebas yang berdisproporsionasi."
+    },
+    {
+     "text": "Pada reaksi 2Cu⁺ → Cu + Cu²⁺, semua atom Cu hanya mengalami reduksi.",
+     "truth": false,
+     "atom": "kim.transisi.cu_i_disproporsionasi",
+     "why": "Sebagian Cu⁺ turun biloksnya menjadi Cu (reduksi), sebagian naik menjadi Cu²⁺ (oksidasi).",
+     "true_version": "Pada 2Cu⁺ → Cu + Cu²⁺ sebagian Cu⁺ tereduksi menjadi Cu dan sebagian teroksidasi menjadi Cu²⁺.",
+     "misconception": "Karena terbentuk logam Cu, reaksi dikira reduksi biasa dan Cu²⁺ yang terbentuk diabaikan."
+    },
+    {
+     "text": "CuCl adalah garam yang mudah larut sehingga menghasilkan banyak Cu⁺ terhidrat yang stabil.",
+     "truth": false,
+     "atom": "kim.transisi.cu_i_disproporsionasi",
+     "why": "CuCl sukar larut. Cu(I) stabil karena tidak berada dalam larutan sebagai Cu⁺.",
+     "true_version": "CuCl sukar larut dalam air; Cu(I) stabil dalam padatan itu karena tidak berada dalam larutan.",
+     "misconception": "Garam klorida dikira umumnya larut dan Cu⁺ dikira stabil dalam air."
+    }
+   ],
+   "explanation": "Cu⁺ dalam air berdisproporsionasi spontan. Cu(I) hanya bertahan sebagai padatan tak larut atau kompleks."
+  },
+  {
+   "id": "kim.transisi.cu_i_disproporsionasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.cu_i_disproporsionasi"
+   ],
+   "stem": "Untuk ion hipotetis X⁺ diketahui E°X⁺/X = +0,20 V dan E°X²⁺/X⁺ = +0,60 V. Pada kondisi standar, X⁺ dalam air ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "berdisproporsionasi spontan dengan E°sel = +0,40 V",
+     "misconception": "Pengurangan dibalik (0,60 − 0,20), sehingga hasilnya positif."
+    },
+    {
+     "text": "berdisproporsionasi spontan dengan E°sel = +0,80 V",
+     "misconception": "Kedua potensial dijumlahkan, bukan dikurangkan."
+    },
+    {
+     "text": "stabil terhadap disproporsionasi dengan E°sel = −0,40 V"
+    },
+    {
+     "text": "stabil terhadap disproporsionasi dengan E°sel = −0,80 V",
+     "misconception": "Kedua potensial dijumlahkan lalu diberi tanda negatif."
+    },
+    {
+     "text": "berdisproporsionasi spontan dengan E°sel = +0,20 V",
+     "misconception": "E°X⁺/X dipakai langsung sebagai E°sel."
+    }
+   ],
+   "answer": "C",
+   "explanation": "E°sel = E°(X⁺/X) − E°(X²⁺/X⁺) = 0,20 − 0,60 = −0,40 V < 0, sehingga disproporsionasi tidak spontan dan X⁺ stabil."
+  },
+  {
+   "id": "kim.transisi.cu_i_disproporsionasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.cu_i_disproporsionasi"
+   ],
+   "stem": "Ion Cu⁺ ([Ar]3d¹⁰) berdisproporsionasi dalam air walaupun subkulit 3d-nya penuh. Penyebab utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "energi hidrasi Cu²⁺ yang besar membuat Cu²⁺ jauh lebih stabil dalam air"
+    },
+    {
+     "text": "ukuran Cu⁺ yang kecil membuatnya tidak dapat dikelilingi molekul air",
+     "misconception": "Dikira Cu⁺ tidak terhidrasi karena kecil."
+    },
+    {
+     "text": "subkulit 3d yang penuh bersifat tidak stabil sehingga elektronnya dilepas",
+     "misconception": "Dikira subkulit penuh justru tidak stabil."
+    },
+    {
+     "text": "air mengoksidasi Cu⁺ menjadi Cu²⁺ sambil melepaskan gas hidrogen",
+     "misconception": "Air dikira oksidator seperti H⁺, padahal E°Cu²⁺/Cu⁺ positif."
+    },
+    {
+     "text": "Cu⁺ tidak memiliki elektron 4s sehingga tidak dapat berikatan",
+     "misconception": "Hilangnya elektron 4s dikira membuat ion tak dapat berikatan dan tak stabil."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Cu²⁺ terhidrasi jauh lebih kuat daripada Cu⁺, sehingga E°Cu²⁺/Cu⁺ kecil dan disproporsionasi spontan walaupun Cu⁺ berkonfigurasi 3d¹⁰."
+  },
+  {
+   "id": "kim.transisi.cu_i_disproporsionasi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.cu_i_disproporsionasi"
+   ],
+   "stem": "Padatan Cu₂O ditambahkan ke dalam H₂SO₄ encer. Hasil yang diamati adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "larutan tak berwarna dan gas H₂",
+     "misconception": "Oksida logam dikira melepas H₂ dengan asam encer."
+    },
+    {
+     "text": "larutan biru saja tanpa endapan",
+     "misconception": "Cu(I) dalam Cu₂O dikira langsung menjadi Cu²⁺ tanpa Cu logam."
+    },
+    {
+     "text": "larutan tak berwarna karena Cu₂SO₄ stabil",
+     "misconception": "Cu(I) dikira tetap sebagai Cu₂SO₄ dalam larutan."
+    },
+    {
+     "text": "larutan biru dan endapan logam Cu"
+    },
+    {
+     "text": "larutan biru dan gas SO₂",
+     "misconception": "H₂SO₄ encer dikira oksidator seperti H₂SO₄ pekat."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Cu₂O + H₂SO₄ → Cu + CuSO₄ + H₂O: Cu⁺ berdisproporsionasi menjadi logam Cu (endapan) dan Cu²⁺ (larutan biru)."
+  },
+  {
+   "id": "kim.transisi.cu_i_disproporsionasi.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.cu_i_disproporsionasi"
+   ],
+   "stem": "Sebanyak {n} mol ion Cu⁺ (hipotetis, tersedia sebagai spesies awal) berdisproporsionasi sempurna menurut 2Cu⁺ → Cu + Cu²⁺. Hitung massa logam Cu yang terbentuk (Ar Cu = 63,5).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      0.02,
+      0.2,
+      2
+     ]
+    },
+    "answer": "n / 2 * 63.5",
+    "steps": [
+     {
+      "text": "n(Cu) = {n} / 2 mol (2 Cu⁺ menghasilkan 1 Cu)",
+      "expr": "n / 2"
+     },
+     {
+      "text": "massa Cu = n(Cu) × 63,5",
+      "expr": "n / 2 * 63.5"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari 2 mol Cu⁺ terbentuk 1 mol Cu, sehingga n(Cu) = n(Cu⁺)/2; massa = n × Ar."
+  },
+  {
+   "id": "kim.transisi.kestabilan_fe2_fe3.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.kestabilan_fe2_fe3"
+   ],
+   "stem": "Perhatikan kestabilan ion besi dan mangan. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam Fe³⁺ subkulit 3d terisi setengah penuh (3d⁵).",
+     "truth": true,
+     "atom": "kim.transisi.kestabilan_fe2_fe3",
+     "why": "Fe memiliki konfigurasi [Ar]3d⁶4s²; setelah melepas 3 elektron (4s² dan satu 3d), tersisa 3d⁵."
+    },
+    {
+     "text": "Larutan Fe³⁺ yang dibiarkan di udara berubah menjadi Fe²⁺.",
+     "truth": false,
+     "atom": "kim.transisi.kestabilan_fe2_fe3",
+     "why": "O₂ adalah oksidator, sehingga tidak mereduksi Fe³⁺; justru Fe²⁺ yang berubah menjadi Fe³⁺.",
+     "true_version": "Larutan Fe²⁺ yang dibiarkan di udara berubah menjadi Fe³⁺.",
+     "misconception": "Arah perubahan dibalik: udara dikira mereduksi Fe³⁺."
+    },
+    {
+     "text": "Pada oksidasi Fe²⁺ oleh udara, O₂ berperan sebagai oksidator.",
+     "truth": true,
+     "atom": "kim.transisi.kestabilan_fe2_fe3",
+     "why": "Fe²⁺ melepas elektron menjadi Fe³⁺, sedangkan O₂ menerima elektron (tereduksi)."
+    },
+    {
+     "text": "Mn²⁺ mudah dioksidasi oleh O₂ udara menjadi Mn³⁺ karena konfigurasi 3d⁵ tidak stabil.",
+     "truth": false,
+     "atom": "kim.transisi.kestabilan_fe2_fe3",
+     "why": "E°Mn³⁺/Mn²⁺ = +1,51 V lebih besar daripada E° O₂, sehingga O₂ tidak dapat mengoksidasi Mn²⁺; Mn²⁺ stabil.",
+     "true_version": "Mn²⁺ (3d⁵) stabil terhadap oksidasi oleh O₂ udara.",
+     "misconception": "Mn²⁺ dikira berperilaku seperti Fe²⁺ dan 3d⁵ dikira tidak stabil."
+    }
+   ],
+   "explanation": "Fe²⁺ mudah dioksidasi menjadi Fe³⁺ oleh O₂, sedangkan Mn²⁺ (d⁵) stabil terhadap O₂."
+  },
+  {
+   "id": "kim.transisi.kestabilan_fe2_fe3.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.kestabilan_fe2_fe3"
+   ],
+   "stem": "Diketahui E° (V): O₂/H₂O = +1,23 (asam); Fe³⁺/Fe²⁺ = +0,77; Mn³⁺/Mn²⁺ = +1,51; Co³⁺/Co²⁺ = +1,82. Ion M²⁺ yang dapat dioksidasi oleh O₂ pada kondisi standar suasana asam adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Co²⁺ saja",
+     "misconception": "Aturan dibalik: ion dengan E° pasangan terbesar dikira paling mudah dioksidasi."
+    },
+    {
+     "text": "Fe²⁺ saja"
+    },
+    {
+     "text": "Fe²⁺ dan Mn²⁺",
+     "misconception": "Mn²⁺ dikira ikut teroksidasi karena E°-nya dekat dengan E° O₂."
+    },
+    {
+     "text": "Mn²⁺ dan Co²⁺",
+     "misconception": "Aturan dibalik: dipilih ion yang E°-nya lebih besar daripada E° O₂."
+    },
+    {
+     "text": "Fe²⁺, Mn²⁺, dan Co²⁺",
+     "misconception": "O₂ dikira mengoksidasi semua ion tanpa membandingkan E°."
+    }
+   ],
+   "answer": "B",
+   "explanation": "O₂ (+1,23 V) hanya dapat mengoksidasi pasangan yang E°-nya lebih kecil, yaitu Fe³⁺/Fe²⁺ (+0,77 V). Mn³⁺/Mn²⁺ (+1,51 V) dan Co³⁺/Co²⁺ (+1,82 V) lebih besar, sehingga Mn²⁺ dan Co²⁺ tidak dioksidasi."
+  },
+  {
+   "id": "kim.transisi.kestabilan_fe2_fe3.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.kestabilan_fe2_fe3"
+   ],
+   "stem": "Endapan Fe(OH)₂ yang baru terbentuk berwarna putih kehijauan. Setelah dibiarkan terbuka di udara, warnanya berubah menjadi ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hitam",
+     "misconception": "Dikira oksidasi menghasilkan oksida besi yang hitam."
+    },
+    {
+     "text": "biru",
+     "misconception": "Dikira terbentuk biru Prusia, senyawa besi lain yang biru."
+    },
+    {
+     "text": "coklat kemerahan"
+    },
+    {
+     "text": "hijau tua",
+     "misconception": "Naiknya biloks dikira hanya mempertegas warna hijau."
+    },
+    {
+     "text": "tetap putih kehijauan",
+     "misconception": "Fe(II) dikira stabil terhadap oksigen seperti Zn(II)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Fe(OH)₂ dioksidasi O₂ menjadi Fe(OH)₃ yang coklat kemerahan; oksidasi Fe(II) berlangsung mudah pada pH tinggi."
+  },
+  {
+   "id": "kim.transisi.pelarutan_logam_asam.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.pelarutan_logam_asam"
+   ],
+   "stem": "Perhatikan pelarutan logam dalam asam nonoksidator. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gas yang timbul ketika Zn dilarutkan dalam H₂SO₄ encer adalah SO₂.",
+     "truth": false,
+     "atom": "kim.transisi.pelarutan_logam_asam",
+     "why": "H⁺ yang direduksi menjadi H₂ oleh Zn; ion SO₄²⁻ dalam asam encer tidak ikut bereaksi.",
+     "true_version": "Gas yang timbul ketika Zn dilarutkan dalam H₂SO₄ encer adalah H₂.",
+     "misconception": "Gas dikira berasal dari reduksi SO₄²⁻, seperti pada asam sulfat pekat."
+    },
+    {
+     "text": "Logam Cr dalam HCl encer tanpa udara menghasilkan Cr²⁺ biru dan gas H₂.",
+     "truth": true,
+     "atom": "kim.transisi.pelarutan_logam_asam",
+     "why": "H⁺ hanya oksidator lemah, sehingga Cr hanya menjadi Cr²⁺; Cr³⁺ baru terbentuk bila udara mengoksidasinya."
+    },
+    {
+     "text": "Logam Mn larut dalam HCl encer menghasilkan Mn²⁺ dan gas H₂.",
+     "truth": true,
+     "atom": "kim.transisi.pelarutan_logam_asam",
+     "why": "E°Mn²⁺/Mn sangat negatif, sehingga Mn mereduksi H⁺ menjadi H₂ dan menjadi Mn²⁺."
+    },
+    {
+     "text": "Pelarutan Ni dalam H₂SO₄ encer menghasilkan larutan hijau berisi Ni²⁺ dan gas H₂.",
+     "truth": true,
+     "atom": "kim.transisi.pelarutan_logam_asam",
+     "why": "Ni ber-E° negatif (−0,25 V) sehingga mereduksi H⁺ menjadi H₂ (lambat) dan menjadi Ni²⁺ yang berwarna hijau."
+    }
+   ],
+   "explanation": "Logam ber-E° negatif larut dalam asam nonoksidator melepas H₂, dan hanya sampai biloks rendah karena H⁺ oksidator lemah."
+  },
+  {
+   "id": "kim.transisi.pelarutan_logam_asam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.pelarutan_logam_asam"
+   ],
+   "stem": "Sebatang paku besi dimasukkan ke dalam H₂SO₄ encer. Pengamatan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "larutan kuning-coklat dan gas H₂",
+     "misconception": "Fe dikira teroksidasi menjadi Fe³⁺ oleh H⁺."
+    },
+    {
+     "text": "larutan hijau pucat dan gas H₂"
+    },
+    {
+     "text": "larutan hijau pucat dan gas SO₂",
+     "misconception": "Gas dikira berasal dari reduksi SO₄²⁻."
+    },
+    {
+     "text": "larutan biru dan gas H₂",
+     "misconception": "Larutan logam transisi dikira biru seperti Cu²⁺."
+    },
+    {
+     "text": "larutan tak berwarna dan tidak ada gas",
+     "misconception": "Besi dikira pasif (tahan) terhadap semua asam."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Fe + H₂SO₄ encer → FeSO₄ + H₂. H⁺ hanya mengoksidasi Fe menjadi Fe²⁺ (hijau pucat), dan gas yang lepas adalah H₂."
+  },
+  {
+   "id": "kim.transisi.pelarutan_logam_asam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.pelarutan_logam_asam"
+   ],
+   "stem": "Persamaan ion yang benar untuk pelarutan Al dalam asam klorida encer adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Al + 2H⁺ → Al²⁺ + H₂",
+     "misconception": "Al dikira melepas dua elektron seperti Zn dan Fe."
+    },
+    {
+     "text": "Al + 3H⁺ → Al³⁺ + 3H₂",
+     "misconception": "Tiap H⁺ dikira menjadi satu molekul H₂, atom H tidak disetarakan."
+    },
+    {
+     "text": "2Al + 2H⁺ → 2Al⁺ + H₂",
+     "misconception": "Al dikira hanya melepas satu elektron (3p¹)."
+    },
+    {
+     "text": "2Al + 6H⁺ → 2Al³⁺ + 3H₂"
+    },
+    {
+     "text": "Al + 6H⁺ → Al⁶⁺ + 3H₂",
+     "misconception": "Muatan Al dikira sama dengan jumlah H⁺ yang bereaksi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Al melepas 3 elektron menjadi Al³⁺, sedangkan tiap H₂ menerima 2 elektron. Untuk 2Al (6 elektron) diperlukan 6H⁺ dan terbentuk 3H₂."
+  },
+  {
+   "id": "kim.transisi.pelarutan_logam_asam.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.pelarutan_logam_asam"
+   ],
+   "stem": "Serbuk aluminium bermassa {m} g (Ar Al = 27) dilarutkan sempurna dalam HCl encer berlebih menurut 2Al + 6HCl → 2AlCl₃ + 3H₂. Hitung volume H₂ yang dihasilkan pada STP (22,4 L/mol).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.54,
+      5.4,
+      2
+     ]
+    },
+    "answer": "m / 27 * 1.5 * 22.4",
+    "steps": [
+     {
+      "text": "n(Al) = {m} / 27 mol",
+      "expr": "m / 27"
+     },
+     {
+      "text": "n(H₂) = 3/2 × n(Al)",
+      "expr": "m / 27 * 1.5"
+     },
+     {
+      "text": "V(H₂) = n × 22,4 L",
+      "expr": "m / 27 * 1.5 * 22.4"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan Al : H₂ = 2 : 3, sehingga n(H₂) = 1,5 × n(Al); volume STP = n × 22,4 L/mol."
+  },
+  {
+   "id": "kim.transisi.pelarutan_logam_asam.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.pelarutan_logam_asam"
+   ],
+   "stem": "Sebanyak {m} g nikel (Ar Ni = 59) dilarutkan sempurna dalam larutan HCl {c} M menurut Ni + 2HCl → NiCl₂ + H₂. Hitung volume HCl minimum yang diperlukan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1.0,
+      6.0,
+      1
+     ],
+     "c": [
+      0.5,
+      2.0,
+      2
+     ]
+    },
+    "answer": "2 * m / 59 / c * 1000",
+    "steps": [
+     {
+      "text": "n(Ni) = {m} / 59 mol",
+      "expr": "m / 59"
+     },
+     {
+      "text": "n(HCl) = 2 × n(Ni)",
+      "expr": "2 * m / 59"
+     },
+     {
+      "text": "V = n(HCl) / {c} M, dalam mL",
+      "expr": "2 * m / 59 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Ni : HCl = 1 : 2, sehingga n(HCl) = 2 n(Ni); volume = n / M (dikali 1000 untuk mL)."
+  },
+  {
+   "id": "kim.transisi.logam_mulia_asam_oksidator.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.logam_mulia_asam_oksidator"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang pelarutan Cu, Ag dan Au dalam asam.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Cu larut dalam HCl encer dan melepas gas H2.",
+     "truth": false,
+     "atom": "kim.transisi.logam_mulia_asam_oksidator",
+     "why": "E° Cu²⁺/Cu (+0,34 V) lebih positif daripada E° H⁺/H2 (0 V), jadi H⁺ tidak mampu mengoksidasi Cu.",
+     "true_version": "Cu tidak larut dalam HCl encer dan tidak melepas H2.",
+     "misconception": "Semua logam larut dalam asam kuat sambil melepas H2, tanpa melihat posisinya pada deret Volta."
+    },
+    {
+     "text": "Au tidak larut dalam HNO3 pekat saja maupun dalam HCl pekat saja.",
+     "truth": true,
+     "atom": "kim.transisi.logam_mulia_asam_oksidator",
+     "why": "HNO3 pekat tidak cukup kuat mengoksidasi Au dan HCl pekat bukan oksidator; Au baru larut bila keduanya bersama sebagai aqua regia."
+    },
+    {
+     "text": "Cu larut dalam H2SO4 pekat panas dan gas yang terbentuk adalah SO2.",
+     "truth": true,
+     "atom": "kim.transisi.logam_mulia_asam_oksidator",
+     "why": "Dalam H2SO4 pekat panas, SO4²⁻ (S +6) yang bertindak sebagai oksidator dan tereduksi menjadi SO2 (S +4), bukan H⁺ menjadi H2."
+    },
+    {
+     "text": "Aqua regia adalah campuran HNO3 pekat dan H2SO4 pekat.",
+     "truth": false,
+     "atom": "kim.transisi.logam_mulia_asam_oksidator",
+     "why": "Anion yang berperan membentuk kompleks dengan Au³⁺ adalah Cl⁻, sehingga campuran harus memuat HCl, bukan H2SO4.",
+     "true_version": "Aqua regia adalah campuran HNO3 pekat dan HCl pekat (perbandingan volume 1 : 3).",
+     "misconception": "Aqua regia dibuat dari dua asam oksidator kuat, HNO3 dan H2SO4, agar daya oksidasinya maksimum."
+    }
+   ],
+   "explanation": "Cu dan Ag hanya dilarutkan oleh asam yang anionnya oksidator (NO3⁻, SO4²⁻ pekat panas), bukan oleh H⁺ biasa. Au memerlukan aqua regia karena Cl⁻ membentuk kompleks [AuCl4]⁻."
+  },
+  {
+   "id": "kim.transisi.logam_mulia_asam_oksidator.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.logam_mulia_asam_oksidator"
+   ],
+   "stem": "Perak dilarutkan dalam HNO3 pekat. Gas yang dilepas adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H2",
+     "misconception": "Logam yang larut dalam asam selalu melepas H2, padahal Ag tidak mampu mereduksi H⁺ dan oksidatornya adalah NO3⁻."
+    },
+    {
+     "text": "N2",
+     "misconception": "Menganggap N dalam NO3⁻ tereduksi tuntas menjadi unsur N2, padahal dengan HNO3 pekat hasil reduksinya NO2."
+    },
+    {
+     "text": "NO",
+     "misconception": "Menyamakan HNO3 pekat dengan HNO3 encer; NO adalah hasil reduksi HNO3 encer."
+    },
+    {
+     "text": "NO2"
+    },
+    {
+     "text": "SO2",
+     "misconception": "Mengira gas hasil reduksi berasal dari asam sulfat (H2SO4 pekat panas), bukan dari HNO3."
+    }
+   ],
+   "answer": "D",
+   "explanation": "HNO3 pekat direduksi menjadi NO2 (gas coklat kemerahan): Ag + 2HNO3 → AgNO3 + NO2 + H2O. H2 tidak terbentuk karena oksidatornya NO3⁻."
+  },
+  {
+   "id": "kim.transisi.logam_mulia_asam_oksidator.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.logam_mulia_asam_oksidator"
+   ],
+   "stem": "Emas tidak larut dalam HNO3 pekat tetapi larut dalam aqua regia. Alasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HCl lebih kuat daripada HNO3 sehingga HCl langsung mengoksidasi Au",
+     "misconception": "Mengira HCl adalah oksidator yang lebih kuat daripada HNO3, padahal oksidatornya tetap HNO3."
+    },
+    {
+     "text": "Cl⁻ mengikat Au³⁺ sebagai [AuCl4]⁻ sehingga Au lebih mudah dioksidasi HNO3"
+    },
+    {
+     "text": "Campuran asam melepas lebih banyak H⁺ sehingga Au bereaksi seperti logam aktif",
+     "misconception": "Mengira pelarutan Au disebabkan H⁺ seperti pada logam aktif, padahal Au tidak dapat direduksi H⁺."
+    },
+    {
+     "text": "HNO3 dan HCl saling menetralkan sehingga Au larut sebagai garam klorida",
+     "misconception": "Mengira asam yang dicampur saling menetralkan dan Au larut sebagai garam, padahal keduanya sama-sama asam."
+    },
+    {
+     "text": "Au membentuk lapisan oksida pelindung dalam HNO3 yang baru larut oleh HCl",
+     "misconception": "Mencampuradukkan dengan pasivasi; Au tidak membentuk lapisan oksida pelindung, ia sulit dioksidasi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Potensial oksidasi Au terlalu rendah untuk HNO3 saja. Cl⁻ menstabilkan Au³⁺ dalam kompleks [AuCl4]⁻ sehingga Au dapat dioksidasi oleh HNO3."
+  },
+  {
+   "id": "kim.transisi.logam_mulia_asam_oksidator.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.logam_mulia_asam_oksidator"
+   ],
+   "stem": "Perak (Ar = 108) sebanyak {m} g dilarutkan sempurna dalam HNO3 encer menjadi AgNO3, gas NO dan air. Berapa mol HNO3 yang diperlukan (minimum)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1.08,
+      10.8,
+      2
+     ]
+    },
+    "answer": "4/3*m/108",
+    "steps": [
+     {
+      "text": "n Ag = {m} / 108",
+      "expr": "m/108"
+     },
+     {
+      "text": "Ag melepas 1 e⁻, NO menerima 3 e⁻, jadi 3Ag + 4HNO3 → 3AgNO3 + NO + 2H2O; n HNO3 = 4/3 × n Ag",
+      "expr": "4/3*m/108"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Elektron: 3 Ag melepas 3 e⁻ dan 1 NO3⁻ menerima 3 e⁻ (menjadi NO). HNO3 yang dipakai: 3 sebagai NO3⁻ dalam AgNO3 dan 1 menjadi NO, total 4 HNO3 per 3 Ag."
+  },
+  {
+   "id": "kim.transisi.pasivasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.pasivasi"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang pasivasi logam oleh HNO3 pekat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Logam Cr tidak larut dalam HNO3 pekat dingin.",
+     "truth": true,
+     "atom": "kim.transisi.pasivasi",
+     "why": "Permukaan Cr teroksidasi menjadi lapisan oksida yang rapat dan melindungi logam, sehingga tidak ada reaksi lanjutan."
+    },
+    {
+     "text": "Pasivasi terjadi karena HNO3 pekat bukan oksidator yang cukup kuat untuk bereaksi dengan logam.",
+     "truth": false,
+     "atom": "kim.transisi.pasivasi",
+     "why": "Pasivasi justru hasil oksidasi: HNO3 pekat mengoksidasi permukaan logam sehingga terbentuk oksida pelindung.",
+     "true_version": "HNO3 pekat mengoksidasi permukaan logam menjadi lapisan oksida yang kemudian melindungi logam.",
+     "misconception": "Logam tidak larut dalam HNO3 pekat berarti HNO3 pekat tidak mampu mengoksidasinya."
+    },
+    {
+     "text": "Lapisan pasif pada Al yang terkena HNO3 pekat berupa Al(NO3)3 yang menutup permukaan.",
+     "truth": false,
+     "atom": "kim.transisi.pasivasi",
+     "why": "Lapisan pelindung yang terbentuk adalah oksida tipis (Al2O3), bukan garam nitrat.",
+     "true_version": "Lapisan pasif pada Al berupa Al2O3 yang tipis dan rapat.",
+     "misconception": "Hasil reaksi logam dengan HNO3 adalah garam nitrat, sehingga lapisan pelindungnya juga garam nitrat."
+    },
+    {
+     "text": "Fe larut dalam HNO3 encer dan menghasilkan gas NO.",
+     "truth": true,
+     "atom": "kim.transisi.pasivasi",
+     "why": "HNO3 encer tidak membentuk lapisan pelindung pada Fe sehingga NO3⁻ dapat mengoksidasi Fe terus-menerus dan tereduksi menjadi NO."
+    }
+   ],
+   "explanation": "Pasivasi adalah terbentuknya lapisan oksida pelindung oleh HNO3 pekat dingin pada Al, Fe dan Cr; dalam HNO3 encer lapisan itu tidak melindungi dan logam larut."
+  },
+  {
+   "id": "kim.transisi.pasivasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.pasivasi"
+   ],
+   "stem": "Logam yang larut dalam HNO3 pekat dingin dengan melepas gas coklat NO2 adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Al",
+     "misconception": "Al logam sangat aktif sehingga dianggap paling mudah larut, padahal Al terpasivasi."
+    },
+    {
+     "text": "Au",
+     "misconception": "HNO3 pekat dianggap melarutkan semua logam yang tidak terpasivasi, padahal Au hanya larut dalam aqua regia."
+    },
+    {
+     "text": "Cr",
+     "misconception": "Mengira Cr larut karena logam transisi, padahal Cr terpasivasi oleh lapisan Cr2O3."
+    },
+    {
+     "text": "Fe",
+     "misconception": "Mengira Fe larut karena umumnya larut dalam asam, padahal Fe terpasivasi dalam HNO3 pekat dingin."
+    },
+    {
+     "text": "Zn"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Zn tidak membentuk lapisan oksida pelindung dalam HNO3 pekat, sehingga larut: Zn + 4HNO3 → Zn(NO3)2 + 2NO2 + 2H2O. Al, Cr dan Fe terpasivasi, sedangkan Au tidak dioksidasi HNO3 pekat."
+  },
+  {
+   "id": "kim.transisi.pasivasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.pasivasi"
+   ],
+   "stem": "Kepingan aluminium dimasukkan ke dalam HNO3 pekat dingin dan tidak tampak gelembung gas. Penjelasan yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HNO3 pekat hampir tidak terionisasi sehingga tidak ada H⁺ untuk melarutkan Al",
+     "misconception": "Mengira asam pekat hampir tidak terionisasi sehingga tidak ada H⁺ untuk bereaksi; padahal alasan Al tidak larut adalah lapisan oksida pelindung."
+    },
+    {
+     "text": "Permukaan Al teroksidasi menjadi lapisan Al2O3 tipis yang melindungi logam"
+    },
+    {
+     "text": "Al berada di bawah H pada deret Volta sehingga tidak bereaksi dengan asam",
+     "misconception": "Mengira Al kurang reaktif daripada H, padahal E° Al³⁺/Al sangat negatif."
+    },
+    {
+     "text": "Al larut sebagai [Al(OH)4]⁻ tanpa melepas gas apa pun dalam asam pekat",
+     "misconception": "Mencampuradukkan dengan pelarutan Al dalam NaOH; dalam HNO3 pekat Al tidak larut."
+    },
+    {
+     "text": "Al bereaksi membentuk kompleks nitrat yang larut sehingga gas tertahan",
+     "misconception": "Menganggap Al dilarutkan kompleks nitrat tanpa gas, padahal tidak ada reaksi pelarutan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "HNO3 pekat dingin mengoksidasi permukaan Al menjadi Al2O3 yang tipis dan rapat; lapisan ini menghentikan reaksi (pasivasi). Al sebenarnya logam aktif, bukan logam mulia."
+  },
+  {
+   "id": "kim.transisi.hidroksida_amfoter.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.hidroksida_amfoter"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang hidroksida amfoter.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Zn(OH)2 larut dalam asam kuat seperti HNO3 membentuk ion Zn²⁺.",
+     "truth": true,
+     "atom": "kim.transisi.hidroksida_amfoter",
+     "why": "Sebagai basa, Zn(OH)2 menetralkan H⁺ dan melepas kation Zn²⁺ ke dalam larutan."
+    },
+    {
+     "text": "Cr(OH)3 hanya larut dalam asam dan tidak larut dalam NaOH berlebih.",
+     "truth": false,
+     "atom": "kim.transisi.hidroksida_amfoter",
+     "why": "Cr(OH)3 amfoter sehingga juga bereaksi dengan OH⁻ berlebih dan larut sebagai ion kompleks.",
+     "true_version": "Cr(OH)3 juga larut dalam NaOH berlebih membentuk [Cr(OH)4]⁻.",
+     "misconception": "Hidroksida logam hanya bersifat basa sehingga hanya bereaksi dengan asam."
+    },
+    {
+     "text": "Larutan Zn²⁺ yang ditetesi sedikit NaOH menghasilkan endapan putih Zn(OH)2.",
+     "truth": true,
+     "atom": "kim.transisi.hidroksida_amfoter",
+     "why": "Pada tahap awal OH⁻ masih kurang untuk membentuk kompleks, sehingga Zn²⁺ + 2OH⁻ mengendap sebagai Zn(OH)2 putih."
+    },
+    {
+     "text": "Cr(OH)3 berwarna putih seperti Al(OH)3.",
+     "truth": false,
+     "atom": "kim.transisi.hidroksida_amfoter",
+     "why": "Cr(OH)3 hijau keabu-abuan, sedangkan Al(OH)3 putih; keduanya amfoter tetapi warnanya berbeda.",
+     "true_version": "Cr(OH)3 berwarna hijau keabu-abuan, sedangkan Al(OH)3 putih.",
+     "misconception": "Hidroksida amfoter selalu berwarna putih."
+    }
+   ],
+   "explanation": "Hidroksida amfoter mengendap lebih dahulu lalu larut dalam NaOH berlebih; dalam asam menjadi kation."
+  },
+  {
+   "id": "kim.transisi.hidroksida_amfoter.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.hidroksida_amfoter"
+   ],
+   "stem": "Zn(OH)2 melarut dalam NaOH berlebih. Spesies yang terbentuk adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Zn²⁺",
+     "misconception": "Menganggap NaOH melarutkan endapan seperti asam, menghasilkan kation Zn²⁺ kembali."
+    },
+    {
+     "text": "ZnO",
+     "misconception": "Menganggap basa kuat hanya mendehidrasi Zn(OH)2 menjadi oksida padat."
+    },
+    {
+     "text": "[Zn(OH)4]²⁻"
+    },
+    {
+     "text": "[Zn(OH)4]⁴⁻",
+     "misconception": "Menjumlahkan empat muatan OH⁻ tanpa memperhitungkan muatan Zn²⁺ (+2)."
+    },
+    {
+     "text": "[Zn(OH)4]⁻",
+     "misconception": "Menyalin muatan ion aluminat [Al(OH)4]⁻ padahal Zn²⁺ bermuatan +2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Zn(OH)2 + 2OH⁻ → [Zn(OH)4]²⁻. Muatan ion kompleks = +2 + 4(−1) = −2."
+  },
+  {
+   "id": "kim.transisi.hidroksida_amfoter.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.hidroksida_amfoter"
+   ],
+   "stem": "Ke dalam {V} mL larutan Cr(NO3)3 {c} M ditambahkan NaOH sedikit demi sedikit sampai endapan Cr(OH)3 yang terbentuk larut sempurna menjadi [Cr(OH)4]⁻. Berapa mol OH⁻ minimum yang diperlukan seluruhnya?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      10,
+      50,
+      0
+     ],
+     "c": [
+      0.1,
+      0.5,
+      2
+     ]
+    },
+    "answer": "4*c*V/1000",
+    "steps": [
+     {
+      "text": "n Cr³⁺ = {c} × {V} / 1000",
+      "expr": "c*V/1000"
+     },
+     {
+      "text": "Mengendap: Cr³⁺ + 3OH⁻ → Cr(OH)3, memerlukan 3 × n; melarut: Cr(OH)3 + OH⁻ → [Cr(OH)4]⁻, memerlukan 1 × n; total 4 × n",
+      "expr": "4*c*V/1000"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Tiap Cr³⁺ memerlukan 3 OH⁻ untuk mengendap sebagai Cr(OH)3 dan 1 OH⁻ lagi untuk melarut sebagai [Cr(OH)4]⁻, total 4 OH⁻."
+  },
+  {
+   "id": "kim.transisi.amfoter_vs_basa.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.amfoter_vs_basa"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang hidroksida amfoter dan hidroksida basa.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Endapan Cu(OH)2 yang berwarna biru praktis tidak larut dalam NaOH berlebih.",
+     "truth": true,
+     "atom": "kim.transisi.amfoter_vs_basa",
+     "why": "Cu(OH)2 bersifat basa; ia tidak membentuk ion kompleks hidroksido sehingga endapannya bertahan."
+    },
+    {
+     "text": "Fe(OH)3 larut dalam NaOH berlebih karena Fe adalah logam transisi.",
+     "truth": false,
+     "atom": "kim.transisi.amfoter_vs_basa",
+     "why": "Sifat amfoter bergantung pada hidroksidanya, bukan pada status logam transisi; Fe(OH)3 bersifat basa dan tidak bereaksi dengan OH⁻ berlebih.",
+     "true_version": "Fe(OH)3 tidak larut dalam NaOH berlebih karena bersifat basa.",
+     "misconception": "Logam transisi selalu membentuk hidroksida amfoter."
+    },
+    {
+     "text": "Mg(OH)2 sukar larut dalam air tetapi bersifat basa, bukan amfoter.",
+     "truth": true,
+     "atom": "kim.transisi.amfoter_vs_basa",
+     "why": "Keamfoteran ditentukan oleh reaksi dengan basa kuat berlebih, bukan oleh kelarutan dalam air; Mg(OH)2 tidak larut dalam NaOH berlebih."
+    },
+    {
+     "text": "Cr(OH)3 dan Fe(OH)3 dapat dibedakan dengan NaOH berlebih: Cr(OH)3 larut, Fe(OH)3 tidak.",
+     "truth": true,
+     "atom": "kim.transisi.amfoter_vs_basa",
+     "why": "Cr(OH)3 amfoter dan membentuk [Cr(OH)4]⁻ yang larut, sedangkan Fe(OH)3 basa dan tetap mengendap sebagai padatan coklat kemerahan."
+    }
+   ],
+   "explanation": "Hidroksida amfoter dikenali dari larutnya dalam NaOH berlebih; hidroksida basa tidak larut."
+  },
+  {
+   "id": "kim.transisi.amfoter_vs_basa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.amfoter_vs_basa"
+   ],
+   "stem": "Dua larutan tak berlabel hanya diuji dengan NaOH berlebih untuk melihat apakah endapan hidroksida larut. Pasangan ion berikut yang dapat dibedakan dengan uji ini adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Al³⁺ dan Zn²⁺",
+     "misconception": "Menganggap Al dan Zn berbeda perilaku karena logamnya berbeda, padahal keduanya amfoter dan larut."
+    },
+    {
+     "text": "Cu²⁺ dan Mg²⁺",
+     "misconception": "Menganggap Cu transisi larut sebagai kompleks sedangkan Mg tidak, padahal kedua hidroksida basa tidak larut."
+    },
+    {
+     "text": "Fe³⁺ dan Cu²⁺",
+     "misconception": "Menganggap Fe(OH)3 amfoter karena Fe³⁺ bermuatan lebih besar, padahal keduanya tidak larut."
+    },
+    {
+     "text": "Mg²⁺ dan Fe³⁺",
+     "misconception": "Menganggap Fe(OH)3 larut karena logam transisi sedangkan Mg tidak, padahal keduanya tidak larut."
+    },
+    {
+     "text": "Zn²⁺ dan Mg²⁺"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Zn(OH)2 amfoter dan larut dalam NaOH berlebih, sedangkan Mg(OH)2 basa dan tetap mengendap. Pada pasangan lain, kedua hidroksida berperilaku sama (keduanya larut atau keduanya tidak)."
+  },
+  {
+   "id": "kim.transisi.amfoter_vs_basa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.amfoter_vs_basa"
+   ],
+   "stem": "Larutan yang mengandung Fe³⁺ dan Zn²⁺ diberi NaOH berlebih lalu disaring. Hasil penyaringan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Filtrat berisi [Fe(OH)4]⁻; residu Zn(OH)2",
+     "misconception": "Membalik sifat kedua hidroksida: menganggap Fe(OH)3 amfoter dan Zn(OH)2 basa."
+    },
+    {
+     "text": "Filtrat berisi Zn²⁺ dan Fe³⁺; tidak ada residu",
+     "misconception": "Menganggap NaOH berlebih melarutkan semua endapan hidroksida."
+    },
+    {
+     "text": "Filtrat berisi [Zn(OH)4]²⁻; residu Fe(OH)3"
+    },
+    {
+     "text": "Filtrat berisi Zn²⁺ saja; residu Fe(OH)3",
+     "misconception": "Menganggap Zn(OH)2 larut menjadi kation Zn²⁺, seperti dalam asam, bukan kompleks anion."
+    },
+    {
+     "text": "Filtrat berisi Na⁺ saja; residu Fe(OH)3 dan Zn(OH)2",
+     "misconception": "Menganggap kedua hidroksida tidak larut dalam NaOH berlebih."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Zn(OH)2 amfoter dan larut sebagai [Zn(OH)4]²⁻ ke filtrat; Fe(OH)3 bersifat basa dan tertinggal sebagai residu. Cara ini memisahkan Zn²⁺ dari Fe³⁺."
+  },
+  {
+   "id": "kim.transisi.al_dengan_naoh.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.al_dengan_naoh"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang pelarutan logam dalam larutan NaOH.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada pelarutan Zn dalam NaOH, NaOH berperan sebagai oksidator yang menerima elektron dari Zn.",
+     "truth": false,
+     "atom": "kim.transisi.al_dengan_naoh",
+     "why": "Elektron dari Zn diterima H dalam H2O (menjadi H2); OH⁻ hanya mengikat Zn²⁺ sebagai kompleks.",
+     "true_version": "H dalam H2O yang menerima elektron dan menjadi H2, sedangkan OH⁻ membentuk kompleks.",
+     "misconception": "NaOH adalah oksidator yang mengoksidasi Zn, seperti HNO3."
+    },
+    {
+     "text": "Zn teroksidasi dari bilangan oksidasi 0 menjadi +4 ketika membentuk [Zn(OH)4]²⁻.",
+     "truth": false,
+     "atom": "kim.transisi.al_dengan_naoh",
+     "why": "Dalam [Zn(OH)4]²⁻ muatan total −2 dan empat OH⁻ memberi −4, sehingga Zn = +2 (x − 4 = −2).",
+     "true_version": "Zn teroksidasi dari 0 menjadi +2 dalam [Zn(OH)4]²⁻.",
+     "misconception": "Jumlah gugus OH⁻ (4) dianggap sama dengan bilangan oksidasi Zn."
+    },
+    {
+     "text": "Logam Mg larut dalam NaOH seperti Al karena Mg juga logam yang reaktif.",
+     "truth": false,
+     "atom": "kim.transisi.al_dengan_naoh",
+     "why": "Kelarutan dalam NaOH ditentukan oleh sifat amfoter hidroksidanya, bukan oleh keaktifan logam; Mg(OH)2 basa.",
+     "true_version": "Mg tidak larut dalam NaOH karena Mg(OH)2 bersifat basa.",
+     "misconception": "Semakin reaktif suatu logam, semakin mudah larut dalam NaOH."
+    },
+    {
+     "text": "Logam Fe tidak larut dalam larutan NaOH.",
+     "truth": true,
+     "atom": "kim.transisi.al_dengan_naoh",
+     "why": "Hidroksida Fe bersifat basa, bukan amfoter, sehingga Fe tidak membentuk kompleks hidroksido dan tidak larut dalam NaOH."
+    }
+   ],
+   "explanation": "Hanya logam dengan hidroksida amfoter (Al, Zn) larut dalam NaOH; H dalam air direduksi menjadi H2."
+  },
+  {
+   "id": "kim.transisi.al_dengan_naoh.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.al_dengan_naoh"
+   ],
+   "stem": "Campuran serbuk Zn dan Fe dimasukkan ke dalam NaOH pekat berlebih. Pengamatan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Gas H2 terbentuk; padatan sisa Zn",
+     "misconception": "Menganggap Fe yang larut karena logam transisi, sedangkan Zn tidak bereaksi."
+    },
+    {
+     "text": "Gas H2 terbentuk; padatan sisa Fe"
+    },
+    {
+     "text": "Gas H2 terbentuk; seluruh padatan larut",
+     "misconception": "Menganggap kedua logam larut dalam NaOH karena sama-sama logam aktif."
+    },
+    {
+     "text": "Tidak ada gas; kedua logam tetap",
+     "misconception": "Menganggap logam tidak bereaksi dengan basa karena hanya asam yang melarutkan logam."
+    },
+    {
+     "text": "Gas O2 terbentuk; padatan sisa Fe",
+     "misconception": "Menganggap gas berasal dari OH⁻ yang teroksidasi, bukan H2O yang tereduksi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Zn larut dalam NaOH membentuk [Zn(OH)4]²⁻ dan H2, sedangkan Fe tidak bereaksi sehingga tersisa sebagai padatan."
+  },
+  {
+   "id": "kim.transisi.al_dengan_naoh.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.al_dengan_naoh"
+   ],
+   "stem": "Seng (Ar = 65) sebanyak {m} g dilarutkan sempurna dalam larutan NaOH {c} M berlebih membentuk [Zn(OH)4]²⁻ dan H2. Berapa mL larutan NaOH minimum yang diperlukan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.65,
+      6.5,
+      2
+     ],
+     "c": [
+      0.5,
+      2.0,
+      1
+     ]
+    },
+    "answer": "2*(m/65)/c*1000",
+    "steps": [
+     {
+      "text": "n Zn = {m} / 65",
+      "expr": "m/65"
+     },
+     {
+      "text": "Zn + 2OH⁻ + 2H2O → [Zn(OH)4]²⁻ + H2, n NaOH = 2 × n Zn",
+      "expr": "2*m/65"
+     },
+     {
+      "text": "V = n / {c} × 1000 mL",
+      "expr": "2*(m/65)/c*1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Tiap Zn memerlukan 2 OH⁻, jadi n NaOH = 2 × n Zn; volume = n / konsentrasi."
+  },
+  {
+   "id": "kim.transisi.kromat_dikromat_ph.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.kromat_dikromat_ph"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang kesetimbangan kromat-dikromat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan K2Cr2O7 jingga yang ditambah asam kuat berubah menjadi hijau.",
+     "truth": false,
+     "atom": "kim.transisi.kromat_dikromat_ph",
+     "why": "Asam hanya menambah H⁺ dan menggeser kesetimbangan; Cr tetap +6. Hijau (Cr³⁺) hanya muncul bila ada zat pereduksi.",
+     "true_version": "Larutan tetap jingga (bahkan lebih jingga) karena Cr(VI) tidak tereduksi tanpa pereduksi.",
+     "misconception": "Penambahan asam pada dikromat akan mereduksi Cr(VI) menjadi Cr³⁺ yang hijau."
+    },
+    {
+     "text": "Bilangan oksidasi Cr naik dari +6 pada CrO4²⁻ menjadi +7 pada Cr2O7²⁻.",
+     "truth": false,
+     "atom": "kim.transisi.kromat_dikromat_ph",
+     "why": "Dalam Cr2O7²⁻: 2x + 7(−2) = −2, sehingga x = +6, sama dengan Cr dalam CrO4²⁻ (x − 8 = −2).",
+     "true_version": "Bilangan oksidasi Cr adalah +6 pada kedua ion.",
+     "misconception": "Ion dengan lebih banyak atom O dikira memiliki Cr dengan bilangan oksidasi lebih tinggi."
+    },
+    {
+     "text": "Larutan K2Cr2O7 jingga yang ditambah NaOH berlebih berubah menjadi kuning.",
+     "truth": true,
+     "atom": "kim.transisi.kromat_dikromat_ph",
+     "why": "OH⁻ mengikat H⁺, [H⁺] turun, sehingga kesetimbangan bergeser ke kiri dan CrO4²⁻ bertambah."
+    },
+    {
+     "text": "Larutan K2Cr2O7 murni dalam air bersifat asam.",
+     "truth": true,
+     "atom": "kim.transisi.kromat_dikromat_ph",
+     "why": "Cr2O7²⁻ berkesetimbangan dengan CrO4²⁻ sambil melepas H⁺ (Cr2O7²⁻ + H2O ⇌ 2CrO4²⁻ + 2H⁺)."
+    }
+   ],
+   "explanation": "Perubahan kuning-jingga hanya digerakkan oleh [H⁺] (kesetimbangan asam-basa), bukan oleh perubahan bilangan oksidasi."
+  },
+  {
+   "id": "kim.transisi.kromat_dikromat_ph.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.kromat_dikromat_ph"
+   ],
+   "stem": "Dalam larutan kromat-dikromat, [CrO4²⁻] dijaga tetap sedangkan [H⁺] dinaikkan 10 kali. Perbandingan [Cr2O7²⁻]/[CrO4²⁻] menjadi ... kali semula.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2",
+     "misconception": "Menganggap perbandingan berubah menurut koefisien H⁺ (2), bukan pangkatnya pada Kc."
+    },
+    {
+     "text": "10",
+     "misconception": "Menganggap perbandingan sebanding lurus dengan [H⁺], padahal [H⁺] berpangkat dua."
+    },
+    {
+     "text": "20",
+     "misconception": "Mengalikan koefisien 2 dengan faktor 10, padahal koefisien menjadi pangkat."
+    },
+    {
+     "text": "100"
+    },
+    {
+     "text": "1.000",
+     "misconception": "Menganggap [H⁺] berpangkat 3, padahal pangkat [H⁺] sama dengan koefisiennya, yaitu 2."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Perbandingan = Kc × [CrO4²⁻] × [H⁺]². Bila [CrO4²⁻] tetap dan [H⁺] naik 10 kali, perbandingan naik 10² = 100 kali."
+  },
+  {
+   "id": "kim.transisi.kromat_dikromat_ph.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.kromat_dikromat_ph"
+   ],
+   "stem": "Pada 25 °C, 2CrO4²⁻ + 2H⁺ ⇌ Cr2O7²⁻ + H2O memiliki Kc = 4,2 × 10¹⁴. Dalam larutan, [CrO4²⁻] = [Cr2O7²⁻] = {c} M. Berapa pH larutan tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.001,
+      0.01,
+      3
+     ]
+    },
+    "answer": "0.5*log(4.2*10**14*c)",
+    "steps": [
+     {
+      "text": "Kc = 1 / (c × [H⁺]²), jadi [H⁺]² = 1 / (4,2 × 10¹⁴ × {c})",
+      "expr": "1/(4.2*10**14*c)"
+     },
+     {
+      "text": "pH = ½ log(Kc × c)",
+      "expr": "0.5*log(4.2*10**14*c)"
+     }
+    ],
+    "unit": "(pH)",
+    "tolerance": 0.01
+   },
+   "explanation": "Karena [Cr2O7²⁻] = [CrO4²⁻] = c, Kc = c / (c² [H⁺]²) = 1 / (c [H⁺]²). Maka [H⁺]² = 1/(Kc c) dan pH = ½ log(Kc c)."
+  },
+  {
+   "id": "kim.transisi.dikromat_oksidator.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.dikromat_oksidator"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang dikromat sebagai oksidator.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan jingga Cr2O7²⁻ berubah menjadi hijau ketika mengoksidasi pereduksi dalam asam.",
+     "truth": true,
+     "atom": "kim.transisi.dikromat_oksidator",
+     "why": "Reduksi menurunkan bilangan oksidasi Cr dari +6 ke +3; Cr³⁺ berwarna hijau."
+    },
+    {
+     "text": "Alkohol tersier dioksidasi dikromat dalam asam menjadi keton.",
+     "truth": false,
+     "atom": "kim.transisi.dikromat_oksidator",
+     "why": "Alkohol tersier tidak memiliki H pada C yang mengikat gugus OH, sehingga tidak dioksidasi tanpa memutus ikatan C-C.",
+     "true_version": "Alkohol tersier tidak dioksidasi dikromat; keton adalah hasil oksidasi alkohol sekunder.",
+     "misconception": "Semua alkohol dioksidasi dikromat menjadi senyawa karbonil."
+    },
+    {
+     "text": "Reduksi Cr2O7²⁻ memerlukan suasana asam karena ion H⁺ ikut sebagai pereaksi.",
+     "truth": true,
+     "atom": "kim.transisi.dikromat_oksidator",
+     "why": "Setengah reaksinya melibatkan 14H⁺ yang diperlukan untuk mengikat atom O dari Cr2O7²⁻ menjadi H2O."
+    },
+    {
+     "text": "Tiap ion Cr2O7²⁻ yang tereduksi menjadi Cr³⁺ menerima 6 elektron.",
+     "truth": true,
+     "atom": "kim.transisi.dikromat_oksidator",
+     "why": "Ada dua atom Cr, masing-masing turun dari +6 ke +3 (3 e⁻), sehingga total 6 e⁻."
+    }
+   ],
+   "explanation": "Dalam asam Cr2O7²⁻ menerima 6 e⁻ menjadi 2Cr³⁺ (hijau); alkohol tersier tidak teroksidasi."
+  },
+  {
+   "id": "kim.transisi.dikromat_oksidator.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.dikromat_oksidator"
+   ],
+   "stem": "Etanol dioksidasi menjadi asam asetat (4 e⁻ per molekul) oleh Cr2O7²⁻ dalam asam. Berapa mol Cr2O7²⁻ yang diperlukan untuk 3 mol etanol?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1",
+     "misconception": "Menganggap tiap dikromat menerima 12 elektron (6 per atom Cr), padahal 6 elektron per ion."
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3",
+     "misconception": "Menganggap perbandingan mol 1 : 1 tanpa menyamakan elektron."
+    },
+    {
+     "text": "4",
+     "misconception": "Memakai jumlah elektron per etanol (4) sebagai jumlah mol dikromat."
+    },
+    {
+     "text": "6",
+     "misconception": "Menganggap tiap dikromat hanya menerima 2 elektron."
+    }
+   ],
+   "answer": "B",
+   "explanation": "3 mol etanol melepas 3 × 4 = 12 mol e⁻. Tiap Cr2O7²⁻ menerima 6 e⁻, sehingga diperlukan 12 / 6 = 2 mol."
+  },
+  {
+   "id": "kim.transisi.dikromat_oksidator.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.dikromat_oksidator"
+   ],
+   "stem": "Sebanyak {m} g K2Cr2O7 (Mr = 294) direaksikan dengan KI berlebih dalam suasana asam sehingga Cr2O7²⁻ menjadi Cr³⁺ dan I⁻ menjadi I2. Berapa mol I2 yang terbentuk?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.294,
+      2.94,
+      3
+     ]
+    },
+    "answer": "3*m/294",
+    "steps": [
+     {
+      "text": "n Cr2O7²⁻ = {m} / 294",
+      "expr": "m/294"
+     },
+     {
+      "text": "Cr2O7²⁻ menerima 6 e⁻; tiap I2 melepas 2 e⁻, jadi n I2 = 3 × n Cr2O7²⁻",
+      "expr": "3*m/294"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Elektron yang diterima 1 Cr2O7²⁻ = 6. Tiap I2 memerlukan 2 e⁻, sehingga 1 mol dikromat menghasilkan 3 mol I2: Cr2O7²⁻ + 6I⁻ + 14H⁺ → 2Cr³⁺ + 3I2 + 7H2O."
+  },
+  {
+   "id": "kim.transisi.permanganat_reaksi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.permanganat_reaksi"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang reaksi MnO4⁻ dalam suasana asam.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "H2O2 bereaksi dengan MnO4⁻ asam sebagai pereduksi dan menghasilkan gas O2.",
+     "truth": true,
+     "atom": "kim.transisi.permanganat_reaksi",
+     "why": "O dalam H2O2 (−1) teroksidasi menjadi O2 (0) dan melepas 2 e⁻, sedangkan MnO4⁻ direduksi menjadi Mn²⁺."
+    },
+    {
+     "text": "Oksidasi SO2 oleh MnO4⁻ asam menghasilkan SO3.",
+     "truth": false,
+     "atom": "kim.transisi.permanganat_reaksi",
+     "why": "Dalam larutan berair belerang teroksidasi menjadi ion sulfat SO4²⁻ (S +4 → +6); SO3 bukan hasil yang terbentuk.",
+     "true_version": "Oksidasi SO2 oleh MnO4⁻ asam menghasilkan SO4²⁻.",
+     "misconception": "Hasil oksidasi SO2 adalah oksida belerang berikutnya, SO3."
+    },
+    {
+     "text": "Tiap ion MnO4⁻ dalam asam mengoksidasi 2 ion I⁻ menjadi I2.",
+     "truth": false,
+     "atom": "kim.transisi.permanganat_reaksi",
+     "why": "MnO4⁻ menerima 5 e⁻ dan tiap I⁻ hanya melepas 1 e⁻, sehingga 5 I⁻ teroksidasi (angka 2 hanya jumlah atom I dalam satu molekul I2).",
+     "true_version": "Tiap ion MnO4⁻ mengoksidasi 5 ion I⁻ menjadi I2.",
+     "misconception": "Jumlah I dalam satu molekul I2 (2) dianggap jumlah I⁻ yang dioksidasi tiap MnO4⁻."
+    },
+    {
+     "text": "Oksidasi ion oksalat C2O4²⁻ oleh MnO4⁻ asam menghasilkan gas CO.",
+     "truth": false,
+     "atom": "kim.transisi.permanganat_reaksi",
+     "why": "Karbon pada C2O4²⁻ (+3) teroksidasi menjadi +4, yaitu CO2; CO (+2) bukan hasil oksidasi.",
+     "true_version": "Oksidasi C2O4²⁻ oleh MnO4⁻ asam menghasilkan gas CO2.",
+     "misconception": "Oksalat terurai menjadi karbon monoksida."
+    }
+   ],
+   "explanation": "MnO4⁻ asam menerima 5 e⁻ menjadi Mn²⁺; pereduksi melepas elektron menjadi bentuk teroksidasinya (O2, SO4²⁻, I2, CO2)."
+  },
+  {
+   "id": "kim.transisi.permanganat_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.permanganat_reaksi"
+   ],
+   "stem": "Dalam suasana asam, 0,010 mol H2O2 dioksidasi menjadi O2 oleh MnO4⁻. Berapa mol MnO4⁻ yang diperlukan?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,0020",
+     "misconception": "Hanya membagi 0,010 dengan 5, tanpa mengalikan 2 dari koefisien MnO4⁻."
+    },
+    {
+     "text": "0,0040"
+    },
+    {
+     "text": "0,010",
+     "misconception": "Menganggap perbandingan mol MnO4⁻ : H2O2 = 1 : 1."
+    },
+    {
+     "text": "0,025",
+     "misconception": "Membalik perbandingan menjadi 5 : 2 (MnO4⁻ : H2O2)."
+    },
+    {
+     "text": "0,050",
+     "misconception": "Mengalikan mol H2O2 dengan 5 karena MnO4⁻ menerima 5 e⁻."
+    }
+   ],
+   "answer": "B",
+   "explanation": "H2O2 melepas 2 e⁻ dan MnO4⁻ menerima 5 e⁻: 2MnO4⁻ + 5H2O2 + 6H⁺ → 2Mn²⁺ + 5O2 + 8H2O. Mol MnO4⁻ = 2/5 × 0,010 = 0,0040."
+  },
+  {
+   "id": "kim.transisi.permanganat_reaksi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.permanganat_reaksi"
+   ],
+   "stem": "Natrium oksalat Na2C2O4 (Mr = 134) sebanyak {m} g dilarutkan dalam H2SO4 encer panas lalu dititrasi dengan KMnO4 {c} M sampai titik akhir. Berapa mL KMnO4 yang diperlukan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.201,
+      0.335,
+      3
+     ],
+     "c": [
+      0.02,
+      0.05,
+      3
+     ]
+    },
+    "answer": "(2/5*m/134)/c*1000",
+    "steps": [
+     {
+      "text": "n C2O4²⁻ = {m} / 134",
+      "expr": "m/134"
+     },
+     {
+      "text": "2MnO4⁻ + 5C2O4²⁻ + 16H⁺ → 2Mn²⁺ + 10CO2 + 8H2O, n MnO4⁻ = 2/5 × n C2O4²⁻",
+      "expr": "2/5*m/134"
+     },
+     {
+      "text": "V = n / {c} × 1000 mL",
+      "expr": "(2/5*m/134)/c*1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "C2O4²⁻ melepas 2 e⁻ dan MnO4⁻ menerima 5 e⁻, sehingga MnO4⁻ : C2O4²⁻ = 2 : 5. Volume = mol / konsentrasi."
+  },
+  {
+   "id": "kim.transisi.mno2_reaksi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.mno2_reaksi"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang peran MnO₂ dalam reaksi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada penguraian H₂O₂ menjadi H₂O dan O₂, MnO₂ berperan sebagai katalis sehingga tidak habis bereaksi.",
+     "truth": true,
+     "atom": "kim.transisi.mno2_reaksi",
+     "why": "MnO₂ mempercepat penguraian tetapi tidak ikut menjadi hasil akhir, sehingga jumlahnya tetap."
+    },
+    {
+     "text": "Dalam reaksi MnO₂ dengan HCl pekat panas, seluruh HCl yang bereaksi teroksidasi menjadi Cl₂.",
+     "truth": false,
+     "atom": "kim.transisi.mno2_reaksi",
+     "why": "Pada MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O, hanya 2 Cl⁻ yang menjadi Cl₂; dua Cl⁻ lainnya tetap berbiloks −1 dalam MnCl₂.",
+     "true_version": "Hanya 2 dari 4 HCl yang teroksidasi menjadi Cl₂; 2 lainnya menjadi Cl⁻ dalam MnCl₂.",
+     "misconception": "Mengira semua HCl yang bereaksi berperan sebagai reduktor, padahal sebagian hanya menjadi garam MnCl₂ tanpa perubahan biloks."
+    },
+    {
+     "text": "Pembentukan Cl₂ dari MnO₂ memerlukan HCl pekat dan pemanasan; HCl encer dingin tidak cukup.",
+     "truth": true,
+     "atom": "kim.transisi.mno2_reaksi",
+     "why": "Reaksi oksidasi Cl⁻ oleh MnO₂ hanya berjalan memadai pada HCl pekat dan suhu tinggi."
+    },
+    {
+     "text": "MnO₂ hanya dapat berperan sebagai katalis dan tidak dapat bertindak sebagai oksidator.",
+     "truth": false,
+     "atom": "kim.transisi.mno2_reaksi",
+     "why": "Mn dalam MnO₂ berbiloks +4 dan turun menjadi +2 ketika mengoksidasi Cl⁻, jadi MnO₂ jelas bertindak sebagai oksidator.",
+     "true_version": "MnO₂ dapat menjadi oksidator, misalnya terhadap HCl pekat panas (Mn +4 → +2).",
+     "misconception": "Mengira MnO₂ hanya dikenal sebagai katalis penguraian H₂O₂ sehingga tidak mungkin ikut bereaksi sebagai oksidator."
+    }
+   ],
+   "explanation": "MnO₂ berperan ganda: katalis yang tidak habis pada penguraian H₂O₂ dan oksidator terhadap HCl pekat panas. Hanya sebagian HCl yang teroksidasi menjadi Cl₂."
+  },
+  {
+   "id": "kim.transisi.mno2_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.mno2_reaksi"
+   ],
+   "stem": "Dalam reaksi MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O, bilangan oksidasi Mn berubah dari ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "+2 menjadi +4",
+     "misconception": "Membalik arah perubahan: mengira Mn dioksidasi, padahal Mn tereduksi dan Cl⁻ yang dioksidasi."
+    },
+    {
+     "text": "+4 menjadi 0",
+     "misconception": "Mengira Mn menjadi logam bebas; hasilnya MnCl₂ yang mengandung Mn²⁺ (biloks +2)."
+    },
+    {
+     "text": "+4 menjadi +2"
+    },
+    {
+     "text": "+4 menjadi +7",
+     "misconception": "Mengira Mn naik ke +7 seperti dalam MnO₄⁻, padahal MnO₂ bertindak sebagai oksidator sehingga Mn turun."
+    },
+    {
+     "text": "+7 menjadi +2",
+     "misconception": "Mengira Mn dalam MnO₂ berbiloks +7; padahal O = −2 sehingga Mn dalam MnO₂ berbiloks +4."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dalam MnO₂, Mn = +4 (2 × (−2) = −4). Dalam MnCl₂, Mn = +2. Biloks Mn turun dari +4 menjadi +2 (reduksi), sedangkan Cl⁻ naik dari −1 ke 0."
+  },
+  {
+   "id": "kim.transisi.mno2_reaksi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.mno2_reaksi"
+   ],
+   "stem": "Gas yang terbentuk ketika MnO₂ dipanaskan dengan HCl pekat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "gas H₂ (hidrogen)",
+     "misconception": "Menyamakan dengan logam + asam yang menghasilkan H₂; padahal H⁺ tidak direduksi, Cl⁻ yang dioksidasi."
+    },
+    {
+     "text": "gas O₂ (oksigen)",
+     "misconception": "Mengira oksigen MnO₂ dilepas sebagai O₂; padahal oksigen bergabung dengan H membentuk H₂O."
+    },
+    {
+     "text": "uap HCl tanpa gas baru",
+     "misconception": "Mengira HCl pekat hanya menguap dan tidak bereaksi; padahal MnO₂ mengoksidasi Cl⁻ menjadi Cl₂."
+    },
+    {
+     "text": "gas Cl₂ (klorin)"
+    },
+    {
+     "text": "gas ClO₂ (klorin dioksida)",
+     "misconception": "Mengira oksigen dari MnO₂ berikatan dengan Cl; padahal Cl⁻ hanya dioksidasi menjadi Cl₂ (biloks 0)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "MnO₂ mengoksidasi Cl⁻ dari HCl pekat menjadi gas Cl₂ (hijau kekuningan); Mn tereduksi menjadi Mn²⁺ dan sisa H dan O membentuk H₂O."
+  },
+  {
+   "id": "kim.transisi.mno2_reaksi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.mno2_reaksi"
+   ],
+   "stem": "Sebanyak {m} g MnO₂ (Mr = 87) dipanaskan dengan HCl pekat berlebih menurut MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O. Hitung volume gas Cl₂ yang terbentuk pada keadaan standar (STP, 22,4 L/mol).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      4,
+      40,
+      1
+     ]
+    },
+    "answer": "m/87*22.4",
+    "steps": [
+     {
+      "text": "n MnO₂ = {m} / 87 mol",
+      "expr": "m/87"
+     },
+     {
+      "text": "n Cl₂ = n MnO₂ (perbandingan 1 : 1), V = n × 22,4 L",
+      "expr": "m/87*22.4"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol MnO₂ = m/87. Perbandingan MnO₂ : Cl₂ = 1 : 1, sehingga mol Cl₂ sama dengan mol MnO₂. Volume pada STP = mol × 22,4 L/mol."
+  },
+  {
+   "id": "kim.transisi.oksida_krom_mangan_sifat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.oksida_krom_mangan_sifat"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang sifat oksida krom dan mangan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "CrO₃ bereaksi dengan larutan NaOH membentuk garam kromat.",
+     "truth": true,
+     "atom": "kim.transisi.oksida_krom_mangan_sifat",
+     "why": "CrO₃ (Cr +6) adalah oksida asam sehingga bereaksi dengan basa membentuk garam, yaitu kromat."
+    },
+    {
+     "text": "MnO bereaksi dengan HCl membentuk MnCl₂ dan air.",
+     "truth": true,
+     "atom": "kim.transisi.oksida_krom_mangan_sifat",
+     "why": "MnO (Mn +2) adalah oksida basa; oksida basa dengan asam menghasilkan garam dan air."
+    },
+    {
+     "text": "Makin tinggi bilangan oksidasi krom dalam oksidanya, makin kuat sifat basa oksida tersebut.",
+     "truth": false,
+     "atom": "kim.transisi.oksida_krom_mangan_sifat",
+     "why": "Urutan CrO (basa), Cr₂O₃ (amfoter), CrO₃ (asam) menunjukkan sifat asam bertambah seiring kenaikan biloks.",
+     "true_version": "Makin tinggi biloks krom, makin kuat sifat asam oksidanya (CrO basa, Cr₂O₃ amfoter, CrO₃ asam).",
+     "misconception": "Menyangka kation bermuatan lebih besar menghasilkan oksida yang lebih basa, padahal pada biloks tinggi oksida menjadi asam."
+    },
+    {
+     "text": "CrO tidak larut dalam larutan NaOH berlebih karena bersifat oksida basa.",
+     "truth": true,
+     "atom": "kim.transisi.oksida_krom_mangan_sifat",
+     "why": "Oksida basa tidak bereaksi dengan basa kuat; yang larut dalam NaOH adalah oksida amfoter atau asam."
+    }
+   ],
+   "explanation": "Sifat oksida mengikuti biloks logam: biloks rendah basa, menengah amfoter (Cr₂O₃), tinggi asam."
+  },
+  {
+   "id": "kim.transisi.oksida_krom_mangan_sifat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.oksida_krom_mangan_sifat"
+   ],
+   "stem": "Oksida berikut yang bersifat amfoter adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CrO",
+     "misconception": "Mengira oksida krom berbiloks rendah ikut amfoter; padahal Cr +2 bersifat basa."
+    },
+    {
+     "text": "CrO₃",
+     "misconception": "Mengira CrO₃ yang larut dalam basa pasti amfoter; amfoter harus larut dalam asam dan basa, sedangkan CrO₃ bersifat asam."
+    },
+    {
+     "text": "MnO",
+     "misconception": "Menyangka oksida mangan ini amfoter; padahal Mn +2 membentuk oksida basa."
+    },
+    {
+     "text": "Cr₂O₃"
+    },
+    {
+     "text": "Mn₂O₇",
+     "misconception": "Menganggap Mn₂O₇ amfoter; padahal Mn +7 sangat asam dan menghasilkan HMnO₄ dalam air."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hanya Cr₂O₃ (Cr +3) yang amfoter: larut dalam asam dan basa kuat. CrO dan MnO basa, sedangkan CrO₃ dan Mn₂O₇ asam."
+  },
+  {
+   "id": "kim.transisi.oksida_krom_mangan_sifat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.oksida_krom_mangan_sifat"
+   ],
+   "stem": "Pasangan oksida yang keduanya bersifat basa adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CrO₃ dan Mn₂O₇",
+     "misconception": "Memilih oksida berbiloks tertinggi sebagai basa; padahal keduanya oksida asam."
+    },
+    {
+     "text": "Cr₂O₃ dan Mn₂O₇",
+     "misconception": "Mengira semua oksida logam basa, padahal Cr₂O₃ amfoter dan Mn₂O₇ asam."
+    },
+    {
+     "text": "CrO dan MnO"
+    },
+    {
+     "text": "Cr₂O₃ dan CrO₃",
+     "misconception": "Mengira oksida krom lain basa; Cr₂O₃ amfoter dan CrO₃ asam."
+    },
+    {
+     "text": "CrO₃ dan MnO",
+     "misconception": "Menganggap CrO₃ basa karena Cr adalah logam; padahal Cr +6 membentuk oksida asam."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Oksida logam berbiloks rendah, CrO (+2) dan MnO (+2), bersifat basa. Biloks tinggi memberi oksida asam (CrO₃, Mn₂O₇)."
+  },
+  {
+   "id": "kim.transisi.kompleks_amina_logam.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.kompleks_amina_logam"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang kompleks amina logam.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Muatan ion [Cu(NH₃)₄]²⁺ sama dengan muatan ion Cu²⁺ karena NH₃ tidak bermuatan.",
+     "truth": true,
+     "atom": "kim.transisi.kompleks_amina_logam",
+     "why": "Ligan netral tidak menambah atau mengurangi muatan, sehingga muatan kompleks = muatan ion pusat."
+    },
+    {
+     "text": "Endapan Cu(OH)₂ yang mula-mula terbentuk dari Cu²⁺ dan sedikit NH₃ larut dalam NH₃ berlebih menjadi larutan biru tua.",
+     "truth": true,
+     "atom": "kim.transisi.kompleks_amina_logam",
+     "why": "NH₃ berlebih mengikat Cu²⁺ membentuk [Cu(NH₃)₄]²⁺ yang larut dan berwarna biru tua."
+    },
+    {
+     "text": "Larutan [Zn(NH₃)₄]²⁺ berwarna biru tua seperti [Cu(NH₃)₄]²⁺.",
+     "truth": false,
+     "atom": "kim.transisi.kompleks_amina_logam",
+     "why": "Kompleks seng tak berwarna; warna biru tua adalah ciri kompleks tembaga.",
+     "true_version": "[Zn(NH₃)₄]²⁺ tak berwarna.",
+     "misconception": "Menganggap semua kompleks amina logam berwarna biru tua mengikuti kompleks tembaga."
+    },
+    {
+     "text": "Dalam ion [Cu(NH₃)₄]²⁺, Cu²⁺ terikat pada atom H dari NH₃.",
+     "truth": false,
+     "atom": "kim.transisi.kompleks_amina_logam",
+     "why": "Yang memiliki pasangan elektron bebas adalah atom N, bukan H, sehingga N menjadi atom donor.",
+     "true_version": "Cu²⁺ terikat pada atom N yang menyumbangkan pasangan elektron bebas.",
+     "misconception": "Mengira atom H yang berikatan dengan logam, padahal H tidak memiliki pasangan elektron bebas."
+    }
+   ],
+   "explanation": "Pada kompleks amina, N pada NH₃ adalah donor, muatan kompleks mengikuti muatan ion logam, dan warna bergantung logamnya (Cu biru tua, Zn tak berwarna)."
+  },
+  {
+   "id": "kim.transisi.kompleks_amina_logam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.kompleks_amina_logam"
+   ],
+   "stem": "Penambahan NH₃ berlebih pada larutan Ni²⁺ menghasilkan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "endapan Ni(OH)₂ hijau yang tidak larut",
+     "misconception": "Mengira NH₃ hanya membentuk hidroksida yang tidak larut; padahal NH₃ berlebih melarutkannya sebagai kompleks."
+    },
+    {
+     "text": "[Ni(NH₃)₂]²⁺",
+     "misconception": "Mengikuti pola Ag⁺ yang berbilangan koordinasi 2."
+    },
+    {
+     "text": "[Ni(NH₃)₄]²⁺",
+     "misconception": "Mengikuti pola Cu²⁺ dan Zn²⁺ yang berbilangan koordinasi 4."
+    },
+    {
+     "text": "[Ni(NH₃)₆]²⁺"
+    },
+    {
+     "text": "[Ni(NH₃)₈]²⁺",
+     "misconception": "Mengira makin banyak ligan makin stabil sehingga BK 8; padahal Ni²⁺ berbilangan koordinasi 6."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ni²⁺ membentuk [Ni(NH₃)₆]²⁺ (BK 6, biru keunguan); NH₃ netral sehingga muatan tetap 2+."
+  },
+  {
+   "id": "kim.transisi.kompleks_amina_logam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.kompleks_amina_logam"
+   ],
+   "stem": "Ion kompleks amina berikut yang berbilangan koordinasi 2 adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[Ag(NH₃)₄]⁺",
+     "misconception": "Mengira Ag⁺ juga berbilangan koordinasi 4 seperti Cu²⁺ dan Zn²⁺."
+    },
+    {
+     "text": "[Cu(NH₃)₄]²⁺",
+     "misconception": "Menyamakan BK dengan muatan ion (2+ berarti BK 2); padahal Cu²⁺ mengikat 4 NH₃."
+    },
+    {
+     "text": "[Zn(NH₃)₄]²⁺",
+     "misconception": "Menyamakan BK dengan muatan ion (2+ berarti BK 2); padahal Zn²⁺ mengikat 4 NH₃."
+    },
+    {
+     "text": "[Ag(NH₃)₂]⁺"
+    },
+    {
+     "text": "[Ni(NH₃)₆]²⁺",
+     "misconception": "Mengira BK sama dengan muatan ion; padahal Ni²⁺ mengikat 6 NH₃."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ag⁺ membentuk [Ag(NH₃)₂]⁺ dengan BK 2; Cu²⁺ dan Zn²⁺ BK 4, Ni²⁺ BK 6."
+  },
+  {
+   "id": "kim.transisi.kompleks_amina_logam.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.kompleks_amina_logam"
+   ],
+   "stem": "Sebanyak {V} mL larutan Zn(NO₃)₂ {c} M ditambah larutan NH₃ berlebih sehingga seluruh Zn²⁺ menjadi [Zn(NH₃)₄]²⁺. Berapa mmol NH₃ yang terikat sebagai ligan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      10,
+      50,
+      0
+     ],
+     "c": [
+      0.05,
+      0.5,
+      2
+     ]
+    },
+    "answer": "4*V*c",
+    "steps": [
+     {
+      "text": "n Zn²⁺ = {V} mL × {c} M mmol",
+      "expr": "V*c"
+     },
+     {
+      "text": "n NH₃ = 4 × n Zn²⁺",
+      "expr": "4*V*c"
+     }
+    ],
+    "unit": "mmol",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol Zn²⁺ = V × c (mmol). Tiap Zn²⁺ mengikat 4 NH₃ sehingga mol NH₃ = 4 × V × c."
+  },
+  {
+   "id": "kim.transisi.kompleks_sianida_tiosianat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.kompleks_sianida_tiosianat"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang kompleks besi dengan sianida dan tiosianat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan Fe²⁺ yang ditetesi KSCN tidak menjadi merah darah seperti larutan Fe³⁺.",
+     "truth": true,
+     "atom": "kim.transisi.kompleks_sianida_tiosianat",
+     "why": "Warna merah darah [Fe(SCN)]²⁺ muncul dengan Fe³⁺ saja."
+    },
+    {
+     "text": "Dalam ion heksasianidoferat, ligan CN⁻ terikat pada besi melalui atom C.",
+     "truth": true,
+     "atom": "kim.transisi.kompleks_sianida_tiosianat",
+     "why": "Atom C pada CN⁻ menyumbangkan pasangan elektron bebas kepada Fe."
+    },
+    {
+     "text": "Fe³⁺ bereaksi dengan K₄[Fe(CN)₆] membentuk endapan biru tua (biru Prusia).",
+     "truth": true,
+     "atom": "kim.transisi.kompleks_sianida_tiosianat",
+     "why": "Reaksi ini adalah uji khas Fe³⁺ dengan heksasianidoferat(II)."
+    },
+    {
+     "text": "K₄[Fe(CN)₆] berupa padatan berwarna merah.",
+     "truth": false,
+     "atom": "kim.transisi.kompleks_sianida_tiosianat",
+     "why": "K₄[Fe(CN)₆] berwarna kuning; warna merah dimiliki K₃[Fe(CN)₆].",
+     "true_version": "K₄[Fe(CN)₆] berwarna kuning; K₃[Fe(CN)₆] yang berwarna merah.",
+     "misconception": "Menukar warna garam heksasianidoferat(II) dan heksasianidoferat(III)."
+    }
+   ],
+   "explanation": "Kompleks besi: heksasianidoferat(II) kuning dan (III) merah; Fe³⁺ dikenali dengan SCN⁻ (merah darah) atau K₄[Fe(CN)₆] (biru tua)."
+  },
+  {
+   "id": "kim.transisi.kompleks_sianida_tiosianat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.kompleks_sianida_tiosianat"
+   ],
+   "stem": "Bilangan oksidasi Fe dalam ion [Fe(CN)₆]³⁻ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−3",
+     "misconception": "Menyamakan biloks Fe dengan muatan kompleks, mengabaikan muatan CN⁻."
+    },
+    {
+     "text": "+2",
+     "misconception": "Memakai biloks Fe dari [Fe(CN)₆]⁴⁻."
+    },
+    {
+     "text": "+3"
+    },
+    {
+     "text": "+6",
+     "misconception": "Memakai jumlah ligan (6) sebagai biloks besi."
+    },
+    {
+     "text": "+9",
+     "misconception": "Menjumlahkan 6 dan 3 tanpa memperhatikan bahwa CN⁻ bermuatan −1."
+    }
+   ],
+   "answer": "C",
+   "explanation": "x + 6(−1) = −3, sehingga x = +3. Besi berbiloks +3: heksasianidoferat(III)."
+  },
+  {
+   "id": "kim.transisi.kompleks_sianida_tiosianat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.kompleks_sianida_tiosianat"
+   ],
+   "stem": "Fe³⁺ bereaksi dengan SCN⁻ (perbandingan 1 : 1) membentuk ion kompleks merah darah. Rumus ion tersebut adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "[Fe(SCN)]⁻",
+     "misconception": "Mengabaikan muatan Fe³⁺ dan hanya memakai muatan ligan."
+    },
+    {
+     "text": "[Fe(SCN)]⁺",
+     "misconception": "Memakai Fe²⁺ (2 − 1 = +1) padahal ionnya Fe³⁺."
+    },
+    {
+     "text": "[Fe(SCN)]²⁺"
+    },
+    {
+     "text": "[Fe(SCN)]³⁺",
+     "misconception": "Mengabaikan muatan −1 dari SCN⁻."
+    },
+    {
+     "text": "[Fe(SCN)]⁴⁺",
+     "misconception": "Menjumlahkan 3 + 1 sehingga muatan ligan dihitung positif."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Muatan = +3 + (−1) = +2, sehingga rumusnya [Fe(SCN)]²⁺."
+  },
+  {
+   "id": "kim.transisi.katalis_transisi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.katalis_transisi"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang logam transisi sebagai katalis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setelah reaksi selesai, katalis logam transisi telah berubah menjadi zat lain secara permanen.",
+     "truth": false,
+     "atom": "kim.transisi.katalis_transisi",
+     "why": "Biloks katalis berubah sementara pada zat antara lalu kembali ke keadaan awal, sehingga katalis tidak habis.",
+     "true_version": "Setelah reaksi selesai, katalis kembali ke bentuk kimia semula dan tidak habis.",
+     "misconception": "Mengira perubahan biloks pada zat antara bersifat permanen sehingga katalis ikut terpakai."
+    },
+    {
+     "text": "Pt dipakai sebagai katalis dalam konverter katalitik kendaraan bermotor.",
+     "truth": true,
+     "atom": "kim.transisi.katalis_transisi",
+     "why": "Pt mengkatalisis perubahan gas buang beracun seperti CO dan NO menjadi CO₂ dan N₂."
+    },
+    {
+     "text": "Katalis pada proses Haber (pembuatan NH₃) adalah V₂O₅.",
+     "truth": false,
+     "atom": "kim.transisi.katalis_transisi",
+     "why": "Proses Haber memakai Fe; V₂O₅ adalah katalis proses kontak.",
+     "true_version": "Katalis pada proses Haber adalah Fe.",
+     "misconception": "Menukar katalis proses Haber dengan katalis proses kontak (V₂O₅)."
+    },
+    {
+     "text": "Adanya katalis logam transisi menggeser kesetimbangan ke arah produk sehingga hasil NH₃ bertambah.",
+     "truth": false,
+     "atom": "kim.transisi.katalis_transisi",
+     "why": "Katalis mempercepat reaksi maju dan balik sama besar, sehingga kesetimbangan tidak bergeser.",
+     "true_version": "Katalis hanya mempercepat tercapainya kesetimbangan dan tidak menggeser kesetimbangan.",
+     "misconception": "Mengira katalis yang mempercepat reaksi juga meningkatkan hasil produk."
+    }
+   ],
+   "explanation": "Katalis transisi (Fe, V₂O₅, Ni, Pt, MnO₂) mempercepat reaksi lewat perubahan biloks sementara; tidak habis dan tidak menggeser kesetimbangan."
+  },
+  {
+   "id": "kim.transisi.katalis_transisi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.katalis_transisi"
+   ],
+   "stem": "Kemampuan logam transisi bertindak sebagai katalis terutama berkaitan dengan sifatnya yang ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "dapat memiliki beberapa bilangan oksidasi"
+    },
+    {
+     "text": "memiliki titik leleh dan massa jenis tinggi",
+     "misconception": "Mengira sifat fisik logam yang keras menentukan kemampuan katalis; padahal yang penting adalah perubahan biloks."
+    },
+    {
+     "text": "menghantarkan listrik dengan baik",
+     "misconception": "Mengira sifat konduktor menyebabkan katalisis; padahal itu sifat logam umum, bukan penyebab zat antara."
+    },
+    {
+     "text": "berjari-jari atom besar dan massa atom besar",
+     "misconception": "Mengira ukuran atom menentukan katalisis; padahal biloks berubah-ubah yang memungkinkan zat antara."
+    },
+    {
+     "text": "bersifat paramagnetik",
+     "misconception": "Menukar ciri lain logam transisi dengan penyebab katalisis; paramagnetik tidak berkaitan dengan pembentukan zat antara."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Biloks yang berubah-ubah memungkinkan logam transisi membentuk zat antara lalu kembali ke bentuk semula."
+  },
+  {
+   "id": "kim.transisi.katalis_transisi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.katalis_transisi"
+   ],
+   "stem": "Pada pembuatan margarin, minyak nabati cair dihidrogenasi dengan gas H₂ memakai katalis ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Fe",
+     "misconception": "Mengira Fe katalis semua reaksi hidrogenasi; padahal Fe dipakai pada proses Haber."
+    },
+    {
+     "text": "MnO₂",
+     "misconception": "Mengira MnO₂ katalis hidrogenasi; padahal MnO₂ mengkatalisis penguraian H₂O₂."
+    },
+    {
+     "text": "Na",
+     "misconception": "Mengira logam yang sangat reaktif adalah katalis terbaik; padahal Na bukan logam transisi katalis."
+    },
+    {
+     "text": "Ni"
+    },
+    {
+     "text": "V₂O₅",
+     "misconception": "Mengira V₂O₅ katalis hidrogenasi; padahal V₂O₅ dipakai pada proses kontak."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ni halus adalah katalis hidrogenasi minyak nabati menjadi lemak padat (margarin)."
+  },
+  {
+   "id": "kim.transisi.ekstraksi_besi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.ekstraksi_besi"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang pengolahan besi dan baja.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Besi kasar hasil tanur tinggi lebih ulet daripada baja karena kadar karbonnya tinggi.",
+     "truth": false,
+     "atom": "kim.transisi.ekstraksi_besi",
+     "why": "Besi kasar mengandung sekitar 4% C sehingga rapuh; kadar C baja lebih rendah.",
+     "true_version": "Besi kasar rapuh karena kadar C tinggi; baja berkadar C lebih rendah sehingga lebih ulet.",
+     "misconception": "Mengira makin banyak karbon makin ulet, padahal karbon berlebih membuat besi rapuh."
+    },
+    {
+     "text": "Terak dalam tanur tinggi adalah CaSiO₃, hasil reaksi CaO dengan pengotor SiO₂.",
+     "truth": true,
+     "atom": "kim.transisi.ekstraksi_besi",
+     "why": "CaO dari penguraian batu kapur mengikat SiO₂ membentuk terak yang terpisah dari besi cair."
+    },
+    {
+     "text": "Reaksi C + CO₂ → 2CO dalam tanur tinggi menghasilkan CO yang berperan sebagai reduktor bijih.",
+     "truth": true,
+     "atom": "kim.transisi.ekstraksi_besi",
+     "why": "Kokas diubah menjadi CO, gas yang mereduksi Fe₂O₃."
+    },
+    {
+     "text": "Dalam tanur tinggi, Fe₂O₃ mengalami oksidasi menjadi Fe.",
+     "truth": false,
+     "atom": "kim.transisi.ekstraksi_besi",
+     "why": "Biloks Fe turun dari +3 menjadi 0, sehingga Fe₂O₃ direduksi.",
+     "true_version": "Fe₂O₃ direduksi menjadi Fe (biloks +3 menjadi 0) oleh CO.",
+     "misconception": "Mengira mengolah logam dari bijih berarti oksidasi, padahal biloksnya turun."
+    }
+   ],
+   "explanation": "Tanur tinggi: bijih direduksi oleh CO dari kokas, pengotor diikat menjadi terak, lalu karbon besi kasar diturunkan menjadi baja."
+  },
+  {
+   "id": "kim.transisi.ekstraksi_besi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.ekstraksi_besi"
+   ],
+   "stem": "Sebanyak 320 g Fe₂O₃ (Mr = 160) direduksi sempurna oleh CO dalam tanur tinggi. Massa Fe (Ar = 56) yang dihasilkan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "56 g",
+     "misconception": "Mengira 2 mol Fe₂O₃ hanya menghasilkan 1 mol Fe."
+    },
+    {
+     "text": "112 g",
+     "misconception": "Lupa bahwa tiap Fe₂O₃ mengandung 2 atom Fe sehingga 2 mol Fe₂O₃ memberi 2 mol Fe."
+    },
+    {
+     "text": "224 g"
+    },
+    {
+     "text": "336 g",
+     "misconception": "Memakai koefisien CO (3) sebagai pengali: 2 mol × 3 = 6 mol Fe."
+    },
+    {
+     "text": "448 g",
+     "misconception": "Menerapkan faktor 2 dua kali: 2 mol × 2 × 2 = 8 mol Fe."
+    }
+   ],
+   "answer": "C",
+   "explanation": "n Fe₂O₃ = 320/160 = 2 mol; Fe₂O₃ → 2Fe sehingga n Fe = 4 mol; massa = 4 × 56 = 224 g."
+  },
+  {
+   "id": "kim.transisi.ekstraksi_besi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.ekstraksi_besi"
+   ],
+   "stem": "Besi kasar diubah menjadi baja dengan cara ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "menambah kokas ke besi cair agar karbon larut",
+     "misconception": "Mengira karbon berlebih dikurangi dengan menambah kokas; padahal kokas justru menambah karbon."
+    },
+    {
+     "text": "mengalirkan gas H₂ ke dalam besi cair",
+     "misconception": "Mengira kelebihan karbon dihilangkan dengan reduksi; padahal karbon harus dioksidasi."
+    },
+    {
+     "text": "mengalirkan gas CO ke dalam besi cair",
+     "misconception": "Mengira CO menurunkan kadar karbon; padahal CO hanya reduktor bijih."
+    },
+    {
+     "text": "meniupkan gas O₂ ke dalam besi cair"
+    },
+    {
+     "text": "mengalirkan gas N₂ ke dalam besi cair",
+     "misconception": "Mengira gas inert menghilangkan karbon; padahal N₂ tidak mengoksidasi karbon."
+    }
+   ],
+   "answer": "D",
+   "explanation": "O₂ yang ditiupkan mengoksidasi kelebihan C (juga S dan P) sehingga kadar karbon turun menjadi baja."
+  },
+  {
+   "id": "kim.transisi.logam_paduan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.logam_paduan"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang paduan logam.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Paduan umumnya lebih lunak daripada logam murni penyusun utamanya.",
+     "truth": false,
+     "atom": "kim.transisi.logam_paduan",
+     "why": "Pencampuran umumnya menaikkan kekerasan dan kekuatan, sehingga logam murni sering dipadukan.",
+     "true_version": "Paduan umumnya lebih keras dan kuat daripada logam murni penyusun utamanya.",
+     "misconception": "Mengira pencampuran melemahkan logam, padahal paduan dibuat untuk memperbaiki sifatnya."
+    },
+    {
+     "text": "Paduan merupakan campuran, bukan senyawa kimia dengan rumus tetap.",
+     "truth": true,
+     "atom": "kim.transisi.logam_paduan",
+     "why": "Komposisi paduan dapat bervariasi karena unsur penyusunnya bercampur, bukan berikatan dengan perbandingan tetap."
+    },
+    {
+     "text": "Kuningan adalah paduan tembaga dan timah.",
+     "truth": false,
+     "atom": "kim.transisi.logam_paduan",
+     "why": "Kuningan tersusun dari Cu dan Zn, sedangkan timah (Sn) menjadi penyusun paduan lain.",
+     "true_version": "Kuningan adalah paduan tembaga dan seng (Zn).",
+     "misconception": "Menukar penyusun kuningan dengan penyusun paduan tembaga lainnya."
+    },
+    {
+     "text": "Baja tersusun terutama dari besi dengan sedikit karbon.",
+     "truth": true,
+     "atom": "kim.transisi.logam_paduan",
+     "why": "Karbon dalam jumlah kecil membuat besi lebih keras, sehingga terbentuk baja."
+    }
+   ],
+   "explanation": "Paduan adalah campuran yang umumnya lebih keras dari logam murni; baja dari Fe dan C, kuningan dari Cu dan Zn."
+  },
+  {
+   "id": "kim.transisi.logam_paduan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.logam_paduan"
+   ],
+   "stem": "Perunggu adalah paduan tembaga dengan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "besi",
+     "misconception": "Mengira perunggu berbasis besi seperti baja."
+    },
+    {
+     "text": "karbon",
+     "misconception": "Mengaitkan karbon dengan baja dan mengira semua paduan memakai karbon."
+    },
+    {
+     "text": "krom",
+     "misconception": "Mengaitkan krom dengan baja tahan karat."
+    },
+    {
+     "text": "seng",
+     "misconception": "Menukar perunggu dengan kuningan (Cu + Zn)."
+    },
+    {
+     "text": "timah"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Perunggu = Cu + Sn (timah); Zn untuk kuningan."
+  },
+  {
+   "id": "kim.transisi.logam_paduan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.logam_paduan"
+   ],
+   "stem": "Unsur utama yang terdapat pada kuningan sekaligus perunggu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C",
+     "misconception": "Mengira karbon penyusun semua paduan seperti pada baja."
+    },
+    {
+     "text": "Cu"
+    },
+    {
+     "text": "Fe",
+     "misconception": "Mengira besi dasar semua paduan, padahal Fe dasar baja."
+    },
+    {
+     "text": "Sn",
+     "misconception": "Menganggap timah ada di keduanya; padahal Sn hanya di perunggu."
+    },
+    {
+     "text": "Zn",
+     "misconception": "Menganggap seng ada di keduanya; padahal Zn hanya di kuningan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kuningan (Cu + Zn) dan perunggu (Cu + Sn) sama-sama paduan tembaga."
+  },
+  {
+   "id": "kim.transisi.kimia_perak_foto.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.transisi.kimia_perak_foto"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang perak halida.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Cahaya mereduksi Ag⁺ dalam AgBr pada film menjadi Ag berwarna hitam.",
+     "truth": true,
+     "atom": "kim.transisi.kimia_perak_foto",
+     "why": "Atom Ag yang terbentuk berupa butiran hitam, sehingga menjadi bagian gambar pada film."
+    },
+    {
+     "text": "AgCl berupa endapan berwarna kuning.",
+     "truth": false,
+     "atom": "kim.transisi.kimia_perak_foto",
+     "why": "AgCl putih; warna kuning dimiliki AgI.",
+     "true_version": "AgCl berwarna putih; AgI yang berwarna kuning.",
+     "misconception": "Menukar warna AgCl dengan AgI."
+    },
+    {
+     "text": "AgBr lebih mudah larut dalam air daripada AgCl karena Ksp AgBr lebih besar.",
+     "truth": false,
+     "atom": "kim.transisi.kimia_perak_foto",
+     "why": "Ksp AgBr (5,0×10⁻¹³) lebih kecil daripada Ksp AgCl (1,8×10⁻¹⁰), sehingga AgBr lebih sukar larut.",
+     "true_version": "AgBr lebih sukar larut daripada AgCl karena Ksp AgBr lebih kecil.",
+     "misconception": "Mengira ion halida yang lebih besar membuat garam lebih mudah larut."
+    },
+    {
+     "text": "AgI praktis tidak larut dalam larutan NH₃, bahkan NH₃ pekat.",
+     "truth": true,
+     "atom": "kim.transisi.kimia_perak_foto",
+     "why": "Ksp AgI sangat kecil sehingga K = Ksp × Kf juga sangat kecil dan hampir tidak ada AgI yang larut."
+    }
+   ],
+   "explanation": "Urutan Ksp AgCl > AgBr > AgI menentukan makin sukarnya larut; AgI tidak larut dalam NH₃, dan cahaya mereduksi Ag⁺ menjadi Ag hitam."
+  },
+  {
+   "id": "kim.transisi.kimia_perak_foto.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.kimia_perak_foto"
+   ],
+   "stem": "Ke dalam masing-masing endapan AgCl, AgBr, dan AgI ditambahkan larutan NH₃ encer berlebih. Endapan yang larut sempurna adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "AgBr saja",
+     "misconception": "Mengira AgBr paling mudah larut; padahal Ksp AgBr lebih kecil daripada AgCl."
+    },
+    {
+     "text": "AgCl dan AgBr",
+     "misconception": "Mengira AgBr sama mudahnya larut; padahal AgBr perlu NH₃ pekat dan hanya larut sedikit."
+    },
+    {
+     "text": "AgCl saja"
+    },
+    {
+     "text": "AgI saja",
+     "misconception": "Mengira endapan paling sukar larut paling mudah membentuk kompleks; padahal AgI praktis tidak larut."
+    },
+    {
+     "text": "ketiganya",
+     "misconception": "Mengira kompleks amina melarutkan semua perak halida."
+    }
+   ],
+   "answer": "C",
+   "explanation": "K = Ksp × Kf cukup besar hanya untuk AgCl; AgBr hanya larut sedikit dan AgI praktis tidak larut."
+  },
+  {
+   "id": "kim.transisi.kimia_perak_foto.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.kimia_perak_foto"
+   ],
+   "stem": "Pada pencucian film hitam-putih, larutan natrium tiosulfat (Na₂S₂O₃) berfungsi untuk ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "mereduksi Ag⁺ menjadi Ag",
+     "misconception": "Mengira tiosulfat yang membentuk gambar hitam; padahal reduksi dilakukan cahaya."
+    },
+    {
+     "text": "mengoksidasi Ag menjadi AgBr",
+     "misconception": "Mengira tiosulfat mengubah Ag kembali menjadi AgBr; padahal ia membentuk kompleks."
+    },
+    {
+     "text": "mengendapkan Br⁻ sebagai AgBr",
+     "misconception": "Mengira tiosulfat menambah endapan; padahal ia melarutkan perak halida."
+    },
+    {
+     "text": "melarutkan AgBr sisa pada film"
+    },
+    {
+     "text": "menyinari lapisan AgBr pada film",
+     "misconception": "Mengira tiosulfat memicu reaksi cahaya, padahal ia bukan sumber cahaya."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Na₂S₂O₃ mengikat Ag⁺ dari AgBr yang tidak terkena cahaya menjadi [Ag(S₂O₃)₂]³⁻ yang larut (fiksasi)."
+  },
+  {
+   "id": "kim.transisi.kimia_perak_foto.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.transisi.kimia_perak_foto"
+   ],
+   "stem": "Endapan AgCl dilarutkan dalam larutan NH₃ {c} M. Diketahui Ksp AgCl = 1,8×10⁻¹⁰ dan Kf [Ag(NH₃)₂]⁺ = 1,6×10⁷. Hitung kelarutan AgCl (mol/L) dalam larutan tersebut.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.5,
+      3,
+      1
+     ]
+    },
+    "answer": "c*sqrt(1.8*10**(-10)*1.6*10**7)/(1+2*sqrt(1.8*10**(-10)*1.6*10**7))",
+    "steps": [
+     {
+      "text": "K = Ksp × Kf = 1,8×10⁻¹⁰ × 1,6×10⁷",
+      "expr": "1.8*10**(-10)*1.6*10**7"
+     },
+     {
+      "text": "√K, lalu s = {c} × √K / (1 + 2√K)",
+      "expr": "c*sqrt(1.8*10**(-10)*1.6*10**7)/(1+2*sqrt(1.8*10**(-10)*1.6*10**7))"
+     }
+    ],
+    "unit": "mol/L",
+    "tolerance": 0.01
+   },
+   "explanation": "AgCl + 2NH₃ ⇌ [Ag(NH₃)₂]⁺ + Cl⁻ dengan K = Ksp × Kf = 2,88×10⁻³. Maka s/(c − 2s) = √K, sehingga s = c√K/(1 + 2√K)."
+  },
+  {
+   "id": "kim.transisi.transisi_baris_2_3.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.transisi_baris_2_3"
+   ],
+   "stem": "Di antara spesi golongan 6 berikut dengan logam berbiloks +6, yang paling kuat sebagai oksidator (tereduksi ke biloks +3) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "WO₄²⁻, sebab W paling berat dan paling reaktif",
+     "misconception": "Mengira logam terberat paling reaktif sehingga paling kuat menarik elektron, padahal biloks +6 justru paling stabil pada W."
+    },
+    {
+     "text": "MoO₄²⁻, sebab orbital 4d yang menyebar mudah menerima elektron",
+     "misconception": "Membalik tren: menganggap orbital 4d yang lebih menyebar membuat Mo(VI) lebih mudah tereduksi, padahal orbital itu menstabilkan biloks tinggi."
+    },
+    {
+     "text": "Ketiganya sama kuat, sebab biloksnya sama-sama +6",
+     "misconception": "Mengira kekuatan oksidator hanya ditentukan oleh besar biloksnya, tanpa melihat kestabilan biloks itu pada logam yang bersangkutan."
+    },
+    {
+     "text": "Tidak ada, sebab biloks maksimum tidak dapat tereduksi",
+     "misconception": "Mengira biloks maksimum golongan tidak dapat turun; Cr(VI) justru mudah tereduksi menjadi Cr(III)."
+    },
+    {
+     "text": "Cr₂O₇²⁻, sebab Cr(VI) kurang stabil dan mudah tereduksi"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Biloks tinggi makin stabil ke bawah golongan. Cr(VI) kurang stabil sehingga mudah tereduksi ke Cr(III) (oksidator kuat), sedangkan Mo(VI) dan W(VI) stabil dan jauh lebih lemah sebagai oksidator."
+  },
+  {
+   "id": "kim.transisi.transisi_baris_2_3.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.transisi_baris_2_3"
+   ],
+   "stem": "Bilangan oksidasi Pt dalam ion [PtCl₆]²⁻ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−2",
+     "misconception": "Memakai muatan keseluruhan ion (2−) sebagai biloks Pt, padahal muatan itu adalah jumlah biloks Pt dan enam Cl⁻."
+    },
+    {
+     "text": "+2",
+     "misconception": "Memakai biloks Pt yang paling dikenal (+2, seperti dalam [PtCl₄]²⁻) tanpa menghitung enam Cl⁻ dan muatan ion."
+    },
+    {
+     "text": "+4"
+    },
+    {
+     "text": "+6",
+     "misconception": "Menjumlahkan hanya enam Cl⁻ dan mengabaikan muatan keseluruhan ion 2−, seolah-olah kompleks netral."
+    },
+    {
+     "text": "+8",
+     "misconception": "Menjumlahkan muatan Cl⁻ dengan muatan ion 2− (6 + 2) padahal muatan ion harus dikurangkan: x − 6 = −2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "x + 6(−1) = −2, sehingga x = +4. Pt(IV) adalah salah satu biloks umum platina, di samping +2."
+  },
+  {
+   "id": "kim.transisi.transisi_baris_2_3.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.transisi_baris_2_3"
+   ],
+   "stem": "Mo dan W memiliki jari-jari atom hampir sama walaupun W berada satu periode di bawah Mo. Penyebab utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "elektron 4f menyekat inti dengan sangat baik sehingga W mengecil",
+     "misconception": "Membalik efek penyekatan: 4f menyekat buruk, bukan baik; penyekatan yang baik justru akan memperbesar jari-jari."
+    },
+    {
+     "text": "Mo dan W segolongan sehingga jumlah kulit elektronnya sama",
+     "misconception": "Mengira satu golongan berarti jumlah kulit sama, padahal W memiliki satu kulit lebih banyak (periode 6)."
+    },
+    {
+     "text": "atom W melepas elektron 6s sehingga atomnya menyusut",
+     "misconception": "Mencampurkan atom netral dengan kation: kehilangan elektron hanya mengecilkan ion, bukan jari-jari atom W."
+    },
+    {
+     "text": "kontraksi lantanida: elektron 4f menyekat inti dengan buruk"
+    },
+    {
+     "text": "muatan inti Mo dan W sama karena keduanya segolongan",
+     "misconception": "Mengira segolongan berarti muatan inti sama, padahal nomor atom W (74) jauh lebih besar daripada Mo (42)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pengisian orbital 4f antara La dan Hf tidak menyekat muatan inti dengan baik, sehingga jari-jari menyusut (kontraksi lantanida) dan W menjadi hampir sama besar dengan Mo."
+  },
+  {
+   "id": "kim.transisi.karbonil_logam.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.karbonil_logam"
+   ],
+   "stem": "Pada tahap kedua proses Mond, gas Ni(CO)₄ dialirkan ke ruang bersuhu ±200 °C. Yang terjadi adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ni(CO)₄ terurai menjadi nikel murni dan gas CO"
+    },
+    {
+     "text": "Ni(CO)₄ teroksidasi menjadi NiO dan gas CO₂",
+     "misconception": "Mengira setiap pemanasan senyawa karbon-logam berarti pembakaran, padahal tahap ini berupa penguraian balik Ni(CO)₄ tanpa oksidator."
+    },
+    {
+     "text": "Ni(CO)₄ yang terbentuk makin banyak karena suhu mempercepat reaksi",
+     "misconception": "Mengira suhu tinggi selalu menggeser kesetimbangan ke arah produk, padahal pembentukan Ni(CO)₄ eksoterm sehingga bergeser ke kiri."
+    },
+    {
+     "text": "Ni(CO)₄ terionisasi menjadi Ni²⁺ dan CO",
+     "misconception": "Mengira karbonil logam adalah senyawa ion yang dapat terionisasi, padahal Ni(CO)₄ senyawa molekul netral."
+    },
+    {
+     "text": "Ni(CO)₄ terurai bersama pengotor Fe yang ikut menguap dan mengendap",
+     "misconception": "Mengira pengotor Fe ikut membentuk karbonil yang menguap pada tahap pertama, padahal Fe tidak bereaksi berarti pada ±50–60 °C."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pembentukan Ni(CO)₄ eksoterm. Pada ±200 °C kesetimbangan bergeser ke kiri, sehingga Ni(CO)₄ terurai menjadi Ni murni dan CO yang dapat dipakai ulang."
+  },
+  {
+   "id": "kim.transisi.karbonil_logam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.karbonil_logam"
+   ],
+   "stem": "Bentuk molekul Ni(CO)₄ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "linear",
+     "misconception": "Mengira karena molekul CO linear maka seluruh kompleksnya linear, padahal empat ligan tersebar di sekitar Ni."
+    },
+    {
+     "text": "segiempat datar",
+     "misconception": "Mengira Ni berkonfigurasi d⁸ seperti Ni(II); dalam Ni(CO)₄ Ni bertipe d¹⁰ dan berstruktur tetrahedral."
+    },
+    {
+     "text": "tetrahedral"
+    },
+    {
+     "text": "bipiramida trigonal",
+     "misconception": "Mencampurkan dengan Fe(CO)₅ yang berligan lima; Ni(CO)₄ hanya berligan empat."
+    },
+    {
+     "text": "oktahedral",
+     "misconception": "Menganggap bilangan koordinasi 6 sebagai bentuk baku semua kompleks logam transisi, padahal Ni(CO)₄ berligan empat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ni(0) (d¹⁰) mengikat empat ligan CO sehingga bentuknya tetrahedral; Fe(CO)₅ yang berligan lima berbentuk bipiramida trigonal."
+  },
+  {
+   "id": "kim.transisi.karbonil_logam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.karbonil_logam"
+   ],
+   "stem": "Ni(CO)₄ mudah menguap (titik didih ±43 °C), sedangkan NiCl₂ berupa padatan bertitik leleh tinggi. Penyebabnya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ni(CO)₄ memiliki massa molar jauh lebih kecil daripada NiCl₂",
+     "misconception": "Mengira kemudahan menguap ditentukan oleh massa molar saja, padahal Ni(CO)₄ (±171 g/mol) lebih berat daripada NiCl₂ (±130 g/mol)."
+    },
+    {
+     "text": "Ni(CO)₄ memiliki ikatan hidrogen antarmolekul",
+     "misconception": "Mengira molekul yang mengandung atom O membentuk ikatan hidrogen, padahal tidak ada atom H dalam Ni(CO)₄."
+    },
+    {
+     "text": "Ikatan ion antara Ni dan CO sangat lemah",
+     "misconception": "Mengira karbonil logam adalah senyawa ion, padahal Ni(CO)₄ senyawa molekul berikatan kovalen koordinasi."
+    },
+    {
+     "text": "Ni(CO)₄ berupa kisi kovalen raksasa yang mudah pecah",
+     "misconception": "Mengira kisi kovalen raksasa mudah menguap, padahal kisi semacam itu bertitik didih sangat tinggi."
+    },
+    {
+     "text": "Ni(CO)₄ molekul nonpolar dengan gaya antarmolekul lemah"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ni(CO)₄ adalah molekul nonpolar netral yang hanya memiliki gaya London lemah antarmolekulnya, sehingga mudah menguap; NiCl₂ berupa kisi ion yang kuat."
+  },
+  {
+   "id": "kim.transisi.karbonil_logam.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.karbonil_logam"
+   ],
+   "stem": "Pada proses Mond, nikel dapat dipisahkan dari pengotor Fe dan Co karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Fe dan Co sama sekali tidak dapat membentuk senyawa dengan CO",
+     "misconception": "Mengira hanya nikel yang membentuk karbonil, padahal Fe dan Co juga membentuknya (Fe(CO)₅, Co₂(CO)₈) tetapi pada suhu dan tekanan tinggi."
+    },
+    {
+     "text": "hanya Ni yang bereaksi cepat dengan CO pada ±50–60 °C"
+    },
+    {
+     "text": "karbonil Fe dan Co berupa padatan ion yang tertinggal sebagai residu",
+     "misconception": "Mengira karbonil logam selain nikel adalah senyawa ion tak menguap, padahal keduanya senyawa molekul."
+    },
+    {
+     "text": "Ni bersifat magnetik sedangkan Fe dan Co tidak sehingga dapat dipisahkan",
+     "misconception": "Mengira Fe dan Co tidak magnetik, padahal keduanya feromagnetik seperti Ni, dan pemisahan tidak memakai magnet."
+    },
+    {
+     "text": "tahap pertama berlangsung ±200 °C sehingga hanya Ni yang meleleh",
+     "misconception": "Mengira tahap pertama bersuhu tinggi dan memisahkan berdasarkan titik leleh, padahal tahap itu berlangsung ±50–60 °C."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada ±50–60 °C dan tekanan biasa hanya Ni yang membentuk karbonil menguap. Karbonil Fe dan Co memerlukan suhu serta tekanan tinggi, sehingga pengotor tertinggal sebagai padatan."
+  },
+  {
+   "id": "kim.transisi.organologam_sederhana.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.organologam_sederhana"
+   ],
+   "stem": "Katalis Ziegler-Natta untuk polimerisasi etena dan propena terdiri atas ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "RhCl(PPh₃)₃ + H₂",
+     "misconception": "Mencampurkan dengan katalis Wilkinson yang dipakai untuk hidrogenasi, bukan polimerisasi."
+    },
+    {
+     "text": "Ni halus + gas H₂",
+     "misconception": "Mengira katalis hidrogenasi logam Ni juga dipakai untuk polimerisasi alkena."
+    },
+    {
+     "text": "Fe, Al₂O₃, dan K₂O",
+     "misconception": "Mengira katalis logam transisi dalam sintesis amonia (Haber) berlaku pula untuk polimerisasi alkena."
+    },
+    {
+     "text": "TiCl₄ + Al(C₂H₅)₃"
+    },
+    {
+     "text": "V₂O₅ dan K₂SO₄",
+     "misconception": "Mengira katalis V₂O₅ dari proses kontak (pembuatan asam sulfat) dipakai untuk polimerisasi alkena."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Katalis Ziegler-Natta terdiri dari TiCl₄ dan Al(C₂H₅)₃ (trietilaluminium), sehingga polimerisasi dapat berlangsung pada tekanan rendah."
+  },
+  {
+   "id": "kim.transisi.organologam_sederhana.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.organologam_sederhana"
+   ],
+   "stem": "Katalis Wilkinson, RhCl(PPh₃)₃, terutama digunakan untuk ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pemurnian logam nikel menjadi uap karbonil",
+     "misconception": "Mencampurkan dengan proses Mond yang memakai CO, bukan katalis Wilkinson."
+    },
+    {
+     "text": "hidrogenasi alkena dalam larutan"
+    },
+    {
+     "text": "polimerisasi propena menjadi polimer isotaktik",
+     "misconception": "Mencampurkan dengan katalis Ziegler-Natta untuk polimerisasi alkena."
+    },
+    {
+     "text": "sintesis amonia dari N₂ dan H₂",
+     "misconception": "Mengira setiap kompleks logam transisi dapat mengkatalisis reaksi apa pun, termasuk reaksi Haber."
+    },
+    {
+     "text": "oksidasi etena menjadi etanal",
+     "misconception": "Mengira kompleks logam transisi yang larut dalam pelarut organik mengkatalisis oksidasi, bukan adisi H₂."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Katalis Wilkinson adalah katalis homogen untuk menambahkan H₂ ke ikatan rangkap alkena menghasilkan alkana."
+  },
+  {
+   "id": "kim.transisi.organologam_sederhana.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.organologam_sederhana"
+   ],
+   "stem": "Manakah senyawa berikut yang tergolong organologam, yaitu memiliki ikatan logam–karbon?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Na₂CO₃",
+     "misconception": "Menganggap senyawa yang memuat atom logam dan atom C dalam rumusnya otomatis organologam, padahal C terikat pada O dalam karbonat."
+    },
+    {
+     "text": "Mg(CH₃COO)₂",
+     "misconception": "Menganggap senyawa yang memuat atom logam dan atom C dalam rumusnya otomatis organologam, padahal Mg berikatan dengan O asetat."
+    },
+    {
+     "text": "K₂C₂O₄",
+     "misconception": "Menganggap senyawa yang memuat atom logam dan atom C dalam rumusnya otomatis organologam, padahal K terikat pada O oksalat."
+    },
+    {
+     "text": "Al(C₂H₅)₃"
+    },
+    {
+     "text": "Ca(HCO₃)₂",
+     "misconception": "Menganggap senyawa yang memuat atom logam dan atom C dalam rumusnya otomatis organologam, padahal C terikat pada O dalam hidrogenkarbonat."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Al(C₂H₅)₃ memiliki ikatan Al–C langsung. Pada keempat garam lain karbon terikat pada oksigen, bukan pada logam."
+  },
+  {
+   "id": "kim.transisi.organologam_sederhana.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.organologam_sederhana"
+   ],
+   "stem": "Saat H₂ ditambahkan ke RhCl(PPh₃)₃ dalam siklus hidrogenasi, bilangan oksidasi Rh berubah dari ... menjadi ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0 → +2",
+     "misconception": "Mengira Rh berbiloks 0 karena PPh₃ netral dan mengabaikan Cl⁻, padahal Cl⁻ membuat Rh awal +1."
+    },
+    {
+     "text": "+1 → +1",
+     "misconception": "Mengira H₂ terikat sebagai molekul utuh tanpa pemutusan ikatan H–H, padahal adisi oksidatif memutuskannya menjadi dua hidrida."
+    },
+    {
+     "text": "+1 → +3"
+    },
+    {
+     "text": "+3 → +1",
+     "misconception": "Membalik arah: itu eliminasi reduktif saat alkana dilepas, bukan adisi H₂."
+    },
+    {
+     "text": "+3 → +5",
+     "misconception": "Mengira Rh awal +3 (biloks Rh yang umum), padahal Cl⁻ dan tiga PPh₃ netral memberi +1 pada kompleks ini."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Rh awal +1 (satu Cl⁻, tiga PPh₃ netral). Adisi oksidatif H₂ memberi dua hidrida, Rh menjadi +3."
+  },
+  {
+   "id": "kim.transisi.organologam_sederhana.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.transisi.organologam_sederhana"
+   ],
+   "stem": "Dalam ferosena Fe(C₅H₅)₂, setiap cincin C₅H₅ terikat pada atom Fe melalui ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "satu atom C",
+     "misconception": "Menganggap cincin terikat seperti gugus alkil biasa lewat satu ikatan sigma Fe–C."
+    },
+    {
+     "text": "dua atom C",
+     "misconception": "Mengira cincin mengikat seperti alkena melalui satu ikatan rangkap saja."
+    },
+    {
+     "text": "tiga atom C",
+     "misconception": "Mengira cincin mengikat seperti gugus alil yang hanya memakai tiga atom C."
+    },
+    {
+     "text": "kelima atom C"
+    },
+    {
+     "text": "kelima atom H",
+     "misconception": "Mengira atom H cincin yang mendonorkan elektron, padahal elektron π cincin C₅H₅⁻ yang berikatan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Enam elektron π cincin C₅H₅⁻ tersebar pada kelima atom C, sehingga tiap cincin terikat lewat kelima atom C (η⁵) dalam struktur sandwich."
+  }
+ ]
+}
