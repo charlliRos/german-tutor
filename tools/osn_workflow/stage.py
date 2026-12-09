@@ -30,3 +30,6 @@ for n, (name, atoms) in enumerate(sorted(groups.items()), 1):
     json.dump({"cards": [c for c in repo_c if c["atom"] in atoms], "items": [i for i in repo_i if i["atoms"][0] in atoms]},
               open(part, "w"), ensure_ascii=False, indent=1)
     run("tools/osn_workflow/blind.py", str(part)); print("NAME", f"{topic}-part-{n}", "atoms", len(atoms))
+todo = json.loads(subprocess.run([PY, "tools/osn_pipeline.py", "todo", subject], capture_output=True, text=True).stdout)
+left = [a["id"] for t in todo if t["topic"] == topic for a in t["write"]]
+print("ATOMS STILL MISSING (write them before the checkers):" if left else "all atoms of the topic are written", left or "")

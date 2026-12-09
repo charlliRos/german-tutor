@@ -1,0 +1,136 @@
+{
+ "cards": [
+  {
+   "atom": "kim.titrasi.prinsip_titrasi",
+   "title": "Titran, analit, titik ekivalen, titik akhir",
+   "body": "Titrasi menentukan konsentrasi suatu zat dengan menambahkan larutan lain yang konsentrasinya diketahui secara bertahap. Titran adalah larutan baku yang diteteskan dari buret; analit (titrat) adalah zat yang dicari kadarnya, biasanya di dalam labu Erlenmeyer bersama indikator. Titik ekivalen (TE) adalah saat mol titran tepat setara dengan mol analit menurut persamaan reaksi; titik ini dihitung secara teori. Titik akhir adalah saat indikator berubah warna; titik ini diamati. Keduanya dibuat sedekat mungkin, dan selisihnya disebut galat titrasi. Contoh: 25 mL HCl dititrasi NaOH dari buret, HCl = analit, NaOH = titran.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.alat_titrasi",
+   "title": "Alat titrasi dan fungsinya",
+   "body": "Buret: tabung berskala dengan keran untuk meneteskan titran; skala bertambah ke bawah (0 di atas), volume titran = pembacaan akhir - pembacaan awal, dibilas dengan sedikit titran sebelum diisi. Pipet volume: mengambil volume analit yang tepat (misalnya 25,00 mL); dibilas dengan larutan yang akan dipipet. Labu Erlenmeyer: tempat analit dan indikator; leher sempit memudahkan penggoyangan tanpa tumpah, dan boleh basah oleh air suling karena jumlah mol analit tidak berubah. Labu takar: membuat larutan dengan volume tepat (larutan baku, pengenceran); cukup dibilas air suling, bukan tempat titrasi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.larutan_baku_primer",
+   "title": "Baku primer dan standardisasi",
+   "body": "Baku primer adalah zat yang dapat ditimbang tepat untuk membuat larutan baku langsung. Syaratnya: sangat murni, stabil (tidak higroskopis, tidak menyerap CO₂, tidak mudah terurai), massa molar besar (galat penimbangan relatif kecil), dan bereaksi kuantitatif. Contoh: asam oksalat dihidrat H₂C₂O₄·2H₂O (Mr 126), Na₂CO₃ (Mr 106), kalium hidrogen ftalat KHC₈H₄O₄ (KHP, Mr 204), dan boraks Na₂B₄O₇·10H₂O (Mr 381). NaOH (higroskopis, menyerap CO₂) dan HCl (mudah menguap) bukan baku primer, sehingga konsentrasinya ditentukan lewat standardisasi, yaitu menitrasinya dengan baku primer.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.titrasi_hitung",
+   "title": "Menghitung konsentrasi dari volume titran",
+   "body": "Pada titik ekivalen asam dan basa saling menetralkan: mol H⁺ = mol OH⁻. Dengan valensi (jumlah H⁺ atau OH⁻ per rumus) a untuk asam dan b untuk basa: a × Ma × Va = b × Mb × Vb. Volume boleh dalam mL asalkan sama satuannya di kedua sisi. Contoh: 25,0 mL H₂SO₄ (a = 2) dititrasi dengan NaOH 0,100 M (b = 1) dan titik ekivalen pada 30,0 mL: 2 × Ma × 25,0 = 1 × 0,100 × 30,0, sehingga Ma = 0,0600 M. Hati-hati pada asam atau basa poliprotik: valensi yang dipakai adalah jumlah H⁺ atau OH⁻ yang benar-benar bereaksi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.kadar_dari_titrasi",
+   "title": "Kadar zat dalam sampel",
+   "body": "Kadar sampel diperoleh dari mol analit hasil titrasi. Langkah: (1) hitung mol titran = M × V; (2) ubah ke mol analit sesuai koefisien reaksi; (3) kalikan faktor pengenceran bila sampel diencerkan dan hanya sebagian (alikuot) dititrasi; (4) kalikan Mr untuk mendapat massa; (5) kadar = massa analit / massa atau volume sampel × 100%. Contoh: cuka makan (CH₃COOH, Mr 60) diencerkan 10 kali, lalu 25,0 mL dititrasi dengan NaOH; mol CH₃COOH = mol NaOH, lalu dikalikan 10 untuk kembali ke cuka asal. Hasil sekitar 5% b/v menunjukkan cuka makan yang wajar.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.titrasi_langsung_tak_langsung",
+   "title": "Titrasi langsung dan tidak langsung",
+   "body": "Titrasi langsung: titran bereaksi langsung dengan analit, dan volume titran dipakai menghitung mol analit (misalnya cuka dititrasi dengan NaOH). Titrasi tidak langsung dipakai bila analit bereaksi lambat, tidak ada indikator yang sesuai, atau analit tidak dapat dititrasi sendiri. Analit diubah lebih dulu menjadi zat lain atau diberi pereaksi berlebih, lalu zat hasil atau sisanya dititrasi. Dua bentuknya: titrasi balik (sisa pereaksi berlebih dititrasi) dan titrasi substitusi, misalnya iodometri: oksidator + I⁻ berlebih membentuk I₂, lalu I₂ dititrasi dengan Na₂S₂O₃. Hitungan harus memakai stoikiometri tiap reaksi perantara.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.titrasi_balik",
+   "title": "Titrasi balik",
+   "body": "Pada titrasi balik, sampel direaksikan dengan pereaksi berlebih yang jumlah molnya diketahui tepat, lalu sisa pereaksi dititrasi dengan titran lain. Dipakai bila analit padat sukar larut, reaksi lambat, atau titik akhir langsung sulit diamati. Mol yang bereaksi dengan analit = mol pereaksi mula-mula - mol sisa. Contoh: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Sampel batu kapur dilarutkan dalam 50,0 mL HCl 0,500 M (25,0 mmol); sisa HCl dititrasi dengan 20,0 mL NaOH 0,200 M (4,00 mmol). HCl terpakai = 21,0 mmol, sehingga CaCO₃ = 10,5 mmol (rasio 1 : 2).",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.kurva_kuat_kuat",
+   "title": "Kurva titrasi asam kuat–basa kuat",
+   "body": "Pada titrasi HCl dengan NaOH, pH awal rendah (HCl 0,1 M: pH = 1) lalu naik perlahan karena H⁺ yang tersisa masih banyak. Dekat titik ekivalen (TE) pH melonjak tajam: hanya dengan selisih sekitar satu tetes (±0,025 mL dari TE pada 25 mL HCl 0,1 M) pH berpindah dari sekitar 4 ke sekitar 10. Di TE hanya tersisa Na⁺ dan Cl⁻ yang tidak bereaksi dengan air, jadi pH = 7 (pada 25 °C). Setelah TE, pH ditentukan oleh kelebihan NaOH dan kurva mendatar di pH tinggi. Jika titrasi dibalik (asam di labu, basa di buret), kurva turun dari pH tinggi dan TE tetap pH 7.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.ph_titik_kurva_kuat",
+   "title": "Menghitung pH di titik-titik kurva asam kuat–basa kuat",
+   "body": "Hitung mol H⁺ dan OH⁻, lalu lihat siapa yang tersisa. Contoh: 25 mL HCl 0,1 M (2,5 mmol) + 10 mL NaOH 0,1 M (1,0 mmol). Sebelum TE: sisa H⁺ = 2,5 − 1,0 = 1,5 mmol; volume total 35 mL; [H⁺] = 1,5/35 = 0,0429 M; pH = 1,37. Di TE (25 mL): pH = 7. Setelah TE: sisa OH⁻ dibagi volume total, lalu pOH dan pH = 14 − pOH. Misalnya 26 mL: sisa 0,1 mmol/51 mL = 1,96 × 10⁻³ M, pOH = 2,71, pH = 11,29. Selalu bagi dengan volume total (asam + basa), bukan volume awal.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.kurva_lemah_kuat",
+   "title": "Kurva titrasi asam lemah–basa kuat",
+   "body": "Contoh: CH₃COOH 0,1 M (Ka = 1,8 × 10⁻⁵) dititrasi NaOH. (1) pH awal lebih tinggi daripada asam kuat sama konsentrasi (± 2,9, bukan 1) karena asam lemah terionisasi sebagian. (2) Setelah NaOH ditambahkan terbentuk CH₃COO⁻ sehingga ada daerah penyangga (CH₃COOH + CH₃COO⁻) yang kurvanya landai. (3) Di TE hanya ada CH₃COO⁻ yang terhidrolisis menghasilkan OH⁻, jadi pH > 7 (± 8,7). (4) Lonjakan pH di sekitar TE lebih pendek daripada asam kuat. (5) Setelah TE pH ditentukan oleh kelebihan NaOH, sehingga kurva sama dengan asam kuat.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.setengah_ekivalen",
+   "title": "Pada setengah titik ekivalen pH = pKa",
+   "body": "Jika asam lemah HA dititrasi dengan basa kuat, tepat pada setengah volume TE separuh HA telah menjadi A⁻, sehingga [HA] = [A⁻]. Dari persamaan penyangga pH = pKa + log([A⁻]/[HA]) = pKa + log 1, maka pH = pKa. Contoh: 25 mL CH₃COOH 0,1 M (Ka = 1,8 × 10⁻⁵) dititrasi NaOH 0,1 M; TE di 25 mL, setengah ekivalen di 12,5 mL, pH = pKa = 4,74. Nilai ini tidak bergantung pada konsentrasi awal selama asam dan garam sama-sama mengalami pengenceran. Karena itu Ka dapat ditentukan dari kurva: baca pH pada setengah volume TE.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.ph_titik_ekivalen_lemah",
+   "title": "pH titik ekivalen asam atau basa lemah",
+   "body": "Di TE semua analit menjadi garam, dan pH ditentukan oleh hidrolisis garam itu. Asam lemah + basa kuat: anion terhidrolisis, [OH⁻] = √(Kw/Ka × [garam]). Contoh: 25 mL CH₃COOH 0,1 M + 25 mL NaOH 0,1 M, [CH₃COO⁻] = 2,5/50 = 0,05 M; [OH⁻] = √(10⁻¹⁴/1,8 × 10⁻⁵ × 0,05) = 5,3 × 10⁻⁶ M; pOH = 5,28; pH = 8,72. Basa lemah + asam kuat: kation terhidrolisis, [H⁺] = √(Kw/Kb × [garam]), pH < 7. Ingat: konsentrasi garam dihitung dengan volume total (asam + basa).",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.kurva_basa_lemah_asam_kuat",
+   "title": "Kurva titrasi basa lemah dengan asam kuat",
+   "body": "Titrasi basa lemah dengan asam kuat (asidimetri), mis. 25 mL NH₃ 0,1 M (Kb = 1,8 × 10⁻⁵) dengan HCl 0,1 M, adalah bayangan cermin titrasi asam lemah–basa kuat. pH awal basa tetapi tidak setinggi basa kuat (± 11,1, bukan 13) dan kurva turun. Sebelum TE terbentuk penyangga NH₃/NH₄⁺; pada setengah ekivalen pH = 14 − pKb ≈ 9,3. Di TE hanya ada NH₄⁺ yang terhidrolisis menghasilkan H⁺, sehingga pH < 7 (± 5,3). Setelah TE pH ditentukan oleh kelebihan HCl, misalnya pH ≈ 1,5 pada 50 mL HCl.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.pilih_indikator",
+   "title": "Memilih indikator titrasi asam-basa",
+   "picture": null,
+   "body": "Indikator harus berubah warna di dalam lompatan pH di sekitar titik ekivalen (TE). Langkah: (1) tentukan pH TE dari garam yang terbentuk: asam kuat-basa kuat pH 7, asam lemah-basa kuat pH > 7, basa lemah-asam kuat pH < 7; (2) pilih indikator yang trayeknya berada di dalam lompatan pH itu. Trayek: metil jingga 3,1-4,4; metil merah 4,2-6,3; bromtimol biru 6,0-7,6; fenolftalein 8,3-10,0. Contoh: CH3COOH 0,10 M dengan NaOH, pH TE sekitar 8,7, jadi fenolftalein. NH3 dengan HCl, pH TE sekitar 5,3, jadi metil merah. Makin encer larutan, makin sempit lompatan pH dan makin sedikit indikator yang cocok."
+  },
+  {
+   "atom": "kim.titrasi.kurva_poliprotik",
+   "title": "Dua titik ekivalen: asam diprotik dan Na2CO3",
+   "picture": null,
+   "body": "Zat yang melepas atau menerima dua proton secara bertahap memberi kurva titrasi dengan dua TE bila pKa-nya cukup berjauhan. Na2CO3 dititrasi HCl: CO3²⁻ + H⁺ → HCO3⁻ (TE1), lalu HCO3⁻ + H⁺ → H2CO3 (TE2). Volume HCl sampai TE2 tepat dua kali volume sampai TE1. pH di TE1 (HCO3⁻, amfiprotik) = (pKa1 + pKa2)/2, untuk H2CO3 (6,35 dan 10,33) sekitar 8,3. Titik setengah TE1 punya pH = pKa2 (10,33), titik di tengah TE1 dan TE2 punya pH = pKa1 (6,35). Bila selisih pKa terlalu kecil (kurang dari sekitar 4), lompatan pertama landai; contoh asam oksalat (pKa 1,25 dan 4,27) hanya memberi lompatan jelas di TE2."
+  },
+  {
+   "atom": "kim.titrasi.titrasi_dua_indikator",
+   "title": "Campuran basa karbonat dengan dua indikator",
+   "picture": null,
+   "body": "Sampel dititrasi HCl baku dengan fenolftalein (PP, berubah di pH sekitar 8,3) lalu metil jingga (MO, sekitar pH 4). V1 = volume HCl sampai warna merah muda PP hilang; V2 = tambahan volume dari situ sampai MO berubah. Pada PP: OH⁻ habis dan CO3²⁻ menjadi HCO3⁻. Dari PP ke MO: HCO3⁻ menjadi H2CO3. Campuran NaOH + Na2CO3 (V1 > V2): mol Na2CO3 = M×V2, mol NaOH = M×(V1 − V2). Campuran Na2CO3 + NaHCO3 (V2 > V1): mol Na2CO3 = M×V1, mol NaHCO3 = M×(V2 − V1). V1 = V2: hanya Na2CO3."
+  },
+  {
+   "atom": "kim.titrasi.asidimetri_alkalimetri",
+   "title": "Asidimetri dan alkalimetri",
+   "picture": null,
+   "body": "Nama metode ditentukan oleh titrannya, bukan analitnya. Asidimetri: titran asam baku (HCl, H2SO4) untuk menentukan basa atau garam basa, misalnya NaOH, NH3, Na2CO3, boraks. Alkalimetri: titran basa baku (NaOH, KOH) untuk menentukan asam, misalnya asam asetat dalam cuka dan asam sitrat. NaOH padat bersifat higroskopis dan menyerap CO2 sehingga bukan baku primer; larutannya distandardisasi dengan baku primer seperti asam oksalat atau KHP. HCl juga bukan baku primer; larutannya distandardisasi, misalnya dengan Na2CO3 atau boraks."
+  },
+  {
+   "atom": "kim.titrasi.kesalahan_titrasi",
+   "title": "Galat dalam titrasi",
+   "picture": null,
+   "body": "Galat titrasi mengubah volume titran yang dibaca dan karenanya kadar analit yang dihitung. Titik akhir sebelum TE (indikator berubah terlalu awal) memberi volume titran terlalu kecil, kadar analit terlalu rendah; titik akhir sesudah TE (kelebihan tetes) memberi volume terlalu besar, kadar terlalu tinggi. Gelembung udara di ujung buret yang hilang saat titrasi membuat volume terbaca lebih besar dari titran yang sebenarnya keluar. Buret tidak dibilas dengan sedikit titran menyebabkan titran terencerkan sehingga volume terpakai lebih besar. Air tambahan di Erlenmeyer tidak berpengaruh karena mol analit tetap. Baca dasar meniskus dengan mata sejajar permukaan."
+  },
+  {
+   "atom": "kim.titrasi.titrasi_kjeldahl",
+   "title": "Metode Kjeldahl: titrasi balik NH3",
+   "picture": null,
+   "body": "Nitrogen organik didigesti dengan H2SO4 pekat dan katalis menjadi NH4⁺. Larutan dibasakan dengan NaOH pekat sehingga NH4⁺ menjadi NH3 yang disuling dan ditampung dalam asam baku berlebih (n mol HCl). Sisa HCl dititrasi balik dengan NaOH baku (n mol). Mol N = mol HCl awal − mol NaOH titrasi (1 : 1, Ar N = 14,0). Dengan H2SO4 sebagai penampung, mol H⁺ = 2 × mol H2SO4. Kadar protein = kadar N × faktor, umumnya 6,25 karena protein rata-rata mengandung sekitar 16% N."
+  },
+  {
+   "atom": "kim.titrasi.titrasi_konduktometri",
+   "title": "Titrasi konduktometri: kurva konduktivitas",
+   "body": "Konduktometri memantau daya hantar listrik larutan selama titrasi. Daya hantar bergantung pada jumlah ion dan daya hantar molar tiap ion; H+ (sekitar 350 S cm²/mol) dan OH− (sekitar 199) jauh lebih besar daripada ion lain (Na+ sekitar 50, Cl− sekitar 76).\n\nHCl + NaOH: sebelum titik ekivalen (TE) H+ diganti Na+ sehingga konduktivitas turun; di TE paling rendah; sesudah TE OH− berlebih membuatnya naik (bentuk V). Asam lemah + NaOH: naik landai (ion garam terbentuk), lalu naik curam setelah TE. Kurva berupa dua garis lurus; TE = titik potong garis yang diekstrapolasi. Titran dibuat pekat agar pengenceran kecil.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.titrasi_potensiometri_turunan",
+   "title": "TE dari turunan pertama dan kedua kurva potensiometri",
+   "body": "Kurva pH terhadap V berbentuk S; TE ada di titik belok, tempat pH berubah paling cepat. Cari TE dengan turunan numerik:\n\n1. Turunan pertama: ΔpH/ΔV = (pH2 − pH1)/(V2 − V1), dicatat pada titik tengah volume. TE = V saat nilainya maksimum.\n2. Turunan kedua: Δ²pH/ΔV² = selisih turunan pertama dibagi selisih volume titik tengahnya. TE = V saat nilainya nol (tanda berubah dari + ke −); V dicari dengan interpolasi linear.\n\nContoh: pH 6,10 pada 24,00 mL dan 6,60 pada 24,50 mL memberi ΔpH/ΔV = 0,50/0,50 = 1,0 pH/mL pada 24,25 mL.",
+   "picture": null
+  },
+  {
+   "atom": "kim.titrasi.ph_titik_kurva_lemah",
+   "title": "pH sepanjang kurva titrasi asam lemah dengan basa kuat",
+   "body": "Tentukan dulu daerah titrasi lewat mol: n asam = M × V, n OH⁻ = M × V titran. Contoh: 20,0 mL HA 0,100 M (Ka = 1,0 × 10⁻⁵) dengan NaOH 0,100 M (TE pada 20,0 mL).\n1. Sebelum titrasi: asam lemah, [H⁺] = √(Ka × M), pH = 3,00.\n2. Sebelum TE (penyangga): pH = pKa + log (n A⁻ / n HA sisa). Pada 5,0 mL: 0,5 mmol A⁻ dan 1,5 mmol HA, pH = 5 + log (1/3) = 4,52.\n3. Di TE: hanya A⁻ (2 mmol dalam 40 mL), [OH⁻] = √(Kw/Ka × [A⁻]), pH = 8,85.\n4. Setelah TE: pH ditentukan kelebihan OH⁻, tanpa memakai Ka. Pada 25,0 mL: 0,5 mmol/45 mL, pH = 12,05.",
+   "picture": null
+  }
+ ]
+}
