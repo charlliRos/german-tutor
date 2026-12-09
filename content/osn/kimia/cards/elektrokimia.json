@@ -1,0 +1,226 @@
+{
+ "cards": [
+  {
+   "atom": "kim.elektrokimia.sel_volta_susunan",
+   "title": "Sel volta: anode, katode, jembatan garam",
+   "body": "Sel volta mengubah energi kimia reaksi redoks spontan menjadi listrik. Reaksi dipisah menjadi dua setengah sel yang dihubungkan kawat luar dan jembatan garam. Anode: tempat oksidasi, kutub negatif (−). Katode: tempat reduksi, kutub positif (+). Elektron mengalir di kawat luar dari anode ke katode. Jembatan garam (misalnya KNO₃) tidak dilewati elektron; ion-ionnya bergerak untuk menetralkan muatan larutan: anion ke ruang anode, kation ke ruang katode. Contoh: sel Zn–Cu. Anode Zn → Zn²⁺ + 2e⁻ (Zn menipis), katode Cu²⁺ + 2e⁻ → Cu (Cu mengendap).",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.notasi_sel",
+   "title": "Notasi sel volta",
+   "body": "Notasi sel menuliskan sel secara ringkas: anode di kiri, katode di kanan. Bentuk umum: logam anode | ion anode || ion katode | logam katode. Satu garis | memisahkan fasa yang berbeda (padat | larutan), dua garis || melambangkan jembatan garam. Contoh: Zn | Zn²⁺ || Cu²⁺ | Cu berarti anode Zn (oksidasi Zn → Zn²⁺ + 2e⁻) dan katode Cu (reduksi Cu²⁺ + 2e⁻ → Cu). Maka E°sel = E°kanan − E°kiri. Bila tidak ada logam yang ikut bereaksi, dipakai elektrode inert, misalnya Pt | Fe²⁺, Fe³⁺.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.potensial_reduksi_standar",
+   "title": "Potensial reduksi standar dan SHE",
+   "body": "Potensial reduksi standar E° menyatakan kecenderungan suatu spesies direduksi pada kondisi standar (25 °C, ion 1 M, gas 1 atm). Nilainya diukur terhadap elektrode hidrogen standar (SHE): Pt dalam H⁺ 1 M dengan gas H₂ 1 atm, 2H⁺ + 2e⁻ → H₂, yang ditetapkan E° = 0,00 V. Semua nilai dalam tabel ditulis sebagai reduksi. E° tidak bergantung pada koefisien reaksi. Bila reaksi dibalik (oksidasi), tanda E° berubah. Contoh: Cu²⁺ + 2e⁻ → Cu, E° = +0,34 V (lebih mudah direduksi daripada H⁺); Zn²⁺ + 2e⁻ → Zn, E° = −0,76 V.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.deret_volta",
+   "title": "Deret Volta",
+   "body": "Deret Volta menyusun logam menurut kemudahan teroksidasi (sama dengan urutan E° dari paling negatif): Li – K – Ba – Ca – Na – Mg – Al – Mn – Zn – Cr – Fe – Cd – Co – Ni – Sn – Pb – (H) – Cu – Hg – Ag – Pt – Au. Makin ke kiri, logam makin reaktif (reduktor makin kuat) dan ionnya makin sukar direduksi. Logam di kiri H dapat melarutkan diri dalam asam encer (HCl, H₂SO₄) sambil melepas H₂, sedangkan Cu, Hg, Ag, Pt, Au tidak. Contoh: Zn larut dalam HCl, tetapi Cu tidak.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.e_sel",
+   "title": "Menghitung E°sel",
+   "body": "Potensial sel standar dihitung dari dua potensial reduksi: E°sel = E°katode − E°anode. Katode adalah setengah sel dengan E° lebih positif (tereduksi), anode adalah yang lebih negatif (teroksidasi). Langkah: (1) tulis kedua E° reduksi; (2) tentukan katode dan anode; (3) kurangkan; (4) jangan mengalikan E° dengan koefisien. Contoh: Zn | Zn²⁺ || Cu²⁺ | Cu dengan E° Cu²⁺/Cu = +0,34 V dan E° Zn²⁺/Zn = −0,76 V memberi E°sel = 0,34 − (−0,76) = +1,10 V. E°sel sel volta selalu positif.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.spontan_dari_e",
+   "title": "Spontan atau tidak dari E°sel",
+   "body": "Suatu reaksi redoks berlangsung spontan pada kondisi standar bila E°sel > 0 (ekuivalen dengan ΔG° < 0). Bila E°sel < 0 reaksi tidak spontan; reaksi kebalikannya spontan. Langkah: pecah reaksi menjadi reduksi dan oksidasi, ambil E° reduksi keduanya, hitung E°sel = E°reduksi − E°oksidasi. Spontan hanya berarti 'mungkin terjadi', bukan 'cepat'. Contoh: Fe + Cu²⁺ → Fe²⁺ + Cu, E°sel = 0,34 − (−0,44) = +0,78 V, spontan. Kebalikannya, Cu + Fe²⁺ → Cu²⁺ + Fe, E°sel = −0,78 V, tidak spontan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.logam_pendesak",
+   "title": "Meramalkan reaksi logam dengan ion atau asam",
+   "body": "Logam A dapat mendesak (mereduksi) ion logam B dalam larutan bila A berada di kiri B dalam deret Volta (E° A lebih negatif), sehingga E°sel > 0. Logam di kiri H juga melarutkan diri dalam asam encer sambil melepas H₂; logam di kanan H tidak. Catatan: logam yang sangat reaktif (Na, K, Ca, Ba) lebih dahulu bereaksi dengan air, sehingga tidak mengendapkan logam dari larutan. Contoh: paku Fe dalam CuSO₄ ditutupi Cu (Fe + Cu²⁺ → Fe²⁺ + Cu), sedangkan Cu dalam FeSO₄ tidak bereaksi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.kekuatan_oksidator_dari_e",
+   "title": "E° lebih positif: oksidator lebih kuat",
+   "body": "E° pasangan Oks + ne⁻ → Red (reduksi) mengukur kecenderungan bentuk teroksidasi menerima elektron. Makin positif E°, makin kuat Oks sebagai oksidator dan makin lemah Red sebagai reduktor. Oksidator kuat selalu berpasangan dengan reduktor lemah, dan sebaliknya. Contoh halogen: E° F₂/F⁻ = +2,87 V; Cl₂/Cl⁻ = +1,36 V; Br₂/Br⁻ = +1,07 V; I₂/I⁻ = +0,54 V. Kekuatan oksidator: F₂ > Cl₂ > Br₂ > I₂, kekuatan reduktor: I⁻ > Br⁻ > Cl⁻ > F⁻. Logam ber-E° sangat negatif (Li, Mg) sebagai Red adalah reduktor kuat. E° tidak berubah bila persamaan dikali koefisien.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.dg_dan_e",
+   "title": "ΔG° = −nFE°",
+   "body": "Kerja listrik maksimum sel sama dengan nFE°, sehingga ΔG° = −nFE°. Di sini n = mol elektron yang berpindah menurut persamaan reaksi setimbang, F = 96.485 C/mol, dan E° dalam volt, sehingga ΔG° berharga dalam J/mol (bagi 1.000 untuk kJ). E° > 0 berarti ΔG° < 0 (spontan). Langkah: (1) setarakan reaksi dan tentukan n; (2) E° = E°katode − E°anode; (3) hitung −n × 96485 × E°. Contoh: Zn + Cu²⁺ → Zn²⁺ + Cu, E° = 1,10 V, n = 2: ΔG° = −2 × 96485 × 1,10 = −212.267 J ≈ −212 kJ/mol. Persamaan dikali 2: n = 4, ΔG° dua kali lipat, E° tetap.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.k_dan_e",
+   "title": "E° = (0,0592/n) log K pada 25 °C",
+   "body": "Pada kesetimbangan ΔG° = −RT ln K. Digabung dengan ΔG° = −nFE° diperoleh E° = (RT/nF) ln K. Pada 25 °C (298 K) RT/F = 0,0257 V, dan dalam log basis 10 menjadi E° = (0,0592/n) log K, atau log K = nE°/0,0592. E° > 0 berarti K > 1; E° = 0 berarti K = 1; E° < 0 berarti K < 1. Contoh: Zn + Cu²⁺ ⇌ Zn²⁺ + Cu, E° = 1,10 V, n = 2: log K = 2 × 1,10/0,0592 = 37,2, K ≈ 1,5 × 10³⁷. Konstanta 0,0592 hanya berlaku pada 25 °C.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.e_gabungan",
+   "title": "E° gabungan lewat ΔG°, bukan menjumlah E°",
+   "body": "E° bersifat intensif sehingga E° dua setengah reaksi tidak boleh dijumlahkan begitu saja. Yang aditif adalah ΔG° = −nFE°. Untuk dua langkah reduksi berurutan: n₃E°₃ = n₁E°₁ + n₂E°₂ dengan n₃ = n₁ + n₂, jadi E°₃ = (n₁E°₁ + n₂E°₂)/(n₁ + n₂). Contoh: Fe³⁺ + e⁻ → Fe²⁺ (+0,77 V) dan Fe²⁺ + 2e⁻ → Fe (−0,44 V). Untuk Fe³⁺ + 3e⁻ → Fe: E° = (1 × 0,77 + 2 × (−0,44))/3 = −0,04 V. Menjumlah langsung (0,77 − 0,44 = 0,33 V) salah. Bila suatu langkah dibalik, tanda nE° untuk langkah itu juga dibalik.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.diagram_latimer",
+   "title": "Diagram Latimer dan disproporsionasi",
+   "body": "Diagram Latimer menuliskan spesies satu unsur dari tingkat oksidasi tertinggi ke terendah, dengan E° reduksi (V) di atas tiap panah. Untuk A –E(kiri)→ B –E(kanan)→ C, spesies tengah B cenderung disproporsionasi bila E(kanan) > E(kiri); E°sel disproporsionasi = E(kanan) − E(kiri). Contoh: Cu²⁺ –(+0,16)→ Cu⁺ –(+0,52)→ Cu. Karena 0,52 > 0,16, 2Cu⁺ → Cu²⁺ + Cu spontan dengan E° = 0,52 − 0,16 = +0,36 V. Bila E(kiri) > E(kanan), B stabil dan justru kebalikannya (komproporsionasi) yang spontan. Spesies di ujung diagram tidak dapat disproporsionasi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.persamaan_nernst",
+   "title": "Persamaan Nernst: E = E° − (0,0592/n) log Q",
+   "body": "E sel pada kondisi tidak standar dihitung dengan persamaan Nernst. Pada 25 °C: E = E° − (0,0592/n) log Q. Q = [produk]/[pereaksi] dengan pangkat koefisien; padatan dan cairan murni tidak dimasukkan, gas dipakai tekanan parsialnya. n = elektron yang berpindah dalam persamaan setimbang. Q kecil (pereaksi banyak) menaikkan E, Q besar menurunkan E; saat setimbang Q = K dan E = 0. Contoh: Zn + Cu²⁺ → Zn²⁺ + Cu, E° = 1,10 V, [Zn²⁺] = 1,0 M, [Cu²⁺] = 0,010 M: Q = 1,0/0,010 = 100, E = 1,10 − (0,0592/2)(2) = 1,04 V.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.sel_konsentrasi",
+   "title": "Sel konsentrasi",
+   "body": "Sel konsentrasi memakai elektrode dan ion yang sama di kedua separuh sel, hanya konsentrasinya berbeda. E° = 0, jadi E = −(0,0592/n) log Q dengan Q = [encer]/[pekat] (ion di sisi anode per ion di sisi katode), atau E = (0,0592/n) log([pekat]/[encer]). Separuh sel encer menjadi anode (logam teroksidasi, ion bertambah), separuh sel pekat menjadi katode (ion tereduksi, ion berkurang). Sel berhenti bila konsentrasi sama (E = 0). Contoh: Ag|Ag⁺(0,010 M) ‖ Ag⁺(0,10 M)|Ag, n = 1: E = 0,0592 log(0,10/0,010) = 0,0592 V.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.e_bergantung_ph",
+   "title": "Potensial setengah reaksi dan pH",
+   "body": "Jika setengah reaksi memuat H⁺, maka Q pada persamaan Nernst memuat [H⁺] berpangkat koefisiennya, sehingga E bergantung pada pH. MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O (E° = +1,51 V): E = 1,51 − (0,0592/5) log([Mn²⁺]/([MnO₄⁻][H⁺]⁸)). Bila [MnO₄⁻] = [Mn²⁺], E = 1,51 − (0,0592 × 8/5) pH = 1,51 − 0,0947 pH. Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O (E° = +1,33 V) turun 0,0592 × 14/6 = 0,138 V tiap kenaikan 1 satuan pH. Contoh: MnO₄⁻ pada pH 3 (konsentrasi Mn sama): E = 1,51 − 0,284 = 1,23 V. Aturan: E turun 0,0592 × (jumlah H⁺ / n) V per satuan pH; makin asam, oksidator makin kuat.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.ksp_dari_e",
+   "title": "Ksp dan Kf dari data E°",
+   "body": "Ksp dan Kf adalah tetapan kesetimbangan, jadi dapat dihitung dari E°sel: log K = nE°sel / 0,0592 (25 °C). Untuk Ksp, susun reaksi pelarutan garam dari dua setengah reaksi: setengah reaksi garam/logam sebagai katode dan Ag⁺/Ag dibalik sebagai anode. Contoh AgBr: AgBr + e⁻ → Ag + Br⁻ (E° = +0,07 V) dan Ag⁺ + e⁻ → Ag (E° = +0,80 V). AgBr → Ag⁺ + Br⁻ memiliki E°sel = 0,07 − 0,80 = −0,73 V, n = 1, maka log Ksp = −0,73/0,0592 = −12,3 dan Ksp ≈ 5 × 10⁻¹³. Untuk kompleks: log Kf = n(E°ion − E°kompleks)/0,0592, dengan E° kompleks lebih kecil daripada E° ion bebas.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.sel_komersial",
+   "title": "Sel komersial",
+   "body": "Sel kering (Leclanché): anode wadah seng, katode batang grafit dikelilingi MnO₂, elektrolit pasta NH₄Cl; sekitar 1,5 V, sekali pakai. Sel alkalin: Zn (anode), MnO₂ (katode), elektrolit KOH; sekitar 1,5 V, sekali pakai. Aki timbal: anode Pb, katode PbO₂, elektrolit H₂SO₄; sekitar 2 V per sel, dapat diisi ulang. Baterai ion litium: Li⁺ berpindah antara anode grafit dan katode oksida logam litium (misalnya LiCoO₂) lewat elektrolit; sekitar 3,6 V, dapat diisi ulang. Sel bahan bakar H₂/O₂: H₂ dialirkan ke anode, O₂ ke katode, hasilnya H₂O; E° = 1,23 V; reaktan terus dialirkan dari luar, tidak disimpan di dalam sel. Contoh: tiap sel aki ≈ 2 V, 6 sel seri ≈ 12 V.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.aki_reaksi",
+   "title": "Reaksi aki timbal",
+   "body": "Pemakaian (sel volta): anode Pb + SO₄²⁻ → PbSO₄ + 2e⁻; katode PbO₂ + 4H⁺ + SO₄²⁻ + 2e⁻ → PbSO₄ + 2H₂O. Total: Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O, E° ≈ 1,69 − (−0,36) = 2,05 V. H₂SO₄ terpakai dan air terbentuk, sehingga asam makin encer. Pengisian (sel elektrolisis) membalik semuanya: elektrode negatif (PbSO₄ → Pb) menjadi katode, elektrode positif (PbSO₄ → PbO₂) menjadi anode. Contoh: tiap 2 mol elektron, terpakai 1 mol Pb, 1 mol PbO₂, dan 2 mol H₂SO₄, terbentuk 2 mol PbSO₄ dan 2 mol H₂O.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.korosi",
+   "title": "Korosi besi dan perlindungannya",
+   "body": "Korosi besi adalah sel elektrokimia mini pada permukaan besi yang lembap dan terkena O₂. Anode: Fe → Fe²⁺ + 2e⁻. Katode: O₂ + 2H₂O + 4e⁻ → 4OH⁻. Fe²⁺ lalu dioksidasi lebih lanjut menjadi karat Fe₂O₃·xH₂O. Syarat korosi: ada O₂ dan H₂O. Perlindungan katodik: besi dihubungkan dengan logam yang lebih mudah teroksidasi (E° lebih negatif, mis. Mg atau Zn); logam itu menjadi anode (logam korban) dan besi menjadi katode. Logam yang E°-nya lebih positif dari besi (Sn, Cu) justru mempercepat korosi besi bila terjadi kontak dan lapisan tergores. Contoh: galvanisasi Zn tetap melindungi walau tergores.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.elektrolisis_konsep",
+   "title": "Sel elektrolisis",
+   "body": "Sel elektrolisis memakai energi listrik dari sumber luar untuk menjalankan reaksi yang tidak spontan (E°sel < 0). Anode terhubung ke kutub positif sumber dan di situ terjadi oksidasi; katode terhubung ke kutub negatif dan di situ terjadi reduksi. Ini berbeda dari sel volta, yang anodenya kutub negatif dan katodenya kutub positif. Kation bergerak ke katode, anion ke anode; elektron mengalir di kawat luar dari kutub negatif sumber ke katode, dan dari anode ke kutub positif sumber. Contoh: sel Zn–Cu volta memberi 1,10 V; untuk membalik reaksinya (Cu → Cu²⁺, Zn²⁺ → Zn) diperlukan sumber lebih dari 1,10 V.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.elektrolisis_lelehan",
+   "title": "Elektrolisis lelehan",
+   "body": "Pada lelehan garam atau oksida tidak ada air, jadi hanya ion zat itu yang bereaksi: kation direduksi di katode, anion dioksidasi di anode. NaCl(l): katode Na⁺ + e⁻ → Na(l), anode 2Cl⁻ → Cl₂ + 2e⁻; total 2NaCl → 2Na + Cl₂. Al₂O₃(l) (dilarutkan dalam kriolit): katode Al³⁺ + 3e⁻ → Al, anode 2O²⁻ → O₂ + 4e⁻; total 2Al₂O₃ → 4Al + 3O₂. Contoh: pada elektrolisis NaCl, 2 mol elektron memberi 2 mol Na dan 1 mol Cl₂. Gunakan perbandingan mol sesuai reaksi total atau jumlah elektron (Na⁺: 1 e⁻; Al³⁺: 3 e⁻).",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.elektrolisis_larutan_katode",
+   "title": "Reaksi katode pada elektrolisis larutan",
+   "body": "Di katode (kutub −) terjadi reduksi. Dalam larutan berair ada dua pesaing: kation garam dan air. Kation logam golongan IA, IIA, dan Al³⁺ sulit direduksi (E° lebih negatif daripada air), sehingga air yang direduksi: 2H₂O + 2e⁻ → H₂ + 2OH⁻. Ion H⁺ dari asam direduksi menjadi H₂: 2H⁺ + 2e⁻ → H₂. Kation logam lain (Cu²⁺, Ag⁺, Zn²⁺, Ni²⁺, ...) direduksi menjadi logam yang mengendap di katode.\nContoh: larutan Na₂SO₄ → katode: H₂ dan OH⁻ (Na⁺ tidak berubah). Larutan CuSO₄ → katode: Cu²⁺ + 2e⁻ → Cu. Tiap 1 mol e⁻ yang diterima air menghasilkan 1 mol OH⁻.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.elektrolisis_larutan_anode",
+   "title": "Reaksi anode: elektrode inert dan elektrode aktif",
+   "body": "Di anode (kutub +) terjadi oksidasi. Pertama lihat elektrodenya. Elektrode aktif (Cu, Ni, Zn, Fe, Ag, dll.) ikut teroksidasi: Cu → Cu²⁺ + 2e⁻. Elektrode inert (Pt, Au, grafit/C) tidak bereaksi; yang teroksidasi adalah anion atau air.\nAnion sisa asam okso (SO₄²⁻, NO₃⁻, PO₄³⁻, ...) dan F⁻ tidak teroksidasi; air yang teroksidasi: 2H₂O → O₂ + 4H⁺ + 4e⁻. Anion halida (Cl⁻, Br⁻, I⁻) teroksidasi menjadi X₂. Pada larutan basa: 4OH⁻ → O₂ + 2H₂O + 4e⁻.\nContoh: larutan CuSO₄ dengan anode Pt → O₂ dan H⁺; dengan anode Cu → Cu larut menjadi Cu²⁺.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.overpotensial_cl",
+   "title": "Elektrolisis NaCl pekat menghasilkan Cl₂",
+   "body": "Menurut E° saja, air seharusnya lebih dulu teroksidasi daripada Cl⁻: O₂ + 4H⁺ + 4e⁻ → 2H₂O memiliki E° = +1,23 V, lebih kecil daripada Cl₂ + 2e⁻ → 2Cl⁻ (E° = +1,36 V); semakin kecil E° reduksi, semakin mudah spesi itu dioksidasi. Tetapi pada elektrode grafit atau Pt, oksidasi air menjadi O₂ berlangsung lambat dan butuh tegangan ekstra (overpotensial O₂ besar). Akibatnya pada larutan NaCl pekat Cl⁻ yang teroksidasi di anode: 2Cl⁻ → Cl₂ + 2e⁻.\nHasil: anode Cl₂, katode H₂ dan OH⁻ (larutan menjadi NaOH). Pada larutan NaCl sangat encer, O₂ juga ikut terbentuk.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.ph_setelah_elektrolisis",
+   "title": "pH larutan setelah elektrolisis",
+   "body": "Hitung dulu mol elektron: n e⁻ = I t / F. Lalu lihat reaksi air yang terjadi. Oksidasi air di anode: 2H₂O → O₂ + 4H⁺ + 4e⁻, jadi mol H⁺ = mol e⁻. Reduksi air di katode: 2H₂O + 2e⁻ → H₂ + 2OH⁻, jadi mol OH⁻ = mol e⁻. Bagi dengan volume untuk mendapat [H⁺] atau [OH⁻], lalu pH = −log [H⁺] atau pH = 14 + log [OH⁻].\nBila H⁺ dan OH⁻ terbentuk sama banyak (misalnya Na₂SO₄), larutan tetap netral. CuSO₄ (inert): anode H⁺, katode Cu → larutan asam. NaCl pekat: katode OH⁻, anode Cl₂ → larutan basa.\nContoh: 0,020 mol e⁻ dalam 200 mL → [H⁺] = 0,10 M → pH = 1.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.hukum_faraday_1",
+   "title": "Hukum Faraday I: mol elektron = I t / F",
+   "body": "Muatan listrik yang mengalir: Q = I × t, dengan I dalam ampere (A) dan t dalam detik (s); menit × 60, jam × 3600. Satu mol elektron membawa muatan 1 F = 96.485 C/mol (sering dibulatkan 96.500). Jadi mol elektron: n e⁻ = Q / F = I t / F.\nHukum Faraday I: jumlah zat yang bereaksi di elektrode sebanding dengan muatan listrik yang mengalir. Jumlah mol elektron hanya bergantung pada I dan t, bukan pada jenis zat.\nContoh: 3,00 A selama 50 menit → Q = 3,00 × 3000 = 9.000 C → n e⁻ = 9.000 / 96.485 = 0,0933 mol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.massa_endapan_faraday",
+   "title": "Massa logam yang mengendap: m = (I t / F) × (Ar / n)",
+   "body": "Langkah: (1) n e⁻ = I t / F; (2) mol logam = n e⁻ / n, dengan n = muatan ion (jumlah e⁻ per ion) dari setengah reaksi Mⁿ⁺ + n e⁻ → M; (3) massa = mol × Ar. Digabung: m = (I t / F) × (Ar / n).\nContoh: Cu²⁺ dialiri 2,00 A selama 965 s. n e⁻ = 1930 / 96.485 = 0,0200 mol. Mol Cu = 0,0200 / 2 = 0,0100 mol. Massa Cu = 0,0100 × 63,5 = 0,635 g.\nMassa endapan sebanding dengan I t dan Ar/n (massa ekuivalen).",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.volume_gas_faraday",
+   "title": "Volume gas hasil elektrolisis",
+   "body": "Dari mol elektron (n e⁻ = I t / F) cari mol gas lewat setengah reaksi: O₂ (oksidasi air): n(O₂) = n e⁻ / 4; H₂ (reduksi air atau H⁺): n(H₂) = n e⁻ / 2; Cl₂ (oksidasi Cl⁻): n(Cl₂) = n e⁻ / 2. Lalu V = n × 22,4 L/mol pada STP (0 °C, 1 atm). Pada suhu dan tekanan sama, perbandingan volume sama dengan perbandingan mol.\nContoh: arus 2,00 A selama 965 s melalui larutan H₂SO₄ encer dengan elektrode inert. n e⁻ = 0,0200 mol → O₂ = 0,00500 mol → V = 0,00500 × 22,4 = 0,112 L (112 mL) di anode; H₂ = 0,0100 mol → 224 mL di katode.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.hukum_faraday_2",
+   "title": "Hukum Faraday II: sel seri dialiri muatan sama",
+   "body": "Bila beberapa sel elektrolisis disusun seri, arus dan waktunya sama, sehingga muatan listrik dan mol elektron yang mengalir di setiap sel juga sama. Massa zat yang terbentuk sebanding dengan massa ekuivalen (Ar/n): m₁ : m₂ = (Ar₁/n₁) : (Ar₂/n₂). Cara: (1) hitung mol elektron di sel yang datanya lengkap; (2) pindahkan mol elektron itu ke sel lain; (3) ubah ke mol dan massa zat. Contoh: sel seri berisi AgNO₃ dan CuSO₄. Di sel pertama mengendap 2,16 g Ag (Ar 108): 0,02 mol Ag, berarti 0,02 mol e⁻. Di sel kedua mengendap 0,01 mol Cu (Cu²⁺ + 2e⁻), yaitu 0,635 g (Ar 63,5).",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.waktu_arus_faraday",
+   "title": "Menghitung waktu atau arus yang diperlukan",
+   "body": "Dari m = (I t / F) × (Ar / n) diperoleh t = m n F / (I Ar) dan I = m n F / (t Ar), dengan F = 96.485 C/mol dan t dalam detik. Cara: (1) mol zat = m/Ar; (2) mol e⁻ = mol zat × n; (3) muatan Q = mol e⁻ × F; (4) waktu t = Q/I atau arus I = Q/t. Ubah menit menjadi detik sebelum dihitung. Contoh: untuk mengendapkan 0,1 mol Zn²⁺ dengan arus 5 A: mol e⁻ = 0,2; Q = 0,2 × 96.485 = 19.297 C; t = 19.297/5 ≈ 3.859 detik (sekitar 64 menit).",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.biloks_dari_faraday",
+   "title": "Menentukan muatan ion/Ar logam dari data elektrolisis",
+   "body": "Dari data elektrolisis dapat dihitung mol elektron Q/F, lalu dibandingkan dengan mol logam. Muatan ion n = mol e⁻ / mol logam = (I t / F) / (m / Ar) = I t Ar / (F m). Bila n diketahui dan Ar dicari: Ar = m n F / (I t). Cara: hitung Q = I t, mol e⁻ = Q/F, mol logam = m/Ar, kemudian bagi. Hasil n harus bilangan bulat kecil (1 sampai 4). Contoh: arus 3 A selama 1.930 detik (Q = 5.790 C, mol e⁻ = 0,06) mengendapkan 1,12 g logam X (Ar 56): mol X = 0,02, n = 0,06/0,02 = 3, jadi ion X³⁺.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.efisiensi_arus",
+   "title": "Efisiensi arus (rendemen Faraday)",
+   "body": "Tidak semua arus dipakai untuk reaksi yang diinginkan; sebagian untuk reaksi samping (misalnya pembentukan H₂ atau O₂). Efisiensi arus = (massa nyata / massa teoritis) × 100%, dengan massa teoritis dihitung dari hukum Faraday dengan arus penuh. Efisiensi tidak pernah lebih dari 100%. Cara: hitung massa teoritis m = (I t / F)(Ar / n), lalu kalikan efisiensi untuk massa nyata, atau bagi massa nyata dengan massa teoritis. Contoh: Zn, arus 10 A selama 20 menit: m teoritis = (10 × 1.200 / 96.485)(65/2) ≈ 4,04 g. Bila diperoleh 3,5 g, efisiensi = 3,5/4,04 × 100% ≈ 87%.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.penyepuhan_pemurnian",
+   "title": "Penyepuhan dan pemurnian tembaga dengan elektrolisis",
+   "body": "Penyepuhan (electroplating): benda yang akan dilapisi dipasang sebagai katode (−), logam pelapis sebagai anode (+), dan elektrolit berupa larutan garam logam pelapis. Logam anode larut menjadi ion dan ion di katode mengendap menjadi lapisan. Contoh sendok besi disepuh perak: anode Ag, elektrolit AgNO₃, katode sendok. Pemurnian tembaga: anode Cu tidak murni, katode Cu murni, elektrolit CuSO₄ asam. Cu dari anode larut (Cu → Cu²⁺ + 2e⁻) dan mengendap di katode. Pengotor kurang aktif (Ag, Au, Pt) jatuh sebagai lumpur anode; pengotor lebih aktif (Zn, Fe) larut sebagai ion dan tidak ikut mengendap di katode.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.industri_elektrolisis",
+   "title": "Industri: proses Hall-Héroult (Al), sel Downs (Na), klor-alkali",
+   "body": "Hall-Héroult: Al₂O₃ dari bauksit dilarutkan dalam lelehan kriolit (Na₃AlF₆) pada sekitar 950 °C, lalu dielektrolisis dengan elektrode karbon. Katode: Al³⁺ + 3e⁻ → Al (cair, terkumpul di dasar). Anode: O²⁻ teroksidasi menjadi O₂ yang bereaksi dengan karbon menjadi CO₂, sehingga anode habis dan harus diganti. Sel Downs: lelehan NaCl (ditambah CaCl₂ untuk menurunkan titik leleh) menghasilkan Na di katode dan Cl₂ di anode. Klor-alkali: larutan NaCl pekat menghasilkan Cl₂ di anode, H₂ dan NaOH di katode.",
+   "picture": null
+  },
+  {
+   "atom": "kim.elektrokimia.elektroda_pembanding",
+   "title": "Elektrode pembanding dan elektrode kaca",
+   "picture": null,
+   "body": "Elektrode pembanding harus punya potensial tetap. Elektrode kalomel jenuh (SCE): Hg2Cl2(s) + 2e⁻ → 2Hg(l) + 2Cl⁻, E ≈ +0,24 V terhadap SHE. Elektrode Ag/AgCl: AgCl(s) + e⁻ → Ag(s) + Cl⁻, E ≈ +0,20 V dengan KCl jenuh. Potensial keduanya tetap karena [Cl⁻] dijaga tetap oleh larutan KCl jenuh (Nernst: E = E° − 0,0592 log [Cl⁻]). KCl dipakai karena K⁺ dan Cl⁻ bergerak hampir sama cepat, sehingga potensial sambungan cair kecil.\n\nElektrode kaca mempunyai membran kaca tipis yang peka H⁺. Potensialnya muncul dari beda aktivitas H⁺ di dua sisi membran (pertukaran ion pada lapisan gel), bukan dari reaksi redoks. Pada 25 °C potensialnya berubah 0,0592 V per satuan pH: E = K − 0,0592 pH. Konstanta K ditentukan dengan kalibrasi memakai buffer."
+  },
+  {
+   "atom": "kim.elektrokimia.diagram_pourbaix",
+   "title": "Diagram Pourbaix (E–pH)",
+   "picture": null,
+   "body": "Diagram Pourbaix memetakan spesi stabil suatu unsur pada kombinasi potensial (E) dan pH. Tiga jenis garis: horizontal (reaksi dengan elektron saja, tanpa H⁺), vertikal (reaksi tanpa elektron, hanya bergantung pH), miring (melibatkan e⁻ dan H⁺, kemiringan = −0,0592 × (jumlah H⁺ / jumlah e⁻) V per satuan pH).\n\nDua garis putus-putus menandai batas stabilitas air: garis bawah 2H⁺ + 2e⁻ → H2, E = −0,0592 pH; garis atas O2 + 4H⁺ + 4e⁻ → 2H2O, E = 1,229 − 0,0592 pH. Keduanya sejajar. Di antaranya air stabil. Daerah logam: imunitas (logam stabil), korosi (ion terlarut), pasivasi (lapisan oksida/hidroksida padat).\n\nContoh: pada pH 4 garis hidrogen ada di E = −0,0592 × 4 ≈ −0,24 V."
+  },
+  {
+   "atom": "kim.elektrokimia.termodinamika_sel_suhu",
+   "title": "ΔS° dan ΔH° dari dE°/dT",
+   "picture": null,
+   "body": "Karena ΔG° = −nFE° dan ΔS° = −(∂ΔG°/∂T)p, maka\nΔS° = nF (dE°/dT)\nΔH° = ΔG° + TΔS° = −nF [E° − T (dE°/dT)]\ndengan dE°/dT dalam V/K, F = 96.485 C/mol, hasil dalam J/mol (bagi 1.000 untuk kJ). Tanda dE°/dT = tanda ΔS°. Kalor pada kerja reversibel q = TΔS° = nFT (dE°/dT); bila dE°/dT > 0 sel menyerap kalor dari lingkungan.\n\nLangkah: (1) cari dE°/dT (diberikan atau dari (E2 − E1)/(T2 − T1)); (2) hitung ΔS°; (3) hitung ΔG°; (4) ΔH° = ΔG° + TΔS°.\nContoh: n = 2, E° = 0,980 V, dE°/dT = +2,0 × 10⁻⁴ V/K pada 298 K: ΔS° = +38,6 J/mol·K, ΔG° = −189,1 kJ, ΔH° = −177,6 kJ."
+  }
+ ]
+}
