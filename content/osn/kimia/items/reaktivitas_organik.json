@@ -1,0 +1,2404 @@
+{
+ "items": [
+  {
+   "id": "kim.reaktivitas_organik.pemutusan_ikatan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.pemutusan_ikatan"
+   ],
+   "stem": "Perhatikan pemutusan ikatan kovalen berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada pemutusan homolitik, tiap atom yang semula berikatan membawa satu elektron dari pasangan ikatan.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.pemutusan_ikatan",
+     "why": "Pasangan elektron dibagi rata sehingga setiap fragmen membawa satu elektron tak berpasangan, yaitu radikal."
+    },
+    {
+     "text": "Radikal metil, CH₃•, adalah anion karena elektron tak berpasangannya menambah muatan negatif.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.pemutusan_ikatan",
+     "why": "CH₃• memiliki 9 proton dan 9 elektron sehingga netral; elektron tak berpasangan hanya berarti elektron itu tidak berpasangan, bukan kelebihan elektron.",
+     "true_version": "Radikal metil, CH₃•, bersifat netral walaupun memiliki satu elektron tak berpasangan.",
+     "misconception": "Elektron tak berpasangan dianggap kelebihan elektron sehingga radikal dikira bermuatan negatif."
+    },
+    {
+     "text": "Pada heterolisis ikatan polar C–Cl, kedua elektron ikatan dibawa Cl sehingga terbentuk karbokation dan ion Cl⁻.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.pemutusan_ikatan",
+     "why": "Cl lebih elektronegatif daripada C, jadi atom Cl membawa pasangan elektron dan menjadi anion, sedangkan C kehilangan elektron ikatan dan menjadi kation."
+    },
+    {
+     "text": "Heterolisis ikatan polar paling mudah terjadi dalam pelarut nonpolar karena pelarut itu tidak mengganggu pasangan ion yang terbentuk.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.pemutusan_ikatan",
+     "why": "Ion yang terbentuk justru perlu distabilkan oleh pelarut polar; pelarut nonpolar tidak dapat menstabilkan ion.",
+     "true_version": "Heterolisis ikatan polar lebih mudah dalam pelarut polar yang menstabilkan ion.",
+     "misconception": "Pelarut nonpolar dikira membantu pembentukan ion karena tidak 'mengganggu' ion."
+    }
+   ],
+   "explanation": "Homolisis membagi elektron ikatan rata (dua radikal); heterolisis memberikan kedua elektron ke atom yang lebih elektronegatif (sepasang ion), dibantu pelarut polar."
+  },
+  {
+   "id": "kim.reaktivitas_organik.pemutusan_ikatan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.pemutusan_ikatan"
+   ],
+   "stem": "Ikatan O–O dalam hidrogen peroksida, H–O–O–H, lemah dan putus secara homolitik ketika dipanaskan. Hasil pemutusan ikatan itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "sepasang ion, HO⁺ dan HO⁻",
+     "misconception": "Mengira setiap pemutusan ikatan menghasilkan sepasang ion berlawanan muatan."
+    },
+    {
+     "text": "dua anion hidroksida, HO⁻",
+     "misconception": "Mengira kedua atom O sama-sama membawa pasangan elektron ikatan."
+    },
+    {
+     "text": "radikal HO• sebanyak dua"
+    },
+    {
+     "text": "sepasang ion, H⁺ dan HOO⁻",
+     "misconception": "Mengira yang putus adalah ikatan O–H yang polar, bukan ikatan O–O."
+    },
+    {
+     "text": "molekul H₂O dan satu atom O",
+     "misconception": "Mencampuradukkan hasil homolisis dengan hasil akhir penguraian H₂O₂ menjadi air dan oksigen."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pada homolisis tiap atom O membawa satu elektron dari ikatan O–O, sehingga terbentuk dua radikal HO• yang netral. Dua atom O yang identik tidak membuat ikatan polar, jadi pemutusan menjadi ion tidak diharapkan."
+  },
+  {
+   "id": "kim.reaktivitas_organik.pemutusan_ikatan.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.reaktivitas_organik.pemutusan_ikatan"
+   ],
+   "stem": "Energi disosiasi homolitik suatu ikatan X–X hipotetis adalah {E} kJ/mol. Hitung panjang gelombang maksimum foton (dalam nm) yang cukup untuk memutus ikatan tersebut menjadi dua radikal.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "E": [
+      150,
+      500,
+      0
+     ]
+    },
+    "answer": "119627 / E",
+    "steps": [
+     {
+      "text": "λ = 119.627 / {E} nm",
+      "expr": "119627 / E"
+     }
+    ],
+    "unit": "nm",
+    "tolerance": 0.01
+   },
+   "explanation": "Foton harus membawa energi minimal sama dengan energi disosiasi ikatan: λ maksimum = N_A·h·c / E = 119.627 / E (nm, E dalam kJ/mol). Makin kuat ikatan, makin pendek λ yang diperlukan."
+  },
+  {
+   "id": "kim.reaktivitas_organik.pemutusan_ikatan.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.pemutusan_ikatan"
+   ],
+   "stem": "Manakah proses berikut yang berlangsung melalui pemutusan homolitik?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HBr dalam air menjadi H⁺ dan Br⁻",
+     "misconception": "Mengira pembentukan ion dalam pelarut polar adalah pembagian elektron rata."
+    },
+    {
+     "text": "(CH₃)₂CHCl dalam air melepas Cl⁻",
+     "misconception": "Mengira lepasnya halida dari alkil halida membawa satu elektron per atom."
+    },
+    {
+     "text": "CH₃Br diserang OH⁻ dan melepas Br⁻",
+     "misconception": "Mengira halida yang pergi dalam substitusi tidak membawa pasangan elektron ikatan."
+    },
+    {
+     "text": "CH₃COOH dalam air menjadi ion",
+     "misconception": "Mengira ionisasi asam adalah homolisis karena ikatan O–H putus."
+    },
+    {
+     "text": "I₂ dalam heksana disinari UV"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ikatan I–I nonpolar dan lemah; cahaya UV memutusnya secara homolitik menjadi dua atom I•. Keempat proses lainnya menghasilkan ion (heterolisis) karena atom yang lebih elektronegatif membawa kedua elektron."
+  },
+  {
+   "id": "kim.reaktivitas_organik.notasi_panah.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.notasi_panah"
+   ],
+   "stem": "Perhatikan aturan menggambar panah lengkung pada mekanisme reaksi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ekor panah lengkung diletakkan pada sumber elektron, yaitu pasangan bebas atau ikatan.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.notasi_panah",
+     "why": "Panah menunjukkan dari mana elektron berasal; tanpa sumber elektron yang jelas, panah tidak bermakna."
+    },
+    {
+     "text": "Panah lengkung menunjukkan arah gerak atom dari pereaksi menuju produk.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.notasi_panah",
+     "why": "Panah lengkung hanya melacak elektron; atom berpindah sebagai akibat putus dan terbentuknya ikatan, bukan karena panah itu sendiri.",
+     "true_version": "Panah lengkung menunjukkan arah perpindahan elektron, bukan atom.",
+     "misconception": "Panah lengkung dikira sama dengan panah reaksi yang menunjukkan pergerakan atom."
+    },
+    {
+     "text": "Homolisis ikatan Br–Br digambar dengan dua panah kepala setengah, masing-masing dari ikatan menuju satu atom Br.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.notasi_panah",
+     "why": "Tiap atom Br membawa satu elektron dari pasangan ikatan, sehingga dua elektron berpindah satu per satu dengan dua panah setengah."
+    },
+    {
+     "text": "Panah kepala penuh yang berawal dari pasangan bebas suatu atom dan berakhir di atom lain menunjukkan pasangan itu menjadi ikatan baru.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.notasi_panah",
+     "why": "Pasangan bebas yang diarahkan ke atom lain berubah menjadi ikatan di antara kedua atom itu."
+    }
+   ],
+   "explanation": "Panah lengkung selalu melacak elektron: ekor di sumber, kepala di tujuan; kepala penuh untuk pasangan, kepala setengah untuk satu elektron."
+  },
+  {
+   "id": "kim.reaktivitas_organik.notasi_panah.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.notasi_panah"
+   ],
+   "stem": "Heterolisis ikatan H₃C–Cl menghasilkan H₃C⁺ dan Cl⁻. Panah lengkung yang menggambarkannya dengan benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "satu panah penuh dari atom Cl menuju ikatan C–Cl",
+     "misconception": "Mengira ekor panah berada di atom penerima dan kepala di ikatan."
+    },
+    {
+     "text": "satu panah penuh dari ikatan C–Cl menuju atom C",
+     "misconception": "Mengira pasangan elektron dibawa oleh atom yang kurang elektronegatif."
+    },
+    {
+     "text": "dua panah setengah dari ikatan C–Cl ke C dan Cl",
+     "misconception": "Menyamakan heterolisis dengan homolisis sehingga memakai kail."
+    },
+    {
+     "text": "panah penuh dari ikatan C–Cl ke atom Cl"
+    },
+    {
+     "text": "satu panah setengah dari atom C menuju atom Cl",
+     "misconception": "Mengira hanya satu elektron yang berpindah ketika ion terbentuk."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Karena Cl lebih elektronegatif, ia membawa kedua elektron ikatan. Satu panah penuh dimulai dari ikatan C–Cl (sumber pasangan) dan berakhir pada Cl, sehingga C tersisa sebagai kation dan Cl menjadi anion."
+  },
+  {
+   "id": "kim.reaktivitas_organik.notasi_panah.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.reaktivitas_organik.notasi_panah"
+   ],
+   "stem": "Setelah serangkaian panah lengkung pada suatu mekanisme, atom karbon (4 elektron valensi) dalam zat antara memiliki tiga ikatan dan {e} elektron nonikatan. Hitung muatan formal atom karbon tersebut.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "e": [
+      0,
+      2,
+      0
+     ]
+    },
+    "answer": "4 - e - 3",
+    "steps": [
+     {
+      "text": "Muatan formal = 4 − {e} − 3",
+      "expr": "4 - e - 3"
+     }
+    ],
+    "unit": "muatan formal",
+    "tolerance": 0.01
+   },
+   "explanation": "Muatan formal = elektron valensi − elektron nonikatan − jumlah ikatan. Dengan tiga ikatan: 0 elektron nonikatan memberi +1 (karbokation), 1 elektron memberi 0 (radikal), 2 elektron memberi −1 (karbanion)."
+  },
+  {
+   "id": "kim.reaktivitas_organik.elektrofil_nukleofil.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.elektrofil_nukleofil"
+   ],
+   "stem": "Perhatikan peran spesies dalam reaksi organik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Elektrofil menerima sepasang elektron dari spesies lain untuk membentuk ikatan baru.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.elektrofil_nukleofil",
+     "why": "Elektrofil miskin elektron; ia ditarik ke spesies kaya elektron dan menerima pasangan untuk ikatan baru, setara asam Lewis."
+    },
+    {
+     "text": "Suatu spesies hanya dapat menjadi elektrofil jika berupa kation.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.elektrofil_nukleofil",
+     "why": "Muatan positif bukan syarat; molekul netral dapat menjadi elektrofil bila atom pusatnya berorbital kosong atau bermuatan parsial positif.",
+     "true_version": "Elektrofil dapat berupa kation, atau molekul netral yang atom pusatnya berorbital kosong atau δ+.",
+     "misconception": "Elektrofil dikira identik dengan kation."
+    },
+    {
+     "text": "Nukleofil dapat berupa molekul netral selama memiliki pasangan bebas atau ikatan π yang dapat disumbangkan.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.elektrofil_nukleofil",
+     "why": "Yang menentukan sifat nukleofil adalah ketersediaan pasangan elektron, bukan muatan; anion dan molekul netral dapat menjadi nukleofil."
+    },
+    {
+     "text": "Nukleofil cenderung menyerang pusat yang bermuatan parsial positif, bukan pusat yang kaya elektron.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.elektrofil_nukleofil",
+     "why": "Pasangan elektron nukleofil tertarik ke atom miskin elektron (δ+), sedangkan pusat kaya elektron akan tolak-menolak."
+    }
+   ],
+   "explanation": "Elektrofil = penerima pasangan elektron (miskin elektron, tidak harus kation); nukleofil = penyumbang pasangan elektron (kaya elektron, anion atau netral)."
+  },
+  {
+   "id": "kim.reaktivitas_organik.elektrofil_nukleofil.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.elektrofil_nukleofil"
+   ],
+   "stem": "Dalam reaksi AlCl₃ + Cl⁻ → AlCl₄⁻, peran AlCl₃ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "elektrofil, karena Al memiliki orbital kosong"
+    },
+    {
+     "text": "nukleofil, karena Cl memiliki pasangan bebas",
+     "misconception": "Menganggap pasangan bebas pada atom mana pun dalam molekul otomatis menjadikannya penyumbang."
+    },
+    {
+     "text": "nukleofil, karena molekulnya netral",
+     "misconception": "Mengira molekul netral berarti kaya elektron dan menyumbang pasangan."
+    },
+    {
+     "text": "bukan elektrofil karena tidak bermuatan positif",
+     "misconception": "Mengira elektrofil harus berupa kation."
+    },
+    {
+     "text": "bukan elektrofil karena semua atomnya beroktet",
+     "misconception": "Mengira Al dalam AlCl₃ memenuhi aturan oktet."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Al dalam AlCl₃ hanya memiliki 6 elektron valensi di sekitarnya dan orbital kosong, sehingga menerima pasangan elektron dari Cl⁻ dan bertindak sebagai elektrofil (asam Lewis)."
+  },
+  {
+   "id": "kim.reaktivitas_organik.elektrofil_nukleofil.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.elektrofil_nukleofil"
+   ],
+   "stem": "Etena, CH₂=CH₂, dapat bertindak sebagai nukleofil terhadap spesies yang miskin elektron. Alasannya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ikatan π kaya elektron dan dapat disumbangkan"
+    },
+    {
+     "text": "ikatan C=C bersifat polar dengan C δ−",
+     "misconception": "Mengira ikatan rangkap antara dua atom C identik bersifat polar."
+    },
+    {
+     "text": "tiap atom C memiliki pasangan bebas",
+     "misconception": "Mengira ikatan rangkap setara dengan pasangan bebas pada atom C."
+    },
+    {
+     "text": "sifat tak jenuhnya menarik elektron dari pereaksi",
+     "misconception": "Mengira ikatan rangkap menarik elektron (peran elektrofil) padahal ia menyumbangkan elektron π."
+    },
+    {
+     "text": "molekulnya netral sehingga tidak bisa menyerang",
+     "misconception": "Mengira hanya anion yang dapat menjadi nukleofil."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Ikatan π pada C=C merupakan wilayah kaya elektron yang mudah dijangkau, sehingga dapat menyumbangkan sepasang elektronnya kepada elektrofil. Ikatan C=C antara dua C identik tidak polar, dan atom C-nya tidak memiliki pasangan bebas."
+  },
+  {
+   "id": "kim.reaktivitas_organik.contoh_elektrofil_nukleofil.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.contoh_elektrofil_nukleofil"
+   ],
+   "stem": "Perhatikan sifat spesies berikut dalam reaksi organik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "NO₂⁺ bersifat nukleofil karena atom oksigennya memiliki pasangan bebas.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.contoh_elektrofil_nukleofil",
+     "why": "Ion NO₂⁺ kekurangan elektron secara keseluruhan (bermuatan +) dan menyerang sebagai elektrofil.",
+     "true_version": "NO₂⁺ adalah elektrofil karena kekurangan elektron.",
+     "misconception": "Keberadaan pasangan bebas pada O dikira menentukan peran ion, mengabaikan muatan positif ion."
+    },
+    {
+     "text": "NH₃ bersifat nukleofil karena atom N memiliki pasangan bebas.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.contoh_elektrofil_nukleofil",
+     "why": "Pasangan bebas pada N dapat disumbangkan ke pusat yang miskin elektron, walaupun NH₃ netral."
+    },
+    {
+     "text": "H⁺ adalah nukleofil karena bermuatan positif, sesuai arti nukleofil sebagai pencinta inti positif.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.contoh_elektrofil_nukleofil",
+     "why": "H⁺ tidak punya elektron sama sekali; ia menerima pasangan elektron sehingga elektrofil.",
+     "true_version": "H⁺ adalah elektrofil karena menerima pasangan elektron.",
+     "misconception": "Nukleofil diartikan 'pencinta inti positif' sehingga kation dikira nukleofil."
+    },
+    {
+     "text": "Atom C pada gugus C=O bersifat nukleofil karena ikatan rangkap dua menambah kerapatan elektron pada C.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.contoh_elektrofil_nukleofil",
+     "why": "O lebih elektronegatif sehingga menarik elektron ikatan; C menjadi δ+ dan elektrofil.",
+     "true_version": "Atom C pada C=O bersifat elektrofil (δ+) karena O menarik elektron.",
+     "misconception": "Ikatan rangkap dikira otomatis membuat atom C kaya elektron."
+    }
+   ],
+   "explanation": "H⁺, NO₂⁺, karbokation, dan C karbonil adalah elektrofil; spesies dengan pasangan bebas seperti NH₃ adalah nukleofil."
+  },
+  {
+   "id": "kim.reaktivitas_organik.contoh_elektrofil_nukleofil.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.contoh_elektrofil_nukleofil"
+   ],
+   "stem": "Manakah spesies berikut yang bertindak sebagai elektrofil?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "anion sianida, CN⁻",
+     "misconception": "Mengira anion menerima elektron karena bermuatan."
+    },
+    {
+     "text": "molekul amonia, NH₃",
+     "misconception": "Mengira molekul netral tidak reaktif terhadap pasangan elektron sehingga elektrofil."
+    },
+    {
+     "text": "kation (CH₃)₂CH⁺"
+    },
+    {
+     "text": "molekul air, H₂O",
+     "misconception": "Mengira O yang elektronegatif menarik elektron sehingga elektrofil."
+    },
+    {
+     "text": "anion hidroksida, OH⁻",
+     "misconception": "Mengira ion yang dapat menerima proton adalah elektrofil."
+    }
+   ],
+   "answer": "C",
+   "explanation": "(CH₃)₂CH⁺ memiliki orbital p kosong pada C+ sehingga menerima pasangan elektron (elektrofil). CN⁻, NH₃, H₂O, dan OH⁻ memiliki pasangan bebas yang dapat disumbangkan, jadi semuanya nukleofil."
+  },
+  {
+   "id": "kim.reaktivitas_organik.contoh_elektrofil_nukleofil.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.contoh_elektrofil_nukleofil"
+   ],
+   "stem": "Etilmagnesium bromida, C₂H₅MgBr, menyerang atom C karbonil. Atom manakah dari pereaksi Grignard itu yang bertindak sebagai nukleofil?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "atom Br, karena paling elektronegatif",
+     "misconception": "Mengira atom paling elektronegatif otomatis paling kaya elektron untuk menyerang."
+    },
+    {
+     "text": "atom C yang terikat langsung pada Mg"
+    },
+    {
+     "text": "atom Mg, karena logam melepas elektron",
+     "misconception": "Mengira logam menyerang karena mudah melepas elektron."
+    },
+    {
+     "text": "atom C gugus metil di ujung gugus etil",
+     "misconception": "Mengira C ujung rantai paling kaya elektron."
+    },
+    {
+     "text": "atom H pada gugus etil",
+     "misconception": "Mengira H lebih reaktif karena paling kecil."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Mg kurang elektronegatif daripada C, sehingga C yang terikat pada Mg bermuatan parsial negatif seperti karbanion; atom C inilah yang menyumbangkan pasangan elektron kepada C karbonil yang δ+."
+  },
+  {
+   "id": "kim.reaktivitas_organik.nukleofilisitas_tren.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.nukleofilisitas_tren"
+   ],
+   "stem": "Perhatikan tren nukleofilisitas dan pengaruh pelarut berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Etanol tergolong pelarut aprotik karena tidak mengandung ion H⁺ bebas.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.nukleofilisitas_tren",
+     "why": "Etanol protik karena memiliki ikatan O–H yang dapat membentuk ikatan hidrogen; ada tidaknya H⁺ bebas bukan kriterianya.",
+     "true_version": "Etanol tergolong pelarut protik karena memiliki ikatan O–H.",
+     "misconception": "Protik dikira berarti mengandung H⁺ bebas."
+    },
+    {
+     "text": "Ion Cl⁻ lebih nukleofil dalam aseton daripada dalam metanol karena aseton tidak menyelubungi anion dengan ikatan hidrogen.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.nukleofilisitas_tren",
+     "why": "Aseton aprotik polar sehingga Cl⁻ relatif 'telanjang' dan lebih reaktif; metanol protik menyelubunginya."
+    },
+    {
+     "text": "Dalam air, F⁻ adalah ion halida yang paling nukleofil karena paling basa.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.nukleofilisitas_tren",
+     "why": "Dalam pelarut protik F⁻ paling kuat terselubung ikatan hidrogen sehingga paling lemah; urutannya I⁻ > Br⁻ > Cl⁻ > F⁻.",
+     "true_version": "Dalam air, I⁻ adalah halida yang paling nukleofil dan F⁻ yang paling lemah.",
+     "misconception": "Nukleofilisitas dikira selalu searah dengan kebasaan di semua pelarut."
+    },
+    {
+     "text": "OH⁻ lebih nukleofil daripada CH₃COO⁻ karena OH⁻ lebih basa dan atom penyerangnya sama (O).",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.nukleofilisitas_tren",
+     "why": "Untuk atom penyerang yang sama, nukleofilisitas naik dengan kebasaan; asam konjugat OH⁻ (air) jauh lebih lemah daripada asam asetat."
+    }
+   ],
+   "explanation": "Anion lebih nukleofil daripada netral dan makin basa makin nukleofil (atom sama); pelarut protik melemahkan anion kecil lewat ikatan hidrogen, pelarut aprotik polar tidak."
+  },
+  {
+   "id": "kim.reaktivitas_organik.nukleofilisitas_tren.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.nukleofilisitas_tren"
+   ],
+   "stem": "Dalam dimetilformamida (DMF), pelarut aprotik polar, urutan nukleofilisitas ion halida dari terkuat ke terlemah adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "F⁻ > Cl⁻ > Br⁻ > I⁻"
+    },
+    {
+     "text": "I⁻ > Br⁻ > Cl⁻ > F⁻",
+     "misconception": "Menerapkan urutan pelarut protik pada pelarut aprotik."
+    },
+    {
+     "text": "Cl⁻ > Br⁻ > I⁻ > F⁻",
+     "misconception": "Mengira F⁻ terlemah karena paling elektronegatif sehingga menahan elektronnya."
+    },
+    {
+     "text": "Br⁻ > Cl⁻ > F⁻ > I⁻",
+     "misconception": "Mengira urutan nukleofilisitas dimulai dari ion halida berukuran tengah."
+    },
+    {
+     "text": "F⁻ = Cl⁻ = Br⁻ = I⁻",
+     "misconception": "Mengira semua halida sama karena bermuatan −1."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Dalam pelarut aprotik polar anion tidak diselubungi ikatan hidrogen, sehingga nukleofilisitas mengikuti kebasaan: F⁻ > Cl⁻ > Br⁻ > I⁻, kebalikan urutan dalam pelarut protik."
+  },
+  {
+   "id": "kim.reaktivitas_organik.nukleofilisitas_tren.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.nukleofilisitas_tren"
+   ],
+   "stem": "Dalam pelarut yang sama, OH⁻ lebih nukleofil daripada H₂O. Alasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "OH⁻ lebih kecil sehingga muat di ruang sempit",
+     "misconception": "Mengira ukuran yang kecil, bukan kerapatan elektron, menentukan nukleofilisitas."
+    },
+    {
+     "text": "O pada OH⁻ lebih elektronegatif daripada O di H₂O",
+     "misconception": "Mengira keelektronegatifan atom O berubah dan membuatnya lebih kuat menyumbang."
+    },
+    {
+     "text": "OH⁻ tersolvasi lebih kuat daripada H₂O",
+     "misconception": "Mengira penyelubungan pelarut meningkatkan reaktivitas."
+    },
+    {
+     "text": "muatan − memperkaya pasangan bebas O"
+    },
+    {
+     "text": "OH⁻ tidak punya pasangan bebas yang terhalang",
+     "misconception": "Mengira OH⁻ kehilangan pasangan bebas yang mengganggu serangan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada atom penyerang yang sama (O), anion lebih nukleofil daripada netralnya karena muatan negatif membuat pasangan bebas O lebih kaya dan lebih siap disumbangkan. Penyelubungan pelarut justru menurunkan nukleofilisitas."
+  },
+  {
+   "id": "kim.reaktivitas_organik.efek_induktif.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.efek_induktif"
+   ],
+   "stem": "Perhatikan efek induktif gugus berikut pada rantai karbon.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Efek induktif sebuah gugus pada rantai karbon melemah makin jauh dari gugus tersebut.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.efek_induktif",
+     "why": "Polarisasi merambat lewat ikatan σ dan berkurang di tiap ikatan berikutnya, sehingga atom yang jauh hampir tidak terpengaruh."
+    },
+    {
+     "text": "Gugus −OH mendorong elektron ke karbon tetangga lewat efek induktif karena mengandung pasangan bebas.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.efek_induktif",
+     "why": "O lebih elektronegatif daripada C sehingga −OH menarik elektron lewat ikatan σ (−I); pasangan bebas tidak mengubah arah efek induktif.",
+     "true_version": "Gugus −OH bersifat penarik elektron lewat efek induktif (−I).",
+     "misconception": "Pasangan bebas pada O dikira membuat −OH pendorong elektron lewat efek induktif."
+    },
+    {
+     "text": "Gugus −CH₃ bersifat penarik elektron (−I) sehingga atom C tetangganya menjadi δ+.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.efek_induktif",
+     "why": "Gugus alkil mendorong elektron ke atom C tetangga (+I), sehingga C itu tidak menjadi δ+.",
+     "true_version": "Gugus −CH₃ bersifat pendorong elektron (+I).",
+     "misconception": "Karena −CH₃ mengandung C, ia dikira lebih elektronegatif daripada atom C yang diikatnya."
+    },
+    {
+     "text": "Gugus −NO₂ bersifat penarik elektron (−I) terhadap atom karbon yang terikat padanya.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.efek_induktif",
+     "why": "Atom N dan O pada −NO₂ lebih elektronegatif daripada C sehingga menarik elektron ikatan σ."
+    }
+   ],
+   "explanation": "Efek induktif mengikuti keelektronegatifan melalui ikatan σ: gugus elektronegatif menarik (−I), gugus alkil mendorong (+I), dan pengaruhnya melemah dengan jarak."
+  },
+  {
+   "id": "kim.reaktivitas_organik.efek_induktif.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.efek_induktif"
+   ],
+   "stem": "Di antara gugus berikut, yang memiliki efek penarik elektron (−I) paling kuat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "gugus iodo, −I",
+     "misconception": "Mengira atom terbesar menarik elektron paling kuat."
+    },
+    {
+     "text": "gugus bromo, −Br",
+     "misconception": "Mengira atom yang lebih besar menarik elektron lebih kuat."
+    },
+    {
+     "text": "gugus kloro, −Cl",
+     "misconception": "Mengira Cl lebih elektronegatif daripada F karena periodenya lebih besar."
+    },
+    {
+     "text": "gugus fluoro, −F"
+    },
+    {
+     "text": "gugus metil, −CH₃",
+     "misconception": "Mengira gugus yang terikat pada C selalu menarik elektron dari C."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kekuatan −I mengikuti keelektronegatifan: F paling elektronegatif sehingga −F > −Cl > −Br > −I. −CH₃ justru pendorong elektron (+I)."
+  },
+  {
+   "id": "kim.reaktivitas_organik.efek_induktif.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.efek_induktif"
+   ],
+   "stem": "Pada Br–C1H₂–C2H₂–C3H₂–C4H₃, urutan muatan parsial positif atom C akibat efek induktif Br dari terbesar ke terkecil adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C1 > C2 > C3 > C4"
+    },
+    {
+     "text": "C4 > C3 > C2 > C1",
+     "misconception": "Mengira efek induktif menguat makin jauh dari gugus."
+    },
+    {
+     "text": "C2 > C1 > C3 > C4",
+     "misconception": "Mengira atom yang terikat langsung pada Br tidak terpengaruh karena elektronnya 'sudah ditarik'."
+    },
+    {
+     "text": "C1 = C2 = C3 = C4",
+     "misconception": "Mengira efek induktif merata di seluruh rantai seperti delokalisasi."
+    },
+    {
+     "text": "C1 > C3 > C2 > C4",
+     "misconception": "Mengira pengaruh bergantian kuat-lemah seperti pola selang-seling."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Efek induktif Br merambat lewat ikatan σ dan melemah cepat: C1 paling δ+, lalu C2, C3, dan C4 hampir tidak terpengaruh."
+  },
+  {
+   "id": "kim.reaktivitas_organik.efek_resonansi_organik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.efek_resonansi_organik"
+   ],
+   "stem": "Gugus manakah yang menyumbangkan elektron ke cincin benzena melalui efek resonansi (+M)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−CN",
+     "misconception": "Ikatan rangkap tiga C≡N dianggap sumber elektron π bagi cincin, padahal N yang elektronegatif menarik elektron π cincin (−M)."
+    },
+    {
+     "text": "−CHO",
+     "misconception": "Atom O pada karbonil dianggap memberi pasangan bebasnya ke cincin, padahal ikatan rangkap C=O justru menarik elektron π cincin (−M)."
+    },
+    {
+     "text": "−NH₂"
+    },
+    {
+     "text": "−NO₂",
+     "misconception": "Atom N dan O yang kaya elektron dianggap pemberi elektron, padahal gugus nitro punya ikatan rangkap ke atom elektronegatif sehingga menarik elektron (−M)."
+    },
+    {
+     "text": "−COOH",
+     "misconception": "Atom O pada gugus −OH asam dianggap memberi elektron ke cincin, padahal karbonil C=O pada gugus itu menarik elektron π cincin (−M)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "−NH₂ punya pasangan bebas pada N yang berkonjugasi dengan cincin, jadi memberi elektron (+M). −CN, −CHO, −NO₂, dan −COOH memiliki ikatan rangkap ke atom elektronegatif sehingga menarik elektron π cincin (−M)."
+  },
+  {
+   "id": "kim.reaktivitas_organik.efek_resonansi_organik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.efek_resonansi_organik"
+   ],
+   "stem": "Pada anilina (C₆H₅NH₂), efek +M gugus −NH₂ menaikkan rapat elektron cincin terutama pada posisi ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "karbon yang mengikat N saja",
+     "misconception": "Pasangan bebas N dianggap hanya memengaruhi karbon tempat ia menempel, padahal elektronnya terdelokalisasi ke karbon-karbon lain cincin."
+    },
+    {
+     "text": "meta saja",
+     "misconception": "Muatan negatif hasil resonansi dianggap berada di meta, padahal struktur resonansinya menempatkan muatan di orto dan para."
+    },
+    {
+     "text": "orto dan meta",
+     "misconception": "Posisi meta dianggap ikut menerima muatan, padahal para yang menerima dan meta tidak."
+    },
+    {
+     "text": "meta dan para",
+     "misconception": "Posisi orto dilewatkan dan meta ikut dihitung, padahal muatan resonansi muncul di orto dan para."
+    },
+    {
+     "text": "orto dan para"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pasangan bebas N berkonjugasi dengan cincin; dalam struktur resonansi muatan negatif muncul pada karbon orto dan para terhadap −NH₂, bukan pada meta."
+  },
+  {
+   "id": "kim.reaktivitas_organik.efek_resonansi_organik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.efek_resonansi_organik"
+   ],
+   "stem": "Urutkan rapat elektron cincin dari yang tertinggi ke terendah: benzena, fenol (−OH), nitrobenzena (−NO₂).",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "benzena > fenol > nitrobenzena",
+     "misconception": "−OH dianggap menarik elektron karena O elektronegatif, padahal efek +M-nya mengalahkan dan menaikkan rapat elektron cincin."
+    },
+    {
+     "text": "fenol > benzena > nitrobenzena"
+    },
+    {
+     "text": "fenol > nitrobenzena > benzena",
+     "misconception": "Setiap substituen dianggap menaikkan rapat elektron, padahal −NO₂ bersifat −M dan menurunkannya."
+    },
+    {
+     "text": "nitrobenzena > benzena > fenol",
+     "misconception": "Sifat pendorong dan penarik tertukar: −NO₂ dianggap +M dan −OH dianggap −M."
+    },
+    {
+     "text": "benzena > nitrobenzena > fenol",
+     "misconception": "Setiap substituen dianggap menurunkan rapat elektron, padahal −OH bersifat +M dan menaikkannya."
+    }
+   ],
+   "answer": "B",
+   "explanation": "−OH (+M) memasok elektron sehingga cincin fenol paling kaya elektron; −NO₂ (−M) menarik elektron π sehingga nitrobenzena paling miskin; benzena di antaranya."
+  },
+  {
+   "id": "kim.reaktivitas_organik.stabilitas_karbokation.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.stabilitas_karbokation"
+   ],
+   "stem": "Karbokation manakah yang paling stabil?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "(CH₃)₂C⁺CH₂CH₃"
+    },
+    {
+     "text": "CH₃CH₂CH⁺CH₂CH₃",
+     "misconception": "Hanya letak C⁺ di tengah rantai yang dilihat, padahal karbon ini sekunder (dua alkil), kalah stabil dari tersier."
+    },
+    {
+     "text": "CH₃CH₂CH₂CH₂⁺",
+     "misconception": "Rantai terpanjang dianggap paling menstabilkan, padahal C⁺ hanya terikat satu karbon alkil (primer)."
+    },
+    {
+     "text": "(CH₃)₂CHCH₂⁺",
+     "misconception": "Adanya percabangan di mana pun dianggap menstabilkan, padahal cabang berada pada karbon tetangga dan C⁺ tetap primer."
+    },
+    {
+     "text": "CH₃CH₂CH₂CH⁺CH₂CH₃",
+     "misconception": "Rantai yang lebih panjang dianggap lebih stabil, padahal C⁺ ini sekunder (dua alkil), bukan tersier."
+    }
+   ],
+   "answer": "A",
+   "explanation": "(CH₃)₂C⁺CH₂CH₃ adalah karbokation tersier (tiga gugus alkil pada C⁺), jadi paling stabil. Pilihan lain sekunder atau primer."
+  },
+  {
+   "id": "kim.reaktivitas_organik.stabilitas_karbokation.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.stabilitas_karbokation"
+   ],
+   "stem": "Faktor apa yang membuat karbokation sekunder lebih stabil daripada karbokation primer?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Gugus alkil menarik elektron dan menetralkan sebagian muatan positif karbon",
+     "misconception": "Gugus alkil dianggap penarik elektron, padahal alkil mendorong elektron (+I)."
+    },
+    {
+     "text": "Karbon sekunder mengikat lebih banyak atom H yang menyumbang pasangan elektron",
+     "misconception": "Jumlah H pada C⁺ dianggap menstabilkan, padahal karbon sekunder justru punya lebih sedikit H pada C⁺."
+    },
+    {
+     "text": "Karbon sekunder berhibridisasi sp³ sehingga muatan positifnya lebih kecil",
+     "misconception": "Karbokation dianggap sp³, padahal C⁺ berhibridisasi sp² dan planar."
+    },
+    {
+     "text": "Ikatan C–H tetangga lebih banyak berhiperkonjugasi, alkil mendorong elektron"
+    },
+    {
+     "text": "Rantai karbon yang lebih panjang menghalangi nukleofil mendekati muatan positif",
+     "misconception": "Halangan sterik terhadap serangan dicampuradukkan dengan kestabilan ion itu sendiri."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kation sekunder punya dua gugus alkil pendorong elektron (+I) dan lebih banyak ikatan C–H tetangga untuk hiperkonjugasi daripada kation primer. Keduanya menyebarkan muatan positif."
+  },
+  {
+   "id": "kim.reaktivitas_organik.stabilitas_karbokation.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.stabilitas_karbokation"
+   ],
+   "stem": "Hiperkonjugasi dihitung dari ikatan C–H pada karbon yang langsung terikat pada C⁺. Berapa jumlah ikatan C–H itu pada kation sek-butil, CH₃CH⁺CH₂CH₃?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 ikatan",
+     "misconception": "Hanya karbon CH₂ yang dihitung dan gugus CH₃ yang langsung terikat pada C⁺ dilupakan."
+    },
+    {
+     "text": "3 ikatan",
+     "misconception": "Hanya CH₃ yang dihitung, padahal CH₂ di sisi lain C⁺ juga langsung terikat dan membawa 2 ikatan C–H."
+    },
+    {
+     "text": "5 ikatan"
+    },
+    {
+     "text": "6 ikatan",
+     "misconception": "Kation dianggap punya dua gugus CH₃ tetangga seperti kation isopropil, padahal satu sisi berupa CH₂."
+    },
+    {
+     "text": "8 ikatan",
+     "misconception": "Gugus CH₃ ujung yang tidak langsung terikat pada C⁺ ikut dihitung (3 + 2 + 3)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Karbon yang langsung terikat pada C⁺ ialah CH₃ (3 ikatan C–H) dan CH₂ (2 ikatan C–H), total 5. CH₃ di ujung etil tidak terikat langsung pada C⁺ sehingga tidak dihitung."
+  },
+  {
+   "id": "kim.reaktivitas_organik.karbokation_resonansi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.karbokation_resonansi"
+   ],
+   "stem": "Di antara karbokation primer dan metil berikut, manakah yang paling stabil?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃CH₂CH₂CH₂⁺",
+     "misconception": "Rantai karbon yang lebih panjang dianggap makin menstabilkan, padahal hanya satu alkil yang terikat pada C⁺ dan tidak ada resonansi."
+    },
+    {
+     "text": "CH₃CH₂CH₂⁺",
+     "misconception": "Gugus propil dianggap cukup menstabilkan, padahal C⁺ primer ini tidak mendapat resonansi."
+    },
+    {
+     "text": "CH₃CH₂⁺",
+     "misconception": "Gugus etil dianggap cukup menstabilkan, padahal C⁺ primer ini tidak mendapat resonansi."
+    },
+    {
+     "text": "CH₃⁺",
+     "misconception": "Ion paling sederhana dianggap paling stabil, padahal kation metil tidak punya alkil maupun resonansi."
+    },
+    {
+     "text": "C₆H₅CH₂⁺"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kation benzil, C₆H₅CH₂⁺, berdampingan dengan cincin benzena sehingga muatannya terdelokalisasi ke cincin lewat resonansi. Kation primer lainnya tidak mendapat penstabil semacam itu."
+  },
+  {
+   "id": "kim.reaktivitas_organik.karbokation_resonansi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.karbokation_resonansi"
+   ],
+   "stem": "Muatan positif kation benzil, C₆H₅CH₂⁺, terdelokalisasi ke karbon-karbon cincin. Berapa karbon cincin yang ikut menanggung muatan positif parsial?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1",
+     "misconception": "Muatan dianggap hanya pada karbon cincin yang terikat ke CH₂, padahal resonansi menyebarkannya ke posisi orto dan para."
+    },
+    {
+     "text": "2",
+     "misconception": "Hanya dua karbon orto yang dihitung dan karbon para dilupakan."
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4",
+     "misconception": "Posisi orto dan meta dianggap menerima muatan, padahal muatan resonansi muncul di orto dan para."
+    },
+    {
+     "text": "6",
+     "misconception": "Muatan dianggap tersebar rata ke seluruh karbon cincin, padahal hanya orto dan para yang menerimanya."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Struktur resonansi kation benzil menempatkan muatan positif pada dua karbon orto dan satu karbon para, jadi 3 karbon cincin. Karbon meta tidak menerima muatan."
+  },
+  {
+   "id": "kim.reaktivitas_organik.karbokation_resonansi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.karbokation_resonansi"
+   ],
+   "stem": "Karbokation manakah yang TIDAK distabilkan oleh resonansi dengan C=C atau cincin?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃CH=CHCH₂⁺",
+     "misconception": "Gugus CH₃ pada ujung C=C dianggap mengganggu delokalisasi, padahal C⁺ tetap berdampingan dengan C=C (alilik)."
+    },
+    {
+     "text": "C₆H₅CH⁺CH₃",
+     "misconception": "Karbon sekunder dianggap hanya dapat distabilkan alkil, padahal C⁺ ini menempel pada cincin sehingga benzilik."
+    },
+    {
+     "text": "CH₂=C(CH₃)CH₂⁺",
+     "misconception": "Cabang metil dianggap memutus konjugasi, padahal C⁺ tetap berdampingan dengan C=C (alilik)."
+    },
+    {
+     "text": "CH₂=CHCH₂CH₂⁺"
+    },
+    {
+     "text": "CH₂=CHCH⁺CH₃",
+     "misconception": "Karbon sekunder dianggap tidak butuh resonansi, padahal C⁺ ini berdampingan dengan C=C (alilik)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada CH₂=CHCH₂CH₂⁺ ada satu CH₂ di antara C=C dan C⁺, sehingga elektron π tidak dapat mengisi orbital p kosong. Pada pilihan lain C⁺ langsung berdampingan dengan C=C atau cincin."
+  },
+  {
+   "id": "kim.reaktivitas_organik.penataan_ulang_karbokation.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.penataan_ulang_karbokation"
+   ],
+   "stem": "Kation 3,3-dimetilbutan-2-il, (CH₃)₃C–CH⁺–CH₃, dapat menata ulang. Hasil yang paling mungkin adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "geseran hidrida dari CH₃ ujung, membentuk kation primer",
+     "misconception": "Penataan ulang dianggap terjadi ke karbon apa pun, padahal pergeseran hanya terjadi bila hasilnya lebih stabil."
+    },
+    {
+     "text": "geseran metil dari karbon kuarterner, membentuk kation tersier"
+    },
+    {
+     "text": "geseran hidrida dari karbon kuarterner, membentuk kation tersier",
+     "misconception": "Karbon kuarterner dianggap masih membawa H, padahal ia terikat pada empat karbon."
+    },
+    {
+     "text": "tidak ada penataan ulang karena kation sekunder sudah cukup stabil",
+     "misconception": "Kation sekunder dianggap tidak pernah menata ulang, padahal pergeseran tetap terjadi bila dapat menghasilkan kation tersier."
+    },
+    {
+     "text": "geseran hidrida dari C⁺ ke karbon kuarterner, membentuk kation tersier",
+     "misconception": "Arah pergeseran dibalik: yang berpindah adalah gugus tetangga ke C⁺, bukan H dari C⁺ ke tetangga."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Karbon kuarterner tidak punya H, tetapi dapat menggeser satu gugus CH₃ ke C⁺ sekunder; muatan pindah ke karbon kuarterner yang menjadi tersier, yaitu kation 2,3-dimetilbutan-2-il."
+  },
+  {
+   "id": "kim.reaktivitas_organik.penataan_ulang_karbokation.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.penataan_ulang_karbokation"
+   ],
+   "stem": "Pada pergeseran 1,2-hidrida, apa yang berpindah ke karbon bermuatan positif?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Atom H bersama kedua elektron ikatannya"
+    },
+    {
+     "text": "Proton H⁺ tanpa elektron ikatannya",
+     "misconception": "H dianggap berpindah sebagai proton tanpa elektron, padahal pasangan elektron ikatan ikut pindah."
+    },
+    {
+     "text": "Atom H dengan satu elektron saja (radikal)",
+     "misconception": "Pergeseran ini dicampuradukkan dengan proses radikal, padahal kedua elektron ikatan ikut berpindah."
+    },
+    {
+     "text": "Hanya pasangan elektron ikatan C–H, tanpa atom H",
+     "misconception": "Elektron dianggap bergeser tanpa atom H, padahal atom H ikut berpindah bersama pasangan elektronnya."
+    },
+    {
+     "text": "Dua atom H sekaligus dari karbon yang sama",
+     "misconception": "Satu tahap pergeseran dianggap memindahkan dua H, padahal hanya satu H dengan pasangan elektronnya."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pergeseran 1,2-hidrida memindahkan satu atom H bersama pasangan elektron ikatannya, sehingga muatan positif pindah ke karbon yang ditinggalkan."
+  },
+  {
+   "id": "kim.reaktivitas_organik.penataan_ulang_karbokation.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.penataan_ulang_karbokation"
+   ],
+   "stem": "Karbokation manakah yang dapat menjadi kation tersier melalui satu pergeseran 1,2-hidrida?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃⁺",
+     "misconception": "Kation metil dianggap dapat menata ulang, padahal ia tidak punya karbon tetangga sebagai asal H."
+    },
+    {
+     "text": "CH₃CH₂CH₂⁺",
+     "misconception": "Pergeseran H dianggap selalu menghasilkan kation tersier, padahal kation ini hanya dapat menjadi sekunder (isopropil)."
+    },
+    {
+     "text": "(CH₃)₃C⁺",
+     "misconception": "Kation yang sudah tersier dianggap dapat naik derajat lagi, padahal tidak ada kation yang lebih stabil untuk dituju."
+    },
+    {
+     "text": "CH₃CH⁺CH₂CH₂CH₃",
+     "misconception": "Pergeseran H dianggap menaikkan derajat kation, padahal hasilnya hanya sekunder lain atau primer."
+    },
+    {
+     "text": "(CH₃)₂CHCH₂⁺"
+    }
+   ],
+   "answer": "E",
+   "explanation": "H dari CH tengah pada (CH₃)₂CHCH₂⁺ berpindah ke C⁺ primer dan menghasilkan (CH₃)₃C⁺, yaitu kation tersier. Pilihan lain tidak punya geseran H yang menuju karbon tersier."
+  },
+  {
+   "id": "kim.reaktivitas_organik.stabilitas_radikal.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.stabilitas_radikal"
+   ],
+   "stem": "Manakah urutan kestabilan radikal yang benar, dari yang paling stabil ke paling tidak stabil?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "metil > etil > sek-butil > tert-butil",
+     "misconception": "Urutan stabilitas karbanion dipakai, padahal untuk radikal makin banyak alkil makin stabil."
+    },
+    {
+     "text": "sek-butil > tert-butil > etil > metil",
+     "misconception": "Derajat sekunder dan tersier tertukar, padahal tersier lebih stabil daripada sekunder."
+    },
+    {
+     "text": "tert-butil > sek-butil > etil > metil"
+    },
+    {
+     "text": "tert-butil > sek-butil > metil > etil",
+     "misconception": "Radikal metil dianggap lebih stabil daripada primer karena paling sederhana, padahal radikal primer punya satu alkil pendorong."
+    },
+    {
+     "text": "tert-butil > sek-butil > etil = metil",
+     "misconception": "Radikal etil dan metil dianggap sama karena sama-sama kurang substituen, padahal satu alkil pada radikal etil sudah menstabilkan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Radikal tersier punya tiga alkil, sekunder dua, primer (etil) satu, dan metil tidak ada; makin banyak alkil makin stabil."
+  },
+  {
+   "id": "kim.reaktivitas_organik.stabilitas_radikal.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.stabilitas_radikal"
+   ],
+   "stem": "Radikal karbon manakah yang paling stabil?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃CH₂• (etil)",
+     "misconception": "Radikal primer dianggap cukup stabil, padahal tanpa resonansi ia kalah dari radikal yang terdelokalisasi."
+    },
+    {
+     "text": "C₆H₅CH₂• (benzil)"
+    },
+    {
+     "text": "(CH₃)₂CH• (isopropil)",
+     "misconception": "Radikal sekunder dianggap cukup stabil, padahal resonansi memberi penstabil lebih besar daripada dua alkil."
+    },
+    {
+     "text": "(CH₃)₃C• (tert-butil)",
+     "misconception": "Tersier dianggap pasti paling stabil, padahal radikal benzilik terdelokalisasi lewat resonansi dan lebih stabil."
+    },
+    {
+     "text": "CH₃• (metil)",
+     "misconception": "Radikal paling sederhana dianggap paling stabil, padahal metil paling tidak stabil."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Radikal benzil terdelokalisasi ke cincin benzena lewat resonansi, sehingga lebih stabil daripada radikal tersier biasa. Radikal alkil lain hanya distabilkan alkil."
+  },
+  {
+   "id": "kim.reaktivitas_organik.stabilitas_radikal.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.stabilitas_radikal"
+   ],
+   "stem": "Pada 2-metilbutana, CH₃–CH(CH₃)–CH₂–CH₃ (C-1 sampai C-4 dari kiri ke kanan; CH₃ cabang melekat pada C-2), lepasnya H dari karbon mana menghasilkan radikal paling stabil?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C-1",
+     "misconception": "H pada ujung rantai dianggap paling mudah lepas, padahal radikal yang terbentuk primer."
+    },
+    {
+     "text": "C-2"
+    },
+    {
+     "text": "C-3",
+     "misconception": "H pada karbon sekunder dianggap paling mudah lepas, padahal ada karbon yang menghasilkan radikal tersier."
+    },
+    {
+     "text": "C-4",
+     "misconception": "H pada ujung rantai di sisi lain dianggap paling mudah lepas, padahal radikal yang terbentuk primer."
+    },
+    {
+     "text": "semua posisi sama",
+     "misconception": "Semua ikatan C–H dianggap sama kuat, padahal kekuatan ikatan bergantung pada kestabilan radikal yang terbentuk."
+    }
+   ],
+   "answer": "B",
+   "explanation": "H pada C-2 (karbon yang mengikat tiga karbon lain) dilepas menjadi radikal tersier, paling stabil. H pada C-3 menghasilkan radikal sekunder, dan C-1 serta C-4 menghasilkan radikal primer."
+  },
+  {
+   "id": "kim.reaktivitas_organik.karbanion.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.karbanion"
+   ],
+   "stem": "Manakah urutan kestabilan karbanion alkil yang benar, dari yang paling stabil ke paling tidak stabil?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "(CH₃)₃C⁻ > (CH₃)₂CH⁻ > CH₃CH₂⁻ > CH₃⁻",
+     "misconception": "Urutan karbokation dipakai, padahal alkil yang mendorong elektron mendestabilkan karbanion."
+    },
+    {
+     "text": "CH₃CH₂⁻ > CH₃⁻ > (CH₃)₂CH⁻ > (CH₃)₃C⁻",
+     "misconception": "Satu alkil dianggap menstabilkan karbanion, padahal setiap alkil menambah rapat elektron dan mendestabilkan."
+    },
+    {
+     "text": "CH₃⁻ > CH₃CH₂⁻ > (CH₃)₂CH⁻ > (CH₃)₃C⁻"
+    },
+    {
+     "text": "CH₃⁻ > CH₃CH₂⁻ > (CH₃)₃C⁻ > (CH₃)₂CH⁻",
+     "misconception": "Derajat sekunder dan tersier tertukar, padahal tersier paling terdestabilkan oleh tiga alkil."
+    },
+    {
+     "text": "CH₃⁻ = CH₃CH₂⁻ > (CH₃)₂CH⁻ > (CH₃)₃C⁻",
+     "misconception": "Metil dan primer dianggap sama stabil, padahal satu alkil pada karbanion primer sudah mendestabilkan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Alkil mendorong elektron (+I) ke karbon yang sudah bermuatan negatif, sehingga makin banyak alkil makin tidak stabil: metil > primer > sekunder > tersier."
+  },
+  {
+   "id": "kim.reaktivitas_organik.karbanion.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.karbanion"
+   ],
+   "stem": "Anion propunida, CH₃C≡C⁻ (dari propuna), jauh lebih stabil daripada anion propil, CH₃CH₂CH₂⁻. Penyebab utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pasangan bebasnya menempati orbital sp dengan karakter s 50%"
+    },
+    {
+     "text": "pasangan bebasnya terdelokalisasi ke ikatan rangkap tiga lewat resonansi",
+     "misconception": "Pasangan bebas dianggap berkonjugasi dengan ikatan rangkap tiga, padahal stabilitasnya berasal dari karakter s orbital sp, bukan resonansi."
+    },
+    {
+     "text": "ikatan rangkap tiga mendorong elektron (+I) ke karbon bermuatan",
+     "misconception": "Ikatan rangkap tiga dianggap pendorong elektron, padahal karbon sp lebih elektronegatif dan menahan elektron lebih dekat ke inti."
+    },
+    {
+     "text": "karbon sp punya karakter p lebih besar sehingga elektron lebih dekat inti",
+     "misconception": "Karakter s dan p tertukar, padahal karakter s yang tinggi menarik elektron lebih dekat ke inti."
+    },
+    {
+     "text": "gugus CH₃ menstabilkan muatan negatif lewat efek pendorong elektron",
+     "misconception": "Pendorong elektron dianggap menstabilkan muatan negatif, padahal efek +I justru mendestabilkan karbanion."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada karbon sp, pasangan bebas ada di orbital dengan karakter s 50% yang dekat inti dan lebih stabil; pada karbon sp³ (propil) karakter s hanya 25%."
+  },
+  {
+   "id": "kim.reaktivitas_organik.karbanion.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.karbanion"
+   ],
+   "stem": "Aseton, CH₃COCH₃, dikenai basa kuat dan kehilangan satu H pada karbon α sehingga membentuk ion enolat. Muatan negatif ion enolat terbagi (resonansi) antara ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hanya karbon α",
+     "misconception": "Ion dianggap karbanion biasa tanpa resonansi, padahal C=O di sebelahnya menerima delokalisasi muatan."
+    },
+    {
+     "text": "karbon α dan karbon karbonil",
+     "misconception": "Karbon karbonil dianggap menanggung muatan, padahal muatan pindah ke oksigen yang elektronegatif."
+    },
+    {
+     "text": "karbon α dan oksigen"
+    },
+    {
+     "text": "karbon α dan karbon metil lain",
+     "misconception": "Karbon metil di sisi lain dianggap ikut menerima muatan, padahal ia tidak berkonjugasi dengan C=O."
+    },
+    {
+     "text": "hanya oksigen",
+     "misconception": "Muatan dianggap pindah seluruhnya ke O, padahal enolat adalah hibrida resonansi dan karbon α tetap ikut menanggung muatan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dalam enolat, pasangan bebas karbon α berkonjugasi dengan C=O: struktur resonansinya menempatkan muatan negatif pada karbon α atau pada oksigen. Karena itu enolat jauh lebih stabil daripada karbanion alkil."
+  },
+  {
+   "id": "kim.reaktivitas_organik.keasaman_organik.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.keasaman_organik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang keasaman senyawa organik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Propuna bereaksi hampir sempurna dengan larutan NaOH membentuk natrium propunida.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.keasaman_organik",
+     "why": "Asam konjugat OH⁻ adalah air (pKa 15,7), jauh lebih asam daripada propuna (pKa ≈ 25), sehingga kesetimbangan berada di sisi propuna dan OH⁻.",
+     "true_version": "Propuna (pKa ≈ 25) lebih lemah daripada air (15,7), sehingga hampir tidak bereaksi dengan NaOH(aq).",
+     "misconception": "Menganggap alkuna terminal cukup asam untuk dinetralkan oleh basa kuat NaOH hanya karena lebih asam daripada alkana."
+    },
+    {
+     "text": "Propuna (CH₃C≡CH) lebih asam daripada propana (CH₃CH₂CH₃).",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.keasaman_organik",
+     "why": "Anion propunida menempatkan pasangan elektron pada orbital sp (karakter s 50%) yang lebih dekat ke inti, sehingga lebih stabil daripada karbanion sp³ dari propana (pKa ≈ 25 berbanding ≈ 50)."
+    },
+    {
+     "text": "Etanol lebih asam daripada fenol.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.keasaman_organik",
+     "why": "Anion fenoksida distabilkan resonansi dengan cincin benzena, sedangkan anion etoksida tidak distabilkan apa pun.",
+     "true_version": "Fenol (pKa ≈ 10) lebih asam daripada etanol (pKa ≈ 16).",
+     "misconception": "Menganggap semua senyawa dengan gugus –OH sama asamnya, tanpa memperhitungkan kestabilan anion hasil resonansi."
+    },
+    {
+     "text": "Air (pKa 15,7) sedikit lebih asam daripada etanol (pKa ≈ 16).",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.keasaman_organik",
+     "why": "Nilai pKa air lebih kecil daripada alkohol, jadi air melepas H⁺ sedikit lebih mudah; keduanya sama-sama sangat lemah."
+    }
+   ],
+   "explanation": "Urutan keasaman mengikuti kestabilan anion: resonansi (karboksilat, fenoksida) lebih stabil daripada anion O⁻ tanpa resonansi, dan karbanion sp lebih stabil daripada sp³. Air dan alkohol sama-sama sangat lemah (pKa ≈ 16), jauh di bawah fenol."
+  },
+  {
+   "id": "kim.reaktivitas_organik.keasaman_organik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.keasaman_organik"
+   ],
+   "stem": "Asam karboksilat (pKa ≈ 4–5) jauh lebih asam daripada alkohol (pKa ≈ 16), walaupun keduanya memiliki gugus O–H. Alasan utamanya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Gugus karboksil memiliki dua atom H yang dapat dilepas sebagai proton, alkohol hanya satu",
+     "misconception": "Mengira jumlah atom H dalam gugus menentukan kekuatan asam, padahal hanya satu H (pada O) yang dilepas."
+    },
+    {
+     "text": "Gugus alkil pada anion –COO⁻ mendorong elektron ke atom O sehingga anion menjadi stabil",
+     "misconception": "Mengira efek +I gugus alkil menstabilkan anion, padahal pendorong elektron justru mendestabilkan anion."
+    },
+    {
+     "text": "Muatan anion karboksilat tersebar ke dua atom O lewat resonansi, anion alkoksida tidak"
+    },
+    {
+     "text": "Atom O pada gugus karboksil jauh lebih elektronegatif daripada atom O pada gugus alkohol",
+     "misconception": "Mengira atom O pada gugus berbeda memiliki keelektronegatifan berbeda; keduanya sama-sama atom O."
+    },
+    {
+     "text": "Molekul asam karboksilat membentuk dimer ikatan hidrogen sehingga H⁺ jauh lebih mudah terlepas",
+     "misconception": "Menyamakan ikatan hidrogen antarmolekul (dimer) dengan kestabilan anion hasil pelepasan H⁺."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Setelah melepas H⁺, anion karboksilat memiliki dua struktur resonansi dengan muatan negatif terbagi pada dua atom O, sehingga stabil. Anion alkoksida menempatkan muatan pada satu O saja, jadi alkohol jauh lebih lemah."
+  },
+  {
+   "id": "kim.reaktivitas_organik.keasaman_organik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.keasaman_organik"
+   ],
+   "stem": "Asam 4-hidroksifenilasetat, HO–C₆H₄–CH₂–COOH, direaksikan dengan 1 ekuivalen basa kuat. Atom H yang pertama kali dilepas sebagai H⁺ adalah H pada …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "gugus –CH₂– yang terikat pada cincin benzena",
+     "misconception": "Mengira C–H dekat cincin benzena sangat asam karena anionnya berdekatan dengan cincin, padahal karbanion jauh kurang stabil daripada anion O⁻."
+    },
+    {
+     "text": "ikatan C–H aromatik pada cincin benzena",
+     "misconception": "Mengira cincin yang teresonansi membuat H cincin mudah lepas; resonansi hanya menstabilkan anion fenoksida pada O."
+    },
+    {
+     "text": "gugus –OH yang terikat pada cincin benzena",
+     "misconception": "Menganggap fenol paling asam karena resonansi cincin, tanpa membandingkannya dengan karboksilat (pKa ≈ 4–5 lawan ≈ 10)."
+    },
+    {
+     "text": "gugus –COOH (asam karboksilat)"
+    },
+    {
+     "text": "semua H sama mudahnya lepas karena molekulnya bersifat asam",
+     "misconception": "Mengira keasaman berlaku merata pada seluruh molekul, bukan pada gugus yang basa konjugatnya paling stabil."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Gugus –COOH memiliki pKa ≈ 4–5, fenol ≈ 10, sedangkan C–H benzilik dan C–H aromatik jauh lebih lemah. Basa kuat 1 ekuivalen mengambil H dari asam terkuat lebih dulu, yaitu –COOH."
+  },
+  {
+   "id": "kim.reaktivitas_organik.keasaman_substituen.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.keasaman_substituen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaruh substituen pada keasaman berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam fluoroetanoat lebih kuat daripada asam kloroetanoat.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.keasaman_substituen",
+     "why": "Fluor lebih elektronegatif daripada klor sehingga penarik elektronnya lebih kuat (pKa 2,59 berbanding 2,87)."
+    },
+    {
+     "text": "Asam metanoat (HCOOH) lebih kuat daripada asam etanoat (CH₃COOH) karena gugus metil mendorong elektron.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.keasaman_substituen",
+     "why": "Gugus metil bersifat pendorong elektron (+I), sehingga anion etanoat kurang stabil daripada anion metanoat (pKa 4,76 berbanding 3,75)."
+    },
+    {
+     "text": "Asam trikloroetanoat (Cl₃CCOOH) lebih kuat daripada asam kloroetanoat (ClCH₂COOH).",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.keasaman_substituen",
+     "why": "Tiga atom Cl menarik elektron lebih banyak daripada satu atom Cl, sehingga anion karboksilatnya lebih stabil (pKa 0,66 berbanding 2,87)."
+    },
+    {
+     "text": "Asam 4-klorobutanoat lebih kuat daripada asam 2-klorobutanoat karena atom Cl yang jauh lebih leluasa menarik elektron.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.keasaman_substituen",
+     "why": "Efek induktif cepat melemah dengan jarak; Cl pada C-2 terikat pada karbon yang langsung bersebelahan dengan gugus –COOH, sedangkan Cl pada C-4 terpisah tiga ikatan C–C, sehingga pengaruhnya paling besar pada C-2.",
+     "true_version": "Asam 2-klorobutanoat (pKa ≈ 2,8) lebih kuat daripada asam 4-klorobutanoat (pKa ≈ 4,5).",
+     "misconception": "Menganggap pengaruh substituen bertambah atau tidak berubah dengan jarak, padahal efek induktif menurun cepat bila substituen makin jauh."
+    }
+   ],
+   "explanation": "Substituen penarik elektron memperkuat asam dan pengaruhnya makin besar bila jumlahnya bertambah, jaraknya dekat, dan elektronegativitasnya tinggi. Gugus alkil sebagai pendorong elektron melemahkan asam."
+  },
+  {
+   "id": "kim.reaktivitas_organik.keasaman_substituen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.keasaman_substituen"
+   ],
+   "stem": "Urutan kekuatan asam dari terlemah ke terkuat untuk p-metilfenol, fenol, p-nitrofenol, dan 2,4-dinitrofenol adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "fenol < p-metilfenol < p-nitrofenol < 2,4-dinitrofenol",
+     "misconception": "Mengira gugus metil menguatkan asam padahal sebagai pendorong elektron ia mendestabilkan anion fenoksida."
+    },
+    {
+     "text": "p-metilfenol < fenol < p-nitrofenol < 2,4-dinitrofenol"
+    },
+    {
+     "text": "p-metilfenol < fenol < 2,4-dinitrofenol < p-nitrofenol",
+     "misconception": "Mengira satu gugus –NO₂ lebih menguatkan asam daripada dua gugus –NO₂, padahal efeknya bertambah dengan jumlah gugus."
+    },
+    {
+     "text": "2,4-dinitrofenol < p-nitrofenol < fenol < p-metilfenol",
+     "misconception": "Membalik arah efek: mengira gugus penarik elektron melemahkan asam."
+    },
+    {
+     "text": "p-metilfenol < fenol < p-nitrofenol = 2,4-dinitrofenol",
+     "misconception": "Mengira satu gugus –NO₂ sudah memberi efek maksimum sehingga gugus kedua tidak menambah keasaman."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Gugus –CH₃ (+I) melemahkan fenol, –NO₂ memperkuat, dan dua gugus –NO₂ memperkuat lebih besar daripada satu. Urutan pKa: p-metilfenol ≈ 10,3; fenol ≈ 10,0; p-nitrofenol ≈ 7,2; 2,4-dinitrofenol ≈ 4,1."
+  },
+  {
+   "id": "kim.reaktivitas_organik.keasaman_substituen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.keasaman_substituen"
+   ],
+   "stem": "Asam trifluoroetanoat (CF₃COOH) jauh lebih kuat daripada asam etanoat (CH₃COOH). Penyebab utamanya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tiga atom F menarik elektron lewat ikatan sigma sehingga anionnya stabil"
+    },
+    {
+     "text": "tiga atom F mendorong elektron ke gugus karboksil sehingga ikatan O–H lebih mudah putus",
+     "misconception": "Mengira halogen bersifat pendorong elektron; padahal F sangat elektronegatif dan menarik elektron."
+    },
+    {
+     "text": "massa molekul asam trifluoroetanoat jauh lebih besar daripada asam etanoat biasa",
+     "misconception": "Mengira massa molekul yang lebih besar menentukan kekuatan asam."
+    },
+    {
+     "text": "gugus CF₃ beresonansi dengan gugus C=O sehingga proton asam mudah terlepas",
+     "misconception": "Mengira gugus CF₃ dapat beresonansi dengan C=O; yang berperan adalah efek induktif lewat ikatan sigma."
+    },
+    {
+     "text": "atom F meningkatkan jumlah atom H asam dalam setiap molekul asam",
+     "misconception": "Mengira atom F menambah jumlah proton yang dapat dilepas."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Atom F sangat elektronegatif, menarik elektron lewat ikatan sigma (efek −I) dan menyebarkan muatan negatif anion CF₃COO⁻. Anion lebih stabil berarti asam lebih kuat (pKa ≈ 0,5 berbanding 4,76)."
+  },
+  {
+   "id": "kim.reaktivitas_organik.keasaman_substituen.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.reaktivitas_organik.keasaman_substituen"
+   ],
+   "stem": "pKa asam etanoat adalah 4,76. Asam dikloroetanoat (Cl₂CHCOOH) memiliki pKa {p}. Berapa kali lebih besar Ka asam dikloroetanoat dibandingkan Ka asam etanoat?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "p": [
+      1.25,
+      1.35,
+      2
+     ]
+    },
+    "answer": "10 ** (4.76 - p)",
+    "steps": [
+     {
+      "text": "Selisih pKa = 4,76 − {p}",
+      "expr": "4.76 - p"
+     },
+     {
+      "text": "Ka₁/Ka₂ = 10^(selisih pKa)",
+      "expr": "10 ** (4.76 - p)"
+     }
+    ],
+    "unit": "kali",
+    "tolerance": 0.02
+   },
+   "explanation": "Ka₁/Ka₂ = 10^(pKa₂ − pKa₁). Dua atom Cl pada karbon α menurunkan pKa lebih dari 3 satuan, sehingga asam dikloroetanoat ratusan hingga ribuan kali lebih kuat. Misalnya pKa 1,25 memberi sekitar 3.236 kali dan pKa 1,35 memberi sekitar 2.570 kali."
+  },
+  {
+   "id": "kim.reaktivitas_organik.kebasaan_amina.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.kebasaan_amina"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kebasaan senyawa nitrogen berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Di antara dua amina, yang asam konjugatnya memiliki pKa lebih kecil adalah basa yang lebih kuat.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.kebasaan_amina",
+     "why": "Asam konjugat dengan pKa kecil mudah melepas H⁺, artinya basanya lemah dalam mengikat H⁺.",
+     "true_version": "Di antara dua amina, yang asam konjugatnya memiliki pKa lebih besar adalah basa yang lebih kuat.",
+     "misconception": "Mengira pKa kecil berarti kuat tanpa membedakan bahwa yang dinilai adalah asam konjugat, bukan basanya."
+    },
+    {
+     "text": "Propanamida (CH₃CH₂CONH₂) basa kuat seperti amina alifatik karena atom N-nya memiliki pasangan elektron bebas.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.kebasaan_amina",
+     "why": "Pasangan elektron bebas N pada amida terdelokalisasi ke gugus C=O sehingga tidak tersedia untuk mengikat H⁺.",
+     "true_version": "Propanamida hampir tidak basa karena pasangan elektron N terdelokalisasi ke gugus C=O.",
+     "misconception": "Mengira setiap atom N yang memiliki pasangan elektron bebas pasti basa, tanpa memperhitungkan delokalisasi."
+    },
+    {
+     "text": "Ion anilinium (C₆H₅NH₃⁺) merupakan asam yang lebih lemah daripada ion amonium (NH₄⁺).",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.kebasaan_amina",
+     "why": "Anilina basa lemah, sehingga asam konjugatnya relatif kuat: pKa anilinium 4,6 jauh lebih kecil daripada pKa amonium 9,25.",
+     "true_version": "Ion anilinium (pKa 4,6) merupakan asam yang lebih kuat daripada ion amonium (pKa 9,25).",
+     "misconception": "Mengira basa yang lebih lemah memiliki asam konjugat yang lebih lemah; padahal basa lemah berpasangan dengan asam konjugat yang lebih kuat."
+    },
+    {
+     "text": "Etilamina lebih basa daripada amonia.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.kebasaan_amina",
+     "why": "Gugus etil mendorong elektron (+I) ke N sehingga pasangan elektron N lebih mudah mengikat H⁺ (pKaH etilamonium ≈ 10,7 berbanding 9,25)."
+    }
+   ],
+   "explanation": "Kebasaan amina diukur dari pKa asam konjugatnya: pKa besar berarti basa kuat. Gugus alkil menaikkan kebasaan, sedangkan delokalisasi pasangan elektron N (ke cincin atau ke C=O) menurunkannya."
+  },
+  {
+   "id": "kim.reaktivitas_organik.kebasaan_amina.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.kebasaan_amina"
+   ],
+   "stem": "Anilina jauh lebih lemah basa daripada sikloheksilamina. Penyebab utamanya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pasangan elektron N anilina terdelokalisasi ke cincin, sulit mengikat H⁺"
+    },
+    {
+     "text": "atom N pada anilina sama sekali tidak memiliki pasangan elektron bebas",
+     "misconception": "Mengira N pada anilina tidak memiliki pasangan elektron bebas, padahal pasangan itu ada tetapi terdelokalisasi."
+    },
+    {
+     "text": "cincin benzena yang besar menghalangi H⁺ mendekati atom N secara ruang",
+     "misconception": "Mengira penghalang ruang menentukan perbedaan, padahal penyebabnya elektronik (delokalisasi)."
+    },
+    {
+     "text": "massa molekul anilina lebih besar sehingga lebih sulit menerima proton H⁺",
+     "misconception": "Mengira massa molekul menentukan kebasaan."
+    },
+    {
+     "text": "atom N pada anilina bermuatan positif sehingga menolak ion H⁺ yang datang",
+     "misconception": "Mengira N anilina bermuatan positif; N pada anilina netral."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pasangan elektron bebas N anilina beresonansi dengan cincin benzena, sehingga kurang tersedia untuk mengikat H⁺. Pada sikloheksilamina, pasangan itu terlokalisasi pada N dan diperkaya oleh efek +I gugus alkil."
+  },
+  {
+   "id": "kim.reaktivitas_organik.kebasaan_amina.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.kebasaan_amina"
+   ],
+   "stem": "Urutan kebasaan dari terlemah ke terkuat untuk propanamida, anilina, amonia, dan propilamina adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "anilina < propanamida < amonia < propilamina",
+     "misconception": "Mengira delokalisasi ke cincin benzena lebih melemahkan daripada delokalisasi ke C=O."
+    },
+    {
+     "text": "propanamida < amonia < anilina < propilamina",
+     "misconception": "Mengira cincin benzena meningkatkan kebasaan anilina melebihi amonia, padahal pasangan elektron N terdelokalisasi ke cincin."
+    },
+    {
+     "text": "propanamida < anilina < amonia < propilamina"
+    },
+    {
+     "text": "propanamida < anilina < propilamina < amonia",
+     "misconception": "Mengira gugus propil menurunkan kebasaan, padahal gugus alkil mendorong elektron ke N."
+    },
+    {
+     "text": "propilamina < amonia < anilina < propanamida",
+     "misconception": "Membalik urutan: mengira gugus alkil menarik elektron dari N sehingga mengurangi kebasaan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Propanamida hampir tidak basa (elektron N ke C=O), anilina lemah (elektron N ke cincin), amonia pKaH 9,25, dan propilamina lebih basa karena +I gugus propil."
+  },
+  {
+   "id": "kim.reaktivitas_organik.pka_perkiraan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.pka_perkiraan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pKa gugus organik dan bentuk dominannya berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion R–NH₃⁺ dengan pKa ≈ 10 pada pH 7 sebagian besar masih berbentuk kation R–NH₃⁺.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.pka_perkiraan",
+     "why": "pH (7) lebih kecil daripada pKa (≈ 10), sehingga bentuk asam R–NH₃⁺ mendominasi, dengan perbandingan R–NH₂ terhadap R–NH₃⁺ sekitar 1 : 1.000."
+    },
+    {
+     "text": "Pada pH 2, asam benzoat (pKa ≈ 4) sebagian besar berbentuk C₆H₅COOH, bukan ion benzoat.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.pka_perkiraan",
+     "why": "pH (2) lebih kecil daripada pKa (≈ 4), sehingga bentuk asam mendominasi; perbandingan ion benzoat terhadap asam sekitar 1 : 100."
+    },
+    {
+     "text": "Pada pH yang sama dengan pKa, perbandingan [A⁻] : [HA] adalah 10 : 1.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.pka_perkiraan",
+     "why": "Perbandingan = 10^(pH − pKa) = 10⁰ = 1, sehingga jumlah A⁻ dan HA sama banyak.",
+     "true_version": "Jika pH = pKa, [A⁻] : [HA] = 1 : 1 (50% terionisasi).",
+     "misconception": "Mengira kondisi pH = pKa memberi perbandingan 10, bukan 10^0 = 1."
+    },
+    {
+     "text": "Fenol (pKa ≈ 10) memiliki Ka sekitar 10⁻¹⁰.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.pka_perkiraan",
+     "why": "Ka = 10^(−pKa), jadi pKa 10 berarti Ka ≈ 10⁻¹⁰, suatu asam yang sangat lemah."
+    }
+   ],
+   "explanation": "Ka = 10^(−pKa), dan perbandingan [A⁻]/[HA] = 10^(pH − pKa). Bentuk asam mendominasi bila pH < pKa, basa konjugat bila pH > pKa, dan keduanya sama banyak bila pH = pKa."
+  },
+  {
+   "id": "kim.reaktivitas_organik.pka_perkiraan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.pka_perkiraan"
+   ],
+   "stem": "Perkiraan pKa yang paling tepat untuk atom H terminal pada 1-butuna (HC≡C–CH₂CH₃) adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "≈ 4–5",
+     "misconception": "Menyamakan semua atom H asam dengan gugus karboksil (pKa ≈ 4–5)."
+    },
+    {
+     "text": "≈ 10",
+     "misconception": "Menyamakan H alkuna dengan H fenol karena sama-sama dianggap asam lemah."
+    },
+    {
+     "text": "≈ 16",
+     "misconception": "Menyamakan H alkuna dengan H pada alkohol atau air."
+    },
+    {
+     "text": "≈ 25"
+    },
+    {
+     "text": "≈ 50",
+     "misconception": "Menyamakan H alkuna dengan H alkana, tanpa memperhitungkan karakter s 50% pada karbon sp."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Alkuna terminal memiliki pKa ≈ 25, di antara alkohol (≈ 16) dan alkana (≈ 50). Anionnya distabilkan karena pasangan elektron berada di orbital sp."
+  },
+  {
+   "id": "kim.reaktivitas_organik.pka_perkiraan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.pka_perkiraan"
+   ],
+   "stem": "Pada pH 7,0, zat manakah yang sebagian besar berada sebagai anion?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "etanol (gugus –OH, pKa ≈ 16)",
+     "misconception": "Mengira semua gugus –OH terionisasi di air netral."
+    },
+    {
+     "text": "propuna (alkuna terminal, pKa ≈ 25)",
+     "misconception": "Mengira alkuna terminal melepas H⁺ di air netral."
+    },
+    {
+     "text": "asam propanoat (pKa ≈ 4–5)"
+    },
+    {
+     "text": "fenol (gugus –OH aromatik, pKa ≈ 10)",
+     "misconception": "Mengira fenol terionisasi sebagian besar di pH netral, padahal pKa ≈ 10 jauh di atas pH 7."
+    },
+    {
+     "text": "propana (alkana, pKa ≈ 50)",
+     "misconception": "Mengira alkana terionisasi di air."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Zat terionisasi sebagian besar bila pH > pKa. Hanya asam propanoat yang memenuhi (7,0 > 4–5): perbandingan anion terhadap asam sekitar 10² sampai 10³. Zat lain memiliki pKa jauh di atas 7."
+  },
+  {
+   "id": "kim.reaktivitas_organik.pka_perkiraan.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.reaktivitas_organik.pka_perkiraan"
+   ],
+   "stem": "Ion alkilamonium R–NH₃⁺ memiliki pKa {p}. Hitung perbandingan [R–NH₂] : [R–NH₃⁺] pada pH {ph}.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "p": [
+      9.0,
+      11.0,
+      1
+     ],
+     "ph": [
+      9.0,
+      11.0,
+      1
+     ]
+    },
+    "answer": "10 ** (ph - p)",
+    "steps": [
+     {
+      "text": "pH − pKa = {ph} − {p}",
+      "expr": "ph - p"
+     },
+     {
+      "text": "[R–NH₂]/[R–NH₃⁺] = 10^(pH − pKa)",
+      "expr": "10 ** (ph - p)"
+     }
+    ],
+    "unit": "(tanpa satuan)",
+    "tolerance": 0.02
+   },
+   "explanation": "Perbandingan basa konjugat terhadap asam = 10^(pH − pKa). Misalnya pKa 10,6 dan pH 9,0 memberi 10^(−1,6) ≈ 0,025, sehingga amina masih sebagian besar sebagai kation."
+  },
+  {
+   "id": "kim.reaktivitas_organik.titik_didih_organik.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.titik_didih_organik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang titik didih senyawa organik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "1-Butanol (Mr 74) mendidih lebih tinggi daripada asam propanoat (Mr 74).",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.titik_didih_organik",
+     "why": "Asam karboksilat membentuk dimer dengan dua ikatan hidrogen sehingga gaya antarmolekulnya lebih kuat daripada alkohol.",
+     "true_version": "Asam propanoat (≈ 141 °C) mendidih lebih tinggi daripada 1-butanol (≈ 118 °C).",
+     "misconception": "Menganggap ikatan hidrogen pada alkohol sama kuat atau lebih kuat daripada pada asam karboksilat, tanpa mempertimbangkan dimer."
+    },
+    {
+     "text": "Heksanal (Mr 100) mendidih lebih tinggi daripada 1-heksanol (Mr 102) karena gugus C=O lebih polar daripada –OH.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.titik_didih_organik",
+     "why": "Penentu utama adalah ikatan hidrogen: molekul alkohol saling berikatan hidrogen, aldehida tidak, sehingga alkohol mendidih lebih tinggi.",
+     "true_version": "1-Heksanol (≈ 157 °C) mendidih lebih tinggi daripada heksanal (≈ 131 °C) karena membentuk ikatan hidrogen.",
+     "misconception": "Menganggap kepolaran C=O saja menentukan titik didih tertinggi, tanpa memperhitungkan ikatan hidrogen antarmolekul alkohol."
+    },
+    {
+     "text": "Butanal (Mr 72) mendidih lebih tinggi daripada pentana (Mr 72).",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.titik_didih_organik",
+     "why": "Butanal memiliki dipol–dipol kuat dari gugus C=O, sedangkan pentana hanya memiliki gaya London (75 °C berbanding 36 °C)."
+    },
+    {
+     "text": "2-Metilbutana mendidih lebih rendah daripada pentana.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.titik_didih_organik",
+     "why": "Percabangan memperkecil luas permukaan sentuh antarmolekul sehingga gaya London lebih lemah (28 °C berbanding 36 °C)."
+    }
+   ],
+   "explanation": "Pada Mr serupa, urutannya mengikuti kekuatan gaya antarmolekul: London < dipol–dipol < ikatan hidrogen < ikatan hidrogen berdimer. Percabangan menurunkan titik didih isomer."
+  },
+  {
+   "id": "kim.reaktivitas_organik.titik_didih_organik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.titik_didih_organik"
+   ],
+   "stem": "Kelima senyawa berikut memiliki Mr 86–88. Manakah yang titik didihnya paling tinggi?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Heksana (CH₃(CH₂)₄CH₃)",
+     "misconception": "Mengira rantai karbon yang panjang memberi titik didih tertinggi, tanpa mempertimbangkan gugus fungsi."
+    },
+    {
+     "text": "Etil propil eter (CH₃CH₂OCH₂CH₂CH₃)",
+     "misconception": "Mengira atom O pada eter memungkinkan ikatan hidrogen antarmolekul eter."
+    },
+    {
+     "text": "3-Pentanon (CH₃CH₂COCH₂CH₃)",
+     "misconception": "Mengira dipol–dipol gugus C=O sudah paling kuat, tanpa mempertimbangkan ikatan hidrogen."
+    },
+    {
+     "text": "1-Pentanol (CH₃(CH₂)₃CH₂OH)",
+     "misconception": "Mengira ikatan hidrogen alkohol paling kuat, tanpa mempertimbangkan dimer asam karboksilat."
+    },
+    {
+     "text": "Asam butanoat (CH₃CH₂CH₂COOH)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Asam karboksilat membentuk dimer dengan dua ikatan hidrogen, sehingga asam butanoat (≈ 164 °C) mendidih paling tinggi, diikuti 1-pentanol (≈ 138 °C), 3-pentanon (≈ 102 °C), heksana (≈ 69 °C), dan etil propil eter (≈ 64 °C)."
+  },
+  {
+   "id": "kim.reaktivitas_organik.titik_didih_organik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.titik_didih_organik"
+   ],
+   "stem": "1-Butanol (CH₃CH₂CH₂CH₂OH) dan dietil eter (CH₃CH₂OCH₂CH₃) adalah isomer. Titik didih 1-butanol ≈ 118 °C, dietil eter ≈ 35 °C. Penyebab perbedaan ini adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "molekul 1-butanol saling berikatan hidrogen, molekul dietil eter tidak"
+    },
+    {
+     "text": "1-butanol memiliki Mr lebih besar sehingga gaya London-nya lebih kuat",
+     "misconception": "Mengira kedua isomer berbeda Mr, padahal Mr keduanya sama (74)."
+    },
+    {
+     "text": "ikatan kovalen C–O pada 1-butanol lebih kuat daripada pada dietil eter",
+     "misconception": "Mengira mendidih memutus ikatan kovalen dalam molekul, padahal yang diatasi adalah gaya antarmolekul."
+    },
+    {
+     "text": "dietil eter nonpolar sempurna sehingga tidak memiliki gaya antarmolekul",
+     "misconception": "Mengira eter tidak memiliki dipol sama sekali; padahal eter memiliki dipol–dipol lemah."
+    },
+    {
+     "text": "gugus –OH pada 1-butanol terionisasi dalam wujud cair",
+     "misconception": "Menyamakan ikatan hidrogen dengan ionisasi senyawa."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Atom H pada –OH 1-butanol berikatan hidrogen dengan O molekul tetangga, sedangkan dietil eter tidak punya H yang terikat pada O sehingga hanya memiliki dipol–dipol lemah. Karena itu 1-butanol mendidih jauh lebih tinggi walaupun Mr sama."
+  },
+  {
+   "id": "kim.reaktivitas_organik.titik_didih_organik.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.reaktivitas_organik.titik_didih_organik"
+   ],
+   "stem": "Pentana (Mr 72) dan 1-butanol (Mr 74) memiliki Mr hampir sama. Titik didih normal pentana {a} °C dan 1-butanol {b} °C. Hitung selisih titik didih keduanya pada skala kelvin (T = t + 273).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      35,
+      37,
+      1
+     ],
+     "b": [
+      117,
+      119,
+      1
+     ]
+    },
+    "answer": "(b + 273) - (a + 273)",
+    "steps": [
+     {
+      "text": "T pentana = {a} + 273",
+      "expr": "a + 273"
+     },
+     {
+      "text": "T 1-butanol = {b} + 273",
+      "expr": "b + 273"
+     },
+     {
+      "text": "Selisih = T 1-butanol − T pentana",
+      "expr": "(b + 273) - (a + 273)"
+     }
+    ],
+    "unit": "K",
+    "tolerance": 0.01
+   },
+   "explanation": "Selisih dalam K sama dengan selisih dalam °C. 1-Butanol mendidih sekitar 80 K lebih tinggi daripada pentana karena molekulnya saling berikatan hidrogen, sedangkan pentana hanya memiliki gaya London. Misalnya 36 °C dan 118 °C memberi selisih 82 K."
+  },
+  {
+   "id": "kim.reaktivitas_organik.kelarutan_organik.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.kelarutan_organik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kelarutan senyawa organik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Heptana larut dalam air karena molekulnya memiliki banyak atom H yang dapat berikatan hidrogen dengan air.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.kelarutan_organik",
+     "why": "Ikatan hidrogen hanya dibentuk oleh H yang terikat pada atom O, N, atau F; H pada heptana terikat pada C sehingga heptana nonpolar.",
+     "true_version": "Heptana hampir tidak larut dalam air karena nonpolar dan tidak membentuk ikatan hidrogen.",
+     "misconception": "Mengira setiap atom H dalam molekul dapat membentuk ikatan hidrogen dengan air."
+    },
+    {
+     "text": "Metilamina (CH₃NH₂) larut baik dalam air.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.kelarutan_organik",
+     "why": "Gugus –NH₂ membentuk ikatan hidrogen dengan air dan hidrokarbonnya hanya 1 C."
+    },
+    {
+     "text": "Propanon (CH₃COCH₃) larut baik dalam air.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.kelarutan_organik",
+     "why": "Atom O gugus C=O dapat menerima ikatan hidrogen dari air dan hidrokarbonnya hanya 3 C, sehingga propanon bercampur dengan air."
+    },
+    {
+     "text": "Asam dekanoat (C₉H₁₉COOH) menjadi larut dalam air setelah ditambah NaOH.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.kelarutan_organik",
+     "why": "NaOH mengubah asam dekanoat menjadi garam natrium dekanoat yang ionik, sehingga larut dalam air."
+    }
+   ],
+   "explanation": "Kelarutan dalam air memerlukan gugus yang berikatan hidrogen dengan air dan hidrokarbon yang kecil. Pembentukan garam ionik dapat membuat asam rantai panjang larut."
+  },
+  {
+   "id": "kim.reaktivitas_organik.kelarutan_organik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.kelarutan_organik"
+   ],
+   "stem": "Manakah senyawa berikut yang paling mudah larut dalam air?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Benzena (C₆H₆)",
+     "misconception": "Mengira cincin dengan elektron π dapat berikatan hidrogen dengan air sehingga larut."
+    },
+    {
+     "text": "Heksana (C₆H₁₄)",
+     "misconception": "Mengira banyaknya atom H memungkinkan ikatan hidrogen dengan air."
+    },
+    {
+     "text": "1-Oktanol (C₈H₁₇OH)",
+     "misconception": "Mengira kehadiran gugus –OH saja sudah menjamin larut, tanpa melihat rantai 8 C."
+    },
+    {
+     "text": "Etilamina (C₂H₅NH₂)"
+    },
+    {
+     "text": "Tetraklorometana (CCl₄)",
+     "misconception": "Mengira ikatan C–Cl yang polar membuat molekul larut dalam air, padahal molekulnya nonpolar secara keseluruhan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Etilamina (2 C) memiliki gugus –NH₂ yang berikatan hidrogen dengan air sehingga bercampur dengan air. Benzena, heksana, dan CCl₄ nonpolar, sedangkan 1-oktanol memiliki rantai nonpolar 8 C yang terlalu panjang."
+  },
+  {
+   "id": "kim.reaktivitas_organik.kelarutan_organik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.kelarutan_organik"
+   ],
+   "stem": "Campuran asam benzoat (C₆H₅COOH) dan naftalena (C₁₀H₈, hidrokarbon aromatik) dilarutkan dalam dietil eter, yaitu pelarut yang tidak bercampur dengan air. Ke dalam larutan itu ditambahkan larutan NaOH encer, dikocok, lalu dibiarkan memisah. Yang terjadi adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kedua zat berpindah ke lapisan air karena NaOH melarutkan semua senyawa organik",
+     "misconception": "Mengira NaOH melarutkan senyawa organik tanpa memperhatikan zat yang dapat membentuk garam."
+    },
+    {
+     "text": "hanya naftalena berpindah ke lapisan air karena molekulnya jauh lebih nonpolar",
+     "misconception": "Mengira zat yang lebih nonpolar lebih mudah masuk ke air."
+    },
+    {
+     "text": "asam benzoat masuk ke lapisan air sebagai garamnya, naftalena tetap di eter"
+    },
+    {
+     "text": "kedua zat tetap di lapisan eter karena asam benzoat termasuk senyawa yang nonpolar",
+     "misconception": "Mengira asam benzoat tidak berubah oleh NaOH karena cincin benzena, padahal gugus –COOH bereaksi membentuk garam."
+    },
+    {
+     "text": "hanya naftalena yang tetap di lapisan air karena eter bercampur sempurna dengan air",
+     "misconception": "Mengira dietil eter bercampur dengan air sehingga tidak ada pemisahan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "NaOH mengubah asam benzoat menjadi natrium benzoat yang ionik sehingga larut dalam lapisan air. Naftalena nonpolar tidak bereaksi dan tetap larut dalam dietil eter."
+  },
+  {
+   "id": "kim.reaktivitas_organik.kontrol_kinetik_termodinamik.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.kontrol_kinetik_termodinamik"
+   ],
+   "stem": "Zat X dapat berubah menjadi P1 (energi aktivasi 50 kJ/mol; kurang stabil) atau P2 (energi aktivasi 70 kJ/mol; lebih stabil). Pada suhu rendah reaksi tidak reversibel; pada suhu tinggi kedua jalur reversibel. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada suhu tinggi, P1 menjadi satu-satunya produk karena energi aktivasinya paling rendah.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.kontrol_kinetik_termodinamik",
+     "why": "Pada suhu tinggi jalur reversibel dan kesetimbangan tercapai, sehingga produk yang lebih stabil (P2) dominan.",
+     "true_version": "Pada suhu tinggi dan kesetimbangan, P2 yang lebih stabil menjadi dominan.",
+     "misconception": "Mengira energi aktivasi rendah selalu menentukan produk meskipun reaksi reversibel."
+    },
+    {
+     "text": "Produk yang lebih stabil pasti terbentuk lebih cepat.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.kontrol_kinetik_termodinamik",
+     "why": "Laju ditentukan energi aktivasi, bukan kestabilan produk; di sini P2 lebih stabil tetapi lebih lambat.",
+     "true_version": "Produk yang lebih stabil belum tentu terbentuk lebih cepat; laju bergantung pada energi aktivasi.",
+     "misconception": "Menganggap kestabilan produk menentukan laju pembentukannya."
+    },
+    {
+     "text": "Pada suhu rendah, P1 menjadi produk utama.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.kontrol_kinetik_termodinamik",
+     "why": "P1 punya energi aktivasi lebih rendah, terbentuk lebih cepat, dan tidak kembali pada suhu rendah."
+    },
+    {
+     "text": "Pada kontrol termodinamik, perbandingan produk ditentukan oleh kestabilan relatif produk.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.kontrol_kinetik_termodinamik",
+     "why": "Pada kesetimbangan, produk dengan energi bebas lebih rendah lebih banyak."
+    }
+   ],
+   "explanation": "Suhu rendah dan tak reversibel: produk tercepat (Ea terendah) dominan. Suhu tinggi dan reversibel: produk paling stabil dominan. Kecepatan dan kestabilan adalah dua hal berbeda."
+  },
+  {
+   "id": "kim.reaktivitas_organik.kontrol_kinetik_termodinamik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.kontrol_kinetik_termodinamik"
+   ],
+   "stem": "Pada kontrol termodinamik, perbandingan jumlah dua produk pada akhir reaksi terutama ditentukan oleh ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "selisih energi aktivasi kedua jalur pembentukan",
+     "misconception": "Mencampur kontrol kinetik dengan kontrol termodinamik; energi aktivasi menentukan laju, bukan komposisi kesetimbangan."
+    },
+    {
+     "text": "selisih energi bebas (kestabilan) kedua produk"
+    },
+    {
+     "text": "produk yang terbentuk paling awal selama reaksi",
+     "misconception": "Mengira produk pertama yang terbentuk menetap, padahal pada kondisi reversibel produk dapat berubah."
+    },
+    {
+     "text": "jumlah tumbukan antarmolekul per detik pada suhu itu",
+     "misconception": "Mengira frekuensi tumbukan menentukan komposisi akhir, padahal itu hanya memengaruhi laju."
+    },
+    {
+     "text": "polaritas pelarut saja, bukan sifat kedua produk",
+     "misconception": "Mengira komposisi produk hanya ditentukan pelarut, bukan kestabilan produk."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada kesetimbangan, rasio produk mengikuti selisih energi bebas produk: yang lebih stabil lebih banyak. Energi aktivasi hanya menentukan seberapa cepat kesetimbangan tercapai."
+  },
+  {
+   "id": "kim.reaktivitas_organik.kontrol_kinetik_termodinamik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.kontrol_kinetik_termodinamik"
+   ],
+   "stem": "Adisi HBr pada 1,3-butadiena menghasilkan dua produk adisi (1,2 dan 1,4) karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H⁺ menyerang kedua ikatan rangkap diena secara serentak",
+     "misconception": "Mengira elektrofil menyerang dua ikatan rangkap sekaligus dalam satu tahap."
+    },
+    {
+     "text": "diena terkonjugasi lebih dulu membentuk dua radikal terpisah",
+     "misconception": "Mengira adisi pada diena berlangsung lewat radikal, bukan kation."
+    },
+    {
+     "text": "HX terurai menjadi dua elektrofil berbeda yang menyerang diena",
+     "misconception": "Mengira HX menghasilkan dua pereaksi elektrofilik berbeda."
+    },
+    {
+     "text": "kation alilik beresonansi; muatan positif terbagi di dua karbon"
+    },
+    {
+     "text": "karbokation hasil adisi H⁺ menata ulang menjadi dua isomer stabil",
+     "misconception": "Menyamakan dua produk adisi dengan hasil penataan ulang karbokation."
+    }
+   ],
+   "answer": "D",
+   "explanation": "H⁺ menyerang ujung diena dan membentuk kation alilik yang beresonansi; muatan positif ada di dua karbon (C2 dan C4), sehingga nukleofil dapat menyerang keduanya dan memberi produk 1,2 dan 1,4."
+  },
+  {
+   "id": "kim.reaktivitas_organik.kontrol_kinetik_termodinamik.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.kontrol_kinetik_termodinamik"
+   ],
+   "stem": "Campuran hasil adisi pada suhu rendah didominasi produk kinetik A, sedangkan B lebih stabil. Campuran itu dipanaskan sampai kesetimbangan. Apa yang terjadi?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "A dan B tidak berubah karena produk adisi tidak dapat kembali",
+     "misconception": "Mengira produk adisi tidak pernah reversibel, padahal pada suhu tinggi dapat kembali ke intermediet."
+    },
+    {
+     "text": "A kembali ke intermediet lalu menjadi B, sehingga B dominan"
+    },
+    {
+     "text": "B berubah menjadi A karena A terbentuk dengan energi aktivasi lebih rendah",
+     "misconception": "Mengira produk tercepat tetap unggul pada kesetimbangan."
+    },
+    {
+     "text": "A dan B mencapai jumlah sama karena keduanya reversibel",
+     "misconception": "Mengira kesetimbangan berarti jumlah kedua produk sama, padahal ditentukan selisih kestabilan."
+    },
+    {
+     "text": "A dan B terurai menjadi pereaksi awal dan tidak terbentuk lagi",
+     "misconception": "Mengira reversibel berarti produk habis, padahal terbentuk kesetimbangan baru."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pemanasan membuat A dapat kembali ke intermediet dan melewati jalur menuju B. Pada kesetimbangan produk paling stabil (B) dominan."
+  },
+  {
+   "id": "kim.reaktivitas_organik.postulat_hammond.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.postulat_hammond"
+   ],
+   "stem": "Tiga tahap elementer: (a) sangat endotermik, (b) sangat eksotermik, (c) ΔH mendekati nol. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada tahap (a), keadaan transisi lebih mirip produk daripada reaktan.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.postulat_hammond",
+     "why": "Tahap endotermik memiliki TS terlambat yang energinya dekat produk."
+    },
+    {
+     "text": "Pada tahap (a), keadaan transisi berenergi lebih rendah daripada produknya.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.postulat_hammond",
+     "why": "Pada diagram energi, energi naik dari reaktan ke puncak (TS) lalu turun ke produk; produk endotermik berada di bawah puncak itu, sehingga TS tidak mungkin lebih rendah daripada produknya.",
+     "true_version": "Keadaan transisi selalu lebih tinggi energinya daripada reaktan dan produk tahap itu.",
+     "misconception": "Mengira TS dapat berenergi di bawah produk, mencampurnya dengan intermediet."
+    },
+    {
+     "text": "Pada tahap (b), keadaan transisi mirip produk karena produknya jauh lebih stabil.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.postulat_hammond",
+     "why": "Pada tahap eksotermik energi TS dekat reaktan, jadi TS mirip reaktan.",
+     "true_version": "Pada tahap (b) keadaan transisi lebih mirip reaktan (TS awal).",
+     "misconception": "Mengira produk yang sangat stabil membuat TS meniru produk."
+    },
+    {
+     "text": "Pada tahap (c), keadaan transisi berada kira-kira di antara reaktan dan produk.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.postulat_hammond",
+     "why": "Energi reaktan dan produk hampir sama, jadi TS tidak dekat ke salah satunya."
+    }
+   ],
+   "explanation": "Postulat Hammond: TS mirip tetangganya yang paling dekat energinya. Tahap endotermik: mirip produk; eksotermik: mirip reaktan. TS adalah puncak, selalu di atas keduanya."
+  },
+  {
+   "id": "kim.reaktivitas_organik.postulat_hammond.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.postulat_hammond"
+   ],
+   "stem": "Suatu substituen menstabilkan karbokation yang terbentuk pada tahap endotermik sebesar 30 kJ/mol. Energi keadaan transisi tahap itu ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tidak berubah, hanya energi karbokation yang turun",
+     "misconception": "Mengira TS tidak terpengaruh produk, padahal TS endotermik mirip produk."
+    },
+    {
+     "text": "turun lebih dari 30 kJ/mol karena TS lebih stabil daripada kation",
+     "misconception": "Mengira TS lebih terstabilkan daripada produknya."
+    },
+    {
+     "text": "turun mendekati 30 kJ/mol tetapi sedikit lebih kecil"
+    },
+    {
+     "text": "turun sekitar 5 kJ/mol saja karena TS mirip reaktan",
+     "misconception": "Mengira TS tahap endotermik mirip reaktan."
+    },
+    {
+     "text": "naik sedikit karena TS bermuatan parsial",
+     "misconception": "Mengira muatan parsial pada TS menaikkan energinya akibat substituen."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Tahap endotermik memiliki TS mirip produk, sehingga stabilisasi produk hampir seluruhnya terbawa ke TS (sebagian besar, tidak seluruhnya). Laju pembentukannya naik."
+  },
+  {
+   "id": "kim.reaktivitas_organik.postulat_hammond.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.postulat_hammond"
+   ],
+   "stem": "Lima tahap elementer memiliki ΔH berikut. Keadaan transisi tahap mana yang paling mirip produknya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Tahap dengan ΔH = −60 kJ/mol",
+     "misconception": "Mengira produk paling stabil membuat TS paling mirip produk."
+    },
+    {
+     "text": "Tahap dengan ΔH = −10 kJ/mol",
+     "misconception": "Mengira ΔH negatif kecil menandakan TS dekat produk."
+    },
+    {
+     "text": "Tahap dengan ΔH = +5 kJ/mol",
+     "misconception": "Mengira ΔH positif berapa pun membuat TS sudah mirip produk."
+    },
+    {
+     "text": "Tahap dengan ΔH = +30 kJ/mol",
+     "misconception": "Mengira TS paling mirip produk bila ΔH positif sedang, padahal makin endotermik makin mirip."
+    },
+    {
+     "text": "Tahap dengan ΔH = +85 kJ/mol"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Makin endotermik suatu tahap, makin dekat energi TS ke energi produk, sehingga TS makin mirip produk. Tahap ΔH = +85 kJ/mol yang paling endotermik."
+  },
+  {
+   "id": "kim.reaktivitas_organik.postulat_hammond.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.postulat_hammond"
+   ],
+   "stem": "Protonasi alkena oleh H⁺ membentuk karbokation (tahap endotermik). Urutan laju protonasi yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "sama untuk ketiganya karena TS mirip alkena",
+     "misconception": "Mengira TS mirip reaktan sehingga kation tidak memengaruhi laju."
+    },
+    {
+     "text": "2-metilpropena > propena > etena"
+    },
+    {
+     "text": "etena > propena > 2-metilpropena",
+     "misconception": "Mengira alkena paling sederhana paling reaktif; urutan kestabilan kation terbalik."
+    },
+    {
+     "text": "propena > 2-metilpropena > etena",
+     "misconception": "Mengira kation sekunder lebih stabil daripada tersier."
+    },
+    {
+     "text": "2-metilpropena > etena > propena",
+     "misconception": "Mengira kation primer dari etena lebih stabil daripada sekunder dari propena."
+    }
+   ],
+   "answer": "B",
+   "explanation": "TS tahap endotermik mirip karbokation. 2-Metilpropena membentuk kation tersier, propena sekunder, etena primer; kation lebih stabil membuat TS lebih rendah dan laju lebih besar."
+  },
+  {
+   "id": "kim.reaktivitas_organik.persamaan_hammett.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.reaktivitas_organik.persamaan_hammett"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang persamaan Hammett.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Substituen dengan σ negatif bersifat pendorong elektron dibandingkan H.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.persamaan_hammett",
+     "why": "σ < 0 berarti substituen lebih mendorong elektron daripada H."
+    },
+    {
+     "text": "Substituen yang sama dapat memiliki σ berbeda pada posisi meta dan para.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.persamaan_hammett",
+     "why": "Efek resonansi hanya penting di para: OCH₃ memiliki σm = +0,12 tetapi σp = −0,27."
+    },
+    {
+     "text": "Nilai |ρ| besar berarti laju reaksi tidak peka terhadap substituen.",
+     "truth": false,
+     "atom": "kim.reaktivitas_organik.persamaan_hammett",
+     "why": "ρ adalah kemiringan grafik log(k/k₀) terhadap σ; kemiringan besar berarti perubahan σ yang kecil saja sudah mengubah laju banyak, jadi reaksi justru sangat peka.",
+     "true_version": "Nilai |ρ| besar berarti laju reaksi sangat peka terhadap substituen.",
+     "misconception": "Menganggap ρ besar berarti pengaruh substituen kecil."
+    },
+    {
+     "text": "Jika ρ positif, substituen penarik elektron mempercepat reaksi.",
+     "truth": true,
+     "atom": "kim.reaktivitas_organik.persamaan_hammett",
+     "why": "ρ > 0 berarti muatan negatif terbentuk, sehingga gugus penarik elektron menstabilkannya dan mempercepat reaksi."
+    }
+   ],
+   "explanation": "σ menandai sifat substituen dan bergantung pada posisinya; ρ menandai kepekaan serta arah pengaruhnya."
+  },
+  {
+   "id": "kim.reaktivitas_organik.persamaan_hammett.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.reaktivitas_organik.persamaan_hammett"
+   ],
+   "stem": "Suatu reaksi yang membentuk muatan positif (karbokation) pada keadaan transisi memiliki ρ = −3. Substituen para berikut memiliki σ: OCH₃ (−0,27), CH₃ (−0,17), H (0), Cl (+0,23), NO₂ (+0,78). Mana yang membuat reaksi paling cepat?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "p-NO₂",
+     "misconception": "Memilih σ terbesar tanpa memperhatikan tanda ρ negatif."
+    },
+    {
+     "text": "p-Cl",
+     "misconception": "Mengira halogen mempercepat walau ρ negatif dan σ-nya positif."
+    },
+    {
+     "text": "tanpa substituen (H)",
+     "misconception": "Mengira substituen apa pun hanya memperlambat reaksi."
+    },
+    {
+     "text": "p-CH₃",
+     "misconception": "Menganggap −0,17 lebih negatif daripada −0,27."
+    },
+    {
+     "text": "p-OCH₃"
+    }
+   ],
+   "answer": "E",
+   "explanation": "log(k/k₀) = ρσ. Dengan ρ = −3, σ paling negatif memberi nilai paling besar: p-OCH₃ memberi log(k/k₀) = +0,81 (sekitar 6,5 kali lebih cepat), sedangkan p-NO₂ memberi −2,34 (jauh lebih lambat)."
+  },
+  {
+   "id": "kim.reaktivitas_organik.persamaan_hammett.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.reaktivitas_organik.persamaan_hammett"
+   ],
+   "stem": "Hidrolisis basa etil benzoat bersubstituen memiliki ρ = {r}. Suatu substituen memiliki σ = {s}. Berapa perbandingan k/k₀ (k untuk turunan bersubstituen, k₀ untuk etil benzoat tanpa substituen)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "r": [
+      1.0,
+      2.5,
+      1
+     ],
+     "s": [
+      0.2,
+      0.8,
+      2
+     ]
+    },
+    "answer": "10**(r*s)",
+    "steps": [
+     {
+      "text": "log(k/k₀) = ρσ = {r} × {s}",
+      "expr": "r*s"
+     },
+     {
+      "text": "k/k₀ = 10^(ρσ)",
+      "expr": "10**(r*s)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.02
+   },
+   "explanation": "Persamaan Hammett: log(k/k₀) = ρσ, lalu k/k₀ = 10 pangkat ρσ. Nilai positif ρσ berarti reaksi lebih cepat daripada tanpa substituen."
+  },
+  {
+   "id": "kim.reaktivitas_organik.persamaan_hammett.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.reaktivitas_organik.persamaan_hammett"
+   ],
+   "stem": "Hidrolisis suatu ester tanpa substituen memiliki k₀ = {k0} × 10⁻³ L/mol·s, sedangkan turunan p-nitro (σ = 0,78) memiliki k = {k} × 10⁻³ L/mol·s. Hitung nilai ρ reaksi tersebut.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k0": [
+      2.0,
+      4.0,
+      1
+     ],
+     "k": [
+      60,
+      200,
+      0
+     ]
+    },
+    "answer": "log(k/k0)/0.78",
+    "steps": [
+     {
+      "text": "log(k/k₀) = log({k}/{k0})",
+      "expr": "log(k/k0)"
+     },
+     {
+      "text": "ρ = log(k/k₀) / σ, σ = 0,78",
+      "expr": "log(k/k0)/0.78"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.02
+   },
+   "explanation": "Dari log(k/k₀) = ρσ diperoleh ρ = log(k/k₀)/σ. Nilai ρ positif menunjukkan reaksi dipercepat gugus penarik elektron."
+  },
+  {
+   "id": "kim.reaktivitas_organik.persamaan_hammett.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.reaktivitas_organik.persamaan_hammett"
+   ],
+   "stem": "Ionisasi fenol memiliki ρ = 2,23 dan pKa fenol = 9,99. Hitung pKa fenol dengan substituen meta yang memiliki σ = {s}.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "s": [
+      0.1,
+      0.71,
+      2
+     ]
+    },
+    "answer": "9.99-2.23*s",
+    "steps": [
+     {
+      "text": "ρσ = 2,23 × {s}",
+      "expr": "2.23*s"
+     },
+     {
+      "text": "pKa = 9,99 − ρσ",
+      "expr": "9.99-2.23*s"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "pKa = pKa₀ − ρσ. Substituen penarik elektron (σ > 0) menstabilkan anion fenolat sehingga pKa lebih kecil."
+  }
+ ]
+}
