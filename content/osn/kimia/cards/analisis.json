@@ -1,0 +1,226 @@
+{
+ "cards": [
+  {
+   "atom": "kim.analisis.titrasi_kompleksometri",
+   "title": "Titrasi EDTA: logam dan EDTA bereaksi 1 : 1",
+   "body": "EDTA (H₄Y) adalah ligan heksadentat: enam atom donor (2 N dan 4 O karboksilat) mengikat satu ion logam. Karena itu ion logam apa pun, berapa pun muatannya, bereaksi dengan EDTA dengan perbandingan mol 1 : 1: Mⁿ⁺ + Y⁴⁻ → MY⁽ⁿ⁻⁴⁾. Contoh: 1 mol Ca²⁺ memerlukan 1 mol EDTA, dan 1 mol Fe³⁺ juga 1 mol EDTA. Titik ekuivalen tercapai saat mol EDTA yang ditambahkan = mol logam. Titik akhir dilihat dari indikator logam yang berubah warna saat ion logam bebas habis. Reaksi melepas H⁺, sehingga titrasi dilakukan dalam larutan buffer.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.kompleksometri_hitung",
+   "title": "Menghitung kadar logam dari volume EDTA",
+   "body": "Langkah: (1) n EDTA = M × V (mmol bila V dalam mL); (2) n logam = n EDTA (1 : 1); (3) konsentrasi sampel = n logam ÷ V sampel; (4) massa = n × Ar. Bila sampel dilarutkan lalu hanya sebagian (aliquot) yang dititrasi, kalikan dengan faktor pengenceran. Contoh: 25,00 mL sampel Ca²⁺ memerlukan 20,00 mL EDTA 0,0100 M. n = 0,0100 × 20,00 = 0,200 mmol Ca²⁺; [Ca²⁺] = 0,200/25,00 = 0,00800 M; massa Ca = 0,200 × 40,08 = 8,02 mg.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.kesadahan_air",
+   "title": "Kesadahan air sebagai ppm CaCO₃",
+   "body": "Kesadahan air berasal dari Ca²⁺ dan Mg²⁺ terlarut. Karena keduanya bereaksi 1 : 1 dengan EDTA, jumlahnya dihitung bersama (kesadahan total) dan dinyatakan sebagai ppm (mg/L) CaCO₃ seolah semuanya Ca²⁺ (Mr CaCO₃ = 100,09). Rumus: ppm CaCO₃ = (M × V EDTA × 100,09 × 1000) / V sampel, dengan V EDTA dan V sampel dalam mL. Contoh: 50,0 mL air memerlukan 12,0 mL EDTA 0,0100 M: n = 0,120 mmol; massa CaCO₃ = 12,0 mg; kesadahan = 12,0 mg / 0,0500 L = 240 ppm. Kesadahan sementara (bikarbonat) hilang bila dididihkan; kesadahan tetap (klorida, sulfat) tidak.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.indikator_logam",
+   "title": "Indikator logam dan pH buffer",
+   "body": "Indikator logam adalah zat warna yang membentuk kompleks berwarna dengan ion logam, tetapi kompleks itu harus lebih lemah daripada kompleks logam-EDTA. Pada titik akhir EDTA merebut logam dari indikator dan warna indikator bebas muncul. Eriochrome Black T (EBT): dipakai pada buffer NH₃/NH₄Cl, pH ≈ 10, untuk kesadahan Ca²⁺ + Mg²⁺; kompleks logam merah anggur, indikator bebas biru; titik akhir merah anggur → biru. Murexide: untuk Ca²⁺ pada pH ≈ 12 (NaOH), saat Mg²⁺ mengendap sebagai Mg(OH)₂; titik akhir merah muda → ungu. pH dijaga karena Y⁴⁻ makin banyak pada pH tinggi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.titrasi_presipitasi",
+   "title": "Titrasi presipitasi (argentometri)",
+   "body": "Titrasi presipitasi memakai reaksi yang membentuk endapan sukar larut. Pada argentometri, titran AgNO₃ bereaksi dengan Cl⁻, Br⁻, I⁻ atau SCN⁻: Ag⁺ + X⁻ → AgX(s). Titik ekuivalen tercapai saat mol Ag⁺ = mol X⁻; di titik itu [Ag⁺] = [X⁻] = √Ksp. Makin kecil Ksp endapan, makin curam lonjakan pAg dekat titik ekuivalen. Titik akhir perlu indikator (Mohr, Volhard, Fajans). Contoh: titrasi 25,0 mL NaCl 0,100 M dengan AgNO₃ 0,100 M, titik ekuivalen pada 25,0 mL.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.metode_mohr",
+   "title": "Metode Mohr",
+   "body": "Mohr menitrasi Cl⁻ (atau Br⁻) dengan AgNO₃ memakai indikator K₂CrO₄ (sekitar 0,005 M). AgCl putih mengendap lebih dulu. Setelah Cl⁻ praktis habis, kelebihan Ag⁺ pertama membentuk endapan merah bata Ag₂CrO₄: 2Ag⁺ + CrO₄²⁻ → Ag₂CrO₄. Titik akhir: warna merah bata yang tetap. pH harus 6,5–10,5: di bawahnya CrO₄²⁻ berubah menjadi HCrO₄⁻/Cr₂O₇²⁻ sehingga Ag₂CrO₄ terlambat terbentuk; di atasnya Ag₂O mengendap. Mol Cl⁻ = M AgNO₃ × V. Contoh: 20,0 mL AgNO₃ 0,100 M → 2,00 mmol Cl⁻.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.metode_volhard",
+   "title": "Metode Volhard (titrasi balik)",
+   "body": "Volhard: ke dalam sampel Cl⁻ dalam asam HNO₃ ditambahkan AgNO₃ berlebih yang diketahui jumlahnya; sisa Ag⁺ dititrasi dengan KSCN baku, indikator Fe³⁺. Titik akhir: Fe³⁺ + SCN⁻ → Fe(SCN)²⁺ merah darah. Mol analit = mol Ag⁺ total − mol SCN⁻. Suasana asam menjaga Fe³⁺ agar tidak terhidrolisis. Contoh: 1,00 mmol Ag⁺ ditambahkan ke sampel; sisanya memerlukan 0,40 mmol SCN⁻; mol Cl⁻ = 1,00 − 0,40 = 0,60 mmol. Untuk Cl⁻, AgCl (Ksp 1,8 × 10⁻¹⁰) lebih mudah larut daripada AgSCN (Ksp 1,0 × 10⁻¹²), sehingga endapan AgCl disaring atau dilapisi nitrobenzena.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.argentometri_hitung",
+   "title": "Kadar klorida dari titrasi argentometri",
+   "body": "Reaksi titrasi: Ag⁺ + Cl⁻ → AgCl, perbandingan mol 1 : 1. Pada titik akhir, mol Cl⁻ = mol Ag⁺ = M(AgNO₃) × V(AgNO₃). Langkah: (1) hitung mol Ag⁺ (M × V; bila V dalam mL hasilnya mmol); (2) mol Cl⁻ sama dengan itu; (3) massa Cl = mol × 35,5; (4) bagi dengan massa atau volume sampel.\n\nContoh: 0,500 g garam dititrasi dengan AgNO₃ 0,100 M dan memerlukan 20,0 mL. n Ag⁺ = 0,100 × 20,0 = 2,00 mmol = n Cl⁻. Massa Cl = 2,00 × 35,5 = 71,0 mg, sehingga kadar Cl = 71,0 / 500 × 100% = 14,2%.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.koefisien_partisi",
+   "title": "Koefisien partisi: K_D = [X]organik / [X]air",
+   "body": "Zat terlarut X yang dikocok dengan dua pelarut yang tidak bercampur (misalnya pelarut organik dan air) akan terbagi di antara keduanya. Pada kesetimbangan dan suhu tetap: K_D = [X]organik / [X]air.\n\nK_D bergantung pada jenis zat, kedua pelarut, dan suhu, bukan pada volume atau jumlah zat (untuk larutan encer dengan X berupa spesi yang sama di kedua fase). K_D > 1: X lebih banyak di fase organik; K_D < 1: lebih banyak di air.\n\nContoh: untuk zat X (hipotetis), [X]organik = 0,40 M dan [X]air = 0,050 M, maka K_D = 0,40 / 0,050 = 8,0.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.ekstraksi_sekali",
+   "title": "Fraksi zat yang terekstraksi dalam satu kali ekstraksi",
+   "body": "Zat X dalam V_air diekstraksi sekali dengan V_org. Pada kesetimbangan [X]org = K_D [X]air, sehingga mol di organik = K_D V_org [X]air dan mol di air = V_air [X]air.\n\nFraksi tersisa di air: q = V_air / (V_air + K_D V_org).\nFraksi terekstraksi: E = 1 − q = K_D V_org / (V_air + K_D V_org).\n\nContoh: K_D = 5, 50,0 mL air, 25,0 mL pelarut organik. K_D V_org = 125, jadi q = 50 / (50 + 125) = 0,286 dan E = 125 / 175 = 0,714 atau 71,4%.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.ekstraksi_berulang",
+   "title": "Ekstraksi berulang dengan volume kecil lebih efisien",
+   "body": "Bila ekstraksi dilakukan n kali, tiap kali dengan V_org pelarut baru, fraksi yang tersisa di air: sisa = (V_air / (V_air + K_D V_org))ⁿ. Untuk jumlah total pelarut organik yang sama, beberapa kali ekstraksi dengan volume kecil menyisakan lebih sedikit zat daripada sekali ekstraksi dengan seluruh volume.\n\nContoh: K_D = 4, V_air = 100 mL, total pelarut organik 100 mL. Sekali 100 mL: sisa = 100 / (100 + 400) = 0,20. Dua kali 50 mL: sisa = (100 / (100 + 200))² = 0,111. Dua kali ekstraksi lebih efisien.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.rasio_distribusi_ph",
+   "title": "Rasio distribusi asam lemah bergantung pH",
+   "body": "Untuk asam lemah HA hanya bentuk netral HA yang larut di fase organik; anion A⁻ tinggal di air. Rasio distribusi D = (HA total di organik) / (HA + A⁻ di air) = K_D / (1 + Ka/[H⁺]), dengan K_D = [HA]org/[HA]air.\n\npH ≪ pKa: hampir semua berupa HA, D ≈ K_D (ekstraksi baik). pH ≫ pKa: kebanyakan A⁻, D jauh lebih kecil.\n\nContoh: K_D = 20 dan Ka = 1 × 10⁻⁵. Pada pH 3: D = 20 / (1 + 0,01) = 19,8. Pada pH 7: D = 20 / (1 + 100) = 0,20.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.cahaya_warna",
+   "title": "Cahaya tampak dan warna komplementer",
+   "body": "Cahaya tampak adalah radiasi elektromagnetik dengan λ sekitar 400 nm (ungu) sampai 700 nm (merah). λ < 400 nm adalah ultraviolet dan λ > 700 nm inframerah; keduanya tidak tampak. Energi foton E = hc/λ: makin pendek λ, makin besar energinya.\n\nCahaya putih adalah campuran semua warna tampak. Zat berwarna menyerap sebagian warna, dan warna yang tampak adalah komplementer (pasangan) dari warna yang diserap.\n\nContoh: larutan KMnO₄ menyerap kuat sekitar 525 nm (hijau) sehingga tampak ungu.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.roda_warna",
+   "title": "Roda warna: warna larutan dari λ serapan",
+   "body": "Warna larutan = komplementer dari warna yang diserap. Pasangan (λ serapan → warna tampak):\n400–435 nm ungu → kuning-hijau; 435–480 biru → kuning; 480–490 biru-hijau → jingga; 490–500 hijau-biru → merah; 500–560 hijau → ungu; 560–580 kuning-hijau → ungu; 580–595 kuning → biru; 595–605 jingga → biru-hijau; 605–700 merah → biru-hijau.\n\nLangkah: (1) tentukan warna dari λ serapan; (2) cari pasangan komplementernya.\nContoh: serapan maksimum 420 nm (ungu), maka larutan tampak kuning-hijau.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.transmitans_absorbans",
+   "title": "Transmitans dan absorbans",
+   "body": "Transmitans T = I/I₀ adalah bagian cahaya yang diteruskan larutan (I₀ = intensitas masuk, I = intensitas keluar); sering ditulis dalam %. Absorbans A = −log T = log(I₀/I). T = 100 % berarti A = 0; T = 10 % berarti A = 1; setiap T turun menjadi sepersepuluh, A naik 1. A tidak bersatuan. Contoh: larutan CuSO₄ meneruskan 25 % cahaya, jadi T = 0,25 dan A = −log 0,25 = 0,602. Hubungan A dan T berupa logaritma, bukan garis lurus; T dalam % harus dibagi 100 lebih dahulu.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.lambert_beer",
+   "title": "Hukum Lambert-Beer: A = ε b c",
+   "body": "Hukum Lambert-Beer: A = ε × b × c. ε = absorptivitas molar (L mol⁻¹ cm⁻¹), khas untuk zat, pelarut dan panjang gelombang; b = tebal kuvet (cm); c = konsentrasi (mol/L). A berbanding lurus dengan b dan c. Contoh: ε = 1,2 × 10⁴ L mol⁻¹ cm⁻¹, b = 1,00 cm, c = 2,0 × 10⁻⁵ M, maka A = 1,2 × 10⁴ × 1,00 × 2,0 × 10⁻⁵ = 0,24. Bila c digandakan, A ikut digandakan. Pastikan satuan b dalam cm dan c dalam mol/L sebelum mengalikan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.kurva_kalibrasi",
+   "title": "Kurva kalibrasi (deret standar)",
+   "body": "Kurva kalibrasi dibuat dari deret larutan standar berkonsentrasi diketahui, dibuat dengan pengenceran larutan induk. Setiap standar diukur absorbansnya pada panjang gelombang yang sama dengan sampel, dikoreksi dengan blanko, lalu A diplot terhadap c dan dibuat garis lurus (regresi). Konsentrasi sampel dibaca dari A sampel pada garis itu, hanya bila A sampel berada di dalam rentang standar (interpolasi). Contoh: standar 2, 4, 6, 8 mg/L memberi A 0,10; 0,20; 0,30; 0,40. A sampel 0,25 sesuai 5 mg/L. Sampel pekat diencerkan, lalu hasil dikalikan faktor pengenceran.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.absorbans_campuran",
+   "title": "Absorbans campuran dua zat",
+   "body": "Bila dua zat X dan Y tidak bereaksi, absorbans campuran pada suatu panjang gelombang adalah jumlah absorbans masing-masing: A = ε_X b c_X + ε_Y b c_Y. Dua konsentrasi tak diketahui memerlukan dua persamaan, jadi A diukur pada dua panjang gelombang (λ₁ dan λ₂) lalu kedua persamaan diselesaikan. Contoh (b = 1 cm): ε_X = 2000 dan 300, ε_Y = 500 dan 1500 pada λ₁ dan λ₂. Untuk c_X = 1,0 × 10⁻⁴ M dan c_Y = 2,0 × 10⁻⁴ M: A₁ = 0,20 + 0,10 = 0,30 dan A₂ = 0,03 + 0,30 = 0,33. Bila salah satu zat tidak menyerap pada suatu λ, persamaan di λ itu hanya memuat zat yang lain.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.lambda_maks",
+   "title": "Panjang gelombang maksimum dan batas hukum Beer",
+   "body": "Spektrum serapan memiliki puncak pada λ maksimum (λ maks), tempat ε terbesar. Mengukur di λ maks memberi kepekaan tertinggi (perubahan A per perubahan c paling besar) dan galat kecil, karena kurva di puncak relatif datar sehingga pergeseran kecil λ hampir tidak mengubah A. λ maks adalah ciri zat dan tidak bergantung pada konsentrasi. Pada konsentrasi tinggi (kira-kira di atas 0,01 M) partikel zat saling berdekatan, ε berubah, dan kurva A terhadap c melandai: hukum Beer menyimpang. Contoh: larutan dengan A di atas sekitar 1 lebih baik diencerkan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.spektrofotometer_komponen",
+   "title": "Komponen spektrofotometer",
+   "body": "Urutan cahaya dalam spektrofotometer UV-Vis: sumber, monokromator, kuvet berisi sampel, detektor. Sumber memancarkan cahaya polikromatik (lampu deuterium untuk UV, tungsten atau halogen untuk cahaya tampak). Monokromator (prisma atau kisi) memilih satu panjang gelombang. Kuvet menahan larutan: kaca atau plastik untuk daerah tampak, kuarsa untuk UV. Detektor (fotodioda atau tabung pengganda foton) mengubah intensitas cahaya yang lewat menjadi sinyal listrik. Contoh: untuk mengukur sampel tak berwarna di 260 nm, pakai lampu deuterium dan kuvet kuarsa.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.uji_nyala",
+   "title": "Warna uji nyala",
+   "body": "Garam logam yang dimasukkan ke nyala api memberi warna khas: Li merah, Na kuning, K ungu (lilac), Ca jingga-merah, Sr merah, Ba hijau, Cu hijau-biru. Warna ini dipakai untuk mengenali kation. Nyala kuning Na sangat kuat dan dapat menutupi warna lain; K diamati melalui kaca kobalt biru yang menyaring cahaya kuning. Contoh: bila cuplikan memberi nyala merah, kandidatnya Li⁺, Sr²⁺ (dan Ca²⁺ yang lebih jingga); satu uji nyala belum cukup, perlu uji lain untuk membedakan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.dasar_uji_nyala",
+   "title": "Dasar uji nyala: emisi elektron yang turun tingkat",
+   "body": "Panas nyala mengeksitasi elektron valensi atom logam ke tingkat energi yang lebih tinggi. Keadaan ini tidak stabil, sehingga elektron segera kembali ke keadaan dasar dan melepaskan selisih energinya sebagai foton: ΔE = h·c/λ. Tiap unsur punya susunan tingkat energi sendiri, sehingga foton yang dipancarkan punya panjang gelombang khas dan nyala tampak berwarna khas. Jadi warna nyala adalah emisi, bukan pantulan atau penyerapan cahaya. Contoh: elektron atom Ca dieksitasi oleh nyala, lalu turun kembali dan memancarkan foton jingga-merah yang khas bagi kalsium.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.analisis_kation_golongan",
+   "title": "Pemisahan kation sistematis (golongan I-V)",
+   "body": "Kation dipisahkan berurutan dengan pereaksi golongan, memanfaatkan perbedaan kelarutan. Golongan I: klorida (Ag⁺, Pb²⁺, Hg₂²⁺) dengan HCl encer. Golongan II: sulfida yang sangat sukar larut, dengan H₂S dalam HCl encer (Hg²⁺, Cu²⁺, Cd²⁺, Bi³⁺, dkk.). Golongan III: hidroksida (Fe³⁺, Al³⁺, Cr³⁺) dengan NH₃/NH₄Cl, serta sulfida yang lebih larut (Zn²⁺, Mn²⁺, Ni²⁺, Co²⁺) dengan H₂S dalam suasana basa. Golongan IV: karbonat Ba²⁺, Sr²⁺, Ca²⁺ dengan (NH₄)₂CO₃. Golongan V: Na⁺, K⁺, NH₄⁺ tersisa. Contoh: Hg₂²⁺, Cd²⁺, Mn²⁺, Sr²⁺, NH₄⁺ berturut-turut berada di golongan I, II, III, IV, V.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.kation_golongan_klorida",
+   "title": "Golongan klorida: Ag⁺, Pb²⁺, Hg₂²⁺",
+   "body": "HCl encer mengendapkan tiga kation sebagai klorida putih: AgCl, PbCl₂, dan Hg₂Cl₂. Pemisahannya: PbCl₂ larut dalam air panas (kristal putih muncul kembali saat dingin); AgCl larut dalam NH₃ membentuk [Ag(NH₃)₂]⁺; Hg₂Cl₂ dengan NH₃ menjadi campuran Hg hitam dan HgNH₂Cl putih. Contoh: larutan [Ag(NH₃)₂]⁺ yang diasamkan HNO₃ mengendapkan kembali AgCl putih, karena NH₃ berubah menjadi NH₄⁺ dan kompleks terurai.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.endapan_berwarna",
+   "title": "Warna endapan khas",
+   "body": "Warna endapan membantu mengenali ion. Perak halida: AgCl putih, AgBr kuning muda, AgI kuning. Garam lain: PbI₂ kuning, BaSO₄ putih, CuS hitam, Fe(OH)₃ coklat merah. Warna sulfida dan hidroksida bergantung pada logamnya, sedangkan garam kebanyakan kation golongan IV dan V tak berwarna atau putih. Contoh: AgNO₃ ditambahkan ke larutan KBr menghasilkan endapan kuning muda AgBr, sedangkan ke larutan KI menghasilkan endapan kuning AgI yang lebih pekat.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.uji_hidroksida",
+   "title": "Uji hidroksida dengan NaOH dan NH₃",
+   "body": "Kation logam diuji dengan NaOH dan NH₃ tetes demi tetes sampai berlebih. Cu²⁺ memberi Cu(OH)₂ biru yang larut dalam NH₃ berlebih membentuk [Cu(NH₃)₄]²⁺ biru tua. Fe²⁺ memberi Fe(OH)₂ hijau, Fe³⁺ memberi Fe(OH)₃ coklat merah. Al³⁺ memberi Al(OH)₃ putih yang larut dalam NaOH berlebih menjadi [Al(OH)₄]⁻ tetapi tidak larut dalam NH₃ berlebih. Contoh: Ni²⁺ memberi Ni(OH)₂ hijau yang larut dalam NH₃ berlebih menjadi [Ni(NH₃)₆]²⁺ biru-ungu.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.uji_kation_khusus",
+   "title": "Uji khusus kation",
+   "body": "Beberapa kation punya pereaksi khas. Fe³⁺ + SCN⁻ membentuk kompleks merah darah. Fe²⁺ + K₃[Fe(CN)₆] (heksasianoferat(III)) membentuk endapan biru. NH₄⁺ + NaOH, dipanaskan, melepas gas NH₃ yang membirukan lakmus merah lembap. Ni²⁺ + dimetilglioksim (DMG) dalam suasana amonia membentuk endapan merah. Contoh: NH₄Cl ditambah NaOH dan dipanaskan melepas NH₃ berbau tajam; kertas lakmus merah lembap di mulut tabung menjadi biru.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.uji_anion_gas",
+   "title": "Uji anion yang menghasilkan gas",
+   "body": "Beberapa anion melepas gas jika diasamkan. CO₃²⁻ + HCl encer melepas CO₂ tak berbau yang mengeruhkan air kapur (CaCO₃ putih). SO₃²⁻ melepas SO₂ berbau tajam yang memudarkan KMnO₄. S²⁻ melepas H₂S berbau telur busuk yang menghitamkan kertas timbal(II) asetat (PbS). NO₂⁻ melepas NO yang di udara menjadi NO₂ coklat kemerahan. Contoh: Na₂CO₃ + HCl menghasilkan gelembung CO₂ yang dialirkan ke air kapur sehingga keruh.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.uji_anion_halida",
+   "title": "Uji halida: AgNO₃/HNO₃ lalu NH₃",
+   "body": "Larutan sampel diasamkan dengan HNO₃ encer, lalu ditetesi AgNO₃. Asam nitrat menguraikan CO₃²⁻ dan mencegah terbentuknya Ag₂CO₃ (positif palsu). Hasil: Cl⁻ memberi AgCl putih yang larut dalam NH₃ encer (membentuk [Ag(NH₃)₂]⁺); Br⁻ memberi AgBr kuning pucat yang hanya larut sebagian dalam NH₃ pekat; I⁻ memberi AgI kuning yang tidak larut dalam NH₃ pekat. F⁻ tidak mengendap karena AgF larut. Contoh: endapan putih yang larut setelah ditambah NH₃ encer menunjukkan Cl⁻.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.uji_sulfat_nitrat",
+   "title": "Uji sulfat dan nitrat",
+   "body": "SO₄²⁻: larutan diasamkan dengan HCl encer, lalu ditetesi BaCl₂. Terbentuk BaSO₄ putih yang tidak larut dalam asam. BaCO₃ dan BaSO₃ juga putih tetapi larut dalam asam, sehingga tidak mengganggu. Contoh: larutan Na₂SO₄ + BaCl₂ memberi endapan putih yang tetap ada setelah ditambah HCl. NO₃⁻: semua nitrat larut sehingga tidak ada uji pengendapan. Dipakai uji cincin coklat: larutan + FeSO₄ segar, lalu H₂SO₄ pekat dialirkan perlahan melalui dinding tabung. Pada batas kedua lapisan terbentuk cincin coklat kompleks [Fe(NO)]²⁺.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.identifikasi_ion_skema",
+   "title": "Mengidentifikasi ion dari rangkaian uji",
+   "body": "Catat setiap hasil uji, lalu cocokkan dengan sifat khas ion dan coret kemungkinan yang bertentangan. Uji kation memakai NaOH/NH₃ dan uji khusus; uji anion memakai AgNO₃/HNO₃, BaCl₂ atau asam. Pasangan ion harus masuk akal sebagai garam yang larut. Contoh: larutan + NaOH memberi endapan biru; dengan NH₃ berlebih menjadi biru tua → Cu²⁺. Larutan + AgNO₃/HNO₃ memberi endapan putih yang larut dalam NH₃ → Cl⁻. Garamnya CuCl₂. Untuk kadar ion dari endapan: massa ion = massa endapan × (Ar atau Mr ion ÷ Mr endapan).",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.identifikasi_garam_tak_dikenal",
+   "title": "Menentukan garam tak dikenal",
+   "body": "Kumpulkan petunjuk dari pengamatan: warna zat atau larutan (Cu²⁺ biru, Fe³⁺ kuning-coklat, Fe²⁺ hijau pucat, Ni²⁺ hijau), endapan dengan NaOH atau pereaksi lain, dan gas dengan asam atau basa (CO₂ mengeruhkan air kapur, H₂S menghitamkan kertas timbal asetat, NH₃ membirukan lakmus merah). Gabungkan petunjuk kation dan anion, lalu tulis rumus garam. Contoh: serbuk putih, berbuih dengan HCl, gas mengeruhkan air kapur, nyala ungu → CO₃²⁻ dan K⁺ → K₂CO₃. Jika garam MCO₃ menghasilkan n mol CO₂, maka Mr = massa ÷ n.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.pengolahan_data_analitik",
+   "title": "Rata-rata, simpangan baku, dan galat",
+   "body": "Rata-rata x̄ = Σxᵢ / n. Simpangan baku sampel s = √[Σ(xᵢ − x̄)² / (n − 1)]; s kecil berarti presisi tinggi. Galat absolut = x̄ − nilai sebenarnya; galat relatif = |galat absolut| / nilai sebenarnya × 100%. Galat kecil berarti akurasi tinggi. Contoh: volume titrasi 20,10; 20,30; 20,20 mL → x̄ = 20,20 mL; selisih −0,10; +0,10; 0,00; s = √(0,02/2) = 0,10 mL.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.kromatografi_prinsip",
+   "title": "Prinsip kromatografi dan polaritas",
+   "body": "Kromatografi memisahkan campuran karena komponen terbagi berbeda antara fasa diam dan fasa gerak. Komponen yang lebih lama tertahan oleh fasa diam bergerak lebih lambat. Pada KLT silika gel (fasa diam polar) dengan eluen kurang polar, senyawa polar tertahan kuat sehingga Rf kecil, dan senyawa nonpolar terbawa jauh sehingga Rf besar. Rf = jarak noda ÷ jarak pelarut (selalu ≤ 1). Eluen lebih polar menaikkan Rf semua noda. Pada kromatografi fasa terbalik (fasa diam nonpolar seperti C18, fasa gerak polar seperti metanol-air) urutannya terbalik: senyawa polar keluar lebih dulu, nonpolar tertahan lebih lama. Contoh: pada silika gel dengan eluen heksana, fenol bergerak lebih lambat daripada toluena.",
+   "picture": null
+  },
+  {
+   "atom": "kim.analisis.aas_emisi",
+   "title": "AAS dan emisi atom",
+   "picture": null,
+   "body": "Dalam nyala atau tungku grafit, sampel diubah menjadi atom bebas. Pada AAS, atom keadaan dasar menyerap cahaya dari lampu katoda berongga (unsur yang sama dengan analit, garis sangat sempit); absorbans A sebanding dengan konsentrasi (Lambert-Beer). Pada fotometri emisi nyala, tanpa lampu, atom yang tereksitasi oleh panas nyala memancarkan cahaya saat kembali ke keadaan dasar; intensitas sebanding dengan konsentrasi. Hampir semua atom berada di keadaan dasar, hanya sebagian kecil tereksitasi, sehingga emisi jauh lebih peka suhu. Contoh: Na dalam air mineral diukur dengan emisi nyala pada 589 nm (kuning), sedangkan Mg biasanya dengan AAS memakai lampu katoda berongga Mg."
+  },
+  {
+   "atom": "kim.analisis.kromatografi_gas_hplc",
+   "title": "Kromatografi gas dan HPLC",
+   "picture": null,
+   "body": "GC: fasa gerak gas inert (He, N₂), kolom dalam oven; untuk zat yang mudah menguap dan stabil pada pemanasan. Pada kolom GC nonpolar, senyawa bertitik didih lebih rendah (lebih mudah menguap) umumnya keluar lebih dulu. HPLC: fasa gerak cair dipompa bertekanan tinggi; cocok untuk zat tak menguap atau peka panas. Waktu retensi t_R (dari injeksi sampai puncak maksimum) khas untuk senyawa pada kondisi tertentu, dipakai untuk identifikasi; waktu mati t_M ialah waktu zat tak tertahan, dan faktor retensi k = (t_R − t_M)/t_M. Kuantitatif: luas puncak sebanding dengan jumlah zat, dibandingkan dengan standar. Contoh: puncak sampel muncul pada 4,2 menit, sama dengan standar etanol pada kondisi sama, sehingga diduga etanol; luas puncaknya dua kali luas standar 1 mM, jadi konsentrasinya sekitar 2 mM (jika linier)."
+  },
+  {
+   "atom": "kim.analisis.titrasi_edta_ph",
+   "title": "Tetapan pembentukan kondisional EDTA",
+   "picture": null,
+   "body": "EDTA (H₄Y) melepas proton bertahap. Hanya Y⁴⁻ yang mengikat logam, dan fraksinya α(Y⁴⁻) = [Y⁴⁻]/C_EDTA hanya bergantung pada pH: sekitar 3,7×10⁻¹⁴ (pH 2), 3,6×10⁻⁹ (pH 4), 2,3×10⁻⁵ (pH 6), 5,4×10⁻³ (pH 8), 0,35 (pH 10), 0,98 (pH 12). Tetapan kondisional K′f = α(Y⁴⁻) × K_f. Titrasi tajam butuh K′f cukup besar (orde 10⁶–10⁸ atau lebih). Contoh: Ca²⁺ (K_f = 5,0×10¹⁰) pada pH 10: K′f = 0,35 × 5,0×10¹⁰ = 1,8×10¹⁰, cukup besar untuk titrasi. Makin rendah pH, makin kecil α dan K′f."
+  }
+ ]
+}

@@ -1,0 +1,4837 @@
+{
+ "items": [
+  {
+   "id": "kim.analisis.titrasi_kompleksometri.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.titrasi_kompleksometri"
+   ],
+   "stem": "Dua sampel masing-masing mengandung 0,010 mol ion logam: sampel pertama Al³⁺, sampel kedua Zn²⁺. Keduanya dititrasi sempurna dengan EDTA. Bagaimana perbandingan mol EDTA yang diperlukan sampel Al³⁺ terhadap sampel Zn²⁺?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Sama banyak, karena keduanya bereaksi 1 : 1"
+    },
+    {
+     "text": "1,5 kali lebih banyak untuk Al³⁺, karena muatannya +3",
+     "misconception": "Mengira jumlah EDTA sebanding dengan muatan ion logam (3 : 2), padahal EDTA mengikat satu ion logam per molekul tanpa memandang muatan."
+    },
+    {
+     "text": "Dua kali lebih banyak untuk Al³⁺, karena lebih bermuatan",
+     "misconception": "Mengira ion bermuatan lebih besar memerlukan lebih banyak ligan sehingga Al³⁺ memakai dua kali EDTA; stoikiometri EDTA selalu 1 : 1."
+    },
+    {
+     "text": "1,5 kali lebih sedikit untuk Al³⁺, karena muatannya +3",
+     "misconception": "Mengira ion bermuatan lebih besar (Al³⁺) lebih mudah 'dinetralkan' oleh Y⁴⁻ sehingga memerlukan EDTA lebih sedikit (2 : 3); padahal EDTA mengikat satu ion logam tanpa memandang muatan, perbandingan tetap 1 : 1."
+    },
+    {
+     "text": "Zn²⁺ tidak dapat dititrasi, hanya Al³⁺",
+     "misconception": "Mengira EDTA hanya cocok untuk logam bermuatan tinggi; EDTA membentuk kompleks stabil dengan Zn²⁺ dan sebagian besar kation logam."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Satu ion Y⁴⁻ melingkupi satu ion logam dengan enam atom donor, sehingga mol EDTA = mol logam untuk Al³⁺ maupun Zn²⁺. Muatan logam tidak mengubah perbandingan."
+  },
+  {
+   "id": "kim.analisis.titrasi_kompleksometri.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.titrasi_kompleksometri"
+   ],
+   "stem": "Berapa banyak atom donor dalam satu ion Y⁴⁻ (EDTA) yang bersama-sama mengikat satu ion logam pada kompleks MY?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2",
+     "misconception": "Hanya menghitung dua atom N amina dan melupakan empat gugus karboksilat."
+    },
+    {
+     "text": "4",
+     "misconception": "Hanya menghitung empat gugus karboksilat (satu O tiap gugus) dan melupakan dua atom N."
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "8",
+     "misconception": "Menghitung delapan atom O pada empat gugus karboksilat tetapi mengabaikan dua atom N; padahal hanya satu O tiap gugus yang mengikat."
+    },
+    {
+     "text": "10",
+     "misconception": "Menjumlahkan semua dua atom N dan delapan atom O, lupa bahwa tiap gugus karboksilat hanya menyumbang satu atom O donor."
+    }
+   ],
+   "answer": "C",
+   "explanation": "EDTA terikat melalui 2 atom N dan 4 atom O (satu O dari tiap gugus karboksilat), total 6 atom donor. Karena heksadentat, satu EDTA cukup melingkupi satu ion logam, sehingga perbandingannya 1 : 1."
+  },
+  {
+   "id": "kim.analisis.titrasi_kompleksometri.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.titrasi_kompleksometri"
+   ],
+   "stem": "Tentang titrasi ion logam dengan EDTA, tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion Fe³⁺ bereaksi dengan EDTA dengan perbandingan mol 1 : 3 karena muatannya +3.",
+     "truth": false,
+     "atom": "kim.analisis.titrasi_kompleksometri",
+     "why": "Muatan logam tidak memengaruhi perbandingan; Fe³⁺ pun 1 : 1 dengan EDTA.",
+     "true_version": "Fe³⁺ bereaksi dengan EDTA dengan perbandingan mol 1 : 1.",
+     "misconception": "Mengira perbandingan mol EDTA mengikuti muatan ion logam."
+    },
+    {
+     "text": "Pembentukan kompleks ion M²⁺ dengan H₂Y²⁻ menaikkan pH larutan, sehingga buffer dipakai untuk menurunkannya.",
+     "truth": false,
+     "atom": "kim.analisis.titrasi_kompleksometri",
+     "why": "Reaksi M²⁺ + H₂Y²⁻ → MY²⁻ + 2H⁺ melepas H⁺ sehingga pH turun.",
+     "true_version": "Pembentukan kompleks melepas H⁺ sehingga pH turun; buffer menahan pH agar tetap.",
+     "misconception": "Mengira pembentukan kompleks menaikkan pH, padahal H⁺ dilepaskan dari EDTA."
+    },
+    {
+     "text": "Titik akhir ditandai perubahan warna indikator ketika ion logam bebas dalam larutan sudah habis.",
+     "truth": true,
+     "atom": "kim.analisis.titrasi_kompleksometri",
+     "why": "EDTA merebut logam dari kompleks logam-indikator sehingga warna indikator bebas muncul."
+    },
+    {
+     "text": "Satu mol EDTA bereaksi dengan satu mol Mg²⁺ pada titik ekuivalen.",
+     "truth": true,
+     "atom": "kim.analisis.titrasi_kompleksometri",
+     "why": "Perbandingan EDTA : logam = 1 : 1."
+    }
+   ],
+   "explanation": "Kunci: EDTA mengikat logam 1 : 1 apa pun muatannya, titik akhir dilihat dari indikator logam, dan pelepasan H⁺ memaksa penggunaan buffer."
+  },
+  {
+   "id": "kim.analisis.kompleksometri_hitung.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.kompleksometri_hitung"
+   ],
+   "stem": "Sebanyak {Vs} mL larutan Zn²⁺ dititrasi dengan larutan baku EDTA {M} M dan memerlukan {V} mL EDTA sampai titik akhir. Berapa kadar Zn²⁺ dalam sampel (Ar Zn = 65,38) dalam mg/L?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "M": [
+      0.01,
+      0.05,
+      4
+     ],
+     "V": [
+      10,
+      30,
+      2
+     ],
+     "Vs": [
+      20,
+      50,
+      2
+     ]
+    },
+    "answer": "M*V/Vs*65.38*1000",
+    "steps": [
+     {
+      "text": "n Zn²⁺ = n EDTA = {M} M × {V} mL (mmol)",
+      "expr": "M*V"
+     },
+     {
+      "text": "[Zn²⁺] = n / {Vs} mL (mol/L)",
+      "expr": "M*V/Vs"
+     },
+     {
+      "text": "Kadar = [Zn²⁺] × 65,38 g/mol × 1000 mg/g",
+      "expr": "M*V/Vs*65.38*1000"
+     }
+    ],
+    "unit": "mg/L",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol Zn²⁺ = mol EDTA (1 : 1). Bagi dengan volume sampel untuk memperoleh molaritas, lalu kalikan Ar dan 1000 untuk mg/L."
+  },
+  {
+   "id": "kim.analisis.kompleksometri_hitung.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.kompleksometri_hitung"
+   ],
+   "stem": "Satu tablet suplemen dilarutkan dan diencerkan hingga 100,0 mL. Aliquot 20,00 mL dititrasi dengan EDTA {M} M dan memerlukan {V} mL. Berapa massa Mg (Ar = 24,31) dalam satu tablet, dalam mg?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "M": [
+      0.01,
+      0.05,
+      4
+     ],
+     "V": [
+      8,
+      25,
+      2
+     ]
+    },
+    "answer": "M*V*(100/20)*24.31",
+    "steps": [
+     {
+      "text": "n Mg²⁺ dalam aliquot = {M} × {V} mmol",
+      "expr": "M*V"
+     },
+     {
+      "text": "n Mg²⁺ dalam 100,0 mL = n aliquot × (100,0/20,00)",
+      "expr": "M*V*(100/20)"
+     },
+     {
+      "text": "massa Mg = n × 24,31 mg/mmol",
+      "expr": "M*V*(100/20)*24.31"
+     }
+    ],
+    "unit": "mg",
+    "tolerance": 0.01
+   },
+   "explanation": "Titrasi hanya mengukur logam dalam aliquot 20,00 mL; seluruh larutan 100,0 mL mengandung 5 kali lebih banyak. Mol dikalikan Ar (mg/mmol) memberi massa dalam mg."
+  },
+  {
+   "id": "kim.analisis.kompleksometri_hitung.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kompleksometri_hitung"
+   ],
+   "stem": "Sebanyak 20,00 mL larutan Ca²⁺ dititrasi dengan EDTA 0,0250 M dan memerlukan 16,00 mL. Berapa molaritas Ca²⁺ dalam larutan tersebut?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,0111 M",
+     "misconception": "Membagi mmol EDTA dengan jumlah volume campuran (20,00 + 16,00 mL), padahal pembagi adalah volume sampel."
+    },
+    {
+     "text": "0,0200 M"
+    },
+    {
+     "text": "0,0250 M",
+     "misconception": "Mengira molaritas logam sama dengan molaritas EDTA karena perbandingannya 1 : 1, tanpa memperhitungkan perbedaan volume."
+    },
+    {
+     "text": "0,0313 M",
+     "misconception": "Membalik rasio volume: M × V sampel / V EDTA, bukan M × V EDTA / V sampel."
+    },
+    {
+     "text": "0,0400 M",
+     "misconception": "Mengira Ca²⁺ bermuatan 2+ sehingga memerlukan 2 EDTA dan melipatduakan mol, padahal perbandingannya 1 : 1."
+    }
+   ],
+   "answer": "B",
+   "explanation": "n EDTA = 0,0250 × 16,00 = 0,400 mmol = n Ca²⁺. [Ca²⁺] = 0,400 mmol / 20,00 mL = 0,0200 M."
+  },
+  {
+   "id": "kim.analisis.kompleksometri_hitung.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kompleksometri_hitung"
+   ],
+   "stem": "Sebanyak 10,00 mL larutan Mg²⁺ 0,0150 M dititrasi dengan EDTA 0,0100 M. Berapa mL EDTA yang diperlukan sampai titik ekuivalen?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "6,67 mL",
+     "misconception": "Membalik perbandingan: V = (0,0100 × 10,00)/0,0150, bukan (0,0150 × 10,00)/0,0100."
+    },
+    {
+     "text": "10,0 mL",
+     "misconception": "Mengira volume EDTA sama dengan volume sampel karena stoikiometrinya 1 : 1, tanpa melihat perbedaan molaritas."
+    },
+    {
+     "text": "15,0 mL"
+    },
+    {
+     "text": "25,0 mL",
+     "misconception": "Menjumlahkan 10,0 mL dan 15,0 mL, mencampur volume titran dengan volume total."
+    },
+    {
+     "text": "30,0 mL",
+     "misconception": "Melipatduakan hasil karena Mg²⁺ bermuatan 2+, padahal EDTA dan logam bereaksi 1 : 1."
+    }
+   ],
+   "answer": "C",
+   "explanation": "mmol Mg²⁺ = 0,0150 × 10,00 = 0,150 mmol = mmol EDTA. V EDTA = 0,150 / 0,0100 = 15,0 mL."
+  },
+  {
+   "id": "kim.analisis.kesadahan_air.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.kesadahan_air"
+   ],
+   "stem": "Sebanyak {Vs} mL sampel air sumur dititrasi dengan EDTA {M} M dan memerlukan {V} mL. Berapa kesadahan total air sebagai ppm CaCO₃ (Mr = 100,09)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "M": [
+      0.01,
+      0.02,
+      4
+     ],
+     "V": [
+      3,
+      12,
+      2
+     ],
+     "Vs": [
+      50,
+      100,
+      2
+     ]
+    },
+    "answer": "M*V*100.09*1000/Vs",
+    "steps": [
+     {
+      "text": "n = {M} × {V} mmol (setara mmol CaCO₃)",
+      "expr": "M*V"
+     },
+     {
+      "text": "massa CaCO₃ = n × 100,09 mg/mmol",
+      "expr": "M*V*100.09"
+     },
+     {
+      "text": "kesadahan = massa / {Vs} mL × 1000 mL/L",
+      "expr": "M*V*100.09*1000/Vs"
+     }
+    ],
+    "unit": "ppm",
+    "tolerance": 0.01
+   },
+   "explanation": "Ca²⁺ dan Mg²⁺ dihitung bersama sebagai mmol CaCO₃ (1 : 1 dengan EDTA). Massa dibagi volume sampel dan diubah ke per liter menghasilkan mg/L = ppm."
+  },
+  {
+   "id": "kim.analisis.kesadahan_air.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.kesadahan_air"
+   ],
+   "stem": "Hasil analisis suatu air mineral menunjukkan Ca²⁺ {ca} mg/L dan Mg²⁺ {mg} mg/L. Berapa kesadahan total air itu sebagai ppm CaCO₃ (Ar Ca = 40,08; Mg = 24,31; Mr CaCO₃ = 100,09)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "ca": [
+      20,
+      150,
+      1
+     ],
+     "mg": [
+      5,
+      40,
+      1
+     ]
+    },
+    "answer": "ca/40.08*100.09+mg/24.31*100.09",
+    "steps": [
+     {
+      "text": "Ca²⁺ sebagai CaCO₃ = {ca} / 40,08 × 100,09",
+      "expr": "ca/40.08*100.09"
+     },
+     {
+      "text": "Mg²⁺ sebagai CaCO₃ = {mg} / 24,31 × 100,09",
+      "expr": "mg/24.31*100.09"
+     },
+     {
+      "text": "total = jumlah keduanya",
+      "expr": "ca/40.08*100.09+mg/24.31*100.09"
+     }
+    ],
+    "unit": "ppm",
+    "tolerance": 0.01
+   },
+   "explanation": "Tiap logam diubah ke mmol (massa / Ar), lalu ke massa CaCO₃ yang setara (× 100,09), kemudian dijumlahkan."
+  },
+  {
+   "id": "kim.analisis.kesadahan_air.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kesadahan_air"
+   ],
+   "stem": "Air yang mengandung zat terlarut berikut dididihkan lama. Kesadahan yang hilang karena pemanasan (kesadahan sementara) disebabkan oleh ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CaCl₂",
+     "misconception": "Mengira semua garam kalsium menjadi kesadahan sementara; CaCl₂ stabil terhadap pemanasan sehingga termasuk kesadahan tetap."
+    },
+    {
+     "text": "MgCl₂",
+     "misconception": "Mengira semua garam magnesium mengendap saat dididihkan; MgCl₂ tidak terurai sehingga termasuk kesadahan tetap."
+    },
+    {
+     "text": "Ca(HCO₃)₂"
+    },
+    {
+     "text": "NaHCO₃",
+     "misconception": "Mengira semua bikarbonat menyebabkan kesadahan sementara tanpa melihat kationnya; Na⁺ bukan penyebab kesadahan."
+    },
+    {
+     "text": "Mg(NO₃)₂",
+     "misconception": "Mengira nitrat mengendap saat pemanasan; semua nitrat larut sehingga Mg(NO₃)₂ termasuk kesadahan tetap."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ca(HCO₃)₂ terurai saat dipanaskan: Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O, sehingga Ca²⁺ keluar sebagai endapan. Garam klorida dan nitrat tidak terurai (kesadahan tetap), sedangkan NaHCO₃ tidak mengandung ion penyebab kesadahan."
+  },
+  {
+   "id": "kim.analisis.kesadahan_air.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kesadahan_air"
+   ],
+   "stem": "Suatu sampel air hanya mengandung Mg²⁺ sebanyak 2,00 mmol per liter (tanpa Ca²⁺). Berapa kesadahan totalnya sebagai ppm CaCO₃ (Mr CaCO₃ = 100,09; Ar Mg = 24,31)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "48,6 ppm",
+     "misconception": "Melaporkan massa Mg²⁺ per liter (2,00 × 24,31) tanpa mengubahnya menjadi ekuivalen CaCO₃."
+    },
+    {
+     "text": "80,2 ppm",
+     "misconception": "Memakai Ar Ca (2,00 × 40,08) bukan Mr CaCO₃, sehingga massa ion dianggap sebagai massa CaCO₃."
+    },
+    {
+     "text": "100 ppm",
+     "misconception": "Membagi dua karena Mg²⁺ bermuatan 2+, padahal 1 mmol Mg²⁺ setara 1 mmol CaCO₃."
+    },
+    {
+     "text": "200 ppm"
+    },
+    {
+     "text": "400 ppm",
+     "misconception": "Melipatduakan karena muatan 2+, padahal 1 mmol Mg²⁺ setara 1 mmol CaCO₃, bukan 2 mmol."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Satu mmol Mg²⁺ dihitung setara dengan 1 mmol CaCO₃ (100,09 mg). Jadi 2,00 mmol/L → 2,00 × 100,09 = 200 mg/L = 200 ppm."
+  },
+  {
+   "id": "kim.analisis.indikator_logam.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.indikator_logam"
+   ],
+   "stem": "Pada titrasi kesadahan air dengan EDTA memakai indikator EBT pada pH 10, perubahan warna di titik akhir adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "biru menjadi merah anggur",
+     "misconception": "Membalik arah: mengira indikator berwarna merah anggur bila bebas dan biru setelah terikat logam."
+    },
+    {
+     "text": "merah muda menjadi ungu",
+     "misconception": "Mencampur dengan murexide (titrasi Ca²⁺ pada pH 12), bukan EBT."
+    },
+    {
+     "text": "merah anggur menjadi biru"
+    },
+    {
+     "text": "tak berwarna menjadi merah",
+     "misconception": "Mengira indikator tak berwarna dan baru berwarna setelah terbentuk kompleks, seperti uji Fe³⁺ dengan SCN⁻."
+    },
+    {
+     "text": "kuning menjadi hijau",
+     "misconception": "Menyamakan dengan indikator asam-basa seperti BTB yang berubah kuning ke hijau/biru menurut pH."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Selama masih ada Ca²⁺/Mg²⁺ bebas, sebagian EBT terikat logam (merah anggur). Setelah semua logam diikat EDTA, EBT bebas pada pH 10 berwarna biru, jadi titik akhir merah anggur → biru."
+  },
+  {
+   "id": "kim.analisis.indikator_logam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.indikator_logam"
+   ],
+   "stem": "Sampel mengandung Ca²⁺ dan Mg²⁺. Ca²⁺ saja ditentukan dengan EDTA memakai murexide pada pH sekitar 12. Alasan pH setinggi itu dipilih adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "EDTA tidak lagi dapat mengikat Mg²⁺ pada pH tinggi",
+     "misconception": "Mengira EDTA kehilangan kemampuan mengikat Mg²⁺ pada pH tinggi; sebenarnya Mg²⁺ tersingkir karena mengendap sebagai Mg(OH)₂."
+    },
+    {
+     "text": "Murexide hanya membentuk kompleks dengan Mg²⁺",
+     "misconception": "Menganggap murexide spesifik untuk Mg²⁺; murexide dipakai untuk Ca²⁺."
+    },
+    {
+     "text": "OH⁻ mengikat Ca²⁺ dan mempercepat reaksi dengan EDTA",
+     "misconception": "Mengira OH⁻ bertindak sebagai katalis bagi Ca²⁺; OH⁻ tidak diperlukan untuk reaksi tersebut."
+    },
+    {
+     "text": "Mg²⁺ mengendap sebagai Mg(OH)₂ dan tidak ikut"
+    },
+    {
+     "text": "Y⁴⁻ baru terbentuk tepat pada pH 12 ke atas",
+     "misconception": "Mengira Y⁴⁻ baru ada di pH 12; fraksi Y⁴⁻ naik bertahap seiring naiknya pH."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada pH sekitar 12, Mg²⁺ diendapkan sebagai Mg(OH)₂ sehingga tidak bereaksi dengan EDTA, dan Ca²⁺ dapat dititrasi sendiri dengan murexide (merah muda → ungu)."
+  },
+  {
+   "id": "kim.analisis.indikator_logam.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.indikator_logam"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) pernyataan berikut tentang indikator logam dan pH pada titrasi EDTA.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kompleks logam-indikator harus lebih stabil daripada kompleks logam-EDTA supaya perubahan warna tajam.",
+     "truth": false,
+     "atom": "kim.analisis.indikator_logam",
+     "why": "Indikator harus terikat lebih lemah agar EDTA dapat merebut logam darinya.",
+     "true_version": "Kompleks logam-indikator harus lebih lemah daripada kompleks logam-EDTA supaya EDTA dapat merebut logam.",
+     "misconception": "Mengira indikator harus mengikat logam lebih kuat agar warnanya jelas."
+    },
+    {
+     "text": "Kompleks logam-indikator dan indikator bebas harus berbeda warna agar titik akhir dapat dilihat.",
+     "truth": true,
+     "atom": "kim.analisis.indikator_logam",
+     "why": "Perubahan warna itulah yang menandai habisnya logam bebas."
+    },
+    {
+     "text": "Pada titik akhir titrasi Ca²⁺, murexide berubah dari merah muda menjadi ungu.",
+     "truth": true,
+     "atom": "kim.analisis.indikator_logam",
+     "why": "Kompleks Ca-murexide merah muda, murexide bebas pada pH 12 ungu."
+    },
+    {
+     "text": "Pada pH rendah titrasi EDTA kurang sempurna karena H⁺ bersaing dengan logam mengikat EDTA.",
+     "truth": true,
+     "atom": "kim.analisis.indikator_logam",
+     "why": "Di pH rendah Y⁴⁻ terprotonasi sehingga kompleks logam-EDTA kurang stabil."
+    }
+   ],
+   "explanation": "Indikator logam memberi warna kompleks yang berbeda dari bentuk bebas, tetapi ikatannya harus lebih lemah daripada EDTA; pH buffer dipilih sesuai indikator dan logam."
+  },
+  {
+   "id": "kim.analisis.titrasi_presipitasi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.titrasi_presipitasi"
+   ],
+   "stem": "Pada titik ekuivalen titrasi larutan Cl⁻ dengan AgNO₃ (Ksp AgCl = 1,8 × 10⁻¹⁰), konsentrasi Ag⁺ dalam larutan kira-kira ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "9,0 × 10⁻¹¹ M",
+     "misconception": "Membagi Ksp dengan 2 karena ada dua ion, bukan mengambil akar."
+    },
+    {
+     "text": "1,8 × 10⁻¹⁰ M",
+     "misconception": "Menyamakan [Ag⁺] dengan nilai Ksp itu sendiri."
+    },
+    {
+     "text": "1,0 × 10⁻⁷ M",
+     "misconception": "Mengira titik ekuivalen netral seperti air murni sehingga [Ag⁺] = 10⁻⁷."
+    },
+    {
+     "text": "1,3 × 10⁻⁵ M"
+    },
+    {
+     "text": "1,8 × 10⁻⁵ M",
+     "misconception": "Mengakar hanya eksponen (10⁻¹⁰ → 10⁻⁵) dan mempertahankan koefisien 1,8."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Di titik ekuivalen [Ag⁺] = [Cl⁻], sehingga Ksp = [Ag⁺]². [Ag⁺] = √(1,8 × 10⁻¹⁰) = 1,3 × 10⁻⁵ M. Ag⁺ tidak nol karena AgCl sedikit larut."
+  },
+  {
+   "id": "kim.analisis.titrasi_presipitasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.titrasi_presipitasi"
+   ],
+   "stem": "Larutan yang mengandung Cl⁻ dan I⁻ masing-masing 0,10 M ditetesi AgNO₃ perlahan (Ksp AgCl = 1,8 × 10⁻¹⁰; AgI = 8,5 × 10⁻¹⁷). Endapan yang terbentuk pertama kali adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "AgCl",
+     "misconception": "Mengira ion yang lebih umum (Cl⁻) atau berukuran lebih kecil mengendap lebih dahulu, tanpa membandingkan Ksp."
+    },
+    {
+     "text": "AgCl dan AgI bersamaan",
+     "misconception": "Mengira karena konsentrasi dan stoikiometri sama (1 : 1), kedua endapan muncul serentak."
+    },
+    {
+     "text": "AgI"
+    },
+    {
+     "text": "NaNO₃",
+     "misconception": "Mengira garam hasil pertukaran ion, NaNO₃, mengendap; semua garam nitrat dan natrium larut."
+    },
+    {
+     "text": "Ag₂O",
+     "misconception": "Mengira Ag⁺ langsung bereaksi dengan air membentuk oksida; pada pH netral endapan halida terbentuk lebih dahulu."
+    }
+   ],
+   "answer": "C",
+   "explanation": "AgI mulai mengendap pada [Ag⁺] sekitar 8,5 × 10⁻¹⁶ M, jauh lebih rendah daripada 1,8 × 10⁻⁹ M untuk AgCl, sehingga AgI mengendap lebih dahulu. Inilah dasar titrasi bertahap campuran halida."
+  },
+  {
+   "id": "kim.analisis.titrasi_presipitasi.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.titrasi_presipitasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang titrasi argentometri.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada titrasi larutan NaBr dengan AgNO₃, titik ekuivalen tercapai bila mol Ag⁺ yang ditambahkan sama dengan mol Br⁻ awal.",
+     "truth": true,
+     "atom": "kim.analisis.titrasi_presipitasi",
+     "why": "Ag⁺ + Br⁻ → AgBr, perbandingan 1 : 1."
+    },
+    {
+     "text": "Makin besar Ksp perak halida, makin curam lonjakan kurva titrasinya.",
+     "truth": false,
+     "atom": "kim.analisis.titrasi_presipitasi",
+     "why": "Makin kecil Ksp, makin sempurna pengendapan dan makin curam lonjakan.",
+     "true_version": "Makin kecil Ksp perak halida, makin curam lonjakan kurva titrasinya.",
+     "misconception": "Mengira endapan yang lebih mudah larut menghasilkan perubahan konsentrasi lebih tajam."
+    },
+    {
+     "text": "Titrasi dengan AgNO₃ hanya dapat dipakai untuk Cl⁻, tidak untuk Br⁻ atau I⁻.",
+     "truth": false,
+     "atom": "kim.analisis.titrasi_presipitasi",
+     "why": "Br⁻, I⁻ dan SCN⁻ juga membentuk endapan perak yang sukar larut dan dapat dititrasi.",
+     "true_version": "Titrasi dengan AgNO₃ dapat dipakai untuk Cl⁻, Br⁻, I⁻ dan SCN⁻.",
+     "misconception": "Mengira argentometri identik dengan penentuan klorida saja."
+    },
+    {
+     "text": "Larutan AgNO₃ sebaiknya disimpan dalam botol bening agar endapan mudah terlihat.",
+     "truth": false,
+     "atom": "kim.analisis.titrasi_presipitasi",
+     "why": "AgNO₃ terurai oleh cahaya, sehingga disimpan dalam botol gelap.",
+     "true_version": "Larutan AgNO₃ disimpan dalam botol gelap karena peka terhadap cahaya.",
+     "misconception": "Mengira botol bening lebih baik untuk memantau larutan, tanpa mengetahui bahwa Ag⁺ terurai oleh cahaya."
+    }
+   ],
+   "explanation": "Argentometri bertumpu pada pengendapan perak halida/tiosianat 1 : 1; endapan berKsp lebih kecil memberi lonjakan lebih curam dan AgNO₃ dijaga dari cahaya."
+  },
+  {
+   "id": "kim.analisis.metode_mohr.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.metode_mohr"
+   ],
+   "stem": "Cuplikan ikan asin kering bermassa {m} g dilarutkan dan dititrasi cara Mohr dengan AgNO₃ {M} M; diperlukan {V} mL. Berapa kadar NaCl (Mr = 58,44) dalam cuplikan, dalam persen massa?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.4,
+      0.6,
+      3
+     ],
+     "M": [
+      0.05,
+      0.08,
+      4
+     ],
+     "V": [
+      10,
+      25,
+      2
+     ]
+    },
+    "answer": "M*V*58.44/(m*10)",
+    "steps": [
+     {
+      "text": "n Cl⁻ = n NaCl = {M} × {V} mmol",
+      "expr": "M*V"
+     },
+     {
+      "text": "massa NaCl = n × 58,44 mg/mmol",
+      "expr": "M*V*58.44"
+     },
+     {
+      "text": "kadar = massa (mg) / ({m} g × 1000 mg/g) × 100%",
+      "expr": "M*V*58.44/(m*10)"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada titik akhir Mohr mol Ag⁺ = mol Cl⁻ = mol NaCl. Massa NaCl dibagi massa cuplikan (dalam mg) dan dikali 100%."
+  },
+  {
+   "id": "kim.analisis.metode_mohr.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.metode_mohr"
+   ],
+   "stem": "Pada titrasi Mohr, indikator K₂CrO₄ ada dengan [CrO₄²⁻] = {c} M pada titik akhir. Ag₂CrO₄ mulai mengendap bila [Ag⁺]²[CrO₄²⁻] = Ksp = 1,1 × 10⁻¹². Berapa [Ag⁺] saat endapan merah bata mulai terbentuk, dalam µM (10⁻⁶ M)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.002,
+      0.005,
+      4
+     ]
+    },
+    "answer": "sqrt(1.1/c)",
+    "steps": [
+     {
+      "text": "[Ag⁺]² = Ksp / {c} = 1,1 × 10⁻¹² / {c}",
+      "expr": "1.1*0.000000000001/c"
+     },
+     {
+      "text": "[Ag⁺] = √(Ksp/{c}) dalam M",
+      "expr": "sqrt(1.1*0.000000000001/c)"
+     },
+     {
+      "text": "dalam µM = [Ag⁺] × 10⁶",
+      "expr": "sqrt(1.1/c)"
+     }
+    ],
+    "unit": "µM",
+    "tolerance": 0.01
+   },
+   "explanation": "Endapan Ag₂CrO₄ muncul saat hasil kali kelarutan terlampaui: [Ag⁺] = √(Ksp/[CrO₄²⁻]). Nilai ini sedikit di atas 13 µM (titik ekuivalen AgCl), sehingga titik akhir sedikit melewati titik ekuivalen (galat kecil)."
+  },
+  {
+   "id": "kim.analisis.metode_mohr.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.metode_mohr"
+   ],
+   "stem": "Pada titrasi Mohr, titik akhir ditandai oleh ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "endapan putih AgCl yang mulai terbentuk",
+     "misconception": "Mengira endapan putih analit (AgCl) adalah tanda titik akhir, padahal AgCl terbentuk sepanjang titrasi."
+    },
+    {
+     "text": "endapan merah bata Ag₂CrO₄ yang tetap"
+    },
+    {
+     "text": "larutan merah darah Fe(SCN)²⁺",
+     "misconception": "Mencampur dengan metode Volhard yang memakai indikator Fe³⁺ dan SCN⁻."
+    },
+    {
+     "text": "warna kuning K₂CrO₄ yang memudar",
+     "misconception": "Mengira indikator kromat habis dan warna kuningnya hilang pada titik akhir; K₂CrO₄ tidak habis."
+    },
+    {
+     "text": "endapan coklat Ag₂O di seluruh larutan",
+     "misconception": "Mengira Ag₂O (terbentuk bila pH terlalu tinggi) adalah tanda titik akhir yang benar."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Setelah Cl⁻ habis, kelebihan Ag⁺ bereaksi dengan CrO₄²⁻ membentuk endapan merah bata Ag₂CrO₄ yang menandai titik akhir."
+  },
+  {
+   "id": "kim.analisis.metode_mohr.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.metode_mohr"
+   ],
+   "stem": "Metode Mohr dilakukan dalam larutan asam kuat (pH sekitar 2). Akibatnya ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "AgCl larut kembali dalam asam sehingga hasil terlalu rendah",
+     "misconception": "Mengira AgCl larut dalam asam kuat; AgCl tidak larut dalam HNO₃."
+    },
+    {
+     "text": "Ag₂CrO₄ lebih mudah terbentuk sehingga titik akhir terlalu cepat",
+     "misconception": "Mengira asam membantu pembentukan Ag₂CrO₄; asam justru mengurangi CrO₄²⁻."
+    },
+    {
+     "text": "Ag⁺ bereaksi dengan H⁺ membentuk AgH sehingga Ag⁺ berkurang",
+     "misconception": "Mengira H⁺ mengikat Ag⁺; tidak ada reaksi pembentukan AgH di larutan berair."
+    },
+    {
+     "text": "CrO₄²⁻ terprotonasi sehingga Ag₂CrO₄ terlambat terbentuk"
+    },
+    {
+     "text": "Ag₂O mengendap sehingga hasil terlalu tinggi",
+     "misconception": "Mencampur dengan kondisi basa; Ag₂O mengendap pada pH tinggi, bukan pH rendah."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dalam asam, CrO₄²⁻ berubah menjadi HCrO₄⁻ dan Cr₂O₇²⁻ sehingga [CrO₄²⁻] turun; Ag₂CrO₄ tidak muncul tepat waktu dan titik akhir gagal atau sangat terlambat."
+  },
+  {
+   "id": "kim.analisis.metode_volhard.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.metode_volhard"
+   ],
+   "stem": "Ke dalam sampel 50,00 mL air payau ditambahkan 40,00 mL AgNO₃ 0,1000 M berlebih (dalam HNO₃). Sisa Ag⁺ dititrasi balik dengan KSCN {M} M, memerlukan {V} mL. Berapa massa Cl⁻ (Ar = 35,45) dalam sampel, dalam mg?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "M": [
+      0.05,
+      0.09,
+      4
+     ],
+     "V": [
+      5,
+      20,
+      2
+     ]
+    },
+    "answer": "(0.1*40-M*V)*35.45",
+    "steps": [
+     {
+      "text": "n Ag⁺ total = 0,1000 × 40,00 = 4,000 mmol",
+      "expr": "0.1*40"
+     },
+     {
+      "text": "n Ag⁺ sisa = n SCN⁻ = {M} × {V} mmol",
+      "expr": "M*V"
+     },
+     {
+      "text": "n Cl⁻ = 4,000 − n SCN⁻ ; massa = n × 35,45 mg/mmol",
+      "expr": "(0.1*40-M*V)*35.45"
+     }
+    ],
+    "unit": "mg",
+    "tolerance": 0.01
+   },
+   "explanation": "Ag⁺ yang bereaksi dengan Cl⁻ = Ag⁺ total − Ag⁺ sisa (yang setara dengan SCN⁻). Kalikan mol Cl⁻ dengan Ar untuk massa dalam mg."
+  },
+  {
+   "id": "kim.analisis.metode_volhard.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.metode_volhard"
+   ],
+   "stem": "Sebanyak 20,00 mL larutan NaBr {c} M ditambah 30,00 mL AgNO₃ 0,1000 M (berlebih). Sisa Ag⁺ dititrasi balik dengan KSCN 0,1000 M memakai indikator Fe³⁺. Berapa mL KSCN yang diperlukan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.02,
+      0.1,
+      4
+     ]
+    },
+    "answer": "(0.1*30-c*20)/0.1",
+    "steps": [
+     {
+      "text": "n Ag⁺ total = 0,1000 × 30,00 = 3,000 mmol",
+      "expr": "0.1*30"
+     },
+     {
+      "text": "n Br⁻ = {c} × 20,00 mmol ; n Ag⁺ sisa = 3,000 − n Br⁻",
+      "expr": "0.1*30-c*20"
+     },
+     {
+      "text": "V KSCN = n sisa / 0,1000 M",
+      "expr": "(0.1*30-c*20)/0.1"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Ag⁺ bereaksi 1 : 1 dengan Br⁻ lalu sisanya bereaksi 1 : 1 dengan SCN⁻. Volume KSCN = mol sisa dibagi molaritas KSCN."
+  },
+  {
+   "id": "kim.analisis.metode_volhard.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.metode_volhard"
+   ],
+   "stem": "Pada titrasi Volhard, titik akhir ditandai oleh ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "endapan merah bata Ag₂CrO₄",
+     "misconception": "Mencampur dengan metode Mohr yang memakai indikator kromat."
+    },
+    {
+     "text": "endapan putih AgSCN yang mulai terbentuk",
+     "misconception": "Mengira endapan AgSCN putih adalah tanda; AgSCN terbentuk sepanjang titrasi."
+    },
+    {
+     "text": "larutan biru tua Fe₄[Fe(CN)₆]₃",
+     "misconception": "Mencampur dengan uji Fe³⁺ dengan heksasianoferat(II) (biru Prusia), bukan dengan SCN⁻."
+    },
+    {
+     "text": "warna merah darah Fe(SCN)²⁺"
+    },
+    {
+     "text": "warna kuning Fe³⁺ yang menghilang",
+     "misconception": "Mengira Fe³⁺ habis bereaksi pada titik akhir; Fe³⁺ tetap ada, kompleks merah justru muncul."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Setelah Ag⁺ sisa habis, tetes SCN⁻ berikutnya bereaksi dengan Fe³⁺ membentuk Fe(SCN)²⁺ merah darah yang menandai titik akhir."
+  },
+  {
+   "id": "kim.analisis.metode_volhard.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.metode_volhard"
+   ],
+   "stem": "Titrasi Volhard dilakukan dalam suasana HNO₃. Alasan suasana asam yang berkaitan dengan indikatornya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Fe³⁺ harus direduksi menjadi Fe²⁺ oleh asam",
+     "misconception": "Mengira Fe²⁺ yang bereaksi dengan SCN⁻; padahal indikator adalah Fe³⁺."
+    },
+    {
+     "text": "H⁺ bertindak sebagai katalis pembentukan Fe(SCN)²⁺",
+     "misconception": "Mengira asam mempercepat reaksi; reaksi Fe³⁺ dengan SCN⁻ sudah cepat."
+    },
+    {
+     "text": "Asam mengendapkan AgCl lebih sempurna",
+     "misconception": "Mengira asam memengaruhi kelarutan AgCl; kelarutan AgCl tidak banyak berubah oleh H⁺."
+    },
+    {
+     "text": "Fe³⁺ tidak terhidrolisis menjadi Fe(OH)₃ coklat"
+    },
+    {
+     "text": "HSCN yang terbentuk memberi warna merah pada titik akhir",
+     "misconception": "Mengira warna merah berasal dari asam tiosianat; warna merah berasal dari kompleks Fe(SCN)²⁺."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada pH tinggi Fe³⁺ terhidrolisis menjadi Fe(OH)₃ coklat yang menutupi warna merah Fe(SCN)²⁺. Suasana HNO₃ menjaga Fe³⁺ tetap sebagai ion bebas."
+  },
+  {
+   "id": "kim.analisis.metode_volhard.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.metode_volhard"
+   ],
+   "stem": "Pada penentuan Cl⁻ secara Volhard, endapan AgCl tidak disaring dan tidak dilapisi nitrobenzena. Dampaknya pada kadar Cl⁻ hasil analisis adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "terlalu tinggi karena AgCl bereaksi dengan Fe³⁺",
+     "misconception": "Mengira Fe³⁺ melarutkan AgCl; padahal yang bereaksi dengan AgCl adalah SCN⁻."
+    },
+    {
+     "text": "terlalu tinggi karena SCN⁻ yang dipakai lebih sedikit",
+     "misconception": "Mengira SCN⁻ terpakai lebih sedikit; sebenarnya lebih banyak karena ikut bereaksi dengan AgCl."
+    },
+    {
+     "text": "terlalu rendah karena SCN⁻ ikut bereaksi dengan AgCl"
+    },
+    {
+     "text": "tidak berpengaruh karena Ag⁺ bereaksi stoikiometris",
+     "misconception": "Mengira reaksi hanya melibatkan Ag⁺ bebas; padahal AgCl(s) dapat bereaksi dengan SCN⁻."
+    },
+    {
+     "text": "terlalu rendah karena AgCl larut dalam HNO₃",
+     "misconception": "Mengira AgCl larut dalam asam nitrat; AgCl tidak larut dalam HNO₃."
+    }
+   ],
+   "answer": "C",
+   "explanation": "AgSCN (Ksp 1,0 × 10⁻¹²) lebih sukar larut daripada AgCl (1,8 × 10⁻¹⁰), sehingga AgCl(s) + SCN⁻ → AgSCN(s) + Cl⁻. SCN⁻ terpakai lebih banyak, dihitung sebagai sisa Ag⁺ lebih besar, maka Cl⁻ terhitung terlalu rendah dan warna merah memudar."
+  },
+  {
+   "id": "kim.analisis.argentometri_hitung.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.argentometri_hitung"
+   ],
+   "stem": "Sebanyak 25,0 mL sampel air tambak dititrasi dengan larutan AgNO₃ 0,0500 M. Titik akhir tercapai setelah penambahan {V} mL AgNO₃. Hitung kadar Cl⁻ dalam sampel dalam mg/L (Ar Cl = 35,5).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      10,
+      30,
+      1
+     ]
+    },
+    "answer": "0.05*V*35.5/0.025",
+    "steps": [
+     {
+      "text": "n Ag⁺ = 0,0500 M × {V} mL = (mmol)",
+      "expr": "0.05*V"
+     },
+     {
+      "text": "massa Cl⁻ = n × 35,5 mg/mmol = (mg)",
+      "expr": "0.05*V*35.5"
+     },
+     {
+      "text": "kadar = massa / 0,0250 L = (mg/L)",
+      "expr": "0.05*V*35.5/0.025"
+     }
+    ],
+    "unit": "mg/L",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan Ag⁺ : Cl⁻ = 1 : 1, jadi mmol Cl⁻ = mmol Ag⁺ = M × V. Dikalikan Ar Cl (mg per mmol) lalu dibagi volume sampel dalam liter (25,0 mL = 0,0250 L)."
+  },
+  {
+   "id": "kim.analisis.argentometri_hitung.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.argentometri_hitung"
+   ],
+   "stem": "Sebanyak {m} g garam dapur tidak murni (NaCl bercampur pengotor tanpa klorida) dilarutkan, lalu dititrasi dengan AgNO₃ 0,1000 M. Diperlukan {V} mL AgNO₃. Hitung persentase massa NaCl dalam sampel (Mr NaCl = 58,5).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      20,
+      40,
+      1
+     ],
+     "m": [
+      0.5,
+      1.0,
+      2
+     ]
+    },
+    "answer": "0.1*V*58.5/(m*1000)*100",
+    "steps": [
+     {
+      "text": "n NaCl = n Ag⁺ = 0,1000 × {V} = (mmol)",
+      "expr": "0.1*V"
+     },
+     {
+      "text": "massa NaCl = n × 58,5 = (mg)",
+      "expr": "0.1*V*58.5"
+     },
+     {
+      "text": "% NaCl = massa / ({m} × 1000 mg) × 100 = (%)",
+      "expr": "0.1*V*58.5/(m*1000)*100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol NaCl sama dengan mol Ag⁺ yang terpakai (1 : 1). Massa NaCl dibagi massa sampel (dalam satuan yang sama) lalu dikali 100%."
+  },
+  {
+   "id": "kim.analisis.argentometri_hitung.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.argentometri_hitung"
+   ],
+   "stem": "Sebanyak 20,0 mL larutan klorida dititrasi dengan AgNO₃ 0,0200 M dan memerlukan 15,0 mL titran sampai titik akhir. Konsentrasi Cl⁻ dalam larutan semula adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,0075 M",
+     "misconception": "Menganggap 2 mol Ag⁺ bereaksi dengan 1 mol Cl⁻ sehingga mol Cl⁻ dibagi dua; padahal rasionya 1 : 1."
+    },
+    {
+     "text": "0,0086 M",
+     "misconception": "Membagi mmol Cl⁻ dengan volume total (20,0 + 15,0 mL), padahal konsentrasi semula dihitung terhadap volume sampel 20,0 mL."
+    },
+    {
+     "text": "0,0150 M"
+    },
+    {
+     "text": "0,0267 M",
+     "misconception": "Membalik perhitungan: M × V sampel dibagi V titran, bukan M × V titran dibagi V sampel."
+    },
+    {
+     "text": "0,300 M",
+     "misconception": "Hanya mengalikan M × V titran (0,300 mmol) lalu memberi satuan M tanpa membaginya dengan volume sampel."
+    }
+   ],
+   "answer": "C",
+   "explanation": "n Cl⁻ = n Ag⁺ = 0,0200 × 15,0 = 0,300 mmol. [Cl⁻] = 0,300 mmol / 20,0 mL = 0,0150 M."
+  },
+  {
+   "id": "kim.analisis.argentometri_hitung.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.argentometri_hitung"
+   ],
+   "stem": "Sebanyak 0,1170 g NaCl murni (Mr = 58,5) dilarutkan dan akan dititrasi dengan AgNO₃ 0,0500 M. Volume AgNO₃ yang diperlukan sampai titik ekuivalen adalah ... mL.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,0400",
+     "misconception": "Lupa mengubah liter menjadi mL: 0,0400 L dituliskan sebagai 0,0400 mL."
+    },
+    {
+     "text": "2,34",
+     "misconception": "Membagi massa NaCl langsung dengan molaritas tanpa memakai Mr, lalu menganggap hasilnya mL."
+    },
+    {
+     "text": "20,0",
+     "misconception": "Menganggap 2 mol Ag⁺ diperlukan untuk 1 mol Cl⁻, sehingga mol Ag⁺ dibagi dua."
+    },
+    {
+     "text": "40,0"
+    },
+    {
+     "text": "80,0",
+     "misconception": "Menganggap 1 mol Cl⁻ memerlukan 2 mol Ag⁺, sehingga mol Ag⁺ digandakan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "n NaCl = 0,1170 / 58,5 = 2,00 mmol = n Ag⁺ (1 : 1). V = 2,00 mmol / 0,0500 M = 40,0 mL."
+  },
+  {
+   "id": "kim.analisis.koefisien_partisi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.koefisien_partisi"
+   ],
+   "stem": "Zat Y (hipotetis) terbagi antara heksana dan air. Pada kesetimbangan, [Y] dalam heksana = 0,12 M dan [Y] dalam air = 0,030 M. Nilai K_D (heksana/air) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,0036",
+     "misconception": "Mengalikan kedua konsentrasi (0,12 × 0,030) alih-alih membaginya."
+    },
+    {
+     "text": "0,090",
+     "misconception": "Mengurangkan konsentrasi (0,12 − 0,030) alih-alih mencari perbandingannya."
+    },
+    {
+     "text": "0,15",
+     "misconception": "Menjumlahkan konsentrasi kedua fase (0,12 + 0,030) alih-alih membaginya."
+    },
+    {
+     "text": "0,25",
+     "misconception": "Membalik perbandingan menjadi [air]/[organik] = 0,030/0,12, padahal K_D = [organik]/[air]."
+    },
+    {
+     "text": "4,0"
+    }
+   ],
+   "answer": "E",
+   "explanation": "K_D = [Y]organik / [Y]air = 0,12 / 0,030 = 4,0."
+  },
+  {
+   "id": "kim.analisis.koefisien_partisi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.koefisien_partisi"
+   ],
+   "stem": "Zat Z (hipotetis) berada dalam kesetimbangan antara toluena dan air pada 25 °C. Volume toluena kemudian digandakan dengan suhu tetap dan campuran dikocok sampai setimbang kembali. Nilai K_D zat Z akan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "naik dua kali lipat karena makin banyak zat Z berpindah ke toluena",
+     "misconception": "Mengira K_D ikut naik bila pelarut organik ditambah, padahal yang berubah hanya jumlah zat per fase, bukan perbandingan konsentrasinya."
+    },
+    {
+     "text": "turun menjadi setengahnya karena zat Z menjadi lebih encer di toluena",
+     "misconception": "Menyangka pengenceran di fase organik menurunkan K_D; konsentrasi di air ikut berubah sehingga perbandingannya tetap."
+    },
+    {
+     "text": "tidak berubah karena hanya bergantung pada zat, pelarut, dan suhu"
+    },
+    {
+     "text": "naik, tetapi hanya jika zat Z ditambahkan lagi ke campuran",
+     "misconception": "Mengira K_D bergantung pada jumlah zat terlarut; menambah zat Z hanya menggeser jumlahnya, bukan tetapannya."
+    },
+    {
+     "text": "menjadi nol karena kesetimbangan distribusi sudah terganggu",
+     "misconception": "Mengira perubahan volume menghapus kesetimbangan; kesetimbangan hanya bergeser lalu tercapai lagi dengan K_D yang sama."
+    }
+   ],
+   "answer": "C",
+   "explanation": "K_D adalah tetapan kesetimbangan distribusi: nilainya hanya bergantung pada zat, kedua pelarut, dan suhu. Mengubah volume mengubah jumlah zat di tiap fase, tetapi perbandingan konsentrasi pada kesetimbangan tetap."
+  },
+  {
+   "id": "kim.analisis.koefisien_partisi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.koefisien_partisi"
+   ],
+   "stem": "Senyawa organik W (hipotetis) memiliki K_D = 0,050 antara dietil eter dan air pada 25 °C. Pernyataan yang benar tentang kesetimbangannya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Konsentrasi W dalam eter 20 kali lebih besar daripada dalam air",
+     "misconception": "Membalik K_D: mengira 0,050 berarti air/eter, padahal K_D = [eter]/[air]."
+    },
+    {
+     "text": "Konsentrasi W dalam air 20 kali lebih besar daripada dalam eter"
+    },
+    {
+     "text": "Konsentrasi W dalam kedua fase sama besar karena sudah setimbang",
+     "misconception": "Menyamakan kesetimbangan dengan konsentrasi yang sama di kedua fase; kesetimbangan hanya menetapkan perbandingannya."
+    },
+    {
+     "text": "Semua W berada di fase eter karena K_D lebih kecil daripada 1",
+     "misconception": "Mengira K_D < 1 berarti zat lebih suka organik; yang benar K_D < 1 berarti zat lebih banyak di air."
+    },
+    {
+     "text": "[W] dalam air lebih besar 0,050 M daripada dalam eter",
+     "misconception": "Menafsirkan K_D sebagai selisih konsentrasi, padahal K_D adalah perbandingan konsentrasi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "K_D = [W]eter / [W]air = 0,050 = 1/20, sehingga [W]air = 20 × [W]eter. Karena K_D < 1, W lebih banyak berada di air."
+  },
+  {
+   "id": "kim.analisis.koefisien_partisi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.koefisien_partisi"
+   ],
+   "stem": "Senyawa V (hipotetis) memiliki K_D = {Kd} antara dietil eter dan air pada suhu tertentu. Pada kesetimbangan, konsentrasi V dalam air adalah {Cair} M. Hitung konsentrasi V dalam fase eter.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Kd": [
+      2,
+      20,
+      1
+     ],
+     "Cair": [
+      0.01,
+      0.05,
+      3
+     ]
+    },
+    "answer": "Kd*Cair",
+    "steps": [
+     {
+      "text": "K_D = [V]eter / [V]air, maka [V]eter = K_D × [V]air",
+      "expr": "Kd*Cair"
+     },
+     {
+      "text": "[V]eter = {Kd} × {Cair} = (M)",
+      "expr": "Kd*Cair"
+     }
+    ],
+    "unit": "M",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari K_D = [V]eter / [V]air, konsentrasi di eter = K_D × konsentrasi di air."
+  },
+  {
+   "id": "kim.analisis.ekstraksi_sekali.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.ekstraksi_sekali"
+   ],
+   "stem": "Senyawa Q (hipotetis) memiliki K_D = {Kd} antara pelarut organik dan air. Sebanyak 100,0 mL larutan Q dalam air diekstraksi satu kali dengan 50,0 mL pelarut organik. Hitung persentase Q yang terekstraksi.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Kd": [
+      2,
+      40,
+      1
+     ]
+    },
+    "answer": "Kd*50/(100+Kd*50)*100",
+    "steps": [
+     {
+      "text": "K_D × V_org = {Kd} × 50,0 = (mL setara)",
+      "expr": "Kd*50"
+     },
+     {
+      "text": "V_air + K_D V_org = 100,0 + {Kd} × 50,0 =",
+      "expr": "100+Kd*50"
+     },
+     {
+      "text": "E = K_D V_org / (V_air + K_D V_org) × 100% = (%)",
+      "expr": "Kd*50/(100+Kd*50)*100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "E = K_D V_org / (V_air + K_D V_org). Makin besar K_D, makin mendekati 100%."
+  },
+  {
+   "id": "kim.analisis.ekstraksi_sekali.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.ekstraksi_sekali"
+   ],
+   "stem": "Sebanyak {m0} g senyawa R (hipotetis) terlarut dalam 20,0 mL air. Larutan diekstraksi sekali dengan {Vo} mL pelarut organik; K_D (organik/air) = 6,0. Hitung massa R yang masih tersisa di fase air.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m0": [
+      0.5,
+      2,
+      2
+     ],
+     "Vo": [
+      5,
+      30,
+      1
+     ]
+    },
+    "answer": "m0*20/(20+6*Vo)",
+    "steps": [
+     {
+      "text": "q = V_air / (V_air + K_D V_org) = 20 / (20 + 6,0 × {Vo}) =",
+      "expr": "20/(20+6*Vo)"
+     },
+     {
+      "text": "massa sisa = {m0} g × q = (g)",
+      "expr": "m0*20/(20+6*Vo)"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Fraksi tersisa di air q = V_air / (V_air + K_D V_org); massa sisa = massa awal × q."
+  },
+  {
+   "id": "kim.analisis.ekstraksi_sekali.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.ekstraksi_sekali"
+   ],
+   "stem": "Senyawa T (hipotetis) memiliki K_D = 9,0 (organik/air). Sebanyak 60,0 mL larutan T dalam air dikocok sekali dengan 20,0 mL pelarut organik. Persentase T yang terekstraksi adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "10%",
+     "misconception": "Memakai 1/(1 + K_D) (fraksi sisa untuk volume sama), mengabaikan perbandingan volume dan menyebutnya fraksi terekstraksi."
+    },
+    {
+     "text": "25%",
+     "misconception": "Menghitung fraksi sisa di air (60 / 240) lalu memakainya sebagai fraksi terekstraksi."
+    },
+    {
+     "text": "33%",
+     "misconception": "Menyamakan fraksi terekstraksi dengan perbandingan volume 20/60 tanpa melibatkan K_D."
+    },
+    {
+     "text": "75%"
+    },
+    {
+     "text": "90%",
+     "misconception": "Memakai K_D/(1 + K_D) tanpa memperhitungkan volume air dan volume organik yang berbeda."
+    }
+   ],
+   "answer": "D",
+   "explanation": "K_D V_org = 9,0 × 20,0 = 180. E = 180 / (60,0 + 180) = 0,75, yaitu 75%."
+  },
+  {
+   "id": "kim.analisis.ekstraksi_sekali.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.ekstraksi_sekali"
+   ],
+   "stem": "Pada satu kali ekstraksi, bila K_D × V_org jauh lebih besar daripada V_air, fraksi zat yang terekstraksi ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "mendekati 1, hampir seluruh zat pindah ke fase organik"
+    },
+    {
+     "text": "mendekati 0,5, zat terbagi sama banyak di kedua fase",
+     "misconception": "Mengira kesetimbangan selalu membagi zat sama banyak di kedua fase, tanpa memperhitungkan K_D."
+    },
+    {
+     "text": "mendekati 0, zat tetap berada di fase air",
+     "misconception": "Membalik pengaruh K_D: mengira K_D besar membuat zat bertahan di air."
+    },
+    {
+     "text": "sama dengan K_D, karena fraksi mengikuti tetapan partisi",
+     "misconception": "Menyamakan fraksi dengan K_D, padahal K_D adalah perbandingan konsentrasi dan fraksi tidak bisa lebih dari 1."
+    },
+    {
+     "text": "sama dengan V_org / V_air, karena fraksi mengikuti perbandingan volume",
+     "misconception": "Menyangka fraksi hanya ditentukan perbandingan volume, padahal K_D ikut menentukan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "E = K_D V_org / (V_air + K_D V_org). Bila K_D V_org ≫ V_air, penyebut ≈ pembilang sehingga E → 1."
+  },
+  {
+   "id": "kim.analisis.ekstraksi_berulang.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.ekstraksi_berulang"
+   ],
+   "stem": "Senyawa S (hipotetis) memiliki K_D = 2,5 antara pelarut organik dan air. Sebanyak 40,0 mL larutan S dalam air diekstraksi {n} kali, tiap kali dengan 20,0 mL pelarut organik yang baru. Hitung persentase S yang masih tersisa di fase air.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      2,
+      5,
+      0
+     ]
+    },
+    "answer": "100*(40/(40+2.5*20))**n",
+    "steps": [
+     {
+      "text": "sisa per ekstraksi = 40 / (40 + 2,5 × 20) =",
+      "expr": "40/(40+2.5*20)"
+     },
+     {
+      "text": "sisa total = (sisa per ekstraksi)^{n} × 100% = (%)",
+      "expr": "100*(40/(40+2.5*20))**n"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Tiap ekstraksi mengalikan jumlah sisa dengan q = V_air / (V_air + K_D V_org) = 0,444. Sesudah n kali, sisa = qⁿ."
+  },
+  {
+   "id": "kim.analisis.ekstraksi_berulang.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.ekstraksi_berulang"
+   ],
+   "stem": "Sebanyak {m0} mg senyawa U (hipotetis) terlarut dalam 25,0 mL air. Larutan diekstraksi tiga kali, tiap kali dengan 10,0 mL pelarut organik baru, dan K_D (organik/air) = {Kd}. Hitung massa U yang tersisa di fase air.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Kd": [
+      3,
+      20,
+      1
+     ],
+     "m0": [
+      50,
+      200,
+      0
+     ]
+    },
+    "answer": "m0*(25/(25+Kd*10))**3",
+    "steps": [
+     {
+      "text": "q = 25 / (25 + {Kd} × 10) =",
+      "expr": "25/(25+Kd*10)"
+     },
+     {
+      "text": "massa sisa = {m0} mg × q³ = (mg)",
+      "expr": "m0*(25/(25+Kd*10))**3"
+     }
+    ],
+    "unit": "mg",
+    "tolerance": 0.01
+   },
+   "explanation": "Tiap ekstraksi menyisakan fraksi q = V_air / (V_air + K_D V_org); untuk tiga kali, massa sisa = massa awal × q³."
+  },
+  {
+   "id": "kim.analisis.ekstraksi_berulang.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.ekstraksi_berulang"
+   ],
+   "stem": "Senyawa N (hipotetis) memiliki K_D = 4,0 (organik/air). Sebanyak 100 mL larutan N dalam air diekstraksi tiga kali, tiap kali dengan 20 mL pelarut organik baru. Persentase N yang masih tersisa di air adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,5%",
+     "misconception": "Memakai total 60 mL pelarut dalam setiap ekstraksi: (100 / 340)³."
+    },
+    {
+     "text": "8,8%",
+     "misconception": "Memangkatkan fraksi terekstraksi (0,444)³, bukan fraksi sisa."
+    },
+    {
+     "text": "17,1%"
+    },
+    {
+     "text": "29,4%",
+     "misconception": "Menghitung sekali ekstraksi dengan 60 mL (100 / 340) dan mengabaikan pemangkatan."
+    },
+    {
+     "text": "55,6%",
+     "misconception": "Menghitung fraksi sisa satu kali ekstraksi 20 mL saja (100 / 180) tanpa memangkatkan tiga."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Sisa per ekstraksi = 100 / (100 + 4,0 × 20) = 0,556. Setelah tiga kali: 0,556³ = 0,171, yaitu 17,1%. Bandingkan dengan sekali ekstraksi 60 mL yang menyisakan 29,4%."
+  },
+  {
+   "id": "kim.analisis.ekstraksi_berulang.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.ekstraksi_berulang"
+   ],
+   "stem": "Dua kali ekstraksi identik (volume sama, pelarut baru) menyisakan 0,16 dari zat semula di fase air. Fraksi yang tersisa setelah satu kali ekstraksi adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,026",
+     "misconception": "Mengkuadratkan 0,16 (menganggap 0,16 adalah sisa satu kali) padahal sisa total = q²."
+    },
+    {
+     "text": "0,080",
+     "misconception": "Membagi 0,16 dengan 2, padahal sisa total adalah kuadrat fraksi per ekstraksi."
+    },
+    {
+     "text": "0,32",
+     "misconception": "Mengalikan 0,16 dengan 2 alih-alih mengambil akar kuadrat."
+    },
+    {
+     "text": "0,40"
+    },
+    {
+     "text": "0,84",
+     "misconception": "Mengambil fraksi terekstraksi total (1 − 0,16) alih-alih fraksi sisa per ekstraksi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Sisa total = q² = 0,16, jadi q = √0,16 = 0,40."
+  },
+  {
+   "id": "kim.analisis.rasio_distribusi_ph.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.rasio_distribusi_ph"
+   ],
+   "stem": "Asam lemah HA (pKa = 4,8) diekstraksi dari larutan air ke pelarut organik. Bila pH fase air dinaikkan dari 2 menjadi 8, rasio distribusi D akan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "naik, karena lebih banyak A⁻ terbentuk dan A⁻ larut dalam pelarut organik",
+     "misconception": "Mengira anion ikut terekstraksi; padahal A⁻ bermuatan sehingga tinggal di air."
+    },
+    {
+     "text": "turun, karena lebih banyak HA berubah menjadi A⁻ yang tinggal di air"
+    },
+    {
+     "text": "tetap, karena K_D tidak bergantung pada pH",
+     "misconception": "Mencampuradukkan K_D (tetap) dengan D, padahal D memperhitungkan semua bentuk zat di air."
+    },
+    {
+     "text": "naik, karena [H⁺] yang rendah membuat HA lebih mudah lepas dari air",
+     "misconception": "Menganggap berkurangnya H⁺ membantu HA berpindah ke organik, padahal justru menggeser HA menjadi A⁻."
+    },
+    {
+     "text": "menjadi sama dengan K_D, karena pada pH tinggi semua zat berupa HA",
+     "misconception": "Membalik arah: pada pH tinggi zat berupa A⁻, sedangkan HA dominan pada pH rendah."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Menaikkan pH menggeser HA ⇌ H⁺ + A⁻ ke kanan. Hanya HA yang masuk ke fase organik, sehingga D = K_D / (1 + Ka/[H⁺]) menurun."
+  },
+  {
+   "id": "kim.analisis.rasio_distribusi_ph.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.rasio_distribusi_ph"
+   ],
+   "stem": "Asam lemah HB memiliki K_D = 40 dan Ka = 1,0 × 10⁻⁴. Rasio distribusi D pada pH 5,0 (fase air) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3,6"
+    },
+    {
+     "text": "4,0",
+     "misconception": "Mengabaikan angka 1 pada penyebut: D = K_D / (Ka/[H⁺]); padahal HA yang tersisa juga dihitung."
+    },
+    {
+     "text": "36",
+     "misconception": "Menukar rasio menjadi 1 + [H⁺]/Ka = 1,1 sehingga D = 40 / 1,1."
+    },
+    {
+     "text": "40",
+     "misconception": "Menganggap D = K_D tanpa memperhitungkan ionisasi asam pada pH 5,0."
+    },
+    {
+     "text": "400",
+     "misconception": "Mengalikan K_D dengan Ka/[H⁺] (hanya bentuk anion), padahal D = K_D dibagi (1 + Ka/[H⁺])."
+    }
+   ],
+   "answer": "A",
+   "explanation": "[H⁺] = 1,0 × 10⁻⁵ M, sehingga Ka/[H⁺] = 10. D = 40 / (1 + 10) = 3,6."
+  },
+  {
+   "id": "kim.analisis.rasio_distribusi_ph.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.rasio_distribusi_ph"
+   ],
+   "stem": "Asam lemah HA memiliki tetapan partisi K_D. Pada larutan air dengan pH sama dengan pKa asam tersebut, rasio distribusi D bernilai ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0, karena pada pH = pKa seluruh HA sudah menjadi A⁻",
+     "misconception": "Mengira pH = pKa berarti ionisasi sempurna, padahal [HA] = [A⁻]."
+    },
+    {
+     "text": "K_D / 10",
+     "misconception": "Mengira pH = pKa berarti Ka/[H⁺] = 10 atau mengabaikan angka 1 pada penyebut; padahal pada pH = pKa, Ka/[H⁺] = 1 sehingga D = K_D / (1 + 1)."
+    },
+    {
+     "text": "K_D / 2"
+    },
+    {
+     "text": "K_D, karena hanya HA yang berpindah ke organik",
+     "misconception": "Mengabaikan A⁻ di fase air, padahal zat total di air = HA + A⁻."
+    },
+    {
+     "text": "2 K_D, karena HA dan A⁻ sama-sama terekstraksi",
+     "misconception": "Mengira A⁻ ikut ke fase organik sehingga D menjadi K_D × (1 + 1)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "pH = pKa berarti Ka/[H⁺] = 1, sehingga D = K_D / (1 + 1) = K_D / 2."
+  },
+  {
+   "id": "kim.analisis.cahaya_warna.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.cahaya_warna"
+   ],
+   "stem": "Sebuah larutan tampak kuning terang di bawah cahaya putih. Bagian cahaya tampak yang paling kuat diserap larutan ini adalah warna ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "merah",
+     "misconception": "Menyangka kuning terbentuk dari merah + hijau sehingga yang diserap adalah salah satu penyusunnya, padahal yang hilang adalah komplementer."
+    },
+    {
+     "text": "kuning",
+     "misconception": "Mengira larutan menyerap warna yang tampak, padahal warna itu justru yang diteruskan."
+    },
+    {
+     "text": "jingga",
+     "misconception": "Memilih warna tetangga kuning pada spektrum, padahal yang diserap adalah warna komplementernya."
+    },
+    {
+     "text": "biru"
+    },
+    {
+     "text": "ultraviolet saja",
+     "misconception": "Mengira warna larutan ditentukan oleh serapan di daerah ultraviolet, padahal radiasi UV tidak tampak."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Warna yang tampak adalah komplementer dari warna yang diserap. Larutan kuning menyerap cahaya biru (sekitar 435–480 nm) dan meneruskan sisanya."
+  },
+  {
+   "id": "kim.analisis.cahaya_warna.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.cahaya_warna"
+   ],
+   "stem": "Senyawa X (hipotetis) hanya menyerap radiasi pada sekitar 250 nm dan tidak menyerap sama sekali pada 400–700 nm. Larutan X akan tampak ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tidak berwarna, karena seluruh cahaya tampak diteruskan"
+    },
+    {
+     "text": "ungu, karena 250 nm mendekati ungu pada ujung spektrum",
+     "misconception": "Mengira 250 nm termasuk warna ungu, padahal di bawah 400 nm adalah ultraviolet yang tidak tampak."
+    },
+    {
+     "text": "kuning, karena merupakan komplementer dari serapan di dekat ungu",
+     "misconception": "Menerapkan roda warna pada radiasi UV, padahal komplementer hanya berlaku untuk warna tampak."
+    },
+    {
+     "text": "hitam, karena zat menyerap radiasi",
+     "misconception": "Mengira zat yang menyerap radiasi apa pun tampak gelap, padahal yang menentukan warna hanya serapan pada 400–700 nm."
+    },
+    {
+     "text": "putih susu, karena memantulkan cahaya tampak",
+     "misconception": "Mengira larutan yang tidak menyerap tampak putih seperti benda buram; larutan jernih meneruskan cahaya sehingga tak berwarna."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Cahaya tampak hanya 400–700 nm. Karena X tidak menyerap di rentang itu, semua warna diteruskan dan larutan tampak tak berwarna; serapan di 250 nm (UV) tidak terlihat mata."
+  },
+  {
+   "id": "kim.analisis.cahaya_warna.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.cahaya_warna"
+   ],
+   "stem": "Foton cahaya biru (λ = 450 nm) dibandingkan dengan foton cahaya merah (λ = 650 nm). Pernyataan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "foton merah berenergi lebih besar karena λ-nya lebih panjang",
+     "misconception": "Mengira energi sebanding dengan λ, padahal E = hc/λ sehingga λ lebih pendek berarti energi lebih besar."
+    },
+    {
+     "text": "kedua foton berenergi sama karena keduanya cahaya tampak",
+     "misconception": "Mengira semua cahaya tampak berenergi sama, padahal energi bergantung pada λ."
+    },
+    {
+     "text": "foton biru berenergi sekitar 1,4 kali foton merah"
+    },
+    {
+     "text": "foton biru berenergi sekitar 0,69 kali foton merah",
+     "misconception": "Membalik perbandingan: memakai 450/650 padahal E biru / E merah = 650/450."
+    },
+    {
+     "text": "foton biru berenergi sekitar 2,1 kali foton merah",
+     "misconception": "Mengira energi sebanding dengan 1/λ², padahal E sebanding dengan 1/λ."
+    }
+   ],
+   "answer": "C",
+   "explanation": "E = hc/λ, jadi E_biru / E_merah = λ_merah / λ_biru = 650/450 = 1,44. Foton biru berenergi sekitar 1,4 kali foton merah."
+  },
+  {
+   "id": "kim.analisis.cahaya_warna.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.cahaya_warna"
+   ],
+   "stem": "Larutan tinta yang menyerap hampir seluruh cahaya tampak (400–700 nm) dengan kuat akan tampak ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "putih, karena semua warna dipantulkan",
+     "misconception": "Menyamakan menyerap semua cahaya dengan memantulkan semua; padahal cahaya yang diserap tidak sampai ke mata."
+    },
+    {
+     "text": "hitam, karena hampir tidak ada cahaya tampak yang diteruskan"
+    },
+    {
+     "text": "tidak berwarna, karena tidak ada warna yang dipilih",
+     "misconception": "Mengira zat tak berwarna adalah yang menyerap semua; padahal tak berwarna berarti tidak menyerap cahaya tampak."
+    },
+    {
+     "text": "hijau, karena itu warna di tengah rentang 400–700 nm",
+     "misconception": "Menganggap warna yang tampak adalah warna di tengah rentang serapan, padahal serapan sama kuat di semua λ tidak menyisakan warna tertentu."
+    },
+    {
+     "text": "abu-abu terang, karena hanya sebagian cahaya yang diserap",
+     "misconception": "Mengira serapan kuat sama dengan serapan sebagian; serapan hampir total membuat larutan tampak gelap, bukan terang."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Bila hampir semua warna diserap, hampir tidak ada cahaya yang sampai ke mata sehingga larutan tampak hitam atau sangat gelap."
+  },
+  {
+   "id": "kim.analisis.roda_warna.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.roda_warna"
+   ],
+   "stem": "Suatu larutan memiliki serapan maksimum pada 650 nm (merah). Warna larutan tersebut tampak ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "merah",
+     "misconception": "Mengira warna larutan sama dengan warna yang diserap, padahal yang tampak adalah yang diteruskan."
+    },
+    {
+     "text": "biru-hijau"
+    },
+    {
+     "text": "kuning",
+     "misconception": "Memakai pasangan kuning–biru (serapan 580–595 nm) untuk serapan merah."
+    },
+    {
+     "text": "ungu",
+     "misconception": "Memakai pasangan hijau–ungu (serapan 500–560 nm) untuk serapan merah."
+    },
+    {
+     "text": "jingga",
+     "misconception": "Memilih warna tetangga merah pada spektrum, bukan komplementernya."
+    }
+   ],
+   "answer": "B",
+   "explanation": "650 nm adalah merah. Komplementer merah pada roda warna adalah biru-hijau, jadi larutan tampak biru-hijau."
+  },
+  {
+   "id": "kim.analisis.roda_warna.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.roda_warna"
+   ],
+   "stem": "Larutan tampak biru. Panjang gelombang serapan maksimum yang paling mungkin menurut roda warna adalah ... nm.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "420",
+     "misconception": "Memilih ungu karena dekat dengan biru di spektrum, bukan komplementernya."
+    },
+    {
+     "text": "460",
+     "misconception": "Mengira larutan menyerap warna yang tampak (biru, ±460 nm), padahal biru yang tampak berarti biru diteruskan."
+    },
+    {
+     "text": "485",
+     "misconception": "Memilih biru-hijau (tetangga biru) sebagai yang diserap, bukan komplementernya."
+    },
+    {
+     "text": "530",
+     "misconception": "Memilih hijau (tetangga lain biru) sebagai yang diserap, bukan komplementernya."
+    },
+    {
+     "text": "585"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Komplementer biru adalah kuning, yang diserap pada sekitar 580–595 nm. Maka serapan maksimum larutan biru paling mungkin pada sekitar 585 nm."
+  },
+  {
+   "id": "kim.analisis.roda_warna.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.roda_warna"
+   ],
+   "stem": "Larutan dengan serapan maksimum pada 570 nm (kuning-hijau) akan tampak berwarna ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hijau",
+     "misconception": "Mengira larutan menampakkan warna yang dekat dengan yang diserap, padahal harus dicari komplementernya."
+    },
+    {
+     "text": "kuning-hijau",
+     "misconception": "Menganggap warna yang tampak sama dengan warna yang diserap."
+    },
+    {
+     "text": "ungu"
+    },
+    {
+     "text": "biru",
+     "misconception": "Memakai pasangan kuning–biru (580–595 nm) untuk λ 570 nm yang sebenarnya kuning-hijau."
+    },
+    {
+     "text": "jingga",
+     "misconception": "Memilih warna tetangga yang berada di sisi kuning pada spektrum, bukan komplementernya."
+    }
+   ],
+   "answer": "C",
+   "explanation": "570 nm termasuk kuning-hijau (560–580 nm); komplementernya ungu, sehingga larutan tampak ungu."
+  },
+  {
+   "id": "kim.analisis.roda_warna.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.roda_warna"
+   ],
+   "stem": "Larutan sebuah kompleks menyerap cahaya paling kuat pada λ = {lam} nm. Hitung energi satu mol foton yang diserap (kJ/mol), memakai h = 6,626 × 10⁻³⁴ J s dan c = 2,998 × 10⁸ m/s.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "lam": [
+      420,
+      680,
+      0
+     ]
+    },
+    "answer": "NA*6.626*2.998*10**(-20)/lam",
+    "steps": [
+     {
+      "text": "E per mol = NA h c / λ, dengan λ = {lam} × 10⁻⁹ m (kJ/mol)",
+      "expr": "NA*6.626*2.998*10**(-20)/lam"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "E = NA h c / λ."
+  },
+  {
+   "id": "kim.analisis.transmitans_absorbans.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.transmitans_absorbans"
+   ],
+   "stem": "Larutan KMnO₄ encer di dalam kuvet meneruskan {t} % cahaya yang masuk. Hitung absorbansnya.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "t": [
+      5,
+      80,
+      0
+     ]
+    },
+    "answer": "-log(t/100)",
+    "steps": [
+     {
+      "text": "T = {t} % = {t}/100",
+      "expr": "t/100"
+     },
+     {
+      "text": "A = −log T",
+      "expr": "-log(t/100)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "A = −log T dengan T berupa pecahan (persen dibagi 100). Makin kecil T, makin besar A."
+  },
+  {
+   "id": "kim.analisis.transmitans_absorbans.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.transmitans_absorbans"
+   ],
+   "stem": "Absorbans larutan berwarna diukur A = 3,0. Berapa persen cahaya yang diteruskan?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,001 %",
+     "misconception": "T = 10⁻³ = 0,001 sudah benar sebagai pecahan, tetapi lupa mengalikan 100 untuk menyatakannya dalam persen."
+    },
+    {
+     "text": "0,1 %"
+    },
+    {
+     "text": "1 %",
+     "misconception": "Menghitung 10⁻³ sebagai 0,01 (kurang satu nol), lalu mengalikan 100 sehingga menjadi 1 %."
+    },
+    {
+     "text": "33 %",
+     "misconception": "Memakai T = 1/A, bukan T = 10⁻ᴬ."
+    },
+    {
+     "text": "99,9 %",
+     "misconception": "Menukar bagian yang diserap (1 − T) dengan transmitans."
+    }
+   ],
+   "answer": "B",
+   "explanation": "T = 10⁻ᴬ = 10⁻³ = 0,001 = 0,1 %. Hampir semua cahaya diserap."
+  },
+  {
+   "id": "kim.analisis.transmitans_absorbans.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.transmitans_absorbans"
+   ],
+   "stem": "Tentang transmitans (T) dan absorbans (A) suatu larutan:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan dengan transmitans 0,1 memiliki absorbans 0,1.",
+     "truth": false,
+     "atom": "kim.analisis.transmitans_absorbans",
+     "why": "A = −log 0,1 = 1.",
+     "true_version": "Larutan dengan T = 0,1 memiliki A = 1.",
+     "misconception": "Menyamakan angka A dengan angka T tanpa logaritma."
+    },
+    {
+     "text": "Bila larutan tidak menyerap cahaya sama sekali (T = 1), absorbansnya 0.",
+     "truth": true,
+     "atom": "kim.analisis.transmitans_absorbans",
+     "why": "A = −log 1 = 0."
+    },
+    {
+     "text": "Absorbans tidak memiliki satuan.",
+     "truth": true,
+     "atom": "kim.analisis.transmitans_absorbans",
+     "why": "A = −log dari perbandingan dua intensitas, sehingga tak bersatuan."
+    },
+    {
+     "text": "Bila transmitans larutan turun menjadi setengahnya, absorbansnya juga turun menjadi setengahnya.",
+     "truth": false,
+     "atom": "kim.analisis.transmitans_absorbans",
+     "why": "T separuh memberi A naik, karena A = −log T.",
+     "true_version": "Bila T turun menjadi setengahnya, A naik sebesar log 2 = 0,301.",
+     "misconception": "Menganggap A sebanding langsung dengan T."
+    }
+   ],
+   "explanation": "A dan T dihubungkan logaritma: T naik, A turun; nilai T = 1 memberi A = 0 dan T = 0,1 memberi A = 1."
+  },
+  {
+   "id": "kim.analisis.transmitans_absorbans.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.transmitans_absorbans"
+   ],
+   "stem": "Seberkas cahaya dengan intensitas 400 satuan masuk ke larutan dan keluar dengan intensitas 4 satuan. Berapa absorbansnya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,01",
+     "misconception": "Memakai T = I/I₀ = 0,01 sebagai absorbans."
+    },
+    {
+     "text": "0,99",
+     "misconception": "Memakai bagian yang diserap (1 − T) sebagai absorbans."
+    },
+    {
+     "text": "2,0"
+    },
+    {
+     "text": "4,6",
+     "misconception": "Memakai logaritma natural (ln 100) bukan log basis 10."
+    },
+    {
+     "text": "100",
+     "misconception": "Memakai I₀/I = 100 tanpa mengambil logaritma."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A = log(I₀/I) = log(400/4) = log 100 = 2,0."
+  },
+  {
+   "id": "kim.analisis.lambert_beer.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.lambert_beer"
+   ],
+   "stem": "Larutan senyawa X (ε = 8,0 × 10³ L mol⁻¹ cm⁻¹) dalam kuvet 1,00 cm memberi absorbans {a}. Hitung konsentrasi X dalam µM (1 µM = 10⁻⁶ M).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.1,
+      0.9,
+      2
+     ]
+    },
+    "answer": "a/(8000*1)*1000000",
+    "steps": [
+     {
+      "text": "c = A / (ε b) = {a} / (8000 × 1,00) M",
+      "expr": "a/8000"
+     },
+     {
+      "text": "c dalam µM = c × 10⁶",
+      "expr": "a/8000*1000000"
+     }
+    ],
+    "unit": "µM",
+    "tolerance": 0.01
+   },
+   "explanation": "c = A/(ε b). Hasil dalam mol/L dikalikan 10⁶ untuk µM."
+  },
+  {
+   "id": "kim.analisis.lambert_beer.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.lambert_beer"
+   ],
+   "stem": "Larutan zat berwarna memberi A = 0,40 di kuvet 1,00 cm. Larutan itu diencerkan 4 kali (volume akhir 4 kali volume awal) dan diukur lagi pada kuvet dan panjang gelombang yang sama. Berapa A sekarang?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,10"
+    },
+    {
+     "text": "0,25",
+     "misconception": "Mengambil 1/faktor pengenceran sebagai absorbans, tanpa memakai A awal."
+    },
+    {
+     "text": "0,30",
+     "misconception": "Mengira pengenceran 4 kali hanya menurunkan A sebesar seperempatnya."
+    },
+    {
+     "text": "0,40",
+     "misconception": "Mengira A hanya bergantung pada ε dan b, bukan pada konsentrasi."
+    },
+    {
+     "text": "1,6",
+     "misconception": "Mengalikan A dengan faktor pengenceran, bukan membaginya."
+    }
+   ],
+   "answer": "A",
+   "explanation": "c menjadi seperempat, b dan ε tetap, jadi A = 0,40/4 = 0,10."
+  },
+  {
+   "id": "kim.analisis.lambert_beer.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.lambert_beer"
+   ],
+   "stem": "Tentang hukum Lambert-Beer A = ε b c:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada kuvet 1,00 cm dan konsentrasi 1 M, absorbans secara numerik sama dengan ε.",
+     "truth": true,
+     "atom": "kim.analisis.lambert_beer",
+     "why": "A = ε × 1 × 1 = ε."
+    },
+    {
+     "text": "Memindahkan larutan yang sama dari kuvet 2,00 cm ke kuvet 1,00 cm tidak mengubah absorbans, karena konsentrasinya tetap.",
+     "truth": false,
+     "atom": "kim.analisis.lambert_beer",
+     "why": "A juga sebanding dengan tebal kuvet b.",
+     "true_version": "Pada larutan yang sama, kuvet 1,00 cm memberi A separuh dari kuvet 2,00 cm.",
+     "misconception": "Menganggap A hanya ditentukan oleh konsentrasi dan mengabaikan b."
+    },
+    {
+     "text": "Jika c dalam mol/L dan b dalam cm, ε bersatuan L mol⁻¹ cm⁻¹.",
+     "truth": true,
+     "atom": "kim.analisis.lambert_beer",
+     "why": "Agar ε·b·c tak bersatuan, ε harus L mol⁻¹ cm⁻¹."
+    },
+    {
+     "text": "Dua zat berbeda dengan konsentrasi dan kuvet sama dapat memberi absorbans berbeda pada satu panjang gelombang.",
+     "truth": true,
+     "atom": "kim.analisis.lambert_beer",
+     "why": "ε bergantung pada jenis zat."
+    }
+   ],
+   "explanation": "A sebanding dengan b dan c; ε merupakan ciri zat pada panjang gelombang tertentu."
+  },
+  {
+   "id": "kim.analisis.lambert_beer.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.lambert_beer"
+   ],
+   "stem": "Larutan 5,0 × 10⁻⁵ M suatu zat di kuvet 2,0 cm memberi A = 0,50. Berapa ε zat itu (L mol⁻¹ cm⁻¹)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,0 × 10⁻⁴",
+     "misconception": "Membalik rumus menjadi ε = b c / A."
+    },
+    {
+     "text": "2,5 × 10³",
+     "misconception": "Membagi dengan tebal kuvet dua kali (ε = A/(b²c))."
+    },
+    {
+     "text": "5,0 × 10³"
+    },
+    {
+     "text": "1,0 × 10⁴",
+     "misconception": "Melupakan tebal kuvet (ε = A/c)."
+    },
+    {
+     "text": "2,0 × 10⁴",
+     "misconception": "Mengalikan A dengan b, bukan membagi dengan b."
+    }
+   ],
+   "answer": "C",
+   "explanation": "ε = A/(b c) = 0,50/(2,0 × 5,0 × 10⁻⁵) = 5,0 × 10³ L mol⁻¹ cm⁻¹."
+  },
+  {
+   "id": "kim.analisis.kurva_kalibrasi.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.kurva_kalibrasi"
+   ],
+   "stem": "Kurva kalibrasi suatu zat (standar 0–15 mg/L) mengikuti A = 0,0450 c + 0,010 dengan c dalam mg/L. Sampel pekat diencerkan 10 kali, dan larutan encernya memberi A = {a}. Hitung konsentrasi zat dalam sampel asli (mg/L).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.15,
+      0.6,
+      3
+     ]
+    },
+    "answer": "(a-0.010)/0.0450*10",
+    "steps": [
+     {
+      "text": "c larutan encer = (A − 0,010)/0,0450 = ({a} − 0,010)/0,0450",
+      "expr": "(a-0.010)/0.0450"
+     },
+     {
+      "text": "c sampel asli = c encer × 10",
+      "expr": "(a-0.010)/0.0450*10"
+     }
+    ],
+    "unit": "mg/L",
+    "tolerance": 0.01
+   },
+   "explanation": "Baca c dari garis kalibrasi, lalu kalikan faktor pengenceran 10."
+  },
+  {
+   "id": "kim.analisis.kurva_kalibrasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kurva_kalibrasi"
+   ],
+   "stem": "Absorbans suatu sampel 1,8, padahal standar tertinggi pada kurva kalibrasi hanya memberi A = 0,80. Langkah yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Menarik garis kalibrasi lebih jauh ke atas lalu membaca konsentrasi dari garis perpanjangan itu.",
+     "misconception": "Mengira garis lurus berlaku pada semua konsentrasi, padahal hukum Beer dapat menyimpang di luar rentang."
+    },
+    {
+     "text": "Memakai konsentrasi standar tertinggi sebagai hasil karena A sampel sudah melampauinya.",
+     "misconception": "Mengira nilai di luar rentang cukup dibatasi pada titik tertinggi, padahal konsentrasi sebenarnya tidak diketahui."
+    },
+    {
+     "text": "Mengurangi A sampel dengan A standar tertinggi lalu membaca sisanya pada kurva.",
+     "misconception": "Mengira pengurangan A memindahkan nilai ke rentang kurva, padahal tidak setara dengan pengenceran."
+    },
+    {
+     "text": "Mengencerkan sampel sampai A masuk rentang standar, lalu mengalikan hasil dengan faktor pengenceran."
+    },
+    {
+     "text": "Mengukur ulang pada panjang gelombang lain yang serapannya lebih lemah dengan kurva yang sama.",
+     "misconception": "Mengira kurva berlaku pada panjang gelombang mana pun, padahal ε dan kemiringan berbeda pada tiap panjang gelombang."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Nilai di luar rentang standar tidak boleh diekstrapolasi; sampel diencerkan agar masuk rentang, lalu faktor pengenceran dikalikan."
+  },
+  {
+   "id": "kim.analisis.kurva_kalibrasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kurva_kalibrasi"
+   ],
+   "stem": "Pada kurva kalibrasi A terhadap c (c dalam mol/L) dengan kuvet b cm, kemiringan (slope) garis sama dengan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ε / b",
+     "misconception": "Membagi ε dengan tebal kuvet, padahal A = ε b c sehingga b ikut sebagai pengali."
+    },
+    {
+     "text": "ε",
+     "misconception": "Melupakan tebal kuvet sehingga mengira kemiringan hanya ε."
+    },
+    {
+     "text": "ε × b"
+    },
+    {
+     "text": "b / ε",
+     "misconception": "Membalik hubungan sehingga ε di penyebut."
+    },
+    {
+     "text": "ε × b × c",
+     "misconception": "Memasukkan konsentrasi ke dalam kemiringan, padahal c adalah variabel sumbu x."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A = (ε b) c: bentuk y = m x dengan m = ε b."
+  },
+  {
+   "id": "kim.analisis.kurva_kalibrasi.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.kurva_kalibrasi"
+   ],
+   "stem": "Tentang pembuatan dan pemakaian kurva kalibrasi spektrofotometri:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Konsentrasi sampel boleh dibaca dari kurva bila absorbans sampel berada di dalam rentang absorbans standar.",
+     "truth": true,
+     "atom": "kim.analisis.kurva_kalibrasi",
+     "why": "Interpolasi di dalam rentang standar valid."
+    },
+    {
+     "text": "Larutan-larutan standar dapat dibuat dengan mengencerkan satu larutan induk berkonsentrasi diketahui.",
+     "truth": true,
+     "atom": "kim.analisis.kurva_kalibrasi",
+     "why": "Pengenceran bertahap memberi deret konsentrasi yang diketahui."
+    },
+    {
+     "text": "Sampel dapat diukur pada panjang gelombang berbeda dari standar asalkan kuvetnya sama.",
+     "truth": false,
+     "atom": "kim.analisis.kurva_kalibrasi",
+     "why": "Kemiringan kurva bergantung pada ε pada panjang gelombang pengukuran.",
+     "true_version": "Sampel dan standar harus diukur pada panjang gelombang yang sama.",
+     "misconception": "Mengira kurva hanya bergantung pada kuvet, bukan pada panjang gelombang."
+    },
+    {
+     "text": "Absorbans blanko tidak perlu dikoreksi karena blanko tidak mengandung analit sehingga A-nya pasti 0.",
+     "truth": false,
+     "atom": "kim.analisis.kurva_kalibrasi",
+     "why": "Pelarut, pereaksi dan kuvet bisa menyerap sedikit cahaya.",
+     "true_version": "Blanko perlu dipakai untuk mengoreksi serapan pelarut, pereaksi dan kuvet.",
+     "misconception": "Mengira zat tanpa analit tidak menyerap cahaya sama sekali."
+    }
+   ],
+   "explanation": "Kurva yang andal memakai standar yang tepat, kondisi pengukuran sama dengan sampel, blanko, dan pembacaan di dalam rentang."
+  },
+  {
+   "id": "kim.analisis.absorbans_campuran.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.absorbans_campuran"
+   ],
+   "stem": "Zat P dan Q (data hipotetis, tidak bereaksi) di kuvet 1,00 cm. Pada suatu panjang gelombang ε_P = 1,2 × 10³ dan ε_Q = 4,0 × 10³ L mol⁻¹ cm⁻¹. Campuran mengandung P {p} × 10⁻⁴ M dan Q {q} × 10⁻⁵ M. Hitung absorbans campuran pada panjang gelombang itu.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "p": [
+      1,
+      5,
+      1
+     ],
+     "q": [
+      1,
+      5,
+      1
+     ]
+    },
+    "answer": "1200*p*0.0001+4000*q*0.00001",
+    "steps": [
+     {
+      "text": "A_P = 1200 × 1,00 × ({p} × 10⁻⁴)",
+      "expr": "1200*p*0.0001"
+     },
+     {
+      "text": "A_Q = 4000 × 1,00 × ({q} × 10⁻⁵)",
+      "expr": "4000*q*0.00001"
+     },
+     {
+      "text": "A = A_P + A_Q",
+      "expr": "1200*p*0.0001+4000*q*0.00001"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Absorbans campuran adalah jumlah kontribusi tiap zat."
+  },
+  {
+   "id": "kim.analisis.absorbans_campuran.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.absorbans_campuran"
+   ],
+   "stem": "Zat M dan N (data hipotetis, tidak bereaksi), kuvet 1,00 cm. Pada λ₁ hanya M menyerap (ε_M = 4,0 × 10³). Pada λ₂ ε_M = 1,0 × 10³ dan ε_N = 5,0 × 10³ L mol⁻¹ cm⁻¹. Campuran memberi A₁ = {a1} dan A₂ = {a2}. Hitung konsentrasi N dalam µM.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a1": [
+      0.2,
+      0.8,
+      2
+     ],
+     "a2": [
+      0.6,
+      1.0,
+      2
+     ]
+    },
+    "answer": "(a2-0.25*a1)/5000*1000000",
+    "steps": [
+     {
+      "text": "c_M = A₁/4000 = {a1}/4000 M",
+      "expr": "a1/4000"
+     },
+     {
+      "text": "A₂ oleh M = 1000 × c_M",
+      "expr": "1000*a1/4000"
+     },
+     {
+      "text": "c_N = (A₂ − A₂ oleh M)/5000, lalu × 10⁶ untuk µM",
+      "expr": "(a2-0.25*a1)/5000*1000000"
+     }
+    ],
+    "unit": "µM",
+    "tolerance": 0.01
+   },
+   "explanation": "Dari λ₁ didapat c_M. Kurangkan kontribusi M dari A₂, sisanya milik N."
+  },
+  {
+   "id": "kim.analisis.absorbans_campuran.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.absorbans_campuran"
+   ],
+   "stem": "Dua zat yang tidak bereaksi dilarutkan bersama. Pada panjang gelombang tertentu, zat X sendiri akan memberi absorbans A_X dan zat Y sendiri A_Y (pada konsentrasi yang sama seperti dalam campuran). Absorbans campuran pada panjang gelombang itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "A_X × A_Y",
+     "misconception": "Mengira absorbans campuran adalah hasil kali, padahal kontribusi zat saling menambah."
+    },
+    {
+     "text": "A_X + A_Y"
+    },
+    {
+     "text": "(A_X + A_Y)/2",
+     "misconception": "Merata-ratakan absorbans, padahal cahaya melewati kedua zat sekaligus."
+    },
+    {
+     "text": "A_X − A_Y",
+     "misconception": "Mengira zat kedua mengurangi serapan zat pertama."
+    },
+    {
+     "text": "nilai yang lebih besar di antara A_X dan A_Y",
+     "misconception": "Mengira hanya zat yang menyerap paling kuat yang berpengaruh."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Menurut hukum aditif, A = A_X + A_Y."
+  },
+  {
+   "id": "kim.analisis.absorbans_campuran.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.absorbans_campuran"
+   ],
+   "stem": "Campuran dua zat berwarna X dan Y dianalisis dengan spektrofotometer UV-Vis:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada panjang gelombang tempat Y tidak menyerap, absorbans campuran hanya memberi informasi tentang c_X.",
+     "truth": true,
+     "atom": "kim.analisis.absorbans_campuran",
+     "why": "ε_Y = 0 pada λ itu, jadi suku Y hilang."
+    },
+    {
+     "text": "Penjumlahan absorbans tetap berlaku walaupun X dan Y bereaksi membentuk senyawa baru.",
+     "truth": false,
+     "atom": "kim.analisis.absorbans_campuran",
+     "why": "Bila bereaksi, spesies dan ε berubah.",
+     "true_version": "Penjumlahan A berlaku bila X dan Y tidak bereaksi atau berinteraksi.",
+     "misconception": "Mengira aditivitas berlaku selalu tanpa syarat."
+    },
+    {
+     "text": "Untuk menentukan c_X dan c_Y sekaligus, absorbans diukur pada dua panjang gelombang.",
+     "truth": true,
+     "atom": "kim.analisis.absorbans_campuran",
+     "why": "Dua tak diketahui memerlukan dua persamaan."
+    },
+    {
+     "text": "Absorbans campuran pada suatu panjang gelombang lebih kecil daripada absorbans X saja pada konsentrasi yang sama.",
+     "truth": false,
+     "atom": "kim.analisis.absorbans_campuran",
+     "why": "A campuran = A_X + A_Y, tidak mungkin kurang dari A_X.",
+     "true_version": "Absorbans campuran sekurang-kurangnya sama dengan absorbans X saja.",
+     "misconception": "Mengira penambahan zat kedua mengurangi serapan."
+    }
+   ],
+   "explanation": "Prinsipnya aditif dengan syarat tidak ada reaksi; dua λ untuk dua tak diketahui."
+  },
+  {
+   "id": "kim.analisis.lambda_maks.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.lambda_maks"
+   ],
+   "stem": "Tentang panjang gelombang maksimum (λ maks) dan penyimpangan hukum Beer:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada konsentrasi sangat tinggi, absorbans tetap naik lurus mengikuti konsentrasi karena hukum Beer berlaku untuk semua konsentrasi.",
+     "truth": false,
+     "atom": "kim.analisis.lambda_maks",
+     "why": "Pada konsentrasi tinggi terjadi penyimpangan.",
+     "true_version": "Pada konsentrasi sangat tinggi kurva A terhadap c melandai dan hukum Beer menyimpang.",
+     "misconception": "Mengira hukum Beer tanpa batas konsentrasi."
+    },
+    {
+     "text": "Letak λ maks suatu zat bergeser menjauh bila larutan dibuat lebih pekat.",
+     "truth": false,
+     "atom": "kim.analisis.lambda_maks",
+     "why": "λ maks ciri zat, tidak bergantung pada konsentrasi.",
+     "true_version": "λ maks suatu zat tidak bergantung pada konsentrasinya.",
+     "misconception": "Mengira puncak spektrum bergeser mengikuti konsentrasi."
+    },
+    {
+     "text": "λ maks dipilih karena pada panjang gelombang itu larutan tidak menyerap cahaya sama sekali.",
+     "truth": false,
+     "atom": "kim.analisis.lambda_maks",
+     "why": "λ maks adalah serapan tertinggi.",
+     "true_version": "λ maks adalah panjang gelombang tempat zat menyerap paling kuat.",
+     "misconception": "Mengira λ maks berarti serapan terendah."
+    },
+    {
+     "text": "Pada λ maks ε zat paling besar, sehingga perubahan konsentrasi yang kecil memberi perubahan absorbans paling besar.",
+     "truth": true,
+     "atom": "kim.analisis.lambda_maks",
+     "why": "Kepekaan = ε b, terbesar di puncak."
+    }
+   ],
+   "explanation": "λ maks memberi kepekaan terbesar; hukum Beer hanya berlaku pada konsentrasi cukup encer."
+  },
+  {
+   "id": "kim.analisis.lambda_maks.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.lambda_maks"
+   ],
+   "stem": "Absorbans larutan suatu zat pada konsentrasi tetap diukur pada beberapa panjang gelombang: 400 nm A = 0,20; 450 nm A = 0,55; 500 nm A = 0,80; 550 nm A = 0,70; 600 nm A = 0,30. Untuk analisis kuantitatif zat ini, panjang gelombang terbaik adalah ... nm.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "400",
+     "misconception": "Memilih panjang gelombang terpendek karena energinya paling tinggi, tanpa melihat serapan."
+    },
+    {
+     "text": "450",
+     "misconception": "Memilih nilai A tengah-tengah agar tidak terlalu pekat."
+    },
+    {
+     "text": "500"
+    },
+    {
+     "text": "550",
+     "misconception": "Memilih A yang mendekati maksimum tanpa memilih puncaknya."
+    },
+    {
+     "text": "600",
+     "misconception": "Memilih A terendah agar tidak menyimpang dari hukum Beer."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A terbesar di 500 nm, itulah λ maks dengan kepekaan tertinggi."
+  },
+  {
+   "id": "kim.analisis.lambda_maks.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.lambda_maks"
+   ],
+   "stem": "Kurva kalibrasi suatu zat melandai pada konsentrasi yang sangat tinggi. Penyebab yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "interaksi antarpartikel mengubah ε sehingga A tidak sebanding lagi dengan c."
+    },
+    {
+     "text": "larutan pekat menyerap seluruh cahaya sehingga absorbans tidak dapat melebihi 1.",
+     "misconception": "Mengira absorbans memiliki batas 1, padahal A = 1 hanya berarti T = 10 %."
+    },
+    {
+     "text": "λ maks bergeser ke inframerah sehingga pengukuran tidak lagi pada puncak.",
+     "misconception": "Mengira konsentrasi menggeser λ maks ke daerah lain."
+    },
+    {
+     "text": "kuvet menjadi lebih tebal secara efektif sehingga b bertambah besar.",
+     "misconception": "Mengira kenaikan konsentrasi menambah tebal kuvet."
+    },
+    {
+     "text": "sumber cahaya kehabisan energi sehingga I₀ turun pada larutan pekat.",
+     "misconception": "Mengira I₀ bergantung pada sampel, padahal I₀ adalah intensitas masuk dari sumber."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada konsentrasi tinggi, jarak antarpartikel kecil sehingga interaksi mengubah ε; hukum Beer menyimpang."
+  },
+  {
+   "id": "kim.analisis.lambda_maks.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.lambda_maks"
+   ],
+   "stem": "Alasan pengukuran di λ maks memberi galat yang kecil bila panjang gelombang yang diatur sedikit meleset adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ε di puncak sama dengan nol sehingga tidak ada pengaruh panjang gelombang.",
+     "misconception": "Mengira serapan maksimum berarti ε nol."
+    },
+    {
+     "text": "di puncak spektrum kurva paling curam sehingga A berubah paling banyak.",
+     "misconception": "Mengira puncak sebagai bagian kurva paling curam."
+    },
+    {
+     "text": "monokromator selalu tepat pada λ maks sehingga tidak pernah meleset.",
+     "misconception": "Mengira alat tidak pernah meleset dari panjang gelombang yang diatur."
+    },
+    {
+     "text": "di puncak spektrum kurva relatif datar sehingga A hampir tidak berubah."
+    },
+    {
+     "text": "cahaya di λ maks selalu diteruskan penuh sehingga I = I₀.",
+     "misconception": "Mengira λ maks berarti T = 100 %."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Di puncak, dA/dλ ≈ 0, jadi pergeseran kecil λ hampir tidak mengubah A."
+  },
+  {
+   "id": "kim.analisis.spektrofotometer_komponen.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.spektrofotometer_komponen"
+   ],
+   "stem": "Urutan jalur cahaya yang benar pada spektrofotometer UV-Vis berkas tunggal adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "sumber cahaya, monokromator, kuvet sampel, detektor."
+    },
+    {
+     "text": "sumber cahaya, kuvet sampel, monokromator, detektor.",
+     "misconception": "Menaruh kuvet sebelum monokromator, padahal sampel harus disinari cahaya satu panjang gelombang."
+    },
+    {
+     "text": "monokromator, sumber cahaya, kuvet sampel, detektor.",
+     "misconception": "Menaruh monokromator sebelum sumber, padahal sumber memancarkan cahaya yang kemudian dipilah."
+    },
+    {
+     "text": "sumber cahaya, monokromator, detektor, kuvet sampel.",
+     "misconception": "Menaruh detektor sebelum kuvet, padahal detektor mengukur cahaya sesudah sampel."
+    },
+    {
+     "text": "detektor, kuvet sampel, monokromator, sumber cahaya.",
+     "misconception": "Membalik urutan, mengira detektor yang memulai jalur cahaya."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Cahaya dari sumber dipilah monokromator, melewati sampel, lalu diukur detektor."
+  },
+  {
+   "id": "kim.analisis.spektrofotometer_komponen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.spektrofotometer_komponen"
+   ],
+   "stem": "Seorang analis mengukur serapan sampel pada 250 nm. Bahan kuvet yang cocok adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kaca biasa, karena murah dan sudah dipakai untuk semua pengukuran.",
+     "misconception": "Mengira kaca cocok untuk UV, padahal kaca menyerap UV."
+    },
+    {
+     "text": "kuarsa, karena tidak menyerap cahaya UV pada panjang gelombang itu."
+    },
+    {
+     "text": "plastik polistirena, karena ringan dan sekali pakai.",
+     "misconception": "Mengira plastik cocok untuk UV, padahal plastik menyerap UV pada panjang gelombang pendek."
+    },
+    {
+     "text": "logam stainless steel, karena kuat terhadap larutan.",
+     "misconception": "Mengira kuvet boleh opak, padahal cahaya harus menembus kuvet."
+    },
+    {
+     "text": "kaca berwarna biru, karena menyaring cahaya yang tidak perlu.",
+     "misconception": "Mengira kaca berwarna meningkatkan pengukuran, padahal menyerap cahaya sendiri."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kuarsa transparan terhadap UV; kaca dan plastik biasa menyerap UV."
+  },
+  {
+   "id": "kim.analisis.spektrofotometer_komponen.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.spektrofotometer_komponen"
+   ],
+   "stem": "Tentang komponen spektrofotometer UV-Vis:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Monokromator memisahkan panjang gelombang tertentu dari cahaya polikromatik sumber.",
+     "truth": true,
+     "atom": "kim.analisis.spektrofotometer_komponen",
+     "why": "Prisma atau kisi menyebarkan cahaya sehingga satu panjang gelombang dipilih."
+    },
+    {
+     "text": "Bagian kuvet yang dilewati cahaya harus bening dan bersih, sehingga sidik jari dapat menambah serapan semu.",
+     "truth": true,
+     "atom": "kim.analisis.spektrofotometer_komponen",
+     "why": "Kotoran di jalur cahaya menyerap atau menghamburkan cahaya."
+    },
+    {
+     "text": "Detektor adalah komponen yang memancarkan cahaya polikromatik ke monokromator.",
+     "truth": false,
+     "atom": "kim.analisis.spektrofotometer_komponen",
+     "why": "Itu fungsi sumber cahaya.",
+     "true_version": "Sumber cahayalah yang memancarkan cahaya polikromatik; detektor mengukurnya.",
+     "misconception": "Menukar fungsi detektor dengan sumber cahaya."
+    },
+    {
+     "text": "Detektor mengubah intensitas cahaya yang keluar dari kuvet menjadi sinyal listrik.",
+     "truth": true,
+     "atom": "kim.analisis.spektrofotometer_komponen",
+     "why": "Fotodioda atau tabung pengganda foton melakukannya."
+    }
+   ],
+   "explanation": "Sumber memancarkan, monokromator memilih, kuvet menahan sampel, detektor mengukur."
+  },
+  {
+   "id": "kim.analisis.spektrofotometer_komponen.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.spektrofotometer_komponen"
+   ],
+   "stem": "Pengukuran absorbans dilakukan pada 600 nm dengan larutan berwarna. Lampu yang cocok sebagai sumber adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tungsten atau halogen, yang memancarkan cahaya tampak."
+    },
+    {
+     "text": "deuterium, karena memancarkan cahaya tampak paling terang.",
+     "misconception": "Mengira lampu deuterium untuk daerah tampak, padahal untuk UV."
+    },
+    {
+     "text": "lampu natrium, karena memancarkan semua panjang gelombang.",
+     "misconception": "Mengira lampu natrium polikromatik, padahal hanya memancarkan garis tertentu."
+    },
+    {
+     "text": "lampu merkuri, karena memancarkan cahaya kuning terus-menerus.",
+     "misconception": "Mengira lampu merkuri menghasilkan spektrum kontinu."
+    },
+    {
+     "text": "lampu neon, karena memancarkan cahaya UV.",
+     "misconception": "Mengira lampu neon berfungsi sebagai sumber UV spektrofotometer."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tungsten dan halogen untuk daerah tampak; deuterium untuk UV."
+  },
+  {
+   "id": "kim.analisis.uji_nyala.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_nyala"
+   ],
+   "stem": "Sebuah garam memberi nyala hijau kebiruan. Kation yang paling mungkin adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Na⁺",
+     "misconception": "Mengira Na memberi nyala hijau, padahal kuning."
+    },
+    {
+     "text": "Sr²⁺",
+     "misconception": "Mengira Sr berwarna hijau; Sr memberi merah."
+    },
+    {
+     "text": "Li⁺",
+     "misconception": "Mengira Li memberi hijau; Li memberi merah."
+    },
+    {
+     "text": "Cu²⁺"
+    },
+    {
+     "text": "Ca²⁺",
+     "misconception": "Mengira Ca memberi hijau; Ca memberi jingga-merah."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Cu²⁺ memberi nyala hijau-biru."
+  },
+  {
+   "id": "kim.analisis.uji_nyala.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_nyala"
+   ],
+   "stem": "Garam yang diduga mengandung K⁺ dan sedikit Na⁺ memberi nyala kuning dominan. Cara agar nyala ungu K⁺ terlihat adalah mengamati melalui ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kaca kobalt biru, yang menyaring cahaya kuning natrium."
+    },
+    {
+     "text": "kaca merah, yang menyaring cahaya biru dan ungu.",
+     "misconception": "Mengira kaca merah membantu melihat ungu, padahal kaca merah justru menyaring ungu dan meneruskan merah-jingga."
+    },
+    {
+     "text": "kaca bening, karena kuning dan ungu sama-sama terlihat.",
+     "misconception": "Mengira kaca bening memisahkan warna."
+    },
+    {
+     "text": "kaca hitam, karena menghilangkan semua warna.",
+     "misconception": "Mengira kaca hitam membuat ungu tampak lebih jelas, padahal ia menyaring semua cahaya."
+    },
+    {
+     "text": "kaca kuning, karena menyaring cahaya ungu.",
+     "misconception": "Mengira kaca kuning menyaring warna kuning, padahal ia meneruskan kuning."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Kaca kobalt biru menyerap kuning Na sehingga ungu K tampak."
+  },
+  {
+   "id": "kim.analisis.uji_nyala.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_nyala"
+   ],
+   "stem": "Garam kalsium memberi nyala berwarna ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hijau",
+     "misconception": "Menyamakan Ca dengan Ba."
+    },
+    {
+     "text": "kuning",
+     "misconception": "Menyamakan Ca dengan Na."
+    },
+    {
+     "text": "jingga-merah"
+    },
+    {
+     "text": "ungu",
+     "misconception": "Menyamakan Ca dengan K."
+    },
+    {
+     "text": "biru-hijau",
+     "misconception": "Menyamakan Ca dengan Cu."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ca²⁺: jingga-merah."
+  },
+  {
+   "id": "kim.analisis.uji_nyala.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.uji_nyala"
+   ],
+   "stem": "Tentang warna nyala garam logam pada uji nyala:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Garam natrium memberi nyala kuning.",
+     "truth": true,
+     "atom": "kim.analisis.uji_nyala",
+     "why": "Na⁺: kuning."
+    },
+    {
+     "text": "Garam kalium memberi nyala kuning seperti natrium.",
+     "truth": false,
+     "atom": "kim.analisis.uji_nyala",
+     "why": "K memberi ungu.",
+     "true_version": "Garam kalium memberi nyala ungu (lilac).",
+     "misconception": "Menyamakan semua logam alkali dengan natrium."
+    },
+    {
+     "text": "Garam barium memberi nyala hijau.",
+     "truth": true,
+     "atom": "kim.analisis.uji_nyala",
+     "why": "Ba²⁺: hijau."
+    },
+    {
+     "text": "Garam kalsium memberi nyala hijau seperti barium.",
+     "truth": false,
+     "atom": "kim.analisis.uji_nyala",
+     "why": "Ca memberi jingga-merah.",
+     "true_version": "Garam kalsium memberi nyala jingga-merah.",
+     "misconception": "Menyamakan Ca dengan Ba karena sama-sama alkali tanah."
+    }
+   ],
+   "explanation": "Tiap logam punya warna khas; logam seperiode tidak berwarna sama."
+  },
+  {
+   "id": "kim.analisis.dasar_uji_nyala.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.dasar_uji_nyala"
+   ],
+   "stem": "Garam kalium dan garam kalsium dipanaskan pada nyala yang sama, tetapi warna nyalanya berbeda. Penyebab utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "perbedaan titik leleh kedua garam menentukan warna cahaya yang dihasilkan nyala",
+     "misconception": "Mengira warna nyala berasal dari sifat fisik garam seperti titik leleh, bukan dari transisi elektron."
+    },
+    {
+     "text": "tingkat energi elektron kedua atom berbeda, sehingga foton yang dipancarkan berbeda warna"
+    },
+    {
+     "text": "oksida logam yang terbentuk di dalam nyala memiliki warna sendiri-sendiri yang tampak",
+     "misconception": "Mengira cahaya berasal dari warna oksida logam, padahal cahaya dipancarkan atom tereksitasi."
+    },
+    {
+     "text": "ion logam menyerap cahaya api lalu memantulkan warna yang tidak terserap",
+     "misconception": "Mencampuradukkan dengan larutan berwarna (absorpsi); uji nyala adalah emisi, bukan penyerapan."
+    },
+    {
+     "text": "inti atom meluruh dan memancarkan sinar berwarna yang berbeda tiap unsur",
+     "misconception": "Mengira cahaya nyala berasal dari peluruhan inti, padahal hanya elektron yang berpindah tingkat."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Setiap unsur punya selisih tingkat energi elektron yang khas. Elektron yang turun memancarkan foton dengan ΔE = hc/λ, sehingga panjang gelombang (warna) berbeda antarunsur."
+  },
+  {
+   "id": "kim.analisis.dasar_uji_nyala.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.dasar_uji_nyala"
+   ],
+   "stem": "Perhatikan pernyataan tentang asal warna pada uji nyala.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Warna nyala berasal dari foton yang dipancarkan ketika elektron tereksitasi turun ke tingkat energi yang lebih rendah.",
+     "truth": true,
+     "atom": "kim.analisis.dasar_uji_nyala",
+     "why": "Emisi foton oleh elektron yang kembali ke keadaan dasar adalah dasar uji nyala."
+    },
+    {
+     "text": "Energi foton yang dipancarkan lebih besar daripada energi yang diserap elektron saat tereksitasi.",
+     "truth": false,
+     "atom": "kim.analisis.dasar_uji_nyala",
+     "why": "Energi tidak bertambah: foton yang dipancarkan membawa selisih tingkat energi, paling besar sama dengan energi eksitasi.",
+     "true_version": "Energi foton yang dipancarkan sama dengan selisih tingkat energi yang dilalui dan tidak melebihi energi eksitasinya.",
+     "misconception": "Mengira emisi melepaskan energi ekstra yang lebih besar daripada energi yang diserap."
+    },
+    {
+     "text": "Warna nyala muncul karena elektron terlepas dari atom sehingga terbentuk kation yang bercahaya.",
+     "truth": false,
+     "atom": "kim.analisis.dasar_uji_nyala",
+     "why": "Elektron hanya berpindah tingkat energi; atom tidak harus terionisasi untuk memancarkan cahaya.",
+     "true_version": "Warna nyala muncul karena elektron berpindah dari tingkat tereksitasi ke tingkat lebih rendah, tanpa harus lepas dari atom.",
+     "misconception": "Menyamakan emisi cahaya dengan ionisasi (elektron lepas dari atom)."
+    },
+    {
+     "text": "Satu jenis atom dapat memancarkan beberapa panjang gelombang karena elektron dapat turun melalui beberapa jalur transisi.",
+     "truth": true,
+     "atom": "kim.analisis.dasar_uji_nyala",
+     "why": "Berbagai transisi antartingkat energi menghasilkan foton dengan energi berbeda."
+    }
+   ],
+   "explanation": "Warna nyala adalah emisi foton oleh elektron yang kembali turun tingkat; energinya ditentukan selisih tingkat energi dan tidak melibatkan pelepasan elektron dari atom."
+  },
+  {
+   "id": "kim.analisis.dasar_uji_nyala.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.dasar_uji_nyala"
+   ],
+   "stem": "Nyala garam litium tampak merah (sekitar 670 nm) dan nyala garam natrium tampak kuning (sekitar 589 nm). Pernyataan yang benar tentang foton yang dipancarkan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "foton Li berenergi lebih besar karena panjang gelombangnya lebih panjang daripada foton Na",
+     "misconception": "Menyangka energi foton berbanding lurus dengan panjang gelombang, padahal E = hc/λ berbanding terbalik."
+    },
+    {
+     "text": "kedua foton berenergi sama karena sama-sama cahaya tampak dari nyala yang sama",
+     "misconception": "Mengira semua cahaya tampak berenergi sama; energi bergantung pada panjang gelombang."
+    },
+    {
+     "text": "energi foton ditentukan suhu nyala saja, bukan jenis unsur yang diuji",
+     "misconception": "Mengira warna ditentukan suhu nyala, padahal selisih tingkat energi khas tiap unsur yang menentukan."
+    },
+    {
+     "text": "foton Na berenergi lebih besar karena panjang gelombangnya lebih pendek daripada foton Li"
+    },
+    {
+     "text": "foton Li berenergi lebih besar karena cahaya merah berfrekuensi lebih tinggi daripada kuning",
+     "misconception": "Salah mengurutkan frekuensi: cahaya merah berfrekuensi lebih rendah daripada kuning."
+    }
+   ],
+   "answer": "D",
+   "explanation": "E = hc/λ. Panjang gelombang Na (589 nm) lebih pendek daripada Li (670 nm), jadi foton Na berenergi lebih besar; ini mencerminkan selisih tingkat energi elektron Na yang lebih besar."
+  },
+  {
+   "id": "kim.analisis.analisis_kation_golongan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.analisis_kation_golongan"
+   ],
+   "stem": "Pada pemisahan kation sistematis, H₂S mula-mula dialirkan ke larutan asam (HCl 0,3 M), baru kemudian ke larutan yang dibasakan dengan NH₃. Alasan pergantian suasana ini adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "suasana asam hanya dipakai melarutkan sampel dan tidak memengaruhi [S²⁻] yang tersedia",
+     "misconception": "Mengira asam tidak berpengaruh pada [S²⁻], padahal H⁺ menggeser ionisasi H₂S ke kiri."
+    },
+    {
+     "text": "asam meningkatkan ionisasi H₂S sehingga [S²⁻] tinggi dan semua sulfida mengendap",
+     "misconception": "Mengira asam memperbanyak S²⁻; H⁺ justru ion senama yang menekan ionisasi H₂S."
+    },
+    {
+     "text": "dalam asam [S²⁻] sangat kecil, sehingga hanya sulfida ber-Ksp sangat kecil mengendap"
+    },
+    {
+     "text": "NH₃ mereduksi kation golongan III menjadi logam bebas yang lalu mengendap",
+     "misconception": "Mengira NH₃ berperan sebagai reduktor, padahal ia hanya menaikkan pH dan [S²⁻]."
+    },
+    {
+     "text": "semua sulfida logam punya Ksp sama sehingga hanya pH yang membedakan pengendapannya",
+     "misconception": "Mengabaikan perbedaan Ksp sulfida; sulfida golongan II jauh lebih sukar larut daripada golongan III."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dalam HCl encer [H⁺] tinggi sehingga [S²⁻] sangat kecil dan hanya sulfida dengan Ksp sangat kecil (golongan II) yang mengendap. Setelah dibasakan, [S²⁻] naik dan sulfida yang lebih larut (golongan III) ikut mengendap."
+  },
+  {
+   "id": "kim.analisis.analisis_kation_golongan.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.analisis_kation_golongan"
+   ],
+   "stem": "Perhatikan pernyataan tentang golongan kation berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kation golongan III dapat diendapkan oleh H₂S dalam suasana asam bersama kation golongan II.",
+     "truth": false,
+     "atom": "kim.analisis.analisis_kation_golongan",
+     "why": "Sulfida golongan III lebih larut sehingga belum mengendap pada [S²⁻] kecil dalam asam.",
+     "true_version": "Kation golongan III baru mengendap bersama H₂S atau sebagai hidroksida setelah larutan dibasakan.",
+     "misconception": "Mengira semua sulfida logam mengendap dalam kondisi yang sama."
+    },
+    {
+     "text": "Kation golongan III seperti Fe³⁺, Al³⁺, dan Cr³⁺ mengendap sebagai hidroksida dalam suasana NH₃/NH₄Cl.",
+     "truth": true,
+     "atom": "kim.analisis.analisis_kation_golongan",
+     "why": "Pada pH basa lemah penyangga NH₃/NH₄Cl, hidroksida yang sangat sukar larut mengendap."
+    },
+    {
+     "text": "Larutan (NH₄)₂CO₃ dapat ditambahkan langsung ke larutan awal karena hanya mengendapkan Ba²⁺, Sr²⁺, dan Ca²⁺.",
+     "truth": false,
+     "atom": "kim.analisis.analisis_kation_golongan",
+     "why": "Karbonat mengendapkan banyak kation lain (Ag⁺, Cu²⁺, Zn²⁺, dkk.), sehingga golongan IV dipisahkan setelah golongan I-III.",
+     "true_version": "(NH₄)₂CO₃ kurang selektif dan harus ditambahkan setelah golongan I-III dipisahkan.",
+     "misconception": "Mengira pereaksi karbonat selektif untuk golongan IV saja."
+    },
+    {
+     "text": "Penambahan HCl encer mengendapkan semua kation yang membentuk klorida, termasuk Cu²⁺ dan Zn²⁺.",
+     "truth": false,
+     "atom": "kim.analisis.analisis_kation_golongan",
+     "why": "CuCl₂ dan ZnCl₂ larut dalam air; hanya Ag⁺, Pb²⁺, dan Hg₂²⁺ mengendap sebagai klorida.",
+     "true_version": "HCl encer hanya mengendapkan Ag⁺, Pb²⁺, dan Hg₂²⁺ sebagai klorida; Cu²⁺ dan Zn²⁺ tetap larut.",
+     "misconception": "Mengira semua klorida logam sukar larut."
+    }
+   ],
+   "explanation": "Urutan pereaksi golongan penting: tiap tahap menyingkirkan kation yang akan mengganggu tahap berikutnya."
+  },
+  {
+   "id": "kim.analisis.analisis_kation_golongan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.analisis_kation_golongan"
+   ],
+   "stem": "Larutan memuat Ag⁺, Cu²⁺, Zn²⁺, Ba²⁺, dan K⁺. Larutan diberi berturut-turut HCl encer, H₂S dalam asam, NH₃/NH₄Cl dengan H₂S, lalu (NH₄)₂CO₃, dan tiap endapan disaring. Ion yang masih ada dalam filtrat akhir adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ag⁺",
+     "misconception": "Mengira perak tidak mengendap dengan HCl; AgCl yang sukar larut justru terbentuk pada golongan I."
+    },
+    {
+     "text": "Cu²⁺",
+     "misconception": "Mengira tembaga tidak membentuk sulfida; CuS hitam mengendap pada golongan II."
+    },
+    {
+     "text": "Zn²⁺",
+     "misconception": "Mengira ZnS larut dalam suasana amonia; ZnS mengendap pada golongan III dalam suasana basa."
+    },
+    {
+     "text": "Ba²⁺",
+     "misconception": "Mengira BaCO₃ larut dalam air; BaCO₃ sukar larut dan mengendap pada golongan IV."
+    },
+    {
+     "text": "K⁺"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ag⁺ (I), Cu²⁺ (II), Zn²⁺ (III), dan Ba²⁺ (IV) mengendap pada tahap masing-masing. K⁺ termasuk golongan V yang tidak punya pereaksi golongan dan tetap di filtrat."
+  },
+  {
+   "id": "kim.analisis.kation_golongan_klorida.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kation_golongan_klorida"
+   ],
+   "stem": "Endapan putih campuran AgCl, PbCl₂, dan Hg₂Cl₂ dicuci dengan air mendidih dan disaring panas. Filtrat bening itu menghasilkan kristal putih berbentuk jarum saat didinginkan. Ion yang ada dalam filtrat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ag⁺",
+     "misconception": "Mengira AgCl ikut larut dalam air panas; AgCl baru larut dengan NH₃."
+    },
+    {
+     "text": "Cu²⁺",
+     "misconception": "Mengira kristal putih berasal dari tembaga; Cu²⁺ tidak termasuk golongan klorida dan larutannya berwarna biru."
+    },
+    {
+     "text": "Hg₂²⁺",
+     "misconception": "Mengira Hg₂Cl₂ larut dalam air panas; senyawa ini hanya berubah menjadi hitam dengan NH₃."
+    },
+    {
+     "text": "Pb²⁺"
+    },
+    {
+     "text": "Ba²⁺",
+     "misconception": "Mengira BaCl₂ terdapat dalam endapan; Ba²⁺ tidak mengendap dengan HCl encer sehingga tidak ada pada endapan semula."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Di antara tiga klorida, hanya PbCl₂ yang cukup larut dalam air panas dan mengkristal kembali saat dingin."
+  },
+  {
+   "id": "kim.analisis.kation_golongan_klorida.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kation_golongan_klorida"
+   ],
+   "stem": "Residu AgCl dan Hg₂Cl₂ ditetesi larutan NH₃ berlebih. Pengamatan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "AgCl berubah menjadi hitam, Hg₂Cl₂ larut menjadi larutan tak berwarna",
+     "misconception": "Menukar perilaku kedua endapan: AgCl yang membentuk kompleks diaminperak, bukan Hg₂Cl₂."
+    },
+    {
+     "text": "kedua endapan larut menjadi larutan tak berwarna dengan NH₃ berlebih",
+     "misconception": "Mengira semua klorida golongan I membentuk kompleks amina; Hg₂Cl₂ bereaksi menjadi Hg dan HgNH₂Cl."
+    },
+    {
+     "text": "kedua endapan tidak berubah karena klorida logam tidak bereaksi dengan NH₃",
+     "misconception": "Mengira klorida tidak reaktif terhadap NH₃, padahal AgCl membentuk kompleks dan Hg₂Cl₂ terdisproporsionasi."
+    },
+    {
+     "text": "AgCl larut menjadi larutan tak berwarna, Hg₂Cl₂ tetap putih tanpa perubahan",
+     "misconception": "Hanya mengingat AgCl larut dan lupa bahwa Hg₂Cl₂ dengan NH₃ menghasilkan Hg hitam."
+    },
+    {
+     "text": "AgCl larut menjadi larutan tak berwarna, Hg₂Cl₂ berubah menjadi hitam"
+    }
+   ],
+   "answer": "E",
+   "explanation": "AgCl melarut sebagai [Ag(NH₃)₂]⁺, sedangkan Hg₂Cl₂ bereaksi dengan NH₃ menjadi HgNH₂Cl putih dan Hg halus berwarna hitam, sehingga residu tampak hitam."
+  },
+  {
+   "id": "kim.analisis.kation_golongan_klorida.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.kation_golongan_klorida"
+   ],
+   "stem": "Perhatikan pernyataan tentang kation golongan klorida berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ion merkurium(I) berupa dimer Hg₂²⁺, sehingga kloridanya ditulis Hg₂Cl₂.",
+     "truth": true,
+     "atom": "kim.analisis.kation_golongan_klorida",
+     "why": "Ikatan Hg-Hg membuat ion merkurium(I) berbentuk Hg₂²⁺ dengan muatan +1 per atom Hg."
+    },
+    {
+     "text": "Filtrat air panas yang mengandung Pb²⁺ membentuk endapan kuning PbCrO₄ jika ditambah K₂CrO₄.",
+     "truth": true,
+     "atom": "kim.analisis.kation_golongan_klorida",
+     "why": "PbCrO₄ berwarna kuning dan dipakai untuk memastikan Pb²⁺."
+    },
+    {
+     "text": "Ketiga klorida golongan ini (AgCl, PbCl₂, Hg₂Cl₂) berwarna putih.",
+     "truth": true,
+     "atom": "kim.analisis.kation_golongan_klorida",
+     "why": "Ketiganya endapan putih sehingga perlu uji lanjutan untuk membedakannya."
+    },
+    {
+     "text": "HCl encer mengendapkan seluruh Pb²⁺ sebagai PbCl₂, sehingga Pb²⁺ tidak ditemukan lagi pada golongan II.",
+     "truth": false,
+     "atom": "kim.analisis.kation_golongan_klorida",
+     "why": "PbCl₂ cukup larut sehingga sebagian Pb²⁺ tertinggal di filtrat dan mengendap sebagai PbS pada golongan II.",
+     "true_version": "Sebagian Pb²⁺ tetap larut setelah penambahan HCl dan terendapkan sebagai PbS pada golongan II.",
+     "misconception": "Mengira semua kation golongan I mengendap sempurna sebagai klorida."
+    }
+   ],
+   "explanation": "Kelarutan PbCl₂ yang relatif besar membuat Pb²⁺ muncul di dua golongan; ketiga klorida bersifat putih sehingga identifikasi memerlukan uji lanjutan."
+  },
+  {
+   "id": "kim.analisis.endapan_berwarna.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.endapan_berwarna"
+   ],
+   "stem": "Satu dari lima larutan natrium (NaF, NaCl, NaBr, NaI, dan NaNO₃) ditetesi AgNO₃ dan menghasilkan endapan putih. Larutan itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaF",
+     "misconception": "Mengira semua perak halida mengendap; AgF larut baik dalam air."
+    },
+    {
+     "text": "NaCl"
+    },
+    {
+     "text": "NaBr",
+     "misconception": "Mengira AgBr putih seperti AgCl; AgBr berwarna kuning muda."
+    },
+    {
+     "text": "NaI",
+     "misconception": "Mengira AgI putih; AgI berwarna kuning."
+    },
+    {
+     "text": "NaNO₃",
+     "misconception": "Mengira semua garam natrium mengendap dengan Ag⁺; nitrat membentuk garam perak yang larut."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Hanya AgCl yang putih di antara endapan yang mungkin terbentuk: AgF larut, NaNO₃ tidak mengendap, AgBr kuning muda, AgI kuning."
+  },
+  {
+   "id": "kim.analisis.endapan_berwarna.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.endapan_berwarna"
+   ],
+   "stem": "Gas H₂S dialirkan ke larutan Cu²⁺ yang diasamkan HCl encer. Pengamatan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "terbentuk endapan putih seperti sulfida seng",
+     "misconception": "Mengira semua sulfida logam berwarna putih seperti ZnS."
+    },
+    {
+     "text": "terbentuk endapan biru Cu(OH)₂ seperti pada uji dengan NaOH",
+     "misconception": "Mencampuradukkan uji sulfida dengan uji hidroksida; H₂S dalam asam tidak membentuk hidroksida."
+    },
+    {
+     "text": "larutan tetap jernih sebab CuS larut dalam HCl encer",
+     "misconception": "Mengira CuS larut dalam asam encer; Ksp CuS sangat kecil sehingga tetap mengendap."
+    },
+    {
+     "text": "terbentuk endapan hitam CuS"
+    },
+    {
+     "text": "terbentuk endapan coklat merah seperti pada Fe(OH)₃",
+     "misconception": "Mengira warna endapan tembaga sama dengan hidroksida besi(III)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ksp CuS sangat kecil sehingga mengendap sebagai padatan hitam walaupun [S²⁻] kecil dalam asam."
+  },
+  {
+   "id": "kim.analisis.endapan_berwarna.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.endapan_berwarna"
+   ],
+   "stem": "Perhatikan pernyataan tentang warna endapan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Endapan PbI₂ berwarna kuning.",
+     "truth": true,
+     "atom": "kim.analisis.endapan_berwarna",
+     "why": "Pb²⁺ dengan I⁻ membentuk PbI₂ kuning cerah."
+    },
+    {
+     "text": "Endapan BaSO₄ berwarna kuning.",
+     "truth": false,
+     "atom": "kim.analisis.endapan_berwarna",
+     "why": "BaSO₄ putih; endapan kuning dibentuk oleh BaCrO₄.",
+     "true_version": "BaSO₄ berwarna putih.",
+     "misconception": "Mengira barium selalu membentuk endapan kuning, tertukar dengan BaCrO₄."
+    },
+    {
+     "text": "Endapan ZnS berwarna putih.",
+     "truth": true,
+     "atom": "kim.analisis.endapan_berwarna",
+     "why": "ZnS putih, berbeda dengan sulfida logam transisi lain yang gelap."
+    },
+    {
+     "text": "Endapan Fe(OH)₃ berwarna hijau.",
+     "truth": false,
+     "atom": "kim.analisis.endapan_berwarna",
+     "why": "Fe(OH)₃ coklat merah; warna hijau dimiliki Fe(OH)₂.",
+     "true_version": "Fe(OH)₃ berwarna coklat merah.",
+     "misconception": "Menukar Fe(OH)₃ dengan Fe(OH)₂ yang berwarna hijau."
+    }
+   ],
+   "explanation": "Mengingat warna khas endapan membantu mengidentifikasi ion; perhatikan pasangan yang mudah tertukar seperti BaSO₄ dan BaCrO₄, atau Fe(OH)₂ dan Fe(OH)₃."
+  },
+  {
+   "id": "kim.analisis.uji_hidroksida.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_hidroksida"
+   ],
+   "stem": "Di antara ion berikut, satu ion memberi endapan putih dengan NaOH yang larut dalam NaOH berlebih menjadi larutan tak berwarna, tetapi tidak larut dalam NH₃ berlebih. Ion itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Mg²⁺",
+     "misconception": "Mengira Mg(OH)₂ amfoter karena sama-sama putih; Mg(OH)₂ tidak larut dalam NaOH berlebih."
+    },
+    {
+     "text": "Zn²⁺",
+     "misconception": "Mengira seng cocok karena larut dalam NaOH; Zn(OH)₂ juga larut dalam NH₃ berlebih."
+    },
+    {
+     "text": "Al³⁺"
+    },
+    {
+     "text": "Fe²⁺",
+     "misconception": "Mengira Fe(OH)₂ putih; sebenarnya hijau dan tidak larut dalam NaOH berlebih."
+    },
+    {
+     "text": "Cu²⁺",
+     "misconception": "Mengira endapan Cu(OH)₂ putih; sebenarnya biru dan tidak larut dalam NaOH berlebih."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Al(OH)₃ bersifat amfoter: larut dalam NaOH berlebih membentuk [Al(OH)₄]⁻ tetapi tidak membentuk kompleks amina yang larut dengan NH₃."
+  },
+  {
+   "id": "kim.analisis.uji_hidroksida.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_hidroksida"
+   ],
+   "stem": "Larutan CuSO₄ diberi larutan NH₃ setetes demi setetes sampai berlebih. Pengamatan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "endapan biru muda yang tidak larut walaupun NH₃ berlebih",
+     "misconception": "Mengira endapan Cu(OH)₂ tidak membentuk kompleks dengan NH₃; padahal terbentuk [Cu(NH₃)₄]²⁺."
+    },
+    {
+     "text": "endapan putih yang larut menjadi larutan tak berwarna",
+     "misconception": "Mencampuradukkan dengan perilaku Zn²⁺ atau Al³⁺ yang endapan putihnya larut."
+    },
+    {
+     "text": "endapan hijau yang berubah coklat merah di udara",
+     "misconception": "Mencampuradukkan dengan Fe(OH)₂ yang hijau dan teroksidasi di udara."
+    },
+    {
+     "text": "endapan biru muda yang larut menjadi larutan biru tua"
+    },
+    {
+     "text": "tidak ada endapan dan larutan berubah merah",
+     "misconception": "Mengira uji ini menghasilkan warna merah seperti uji SCN⁻ atau DMG."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Cu(OH)₂ biru muda larut dalam NH₃ berlebih karena Cu²⁺ membentuk ion kompleks [Cu(NH₃)₄]²⁺ berwarna biru tua."
+  },
+  {
+   "id": "kim.analisis.uji_hidroksida.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.uji_hidroksida"
+   ],
+   "stem": "Perhatikan pernyataan tentang endapan hidroksida besi dan magnesium berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "NH₃ berlebih melarutkan Fe(OH)₃ menjadi larutan biru tua.",
+     "truth": false,
+     "atom": "kim.analisis.uji_hidroksida",
+     "why": "Larutan biru tua adalah [Cu(NH₃)₄]²⁺, dan Fe(OH)₃ tidak melarut dalam NH₃.",
+     "true_version": "Fe(OH)₃ tidak larut dalam NH₃ berlebih; larutan biru tua khas tembaga.",
+     "misconception": "Mencampuradukkan perilaku Fe(OH)₃ dengan Cu(OH)₂."
+    },
+    {
+     "text": "Fe²⁺ dengan NaOH memberi endapan hijau yang perlahan berubah coklat kemerahan di udara.",
+     "truth": true,
+     "atom": "kim.analisis.uji_hidroksida",
+     "why": "Fe(OH)₂ teroksidasi oleh oksigen udara menjadi Fe(OH)₃ coklat merah."
+    },
+    {
+     "text": "Fe(OH)₃ larut dalam NaOH berlebih karena bersifat amfoter seperti Al(OH)₃.",
+     "truth": false,
+     "atom": "kim.analisis.uji_hidroksida",
+     "why": "Fe(OH)₃ bersifat basa; hanya hidroksida amfoter seperti Al(OH)₃ dan Zn(OH)₂ yang larut dalam NaOH berlebih.",
+     "true_version": "Fe(OH)₃ tidak larut dalam NaOH berlebih.",
+     "misconception": "Mengira semua hidroksida logam transisi bersifat amfoter."
+    },
+    {
+     "text": "Mg²⁺ dengan NaOH memberi endapan putih Mg(OH)₂ yang tidak larut dalam NaOH berlebih.",
+     "truth": true,
+     "atom": "kim.analisis.uji_hidroksida",
+     "why": "Mg(OH)₂ bukan hidroksida amfoter."
+    }
+   ],
+   "explanation": "Hidroksida amfoter (misal Al, Zn) larut dalam NaOH berlebih; hidroksida besi dan magnesium tidak."
+  },
+  {
+   "id": "kim.analisis.uji_kation_khusus.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_kation_khusus"
+   ],
+   "stem": "Larutan garam besi ditetesi larutan K₃[Fe(CN)₆] dan terbentuk endapan biru tua. Ion besi dalam larutan semula adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Fe³⁺",
+     "misconception": "Mengira Fe³⁺ yang membentuk biru dengan heksasianoferat(III); dengan Fe³⁺ hanya terbentuk larutan coklat kehijauan."
+    },
+    {
+     "text": "Fe²⁺"
+    },
+    {
+     "text": "Ni²⁺",
+     "misconception": "Mengira warna biru khas ini dimiliki semua logam transisi; hanya Fe²⁺ yang memberi endapan biru dengan reagen ini."
+    },
+    {
+     "text": "NH₄⁺",
+     "misconception": "Mengira heksasianoferat(III) menguji NH₄⁺; NH₄⁺ diuji dengan NaOH yang melepas NH₃."
+    },
+    {
+     "text": "Al³⁺",
+     "misconception": "Mengira reagen heksasianoferat(III) bereaksi dengan kation tak berwarna; Al³⁺ tidak memberi endapan biru."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Fe²⁺ + [Fe(CN)₆]³⁻ menghasilkan endapan biru (biru Turnbull). Fe³⁺ tidak memberi endapan biru dengan heksasianoferat(III)."
+  },
+  {
+   "id": "kim.analisis.uji_kation_khusus.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_kation_khusus"
+   ],
+   "stem": "Larutan (NH₄)₂SO₄ dipanaskan dengan NaOH, lalu batang kaca yang dibasahi HCl pekat didekatkan ke mulut tabung. Pengamatan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "muncul gas coklat kemerahan di mulut tabung",
+     "misconception": "Mengira gas yang dilepas NO₂; sulfat tidak melepas gas dan NH₄⁺ melepas NH₃ tak berwarna."
+    },
+    {
+     "text": "muncul endapan hitam pada batang kaca",
+     "misconception": "Mengira gas yang dilepas H₂S yang menghitamkan; padahal gas yang dilepas adalah NH₃."
+    },
+    {
+     "text": "timbul asap putih tipis di sekitar batang kaca"
+    },
+    {
+     "text": "tidak terjadi perubahan karena NH₃ tidak bereaksi dengan HCl",
+     "misconception": "Mengira NH₃ tidak reaktif terhadap HCl, padahal NH₃ basa dan bereaksi dengan HCl."
+    },
+    {
+     "text": "terjadi nyala kecil karena gas yang dilepas adalah H₂ yang mudah terbakar",
+     "misconception": "Mengira basa kuat melepas H₂, padahal NaOH melepas NH₃ dari NH₄⁺."
+    }
+   ],
+   "answer": "C",
+   "explanation": "NH₄⁺ + OH⁻ → NH₃ + H₂O; NH₃ bertemu uap HCl membentuk partikel NH₄Cl berupa asap putih."
+  },
+  {
+   "id": "kim.analisis.uji_kation_khusus.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.uji_kation_khusus"
+   ],
+   "stem": "Perhatikan pernyataan tentang uji khusus kation berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fe³⁺ dengan K₄[Fe(CN)₆] (heksasianoferat(II)) membentuk endapan biru Prusia.",
+     "truth": true,
+     "atom": "kim.analisis.uji_kation_khusus",
+     "why": "Fe³⁺ dengan heksasianoferat(II) memberi biru Prusia."
+    },
+    {
+     "text": "Fe²⁺ dan Fe³⁺ sama-sama membentuk warna merah darah dengan SCN⁻.",
+     "truth": false,
+     "atom": "kim.analisis.uji_kation_khusus",
+     "why": "Warna merah darah khas untuk Fe³⁺; Fe²⁺ tidak menghasilkan warna itu.",
+     "true_version": "Hanya Fe³⁺ yang memberi warna merah darah dengan SCN⁻.",
+     "misconception": "Mengira SCN⁻ bereaksi sama dengan semua ion besi."
+    },
+    {
+     "text": "Ni²⁺ dengan dimetilglioksim dalam suasana amonia membentuk endapan merah.",
+     "truth": true,
+     "atom": "kim.analisis.uji_kation_khusus",
+     "why": "Kompleks Ni-DMG merupakan endapan merah yang khas."
+    },
+    {
+     "text": "Fe³⁺ dengan K₃[Fe(CN)₆] (heksasianoferat(III)) tidak memberi endapan biru.",
+     "truth": true,
+     "atom": "kim.analisis.uji_kation_khusus",
+     "why": "Endapan biru dengan heksasianoferat(III) hanya terbentuk dari Fe²⁺; Fe³⁺ hanya memberi larutan coklat kehijauan."
+    }
+   ],
+   "explanation": "Uji khusus membedakan kation berdasarkan warna kompleks atau endapannya; perhatikan tingkat oksidasi besi."
+  },
+  {
+   "id": "kim.analisis.uji_anion_gas.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_anion_gas"
+   ],
+   "stem": "Suatu garam ditetesi HCl encer dan melepas gas berbau telur busuk yang menghitamkan kertas saring berisi Pb(CH₃COO)₂. Anion dalam garam itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CO₃²⁻",
+     "misconception": "Mengira semua gas dari penambahan asam adalah CO₂; CO₂ tak berbau dan tidak menghitamkan kertas timbal."
+    },
+    {
+     "text": "SO₃²⁻",
+     "misconception": "Mengira gas SO₂ berbau telur busuk; SO₂ berbau menyengat dan tidak membentuk PbS hitam."
+    },
+    {
+     "text": "NO₂⁻",
+     "misconception": "Mengira nitrit melepas gas berbau busuk; NO₂⁻ melepas NO yang menjadi NO₂ coklat kemerahan di udara."
+    },
+    {
+     "text": "S²⁻"
+    },
+    {
+     "text": "SO₄²⁻",
+     "misconception": "Mengira sulfat melepas H₂S; sulfat tidak melepas gas dengan HCl encer."
+    }
+   ],
+   "answer": "D",
+   "explanation": "H₂S dari sulfida bereaksi dengan Pb²⁺ membentuk PbS hitam, sehingga kertas timbal asetat menghitam."
+  },
+  {
+   "id": "kim.analisis.uji_anion_gas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_anion_gas"
+   ],
+   "stem": "Gas CO₂ dialirkan terus-menerus ke dalam air kapur, Ca(OH)₂ jenuh, hingga CO₂ berlebih. Pengamatan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "keruh putih yang makin pekat tanpa perubahan lain",
+     "misconception": "Mengira CO₂ berlebih terus menambah endapan, padahal CaCO₃ berubah menjadi Ca(HCO₃)₂ yang larut."
+    },
+    {
+     "text": "keruh putih, lalu jernih kembali pada CO₂ berlebih"
+    },
+    {
+     "text": "tetap jernih karena CO₂ hanya bereaksi jika air kapur dipanaskan",
+     "misconception": "Mengira CO₂ tidak bereaksi pada suhu kamar; reaksi dengan Ca(OH)₂ berlangsung langsung."
+    },
+    {
+     "text": "mula-mula jernih, keruh hanya setelah CO₂ berlebih",
+     "misconception": "Menukar urutan: kekeruhan CaCO₃ muncul lebih dulu dan menghilang saat CO₂ berlebih."
+    },
+    {
+     "text": "berbuih tanpa perubahan warna karena CO₂ hanya larut tanpa bereaksi",
+     "misconception": "Mengira CO₂ hanya melarut secara fisik; CO₂ bereaksi dengan Ca(OH)₂."
+    }
+   ],
+   "answer": "B",
+   "explanation": "CO₂ + Ca(OH)₂ → CaCO₃ (keruh); dengan CO₂ berlebih CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂ yang larut sehingga larutan jernih kembali."
+  },
+  {
+   "id": "kim.analisis.uji_anion_gas.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.analisis.uji_anion_gas"
+   ],
+   "stem": "Perhatikan pernyataan tentang gas dari uji anion berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Garam nitrit yang diasamkan melepas gas yang mengeruhkan air kapur.",
+     "truth": false,
+     "atom": "kim.analisis.uji_anion_gas",
+     "why": "NO₂⁻ melepas NO yang menjadi NO₂ coklat kemerahan di udara; air kapur keruh khas CO₂.",
+     "true_version": "Garam nitrit yang diasamkan melepas NO yang di udara menjadi NO₂ coklat kemerahan.",
+     "misconception": "Mengira semua gas dari anion dikenali dengan air kapur."
+    },
+    {
+     "text": "SO₂ dari sulfit yang diasamkan dapat memudarkan warna ungu larutan KMnO₄ yang diasamkan.",
+     "truth": true,
+     "atom": "kim.analisis.uji_anion_gas",
+     "why": "SO₂ adalah reduktor yang mereduksi MnO₄⁻ ungu menjadi Mn²⁺ hampir tak berwarna."
+    },
+    {
+     "text": "Gas H₂S dari sulfida membirukan kertas lakmus merah lembap.",
+     "truth": false,
+     "atom": "kim.analisis.uji_anion_gas",
+     "why": "H₂S bersifat asam lemah sehingga memerahkan lakmus biru, bukan membirukan lakmus merah.",
+     "true_version": "H₂S bersifat asam lemah dan memerahkan lakmus biru lembap.",
+     "misconception": "Mencampuradukkan H₂S dengan NH₃ yang membirukan lakmus merah."
+    },
+    {
+     "text": "Gas SO₂ dari sulfit tidak berbau seperti CO₂.",
+     "truth": false,
+     "atom": "kim.analisis.uji_anion_gas",
+     "why": "SO₂ berbau tajam menyengat.",
+     "true_version": "SO₂ dari sulfit berbau tajam menyengat, sedangkan CO₂ tak berbau.",
+     "misconception": "Menyamakan SO₂ dengan CO₂ sebagai gas tak berbau."
+    }
+   ],
+   "explanation": "Tiap gas punya sifat khas: CO₂ mengeruhkan air kapur, SO₂ menyengat dan mereduksi, H₂S berbau busuk dan bersifat asam, NO menjadi NO₂ coklat."
+  },
+  {
+   "id": "kim.analisis.uji_anion_halida.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_anion_halida"
+   ],
+   "stem": "Larutan sampel yang telah diasamkan dengan HNO₃ ditetesi AgNO₃ dan terbentuk endapan kuning pucat. Endapan tidak larut dalam NH₃ encer tetapi larut sebagian dalam NH₃ pekat. Anion yang paling mungkin adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Cl⁻",
+     "misconception": "Mengira semua endapan perak halida sama; padahal AgCl putih dan larut dalam NH₃ encer, sedangkan endapan ini tidak larut dalam NH₃ encer."
+    },
+    {
+     "text": "F⁻",
+     "misconception": "Mengira AgF mengendap kuning; padahal AgF larut dalam air sehingga F⁻ tidak membentuk endapan."
+    },
+    {
+     "text": "Br⁻"
+    },
+    {
+     "text": "I⁻",
+     "misconception": "Menganggap setiap endapan kuning adalah AgI; padahal AgI kuning tua dan sama sekali tidak larut dalam NH₃ pekat."
+    },
+    {
+     "text": "CO₃²⁻",
+     "misconception": "Lupa bahwa HNO₃ menguraikan karbonat menjadi CO₂, sehingga Ag₂CO₃ tidak terbentuk dalam larutan asam."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Endapan kuning pucat yang tidak larut dalam NH₃ encer tetapi larut sebagian dalam NH₃ pekat adalah AgBr. AgCl putih larut dalam NH₃ encer, AgI kuning tidak larut dalam NH₃ pekat, AgF larut, dan karbonat dihilangkan oleh HNO₃."
+  },
+  {
+   "id": "kim.analisis.uji_anion_halida.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_anion_halida"
+   ],
+   "stem": "Pada uji halida, larutan sampel terlebih dahulu diasamkan dengan HNO₃ encer sebelum diberi AgNO₃. Alasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "agar AgCl yang terbentuk langsung larut kembali dalam larutan asam",
+     "misconception": "Mengira asam kuat melarutkan endapan perak halida; padahal AgCl tidak larut dalam HNO₃ encer."
+    },
+    {
+     "text": "agar ion NO₃⁻ bertindak sebagai pengendap halida",
+     "misconception": "Mengira nitrat ikut mengendapkan halida; padahal nitrat tidak membentuk endapan dengan Ag⁺."
+    },
+    {
+     "text": "agar halida teroksidasi menjadi X₂ yang lebih mudah diendapkan",
+     "misconception": "Mengira HNO₃ encer mengoksidasi halida menjadi unsur bebas; padahal halida tidak berubah pada kondisi ini."
+    },
+    {
+     "text": "agar karbonat terurai sehingga Ag₂CO₃ tidak mengendap bersama halida"
+    },
+    {
+     "text": "sama saja dengan HCl, sehingga HCl boleh dipakai sebagai pengganti",
+     "misconception": "Tidak sadar bahwa HCl menambah Cl⁻ sehingga AgCl mengendap dan menjadi positif palsu."
+    }
+   ],
+   "answer": "D",
+   "explanation": "HNO₃ menguraikan CO₃²⁻ (dan sebagian anion lain yang garam peraknya larut dalam asam), sehingga hanya halida yang mengendap. HCl tidak boleh dipakai karena menambah Cl⁻."
+  },
+  {
+   "id": "kim.analisis.uji_anion_halida.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_anion_halida"
+   ],
+   "stem": "Larutan campuran NaCl dan NaI diberi AgNO₃ berlebih dalam HNO₃ encer, endapan disaring, lalu dicuci dengan NH₃ encer berlebih. Hasil yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "residu putih; filtrat bila diasamkan dengan HNO₃ memberi endapan kuning",
+     "misconception": "Menukar sifat kelarutan: mengira AgI larut dalam NH₃ encer dan AgCl tidak."
+    },
+    {
+     "text": "residu kuning; filtrat bila diasamkan dengan HNO₃ memberi endapan putih"
+    },
+    {
+     "text": "residu kuning; filtrat tetap jernih bila diasamkan dengan HNO₃",
+     "misconception": "Lupa bahwa [Ag(NH₃)₂]⁺ terurai oleh asam sehingga AgCl mengendap kembali."
+    },
+    {
+     "text": "residu putih; filtrat tetap jernih bila diasamkan dengan HNO₃",
+     "misconception": "Mengira semua endapan perak halida tertinggal sebagai residu dan tidak ada perak yang masuk filtrat; padahal AgCl larut sebagai [Ag(NH₃)₂]⁺ lalu mengendap lagi (putih) saat filtrat diasamkan."
+    },
+    {
+     "text": "semua endapan larut sehingga tidak ada residu",
+     "misconception": "Mengira NH₃ encer melarutkan AgI juga; padahal AgI tidak larut bahkan dalam NH₃ pekat."
+    }
+   ],
+   "answer": "B",
+   "explanation": "AgCl larut dalam NH₃ encer sebagai [Ag(NH₃)₂]⁺, sedangkan AgI kuning tertinggal sebagai residu. Pengasaman filtrat dengan HNO₃ merusak kompleks sehingga AgCl putih mengendap kembali."
+  },
+  {
+   "id": "kim.analisis.uji_anion_halida.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_anion_halida"
+   ],
+   "stem": "Endapan AgCl larut dalam larutan NH₃ encer karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "terbentuk ion kompleks diamin perak(I) yang larut dalam air"
+    },
+    {
+     "text": "NH₃ mereduksi Ag⁺ menjadi logam perak yang larut",
+     "misconception": "Mengira NH₃ mereduksi perak; padahal Ag⁺ tidak direduksi dan tidak ada logam perak yang terbentuk."
+    },
+    {
+     "text": "NH₃ bereaksi dengan Cl⁻ membentuk gas klor",
+     "misconception": "Mengira ligan NH₃ mengoksidasi klorida; padahal Cl⁻ tidak teroksidasi oleh NH₃."
+    },
+    {
+     "text": "NH₃ menaikkan Ksp AgCl pada suhu yang sama",
+     "misconception": "Mengira penambahan pereaksi mengubah Ksp; padahal Ksp hanya bergantung suhu, yang berubah adalah [Ag⁺] bebas akibat kompleks."
+    },
+    {
+     "text": "NH₃ membuat larutan menjadi asam sehingga AgCl larut",
+     "misconception": "Mengira NH₃ bersifat asam; padahal NH₃ adalah basa lemah dan larutannya bersifat basa."
+    }
+   ],
+   "answer": "A",
+   "explanation": "NH₃ berperan sebagai ligan: Ag⁺ + 2 NH₃ → [Ag(NH₃)₂]⁺. Pembentukan kompleks menurunkan [Ag⁺] bebas sehingga AgCl melarut."
+  },
+  {
+   "id": "kim.analisis.uji_sulfat_nitrat.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_sulfat_nitrat"
+   ],
+   "stem": "Larutan X ditetesi BaCl₂ dan terbentuk endapan putih. Endapan larut ketika HCl encer ditambahkan sambil keluar gas tidak berbau yang mengeruhkan air kapur. Anion dalam X adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "SO₄²⁻",
+     "misconception": "Menganggap semua endapan putih dengan Ba²⁺ adalah BaSO₄; padahal BaSO₄ tidak larut dalam asam."
+    },
+    {
+     "text": "Cl⁻",
+     "misconception": "Mengira Ba²⁺ dan Cl⁻ membentuk endapan; padahal BaCl₂ larut dan Cl⁻ berasal dari pereaksi."
+    },
+    {
+     "text": "SO₃²⁻",
+     "misconception": "Mengira sulfit memberi gas tak berbau seperti CO₂; padahal SO₃²⁻ melepaskan SO₂ yang berbau menyengat (SO₂ juga dapat mengeruhkan air kapur, jadi baunya yang membedakan)."
+    },
+    {
+     "text": "NO₃⁻",
+     "misconception": "Mengira nitrat membentuk endapan putih dengan Ba²⁺; padahal Ba(NO₃)₂ larut."
+    },
+    {
+     "text": "CO₃²⁻"
+    }
+   ],
+   "answer": "E",
+   "explanation": "BaCO₃ putih larut dalam asam dan melepaskan CO₂ tak berbau yang mengeruhkan air kapur. BaSO₄ tidak larut dalam asam, SO₃²⁻ memberi SO₂ berbau tajam, dan Cl⁻ serta NO₃⁻ tidak mengendap dengan Ba²⁺."
+  },
+  {
+   "id": "kim.analisis.uji_sulfat_nitrat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_sulfat_nitrat"
+   ],
+   "stem": "Pada uji cincin coklat untuk nitrat, cincin coklat muncul pada ... dan disebabkan oleh ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "batas larutan dan H₂SO₄ pekat; kompleks besi(II)-nitrosil"
+    },
+    {
+     "text": "dasar tabung; endapan FeSO₄ yang berwarna coklat",
+     "misconception": "Mengira cincin adalah endapan garam besi; padahal FeSO₄ berwarna hijau pucat dan larut."
+    },
+    {
+     "text": "permukaan larutan; endapan Fe(OH)₃ coklat",
+     "misconception": "Mengira nitrat membentuk hidroksida besi; padahal uji ini dilakukan dalam suasana asam sulfat pekat."
+    },
+    {
+     "text": "batas kedua lapisan; kompleks besi(III)-tiosianat",
+     "misconception": "Mencampur dengan uji Fe³⁺ + SCN⁻ yang berwarna merah darah, bukan coklat."
+    },
+    {
+     "text": "dasar tabung; endapan BaSO₄ coklat",
+     "misconception": "Mencampur dengan uji sulfat; padahal BaSO₄ putih dan tidak dipakai pada uji nitrat."
+    }
+   ],
+   "answer": "A",
+   "explanation": "H₂SO₄ pekat bersama Fe²⁺ mereduksi NO₃⁻ menjadi NO. NO berikatan dengan Fe²⁺ membentuk [Fe(NO)]²⁺ berwarna coklat tepat pada batas dua lapisan cairan."
+  },
+  {
+   "id": "kim.analisis.uji_sulfat_nitrat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_sulfat_nitrat"
+   ],
+   "stem": "Larutan manakah yang memberi endapan putih tak larut asam dengan BaCl₂ dalam HCl, tetapi uji cincin coklatnya negatif?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Zn(NO₃)₂",
+     "misconception": "Mengira nitrat mengendap dengan Ba²⁺; padahal nitrat memberi uji cincin positif, bukan endapan."
+    },
+    {
+     "text": "Na₂CO₃",
+     "misconception": "Menganggap BaCO₃ tidak larut dalam asam; padahal BaCO₃ larut dalam HCl."
+    },
+    {
+     "text": "NaCl",
+     "misconception": "Mengira Ba²⁺ dan Cl⁻ membentuk endapan; padahal BaCl₂ larut sehingga tidak ada endapan."
+    },
+    {
+     "text": "Al₂(SO₄)₃"
+    },
+    {
+     "text": "Na₂SO₃",
+     "misconception": "Menganggap BaSO₃ tak larut dalam asam; padahal BaSO₃ larut dalam HCl sambil melepaskan SO₂."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hanya sulfat yang memberi endapan BaSO₄ tak larut asam, dan Al₂(SO₄)₃ tidak mengandung nitrat. Zn(NO₃)₂ hanya positif pada uji cincin, sedangkan karbonat dan sulfit larut dalam asam."
+  },
+  {
+   "id": "kim.analisis.uji_sulfat_nitrat.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.uji_sulfat_nitrat"
+   ],
+   "stem": "Pada uji cincin coklat, larutan FeSO₄ harus dibuat segar (baru). Alasannya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Fe²⁺ lama teroksidasi udara menjadi Fe³⁺ yang tak membentuk cincin"
+    },
+    {
+     "text": "Fe³⁺ yang terbentuk akan memberi warna merah darah dengan nitrat",
+     "misconception": "Mencampur dengan uji Fe³⁺ + SCN⁻; nitrat tidak membentuk warna merah dengan Fe³⁺."
+    },
+    {
+     "text": "FeSO₄ tua bereaksi dengan H₂SO₄ pekat membentuk BaSO₄",
+     "misconception": "Mencampur dengan uji sulfat; tidak ada Ba²⁺ pada uji ini sehingga BaSO₄ tidak terbentuk."
+    },
+    {
+     "text": "FeSO₄ tua melepaskan NO yang diperlukan untuk membentuk cincin",
+     "misconception": "Mengira NO berasal dari pereaksi besi; padahal NO dihasilkan dari reduksi nitrat sampel."
+    },
+    {
+     "text": "FeSO₄ tua menyebabkan cincin berwarna hijau tua bukan coklat",
+     "misconception": "Menganggap warna cincin berubah dengan usia pereaksi; padahal yang rusak adalah Fe²⁺-nya."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Cincin terbentuk dari Fe²⁺ dan NO. Larutan FeSO₄ lama mengandung Fe³⁺ akibat oksidasi oleh udara, sehingga cincin lemah atau tidak muncul."
+  },
+  {
+   "id": "kim.analisis.identifikasi_ion_skema.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.identifikasi_ion_skema"
+   ],
+   "stem": "Larutan K memberi warna merah darah dengan ion SCN⁻, dan memberi endapan putih tak larut asam dengan BaCl₂ dalam HCl. Garam dalam K adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CuSO₄",
+     "misconception": "Mengira semua kation logam transisi memberi warna merah dengan SCN⁻; padahal merah darah khas Fe³⁺."
+    },
+    {
+     "text": "FeCl₃",
+     "misconception": "Hanya mencocokkan kation dan mengabaikan uji BaCl₂ yang menunjukkan adanya sulfat."
+    },
+    {
+     "text": "Fe(NO₃)₃",
+     "misconception": "Hanya mencocokkan kation dan mengira nitrat memberi endapan putih dengan BaCl₂."
+    },
+    {
+     "text": "FeSO₄",
+     "misconception": "Mengira Fe²⁺ juga memberi merah darah dengan SCN⁻; padahal yang memberi warna itu Fe³⁺."
+    },
+    {
+     "text": "Fe₂(SO₄)₃"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Merah darah dengan SCN⁻ menandakan Fe³⁺. Endapan putih tak larut asam dengan BaCl₂ menandakan SO₄²⁻. Garam yang memenuhi keduanya adalah Fe₂(SO₄)₃."
+  },
+  {
+   "id": "kim.analisis.identifikasi_ion_skema.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.identifikasi_ion_skema"
+   ],
+   "stem": "Larutan L tidak membentuk endapan dengan HCl encer. Dengan NaOH terbentuk endapan putih yang larut dalam NaOH berlebih, dan dengan NH₃ berlebih endapan putih tidak larut. Kation dalam L adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Zn²⁺",
+     "misconception": "Mengira Zn(OH)₂ tidak larut dalam NH₃ berlebih; padahal Zn²⁺ membentuk [Zn(NH₃)₄]²⁺ yang larut."
+    },
+    {
+     "text": "Pb²⁺",
+     "misconception": "Mengabaikan hasil HCl; padahal Pb²⁺ membentuk PbCl₂ putih dengan HCl encer."
+    },
+    {
+     "text": "Mg²⁺",
+     "misconception": "Mengira Mg(OH)₂ larut dalam NaOH berlebih; padahal Mg(OH)₂ tidak amfoter."
+    },
+    {
+     "text": "Al³⁺"
+    },
+    {
+     "text": "Cu²⁺",
+     "misconception": "Mengabaikan warna; padahal Cu(OH)₂ biru dan larut dalam NH₃ berlebih."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Al(OH)₃ putih amfoter: larut dalam NaOH berlebih tetapi tidak larut dalam NH₃ berlebih. Tidak adanya endapan dengan HCl menyingkirkan Pb²⁺, dan Zn²⁺ larut dalam NH₃ berlebih."
+  },
+  {
+   "id": "kim.analisis.identifikasi_ion_skema.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.identifikasi_ion_skema"
+   ],
+   "stem": "Larutan mengandung ion Cl⁻ dan SO₄²⁻ (kationnya Na⁺). Cara yang tepat untuk membuktikan keduanya tanpa saling mengganggu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tambah BaCl₂ lebih dulu, saring endapan, lalu uji filtrat dengan AgNO₃",
+     "misconception": "Tidak sadar BaCl₂ menambah Cl⁻ sehingga uji Cl⁻ pada filtrat menjadi tidak sahih."
+    },
+    {
+     "text": "tambah AgNO₃ lebih dulu; endapan putih yang terbentuk pasti hanya AgCl",
+     "misconception": "Mengira sulfat tidak ikut mengendap; padahal Ag₂SO₄ agak sukar larut dan dapat ikut mengendap."
+    },
+    {
+     "text": "tambah Ba(NO₃)₂ berlebih, saring BaSO₄, lalu uji filtrat dengan AgNO₃/HNO₃"
+    },
+    {
+     "text": "tambah NH₃ berlebih lebih dulu, lalu uji dengan BaCl₂ dan AgNO₃ bersamaan",
+     "misconception": "Mengira NH₃ memisahkan kedua anion; padahal NH₃ tidak mengendapkan anion mana pun."
+    },
+    {
+     "text": "tambah BaCl₂ dan AgNO₃ sekaligus, lalu bedakan dari warna endapan",
+     "misconception": "Mengira endapan putih BaSO₄ dan AgCl dapat dibedakan dari warna; padahal keduanya sama-sama putih."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ba(NO₃)₂ mengendapkan SO₄²⁻ sebagai BaSO₄ tanpa menambah Cl⁻. Setelah disaring, filtrat diuji dengan AgNO₃ dalam HNO₃ untuk membuktikan Cl⁻."
+  },
+  {
+   "id": "kim.analisis.identifikasi_ion_skema.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.identifikasi_ion_skema"
+   ],
+   "stem": "Sebuah sampel air mengandung Cl⁻. Setelah ditambah AgNO₃ berlebih dalam HNO₃, diperoleh endapan AgCl kering sebanyak {m} g. Hitung massa Cl⁻ dalam sampel (Ar Cl = 35,45; Mr AgCl = 143,32).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.1,
+      1.5,
+      3
+     ]
+    },
+    "answer": "m * 35.45 / 143.32",
+    "steps": [
+     {
+      "text": "Fraksi massa Cl dalam AgCl = 35,45 / 143,32",
+      "expr": "35.45 / 143.32"
+     },
+     {
+      "text": "Massa Cl⁻ = {m} g × 35,45 / 143,32",
+      "expr": "m * 35.45 / 143.32"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Semua Cl⁻ sampel berpindah ke AgCl. Massa Cl⁻ = massa AgCl × (Ar Cl ÷ Mr AgCl) = massa AgCl × 0,2473."
+  },
+  {
+   "id": "kim.analisis.identifikasi_ion_skema.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.identifikasi_ion_skema"
+   ],
+   "stem": "Sampel padat sebanyak {s} g dilarutkan, lalu SO₄²⁻ diendapkan sempurna dengan BaCl₂ berlebih dalam suasana asam. Endapan BaSO₄ kering ditimbang {m} g. Hitung kadar SO₄²⁻ dalam sampel (% massa; Mr BaSO₄ = 233,39; Mr SO₄ = 96,06).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "s": [
+      0.8,
+      1.2,
+      3
+     ],
+     "m": [
+      0.3,
+      0.9,
+      3
+     ]
+    },
+    "answer": "m * 96.06 / 233.39 / s * 100",
+    "steps": [
+     {
+      "text": "Massa SO₄²⁻ = {m} g × 96,06 / 233,39",
+      "expr": "m * 96.06 / 233.39"
+     },
+     {
+      "text": "Kadar = massa SO₄²⁻ / {s} g × 100%",
+      "expr": "m * 96.06 / 233.39 / s * 100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Massa SO₄²⁻ = massa BaSO₄ × (96,06 ÷ 233,39). Kadar = massa SO₄²⁻ ÷ massa sampel × 100%."
+  },
+  {
+   "id": "kim.analisis.identifikasi_garam_tak_dikenal.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.identifikasi_garam_tak_dikenal"
+   ],
+   "stem": "Garam hijau pucat larut dalam air. Dengan NaOH terbentuk endapan hijau yang berubah coklat kemerahan di udara, dan dengan BaCl₂ dalam HCl terbentuk endapan putih. Garam itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Fe₂(SO₄)₃",
+     "misconception": "Mengira Fe³⁺ menghasilkan endapan hijau; padahal Fe(OH)₃ langsung berwarna coklat kemerahan."
+    },
+    {
+     "text": "FeCl₂",
+     "misconception": "Mengabaikan uji BaCl₂ yang menunjukkan sulfat; klorida tidak memberi endapan dengan Ba²⁺."
+    },
+    {
+     "text": "FeSO₄"
+    },
+    {
+     "text": "NiSO₄",
+     "misconception": "Mengira Ni(OH)₂ hijau juga berubah coklat di udara; padahal Ni(OH)₂ tidak berubah warna."
+    },
+    {
+     "text": "CuSO₄",
+     "misconception": "Mengira warna hijau berasal dari tembaga; padahal larutan Cu²⁺ biru dan Cu(OH)₂ biru."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Endapan hijau yang menjadi coklat kemerahan karena oksidasi menandakan Fe(OH)₂ menjadi Fe(OH)₃, jadi kationnya Fe²⁺. Endapan putih dengan BaCl₂ menandakan SO₄²⁻, sehingga garamnya FeSO₄."
+  },
+  {
+   "id": "kim.analisis.identifikasi_garam_tak_dikenal.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.identifikasi_garam_tak_dikenal"
+   ],
+   "stem": "Garam putih memberi nyala kuning. Garam ini dengan HCl encer melepaskan gas berbau telur busuk yang menghitamkan kertas timbal(II) asetat. Garam itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Na₂SO₃",
+     "misconception": "Mengira sulfit menghasilkan gas yang menghitamkan kertas timbal; padahal SO₃²⁻ memberi SO₂ berbau tajam."
+    },
+    {
+     "text": "Na₂CO₃",
+     "misconception": "Mengira semua garam natrium dengan asam menghasilkan gas yang sama; padahal CO₂ tidak berbau dan tidak menghitamkan kertas."
+    },
+    {
+     "text": "K₂S",
+     "misconception": "Mengabaikan nyala kuning yang menandakan Na⁺; K⁺ memberi nyala ungu."
+    },
+    {
+     "text": "NaNO₂",
+     "misconception": "Mengira nitrit menghasilkan H₂S; padahal NO₂⁻ dengan asam memberi gas coklat NO₂."
+    },
+    {
+     "text": "Na₂S"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Gas berbau telur busuk yang menghitamkan kertas timbal(II) asetat adalah H₂S (membentuk PbS hitam), jadi anionnya S²⁻. Nyala kuning menunjukkan Na⁺, sehingga garamnya Na₂S."
+  },
+  {
+   "id": "kim.analisis.identifikasi_garam_tak_dikenal.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.identifikasi_garam_tak_dikenal"
+   ],
+   "stem": "Serbuk putih dipanaskan dengan NaOH dan keluar gas berbau tajam yang membirukan lakmus merah basah. Larutan serbuk itu memberi endapan putih dengan AgNO₃ dalam HNO₃ yang larut dalam NH₃ encer. Garam itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "(NH₄)₂SO₄",
+     "misconception": "Mengira endapan putih berasal dari Ag₂SO₄ yang larut dalam NH₃; padahal uji AgNO₃ dalam HNO₃ menunjukkan halida."
+    },
+    {
+     "text": "NH₄Cl"
+    },
+    {
+     "text": "NH₄I",
+     "misconception": "Mengira semua halida ammonium memberi endapan perak putih; padahal AgI kuning dan tidak larut dalam NH₃ encer."
+    },
+    {
+     "text": "NaCl",
+     "misconception": "Mengabaikan gas yang menandakan NH₄⁺; NaCl dengan NaOH tidak menghasilkan gas."
+    },
+    {
+     "text": "NH₄NO₃",
+     "misconception": "Mengira nitrat memberi endapan dengan Ag⁺; padahal AgNO₃ larut dan tidak mengendap."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Gas yang membirukan lakmus merah dan berbau tajam adalah NH₃ dari NH₄⁺. Endapan putih yang larut dalam NH₃ encer adalah AgCl, sehingga garamnya NH₄Cl."
+  },
+  {
+   "id": "kim.analisis.identifikasi_garam_tak_dikenal.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.identifikasi_garam_tak_dikenal"
+   ],
+   "stem": "Sebanyak {m} g garam karbonat logam divalen MCO₃ yang tak dikenal direaksikan dengan HCl berlebih dan menghasilkan {n} mmol CO₂. Hitung Ar logam M (Mr CO₃ = 60,01).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1.2,
+      1.6,
+      2
+     ],
+     "n": [
+      9.0,
+      12.0,
+      1
+     ]
+    },
+    "answer": "m * 1000 / n - 60.01",
+    "steps": [
+     {
+      "text": "Mol MCO₃ = mol CO₂ = {n} mmol",
+      "expr": "n"
+     },
+     {
+      "text": "Mr MCO₃ = {m} g / ({n} × 10⁻³ mol)",
+      "expr": "m * 1000 / n"
+     },
+     {
+      "text": "Ar M = Mr MCO₃ − 60,01",
+      "expr": "m * 1000 / n - 60.01"
+     }
+    ],
+    "unit": "g/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "MCO₃ + 2 HCl → MCl₂ + H₂O + CO₂, perbandingan 1:1. Mol garam = mol CO₂, sehingga Mr = massa ÷ mol, lalu kurangi massa CO₃ untuk mendapat Ar logam. Nilai Ar menunjukkan logam yang dimaksud."
+  },
+  {
+   "id": "kim.analisis.pengolahan_data_analitik.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.pengolahan_data_analitik"
+   ],
+   "stem": "Tiga kali ulangan penentuan volume titran memberi hasil {a}; {b}; dan {c} mL. Hitung simpangan baku sampel (n − 1) data tersebut.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      24.3,
+      24.5,
+      2
+     ],
+     "b": [
+      24.6,
+      24.8,
+      2
+     ],
+     "c": [
+      24.9,
+      25.1,
+      2
+     ]
+    },
+    "answer": "sqrt(((a-(a+b+c)/3)**2+(b-(a+b+c)/3)**2+(c-(a+b+c)/3)**2)/2)",
+    "steps": [
+     {
+      "text": "Rata-rata x̄ = ({a} + {b} + {c}) / 3",
+      "expr": "(a+b+c)/3"
+     },
+     {
+      "text": "Jumlah kuadrat selisih = ({a} − x̄)² + ({b} − x̄)² + ({c} − x̄)²",
+      "expr": "(a-(a+b+c)/3)**2+(b-(a+b+c)/3)**2+(c-(a+b+c)/3)**2"
+     },
+     {
+      "text": "s = √(jumlah kuadrat / (3 − 1))",
+      "expr": "sqrt(((a-(a+b+c)/3)**2+(b-(a+b+c)/3)**2+(c-(a+b+c)/3)**2)/2)"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung rata-rata, jumlahkan kuadrat selisih tiap data terhadap rata-rata, bagi dengan n − 1 = 2, lalu akarkan."
+  },
+  {
+   "id": "kim.analisis.pengolahan_data_analitik.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.pengolahan_data_analitik"
+   ],
+   "stem": "Sebuah bahan standar mengandung Fe 12,50 mg/L. Seorang analis memperoleh rata-rata {x} mg/L dari beberapa ulangan. Hitung galat relatif hasil analis (% , nilai mutlak).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      11.8,
+      12.4,
+      2
+     ]
+    },
+    "answer": "abs(x - 12.5) / 12.5 * 100",
+    "steps": [
+     {
+      "text": "Galat absolut = |{x} − 12,50| mg/L",
+      "expr": "abs(x - 12.5)"
+     },
+     {
+      "text": "Galat relatif = galat absolut / 12,50 × 100%",
+      "expr": "abs(x - 12.5) / 12.5 * 100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Galat relatif dibandingkan terhadap nilai sebenarnya, bukan terhadap hasil analis, lalu dinyatakan dalam persen."
+  },
+  {
+   "id": "kim.analisis.pengolahan_data_analitik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.pengolahan_data_analitik"
+   ],
+   "stem": "Nilai sebenarnya kadar suatu zat adalah 50,0 mg/L. Empat ulangan seorang analis: 52,1; 52,2; 52,0; dan 52,1 mg/L. Kesimpulan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "presisi rendah dan akurasi tinggi karena data berbeda-beda",
+     "misconception": "Mengira data yang sedikit bervariasi berarti presisi rendah; padahal selisih antardata sangat kecil."
+    },
+    {
+     "text": "presisi tinggi dan akurasi tinggi karena datanya berdekatan",
+     "misconception": "Menyamakan presisi dengan akurasi; padahal rata-rata 52,1 masih jauh dari 50,0."
+    },
+    {
+     "text": "presisi tinggi dan akurasi rendah, mengarah ke galat sistematik"
+    },
+    {
+     "text": "presisi rendah dan akurasi rendah karena rata-rata melenceng",
+     "misconception": "Mengira galat sistematik membuat data tersebar; padahal sebaran data kecil."
+    },
+    {
+     "text": "tidak dapat dinilai karena jumlah ulangan hanya empat",
+     "misconception": "Mengira presisi dan akurasi hanya dapat dinilai dengan banyak data; padahal empat data cukup."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Data saling berdekatan (s kecil) sehingga presisi tinggi, tetapi rata-rata 52,1 menyimpang sekitar 2,1 dari nilai sebenarnya, sehingga akurasi rendah dan menunjukkan galat sistematik."
+  },
+  {
+   "id": "kim.analisis.pengolahan_data_analitik.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.pengolahan_data_analitik"
+   ],
+   "stem": "Pada setiap data hasil analisis ditambahkan konstanta 0,50 (misalnya karena kesalahan kalibrasi tetap). Dampaknya terhadap rata-rata dan simpangan baku adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "rata-rata naik 0,50; simpangan baku tidak berubah"
+    },
+    {
+     "text": "rata-rata naik 0,50; simpangan baku naik 0,50",
+     "misconception": "Mengira s ikut bertambah dengan konstanta; padahal selisih terhadap rata-rata tetap."
+    },
+    {
+     "text": "rata-rata tidak berubah; simpangan baku naik 0,50",
+     "misconception": "Menukar peran: rata-rata bergeser sebesar konstanta, bukan s."
+    },
+    {
+     "text": "rata-rata dan simpangan baku sama-sama tidak berubah",
+     "misconception": "Mengira penambahan konstanta tidak mengubah apa pun; padahal rata-rata ikut naik."
+    },
+    {
+     "text": "rata-rata naik 0,25; simpangan baku turun 0,25",
+     "misconception": "Mengira pengaruhnya dibagi dua; padahal rata-rata naik tepat 0,50."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Penambahan konstanta menggeser semua data dan rata-ratanya sebesar konstanta itu, sementara selisih tiap data terhadap rata-rata tidak berubah sehingga s tetap."
+  },
+  {
+   "id": "kim.analisis.pengolahan_data_analitik.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.pengolahan_data_analitik"
+   ],
+   "stem": "Pada rumus simpangan baku sampel, jumlah kuadrat selisih dibagi n − 1, bukan n, karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hanya n − 1 selisih yang bebas karena x̄ dihitung dari data itu"
+    },
+    {
+     "text": "satu data selalu dibuang sebagai pencilan sebelum s dihitung",
+     "misconception": "Mengira satu data harus dibuang; padahal semua data dipakai."
+    },
+    {
+     "text": "agar s selalu lebih kecil daripada nilai rata-rata data",
+     "misconception": "Mengira pembagi dipilih untuk memperkecil s; padahal n − 1 membuat s sedikit lebih besar."
+    },
+    {
+     "text": "agar s bernilai sama dengan galat relatif hasil analisis",
+     "misconception": "Mencampur simpangan baku dengan galat; keduanya adalah besaran berbeda."
+    },
+    {
+     "text": "karena alat ukur selalu memiliki satu ketidakpastian tetap",
+     "misconception": "Mengira n − 1 berasal dari alat; padahal berasal dari derajat kebebasan data."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Karena x̄ dihitung dari data itu sendiri, jumlah selisih terhadap x̄ selalu nol sehingga hanya n − 1 selisih yang bebas. Pembagi n − 1 memberi taksiran s yang tidak bias."
+  },
+  {
+   "id": "kim.analisis.kromatografi_prinsip.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kromatografi_prinsip"
+   ],
+   "stem": "Pada KLT silika gel dengan eluen etil asetat, zat X memiliki Rf 0,25 dan zat Y memiliki Rf 0,80. Kesimpulan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Y lebih polar karena bergerak lebih jauh",
+     "misconception": "Mengira zat yang bergerak jauh lebih polar; padahal zat polar tertahan oleh silika gel."
+    },
+    {
+     "text": "X lebih nonpolar karena Rf-nya lebih kecil",
+     "misconception": "Menukar hubungan polaritas dan Rf pada fasa diam polar."
+    },
+    {
+     "text": "X dan Y pasti memiliki massa molar yang sama",
+     "misconception": "Mengira Rf ditentukan massa molar saja; padahal Rf ditentukan oleh afinitas terhadap kedua fasa."
+    },
+    {
+     "text": "Y tertahan lebih kuat oleh silika gel daripada X",
+     "misconception": "Mengira Rf besar berarti tertahan kuat; padahal Rf besar berarti kurang tertahan."
+    },
+    {
+     "text": "X lebih polar karena lebih kuat tertahan silika gel"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Silika gel bersifat polar. Zat X yang lebih polar tertahan lebih kuat dan hanya bergerak sedikit (Rf kecil), sedangkan Y yang kurang polar terbawa eluen lebih jauh."
+  },
+  {
+   "id": "kim.analisis.kromatografi_prinsip.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kromatografi_prinsip"
+   ],
+   "stem": "Pada KLT silika gel, eluen diganti dari heksana murni menjadi campuran heksana dan etil asetat yang lebih polar. Pengaruhnya pada noda senyawa polar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Rf menurun karena eluen yang polar menahan noda",
+     "misconception": "Mengira eluen polar menahan noda; padahal eluen polar bersaing dengan silika sehingga noda lebih mudah terbawa."
+    },
+    {
+     "text": "Rf tidak berubah karena fasa diamnya sama",
+     "misconception": "Mengira hanya fasa diam yang menentukan Rf; padahal polaritas eluen juga memengaruhi."
+    },
+    {
+     "text": "Rf meningkat karena eluen lebih mampu membawa senyawa polar"
+    },
+    {
+     "text": "noda menghilang karena senyawa polar tidak larut dalam eluen polar",
+     "misconception": "Mengira senyawa polar tidak larut dalam pelarut polar; padahal senyawa polar lebih mudah larut."
+    },
+    {
+     "text": "Rf menjadi lebih besar dari 1",
+     "misconception": "Mengira Rf dapat melebihi 1; padahal Rf selalu ≤ 1 karena noda tidak bergerak lebih jauh dari pelarut."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Eluen yang lebih polar bersaing dengan senyawa polar untuk menempati permukaan silika dan melarutkan senyawa tersebut, sehingga noda terbawa lebih jauh dan Rf naik (tetap ≤ 1)."
+  },
+  {
+   "id": "kim.analisis.kromatografi_prinsip.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kromatografi_prinsip"
+   ],
+   "stem": "Noda suatu senyawa pada plat KLT berada 3,0 cm dari titik awal, sedangkan pelarut telah merambat 7,5 cm dari titik awal. Nilai Rf senyawa tersebut adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,40"
+    },
+    {
+     "text": "0,60",
+     "misconception": "Menghitung 1 − Rf (bagian jarak yang belum ditempuh); padahal Rf = jarak noda ÷ jarak pelarut."
+    },
+    {
+     "text": "2,5",
+     "misconception": "Membalik rumus menjadi jarak pelarut ÷ jarak noda."
+    },
+    {
+     "text": "4,5",
+     "misconception": "Mengurangkan jarak pelarut dengan jarak noda; padahal Rf adalah perbandingan."
+    },
+    {
+     "text": "22,5",
+     "misconception": "Mengalikan kedua jarak; padahal Rf adalah hasil bagi."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Rf = jarak noda ÷ jarak pelarut = 3,0 ÷ 7,5 = 0,40."
+  },
+  {
+   "id": "kim.analisis.kromatografi_prinsip.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kromatografi_prinsip"
+   ],
+   "stem": "Pada kromatografi fasa terbalik (fasa diam nonpolar C18, fasa gerak campuran metanol-air yang polar), urutan elusi yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "senyawa nonpolar keluar lebih dulu karena paling mudah larut dalam fasa gerak",
+     "misconception": "Memakai pola fasa normal; padahal pada fasa terbalik senyawa nonpolar tertahan lama pada fasa diam nonpolar."
+    },
+    {
+     "text": "semua senyawa keluar bersamaan karena fasa gerak terlalu polar",
+     "misconception": "Mengira polaritas fasa gerak menghilangkan pemisahan; padahal pemisahan tetap terjadi."
+    },
+    {
+     "text": "urutan elusi hanya ditentukan oleh massa molar senyawa",
+     "misconception": "Mengira massa molar satu-satunya penentu; padahal interaksi dengan kedua fasa yang menentukan."
+    },
+    {
+     "text": "senyawa polar keluar lebih dulu karena kurang tertahan fasa diam nonpolar"
+    },
+    {
+     "text": "senyawa polar tertahan paling lama karena menyukai fasa diam",
+     "misconception": "Mengira senyawa polar menyukai fasa diam nonpolar; padahal yang menyukai fasa diam nonpolar adalah senyawa nonpolar."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada fasa terbalik fasa diamnya nonpolar. Senyawa polar kurang berinteraksi dengan fasa diam dan terbawa fasa gerak polar lebih dulu, sedangkan senyawa nonpolar tertahan lebih lama."
+  },
+  {
+   "id": "kim.analisis.aas_emisi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.aas_emisi"
+   ],
+   "stem": "Pada AAS dipakai lampu katoda berongga yang katodanya dibuat dari unsur yang dianalisis. Alasan utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Lampu memancarkan garis sempit pada panjang gelombang yang diserap atom unsur itu"
+    },
+    {
+     "text": "Lampu memancarkan cahaya putih kontinu yang dipilah menjadi warna oleh sampel",
+     "misconception": "Menyamakan sumber AAS dengan lampu kontinu (deuterium/tungsten) spektrofotometer molekul."
+    },
+    {
+     "text": "Lampu memanaskan larutan sampai berubah menjadi atom bebas dalam nyala",
+     "misconception": "Mencampur fungsi sumber cahaya dengan fungsi atomizer (nyala atau tungku), padahal lampu tidak menguapkan sampel."
+    },
+    {
+     "text": "Lampu mengeksitasi atom sampel sehingga atom itu memancarkan cahayanya sendiri",
+     "misconception": "Menyamakan AAS dengan emisi atom, padahal AAS mengukur cahaya yang diserap atom keadaan dasar."
+    },
+    {
+     "text": "Lampu memisahkan atom berdasarkan massanya sebelum dideteksi",
+     "misconception": "Mencampur AAS dengan spektrometri massa yang memisahkan menurut massa."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Atom menyerap cahaya hanya pada garis yang sangat sempit. Lampu dari unsur yang sama memancarkan garis persis itu, sehingga pengukuran spesifik untuk unsur tersebut."
+  },
+  {
+   "id": "kim.analisis.aas_emisi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.aas_emisi"
+   ],
+   "stem": "Natrium dalam sampel dapat ditentukan dengan AAS maupun fotometri emisi nyala. Perbedaan yang benar antara keduanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "AAS mengukur cahaya yang dipancarkan atom tereksitasi; emisi nyala mengukur cahaya lampu yang diserap",
+     "misconception": "Menukar prinsip kedua metode."
+    },
+    {
+     "text": "AAS dan emisi nyala sama-sama mengukur serapan cahaya lampu unsur itu oleh atom di dalam nyala",
+     "misconception": "Menganggap emisi nyala juga memakai lampu dan mengukur serapan, padahal emisi nyala tanpa lampu."
+    },
+    {
+     "text": "AAS mengukur serapan cahaya lampu oleh atom; emisi nyala mengukur pancaran cahaya oleh atom tereksitasi"
+    },
+    {
+     "text": "AAS mengukur ion Na⁺ dalam larutan, sedangkan emisi nyala mengukur atom Na netral dalam nyala",
+     "misconception": "Mengira AAS mengukur ion dalam larutan; padahal keduanya mengukur atom bebas dalam fasa gas."
+    },
+    {
+     "text": "AAS mengukur molekul NaCl utuh dalam nyala, sedangkan emisi nyala hanya mengukur atom Na bebas",
+     "misconception": "Mengira AAS mengukur molekul, padahal nyala dipakai untuk memecah molekul menjadi atom bebas."
+    }
+   ],
+   "answer": "C",
+   "explanation": "AAS adalah metode serapan: atom keadaan dasar menyerap cahaya lampu. Emisi nyala adalah metode pancaran: atom yang dieksitasi nyala memancarkan cahaya tanpa lampu. Keduanya bekerja pada atom bebas fasa gas."
+  },
+  {
+   "id": "kim.analisis.aas_emisi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.aas_emisi"
+   ],
+   "stem": "Perubahan suhu nyala sedikit saja mengubah isyarat emisi nyala secara nyata, tetapi isyarat AAS jauh lebih stabil. Sebabnya ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "AAS memakai lampu yang lebih terang daripada nyala, sehingga suhu tidak berpengaruh sama sekali",
+     "misconception": "Mengira terangnya lampu menghilangkan pengaruh suhu; padahal suhu tetap memengaruhi efisiensi atomisasi."
+    },
+    {
+     "text": "Atom tereksitasi hanya sebagian kecil dan sangat peka suhu, sedangkan atom keadaan dasar hampir tetap"
+    },
+    {
+     "text": "AAS diukur pada panjang gelombang lebih besar daripada emisi, sehingga panas nyala tidak berpengaruh",
+     "misconception": "Mengira panjang gelombang pengukuran menentukan kepekaan terhadap suhu; padahal yang menentukan adalah populasi atom."
+    },
+    {
+     "text": "Emisi nyala memakai monokromator sedangkan AAS tidak memakainya, sehingga AAS lebih stabil",
+     "misconception": "Mengira AAS tanpa monokromator; padahal AAS juga memakai monokromator dan itu tidak terkait suhu."
+    },
+    {
+     "text": "Pada AAS atom dikeluarkan dari nyala sebelum diukur sehingga suhu nyala tidak berperan",
+     "misconception": "Mengira atom tidak berada dalam nyala saat diukur; padahal cahaya lampu melewati nyala berisi atom."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Menurut distribusi Boltzmann, populasi atom tereksitasi kecil dan naik tajam dengan suhu, sehingga emisi peka suhu. Atom keadaan dasar mendominasi dan hampir tidak berubah, sehingga AAS lebih stabil."
+  },
+  {
+   "id": "kim.analisis.aas_emisi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.aas_emisi"
+   ],
+   "stem": "Untuk kadar timbal sangat rendah (ppb) dalam sampel kecil (beberapa µL), AAS tungku grafit lebih peka daripada AAS nyala. Alasan yang benar ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Tungku memakai lampu katoda berongga yang jauh lebih terang daripada lampu AAS nyala",
+     "misconception": "Mengira tungku memakai lampu khusus yang lebih terang; padahal lampunya sama dan kepekaan berasal dari atomisasi."
+    },
+    {
+     "text": "Tungku mengukur emisi atom, yang selalu lebih peka daripada serapan",
+     "misconception": "Mengira tungku grafit adalah teknik emisi; padahal tetap mengukur serapan."
+    },
+    {
+     "text": "Tungku butuh sampel puluhan mL sehingga jumlah atomnya lebih banyak",
+     "misconception": "Mengira kepekaan berasal dari volume sampel besar; padahal tungku memakai volume kecil (µL)."
+    },
+    {
+     "text": "Tungku mengatomkan seluruh sampel sekaligus dan atom bertahan lebih lama di jalur cahaya"
+    },
+    {
+     "text": "Tungku mengubah timbal menjadi ion yang menyerap lebih kuat daripada atomnya",
+     "misconception": "Mengira AAS mengukur ion; padahal yang menyerap adalah atom bebas keadaan dasar."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada tungku grafit seluruh sampel diatomkan dan awan atom tertahan beberapa detik di jalur cahaya, tidak diencerkan gas nyala yang mengalir cepat. Hasilnya batas deteksi jauh lebih rendah."
+  },
+  {
+   "id": "kim.analisis.kromatografi_gas_hplc.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kromatografi_gas_hplc"
+   ],
+   "stem": "Campuran vitamin larut air tidak menguap dan terurai bila dipanaskan di atas 100 °C. Teknik pemisahan yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HPLC dengan fasa gerak cair pada suhu kamar"
+    },
+    {
+     "text": "GC dengan oven 250 °C agar semua komponen menguap",
+     "misconception": "Mengira pemanasan tinggi selalu bisa dipakai pada GC; padahal zat peka panas terurai."
+    },
+    {
+     "text": "GC dengan gas pembawa dialirkan lebih cepat",
+     "misconception": "Mengira kecepatan gas pembawa mengatasi zat tak menguap; padahal zat harus berada fasa gas."
+    },
+    {
+     "text": "GC dengan kolom yang lebih panjang",
+     "misconception": "Mengira kolom lebih panjang membuat zat tak menguap dapat dianalisis GC."
+    },
+    {
+     "text": "Kromatografi gas dengan detektor ionisasi nyala saja",
+     "misconception": "Mengira jenis detektor menentukan kelayakan GC; padahal syarat utama adalah zat menguap dan stabil."
+    }
+   ],
+   "answer": "A",
+   "explanation": "GC memerlukan analit yang menguap dan stabil panas. Vitamin ini tidak memenuhi syarat itu, sehingga HPLC dengan fasa gerak cair pada suhu kamar yang sesuai."
+  },
+  {
+   "id": "kim.analisis.kromatografi_gas_hplc.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kromatografi_gas_hplc"
+   ],
+   "stem": "Pada GC dengan kolom nonpolar dan oven yang dipanaskan bertahap, campuran heksana (titik didih 69 °C), oktana (126 °C), dan dekana (174 °C) keluar dengan urutan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "heksana, oktana, dekana; yang paling mudah menguap keluar lebih dulu"
+    },
+    {
+     "text": "dekana, oktana, heksana; yang paling berat keluar lebih dulu",
+     "misconception": "Mengira molekul yang lebih besar bergerak lebih cepat; padahal pada GC senyawa yang kurang menguap tertahan lebih lama."
+    },
+    {
+     "text": "oktana, heksana, dekana; ditentukan oleh kepolaran saja",
+     "misconception": "Mengira polaritas menentukan urutan di kolom nonpolar; padahal ketiganya nonpolar sehingga titik didih yang menentukan."
+    },
+    {
+     "text": "ketiganya keluar serentak karena sama-sama nonpolar",
+     "misconception": "Mengira kesamaan polaritas berarti tidak terpisah; padahal titik didih berbeda."
+    },
+    {
+     "text": "tidak dapat dipisahkan karena ketiganya alkana",
+     "misconception": "Mengira GC hanya memisahkan senyawa dari golongan berbeda."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada kolom nonpolar, urutan elusi mengikuti titik didih: heksana paling mudah menguap sehingga paling sedikit tertahan dan keluar lebih dulu, dekana paling akhir."
+  },
+  {
+   "id": "kim.analisis.kromatografi_gas_hplc.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kromatografi_gas_hplc"
+   ],
+   "stem": "Dalam kromatografi, standar internal ditambahkan dengan jumlah tetap ke semua larutan standar dan sampel. Tujuannya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Menaikkan luas puncak analit agar lebih mudah dibaca dan dibandingkan",
+     "misconception": "Mengira standar internal memperbesar isyarat analit."
+    },
+    {
+     "text": "Menggantikan kolom sehingga pemisahan komponen tidak perlu dilakukan lagi",
+     "misconception": "Mengira standar internal memisahkan komponen."
+    },
+    {
+     "text": "Menentukan waktu mati kolom dari puncaknya sendiri pada kromatogram",
+     "misconception": "Mengira standar internal adalah penanda waktu mati; itu fungsi zat tak tertahan."
+    },
+    {
+     "text": "Mengubah fasa gerak dari gas menjadi cair selama pemisahan",
+     "misconception": "Mengira standar internal mengubah fasa gerak."
+    },
+    {
+     "text": "Mengoreksi variasi injeksi dengan rasio luas puncak analit dan standar"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Variasi volume injeksi mengubah luas puncak analit dan standar internal dengan faktor yang sama, sehingga rasio keduanya tetap. Kurva kalibrasi dibuat dari rasio itu, jadi hasil lebih teliti."
+  },
+  {
+   "id": "kim.analisis.kromatografi_gas_hplc.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.kromatografi_gas_hplc"
+   ],
+   "stem": "Zat tak tertahan muncul pada t_M = 2,0 menit dan analit pada t_R = 10,0 menit. Faktor retensi k = (t_R − t_M)/t_M adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,2",
+     "misconception": "Menghitung t_M/t_R, membalik pembagi."
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5",
+     "misconception": "Memakai t_R/t_M tanpa mengurangi t_M."
+    },
+    {
+     "text": "6",
+     "misconception": "Menjumlahkan (t_R + t_M)/t_M, bukan mengurangi."
+    },
+    {
+     "text": "8",
+     "misconception": "Menghitung t_R − t_M tanpa membagi dengan t_M (dan memberi satuan menit)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "k = (10,0 − 2,0)/2,0 = 4. Faktor retensi tidak bersatuan dan menyatakan seberapa lama analit tertahan dibanding zat tak tertahan."
+  },
+  {
+   "id": "kim.analisis.titrasi_edta_ph.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.titrasi_edta_ph"
+   ],
+   "stem": "Pada pH 4 titrasi Ca²⁺ dengan EDTA gagal karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ion H⁺ melemahkan K_f Ca²⁺–EDTA sehingga tetapan pembentukannya berubah",
+     "misconception": "Mengira K_f sendiri bergantung pH; padahal yang turun adalah fraksi Y⁴⁻ (K′f)."
+    },
+    {
+     "text": "Ca²⁺ mengendap sebagai Ca(OH)₂ karena larutan terlalu asam dan keruh",
+     "misconception": "Mengira hidroksida mengendap di pH rendah; padahal mengendap di pH tinggi."
+    },
+    {
+     "text": "EDTA teroksidasi oleh H⁺ sehingga tidak mampu lagi mengikat logam sama sekali",
+     "misconception": "Mengira asam mengoksidasi EDTA."
+    },
+    {
+     "text": "Sebagian besar EDTA terprotonasi (H₂Y²⁻ dst) sehingga α(Y⁴⁻) dan K′f sangat kecil"
+    },
+    {
+     "text": "Rasio Ca²⁺ : EDTA berubah menjadi 1 : 2 ketika larutan dibuat asam oleh buffer",
+     "misconception": "Mengira stoikiometri bergantung pH; padahal tetap 1 : 1."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada pH rendah H⁺ mengikat Y⁴⁻ menjadi HY³⁻, H₂Y²⁻ dst. α(Y⁴⁻) sekitar 3,6×10⁻⁹ pada pH 4 sehingga K′f hanya sekitar 10² dan titik akhir tidak tajam."
+  },
+  {
+   "id": "kim.analisis.titrasi_edta_ph.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.titrasi_edta_ph"
+   ],
+   "stem": "Pada pH 4, α(Y⁴⁻) = 3,6×10⁻⁹. Dengan K_f CaY²⁻ = 5,0×10¹⁰, nilai K′f adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,8×10²"
+    },
+    {
+     "text": "1,8×10⁶",
+     "misconception": "Salah membaca α sebagai 3,6×10⁻⁵ (eksponen keliru)."
+    },
+    {
+     "text": "5,0×10¹⁰",
+     "misconception": "Memakai K_f tanpa mengalikan dengan α(Y⁴⁻)."
+    },
+    {
+     "text": "1,4×10¹⁹",
+     "misconception": "Membagi K_f dengan α, bukan mengalikan."
+    },
+    {
+     "text": "1,8×10²⁰",
+     "misconception": "Mengabaikan tanda minus pada eksponen α (memakai 3,6×10⁹)."
+    }
+   ],
+   "answer": "A",
+   "explanation": "K′f = α × K_f = 3,6×10⁻⁹ × 5,0×10¹⁰ = 1,8×10²."
+  },
+  {
+   "id": "kim.analisis.titrasi_edta_ph.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.titrasi_edta_ph"
+   ],
+   "stem": "Zn²⁺ (log K_f = 16,5) dapat dititrasi EDTA pada pH yang lebih rendah daripada Mg²⁺ (log K_f = 8,7). Alasan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Seng membentuk kompleks 1 : 2 dengan EDTA sehingga jauh lebih stabil",
+     "misconception": "Menganggap Zn berikatan dengan dua EDTA; padahal rasio logam : EDTA selalu 1 : 1."
+    },
+    {
+     "text": "K_f Zn–EDTA jauh lebih besar, sehingga K′f memadai walau α(Y⁴⁻) kecil"
+    },
+    {
+     "text": "α(Y⁴⁻) pada pH tertentu lebih besar bila logam yang dititrasi adalah Zn²⁺",
+     "misconception": "Mengira α bergantung pada logam; padahal α hanya bergantung pada pH."
+    },
+    {
+     "text": "Zn²⁺ tidak bersaing dengan H⁺ dalam memperebutkan Y⁴⁻ pada pH rendah",
+     "misconception": "Mengira Zn²⁺ tidak bersaing dengan H⁺; padahal H⁺ merebut Y⁴⁻ untuk semua logam, hanya K_f Zn yang cukup besar."
+    },
+    {
+     "text": "Zn²⁺ bermuatan lebih besar daripada Mg²⁺ sehingga ikatannya lebih kuat",
+     "misconception": "Mengira muatan Zn²⁺ lebih besar dari Mg²⁺; keduanya 2+ dan perbedaan stabilitas bukan karena muatan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "K′f = α × K_f. Karena K_f Zn jauh lebih besar, α boleh kecil (pH lebih rendah) dan K′f masih cukup untuk titik akhir tajam."
+  },
+  {
+   "id": "kim.analisis.titrasi_edta_ph.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.analisis.titrasi_edta_ph"
+   ],
+   "stem": "Pada pH berapa EDTA praktis seluruhnya (sekitar 98%) berada sebagai Y⁴⁻?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pH 2",
+     "misconception": "Mengira EDTA bentuk asam H₄Y adalah Y⁴⁻ pada pH rendah."
+    },
+    {
+     "text": "pH 6",
+     "misconception": "Mengira pH netral cukup untuk melepas keempat proton."
+    },
+    {
+     "text": "pH 8",
+     "misconception": "Mengira pH basa lemah sudah mendekati seluruhnya Y⁴⁻."
+    },
+    {
+     "text": "pH 10",
+     "misconception": "Mengira pH 10 sudah penuh; padahal di pH 10 (dekat pKa₄ ≈ 10,3) hanya sekitar 35%."
+    },
+    {
+     "text": "pH 12"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Proton terakhir dilepas dengan pKa₄ ≈ 10,3. Baru pada pH sekitar 12 fraksi Y⁴⁻ mencapai sekitar 0,98."
+  },
+  {
+   "id": "kim.analisis.titrasi_edta_ph.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.titrasi_edta_ph"
+   ],
+   "stem": "EDTA (H₄Y) memiliki K_a1 = 1,02×10⁻², K_a2 = 2,14×10⁻³, K_a3 = 6,92×10⁻⁷, K_a4 = 5,50×10⁻¹¹. Pada pH {pH} fraksi Y⁴⁻ adalah α = K_a1K_a2K_a3K_a4 / ([H⁺]⁴ + K_a1[H⁺]³ + K_a1K_a2[H⁺]² + K_a1K_a2K_a3[H⁺] + K_a1K_a2K_a3K_a4). Jika K_f MgY²⁻ = 4,9×10⁸, hitung K′f titrasi Mg²⁺ dengan EDTA pada pH tersebut.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "pH": [
+      8,
+      11,
+      1
+     ]
+    },
+    "answer": "4.9*10**8*(1.02*10**(-2)*2.14*10**(-3)*6.92*10**(-7)*5.5*10**(-11))/((10**(-pH))**4 + 1.02*10**(-2)*(10**(-pH))**3 + 1.02*10**(-2)*2.14*10**(-3)*(10**(-pH))**2 + 1.02*10**(-2)*2.14*10**(-3)*6.92*10**(-7)*(10**(-pH)) + 1.02*10**(-2)*2.14*10**(-3)*6.92*10**(-7)*5.5*10**(-11))",
+    "steps": [
+     {
+      "text": "[H⁺] = 10^(−{pH}) M",
+      "expr": "10**(-pH)"
+     },
+     {
+      "text": "α(Y⁴⁻) dari persamaan fraksi dengan [H⁺] tersebut",
+      "expr": "(1.02*10**(-2)*2.14*10**(-3)*6.92*10**(-7)*5.5*10**(-11))/((10**(-pH))**4 + 1.02*10**(-2)*(10**(-pH))**3 + 1.02*10**(-2)*2.14*10**(-3)*(10**(-pH))**2 + 1.02*10**(-2)*2.14*10**(-3)*6.92*10**(-7)*(10**(-pH)) + 1.02*10**(-2)*2.14*10**(-3)*6.92*10**(-7)*5.5*10**(-11))"
+     },
+     {
+      "text": "K′f = α × 4,9×10⁸",
+      "expr": "4.9*10**8*(1.02*10**(-2)*2.14*10**(-3)*6.92*10**(-7)*5.5*10**(-11))/((10**(-pH))**4 + 1.02*10**(-2)*(10**(-pH))**3 + 1.02*10**(-2)*2.14*10**(-3)*(10**(-pH))**2 + 1.02*10**(-2)*2.14*10**(-3)*6.92*10**(-7)*(10**(-pH)) + 1.02*10**(-2)*2.14*10**(-3)*6.92*10**(-7)*5.5*10**(-11))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.02
+   },
+   "explanation": "Hitung [H⁺] dari pH, masukkan ke persamaan fraksi untuk memperoleh α(Y⁴⁻), lalu K′f = α × K_f. Nilai α naik dengan pH, sehingga K′f makin besar."
+  },
+  {
+   "id": "kim.analisis.titrasi_edta_ph.06",
+   "kind": "calc",
+   "atoms": [
+    "kim.analisis.titrasi_edta_ph"
+   ],
+   "stem": "Pada suatu pH, fraksi Y⁴⁻ dari EDTA adalah α = {a}. Jika K_f ZnY²⁻ = 3,2×10¹⁶, berapa log K′f untuk titrasi Zn²⁺ pada pH tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      0.0054,
+      0.35,
+      4
+     ]
+    },
+    "answer": "log(3.2*10**16*a)",
+    "steps": [
+     {
+      "text": "K′f = {a} × 3,2×10¹⁶",
+      "expr": "3.2*10**16*a"
+     },
+     {
+      "text": "log K′f",
+      "expr": "log(3.2*10**16*a)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "K′f = α × K_f, lalu diambil logaritmanya: log K′f = log K_f + log α."
+  }
+ ]
+}
