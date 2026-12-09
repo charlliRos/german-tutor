@@ -1,0 +1,3737 @@
+{
+ "items": [
+  {
+   "id": "kim.isomer.jenis_isomer.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.jenis_isomer"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang isomer berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Heks-1-ena dan sikloheksana adalah isomer struktur karena rumus molekul keduanya C₆H₁₂.",
+     "truth": true,
+     "atom": "kim.isomer.jenis_isomer",
+     "why": "Satu berupa rantai dengan ikatan rangkap, satu berupa cincin; rumus sama tetapi urutan ikatan atomnya berbeda."
+    },
+    {
+     "text": "Dua senyawa yang urutan ikatan atomnya sama tetapi susunan atom dalam ruang berbeda tergolong isomer struktur.",
+     "truth": false,
+     "atom": "kim.isomer.jenis_isomer",
+     "why": "Urutan ikatan sama menandakan konstitusi sama; perbedaan hanya pada susunan ruang, itu ciri stereoisomer.",
+     "true_version": "Dua senyawa dengan urutan ikatan sama tetapi susunan ruang berbeda tergolong stereoisomer.",
+     "misconception": "Setiap perbedaan susunan atom dianggap isomer struktur tanpa membedakan urutan ikatan dan susunan ruang."
+    },
+    {
+     "text": "Etanol (CH₃CH₂OH) dan dimetil eter (CH₃OCH₃) adalah isomer struktur.",
+     "truth": true,
+     "atom": "kim.isomer.jenis_isomer",
+     "why": "Keduanya C₂H₆O, tetapi etanol memiliki gugus –OH sedangkan dimetil eter memiliki –O– di antara dua atom C, sehingga urutan ikatannya berbeda."
+    },
+    {
+     "text": "Butana (C₄H₁₀) dan but-1-ena (C₄H₈) adalah isomer karena sama-sama berkerangka 4 atom C.",
+     "truth": false,
+     "atom": "kim.isomer.jenis_isomer",
+     "why": "Jumlah atom H berbeda sehingga rumus molekulnya berbeda; kesamaan jumlah C tidak cukup untuk menjadi isomer.",
+     "true_version": "Butana (C₄H₁₀) dan but-1-ena (C₄H₈) bukan isomer karena rumus molekulnya berbeda.",
+     "misconception": "Dua senyawa dengan jumlah atom C sama dianggap isomer walaupun jumlah atom H berbeda."
+    }
+   ],
+   "explanation": "Isomer wajib berumus molekul sama. Bila urutan ikatan atom berbeda, isomernya isomer struktur; bila urutan ikatan sama dan hanya susunan ruang berbeda, isomernya stereoisomer."
+  },
+  {
+   "id": "kim.isomer.jenis_isomer.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.jenis_isomer"
+   ],
+   "stem": "Pasangan senyawa manakah yang merupakan stereoisomer (bukan isomer struktur)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pentan-2-ol dan pentan-3-ol",
+     "misconception": "Perbedaan posisi gugus –OH dianggap perbedaan susunan dalam ruang."
+    },
+    {
+     "text": "pentan-2-ol dan pentan-2-on",
+     "misconception": "Kerangka C dan posisi gugus yang sama dianggap cukup, tanpa membandingkan rumus molekul (C₅H₁₂O lawan C₅H₁₀O)."
+    },
+    {
+     "text": "cis- dan trans-pent-2-ena"
+    },
+    {
+     "text": "heksana dan 2-metilpentana",
+     "misconception": "Percabangan rantai dianggap perbedaan orientasi dalam ruang."
+    },
+    {
+     "text": "pentanal dan pentan-2-on",
+     "misconception": "Perbedaan gugus fungsi (–CHO lawan C=O di tengah) dianggap perbedaan susunan ruang."
+    }
+   ],
+   "answer": "C",
+   "explanation": "cis- dan trans-pent-2-ena memiliki urutan ikatan yang sama dan hanya berbeda susunan ruang di sekitar ikatan rangkap, jadi stereoisomer. Pasangan lain berbeda urutan ikatan (posisi gugus, kerangka, gugus fungsi) atau bukan isomer sama sekali."
+  },
+  {
+   "id": "kim.isomer.jenis_isomer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.jenis_isomer"
+   ],
+   "stem": "Manakah berikut yang merupakan isomer dari 3-metilpentana?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "heks-2-ena",
+     "misconception": "Jumlah C sama (6) dianggap cukup, padahal rumusnya C₆H₁₂ berbeda dari C₆H₁₄."
+    },
+    {
+     "text": "heptana",
+     "misconception": "Alkana rantai lurus yang lebih panjang dianggap sebagai bentuk lurus dari 3-metilpentana, padahal jumlah C-nya 7."
+    },
+    {
+     "text": "metilsiklopentana",
+     "misconception": "Cincin dengan substituen dianggap hanya bentuk lain kerangka C₆, padahal rumusnya C₆H₁₂."
+    },
+    {
+     "text": "heksana"
+    },
+    {
+     "text": "2-metilbutana",
+     "misconception": "Memiliki satu cabang metil sama dianggap cukup; jumlah C-nya hanya 5 (C₅H₁₂)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "3-Metilpentana berumus C₆H₁₄ (alkana CₙH₂ₙ₊₂ dengan n = 6). Heksana juga C₆H₁₄ dengan kerangka lurus, jadi isomer rantainya. Heks-2-ena dan metilsiklopentana C₆H₁₂, heptana C₇H₁₆, 2-metilbutana C₅H₁₂."
+  },
+  {
+   "id": "kim.isomer.isomer_rantai_posisi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.isomer_rantai_posisi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang isomer rantai dan isomer posisi berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Heks-2-ena dan heks-3-ena adalah isomer posisi.",
+     "truth": true,
+     "atom": "kim.isomer.isomer_rantai_posisi",
+     "why": "Keduanya C₆H₁₂ dengan kerangka lurus enam atom C; hanya letak ikatan rangkap yang berbeda."
+    },
+    {
+     "text": "Heptana dan 2,2-dimetilpentana adalah isomer rantai.",
+     "truth": true,
+     "atom": "kim.isomer.isomer_rantai_posisi",
+     "why": "Keduanya C₇H₁₆; yang satu berkerangka lurus, yang lain bercabang, dan keduanya tidak memiliki gugus fungsi."
+    },
+    {
+     "text": "1-Bromobutana dan 2-bromobutana adalah isomer posisi.",
+     "truth": true,
+     "atom": "kim.isomer.isomer_rantai_posisi",
+     "why": "Kerangka butana sama dan keduanya C₄H₉Br; hanya posisi atom Br yang berbeda."
+    },
+    {
+     "text": "Pentan-1-ol dan pentan-3-ol adalah isomer rantai karena letak gugus –OH berbeda.",
+     "truth": false,
+     "atom": "kim.isomer.isomer_rantai_posisi",
+     "why": "Kerangka karbon keduanya sama (lurus lima atom C); yang berbeda hanya posisi –OH, itu ciri isomer posisi.",
+     "true_version": "Pentan-1-ol dan pentan-3-ol adalah isomer posisi karena kerangka karbonnya sama dan hanya posisi –OH yang berbeda.",
+     "misconception": "Perpindahan gugus –OH dianggap mengubah rantai karbon, sehingga disebut isomer rantai."
+    }
+   ],
+   "explanation": "Isomer rantai dibedakan oleh kerangka karbon (lurus atau bercabang); isomer posisi punya kerangka sama dan hanya posisi gugus atau ikatan rangkap yang berbeda."
+  },
+  {
+   "id": "kim.isomer.isomer_rantai_posisi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.isomer_rantai_posisi"
+   ],
+   "stem": "Pasangan manakah yang merupakan isomer posisi?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "oktana dan 2-metilheptana",
+     "misconception": "Cabang metil dianggap sebagai perbedaan posisi substituen, padahal kerangka karbonnya berbeda (isomer rantai)."
+    },
+    {
+     "text": "pentanal dan pentan-2-on",
+     "misconception": "Letak C=O di ujung lawan di tengah dianggap perbedaan posisi, padahal gugus fungsinya berbeda (isomer fungsi)."
+    },
+    {
+     "text": "kloroetana dan bromoetana",
+     "misconception": "Kerangka dan posisi halogen yang sama dianggap cukup, padahal atom halogen berbeda sehingga rumus molekul berbeda."
+    },
+    {
+     "text": "heptana dan hept-1-ena",
+     "misconception": "Hadirnya ikatan rangkap dianggap hanya perbedaan posisi, padahal rumus molekul berbeda (C₇H₁₆ dan C₇H₁₄)."
+    },
+    {
+     "text": "heksan-2-ol dan heksan-3-ol"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Heksan-2-ol dan heksan-3-ol (C₆H₁₄O) berkerangka lurus sama; hanya posisi –OH yang berbeda. Oktana dan 2-metilheptana adalah isomer rantai, pentanal dan pentan-2-on isomer fungsi, sedangkan dua pasangan lainnya bukan isomer karena rumus molekulnya berbeda."
+  },
+  {
+   "id": "kim.isomer.isomer_rantai_posisi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.isomer_rantai_posisi"
+   ],
+   "stem": "Sebuah kloroalkana berumus CₙH₂ₙ₊₁Cl dengan {n} atom C memiliki atom Cl yang terikat pada rantai karbon lurus (tidak bercabang). Berapa jumlah isomer posisi yang berbeda?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      4,
+      12,
+      0
+     ]
+    },
+    "answer": "round(n / 2 + 0.25)",
+    "steps": [
+     {
+      "text": "Posisi Cl dapat berada pada C nomor 1 sampai {n}, tetapi ujung kiri dan kanan setara",
+      "expr": "n"
+     },
+     {
+      "text": "Jumlah posisi berbeda = {n}/2 dibulatkan ke atas",
+      "expr": "round(n / 2 + 0.25)"
+     }
+    ],
+    "unit": "isomer",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada rantai lurus, posisi i dan posisi n + 1 − i setara karena simetri, jadi hanya separuh posisi yang berbeda (dibulatkan ke atas bila n ganjil). Misalnya n = 6: posisi 1, 2, 3 saja, jadi 3 isomer; n = 7: posisi 1, 2, 3, 4, jadi 4 isomer."
+  },
+  {
+   "id": "kim.isomer.isomer_fungsi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.isomer_fungsi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang isomer fungsi berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pentan-3-ol dan pentan-3-on adalah isomer fungsi karena kerangka karbon dan posisi gugusnya sama.",
+     "truth": false,
+     "atom": "kim.isomer.isomer_fungsi",
+     "why": "Pentan-3-ol berumus C₅H₁₂O dan pentan-3-on C₅H₁₀O; rumus molekul berbeda sehingga bukan isomer.",
+     "true_version": "Pentan-3-ol (C₅H₁₂O) dan pentan-3-on (C₅H₁₀O) bukan isomer karena rumusnya berbeda; isomer fungsi pentan-3-ol adalah eter, mis. etil propil eter.",
+     "misconception": "Kerangka dan posisi gugus yang sama dianggap cukup untuk isomer fungsi, tanpa membandingkan jumlah atom H."
+    },
+    {
+     "text": "Alkuna dan alkadiena memiliki rumus umum yang berbeda sehingga tidak dapat berisomer fungsi.",
+     "truth": false,
+     "atom": "kim.isomer.isomer_fungsi",
+     "why": "Keduanya berumus umum CₙH₂ₙ₋₂, jadi dapat berisomer fungsi.",
+     "true_version": "Alkuna dan alkadiena sama-sama berumus umum CₙH₂ₙ₋₂, mis. pent-1-una dan penta-1,3-diena (C₅H₈), sehingga berisomer fungsi.",
+     "misconception": "Dua ikatan rangkap dua dianggap menghasilkan rumus berbeda dibanding satu ikatan rangkap tiga."
+    },
+    {
+     "text": "Butanal dan butan-2-on adalah isomer fungsi karena sama-sama C₄H₈O.",
+     "truth": true,
+     "atom": "kim.isomer.isomer_fungsi",
+     "why": "Butanal berupa aldehida dan butan-2-on berupa keton; rumus molekul sama dengan gugus fungsi berbeda."
+    },
+    {
+     "text": "Asam propanoat dan propanal adalah isomer fungsi karena sama-sama mengandung gugus karbonil.",
+     "truth": false,
+     "atom": "kim.isomer.isomer_fungsi",
+     "why": "Asam propanoat C₃H₆O₂ memiliki satu atom O lebih banyak daripada propanal C₃H₆O, jadi bukan isomer.",
+     "true_version": "Asam propanoat (C₃H₆O₂) berisomer fungsi dengan ester, mis. metil etanoat; propanal (C₃H₆O) tidak berisomer dengan asam itu.",
+     "misconception": "Gugus C=O yang sama dianggap cukup, padahal rumus molekul harus sama."
+    }
+   ],
+   "explanation": "Isomer fungsi harus berumus molekul sama: aldehida dengan keton, alkohol dengan eter, asam dengan ester, dan alkuna dengan alkadiena. Gugus yang hanya mirip tidak cukup."
+  },
+  {
+   "id": "kim.isomer.isomer_fungsi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.isomer_fungsi"
+   ],
+   "stem": "Senyawa manakah yang merupakan isomer fungsi dari metil propanoat (CH₃CH₂COOCH₃)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃CH₂COOH",
+     "misconception": "Jumlah C ester dihitung hanya dari bagian asam (3 C), padahal metil propanoat memiliki 4 atom C."
+    },
+    {
+     "text": "CH₃CH₂CH₂COOH"
+    },
+    {
+     "text": "CH₃COOCH₂CH₃",
+     "misconception": "Ester dengan jumlah C sama dianggap isomer fungsi, padahal gugus fungsinya sama (isomer rantai atau metamer)."
+    },
+    {
+     "text": "CH₃CH₂CH₂CHO",
+     "misconception": "Ester dan aldehida dianggap berpasangan karena sama-sama memiliki gugus C=O, padahal rumusnya C₄H₈O lawan C₄H₈O₂."
+    },
+    {
+     "text": "CH₃CH₂OCH₂CH₃",
+     "misconception": "Ester dianggap berpasangan dengan eter karena sama-sama memiliki ikatan –O– antara dua C, padahal rumusnya C₄H₁₀O."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Metil propanoat berumus C₄H₈O₂ dan berisomer fungsi dengan asam karboksilat jenuh C₄H₈O₂, yaitu asam butanoat. Etil etanoat juga C₄H₈O₂ tetapi tetap ester (gugus fungsi sama), asam propanoat C₃H₆O₂, butanal C₄H₈O, dietil eter C₄H₁₀O."
+  },
+  {
+   "id": "kim.isomer.isomer_fungsi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.isomer_fungsi"
+   ],
+   "stem": "Suatu ester jenuh berantai terbuka (satu gugus –COO–) adalah isomer fungsi dari asam karboksilat jenuh dengan satu gugus –COOH yang mengandung {n} atom C. Hitung massa molekul relatif ester itu (Ar C = 12; H = 1; O = 16).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      3,
+      10,
+      0
+     ]
+    },
+    "answer": "12 * n + 2 * n + 32",
+    "steps": [
+     {
+      "text": "Asam dan ester jenuh itu CₙH₂ₙO₂, jadi jumlah H = 2 × {n}",
+      "expr": "2 * n"
+     },
+     {
+      "text": "Mr = 12 × {n} + 1 × (2 × {n}) + 16 × 2",
+      "expr": "12 * n + 2 * n + 32"
+     }
+    ],
+    "unit": "Mr",
+    "tolerance": 0.01
+   },
+   "explanation": "Isomer fungsi memiliki rumus molekul sama sehingga Mr sama: Mr = 14n + 32. Misalnya n = 5: 70 + 32 = 102 (C₅H₁₀O₂); n = 8: 112 + 32 = 144."
+  },
+  {
+   "id": "kim.isomer.jumlah_isomer_struktur.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.jumlah_isomer_struktur"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jumlah isomer struktur berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "C₄H₉Cl memiliki 4 isomer struktur: dua berkerangka butana dan dua berkerangka 2-metilpropana.",
+     "truth": true,
+     "atom": "kim.isomer.jumlah_isomer_struktur",
+     "why": "Tiap kerangka C₄ memberi dua posisi Cl yang berbeda (ujung atau bukan ujung), sehingga totalnya 2 + 2 = 4, sama dengan jumlah gugus butil."
+    },
+    {
+     "text": "C₃H₈O memiliki 3 isomer struktur: dua alkohol dan satu eter.",
+     "truth": true,
+     "atom": "kim.isomer.jumlah_isomer_struktur",
+     "why": "Alkoholnya propan-1-ol dan propan-2-ol (gugus propil ada 2), eternya hanya metil etil eter."
+    },
+    {
+     "text": "C₃H₇Cl memiliki 3 isomer struktur: 1-kloropropana, 2-kloropropana, dan 3-kloropropana.",
+     "truth": false,
+     "atom": "kim.isomer.jumlah_isomer_struktur",
+     "why": "Ujung propana setara karena simetri, sehingga posisi 3 sama dengan posisi 1; isomernya hanya dua.",
+     "true_version": "C₃H₇Cl memiliki 2 isomer struktur: 1-kloropropana dan 2-kloropropana; \"3-kloropropana\" sama dengan 1-kloropropana.",
+     "misconception": "Tiap atom C pada rantai dihitung sebagai posisi berbeda tanpa memperhatikan simetri ujung rantai."
+    },
+    {
+     "text": "C₅H₁₂ memiliki 4 isomer struktur karena 2-metilbutana dapat berupa 2-metilbutana dan 3-metilbutana.",
+     "truth": false,
+     "atom": "kim.isomer.jumlah_isomer_struktur",
+     "why": "Penomoran dari ujung lain menghasilkan senyawa yang sama; \"3-metilbutana\" hanyalah 2-metilbutana yang dibalik, jadi C₅H₁₂ hanya punya 3 isomer.",
+     "true_version": "C₅H₁₂ memiliki 3 isomer struktur: pentana, 2-metilbutana, dan 2,2-dimetilpropana.",
+     "misconception": "Kerangka yang sama tetapi digambar atau dinomori dari ujung lain dianggap isomer baru."
+    }
+   ],
+   "explanation": "Hitung dulu kerangka C yang berbeda, lalu posisi gugus yang tidak setara karena simetri. Kerangka atau posisi yang hanya merupakan balikan dari yang lain tidak dihitung dua kali."
+  },
+  {
+   "id": "kim.isomer.jumlah_isomer_struktur.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.jumlah_isomer_struktur"
+   ],
+   "stem": "Berapa jumlah isomer struktur dari C₅H₁₁Cl?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3",
+     "misconception": "Hanya jumlah kerangka C₅H₁₂ yang dihitung (pentana, 2-metilbutana, 2,2-dimetilpropana), posisi Cl diabaikan."
+    },
+    {
+     "text": "4",
+     "misconception": "Jumlah isomer C₄H₉Cl dipakai tanpa menambahkan kerangka dengan 5 atom C."
+    },
+    {
+     "text": "6",
+     "misconception": "2-Metilbutana dihitung hanya 2 posisi Cl, padahal ada 4 posisi tak setara."
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "9",
+     "misconception": "Kedua gugus metil pada C-2 dari 2-metilbutana dihitung berbeda sehingga dikira 5 posisi, padahal keduanya setara."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pentana memberi 3 isomer (posisi 1, 2, 3), 2-metilbutana memberi 4 (dua CH₃ pada C-2 setara; C-2; C-3; CH₃ ujung), dan 2,2-dimetilpropana memberi 1. Total 3 + 4 + 1 = 8, sama dengan jumlah gugus pentil."
+  },
+  {
+   "id": "kim.isomer.jumlah_isomer_struktur.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.jumlah_isomer_struktur"
+   ],
+   "stem": "Eter dialkil berumus CₙH₂ₙ₊₂O dengan n = {n} memiliki dua gugus alkil yang keduanya berantai lurus (tidak bercabang). Berapa jumlah isomer eter yang mungkin?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      2,
+      10,
+      0
+     ]
+    },
+    "answer": "round(n / 2 - 0.25)",
+    "steps": [
+     {
+      "text": "Pasangan jumlah C (a, b) dengan a + b = {n} dan a ≤ b, a ≥ 1",
+      "expr": "n"
+     },
+     {
+      "text": "Jumlah pasangan = {n}/2 dibulatkan ke bawah",
+      "expr": "round(n / 2 - 0.25)"
+     }
+    ],
+    "unit": "isomer",
+    "tolerance": 0.01
+   },
+   "explanation": "Tiap pasangan (a, b) menentukan satu eter dengan dua gugus alkil lurus; pasangan (a, b) dan (b, a) sama. Misalnya n = 6: (1,5), (2,4), (3,3), jadi 3 eter; n = 7: (1,6), (2,5), (3,4), jadi 3 eter."
+  },
+  {
+   "id": "kim.isomer.tautomeri.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.tautomeri"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang tautomer berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Butanon (CH₃COCH₂CH₃) berada dalam kesetimbangan dengan bentuk enolnya karena memiliki H pada C-α.",
+     "truth": true,
+     "atom": "kim.isomer.tautomeri",
+     "why": "Butanon memiliki atom C di sebelah C=O yang mengikat H, sehingga H dapat berpindah dan terbentuk C=C–OH."
+    },
+    {
+     "text": "Bentuk keto dan enol berbeda letak satu atom H dan ikatan rangkapnya, sehingga keduanya merupakan dua senyawa berbeda dalam kesetimbangan.",
+     "truth": true,
+     "atom": "kim.isomer.tautomeri",
+     "why": "Pada tautomer inti atom H berpindah tempat; ini membedakannya dari struktur resonansi yang hanya memindahkan elektron."
+    },
+    {
+     "text": "Imina yang memiliki H pada C-α dapat berubah menjadi tautomer enaminanya.",
+     "truth": true,
+     "atom": "kim.isomer.tautomeri",
+     "why": "H-α berpindah ke N dan ikatan rangkap bergeser dari C=N menjadi C=C, membentuk enamina (C=C–N–H)."
+    },
+    {
+     "text": "2,2-Dimetilpropanal ((CH₃)₃C–CHO) dapat membentuk enol karena memiliki gugus aldehida C=O.",
+     "truth": false,
+     "atom": "kim.isomer.tautomeri",
+     "why": "C yang menempel pada gugus –CHO tidak mengikat H sehingga tidak ada H-α untuk dipindahkan.",
+     "true_version": "2,2-Dimetilpropanal tidak dapat membentuk enol karena tidak memiliki H pada C-α.",
+     "misconception": "Gugus C=O dianggap cukup untuk keto-enol, padahal harus ada H pada C-α."
+    }
+   ],
+   "explanation": "Tautomerisasi memerlukan H pada C-α: H berpindah dan ikatan rangkap bergeser. Tautomer adalah dua senyawa dalam kesetimbangan, bukan resonansi."
+  },
+  {
+   "id": "kim.isomer.tautomeri.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.tautomeri"
+   ],
+   "stem": "Pasangan manakah yang merupakan tautomer keto-enol?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃CHO dan CH₂=CHOH"
+    },
+    {
+     "text": "CH₃CH₂OH dan CH₃CHO",
+     "misconception": "Hilangnya dua atom H (oksidasi) dianggap perpindahan H antarposisi, padahal rumus molekulnya berbeda."
+    },
+    {
+     "text": "CH₃CH₂CH₂OH dan CH₃CH(OH)CH₃",
+     "misconception": "Perpindahan gugus –OH ke C lain dianggap tautomer, padahal tidak ada pergeseran ikatan rangkap (isomer posisi)."
+    },
+    {
+     "text": "CH₂=CHOH dan CH₃CH₂OH",
+     "misconception": "Enol dan alkohol jenuh dianggap tautomer karena hanya beda H, padahal rumusnya berbeda (C₂H₄O dan C₂H₆O)."
+    },
+    {
+     "text": "CH₃COCH₂CH₃ dan CH₃CH₂CH₂CHO",
+     "misconception": "Letak C=O yang berbeda dianggap perpindahan H, padahal kerangka ikatannya berubah (isomer fungsi)."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Etanal (CH₃CHO) berubah menjadi etenol (CH₂=CHOH) dengan H-α berpindah ke O dan ikatan rangkap bergeser: C₂H₄O keduanya. Pasangan lain berbeda rumus atau berbeda urutan ikatan tanpa perpindahan H dan ikatan rangkap."
+  },
+  {
+   "id": "kim.isomer.tautomeri.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.tautomeri"
+   ],
+   "stem": "Sikloheksanon dan sikloheks-1-en-1-ol berada dalam kesetimbangan. Pernyataan yang benar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "keduanya struktur resonansi dan sumbangannya pada hibrida sama besar",
+     "misconception": "Tautomer dianggap resonansi, padahal atom H berpindah sehingga keduanya zat berbeda."
+    },
+    {
+     "text": "keduanya tautomer dan bentuk enol dominan karena memiliki ikatan C=C",
+     "misconception": "Ikatan C=C dianggap lebih stabil daripada C=O, padahal pada karbonil sederhana bentuk keto jauh dominan."
+    },
+    {
+     "text": "keduanya tautomer dan bentuk keto jauh lebih dominan daripada enol"
+    },
+    {
+     "text": "keduanya tautomer dan jumlahnya sama banyak saat kesetimbangan tercapai",
+     "misconception": "Kesetimbangan dianggap berarti jumlah kedua bentuk sama (K = 1), padahal posisinya bergantung pada kestabilan."
+    },
+    {
+     "text": "keduanya bukan isomer karena enol memiliki lebih sedikit atom H",
+     "misconception": "Perpindahan H dianggap mengurangi jumlah H, padahal rumus molekul keduanya sama (C₆H₁₀O)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Keduanya C₆H₁₀O dan saling berubah lewat perpindahan H-α; mereka tautomer, bukan resonansi. Pada karbonil sederhana, keto jauh lebih stabil sehingga enol hanya sangat sedikit."
+  },
+  {
+   "id": "kim.isomer.isomer_cis_trans.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.isomer_cis_trans"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang isomer cis/trans berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Metilsikloheksana memiliki isomer cis dan trans karena cincinnya membatasi rotasi.",
+     "truth": false,
+     "atom": "kim.isomer.isomer_cis_trans",
+     "why": "Hanya satu C cincin yang mengikat substituen; C cincin lainnya mengikat dua H, jadi tidak ada pasangan substituen untuk dibandingkan.",
+     "true_version": "Metilsikloheksana tidak memiliki isomer cis/trans karena hanya satu C cincin yang mengikat substituen.",
+     "misconception": "Cincin yang membatasi rotasi dianggap cukup, padahal harus ada dua C cincin yang mengikat substituen."
+    },
+    {
+     "text": "1,3-Dimetilsikloheksana memiliki isomer cis dan trans.",
+     "truth": true,
+     "atom": "kim.isomer.isomer_cis_trans",
+     "why": "Dua C cincin (C-1 dan C-3) masing-masing mengikat CH₃ dan H, dan cincin mencegah putaran, jadi kedua CH₃ dapat sama sisi atau berseberangan."
+    },
+    {
+     "text": "Heks-3-ena memiliki isomer cis dan trans.",
+     "truth": true,
+     "atom": "kim.isomer.isomer_cis_trans",
+     "why": "Tiap C ikatan rangkap mengikat H dan gugus etil, dua gugus berbeda, sehingga ada dua susunan ruang."
+    },
+    {
+     "text": "2-Metilbut-2-ena memiliki isomer cis dan trans karena kedua C ikatan rangkapnya mengikat gugus alkil.",
+     "truth": false,
+     "atom": "kim.isomer.isomer_cis_trans",
+     "why": "C-2 mengikat dua gugus CH₃ yang sama, sehingga tidak ada dua susunan ruang yang berbeda.",
+     "true_version": "2-Metilbut-2-ena tidak memiliki isomer cis/trans karena salah satu C ikatan rangkapnya mengikat dua gugus yang sama (dua CH₃).",
+     "misconception": "Keberadaan gugus alkil pada kedua C ikatan rangkap dianggap cukup, tanpa memeriksa apakah dua gugus pada satu C berbeda."
+    }
+   ],
+   "explanation": "Isomer cis/trans memerlukan rotasi terbatas dan dua gugus berbeda pada tiap C yang terkunci. Satu C yang mengikat dua gugus sama, atau hanya satu substituen pada cincin, meniadakan isomer itu."
+  },
+  {
+   "id": "kim.isomer.isomer_cis_trans.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.isomer_cis_trans"
+   ],
+   "stem": "Senyawa manakah yang memiliki isomer cis dan trans?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "but-1-ena",
+     "misconception": "Gugus etil di ujung rantai dianggap cukup, padahal C-1 mengikat dua atom H yang sama."
+    },
+    {
+     "text": "1,1-dikloroetena",
+     "misconception": "Dua atom Cl pada ikatan rangkap dianggap cukup, padahal keduanya terikat pada C yang sama."
+    },
+    {
+     "text": "2-metilprop-1-ena",
+     "misconception": "Dua gugus CH₃ pada ikatan rangkap dianggap dapat membentuk cis dan trans, padahal keduanya pada C yang sama."
+    },
+    {
+     "text": "1,2-dikloroetena"
+    },
+    {
+     "text": "metilsiklopentana",
+     "misconception": "Cincin dengan substituen dianggap cukup, padahal hanya satu C cincin yang mengikat substituen."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada 1,2-dikloroetena tiap C ikatan rangkap mengikat Cl dan H (berbeda), sehingga ada cis dan trans. Pada pilihan lain ada C yang mengikat dua gugus sama (dua H, dua Cl, dua CH₃) atau hanya satu substituen pada cincin."
+  },
+  {
+   "id": "kim.isomer.isomer_cis_trans.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.isomer_cis_trans"
+   ],
+   "stem": "Manakah isomer C₆H₁₂ berikut yang memiliki isomer cis dan trans?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3-metilpent-2-ena"
+    },
+    {
+     "text": "heks-1-ena",
+     "misconception": "C-1 dianggap tidak bermasalah karena rantainya panjang, padahal C-1 mengikat dua atom H."
+    },
+    {
+     "text": "2,3-dimetilbut-2-ena",
+     "misconception": "Karena keempat posisi pada ikatan rangkap terisi gugus alkil, dianggap pasti ada cis/trans, padahal tiap C mengikat dua CH₃ yang sama."
+    },
+    {
+     "text": "sikloheksana",
+     "misconception": "Cincin yang membatasi rotasi dianggap cukup, padahal sikloheksana tanpa substituen tidak punya gugus berbeda pada C cincinnya."
+    },
+    {
+     "text": "metilsiklopentana",
+     "misconception": "Satu substituen pada cincin dianggap cukup untuk cis dan trans."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada 3-metilpent-2-ena (CH₃CH=C(CH₃)CH₂CH₃) C-2 mengikat H dan CH₃, sedangkan C-3 mengikat CH₃ dan CH₂CH₃; keduanya mengikat dua gugus berbeda sehingga ada cis dan trans. Pilihan lain memiliki C dengan dua gugus sama, tidak memiliki ikatan rangkap, atau hanya satu substituen pada cincin."
+  },
+  {
+   "id": "kim.isomer.cip_prioritas.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.cip_prioritas"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang prioritas Cahn-Ingold-Prelog berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gugus –COOH berprioritas lebih tinggi daripada –CH₂Cl karena memiliki tiga atom O (jumlah nomor atom lebih besar).",
+     "truth": false,
+     "atom": "kim.isomer.cip_prioritas",
+     "why": "Set atom dibandingkan dari yang tertinggi: Cl lebih besar daripada O, sehingga (Cl, H, H) lebih tinggi daripada (O, O, O); nomor atom tidak dijumlahkan.",
+     "true_version": "Gugus –CH₂Cl berprioritas lebih tinggi daripada –COOH karena atom Cl lebih tinggi daripada O pada perbandingan pertama.",
+     "misconception": "Nomor atom pada set substituen dijumlahkan atau jumlah atom O dihitung, padahal dibandingkan berurutan dari atom tertinggi."
+    },
+    {
+     "text": "Gugus –NH₂ berprioritas lebih tinggi daripada –CH₂OH, sebab atom N (nomor atom 7) langsung terikat pada pusat, sedangkan atom C-nya bernomor atom 6.",
+     "truth": true,
+     "atom": "kim.isomer.cip_prioritas",
+     "why": "Perbandingan dimulai dari atom yang langsung terikat pada pusat; N lebih besar dari C, sehingga –CH₂OH tidak perlu dibandingkan lebih jauh."
+    },
+    {
+     "text": "Gugus –CH₂Br berprioritas lebih rendah daripada –CH₂CH₂CH₂CH₃ karena rantai butil lebih panjang.",
+     "truth": false,
+     "atom": "kim.isomer.cip_prioritas",
+     "why": "Panjang rantai tidak dihitung; set atom pada C pertama dibandingkan: (Br, H, H) lebih tinggi daripada (C, H, H).",
+     "true_version": "Gugus –CH₂Br berprioritas lebih tinggi daripada –CH₂CH₂CH₂CH₃ karena Br lebih besar daripada C pada perbandingan set atom pertama.",
+     "misconception": "Gugus yang lebih panjang atau lebih besar dianggap berprioritas lebih tinggi."
+    },
+    {
+     "text": "Deuterium (D) dan hidrogen (¹H) berprioritas sama karena nomor atomnya sama.",
+     "truth": false,
+     "atom": "kim.isomer.cip_prioritas",
+     "why": "Bila nomor atom sama, isotop dibedakan dengan nomor massa; D (massa 2) lebih tinggi daripada ¹H (massa 1).",
+     "true_version": "Deuterium berprioritas lebih tinggi daripada ¹H karena nomor massanya lebih besar.",
+     "misconception": "Isotop dianggap tidak dapat dibedakan karena nomor atomnya sama."
+    }
+   ],
+   "explanation": "Prioritas ditentukan dengan membandingkan atom bernomor atom tertinggi lebih dulu, tahap demi tahap dari pusat ke luar, bukan dengan menjumlahkan nomor atom atau menghitung panjang rantai. Isotop dibedakan dengan nomor massa."
+  },
+  {
+   "id": "kim.isomer.cip_prioritas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.cip_prioritas"
+   ],
+   "stem": "Urutan prioritas CIP dari tertinggi ke terendah untuk gugus –Cl, –COOH, –CH₂Br, dan –CH₃ yang benar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "–Cl > –COOH > –CH₂Br > –CH₃",
+     "misconception": "Gugus dengan lebih banyak atom O (tiga) dianggap lebih tinggi daripada gugus yang hanya memiliki satu atom Br."
+    },
+    {
+     "text": "–Cl > –CH₂Br > –COOH > –CH₃"
+    },
+    {
+     "text": "–CH₂Br > –Cl > –COOH > –CH₃",
+     "misconception": "Atom Br pada atom kedua dibandingkan lebih dulu dengan Cl, padahal yang pertama dibandingkan adalah atom yang langsung terikat pada pusat."
+    },
+    {
+     "text": "–Cl > –CH₂Br > –CH₃ > –COOH",
+     "misconception": "Banyaknya atom H pada C dianggap menaikkan prioritas sehingga –CH₃ dianggap lebih tinggi daripada –COOH."
+    },
+    {
+     "text": "–CH₃ > –COOH > –CH₂Br > –Cl",
+     "misconception": "Urutan dibalik: nomor atom kecil dianggap berprioritas tertinggi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Cl terikat langsung pada pusat dan nomor atomnya paling tinggi di antara atom pertama (Cl > C). Ketiga gugus C bersaing pada set atom: (Br, H, H) > (O, O, O) > (H, H, H), karena dibandingkan dari atom tertinggi: Br > O > H."
+  },
+  {
+   "id": "kim.isomer.cip_prioritas.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.cip_prioritas"
+   ],
+   "stem": "Sebuah gugus (hipotetis) mengandung {a} ikatan rangkap dua C=C dan {b} ikatan rangkap tiga C≡C. Pada pohon CIP seluruh gugus itu, berapa jumlah total atom duplikat yang ditambahkan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      1,
+      2,
+      0
+     ],
+     "b": [
+      1,
+      2,
+      0
+     ]
+    },
+    "answer": "2 * a + 4 * b",
+    "steps": [
+     {
+      "text": "Tiap ikatan rangkap dua menambah 1 duplikat pada tiap ujungnya: 2 × {a}",
+      "expr": "2 * a"
+     },
+     {
+      "text": "Tiap ikatan rangkap tiga menambah 2 duplikat pada tiap ujungnya: 4 × {b}",
+      "expr": "4 * b"
+     },
+     {
+      "text": "Total duplikat = 2 × {a} + 4 × {b}",
+      "expr": "2 * a + 4 * b"
+     }
+    ],
+    "unit": "atom duplikat",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap ujung ikatan rangkap mendapat duplikat dari atom pasangannya sebanyak (orde ikatan − 1). Satu C=C memberi 2 duplikat (satu per ujung) dan satu C≡C memberi 4 (dua per ujung). Misalnya a = 2 dan b = 1: 4 + 4 = 8 duplikat."
+  },
+  {
+   "id": "kim.isomer.penamaan_e_z.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.penamaan_e_z",
+    "kim.isomer.cip_prioritas"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penamaan E/Z berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada C ikatan rangkap yang mengikat –OH dan –CH₃, gugus –OH dipakai sebagai gugus berprioritas tinggi untuk menentukan E atau Z.",
+     "truth": true,
+     "atom": "kim.isomer.penamaan_e_z",
+     "why": "Atom O (nomor atom 8) lebih besar daripada atom C (6) pada perbandingan pertama, sehingga –OH lebih tinggi daripada –CH₃."
+    },
+    {
+     "text": "Alkena yang salah satu C ikatan rangkapnya mengikat dua gugus identik tidak dapat diberi label E atau Z.",
+     "truth": true,
+     "atom": "kim.isomer.penamaan_e_z",
+     "why": "E/Z memerlukan dua gugus berbeda pada tiap C; bila dua gugus identik, tidak ada dua susunan ruang untuk dibedakan."
+    },
+    {
+     "text": "Label E diberikan bila kedua gugus berprioritas tinggi berada pada sisi yang sama.",
+     "truth": false,
+     "atom": "kim.isomer.penamaan_e_z",
+     "why": "E (entgegen) berarti berseberangan; sisi yang sama diberi Z (zusammen).",
+     "true_version": "Label Z diberikan bila kedua gugus berprioritas tinggi berada pada sisi yang sama; E bila berseberangan.",
+     "misconception": "Arti huruf E dan Z tertukar (E dikira 'sama sisi')."
+    },
+    {
+     "text": "Pada C ikatan rangkap yang mengikat –CH₃ dan –CH₂CH₃, gugus –CH₃ berprioritas lebih tinggi karena lebih sederhana.",
+     "truth": false,
+     "atom": "kim.isomer.cip_prioritas",
+     "why": "Set atom –CH₂CH₃ adalah (C, H, H) sedangkan –CH₃ adalah (H, H, H); C lebih besar daripada H, jadi etil lebih tinggi.",
+     "true_version": "Pada C yang mengikat –CH₃ dan –CH₂CH₃, gugus –CH₂CH₃ berprioritas lebih tinggi karena set atomnya (C, H, H) mengungguli (H, H, H).",
+     "misconception": "Gugus yang lebih sederhana dianggap berprioritas lebih tinggi."
+    }
+   ],
+   "explanation": "Z berarti dua gugus berprioritas tinggi (CIP) sama sisi, E berarti berseberangan. Syaratnya tiap C ikatan rangkap mengikat dua gugus berbeda."
+  },
+  {
+   "id": "kim.isomer.penamaan_e_z.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.penamaan_e_z",
+    "kim.isomer.cip_prioritas"
+   ],
+   "stem": "Pada ikatan C=C sebuah alkena, C pertama mengikat –Br dan –H, sedangkan C kedua mengikat –CH₂CH₃ dan –CH₂Cl. Atom Br dan gugus –CH₂CH₃ berada pada sisi yang sama. Deskriptor konfigurasinya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Z; prioritas tertinggi: –H dan –CH₂Cl",
+     "misconception": "Urutan prioritas dibalik pada C pertama saja (H dianggap lebih tinggi daripada Br)."
+    },
+    {
+     "text": "E; prioritas tertinggi: –Br dan –CH₂Cl"
+    },
+    {
+     "text": "Z; prioritas tertinggi: –Br dan –CH₂CH₃",
+     "misconception": "Gugus etil dianggap lebih tinggi karena rantainya lebih panjang, padahal (Cl, H, H) pada –CH₂Cl mengungguli (C, H, H)."
+    },
+    {
+     "text": "Z; prioritas tertinggi: –Br dan –CH₂Cl",
+     "misconception": "Gugus prioritas tinggi yang berseberangan dianggap Z (arti E dan Z tertukar)."
+    },
+    {
+     "text": "E; prioritas tertinggi: –H dan –CH₂CH₃",
+     "misconception": "Urutan prioritas dibalik pada kedua C (nomor atom kecil dianggap lebih tinggi), yang kebetulan memberi huruf E."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada C pertama Br > H; pada C kedua –CH₂Cl (Cl, H, H) > –CH₂CH₃ (C, H, H). Br sama sisi dengan etil, jadi Br berseberangan dengan –CH₂Cl: gugus tinggi berseberangan, yaitu E."
+  },
+  {
+   "id": "kim.isomer.penamaan_e_z.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.penamaan_e_z"
+   ],
+   "stem": "Sebuah polien (hipotetis) yang tak simetris memiliki {n} ikatan rangkap C=C, dan tiap ikatan rangkap itu memenuhi syarat E/Z. Berapa jumlah isomer geometri (kombinasi E/Z) yang mungkin?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      2,
+      5,
+      0
+     ]
+    },
+    "answer": "2 ** n",
+    "steps": [
+     {
+      "text": "Tiap ikatan rangkap dapat E atau Z: 2 kemungkinan",
+      "expr": "2"
+     },
+     {
+      "text": "Jumlah kombinasi = 2^{n}",
+      "expr": "2 ** n"
+     }
+    ],
+    "unit": "isomer",
+    "tolerance": 0.01
+   },
+   "explanation": "Tiap ikatan rangkap yang memenuhi syarat memberi dua pilihan (E atau Z), dan pilihannya bebas satu sama lain pada molekul tak simetris, jadi 2ⁿ. Misalnya n = 3: 8 isomer; n = 4: 16 isomer."
+  },
+  {
+   "id": "kim.isomer.kiralitas.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.kiralitas"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang kiralitas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dua enantiomer dari suatu molekul kiral dapat ditumpangkan jika salah satunya diputar ke arah yang tepat.",
+     "truth": false,
+     "atom": "kim.isomer.kiralitas",
+     "why": "Jika dapat ditumpangkan, keduanya identik, bukan enantiomer. Enantiomer justru tidak dapat ditumpangkan pada bayangan cerminnya dengan putaran apa pun.",
+     "true_version": "Enantiomer tidak dapat ditumpangkan satu sama lain dengan putaran apa pun, seperti tangan kiri dan tangan kanan.",
+     "misconception": "Memutar molekul dapat membuat bayangan cerminnya berimpit dengan molekul aslinya."
+    },
+    {
+     "text": "Molekul yang memiliki bidang simetri bersifat akiral.",
+     "truth": true,
+     "atom": "kim.isomer.kiralitas",
+     "why": "Bidang simetri membuat bayangan cermin molekul itu identik dengan dirinya sendiri, sehingga tidak kiral."
+    },
+    {
+     "text": "2-Propanol, (CH₃)₂CHOH, bersifat kiral karena atom C tengahnya mengikat gugus fungsi OH.",
+     "truth": false,
+     "atom": "kim.isomer.kiralitas",
+     "why": "C tengah mengikat H, OH, dan dua gugus CH₃ yang identik, jadi bukan pusat kiral dan molekulnya akiral.",
+     "true_version": "2-Propanol tidak kiral: atom C tengahnya mengikat dua gugus CH₃ yang identik.",
+     "misconception": "Atom C yang mengikat gugus fungsi (seperti OH) otomatis dianggap kiral, tanpa memeriksa apakah keempat gugusnya berbeda."
+    },
+    {
+     "text": "2-Butanol, CH₃CH(OH)CH₂CH₃, bersifat kiral karena C2 mengikat empat gugus berbeda: H, OH, CH₃, dan C₂H₅.",
+     "truth": true,
+     "atom": "kim.isomer.kiralitas",
+     "why": "Keempat gugus pada C2 berbeda, sehingga C2 adalah pusat kiral dan molekulnya kiral."
+    }
+   ],
+   "explanation": "Pusat kiral menuntut empat gugus yang semuanya berbeda; dua gugus sama membuat atom itu bukan pusat kiral. Molekul kiral tidak berimpit dengan bayangan cerminnya, sedangkan molekul dengan bidang simetri berimpit dengan bayangan cerminnya."
+  },
+  {
+   "id": "kim.isomer.kiralitas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.kiralitas"
+   ],
+   "stem": "Di antara senyawa berikut, manakah yang memiliki atom C kiral?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3-bromopentana",
+     "misconception": "Atom C yang mengikat Br dianggap kiral tanpa melihat bahwa kedua sisinya sama-sama gugus etil yang identik."
+    },
+    {
+     "text": "3-bromo-2-metilpentana"
+    },
+    {
+     "text": "2-metilpropan-1-ol",
+     "misconception": "Atom C yang mengikat gugus CH₂OH dianggap kiral, padahal C2 mengikat dua gugus CH₃ yang identik."
+    },
+    {
+     "text": "1-bromobutana",
+     "misconception": "Atom C yang mengikat Br di ujung rantai dianggap kiral, padahal ia mengikat dua atom H yang sama."
+    },
+    {
+     "text": "2-kloro-2-metilpropana",
+     "misconception": "Atom C yang mengikat empat gugus (Cl dan tiga CH₃) dianggap kiral hanya karena mengikat empat substituen, padahal tiga CH₃ identik."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada 3-bromo-2-metilpentana, C3 mengikat H, Br, isopropil, dan etil, semuanya berbeda. Pada pilihan lain tiap atom C mengikat dua gugus identik (dua C₂H₅, dua CH₃, dua H, atau tiga CH₃), sehingga tidak ada pusat kiral."
+  },
+  {
+   "id": "kim.isomer.kiralitas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.kiralitas"
+   ],
+   "stem": "Pada 3-metilheksana, CH₃CH₂CH(CH₃)CH₂CH₂CH₃, atom C3 adalah pusat kiral walaupun keempat gugusnya terikat lewat atom C atau H. Alasan yang benar ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "keempat gugusnya (H, CH₃, C₂H₅, dan C₃H₇) berbeda sebagai gugus walau atom pertamanya sama"
+    },
+    {
+     "text": "C3 adalah atom C sp³ pada rantai bercabang, dan setiap C sp³ bercabang bersifat kiral",
+     "misconception": "Setiap atom C sp³ yang membawa cabang otomatis kiral, tanpa membandingkan keempat gugusnya."
+    },
+    {
+     "text": "C3 mengikat cabang CH₃, dan satu cabang metil saja sudah membuat sebuah C menjadi kiral",
+     "misconception": "Adanya cabang alkil pada atom C sudah cukup membuatnya kiral, tanpa memeriksa apakah ada dua gugus yang identik."
+    },
+    {
+     "text": "C3 lebih elektronegatif daripada atom C di sekitarnya sehingga kiralitasnya muncul",
+     "misconception": "Kiralitas dikaitkan dengan elektronegativitas atom, padahal yang menentukan ialah perbedaan keempat gugus."
+    },
+    {
+     "text": "molekulnya tidak memiliki bidang simetri sehingga setiap atom C-nya kiral",
+     "misconception": "Kiralitas molekul disamakan dengan kiralitas tiap atom: molekul tanpa bidang simetri dianggap membuat semua atom C-nya kiral."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Gugus dibandingkan sebagai satu kesatuan, bukan hanya atom pertamanya. H, CH₃, C₂H₅, dan C₃H₇ berbeda, sehingga C3 kiral. Atom C lain pada rantai (CH₃ dan CH₂) mengikat dua atom H atau dua gugus identik sehingga tidak kiral."
+  },
+  {
+   "id": "kim.isomer.pusat_kiral_menemukan.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.pusat_kiral_menemukan"
+   ],
+   "stem": "Gula rantai terbuka (aldosa) memiliki rumus HOCH₂–(CHOH)ₙ–CHO. Untuk n = {n}, hitung jumlah atom C kiralnya.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      2,
+      4,
+      0
+     ]
+    },
+    "answer": "n",
+    "steps": [
+     {
+      "text": "Jumlah atom C total = {n} + 2",
+      "expr": "n + 2"
+     },
+     {
+      "text": "Atom C pada gugus CHO (sp²) dan pada CH₂OH (dua H) tidak kiral: 2 atom C dicoret",
+      "expr": "2"
+     },
+     {
+      "text": "Setiap C pada gugus CHOH mengikat H, OH, dan dua arah rantai yang berbeda: jumlah C kiral = {n} + 2 − 2",
+      "expr": "n + 2 - 2"
+     }
+    ],
+    "unit": "atom C",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap C dalam (CHOH) mengikat H, OH, dan dua cabang rantai yang berbeda (satu ke arah CHO, satu ke arah CH₂OH), sehingga semuanya kiral. Dua ujung rantai tidak kiral. Jadi jumlah C kiral sama dengan n. Misalnya n = 2 memberi 2 pusat kiral."
+  },
+  {
+   "id": "kim.isomer.pusat_kiral_menemukan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.pusat_kiral_menemukan"
+   ],
+   "stem": "Berapa jumlah atom C kiral dalam mentol, yaitu 2-isopropil-5-metilsikloheksanol?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0",
+     "misconception": "Cincin dianggap simetris seperti sikloheksana sehingga tidak ada atom C cincin yang kiral."
+    },
+    {
+     "text": "1",
+     "misconception": "Hanya C yang mengikat gugus OH dianggap kiral karena gugus fungsinya menonjol."
+    },
+    {
+     "text": "2",
+     "misconception": "C yang mengikat OH dan isopropil dihitung, tetapi C5 yang mengikat CH₃ terlewat padahal kedua arah cincin dari C5 berbeda."
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4",
+     "misconception": "C pada gugus isopropil juga dihitung kiral, padahal ia mengikat dua gugus CH₃ yang identik."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Tiga atom C cincin yang bersubstituen kiral: C1 (OH), C2 (isopropil), dan C5 (metil). Dari tiap C itu, kedua arah mengelilingi cincin berbeda karena substituen lain terletak pada jarak berbeda. C isopropil mengikat dua CH₃ sehingga tidak kiral."
+  },
+  {
+   "id": "kim.isomer.pusat_kiral_menemukan.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.pusat_kiral_menemukan"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang mencari atom C kiral.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "1,2-Dimetilsikloheksana memiliki dua atom C kiral.",
+     "truth": true,
+     "atom": "kim.isomer.pusat_kiral_menemukan",
+     "why": "Dari C1, satu arah cincin langsung mengarah ke C2 yang membawa CH₃, sedangkan arah lainnya melalui CH₂; kedua arah berbeda sehingga C1 kiral. C2 serupa."
+    },
+    {
+     "text": "Dua atom C kiral dapat terikat langsung satu sama lain pada satu rantai, misalnya C2 dan C3 pada 2,3-dikloropentana.",
+     "truth": true,
+     "atom": "kim.isomer.pusat_kiral_menemukan",
+     "why": "C2 mengikat H, Cl, CH₃, dan C3; C3 mengikat H, Cl, C₂H₅, dan C2. Keduanya mengikat empat gugus berbeda, sehingga keduanya kiral walau bertetangga."
+    },
+    {
+     "text": "1,4-Dimetilsikloheksana memiliki dua atom C kiral, yaitu C1 dan C4.",
+     "truth": false,
+     "atom": "kim.isomer.pusat_kiral_menemukan",
+     "why": "Dari C1, arah ke C2 dan arah ke C6 identik (keduanya menuju C4 yang membawa CH₃ pada jarak sama), sehingga C1 bukan pusat kiral. Hal yang sama berlaku bagi C4.",
+     "true_version": "1,4-Dimetilsikloheksana tidak memiliki atom C kiral karena kedua arah cincin dari C1 (dan dari C4) identik.",
+     "misconception": "Atom C cincin yang mengikat substituen selalu kiral, tanpa membandingkan kedua arah mengelilingi cincin."
+    },
+    {
+     "text": "Atom C pada ikatan rangkap C=C tidak dapat menjadi pusat kiral karena hanya mengikat tiga gugus.",
+     "truth": true,
+     "atom": "kim.isomer.pusat_kiral_menemukan",
+     "why": "Atom C sp² mengikat tiga gugus, sedangkan pusat kiral memerlukan empat gugus berbeda."
+    }
+   ],
+   "explanation": "Atom C sp² tidak kiral. Pada cincin, bandingkan kedua arah mengelilingi cincin: bila identik (seperti pada posisi 1,4 yang simetris), atom itu bukan pusat kiral. Pusat kiral boleh bertetangga."
+  },
+  {
+   "id": "kim.isomer.konfigurasi_r_s.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.konfigurasi_r_s"
+   ],
+   "stem": "Sebuah molekul hipotetis memiliki {a} pusat kiral berkonfigurasi R dan {b} pusat kiral berkonfigurasi S. Pada {k} pusat R dan {m} pusat S, dua gugus ditukar tempatnya (satu penukaran per pusat); pusat lain tidak diubah. Hitung jumlah pusat berkonfigurasi R sesudah penukaran.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      3,
+      5,
+      0
+     ],
+     "b": [
+      2,
+      4,
+      0
+     ],
+     "k": [
+      1,
+      2,
+      0
+     ],
+     "m": [
+      1,
+      2,
+      0
+     ]
+    },
+    "answer": "a - k + m",
+    "steps": [
+     {
+      "text": "Pusat R yang ditukar menjadi S, sehingga R yang tersisa = {a} − {k}",
+      "expr": "a - k"
+     },
+     {
+      "text": "Pusat S semula = {b}; dari pusat itu, {m} pusat yang ditukar menjadi R",
+      "expr": "m"
+     },
+     {
+      "text": "Jumlah R sesudah penukaran = ({a} − {k}) + {m}",
+      "expr": "a - k + m"
+     }
+    ],
+    "unit": "pusat",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu penukaran dua gugus membalik R menjadi S atau S menjadi R. R yang ditukar hilang dari hitungan R, sedangkan S yang ditukar menambah hitungan R. Pusat yang tidak ditukar tetap. Misalnya a = 4, b = 3, k = 1, m = 2 memberi 4 − 1 + 2 = 5 pusat R."
+  },
+  {
+   "id": "kim.isomer.konfigurasi_r_s.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.konfigurasi_r_s"
+   ],
+   "stem": "Urutan prioritas CIP (dari tertinggi ke terendah) untuk gugus-gugus pada pusat kiral asam laktat, CH₃CH(OH)COOH, ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "OH > CH₃ > COOH > H",
+     "misconception": "CH₃ ditempatkan di atas COOH tanpa membandingkan atom di cabang: (H,H,H) pada CH₃ dianggap lebih tinggi daripada (O,O,O) pada COOH."
+    },
+    {
+     "text": "COOH > OH > CH₃ > H",
+     "misconception": "Gugus yang lebih besar dianggap menang atas OH, padahal yang dibandingkan lebih dulu ialah atom yang terikat langsung (O lebih tinggi daripada C)."
+    },
+    {
+     "text": "H > CH₃ > COOH > OH",
+     "misconception": "Nomor atom terkecil dijadikan prioritas 1, sehingga urutan dibalik seluruhnya."
+    },
+    {
+     "text": "CH₃ > COOH > OH > H",
+     "misconception": "Atom C kerangka dianggap lebih utama daripada O, sehingga gugus yang terikat lewat C diberi peringkat lebih tinggi daripada OH."
+    },
+    {
+     "text": "OH > COOH > CH₃ > H"
+    }
+   ],
+   "answer": "E",
+   "explanation": "O pada OH (nomor atom 8) lebih tinggi daripada C pada COOH dan CH₃, jadi OH peringkat 1. COOH dan CH₃ terikat lewat C, lalu dibandingkan atom cabangnya: COOH (O,O,O) menang atas CH₃ (H,H,H). H selalu peringkat terendah."
+  },
+  {
+   "id": "kim.isomer.konfigurasi_r_s.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.konfigurasi_r_s"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang prioritas CIP dan konfigurasi R/S.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gugus –CH₂OH berprioritas lebih tinggi daripada –CHO karena memuat gugus OH.",
+     "truth": false,
+     "atom": "kim.isomer.konfigurasi_r_s",
+     "why": "Pada –CHO ikatan rangkap C=O dihitung rangkap sehingga himpunannya (O,O,H), sedangkan –CH₂OH (O,H,H); jadi –CHO yang lebih tinggi.",
+     "true_version": "–CHO (O,O,H) berprioritas lebih tinggi daripada –CH₂OH (O,H,H) karena C=O dihitung sebagai dua atom O.",
+     "misconception": "Ikatan rangkap C=O dihitung hanya satu O, sehingga –CH₂OH dan –CHO dianggap sama dan gugus OH dijadikan pembeda."
+    },
+    {
+     "text": "Pada pusat kiral yang mengikat OH, CH₂OH, CH₃, dan H, urutan prioritasnya adalah OH > CH₂OH > CH₃ > H.",
+     "truth": true,
+     "atom": "kim.isomer.konfigurasi_r_s",
+     "why": "OH terikat lewat O sehingga peringkat 1. CH₂OH (O,H,H) mengungguli CH₃ (H,H,H), dan H paling rendah."
+    },
+    {
+     "text": "Gugus etil (–CH₂CH₃) berprioritas lebih tinggi daripada isopropil (–CH(CH₃)₂) karena rantai lurusnya lebih panjang.",
+     "truth": false,
+     "atom": "kim.isomer.konfigurasi_r_s",
+     "why": "Atom pertama keduanya C, jadi dibandingkan himpunan atom di cabangnya: isopropil (C,C,H) mengungguli etil (C,H,H). Panjang rantai tidak menjadi ukuran.",
+     "true_version": "Isopropil berprioritas lebih tinggi daripada etil karena himpunan atom cabangnya (C,C,H) lebih tinggi daripada (C,H,H).",
+     "misconception": "Prioritas ditentukan oleh panjang rantai lurus, bukan oleh himpunan atom di cabang."
+    },
+    {
+     "text": "Konfigurasi R selalu berarti senyawa memutar bidang cahaya terpolarisasi ke kanan (+).",
+     "truth": false,
+     "atom": "kim.isomer.konfigurasi_r_s",
+     "why": "R/S ditentukan dari susunan ruang dan prioritas CIP, sedangkan arah putaran optik harus diukur lewat percobaan; keduanya tidak berhubungan langsung.",
+     "true_version": "Huruf R/S tidak menunjukkan arah putaran optik: senyawa R dapat bertanda (+) atau (−).",
+     "misconception": "R (rectus) dianggap sama dengan memutar ke kanan sehingga R berarti dekstro (+)."
+    }
+   ],
+   "explanation": "Prioritas ditentukan dari atom yang terikat langsung, lalu himpunan atom di cabang dari yang tertinggi, dengan ikatan rangkap dihitung rangkap. R/S murni sifat struktur dan tidak menunjukkan arah putaran optik."
+  },
+  {
+   "id": "kim.isomer.r_s_dari_gambar.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.r_s_dari_gambar"
+   ],
+   "stem": "Sebuah molekul hipotetis memiliki {n} pusat kiral. Pada semua pusat, pembacaan langsung 1 → 2 → 3 tampak searah jarum jam. Pada {w} pusat, gugus peringkat 4 berada pada baji (menghadap pengamat), sedangkan pada pusat lainnya berada pada garis putus-putus. Berapa jumlah pusat berkonfigurasi R?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      4,
+      7,
+      0
+     ],
+     "w": [
+      1,
+      3,
+      0
+     ]
+    },
+    "answer": "n - w",
+    "steps": [
+     {
+      "text": "Pusat dengan gugus 4 pada garis putus-putus: baca langsung, searah jarum jam = R; jumlahnya {n} − {w}",
+      "expr": "n - w"
+     },
+     {
+      "text": "Pusat dengan gugus 4 pada baji: hasil dibalik, searah jarum jam menjadi S; jumlahnya {w}",
+      "expr": "w"
+     },
+     {
+      "text": "Jumlah pusat R = {n} − {w}",
+      "expr": "n - w"
+     }
+    ],
+    "unit": "pusat",
+    "tolerance": 0.01
+   },
+   "explanation": "Pusat dengan gugus peringkat 4 menjauh dibaca langsung, sehingga bacaan searah jarum jam berarti R. Pada pusat dengan gugus peringkat 4 di baji, bacaan harus dibalik sehingga searah jarum jam berarti S. Jadi R = n − w. Misalnya n = 5, w = 2 memberi 3 pusat R dan 2 pusat S."
+  },
+  {
+   "id": "kim.isomer.r_s_dari_gambar.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.r_s_dari_gambar"
+   ],
+   "stem": "Pusat kiral pada gambar A berkonfigurasi R. Gambar B dibuat dari A dengan menukar dua gugus, dan gambar C dibuat dari B dengan menukar dua gugus lain pada pusat yang sama. Pernyataan yang benar tentang C ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C berkonfigurasi S dan merupakan enantiomer A karena penukaran apa pun menghasilkan S",
+     "misconception": "Setiap penukaran dianggap menghasilkan S, tanpa menyadari bahwa penukaran kedua membalik konfigurasi sekali lagi."
+    },
+    {
+     "text": "konfigurasi C tidak dapat ditentukan tanpa mengetahui pasangan gugus yang ditukar",
+     "misconception": "Hasil penukaran dianggap bergantung pada pasangan gugus yang dipilih, padahal setiap penukaran dua gugus membalik konfigurasi."
+    },
+    {
+     "text": "C berkonfigurasi R dan identik dengan A, karena penukaran kedua membalik lagi"
+    },
+    {
+     "text": "C berkonfigurasi R hanya jika kedua penukaran melibatkan pasangan gugus yang sama",
+     "misconception": "Dua penukaran hanya mengembalikan konfigurasi bila pasangannya sama, padahal pasangan apa pun tetap membalik konfigurasi tiap kali."
+    },
+    {
+     "text": "C bukan lagi pusat kiral karena gugusnya sudah ditukar dua kali",
+     "misconception": "Menukar gugus dianggap merusak kiralitas, padahal keempat gugus tetap berbeda dan atomnya tetap pusat kiral."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Satu penukaran dua gugus membalik R menjadi S; penukaran kedua (pasangan apa pun) membaliknya lagi menjadi R. Dua penukaran berarti permutasi genap, sehingga susunan ruangnya sama dengan A dan C identik dengan A."
+  },
+  {
+   "id": "kim.isomer.r_s_dari_gambar.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.r_s_dari_gambar"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang menentukan R/S dari rumus baji dan garis putus-putus.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Memutar seluruh gambar 180° dalam bidang kertas tidak mengubah konfigurasi R/S.",
+     "truth": true,
+     "atom": "kim.isomer.r_s_dari_gambar",
+     "why": "Memutar dalam bidang tidak mengubah susunan ruang gugus (baji tetap menuju pengamat), sehingga molekulnya sama."
+    },
+    {
+     "text": "Jika gugus peringkat terendah berada pada baji dan 1 → 2 → 3 tampak searah jarum jam, konfigurasinya S.",
+     "truth": true,
+     "atom": "kim.isomer.r_s_dari_gambar",
+     "why": "Gugus peringkat 4 menghadap pengamat, sehingga arah bacaan harus dibalik: searah jarum jam tampak berarti S sebenarnya."
+    },
+    {
+     "text": "Jika gugus peringkat terendah berada pada garis putus-putus dan 1 → 2 → 3 searah jarum jam, konfigurasinya S.",
+     "truth": false,
+     "atom": "kim.isomer.r_s_dari_gambar",
+     "why": "Gugus peringkat 4 sudah menjauhi pengamat, jadi bacaan langsung dipakai: searah jarum jam berarti R.",
+     "true_version": "Jika gugus peringkat 4 pada garis putus-putus, searah jarum jam berarti R.",
+     "misconception": "S dihubungkan dengan arah searah jarum jam, padahal searah jarum jam berarti R bila gugus 4 menjauh."
+    },
+    {
+     "text": "Mengganti semua baji menjadi garis putus-putus dan semua garis putus-putus menjadi baji pada gambar tetap menghasilkan senyawa yang sama.",
+     "truth": false,
+     "atom": "kim.isomer.r_s_dari_gambar",
+     "why": "Pergantian itu memantulkan molekul sehingga diperoleh bayangan cermin: R menjadi S, bukan senyawa yang sama.",
+     "true_version": "Mengganti semua baji dengan garis putus-putus (dan sebaliknya) menghasilkan enantiomer: konfigurasi R menjadi S.",
+     "misconception": "Baji dan garis putus-putus hanya konvensi gambar, sehingga mempertukarkannya tidak memengaruhi susunan ruang."
+    }
+   ],
+   "explanation": "Letak gugus peringkat 4 menentukan apakah bacaan 1 → 2 → 3 dipakai langsung atau dibalik. Memutar gambar dalam bidang tidak mengubah apa pun, sedangkan membalik semua baji dan garis putus-putus memberi bayangan cermin."
+  },
+  {
+   "id": "kim.isomer.nama_lengkap_stereo.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.nama_lengkap_stereo"
+   ],
+   "stem": "Sebuah senyawa hipotetis memiliki {c} pusat kiral dan {d} ikatan rangkap C=C yang masing-masing menunjukkan isomer E/Z. Berapa jumlah deskriptor stereo dalam nama lengkapnya?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      1,
+      4,
+      0
+     ],
+     "d": [
+      1,
+      3,
+      0
+     ]
+    },
+    "answer": "c + d",
+    "steps": [
+     {
+      "text": "Tiap pusat kiral mendapat satu deskriptor R atau S: {c}",
+      "expr": "c"
+     },
+     {
+      "text": "Tiap ikatan rangkap stereogenik mendapat satu deskriptor E atau Z: {d}",
+      "expr": "d"
+     },
+     {
+      "text": "Jumlah deskriptor = {c} + {d}",
+      "expr": "c + d"
+     }
+    ],
+    "unit": "deskriptor",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap unsur stereo (pusat kiral atau ikatan rangkap stereogenik) memperoleh satu deskriptor dengan lokantnya sendiri. Jadi jumlahnya c + d. Misalnya 2 pusat kiral dan 1 ikatan rangkap memberi tiga deskriptor, seperti (2R,3S,5E)."
+  },
+  {
+   "id": "kim.isomer.nama_lengkap_stereo.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.nama_lengkap_stereo"
+   ],
+   "stem": "Suatu alkena berkloro, CH₃–CH=CH–CHCl–CH₃, memiliki ikatan rangkap berkonfigurasi E dan pusat kiral berkonfigurasi R. Nama lengkap yang benar ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "(4R)-4-kloropent-2-ena",
+     "misconception": "Deskriptor E/Z untuk ikatan rangkap dihilangkan, padahal ikatan rangkap stereogenik tetap memerlukan deskriptor."
+    },
+    {
+     "text": "(4R,2E)-4-kloropent-2-ena",
+     "misconception": "Deskriptor diurutkan menurut jenisnya (R/S dahulu), bukan menurut lokant yang naik."
+    },
+    {
+     "text": "(E,R)-4-kloropent-2-ena",
+     "misconception": "Lokant dihilangkan sehingga tidak jelas deskriptor mana milik unsur stereo yang mana."
+    },
+    {
+     "text": "(2E,4R)-4-kloropent-2-ena"
+    },
+    {
+     "text": "(2R,4E)-4-kloropent-2-ena",
+     "misconception": "Huruf deskriptor tertukar terhadap lokantnya: R dipasang pada lokant ikatan rangkap dan E pada lokant pusat kiral."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ikatan rangkap pada C2=C3 sehingga deskriptornya (2E); pusat kiral pada C4 sehingga (4R). Deskriptor ditulis menurut lokant naik: (2E,4R)-4-kloropent-2-ena."
+  },
+  {
+   "id": "kim.isomer.nama_lengkap_stereo.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.nama_lengkap_stereo"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang penulisan nama lengkap bersama deskriptor stereo.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Nama (3S)-3-metilpent-1-ena tidak memerlukan deskriptor E/Z karena ikatan rangkapnya berada di ujung rantai.",
+     "truth": true,
+     "atom": "kim.isomer.nama_lengkap_stereo",
+     "why": "C1 mengikat dua atom H sehingga tidak ada isomer E/Z; yang tersisa hanya pusat kiral C3."
+    },
+    {
+     "text": "Jika sebuah nama memuat deskriptor E/Z, deskriptor R/S tidak boleh ditulis dalam nama yang sama.",
+     "truth": false,
+     "atom": "kim.isomer.nama_lengkap_stereo",
+     "why": "Keduanya boleh muncul bersama: R/S untuk pusat kiral dan E/Z untuk ikatan rangkap, dicantumkan dalam satu kurung menurut lokant yang naik.",
+     "true_version": "Deskriptor R/S dan E/Z ditulis bersama dalam satu kurung, diurutkan menurut lokantnya.",
+     "misconception": "R/S dan E/Z adalah sistem terpisah sehingga hanya salah satunya yang boleh muncul dalam satu nama."
+    },
+    {
+     "text": "Dalam nama (2E,4Z)-heksa-2,4-diena, E merujuk ke ikatan C2=C3 dan Z merujuk ke ikatan C4=C5.",
+     "truth": true,
+     "atom": "kim.isomer.nama_lengkap_stereo",
+     "why": "Lokant tiap deskriptor adalah nomor C yang lebih kecil pada ikatan rangkap yang dimaksud: 2 untuk C2=C3 dan 4 untuk C4=C5."
+    },
+    {
+     "text": "Untuk 3-metilpent-2-ena, deskriptor E/Z ditulis dengan lokant 3, yaitu atom C kedua pada ikatan rangkap.",
+     "truth": false,
+     "atom": "kim.isomer.nama_lengkap_stereo",
+     "why": "Lokant E/Z ialah nomor atom C yang lebih kecil pada ikatan rangkap, yaitu 2 untuk C2=C3.",
+     "true_version": "Untuk 3-metilpent-2-ena, deskriptor E/Z memakai lokant 2, yaitu nomor atom C yang lebih kecil pada ikatan rangkap.",
+     "misconception": "Lokant E/Z diambil dari atom C kedua (nomor lebih besar) pada ikatan rangkap."
+    }
+   ],
+   "explanation": "Deskriptor E/Z hanya ada untuk ikatan rangkap stereogenik, dan lokantnya adalah nomor C yang lebih kecil pada ikatan rangkap itu. Semua deskriptor dicantumkan dalam satu tanda kurung dengan urutan lokant naik."
+  },
+  {
+   "id": "kim.isomer.enantiomer_diastereomer.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.enantiomer_diastereomer"
+   ],
+   "stem": "Treonin alami berkonfigurasi (2S,3R). Stereoisomer yang merupakan enantiomernya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "(2R,3R)",
+     "misconception": "Membalik satu pusat (C2) saja dianggap cukup untuk menghasilkan bayangan cermin."
+    },
+    {
+     "text": "(2R,3S)"
+    },
+    {
+     "text": "(2S,3S)",
+     "misconception": "Membalik satu pusat (C3) saja dianggap cukup untuk menghasilkan bayangan cermin."
+    },
+    {
+     "text": "(2S,3R), yaitu treonin itu sendiri",
+     "misconception": "Pasangan dengan deskriptor yang sama dianggap enantiomer, padahal itu senyawa yang identik."
+    },
+    {
+     "text": "tidak ada, karena dua pusat kiral hanya menghasilkan diastereomer lain",
+     "misconception": "Senyawa dengan dua pusat kiral dianggap tidak punya enantiomer."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Enantiomer membalik semua pusat kiral: (2S,3R) menjadi (2R,3S). (2R,3R) dan (2S,3S) hanya membalik satu pusat sehingga merupakan diastereomer."
+  },
+  {
+   "id": "kim.isomer.enantiomer_diastereomer.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.enantiomer_diastereomer"
+   ],
+   "stem": "Suatu senyawa memiliki tiga pusat kiral yang tidak setara satu sama lain dan tidak ada simetri internal. Berapa jumlah diastereomer dari salah satu stereoisomernya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3",
+     "misconception": "Jumlah pasangan enantiomer dikurangi satu (8 ÷ 2 − 1) dianggap sebagai jumlah diastereomer."
+    },
+    {
+     "text": "4",
+     "misconception": "Jumlah pasangan enantiomer (8 ÷ 2) dihitung sebagai jumlah diastereomer."
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "7",
+     "misconception": "Hanya isomer itu sendiri yang dikurangkan dari 8, tanpa mengeluarkan enantiomernya."
+    },
+    {
+     "text": "8",
+     "misconception": "Seluruh stereoisomer dihitung sebagai diastereomer, termasuk isomer itu sendiri dan enantiomernya."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Tiga pusat kiral menghasilkan 2³ = 8 stereoisomer. Dari salah satu di antaranya, satu adalah dirinya sendiri dan satu adalah enantiomernya, sehingga diastereomernya 8 − 2 = 6."
+  },
+  {
+   "id": "kim.isomer.enantiomer_diastereomer.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.enantiomer_diastereomer"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang enantiomer dan diastereomer.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada senyawa dengan tiga pusat kiral, enantiomer dari isomer (R,R,S) adalah isomer (S,S,R).",
+     "truth": true,
+     "atom": "kim.isomer.enantiomer_diastereomer",
+     "why": "Enantiomer membalik ketiga pusat sekaligus: R→S, R→S, S→R."
+    },
+    {
+     "text": "Sepasang diastereomer dapat ditumpangkan jika salah satu diputar karena mereka bukan bayangan cermin.",
+     "truth": false,
+     "atom": "kim.isomer.enantiomer_diastereomer",
+     "why": "Diastereomer adalah senyawa yang berbeda dan tidak identik, sehingga tidak dapat ditumpangkan; bukan bayangan cermin tidak berarti identik.",
+     "true_version": "Diastereomer tidak dapat ditumpangkan: keduanya senyawa berbeda dan bukan bayangan cermin.",
+     "misconception": "Karena diastereomer bukan bayangan cermin, keduanya dianggap senyawa yang sama setelah diputar."
+    },
+    {
+     "text": "Senyawa yang hanya memiliki satu pusat kiral dan tidak ada unsur stereo lain tidak memiliki diastereomer.",
+     "truth": true,
+     "atom": "kim.isomer.enantiomer_diastereomer",
+     "why": "Satu pusat kiral hanya menghasilkan dua stereoisomer, yang berbentuk sepasang enantiomer; tidak ada stereoisomer lain yang bukan bayangan cermin."
+    },
+    {
+     "text": "cis-2-Butena dan trans-2-butena adalah sepasang enantiomer.",
+     "truth": false,
+     "atom": "kim.isomer.enantiomer_diastereomer",
+     "why": "Keduanya bukan bayangan cermin satu sama lain (keduanya akiral); hubungan keduanya ialah diastereomer.",
+     "true_version": "cis- dan trans-2-butena adalah diastereomer, bukan enantiomer.",
+     "misconception": "Dua stereoisomer yang tidak identik pasti merupakan bayangan cermin satu sama lain."
+    }
+   ],
+   "explanation": "Enantiomer: semua pusat kiral dibalik. Diastereomer: stereoisomer yang bukan bayangan cermin, termasuk isomer cis/trans, dan merupakan senyawa berbeda."
+  },
+  {
+   "id": "kim.isomer.enantiomer_diastereomer.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.enantiomer_diastereomer"
+   ],
+   "stem": "(−)-Efedrina berkonfigurasi (1R,2S), sedangkan (+)-pseudoefedrina berkonfigurasi (1S,2S); keduanya memiliki rumus struktur yang sama. Hubungan keduanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "enantiomer",
+     "misconception": "Dua stereoisomer yang tidak identik dianggap pasti bayangan cermin, padahal hanya satu pusat yang berlawanan."
+    },
+    {
+     "text": "isomer struktur",
+     "misconception": "Perbedaan deskriptor dianggap berarti urutan ikatan atomnya berbeda."
+    },
+    {
+     "text": "senyawa identik",
+     "misconception": "Deskriptor 2S yang sama pada kedua senyawa dianggap menandakan senyawa yang sama."
+    },
+    {
+     "text": "diastereomer"
+    },
+    {
+     "text": "rasemat",
+     "misconception": "Rasemat dianggap sebutan untuk pasangan stereoisomer yang sifatnya berbeda, padahal rasemat adalah campuran dua enantiomer."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pusat C2 sama (S), tetapi C1 berlawanan (R dan S). Hanya sebagian pusat yang berlawanan, sehingga keduanya bukan bayangan cermin: keduanya diastereomer."
+  },
+  {
+   "id": "kim.isomer.senyawa_meso.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.senyawa_meso"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang senyawa meso.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "(2R,3S)-2,3-Dibromopentana adalah senyawa meso karena memiliki satu pusat R dan satu pusat S.",
+     "truth": false,
+     "atom": "kim.isomer.senyawa_meso",
+     "why": "Kedua ujungnya berbeda (CH₃ dan C₂H₅), sehingga tidak ada bidang simetri dan molekulnya kiral.",
+     "true_version": "(2R,3S)-2,3-Dibromopentana kiral karena ujung-ujungnya berbeda; meso memerlukan bagian molekul yang identik di kedua sisi.",
+     "misconception": "Adanya satu pusat R dan satu pusat S pada molekul sudah cukup untuk menjadikannya meso."
+    },
+    {
+     "text": "Asam (2R,3S)-tartarat, HOOC–CH(OH)–CH(OH)–COOH, adalah senyawa meso.",
+     "truth": true,
+     "atom": "kim.isomer.senyawa_meso",
+     "why": "Kedua ujung HOOC identik dan dua pusat kiralnya berlawanan (R dan S), sehingga ada bidang simetri di tengah molekul."
+    },
+    {
+     "text": "(2R,3S)-Butana-2,3-diol, CH₃–CH(OH)–CH(OH)–CH₃, adalah senyawa meso.",
+     "truth": true,
+     "atom": "kim.isomer.senyawa_meso",
+     "why": "Kedua ujung CH₃ identik dan dua pusat kiralnya berlawanan (R dan S), sehingga ada bidang simetri di tengah molekul."
+    },
+    {
+     "text": "Senyawa meso memiliki enantiomer yang memutar bidang cahaya terpolarisasi ke arah berlawanan.",
+     "truth": false,
+     "atom": "kim.isomer.senyawa_meso",
+     "why": "Meso identik dengan bayangan cerminnya sehingga tidak punya enantiomer yang berbeda dan tidak memutar bidang cahaya.",
+     "true_version": "Senyawa meso tidak punya enantiomer karena identik dengan bayangan cerminnya.",
+     "misconception": "Setiap senyawa yang memiliki pusat kiral pasti punya enantiomer."
+    }
+   ],
+   "explanation": "Meso memerlukan bidang simetri internal, yaitu bagian molekul identik dan pusat kiral berlawanan. Meso identik dengan bayangan cerminnya, sehingga tidak punya enantiomer dan tidak aktif optik."
+  },
+  {
+   "id": "kim.isomer.senyawa_meso.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.senyawa_meso"
+   ],
+   "stem": "Manakah senyawa berikut yang merupakan senyawa meso?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "(2R,3S)-2-bromo-3-klorobutana",
+     "misconception": "Satu pusat R dan satu pusat S dianggap cukup, padahal Br dan Cl berbeda sehingga tidak ada bidang simetri."
+    },
+    {
+     "text": "(2R,4S)-2,4-dibromopentana"
+    },
+    {
+     "text": "(2R,4R)-2,4-dibromopentana",
+     "misconception": "Kerangka yang simetris sudah dianggap cukup untuk meso, padahal kedua pusatnya harus berkonfigurasi berlawanan."
+    },
+    {
+     "text": "(2R,3S)-2,3-dibromopentana",
+     "misconception": "Pusat R dan S dianggap membuat meso, padahal ujungnya (CH₃ dan C₂H₅) berbeda."
+    },
+    {
+     "text": "(1R,2R)-1,2-dimetilsiklopentana",
+     "misconception": "Substituen yang sama dianggap membuat senyawa simetris, padahal isomer trans (R,R) tidak punya bidang simetri."
+    }
+   ],
+   "answer": "B",
+   "explanation": "(2R,4S)-2,4-Dibromopentana memiliki kerangka simetris (CH₃–CHBr–CH₂–CHBr–CH₃) dan dua pusat berlawanan, sehingga ada bidang simetri melalui C3. (R,R) kiral, sedangkan pada 2-bromo-3-klorobutana, 2,3-dibromopentana, dan trans-1,2-dimetilsiklopentana tidak ada bidang simetri."
+  },
+  {
+   "id": "kim.isomer.senyawa_meso.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.senyawa_meso"
+   ],
+   "stem": "Mengapa senyawa meso tidak memutar bidang cahaya terpolarisasi walaupun memiliki pusat kiral?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Rotasi satu pusat kiral dibatalkan tepat oleh pusat kiral lawannya dalam molekul itu"
+    },
+    {
+     "text": "Senyawa meso adalah campuran sama banyak dua enantiomer yang rotasinya saling meniadakan",
+     "misconception": "Meso disamakan dengan rasemat, padahal meso satu senyawa murni, bukan campuran."
+    },
+    {
+     "text": "Senyawa meso tidak memiliki pusat kiral sehingga tidak ada rotasi yang dapat terjadi",
+     "misconception": "Kata meso disangka berarti tanpa pusat kiral, padahal meso memiliki pusat kiral."
+    },
+    {
+     "text": "Kedua pusat kiralnya berkonfigurasi sama sehingga rotasinya menjadi nol",
+     "misconception": "Konfigurasi sama pada dua pusat dianggap saling meniadakan rotasi, padahal meso memerlukan pusat yang berlawanan."
+    },
+    {
+     "text": "Molekul berputar bebas sehingga pusat kiralnya hilang setiap saat",
+     "misconception": "Pusat kiral dianggap hilang karena molekul berotasi, padahal pusat kiral tetap ada dan yang menentukan ialah bidang simetri."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Dalam meso, kedua pusat kiral berlawanan dan saling bercermin lewat bidang simetri internal. Rotasi yang ditimbulkan satu pusat dibatalkan tepat oleh pusat satunya, sehingga molekul secara keseluruhan tidak aktif optik."
+  },
+  {
+   "id": "kim.isomer.jumlah_stereoisomer.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.jumlah_stereoisomer"
+   ],
+   "stem": "Sebuah molekul hipotetis tidak memiliki bidang simetri dan mengandung {n} pusat kiral (tidak ada sumber stereoisomer lain). Hitung jumlah stereoisomer maksimumnya.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      3,
+      7,
+      0
+     ]
+    },
+    "answer": "2 ** n",
+    "steps": [
+     {
+      "text": "Jumlah pusat kiral n = {n}; tanpa simetri tidak ada kombinasi R/S yang identik",
+      "expr": "n"
+     },
+     {
+      "text": "Jumlah = 2^{n}",
+      "expr": "2 ** n"
+     }
+    ],
+    "unit": "stereoisomer",
+    "tolerance": 0.01
+   },
+   "explanation": "Tanpa simetri tidak ada meso, jadi semua kombinasi R/S menghasilkan senyawa berbeda: 2ⁿ. Misalnya n = 3 memberi 8 dan n = 5 memberi 32 stereoisomer."
+  },
+  {
+   "id": "kim.isomer.jumlah_stereoisomer.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.jumlah_stereoisomer"
+   ],
+   "stem": "Sebuah senyawa hipotetis berantai lurus memiliki kedua ujung identik dan mengandung {k} pasang pusat kiral yang setara (jadi 2 × {k} pusat kiral). Hitung jumlah stereoisomernya, termasuk bentuk meso.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "k": [
+      2,
+      4,
+      0
+     ]
+    },
+    "answer": "2 ** (2 * k - 1) + 2 ** (k - 1)",
+    "steps": [
+     {
+      "text": "n = 2 × {k}",
+      "expr": "2 * k"
+     },
+     {
+      "text": "Tanpa memperhitungkan meso: 2^(n−1) = 2^(2 × {k} − 1)",
+      "expr": "2 ** (2 * k - 1)"
+     },
+     {
+      "text": "Jumlah meso = 2^(n/2−1) = 2^({k} − 1)",
+      "expr": "2 ** (k - 1)"
+     },
+     {
+      "text": "Total = 2^(n−1) + 2^(n/2−1)",
+      "expr": "2 ** (2 * k - 1) + 2 ** (k - 1)"
+     }
+    ],
+    "unit": "stereoisomer",
+    "tolerance": 0.01
+   },
+   "explanation": "Karena kedua ujung identik dan n genap, jumlah = 2^(n−1) + 2^(n/2−1). Suku kedua adalah jumlah bentuk meso; sisanya berupa pasangan enantiomer. Misalnya k = 2 (n = 4) memberi 8 + 2 = 10 dan k = 3 (n = 6) memberi 32 + 4 = 36."
+  },
+  {
+   "id": "kim.isomer.jumlah_stereoisomer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.jumlah_stereoisomer"
+   ],
+   "stem": "Berapa jumlah stereoisomer maksimum 2,3,4,5-tetrahidroksipentanal, HOCH₂–CH(OH)–CH(OH)–CH(OH)–CHO, yang memiliki tiga pusat kiral dan tidak bersimetri?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3 stereoisomer",
+     "misconception": "Menyamakan jumlah stereoisomer dengan jumlah pusat kiral (n), bukan 2ⁿ."
+    },
+    {
+     "text": "6 stereoisomer",
+     "misconception": "Mengalikan jumlah pusat kiral dengan 2 (2 × n) alih-alih memangkatkan 2 dengan n."
+    },
+    {
+     "text": "8 stereoisomer"
+    },
+    {
+     "text": "9 stereoisomer",
+     "misconception": "Mengkuadratkan jumlah pusat kiral (n²) alih-alih memakai 2ⁿ."
+    },
+    {
+     "text": "16 stereoisomer",
+     "misconception": "Menghitung empat pusat kiral (ikut menghitung C ujung CHO atau CH₂OH) sehingga memakai 2⁴."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Tiga pusat kiral tanpa simetri memberi 2³ = 8 stereoisomer. C ujung (CHO dan CH₂OH) tidak kiral sehingga tidak dihitung."
+  },
+  {
+   "id": "kim.isomer.jumlah_stereoisomer.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.jumlah_stereoisomer"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang jumlah stereoisomer berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Senyawa dengan kedua ujung identik dan 4 pusat kiral memiliki 16 stereoisomer.",
+     "truth": false,
+     "atom": "kim.isomer.jumlah_stereoisomer",
+     "why": "Karena simetris, sebagian kombinasi menjadi meso yang identik dengan bayangan cerminnya, sehingga jumlahnya kurang dari 2⁴.",
+     "true_version": "Senyawa dengan kedua ujung identik dan 4 pusat kiral memiliki 10 stereoisomer (8 + 2).",
+     "misconception": "Memakai 2ⁿ untuk semua senyawa tanpa memperhitungkan bentuk meso akibat simetri."
+    },
+    {
+     "text": "Senyawa tanpa simetri dengan 6 pusat kiral memiliki 12 stereoisomer maksimum.",
+     "truth": false,
+     "atom": "kim.isomer.jumlah_stereoisomer",
+     "why": "Setiap pusat kiral melipatgandakan jumlah kemungkinan, jadi totalnya berupa pangkat 2, bukan hasil kali 2 dengan jumlah pusat.",
+     "true_version": "Senyawa tanpa simetri dengan 6 pusat kiral memiliki 2⁶ = 64 stereoisomer maksimum.",
+     "misconception": "Mengira jumlah stereoisomer = 2 × n (penjumlahan, bukan pemangkatan)."
+    },
+    {
+     "text": "Senyawa dengan kedua ujung identik dan 6 pusat kiral memiliki 4 stereoisomer meso.",
+     "truth": true,
+     "atom": "kim.isomer.jumlah_stereoisomer",
+     "why": "Jumlah meso = 2^(n/2−1) = 2² = 4; sisanya 32 membentuk pasangan enantiomer."
+    },
+    {
+     "text": "2,3-dibromobutana, CH₃–CHBr–CHBr–CH₃, memiliki 3 stereoisomer.",
+     "truth": true,
+     "atom": "kim.isomer.jumlah_stereoisomer",
+     "why": "Kedua ujungnya identik, jadi ada satu bentuk meso di samping sepasang enantiomer: 2 + 1 = 3, bukan 2² = 4."
+    }
+   ],
+   "explanation": "Tanpa simetri jumlah maksimum adalah 2ⁿ. Bila kedua ujung identik (n genap), jumlahnya berkurang menjadi 2^(n−1) + 2^(n/2−1) karena adanya bentuk meso."
+  },
+  {
+   "id": "kim.isomer.aktivitas_optik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.aktivitas_optik"
+   ],
+   "stem": "Larutan enantiomer murni P memutar bidang cahaya terpolarisasi sebesar +34°. Berapa putaran larutan enantiomer lawannya pada konsentrasi, panjang sel, dan kondisi yang sama?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−68°",
+     "misconception": "Menganggap selisih kedua enantiomer adalah 34° + 34°, sehingga putarannya digandakan."
+    },
+    {
+     "text": "−34°"
+    },
+    {
+     "text": "0°",
+     "misconception": "Mengira enantiomer saling meniadakan sendiri, padahal itu hanya terjadi bila keduanya dicampur sama banyak."
+    },
+    {
+     "text": "+17°",
+     "misconception": "Mengira enantiomer lawan memutar setengah dari putaran P."
+    },
+    {
+     "text": "+34°",
+     "misconception": "Mengira kedua enantiomer memutar searah dan sama besar."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Enantiomer memutar sama besar tetapi berlawanan arah, jadi enantiomer lawan memutar −34°."
+  },
+  {
+   "id": "kim.isomer.aktivitas_optik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.aktivitas_optik"
+   ],
+   "stem": "Pernyataan yang benar tentang campuran rasemat suatu senyawa kiral adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Aktif optik karena memutar bidang cahaya ke kanan",
+     "misconception": "Menganggap tanda (+) pada (±) berarti rasemat memutar ke kanan."
+    },
+    {
+     "text": "Satu senyawa meso akiral yang tidak memutar cahaya",
+     "misconception": "Menyamakan rasemat dengan meso karena keduanya tidak aktif optik."
+    },
+    {
+     "text": "Aktif optik dengan putaran setengah dari enantiomer murni",
+     "misconception": "Mengira pencampuran dua enantiomer hanya mengurangi putaran separuh, bukan meniadakannya."
+    },
+    {
+     "text": "Dua enantiomer sama banyak, putarannya saling meniadakan"
+    },
+    {
+     "text": "Dua diastereomer sama banyak yang tidak memutar cahaya",
+     "misconception": "Menyamakan pasangan enantiomer dengan diastereomer."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Rasemat berisi dua enantiomer dalam jumlah sama. Putaran (+) dan (−) yang sama besar saling meniadakan, sehingga campuran tidak aktif optik, walaupun tiap molekulnya kiral."
+  },
+  {
+   "id": "kim.isomer.aktivitas_optik.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.aktivitas_optik"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang aktivitas optik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan satu enantiomer murni asam laktat memutar bidang cahaya terpolarisasi.",
+     "truth": true,
+     "atom": "kim.isomer.aktivitas_optik",
+     "why": "Asam laktat kiral dan enantiomernya tunggal (tidak dicampur), jadi putarannya tidak dibatalkan oleh enantiomer lain."
+    },
+    {
+     "text": "Senyawa meso aktif optik karena memiliki pusat kiral.",
+     "truth": false,
+     "atom": "kim.isomer.aktivitas_optik",
+     "why": "Meso memiliki bidang simetri sehingga molekulnya akiral; putaran bagian yang satu dibatalkan bagian lainnya di dalam molekul yang sama.",
+     "true_version": "Senyawa meso tidak aktif optik karena molekulnya akiral, walaupun memiliki pusat kiral.",
+     "misconception": "Mengira adanya pusat kiral saja sudah membuat senyawa aktif optik."
+    },
+    {
+     "text": "Tanda (+) atau (−) suatu enantiomer ditentukan dari pengukuran dengan polarimeter, bukan diturunkan dari huruf R atau S.",
+     "truth": true,
+     "atom": "kim.isomer.aktivitas_optik",
+     "why": "Arah putaran adalah sifat hasil percobaan; huruf R/S berasal dari aturan prioritas gugus, sehingga keduanya tidak terkait langsung."
+    },
+    {
+     "text": "Campuran 70% (+)-X dan 30% (−)-X memutar bidang cahaya ke kanan.",
+     "truth": true,
+     "atom": "kim.isomer.aktivitas_optik",
+     "why": "Sebagian putaran saling meniadakan (30% terhadap 30%); sisa kelebihan 40% enantiomer (+) menghasilkan putaran netto ke kanan."
+    }
+   ],
+   "explanation": "Aktivitas optik muncul bila ada kelebihan satu enantiomer dari senyawa kiral. Rasemat dan senyawa akiral (termasuk meso) tidak aktif, dan tanda putaran harus diukur."
+  },
+  {
+   "id": "kim.isomer.rotasi_spesifik.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.rotasi_spesifik"
+   ],
+   "stem": "Larutan senyawa kiral hipotetis berkonsentrasi {c} g/mL diukur dalam sel polarimeter sepanjang {l} dm dan memutar bidang cahaya sebesar +{a}°. Hitung rotasi spesifiknya.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      2,
+      8,
+      1
+     ],
+     "l": [
+      1,
+      2,
+      0
+     ],
+     "c": [
+      0.1,
+      0.5,
+      2
+     ]
+    },
+    "answer": "a / (l * c)",
+    "steps": [
+     {
+      "text": "l × c = {l} × {c}",
+      "expr": "l * c"
+     },
+     {
+      "text": "[α] = {a} / (l × c)",
+      "expr": "a / (l * c)"
+     }
+    ],
+    "unit": "° mL g⁻¹ dm⁻¹",
+    "tolerance": 0.01
+   },
+   "explanation": "Rotasi spesifik = α / (l × c). Panjang sel dan konsentrasi dibagi agar nilai tidak bergantung pada cara pengukuran."
+  },
+  {
+   "id": "kim.isomer.rotasi_spesifik.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.rotasi_spesifik"
+   ],
+   "stem": "Rotasi spesifik enantiomer murni suatu senyawa hipotetis adalah +{p}°. Campuran kedua enantiomernya memiliki rotasi spesifik +{x}°. Berapa persen enantiomer (+) dalam campuran?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "p": [
+      40,
+      80,
+      0
+     ],
+     "x": [
+      10,
+      35,
+      0
+     ]
+    },
+    "answer": "(100 + 100 * x / p) / 2",
+    "steps": [
+     {
+      "text": "ee = {x} / {p} × 100%",
+      "expr": "100 * x / p"
+     },
+     {
+      "text": "% enantiomer (+) = (100 + ee) / 2",
+      "expr": "(100 + 100 * x / p) / 2"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "ee = [α] campuran / [α] murni × 100%. Karena ee = %mayor − %minor dan %mayor + %minor = 100%, maka %mayor = (100 + ee) / 2. Campuran berputar ke kanan, jadi enantiomer (+) adalah mayor."
+  },
+  {
+   "id": "kim.isomer.rotasi_spesifik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.rotasi_spesifik"
+   ],
+   "stem": "Suatu campuran terdiri atas 80% enantiomer (R) dan 20% enantiomer (S). Berapa kemurnian optik (ee) campuran itu?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "20%",
+     "misconception": "Memakai persentase enantiomer minor sebagai ee."
+    },
+    {
+     "text": "30%",
+     "misconception": "Membagi selisih kedua persentase dengan 2 karena ada dua enantiomer."
+    },
+    {
+     "text": "60%"
+    },
+    {
+     "text": "80%",
+     "misconception": "Memakai persentase enantiomer mayor sebagai ee."
+    },
+    {
+     "text": "100%",
+     "misconception": "Menjumlahkan kedua persentase enantiomer."
+    }
+   ],
+   "answer": "C",
+   "explanation": "ee = %mayor − %minor = 80% − 20% = 60%."
+  },
+  {
+   "id": "kim.isomer.rotasi_spesifik.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.rotasi_spesifik"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang rotasi spesifik dan kemurnian optik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Campuran 90% enantiomer (R) dan 10% enantiomer (S) memiliki ee 90%.",
+     "truth": false,
+     "atom": "kim.isomer.rotasi_spesifik",
+     "why": "ee adalah selisih %mayor dan %minor: 90% − 10% = 80%, bukan persentase mayor.",
+     "true_version": "Campuran 90% (R) dan 10% (S) memiliki ee 80%.",
+     "misconception": "Menyamakan ee dengan persentase enantiomer mayor."
+    },
+    {
+     "text": "Campuran dengan ee 20% terdiri atas 60% enantiomer mayor dan 40% enantiomer minor.",
+     "truth": true,
+     "atom": "kim.isomer.rotasi_spesifik",
+     "why": "%mayor = (100 + 20)/2 = 60% dan %minor = 40%; selisihnya 20%."
+    },
+    {
+     "text": "Menggandakan konsentrasi larutan (panjang sel tetap) menggandakan rotasi teramati, tetapi tidak mengubah rotasi spesifik.",
+     "truth": true,
+     "atom": "kim.isomer.rotasi_spesifik",
+     "why": "Rotasi teramati sebanding dengan c; karena [α] = α/(l × c), pembagian dengan c membatalkan pengaruh itu."
+    },
+    {
+     "text": "Rasemat memiliki ee 100% karena kedua enantiomernya sama banyak.",
+     "truth": false,
+     "atom": "kim.isomer.rotasi_spesifik",
+     "why": "Pada rasemat %mayor sama dengan %minor, sehingga selisihnya, yaitu ee, adalah nol.",
+     "true_version": "Rasemat memiliki ee 0% karena kedua enantiomernya sama banyak.",
+     "misconception": "Mengira komposisi seimbang berarti campuran 'murni' secara optik, padahal ee adalah selisih kedua persentase."
+    }
+   ],
+   "explanation": "ee adalah selisih persentase enantiomer mayor dan minor, dihitung dari perbandingan rotasi spesifik campuran dengan rotasi spesifik enantiomer murni."
+  },
+  {
+   "id": "kim.isomer.sifat_enantiomer.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.sifat_enantiomer"
+   ],
+   "stem": "(R)-2-butanol dan (S)-2-butanol diukur pada suhu, tekanan, dan pelarut akiral yang sama. Sifat manakah yang berbeda di antara keduanya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Titik didih pada tekanan 1 atm",
+     "misconception": "Mengira susunan ruang yang berlawanan mengubah gaya antarmolekul dan titik didih."
+    },
+    {
+     "text": "Kerapatan pada suhu 25 °C",
+     "misconception": "Mengira bayangan cermin memiliki kerapatan berbeda karena bentuknya berbeda."
+    },
+    {
+     "text": "Kelarutan dalam air pada 25 °C",
+     "misconception": "Mengira konfigurasi yang berbeda mengubah kelarutan dalam pelarut akiral."
+    },
+    {
+     "text": "Arah putaran cahaya terpolarisasi"
+    },
+    {
+     "text": "Spektrum IR dalam pelarut akiral",
+     "misconception": "Mengira kedua isomer menyerap IR pada bilangan gelombang berbeda karena konfigurasinya berbeda."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dalam lingkungan akiral, enantiomer sama dalam titik didih, kerapatan, kelarutan, dan spektrum. Hanya arah putaran bidang cahaya terpolarisasi yang berlawanan."
+  },
+  {
+   "id": "kim.isomer.sifat_enantiomer.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.sifat_enantiomer"
+   ],
+   "stem": "Dua stereoisomer suatu senyawa memiliki titik leleh dan kelarutan yang jelas berbeda dalam pelarut akiral. Kesimpulan yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Keduanya enantiomer, karena bayangan cermin berbeda sifat fisik",
+     "misconception": "Mengira enantiomer berbeda dalam sifat fisik seperti titik leleh dan kelarutan."
+    },
+    {
+     "text": "Keduanya bukan enantiomer, kemungkinan besar diastereomer"
+    },
+    {
+     "text": "Keduanya enantiomer, hanya berbeda pada putaran optiknya",
+     "misconception": "Mengabaikan data titik leleh dan kelarutan, lalu hanya memikirkan perbedaan rotasi optik."
+    },
+    {
+     "text": "Keduanya senyawa sama yang diukur dengan alat berlainan",
+     "misconception": "Mengira perbedaan sifat berasal dari alat ukur, bukan dari struktur ruang."
+    },
+    {
+     "text": "Keduanya konformer yang saling berubah pada suhu kamar",
+     "misconception": "Menyamakan stereoisomer dengan konformer yang bukan senyawa terpisah."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Enantiomer memiliki sifat fisik sama dalam lingkungan akiral. Perbedaan jelas pada titik leleh dan kelarutan menunjukkan stereoisomer itu diastereomer."
+  },
+  {
+   "id": "kim.isomer.sifat_enantiomer.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.sifat_enantiomer"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang sifat enantiomer berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Enantiomer murni memiliki titik didih berbeda karena susunan ruang gugusnya berlawanan.",
+     "truth": false,
+     "atom": "kim.isomer.sifat_enantiomer",
+     "why": "Gaya antarmolekul kedua enantiomer sama dalam lingkungan akiral, sehingga titik didihnya sama.",
+     "true_version": "Enantiomer murni memiliki titik didih yang sama.",
+     "misconception": "Mengira susunan ruang yang berlawanan selalu mengubah sifat fisik."
+    },
+    {
+     "text": "Dua enantiomer suatu obat dapat berinteraksi berbeda dengan reseptor di tubuh, sehingga efek biologisnya dapat berbeda.",
+     "truth": true,
+     "atom": "kim.isomer.sifat_enantiomer",
+     "why": "Reseptor tubuh bersifat kiral, jadi hanya satu bentuk ruang yang cocok sempurna."
+    },
+    {
+     "text": "Rasemat dapat dipisah menjadi enantiomernya dengan mengubahnya menjadi diastereomer memakai pereaksi kiral.",
+     "truth": true,
+     "atom": "kim.isomer.sifat_enantiomer",
+     "why": "Diastereomer berbeda sifat fisik sehingga dapat dipisahkan, lalu diubah kembali menjadi enantiomer."
+    },
+    {
+     "text": "Kedua enantiomer bereaksi dengan laju sama terhadap pereaksi akiral.",
+     "truth": true,
+     "atom": "kim.isomer.sifat_enantiomer",
+     "why": "Pereaksi akiral tidak membedakan bayangan cermin, sehingga laju reaksinya sama."
+    }
+   ],
+   "explanation": "Enantiomer sama dalam semua sifat di lingkungan akiral. Perbedaan baru tampak terhadap lingkungan kiral, dan diastereomer dapat dibedakan dari sifat fisik."
+  },
+  {
+   "id": "kim.isomer.proyeksi_fischer.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.proyeksi_fischer"
+   ],
+   "stem": "Proyeksi Fischer CHBrClF: Br di atas, H di bawah, Cl di kiri, dan F di kanan. Prioritas Br > Cl > F > H. Konfigurasi pusat kiral itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "R, karena F paling elektronegatif sehingga berprioritas tertinggi",
+     "misconception": "Mengurutkan prioritas dengan keelektronegatifan, bukan nomor atom: F > Cl > Br tampak searah jarum jam."
+    },
+    {
+     "text": "R, karena H berada di vertikal sehingga arah harus dibalik",
+     "misconception": "Membalik hasil padahal H berada di posisi vertikal; pembalikan hanya untuk H horizontal."
+    },
+    {
+     "text": "S, karena Br → Cl → F berlawanan arah jarum jam dan H vertikal"
+    },
+    {
+     "text": "Tidak dapat ditentukan, karena tidak ada ikatan baji atau putus",
+     "misconception": "Mengira R/S butuh gambar baji dan garis putus-putus, padahal Fischer sudah menyiratkan ruangnya."
+    },
+    {
+     "text": "R, karena Br → Cl → F tampak searah jarum jam dari depan",
+     "misconception": "Keliru menelusuri arah: dari atas ke kiri lalu ke kanan sebenarnya berlawanan arah jarum jam."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Br (atas) → Cl (kiri) → F (kanan) berlawanan arah jarum jam. H berada di posisi vertikal (menjauhi pembaca), jadi tidak ada pembalikan: konfigurasi S."
+  },
+  {
+   "id": "kim.isomer.proyeksi_fischer.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.proyeksi_fischer"
+   ],
+   "stem": "Sebuah senyawa memiliki {n} pusat kiral pada proyeksi Fischer, semuanya berkonfigurasi R. Pada {m} pusat yang berbeda dilakukan penukaran dua gugus satu kali (tiap pusat sekali). Berapa pusat kiral yang kini berkonfigurasi S?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      4,
+      6,
+      0
+     ],
+     "m": [
+      1,
+      3,
+      0
+     ]
+    },
+    "answer": "m",
+    "steps": [
+     {
+      "text": "Penukaran dua gugus membalik R menjadi S pada pusat yang ditukar",
+      "expr": "m"
+     },
+     {
+      "text": "Pusat yang berkonfigurasi S = {m}",
+      "expr": "m"
+     }
+    ],
+    "unit": "pusat kiral",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu penukaran dua gugus pada sebuah pusat membalik konfigurasinya (R menjadi S), sedangkan pusat yang tidak disentuh tetap. Jadi dengan {m} pusat yang ditukar, ada {m} pusat berkonfigurasi S dan sisanya tetap R."
+  },
+  {
+   "id": "kim.isomer.proyeksi_fischer.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.proyeksi_fischer"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang proyeksi Fischer berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila gugus prioritas terendah di posisi horizontal, urutan 1 → 2 → 3 yang searah jarum jam berarti R.",
+     "truth": false,
+     "atom": "kim.isomer.proyeksi_fischer",
+     "why": "Gugus horizontal mengarah ke pembaca, sehingga arah yang tampak berlawanan dengan arah sebenarnya dan harus dibalik.",
+     "true_version": "Bila gugus prioritas terendah di posisi horizontal, urutan 1 → 2 → 3 yang searah jarum jam berarti S.",
+     "misconception": "Tidak membalik hasil ketika gugus prioritas terendah berada di posisi horizontal."
+    },
+    {
+     "text": "Memutar proyeksi Fischer 90° dalam bidang kertas menghasilkan molekul yang sama.",
+     "truth": false,
+     "atom": "kim.isomer.proyeksi_fischer",
+     "why": "Putaran 90° menukar peran ikatan horizontal dan vertikal, sehingga yang tergambar adalah enantiomernya.",
+     "true_version": "Memutar proyeksi Fischer 90° dalam bidang kertas membalik konfigurasi (menjadi enantiomernya).",
+     "misconception": "Mengira memutar gambar dengan sudut berapa pun tidak mengubah molekul."
+    },
+    {
+     "text": "Garis horizontal pada proyeksi Fischer menunjukkan ikatan yang mengarah ke pembaca.",
+     "truth": true,
+     "atom": "kim.isomer.proyeksi_fischer",
+     "why": "Konvensi Fischer: ikatan horizontal keluar bidang (ke pembaca), ikatan vertikal menjauhi pembaca."
+    },
+    {
+     "text": "Pada proyeksi Fischer, karbon yang paling teroksidasi ditempatkan di bagian bawah.",
+     "truth": false,
+     "atom": "kim.isomer.proyeksi_fischer",
+     "why": "Konvensi Fischer menempatkan karbon paling teroksidasi di atas.",
+     "true_version": "Pada proyeksi Fischer, karbon yang paling teroksidasi ditempatkan di bagian atas.",
+     "misconception": "Membalik konvensi penempatan rantai karbon pada proyeksi Fischer."
+    }
+   ],
+   "explanation": "Ingat konvensi Fischer (horizontal ke pembaca, vertikal menjauh), aturan pembalikan bila H horizontal, dan bahwa putaran 90° membalik konfigurasi."
+  },
+  {
+   "id": "kim.isomer.d_l.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.d_l"
+   ],
+   "stem": "Sebuah aldosa rantai lurus (gugus CHO di C1, tiap karbon lain tidak bercabang) memiliki {c} atom karbon. Hitung jumlah stereoisomernya yang berkonfigurasi D.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      4,
+      7,
+      0
+     ]
+    },
+    "answer": "2 ** (c - 3)",
+    "steps": [
+     {
+      "text": "Jumlah pusat kiral = c − 2 = {c} − 2",
+      "expr": "c - 2"
+     },
+     {
+      "text": "Jumlah stereoisomer = 2^(c−2)",
+      "expr": "2 ** (c - 2)"
+     },
+     {
+      "text": "Setengahnya D: 2^(c−2) / 2",
+      "expr": "2 ** (c - 3)"
+     }
+    ],
+    "unit": "stereoisomer",
+    "tolerance": 0.01
+   },
+   "explanation": "Aldosa dengan c karbon punya c − 2 pusat kiral, jadi 2^(c−2) stereoisomer. Separuhnya berkonfigurasi D dan separuhnya L, sehingga jumlah D = 2^(c−3). Misalnya aldoheksosa (c = 6): 16 stereoisomer, 8 D."
+  },
+  {
+   "id": "kim.isomer.d_l.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.d_l"
+   ],
+   "stem": "Proyeksi Fischer sebuah aldotetrosa: CHO di atas, CH₂OH di bawah, gugus OH pada C2 di kiri, dan gugus OH pada C3 di kanan. Konfigurasi D/L senyawa itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "D, karena OH pada C3 (terjauh dari CHO) berada di kanan"
+    },
+    {
+     "text": "L, karena OH pada C2 (terdekat CHO) berada di kiri",
+     "misconception": "Menentukan D/L dari pusat kiral terdekat karbon teroksidasi, bukan dari yang terjauh."
+    },
+    {
+     "text": "L, karena OH pada C3 (terjauh dari CHO) berada di kanan",
+     "misconception": "Membalik aturan: mengira OH di kanan pada pusat kiral terjauh berarti L."
+    },
+    {
+     "text": "D, karena gugus CHO berada di posisi paling atas",
+     "misconception": "Menentukan D dari letak gugus CHO di atas, padahal posisi itu berlaku untuk semua gula."
+    },
+    {
+     "text": "Tidak dapat ditentukan tanpa mengetahui rotasi (+) atau (−)",
+     "misconception": "Mengira D/L dikaitkan dengan tanda putaran optik (d/l), bukan dengan struktur Fischer."
+    }
+   ],
+   "answer": "A",
+   "explanation": "D/L ditentukan oleh pusat kiral terjauh dari karbon teroksidasi (C3 pada aldotetrosa). OH di kanan berarti D."
+  },
+  {
+   "id": "kim.isomer.d_l.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.d_l"
+   ],
+   "stem": "Manakah pernyataan yang benar tentang D-glukosa dan L-glukosa?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Diastereomer karena hanya pusat kiral paling bawah yang berlawanan",
+     "misconception": "Mengira huruf D/L hanya membedakan pusat kiral terjauh, bukan semua pusat."
+    },
+    {
+     "text": "Enantiomer karena semua pusat kiralnya berkonfigurasi berlawanan"
+    },
+    {
+     "text": "Senyawa identik karena D dan L hanya cara penulisan",
+     "misconception": "Mengira huruf D/L hanyalah penanda penulisan tanpa perbedaan struktur."
+    },
+    {
+     "text": "Keduanya berkonfigurasi R pada semua pusat kiralnya",
+     "misconception": "Menyamakan huruf D dengan R pada semua pusat kiral."
+    },
+    {
+     "text": "Konformer yang saling berubah melalui rotasi ikatan",
+     "misconception": "Menyamakan isomer konfigurasi dengan konformer yang dapat saling berubah."
+    }
+   ],
+   "answer": "B",
+   "explanation": "L-glukosa adalah bayangan cermin D-glukosa: semua pusat kiralnya dibalik, jadi keduanya enantiomer."
+  },
+  {
+   "id": "kim.isomer.d_l.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.d_l"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang konvensi D/L berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua asam amino penyusun protein yang berhuruf L berkonfigurasi S.",
+     "truth": false,
+     "atom": "kim.isomer.d_l",
+     "why": "D/L ditentukan dari posisi gugus pada proyeksi Fischer, sedangkan R/S dari prioritas CIP; pada sistein gugus SH mengubah urutan prioritas.",
+     "true_version": "Asam amino berhuruf L umumnya berkonfigurasi S, tetapi sistein adalah L dan berkonfigurasi R.",
+     "misconception": "Menyamakan huruf L dengan S padahal keduanya memakai aturan yang berbeda."
+    },
+    {
+     "text": "Penamaan D dan L pada gula dan asam amino berpangkal pada gliseraldehida.",
+     "truth": true,
+     "atom": "kim.isomer.d_l",
+     "why": "Konfigurasi gliseraldehida dipakai sebagai acuan; pusat kiral lain dibandingkan dengannya melalui proyeksi Fischer."
+    },
+    {
+     "text": "D-fruktosa pasti memutar bidang cahaya ke kanan karena berhuruf D.",
+     "truth": false,
+     "atom": "kim.isomer.d_l",
+     "why": "Huruf D tidak memberi tanda rotasi; D-fruktosa memutar ke kiri (−), sedangkan D-glukosa memutar ke kanan (+).",
+     "true_version": "Huruf D tidak menentukan arah putaran; D-fruktosa memutar ke kiri (−).",
+     "misconception": "Menyamakan huruf D dengan dekstro (+)."
+    },
+    {
+     "text": "Gula alami umumnya berkonfigurasi D, sedangkan asam amino penyusun protein umumnya berkonfigurasi L.",
+     "truth": true,
+     "atom": "kim.isomer.d_l",
+     "why": "Sistem hayati (enzim) kiral dan hampir seluruhnya bekerja dengan satu seri saja: gula alami berseri D dan asam amino penyusun protein berseri L, bukan campuran keduanya."
+    }
+   ],
+   "explanation": "D/L adalah konvensi struktur berbasis proyeksi Fischer; ia tidak sama dengan R/S maupun dengan tanda rotasi (+)/(−)."
+  },
+  {
+   "id": "kim.isomer.proyeksi_newman.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.proyeksi_newman"
+   ],
+   "stem": "Dalam proyeksi Newman etana, konformasi awalnya eklips. Karbon belakang diputar {t}° searah jarum jam. Berapa sudut dihedral terkecil antara sebuah H depan dan H belakang yang terdekat?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "t": [
+      70,
+      110,
+      0
+     ]
+    },
+    "answer": "60 - abs(t - 60)",
+    "steps": [
+     {
+      "text": "H depan berada di 0°, 120°, 240°; H belakang diputar sejauh t = {t}°",
+      "expr": "t"
+     },
+     {
+      "text": "Selisih ke H depan terdekat = 60 − |{t} − 60|",
+      "expr": "60 - abs(t - 60)"
+     }
+    ],
+    "unit": "°",
+    "tolerance": 0.01
+   },
+   "explanation": "Selisih sudut ke H depan terdekat adalah yang terkecil dari t dan 120° − t (untuk t antara 60° dan 120° yaitu 120° − t). Contoh: t = 100° memberi 20° dan t = 80° memberi 40°."
+  },
+  {
+   "id": "kim.isomer.proyeksi_newman.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.proyeksi_newman"
+   ],
+   "stem": "Etana diputar mengelilingi ikatan C–C satu putaran penuh (360°) mulai dari konformasi goyang. Berapa kali konformasi eklips tercapai selama putaran itu (titik awal tidak dihitung)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1 kali",
+     "misconception": "Mengira eklips hanya muncul sekali, di tengah putaran (180°)."
+    },
+    {
+     "text": "2 kali",
+     "misconception": "Mengira eklips dan goyang masing-masing hanya muncul sekali per putaran."
+    },
+    {
+     "text": "3 kali"
+    },
+    {
+     "text": "4 kali",
+     "misconception": "Membagi 360° dengan 90° seolah eklips muncul tiap putaran 90°."
+    },
+    {
+     "text": "6 kali",
+     "misconception": "Menghitung eklips dan goyang bersama-sama (tiap 60°) sebagai eklips."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Konformasi eklips muncul setiap 120°, yaitu pada 60°, 180°, dan 300° dari konformasi goyang awal: 3 kali."
+  },
+  {
+   "id": "kim.isomer.proyeksi_newman.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.proyeksi_newman"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan tentang proyeksi Newman etana berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tiga gugus pada satu karbon tampak terpisah 109,5° dalam proyeksi Newman.",
+     "truth": false,
+     "atom": "kim.isomer.proyeksi_newman",
+     "why": "Dilihat sepanjang ikatan C–C, tiga gugus diproyeksikan pada lingkaran dan tampak terpisah 120°.",
+     "true_version": "Tiga gugus pada satu karbon tampak terpisah 120° dalam proyeksi Newman.",
+     "misconception": "Memakai sudut ikatan tetrahedral 109,5° sebagai sudut proyeksi, padahal yang tampak adalah proyeksi 120°."
+    },
+    {
+     "text": "Pada konformasi goyang, sudut dihedral antara sebuah H depan dan H belakang terdekat adalah 60°.",
+     "truth": true,
+     "atom": "kim.isomer.proyeksi_newman",
+     "why": "Gugus depan dan belakang berselang-seling, berada di tengah-tengah celah 120° gugus lainnya."
+    },
+    {
+     "text": "Konformasi eklips lebih stabil daripada goyang karena atom H depan dan belakang lebih berdekatan.",
+     "truth": false,
+     "atom": "kim.isomer.proyeksi_newman",
+     "why": "Pada eklips awan elektron ikatan saling berdekatan dan menolak, sehingga energinya lebih tinggi (sekitar 12 kJ/mol).",
+     "true_version": "Konformasi goyang lebih stabil daripada eklips; eklips sekitar 12 kJ/mol lebih tinggi energinya.",
+     "misconception": "Mengira atom yang lebih berdekatan lebih stabil, padahal tolakan antarikatan menaikkan energi."
+    },
+    {
+     "text": "Karbon depan digambarkan sebagai titik pertemuan tiga ikatan, dan karbon belakang sebagai lingkaran.",
+     "truth": true,
+     "atom": "kim.isomer.proyeksi_newman",
+     "why": "Itu konvensi proyeksi Newman; ikatan karbon belakang berasal dari tepi lingkaran."
+    }
+   ],
+   "explanation": "Proyeksi Newman memperlihatkan hubungan gugus depan dan belakang: goyang (60°) lebih stabil, eklips (0°) lebih tinggi energinya."
+  },
+  {
+   "id": "kim.isomer.konformasi_butana.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.konformasi_butana"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang konformasi butana sepanjang ikatan C2–C3.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Eklips CH3–CH3 dan eklips CH3–H berenergi sama karena keduanya konformasi eklips.",
+     "truth": false,
+     "atom": "kim.isomer.konformasi_butana",
+     "why": "Tolakan eklips bergantung pada ukuran gugus yang berhimpit: CH3–CH3 (≈19 kJ/mol) lebih besar daripada CH3–H (≈16 kJ/mol).",
+     "true_version": "Eklips CH3–CH3 (≈19 kJ/mol) berenergi lebih tinggi daripada eklips CH3–H (≈16 kJ/mol).",
+     "misconception": "Energi eklips dianggap hanya bergantung pada fakta eklips, tanpa memperhitungkan ukuran gugus yang berhimpit."
+    },
+    {
+     "text": "Pada konformasi anti, dua gugus CH3 berjarak 0°.",
+     "truth": false,
+     "atom": "kim.isomer.konformasi_butana",
+     "why": "Pada anti kedua CH3 berseberangan, berjarak 180°. Jarak 0° adalah eklips penuh, tempat kedua CH3 berhimpit.",
+     "true_version": "Pada konformasi anti, dua gugus CH3 berjarak 180°.",
+     "misconception": "Menyamakan anti dengan eklips penuh karena keduanya tampak sebidang pada gambar zig-zag."
+    },
+    {
+     "text": "Anti dan gauche dapat saling berubah hanya dengan memutar ikatan tunggal C2–C3, tanpa memutus ikatan.",
+     "truth": true,
+     "atom": "kim.isomer.konformasi_butana",
+     "why": "Konformasi hanya berbeda oleh rotasi ikatan tunggal; ikatan kovalen tetap utuh, sehingga bukan isomer struktur."
+    },
+    {
+     "text": "Konformasi eklips penuh (CH3 eklips dengan CH3) berenergi sekitar 19 kJ/mol di atas konformasi anti.",
+     "truth": true,
+     "atom": "kim.isomer.konformasi_butana",
+     "why": "Tolakan dua CH3 yang berhimpit ditambah dua pasang eklips lain memberi energi tertinggi, sekitar 19 kJ/mol dari anti."
+    }
+   ],
+   "explanation": "Konformasi hanya hasil rotasi ikatan tunggal. Energi naik dengan tolakan sterik: anti terendah, lalu gauche, lalu eklips sebagian, dan eklips penuh tertinggi."
+  },
+  {
+   "id": "kim.isomer.konformasi_butana.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.konformasi_butana"
+   ],
+   "stem": "Urutkan konformasi butana (sepanjang ikatan C2–C3) dari energi terendah ke tertinggi.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "anti = gauche < eklips sebagian < eklips penuh",
+     "misconception": "Karena anti dan gauche sama-sama goyang, dianggap berenergi sama tanpa memperhitungkan tolakan dua CH3 pada gauche."
+    },
+    {
+     "text": "anti < eklips sebagian < gauche < eklips penuh",
+     "misconception": "Menganggap CH3 yang berdekatan pada gauche lebih buruk daripada konformasi eklips."
+    },
+    {
+     "text": "gauche < anti < eklips sebagian < eklips penuh",
+     "misconception": "Mengira dua CH3 yang berdekatan saling menarik sehingga gauche lebih stabil daripada anti."
+    },
+    {
+     "text": "anti < gauche < eklips sebagian < eklips penuh"
+    },
+    {
+     "text": "anti < gauche < eklips penuh < eklips sebagian",
+     "misconception": "Menganggap eklips CH3–H lebih tinggi daripada CH3–CH3 karena terdapat dua pasangan CH3–H."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Anti (0) < gauche (≈3,8) < eklips sebagian (≈16) < eklips penuh (≈19 kJ/mol). Dua konformasi goyang lebih rendah daripada dua eklips, dan tolakan CH3–CH3 menaikkan gauche di atas anti."
+  },
+  {
+   "id": "kim.isomer.konformasi_butana.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.konformasi_butana"
+   ],
+   "stem": "Pada konformasi gauche butana, dua gugus CH3 (pada C2 dan C3) berjarak sudut ... jika dilihat sepanjang ikatan C2–C3.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0°",
+     "misconception": "Menyamakan gauche dengan eklips penuh, tempat kedua CH3 berhimpit."
+    },
+    {
+     "text": "60°"
+    },
+    {
+     "text": "90°",
+     "misconception": "Mengira gauche berarti sudut siku-siku."
+    },
+    {
+     "text": "120°",
+     "misconception": "Menyamakan gauche dengan eklips sebagian, tempat CH3 eklips dengan H."
+    },
+    {
+     "text": "180°",
+     "misconception": "Menyamakan gauche dengan anti, tempat CH3 berseberangan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Dalam konformasi goyang, gugus di C2 dan C3 berselang 60°. Bila dua CH3 berjarak 60° itulah gauche; bila 180° itulah anti."
+  },
+  {
+   "id": "kim.isomer.konformasi_sikloheksana.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.konformasi_sikloheksana"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang konformasi sikloheksana.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada konformasi kursi, sudut C–C–C mendekati sudut tetrahedral 109,5°, sehingga tidak ada tegangan sudut.",
+     "truth": true,
+     "atom": "kim.isomer.konformasi_sikloheksana",
+     "why": "Penekukan cincin membuat sudut ikatan mendekati 109,5°, sudut ideal atom C sp³."
+    },
+    {
+     "text": "Ikatan C–H pada konformasi kursi eklips seperti pada heksagon datar.",
+     "truth": false,
+     "atom": "kim.isomer.konformasi_sikloheksana",
+     "why": "Pada kursi semua ikatan C–H pada C bertetangga goyang; eklips terjadi pada heksagon datar dan di dasar perahu.",
+     "true_version": "Pada konformasi kursi semua ikatan C–H goyang, bukan eklips.",
+     "misconception": "Menyamakan kursi dengan heksagon datar, yang ikatan C–H-nya eklips."
+    },
+    {
+     "text": "Kursi dan perahu adalah isomer struktur karena bentuknya berbeda.",
+     "truth": false,
+     "atom": "kim.isomer.konformasi_sikloheksana",
+     "why": "Keduanya memiliki rumus struktur dan ikatan sama; hanya rotasi ikatan C–C yang mengubahnya, jadi keduanya konformer satu molekul.",
+     "true_version": "Kursi dan perahu adalah konformer dari molekul yang sama, bukan isomer struktur.",
+     "misconception": "Mengira perbedaan bentuk ruang selalu berarti isomer struktur."
+    },
+    {
+     "text": "Pada konformasi perahu, dua atom H 'flagpole' di ujung cincin berdekatan dan saling tolak.",
+     "truth": true,
+     "atom": "kim.isomer.konformasi_sikloheksana",
+     "why": "Dua C ujung terangkat ke sisi yang sama, sehingga H yang mengarah ke atas dari keduanya saling mendekat dan menimbulkan tolakan sterik."
+    }
+   ],
+   "explanation": "Kursi bebas tegangan sudut dan torsi; perahu mempunyai tolakan flagpole dan ikatan eklips. Keduanya konformer dengan ikatan yang sama."
+  },
+  {
+   "id": "kim.isomer.konformasi_sikloheksana.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.konformasi_sikloheksana"
+   ],
+   "stem": "Mengapa sikloheksana tidak berada dalam bentuk heksagon datar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Sudut heksagon datar hanya 90°, sehingga tegangan sudutnya sangat besar",
+     "misconception": "Menyamakan sudut heksagon datar dengan sudut persegi."
+    },
+    {
+     "text": "Sudut heksagon datar 60°, sehingga tegangannya setara siklopropana",
+     "misconception": "Menyamakan sudut heksagon datar dengan sudut segitiga."
+    },
+    {
+     "text": "Sudut heksagon datar 109,5°, tetapi H di tengah cincin saling bertabrakan",
+     "misconception": "Mengira masalah bentuk datar adalah H bertabrakan di pusat cincin."
+    },
+    {
+     "text": "Bentuk datar mengubah hibridisasi atom C dari sp³ menjadi sp²",
+     "misconception": "Mengira bentuk datar mengubah hibridisasi atom C."
+    },
+    {
+     "text": "Sudut heksagon datar 120° dan semua ikatan C–H pada C bertetangga eklips"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Heksagon datar memaksa sudut 120° (di atas 109,5°) dan membuat semua C–H eklips. Penekukan menjadi kursi menghilangkan kedua tegangan itu."
+  },
+  {
+   "id": "kim.isomer.konformasi_sikloheksana.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.konformasi_sikloheksana"
+   ],
+   "stem": "Pada konformasi perahu, empat atom C yang sebidang di dasar membawa ikatan C–H yang berada dalam susunan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tegak lurus (90°)",
+     "misconception": "Mengira ikatan pada C bertetangga saling tegak lurus."
+    },
+    {
+     "text": "anti (berseberangan)",
+     "misconception": "Mengira ikatan pada C bertetangga berseberangan seperti pada anti."
+    },
+    {
+     "text": "eklips (berhimpit)"
+    },
+    {
+     "text": "goyang (berselang)",
+     "misconception": "Menyamakan dasar perahu dengan kursi, yang ikatan C–H-nya goyang."
+    },
+    {
+     "text": "campuran anti dan gauche",
+     "misconception": "Mengira dasar perahu berperilaku seperti butana yang berotasi bebas."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pada dasar perahu, ikatan C–H pada C bertetangga berhimpit (eklips), sehingga menambah tegangan torsi selain tolakan flagpole."
+  },
+  {
+   "id": "kim.isomer.aksial_ekuatorial.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.aksial_ekuatorial"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang posisi aksial dan ekuatorial pada sikloheksana kursi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setiap atom C pada kursi sikloheksana memiliki satu ikatan C–H aksial dan satu ekuatorial.",
+     "truth": true,
+     "atom": "kim.isomer.aksial_ekuatorial",
+     "why": "Tiap C mengikat dua H; satu berorientasi tegak (aksial) dan satu keluar (ekuatorial), sehingga totalnya 6 aksial dan 6 ekuatorial."
+    },
+    {
+     "text": "Pada suhu kamar, pembalikan cincin sikloheksana berlangsung sangat cepat karena penghalang energinya hanya sekitar 45 kJ/mol.",
+     "truth": true,
+     "atom": "kim.isomer.aksial_ekuatorial",
+     "why": "Penghalang sekecil itu mudah dilewati oleh energi termal pada suhu kamar, sehingga kedua kursi cepat berinterkonversi."
+    },
+    {
+     "text": "Ikatan aksial sejajar bidang cincin, sedangkan ikatan ekuatorial sejajar sumbu cincin.",
+     "truth": false,
+     "atom": "kim.isomer.aksial_ekuatorial",
+     "why": "Peran keduanya terbalik: aksial sejajar sumbu cincin (tegak), ekuatorial mengarah keluar dekat bidang cincin.",
+     "true_version": "Ikatan aksial sejajar sumbu cincin, sedangkan ikatan ekuatorial mengarah keluar dekat bidang cincin.",
+     "misconception": "Menukar arti aksial dan ekuatorial karena mengira 'ekuator' tegak lurus."
+    },
+    {
+     "text": "Pembalikan cincin memerlukan pemutusan satu ikatan C–C lalu pembentukan kembali.",
+     "truth": false,
+     "atom": "kim.isomer.aksial_ekuatorial",
+     "why": "Ring flip hanya rotasi ikatan tunggal C–C; ikatan tidak putus, sehingga penghalangnya kecil.",
+     "true_version": "Pembalikan cincin terjadi lewat rotasi ikatan C–C tanpa memutus ikatan.",
+     "misconception": "Mengira perubahan bentuk cincin berarti reaksi kimia yang memutus ikatan."
+    }
+   ],
+   "explanation": "Ada 6 H aksial dan 6 H ekuatorial (satu pasang per atom C). Ring flip adalah rotasi ikatan C–C, murah energi, dan terjadi cepat pada suhu kamar."
+  },
+  {
+   "id": "kim.isomer.aksial_ekuatorial.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.aksial_ekuatorial"
+   ],
+   "stem": "Pada satu kursi sikloheksana, berapa banyak ikatan C–H aksial yang mengarah ke atas?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1",
+     "misconception": "Hanya menghitung C1 sebagai aksial ke atas dan menganggap sisanya ke bawah."
+    },
+    {
+     "text": "2",
+     "misconception": "Menganggap aksial ke atas dua kali lebih sedikit daripada yang ke bawah (2 : 4)."
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4",
+     "misconception": "Menganggap aksial ke atas dua kali lebih banyak daripada yang ke bawah (4 : 2)."
+    },
+    {
+     "text": "6",
+     "misconception": "Menganggap semua aksial searah ke atas."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Aksial berselang-seling (atas, bawah, atas, bawah, atas, bawah) pada keenam C, jadi 3 ke atas dan 3 ke bawah."
+  },
+  {
+   "id": "kim.isomer.aksial_ekuatorial.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.aksial_ekuatorial"
+   ],
+   "stem": "Pada satu konformer kursi sikloheksana, dua substituen X di C1 dan di C4 sama-sama ekuatorial. Setelah pembalikan cincin, posisi keduanya menjadi ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "keduanya aksial, atas dan bawah"
+    },
+    {
+     "text": "keduanya aksial, sama-sama ke atas",
+     "misconception": "Menganggap semua aksial searah, padahal aksial C1 (atas) dan C4 (bawah) berlawanan arah."
+    },
+    {
+     "text": "keduanya tetap ekuatorial",
+     "misconception": "Mengira ring flip hanya menggeser bentuk cincin tanpa mengubah posisi substituen."
+    },
+    {
+     "text": "C1 aksial dan C4 ekuatorial",
+     "misconception": "Mengira hanya substituen C1 yang berubah posisi saat cincin berbalik."
+    },
+    {
+     "text": "C1 ekuatorial dan C4 aksial",
+     "misconception": "Mengira hanya substituen C4 yang berubah posisi saat cincin berbalik."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Ring flip menukar semua posisi: ekuatorial menjadi aksial. Aksial C1 dan C4 berlawanan arah (C1 atas, C2 bawah, C3 atas, C4 bawah)."
+  },
+  {
+   "id": "kim.isomer.substituen_ekuatorial.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.substituen_ekuatorial"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang substituen pada sikloheksana kursi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada sikloheksana tanpa substituen selain H, kedua konformer kursi identik sehingga tidak ada preferensi energi.",
+     "truth": true,
+     "atom": "kim.isomer.substituen_ekuatorial",
+     "why": "Setelah ring flip, H aksial menjadi H ekuatorial dan sebaliknya; karena semua H sama, kedua kursi tidak dapat dibedakan."
+    },
+    {
+     "text": "CH3 aksial pada kursi sikloheksana mengalami hanya satu interaksi 1,3-diaksial yang bernilai 7,6 kJ/mol.",
+     "truth": false,
+     "atom": "kim.isomer.substituen_ekuatorial",
+     "why": "CH3 aksial berdekatan dengan dua H aksial (di C3 dan C5), jadi ada dua interaksi, masing-masing ≈3,8 kJ/mol.",
+     "true_version": "CH3 aksial mengalami dua interaksi 1,3-diaksial, masing-masing ≈3,8 kJ/mol, total 7,6 kJ/mol.",
+     "misconception": "Menghitung satu H aksial saja sebagai penghalang, padahal ada H aksial di C3 dan C5."
+    },
+    {
+     "text": "Interaksi 1,3-diaksial berupa tarikan antara substituen aksial dan H aksial yang menstabilkan konformer aksial.",
+     "truth": false,
+     "atom": "kim.isomer.substituen_ekuatorial",
+     "why": "Interaksi itu adalah tolakan sterik karena atom-atom saling berdesakan, sehingga justru mendestabilkan konformer aksial.",
+     "true_version": "Interaksi 1,3-diaksial adalah tolakan sterik yang mendestabilkan konformer aksial.",
+     "misconception": "Menganggap atom yang berdekatan saling menarik, bukan saling tolak."
+    },
+    {
+     "text": "Makin besar selisih energi aksial–ekuatorial suatu substituen, makin banyak molekul yang memiliki substituen itu aksial.",
+     "truth": false,
+     "atom": "kim.isomer.substituen_ekuatorial",
+     "why": "Selisih energi yang besar menggeser kesetimbangan ke konformer lebih stabil, yaitu ekuatorial; K = exp(ΔE/RT) membesar.",
+     "true_version": "Makin besar selisih energi, makin banyak molekul dengan substituen ekuatorial.",
+     "misconception": "Membalik arah kesetimbangan: mengira selisih besar berarti konformer berenergi tinggi lebih banyak."
+    }
+   ],
+   "explanation": "Konformer aksial lebih tinggi karena tolakan 1,3-diaksial, bukan tarikan. Semakin besar selisih energinya, semakin dominan konformer ekuatorial."
+  },
+  {
+   "id": "kim.isomer.substituen_ekuatorial.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.substituen_ekuatorial"
+   ],
+   "stem": "Pada kursi sikloheksana, gugus Cl aksial pada C1 mengalami interaksi 1,3-diaksial dengan H aksial pada atom ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C2 dan C4",
+     "misconception": "Menghitung posisi 1,3 mulai dari C2 (C2 dan C4), bukan dari C1 yang membawa Cl (C3 dan C5)."
+    },
+    {
+     "text": "C2 dan C6",
+     "misconception": "Mengira interaksi terjadi dengan C tetangga terdekat saja."
+    },
+    {
+     "text": "C3 dan C5"
+    },
+    {
+     "text": "C4 saja",
+     "misconception": "Mengira tolakan terbesar terjadi dengan C yang berseberangan di cincin."
+    },
+    {
+     "text": "C2, C3, C5, dan C6",
+     "misconception": "Menganggap semua C selain C1 dan C4 ikut berinteraksi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Aksial C1 searah dengan aksial C3 dan C5 (ketiganya di sisi yang sama), sehingga Cl berdekatan dengan H aksial di C3 dan C5."
+  },
+  {
+   "id": "kim.isomer.substituen_ekuatorial.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.substituen_ekuatorial"
+   ],
+   "stem": "Pada tert-butilsikloheksana, konformer kursi manakah yang hampir seluruhnya dipilih molekul pada suhu kamar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tert-butil aksial, karena gugus besar lebih leluasa di ruang aksial",
+     "misconception": "Mengira ruang aksial lebih lapang bagi gugus besar, padahal di sana terjadi tolakan 1,3-diaksial."
+    },
+    {
+     "text": "kedua kursi setara, karena ukuran gugus tidak memengaruhi energi",
+     "misconception": "Menganggap ukuran gugus tidak berpengaruh pada tolakan sterik."
+    },
+    {
+     "text": "bentuk perahu, karena tolakan 1,3-diaksial hilang di perahu",
+     "misconception": "Mengira perahu bebas tolakan, padahal perahu ≈30 kJ/mol lebih tinggi daripada kursi."
+    },
+    {
+     "text": "tert-butil ekuatorial, karena menghindari tolakan H aksial C3 dan C5"
+    },
+    {
+     "text": "campuran sama banyak, karena ring flip berlangsung cepat",
+     "misconception": "Mengira kecepatan ring flip membuat populasi sama banyak, padahal populasi ditentukan selisih energi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "tert-butil besar: aksial akan memberi selisih >20 kJ/mol sehingga K sangat besar dan hampir seluruh molekul berada dalam kursi dengan tert-butil ekuatorial."
+  },
+  {
+   "id": "kim.isomer.substituen_ekuatorial.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.substituen_ekuatorial"
+   ],
+   "stem": "Suatu substituen hipotetis Z pada sikloheksana kursi menyebabkan konformer Z-aksial lebih tinggi {dE} kJ/mol daripada Z-ekuatorial. Pada {T} K, berapa K = [ekuatorial]/[aksial]?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "dE": [
+      3.0,
+      12.0,
+      1
+     ],
+     "T": [
+      280,
+      320,
+      0
+     ]
+    },
+    "answer": "exp(dE*1000/(R*T))",
+    "steps": [
+     {
+      "text": "ΔE = {dE} kJ/mol = {dE} × 1000 J/mol",
+      "expr": "dE*1000"
+     },
+     {
+      "text": "K = exp(ΔE/RT) dengan R = 8,314 dan T = {T} K",
+      "expr": "exp(dE*1000/(R*T))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "K = exp(ΔE/RT). Substitusi ΔE dalam J/mol dan T dalam kelvin; K > 1 berarti konformer ekuatorial dominan."
+  },
+  {
+   "id": "kim.isomer.substituen_ekuatorial.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.substituen_ekuatorial"
+   ],
+   "stem": "Pada 298 K, sebuah sikloheksana monosubstitusi hipotetis berada {p}% sebagai konformer ekuatorial dan sisanya aksial. Berapa selisih energi aksial–ekuatorial (kJ/mol)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "p": [
+      60,
+      99,
+      0
+     ]
+    },
+    "answer": "R*298*ln(p/(100-p))/1000",
+    "steps": [
+     {
+      "text": "K = {p}/(100 − {p})",
+      "expr": "p/(100-p)"
+     },
+     {
+      "text": "ΔE = RT ln K = 8,314 × 298 × ln K (J/mol), lalu dibagi 1000",
+      "expr": "R*298*ln(p/(100-p))/1000"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung K dari perbandingan persentase, lalu ΔE = RT ln K. Persentase ekuatorial lebih besar menghasilkan selisih energi positif."
+  },
+  {
+   "id": "kim.isomer.disubstitusi_sikloheksana.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.disubstitusi_sikloheksana"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sikloheksana 1,2- dan 1,4-disubstitusi (gugus sama).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "trans-1,2-Dimetilsikloheksana dapat berada dalam konformer kursi dengan kedua CH3 ekuatorial.",
+     "truth": true,
+     "atom": "kim.isomer.disubstitusi_sikloheksana",
+     "why": "Pada 1,2 trans, kedua gugus berada pada posisi sama (ee atau aa); konformer ee dipilih karena bebas interaksi diaksial."
+    },
+    {
+     "text": "Pada trans-1,4-dimetilsikloheksana, konformer diekuatorial berubah menjadi satu aksial dan satu ekuatorial setelah ring flip.",
+     "truth": false,
+     "atom": "kim.isomer.disubstitusi_sikloheksana",
+     "why": "Ring flip menukar semua posisi: ee menjadi aa, bukan ae.",
+     "true_version": "Pada trans-1,4, ring flip mengubah konformer ee menjadi konformer aa.",
+     "misconception": "Mengira ring flip hanya mengubah satu substituen."
+    },
+    {
+     "text": "cis-1,2-Dimetilsikloheksana dapat memiliki kedua CH3 ekuatorial karena keduanya di sisi yang sama cincin.",
+     "truth": false,
+     "atom": "kim.isomer.disubstitusi_sikloheksana",
+     "why": "Pada 1,2 cis, aksial berlawanan arah, sehingga kedua gugus selalu satu aksial dan satu ekuatorial; sisi sama tidak berarti kedua ekuatorial.",
+     "true_version": "cis-1,2-Dimetilsikloheksana selalu satu aksial dan satu ekuatorial.",
+     "misconception": "Menyamakan 'sisi sama' dengan 'posisi sama' (keduanya ekuatorial)."
+    },
+    {
+     "text": "Pada cis-1,4-dimetilsikloheksana, setiap konformer kursi memiliki satu CH3 aksial dan satu ekuatorial.",
+     "truth": true,
+     "atom": "kim.isomer.disubstitusi_sikloheksana",
+     "why": "Pada 1,4 cis, aksial C1 dan C4 berlawanan arah, sehingga cis berarti satu aksial dan satu ekuatorial; ring flip hanya menukarnya."
+    }
+   ],
+   "explanation": "Pola aksial berselang-seling menentukan: 1,2 dan 1,4 trans memberi aa/ee, sedangkan cis memberi ae. Ring flip menukar semua posisi sekaligus."
+  },
+  {
+   "id": "kim.isomer.disubstitusi_sikloheksana.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.disubstitusi_sikloheksana"
+   ],
+   "stem": "cis-1-tert-Butil-2-metilsikloheksana: konformer kursi yang paling stabil memiliki ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tert-butil ekuatorial dan metil aksial"
+    },
+    {
+     "text": "tert-butil ekuatorial dan metil ekuatorial",
+     "misconception": "Mengira cis berarti kedua gugus dapat ekuatorial."
+    },
+    {
+     "text": "tert-butil aksial dan metil aksial",
+     "misconception": "Mengira cis berarti kedua gugus sama-sama aksial."
+    },
+    {
+     "text": "tert-butil aksial dan metil ekuatorial",
+     "misconception": "Menaruh gugus besar di aksial sehingga tolakan 1,3-diaksial maksimum."
+    },
+    {
+     "text": "kedua kursi sama stabil karena sama-sama ae",
+     "misconception": "Mengira pola ae yang sama berarti energi sama, padahal gugus aksialnya berbeda ukuran."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Cis-1,2 memberi ae pada kedua kursi. Pilih yang menaruh gugus lebih besar (tert-butil) di ekuatorial; metil aksial hanya menambah ≈7,6 kJ/mol."
+  },
+  {
+   "id": "kim.isomer.disubstitusi_sikloheksana.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.disubstitusi_sikloheksana"
+   ],
+   "stem": "Konformer kursi paling stabil trans-1-tert-butil-4-metilsikloheksana memiliki ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tert-butil aksial dan metil aksial",
+     "misconception": "Memilih aa tanpa mempertimbangkan tolakan 1,3-diaksial."
+    },
+    {
+     "text": "tert-butil ekuatorial dan metil ekuatorial"
+    },
+    {
+     "text": "tert-butil ekuatorial dan metil aksial",
+     "misconception": "Menganggap trans-1,4 berpola ae lalu menaruh gugus besar di ekuatorial."
+    },
+    {
+     "text": "tert-butil aksial dan metil ekuatorial",
+     "misconception": "Menganggap trans-1,4 berpola ae lalu menaruh gugus besar di aksial."
+    },
+    {
+     "text": "kedua kursi sama stabil karena ring flip cepat",
+     "misconception": "Mengira ring flip yang cepat membuat kedua kursi berenergi sama."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Trans-1,4 memberi ee atau aa. Konformer ee bebas interaksi 1,3-diaksial, sehingga lebih stabil daripada aa."
+  },
+  {
+   "id": "kim.isomer.disubstitusi_sikloheksana.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.disubstitusi_sikloheksana"
+   ],
+   "stem": "Pada trans-1,3-disubstitusi sikloheksana hipotetis, gugus X (nilai-A {a} kJ/mol) dan gugus Y (nilai-A {b} kJ/mol) berada pada C1 dan C3. Berapa selisih energi (kJ/mol) kedua konformer kursinya? (Abaikan interaksi lain.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      8,
+      12,
+      1
+     ],
+     "b": [
+      2,
+      6,
+      1
+     ]
+    },
+    "answer": "a-b",
+    "steps": [
+     {
+      "text": "Trans-1,3 berpola ae: pada kursi 1, X aksial, energi = {a} kJ/mol",
+      "expr": "a"
+     },
+     {
+      "text": "Pada kursi 2, Y aksial, energi = {b} kJ/mol",
+      "expr": "b"
+     },
+     {
+      "text": "Selisih = {a} − {b}",
+      "expr": "a-b"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Trans-1,3 memberi satu aksial dan satu ekuatorial; kursi dengan gugus bernilai-A besar di ekuatorial lebih stabil, selisihnya a − b."
+  },
+  {
+   "id": "kim.isomer.disubstitusi_sikloheksana.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.disubstitusi_sikloheksana"
+   ],
+   "stem": "Pada trans-1,4-disubstitusi sikloheksana hipotetis, gugus X (nilai-A {a} kJ/mol) dan gugus Y (nilai-A {b} kJ/mol). Berapa energi konformer diaksial relatif terhadap diekuatorial (kJ/mol)? (Abaikan interaksi lain.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      3,
+      8,
+      1
+     ],
+     "b": [
+      2,
+      6,
+      1
+     ]
+    },
+    "answer": "a+b",
+    "steps": [
+     {
+      "text": "Konformer ee: energi 0; pada konformer aa, X aksial menambah {a} kJ/mol",
+      "expr": "a"
+     },
+     {
+      "text": "Y aksial menambah {b} kJ/mol",
+      "expr": "b"
+     },
+     {
+      "text": "Energi aa = {a} + {b}",
+      "expr": "a+b"
+     }
+    ],
+    "unit": "kJ/mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Diaksial menanggung kedua gugus aksial, jadi energinya jumlah nilai-A; diekuatorial acuan 0 kJ/mol."
+  },
+  {
+   "id": "kim.isomer.tegangan_cincin.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.tegangan_cincin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang tegangan cincin.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ketiga atom C siklopropana berada dalam satu bidang, sehingga ikatan C–H pada C bertetangga eklips.",
+     "truth": true,
+     "atom": "kim.isomer.tegangan_cincin",
+     "why": "Tiga titik selalu menentukan satu bidang, jadi cincin tidak dapat menekuk; H pada C bertetangga berhimpit sehingga timbul tegangan torsi."
+    },
+    {
+     "text": "Tegangan total siklobutana jauh lebih besar daripada siklopropana karena cincin 4 punya lebih banyak ikatan.",
+     "truth": false,
+     "atom": "kim.isomer.tegangan_cincin",
+     "why": "Tegangan total siklobutana (≈110 kJ/mol) sedikit lebih kecil daripada siklopropana (≈115 kJ/mol); jumlah ikatan bukan penentu utama.",
+     "true_version": "Tegangan total siklobutana (≈110 kJ/mol) sedikit lebih kecil daripada siklopropana (≈115 kJ/mol).",
+     "misconception": "Mengira tegangan bertambah dengan jumlah ikatan C–C."
+    },
+    {
+     "text": "Siklobutana sedikit melipat dari bentuk datar untuk mengurangi eklips antar ikatan C–H.",
+     "truth": true,
+     "atom": "kim.isomer.tegangan_cincin",
+     "why": "Pelipatan mengurangi eklips (tegangan torsi), sehingga bentuk melipat lebih stabil daripada bentuk datar."
+    },
+    {
+     "text": "Siklobutana datar memiliki sudut C–C–C 109,5° karena atom C selalu sp³.",
+     "truth": false,
+     "atom": "kim.isomer.tegangan_cincin",
+     "why": "Cincin datar bersegi empat memaksa sudut 90°; atom C sp³ ingin 109,5° tetapi geometri cincin tidak memungkinkan, sehingga timbul tegangan sudut.",
+     "true_version": "Siklobutana datar memiliki sudut C–C–C 90°, menyimpang dari 109,5°.",
+     "misconception": "Mengira hibridisasi sp³ otomatis menjamin sudut 109,5° pada cincin."
+    }
+   ],
+   "explanation": "Cincin kecil menyimpang dari 109,5° dan memiliki H eklips; siklobutana mengurangi eklips dengan melipat."
+  },
+  {
+   "id": "kim.isomer.tegangan_cincin.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.tegangan_cincin"
+   ],
+   "stem": "Berapa penyimpangan sudut C–C–C siklopropana (segitiga sama sisi) dari sudut tetrahedral 109,5°?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "19,5°",
+     "misconception": "Memakai sudut siklobutana (90°) sebagai sudut cincin."
+    },
+    {
+     "text": "30°",
+     "misconception": "Menghitung selisih sudut siklobutana dan siklopropana, 90° − 60°."
+    },
+    {
+     "text": "49,5°"
+    },
+    {
+     "text": "60°",
+     "misconception": "Menganggap penyimpangan sama dengan sudut cincin itu sendiri."
+    },
+    {
+     "text": "109,5°",
+     "misconception": "Menganggap tegangan sama dengan sudut tetrahedral penuh."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Segitiga sama sisi bersudut 60°, jadi penyimpangannya 109,5° − 60° = 49,5°."
+  },
+  {
+   "id": "kim.isomer.tegangan_cincin.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.tegangan_cincin"
+   ],
+   "stem": "Manakah cincin berikut yang praktis bebas tegangan?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "siklopropana",
+     "misconception": "Mengira cincin kecil lebih stabil karena ikatannya lebih pendek."
+    },
+    {
+     "text": "siklobutana",
+     "misconception": "Mengira sudut 90° sudah mendekati sudut ideal."
+    },
+    {
+     "text": "siklopentana",
+     "misconception": "Mengira sudut pentagon datar 108° dekat 109,5° sehingga tanpa tegangan, padahal masih ≈26 kJ/mol."
+    },
+    {
+     "text": "sikloheksana (perahu)",
+     "misconception": "Mengira perahu sama stabil dengan kursi."
+    },
+    {
+     "text": "sikloheksana (kursi)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kursi sikloheksana bersudut ≈109,5° dan semua C–H goyang, sehingga tegangannya ≈0; yang lain memiliki tegangan sudut atau torsi."
+  },
+  {
+   "id": "kim.isomer.struktur_haworth.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.struktur_haworth"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang struktur Haworth D-gula.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada D-gula, gugus CH2OH ujung berada di atas bidang cincin Haworth.",
+     "truth": true,
+     "atom": "kim.isomer.struktur_haworth",
+     "why": "Pada D-gula, karbon ujung berada di atas bidang cincin; ini menjadi acuan untuk menentukan α dan β."
+    },
+    {
+     "text": "Dalam gambar Haworth standar, atom O cincin berada di belakang kanan.",
+     "truth": true,
+     "atom": "kim.isomer.struktur_haworth",
+     "why": "Aturan gambar: O di belakang kanan, C1 di kanan; penomoran searah jarum jam."
+    },
+    {
+     "text": "Pada α-D-glukopiranosa, OH anomerik berada di atas bidang cincin.",
+     "truth": false,
+     "atom": "kim.isomer.struktur_haworth",
+     "why": "Untuk D-gula, OH anomerik di bawah = α dan di atas = β.",
+     "true_version": "Pada α-D-glukopiranosa, OH anomerik berada di bawah bidang cincin.",
+     "misconception": "Menukar arti α (bawah) dan β (atas)."
+    },
+    {
+     "text": "Cincin furanosa terdiri dari 4 atom C dan 1 atom O.",
+     "truth": true,
+     "atom": "kim.isomer.struktur_haworth",
+     "why": "Furanosa bercincin 5 anggota: empat C dan satu O, berbeda dari piranosa yang 5 C + O."
+    }
+   ],
+   "explanation": "Aturan gambar Haworth: O belakang kanan, CH2OH D-gula di atas, α = OH anomerik bawah; furanosa 5 anggota dan piranosa 6 anggota."
+  },
+  {
+   "id": "kim.isomer.struktur_haworth.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.struktur_haworth"
+   ],
+   "stem": "D-Mannosa berbeda dari D-glukosa hanya pada C2 (OH di kiri dalam proyeksi Fischer). Pada β-D-manopiranosa, berapa OH pada C1–C4 yang menghadap ke atas bidang cincin?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0",
+     "misconception": "Menganggap semua OH menghadap bawah, termasuk OH anomerik β."
+    },
+    {
+     "text": "1",
+     "misconception": "Hanya menghitung OH anomerik β dan mengabaikan OH kiri pada Fischer."
+    },
+    {
+     "text": "2",
+     "misconception": "Memakai pola glukosa tanpa mengubah OH C2 menjadi di atas."
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4",
+     "misconception": "Menganggap semua OH ke atas."
+    }
+   ],
+   "answer": "D",
+   "explanation": "β: OH C1 atas. Fischer kiri → atas: C2 dan C3 atas. Kanan → bawah: C4 bawah. Jadi 3 OH ke atas."
+  },
+  {
+   "id": "kim.isomer.struktur_haworth.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.struktur_haworth"
+   ],
+   "stem": "Gugus OH pada atom C nomor berapa yang menyerang C=O di C1 untuk membentuk cincin piranosa glukosa?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2",
+     "misconception": "Memilih OH tetangga C=O, yang akan menghasilkan cincin 3 anggota."
+    },
+    {
+     "text": "3",
+     "misconception": "Memilih OH yang hanya menghasilkan cincin 4 anggota (C1–C3 dan O)."
+    },
+    {
+     "text": "4",
+     "misconception": "Memilih OH C4, yang membentuk furanosa 5 anggota, bukan piranosa."
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "6",
+     "misconception": "Memilih OH di ujung rantai, yang akan menghasilkan cincin 7 anggota."
+    }
+   ],
+   "answer": "D",
+   "explanation": "OH pada C5 menyerang C1; cincin berisi C1–C5 dan O, yaitu 6 anggota (piranosa). OH pada C4 akan menghasilkan cincin 5 anggota (furanosa)."
+  },
+  {
+   "id": "kim.isomer.struktur_haworth.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.struktur_haworth"
+   ],
+   "stem": "Sebanyak {m} g D-glukosa (M = 180 g/mol) dilarutkan dalam air hingga mencapai kesetimbangan (≈64% β-piranosa, abaikan bentuk lain). Berapa mol β-D-glukopiranosa?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      9,
+      90,
+      1
+     ]
+    },
+    "answer": "m/180*0.64",
+    "steps": [
+     {
+      "text": "n total = {m}/180",
+      "expr": "m/180"
+     },
+     {
+      "text": "n β = n total × 0,64",
+      "expr": "m/180*0.64"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol total dari massa dibagi M, lalu kalikan fraksi β (0,64)."
+  },
+  {
+   "id": "kim.isomer.struktur_haworth.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.isomer.struktur_haworth"
+   ],
+   "stem": "Pada kesetimbangan dalam air, suatu gula hipotetis mengandung {x}% α-piranosa dan sisanya β-piranosa. Berapa K = [β]/[α]?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "x": [
+      20,
+      45,
+      0
+     ]
+    },
+    "answer": "(100-x)/x",
+    "steps": [
+     {
+      "text": "% β = 100 − {x}",
+      "expr": "100-x"
+     },
+     {
+      "text": "K = (100 − {x})/{x}",
+      "expr": "(100-x)/x"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "K adalah rasio persentase β terhadap α pada kesetimbangan."
+  },
+  {
+   "id": "kim.isomer.kiralitas_aksial.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.kiralitas_aksial"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kiralitas aksial berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Buta-1,2-diena (CH₃CH=C=CH₂) kiral karena ujung kirinya mengikat H dan CH₃ yang berbeda.",
+     "truth": false,
+     "atom": "kim.isomer.kiralitas_aksial",
+     "why": "Ujung CH₂ mengikat dua H identik, sehingga molekul memiliki bidang simetri dan akiral.",
+     "true_version": "Buta-1,2-diena akiral karena ujung CH₂ mengikat dua H yang identik; kedua ujung harus sama-sama memiliki dua gugus berbeda.",
+     "misconception": "Cukup satu ujung alena yang memiliki dua gugus berbeda agar alena kiral."
+    },
+    {
+     "text": "1,3-Dikloroalena (ClCH=C=CHCl) kiral dan ada sebagai sepasang enantiomer, walaupun tidak memiliki atom C kiral.",
+     "truth": true,
+     "atom": "kim.isomer.kiralitas_aksial",
+     "why": "Tiap ujung alena memuat H dan Cl yang berbeda, sehingga molekul tidak dapat ditumpangkan dengan bayangan cerminnya."
+    },
+    {
+     "text": "Pada alena, dua ikatan π di sekitar C pusat saling tegak lurus, sehingga gugus di ujung kiri dan kanan terletak pada bidang yang saling tegak lurus.",
+     "truth": true,
+     "atom": "kim.isomer.kiralitas_aksial",
+     "why": "C pusat bersifat sp dan kedua ikatan π memakai orbital p yang tegak lurus satu sama lain."
+    },
+    {
+     "text": "Bifenil tanpa substituen kiral karena kedua cincin benzenanya tidak sebidang.",
+     "truth": false,
+     "atom": "kim.isomer.kiralitas_aksial",
+     "why": "Rotasi ikatan pusat bifenil tanpa substituen bebas dan cepat, sehingga bentuk-bentuk terpuntir saling berubah dan molekul akiral.",
+     "true_version": "Bifenil tanpa substituen akiral karena rotasi ikatan pusat bebas sehingga bayangan cerminnya segera sama dengan dirinya.",
+     "misconception": "Molekul yang kedua cincinnya terpuntir (tidak sebidang) otomatis kiral."
+    }
+   ],
+   "explanation": "Alena kiral hanya jika tiap ujung memiliki dua gugus berbeda. Bifenil kiral hanya bila rotasi ikatan pusat terhalang substituen ortho besar; tanpa halangan rotasi bebas membuatnya akiral."
+  },
+  {
+   "id": "kim.isomer.kiralitas_aksial.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.kiralitas_aksial"
+   ],
+   "stem": "Manakah alena berikut yang kiral?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₂=C=CH₂ (propadiena)",
+     "misconception": "Alena selalu kiral karena kedua ikatan π tegak lurus, padahal tiap ujung propadiena mengikat dua H yang identik."
+    },
+    {
+     "text": "(CH₃)₂C=C=CH₂ (3-metilbuta-1,2-diena)",
+     "misconception": "Cukup ada gugus metil yang membuat kedua ujung berbeda satu sama lain, padahal tiap ujung mengikat dua gugus identik."
+    },
+    {
+     "text": "(CH₃)₂C=C=CHCH₃ (2-metilpenta-2,3-diena)",
+     "misconception": "Satu ujung (CHCH₃) yang memiliki dua gugus berbeda dianggap cukup, ujung (CH₃)₂ yang identik diabaikan."
+    },
+    {
+     "text": "CH₃CH=C=CHCH₂CH₃ (heksa-2,3-diena)"
+    },
+    {
+     "text": "(CH₃)₂C=C=C(CH₃)₂ (2,4-dimetilpenta-2,3-diena)",
+     "misconception": "Makin banyak gugus metil dianggap makin asimetris, padahal kedua ujung masing-masing mengikat dua gugus identik."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Heksa-2,3-diena memiliki H dan alkil berbeda pada kedua ujung (H/CH₃ di satu ujung, H/C₂H₅ di ujung lain), sehingga kiral. Pada pilihan lain sedikitnya satu ujung memiliki dua gugus identik, sehingga ada bidang simetri."
+  },
+  {
+   "id": "kim.isomer.kiralitas_aksial.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.kiralitas_aksial"
+   ],
+   "stem": "Manakah senyawa bifenil berikut yang kiral dan enantiomernya dapat dipisahkan pada suhu kamar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam 2-nitrobifenil-4'-karboksilat",
+     "misconception": "Satu substituen ortho yang besar (NO₂) dianggap cukup menghalangi rotasi, padahal cincin lain tanpa substituen ortho membiarkan rotasi lewat."
+    },
+    {
+     "text": "asam 4,4'-dinitrobifenil-3,3'-dikarboksilat",
+     "misconception": "Substituen besar pada posisi mana pun dianggap menghalangi rotasi, padahal substituen meta dan para jauh dari ikatan pusat."
+    },
+    {
+     "text": "asam 2,2'-difluorobifenil-4,4'-dikarboksilat",
+     "misconception": "Dua substituen ortho dianggap cukup, padahal atom F terlalu kecil untuk menghalangi rotasi ikatan pusat."
+    },
+    {
+     "text": "asam 2,2',6,6'-tetrametilbifenil-4,4'-dikarboksilat",
+     "misconception": "Empat substituen ortho besar dianggap pasti membuat kiral, padahal tiap cincin simetris (dua substituen ortho identik)."
+    },
+    {
+     "text": "asam 6,6'-dinitrobifenil-2,2'-dikarboksilat"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Hanya senyawa terakhir memiliki empat substituen ortho besar (NO₂ dan COOH) yang menghalangi rotasi, dan tiap cincin tidak simetris karena kedua substituen ortho-nya berbeda, sehingga kiral aksial."
+  },
+  {
+   "id": "kim.isomer.kiralitas_aksial.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.kiralitas_aksial"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kiralitas aksial berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Alena yang kiral memiliki atom C kiral di C pusatnya yang ber-hibridisasi sp.",
+     "truth": false,
+     "atom": "kim.isomer.kiralitas_aksial",
+     "why": "C pusat alena hanya mengikat dua atom (dua ikatan rangkap), jadi bukan pusat kiral. Kiralitas berasal dari sumbu C=C=C.",
+     "true_version": "Alena kiral tidak memiliki atom C kiral; kiralitasnya berasal dari sumbu kiral C=C=C.",
+     "misconception": "Setiap molekul kiral harus memiliki atom C kiral, sehingga C pusat alena dianggap pusat kiral."
+    },
+    {
+     "text": "Karena tidak memiliki pusat kiral, enantiomer alena kiral tidak dapat memutar bidang cahaya terpolarisasi.",
+     "truth": false,
+     "atom": "kim.isomer.kiralitas_aksial",
+     "why": "Enantiomer alena kiral memutar bidang cahaya terpolarisasi berlawanan arah dengan besar sama, sama seperti enantiomer lain.",
+     "true_version": "Enantiomer alena kiral tetap memutar bidang cahaya terpolarisasi berlawanan arah meski tanpa pusat kiral.",
+     "misconception": "Aktivitas optik hanya muncul pada molekul yang memiliki pusat kiral."
+    },
+    {
+     "text": "Enantiomer alena kiral cepat saling berubah pada suhu kamar karena ikatan rangkapnya mudah berotasi.",
+     "truth": false,
+     "atom": "kim.isomer.kiralitas_aksial",
+     "why": "Rotasi pada ikatan rangkap harus memutus ikatan π dan sangat sulit pada suhu kamar, sehingga enantiomer alena stabil.",
+     "true_version": "Enantiomer alena stabil pada suhu kamar karena ikatan rangkap tidak berotasi tanpa memutus ikatan π.",
+     "misconception": "Ikatan rangkap alena dapat berotasi semudah ikatan tunggal sehingga enantiomernya cepat berubah."
+    },
+    {
+     "text": "Bila rotasi ikatan pusat suatu bifenil kiral menjadi cepat, kedua enantiomernya saling berubah dan campurannya menjadi rasemat.",
+     "truth": true,
+     "atom": "kim.isomer.kiralitas_aksial",
+     "why": "Rotasi cepat membuat kedua bentuk terus berganti sehingga bayangan cermin tak dapat dipertahankan dan hasilnya campuran 1:1."
+    }
+   ],
+   "explanation": "Kiralitas aksial berasal dari sumbu kiral, bukan pusat kiral, dan tetap menghasilkan enantiomer yang optis aktif. Pada alena enantiomer stabil karena ikatan rangkap tidak berotasi, sedangkan pada bifenil kestabilannya bergantung pada halangan rotasi."
+  },
+  {
+   "id": "kim.isomer.epimer_anomer.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.epimer_anomer"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang epimer dan anomer berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "D-Manosa dan D-galaktosa bukan epimer satu sama lain.",
+     "truth": true,
+     "atom": "kim.isomer.epimer_anomer",
+     "why": "D-Manosa berbeda dari D-glukosa di C2, D-galaktosa berbeda di C4, jadi keduanya berbeda di dua pusat kiral."
+    },
+    {
+     "text": "Gula yang hanya berbeda di C anomerik bukan epimer, karena anomer merupakan golongan tersendiri.",
+     "truth": false,
+     "atom": "kim.isomer.epimer_anomer",
+     "why": "Anomer adalah epimer khusus yang berbeda hanya pada C anomerik.",
+     "true_version": "Anomer adalah epimer khusus: dua gula yang berbeda konfigurasi hanya pada C anomerik.",
+     "misconception": "Anomer adalah golongan terpisah dan tidak termasuk epimer."
+    },
+    {
+     "text": "Dua epimer selalu merupakan enantiomer karena berbeda konfigurasi pada satu pusat kiral.",
+     "truth": false,
+     "atom": "kim.isomer.epimer_anomer",
+     "why": "Pusat kiral lainnya sama, sehingga epimer bukan bayangan cermin dan merupakan diastereomer.",
+     "true_version": "Epimer adalah diastereomer, bukan enantiomer, karena hanya satu pusat kiral yang berbeda.",
+     "misconception": "Berbeda di satu pusat kiral membuat molekul menjadi bayangan cermin."
+    },
+    {
+     "text": "Pasangan D-glukosa dan L-glukosa termasuk epimer karena berbeda konfigurasi pada pusat kiral.",
+     "truth": false,
+     "atom": "kim.isomer.epimer_anomer",
+     "why": "Keduanya berbeda di semua pusat kiral, sehingga merupakan enantiomer.",
+     "true_version": "D-Glukosa dan L-glukosa adalah enantiomer karena semua pusat kiralnya berbeda, bukan epimer.",
+     "misconception": "Berbeda konfigurasi di pusat kiral berapa pun disebut epimer."
+    }
+   ],
+   "explanation": "Epimer hanya berbeda di tepat satu pusat kiral dan merupakan diastereomer. Anomer adalah epimer di C anomerik; beda di dua pusat atau semua pusat bukan epimer."
+  },
+  {
+   "id": "kim.isomer.epimer_anomer.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.epimer_anomer"
+   ],
+   "stem": "Manakah pasangan berikut yang merupakan anomer?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "D-glukosa dan D-manosa (bentuk rantai terbuka)",
+     "misconception": "Semua epimer adalah anomer, padahal keduanya berbeda di C2 yang bukan C anomerik."
+    },
+    {
+     "text": "α-D-glukopiranosa dan D-glukosa (bentuk rantai terbuka)",
+     "misconception": "Bentuk rantai terbuka dianggap anomer, padahal C1-nya berupa gugus aldehida yang belum kiral."
+    },
+    {
+     "text": "D-glukosa dan L-glukosa (bentuk rantai terbuka)",
+     "misconception": "Anomer dikira pasangan yang semua pusat kiralnya berlawanan, padahal itu enantiomer."
+    },
+    {
+     "text": "α-D-manopiranosa dan β-D-manopiranosa"
+    },
+    {
+     "text": "D-glukosa dan D-fruktosa (bentuk rantai terbuka)",
+     "misconception": "Dua gula berbeda dengan rumus molekul sama (C₆H₁₂O₆) dianggap anomer, padahal keduanya isomer struktur."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Anomer adalah dua bentuk siklik gula yang sama yang hanya berbeda di C anomerik (OH berlawanan sisi atau sejajar dengan CH₂OH). Hanya α- dan β-D-manopiranosa yang memenuhi syarat itu."
+  },
+  {
+   "id": "kim.isomer.epimer_anomer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.isomer.epimer_anomer"
+   ],
+   "stem": "Pada β-D-fruktofuranosa (bentuk siklik fruktosa), atom karbon manakah yang merupakan karbon anomerik?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C-1",
+     "misconception": "Karbon anomerik selalu C1, seperti pada glukosa, padahal pada ketosa gugus karbonilnya di C2."
+    },
+    {
+     "text": "C-2"
+    },
+    {
+     "text": "C-3",
+     "misconception": "Karbon anomerik dikira pusat kiral pertama setelah gugus karbonil, padahal itu karbon karbonil sendiri."
+    },
+    {
+     "text": "C-5",
+     "misconception": "Karbon anomerik dikira karbon yang membawa O cincin dari ujung rantai, padahal itu C karbonil yang berikatan dengan dua O."
+    },
+    {
+     "text": "C-6",
+     "misconception": "Karbon anomerik dikira karbon ujung rantai dengan gugus CH₂OH, padahal ujung itu tidak menjadi kiral baru."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Karbon anomerik adalah karbon karbonil yang menjadi kiral baru saat siklisasi. Fruktosa adalah ketosa dengan karbonil di C2, sehingga C-2 yang anomerik."
+  },
+  {
+   "id": "kim.isomer.epimer_anomer.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.isomer.epimer_anomer"
+   ],
+   "stem": "Sebuah kristal α-D-glukopiranosa murni dilarutkan dalam air. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Rotasi spesifik larutan berubah seiring waktu hingga mencapai nilai tetap, peristiwa yang disebut mutarotasi.",
+     "truth": true,
+     "atom": "kim.isomer.epimer_anomer",
+     "why": "Bentuk α berubah menjadi campuran α dan β lewat bentuk rantai terbuka sampai kesetimbangan tercapai."
+    },
+    {
+     "text": "Bentuk α dan β saling berubah hanya dengan memutar ikatan tunggal pada C anomerik tanpa cincin terbuka.",
+     "truth": false,
+     "atom": "kim.isomer.epimer_anomer",
+     "why": "Perubahan konfigurasi C anomerik memerlukan cincin terbuka menjadi aldehida lalu menutup lagi dari sisi lain.",
+     "true_version": "Bentuk α dan β saling berubah melalui bentuk rantai terbuka (cincin membuka lalu menutup lagi).",
+     "misconception": "Konfigurasi C anomerik dapat berubah hanya dengan memutar ikatan tunggal tanpa membuka cincin."
+    },
+    {
+     "text": "Larutan kesetimbangan tidak memutar bidang cahaya karena α dan β merupakan bayangan cermin sehingga saling meniadakan.",
+     "truth": false,
+     "atom": "kim.isomer.epimer_anomer",
+     "why": "α dan β adalah diastereomer dengan rotasi berbeda dan tidak saling meniadakan; larutan kesetimbangan tetap memutar bidang cahaya (+52,7°).",
+     "true_version": "Anomer α dan β adalah diastereomer, bukan bayangan cermin, sehingga larutan kesetimbangan tetap optis aktif.",
+     "misconception": "Anomer α dan β adalah enantiomer yang saling meniadakan rotasi."
+    },
+    {
+     "text": "Pada kesetimbangan, larutan memuat lebih banyak β-D-glukopiranosa daripada α-D-glukopiranosa.",
+     "truth": true,
+     "atom": "kim.isomer.epimer_anomer",
+     "why": "Komposisi kesetimbangan sekitar 64% β dan 36% α."
+    }
+   ],
+   "explanation": "Mutarotasi terjadi lewat rantai terbuka dan berakhir pada campuran kesetimbangan (±36% α, 64% β). Anomer adalah diastereomer, sehingga campurannya tetap optis aktif."
+  }
+ ]
+}

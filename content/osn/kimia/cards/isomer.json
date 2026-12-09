@@ -1,0 +1,190 @@
+{
+ "cards": [
+  {
+   "atom": "kim.isomer.jenis_isomer",
+   "title": "Isomer struktur dan stereoisomer",
+   "body": "Isomer adalah senyawa dengan rumus molekul sama tetapi struktur berbeda. Syarat pertama: rumus molekul harus sama (alkana CₙH₂ₙ₊₂; alkena dan sikloalkana CₙH₂ₙ). Isomer struktur (konstitusional): urutan ikatan antaratom berbeda (kerangka C, posisi gugus, atau gugus fungsi berbeda). Stereoisomer: urutan ikatan sama, hanya susunan atom dalam ruang berbeda. Contoh: CH₃CH₂CH₂CH₂OH dan CH₃CH₂OCH₂CH₃ (sama-sama C₄H₁₀O) adalah isomer struktur; cis-but-2-ena dan trans-but-2-ena (urutan ikatan sama) adalah stereoisomer.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.isomer_rantai_posisi",
+   "title": "Isomer rantai dan posisi",
+   "body": "Isomer rantai: rumus molekul dan gugus sama, tetapi kerangka karbon berbeda (lurus atau bercabang), mis. butana dan 2-metilpropana (C₄H₁₀). Isomer posisi: kerangka karbon sama, tetapi gugus, ikatan rangkap, atau substituen menempel di posisi berbeda, mis. pent-1-ena dan pent-2-ena (C₅H₁₀). Cara: gambar kerangka C, tempatkan gugus pada tiap C, buang posisi yang setara karena simetri. Pada rantai lurus dengan n atom C dan satu gugus tunggal (mis. –Cl), ujung kiri dan kanan setara: jumlah posisi berbeda = n/2 (n genap) atau (n + 1)/2 (n ganjil). Contoh n = 3: hanya 1- dan 2-kloropropana.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.isomer_fungsi",
+   "title": "Isomer fungsi",
+   "body": "Isomer fungsi: rumus molekul sama, gugus fungsi berbeda. Pasangan yang perlu diingat (rumus umum sama): alkohol dan eter (CₙH₂ₙ₊₂O); aldehida dan keton (CₙH₂ₙO, keton minimal 3 C); asam karboksilat dan ester (CₙH₂ₙO₂); alkuna dan alkadiena (CₙH₂ₙ₋₂). Karena rumus molekulnya sama, massa molekul relatifnya juga sama. Contoh: propanal CH₃CH₂CHO dan propanon CH₃COCH₃ (C₃H₆O); asam etanoat dan metil metanoat (C₂H₄O₂); but-1-una dan buta-1,3-diena (C₄H₆).",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.jumlah_isomer_struktur",
+   "title": "Menghitung jumlah isomer struktur",
+   "body": "Langkah: (1) tentukan kerangka C alkana: C₄ ada 2, C₅ ada 3, C₆ ada 5 (kerangka yang sama bila dibalik bukan isomer baru, jadi tidak ada \"3-metilbutana\"). (2) Pada tiap kerangka, tempatkan gugus (–Cl, –OH) hanya pada C yang tidak setara karena simetri; jumlah isomer = jumlah gugus alkil berbeda: metil 1, etil 1, propil 2, butil 4, pentil 8. (3) Eter R–O–R': bagi total C menjadi dua gugus alkil; bila keduanya lurus, pasangan (a, b) dengan a + b = n dan a ≤ b, jumlahnya n/2 dibulatkan ke bawah. Contoh C₄H₁₀O: alkohol 4 (butil) + eter 3 (metil+propil 2, etil+etil 1) = 7.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.tautomeri",
+   "title": "Tautomerisme keto-enol dan imina-enamina",
+   "body": "Tautomer adalah isomer struktur yang berinterkonversi cepat (kesetimbangan) lewat perpindahan satu atom H disertai pergeseran ikatan rangkap. Keto-enol: C=O dengan H pada C-α (C yang menempel pada C=O) ⇌ enol (C=C–OH). Imina-enamina: C=N dengan H-α ⇌ enamina (C=C–N–H). Tautomer BUKAN struktur resonansi: pada tautomer atom H berpindah dan keduanya zat berbeda dalam kesetimbangan; resonansi hanya memindahkan elektron. Tanpa H-α, tautomer tidak terbentuk. Untuk karbonil sederhana, keto jauh dominan (propanon ⇌ propen-2-ol; enol sangat sedikit); pengecualian: fenol berbentuk enol karena cincin aromatik.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.isomer_cis_trans",
+   "title": "Isomer cis/trans",
+   "body": "Isomer cis/trans muncul bila rotasi dibatasi: pada ikatan rangkap C=C (ikatan π mencegah putaran) dan pada cincin. Syarat pada alkena: tiap C ikatan rangkap harus mengikat dua gugus berbeda; bila satu C mengikat dua gugus sama (mis. dua H atau dua CH₃), tidak ada isomer. Pada sikloalkana: dua C cincin yang berbeda masing-masing mengikat substituen (di samping H). cis = gugus sejenis di sisi yang sama; trans = berseberangan. Contoh: but-2-ena memiliki cis (dua CH₃ sama sisi) dan trans; but-1-ena tidak (C-1 mengikat dua H). 1,2-Dimetilsiklopropana memiliki cis dan trans; 1,1-dimetilsiklopropana tidak.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.cip_prioritas",
+   "title": "Aturan prioritas Cahn-Ingold-Prelog",
+   "body": "CIP memberi peringkat gugus yang terikat pada satu atom pusat. Aturan 1: bandingkan atom yang langsung terikat pada pusat; nomor atom lebih besar = prioritas lebih tinggi (I > Br > Cl > S > F > O > N > C > H). Aturan 2: bila sama, bandingkan atom-atom yang terikat pada atom itu; susun dari yang tertinggi dan bandingkan satu per satu dari yang tertinggi (nomor atom tidak dijumlahkan); lanjutkan ke luar sampai ada beda pertama. Ikatan rangkap dihitung sebagai ikatan tunggal ke atom duplikat: C=O menjadi (O, O); tiap ujung C=C mendapat satu duplikat, tiap ujung C≡C dua. Isotop: nomor massa lebih besar lebih tinggi (D > H). Contoh: –CH₂NH₂ (N, H, H) > –CH(CH₃)₂ (C, C, H), karena N > C pada perbandingan pertama.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.penamaan_e_z",
+   "title": "Penamaan E/Z alkena",
+   "body": "Langkah: (1) pada tiap C ikatan rangkap, urutkan dua gugusnya dengan aturan CIP; (2) bila kedua gugus berprioritas tinggi berada di sisi yang sama, beri Z (zusammen); bila berseberangan, E (entgegen). Syarat: tiap C mengikat dua gugus berbeda. E/Z memakai prioritas CIP, sedangkan cis/trans memakai gugus sejenis, sehingga keduanya tidak selalu sejalan. Contoh: CH₃–CH=CH–Cl dengan –CH₃ dan –Cl di sisi sama: C pertama CH₃ > H, C kedua Cl > H, jadi (Z). Pada CH₃–C(Br)=CH–CH₃ isomer cis (dua CH₃ sama sisi), gugus tinggi Br dan CH₃ berseberangan, jadi (E). Bila ada n ikatan C=C yang memenuhi syarat dan molekul tak simetris, jumlah isomer geometri = 2ⁿ.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.kiralitas",
+   "title": "Kiralitas dan pusat kiral",
+   "body": "Molekul kiral: bayangan cerminnya tidak dapat ditumpangkan pada molekul aslinya, seperti tangan kiri dan kanan. Bayangan cermin itu disebut enantiomer. Penyebab paling umum ialah pusat kiral (pusat stereogenik), yaitu atom C yang mengikat empat gugus yang semuanya berbeda. Jika dua gugus sama, atom itu bukan pusat kiral. Molekul yang punya bidang simetri bersifat akiral: bayangan cerminnya identik dengan dirinya. Contoh: CHFClBr kiral karena C mengikat H, F, Cl, dan Br; CH₂FCl tidak kiral karena C mengikat dua H. Catatan: memiliki pusat kiral belum tentu membuat molekul kiral (lihat senyawa meso).",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.pusat_kiral_menemukan",
+   "title": "Menemukan atom C kiral",
+   "body": "Metode: periksa satu per satu atom C sp³. (1) Coret atom C yang mengikat dua gugus identik, misalnya CH₃, CH₂, atau C dengan dua cabang sama. (2) Atom C sp² (C=O, C=C, cincin benzena) dan sp tidak mungkin kiral karena mengikat kurang dari empat gugus. (3) Untuk atom C yang tersisa, bandingkan keempat gugus sampai ke ujung rantai, tidak hanya tetangganya; pusat kiral boleh bertetangga. (4) Pada cincin, kedua arah mengelilingi cincin dihitung sebagai dua gugus: C cincin kiral jika kedua arah itu berbeda dan substituennya berbeda. Contoh: 3-metilsikloheksanon punya satu C kiral, yaitu C3 (H, CH₃, arah ke C2 yang menuju C=O, dan arah ke C4 yang menuju CH₂ berikutnya).",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.konfigurasi_r_s",
+   "title": "Konfigurasi R/S",
+   "body": "Langkah: (1) Beri peringkat 1–4 pada gugus di pusat kiral (aturan CIP). Atom yang terikat langsung: nomor atom lebih besar menang (Br > Cl > O > N > C > H). Jika sama, bandingkan himpunan atom di cabang dari yang tertinggi: (Cl,H,H) > (O,H,H) > (C,C,H) > (C,H,H) > (H,H,H). Ikatan rangkap dihitung rangkap: C=O dianggap (O,O). (2) Arahkan gugus peringkat 4 menjauhi pengamat. (3) Putar 1 → 2 → 3: searah jarum jam = R, berlawanan = S. Contoh: CHBrClF dengan H di belakang: Br > Cl > F > H; bila Br → Cl → F searah jarum jam, konfigurasinya R. Menukar dua gugus pada pusat itu membalik R menjadi S dan sebaliknya. R/S tidak berhubungan dengan arah putaran optik (+/−).",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.r_s_dari_gambar",
+   "title": "R/S dari rumus baji dan garis putus-putus",
+   "body": "Pada rumus baji–garis putus-putus, baji tebal menuju pengamat dan garis putus-putus menjauhi pengamat; garis biasa berada di bidang kertas. Langkah: beri peringkat CIP 1–4. Jika gugus peringkat 4 pada garis putus-putus (menjauh), baca 1 → 2 → 3 langsung: searah jarum jam = R, berlawanan = S. Jika gugus peringkat 4 pada baji (menghadap pengamat), baca dahulu lalu balikkan hasilnya. Contoh: H pada garis putus-putus dan Br → Cl → F searah jarum jam: R. Menukar dua gugus membalik konfigurasi; menukar dua kali mengembalikannya. Memutar gambar dalam bidang kertas tidak mengubah R/S, tetapi mengganti semua baji dengan garis putus-putus (dan sebaliknya) menghasilkan bayangan cermin, jadi R menjadi S.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.nama_lengkap_stereo",
+   "title": "Nama lengkap dengan deskriptor R/S dan E/Z",
+   "body": "Nama lengkap diawali deskriptor stereo dalam tanda kurung, lalu nama induk. Tiap pusat kiral mendapat R atau S, tiap ikatan rangkap yang bersifat stereogenik mendapat E atau Z. Setiap deskriptor didahului lokant: lokant pusat kiral ialah nomor atom C-nya, lokant E/Z ialah nomor atom C yang lebih kecil pada ikatan rangkap. Deskriptor diurutkan menurut lokant yang naik dan dipisah koma. Ikatan rangkap ujung (=CH₂) tidak mendapat E/Z. Contoh: CH₃–CH(OH)–CH=CH–CH₃ dengan C2 berkonfigurasi R dan ikatan rangkap E bernama (2R,3E)-pent-3-en-2-ol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.enantiomer_diastereomer",
+   "title": "Enantiomer dan diastereomer",
+   "body": "Stereoisomer yang merupakan bayangan cermin satu sama lain (dan tidak berimpit) disebut enantiomer: semua pusat kiralnya berkonfigurasi berlawanan. Stereoisomer yang bukan bayangan cermin disebut diastereomer: konfigurasi sebagian pusat sama, sebagian berlawanan. Isomer cis/trans juga diastereomer. Contoh: (2R,3R)-2-bromo-3-klorobutana punya enantiomer (2S,3S), sedangkan (2R,3S) dan (2S,3R) adalah diastereomernya. Senyawa dengan satu pusat kiral hanya punya sepasang enantiomer. Untuk n pusat kiral berbeda tanpa meso ada 2ⁿ stereoisomer: satu enantiomer, dan sisanya 2ⁿ − 2 diastereomer.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.senyawa_meso",
+   "title": "Senyawa meso",
+   "body": "Senyawa meso memiliki dua atau lebih pusat kiral, tetapi molekulnya akiral karena ada bidang simetri internal: separuh molekul adalah bayangan cermin separuh lainnya. Syaratnya, bagian molekul di kedua sisi identik dan pusat kiralnya berlawanan (R dan S). Meso tidak punya enantiomer, satu senyawa murni yang tidak aktif optik (rotasi tiap separuh saling meniadakan). Ini berbeda dari rasemat, yaitu campuran dua enantiomer. Contoh: (2R,3S)-2,3-dibromobutana adalah meso, sedangkan (2R,3R) dan (2S,3S) adalah sepasang enantiomer kiral. Bila ujung-ujungnya berbeda, tidak mungkin meso. Pada cincin, cis-1,2-dimetilsiklopentana adalah meso, isomer trans-nya kiral. Pusat kiral tidak harus bertetangga; yang menentukan ialah bidang simetri.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.jumlah_stereoisomer",
+   "title": "Jumlah stereoisomer maksimum dan pengaruh senyawa meso",
+   "body": "Tiap pusat kiral dapat berkonfigurasi R atau S. Molekul dengan n pusat kiral dan tanpa simetri memiliki maksimum 2ⁿ stereoisomer. Bila kedua ujung molekul identik (ada bidang simetri), sebagian kombinasi menjadi senyawa meso yang identik dengan bayangan cerminnya, sehingga jumlahnya berkurang. Untuk n genap dan kedua ujung identik: jumlah = 2^(n−1) + 2^(n/2−1), dengan 2^(n/2−1) di antaranya meso. Contoh: asam tartrat HOOC–CH(OH)–CH(OH)–COOH (n = 2, simetris) punya 2¹ + 2⁰ = 3 stereoisomer (sepasang enantiomer dan 1 meso), bukan 4. Bandingkan 2-bromo-3-klorobutana (n = 2, tak simetris): 2² = 4.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.aktivitas_optik",
+   "title": "Aktivitas optik, enantiomer, dan rasemat",
+   "body": "Senyawa kiral bersifat aktif optik: larutannya memutar bidang cahaya terpolarisasi (diukur dengan polarimeter). Dua enantiomer memutar sama besar tetapi berlawanan arah: (+) atau dekstro searah jarum jam, (−) atau levo berlawanan arah jarum jam. Campuran 1 : 1 kedua enantiomer disebut rasemat (±); putarannya saling meniadakan sehingga tidak aktif optik. Jika satu enantiomer berlebih, campuran memutar sesuai tanda enantiomer yang berlebih. Senyawa akiral, termasuk meso, tidak aktif optik. Tanda (+)/(−) hanya diketahui dari percobaan dan tidak punya hubungan tetap dengan R/S. Contoh: bila (+)-X memutar +12°, maka (−)-X memutar −12° dan rasemat 0°.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.rotasi_spesifik",
+   "title": "Rotasi spesifik dan kemurnian optik (ee)",
+   "body": "Rotasi teramati α bergantung pada konsentrasi dan panjang sel. Rotasi spesifik membakukannya: [α] = α / (l × c), dengan l dalam dm dan c dalam g/mL (satuan °·mL·g⁻¹·dm⁻¹, pada suhu dan panjang gelombang yang sama). Contoh: α = +3,0°, l = 2 dm, c = 0,10 g/mL → [α] = 3,0 / (2 × 0,10) = +15°. Kemurnian optik (ee, kelebihan enantiomer) = |[α] campuran| / |[α] enantiomer murni| × 100%. Karena ee = %mayor − %minor, maka %mayor = (100 + ee) / 2. Contoh: [α] campuran +8°, murni +16° → ee 50% → 75% mayor dan 25% minor. Rasemat memiliki ee 0%.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.sifat_enantiomer",
+   "title": "Sifat enantiomer dan diastereomer",
+   "body": "Dalam lingkungan akiral, enantiomer memiliki sifat yang sama: titik didih, titik leleh, kerapatan, kelarutan, spektrum IR/NMR, dan laju reaksi dengan pereaksi akiral. Bedanya hanya arah putaran bidang cahaya terpolarisasi (sama besar, berlawanan arah) dan interaksi dengan lingkungan kiral (enzim, reseptor, pereaksi kiral), sehingga bau, rasa, atau efek obat bisa berbeda. Contoh: (R)-karvon berbau spearmint, (S)-karvon berbau jintan. Diastereomer (stereoisomer yang bukan bayangan cermin, termasuk pasangan cis–trans) memiliki sifat fisik berbeda (titik leleh, kelarutan, dll.) sehingga dapat dipisahkan dengan kristalisasi atau distilasi biasa. Enantiomer baru dapat dipisahkan (resolusi) setelah diubah menjadi diastereomer dengan pereaksi kiral.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.proyeksi_fischer",
+   "title": "Proyeksi Fischer dan penentuan R/S",
+   "body": "Proyeksi Fischer: rantai karbon vertikal dengan karbon paling teroksidasi di atas. Garis vertikal menjauhi pembaca, garis horizontal mengarah ke pembaca. Menentukan R/S: urutkan prioritas CIP, lalu lihat arah 1 → 2 → 3. Bila gugus prioritas terendah di posisi vertikal, searah jarum jam = R, berlawanan = S. Bila prioritas terendah di posisi horizontal, hasilnya dibalik: searah jarum jam = S. Memutar proyeksi 180° dalam bidang kertas tidak mengubah konfigurasi; memutar 90° atau menukar dua gugus membalik konfigurasi (R ↔ S). Contoh: D-gliseraldehida (CHO atas, CH₂OH bawah, OH kanan, H kiri): OH → CHO → CH₂OH tampak berlawanan arah jarum jam, H horizontal, jadi dibalik: R.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.d_l",
+   "title": "Konvensi D/L untuk gula dan asam amino",
+   "body": "Pada proyeksi Fischer dengan karbon paling teroksidasi di atas, lihat pusat kiral paling bawah (terjauh dari karbon teroksidasi): gugus –OH (gula) atau –NH₂ (asam amino) di kanan = D, di kiri = L. Penamaan ini berpangkal pada gliseraldehida dan tidak sama dengan R/S maupun tanda (+)/(−). Contoh: L-alanin (COOH atas, CH₃ bawah, NH₂ kiri, H kanan) berkonfigurasi S; tetapi L-sistein berkonfigurasi R, jadi L tidak selalu S. D-glukosa memutar (+), D-fruktosa memutar (−). Enantiomer D dan L membalik semua pusat kiral. Gula alami umumnya D; asam amino penyusun protein umumnya L. Aldosa rantai lurus dengan c karbon punya c − 2 pusat kiral (CHO dan CH₂OH ujung tidak kiral), 2^(c−2) stereoisomer, setengahnya D.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.proyeksi_newman",
+   "title": "Proyeksi Newman: konformasi eklips dan goyang",
+   "body": "Proyeksi Newman memandang molekul sepanjang ikatan C–C. Karbon depan digambar sebagai titik pertemuan tiga ikatan di tengah; karbon belakang sebagai lingkaran dengan tiga ikatan dari tepinya. Tiap karbon memiliki tiga gugus yang tampak terpisah 120°. Konformasi eklips: gugus depan menutupi gugus belakang (sudut dihedral 0°), energi tertinggi. Konformasi goyang (staggered): gugus depan berselang-seling dengan gugus belakang (60°), energi terendah. Eklips lebih tinggi karena tolakan antarikatan. Pada etana, eklips sekitar 12 kJ/mol lebih tinggi daripada goyang. Memutar satu karbon 60° mengubah goyang ↔ eklips; konformasi yang sama berulang setiap 120°.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.konformasi_butana",
+   "title": "Konformasi butana: anti, gauche, eklips",
+   "body": "Butana dilihat sepanjang ikatan C2–C3. Memutar ikatan tunggal itu (tanpa memutus ikatan) menghasilkan konformasi dengan energi berbeda; yang menentukan adalah posisi dua gugus CH3. Energi diukur dari anti.\n• Anti (goyang): CH3 berjarak 180°; paling stabil, 0 kJ/mol.\n• Gauche (goyang): CH3 berjarak 60°; tolakan sterik, ≈3,8 kJ/mol.\n• Eklips sebagian: CH3 eklips dengan H (CH3 berjarak 120°); ≈16 kJ/mol.\n• Eklips penuh: CH3 eklips dengan CH3 (0°); paling tidak stabil, ≈19 kJ/mol.\nContoh: dari anti, putar satu ujung 60°. CH3 kini berjarak 120° dan eklips dengan H, jadi energinya naik ke ≈16 kJ/mol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.konformasi_sikloheksana",
+   "title": "Konformasi kursi dan perahu sikloheksana",
+   "body": "Sikloheksana C6H12 tidak berbentuk heksagon datar: heksagon datar bersudut C–C–C 120° (menyimpang dari 109,5°) dan semua ikatan C–H eklips. Cincin menekuk menjadi:\n• Kursi: sudut C–C–C ≈109,5° dan semua ikatan C–H goyang, sehingga tanpa tegangan sudut dan tegangan torsi. Paling stabil (acuan 0 kJ/mol).\n• Perahu: dua C ujung terangkat; dua H 'flagpole' di ujung berdekatan dan saling tolak, sedangkan ikatan C–H di dasar eklips. ≈30 kJ/mol di atas kursi.\nKursi dan perahu adalah konformer (ikatan sama), berubah lewat rotasi ikatan C–C.\nContoh: pada suhu kamar hampir semua molekul sikloheksana berbentuk kursi, karena perahu ≈30 kJ/mol lebih tinggi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.aksial_ekuatorial",
+   "title": "Posisi aksial dan ekuatorial; pembalikan cincin",
+   "body": "Kursi sikloheksana punya 12 ikatan C–H: 6 aksial dan 6 ekuatorial; tiap atom C memiliki satu aksial dan satu ekuatorial.\n• Aksial: sejajar sumbu cincin (tegak) dan berselang-seling pada C berurutan: C1 atas, C2 bawah, C3 atas, dan seterusnya.\n• Ekuatorial: mengarah keluar sekitar bidang cincin, sedikit miring ke sisi berlawanan dari aksial pada C yang sama.\nPembalikan cincin (ring flip): satu kursi berubah ke kursi lain lewat rotasi ikatan C–C; semua aksial menjadi ekuatorial dan sebaliknya, sedangkan sisi atas/bawah tiap substituen tetap. Penghalangnya ≈45 kJ/mol, sehingga sangat cepat pada suhu kamar.\nContoh: H aksial-atas pada C1 menjadi ekuatorial (miring ke atas) setelah ring flip.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.substituen_ekuatorial",
+   "title": "Substituen besar lebih stabil ekuatorial (1,3-diaksial)",
+   "body": "Substituen aksial pada C1 berdekatan dengan dua H aksial di sisi yang sama, pada C3 dan C5. Tolakan sterik ini disebut interaksi 1,3-diaksial. Substituen ekuatorial menjauh dari cincin sehingga bebas dari tolakan itu.\n• CH3 aksial: 2 interaksi × 3,8 = 7,6 kJ/mol di atas ekuatorial.\n• Makin besar gugus, makin besar selisih; tert-butil >20 kJ/mol, hampir seluruhnya ekuatorial.\nPopulasi: ΔG = −RT ln K, jadi K = [ekuatorial]/[aksial] = exp(ΔE/RT) dan %ekuatorial = K/(1 + K) × 100 (R = 8,314 J/mol·K, ΔE dalam J/mol).\nContoh: ΔE = 7,6 kJ/mol pada 298 K: K = exp(7600/(8,314 × 298)) ≈ 21, jadi ≈95% ekuatorial.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.disubstitusi_sikloheksana",
+   "title": "Konformasi stabil sikloheksana cis/trans disubstitusi",
+   "body": "Cis = dua substituen di sisi yang sama cincin, trans = berlawanan. Aksial berselang-seling (C1 atas, C2 bawah, C3 atas, C4 bawah), maka:\n• 1,2 dan 1,4: cis → satu aksial + satu ekuatorial; trans → aa atau ee.\n• 1,3: cis → aa atau ee; trans → satu aksial + satu ekuatorial.\nMetode: (1) tentukan pasangan posisi tiap kursi; (2) bila ada konformer ee, itu paling stabil; (3) bila tiap kursi aksial–ekuatorial, pilih yang menaruh gugus lebih besar di ekuatorial (sama besar: kedua kursi setara); (4) perkiraan: energi konformer = jumlah nilai-A gugus aksialnya (nilai-A = tambahan energi satu gugus bila aksial dibanding ekuatorial, dalam kJ/mol; CH₃ = 7,6), interaksi lain diabaikan.\nContoh: cis-1,3-dimetil: kursi ee lebih stabil daripada kursi aa (dua CH3 aksial).",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.tegangan_cincin",
+   "title": "Tegangan cincin siklopropana dan siklobutana",
+   "body": "Atom C sp³ ideal bersudut 109,5°. Cincin kecil memaksa sudut lebih kecil (tegangan sudut) dan sering memaksa H eklips (tegangan torsi).\n• Siklopropana: tiga C pasti sebidang; sudut C–C–C 60°, menyimpang 49,5° dari 109,5°; semua H eklips; tegangan total ≈115 kJ/mol; mudah membuka cincin.\n• Siklobutana: bila datar sudutnya 90°; cincin melipat sedikit untuk mengurangi eklips; tegangan ≈110 kJ/mol.\n• Siklopentana (sedikit melipat): ≈26 kJ/mol.\n• Sikloheksana kursi: ≈0.\nContoh: pentagon datar bersudut 108°, hampir 109,5°, tetapi H-nya eklips; cincin melipat sedikit dan tegangannya tinggal ≈26 kJ/mol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.struktur_haworth",
+   "title": "Struktur Haworth gula siklik",
+   "body": "Haworth menggambar gula siklik sebagai cincin datar: O cincin di belakang kanan, C1 (karbon anomerik) di kanan, penomoran searah jarum jam.\n• Piranosa: cincin 6 anggota (5 C + O), dari OH pada C5 yang menyerang C=O di C1 (hemiasetal). Furanosa: cincin 5 anggota (4 C + O), dari OH pada C4.\n• Dari Fischer ke Haworth (D-gula): OH di kanan → bawah, OH di kiri → atas; CH2OH ujung berada di atas.\n• OH anomerik C1: bawah = α, atas = β.\n• Kesetimbangan D-glukosa dalam air: ≈36% α dan 64% β (abaikan bentuk lain).\nContoh: D-glukosa (Fischer: C2 kanan, C3 kiri, C4 kanan) → β-D-glukopiranosa: OH C1 atas, C2 bawah, C3 atas, C4 bawah, CH2OH atas.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.kiralitas_aksial",
+   "title": "Kiralitas tanpa pusat kiral: alena dan bifenil",
+   "body": "Molekul dapat kiral tanpa atom C kiral bila punya sumbu kiral. Alena R₁R₂C=C=CR₃R₄: kedua ikatan π saling tegak lurus, sehingga gugus di ujung kiri dan kanan terletak pada bidang yang saling tegak lurus. Alena kiral bila tiap ujung memiliki dua gugus berbeda (R₁≠R₂ dan R₃≠R₄). Ikatan rangkap tidak berotasi pada suhu kamar, jadi enantiomer alena stabil. Bifenil: rotasi ikatan pusat antarcincin biasanya bebas, sehingga akiral. Bifenil kiral bila substituen ortho yang besar (umumnya 3–4 buah) menghalangi rotasi dan tiap cincin tidak simetris (dua substituen ortho berbeda). Bila rotasi menjadi cepat, kedua enantiomer saling berubah menjadi rasemat. Contoh: CH₃CH=C=CHCH₃ (penta-2,3-diena) kiral.",
+   "picture": null
+  },
+  {
+   "atom": "kim.isomer.epimer_anomer",
+   "title": "Epimer dan anomer",
+   "body": "Epimer: dua diastereomer yang berbeda konfigurasi pada tepat satu pusat kiral. Contoh: D-glukosa dan D-galaktosa berbeda hanya di C4. D-manosa berbeda dari D-glukosa hanya di C2. Beda di dua pusat atau lebih bukan epimer; D- dan L-glukosa (semua pusat berbeda) adalah enantiomer. Anomer: epimer pada karbon anomerik, yaitu karbon karbonil yang menjadi kiral baru saat gula membentuk hemiasetal siklik (C1 pada aldosa, C2 pada ketosa seperti fruktosa). Pada Haworth D-gula, α bila OH anomerik berlawanan sisi dengan CH₂OH, β bila sejajar. Contoh: α- dan β-D-glukopiranosa. Bentuk rantai terbuka bukan anomer. Dalam air α dan β saling berubah lewat rantai terbuka (mutarotasi) sampai kesetimbangan ±36% α : 64% β.",
+   "picture": null
+  }
+ ]
+}
