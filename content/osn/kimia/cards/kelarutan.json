@@ -1,0 +1,124 @@
+{
+ "cards": [
+  {
+   "atom": "kim.kelarutan.aturan_kelarutan",
+   "title": "Aturan kelarutan garam dalam air",
+   "body": "Hafalkan pola ini. Larut: semua garam nitrat (NO₃⁻), semua garam Na⁺, K⁺, dan NH₄⁺, serta hampir semua klorida, bromida, iodida dan sulfat. Pengecualian halida: AgX, PbX₂ (dan Hg₂²⁺) sukar larut, contoh AgCl (putih) dan PbI₂ (kuning). Pengecualian sulfat: BaSO₄, SrSO₄, PbSO₄ sukar larut. Karbonat, fosfat, sulfida, dan hidroksida pada umumnya sukar larut, kecuali garam Na⁺, K⁺, NH₄⁺. Contoh: Na₂CO₃ larut, tetapi CaCO₃ mengendap. Pola ini dipakai untuk meramalkan endapan saat dua larutan dicampur.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.ksp_ungkapan",
+   "title": "Ungkapan Ksp",
+   "body": "Pada larutan jenuh garam sukar larut berlaku kesetimbangan antara padatan dan ion-ionnya. Ksp adalah hasil kali konsentrasi ion, masing-masing dipangkatkan koefisiennya; padatan murni tidak ditulis. Contoh: Ag₂CrO₄(s) ⇌ 2 Ag⁺ + CrO₄²⁻ sehingga Ksp = [Ag⁺]²[CrO₄²⁻]. Contoh lain: Ca₃(PO₄)₂(s) ⇌ 3 Ca²⁺ + 2 PO₄³⁻ sehingga Ksp = [Ca²⁺]³[PO₄³⁻]². Langkah: tulis reaksi kesetimbangan lebih dulu, seimbangkan, lalu pangkatkan tiap ion dengan koefisiennya.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.kelarutan_molar",
+   "title": "Kelarutan molar s",
+   "body": "Kelarutan (s) adalah jumlah maksimum zat yang larut dalam satu liter larutan jenuh pada suhu tertentu. Satuan paling umum mol/L (kelarutan molar). Untuk mengubah ke g/L, kalikan dengan Mr: kelarutan (g/L) = s × Mr. Contoh: BaSO₄ (Mr = 233) dengan s = 1,0 × 10⁻⁵ mol/L larut sebanyak 1,0 × 10⁻⁵ × 233 = 2,33 × 10⁻³ g/L. Kelarutan molar menentukan konsentrasi ion: jika Ag₂CrO₄ larut s mol/L, maka [Ag⁺] = 2s dan [CrO₄²⁻] = s.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.ksp_dari_s",
+   "title": "Ksp dari kelarutan",
+   "body": "Kelarutan s memberi konsentrasi ion, lalu masukkan ke ungkapan Ksp. AB (AgCl, BaSO₄): [A] = [B] = s, Ksp = s². AB₂ atau A₂B (Mg(OH)₂, Ag₂CrO₄): Ksp = (s)(2s)² = 4s³. A₂B₃ atau A₃B₂ (Ca₃(PO₄)₂): Ksp = (2s)²(3s)³ = (3s)³(2s)² = 108s⁵. A₃B (Ag₃PO₄): Ksp = (3s)³(s) = 27s⁴. Langkah: tulis persamaan ionisasi, tentukan konsentrasi tiap ion dalam s, lalu pangkatkan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.s_dari_ksp",
+   "title": "Kelarutan dari Ksp",
+   "body": "Balikkan hubungan Ksp dengan s. AB: s = √Ksp. AB₂ atau A₂B: s = ∛(Ksp/4). A₂B₃ atau A₃B₂: s = ⁵√(Ksp/108). A₃B: s = ⁴√(Ksp/27). Contoh: BaSO₄ dengan Ksp = 1,1 × 10⁻¹⁰ memberi s = √(1,1 × 10⁻¹⁰) = 1,05 × 10⁻⁵ M. Contoh lain: Ca(OH)₂ dengan Ksp = 3,2 × 10⁻⁶ memberi s = ∛(8 × 10⁻⁷) = 9,3 × 10⁻³ M. Setelah itu kalikan Mr bila diminta g/L.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.banding_kelarutan",
+   "title": "Membandingkan kelarutan garam",
+   "body": "Ksp hanya bisa langsung dibandingkan untuk garam dengan rumus yang sama (AB dengan AB, AB₂ dengan AB₂). Untuk rumus berbeda, hitung dulu s masing-masing. Contoh: AgCl (Ksp = 1,8 × 10⁻¹⁰) memiliki s = 1,3 × 10⁻⁵ M, sedangkan Ag₂CrO₄ (Ksp = 1,1 × 10⁻¹²) memiliki s = ∛(1,1 × 10⁻¹²/4) = 6,5 × 10⁻⁵ M. Jadi Ag₂CrO₄ lebih larut walaupun Ksp-nya lebih kecil. Penyebabnya, garam AB₂ membawa pangkat tiga pada s sehingga angkanya jauh lebih kecil.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.ion_senama",
+   "title": "Efek ion senama pada kelarutan",
+   "body": "Ion senama adalah ion yang sama dengan salah satu ion penyusun garam sukar larut. Menambahkan ion senama menggeser kesetimbangan AgCl(s) ⇌ Ag⁺ + Cl⁻ ke kiri, sehingga kelarutan garam turun. Nilai Ksp tidak berubah (selama suhu tetap).\n\nMetode: ambil konsentrasi ion senama dari larutan (ion dari garam sukar larut yang larut diabaikan karena sangat kecil), lalu masukkan ke Ksp.\n\nContoh: AgCl (Ksp = 1,8 × 10⁻¹⁰) dalam NaCl 0,10 M. [Cl⁻] ≈ 0,10 M, maka s = [Ag⁺] = Ksp/[Cl⁻] = 1,8 × 10⁻¹⁰ / 0,10 = 1,8 × 10⁻⁹ mol/L, jauh lebih kecil daripada dalam air murni (1,3 × 10⁻⁵ mol/L). Bila ion dipangkatkan dalam Ksp, pangkat itu ikut dihitung.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.ph_larutan_jenuh_hidroksida",
+   "title": "pH larutan jenuh Mg(OH)₂",
+   "body": "Hidroksida sukar larut tetap melepaskan OH⁻, sehingga larutan jenuhnya bersifat basa. Langkahnya: (1) hitung kelarutan s dari Ksp; (2) hitung [OH⁻] dari koefisien; (3) pOH = −log[OH⁻]; (4) pH = 14 − pOH.\n\nUntuk M(OH)₂: Ksp = [M²⁺][OH⁻]² = s(2s)² = 4s³, jadi s = (Ksp/4)^(1/3) dan [OH⁻] = 2s.\n\nContoh Mg(OH)₂ (Ksp = 1,8 × 10⁻¹¹): s = (4,5 × 10⁻¹²)^(1/3) = 1,65 × 10⁻⁴ M; [OH⁻] = 3,3 × 10⁻⁴ M; pOH = 3,48; pH = 10,52. Awas: [OH⁻] = 2s, bukan s, dan hasil −log[OH⁻] adalah pOH.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.ksp_dari_ph",
+   "title": "Ksp hidroksida dari pH larutan jenuhnya",
+   "body": "Jika pH larutan jenuh suatu hidroksida diketahui, jalannya dibalik: pH → pOH = 14 − pH → [OH⁻] = 10^(−pOH) → s → Ksp.\n\nUntuk M(OH)₂: s = [OH⁻]/2 dan Ksp = [M²⁺][OH⁻]² = s(2s)² = 4s³ = [OH⁻]³/2.\n\nContoh: larutan jenuh M(OH)₂ ber-pH 10. pOH = 4, [OH⁻] = 1 × 10⁻⁴ M, s = 5 × 10⁻⁵ M, Ksp = 4(5 × 10⁻⁵)³ = 5 × 10⁻¹³. Kesalahan umum: memakai [OH⁻] sebagai s, atau memakai pH sebagai pOH.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.qsp_pengendapan",
+   "title": "Qsp dan terjadinya endapan",
+   "body": "Qsp (hasil kali ion) memiliki bentuk yang sama dengan Ksp, tetapi memakai konsentrasi ion sesaat dalam larutan (bukan konsentrasi kesetimbangan). Untuk CaF₂: Qsp = [Ca²⁺][F⁻]².\n\nBandingkan Qsp dengan Ksp pada suhu yang sama:\n• Qsp < Ksp: larutan tak jenuh, tidak ada endapan.\n• Qsp = Ksp: larutan tepat jenuh.\n• Qsp > Ksp: lewat jenuh, terbentuk endapan sampai Qsp turun menjadi Ksp.\n\nContoh: [Ag⁺] = [Cl⁻] = 2 × 10⁻⁵ M, Qsp = 4 × 10⁻¹⁰ > Ksp AgCl (1,8 × 10⁻¹⁰), jadi AgCl mengendap. Jangan lupa memangkatkan konsentrasi sesuai koefisien.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.pengendapan_setelah_campur",
+   "title": "Mengendap atau tidak setelah pencampuran",
+   "body": "Saat dua larutan dicampur, volume bertambah sehingga setiap ion diencerkan: M(baru) = M(awal) × V(awal) / V(total). Qsp dihitung dari konsentrasi baru ini, bukan konsentrasi awal.\n\nLangkah: (1) hitung konsentrasi tiap ion dalam campuran; (2) susun Qsp sesuai Ksp (koefisien jadi pangkat); (3) bandingkan dengan Ksp.\n\nContoh: 50 mL AgNO₃ 2 × 10⁻⁵ M + 50 mL NaCl 2 × 10⁻⁵ M. Tiap ion menjadi 1 × 10⁻⁵ M, Qsp = 1 × 10⁻¹⁰ < Ksp AgCl (1,8 × 10⁻¹⁰): tidak mengendap. Tanpa pengenceran Qsp = 4 × 10⁻¹⁰ (keliru).",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.ph_mulai_mengendap",
+   "title": "pH saat hidroksida mulai mengendap",
+   "body": "Hidroksida logam mulai mengendap ketika Qsp = Ksp. Bila [M²⁺] diketahui, [OH⁻] minimum dihitung dari Ksp, lalu diubah menjadi pH.\n\nUntuk M(OH)₂: Ksp = [M²⁺][OH⁻]², maka [OH⁻] = √(Ksp/[M²⁺]); pOH = −log[OH⁻]; pH = 14 − pOH.\nUntuk M(OH)₃: [OH⁻] = (Ksp/[M³⁺])^(1/3).\n\nContoh: MgCl₂ 0,10 M, Ksp Mg(OH)₂ = 1,8 × 10⁻¹¹. [OH⁻] = √(1,8 × 10⁻¹⁰) = 1,34 × 10⁻⁵ M; pOH = 4,87; pH = 9,13. Di bawah pH ini tidak mengendap; di atasnya mengendap. Makin besar [M²⁺], makin rendah pH awal pengendapan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.pengendapan_selektif",
+   "title": "Pengendapan selektif: siapa mengendap lebih dulu",
+   "body": "Bila satu pereaksi (misalnya Ag+) ditambahkan sedikit demi sedikit ke larutan yang mengandung dua anion, endapan yang lebih dulu terbentuk adalah yang memerlukan [Ag+] paling kecil. Hitung [Ag+] awal pengendapan tiap garam dari Ksp: untuk AgCl [Ag+] = Ksp/[Cl-], untuk Ag2CrO4 [Ag+] = √(Ksp/[CrO4²-]). Garam dengan Ksp terkecil belum tentu mengendap lebih dulu bila rumusnya berbeda atau konsentrasinya berbeda. Sisa ion pertama saat ion kedua mulai mengendap dihitung dengan memakai [Ag+] awal pengendapan garam kedua: [Cl-] sisa = Ksp AgCl/[Ag+]. Pemisahan dianggap baik bila sisa ion pertama tinggal kurang dari sekitar 0,1% dari semula.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.kelarutan_ph",
+   "title": "Kelarutan dan pH: garam anion basa lebih larut dalam asam",
+   "body": "Anion dari asam lemah (CO3²-, F-, S²-, C2O4²-, PO4³-, OH-) adalah basa dan dapat mengikat H+. Dalam larutan asam, anion itu diubah menjadi HCO3-, HF, H2S, atau H2O, sehingga konsentrasi anion bebas turun dan kesetimbangan CaCO3 ⇌ Ca2+ + CO3²- bergeser ke kanan: kelarutan naik. Contoh: CaCO3, CaF2, ZnS, dan Mg(OH)2 lebih larut pada pH rendah. Anion dari asam kuat (Cl-, Br-, I-, NO3-) tidak mengikat H+ sehingga kelarutan AgCl, AgBr, atau PbI2 praktis tidak dipengaruhi pH. Nilai Ksp tidak berubah; yang berubah hanya konsentrasi anion bebas.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.kelarutan_dalam_buffer",
+   "title": "Kelarutan hidroksida dalam larutan penyangga",
+   "body": "Dalam larutan penyangga, pH tetap sehingga [OH-] tetap. Untuk Mg(OH)2 ⇌ Mg2+ + 2OH-, nilai [OH-] diketahui dari buffer, bukan dari pelarutan, sehingga kelarutan s = [Mg2+] = Ksp/[OH-]². Langkah: (1) hitung [OH-] dari pH (atau dari Kb × [basa]/[asam konjugat]), (2) masukkan ke s = Ksp/[OH-]². Rumus s = (Ksp/4)^(1/3) hanya berlaku di air murni, karena di sana OH- hanya berasal dari Mg(OH)2. Makin rendah pH buffer, makin besar kelarutan hidroksida logam.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.kelarutan_kompleks",
+   "title": "Pembentukan kompleks menaikkan kelarutan",
+   "body": "Bila ion logam dalam kesetimbangan kelarutan dapat bereaksi dengan zat lain membentuk ion kompleks yang stabil, [ion logam bebas] turun dan garam makin larut. Contoh: AgCl(s) ⇌ Ag+ + Cl-, lalu Ag+ + 2NH3 ⇌ [Ag(NH3)2]+. Karena Ag+ terus diikat NH3, AgCl larut dalam amonia pekat atau encer, sedangkan AgI (Ksp jauh lebih kecil) praktis tidak larut. Contoh lain: Cu(OH)2 larut dalam NH3 berlebih (biru tua, [Cu(NH3)4]²+), dan Zn(OH)2 atau Al(OH)3 larut dalam NaOH berlebih membentuk [Zn(OH)4]²- atau [Al(OH)4]-. Nilai Ksp tidak berubah, hanya kelarutan yang naik.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.kelarutan_suhu_ksp",
+   "title": "Pengaruh suhu terhadap Ksp",
+   "body": "Ksp adalah tetapan kesetimbangan, sehingga nilainya hanya berubah bila suhu berubah. Penambahan ion senama, perubahan pH, atau pengenceran tidak mengubah Ksp. Untuk kebanyakan garam, pelarutan bersifat endoterm (ΔH > 0), sehingga Ksp dan kelarutan naik bila suhu naik. Ada pengecualian: pelarutan yang eksoterm, misalnya Ca(OH)2, kelarutannya turun bila suhu naik sehingga Ksp mengecil. Jadi arah perubahan Ksp ditentukan oleh tanda ΔH pelarutan (asas Le Chatelier). Ksp yang diketahui hanya berlaku pada suhu pengukurannya, umumnya 25 °C.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.sulfida_selektif",
+   "title": "Pengendapan sulfida selektif dengan mengatur pH",
+   "body": "Dalam larutan H2S jenuh (0,10 M), H2S ⇌ 2H+ + S²- memberi [S²-] = Ka1·Ka2·[H2S]/[H+]². Jadi [S²-] sangat bergantung pada pH: makin asam, makin kecil [S²-]. Dengan mengatur pH, sulfida dengan Ksp sangat kecil (CuS, PbS, CdS) dapat diendapkan pada pH rendah, sedangkan sulfida dengan Ksp lebih besar (ZnS, MnS, FeS) baru mengendap pada pH lebih tinggi. Langkah: hitung [S²-] yang diperlukan = Ksp/[M²+], lalu [H+] = √(Ka1·Ka2·[H2S]/[S²-]). Dalam soal Ka1·Ka2 diberikan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.kelarutan_asam_dalam_asam_lemah",
+   "title": "Kelarutan garam asam lemah pada pH tetap",
+   "body": "Garam MA dengan HA asam lemah: anion A⁻ yang terlarut sebagian berubah menjadi HA. Neraca massa: s = [M⁺] = [A⁻] + [HA]. Karena [HA] = [A⁻]·[H⁺]/Ka, maka [A⁻] = s·Ka/(Ka + [H⁺]) = s·α. Ksp tetap: Ksp = [M⁺][A⁻] = s²·α, sehingga s = √(Ksp(1 + [H⁺]/Ka)). Untuk MA₂ (mis. CaF₂): Ksp = s·(2sα)² = 4s³α², jadi s = ∛(Ksp/(4α²)). Contoh: Ksp = 1,0×10⁻¹⁰, Ka = 1,0×10⁻⁵, pH 5 → 1 + 1 = 2, s = √(2×10⁻¹⁰) = 1,4×10⁻⁵ M. Makin rendah pH, makin besar [H⁺]/Ka dan makin besar s. Nilai Ksp sendiri tidak berubah.",
+   "picture": null
+  },
+  {
+   "atom": "kim.kelarutan.ksp_aktivitas",
+   "title": "Kekuatan ion, aktivitas, dan efek garam",
+   "body": "Ksp termodinamika memakai aktivitas: Ksp = γ₊[M⁺]·γ₋[X⁻], dengan γ koefisien aktivitas (γ < 1 dalam larutan ion). Nilainya hanya bergantung suhu. Kekuatan ion I = ½ Σ cᵢzᵢ². Hukum pembatas Debye–Hückel (25 °C, I kecil, sekitar < 0,01 M): log γ = −0,509 z²√I. Makin besar I, makin kecil γ, sehingga konsentrasi ion yang dibutuhkan agar hasil kali aktivitas = Ksp makin besar: kelarutan naik (salting-in). Contoh: AgCl dalam KNO₃ 0,05 M larut sedikit lebih banyak daripada dalam air murni. Ion senama tetap menurunkan kelarutan, dan efeknya biasanya jauh lebih besar daripada efek garam. Ion bermuatan ganda terpengaruh lebih kuat (z²).",
+   "picture": null
+  }
+ ]
+}
