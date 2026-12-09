@@ -1,0 +1,2530 @@
+{
+ "items": [
+  {
+   "id": "kim.hidrogen_blok_s.hidrogen_sifat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.hidrogen_sifat"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang isotop hidrogen dan pembuatan gas hidrogen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Steam reforming metana menghasilkan gas sintesis (CO dan H2) dari CH4 dan uap air.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.hidrogen_sifat",
+     "why": "Persamaannya CH4 + H2O → CO + 3H2 dengan katalis nikel pada suhu tinggi."
+    },
+    {
+     "text": "Tritium (³H) memiliki 1 proton dan 2 neutron.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.hidrogen_sifat",
+     "why": "Nomor atom hidrogen 1, nomor massa tritium 3, sehingga neutronnya 3 − 1 = 2. Tritium bersifat radioaktif."
+    },
+    {
+     "text": "Deuterium (²H) memiliki 2 proton karena nomor massanya 2.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.hidrogen_sifat",
+     "why": "Semua isotop hidrogen memiliki 1 proton; nomor massa 2 berarti proton + neutron = 2.",
+     "true_version": "Deuterium memiliki 1 proton dan 1 neutron; nomor massa 2 adalah jumlah proton dan neutron.",
+     "misconception": "Nomor massa dianggap sama dengan jumlah proton."
+    },
+    {
+     "text": "Pada elektrolisis air, gas hidrogen terbentuk di anoda.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.hidrogen_sifat",
+     "why": "Hidrogen dalam air tereduksi (H⁺ atau H2O menjadi H2) dan reduksi terjadi di katoda; oksidasi air menghasilkan O2 di anoda.",
+     "true_version": "Pada elektrolisis air, gas hidrogen terbentuk di katoda dan gas oksigen di anoda.",
+     "misconception": "Reduksi dikira terjadi di anoda, padahal reduksi selalu di katoda."
+    }
+   ],
+   "explanation": "Isotop hidrogen berbeda pada jumlah neutron, bukan proton. H2 dibuat dengan reduksi H⁺ di katoda pada elektrolisis air, dan secara industri dari CH4 dan uap air."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.hidrogen_sifat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.hidrogen_sifat"
+   ],
+   "stem": "Manakah logam berikut yang TIDAK menghasilkan gas H2 ketika dimasukkan ke dalam larutan HCl encer?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Besi (Fe)",
+     "misconception": "Logam konstruksi yang kuat dikira tidak diserang asam encer, padahal Fe di kiri H dalam deret Volta."
+    },
+    {
+     "text": "Tembaga (Cu)"
+    },
+    {
+     "text": "Magnesium (Mg)",
+     "misconception": "Mg dikira seperti reaksinya dengan air yang perlu uap panas, sehingga dianggap tidak bereaksi dengan asam encer."
+    },
+    {
+     "text": "Aluminium (Al)",
+     "misconception": "Lapisan oksida Al dikira melindungi total, padahal oksida itu larut dalam asam dan Al tetap melepas H2."
+    },
+    {
+     "text": "Seng (Zn)",
+     "misconception": "Seng dikira tidak bereaksi karena termasuk logam transisi, padahal Zn di kiri H dan menjadi bahan baku H2 di laboratorium."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Cu berada di kanan H dalam deret Volta sehingga tidak dapat mereduksi H⁺ dari asam encer. Fe, Mg, Al, dan Zn berada di kiri H dan melepas H2."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.hidrogen_sifat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.hidrogen_sifat"
+   ],
+   "stem": "Uap air berlebih dialirkan bersama 1 mol CH4 melalui steam reforming (CH4 + H2O → CO + 3H2) yang dilanjutkan reaksi geser (CO + H2O → CO2 + H2). Berapa mol H2 maksimum yang terbentuk?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1 mol",
+     "misconception": "Perbandingan 1 mol CH4 menjadi 1 mol H2 dianggap berlaku."
+    },
+    {
+     "text": "2 mol",
+     "misconception": "Hanya H dari CH4 (4 atom, jadi 2 H2) yang dihitung, H dari air diabaikan."
+    },
+    {
+     "text": "3 mol",
+     "misconception": "Berhenti pada reaksi steam reforming dan lupa reaksi geser yang menambah 1 mol H2."
+    },
+    {
+     "text": "4 mol"
+    },
+    {
+     "text": "5 mol",
+     "misconception": "Reaksi geser dikira memberi 2 mol H2 karena H2O punya 2 atom H, jadi 3 + 2."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Steam reforming memberi 3 mol H2 dan 1 mol CO; reaksi geser mengubah 1 mol CO menjadi 1 mol H2 tambahan, total 4 mol H2."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.hidrida_jenis.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.hidrida_jenis"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang jenis hidrida.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kalsium hidrida (CaH2) adalah senyawa ionik yang mengandung ion Ca²⁺ dan H⁻.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.hidrida_jenis",
+     "why": "Ca adalah logam alkali tanah elektropositif yang memberi elektron kepada H sehingga terbentuk H⁻."
+    },
+    {
+     "text": "Titanium hidrida (TiHx) adalah hidrida logam: komposisinya tidak tetap dan masih menghantar listrik.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.hidrida_jenis",
+     "why": "Atom H mengisi celah kisi logam titanium tanpa mengubah sifat logamnya, sehingga rumusnya nonstoikiometri."
+    },
+    {
+     "text": "Hidrogen sulfida (H2S) adalah hidrida kovalen yang tersusun atas molekul-molekul diskret.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.hidrida_jenis",
+     "why": "S adalah nonlogam blok p, sehingga H2S berupa molekul dengan ikatan kovalen dan titik didih rendah."
+    },
+    {
+     "text": "Jika lelehan CaH2 dielektrolisis, gas H2 terbentuk di katoda.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.hidrida_jenis",
+     "why": "H⁻ bermuatan negatif sehingga bergerak ke anoda dan teroksidasi menjadi H2 di sana.",
+     "true_version": "Jika lelehan CaH2 dielektrolisis, gas H2 terbentuk di anoda karena H⁻ teroksidasi.",
+     "misconception": "Hidrogen dikira selalu berbentuk H⁺ yang bergerak ke katoda."
+    }
+   ],
+   "explanation": "Jenis hidrida ditentukan oleh pasangan hidrogennya: logam elektropositif membentuk hidrida ionik (H⁻), nonlogam membentuk hidrida kovalen, logam transisi membentuk hidrida logam."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.hidrida_jenis.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.hidrida_jenis"
+   ],
+   "stem": "Senyawa yang tergolong hidrida ionik adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Hidrogen klorida (HCl)",
+     "misconception": "HCl melarut dan terionisasi dalam air, sehingga dikira senyawa ionik."
+    },
+    {
+     "text": "Amonia (NH3)",
+     "misconception": "NH3 membentuk NH4⁺ dan OH⁻ di air, sehingga dikira ionik."
+    },
+    {
+     "text": "Paladium hidrida (PdHx)",
+     "misconception": "Setiap senyawa logam dengan hidrogen dikira ionik, padahal Pd membentuk hidrida logam."
+    },
+    {
+     "text": "Kalium hidrida (KH)"
+    },
+    {
+     "text": "Air (H2O)",
+     "misconception": "Air dikira ionik karena menghasilkan H⁺ dan OH⁻."
+    }
+   ],
+   "answer": "D",
+   "explanation": "K adalah logam alkali elektropositif yang memberi elektron kepada H sehingga terbentuk K⁺ dan H⁻."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.hidrida_jenis.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.hidrida_jenis"
+   ],
+   "stem": "Bilangan oksidasi hidrogen dalam kalsium hidrida (CaH2) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−2",
+     "misconception": "Muatan Ca²⁺ dikira ditanggung tiap H tanpa dibagi dua."
+    },
+    {
+     "text": "−1"
+    },
+    {
+     "text": "0",
+     "misconception": "Hidrogen dikira tetap sebagai unsur bebas dalam hidrida."
+    },
+    {
+     "text": "+1",
+     "misconception": "Nilai umum hidrogen (+1) dipakai tanpa melihat bahwa Ca kurang elektronegatif dari H."
+    },
+    {
+     "text": "+2",
+     "misconception": "Bilangan oksidasi H dikira mengikuti muatan Ca²⁺."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ca bermuatan +2 dan ada dua H, sehingga tiap H bermuatan −1 sebagai ion H⁻."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.hidrida_ionik_air.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.hidrida_ionik_air"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang reaksi hidrida ionik dengan air.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kalium hidrida (KH) stabil dalam air pada suhu kamar karena merupakan senyawa ionik.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.hidrida_ionik_air",
+     "why": "Ion H⁻ bereaksi hebat dengan air; hidrida ionik tidak sekadar larut seperti garam biasa.",
+     "true_version": "Kalium hidrida bereaksi hebat dengan air pada suhu kamar membentuk KOH dan H2.",
+     "misconception": "Senyawa ionik dikira selalu hanya melarut dalam air seperti NaCl."
+    },
+    {
+     "text": "Pada reaksi hidrida ionik dengan air, ion H⁻ mengambil H⁺ dari air membentuk gas H2.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.hidrida_ionik_air",
+     "why": "H⁻ adalah basa sangat kuat sehingga menerima proton dari H2O, menyisakan OH⁻."
+    },
+    {
+     "text": "Larutan yang terbentuk dari reaksi LiH dengan air bersifat asam karena terbentuk gas H2.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.hidrida_ionik_air",
+     "why": "Larutan mengandung LiOH, basa kuat; gas H2 pergi dari larutan dan tidak membuat larutan asam.",
+     "true_version": "Larutan dari reaksi LiH dengan air bersifat basa karena terbentuk LiOH.",
+     "misconception": "Terbentuknya gas hidrogen dikira membuat larutan asam."
+    },
+    {
+     "text": "Dalam reaksi hidrida ionik dengan air, ion H⁻ bertindak sebagai reduktor.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.hidrida_ionik_air",
+     "why": "Bilangan oksidasi H naik dari −1 pada H⁻ menjadi 0 pada H2, jadi H⁻ teroksidasi."
+    }
+   ],
+   "explanation": "H⁻ adalah basa sangat kuat dan reduktor: reaksi dengan air menghasilkan H2 dan larutan basa."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.hidrida_ionik_air.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.hidrida_ionik_air"
+   ],
+   "stem": "Sebanyak 0,5 mol BaH2 direaksikan dengan air berlebih (BaH2 + 2H2O → Ba(OH)2 + 2H2). Berapa mol H2 yang terbentuk?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,25 mol",
+     "misconception": "Mol BaH2 dibagi dua karena koefisien air 2."
+    },
+    {
+     "text": "0,5 mol",
+     "misconception": "Perbandingan BaH2 dan H2 dianggap 1 : 1."
+    },
+    {
+     "text": "1,0 mol"
+    },
+    {
+     "text": "1,5 mol",
+     "misconception": "Semua 3 mol pereaksi per reaksi (1 BaH2 + 2 H2O) dianggap menjadi gas, 0,5 × 3."
+    },
+    {
+     "text": "2,0 mol",
+     "misconception": "Jumlah atom H yang menjadi gas (4 per BaH2) dipakai sebagai jumlah mol H2, tanpa dibagi 2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Koefisien BaH2 : H2 = 1 : 2, jadi 0,5 mol BaH2 memberi 2 × 0,5 = 1,0 mol H2."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.hidrida_ionik_air.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.hidrogen_blok_s.hidrida_ionik_air"
+   ],
+   "stem": "Sebanyak {m} g kalsium hidrida (CaH2, Mr = 42) direaksikan dengan air berlebih. Hitung volume gas H2 yang terbentuk pada STP (22,4 L/mol).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      20,
+      1
+     ]
+    },
+    "answer": "m / 42 * 2 * 22.4",
+    "steps": [
+     {
+      "text": "n CaH2 = {m} / 42",
+      "expr": "m / 42"
+     },
+     {
+      "text": "n H2 = 2 × n CaH2 (CaH2 + 2H2O → Ca(OH)2 + 2H2)",
+      "expr": "m / 42 * 2"
+     },
+     {
+      "text": "V H2 = n × 22,4 L/mol",
+      "expr": "m / 42 * 2 * 22.4"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung mol CaH2, kalikan 2 untuk mol H2, lalu kalikan 22,4 L/mol."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_air.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_air"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang reaksi logam alkali dengan air.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi 1 mol Rb dengan air berlebih menghasilkan 1 mol gas H2.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_air",
+     "why": "Dari 2M + 2H2O → 2MOH + H2, dua mol logam menghasilkan satu mol H2.",
+     "true_version": "Reaksi 1 mol Rb dengan air berlebih menghasilkan 0,5 mol gas H2.",
+     "misconception": "Perbandingan logam dan H2 dianggap 1 : 1, koefisien H2 diabaikan."
+    },
+    {
+     "text": "Logam alkali disimpan di dalam air agar tidak bereaksi dengan oksigen udara.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_air",
+     "why": "Logam alkali bereaksi dengan air, sehingga disimpan dalam minyak tanah yang menghalangi kontak dengan air dan udara.",
+     "true_version": "Logam alkali disimpan dalam minyak tanah karena bereaksi dengan air dan udara.",
+     "misconception": "Air dikira dapat melindungi logam dari udara seperti pada penyimpanan fosfor putih."
+    },
+    {
+     "text": "Reaksi logam alkali dengan air melepas kalor (eksoterm).",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_air",
+     "why": "Kalor yang dilepas cukup untuk melelehkan Na dan menyalakan K."
+    },
+    {
+     "text": "Kalium bereaksi dengan air membentuk K2O dan gas hidrogen.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_air",
+     "why": "Produk reaksi bukan oksida, melainkan hidroksida yang larut: 2K + 2H2O → 2KOH + H2.",
+     "true_version": "Kalium bereaksi dengan air membentuk KOH dan gas hidrogen.",
+     "misconception": "Logam + air dikira menghasilkan oksida logam dan H2."
+    }
+   ],
+   "explanation": "Alkali + air → hidroksida + H2 (eksoterm), dengan perbandingan mol logam : H2 = 2 : 1."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_air.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_air"
+   ],
+   "stem": "Pernyataan yang benar tentang reaksi logam alkali dengan air adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Li bereaksi paling hebat karena jari-jarinya paling kecil.",
+     "misconception": "Atom kecil dikira paling reaktif seperti pada halogen."
+    },
+    {
+     "text": "Na dan K sama reaktif karena keduanya hanya punya satu elektron valensi.",
+     "misconception": "Jumlah elektron valensi yang sama dikira berarti kereaktifan sama."
+    },
+    {
+     "text": "Cs bereaksi lebih hebat dari Na karena energi ionisasinya lebih kecil."
+    },
+    {
+     "text": "Rb bereaksi lebih lambat daripada K karena massa atomnya lebih besar.",
+     "misconception": "Atom yang lebih berat dikira bergerak dan bereaksi lebih lambat."
+    },
+    {
+     "text": "Li bereaksi lebih hebat daripada Na karena E° Li paling negatif.",
+     "misconception": "Nilai E° dikira langsung menentukan laju reaksi dengan air."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Energi ionisasi pertama turun dari Li ke Cs, sehingga Cs paling mudah melepas elektron dan paling hebat bereaksi dengan air."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_air.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_air"
+   ],
+   "stem": "Sebanyak {m} g logam kalium (Ar K = 39) dimasukkan ke dalam air, kemudian volume larutan dijadikan {V} L pada 25 °C (reaksi tuntas). Hitung pH larutan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.39,
+      3.9,
+      2
+     ],
+     "V": [
+      0.5,
+      2,
+      1
+     ]
+    },
+    "answer": "14 + log(m / 39 / V)",
+    "steps": [
+     {
+      "text": "n K = n KOH = {m} / 39",
+      "expr": "m / 39"
+     },
+     {
+      "text": "[OH⁻] = n / {V} L",
+      "expr": "m / 39 / V"
+     },
+     {
+      "text": "pH = 14 + log [OH⁻]",
+      "expr": "14 + log(m / 39 / V)"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "2K + 2H2O → 2KOH + H2, jadi mol KOH = mol K; hitung [OH⁻] lalu pH = 14 + log [OH⁻]."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_oksigen.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_oksigen"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang pembakaran logam alkali dalam oksigen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Natrium terbakar dalam oksigen berlebih menghasilkan Na2O sebagai produk utama.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_oksigen",
+     "why": "Hanya Li yang membentuk oksida normal; Na membentuk peroksida.",
+     "true_version": "Natrium terbakar dalam oksigen berlebih menghasilkan Na2O2 (peroksida) sebagai produk utama.",
+     "misconception": "Semua logam alkali dikira membentuk oksida normal seperti litium."
+    },
+    {
+     "text": "Litium terbakar dalam oksigen menghasilkan Li2O yang mengandung ion O²⁻.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_oksigen",
+     "why": "Li⁺ sangat kecil, hanya stabil dengan anion O²⁻ yang kecil."
+    },
+    {
+     "text": "Dalam ion peroksida (O2²⁻), bilangan oksidasi tiap atom O adalah −1.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_oksigen",
+     "why": "Muatan total −2 dibagi dua atom O yang identik, jadi masing-masing −1."
+    },
+    {
+     "text": "Bilangan oksidasi oksigen dalam KO2 adalah −1.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_oksigen",
+     "why": "K bermuatan +1 sehingga ion O2⁻ bermuatan −1 dibagi dua atom O, yaitu −½ tiap atom.",
+     "true_version": "Bilangan oksidasi oksigen dalam KO2 adalah −½.",
+     "misconception": "Superoksida dikira sama dengan peroksida."
+    }
+   ],
+   "explanation": "Li → oksida (O²⁻), Na → peroksida (O2²⁻, bilangan oksidasi −1), K/Rb/Cs → superoksida (O2⁻, bilangan oksidasi −½)."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_oksigen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_oksigen"
+   ],
+   "stem": "Persamaan reaksi pembakaran kalium dalam oksigen berlebih yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "K + O2 → KO2"
+    },
+    {
+     "text": "2K + O2 → K2O2",
+     "misconception": "Kalium dikira membentuk peroksida seperti natrium."
+    },
+    {
+     "text": "4K + O2 → 2K2O",
+     "misconception": "Kalium dikira membentuk oksida normal seperti litium."
+    },
+    {
+     "text": "2K + O2 → 2KO",
+     "misconception": "K⁺ dan O²⁻ digabung 1 : 1 tanpa menyetarakan muatan."
+    },
+    {
+     "text": "2K + 3O2 → 2KO3",
+     "misconception": "Pola oksida, peroksida, superoksida dikira berlanjut ke ozonida."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Kation besar K⁺ menstabilkan ion superoksida O2⁻, sehingga produknya KO2 dengan perbandingan K : O2 = 1 : 1."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_oksigen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_oksigen"
+   ],
+   "stem": "Berapa mol O2 yang tepat habis bereaksi ketika 0,6 mol natrium dibakar menjadi natrium peroksida?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,15 mol",
+     "misconception": "Rasio pembentukan oksida (4 logam : 1 O2) dipakai, padahal produknya peroksida."
+    },
+    {
+     "text": "0,3 mol"
+    },
+    {
+     "text": "0,6 mol",
+     "misconception": "Rasio 1 : 1 seperti pembentukan superoksida dipakai."
+    },
+    {
+     "text": "0,9 mol",
+     "misconception": "Rasio 2 Na : 3 O2 seperti pembentukan ozonida dipakai."
+    },
+    {
+     "text": "1,2 mol",
+     "misconception": "Tiap Na dikira memerlukan 2 atom O, lalu atom O dihitung sebagai mol O2."
+    }
+   ],
+   "answer": "B",
+   "explanation": "2Na + O2 → Na2O2, jadi Na : O2 = 2 : 1 dan n O2 = 0,6 / 2 = 0,3 mol."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.peroksida_superoksida_air.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.peroksida_superoksida_air"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang peroksida dan superoksida alkali.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satu mol KO2 dan satu mol Na2O2 menghasilkan jumlah O2 yang sama dengan air karena keduanya mengandung 2 atom O.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.peroksida_superoksida_air",
+     "why": "Dari 4KO2 + 2H2O → 4KOH + 3O2, 1 mol KO2 memberi 0,75 mol O2, sedangkan dari 2Na2O2 + 2H2O → 4NaOH + O2, 1 mol Na2O2 memberi 0,5 mol O2.",
+     "true_version": "Satu mol KO2 menghasilkan 0,75 mol O2 dengan air, lebih banyak daripada 0,5 mol O2 dari 1 mol Na2O2.",
+     "misconception": "Jumlah O2 dikira ditentukan oleh jumlah atom O dalam rumus, bukan oleh koefisien reaksi."
+    },
+    {
+     "text": "Peroksida dan superoksida alkali dipakai pada alat bantu napas tertutup karena mengikat CO2 dan melepas O2.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.peroksida_superoksida_air",
+     "why": "Reaksi dengan CO2 membentuk karbonat dan O2, sehingga udara yang dihembuskan dapat dipulihkan."
+    },
+    {
+     "text": "Reaksi KO2 dengan air melepas gas O2 dan menghasilkan KOH.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.peroksida_superoksida_air",
+     "why": "Keseluruhan reaksinya 4KO2 + 2H2O → 4KOH + 3O2."
+    },
+    {
+     "text": "Natrium peroksida bereaksi dengan air dingin membentuk NaOH dan gas hidrogen.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.peroksida_superoksida_air",
+     "why": "Na2O2 tidak mengandung hidrogen sebagai H2 dan tidak ada yang direduksi menjadi H2; reaksinya Na2O2 + 2H2O → 2NaOH + H2O2, dan H2O2 dapat terurai menjadi O2.",
+     "true_version": "Natrium peroksida bereaksi dengan air dingin membentuk NaOH dan H2O2.",
+     "misconception": "Na2O2 dikira bereaksi seperti logam Na yang menghasilkan H2."
+    }
+   ],
+   "explanation": "Peroksida/superoksida + air → basa + O2 (lewat H2O2); dengan CO2 → karbonat + O2. Jumlah O2 bergantung pada koefisien reaksi."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.peroksida_superoksida_air.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.peroksida_superoksida_air"
+   ],
+   "stem": "Dalam alat bantu napas, KO2 menyerap CO2 menurut 4KO2 + 2CO2 → 2K2CO3 + 3O2. Berapa perbandingan mol O2 yang dilepas terhadap mol CO2 yang diserap?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,5",
+     "misconception": "Perbandingan peroksida (2Na2O2 + 2CO2 → 2Na2CO3 + O2) dipakai untuk superoksida."
+    },
+    {
+     "text": "0,67",
+     "misconception": "Perbandingan dibalik, CO2 terhadap O2 (2 : 3)."
+    },
+    {
+     "text": "1,0",
+     "misconception": "Tiap CO2 dikira digantikan 1 O2."
+    },
+    {
+     "text": "1,5"
+    },
+    {
+     "text": "2,0",
+     "misconception": "Koefisien KO2 (4) dibagi koefisien CO2 (2), bukan koefisien O2."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Koefisien O2 : CO2 = 3 : 2 = 1,5, jadi tiap mol CO2 yang diserap melepas 1,5 mol O2."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.peroksida_superoksida_air.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.hidrogen_blok_s.peroksida_superoksida_air"
+   ],
+   "stem": "Sebanyak {m} g kalium superoksida (KO2, Mr = 71) direaksikan dengan air berlebih sampai semua H2O2 yang terbentuk terurai (4KO2 + 2H2O → 4KOH + 3O2). Hitung volume gas O2 total pada STP (22,4 L/mol).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      7.1,
+      71,
+      1
+     ]
+    },
+    "answer": "m / 71 * 0.75 * 22.4",
+    "steps": [
+     {
+      "text": "n KO2 = {m} / 71",
+      "expr": "m / 71"
+     },
+     {
+      "text": "n O2 = ¾ × n KO2 (4KO2 → 3O2)",
+      "expr": "m / 71 * 0.75"
+     },
+     {
+      "text": "V O2 = n × 22,4 L/mol",
+      "expr": "m / 71 * 0.75 * 22.4"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Koefisien KO2 : O2 = 4 : 3, jadi mol O2 = ¾ mol KO2; lalu kalikan 22,4 L/mol."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_halogen.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_halogen"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang reaksi logam alkali dengan halogen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi kalium dengan halogen makin hebat dari F2 ke I2.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_halogen",
+     "why": "Keelektronegatifan dan daya oksidasi halogen turun dari F2 ke I2, sehingga reaksi makin lemah.",
+     "true_version": "Reaksi kalium dengan halogen makin lemah dari F2 ke I2; F2 yang paling hebat.",
+     "misconception": "Tren halogen dikira sama dengan tren logam alkali, naik ke bawah golongan."
+    },
+    {
+     "text": "Rubidium iodida (RbI), hasil reaksi Rb dengan I2, berupa padatan ionik bertitik leleh tinggi.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_halogen",
+     "why": "RbI terdiri atas ion Rb⁺ dan I⁻ dalam kisi kristal yang kuat."
+    },
+    {
+     "text": "Dalam reaksi litium dengan Cl2, Cl2 bertindak sebagai oksidator.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_halogen",
+     "why": "Bilangan oksidasi Cl turun dari 0 menjadi −1 karena Cl2 menerima elektron dari Li."
+    },
+    {
+     "text": "Reaksi kalium dengan Br2 lebih hebat daripada reaksi litium dengan Br2.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_halogen",
+     "why": "K lebih mudah melepas elektron daripada Li karena energi ionisasinya lebih kecil."
+    }
+   ],
+   "explanation": "Alkali + halogen → halida ionik: logam makin reaktif ke bawah golongan, halogen makin reaktif ke atas golongan."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_halogen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_halogen"
+   ],
+   "stem": "Rumus dan jenis ikatan produk reaksi cesium dengan klorin (2Cs + Cl2 → ...) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Cs2Cl, ionik",
+     "misconception": "Koefisien 2 dari 2Cs dipindahkan menjadi subskrip."
+    },
+    {
+     "text": "Cs2Cl2, ionik",
+     "misconception": "Rumus ionik ditulis tanpa disederhanakan menjadi satuan rumus."
+    },
+    {
+     "text": "CsCl, kovalen",
+     "misconception": "Cl yang sangat elektronegatif dikira membuat ikatan kovalen, padahal beda keelektronegatifan dengan Cs sangat besar."
+    },
+    {
+     "text": "CsCl, ionik"
+    },
+    {
+     "text": "CsCl2, ionik",
+     "misconception": "Subskrip 2 dari molekul Cl2 dibawa ke rumus garam."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Cs melepas satu elektron menjadi Cs⁺, Cl menjadi Cl⁻, sehingga rumus satuannya CsCl dan ikatannya ionik."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_halogen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_halogen"
+   ],
+   "stem": "Berapa liter gas Cl2 (STP, 22,4 L/mol) yang tepat bereaksi dengan 0,3 mol rubidium (2Rb + Cl2 → 2RbCl)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,68 L",
+     "misconception": "Mol Rb dibagi 2 dua kali untuk mendapatkan 0,075 mol Cl2."
+    },
+    {
+     "text": "3,36 L"
+    },
+    {
+     "text": "6,72 L",
+     "misconception": "Perbandingan Rb dan Cl2 dianggap 1 : 1, jadi 0,3 mol Cl2."
+    },
+    {
+     "text": "13,44 L",
+     "misconception": "Mol Cl2 dikira 0,6 karena molekul Cl2 punya 2 atom Cl."
+    },
+    {
+     "text": "22,4 L",
+     "misconception": "Volume molar dipakai langsung tanpa dikalikan mol Cl2."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Rb : Cl2 = 2 : 1, jadi n Cl2 = 0,15 mol dan V = 0,15 × 22,4 = 3,36 L."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_halogen.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_halogen"
+   ],
+   "stem": "Sebanyak {m} g kalium (Ar K = 39) bereaksi sempurna dengan bromin berlebih. Hitung massa kalium bromida (KBr, Mr = 119) yang terbentuk.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3.9,
+      39,
+      1
+     ]
+    },
+    "answer": "m / 39 * 119",
+    "steps": [
+     {
+      "text": "n K = {m} / 39",
+      "expr": "m / 39"
+     },
+     {
+      "text": "n KBr = n K (2K + Br2 → 2KBr)",
+      "expr": "m / 39"
+     },
+     {
+      "text": "massa KBr = n × 119 g/mol",
+      "expr": "m / 39 * 119"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan K : KBr = 1 : 1, jadi mol KBr = mol K; kalikan dengan Mr 119."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_air.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_air"
+   ],
+   "stem": "Pernyataan berikut mengenai reaksi logam golongan 2 dengan air. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi Ca dengan air menghasilkan CaO dan gas H₂.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_air",
+     "why": "Dalam air dingin, produk logam alkali tanah adalah hidroksida, bukan oksida; oksida hanya terbentuk pada reaksi dengan uap atau O₂.",
+     "true_version": "Ca + 2H₂O → Ca(OH)₂ + H₂.",
+     "misconception": "Mengira logam + air selalu menghasilkan oksida logam, seperti pada pembakaran logam di udara."
+    },
+    {
+     "text": "Mg bereaksi dengan air dingin sehebat Ca.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_air",
+     "why": "Mg jauh kurang reaktif daripada Ca; tanpa pemanasan reaksinya hampir tidak teramati.",
+     "true_version": "Mg hampir tidak bereaksi dengan air dingin dan baru bereaksi nyata dengan uap panas, sedangkan Ca sudah bereaksi dengan air dingin.",
+     "misconception": "Mengira semua logam golongan 2 selain Be sama reaktifnya terhadap air dingin, sehingga Mg disamakan dengan Ca."
+    },
+    {
+     "text": "Mg bereaksi dengan uap air panas membentuk MgO dan gas H₂.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_air",
+     "why": "Mg tidak cukup reaktif terhadap air dingin, tetapi dengan uap panas terjadi Mg + H₂O → MgO + H₂."
+    },
+    {
+     "text": "Sr bereaksi dengan air dingin dan melepaskan gas hidrogen.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_air",
+     "why": "Sr berada di bawah Ca dalam golongan 2 sehingga cukup reaktif untuk bereaksi dengan air dingin: Sr + 2H₂O → Sr(OH)₂ + H₂."
+    }
+   ],
+   "explanation": "Alkali tanah bereaksi dengan air dingin mulai dari Ca ke bawah (hidroksida + H₂). Mg butuh uap panas (hasil MgO), dan Be tidak bereaksi sama sekali."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_air.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_air"
+   ],
+   "stem": "Urutan kereaktifan logam golongan 2 terhadap air dari yang paling rendah ke paling tinggi adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Be < Mg < Sr < Ca < Ba",
+     "misconception": "Menukar posisi Ca dan Sr, padahal kereaktifan naik teratur sepanjang golongan."
+    },
+    {
+     "text": "Be < Mg < Ca < Sr < Ba"
+    },
+    {
+     "text": "Ba < Sr < Ca < Mg < Be",
+     "misconception": "Mengira kereaktifan turun ke bawah golongan, seperti kecenderungan keelektronegatifan."
+    },
+    {
+     "text": "Be < Ca < Mg < Sr < Ba",
+     "misconception": "Mengira Mg lebih reaktif daripada Ca karena Mg bereaksi dengan uap, padahal Ca sudah bereaksi dengan air dingin."
+    },
+    {
+     "text": "Mg < Be < Ca < Sr < Ba",
+     "misconception": "Mengira Be yang terkecil lebih reaktif daripada Mg, padahal Be tidak bereaksi bahkan dengan uap panas."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kereaktifan terhadap air naik ke bawah golongan: Be (tidak bereaksi) < Mg (uap panas) < Ca < Sr < Ba (air dingin)."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_air.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_air"
+   ],
+   "stem": "Be tidak bereaksi dengan air, bahkan dengan uap panas. Penyebab utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Be adalah logam golongan 2 yang paling mudah melepas elektron",
+     "misconception": "Membalik kecenderungan energi ionisasi; Be justru paling sulit melepas elektron dalam golongannya."
+    },
+    {
+     "text": "Be tidak memiliki elektron valensi yang dapat dilepaskan",
+     "misconception": "Mengira konfigurasi 2s² pada Be sudah stabil seperti gas mulia, padahal Be melepas 2 elektron menjadi Be²⁺."
+    },
+    {
+     "text": "Massa atom Be terlalu kecil untuk menggeser H dari air",
+     "misconception": "Mengira massa atom menentukan kemampuan logam mereduksi air, bukan sifat lapisan permukaannya."
+    },
+    {
+     "text": "Senyawa Be berikatan kovalen sehingga Be tak bisa bereaksi",
+     "misconception": "Menganggap sifat kovalen senyawa Be berarti logam Be inert, padahal penyebabnya adalah lapisan oksida."
+    },
+    {
+     "text": "Lapisan BeO tipis dan rapat melindungi permukaan logam"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Permukaan Be tertutup lapisan BeO yang rapat, sehingga air dan uap tidak mencapai logamnya."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_air.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_air"
+   ],
+   "stem": "Sebanyak {m} g Sr (Ar = 88) dimasukkan ke dalam air dingin berlebih hingga bereaksi sempurna. Hitung volume gas H₂ yang terbentuk pada STP (22,4 L/mol).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      4.4,
+      17.6,
+      1
+     ]
+    },
+    "answer": "m / 88 * 22.4",
+    "steps": [
+     {
+      "text": "n Sr = {m} / 88",
+      "expr": "m / 88"
+     },
+     {
+      "text": "Sr + 2H₂O → Sr(OH)₂ + H₂, jadi n H₂ = n Sr",
+      "expr": "m / 88"
+     },
+     {
+      "text": "V H₂ = n × 22,4",
+      "expr": "m / 88 * 22.4"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol H₂ sama dengan mol Sr karena perbandingan koefisien 1 : 1. Volume pada STP = mol × 22,4 L/mol."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_oksigen.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_oksigen"
+   ],
+   "stem": "Pernyataan berikut mengenai pembakaran logam alkali tanah. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembakaran 1 mol Mg memerlukan 1 mol O₂.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_oksigen",
+     "why": "Persamaan 2Mg + O₂ → 2MgO menunjukkan 2 mol Mg bereaksi dengan 1 mol O₂.",
+     "true_version": "Pembakaran 1 mol Mg memerlukan 0,5 mol O₂.",
+     "misconception": "Tidak menyetarakan persamaan reaksi dan menyamakan 1 atom O dengan 1 molekul O₂."
+    },
+    {
+     "text": "Pita Mg terbakar di udara dengan nyala putih terang dan menghasilkan MgO.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_oksigen",
+     "why": "Pembakaran Mg sangat eksotermik: 2Mg + O₂ → 2MgO disertai cahaya putih yang menyilaukan."
+    },
+    {
+     "text": "Ca terbakar di udara membentuk peroksida CaO₂ seperti Na membentuk Na₂O₂.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_oksigen",
+     "why": "Ca membentuk oksida normal berisi ion O²⁻; peroksida adalah kekhasan logam alkali.",
+     "true_version": "Ca terbakar di udara membentuk oksida CaO.",
+     "misconception": "Menyamakan perilaku logam alkali tanah dengan logam alkali yang membentuk peroksida."
+    },
+    {
+     "text": "Sisa pembakaran Mg di udara dapat mengandung sedikit nitrida, selain MgO.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_oksigen",
+     "why": "Mg cukup reaktif untuk ikut bereaksi dengan N₂ udara, sehingga sebagian logam menjadi nitrida."
+    }
+   ],
+   "explanation": "Mg dan Ca terbakar menjadi oksida normal (MO), dengan perbandingan logam : O₂ = 2 : 1; Mg juga dapat membentuk nitrida dari N₂ udara."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_oksigen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_oksigen"
+   ],
+   "stem": "Sebanyak 7,2 g Mg (Ar = 24) dipanaskan hingga bereaksi sempurna dengan gas N₂ murni membentuk Mg₃N₂ (Ar N = 14). Massa Mg₃N₂ yang terbentuk adalah ... g.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,8",
+     "misconception": "Hanya menghitung massa N₂ yang bereaksi (0,1 mol × 28), lupa menjumlahkan massa Mg."
+    },
+    {
+     "text": "7,2",
+     "misconception": "Mengira massa produk sama dengan massa logam, padahal N bergabung ke dalam padatan."
+    },
+    {
+     "text": "10,0"
+    },
+    {
+     "text": "15,0",
+     "misconception": "Memakai perbandingan Mg : Mg₃N₂ = 2 : 1 (seperti pada oksida), bukan 3 : 1."
+    },
+    {
+     "text": "30,0",
+     "misconception": "Memakai perbandingan Mg : Mg₃N₂ = 1 : 1, mengabaikan koefisien 3 pada Mg."
+    }
+   ],
+   "answer": "C",
+   "explanation": "3Mg + N₂ → Mg₃N₂. n Mg = 7,2/24 = 0,30 mol, maka n Mg₃N₂ = 0,10 mol. Mr Mg₃N₂ = 3(24) + 2(14) = 100, sehingga massa = 10,0 g."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_oksigen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_oksigen"
+   ],
+   "stem": "Rumus nitrida yang terbentuk ketika Mg terbakar dalam N₂ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Mg₂N₃",
+     "misconception": "Memakai muatan masing-masing ion sebagai indeksnya sendiri (Mg 2, N 3), bukan menyilangkannya."
+    },
+    {
+     "text": "Mg₂N",
+     "misconception": "Memberi Mg indeks 2 (muatannya sendiri) dan lupa menyilangkan muatan N³⁻."
+    },
+    {
+     "text": "Mg₃N",
+     "misconception": "Menyilangkan hanya satu arah (muatan N menjadi indeks Mg) dan lupa memberi indeks 2 pada N."
+    },
+    {
+     "text": "MgN",
+     "misconception": "Mengira nitrida berperbandingan 1 : 1 seperti MgO, tanpa memperhatikan muatan N³⁻."
+    },
+    {
+     "text": "Mg₃N₂"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Mg membentuk Mg²⁺ dan N membentuk N³⁻. Penyilangan muatan memberi Mg₃N₂ (3 × 2+ = 6+ dan 2 × 3− = 6−)."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_oksigen.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_oksigen"
+   ],
+   "stem": "Pita magnesium bermassa {m} g dibakar sempurna dalam O₂ berlebih hingga seluruhnya menjadi MgO (Ar Mg = 24, O = 16). Hitung massa MgO yang terbentuk.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2.4,
+      12,
+      1
+     ]
+    },
+    "answer": "m / 24 * 40",
+    "steps": [
+     {
+      "text": "n Mg = {m} / 24",
+      "expr": "m / 24"
+     },
+     {
+      "text": "2Mg + O₂ → 2MgO, jadi n MgO = n Mg",
+      "expr": "m / 24"
+     },
+     {
+      "text": "massa MgO = n × 40",
+      "expr": "m / 24 * 40"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol MgO sama dengan mol Mg (1 : 1). Mr MgO = 24 + 16 = 40, sehingga massa MgO = mol × 40 g/mol."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.nitrida_air.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.nitrida_air"
+   ],
+   "stem": "Pernyataan berikut mengenai reaksi Mg₃N₂ dengan air. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reaksi ini menghasilkan gas N₂ dan Mg(OH)₂.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.nitrida_air",
+     "why": "N pada N³⁻ tidak dioksidasi; ia hanya menerima H⁺ dan menjadi NH₃.",
+     "true_version": "Reaksinya menghasilkan gas NH₃ dan Mg(OH)₂.",
+     "misconception": "Mengira N³⁻ dioksidasi menjadi N₂ karena menyamakannya dengan reaksi hidrida atau logam aktif yang melepas gas unsur."
+    },
+    {
+     "text": "Reaksi ini tergolong redoks karena bilangan oksidasi N berubah.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.nitrida_air",
+     "why": "Bilangan oksidasi N tetap −3 (N³⁻ menjadi NH₃), Mg tetap +2, dan H tetap +1, sehingga tidak ada perubahan.",
+     "true_version": "Reaksi ini bukan redoks; ini reaksi asam-basa (perpindahan proton).",
+     "misconception": "Mengira setiap reaksi yang menghasilkan gas pasti melibatkan perubahan bilangan oksidasi."
+    },
+    {
+     "text": "Gas hasil reaksi membirukan kertas lakmus merah yang lembap.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.nitrida_air",
+     "why": "Gas yang terbentuk adalah NH₃, yang larut di air lembap pada kertas dan bersifat basa."
+    },
+    {
+     "text": "Ion N³⁻ bertindak sebagai basa Brønsted yang mengambil H⁺ dari molekul air.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.nitrida_air",
+     "why": "N³⁻ menerima proton dari H₂O membentuk NH₃ dan menyisakan ion OH⁻."
+    }
+   ],
+   "explanation": "Nitrida ionik + air adalah reaksi asam-basa: N³⁻ mengambil H⁺ dari air membentuk NH₃ (gas basa) dan hidroksida logam."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.nitrida_air.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.nitrida_air"
+   ],
+   "stem": "Hasil reaksi Ca₃N₂ dengan air adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ca(OH)₂ dan HNO₃",
+     "misconception": "Mengira N³⁻ diubah menjadi asam nitrat, mencampuradukkan basa nitrida dengan oksida nitrogen asam."
+    },
+    {
+     "text": "Ca(OH)₂ dan H₂",
+     "misconception": "Menganggap Ca₃N₂ bereaksi seperti logam Ca atau hidrida dan melepaskan H₂."
+    },
+    {
+     "text": "Ca(OH)₂ dan NH₃"
+    },
+    {
+     "text": "Ca(OH)₂ dan N₂",
+     "misconception": "Mengira N³⁻ dioksidasi menjadi unsur N₂, padahal bilangan oksidasi N tidak berubah."
+    },
+    {
+     "text": "CaO dan NH₃",
+     "misconception": "Lupa bahwa O²⁻ dari CaO tak bertahan dalam air; ion Ca²⁺ dengan OH⁻ membentuk Ca(OH)₂."
+    }
+   ],
+   "answer": "C",
+   "explanation": "N³⁻ mengambil H⁺ dari air menjadi NH₃, dan OH⁻ yang terbentuk bersama Ca²⁺ menjadi Ca(OH)₂: Ca₃N₂ + 6H₂O → 3Ca(OH)₂ + 2NH₃."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.nitrida_air.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.nitrida_air"
+   ],
+   "stem": "Perbandingan mol NH₃ yang terbentuk dari 1 mol Li₃N dan dari 1 mol Mg₃N₂ (masing-masing bereaksi sempurna dengan air berlebih) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1 : 3",
+     "misconception": "Membandingkan 1 atom N pada Li₃N dengan 3 atom Mg pada Mg₃N₂, yaitu menghitung dari atom logam, bukan atom N."
+    },
+    {
+     "text": "1 : 2"
+    },
+    {
+     "text": "1 : 1",
+     "misconception": "Mengira tiap rumus nitrida menghasilkan 1 mol NH₃, tanpa memperhatikan jumlah atom N dalam rumus."
+    },
+    {
+     "text": "3 : 2",
+     "misconception": "Membandingkan 3 atom Li pada Li₃N dengan 2 atom N pada Mg₃N₂, mencampur jumlah atom logam dan atom N."
+    },
+    {
+     "text": "2 : 1",
+     "misconception": "Membalik perbandingan; Mg₃N₂ yang mengandung 2 N justru menghasilkan lebih banyak NH₃."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Li₃N + 3H₂O → 3LiOH + NH₃ (1 mol NH₃ per mol), sedangkan Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃ (2 mol NH₃ per mol). Perbandingannya 1 : 2."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.nitrida_air.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.hidrogen_blok_s.nitrida_air"
+   ],
+   "stem": "Sebanyak {m} g Mg₃N₂ (Mr = 100) bereaksi sempurna dengan air berlebih. Hitung volume gas NH₃ yang terbentuk pada STP (22,4 L/mol).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      25,
+      1
+     ]
+    },
+    "answer": "m / 100 * 2 * 22.4",
+    "steps": [
+     {
+      "text": "n Mg₃N₂ = {m} / 100",
+      "expr": "m / 100"
+     },
+     {
+      "text": "n NH₃ = 2 × n Mg₃N₂ (perbandingan 1 : 2)",
+      "expr": "m / 100 * 2"
+     },
+     {
+      "text": "V NH₃ = n NH₃ × 22,4",
+      "expr": "m / 100 * 2 * 22.4"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu mol Mg₃N₂ menghasilkan 2 mol NH₃. Volume pada STP = mol NH₃ × 22,4 L/mol."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_halogen.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_halogen"
+   ],
+   "stem": "Pernyataan berikut mengenai reaksi logam golongan 2 dengan halogen. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ca bereaksi dengan F₂ membentuk CaF₂.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_halogen",
+     "why": "Ca membentuk Ca²⁺ dan F₂ menjadi 2F⁻, sehingga rumusnya CaF₂."
+    },
+    {
+     "text": "Sr bereaksi dengan Cl₂ membentuk SrCl seperti Na membentuk NaCl.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_halogen",
+     "why": "Sr melepas 2 elektron menjadi Sr²⁺, sehingga perlu 2 ion Cl⁻ untuk menetralkan muatan.",
+     "true_version": "Sr bereaksi dengan Cl₂ membentuk SrCl₂.",
+     "misconception": "Menyamakan perbandingan atom logam alkali tanah dengan logam alkali (M : X = 1 : 1)."
+    },
+    {
+     "text": "Reaksi 1 mol Mg dengan 1 mol Br₂ yang berlangsung sempurna menghasilkan 2 mol MgBr₂.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_halogen",
+     "why": "Mg + Br₂ → MgBr₂, perbandingannya 1 : 1 : 1, sehingga terbentuk 1 mol MgBr₂.",
+     "true_version": "Reaksi 1 mol Mg dengan 1 mol Br₂ menghasilkan 1 mol MgBr₂.",
+     "misconception": "Mengambil indeks 2 pada MgBr₂ sebagai jumlah mol produk, bukan sebagai jumlah atom Br per rumus."
+    },
+    {
+     "text": "Pada reaksi Ba dengan I₂, Ba mengalami oksidasi dan I₂ mengalami reduksi.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.alkali_tanah_halogen",
+     "why": "Ba melepas 2 elektron menjadi Ba²⁺, sedangkan I₂ menerima elektron menjadi 2I⁻."
+    }
+   ],
+   "explanation": "Logam alkali tanah + halogen: M + X₂ → MX₂ dengan perbandingan mol 1 : 1 : 1; logam teroksidasi menjadi M²⁺ dan halogen tereduksi menjadi X⁻."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_halogen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_halogen"
+   ],
+   "stem": "Rumus senyawa yang terbentuk dari reaksi logam Sr dengan Br₂ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "SrBr",
+     "misconception": "Memakai perbandingan 1 : 1 seperti logam alkali, mengabaikan muatan Sr²⁺."
+    },
+    {
+     "text": "Sr₂Br",
+     "misconception": "Menyilangkan muatan ke arah yang salah sehingga indeks 2 jatuh pada Sr, bukan pada Br."
+    },
+    {
+     "text": "SrBr₃",
+     "misconception": "Mengira Sr membentuk ion 3+ (menyilangkan muatan Sr³⁺ dan Br⁻), padahal golongan 2 membentuk M²⁺."
+    },
+    {
+     "text": "Sr₂Br₂",
+     "misconception": "Menyalin Br₂ (molekul diatomik) sebagai indeks tanpa menyetarakan muatan ion."
+    },
+    {
+     "text": "SrBr₂"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Sr membentuk Sr²⁺ dan Br membentuk Br⁻, sehingga perbandingan ion 1 : 2 dan rumusnya SrBr₂."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_halogen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_halogen"
+   ],
+   "stem": "Halogen yang bereaksi paling hebat dengan logam kalsium adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Cl₂",
+     "misconception": "Mengira klorin paling reaktif karena paling sering dijumpai, padahal F₂ lebih reaktif."
+    },
+    {
+     "text": "F₂"
+    },
+    {
+     "text": "Br₂",
+     "misconception": "Mengira kereaktifan ditentukan wujud (cair) sehingga Br₂ dianggap paling mudah bereaksi."
+    },
+    {
+     "text": "I₂",
+     "misconception": "Mengira kereaktifan halogen naik ke bawah golongan seperti pada logam golongan 2."
+    },
+    {
+     "text": "Semuanya sama, karena Ca selalu menjadi Ca²⁺",
+     "misconception": "Menganggap hasil akhir yang sama (CaX₂) berarti kereaktifan halogen sama."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Kereaktifan halogen sebagai oksidator turun dari F₂ ke I₂, sehingga F₂ bereaksi paling hebat."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.alkali_tanah_halogen.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.hidrogen_blok_s.alkali_tanah_halogen"
+   ],
+   "stem": "Sebanyak {m} g Ca (Ar = 40) bereaksi sempurna dengan Br₂ berlebih (Ar Br = 80) membentuk CaBr₂. Hitung massa CaBr₂ yang terbentuk.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      10,
+      1
+     ]
+    },
+    "answer": "m / 40 * 200",
+    "steps": [
+     {
+      "text": "n Ca = {m} / 40",
+      "expr": "m / 40"
+     },
+     {
+      "text": "Ca + Br₂ → CaBr₂, n CaBr₂ = n Ca; Mr CaBr₂ = 40 + 2 × 80 = 200",
+      "expr": "m / 40"
+     },
+     {
+      "text": "massa CaBr₂ = n × 200",
+      "expr": "m / 40 * 200"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Ca + Br₂ → CaBr₂ dengan perbandingan 1 : 1. Mr CaBr₂ = 40 + 160 = 200, sehingga massa = mol × 200 g/mol."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.kelarutan_hidroksida_gol2.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.kelarutan_hidroksida_gol2"
+   ],
+   "stem": "Pernyataan berikut mengenai kelarutan senyawa logam golongan 2. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "CaSO₄ lebih sukar larut daripada BaSO₄.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.kelarutan_hidroksida_gol2",
+     "why": "Kelarutan sulfat turun ke bawah golongan, sehingga BaSO₄ yang lebih sukar larut daripada CaSO₄.",
+     "true_version": "BaSO₄ lebih sukar larut daripada CaSO₄.",
+     "misconception": "Menerapkan kecenderungan hidroksida (kelarutan naik ke bawah) pada sulfat."
+    },
+    {
+     "text": "Ca(OH)₂ lebih mudah larut daripada Mg(OH)₂.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.kelarutan_hidroksida_gol2",
+     "why": "Kelarutan hidroksida golongan 2 naik ke bawah golongan, jadi Ca(OH)₂ lebih larut daripada Mg(OH)₂."
+    },
+    {
+     "text": "Penambahan larutan Na₂SO₄ ke larutan Sr²⁺ menghasilkan endapan putih SrSO₄.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.kelarutan_hidroksida_gol2",
+     "why": "SrSO₄ termasuk sulfat golongan 2 yang sukar larut (kelarutan sulfat turun ke bawah golongan), sehingga mengendap."
+    },
+    {
+     "text": "Penambahan larutan Na₂SO₄ ke larutan Mg²⁺ menghasilkan endapan putih MgSO₄.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.kelarutan_hidroksida_gol2",
+     "why": "Sulfat golongan 2 makin sukar larut ke bawah golongan; MgSO₄ berada di puncak kelarutan sehingga Mg²⁺ dan SO₄²⁻ tetap terlarut sebagai ion.",
+     "true_version": "Tidak terbentuk endapan karena MgSO₄ larut baik.",
+     "misconception": "Mengira semua sulfat golongan 2 mengendap seperti BaSO₄."
+    }
+   ],
+   "explanation": "Hidroksida golongan 2 makin larut ke bawah, sedangkan sulfatnya makin sukar larut ke bawah; kedua kecenderungan berlawanan."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.kelarutan_hidroksida_gol2.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.kelarutan_hidroksida_gol2"
+   ],
+   "stem": "Larutan jenuh hidroksida golongan 2 yang manakah memiliki pH paling tinggi pada suhu yang sama?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Mg(OH)₂",
+     "misconception": "Mengira Mg yang paling reaktif sehingga hidroksidanya paling basa, padahal kelarutannya paling kecil."
+    },
+    {
+     "text": "Ca(OH)₂",
+     "misconception": "Mengira Ca(OH)₂ paling basa karena paling dikenal (air kapur), padahal ada yang lebih larut."
+    },
+    {
+     "text": "Sr(OH)₂",
+     "misconception": "Mengira kelarutan berhenti naik pada Sr, padahal terus naik sampai Ba."
+    },
+    {
+     "text": "Ba(OH)₂"
+    },
+    {
+     "text": "Sama untuk semuanya, karena semuanya basa kuat",
+     "misconception": "Mengira basa kuat berarti pH larutan jenuh sama, mengabaikan perbedaan kelarutan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kelarutan hidroksida naik ke bawah golongan, sehingga larutan jenuh Ba(OH)₂ mengandung OH⁻ terbanyak dan pH-nya tertinggi."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.kelarutan_hidroksida_gol2.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.kelarutan_hidroksida_gol2"
+   ],
+   "stem": "Kelarutan sulfat logam golongan 2 turun ke bawah golongan karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "energi kisi sulfat naik tajam ke bawah, sedangkan energi hidrasi hampir tetap",
+     "misconception": "Membalik peran kedua energi; energi kisi sulfat hampir tetap, sedangkan energi hidrasi yang turun."
+    },
+    {
+     "text": "energi hidrasi kation turun ke bawah, energi kisi sulfat hampir tetap"
+    },
+    {
+     "text": "kation yang makin besar terhidrasi makin kuat sehingga sulfat makin sukar larut",
+     "misconception": "Mengira kation besar terhidrasi lebih kuat, padahal kation besar memiliki energi hidrasi lebih kecil."
+    },
+    {
+     "text": "anion sulfat makin kecil ke bawah sehingga tarikan pada kation makin kuat",
+     "misconception": "Mengira ukuran anion berubah mengikuti kation, padahal SO₄²⁻ tetap sama untuk semua sulfat."
+    },
+    {
+     "text": "logam di bawah golongan lebih reaktif sehingga sulfatnya lebih mudah mengendap",
+     "misconception": "Mengaitkan kelarutan dengan kereaktifan logam, bukan dengan energi hidrasi dan energi kisi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Anion SO₄²⁻ besar, sehingga energi kisi hampir tidak berubah, sementara energi hidrasi kation turun ke bawah. Akibatnya kelarutan turun."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.stabilitas_karbonat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.stabilitas_karbonat"
+   ],
+   "stem": "Pernyataan berikut mengenai pemanasan karbonat logam blok s. Tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "BeCO₃ adalah karbonat golongan 2 yang paling tidak stabil terhadap pemanasan.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.stabilitas_karbonat",
+     "why": "Be²⁺ adalah kation terkecil dalam golongan, sehingga polarisasi CO₃²⁻ paling kuat dan penguraian paling mudah."
+    },
+    {
+     "text": "Na₂CO₃ terurai menjadi Na₂O dan CO₂ bila dipanaskan dengan nyala pembakar biasa.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.stabilitas_karbonat",
+     "why": "Na⁺ bermuatan 1+ dan cukup besar, sehingga polarisasinya lemah dan Na₂CO₃ tidak terurai pada pemanasan biasa.",
+     "true_version": "Na₂CO₃ tidak terurai pada pemanasan dengan nyala pembakar biasa.",
+     "misconception": "Mengira semua karbonat logam blok s terurai sama mudahnya seperti karbonat golongan 2."
+    },
+    {
+     "text": "Kation yang lebih besar mempolarisasi anion karbonat lebih kuat.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.stabilitas_karbonat",
+     "why": "Rapat muatan kation yang besar justru lebih kecil, sehingga polarisasinya lebih lemah.",
+     "true_version": "Kation yang lebih kecil dengan muatan sama mempolarisasi anion karbonat lebih kuat.",
+     "misconception": "Mengira ukuran besar berarti pengaruh besar, padahal yang menentukan adalah rapat muatan."
+    },
+    {
+     "text": "CaCO₃ yang dipanaskan kuat terurai menjadi CaO dan gas CO₂.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.stabilitas_karbonat",
+     "why": "Karbonat golongan 2 terurai menurut MCO₃ → MO + CO₂ bila dipanaskan cukup tinggi."
+    }
+   ],
+   "explanation": "Makin kuat kation mempolarisasi CO₃²⁻ (kation kecil, muatan tinggi), makin mudah karbonat terurai menjadi oksida dan CO₂."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.stabilitas_karbonat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.stabilitas_karbonat"
+   ],
+   "stem": "Di antara karbonat berikut, yang paling mudah terurai oleh pemanasan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "BaCO₃",
+     "misconception": "Mengira kation terbesar paling kuat mempolarisasi sehingga paling mudah terurai."
+    },
+    {
+     "text": "SrCO₃",
+     "misconception": "Mengira penguraian makin mudah ke bawah golongan, padahal makin sukar."
+    },
+    {
+     "text": "K₂CO₃",
+     "misconception": "Mengira logam paling reaktif memiliki karbonat paling tidak stabil, padahal K⁺ bermuatan 1+ dan besar."
+    },
+    {
+     "text": "CaCO₃",
+     "misconception": "Mengira CaCO₃ paling mudah terurai karena sering diuraikan dalam industri kapur, padahal Mg²⁺ lebih kecil."
+    },
+    {
+     "text": "MgCO₃"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Di antara pilihan ini, Mg²⁺ adalah kation terkecil dengan muatan 2+, sehingga rapat muatannya terbesar dan MgCO₃ paling mudah terurai."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.stabilitas_karbonat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.stabilitas_karbonat"
+   ],
+   "stem": "CaCO₃ lebih stabil terhadap pemanasan daripada MgCO₃ karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ca²⁺ lebih besar daripada Mg²⁺ sehingga CO₃²⁻ kurang terpolarisasi"
+    },
+    {
+     "text": "Ca²⁺ lebih kecil daripada Mg²⁺ sehingga mengikat CO₃²⁻ lebih kuat",
+     "misconception": "Mengira Ca²⁺ lebih kecil daripada Mg²⁺, padahal jari-jari ion membesar ke bawah golongan; kation lebih kecil memang mempolarisasi lebih kuat."
+    },
+    {
+     "text": "muatan ion karbonat dalam CaCO₃ lebih besar daripada dalam MgCO₃",
+     "misconception": "Mengira muatan anion berubah menurut kation, padahal CO₃²⁻ selalu 2−."
+    },
+    {
+     "text": "massa atom Ca lebih besar sehingga ikatan C–O dalam CaCO₃ lebih kuat",
+     "misconception": "Mengira massa atom langsung menentukan kekuatan ikatan C–O, bukan polarisasi oleh kation."
+    },
+    {
+     "text": "Ca lebih elektronegatif daripada Mg sehingga CaCO₃ lebih kovalen",
+     "misconception": "Membalik keelektronegatifan; Ca kurang elektronegatif daripada Mg dan kekovalenan tidak menjadi sebabnya."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Ca²⁺ berjari-jari lebih besar daripada Mg²⁺, sehingga rapat muatannya lebih kecil dan CO₃²⁻ kurang terpolarisasi. Ikatan C–O tidak melemah sehingga CaCO₃ lebih sukar terurai."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.dekomposisi_nitrat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.dekomposisi_nitrat"
+   ],
+   "stem": "Pemanasan kuat nitrat logam blok s memberi produk yang berbeda-beda. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penguraian 2 mol RbNO₃ menghasilkan 2 mol gas O₂.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.dekomposisi_nitrat",
+     "why": "Dari 2 mol RbNO₃ hanya terbentuk 2 mol RbNO₂ dan 1 mol O₂ (2RbNO₃ → 2RbNO₂ + O₂).",
+     "true_version": "Penguraian 2 mol RbNO₃ menghasilkan 1 mol gas O₂.",
+     "misconception": "Mengira setiap mol nitrat melepas 1 mol O₂ (menyamakan satu ion NO₃⁻ dengan satu molekul O₂)."
+    },
+    {
+     "text": "Pemanasan Mg(NO₃)₂ menghasilkan Mg(NO₂)₂ dan O₂.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.dekomposisi_nitrat",
+     "why": "Mg(NO₃)₂ mengikuti pola golongan 2: Mg²⁺ kecil dan bermuatan 2+, sehingga penguraian berlanjut sampai oksida, NO₂, dan O₂.",
+     "true_version": "Pemanasan Mg(NO₃)₂ menghasilkan MgO, NO₂, dan O₂: 2Mg(NO₃)₂ → 2MgO + 4NO₂ + O₂.",
+     "misconception": "Mengira semua nitrat blok s terurai dengan pola nitrat alkali (nitrit + O₂)."
+    },
+    {
+     "text": "LiNO₃ yang dipanaskan menghasilkan Li₂O, gas NO₂, dan gas O₂.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.dekomposisi_nitrat",
+     "why": "Li⁺ sangat kecil sehingga mempolarisasi NO₃⁻ kuat; ion nitrit tidak tahan dan penguraian berlanjut menjadi oksida: 4LiNO₃ → 2Li₂O + 4NO₂ + O₂."
+    },
+    {
+     "text": "KNO₃ yang dipanaskan menghasilkan KNO₂ dan gas O₂.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.dekomposisi_nitrat",
+     "why": "Nitrat alkali selain Li hanya melepas satu atom O per ion NO₃⁻ sehingga berhenti di nitrit: 2KNO₃ → 2KNO₂ + O₂."
+    }
+   ],
+   "explanation": "Nitrat alkali (selain Li) terurai menjadi nitrit dan O₂ dengan perbandingan 2 : 1, sedangkan LiNO₃ dan nitrat golongan 2 terurai menjadi oksida, NO₂, dan O₂."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.dekomposisi_nitrat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.dekomposisi_nitrat"
+   ],
+   "stem": "Persamaan reaksi yang benar untuk pemanasan kuat Ba(NO₃)₂ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ba(NO₃)₂ → Ba(NO₂)₂ + O₂",
+     "misconception": "Mengira nitrat golongan 2 berhenti di nitrit seperti nitrat alkali."
+    },
+    {
+     "text": "Ba(NO₃)₂ → BaO + N₂O₅",
+     "misconception": "Mengira nitrat hanya terurai menjadi oksida logam dan anhidrida asam N₂O₅ (kebalikan pembentukannya)."
+    },
+    {
+     "text": "2Ba(NO₃)₂ → 2BaO + 2N₂ + 5O₂",
+     "misconception": "Mengira nitrogen dilepas sebagai N₂ dan bukan sebagai NO₂."
+    },
+    {
+     "text": "Ba(NO₃)₂ → Ba + 2NO₂ + O₂",
+     "misconception": "Mengira logam bebas terbentuk, padahal ion Ba²⁺ tidak direduksi dan tetap sebagai BaO."
+    },
+    {
+     "text": "2Ba(NO₃)₂ → 2BaO + 4NO₂ + O₂"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Nitrat golongan 2 terurai menjadi oksida, NO₂ (coklat), dan O₂ dengan perbandingan 2 : 2 : 4 : 1; reaksi ini setara (Ba 2, N 4, O 12 di kedua ruas)."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.dekomposisi_nitrat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.dekomposisi_nitrat"
+   ],
+   "stem": "Mg(NO₃)₂ terurai pada suhu jauh lebih rendah daripada Ba(NO₃)₂. Penjelasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Mg²⁺ kecil sehingga lebih kuat mempolarisasi NO₃⁻ dan melemahkan ikatan N–O"
+    },
+    {
+     "text": "Mg lebih reaktif daripada Ba sehingga nitrat Mg jauh lebih mudah terurai",
+     "misconception": "Mengira kereaktifan logam (kecenderungan bereaksi) menentukan kestabilan termal nitrat."
+    },
+    {
+     "text": "Mg²⁺ berjari-jari lebih besar sehingga ikatan ion Mg–NO₃ jauh lebih lemah",
+     "misconception": "Membalik tren ukuran ion: mengira Mg²⁺ lebih besar daripada Ba²⁺."
+    },
+    {
+     "text": "Massa atom Mg lebih kecil sehingga garamnya lebih mudah menguap",
+     "misconception": "Mengira penguraian adalah penguapan garam yang ditentukan massa atom."
+    },
+    {
+     "text": "Energi kisi Mg(NO₃)₂ lebih besar sehingga ikatan ioniknya lebih mudah putus",
+     "misconception": "Mengira energi kisi besar membuat ikatan lebih mudah putus."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Kation kecil bermuatan besar punya rapat muatan tinggi: ia menarik awan elektron NO₃⁻ dan melemahkan ikatan N–O, sehingga penguraian terjadi pada suhu rendah. Ke bawah golongan ukuran kation membesar dan kestabilan naik."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.dekomposisi_nitrat.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.hidrogen_blok_s.dekomposisi_nitrat"
+   ],
+   "stem": "Sebanyak {m} g Mg(NO₃)₂ (Mr = 148) dipanaskan kuat sampai terurai sempurna menjadi MgO, NO₂, dan O₂. Hitung jumlah total mol gas (NO₂ + O₂) yang terbentuk.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      14.8,
+      74.0,
+      1
+     ]
+    },
+    "answer": "m / 148 * 2.5",
+    "steps": [
+     {
+      "text": "n Mg(NO₃)₂ = {m} / 148",
+      "expr": "m / 148"
+     },
+     {
+      "text": "2Mg(NO₃)₂ → 2MgO + 4NO₂ + O₂: 2 mol garam memberi 5 mol gas, jadi gas = 2,5 × n",
+      "expr": "m / 148 * 2.5"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Tulis reaksi setara 2Mg(NO₃)₂ → 2MgO + 4NO₂ + O₂. Tiap 2 mol garam menghasilkan 4 mol NO₂ dan 1 mol O₂ (5 mol gas), jadi mol gas = 2,5 × mol Mg(NO₃)₂."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.anomali_litium_berilium.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.anomali_litium_berilium"
+   ],
+   "stem": "Perhatikan sifat khas berilium dan hubungannya dengan golongan 2. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Be(OH)₂ bereaksi dengan asam kuat dan juga dengan basa kuat.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.anomali_litium_berilium",
+     "why": "Be(OH)₂ amfoter: dengan asam membentuk Be²⁺, dengan basa kuat membentuk ion kompleks [Be(OH)₄]²⁻, seperti Al(OH)₃."
+    },
+    {
+     "text": "Be²⁺ memiliki rapat muatan yang sangat tinggi sehingga kuat mempolarisasi anion.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.anomali_litium_berilium",
+     "why": "Ion sangat kecil dengan muatan 2+ menghasilkan rapat muatan besar; inilah sebab karakter kovalen senyawa Be."
+    },
+    {
+     "text": "Mg(OH)₂ bersifat amfoter seperti Be(OH)₂ karena keduanya hidroksida golongan 2.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.anomali_litium_berilium",
+     "why": "Hanya Be(OH)₂ yang amfoter; Mg(OH)₂ bersifat basa dan tidak larut dalam basa kuat.",
+     "true_version": "Mg(OH)₂ bersifat basa, hanya Be(OH)₂ yang amfoter.",
+     "misconception": "Mengira satu golongan pasti memiliki sifat yang sama persis."
+    },
+    {
+     "text": "Berilium dapat berkoordinasi enam seperti Mg karena punya orbital d kosong.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.anomali_litium_berilium",
+     "why": "Be berada di periode 2 dan hanya punya orbital 2s dan 2p, sehingga bilangan koordinasi maksimumnya 4, misalnya [Be(OH)₄]²⁻.",
+     "true_version": "Bilangan koordinasi maksimum Be adalah 4 karena tidak punya orbital d.",
+     "misconception": "Mengira Be punya orbital d seperti unsur periode 3."
+    }
+   ],
+   "explanation": "Be menyimpang dari golongan 2 karena ukurannya sangat kecil; sifatnya mirip Al (hubungan diagonal), bukan mirip Mg."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.anomali_litium_berilium.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.anomali_litium_berilium"
+   ],
+   "stem": "Unsur yang sifatnya paling mirip dengan berilium karena hubungan diagonal adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Li",
+     "misconception": "Memilih unsur yang bersebelahan satu periode dengan Be dan bukan unsur diagonalnya."
+    },
+    {
+     "text": "Mg",
+     "misconception": "Memilih unsur satu golongan dengan Be karena dianggap pasti paling mirip."
+    },
+    {
+     "text": "Ca",
+     "misconception": "Memilih unsur satu golongan yang terdekat sifat logamnya."
+    },
+    {
+     "text": "B",
+     "misconception": "Memilih unsur di sebelah kanan Be pada periode yang sama."
+    },
+    {
+     "text": "Al"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Hubungan diagonal: Be (periode 2, golongan 2) mirip Al (periode 3, golongan 13) karena rapat muatan kationnya serupa; keduanya membentuk hidroksida amfoter."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.anomali_litium_berilium.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.anomali_litium_berilium"
+   ],
+   "stem": "Pernyataan yang benar tentang litium dibanding logam alkali lain adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Li bereaksi dengan air paling hebat di golongannya karena ion Li⁺ paling kecil",
+     "misconception": "Mengira ukuran ion terkecil membuat reaksi paling hebat, padahal Li justru paling lambat bereaksi dengan air."
+    },
+    {
+     "text": "LiCl lebih mudah larut dalam pelarut organik karena ikatannya lebih kovalen"
+    },
+    {
+     "text": "Li terbakar di udara berlebih membentuk superoksida LiO₂ yang stabil",
+     "misconception": "Menyamakan Li dengan K, Rb, Cs yang membentuk superoksida."
+    },
+    {
+     "text": "LiOH adalah basa terkuat golongan 1 karena ikatan Li–O paling ionik",
+     "misconception": "Mengira Li⁺ yang kecil membentuk ikatan paling ionik, padahal ikatannya paling kovalen."
+    },
+    {
+     "text": "Li₂CO₃ larut baik dalam air seperti Na₂CO₃ dan K₂CO₃",
+     "misconception": "Menyamakan semua karbonat alkali, padahal Li₂CO₃ sukar larut seperti MgCO₃."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Li⁺ berukuran kecil sehingga mempolarisasi anion dan menghasilkan ikatan dengan karakter kovalen; itu menjelaskan kelarutan LiCl dalam pelarut organik."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.oksida_hidroksida_basa.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.oksida_hidroksida_basa"
+   ],
+   "stem": "Perhatikan sifat basa oksida dan hidroksida golongan 1 dan 2. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Netralisasi 1 mol Sr(OH)₂ memerlukan 1 mol HNO₃.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.oksida_hidroksida_basa",
+     "why": "Sr(OH)₂ melepas 2 mol OH⁻ per mol sehingga memerlukan 2 mol H⁺ (2 mol HNO₃).",
+     "true_version": "Netralisasi 1 mol Sr(OH)₂ memerlukan 2 mol HNO₃.",
+     "misconception": "Mengabaikan indeks 2 pada OH⁻ dan menyamakan perbandingan mol basa dan asam menjadi 1 : 1."
+    },
+    {
+     "text": "Ba(OH)₂ bereaksi dengan HCl membentuk garam BaCl₂ dan air.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.oksida_hidroksida_basa",
+     "why": "Basa + asam adalah netralisasi: ion OH⁻ dari basa dan H⁺ dari asam membentuk air, sisanya garam."
+    },
+    {
+     "text": "SrO bereaksi dengan HNO₃ menghasilkan Sr(NO₃)₂ dan gas H₂.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.oksida_hidroksida_basa",
+     "why": "SrO adalah oksida basa, bukan logam bebas, sehingga tidak mereduksi H⁺ menjadi H₂; produknya hanya garam dan air: SrO + 2HNO₃ → Sr(NO₃)₂ + H₂O.",
+     "true_version": "SrO + 2HNO₃ → Sr(NO₃)₂ + H₂O (tidak ada gas H₂).",
+     "misconception": "Menyamakan reaksi oksida logam dengan reaksi logam bebas dan asam yang melepas H₂."
+    },
+    {
+     "text": "Kebasaan hidroksida golongan 1 meningkat dari LiOH ke CsOH.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.oksida_hidroksida_basa",
+     "why": "Ke bawah golongan ion logam makin besar, ikatan M–OH makin ionik sehingga OH⁻ makin mudah dilepas; basa makin kuat."
+    }
+   ],
+   "explanation": "Oksida dan hidroksida blok s basa: bereaksi dengan asam menjadi garam dan air, tanpa H₂. Perbandingan mol ditentukan oleh jumlah OH⁻ atau O²⁻ per rumus."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.oksida_hidroksida_basa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.oksida_hidroksida_basa"
+   ],
+   "stem": "Sebanyak 1 mol K₂O dilarutkan dalam air berlebih. Jumlah mol ion OH⁻ yang terbentuk adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0",
+     "misconception": "Mengira oksida logam tidak bereaksi dengan air."
+    },
+    {
+     "text": "1",
+     "misconception": "Mengira tiap satuan rumus oksida hanya menghasilkan satu OH⁻ (satu O)."
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3",
+     "misconception": "Menjumlahkan jumlah atom dalam K₂O (2 K + 1 O) sebagai jumlah OH⁻."
+    },
+    {
+     "text": "4",
+     "misconception": "Menghitung dua OH⁻ untuk setiap atom K, sehingga 2 × 2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "K₂O + H₂O → 2KOH. Satu mol K₂O memberi 2 mol KOH sehingga terbentuk 2 mol OH⁻."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.oksida_hidroksida_basa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.oksida_hidroksida_basa"
+   ],
+   "stem": "Persamaan reaksi setara Li₂O dengan larutan H₂SO₄ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Li₂O + H₂SO₄ → Li₂SO₄ + H₂O"
+    },
+    {
+     "text": "Li₂O + H₂SO₄ → Li₂SO₄ + H₂O₂",
+     "misconception": "Mengira oksida berubah menjadi peroksida setelah bereaksi dengan asam."
+    },
+    {
+     "text": "Li₂O + H₂SO₄ → Li₂SO₃ + H₂O",
+     "misconception": "Mengira anion sulfat berubah menjadi sulfit setelah bereaksi."
+    },
+    {
+     "text": "Li₂O + H₂SO₄ → 2LiOH + SO₃",
+     "misconception": "Mengira terjadi pertukaran sederhana yang menghasilkan hidroksida dan anhidrida asam."
+    },
+    {
+     "text": "Li₂O + 2H₂SO₄ → 2LiHSO₄ + H₂",
+     "misconception": "Mengira asam melepas gas H₂ ketika bereaksi dengan oksida logam."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Oksida basa + asam → garam + air. Li₂O dan H₂SO₄ membentuk Li₂SO₄ dan H₂O; tidak ada perubahan bilangan oksidasi sehingga tidak ada H₂ atau H₂O₂."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.oksida_hidroksida_basa.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.hidrogen_blok_s.oksida_hidroksida_basa"
+   ],
+   "stem": "Sebanyak {m} g MgO (Mr = 40) dilarutkan sempurna dalam larutan HCl {c} M menurut MgO + 2HCl → MgCl₂ + H₂O. Hitung volume minimum larutan HCl yang diperlukan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.4,
+      1.2,
+      2
+     ],
+     "c": [
+      0.2,
+      0.5,
+      1
+     ]
+    },
+    "answer": "m / 40 * 2 / c * 1000",
+    "steps": [
+     {
+      "text": "n MgO = {m} / 40",
+      "expr": "m / 40"
+     },
+     {
+      "text": "n HCl = 2 × n MgO",
+      "expr": "m / 40 * 2"
+     },
+     {
+      "text": "V = n / {c} (L) × 1000 mL/L",
+      "expr": "m / 40 * 2 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "MgO + 2HCl → MgCl₂ + H₂O sehingga n HCl = 2 × n MgO. Volume = n HCl dibagi molaritas, dikali 1000 untuk mL."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.senyawa_penting_blok_s.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.senyawa_penting_blok_s"
+   ],
+   "stem": "Perhatikan nama dan kegunaan senyawa blok s berikut. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "MgSO₄·7H₂O dikenal sebagai garam Inggris dan dipakai sebagai pencahar.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.senyawa_penting_blok_s",
+     "why": "Garam Inggris (Epsom) adalah magnesium sulfat heptahidrat."
+    },
+    {
+     "text": "CaO dikenal sebagai kapur tohor.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.senyawa_penting_blok_s",
+     "why": "Kapur tohor adalah kalsium oksida; bila ditambah air menjadi kapur padam, Ca(OH)₂."
+    },
+    {
+     "text": "CaSO₄·2H₂O dikenal sebagai gipsum.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.senyawa_penting_blok_s",
+     "why": "Gipsum adalah kalsium sulfat dihidrat; dipanaskan menjadi plester Paris."
+    },
+    {
+     "text": "Soda api adalah nama umum Na₂CO₃.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.senyawa_penting_blok_s",
+     "why": "Soda api adalah NaOH; Na₂CO₃ adalah soda abu.",
+     "true_version": "Soda api adalah NaOH, sedangkan Na₂CO₃ adalah soda abu.",
+     "misconception": "Tertukar antara dua senyawa natrium yang sama-sama disebut soda."
+    }
+   ],
+   "explanation": "Hafalkan nama dagang beserta rumusnya: soda api NaOH, soda abu Na₂CO₃, soda kue NaHCO₃, kapur tohor CaO, kapur padam Ca(OH)₂, gipsum CaSO₄·2H₂O, garam Inggris MgSO₄·7H₂O."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.senyawa_penting_blok_s.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.senyawa_penting_blok_s"
+   ],
+   "stem": "Zat yang dipakai sebagai pengembang kue karena melepaskan gas CO₂ ketika dipanaskan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaCl",
+     "misconception": "Mengira garam dapur terlibat dalam pengembangan adonan."
+    },
+    {
+     "text": "Na₂CO₃",
+     "misconception": "Mengira soda abu juga melepas CO₂ saat dipanaskan, padahal tidak terurai."
+    },
+    {
+     "text": "NaOH",
+     "misconception": "Mengira soda api dipakai membuat kue karena basa."
+    },
+    {
+     "text": "NaHCO₃"
+    },
+    {
+     "text": "MgSO₄",
+     "misconception": "Mengira garam Inggris melepas gas saat dipanaskan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "NaHCO₃ (soda kue) terurai oleh panas: 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂; gas CO₂ mengembangkan adonan."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.senyawa_penting_blok_s.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.senyawa_penting_blok_s"
+   ],
+   "stem": "Pada proses Solvay, NH₃ dipulihkan dari NH₄Cl dengan bantuan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CaCO₃ (batu kapur)",
+     "misconception": "Mengira CaCO₃ yang dipakai memulihkan NH₃, padahal ia sumber CO₂."
+    },
+    {
+     "text": "CaCl₂ (hasil samping)",
+     "misconception": "Mengira CaCl₂ (hasil samping) memulihkan NH₃."
+    },
+    {
+     "text": "Ca(OH)₂ (kapur padam)"
+    },
+    {
+     "text": "CaSO₄ (gipsum)",
+     "misconception": "Mengira gipsum yang dipakai sebagai basa pemulih NH₃."
+    },
+    {
+     "text": "HCl (asam klorida)",
+     "misconception": "Mengira NH₃ dipulihkan dengan menambah asam."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ca(OH)₂ (dari CaO + H₂O) bereaksi dengan NH₄Cl: 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2NH₃ + 2H₂O. Hasil sampingnya CaCl₂."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.kesadahan_kimia.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.kesadahan_kimia"
+   ],
+   "stem": "Perhatikan penyebab dan cara mengatasi kesadahan air. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Na₂CO₃ dapat mengendapkan Ca²⁺ dari air dengan kesadahan tetap sebagai CaCO₃.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.kesadahan_kimia",
+     "why": "CO₃²⁻ dari soda abu bereaksi dengan Ca²⁺ membentuk CaCO₃ yang sukar larut, termasuk dari CaSO₄ dan CaCl₂."
+    },
+    {
+     "text": "Air yang mengandung CaCl₂ menjadi lunak setelah dididihkan.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.kesadahan_kimia",
+     "why": "CaCl₂ penyebab kesadahan tetap; pendidihan tidak mengubahnya menjadi endapan karena ia tidak terurai.",
+     "true_version": "Air yang mengandung CaCl₂ tetap sadah setelah dididihkan; perlu Na₂CO₃.",
+     "misconception": "Mengira pendidihan menghilangkan semua jenis kesadahan."
+    },
+    {
+     "text": "Menambah Ca(OH)₂ pada air dengan kesadahan sementara akan menambah kesadahannya karena menambah Ca²⁺.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.kesadahan_kimia",
+     "why": "Ca(OH)₂ mengubah HCO₃⁻ menjadi CO₃²⁻ yang mengendapkan semua Ca²⁺ sebagai CaCO₃, sehingga air melunak.",
+     "true_version": "Menambah Ca(OH)₂ dalam jumlah tepat mengendapkan Ca²⁺ sebagai CaCO₃ sehingga kesadahan sementara hilang.",
+     "misconception": "Menganggap setiap penambahan senyawa Ca pasti menambah Ca²⁺ terlarut, tanpa memperhatikan pengendapan."
+    },
+    {
+     "text": "Resin penukar ion menghilangkan kesadahan dengan menukar Ca²⁺ dan Mg²⁺ dengan Na⁺.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.kesadahan_kimia",
+     "why": "Ion kesadahan tertahan pada resin sedangkan Na⁺ dilepas; cara ini efektif untuk kesadahan sementara maupun tetap."
+    }
+   ],
+   "explanation": "Kesadahan sementara (bikarbonat) hilang dengan pendidihan atau Ca(OH)₂; kesadahan tetap (sulfat, klorida) memerlukan Na₂CO₃ atau penukar ion."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.kesadahan_kimia.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.kesadahan_kimia"
+   ],
+   "stem": "Air sumur setelah dididihkan masih sadah. Zat terlarut yang paling mungkin menyebabkannya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ca(HCO₃)₂",
+     "misconception": "Mengira kalsium bikarbonat tidak terurai oleh pendidihan."
+    },
+    {
+     "text": "Mg(HCO₃)₂",
+     "misconception": "Mengira semua garam magnesium penyebab kesadahan tetap."
+    },
+    {
+     "text": "CaSO₄"
+    },
+    {
+     "text": "NaHCO₃",
+     "misconception": "Mengira soda kue juga menyebabkan kesadahan."
+    },
+    {
+     "text": "KCl",
+     "misconception": "Mengira ion K⁺ dan Cl⁻ penyebab kesadahan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pendidihan hanya menghilangkan bikarbonat. Jika air tetap sadah, penyebabnya sulfat atau klorida Ca²⁺/Mg²⁺ seperti CaSO₄."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.kesadahan_kimia.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.kesadahan_kimia"
+   ],
+   "stem": "Pasangan senyawa penyebab kesadahan tetap adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ca(HCO₃)₂ dan Mg(HCO₃)₂",
+     "misconception": "Tertukar dengan penyebab kesadahan sementara."
+    },
+    {
+     "text": "CaCO₃ dan MgCO₃",
+     "misconception": "Mengira karbonat padat yang sukar larut penyebab kesadahan."
+    },
+    {
+     "text": "Ca(OH)₂ dan Mg(OH)₂",
+     "misconception": "Mengira hidroksida adalah penyebab kesadahan."
+    },
+    {
+     "text": "NaCl dan KCl",
+     "misconception": "Mengira garam klorida logam alkali menyebabkan kesadahan."
+    },
+    {
+     "text": "CaSO₄ dan MgCl₂"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kesadahan tetap berasal dari sulfat atau klorida kalsium dan magnesium, misalnya CaSO₄ dan MgCl₂; bikarbonatnya menyebabkan kesadahan sementara."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.pembuatan_logam_blok_s.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.pembuatan_logam_blok_s"
+   ],
+   "stem": "Perhatikan cara pembuatan logam blok s. Tentukan benar atau salah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Magnesium diperoleh dari air laut: Mg²⁺ diendapkan sebagai Mg(OH)₂, diubah menjadi MgCl₂, lalu lelehannya dielektrolisis.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.pembuatan_logam_blok_s",
+     "why": "Mg(OH)₂ dilarutkan dengan HCl menjadi MgCl₂ yang dilelehkan dan dielektrolisis menghasilkan Mg di katoda."
+    },
+    {
+     "text": "Pada elektrolisis lelehan CaCl₂, logam Ca terbentuk di anoda.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.pembuatan_logam_blok_s",
+     "why": "Ca²⁺ menerima elektron (reduksi) sehingga Ca terbentuk di katoda; Cl⁻ dioksidasi menjadi Cl₂ di anoda.",
+     "true_version": "Pada elektrolisis lelehan CaCl₂, logam Ca terbentuk di katoda.",
+     "misconception": "Menukar elektrode: mengira logam terbentuk di anoda."
+    },
+    {
+     "text": "Litium dibuat dengan elektrolisis lelehan LiCl.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.pembuatan_logam_blok_s",
+     "why": "Ion Li⁺ sulit direduksi dengan zat kimia biasa; dalam lelehan tidak ada air sehingga Li⁺ direduksi di katoda."
+    },
+    {
+     "text": "Kalium dibuat dengan mereduksi K₂O memakai karbon seperti pembuatan besi.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.pembuatan_logam_blok_s",
+     "why": "Karbon tidak cukup kuat mereduksi K₂O karena K reduktor jauh lebih kuat daripada C; kalium dibuat dari lelehan garamnya secara elektrolisis.",
+     "true_version": "Kalium dibuat dengan elektrolisis lelehan garamnya, bukan dengan reduksi oleh karbon.",
+     "misconception": "Menyamakan pembuatan logam alkali dengan logam transisi seperti besi yang dapat direduksi oleh karbon."
+    }
+   ],
+   "explanation": "Logam blok s adalah reduktor sangat kuat sehingga hanya dapat dibuat dengan elektrolisis lelehan garamnya, dengan logam di katoda dan Cl₂ di anoda."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.pembuatan_logam_blok_s.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.pembuatan_logam_blok_s"
+   ],
+   "stem": "Berapa mol elektron yang diperlukan untuk menghasilkan 1 mol logam Mg dari elektrolisis lelehan MgCl₂?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1",
+     "misconception": "Mengira ion Mg bermuatan 1+ seperti logam alkali."
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3",
+     "misconception": "Mengira ion Mg bermuatan 3+ seperti Al."
+    },
+    {
+     "text": "4",
+     "misconception": "Menghitung dua ion Cl⁻ yang masing-masing melepas dua elektron."
+    },
+    {
+     "text": "6",
+     "misconception": "Menjumlahkan semua atom dalam MgCl₂ dikali 2."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Reaksi di katoda: Mg²⁺ + 2e⁻ → Mg. Dibutuhkan 2 mol elektron per mol Mg."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.pembuatan_logam_blok_s.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.pembuatan_logam_blok_s"
+   ],
+   "stem": "Elektrolisis larutan KCl dalam air tidak menghasilkan logam K karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "K bereaksi dengan Cl₂ di anoda membentuk KCl kembali",
+     "misconception": "Mengira K yang terbentuk bereaksi kembali dengan Cl₂ hasil anoda."
+    },
+    {
+     "text": "air lebih mudah direduksi daripada K⁺ sehingga H₂ terbentuk di katoda"
+    },
+    {
+     "text": "K⁺ terlalu besar sehingga tidak dapat mencapai katoda dalam larutan",
+     "misconception": "Mengira ukuran ion K⁺ menghalangi geraknya ke katoda."
+    },
+    {
+     "text": "KCl tidak larut dalam air sehingga larutannya tidak dapat dielektrolisis",
+     "misconception": "Mengira KCl sukar larut dalam air."
+    },
+    {
+     "text": "air di anoda lebih mudah dioksidasi sehingga hanya O₂ yang terbentuk",
+     "misconception": "Mengira masalahnya terletak di anoda, bukan di katoda."
+    }
+   ],
+   "answer": "B",
+   "explanation": "K⁺ jauh lebih sulit direduksi daripada air, sehingga di katoda terbentuk H₂ dan OH⁻. Karena itu logam alkali dibuat dari lelehan garamnya."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.logam_alkali_amonia.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.logam_alkali_amonia"
+   ],
+   "stem": "Larutan encer kalium dalam NH₃ cair berwarna biru tua. Spesi penyebab warna tersebut adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ion K⁺ yang menyerap cahaya tampak seperti kation logam",
+     "misconception": "Menyangka warna berasal dari kation, seperti ion logam transisi; padahal K⁺ tidak berwarna."
+    },
+    {
+     "text": "elektron yang dikelilingi molekul NH₃ dan menyerap cahaya"
+    },
+    {
+     "text": "molekul KNH₂ yang segera terbentuk dari reaksi dengan NH₃",
+     "misconception": "Mengira logam langsung bereaksi menghasilkan amida berwarna; padahal amida terbentuk lambat (perlu katalis) dan tidak berwarna."
+    },
+    {
+     "text": "atom K netral yang tersebar sebagai partikel koloid",
+     "misconception": "Mengira logam hanya terdispersi tanpa melepas elektron; padahal logam mengion menjadi K⁺ dan elektron tersolvasi."
+    },
+    {
+     "text": "gas H₂ terlarut yang dihasilkan dari reaksi dengan pelarut",
+     "misconception": "Menyamakan dengan reaksi logam dan air yang menghasilkan H₂; H₂ tidak berwarna dan tidak segera terbentuk di NH₃."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Warna biru berasal dari elektron tersolvasi, e⁻(NH₃)ₙ, yang menyerap cahaya tampak. Karena penyerapnya sama, warna tidak bergantung pada jenis logam."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.logam_alkali_amonia.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.logam_alkali_amonia"
+   ],
+   "stem": "Perhatikan larutan encer litium dalam NH₃ cair pada −33 °C.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan menghantarkan listrik karena mengandung Li⁺ dan elektron yang tersolvasi.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.logam_alkali_amonia",
+     "why": "Ada partikel bermuatan yang bergerak: kation dan elektron tersolvasi."
+    },
+    {
+     "text": "Larutan bersifat paramagnetik karena ada elektron tak berpasangan.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.logam_alkali_amonia",
+     "why": "Elektron tersolvasi bersifat tak berpasangan sehingga ditarik medan magnet."
+    },
+    {
+     "text": "Larutan merupakan reduktor lemah karena elektronnya terikat kuat pada pelarut.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.logam_alkali_amonia",
+     "why": "Elektron tersolvasi mudah dilepas sehingga reduktor sangat kuat.",
+     "true_version": "Larutan merupakan reduktor sangat kuat karena elektron tersolvasi mudah diberikan kepada zat lain.",
+     "misconception": "Mengira elektron yang tersolvasi sudah stabil dan terikat erat sehingga tidak reaktif."
+    },
+    {
+     "text": "Pada konsentrasi sangat tinggi larutan tetap biru tua dan bersifat isolator.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.logam_alkali_amonia",
+     "why": "Larutan sangat pekat berubah menjadi perunggu dan menghantar seperti logam.",
+     "true_version": "Pada konsentrasi sangat tinggi larutan berwarna perunggu mengilap dan menghantarkan listrik seperti logam.",
+     "misconception": "Mengira pemekatan hanya menebalkan warna biru tanpa mengubah sifat larutan."
+    }
+   ],
+   "explanation": "Larutan logam dalam NH₃ berisi kation dan elektron tersolvasi: menghantar, paramagnetik, dan reduktor kuat; sangat pekat menjadi seperti logam."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.logam_alkali_amonia.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.logam_alkali_amonia"
+   ],
+   "stem": "Larutan litium dalam NH₃ cair disimpan lama dengan jejak besi sebagai katalis hingga warna birunya hilang. Persamaan reaksi yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2Li + 2NH₃ → 2LiNH₂ + H₂"
+    },
+    {
+     "text": "6Li + 2NH₃ → 2Li₃N + 3H₂",
+     "misconception": "Mengira Li mengganti ketiga H pada NH₃ sekaligus membentuk nitrida; padahal yang terbentuk amida LiNH₂ dengan satu H diganti."
+    },
+    {
+     "text": "2Li + 2NH₃ → Li₂N₂ + 3H₂",
+     "misconception": "Mengira seluruh H pada NH₃ dilepas sehingga tersisa N₂²⁻; padahal ion amida NH₂⁻ tetap utuh."
+    },
+    {
+     "text": "2Li + 2NH₃ → 2LiH + N₂ + 2H₂",
+     "misconception": "Mengira N pada NH₃ teroksidasi menjadi N₂; padahal N tetap −3 dan yang direduksi adalah H⁺ menjadi H₂."
+    },
+    {
+     "text": "2Li + NH₃ → Li₂NH + H₂",
+     "misconception": "Mengira dua atom Li mengganti dua H dari satu molekul NH₃; pada reaksi ini setiap Li mengganti satu H dan membentuk LiNH₂."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Dengan katalis, elektron tersolvasi mereduksi H⁺ dari NH₃ menjadi H₂ dan sisa NH₂⁻ berpasangan dengan Li⁺: 2Li + 2NH₃ → 2LiNH₂ + H₂, sehingga warna biru memudar."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.logam_alkali_amonia.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.logam_alkali_amonia"
+   ],
+   "stem": "Perhatikan pelarutan logam dalam NH₃ cair.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Natrium berubah dari Na menjadi Na⁺ saat larut dalam NH₃ cair.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.logam_alkali_amonia",
+     "why": "Atom Na melepas satu elektron valensi yang kemudian tersolvasi."
+    },
+    {
+     "text": "Logam alkali larut dalam NH₃ cair dengan cara segera bereaksi membentuk amida dan H₂.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.logam_alkali_amonia",
+     "why": "Pelarutan membentuk M⁺ dan e⁻ tersolvasi; amida hanya terbentuk perlahan dengan katalis.",
+     "true_version": "Logam alkali larut dalam NH₃ cair menjadi M⁺ dan elektron tersolvasi; amida dan H₂ hanya terbentuk perlahan dengan katalis.",
+     "misconception": "Menyamakan NH₃ cair dengan air sehingga logam dikira segera menghasilkan gas H₂."
+    },
+    {
+     "text": "Kalsium, selain logam alkali, juga dapat larut dalam NH₃ cair menghasilkan elektron tersolvasi.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.logam_alkali_amonia",
+     "why": "Alkali tanah yang berat (Ca, Sr, Ba) pun melepas elektron dan larut dalam NH₃ cair."
+    },
+    {
+     "text": "Elektron tersolvasi dapat bertahan dalam NH₃ karena NH₃ jauh lebih sukar direduksi daripada air.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.logam_alkali_amonia",
+     "why": "Dalam air elektron cepat mereduksi H₂O menjadi H₂, sedangkan dalam NH₃ reaksi sejenis lambat."
+    }
+   ],
+   "explanation": "Pelarutan di NH₃ cair menghasilkan kation dan elektron tersolvasi yang bertahan; pembentukan amida baru terjadi lambat dengan katalis."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.kriptan_eter_mahkota.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.kriptan_eter_mahkota"
+   ],
+   "stem": "Di antara eter mahkota berikut, yang rongganya paling cocok untuk mengikat ion K⁺ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "12-crown-4",
+     "misconception": "Mengira cincin terkecil mengikat paling kuat karena O paling dekat; padahal K⁺ terlalu besar untuk rongganya."
+    },
+    {
+     "text": "15-crown-5",
+     "misconception": "Menukar pasangan: rongga 15-crown-5 sesuai dengan Na⁺ yang lebih kecil daripada K⁺."
+    },
+    {
+     "text": "18-crown-6"
+    },
+    {
+     "text": "21-crown-7",
+     "misconception": "Mengira cincin yang lebih besar selalu mengikat lebih kuat; rongganya lebih besar dari K⁺ dan cocok untuk kation yang lebih besar."
+    },
+    {
+     "text": "24-crown-8",
+     "misconception": "Mengira cincin yang lebih besar selalu mengikat lebih kuat; rongganya jauh lebih besar dari K⁺ sehingga ikatannya lemah."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Kation terikat paling kuat bila ukurannya cocok dengan rongga. Rongga 18-crown-6 sesuai dengan K⁺; 12-crown-4 untuk Li⁺ dan 15-crown-5 untuk Na⁺."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.kriptan_eter_mahkota.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.kriptan_eter_mahkota"
+   ],
+   "stem": "Perhatikan sifat eter mahkota dan kriptan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Eter mahkota mengikat kation melalui tarikan ion–dipol dengan pasangan elektron bebas atom O.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.kriptan_eter_mahkota",
+     "why": "Atom O yang kaya elektron menghadap rongga dan menarik kation."
+    },
+    {
+     "text": "Molekul 18-crown-6 mengandung 18 atom O dalam cincinnya.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.kriptan_eter_mahkota",
+     "why": "Angka 18 adalah jumlah atom cincin, dan hanya 6 di antaranya O.",
+     "true_version": "Molekul 18-crown-6 memiliki cincin 18 atom yang berisi 6 atom O dan 12 atom C.",
+     "misconception": "Mengira angka pertama dalam nama menyatakan jumlah atom O."
+    },
+    {
+     "text": "Kriptan [2.2.2] memiliki 2 atom N dan 6 atom O sebagai donor pasangan elektron bebas.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.kriptan_eter_mahkota",
+     "why": "Dua N di kepala jembatan dan enam O pada tiga rantai membentuk rongga."
+    },
+    {
+     "text": "Kompleks K⁺ dengan 18-crown-6 bermuatan nol karena ligannya mengikat K⁺ dengan ikatan kovalen.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.kriptan_eter_mahkota",
+     "why": "Ligan netral dan ikatannya ion–dipol, sehingga muatan kompleks tetap +1.",
+     "true_version": "Kompleks K⁺ dengan 18-crown-6 tetap bermuatan +1 karena ligannya netral.",
+     "misconception": "Mengira pembentukan kompleks menetralkan muatan kation seperti pada ikatan kovalen."
+    }
+   ],
+   "explanation": "Eter mahkota dan kriptan mengikat kation lewat atom donor O (dan N pada kriptan), bukan ikatan kovalen; muatan kation tidak berubah."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.kriptan_eter_mahkota.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.hidrogen_blok_s.kriptan_eter_mahkota"
+   ],
+   "stem": "KF hampir tidak larut dalam pelarut nonpolar. Setelah ditambah 18-crown-6, KF larut dan ion F⁻ menjadi sangat reaktif sebagai nukleofil. Penjelasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "18-crown-6 mengoksidasi F⁻ menjadi atom F yang reaktif",
+     "misconception": "Mengira eter mahkota bekerja sebagai oksidator terhadap anion; padahal eter mahkota hanya mengompleks kation."
+    },
+    {
+     "text": "ikatan K–F berubah menjadi kovalen nonpolar dalam pelarut itu",
+     "misconception": "Mengira garam ionik larut dalam pelarut nonpolar setelah menjadi senyawa kovalen; padahal kedua ion tetap ada."
+    },
+    {
+     "text": "18-crown-6 mengikat F⁻ dan menggantikan kedudukan K⁺",
+     "misconception": "Mengira eter mahkota mengikat anion; padahal pasangan elektron bebas O hanya menarik kation."
+    },
+    {
+     "text": "K⁺ terbungkus kulit hidrokarbon; F⁻ tak tersolvasi"
+    },
+    {
+     "text": "18-crown-6 menaikkan kepolaran pelarut seperti air",
+     "misconception": "Mengira eter mahkota hanya mengubah sifat pelarut; padahal yang terjadi adalah pembungkusan kation K⁺."
+    }
+   ],
+   "answer": "D",
+   "explanation": "18-crown-6 membungkus K⁺ dalam rongganya dan bagian luar kompleks yang hidrokarbon larut dalam pelarut nonpolar. F⁻ ikut larut tanpa solvasi kuat (anion telanjang) sehingga sangat reaktif."
+  },
+  {
+   "id": "kim.hidrogen_blok_s.kriptan_eter_mahkota.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.hidrogen_blok_s.kriptan_eter_mahkota"
+   ],
+   "stem": "Perhatikan pasangan kation dan ligan makrosiklik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada kriptan [2.2.2], tiga rantai penghubung dua atom N membentuk rongga tempat kation terbungkus.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.kriptan_eter_mahkota",
+     "why": "Struktur bisiklik itu membentuk rongga tiga dimensi."
+    },
+    {
+     "text": "Kriptat umumnya lebih stabil daripada kompleks eter mahkota dengan kation yang sama.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.kriptan_eter_mahkota",
+     "why": "Rongga tiga dimensi kriptan membungkus kation lebih rapat."
+    },
+    {
+     "text": "Li⁺ cocok dengan 15-crown-5 karena jari-jari Li⁺ lebih besar daripada Na⁺.",
+     "truth": false,
+     "atom": "kim.hidrogen_blok_s.kriptan_eter_mahkota",
+     "why": "Jari-jari ion bertambah ke bawah golongan, sehingga Li⁺ lebih kecil dari Na⁺ dan cocok dengan 12-crown-4.",
+     "true_version": "Li⁺ yang lebih kecil daripada Na⁺ cocok dengan 12-crown-4, sedangkan 15-crown-5 cocok untuk Na⁺.",
+     "misconception": "Mengira jari-jari ion golongan 1 bertambah ke atas sehingga Li⁺ lebih besar."
+    },
+    {
+     "text": "Dalam benzena, 18-crown-6 dapat melarutkan KMnO₄ karena bagian luar kompleks K⁺-eter mahkota bersifat hidrokarbon.",
+     "truth": true,
+     "atom": "kim.hidrogen_blok_s.kriptan_eter_mahkota",
+     "why": "K⁺ terbungkus di rongga dan kulit luar hidrokarbon kompleks larut dalam pelarut nonpolar; MnO₄⁻ ikut larut tanpa solvasi."
+    }
+   ],
+   "explanation": "Kriptan membungkus kation dalam rongga 3D dan lebih stabil; pada eter mahkota angka pertama adalah atom cincin dan angka kedua atom O; kation yang makin kecil memakai cincin yang makin kecil."
+  }
+ ]
+}
