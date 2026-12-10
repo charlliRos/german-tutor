@@ -1,0 +1,3519 @@
+{
+ "items": [
+  {
+   "id": "kim.asam_karboksilat.struktur_asam_karboksilat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.struktur_asam_karboksilat"
+   ],
+   "stem": "Tentukan benar atau salah tentang gugus karboksil dan sifat asamnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Atom C pada gugus –COOH berhibridisasi sp², sehingga gugus ini berbentuk datar.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.struktur_asam_karboksilat",
+     "why": "C mengikat tiga atom (dua O dan satu R) dengan satu ikatan π C=O, jadi tiga domain elektron di bidang yang sama."
+    },
+    {
+     "text": "Asam karboksilat lebih asam daripada alkohol terutama karena ikatan O–H pada –COOH secara intrinsik jauh lebih lemah.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.struktur_asam_karboksilat",
+     "why": "Kekuatan ikatan O–H kedua golongan tidak berbeda besar; perbedaan pKa berasal dari kestabilan anion hasil ionisasi.",
+     "true_version": "Asam karboksilat lebih asam karena ion karboksilat distabilkan resonansi, bukan karena O–H-nya jauh lebih lemah.",
+     "misconception": "Keasaman dikira ditentukan hanya oleh kekuatan ikatan O–H, bukan kestabilan basa konjugat."
+    },
+    {
+     "text": "Semakin stabil basa konjugat suatu asam, semakin besar tetapan keasaman (Ka) asam itu.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.struktur_asam_karboksilat",
+     "why": "Basa konjugat yang stabil kurang cenderung menangkap H⁺ kembali, sehingga kesetimbangan ionisasi bergeser ke arah ion."
+    },
+    {
+     "text": "Gugus karboksil merupakan gabungan gugus hidroksil dan gugus karbonil yang terikat pada atom C yang berbeda.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.struktur_asam_karboksilat",
+     "why": "Jika terikat pada C berbeda, itu hanyalah hidroksiketon atau hidroksialdehida, tidak punya sifat asam karboksilat.",
+     "true_version": "Pada gugus karboksil, C=O dan –OH terikat pada atom C yang sama, sehingga keduanya saling memengaruhi.",
+     "misconception": "Gugus –COOH dikira sekadar jumlah gugus –OH dan C=O yang berdiri sendiri-sendiri."
+    }
+   ],
+   "explanation": "Sifat khas gugus –COOH berasal dari C=O dan –OH pada C yang sama: C sp² datar, dan basa konjugatnya distabilkan resonansi sehingga Ka besar."
+  },
+  {
+   "id": "kim.asam_karboksilat.struktur_asam_karboksilat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.struktur_asam_karboksilat"
+   ],
+   "stem": "Pernyataan yang benar tentang muatan negatif pada ion propanoat, CH₃CH₂COO⁻, adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Muatan negatif menetap pada satu atom O yang tadinya mengikat H",
+     "misconception": "Resonansi dianggap tidak memindahkan muatan, sehingga satu O dikira tetap pembawa muatan."
+    },
+    {
+     "text": "Muatan negatif terdelokalisasi merata pada dua atom O"
+    },
+    {
+     "text": "Muatan negatif terletak pada atom C karboksilat",
+     "misconception": "C yang berikatan dengan dua O dikira menerima elektron dari O–H yang lepas."
+    },
+    {
+     "text": "Muatan negatif tersebar ke seluruh gugus alkil lewat resonansi",
+     "misconception": "Ikatan σ pada gugus alkil dikira ikut berperan dalam delokalisasi elektron π."
+    },
+    {
+     "text": "Muatan negatif bergantian cepat antara dua bentuk yang berbeda energi",
+     "misconception": "Resonansi dikira kesetimbangan antara dua molekul yang nyata, bukan satu hibrida resonansi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Dalam ion karboksilat kedua O ekuivalen: hibrida resonansi menempatkan muatan –1 terbagi sama pada dua O, dan kedua ikatan C–O sama panjang."
+  },
+  {
+   "id": "kim.asam_karboksilat.struktur_asam_karboksilat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.struktur_asam_karboksilat"
+   ],
+   "stem": "Urutan keasaman yang meningkat untuk etanol, fenol, dan asam benzoat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam benzoat < fenol < etanol",
+     "misconception": "Senyawa dengan pKa lebih besar dikira lebih asam, sehingga urutan dibalik."
+    },
+    {
+     "text": "etanol < asam benzoat < fenol",
+     "misconception": "Delokalisasi muatan ke seluruh cincin pada fenoksida dikira lebih efektif daripada pembagian muatan ke dua O pada benzoat."
+    },
+    {
+     "text": "fenol < etanol < asam benzoat",
+     "misconception": "Gugus alkil dikira menstabilkan alkoksida sehingga etanol dianggap lebih asam daripada fenol."
+    },
+    {
+     "text": "etanol < fenol < asam benzoat"
+    },
+    {
+     "text": "fenol < asam benzoat < etanol",
+     "misconception": "Gugus –OH tanpa C=O atau cincin dikira paling mudah melepas H⁺, sehingga alkohol dianggap paling asam."
+    }
+   ],
+   "answer": "D",
+   "explanation": "pKa etanol ≈ 16, fenol ≈ 10, asam benzoat ≈ 4: makin kecil pKa makin asam. Anion benzoat membagi muatan pada dua O elektronegatif, anion fenoksida membagi ke karbon cincin, anion etoksida tidak terdelokalisasi."
+  },
+  {
+   "id": "kim.asam_karboksilat.sifat_fisik_asam.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.sifat_fisik_asam"
+   ],
+   "stem": "Tentukan benar atau salah tentang sifat fisik asam karboksilat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam propanoat (Mr 74) dan butanal (Mr 72) mendidih pada suhu hampir sama karena Mr keduanya hampir sama.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.sifat_fisik_asam",
+     "why": "Butanal tidak punya O–H sehingga tak membentuk dimer; titik didihnya sekitar 75 °C, sedangkan asam propanoat sekitar 141 °C.",
+     "true_version": "Asam propanoat mendidih jauh lebih tinggi daripada butanal walaupun Mr hampir sama, karena asam membentuk dimer berikatan hidrogen.",
+     "misconception": "Titik didih dikira hanya ditentukan oleh Mr, mengabaikan ikatan hidrogen."
+    },
+    {
+     "text": "Dalam dimer siklik dua molekul asam karboksilat dihubungkan oleh satu ikatan hidrogen.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.sifat_fisik_asam",
+     "why": "Setiap molekul menyumbang O–H dan C=O, sehingga ada dua pasangan donor-akseptor dan terbentuk cincin beranggota delapan.",
+     "true_version": "Dimer siklik dua molekul asam karboksilat dihubungkan oleh dua ikatan hidrogen.",
+     "misconception": "Dimer dikira terbentuk dari satu ikatan hidrogen, seperti pasangan alkohol."
+    },
+    {
+     "text": "Di antara asam alkanoat rantai lurus, asam pentanoat mendidih lebih tinggi daripada asam butanoat karena gaya London antarmolekulnya lebih kuat.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.sifat_fisik_asam",
+     "why": "Keduanya membentuk dimer berikatan hidrogen; Mr asam pentanoat lebih besar sehingga gaya London bertambah dan titik didih naik (sekitar 186 °C dan 164 °C)."
+    },
+    {
+     "text": "Asam benzoat lebih mudah larut dalam air dingin daripada asam butanoat karena cincin benzena menambah kepolaran molekul.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.sifat_fisik_asam",
+     "why": "Cincin benzena adalah bagian hidrokarbon besar yang tidak membentuk ikatan hidrogen dengan air; asam butanoat bercampur dengan air, sedangkan asam benzoat hanya larut sekitar 3 g per liter.",
+     "true_version": "Asam benzoat jauh lebih sukar larut dalam air dingin daripada asam butanoat karena cincin benzena nonpolar yang besar.",
+     "misconception": "Cincin aromatik dikira polar karena memiliki elektron π, padahal bagian itu hidrofobik."
+    }
+   ],
+   "explanation": "Ikatan hidrogen (dimer) menaikkan titik didih dan menentukan kelarutan, tetapi bagian hidrokarbon nonpolar menurunkan kelarutan."
+  },
+  {
+   "id": "kim.asam_karboksilat.sifat_fisik_asam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.sifat_fisik_asam"
+   ],
+   "stem": "Asam etanoat dan metil metanoat (HCOOCH₃) sama-sama berumus C₂H₄O₂, tetapi titik didihnya 118 °C dan 32 °C. Penyebab utama perbedaan itu adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Mr asam etanoat lebih besar sehingga gaya London antarmolekulnya lebih kuat",
+     "misconception": "Isomer dikira berbeda Mr; padahal keduanya C₂H₄O₂ dan Mr sama."
+    },
+    {
+     "text": "Ikatan kovalen C–O pada asam etanoat lebih kuat sehingga lebih sukar putus saat mendidih",
+     "misconception": "Mendidih dikira memutus ikatan kovalen dalam molekul, padahal yang diatasi gaya antarmolekul."
+    },
+    {
+     "text": "Metil metanoat tak punya O–H sehingga tak ada ikatan hidrogen antarmolekul"
+    },
+    {
+     "text": "Metil metanoat nonpolar sehingga hampir tidak ada gaya tarik antarmolekul",
+     "misconception": "Ester dikira nonpolar, padahal ester polar dan memiliki gaya dipol-dipol."
+    },
+    {
+     "text": "Asam etanoat terionisasi sempurna dalam cairan sehingga ada gaya tarik ion",
+     "misconception": "Asam lemah dikira terionisasi penuh pada fase cair murni."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Asam etanoat membentuk dimer berikatan hidrogen; metil metanoat hanya punya gaya dipol-dipol dan London karena tidak ada H yang terikat pada O."
+  },
+  {
+   "id": "kim.asam_karboksilat.sifat_fisik_asam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.sifat_fisik_asam"
+   ],
+   "stem": "Di antara asam karboksilat berikut, yang paling sukar larut dalam air adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam metanoat",
+     "misconception": "Dikira kelarutan naik dengan panjang rantai, sehingga asam terkecil dianggap paling sukar larut."
+    },
+    {
+     "text": "asam etanoat",
+     "misconception": "Dikira makin pendek rantai makin kurang polar, sehingga asam etanoat dianggap sukar larut."
+    },
+    {
+     "text": "asam propanoat",
+     "misconception": "Dikira kelarutan tak terbatas hanya berlaku untuk dua asam pertama."
+    },
+    {
+     "text": "asam butanoat",
+     "misconception": "Dikira batas kelarutan sempurna sudah turun pada rantai C₄."
+    },
+    {
+     "text": "asam oktanoat"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Bagian alkil nonpolar makin dominan bila rantai makin panjang; asam oktanoat hanya larut sekitar 0,07 g per 100 mL air, sedangkan empat asam lainnya bercampur dengan air."
+  },
+  {
+   "id": "kim.asam_karboksilat.keasaman_asam_karboksilat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.keasaman_asam_karboksilat"
+   ],
+   "stem": "Tentukan benar atau salah tentang pengaruh substituen pada keasaman asam karboksilat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Atom Cl menurunkan keasaman asam kloroetanoat karena pasangan elektron bebas Cl disumbangkan ke gugus karboksilat.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.keasaman_asam_karboksilat",
+     "why": "Efek dominan Cl pada rantai jenuh adalah penarikan elektron lewat ikatan σ; hasilnya pKa lebih kecil daripada asam etanoat.",
+     "true_version": "Atom Cl menaikkan keasaman karena efek induksi penarik elektronnya menstabilkan anion karboksilat.",
+     "misconception": "Pasangan bebas Cl dikira mendonasikan elektron seperti gugus alkil, padahal efek yang menentukan adalah induksi penarik."
+    },
+    {
+     "text": "Asam dikloroetanoat lebih kuat daripada asam kloroetanoat karena dua atom Cl menstabilkan anion lebih banyak daripada satu atom Cl.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.keasaman_asam_karboksilat",
+     "why": "Efek induksi bersifat aditif: tiap atom Cl menarik rapatan elektron dari gugus karboksilat."
+    },
+    {
+     "text": "Asam fluoroetanoat lebih kuat daripada asam kloroetanoat karena F lebih elektronegatif daripada Cl.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.keasaman_asam_karboksilat",
+     "why": "F paling elektronegatif di antara halogen, sehingga penarikan rapatan elektron lewat ikatan σ lebih besar."
+    },
+    {
+     "text": "Asam metanoat lebih kuat daripada asam etanoat karena gugus metil pada asam etanoat mendonasikan elektron.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.keasaman_asam_karboksilat",
+     "why": "Gugus alkil menambah rapatan elektron pada gugus karboksilat sehingga anion sedikit kurang stabil, sedangkan H tidak menyumbang."
+    }
+   ],
+   "explanation": "Penarik elektron yang lebih banyak, lebih dekat, dan lebih elektronegatif memperkuat asam; pendonor seperti alkil melemahkannya."
+  },
+  {
+   "id": "kim.asam_karboksilat.keasaman_asam_karboksilat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.keasaman_asam_karboksilat"
+   ],
+   "stem": "Urutan keasaman yang meningkat untuk asam butanoat, 2-klorobutanoat, 3-klorobutanoat, dan 4-klorobutanoat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "butanoat < 2-kloro < 3-kloro < 4-kloro",
+     "misconception": "Efek Cl dikira makin kuat bila makin jauh dari gugus –COOH."
+    },
+    {
+     "text": "2-kloro < 3-kloro < 4-kloro < butanoat",
+     "misconception": "Cl dikira menurunkan keasaman, dengan efek terbesar pada posisi paling dekat."
+    },
+    {
+     "text": "butanoat < 4-kloro < 3-kloro < 2-kloro"
+    },
+    {
+     "text": "4-kloro < butanoat < 3-kloro < 2-kloro",
+     "misconception": "Cl yang jauh dikira mendonasikan elektron sehingga melemahkan asam."
+    },
+    {
+     "text": "butanoat < semua isomer kloro (sama kuat)",
+     "misconception": "Posisi Cl dikira tidak berpengaruh, hanya adanya Cl yang diperhitungkan."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Efek induksi melemah dengan jarak: Cl di C-2 paling kuat memengaruhi, lalu C-3, lalu C-4; asam butanoat tanpa Cl paling lemah."
+  },
+  {
+   "id": "kim.asam_karboksilat.keasaman_asam_karboksilat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.keasaman_asam_karboksilat"
+   ],
+   "stem": "Asam yang paling kuat di antara asam benzoat tersubstitusi-para berikut adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam benzoat",
+     "misconception": "Substituen dianggap hanya mengganggu, sehingga asam tanpa substituen dikira paling kuat."
+    },
+    {
+     "text": "asam 4-metilbenzoat",
+     "misconception": "Gugus metil dikira penarik elektron karena menambah atom karbon."
+    },
+    {
+     "text": "asam 4-metoksibenzoat",
+     "misconception": "Atom O yang elektronegatif dikira berperan seperti gugus penarik, padahal pada cincin ia mendonasikan elektron."
+    },
+    {
+     "text": "asam 4-nitrobenzoat"
+    },
+    {
+     "text": "asam 4-aminobenzoat",
+     "misconception": "Atom N dikira penarik elektron seperti pada gugus nitro."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Gugus –NO₂ menarik elektron kuat dari cincin sehingga anion benzoat lebih stabil; –CH₃, –OCH₃, dan –NH₂ mendonasikan elektron dan melemahkan asam."
+  },
+  {
+   "id": "kim.asam_karboksilat.keasaman_asam_karboksilat.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.keasaman_asam_karboksilat"
+   ],
+   "stem": "Asam 3-klorobutanoat (pKa = 4,05) dilarutkan dalam air hingga konsentrasi {c} M (nilai hipotetis). Dengan pendekatan asam lemah, berapa pH larutan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.05,
+      0.5,
+      2
+     ]
+    },
+    "answer": "0.5 * (4.05 - log(c))",
+    "steps": [
+     {
+      "text": "log c = log {c}",
+      "expr": "log(c)"
+     },
+     {
+      "text": "[H⁺] ≈ √(Ka·c), sehingga pH = ½ (pKa – log c) = ½ (4,05 – log {c})",
+      "expr": "0.5 * (4.05 - log(c))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Untuk asam lemah dengan derajat ionisasi kecil, pH = ½(pKa – log c). Cl pada C-3 menarik elektron sehingga pKa lebih kecil daripada asam butanoat tanpa Cl, tetapi asam ini tetap lemah sehingga pendekatan berlaku."
+  },
+  {
+   "id": "kim.asam_karboksilat.garam_karboksilat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.garam_karboksilat"
+   ],
+   "stem": "Tentukan benar atau salah tentang pembentukan dan sifat garam karboksilat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Etanol bereaksi dengan larutan NaOH encer membentuk natrium etoksida dan air.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.garam_karboksilat",
+     "why": "Etanol jauh lebih lemah daripada air, sehingga etoksida segera ditarik H⁺-nya oleh air dan kesetimbangan tidak menguntungkan produk.",
+     "true_version": "Etanol tidak bereaksi nyata dengan larutan NaOH encer; hanya asam karboksilat dan fenol yang melakukannya.",
+     "misconception": "Semua senyawa bergugus –OH dikira bersifat asam dan menetralkan basa."
+    },
+    {
+     "text": "Asam benzoat yang sukar larut dalam air menjadi larut setelah ditambah NaOH, karena terbentuk garam natrium yang larut.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.garam_karboksilat",
+     "why": "Ion benzoat bermuatan dan berinteraksi kuat dengan air, jauh lebih mudah larut daripada molekul asam netralnya."
+    },
+    {
+     "text": "Garam natrium karboksilat sukar larut dalam air sehingga mengendap saat asam dinetralkan.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.garam_karboksilat",
+     "why": "Garam natrium karboksilat adalah senyawa ionik yang larut dalam air, sehingga tidak mengendap.",
+     "true_version": "Garam natrium karboksilat umumnya larut dalam air, sehingga asam yang sukar larut menjadi larut setelah dinetralkan.",
+     "misconception": "Hasil netralisasi dikira selalu mengendap seperti banyak garam anorganik tertentu."
+    },
+    {
+     "text": "Fenol larut dalam larutan NaOH encer karena terbentuk natrium fenoksida.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.garam_karboksilat",
+     "why": "Fenol (pKa ≈ 10) cukup asam untuk dinetralkan NaOH (alkohol, pKa ≈ 16, tidak), sehingga NaOH mengambil H⁺-nya dan menghasilkan garam ionik natrium fenoksida."
+    }
+   ],
+   "explanation": "Hanya asam karboksilat dan fenol yang menetralkan NaOH; gelembung CO₂ dengan NaHCO₃ hanya muncul pada asam karboksilat."
+  },
+  {
+   "id": "kim.asam_karboksilat.garam_karboksilat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.garam_karboksilat"
+   ],
+   "stem": "Campuran asam benzoat dan fenol dalam eter dikocok dengan larutan NaHCO₃ jenuh, lalu lapisan air dipisahkan. Senyawa yang berpindah ke lapisan air adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam benzoat dan fenol, keduanya sebagai garam natrium",
+     "misconception": "Kedua gugus –OH dikira cukup asam untuk dinetralkan oleh NaHCO₃."
+    },
+    {
+     "text": "hanya fenol, sebagai natrium fenoksida",
+     "misconception": "Fenol dikira lebih asam atau lebih polar daripada asam benzoat."
+    },
+    {
+     "text": "tidak ada, karena kedua senyawa tetap dalam lapisan eter",
+     "misconception": "NaHCO₃ dikira terlalu lemah untuk bereaksi dengan asam organik apa pun."
+    },
+    {
+     "text": "hanya asam benzoat, sebagai natrium benzoat"
+    },
+    {
+     "text": "hanya asam benzoat, tetap sebagai asam benzoat yang larut",
+     "misconception": "Asam dikira cukup larut dalam air tanpa bereaksi, padahal asam benzoat sukar larut dan baru larut sebagai garam."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Asam benzoat (pKa ≈ 4) lebih kuat daripada H₂CO₃ sehingga bereaksi dengan HCO₃⁻ dan menjadi garam larut; fenol (pKa ≈ 10) lebih lemah dan tetap di eter."
+  },
+  {
+   "id": "kim.asam_karboksilat.garam_karboksilat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.garam_karboksilat"
+   ],
+   "stem": "Sebanyak 2 mol asam etanoat bereaksi sempurna dengan Na₂CO₃ secukupnya hingga seluruh asam habis dan semua CO₂ terlepas sebagai gas. Jumlah CO₂ yang dilepaskan adalah … mol.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "0,5",
+     "misconception": "Persamaan dikira memerlukan 4 mol asam untuk setiap mol CO₂."
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "2",
+     "misconception": "Perbandingan asam : CO₂ dikira 1 : 1 seperti pada NaHCO₃, padahal karbonat menerima dua H⁺."
+    },
+    {
+     "text": "3",
+     "misconception": "Jumlah mol garam dan CO₂ dijumlahkan seolah-olah semuanya gas."
+    },
+    {
+     "text": "4",
+     "misconception": "Tiap mol asam dikira menghasilkan 2 mol CO₂ karena karbonat bermuatan 2–."
+    }
+   ],
+   "answer": "B",
+   "explanation": "2 CH₃COOH + Na₂CO₃ → 2 CH₃COONa + H₂O + CO₂: dua mol asam menghasilkan satu mol CO₂."
+  },
+  {
+   "id": "kim.asam_karboksilat.garam_karboksilat.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.garam_karboksilat"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g asam benzoat (C₆H₅COOH, Mr = 122) dinetralkan dengan larutan NaOH {c} M. Berapa mL larutan NaOH yang diperlukan hingga tepat ekuivalen?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      5,
+      1
+     ],
+     "c": [
+      0.5,
+      1.5,
+      2
+     ]
+    },
+    "answer": "m / 122 / c * 1000",
+    "steps": [
+     {
+      "text": "n asam benzoat = {m} g / 122 g/mol",
+      "expr": "m / 122"
+     },
+     {
+      "text": "Perbandingan 1 : 1, sehingga n NaOH = n asam",
+      "expr": "m / 122"
+     },
+     {
+      "text": "V = n / c = n / {c} M, dikali 1000 mL/L",
+      "expr": "m / 122 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Asam benzoat dan NaOH bereaksi 1 : 1 membentuk natrium benzoat. Volume NaOH = mol asam / konsentrasi NaOH."
+  },
+  {
+   "id": "kim.asam_karboksilat.pembuatan_asam.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.pembuatan_asam"
+   ],
+   "stem": "Tentukan benar atau salah tentang pembuatan asam karboksilat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada hidrolisis nitril dengan asam berair dan pemanasan, atom N dilepaskan sebagai ion amonium.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.pembuatan_asam",
+     "why": "Gugus –C≡N menerima dua H₂O: C berubah menjadi –COOH dan N mengambil H⁺ dari larutan asam menjadi NH₄⁺."
+    },
+    {
+     "text": "Oksidasi 2-propanol dengan KMnO₄ berlebih menghasilkan asam propanoat.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.pembuatan_asam",
+     "why": "C pada alkohol sekunder hanya mengikat satu H, sehingga oksidasi berhenti pada keton; rangka karbon tidak berubah menjadi gugus –COOH ujung.",
+     "true_version": "Oksidasi 2-propanol menghasilkan propanon (keton), bukan asam karboksilat.",
+     "misconception": "Semua alkohol dikira dioksidasi sampai asam karboksilat bila oksidatornya berlebih."
+    },
+    {
+     "text": "Oksidasi alkohol primer menjadi asam karboksilat berlangsung melalui aldehida sebagai senyawa antara.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.pembuatan_asam",
+     "why": "Alkohol primer lebih dulu teroksidasi menjadi RCHO; bila oksidator berlebih, aldehida yang masih punya H pada C karbonil teroksidasi lanjut."
+    },
+    {
+     "text": "Butanal dapat dioksidasi oleh KMnO₄ atau K₂Cr₂O₇ menjadi asam butanoat.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.pembuatan_asam",
+     "why": "Aldehida mudah menerima O pada ikatan C–H karbonilnya sehingga menjadi –COOH, tanpa mengubah jumlah atom C."
+    }
+   ],
+   "explanation": "Oksidasi alkohol primer/aldehida mempertahankan jumlah C; nitril dan Grignard + CO₂ menambah satu atom C pada rangka haloalkana."
+  },
+  {
+   "id": "kim.asam_karboksilat.pembuatan_asam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.pembuatan_asam"
+   ],
+   "stem": "Bromobenzena direaksikan dengan Mg dalam eter kering, lalu dengan CO₂ padat, kemudian H₃O⁺. Produk akhirnya adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam fenilasetat",
+     "misconception": "C ekstra dikira disisipkan di antara cincin dan gugus karboksil."
+    },
+    {
+     "text": "benzaldehida",
+     "misconception": "CO₂ dikira tereduksi menjadi gugus aldehida."
+    },
+    {
+     "text": "asam benzoat"
+    },
+    {
+     "text": "benzena",
+     "misconception": "Reagen Grignard dikira langsung diprotonasi oleh H₃O⁺ tanpa menyerang CO₂."
+    },
+    {
+     "text": "fenol",
+     "misconception": "Atom O dari CO₂ dikira terikat langsung pada cincin menggantikan Br."
+    }
+   ],
+   "answer": "C",
+   "explanation": "C₆H₅MgBr bersifat nukleofil, menyerang C pada CO₂ membentuk C₆H₅COOMgBr; asam kuat melepaskan asam benzoat."
+  },
+  {
+   "id": "kim.asam_karboksilat.pembuatan_asam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.pembuatan_asam"
+   ],
+   "stem": "Senyawa yang TIDAK menghasilkan asam benzoat bila dipanaskan dengan KMnO₄ basa berlebih lalu diasamkan adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "toluena",
+     "misconception": "Dikira hanya rantai samping panjang yang bisa dioksidasi."
+    },
+    {
+     "text": "etilbenzena",
+     "misconception": "Dikira rantai samping dua C tidak dapat putus menjadi asam benzoat."
+    },
+    {
+     "text": "isopropilbenzena",
+     "misconception": "Dikira C benzilik bercabang tidak dapat dioksidasi."
+    },
+    {
+     "text": "sikloheksilbenzena",
+     "misconception": "Dikira gugus siklik besar tidak dapat dioksidasi menjadi gugus karboksil."
+    },
+    {
+     "text": "2-metil-2-fenilbutana"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Oksidasi rantai samping memerlukan setidaknya satu H pada C benzilik; 2-metil-2-fenilbutana (C benzilik mengikat tiga atom C) tidak memilikinya, sedangkan keempat senyawa lain memilikinya (pada sikloheksilbenzena, cincin sikloheksil terpotong dan C benzilik menjadi –COOH)."
+  },
+  {
+   "id": "kim.asam_karboksilat.pembuatan_asam.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.pembuatan_asam"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g etilbenzena (C₆H₅CH₂CH₃, Mr = 106) dioksidasi dengan KMnO₄ panas menjadi asam benzoat (C₆H₅COOH, Mr = 122) dengan rendemen {y}%. Berapa gram asam benzoat yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      12,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 106 * y / 100 * 122",
+    "steps": [
+     {
+      "text": "n etilbenzena = {m} g / 106 g/mol",
+      "expr": "m / 106"
+     },
+     {
+      "text": "Perbandingan 1 : 1, hasil teoretis n asam = n etilbenzena; dengan rendemen {y}%",
+      "expr": "m / 106 * y / 100"
+     },
+     {
+      "text": "massa asam benzoat = n × 122 g/mol",
+      "expr": "m / 106 * y / 100 * 122"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu mol etilbenzena menghasilkan satu mol asam benzoat secara teoretis; hasil nyata = hasil teoretis × rendemen."
+  },
+  {
+   "id": "kim.asam_karboksilat.turunan_asam.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.turunan_asam"
+   ],
+   "stem": "Tentukan benar atau salah tentang turunan asam karboksilat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Butananitril (CH₃CH₂CH₂CN) adalah turunan asam propanoat karena rantainya mengandung tiga atom C berderet.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.turunan_asam",
+     "why": "Atom C gugus –CN juga ikut dihitung; hidrolisisnya menjadi COOH sehingga asam induknya memiliki empat atom C.",
+     "true_version": "Butananitril adalah turunan asam butanoat karena C pada –CN menjadi C karboksil.",
+     "misconception": "C pada –CN dikira bukan bagian dari rantai karbon asam induknya."
+    },
+    {
+     "text": "Anhidrida asam secara formal terbentuk dari dua molekul asam karboksilat yang melepas satu molekul air.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.turunan_asam",
+     "why": "Dua gugus asil tersambung pada satu atom O jembatan; atom H dan O yang hilang menjadi H₂O."
+    },
+    {
+     "text": "Hidrolisis propanamida (CH₃CH₂CONH₂) menghasilkan asam propanoat.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.turunan_asam",
+     "why": "Ikatan C–N diganti oleh C–OH dan N keluar sebagai NH₃ atau NH₄⁺, sedangkan rangka C₃ tetap."
+    },
+    {
+     "text": "Aseton (CH₃COCH₃) termasuk turunan asam etanoat karena mengandung gugus asil CH₃CO–.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.turunan_asam",
+     "why": "Dalam aseton gugus CH₃CO– terikat pada atom C, bukan pada gugus yang bisa diganti seperti –OH, –Cl, –OR, atau –NH₂, dan hidrolisis tidak menghasilkan asam.",
+     "true_version": "Aseton adalah keton, bukan turunan asam; gugus asil turunan asam terikat pada Cl, O, atau N.",
+     "misconception": "Kehadiran gugus CH₃CO– dianggap cukup menjadikan suatu senyawa turunan asam."
+    }
+   ],
+   "explanation": "Turunan asam memiliki gugus asil yang terikat pada atom lain selain C (Cl, O, N) atau berupa nitril, dan menghidrolisis menjadi asam induk."
+  },
+  {
+   "id": "kim.asam_karboksilat.turunan_asam.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.turunan_asam"
+   ],
+   "stem": "Rumus molekul anhidrida propanoat, (CH₃CH₂CO)₂O, adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C₃H₆O₂",
+     "misconception": "Anhidrida dikira sama dengan asam induknya."
+    },
+    {
+     "text": "C₆H₁₀O₃"
+    },
+    {
+     "text": "C₆H₁₂O₂",
+     "misconception": "Anhidrida dikira isomer ester dari enam atom karbon."
+    },
+    {
+     "text": "C₆H₁₂O₄",
+     "misconception": "Dua molekul asam dijumlahkan tanpa melepas air."
+    },
+    {
+     "text": "C₆H₁₀O₄",
+     "misconception": "Pembentukan anhidrida dikira melepas H₂ alih-alih H₂O."
+    }
+   ],
+   "answer": "B",
+   "explanation": "2 C₃H₆O₂ = C₆H₁₂O₄; dikurangi H₂O menghasilkan C₆H₁₀O₃."
+  },
+  {
+   "id": "kim.asam_karboksilat.turunan_asam.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.turunan_asam"
+   ],
+   "stem": "Gugus asil yang terdapat pada turunan asam butanoat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃CO–",
+     "misconception": "Gugus asil dikira selalu berasal dari asam etanoat."
+    },
+    {
+     "text": "CH₃CH₂CO–",
+     "misconception": "Jumlah atom C dihitung tanpa C karbonil."
+    },
+    {
+     "text": "CH₃CH₂CH₂CO–"
+    },
+    {
+     "text": "CH₃CH₂CH₂CH₂CO–",
+     "misconception": "Nama butanoil dikira menandakan empat atom C di luar karbonil."
+    },
+    {
+     "text": "CH₃CH₂CH₂CH₂–",
+     "misconception": "Gugus alkil butil dikira sama dengan gugus asil."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Gugus asil R–CO– memiliki jumlah C yang sama dengan asam induknya; asam butanoat (4 C) menghasilkan gugus butanoil CH₃CH₂CH₂CO–."
+  },
+  {
+   "id": "kim.asam_karboksilat.reaktivitas_turunan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.reaktivitas_turunan"
+   ],
+   "stem": "Tentukan benar atau salah tentang reaktivitas turunan asam karboksilat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pasangan elektron bebas N pada amida terdelokalisasi ke gugus C=O, sehingga amida paling sukar bereaksi dengan nukleofil.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.reaktivitas_turunan",
+     "why": "Delokalisasi ini membuat C–N bersifat sebagian rangkap dan menurunkan sifat elektrofilik karbon karbonil."
+    },
+    {
+     "text": "Etil etanoat bereaksi dengan nukleofil lebih mudah daripada anhidrida etanoat.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.reaktivitas_turunan",
+     "why": "Anhidrida memiliki gugus pergi karboksilat (basa lemah) dan dua gugus asil yang menarik elektron, sedangkan ester memiliki gugus pergi alkoksida yang jauh lebih basa.",
+     "true_version": "Anhidrida etanoat bereaksi dengan nukleofil lebih mudah daripada etil etanoat.",
+     "misconception": "Ester dikira lebih reaktif karena tampil lebih sederhana atau lebih sering digunakan."
+    },
+    {
+     "text": "Etil etanoat dapat diubah langsung menjadi asetil klorida cukup dengan menambahkan HCl pada suhu kamar.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.reaktivitas_turunan",
+     "why": "Perubahan turunan kurang reaktif menjadi lebih reaktif tidak menguntungkan; asil klorida dibuat dari asam dengan pereaksi khusus seperti SOCl₂.",
+     "true_version": "Asil klorida dibuat dari asam karboksilat dengan SOCl₂, bukan dari ester dengan HCl.",
+     "misconception": "Semua turunan asam dikira dapat saling dipertukarkan hanya dengan menambah asam atau basa biasa."
+    },
+    {
+     "text": "Amida terhidrolisis dalam air netral pada suhu kamar dengan laju mirip asil klorida karena atom N bersifat basa.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.reaktivitas_turunan",
+     "why": "Atom N amida tidak basa karena pasangan bebasnya terdelokalisasi; gugus pergi yang sangat buruk membuat hidrolisis amida memerlukan pemanasan dengan asam kuat atau basa kuat.",
+     "true_version": "Amida sangat lambat terhidrolisis; diperlukan pemanasan dengan asam kuat atau basa kuat.",
+     "misconception": "Kehadiran N dikira membuat amida mudah diserang air, padahal N amida tidak basa dan gugus perginya buruk."
+    }
+   ],
+   "explanation": "Reaktivitas ditentukan oleh gugus pergi dan resonansi; ke arah kurang reaktif mudah, ke arah lebih reaktif perlu pereaksi khusus."
+  },
+  {
+   "id": "kim.asam_karboksilat.reaktivitas_turunan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.reaktivitas_turunan"
+   ],
+   "stem": "Di antara senyawa berikut, yang paling cepat bereaksi dengan air pada suhu kamar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "benzamida",
+     "misconception": "Amida dikira reaktif karena mengandung N yang mudah menerima H⁺."
+    },
+    {
+     "text": "metil benzoat",
+     "misconception": "Ester dikira lebih reaktif daripada turunan dengan gugus pergi yang lebih baik."
+    },
+    {
+     "text": "fenil benzoat",
+     "misconception": "Cincin fenil dikira membuat ester sebanding dengan asil klorida."
+    },
+    {
+     "text": "anhidrida benzoat",
+     "misconception": "Anhidrida dikira paling reaktif karena memiliki dua gugus karbonil."
+    },
+    {
+     "text": "benzoil klorida"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Cl⁻ adalah gugus pergi terbaik, jadi asil klorida jauh lebih reaktif daripada anhidrida, ester, dan amida."
+  },
+  {
+   "id": "kim.asam_karboksilat.reaktivitas_turunan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.reaktivitas_turunan"
+   ],
+   "stem": "Ion yang merupakan gugus pergi terbaik pada reaksi substitusi asil adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NH₂⁻",
+     "misconception": "Basa yang paling kuat dikira paling mudah melepaskan diri."
+    },
+    {
+     "text": "Cl⁻"
+    },
+    {
+     "text": "CH₃O⁻",
+     "misconception": "Ion yang mengandung O dikira stabil karena O elektronegatif, padahal basa konjugat alkohol (pKa ≈ 16) sangat basa."
+    },
+    {
+     "text": "OH⁻",
+     "misconception": "Basa konjugat air dikira netral dan karena itu mudah lepas."
+    },
+    {
+     "text": "CH₃COO⁻",
+     "misconception": "Stabilisasi resonansi dikira membuatnya lebih baik daripada Cl⁻, padahal HCl jauh lebih kuat daripada asam etanoat."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Gugus pergi terbaik adalah basa terlemah, basa konjugat asam terkuat: HCl (pKa ≈ –7) menghasilkan Cl⁻."
+  },
+  {
+   "id": "kim.asam_karboksilat.substitusi_asil.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.substitusi_asil"
+   ],
+   "stem": "Tentukan benar atau salah tentang mekanisme substitusi asil nukleofilik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada reaksi anhidrida dengan amonia, ion karboksilat bertindak sebagai gugus pergi pada tahap eliminasi.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.substitusi_asil",
+     "why": "Anhidrida memiliki dua gugus asil; setelah NH₃ menyerang salah satunya, gugus RCOO⁻ pada atom O jembatan keluar."
+    },
+    {
+     "text": "Ikatan C=O terbentuk kembali pada tahap eliminasi sehingga produk substitusi asil tetap memiliki gugus karbonil.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.substitusi_asil",
+     "why": "Pasangan elektron pada O⁻ turun kembali membentuk ikatan π ketika gugus pergi lepas; inilah yang mendorong tahap kedua."
+    },
+    {
+     "text": "Pada intermediat tetrahedral, muatan negatif berada pada atom C yang diserang nukleofil.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.substitusi_asil",
+     "why": "Elektron π dari ikatan C=O berpindah ke atom O, karena O lebih elektronegatif, sehingga O menjadi alkoksida.",
+     "true_version": "Pada intermediat tetrahedral, muatan negatif berada pada atom O (alkoksida), bukan pada C.",
+     "misconception": "Nukleofil yang menyerang C dikira meninggalkan muatan negatif di C itu sendiri."
+    },
+    {
+     "text": "Substitusi asil berlangsung dalam dua tahap: adisi nukleofil ke C karbonil, lalu eliminasi gugus pergi.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.substitusi_asil",
+     "why": "Tahap 1 (adisi nukleofil ke C karbonil) menghasilkan intermediat tetrahedral, lalu tahap 2 (eliminasi gugus pergi) menghasilkan produk."
+    }
+   ],
+   "explanation": "Substitusi asil = adisi (C sp² → sp³) lalu eliminasi (sp³ → sp²) yang mengembalikan C=O; Nu mengganti L."
+  },
+  {
+   "id": "kim.asam_karboksilat.substitusi_asil.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.substitusi_asil"
+   ],
+   "stem": "Selama tahap pertama substitusi asil, hibridisasi atom C karbonil berubah dari …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "sp menjadi sp²",
+     "misconception": "Atom C karbonil dikira linier seperti pada alkuna."
+    },
+    {
+     "text": "sp² menjadi sp³"
+    },
+    {
+     "text": "sp³ menjadi sp²",
+     "misconception": "Arah perubahan dibalik: C karbonil dikira tetrahedral pada reaktan."
+    },
+    {
+     "text": "sp² menjadi sp",
+     "misconception": "Hilangnya ikatan π dikira membuat C menjadi linier."
+    },
+    {
+     "text": "sp³ tetap sp³",
+     "misconception": "Dikira hibridisasi C tidak berubah selama reaksi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "C=O planar (sp²). Setelah nukleofil menambah ikatan baru dan ikatan π putus, C mengikat empat atom (sp³, tetrahedral)."
+  },
+  {
+   "id": "kim.asam_karboksilat.substitusi_asil.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.substitusi_asil"
+   ],
+   "stem": "Aseton lazimnya mengalami adisi nukleofil dan tidak mengalami substitusi asil seperti asil klorida, karena …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃⁻ basa terlalu kuat sehingga bukan gugus pergi yang layak"
+    },
+    {
+     "text": "C=O keton tidak polar sehingga tidak diserang nukleofil",
+     "misconception": "Ikatan C=O dikira nonpolar, padahal sangat terpolarisasi (C δ+, O δ−)."
+    },
+    {
+     "text": "intermediat tetrahedral tidak mungkin terbentuk dari keton",
+     "misconception": "Keton dikira tidak dapat diserang sama sekali, padahal adisi terjadi dan intermediat terbentuk."
+    },
+    {
+     "text": "gugus –CH₃ terlalu besar sehingga menghalangi serangan nukleofil",
+     "misconception": "Halangan ruang dikira penyebab utama, padahal gugus kecil seperti H pada aldehida juga tidak diganti."
+    },
+    {
+     "text": "nukleofil selalu menyerang atom O pada keton, bukan C",
+     "misconception": "Atom O dikira pusat elektrofilik karena elektronegatif."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Substitusi memerlukan gugus pergi yang baik. Pada keton, gugus yang mungkin lepas adalah karbanion CH₃⁻ yang sangat basa, sehingga intermediat kembali ke karbonil dengan adisi saja."
+  },
+  {
+   "id": "kim.asam_karboksilat.asil_klorida.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.asil_klorida"
+   ],
+   "stem": "Tentang pembuatan asil klorida dan reaksinya, tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asil klorida bereaksi dengan air menghasilkan asam karboksilat dan gas Cl₂.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.asil_klorida",
+     "why": "Air menyerang karbon karbonil dan klorin keluar sebagai ion Cl⁻ yang bergabung dengan H⁺ menjadi HCl, bukan sebagai molekul Cl₂.",
+     "true_version": "Asil klorida bereaksi dengan air menghasilkan asam karboksilat dan HCl.",
+     "misconception": "Klor yang lepas dianggap keluar sebagai unsur Cl₂, bukan sebagai ion klorida/HCl."
+    },
+    {
+     "text": "Pada pembuatan asil klorida dengan SOCl₂, kedua produk samping (SO₂ dan HCl) berupa gas.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.asil_klorida",
+     "why": "Keduanya keluar dari campuran reaksi sebagai gas, sehingga produk mudah dimurnikan dan reaksi tuntas."
+    },
+    {
+     "text": "Satu mol asil klorida cukup dengan satu mol NH₃ untuk menghasilkan amida secara sempurna.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.asil_klorida",
+     "why": "HCl yang terbentuk akan memprotonkan NH₃ menjadi NH₄⁺ yang tidak lagi nukleofilik, sehingga separuh NH₃ habis untuk menangkap asam itu.",
+     "true_version": "Diperlukan sedikitnya 2 mol NH₃ per mol asil klorida, karena 1 mol NH₃ lagi menangkap HCl sebagai NH₄Cl.",
+     "misconception": "HCl hasil reaksi diabaikan sehingga dianggap hanya satu NH₃ yang dibutuhkan."
+    },
+    {
+     "text": "Asil klorida bereaksi dengan alkohol membentuk ester disertai HCl.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.asil_klorida",
+     "why": "Oksigen alkohol menyerang karbon karbonil, klorida lepas, dan H dari alkohol menjadi HCl; hasilnya ester."
+    }
+   ],
+   "explanation": "Asil klorida adalah turunan asam yang sangat reaktif; produk selalu menyertakan HCl, yang harus diperhitungkan (basa/NH₃ kedua) dan bukan Cl₂."
+  },
+  {
+   "id": "kim.asam_karboksilat.asil_klorida.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.asil_klorida"
+   ],
+   "stem": "Asam propanoat direaksikan dengan SOCl₂ berlebih. Senyawa organik yang terbentuk adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam 2-kloropropanoat",
+     "misconception": "Mengira klor masuk ke karbon alfa rantai, padahal SOCl₂ hanya mengganti gugus –OH pada –COOH."
+    },
+    {
+     "text": "propil klorida",
+     "misconception": "Menyamakan asam karboksilat dengan alkohol, sehingga seluruh gugus –COOH dianggap diganti Cl."
+    },
+    {
+     "text": "propanoil klorida"
+    },
+    {
+     "text": "propanoat anhidrida",
+     "misconception": "Mengira SOCl₂ hanya mengikat air sehingga dua molekul asam bergabung."
+    },
+    {
+     "text": "propanal",
+     "misconception": "Mengira SOCl₂ mereduksi gugus karboksil menjadi aldehida."
+    }
+   ],
+   "answer": "C",
+   "explanation": "SOCl₂ mengganti –OH pada gugus karboksil dengan –Cl: CH₃CH₂COOH + SOCl₂ → CH₃CH₂COCl + SO₂ + HCl. Rantai karbon tetap tiga karbon dan gugus karbonil tetap ada."
+  },
+  {
+   "id": "kim.asam_karboksilat.asil_klorida.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.asil_klorida"
+   ],
+   "stem": "Benzoil klorida direaksikan dengan metilamina berlebih. Produk organik utamanya adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "metilamonium benzoat",
+     "misconception": "Menganggap asil klorida bereaksi seperti asam karboksilat: hanya pertukaran proton yang menghasilkan garam."
+    },
+    {
+     "text": "metil benzoat",
+     "misconception": "Mencampuradukkan amina dengan alkohol; ester hanya terbentuk dari alkohol, bukan dari amina."
+    },
+    {
+     "text": "benzilmetilamina",
+     "misconception": "Mengira gugus C=O direduksi menjadi CH₂ oleh amina."
+    },
+    {
+     "text": "N-metilbenzamida"
+    },
+    {
+     "text": "asam benzoat",
+     "misconception": "Mengira asil klorida lebih dulu terhidrolisis, padahal amina yang menyerang karbon karbonil, bukan air."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Atom N metilamina menyerang karbon karbonil, Cl⁻ lepas, dan H dari N menjadi HCl (ditangkap metilamina kedua sebagai CH₃NH₃⁺Cl⁻). Produknya amida tersubstitusi-N: C₆H₅CONHCH₃."
+  },
+  {
+   "id": "kim.asam_karboksilat.asil_klorida.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.asil_klorida"
+   ],
+   "stem": "Pada reaksi asil klorida dengan alkohol sering ditambahkan piridina. Fungsi utama piridina adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "menjadi katalis asam yang mengaktifkan gugus karbonil",
+     "misconception": "Menyamakan dengan esterifikasi Fischer; piridina justru basa, bukan asam."
+    },
+    {
+     "text": "mengikat HCl yang terbentuk sebagai garam piridinium"
+    },
+    {
+     "text": "mereduksi asil klorida menjadi aldehida",
+     "misconception": "Mengira basa amina bersifat pereduksi terhadap gugus karbonil."
+    },
+    {
+     "text": "menggeser kesetimbangan dengan menyerap air hasil reaksi",
+     "misconception": "Mengira reaksinya kesetimbangan yang menghasilkan air, padahal hasilnya HCl dan reaksinya tuntas."
+    },
+    {
+     "text": "mengubah seluruh alkohol menjadi ion alkoksida",
+     "misconception": "Mengira basa lemah dapat melepas H dari alkohol sepenuhnya."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Reaksi RCOCl + R'OH melepas HCl. Piridina (basa lemah) menyerap HCl menjadi piridinium klorida sehingga HCl tidak merusak alkohol atau produk yang peka asam."
+  },
+  {
+   "id": "kim.asam_karboksilat.asil_klorida.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.asil_klorida"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g asam benzoat (C₆H₅COOH) diubah menjadi benzoil klorida (C₆H₅COCl) dengan SOCl₂ berlebih dengan rendemen {y}%. Hitung massa benzoil klorida yang diperoleh (Ar H = 1; C = 12; O = 16; Cl = 35,5).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      20,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 122 * 140.5 * y / 100",
+    "steps": [
+     {
+      "text": "Mr C₆H₅COOH = 7×12 + 6×1 + 2×16 = 122; n asam = {m} / 122",
+      "expr": "m / 122"
+     },
+     {
+      "text": "Mr C₆H₅COCl = 7×12 + 5×1 + 16 + 35,5 = 140,5; n asil klorida teoretis = n asam (1 : 1), massa teoretis = n × 140,5",
+      "expr": "m / 122 * 140.5"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 122 * 140.5 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan mol asam : asil klorida = 1 : 1. Massa teoretis dikalikan rendemen memberi massa benzoil klorida yang diperoleh."
+  },
+  {
+   "id": "kim.asam_karboksilat.esterifikasi_fischer.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.esterifikasi_fischer"
+   ],
+   "stem": "Tentang esterifikasi Fischer asam karboksilat dengan alkohol, tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Katalis asam kuat berperan memprotonkan O karbonil sehingga karbon karbonil lebih mudah diserang alkohol.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.esterifikasi_fischer",
+     "why": "Setelah diprotonkan, karbon karbonil lebih positif dan menjadi sasaran nukleofil O alkohol."
+    },
+    {
+     "text": "Membuang air dari campuran selama reaksi menaikkan hasil ester.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.esterifikasi_fischer",
+     "why": "Berkurangnya produk H₂O menggeser kesetimbangan ke arah ester."
+    },
+    {
+     "text": "Katalis asam menaikkan hasil kesetimbangan ester hingga hampir 100%.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.esterifikasi_fischer",
+     "why": "Katalis menurunkan energi aktivasi dua arah sama besar sehingga nilai Kc tidak berubah.",
+     "true_version": "Katalis asam hanya mempercepat tercapainya kesetimbangan; hasil kesetimbangan tidak berubah.",
+     "misconception": "Katalis dianggap menggeser posisi kesetimbangan."
+    },
+    {
+     "text": "Memakai salah satu pereaksi (misalnya alkohol) berlebih menaikkan hasil ester.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.esterifikasi_fischer",
+     "why": "Penambahan pereaksi menggeser kesetimbangan ke kanan menurut prinsip Le Chatelier."
+    }
+   ],
+   "explanation": "Esterifikasi Fischer reversibel; hasil ditentukan oleh posisi kesetimbangan dan hanya digeser dengan mengubah konsentrasi, bukan oleh katalis."
+  },
+  {
+   "id": "kim.asam_karboksilat.esterifikasi_fischer.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.esterifikasi_fischer"
+   ],
+   "stem": "Asam etanoat direaksikan dengan metanol berlabel ¹⁸O (CH₃¹⁸OH) dengan katalis H₂SO₄. Di antara kedua produk, atom ¹⁸O terdapat ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hanya pada molekul air yang lepas",
+     "misconception": "Mengira gugus –OH alkohol yang lepas sebagai air, seperti pada dehidrasi alkohol."
+    },
+    {
+     "text": "hanya pada molekul ester yang terbentuk"
+    },
+    {
+     "text": "pada ester dan air, masing-masing separuh",
+     "misconception": "Mengira O pada asam dan alkohol bertukar bebas sebelum air dilepas."
+    },
+    {
+     "text": "pada ester atau air, tergantung banyaknya katalis",
+     "misconception": "Mengira letak pemutusan ikatan berubah menurut konsentrasi katalis."
+    },
+    {
+     "text": "pada tidak satu pun produk, karena O alkohol tidak ikut",
+     "misconception": "Mengira atom O alkohol tidak ikut bereaksi dan hanya penanda yang tinggal pada metanol."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Asam melepas –OH dan alkohol hanya melepas H. Air memakai O asam, sedangkan O alkohol (¹⁸O) tetap terikat pada ester: CH₃CO¹⁸OCH₃ dan H₂O biasa."
+  },
+  {
+   "id": "kim.asam_karboksilat.esterifikasi_fischer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.esterifikasi_fischer"
+   ],
+   "stem": "Asam butanoat dipanaskan dengan propan-2-ol dan H₂SO₄ pekat. Ester yang terbentuk bernama ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "butil propanoat",
+     "misconception": "Menukar peran: gugus alkil diambil dari asam dan nama asam diambil dari alkohol."
+    },
+    {
+     "text": "propil butanoat",
+     "misconception": "Mengabaikan posisi –OH pada propan-2-ol sehingga gugus alkil dianggap propil lurus."
+    },
+    {
+     "text": "2-metilpropil butanoat",
+     "misconception": "Menganggap alkohol bercabang memberi gugus 2-metilpropil dengan satu karbon tambahan."
+    },
+    {
+     "text": "propan-2-il propanoat",
+     "misconception": "Salah menghitung karbon asam (tiga, bukan empat) sehingga memakai propanoat."
+    },
+    {
+     "text": "propan-2-il butanoat"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Gugus alkil ester berasal dari alkohol (propan-2-il) dan nama asam alkanoat dari asam (butanoat): CH₃CH₂CH₂COOCH(CH₃)₂."
+  },
+  {
+   "id": "kim.asam_karboksilat.esterifikasi_fischer.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.esterifikasi_fischer"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g asam propanoat (CH₃CH₂COOH) dipanaskan dengan metanol ekimolar dan H₂SO₄ pekat sampai tercapai kesetimbangan dengan Kc = 4. Hitung massa metil propanoat (CH₃CH₂COOCH₃) pada kesetimbangan (Ar H = 1; C = 12; O = 16).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      30,
+      1
+     ]
+    },
+    "answer": "m / 74 * 2 / 3 * 88",
+    "steps": [
+     {
+      "text": "Mr CH₃CH₂COOH = 74; n asam awal = n metanol awal = {m} / 74",
+      "expr": "m / 74"
+     },
+     {
+      "text": "Misal x = fraksi yang bereaksi: x² / (1 − x)² = 4, sehingga x / (1 − x) = 2 dan x = 2/3; n ester = (2/3) × n awal",
+      "expr": "m / 74 * 2 / 3"
+     },
+     {
+      "text": "Mr CH₃CH₂COOCH₃ = 88; massa ester = n ester × 88",
+      "expr": "m / 74 * 2 / 3 * 88"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada pereaksi ekimolar Kc = x²/(1 − x)² = 4 memberi x = 2/3. Massa ester = (2/3) × n awal × Mr ester."
+  },
+  {
+   "id": "kim.asam_karboksilat.hidrolisis_ester.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.hidrolisis_ester"
+   ],
+   "stem": "Tentang hidrolisis ester dan saponifikasi, tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada saponifikasi, NaOH hanya berperan sebagai katalis sehingga jumlah sedikit sudah cukup.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.hidrolisis_ester",
+     "why": "OH⁻ bereaksi menjadi bagian garam karboksilat (dan air), jadi jumlahnya berkurang seiring reaksi.",
+     "true_version": "NaOH dikonsumsi stoikiometris: minimal 1 mol per gugus ester.",
+     "misconception": "Menyamakan basa dengan katalis asam pada hidrolisis asam."
+    },
+    {
+     "text": "Saponifikasi minyak nabati dengan NaOH menghasilkan sabun dan metanol sebagai produk alkoholnya.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.hidrolisis_ester",
+     "why": "Kerangka propana-1,2,3-triol dari trigliserida dilepas sebagai gliserol; metanol tidak ada dalam pereaksi.",
+     "true_version": "Produk alkoholnya gliserol (propana-1,2,3-triol).",
+     "misconception": "Menyamakan dengan pembuatan biodiesel yang memakai metanol."
+    },
+    {
+     "text": "Mendidihkan ester dengan HCl encer menghasilkan garam karboksilat dan alkohol.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.hidrolisis_ester",
+     "why": "Dalam suasana asam, karboksilat yang terbentuk diprotonkan kembali sehingga hasilnya asam karboksilat bebas.",
+     "true_version": "Dengan HCl encer panas, ester menghasilkan asam karboksilat bebas dan alkohol (reversibel).",
+     "misconception": "Mengira produk hidrolisis asam sama dengan hidrolisis basa."
+    },
+    {
+     "text": "Saponifikasi sempurna satu mol lemak (trigliserida) memerlukan sedikitnya tiga mol NaOH.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.hidrolisis_ester",
+     "why": "Tiap molekul trigliserida memiliki tiga gugus ester dan tiap gugus mengonsumsi satu OH⁻."
+    }
+   ],
+   "explanation": "Saponifikasi memakai habis OH⁻ dan menghasilkan garam; asam bebas hanya muncul pada hidrolisis asam atau setelah pengasaman."
+  },
+  {
+   "id": "kim.asam_karboksilat.hidrolisis_ester.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.hidrolisis_ester"
+   ],
+   "stem": "Propan-2-il propanoat dihidrolisis dengan NaOH berair berlebih lalu dipanaskan. Hasil hidrolisisnya adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam propanoat dan propan-2-ol",
+     "misconception": "Mengabaikan reaksi asam–basa: asam yang terbentuk langsung dinetralkan NaOH."
+    },
+    {
+     "text": "natrium propan-2-oksida dan asam propanoat",
+     "misconception": "Mengira Na⁺ berpasangan dengan gugus alkoksi, bukan dengan ion karboksilat."
+    },
+    {
+     "text": "natrium propanoat dan propan-1-ol",
+     "misconception": "Menganggap gugus propan-2-il menjadi propil lurus setelah pemutusan ikatan."
+    },
+    {
+     "text": "natrium propanoat dan propan-2-ol"
+    },
+    {
+     "text": "natrium propanoat dan propanon",
+     "misconception": "Mengira alkohol yang terbentuk dioksidasi lebih lanjut oleh basa kuat."
+    }
+   ],
+   "answer": "D",
+   "explanation": "OH⁻ menyerang karbon karbonil, gugus –OCH(CH₃)₂ lepas sebagai propan-2-ol, dan asam yang terbentuk dinetralkan menjadi natrium propanoat: CH₃CH₂COOCH(CH₃)₂ + NaOH → CH₃CH₂COONa + (CH₃)₂CHOH."
+  },
+  {
+   "id": "kim.asam_karboksilat.hidrolisis_ester.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.hidrolisis_ester"
+   ],
+   "stem": "Etil etanoat ingin dihidrolisis hingga hampir seluruhnya bereaksi. Perlakuan yang paling tepat adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "dipanaskan dengan H₂SO₄ encer berlebih",
+     "misconception": "Mengira hidrolisis asam berlangsung tuntas bila asam banyak, padahal reaksinya reversibel."
+    },
+    {
+     "text": "dibiarkan dengan air murni pada suhu kamar",
+     "misconception": "Mengira air saja sudah cukup, padahal tanpa katalis reaksinya sangat lambat."
+    },
+    {
+     "text": "dipanaskan dengan H₂SO₄ pekat tanpa air",
+     "misconception": "Mengira asam pekat sebagai katalis hidrolisis, padahal tanpa air reaksi justru ke arah ester."
+    },
+    {
+     "text": "dipanaskan dengan etanol dan sedikit HCl",
+     "misconception": "Mengira menambah alkohol membantu hidrolisis, padahal menggeser kesetimbangan ke arah ester."
+    },
+    {
+     "text": "dipanaskan dengan NaOH berair berlebih"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Hanya hidrolisis basa yang tuntas, karena ion karboksilat yang terbentuk tidak dapat diserang kembali oleh alkohol. Hidrolisis asam reversibel sehingga ester tidak pernah habis."
+  },
+  {
+   "id": "kim.asam_karboksilat.hidrolisis_ester.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.hidrolisis_ester"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g etil butanoat (CH₃CH₂CH₂COOC₂H₅) disaponifikasi dengan larutan NaOH {c} M. Hitung volume larutan NaOH minimum yang diperlukan agar ester tepat habis bereaksi (Ar H = 1; C = 12; O = 16).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      25,
+      1
+     ],
+     "c": [
+      1,
+      2,
+      1
+     ]
+    },
+    "answer": "m / 116 / c * 1000",
+    "steps": [
+     {
+      "text": "Mr CH₃CH₂CH₂COOC₂H₅ = 6×12 + 12×1 + 2×16 = 116; n ester = {m} / 116",
+      "expr": "m / 116"
+     },
+     {
+      "text": "Perbandingan ester : NaOH = 1 : 1, jadi n NaOH = n ester",
+      "expr": "m / 116"
+     },
+     {
+      "text": "V = n / M = n / {c} (L), lalu × 1000 untuk mL",
+      "expr": "m / 116 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu gugus ester mengonsumsi satu OH⁻, sehingga mol NaOH sama dengan mol ester. Volume = mol / molaritas."
+  },
+  {
+   "id": "kim.asam_karboksilat.transesterifikasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.transesterifikasi"
+   ],
+   "stem": "Tentang transesterifikasi trigliserida dengan metanol untuk biodiesel, tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Memakai metanol berlebih menggeser kesetimbangan ke arah metil ester.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.transesterifikasi",
+     "why": "Kenaikan konsentrasi pereaksi menggeser kesetimbangan reversibel ke kanan."
+    },
+    {
+     "text": "Air sengaja ditambahkan banyak agar katalis basa larut dan reaksi lebih cepat.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.transesterifikasi",
+     "why": "Air menghidrolisis ester menjadi asam lemak yang lalu bereaksi dengan basa menjadi sabun, menurunkan hasil biodiesel.",
+     "true_version": "Bahan dan metanol dijaga kering; air harus sesedikit mungkin.",
+     "misconception": "Mengira air membantu katalis basa tanpa efek samping."
+    },
+    {
+     "text": "Produk transesterifikasi trigliserida dengan metanol adalah asam lemak bebas dan gliserol.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.transesterifikasi",
+     "why": "Metanol menukar gugus alkohol ester, bukan memutus ester menjadi asam; asam lemak bebas hanya muncul bila ada air.",
+     "true_version": "Produknya metil ester asam lemak (biodiesel) dan gliserol.",
+     "misconception": "Menyamakan transesterifikasi dengan hidrolisis ester."
+    },
+    {
+     "text": "Satu mol trigliserida memerlukan sedikitnya tiga mol metanol agar seluruh gugus esternya menjadi metil ester.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.transesterifikasi",
+     "why": "Trigliserida memiliki tiga gugus ester dan tiap gugus bertukar dengan satu molekul metanol."
+    }
+   ],
+   "explanation": "Transesterifikasi menukar gugus alkohol; kondisi kering dan alkohol berlebih menjaga hasil ester tinggi."
+  },
+  {
+   "id": "kim.asam_karboksilat.transesterifikasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.transesterifikasi"
+   ],
+   "stem": "Reaksi yang tergolong transesterifikasi adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃COOC₂H₅ + H₂O → CH₃COOH + C₂H₅OH",
+     "misconception": "Mengira setiap reaksi ester dengan senyawa –OH adalah transesterifikasi, padahal ini hidrolisis (pereaksi air)."
+    },
+    {
+     "text": "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O",
+     "misconception": "Mengira pertukaran gugus pada ester sama dengan pembentukan ester dari asam (esterifikasi)."
+    },
+    {
+     "text": "CH₃COCl + C₂H₅OH → CH₃COOC₂H₅ + HCl",
+     "misconception": "Mengira ester baru dari alkohol selalu transesterifikasi, padahal pereaksinya asil klorida."
+    },
+    {
+     "text": "CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH",
+     "misconception": "Mengira reaksi ester dengan alkohol-basa adalah pertukaran gugus; ini saponifikasi."
+    },
+    {
+     "text": "CH₃CH₂COOCH₃ + C₂H₅OH → CH₃CH₂COOC₂H₅ + CH₃OH"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pada transesterifikasi ester bereaksi dengan alkohol dan menghasilkan ester lain serta alkohol lain. Reaksi pada opsi lain berturut-turut hidrolisis, esterifikasi, asilasi dengan asil klorida, dan saponifikasi."
+  },
+  {
+   "id": "kim.asam_karboksilat.transesterifikasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.transesterifikasi"
+   ],
+   "stem": "Pada pembuatan biodiesel dari minyak nabati dan metanol berkatalis NaOH, produk samping dari reaksi utama yang membentuk lapisan bawah adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "air hasil kondensasi",
+     "misconception": "Mengira pembentukan ester selalu melepas air seperti pada esterifikasi."
+    },
+    {
+     "text": "asam lemak bebas",
+     "misconception": "Mengira ester terurai menjadi asam, seperti pada hidrolisis."
+    },
+    {
+     "text": "metanol hasil pertukaran",
+     "misconception": "Mengira alkohol yang dilepas adalah metanol pereaksi itu sendiri, padahal metanol justru terpakai menjadi metil ester."
+    },
+    {
+     "text": "etilena glikol (etana-1,2-diol)",
+     "misconception": "Mengira poliol yang dilepas adalah diol, padahal trigliserida mengandung kerangka tiga karbon."
+    },
+    {
+     "text": "gliserol (propana-1,2,3-triol)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Tiga gugus asil trigliserida berpindah ke metanol, sedangkan kerangka propana-1,2,3-triol dilepas sebagai gliserol yang lebih rapat dan membentuk lapisan bawah."
+  },
+  {
+   "id": "kim.asam_karboksilat.transesterifikasi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.transesterifikasi"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g trioleina ((C₁₇H₃₃COO)₃C₃H₅) ditransesterifikasi dengan metanol berlebih menjadi metil oleat (C₁₇H₃₃COOCH₃) dan gliserol dengan rendemen {y}%. Hitung massa metil oleat (biodiesel) yang diperoleh (Ar H = 1; C = 12; O = 16).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      45,
+      1
+     ],
+     "y": [
+      70,
+      98,
+      0
+     ]
+    },
+    "answer": "m / 884 * 3 * 296 * y / 100",
+    "steps": [
+     {
+      "text": "Rumus trioleina C₅₇H₁₀₄O₆: Mr = 57×12 + 104 + 6×16 = 884; n = {m} / 884",
+      "expr": "m / 884"
+     },
+     {
+      "text": "n metil oleat teoretis = 3 × n trioleina; Mr C₁₉H₃₆O₂ = 19×12 + 36 + 2×16 = 296",
+      "expr": "m / 884 * 3 * 296"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 884 * 3 * 296 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu mol trioleina menghasilkan tiga mol metil oleat. Massa teoretis dikalikan rendemen memberi massa biodiesel yang diperoleh."
+  },
+  {
+   "id": "kim.asam_karboksilat.ester_sifat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.ester_sifat"
+   ],
+   "stem": "Tentang sifat dan penggunaan ester, tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam air, atom O pada ester dapat menerima ikatan hidrogen dari molekul air.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.ester_sifat",
+     "why": "O yang memiliki pasangan elektron bebas dapat menjadi akseptor ikatan hidrogen, sehingga ester suku rendah larut sebagian."
+    },
+    {
+     "text": "Semakin panjang rantai karbon pada ester, semakin mudah ester larut dalam air.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.ester_sifat",
+     "why": "Bagian hidrokarbon yang nonpolar bertambah besar dan mengurangi interaksi dengan air.",
+     "true_version": "Semakin panjang rantai karbon, ester semakin sukar larut dalam air.",
+     "misconception": "Menganggap molekul yang lebih besar selalu lebih banyak berinteraksi dengan air."
+    },
+    {
+     "text": "Etil etanoat cocok sebagai pelarut penghapus cat kuku karena titik didihnya tinggi sehingga lambat menguap.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.ester_sifat",
+     "why": "Titik didihnya hanya 77 °C karena tanpa ikatan hidrogen antarmolekul, sehingga pelarut cepat menguap dan pelapis cepat kering.",
+     "true_version": "Etil etanoat cocok sebagai pelarut karena titik didihnya rendah sehingga cepat menguap.",
+     "misconception": "Mengira pelarut yang baik harus sukar menguap."
+    },
+    {
+     "text": "Oktil etanoat memberi aroma khas pisang.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.ester_sifat",
+     "why": "Aroma pisang berasal dari isopentil etanoat; oktil etanoat beraroma jeruk.",
+     "true_version": "Oktil etanoat memberi aroma khas jeruk.",
+     "misconception": "Menukar aroma oktil etanoat dengan isopentil etanoat."
+    }
+   ],
+   "explanation": "Ester kehilangan –OH asam, sehingga tidak berikatan hidrogen sesamanya, tetapi tetap dapat menerima ikatan hidrogen dari air."
+  },
+  {
+   "id": "kim.asam_karboksilat.ester_sifat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.ester_sifat"
+   ],
+   "stem": "Di antara senyawa-senyawa dengan Mr sama (88) berikut, yang berwujud cair dengan titik didih paling rendah adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam butanoat",
+     "misconception": "Mengabaikan dimer asam karboksilat berikatan hidrogen; hanya melihat Mr yang sama."
+    },
+    {
+     "text": "asam 2-metilpropanoat",
+     "misconception": "Mengira percabangan membuat asam karboksilat lebih mudah menguap daripada ester."
+    },
+    {
+     "text": "2-metilbutan-2-ol",
+     "misconception": "Mengira alkohol tersier tidak berikatan hidrogen karena bercabang."
+    },
+    {
+     "text": "etil etanoat"
+    },
+    {
+     "text": "pentan-1-ol",
+     "misconception": "Menganggap ikatan hidrogen alkohol lebih lemah daripada gaya dipol–dipol ester."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Etil etanoat tidak memiliki ikatan O–H sehingga tidak berikatan hidrogen antarmolekul; titik didihnya (77 °C) jauh lebih rendah daripada asam dan alkohol berMr sama yang berikatan hidrogen."
+  },
+  {
+   "id": "kim.asam_karboksilat.ester_sifat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.ester_sifat"
+   ],
+   "stem": "Pasangan ester dan aroma buahnya yang benar adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "isopentil etanoat — nanas",
+     "misconception": "Mengira aroma nanas berasal dari isopentil etanoat (aroma pisang)."
+    },
+    {
+     "text": "etil butanoat — pisang",
+     "misconception": "Menukar aroma etil butanoat (nanas) dengan isopentil etanoat (pisang)."
+    },
+    {
+     "text": "oktil etanoat — pisang",
+     "misconception": "Mengira oktil etanoat beraroma pisang, padahal aromanya jeruk; pisang berasal dari isopentil etanoat."
+    },
+    {
+     "text": "isopentil etanoat — jeruk",
+     "misconception": "Mengira isopentil etanoat beraroma jeruk, padahal beraroma pisang."
+    },
+    {
+     "text": "etil butanoat — nanas"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Aroma buah berasal dari ester suku rendah: etil butanoat (nanas), isopentil etanoat (pisang), oktil etanoat (jeruk)."
+  },
+  {
+   "id": "kim.asam_karboksilat.amida.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.amida"
+   ],
+   "stem": "Tentang amida, tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam karboksilat dan amina yang dicampur pada suhu kamar langsung menghasilkan amida dan air.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.amida",
+     "why": "Asam memberi H⁺ kepada amina yang basa; yang terbentuk adalah garam amonium karboksilat, bukan amida.",
+     "true_version": "Campuran itu menghasilkan garam amonium karboksilat; amida baru terbentuk dengan pemanasan kuat.",
+     "misconception": "Melupakan reaksi asam–basa yang berlangsung lebih dulu."
+    },
+    {
+     "text": "Anhidrida asam bereaksi dengan amina menghasilkan amida.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.amida",
+     "why": "Anhidrida, seperti asil klorida, adalah turunan reaktif; N amina menyerang karbon karbonil dan gugus karboksilat lepas sebagai asam."
+    },
+    {
+     "text": "Amida terhidrolisis cepat oleh air murni pada suhu kamar, seperti asil klorida.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.amida",
+     "why": "Resonansi N–C=O memperkuat ikatan C–N sehingga amida jauh kurang reaktif daripada asil klorida; hidrolisis memerlukan asam atau basa kuat dan pemanasan.",
+     "true_version": "Hidrolisis amida memerlukan asam atau basa kuat dan pemanasan; air murni pada suhu kamar tidak cukup.",
+     "misconception": "Menyamakan amida dengan asil klorida yang bereaksi cepat dengan air."
+    },
+    {
+     "text": "Amida hampir netral karena pasangan elektron bebas N terdelokalisasi ke gugus C=O.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.amida",
+     "why": "Delokalisasi itu menghilangkan ketersediaan pasangan elektron N untuk mengikat H⁺."
+    }
+   ],
+   "explanation": "Resonansi N–C=O menjelaskan dua sifat amida sekaligus: hampir netral dan sukar dihidrolisis."
+  },
+  {
+   "id": "kim.asam_karboksilat.amida.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.amida"
+   ],
+   "stem": "N-metilbenzamida (C₆H₅CONHCH₃) dididihkan lama dengan HCl pekat. Hasil hidrolisisnya adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam benzoat dan metilamina bebas",
+     "misconception": "Mengabaikan sifat basa amina: dalam HCl berlebih metilamina diprotonkan, bukan bebas."
+    },
+    {
+     "text": "asam benzoat dan garam metilamonium"
+    },
+    {
+     "text": "benzamida dan metanol (dari N-metil)",
+     "misconception": "Menganggap gugus metil pada N lepas sebagai metanol, padahal yang putus ikatan C(=O)–N."
+    },
+    {
+     "text": "metil benzoat dan gas amonia",
+     "misconception": "Mengira hidrolisis memutus ikatan N–C alkil lalu menyambungkan metil ke oksigen."
+    },
+    {
+     "text": "natrium benzoat dan metilamina bebas",
+     "misconception": "Memakai hasil hidrolisis basa untuk kondisi asam."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Dalam asam, ikatan C(=O)–N putus: C₆H₅COOH terbentuk, sedangkan amina bersifat basa sehingga ditangkap HCl menjadi CH₃NH₃⁺Cl⁻."
+  },
+  {
+   "id": "kim.asam_karboksilat.amida.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.amida"
+   ],
+   "stem": "Untuk membuat N-etilpropanamida (CH₃CH₂CONHCH₂CH₃) dengan cepat pada suhu kamar, pereaksi yang tepat adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "propanoil klorida dan etanol",
+     "misconception": "Mengira etanol mengisi posisi N; yang terbentuk ester, bukan amida."
+    },
+    {
+     "text": "propanoil klorida dan etilamina"
+    },
+    {
+     "text": "propanamida dan etanol",
+     "misconception": "Mengira alkohol dapat mengalkilasi N amida langsung pada suhu kamar."
+    },
+    {
+     "text": "etil propanoat dan amonia",
+     "misconception": "Mengira amonia menukar gugus –OEt dengan gugus N-etil; yang terbentuk propanamida tanpa gugus etil pada N."
+    },
+    {
+     "text": "asam propanoat dan etanol dengan H₂SO₄",
+     "misconception": "Mengira esterifikasi menghasilkan amida, padahal produknya ester."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Asil klorida bereaksi cepat dengan amina primer menghasilkan N-alkil amida: CH₃CH₂COCl + CH₃CH₂NH₂ → CH₃CH₂CONHCH₂CH₃ + HCl (ditangkap amina berlebih)."
+  },
+  {
+   "id": "kim.asam_karboksilat.amida.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.amida"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g benzamida (C₆H₅CONH₂) dihidrolisis dengan NaOH berlebih menjadi natrium benzoat (C₆H₅COONa) dan NH₃ dengan rendemen {y}%. Hitung massa natrium benzoat yang diperoleh (Ar H = 1; C = 12; N = 14; O = 16; Na = 23).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      35,
+      1
+     ],
+     "y": [
+      70,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 121 * 144 * y / 100",
+    "steps": [
+     {
+      "text": "Mr C₆H₅CONH₂ = 7×12 + 7×1 + 14 + 16 = 121; n amida = {m} / 121",
+      "expr": "m / 121"
+     },
+     {
+      "text": "n garam teoretis = n amida (1 : 1); Mr C₆H₅COONa = 7×12 + 5×1 + 2×16 + 23 = 144",
+      "expr": "m / 121 * 144"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 121 * 144 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "C₆H₅CONH₂ + NaOH → C₆H₅COONa + NH₃, perbandingan 1 : 1. Massa teoretis dikalikan rendemen memberi massa garam yang diperoleh."
+  },
+  {
+   "id": "kim.asam_karboksilat.nitril.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.nitril"
+   ],
+   "stem": "Tentang pembuatan dan reaksi nitril, tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "2-Bromo-2-metilpropana bereaksi dengan KCN melalui SN2 menghasilkan nitril tersier.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.nitril",
+     "why": "Karbon tersier terhalang secara sterik sehingga CN⁻ yang juga basa lebih mudah mengambil H⁺ dan menghasilkan alkena.",
+     "true_version": "Haloalkana tersier terutama mengalami eliminasi menjadi alkena.",
+     "misconception": "Menganggap SN2 berlaku sama untuk semua haloalkana."
+    },
+    {
+     "text": "Pada hidrolisis nitril dengan NaOH berair panas, nitrogen dilepas sebagai gas NH₃.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.nitril",
+     "why": "Gugus –C≡N berubah menjadi –COO⁻ dan N keluar sebagai NH₃ dalam suasana basa."
+    },
+    {
+     "text": "Hidrolisis nitril dengan asam encer panas menghasilkan asam karboksilat dan ion amonium.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.nitril",
+     "why": "Dalam asam, nitrogen diprotonkan sebagai NH₄⁺ dan gugus karbon berakhir sebagai –COOH."
+    },
+    {
+     "text": "Bromobenzena bereaksi dengan KCN dalam etanol panas membentuk benzonitril.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.nitril",
+     "why": "Ikatan C–Br pada cincin aromatik kuat dan serangan dari belakang tidak mungkin, sehingga SN2 tidak terjadi.",
+     "true_version": "Haloarena tidak bereaksi dengan CN⁻ pada kondisi ini.",
+     "misconception": "Menyamakan halogen aril dengan halogen alkil."
+    }
+   ],
+   "explanation": "CN⁻ adalah nukleofil SN2 sehingga hanya cocok untuk haloalkana primer/sekunder; hidrolisis nitril menghasilkan asam (atau garamnya)."
+  },
+  {
+   "id": "kim.asam_karboksilat.nitril.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.nitril"
+   ],
+   "stem": "Asam 3-metilbutanoat, (CH₃)₂CHCH₂COOH, dapat dibuat dari bahan awal dan rute ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2-bromopropana, KCN, lalu H₃O⁺ dan panas",
+     "misconception": "Lupa bahwa CN⁻ menambah satu karbon; rute ini hanya menghasilkan asam bermassa lebih kecil (empat karbon)."
+    },
+    {
+     "text": "1-bromo-3-metilbutana, KCN, lalu H₃O⁺ dan panas",
+     "misconception": "Menghitung satu karbon tambahan dua kali sehingga memilih haloalkana yang sudah lima karbon."
+    },
+    {
+     "text": "1-bromo-2-metilpropana, NaOH(aq), lalu H₃O⁺",
+     "misconception": "Memakai OH⁻ sebagai pengganti CN⁻, padahal hanya CN⁻ menambah karbon dan menghasilkan gugus karboksil."
+    },
+    {
+     "text": "1-bromo-2-metilpropana, KCN, lalu LiAlH₄",
+     "misconception": "Mengira LiAlH₄ mengubah nitril menjadi asam, padahal ia mereduksinya menjadi amina."
+    },
+    {
+     "text": "1-bromo-2-metilpropana, KCN, lalu H₃O⁺, panas"
+    }
+   ],
+   "answer": "E",
+   "explanation": "(CH₃)₂CHCH₂Br + CN⁻ → (CH₃)₂CHCH₂CN (3-metilbutananitril) lewat SN2; hidrolisis asam mengubah –CN menjadi –COOH sehingga terbentuk asam 3-metilbutanoat (lima karbon)."
+  },
+  {
+   "id": "kim.asam_karboksilat.nitril.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.nitril"
+   ],
+   "stem": "2-Metilpropananitril, (CH₃)₂CHCN, direduksi dengan LiAlH₄ lalu H₂O. Produk organiknya adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2-metilpropan-1-ol",
+     "misconception": "Mengira LiAlH₄ selalu menghasilkan alkohol dari gugus karbon bernitrogen."
+    },
+    {
+     "text": "2-metilpropanal",
+     "misconception": "Mengira reduksi berhenti pada aldehida seperti reduksi parsial."
+    },
+    {
+     "text": "2-metilbutan-1-amina",
+     "misconception": "Menghitung karbon nitril dua kali sehingga rantai bertambah satu karbon."
+    },
+    {
+     "text": "2-metilpropan-1-amina"
+    },
+    {
+     "text": "2-metilpropanamida",
+     "misconception": "Mencampuradukkan reduksi dengan hidrolisis parsial nitril yang berhenti pada amida."
+    }
+   ],
+   "answer": "D",
+   "explanation": "LiAlH₄ mereduksi –C≡N menjadi –CH₂NH₂ tanpa mengubah jumlah karbon: (CH₃)₂CHCN → (CH₃)₂CHCH₂NH₂."
+  },
+  {
+   "id": "kim.asam_karboksilat.nitril.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.nitril"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g 1-klorobutana (C₄H₉Cl) diubah menjadi pentananitril (C₄H₉CN) dengan KCN, lalu dihidrolisis dengan asam menjadi asam pentanoat (C₄H₉COOH); rendemen keseluruhan {y}%. Hitung massa asam pentanoat yang diperoleh (Ar H = 1; C = 12; O = 16; Cl = 35,5).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      40,
+      1
+     ],
+     "y": [
+      50,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 92.5 * 102 * y / 100",
+    "steps": [
+     {
+      "text": "Mr C₄H₉Cl = 4×12 + 9 + 35,5 = 92,5; n = {m} / 92,5",
+      "expr": "m / 92.5"
+     },
+     {
+      "text": "Tiap mol haloalkana → 1 mol nitril → 1 mol asam; Mr C₄H₉COOH = 5×12 + 10 + 2×16 = 102",
+      "expr": "m / 92.5 * 102"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 92.5 * 102 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan mol haloalkana : nitril : asam = 1 : 1 : 1, dan rendemen keseluruhan mengalikan massa teoretis asam pentanoat."
+  },
+  {
+   "id": "kim.asam_karboksilat.reduksi_turunan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.reduksi_turunan"
+   ],
+   "stem": "Tentang reduksi turunan asam karboksilat, tentukan benar (B) atau salah (S).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "NaBH₄ dalam etanol mereduksi ester menjadi alkohol sama baiknya dengan LiAlH₄.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.reduksi_turunan",
+     "why": "NaBH₄ kurang reaktif dan tidak mampu menyerang karbon karbonil ester yang kurang elektrofilik karena resonansi.",
+     "true_version": "NaBH₄ praktis tidak mereduksi asam, ester, atau amida; hanya aldehida dan keton.",
+     "misconception": "Menganggap semua hidrida logam sekuat LiAlH₄."
+    },
+    {
+     "text": "Reduksi asam karboksilat dengan LiAlH₄ dapat dihentikan pada aldehida bila pereaksinya dibatasi.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.reduksi_turunan",
+     "why": "Aldehida antara lebih reaktif daripada asamnya sehingga langsung habis direduksi menjadi alkohol.",
+     "true_version": "Aldehida tidak dapat diisolasi; hasil akhirnya alkohol primer.",
+     "misconception": "Mengira reduksi bertahap dapat dihentikan dengan membatasi pereaksi."
+    },
+    {
+     "text": "Reduksi dengan LiAlH₄ dilakukan dalam eter kering karena LiAlH₄ bereaksi hebat dengan air.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.reduksi_turunan",
+     "why": "Air menghidrolisis LiAlH₄ melepaskan H₂ sehingga pereduksi terbuang dan berbahaya."
+    },
+    {
+     "text": "Asam karboksilat direduksi LiAlH₄ (lalu H₃O⁺) menjadi alkohol primer.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.reduksi_turunan",
+     "why": "Karbon karbonil diubah menjadi CH₂OH; hasilnya alkohol dengan jumlah karbon sama."
+    }
+   ],
+   "explanation": "LiAlH₄ cukup kuat untuk asam dan ester, tetapi air harus dihindari; tahap antara (aldehida) selalu ikut tereduksi."
+  },
+  {
+   "id": "kim.asam_karboksilat.reduksi_turunan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.reduksi_turunan"
+   ],
+   "stem": "N-metilpropanamida (CH₃CH₂CONHCH₃) direduksi dengan LiAlH₄ berlebih lalu H₂O. Produk organiknya adalah ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam propanoat dan metilamina",
+     "misconception": "Mencampuradukkan reduksi dengan hidrolisis amida."
+    },
+    {
+     "text": "propan-1-ol dan metilamina",
+     "misconception": "Mengira ikatan C–N amida putus seperti ester; padahal oksigen karbonil yang dilepas."
+    },
+    {
+     "text": "propanal dan metilamina",
+     "misconception": "Mengira reduksi memutus C–N dan berhenti pada aldehida."
+    },
+    {
+     "text": "N-metilpropan-1-amina"
+    },
+    {
+     "text": "1-(metilamino)propan-1-ol",
+     "misconception": "Mengira hanya satu hidrida masuk dan reduksi berhenti pada karbinolamina."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada amida, LiAlH₄ mengganti C=O menjadi CH₂ tanpa memutus ikatan C–N: CH₃CH₂CONHCH₃ → CH₃CH₂CH₂NHCH₃, amina sekunder."
+  },
+  {
+   "id": "kim.asam_karboksilat.reduksi_turunan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.reduksi_turunan"
+   ],
+   "stem": "Reduksi dengan LiAlH₄ diikuti H₃O⁺ menghasilkan dua alkohol yang berbeda dari senyawa ....",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam 2-metilpropanoat",
+     "misconception": "Mengira asam karboksilat terpecah menjadi dua alkohol seperti ester."
+    },
+    {
+     "text": "etil etanoat",
+     "misconception": "Mengira dua alkohol hasil ester selalu berbeda, padahal di sini keduanya etanol."
+    },
+    {
+     "text": "metil propanoat"
+    },
+    {
+     "text": "N-metilpropanamida",
+     "misconception": "Mengira amida direduksi menjadi alkohol, padahal hasilnya amina."
+    },
+    {
+     "text": "propanal",
+     "misconception": "Mengira aldehida terpecah, padahal hanya menghasilkan satu alkohol."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Metil propanoat menghasilkan propan-1-ol (dari bagian asil) dan metanol (dari bagian alkohol). Etil etanoat menghasilkan etanol dua kali, asam dan aldehida satu alkohol, amida menghasilkan amina."
+  },
+  {
+   "id": "kim.asam_karboksilat.reduksi_turunan.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.reduksi_turunan"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g etil etanoat (CH₃COOC₂H₅) direduksi dengan LiAlH₄ berlebih (lalu H₃O⁺) menjadi etanol (C₂H₅OH) dengan rendemen {y}%. Hitung massa etanol yang diperoleh (Ar H = 1; C = 12; O = 16).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      40,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 88 * 2 * 46 * y / 100",
+    "steps": [
+     {
+      "text": "Mr CH₃COOC₂H₅ = 4×12 + 8 + 2×16 = 88; n ester = {m} / 88",
+      "expr": "m / 88"
+     },
+     {
+      "text": "Ester menghasilkan 2 etanol (satu dari bagian asil, satu dari bagian alkohol); Mr C₂H₅OH = 46: massa teoretis = 2 × n × 46",
+      "expr": "m / 88 * 2 * 46"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 88 * 2 * 46 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu mol ester menghasilkan dua mol etanol, sehingga mol etanol teoretis = 2 × mol ester; dikalikan rendemen."
+  },
+  {
+   "id": "kim.asam_karboksilat.grignard_ester.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.grignard_ester"
+   ],
+   "stem": "Ester direaksikan dengan pereaksi Grignard berlebih dalam eter kering, lalu H₃O⁺ ditambahkan. Tentukan benar atau salah setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ester RCOOR' dengan dua ekuivalen R''MgX menghasilkan alkohol yang C karbinolnya mengikat dua gugus R'' identik.",
+     "truth": true,
+     "why": "Satu R'' masuk pada tahap adisi-eliminasi dan satu lagi menyerang keton antara, sehingga dua gugus yang masuk berasal dari pereaksi yang sama.",
+     "atom": "kim.asam_karboksilat.grignard_ester"
+    },
+    {
+     "text": "Keton antara tidak dapat diisolasi dari campuran karena lebih reaktif terhadap Grignard daripada esternya.",
+     "truth": true,
+     "why": "Pada ester, pasangan elektron O alkoksi didonasikan ke C karbonil sehingga kurang elektrofilik; keton tidak punya donasi itu, jadi C=O-nya lebih mudah diserang.",
+     "atom": "kim.asam_karboksilat.grignard_ester"
+    },
+    {
+     "text": "Gugus alkoksi (OR') ester tetap terikat pada alkohol tersier yang terbentuk.",
+     "truth": false,
+     "why": "Tetrahedral intermediate memulihkan C=O dengan melepas R'O⁻, sehingga OR' keluar dari kerangka produk dan hanya muncul sebagai R'OH.",
+     "true_version": "Gugus OR' lepas sebagai R'O⁻ pada tahap eliminasi dan menjadi R'OH setelah H₃O⁺, jadi tidak ada pada alkohol tersier.",
+     "misconception": "Mengira Grignard hanya menambah ke C=O tanpa ada gugus pergi, sehingga OR' tetap melekat pada produk.",
+     "atom": "kim.asam_karboksilat.grignard_ester"
+    },
+    {
+     "text": "Metil metanoat, HCOOCH₃, dengan dua ekuivalen CH₃MgBr lalu H₃O⁺ menghasilkan alkohol tersier 2-metil-2-propanol.",
+     "truth": false,
+     "why": "C karbonil metanoat sudah mengikat satu H, jadi setelah dua CH₃ masuk, C karbinol memegang H, dua CH₃, dan OH: alkohol sekunder.",
+     "true_version": "Metil metanoat menghasilkan alkohol sekunder 2-propanol, (CH₃)₂CHOH, karena C karbinol membawa satu H.",
+     "misconception": "Mengira semua ester menghasilkan alkohol tersier tanpa memperhatikan bahwa ester format membawa H pada C karbonil.",
+     "atom": "kim.asam_karboksilat.grignard_ester"
+    }
+   ],
+   "explanation": "Ester menerima dua gugus R'' berurutan; gugus OR' keluar sebagai alkohol, dan produk akhir alkohol tersier kecuali ester format yang memberi alkohol sekunder."
+  },
+  {
+   "id": "kim.asam_karboksilat.grignard_ester.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.grignard_ester"
+   ],
+   "stem": "Metil benzoat, C₆H₅COOCH₃, direaksikan dengan CH₃CH₂MgBr berlebih dalam eter kering, kemudian H₃O⁺ ditambahkan. Produk organik utama adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "fenilmetanol",
+     "misconception": "Mencampuradukkan Grignard dengan LiAlH₄ yang mereduksi ester menjadi alkohol primer."
+    },
+    {
+     "text": "1-fenil-1-propanon",
+     "misconception": "Mengira Grignard hanya menggantikan OCH₃ satu kali lalu reaksi berhenti di keton."
+    },
+    {
+     "text": "1-fenil-1-propanol",
+     "misconception": "Mengira setelah satu etil masuk, keton direduksi menjadi alkohol sekunder, bukan diserang etil kedua."
+    },
+    {
+     "text": "asam benzoat",
+     "misconception": "Mengira Grignard (basa) dan H₃O⁺ cukup menghidrolisis ester menjadi asam karboksilat."
+    },
+    {
+     "text": "3-fenil-3-pentanol"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ester diserang etil pertama (OCH₃ lepas, terbentuk keton), lalu etil kedua menyerang keton. Setelah H₃O⁺, C karbinol mengikat fenil dan dua etil: 3-fenil-3-pentanol."
+  },
+  {
+   "id": "kim.asam_karboksilat.grignard_ester.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.grignard_ester"
+   ],
+   "stem": "2-Metil-2-butanol, CH₃CH₂C(OH)(CH₃)₂, disintesis dari satu ester dan dua ekuivalen pereaksi Grignard, lalu H₃O⁺. Pasangan pereaksi yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "metil propanoat dan CH₃MgBr"
+    },
+    {
+     "text": "metil etanoat dan CH₃CH₂MgBr",
+     "misconception": "Menukar asal gugus: mengira etil tunggal berasal dari Grignard dan metil ganda dari ester, padahal Grignard menyumbang dua gugus identik."
+    },
+    {
+     "text": "etil metanoat dan CH₃CH₂MgBr",
+     "misconception": "Mengira C karbonil metanoat membawa gugus metil sehingga produknya tersier; padahal ester format membawa H dan memberi alkohol sekunder 3-pentanol."
+    },
+    {
+     "text": "metil butanoat dan CH₃MgBr",
+     "misconception": "Salah menghitung rantai asil: C ester dihitung satu atom lebih banyak daripada gugus etil pada produk."
+    },
+    {
+     "text": "metil 2-metilpropanoat dan CH₃MgBr",
+     "misconception": "Memilih ester bercabang karena melihat banyak gugus metil pada produk, padahal gugus asil harus berupa etil."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Dua gugus metil identik pada C karbinol berasal dari dua CH₃MgBr; gugus etil berasal dari asil ester propanoat. Jadi pereaksinya metil propanoat dan CH₃MgBr."
+  },
+  {
+   "id": "kim.asam_karboksilat.grignard_ester.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.grignard_ester"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g etil butanoat (C₆H₁₂O₂) direaksikan dengan larutan CH₃MgBr {c} M dalam eter kering sampai ester habis menjadi alkohol tersier. Hitung volume minimum larutan CH₃MgBr yang diperlukan. (Ar C = 12, H = 1, O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      12,
+      1
+     ],
+     "c": [
+      1,
+      2,
+      1
+     ]
+    },
+    "answer": "m / 116 * 2 / c * 1000",
+    "steps": [
+     {
+      "text": "Mr C₆H₁₂O₂ = 6×12 + 12×1 + 2×16 = 116",
+      "expr": "6*12+12+2*16"
+     },
+     {
+      "text": "n ester = {m} / 116",
+      "expr": "m / 116"
+     },
+     {
+      "text": "Tiap ester memerlukan 2 CH₃MgBr: n CH₃MgBr = 2 × n ester",
+      "expr": "m / 116 * 2"
+     },
+     {
+      "text": "V = n / {c} M, dalam mL dikali 1000",
+      "expr": "m / 116 * 2 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Ester diserang dua kali sehingga perbandingan ester : CH₃MgBr = 1 : 2. Volume = (2 × m/116) / c, dikonversi ke mL."
+  },
+  {
+   "id": "kim.asam_karboksilat.anhidrida.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.anhidrida"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang anhidrida asam.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada sintesis aspirin dari asam salisilat dan anhidrida etanoat, gugus –COOH asam salisilat yang diasetilasi.",
+     "truth": false,
+     "why": "Aspirin adalah asam 2-asetoksibenzoat: gugus –COOH-nya masih ada, sedangkan –OH fenol menjadi ester asetat.",
+     "true_version": "Yang diasetilasi adalah gugus –OH fenol menjadi ester asetat, sedangkan gugus –COOH tetap utuh.",
+     "misconception": "Mengira gugus karboksil bertindak sebagai nukleofil karena bersifat asam.",
+     "atom": "kim.asam_karboksilat.anhidrida"
+    },
+    {
+     "text": "Pemanasan asam butanadioat dapat menghasilkan anhidrida siklik lima anggota dengan melepas H₂O.",
+     "truth": true,
+     "why": "Dua gugus COOH dipisahkan dua atom C, sehingga ujungnya dapat menutup cincin lima anggota (C=O, CH₂, CH₂, C=O, O) yang stabil.",
+     "atom": "kim.asam_karboksilat.anhidrida"
+    },
+    {
+     "text": "Hidrolisis 1 mol anhidrida etanoat oleh air menghasilkan 1 mol asam etanoat.",
+     "truth": false,
+     "why": "Dua gugus CH₃CO masing-masing menjadi satu CH₃COOH: C₄H₆O₃ + H₂O → 2 C₂H₄O₂.",
+     "true_version": "Hidrolisis 1 mol anhidrida etanoat menghasilkan 2 mol asam etanoat.",
+     "misconception": "Mengira satu molekul anhidrida setara dengan satu molekul asam karena hanya melihat satu gugus pergi.",
+     "atom": "kim.asam_karboksilat.anhidrida"
+    },
+    {
+     "text": "Benzoil klorida bereaksi dengan natrium benzoat membentuk anhidrida benzoat dan NaCl.",
+     "truth": true,
+     "why": "Ion benzoat menjadi nukleofil dan menggantikan Cl⁻ pada benzoil klorida, sehingga dua gugus benzoil terikat pada satu atom O.",
+     "atom": "kim.asam_karboksilat.anhidrida"
+    }
+   ],
+   "explanation": "Anhidrida dibuat dari asil klorida dengan karboksilat atau dari dehidrasi dikarboksilat siklik; pada setiap reaksinya satu gugus asil dipindahkan dan satu RCOOH selalu terbentuk."
+  },
+  {
+   "id": "kim.asam_karboksilat.anhidrida.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.anhidrida"
+   ],
+   "stem": "Satu ekuivalen etanol direaksikan dengan anhidrida etanoat. Hasil yang terbentuk adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "etil etanoat dan air",
+     "misconception": "Menyamakan dengan esterifikasi Fischer yang melepas H₂O; padahal gugus pergi anhidrida adalah ion etanoat."
+    },
+    {
+     "text": "etil etanoat dan asam etanoat"
+    },
+    {
+     "text": "asam etanoat; etanol utuh",
+     "misconception": "Mengira anhidrida hanya bereaksi dengan air dan tidak bereaksi dengan alkohol."
+    },
+    {
+     "text": "dietil eter dan asam etanoat",
+     "misconception": "Mengira anhidrida mendehidrasi alkohol menjadi eter, padahal alkohol menyerang C=O sebagai nukleofil."
+    },
+    {
+     "text": "dua molekul etil etanoat saja",
+     "misconception": "Mengira kedua gugus asil berpindah ke alkohol sehingga tidak ada asam yang terbentuk."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Oksigen etanol menyerang salah satu C=O, ion etanoat pergi: terbentuk ester dan satu asam etanoat. Tidak ada air yang dilepas."
+  },
+  {
+   "id": "kim.asam_karboksilat.anhidrida.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.anhidrida"
+   ],
+   "stem": "Anhidrida etanoat direaksikan dengan NH₃ berlebih. Produk yang terbentuk adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "etanamida dan H₂O (dehidrasi)",
+     "misconception": "Mengira reaksi mengikuti pembuatan amida dari asam yang melepas air, padahal gugus pergi adalah etanoat."
+    },
+    {
+     "text": "dua molekul amonium etanoat",
+     "misconception": "Mengira NH₃ hanya bertindak sebagai basa yang menghidrolisis anhidrida."
+    },
+    {
+     "text": "etanamida dan asam etanoat bebas",
+     "misconception": "Mengabaikan bahwa NH₃ berlebih menetralkan asam etanoat menjadi garam amonium."
+    },
+    {
+     "text": "etanamida dan amonium etanoat"
+    },
+    {
+     "text": "N-etanoiletanamida dan air",
+     "misconception": "Mengira kedua gugus asil menempel pada satu atom N dengan pelepasan H₂O."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Satu NH₃ menyerang C=O dan melepas ion etanoat sehingga terbentuk etanamida. Asam etanoat yang terbentuk segera diprotonasi oleh NH₃ kedua menjadi amonium etanoat."
+  },
+  {
+   "id": "kim.asam_karboksilat.anhidrida.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.anhidrida"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g asam salisilat (C₇H₆O₃) direaksikan dengan anhidrida etanoat berlebih menjadi aspirin (C₉H₈O₄) dan asam etanoat dengan rendemen {y}%. Hitung massa aspirin yang diperoleh. (Ar C = 12, H = 1, O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      20,
+      1
+     ],
+     "y": [
+      50,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 138 * 180 * y / 100",
+    "steps": [
+     {
+      "text": "Mr C₇H₆O₃ = 7×12 + 6×1 + 3×16 = 138",
+      "expr": "7*12+6+3*16"
+     },
+     {
+      "text": "Mr C₉H₈O₄ = 9×12 + 8×1 + 4×16 = 180",
+      "expr": "9*12+8+4*16"
+     },
+     {
+      "text": "n asam salisilat = {m} / 138",
+      "expr": "m / 138"
+     },
+     {
+      "text": "Perbandingan asam salisilat : aspirin = 1 : 1, massa teoretis = n × 180",
+      "expr": "m / 138 * 180"
+     },
+     {
+      "text": "Massa diperoleh = massa teoretis × {y}/100",
+      "expr": "m / 138 * 180 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu –OH diasetilasi per molekul, jadi mol aspirin sama dengan mol asam salisilat (1 : 1). Massa = (m/138) × 180 × rendemen."
+  },
+  {
+   "id": "kim.asam_karboksilat.asam_dikarboksilat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.asam_dikarboksilat"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang asam dikarboksilat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kedua gugus –COOH asam propanadioat identik, sehingga Ka1 dan Ka2 hampir sama besar.",
+     "truth": false,
+     "why": "Setelah satu H⁺ lepas, gugus kedua berada pada anion yang menahan H⁺ lebih kuat; pKa2 malonat sekitar 5,7 dibandingkan pKa1 sekitar 2,8.",
+     "true_version": "Ka2 jauh lebih kecil daripada Ka1 karena H⁺ kedua harus dilepas dari anion bermuatan negatif.",
+     "misconception": "Mengira dua gugus yang identik pasti memiliki kekuatan asam yang sama.",
+     "atom": "kim.asam_karboksilat.asam_dikarboksilat"
+    },
+    {
+     "text": "Nama IUPAC HOOC–CH₂–COOH adalah asam etanadioat.",
+     "truth": false,
+     "why": "Rantai induk mencakup dua C karboksil dan satu CH₂, yaitu tiga atom C, sehingga namanya propanadioat.",
+     "true_version": "Nama yang benar adalah asam propanadioat karena kedua C karboksil dan CH₂ dihitung sebagai tiga atom C rantai induk.",
+     "misconception": "Menghitung hanya dua atom C (CH₂ dan satu C karboksil) dan melewatkan satu C karboksil.",
+     "atom": "kim.asam_karboksilat.asam_dikarboksilat"
+    },
+    {
+     "text": "Asam etanadioat lebih lemah daripada asam etanoat pada tahap ionisasi pertamanya karena memiliki dua gugus –COOH.",
+     "truth": false,
+     "why": "Gugus COOH kedua menarik elektron lewat induksi dan menstabilkan HOOC–COO⁻, sehingga Ka1 etanadioat (pKa 1,25) jauh melampaui Ka asam etanoat.",
+     "true_version": "Ka1 asam etanadioat lebih besar daripada Ka asam etanoat karena gugus COOH tetangga menarik elektron dan menstabilkan anion.",
+     "misconception": "Mengira gugus COOH tambahan mendonorkan elektron seperti gugus alkil, sehingga memperlemah asam.",
+     "atom": "kim.asam_karboksilat.asam_dikarboksilat"
+    },
+    {
+     "text": "Netralisasi sempurna 1 mol asam etanadioat memerlukan 2 mol NaOH.",
+     "truth": true,
+     "why": "Ada dua H asam pada dua gugus COOH: H₂C₂O₄ + 2 NaOH → Na₂C₂O₄ + 2 H₂O, walaupun Ka kedua jauh lebih kecil.",
+     "atom": "kim.asam_karboksilat.asam_dikarboksilat"
+    }
+   ],
+   "explanation": "Dua H⁺ dilepas bertahap dengan Ka1 > Ka2, dan gugus COOH tetangga menaikkan Ka1; jumlah gugus asam menentukan kebutuhan NaOH, bukan kesamaan kekuatan."
+  },
+  {
+   "id": "kim.asam_karboksilat.asam_dikarboksilat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.asam_dikarboksilat"
+   ],
+   "stem": "Asam butenadioat (cis), HOOC–CH=CH–COOH, memiliki pKa1 = 1,9 dan pKa2 = 6,1. Spesi yang paling dominan dalam larutan berpH 4,0 adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HOOC–CH=CH–COOH",
+     "misconception": "Mengira pH di bawah pKa2 berarti belum ada H yang lepas, padahal pH 4,0 sudah di atas pKa1."
+    },
+    {
+     "text": "HOOC–CH=CH–COO⁻"
+    },
+    {
+     "text": "⁻OOC–CH=CH–COO⁻",
+     "misconception": "Mengira pH di atas pKa1 berarti kedua H sudah lepas; H kedua baru banyak lepas di sekitar pH 6,1."
+    },
+    {
+     "text": "HOOC–CH=CH–COOH dan ⁻OOC–CH=CH–COO⁻ sama banyak",
+     "misconception": "Mengira pH di tengah antara dua pKa berarti campuran asam netral dan dianion tanpa spesi tengah."
+    },
+    {
+     "text": "⁻OOC–CH=CH–COO⁻ dan HOOC–CH=CH–COO⁻ sama banyak",
+     "misconception": "Mengira dianion dan monoanion setara, padahal itu hanya terjadi bila pH = pKa2 (6,1)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "pH 4,0 lebih tinggi daripada pKa1 (1,9) tetapi lebih rendah daripada pKa2 (6,1), jadi gugus COOH pertama sudah terion dan kedua belum: monoanion HA⁻ dominan."
+  },
+  {
+   "id": "kim.asam_karboksilat.asam_dikarboksilat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.asam_dikarboksilat"
+   ],
+   "stem": "Asam propanadioat (pKa1 = 2,8) lebih asam pada tahap pertama daripada asam butanadioat (pKa1 = 4,2). Alasan utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "COOH kedua lebih dekat dan menarik elektron lebih kuat"
+    },
+    {
+     "text": "COOH kedua mendonorkan elektron sehingga O–H melemah",
+     "misconception": "Menganggap gugus COOH tetangga mendonorkan elektron, padahal ia menarik elektron lewat induksi."
+    },
+    {
+     "text": "Mr propanadioat lebih kecil sehingga ikatan O–H mudah putus",
+     "misconception": "Mengaitkan keasaman dengan massa molekul, padahal yang menentukan adalah stabilitas anion."
+    },
+    {
+     "text": "CH₂ tambahan pada butanadioat memutus resonansi karboksilat",
+     "misconception": "Mengira CH₂ tambahan merusak resonansi karboksilat, padahal resonansi tetap ada dan yang berubah hanya jarak penarik elektron."
+    },
+    {
+     "text": "hanya jumlah atom C yang menentukan keasamannya",
+     "misconception": "Mengira keasaman ditentukan jumlah atom C saja tanpa melihat efek induksi gugus tetangga."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada propanadioat gugus COOH kedua hanya terpisah satu CH₂ sehingga induksi penarik elektronnya lebih kuat dan anion lebih stabil; pada butanadioat dua CH₂ melemahkan efeknya."
+  },
+  {
+   "id": "kim.asam_karboksilat.dekarboksilasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.dekarboksilasi"
+   ],
+   "stem": "Asam-asam berikut dipanaskan pada sekitar 130 °C tanpa pereaksi lain. Tentukan benar atau salah setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gas yang dilepas pada dekarboksilasi asam β-keto adalah CO (karbon monoksida).",
+     "truth": false,
+     "why": "Gugus COOH melepas satu C dan dua O sekaligus: RCOCH₂COOH → RCOCH₃ + CO₂.",
+     "true_version": "Gas yang dilepas pada dekarboksilasi adalah CO₂ (karbon dioksida).",
+     "misconception": "Mengira dekarboksilasi melepas gugus karbonil sebagai CO karena hanya memperhatikan lepasnya satu atom C.",
+     "atom": "kim.asam_karboksilat.dekarboksilasi"
+    },
+    {
+     "text": "Dekarboksilasi asam malonat tersubstitusi berlangsung lewat keadaan transisi siklik enam anggota dan menghasilkan enol sebagai zat antara.",
+     "truth": true,
+     "why": "H dari COOH berpindah ke O karbonil pada saat ikatan C–C putus; enol yang terbentuk lalu bertautomer menjadi gugus karbonil.",
+     "atom": "kim.asam_karboksilat.dekarboksilasi"
+    },
+    {
+     "text": "Asam 2-fenilpropanadioat bila dipanaskan menghasilkan asam 2-feniletanoat dan CO₂.",
+     "truth": true,
+     "why": "Rumusnya C₉H₈O₄ menjadi C₈H₈O₂ + CO₂; satu COOH lepas dan satu COOH tersisa pada C yang membawa fenil.",
+     "atom": "kim.asam_karboksilat.dekarboksilasi"
+    },
+    {
+     "text": "Asam heksanoat tidak melepas CO₂ semudah asam 3-oksobutanoat bila dipanaskan.",
+     "truth": true,
+     "why": "Asam heksanoat tidak punya karbonil di posisi β, sehingga tidak ada keadaan transisi siklik enam anggota yang menurunkan energi aktivasi.",
+     "atom": "kim.asam_karboksilat.dekarboksilasi"
+    }
+   ],
+   "explanation": "Dekarboksilasi mudah hanya bila ada karbonil β yang membentuk keadaan transisi siklik; gas yang lepas selalu CO₂."
+  },
+  {
+   "id": "kim.asam_karboksilat.dekarboksilasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.dekarboksilasi"
+   ],
+   "stem": "Asam 2-metilpropanadioat, HOOC–CH(CH₃)–COOH, dipanaskan sekitar 130 °C. Produk organiknya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam propanoat"
+    },
+    {
+     "text": "asam etanoat",
+     "misconception": "Mengira gugus metil substituen ikut lepas bersama CO₂."
+    },
+    {
+     "text": "propana",
+     "misconception": "Mengira kedua gugus COOH lepas sebagai CO₂."
+    },
+    {
+     "text": "propanon",
+     "misconception": "Menyamakan malonat dengan asam β-keto yang menghasilkan keton."
+    },
+    {
+     "text": "tidak berubah (tetap)",
+     "misconception": "Mengira hanya asam β-keto yang dapat melepas CO₂, bukan malonat."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Satu COOH lepas sebagai CO₂ lewat enol, dan C yang tadinya membawa dua COOH menjadi CH₂ pada gugus etil: CH₃CH₂COOH, yaitu asam propanoat."
+  },
+  {
+   "id": "kim.asam_karboksilat.dekarboksilasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.dekarboksilasi"
+   ],
+   "stem": "Asam 3-okso-3-fenilpropanoat, C₆H₅COCH₂COOH, dipanaskan. Produk organik utama adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam benzoat (C₆H₅COOH)",
+     "misconception": "Mengira yang putus adalah ikatan antara C karbonil dan CH₂, bukan lepasnya gugus COOH."
+    },
+    {
+     "text": "benzaldehida (C₆H₅CHO)",
+     "misconception": "Mengira dekarboksilasi disertai reduksi karbonil menjadi aldehida."
+    },
+    {
+     "text": "benzena (C₆H₆)",
+     "misconception": "Mengira seluruh rantai samping lepas bersama CO₂."
+    },
+    {
+     "text": "asam 2-feniletanoat (C₆H₅CH₂COOH)",
+     "misconception": "Mengira gugus keton direduksi menjadi CH₂ pada pemanasan, padahal hanya COOH yang hilang."
+    },
+    {
+     "text": "1-feniletanon (C₆H₅COCH₃)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Gugus COOH lepas sebagai CO₂ dan enol bertautomer menjadi keton: C₆H₅COCH₂COOH → C₆H₅COCH₃ (1-feniletanon) + CO₂."
+  },
+  {
+   "id": "kim.asam_karboksilat.dekarboksilasi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.dekarboksilasi"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g asam 2-etilpropanadioat (C₅H₈O₄) dipanaskan hingga melepas CO₂ menjadi asam butanoat (C₄H₈O₂) dengan rendemen {y}%. Hitung massa asam butanoat yang diperoleh. (Ar C = 12, H = 1, O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      30,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 132 * 88 * y / 100",
+    "steps": [
+     {
+      "text": "Mr C₅H₈O₄ = 5×12 + 8×1 + 4×16 = 132",
+      "expr": "5*12+8+4*16"
+     },
+     {
+      "text": "Mr C₄H₈O₂ = 4×12 + 8×1 + 2×16 = 88",
+      "expr": "4*12+8+2*16"
+     },
+     {
+      "text": "n asam malonat = {m} / 132",
+      "expr": "m / 132"
+     },
+     {
+      "text": "Satu COOH lepas per molekul: n asam butanoat = n asam malonat, massa teoretis = n × 88",
+      "expr": "m / 132 * 88"
+     },
+     {
+      "text": "Massa diperoleh = massa teoretis × {y}/100",
+      "expr": "m / 132 * 88 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Hanya satu COOH yang lepas sebagai CO₂, jadi perbandingan mol 1 : 1. Massa = (m/132) × 88 × rendemen."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_sifat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.amina_sifat"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang sifat amina.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Metilamina adalah basa kuat sehingga larutan 0,1 M hampir seluruhnya terionisasi menjadi CH₃NH₃⁺ dan OH⁻.",
+     "truth": false,
+     "why": "Kb metilamina sekitar 4 × 10⁻⁴, jauh lebih kecil daripada konsentrasi 0,1 M, jadi sebagian besar tetap sebagai molekul CH₃NH₂.",
+     "true_version": "Metilamina adalah basa lemah yang hanya terionisasi sebagian kecil dalam air.",
+     "misconception": "Mengira setiap zat yang menghasilkan OH⁻ adalah basa kuat seperti NaOH.",
+     "atom": "kim.asam_karboksilat.amina_sifat"
+    },
+    {
+     "text": "Dietilamina dapat membentuk ikatan hidrogen antarmolekul melalui N–H···N.",
+     "truth": true,
+     "why": "Dietilamina (R₂NH) masih punya satu H yang terikat pada N yang cukup polar untuk menjadi donor ikatan hidrogen.",
+     "atom": "kim.asam_karboksilat.amina_sifat"
+    },
+    {
+     "text": "Etilamina mendidih lebih tinggi daripada etanol karena ikatan hidrogen N–H···N lebih kuat daripada O–H···O.",
+     "truth": false,
+     "why": "N kurang elektronegatif daripada O sehingga N–H kurang polar; etilamina (sekitar 17 °C) mendidih jauh di bawah etanol (sekitar 78 °C).",
+     "true_version": "Etilamina mendidih lebih rendah daripada etanol karena ikatan hidrogen N–H···N lebih lemah daripada O–H···O.",
+     "misconception": "Mengira ikatan hidrogen pada amina sama kuat atau lebih kuat daripada pada alkohol.",
+     "atom": "kim.asam_karboksilat.amina_sifat"
+    },
+    {
+     "text": "Trimetilamina tidak larut dalam air karena tidak memiliki ikatan N–H.",
+     "truth": false,
+     "why": "Pasangan elektron bebas N pada trimetilamina menerima ikatan hidrogen dari H₂O, cukup untuk membuatnya larut baik.",
+     "true_version": "Trimetilamina larut dalam air karena atom N-nya menerima ikatan hidrogen dari H₂O.",
+     "misconception": "Mengira kelarutan dalam air hanya mungkin bila molekul menjadi donor ikatan hidrogen lewat N–H.",
+     "atom": "kim.asam_karboksilat.amina_sifat"
+    }
+   ],
+   "explanation": "Kebasaan dan kelarutan amina berasal dari pasangan elektron bebas N, sedangkan ikatan hidrogen antarmolekul memerlukan N–H dan lebih lemah daripada pada alkohol."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_sifat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.amina_sifat"
+   ],
+   "stem": "Urutan titik didih yang meningkat untuk tiga isomer C₄H₁₁N berikut adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "butilamina < dietilamina < etildimetilamina",
+     "misconception": "Mengira makin banyak gugus alkil pada N makin tinggi titik didih dan mengabaikan ikatan hidrogen N–H."
+    },
+    {
+     "text": "dietilamina < etildimetilamina < butilamina",
+     "misconception": "Menganggap trimetilamina masih membentuk ikatan hidrogen antarmolekul lewat atom N-nya."
+    },
+    {
+     "text": "etildimetilamina < dietilamina < butilamina"
+    },
+    {
+     "text": "etildimetilamina < butilamina < dietilamina",
+     "misconception": "Mengira amina sekunder lebih kuat ikatan hidrogennya daripada primer karena punya dua gugus alkil."
+    },
+    {
+     "text": "dietilamina < butilamina < etildimetilamina",
+     "misconception": "Mengira amina tersier paling tinggi karena molekulnya paling padat dan pasangan elektron N mudah terpolarisasi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Butilamina (primer) punya dua N–H, dietilamina (sekunder) satu N–H, etildimetilamina (tersier) tidak ada. Makin banyak N–H, makin kuat ikatan hidrogen dan makin tinggi titik didih (sekitar 78, 56, dan 37 °C)."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_sifat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.amina_sifat"
+   ],
+   "stem": "Sampel dalam eter mengandung campuran butilamina dan heksana (zat netral). Larutan yang dikocokkan dengan sampel untuk memindahkan butilamina ke fase air adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "HCl encer"
+    },
+    {
+     "text": "NaOH encer",
+     "misconception": "Mengira basa kuat mengionkan amina sehingga amina menjadi larut dalam air."
+    },
+    {
+     "text": "Na₂CO₃ encer",
+     "misconception": "Mengira basa lemah dapat mengubah amina menjadi garam yang larut dalam air."
+    },
+    {
+     "text": "NaCl jenuh",
+     "misconception": "Mengira garam menarik senyawa organik ke fase air, padahal NaCl justru menurunkan kelarutan organik dalam air."
+    },
+    {
+     "text": "NH₃ encer",
+     "misconception": "Mengira basa lain yang mirip amina dapat melarutkan amina dengan pertukaran basa."
+    }
+   ],
+   "answer": "A",
+   "explanation": "HCl memprotonasi butilamina menjadi garam butilamonium klorida yang ionik dan larut dalam air, sedangkan heksana netral tetap di fase eter. NaOH atau Na₂CO₃ tidak memprotonasi amina."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_pembuatan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.amina_pembuatan"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang pembuatan amina.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Nitrobenzena direduksi dengan Sn dan HCl langsung menghasilkan anilina bebas.",
+     "truth": false,
+     "why": "Medium HCl memprotonasi amina yang terbentuk sehingga produk awal berupa garam anilinium klorida, C₆H₅NH₃⁺Cl⁻.",
+     "true_version": "Sn/HCl menghasilkan anilinium klorida, yang kemudian dibasakan dengan NaOH untuk membebaskan anilina.",
+     "misconception": "Mengira medium asam tidak memengaruhi bentuk amina yang dihasilkan.",
+     "atom": "kim.asam_karboksilat.amina_pembuatan"
+    },
+    {
+     "text": "Bromoetana direaksikan dengan satu ekuivalen NH₃ menghasilkan etilamina murni.",
+     "truth": false,
+     "why": "Etilamina yang terbentuk lebih nukleofil daripada NH₃ karena gugus etil mendonorkan elektron, sehingga ikut menyerang bromoetana yang tersisa.",
+     "true_version": "Reaksi menghasilkan campuran etilamina, dietilamina, trietilamina, dan garam amonium kuaterner.",
+     "misconception": "Mengira amina produk kurang nukleofil daripada NH₃ sehingga reaksi berhenti pada tahap pertama.",
+     "atom": "kim.asam_karboksilat.amina_pembuatan"
+    },
+    {
+     "text": "Nitrobenzena dapat dihidrogenasi menjadi anilina dengan H₂ dan katalis Pt.",
+     "truth": true,
+     "why": "Gugus NO₂ direduksi menjadi NH₂ dengan 3 H₂ per gugus: C₆H₅NO₂ + 3 H₂ → C₆H₅NH₂ + 2 H₂O, tanpa asam sehingga produk langsung berupa amina bebas.",
+     "atom": "kim.asam_karboksilat.amina_pembuatan"
+    },
+    {
+     "text": "Reduksi etanamida, CH₃CONH₂, dengan LiAlH₄ menghasilkan etilamina, CH₃CH₂NH₂.",
+     "truth": true,
+     "why": "Gugus C=O berubah menjadi CH₂ sedangkan N tetap, jadi jumlah C produk sama dengan amidanya.",
+     "atom": "kim.asam_karboksilat.amina_pembuatan"
+    }
+   ],
+   "explanation": "Amina dibuat dengan reduksi nitril, amida, atau nitro, atau dengan alkilasi NH₃ yang menghasilkan campuran. Medium asam menghasilkan garam amonium yang perlu dibasakan."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_pembuatan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.amina_pembuatan"
+   ],
+   "stem": "Senyawa yang menghasilkan benzilamina, C₆H₅CH₂NH₂, bila direduksi dengan LiAlH₄ lalu H₂O adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "nitrobenzena (C₆H₅NO₂)",
+     "misconception": "Mengira gugus nitro berubah menjadi CH₂–NH₂ pada reduksi; padahal N sudah terikat langsung pada cincin dan reduksi nitro hanya memberi anilina, bukan benzilamina."
+    },
+    {
+     "text": "asam benzoat (C₆H₅COOH)",
+     "misconception": "Mengira LiAlH₄ mengubah COOH menjadi CH₂NH₂, padahal produknya alkohol benzilik karena tidak ada N."
+    },
+    {
+     "text": "benzonitril (C₆H₅CN)"
+    },
+    {
+     "text": "benzaldehida (C₆H₅CHO)",
+     "misconception": "Mengira reduksi aldehida menghasilkan amina, padahal tidak ada atom N dan produknya alkohol benzilik."
+    },
+    {
+     "text": "N-metilbenzamida (C₆H₅CONHCH₃)",
+     "misconception": "Mengira reduksi amida N-tersubstitusi melepas gugus metil, padahal produknya N-metilbenzilamina."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Gugus C≡N direduksi menjadi CH₂–NH₂, jadi benzonitril menjadi benzilamina. Senyawa lain tidak memiliki N yang tepat atau menghasilkan produk lain."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_pembuatan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.amina_pembuatan"
+   ],
+   "stem": "3-Metil-1-butanamina, (CH₃)₂CHCH₂CH₂NH₂, dibuat dari haloalkana melalui reaksi dengan KCN lalu reduksi dengan LiAlH₄. Haloalkana yang digunakan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-bromo-3-metilbutana",
+     "misconception": "Lupa bahwa C dari CN⁻ menjadi C produk sehingga memilih haloalkana dengan jumlah C yang sama dengan amina."
+    },
+    {
+     "text": "1-bromo-2-metilpropana"
+    },
+    {
+     "text": "2-bromo-2-metilpropana",
+     "misconception": "Memilih haloalkana tersier tanpa menyadari bahwa substitusi SN2 oleh CN⁻ tidak dapat terjadi pada karbon tersier."
+    },
+    {
+     "text": "2-bromopropana",
+     "misconception": "Mengira CN⁻ dan reduksi menambah dua atom C pada rantai."
+    },
+    {
+     "text": "1-bromo-2-metilbutana",
+     "misconception": "Salah menempatkan cabang sehingga jumlah C haloalkana satu lebih banyak daripada yang diperlukan."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Nitril menambah satu C: amina C5 berasal dari nitril C5 yang dibuat dari haloalkana C4, (CH₃)₂CHCH₂Br, yaitu 1-bromo-2-metilpropana."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_pembuatan.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.amina_pembuatan"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g nitrobenzena (C₆H₅NO₂) direduksi menjadi anilina (C₆H₅NH₂) dengan rendemen {y}%. Hitung massa anilina yang diperoleh. (Ar C = 12, H = 1, N = 14, O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      40,
+      1
+     ],
+     "y": [
+      50,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 123 * 93 * y / 100",
+    "steps": [
+     {
+      "text": "Mr C₆H₅NO₂ = 6×12 + 5×1 + 14 + 2×16 = 123",
+      "expr": "6*12+5+14+2*16"
+     },
+     {
+      "text": "Mr C₆H₅NH₂ = 6×12 + 7×1 + 14 = 93",
+      "expr": "6*12+7+14"
+     },
+     {
+      "text": "n nitrobenzena = {m} / 123",
+      "expr": "m / 123"
+     },
+     {
+      "text": "Satu NO₂ menjadi satu NH₂ (1 : 1), massa teoretis = n × 93",
+      "expr": "m / 123 * 93"
+     },
+     {
+      "text": "Massa diperoleh = massa teoretis × {y}/100",
+      "expr": "m / 123 * 93 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap molekul nitrobenzena menghasilkan satu anilina, jadi mol sama. Massa = (m/123) × 93 × rendemen."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_reaksi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.amina_reaksi"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang reaksi amina.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dietilamina dengan NaNO₂ dan HCl dingin membentuk N-nitrosodietilamina, (C₂H₅)₂N–N=O.",
+     "truth": true,
+     "why": "Amina sekunder punya satu N–H yang digantikan gugus –N=O dari asam nitrit, sehingga berhenti pada N-nitrosoamina.",
+     "atom": "kim.asam_karboksilat.amina_reaksi"
+    },
+    {
+     "text": "Trietilamina dengan HNO₂ membentuk N-nitrosoamina seperti amina sekunder.",
+     "truth": false,
+     "why": "Pembentukan N-nitroso memerlukan H pada N untuk digantikan; trietilamina tidak memilikinya, jadi hanya terjadi protonasi menjadi garam.",
+     "true_version": "Trietilamina dengan HNO₂ hanya membentuk garam trietilamonium, tidak ada senyawa N-nitroso.",
+     "misconception": "Mengira tiap amina dapat menghasilkan senyawa N-nitroso.",
+     "atom": "kim.asam_karboksilat.amina_reaksi"
+    },
+    {
+     "text": "Reaksi amina dengan asil klorida tanpa basa lain memerlukan 2 mol amina per mol asil klorida.",
+     "truth": true,
+     "why": "Satu mol amina membentuk amida, satu mol lagi menangkap HCl sebagai garam alkilamonium klorida.",
+     "atom": "kim.asam_karboksilat.amina_reaksi"
+    },
+    {
+     "text": "Trietilamina tidak dapat membentuk amida dengan etanoil klorida karena tidak memiliki ikatan N–H.",
+     "truth": true,
+     "why": "Pembentukan amida mengganti H pada N dengan gugus asil; amina tersier tidak punya H pada N sehingga tidak ada yang digantikan.",
+     "atom": "kim.asam_karboksilat.amina_reaksi"
+    }
+   ],
+   "explanation": "Kunci reaksi amina adalah jumlah H pada N: primer dan sekunder bereaksi sebagai nukleofil (amida, nitrosoamina, diazonium), sedangkan tersier hanya menjadi garam."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.amina_reaksi"
+   ],
+   "stem": "Benzoil klorida direaksikan dengan dimetilamina berlebih (dua ekuivalen). Produk organik utama adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "N,N-dimetilbenzamida"
+    },
+    {
+     "text": "N-metilbenzamida",
+     "misconception": "Mengira HCl dilepas dari gugus metil, bukan dari N–H, sehingga satu metil hilang."
+    },
+    {
+     "text": "benzamida",
+     "misconception": "Mengira gugus alkil pada N tidak ikut pindah dan hanya N yang menyerang."
+    },
+    {
+     "text": "metil benzoat",
+     "misconception": "Mengira atom O amina berperan sebagai nukleofil, padahal N lebih nukleofil."
+    },
+    {
+     "text": "dimetilamonium benzoat",
+     "misconception": "Mengira asil klorida terhidrolisis lebih dulu lalu bereaksi sebagai asam dengan amina."
+    }
+   ],
+   "answer": "A",
+   "explanation": "N–H dimetilamina menyerang C karbonil dan Cl⁻ pergi. Amida yang terbentuk membawa kedua metil di N, dan dimetilamina kedua menangkap HCl."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_reaksi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.amina_reaksi"
+   ],
+   "stem": "Larutan amina berikut masing-masing diberi NaNO₂ dan HCl pada 0–5 °C. Amina yang menghasilkan gelembung gas N₂ dan alkohol (bukan garam diazonium stabil) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "anilina",
+     "misconception": "Mengira semua amina primer melepas N₂ pada suhu rendah, padahal diazonium aromatik stabil pada 0–5 °C."
+    },
+    {
+     "text": "dietilamina",
+     "misconception": "Mengira amina sekunder mengalami deaminasi seperti amina primer, padahal produknya N-nitrosoamina."
+    },
+    {
+     "text": "N-metilanilina",
+     "misconception": "Mengira amina sekunder aromatik melepas N₂ seperti amina primer, padahal produknya N-nitrosoamina."
+    },
+    {
+     "text": "trimetilamina",
+     "misconception": "Mengira amina tersier juga melepas N₂, padahal hanya terbentuk garam karena tidak ada N–H."
+    },
+    {
+     "text": "1-propanamina"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Amina alifatik primer membentuk diazonium alkil yang tidak stabil, langsung melepas N₂ dan menghasilkan alkohol. Anilina menghasilkan diazonium stabil; sekunder menghasilkan N-nitroso; tersier hanya menjadi garam."
+  },
+  {
+   "id": "kim.asam_karboksilat.amina_reaksi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.amina_reaksi"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g anilina (C₆H₅NH₂) dilarutkan dalam HCl berlebih pada 0–5 °C lalu didiazotasi dengan larutan NaNO₂ {c} M (perbandingan mol anilina : NaNO₂ = 1 : 1). Hitung volume larutan NaNO₂ yang diperlukan. (Ar C = 12, H = 1, N = 14)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      10,
+      1
+     ],
+     "c": [
+      0.5,
+      2,
+      1
+     ]
+    },
+    "answer": "m / 93 / c * 1000",
+    "steps": [
+     {
+      "text": "Mr C₆H₅NH₂ = 6×12 + 7×1 + 14 = 93",
+      "expr": "6*12+7+14"
+     },
+     {
+      "text": "n anilina = {m} / 93",
+      "expr": "m / 93"
+     },
+     {
+      "text": "n NaNO₂ = n anilina (1 : 1)",
+      "expr": "m / 93"
+     },
+     {
+      "text": "V = n / {c} M, dalam mL dikali 1000",
+      "expr": "m / 93 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Diazotasi memerlukan satu HNO₂ (dari NaNO₂) per gugus NH₂. Volume NaNO₂ = (m/93) / c, dikonversi ke mL."
+  },
+  {
+   "id": "kim.asam_karboksilat.turunan_karbonat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.turunan_karbonat"
+   ],
+   "stem": "Tentukan benar atau salah setiap pernyataan tentang turunan asam karbonat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Urea bersifat basa kuat seperti amina karena memiliki dua gugus –NH₂.",
+     "truth": false,
+     "why": "Pasangan elektron bebas N urea terdelokalisasi ke C=O seperti pada amida, sehingga kemampuan menerima H⁺ sangat kecil.",
+     "true_version": "Urea hampir netral karena pasangan elektron N-nya terdelokalisasi ke gugus C=O.",
+     "misconception": "Mengira setiap gugus –NH₂ otomatis bersifat basa kuat tanpa memperhatikan atom yang terikat padanya.",
+     "atom": "kim.asam_karboksilat.turunan_karbonat"
+    },
+    {
+     "text": "Urea disebut diamida asam karbonat karena C karbonilnya mengikat dua gugus –NH₂.",
+     "truth": true,
+     "why": "Asam karbonat memiliki dua –OH; bila keduanya diganti –NH₂, terbentuk H₂N–CO–NH₂.",
+     "atom": "kim.asam_karboksilat.turunan_karbonat"
+    },
+    {
+     "text": "Fosgen, COCl₂, bereaksi dengan NH₃ berlebih menghasilkan urea.",
+     "truth": true,
+     "why": "Kedua Cl digantikan NH₂ oleh NH₃ sebagai nukleofil, dan HCl yang terbentuk ditangkap NH₃ berlebih.",
+     "atom": "kim.asam_karboksilat.turunan_karbonat"
+    },
+    {
+     "text": "Dimetil karbonat, (CH₃O)₂C=O, adalah garam dari asam karbonat.",
+     "truth": false,
+     "why": "Garam karbonat berupa ion CO₃²⁻ dengan kation logam; dimetil karbonat punya dua gugus CH₃O yang terikat kovalen pada C=O, jadi ester.",
+     "true_version": "Dimetil karbonat adalah ester asam karbonat, bukan garam.",
+     "misconception": "Mengira nama berakhiran 'karbonat' selalu berarti garam seperti Na₂CO₃.",
+     "atom": "kim.asam_karboksilat.turunan_karbonat"
+    }
+   ],
+   "explanation": "Turunan asam karbonat berasal dari pergantian gugus –OH dengan –Cl, –OR, atau –NH₂: fosgen, ester karbonat, urea, dan karbamat. Urea bersifat amida, bukan basa kuat."
+  },
+  {
+   "id": "kim.asam_karboksilat.turunan_karbonat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.turunan_karbonat"
+   ],
+   "stem": "Karbamat adalah ester dari asam karbamat (H₂N–COOH). Rumus umum karbamat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H₂N–CO–OR"
+    },
+    {
+     "text": "RO–CO–OR",
+     "misconception": "Mencampur karbamat dengan ester karbonat yang kedua gugusnya –OR."
+    },
+    {
+     "text": "H₂N–CO–NH₂",
+     "misconception": "Mencampur karbamat dengan urea yang kedua gugusnya –NH₂."
+    },
+    {
+     "text": "H₂N–CO–R",
+     "misconception": "Mencampur karbamat dengan amida karena sama-sama punya H₂N–CO."
+    },
+    {
+     "text": "RO–CO–Cl",
+     "misconception": "Mencampur karbamat dengan klorokarbonat yang masih membawa Cl."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Asam karbamat H₂N–COOH adalah setengah amida asam karbonat; esternya menggantikan H pada –COOH dengan R, sehingga H₂N–CO–OR."
+  },
+  {
+   "id": "kim.asam_karboksilat.turunan_karbonat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.turunan_karbonat"
+   ],
+   "stem": "Urease dalam tanah menghidrolisis urea, H₂N–CO–NH₂. Produk hidrolisis 1 mol urea adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 mol NH₃ dan 1 mol CO",
+     "misconception": "Mengira gugus C=O lepas utuh sebagai CO tanpa mendapat O dari air."
+    },
+    {
+     "text": "1 mol NH₃ dan 1 mol asam karbamat saja",
+     "misconception": "Mengira hanya satu gugus amida yang terhidrolisis dan asam karbamat stabil."
+    },
+    {
+     "text": "2 mol NH₃ dan 1 mol CO₂"
+    },
+    {
+     "text": "1 mol amonium sianat, NH₄OCN",
+     "misconception": "Mencampuradukkan hidrolisis dengan isomerisasi urea menjadi amonium sianat."
+    },
+    {
+     "text": "2 mol NH₃ dan 1 mol HCOOH",
+     "misconception": "Mengira C karbonil berubah menjadi asam format, padahal C berada pada tingkat oksidasi karbonat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hidrolisis kedua ikatan C–N menghasilkan 2 NH₃, dan C karbonat dilepas sebagai CO₂: CH₄N₂O + H₂O → 2 NH₃ + CO₂."
+  },
+  {
+   "id": "kim.asam_karboksilat.klaisen.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.klaisen"
+   ],
+   "stem": "Dua molekul etil propanoat diberi NaOC₂H₅ dalam etanol kering, lalu campuran diasamkan. Produk kondensasi Claisen yang terbentuk adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "etil 3-oksobutanoat",
+     "misconception": "Rantai asetoasetat dari etil etanoat dipakai begitu saja; gugus metil pada C-α etil propanoat dilupakan."
+    },
+    {
+     "text": "etil 3-oksopentanoat",
+     "misconception": "Gugus metil pada C-α dianggap hilang; ikatan C–C dikira terbentuk pada CH₃ ujung propanoil."
+    },
+    {
+     "text": "etil 2-metil-3-oksopentanoat"
+    },
+    {
+     "text": "3-pentanon",
+     "misconception": "Tahap pengasaman dikira menghidrolisis ester lalu melepas CO₂; padahal β-keto ester tetap bertahan tanpa hidrolisis dan pemanasan."
+    },
+    {
+     "text": "etil 2-metil-3-hidroksipentanoat",
+     "misconception": "Intermediat tetrahedral dikira tidak melepas ⁻OC₂H₅ sehingga hasil adisi disamakan dengan aldol berupa gugus OH."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Enolat dari C-α (yang membawa CH₃) menyerang C=O ester kedua, lalu ⁻OC₂H₅ lepas dan menghasilkan CH₃CH₂CO–CH(CH₃)–COOC₂H₅, yaitu etil 2-metil-3-oksopentanoat (C₈H₁₄O₃). Ikatan C–C baru terbentuk antara C-α satu ester dan C karbonil ester lain."
+  },
+  {
+   "id": "kim.asam_karboksilat.klaisen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.klaisen"
+   ],
+   "stem": "Etil 2-metilpropanoat, (CH₃)₂CHCOOC₂H₅, hampir tidak memberi produk Claisen dengan NaOC₂H₅ karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ester ini tidak punya H-α, sehingga ion enolat tidak mungkin terbentuk sama sekali",
+     "misconception": "Percabangan dikira menghilangkan H-α; padahal masih ada satu H-α pada C nomor 2."
+    },
+    {
+     "text": "produknya tak punya H-α di antara dua C=O, sehingga kesetimbangan tidak tertarik"
+    },
+    {
+     "text": "ion etoksida terlalu lemah untuk mengambil H-α dari ester jenis apa pun, termasuk etil etanoat",
+     "misconception": "Kesetimbangan enolasi yang sangat kecil dianggap berarti enolat tidak terbentuk sama sekali."
+    },
+    {
+     "text": "ion etoksida habis lebih dulu karena menyerang gugus isopropil lewat reaksi SN2",
+     "misconception": "Alkoksida dikira bereaksi dengan gugus alkil ester; padahal tidak ada gugus pergi pada gugus isopropil."
+    },
+    {
+     "text": "Claisen hanya berlangsung bila ester dipanaskan dengan asam kuat berair, bukan basa",
+     "misconception": "Claisen dikira dikatalisis asam seperti esterifikasi Fischer; padahal ia memerlukan basa alkoksida."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Claisen terdorong oleh deprotonasi produk β-keto ester di antara dua C=O. Ester dengan hanya satu H-α menghasilkan produk yang tidak lagi punya H-α di posisi itu, sehingga langkah pendorong tidak ada dan kesetimbangan tetap condong ke bahan awal."
+  },
+  {
+   "id": "kim.asam_karboksilat.klaisen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.klaisen"
+   ],
+   "stem": "Diester berikut mengalami kondensasi Dieckmann dengan NaOC₂H₅. Diester yang menghasilkan β-keto ester siklik beranggota enam adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "dietil butanadioat",
+     "misconception": "Ukuran cincin dihitung sebagai jumlah C rantai + 2, dua C karbonil dianggap tambahan, sehingga rantai 4 C dikira memberi cincin enam."
+    },
+    {
+     "text": "dietil pentanadioat",
+     "misconception": "Ukuran cincin dihitung sebagai jumlah C rantai + 1, sehingga rantai 5 C dikira memberi cincin enam."
+    },
+    {
+     "text": "dietil heksanadioat",
+     "misconception": "Ukuran cincin dikira sama dengan jumlah C rantai (6); padahal satu C ester tidak masuk cincin, sehingga cincin hanya lima anggota."
+    },
+    {
+     "text": "dietil heptanadioat"
+    },
+    {
+     "text": "dietil oktanadioat",
+     "misconception": "Ukuran cincin dihitung sebagai jumlah C rantai − 2, sehingga rantai 8 C dikira memberi cincin enam; sebenarnya cincin tujuh anggota."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Enolat pada C-α satu ujung menyerang C=O ester di ujung lain. Cincin berisi semua C rantai kecuali satu C ester, jadi beranggota n − 1. Untuk cincin enam diperlukan n = 7, yaitu heptanadioat."
+  },
+  {
+   "id": "kim.asam_karboksilat.klaisen.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.klaisen"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang kondensasi Claisen dan Dieckmann.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika metil propanoat dikenai NaOC₂H₅ (bukan NaOCH₃), ion etoksida dapat menukar gugus –OCH₃ ester sehingga hasilnya campuran ester metil dan etil.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.klaisen",
+     "why": "Ion etoksida juga menyerang C=O dan dapat melepas ⁻OCH₃ (transesterifikasi), jadi gugus alkoksi pada ester berubah sebagian."
+    },
+    {
+     "text": "Natrium hidroksida berair adalah basa yang tepat untuk Claisen etil etanoat.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.klaisen",
+     "why": "Pada NaOH berair, ester lebih dulu mengalami saponifikasi menjadi garam karboksilat, sehingga enolat tidak sempat menyerang ester lain.",
+     "true_version": "Claisen memakai NaOC₂H₅ dalam etanol kering, bukan NaOH berair.",
+     "misconception": "Semua basa kuat dianggap setara untuk membentuk enolat ester."
+    },
+    {
+     "text": "Kondensasi Dieckmann adalah reaksi antara dua molekul diester yang berbeda.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.klaisen",
+     "why": "Dieckmann terjadi dalam satu molekul: C-α satu ujung diester menyerang ester di ujung lain, membentuk cincin tanpa molekul kedua.",
+     "true_version": "Dieckmann adalah Claisen intramolekul: satu molekul diester menutup cincin.",
+     "misconception": "Dieckmann dikira antarmolekul seperti Claisen biasa; awalan di- pada diester dikira berarti dua molekul."
+    },
+    {
+     "text": "Etil benzoat dapat dipakai sebagai penerima pada Claisen silang dengan etil etanoat.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.klaisen",
+     "why": "Etil benzoat tidak punya H-α sehingga tidak dapat membentuk enolat sendiri; dengan demikian hanya enolat etil etanoat yang menyerangnya, dan campuran produk lebih sederhana."
+    }
+   ],
+   "explanation": "Claisen memerlukan basa alkoksida yang sesuai dalam pelarut kering. Ester tanpa H-α hanya dapat menjadi penerima, dan Dieckmann adalah versi intramolekul yang menutup cincin."
+  },
+  {
+   "id": "kim.asam_karboksilat.klaisen.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.klaisen"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g dietil heksanadioat (C₁₀H₁₈O₄) menjalani kondensasi Dieckmann dengan NaOC₂H₅ dalam etanol kering, lalu diasamkan. Terbentuk 2-(etoksikarbonil)siklopentanon (C₈H₁₂O₃) dengan rendemen {y}%; etanol dilepas. Hitung massa produk siklik yang diperoleh. (Ar: H = 1, C = 12, O = 16.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      40,
+      1
+     ],
+     "y": [
+      50,
+      85,
+      0
+     ]
+    },
+    "answer": "m / (10*12 + 18*1 + 4*16) * (8*12 + 12*1 + 3*16) * y / 100",
+    "steps": [
+     {
+      "text": "Mr diester = 10×12 + 18×1 + 4×16 = 202; n diester = {m} / 202",
+      "expr": "m / (10*12 + 18*1 + 4*16)"
+     },
+     {
+      "text": "Satu mol diester memberi satu mol produk siklik (+ 1 mol C₂H₅OH); Mr produk = 8×12 + 12×1 + 3×16 = 156, jadi massa teoretis = n × 156",
+      "expr": "m / (10*12 + 18*1 + 4*16) * (8*12 + 12*1 + 3*16)"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / (10*12 + 18*1 + 4*16) * (8*12 + 12*1 + 3*16) * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Dieckmann melepas satu etanol per molekul diester (C₁₀H₁₈O₄ − C₂H₆O = C₈H₁₂O₃), sehingga perbandingan mol 1 : 1. Massa teoretis dikalikan rendemen memberi massa produk."
+  },
+  {
+   "id": "kim.asam_karboksilat.sintesis_malonat.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.sintesis_malonat"
+   ],
+   "stem": "Dietil malonat diberi NaOC₂H₅ lalu bromoetana; produk dialkilasi lagi dengan NaOC₂H₅ dan 1-bromopropana. Setelah hidrolisis dan pemanasan, produk utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam butanoat",
+     "misconception": "Hanya alkilasi pertama (gugus etil) dianggap terjadi; H-α yang tersisa dikira tidak dapat diambil lagi."
+    },
+    {
+     "text": "asam 2-etilpentanoat"
+    },
+    {
+     "text": "asam 2-etil-2-propilmalonat",
+     "misconception": "Pemanasan dikira tidak melepas CO₂, sehingga kedua gugus COOH tetap ada."
+    },
+    {
+     "text": "asam heptanoat",
+     "misconception": "Gugus etil dan propil dikira menyambung menjadi satu rantai lurus; padahal keduanya terikat pada C-α yang sama sebagai cabang."
+    },
+    {
+     "text": "3-etilheksan-2-on",
+     "misconception": "Sintesis malonat dikira menghasilkan metil keton seperti sintesis asetoasetat."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Alkilasi pertama dan kedua memasang etil dan propil pada C-α yang sama. Hidrolisis memberi asam malonat tersubstitusi, dan pemanasan melepas CO₂ menjadi CH₃CH₂CH₂–CH(C₂H₅)–COOH, yaitu asam 2-etilpentanoat (C₇H₁₄O₂)."
+  },
+  {
+   "id": "kim.asam_karboksilat.sintesis_malonat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.sintesis_malonat"
+   ],
+   "stem": "Etil asetoasetat dialkilasi dengan NaOC₂H₅ dan benzil bromida (C₆H₅CH₂Br). Setelah hidrolisis dengan NaOH lalu pengasaman dan pemanasan, produk utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-fenil-2-propanon",
+     "misconception": "CH₂ pusat asetoasetat dikira ikut hilang bersama CO₂; padahal yang lepas adalah C dari gugus COOH."
+    },
+    {
+     "text": "asam 3-fenilpropanoat",
+     "misconception": "Dikira sama dengan sintesis malonat, yang menghasilkan asam karboksilat, padahal asetoasetat menghasilkan keton."
+    },
+    {
+     "text": "4-fenil-2-butanon"
+    },
+    {
+     "text": "asam 2-benzil-3-oksobutanoat",
+     "misconception": "β-keto asam hasil hidrolisis dikira stabil terhadap pemanasan; padahal ia mudah melepas CO₂."
+    },
+    {
+     "text": "etil 2-benzil-3-oksobutanoat",
+     "misconception": "Proses dikira berhenti setelah alkilasi; hidrolisis dan dekarboksilasi terlewat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Alkilasi memasang benzil pada C-α sehingga terbentuk CH₃CO–CH(CH₂C₆H₅)–COOC₂H₅. Hidrolisis lalu dekarboksilasi β-keto asam melepas COOH sebagai CO₂ dan menyisakan CH₃COCH₂CH₂C₆H₅, yaitu 4-fenil-2-butanon (C₁₀H₁₂O)."
+  },
+  {
+   "id": "kim.asam_karboksilat.sintesis_malonat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.asam_karboksilat.sintesis_malonat"
+   ],
+   "stem": "Dietil malonat direaksikan dengan 2 ekuivalen NaOC₂H₅ dan 1 ekuivalen 1,4-dibromobutana (Br(CH₂)₄Br). Setelah hidrolisis dan pemanasan, produk utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam 6-bromoheksanoat",
+     "misconception": "Alkilasi dikira hanya sekali, sehingga ujung Br kedua tidak bereaksi; padahal enolat kedua menutup cincin secara intramolekul."
+    },
+    {
+     "text": "asam siklopentana-1,1-dikarboksilat",
+     "misconception": "Dekarboksilasi dikira tidak berlangsung walau diberi pemanasan."
+    },
+    {
+     "text": "asam siklopentanakarboksilat"
+    },
+    {
+     "text": "asam sikloheksanakarboksilat",
+     "misconception": "Ukuran cincin dihitung dengan memasukkan C karboksil, sedangkan cincin hanya berisi C malonat dan empat CH₂."
+    },
+    {
+     "text": "1-siklopentiletanon",
+     "misconception": "Dikira sama dengan sintesis asetoasetat yang menghasilkan keton; padahal malonat menghasilkan asam karboksilat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "C-α malonat teralkilasi pada kedua ujung Br(CH₂)₄Br sehingga terbentuk cincin berisi C-α + 4 CH₂ = 5 anggota. Hidrolisis dan pemanasan melepas satu CO₂, menyisakan asam siklopentanakarboksilat (C₆H₁₀O₂)."
+  },
+  {
+   "id": "kim.asam_karboksilat.sintesis_malonat.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.asam_karboksilat.sintesis_malonat"
+   ],
+   "stem": "Tentukan benar atau salah pernyataan berikut tentang sintesis ester malonat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bromobenzena dapat dipakai sebagai R–X untuk memasang gugus fenil pada dietil malonat.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.sintesis_malonat",
+     "why": "Atom C yang mengikat Br pada cincin aromatik bersifat sp² dan tidak dapat diserang dari belakang, sehingga SN2 tidak terjadi.",
+     "true_version": "Halida aril tidak bereaksi lewat SN2, sehingga gugus fenil tidak dapat dipasang dengan cara ini.",
+     "misconception": "Semua halida organik dianggap dapat diserang enolat seperti halida alkil."
+    },
+    {
+     "text": "Asam malonat tersubstitusi melepas CO₂ saat dipanaskan karena ada gugus C=O lain pada posisi β terhadap salah satu COOH-nya.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.sintesis_malonat",
+     "why": "Gugus C=O di posisi β menerima H dari COOH lewat keadaan transisi siklik, sehingga CO₂ lepas dan terbentuk enol yang bertautomeri menjadi karbonil."
+    },
+    {
+     "text": "Alkilasi dietil malonat dengan iodometana, lalu hidrolisis dan pemanasan, menghasilkan asam etanoat.",
+     "truth": false,
+     "atom": "kim.asam_karboksilat.sintesis_malonat",
+     "why": "Gugus CH₃ dipasang pada C-α, sedangkan CH₂ malonat dan satu COOH tetap pada produk; jadi rantai karbon terdiri dari tiga C.",
+     "true_version": "Hasilnya asam propanoat, CH₃CH₂COOH.",
+     "misconception": "Gugus yang dipasang dikira menggantikan CH₂ malonat sehingga produk hanya dua C."
+    },
+    {
+     "text": "H-α dietil malonat lebih mudah dilepas daripada H-α etil etanoat.",
+     "truth": true,
+     "atom": "kim.asam_karboksilat.sintesis_malonat",
+     "why": "Muatan negatif enolat malonat tersebar ke dua gugus C=O, sedangkan enolat etil etanoat hanya ke satu, sehingga enolat malonat jauh lebih stabil dan H-α-nya lebih asam."
+    }
+   ],
+   "explanation": "Kekuatan sintesis malonat berasal dari keasaman H-α yang diapit dua C=O dan dekarboksilasi β sesudah hidrolisis. Syaratnya R–X harus mau diserang lewat SN2."
+  },
+  {
+   "id": "kim.asam_karboksilat.sintesis_malonat.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.asam_karboksilat.sintesis_malonat"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g etil asetoasetat (C₆H₁₀O₃) dialkilasi dengan NaOC₂H₅ dan bromoetana berlebih, lalu dihidrolisis dan dipanaskan hingga dekarboksilasi menghasilkan 2-pentanon (C₅H₁₀O). Rendemen keseluruhan {y}%. Hitung massa 2-pentanon. (Ar: H = 1, C = 12, O = 16.)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      40,
+      1
+     ],
+     "y": [
+      40,
+      80,
+      0
+     ]
+    },
+    "answer": "m / (6*12 + 10*1 + 3*16) * (5*12 + 10*1 + 16) * y / 100",
+    "steps": [
+     {
+      "text": "Mr etil asetoasetat = 6×12 + 10×1 + 3×16 = 130; n = {m} / 130",
+      "expr": "m / (6*12 + 10*1 + 3*16)"
+     },
+     {
+      "text": "Setiap mol asetoasetat memberi 1 mol CH₃COCH₂CH₂CH₃ (Mr = 5×12 + 10×1 + 16 = 86); massa teoretis = n × 86",
+      "expr": "m / (6*12 + 10*1 + 3*16) * (5*12 + 10*1 + 16)"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / (6*12 + 10*1 + 3*16) * (5*12 + 10*1 + 16) * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Alkilasi memasang etil pada C-α; hidrolisis dan dekarboksilasi melepas COOC₂H₅ sebagai CO₂ dan etanol, menyisakan CH₃COCH₂CH₂CH₃. Perbandingan mol 1 : 1, lalu dikalikan rendemen."
+  }
+ ]
+}
