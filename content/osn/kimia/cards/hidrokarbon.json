@@ -1,0 +1,196 @@
+{
+ "cards": [
+  {
+   "atom": "kim.hidrokarbon.sumber_alkana",
+   "title": "Minyak bumi, perengkahan, dan bilangan oktan",
+   "body": "Minyak bumi adalah campuran hidrokarbon, terutama alkana. Distilasi bertingkat memisahkannya berdasarkan titik didih (proses fisika, ikatan tidak putus): makin panjang rantai C, makin kuat gaya London, makin tinggi titik didih. Dari atas menara ke bawah: gas (C₁–C₄), bensin (sekitar C₅–C₁₀), kerosin, solar, lalu residu (pelumas, lilin, aspal). Perengkahan memutus ikatan C–C alkana rantai panjang dengan panas atau katalis menjadi alkana dan alkena yang lebih pendek, misalnya C₁₀H₂₂ → C₅H₁₂ + C₅H₁₀, agar bensin lebih banyak. Bilangan oktan mengukur ketahanan bensin terhadap ketukan (terbakar dini sebelum percikan busi): isooktana (2,2,4-trimetilpentana) = 100 dan n-heptana = 0; bensin berbilangan oktan 92 setara campuran 92% isooktana dan 8% n-heptana dalam ketahanan ketukan. Rantai bercabang berbilangan oktan lebih tinggi daripada rantai lurus.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.reaksi_alkana",
+   "title": "Alkana kurang reaktif: pembakaran, halogenasi, perengkahan",
+   "body": "Alkana kurang reaktif: ikatan C–C dan C–H kuat dan hampir nonpolar, serta tidak ada elektron π atau muatan parsial sebagai tempat serangan. Alkana tidak bereaksi dengan asam kuat atau basa kuat pada suhu kamar, dan tidak melunturkan Br₂ dalam gelap. Reaksi pentingnya: (1) pembakaran, eksoterm. Sempurna: CₙH₂ₙ₊₂ + (3n+1)/2 O₂ → n CO₂ + (n+1) H₂O; bila O₂ kurang terbentuk CO atau jelaga (C). (2) Halogenasi radikal: satu H diganti halogen dengan bantuan cahaya atau panas. (3) Perengkahan pada suhu tinggi. Contoh: C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.halogenasi_radikal",
+   "title": "Halogenasi radikal: inisiasi, propagasi, terminasi",
+   "body": "Alkana bereaksi dengan Cl₂ atau Br₂ bila ada cahaya UV (hν) atau panas: satu H diganti halogen lewat reaksi rantai radikal. Contoh: CH₄ + Cl₂ → CH₃Cl + HCl. Inisiasi: ikatan Cl–Cl yang lemah putus homolitik, Cl₂ → 2 Cl•. Propagasi (dua langkah berulang, jumlah radikal tetap): Cl• + CH₄ → HCl + •CH₃, lalu •CH₃ + Cl₂ → CH₃Cl + Cl•. Cl• terbentuk kembali, sehingga satu foton dapat menghasilkan banyak molekul produk. Terminasi: dua radikal bergabung dan rantai berhenti, misalnya Cl• + Cl• → Cl₂ atau •CH₃ + •CH₃ → C₂H₆. Hasil sampingan: polihalogenasi, misalnya CH₂Cl₂, karena CH₃Cl dapat bereaksi lagi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.produk_halogenasi",
+   "title": "Menghitung isomer produk monohalogenasi",
+   "body": "Jumlah isomer struktur monohalogenasi sama dengan jumlah jenis H yang tidak setara. Cara: (1) gambar struktur dan tentukan karbon yang setara oleh simetri; (2) H pada satu gugus CH₃ setara karena gugus itu dapat berputar bebas, dan H pada karbon yang setara juga setara; (3) hitung kelompok H yang berbeda. Satu kelompok menghasilkan satu produk. Stereoisomer (cis/trans, enansiomer) tidak dihitung kecuali diminta. Pada sikloalkana, tiap karbon cincin yang tidak setara dihitung. Contoh butana, CH₃CH₂CH₂CH₃: C1 setara C4 dan C2 setara C3, jadi ada 2 jenis H dan 2 produk: 1-klorobutana dan 2-klorobutana.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.selektivitas_br_cl",
+   "title": "Bromasi lebih selektif daripada klorinasi",
+   "body": "Dalam halogenasi radikal, produk ditentukan oleh langkah X• mengambil H dari alkana. H tersier paling mudah diambil karena ikatan C–H-nya paling lemah dan radikal tersier paling stabil (3° > 2° > 1°). Cl• sangat reaktif: pengambilan H eksoterm dan keadaan transisinya awal, kurang mirip radikal alkil, sehingga stabilitas radikal sedikit berpengaruh dan produk berupa campuran. Br• kurang reaktif: pengambilan H endoterm dan keadaan transisinya lambat, mirip radikal alkil, sehingga stabilitas radikal sangat berpengaruh: bromasi sangat selektif untuk H tersier, lalu sekunder. Makin reaktif pereaksi, makin kurang selektif. Contoh 2-metilpropana: dengan Br₂/hν hampir hanya 2-bromo-2-metilpropana; dengan Cl₂/hν sekitar 64% 1-kloro-2-metilpropana dan 36% 2-kloro-2-metilpropana.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.rasio_produk_halogenasi",
+   "title": "Rasio produk klorinasi dan reaktivitas relatif",
+   "body": "Persentase tiap produk = (jumlah H jenis itu × reaktivitas relatif per H) dibagi jumlah semua hasil kali tersebut. Reaktivitas relatif per H (H primer = 1): klorinasi pada 25 °C, 1° : 2° : 3° = 1 : 3,8 : 5; bromasi pada 125 °C, 1 : 82 : 1600. Jadi jumlah H dan reaktivitas sama-sama berpengaruh; bila semua H sama reaktif, rasio produk sama dengan rasio jumlah H. Contoh butana + Cl₂: 6 H primer × 1 = 6; 4 H sekunder × 3,8 = 15,2; total 21,2. 1-Klorobutana = 6/21,2 ≈ 28% dan 2-klorobutana ≈ 72%.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.sifat_alkena",
+   "title": "Ikatan rangkap C=C pada alkena",
+   "body": "Ikatan rangkap C=C terdiri atas satu ikatan σ (tumpang tindih orbital sp² searah sumbu ikatan) dan satu ikatan π (tumpang tindih sisi dua orbital p yang tegak lurus bidang molekul). Atom C sp² berbentuk trigonal planar dengan sudut sekitar 120°. Rapat elektron π berada di atas dan di bawah bidang, jauh dari inti, sehingga alkena kaya elektron dan mudah diserang elektrofil. Ikatan π lebih lemah daripada σ: energi rata-rata C=C ≈ 614 kJ/mol dan C–C ≈ 347 kJ/mol, jadi π ≈ 267 kJ/mol. C=C (≈ 134 pm) lebih pendek daripada C–C (≈ 154 pm) karena dua pasang elektron bersama menarik inti lebih dekat. Memutar C=C memutus π, jadi tidak ada rotasi bebas; inilah asal isomer cis–trans. Contoh: etena planar, 5 ikatan σ dan 1 ikatan π.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.kestabilan_alkena",
+   "title": "Kestabilan alkena dan entalpi hidrogenasi",
+   "body": "Alkena lebih stabil bila C=C mengikat lebih banyak gugus alkil: tetra- > tri- > di- > monosubstitusi. Gugus alkil dihitung pada kedua C sp². Penyebabnya hiperkonjugasi dan ikatan C(sp²)–C(sp³) lebih kuat daripada C(sp²)–H. Isomer trans lebih stabil daripada cis karena pada cis dua gugus alkil searah dan tolak-menolak (sterik). Ukuran kestabilan: entalpi hidrogenasi. Alkena berbeda yang menghasilkan alkana sama dibandingkan: alkena yang lebih stabil berenergi awal lebih rendah sehingga melepas kalor lebih sedikit (ΔH kurang negatif). Contoh ΔH hidrogenasi: but-1-ena −127, cis-but-2-ena −120, trans-but-2-ena −115 kJ/mol; urutan kestabilan trans > cis > but-1-ena.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.adisi_elektrofilik_hx",
+   "title": "Adisi HX pada alkena melalui karbokation",
+   "body": "Ikatan rangkap C=C kaya elektron, sehingga alkena bertindak sebagai nukleofil terhadap HX. Langkah 1 (lambat, penentu laju): elektron π menyerang H dari HX; terbentuk karbokation dan ion X⁻. Langkah 2 (cepat): X⁻ menyerang karbokation dan terbentuk alkil halida. Contoh: CH₂=CH₂ + HBr → CH₃CH₂⁺ + Br⁻ → CH₃CH₂Br (bromoetana). Karena langkah 1 menentukan laju, alkena yang membentuk karbokation lebih stabil (tersier > sekunder > primer) bereaksi lebih cepat. Reaktivitas HX mengikuti kekuatan asamnya: HI > HBr > HCl > HF. Stoikiometri 1 : 1 (1 mol alkena + 1 mol HX → 1 mol alkil halida).",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.markovnikov",
+   "title": "Aturan Markovnikov: H ke C yang sudah punya lebih banyak H",
+   "body": "Pada adisi HX ke alkena tak simetris, H bergabung dengan karbon ikatan rangkap yang sudah memiliki lebih banyak H, dan X ke karbon yang lebih tersubstitusi. Alasannya: H⁺ ditambahkan ke karbon yang menghasilkan karbokation lebih stabil (tersier > sekunder > primer), lalu X⁻ menempel pada karbon bermuatan positif itu. Berlaku untuk HCl, HBr, dan HI. Contoh: CH₃CH=CH₂ + HBr → CH₃CHBrCH₃ (2-bromopropana, utama); 1-bromopropana hanya sedikit. Bila kedua karbon ikatan rangkap sama tersubstitusi (mis. pent-2-ena), kedua kation sama stabil dan terbentuk dua produk dalam jumlah hampir sama.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.anti_markovnikov",
+   "title": "Adisi HBr dengan peroksida (efek Kharasch): anti-Markovnikov, mekanisme radikal",
+   "body": "Dengan peroksida (ROOR) atau cahaya, HBr beradisi pada alkena lewat rantai radikal, bukan karbokation. Inisiasi: ROOR → 2 RO•; RO• + HBr → ROH + Br•. Propagasi: Br• menyerang karbon yang kurang tersubstitusi sehingga terbentuk radikal yang lebih stabil (tersier > sekunder > primer); radikal itu mengambil H dari HBr, membentuk produk dan Br• baru. Hasilnya anti-Markovnikov: Br pada karbon kurang tersubstitusi, H pada karbon lebih tersubstitusi. Contoh: CH₃CH=CH₂ + HBr/ROOR → CH₃CH₂CH₂Br (1-bromopropana). Peroksida cukup sedikit karena Br• terbentuk kembali di tiap siklus. Efek ini hanya untuk HBr, tidak untuk HCl dan HI.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.penataan_ulang_adisi",
+   "title": "Produk adisi dengan penataan ulang karbokation",
+   "body": "Adisi HX melibatkan karbokation, sehingga kation sekunder dapat menata ulang menjadi kation yang lebih stabil bila karbon tetangga (yang langsung terikat pada C⁺) membawa H atau gugus metil: pergeseran 1,2-H atau 1,2-metil. Contoh: CH₂=CH–CH(CH₃)₂ (3-metilbut-1-ena) + HCl → CH₃–CH⁺–CH(CH₃)₂ (sekunder) → pergeseran H → CH₃CH₂–C⁺(CH₃)₂ (tersier) → 2-kloro-2-metilbutana (utama). Produk tanpa penataan, 2-kloro-3-metilbutana, tetap terbentuk dalam jumlah lebih kecil. Pergeseran hanya terjadi bila menghasilkan kation yang lebih stabil; kation tidak bergeser dari sekunder ke primer.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.hidrasi_asam",
+   "title": "Hidrasi alkena katalis asam menghasilkan alkohol (Markovnikov)",
+   "body": "Alkena + H₂O dengan katalis asam (H₂SO₄ atau H₃PO₄ encer) → alkohol. Mekanisme: H⁺ ditambahkan ke C=C menurut Markovnikov membentuk karbokation; H₂O (nukleofil) menyerang C⁺; pelepasan H⁺ memberi alkohol dan asam terbentuk kembali (katalis). Contoh: CH₃CH=CH₂ + H₂O → CH₃CH(OH)CH₃ (propan-2-ol). Karena Markovnikov, hanya etena yang menghasilkan alkohol primer (etanol); alkena lain memberi alkohol sekunder atau tersier. Reaksi reversibel: air berlebih menggeser ke alkohol; asam pekat panas membaliknya (dehidrasi). Karena melalui karbokation, penataan ulang dapat terjadi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.halogenasi_alkena",
+   "title": "Adisi Br₂ pada alkena: ion bromonium, adisi anti; uji ketidakjenuhan",
+   "body": "Br₂ (dalam CCl₄ atau CH₂Cl₂) beradisi pada C=C menghasilkan 1,2-dibromoalkana: kedua Br pada karbon yang bersebelahan. Mekanisme: elektron π menyerang Br₂, terbentuk ion bromonium siklik (cincin tiga anggota dengan Br⁺ sebagai jembatan) dan Br⁻; Br⁻ menyerang salah satu karbon dari sisi berlawanan dengan Br jembatan, sehingga adisi bersifat anti. Contoh: CH₂=CH₂ + Br₂ → BrCH₂CH₂Br (1,2-dibromoetana). Uji ketidakjenuhan: air brom (Br₂ dalam air, coklat-jingga) luntur menjadi tak berwarna saat dikocok dengan alkena atau alkuna; alkana tidak melunturkannya tanpa cahaya, dan benzena tanpa katalis juga tidak.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.halohidrin",
+   "title": "Pembentukan halohidrin (Br₂/H₂O): OH pada C lebih tersubstitusi",
+   "body": "Bila Br₂ ditambahkan ke alkena dalam pelarut air (Br₂/H₂O), terbentuk halohidrin: satu Br dan satu OH pada dua karbon bersebelahan. Ion bromonium dibuka oleh H₂O, bukan Br⁻, karena air sebagai pelarut jauh lebih melimpah. Air menyerang karbon yang lebih tersubstitusi (muatan positif parsialnya lebih besar), dari sisi berlawanan Br (anti). Jadi OH pada karbon lebih tersubstitusi dan Br pada karbon kurang tersubstitusi, mirip Markovnikov. Contoh: CH₃CH=CH₂ + Br₂/H₂O → CH₃CH(OH)CH₂Br (1-bromopropan-2-ol). Dalam CCl₄ tanpa air, produknya 1,2-dibromida.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.stereokimia_adisi",
+   "title": "Stereokimia adisi anti vs syn dan produk meso/rasemat",
+   "body": "Adisi anti: dua gugus masuk dari sisi berlawanan (Br₂, lewat ion bromonium). Adisi syn: dari sisi sama (mis. OsO₄, KMnO₄ dingin, H₂/Pt). Contoh: trans-but-2-ena + Br₂ (anti) → 2,3-dibromobutana meso (2R,3S): ada bidang simetri internal, tidak aktif optik. cis-alkena simetris + Br₂ → rasemat, campuran 1 : 1 enantiomer (R,R) dan (S,S), tidak aktif optik karena rotasinya saling meniadakan. Adisi syn memberi kebalikannya: cis → meso, trans → rasemat. Dua pusat kiral identik pada molekul simetris memberi 3 stereoisomer: sepasang enantiomer dan satu meso. Pada sikloalkena, adisi anti memberi produk trans (rasemat).",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.hidroborasi",
+   "title": "Hidroborasi-oksidasi: alkohol anti-Markovnikov",
+   "body": "Alkena + BH₃·THF (hidroborasi), lalu H₂O₂/NaOH (oksidasi) menghasilkan alkohol. Dua ciri utama: (1) anti-Markovnikov: B, lalu OH, terikat pada karbon rangkap yang membawa lebih banyak H, jadi alkena terminal menghasilkan alkohol primer. (2) Adisi syn: B dan H masuk dari sisi yang sama dalam satu tahap serempak, tanpa karbokation, sehingga tidak ada penataan ulang. Oksidasi menggantikan B dengan OH pada karbon yang sama. Contoh: propena menghasilkan 1-propanol (bukan 2-propanol seperti hidrasi berkatalis asam). Stoikiometri: 1 BH₃ mengikat 3 alkena, tetapi tiap mol alkena akhirnya memberi 1 mol alkohol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.hidrogenasi",
+   "title": "Hidrogenasi katalitik alkena: adisi syn",
+   "body": "Alkena + H₂ dengan katalis logam halus (Pt, Pd, atau Ni) menghasilkan alkana. Tanpa katalis, H₂ tidak bereaksi dengan alkena pada kondisi biasa. Reaksi berlangsung di permukaan logam: kedua atom H masuk dari sisi yang sama, jadi adisi syn. Hanya ikatan π yang putus, sehingga tiap ikatan C=C memakai 1 mol H₂ (diena 2 mol). Tidak ada karbokation, jadi rangka karbon tidak berubah dan tidak ada penataan ulang. Pada alkena siklik, adisi syn memberi isomer cis: 1,2-dietilsikloheksena + H₂ menghasilkan cis-1,2-dietilsikloheksana. Contoh lain: propena + H₂ menghasilkan propana. Pada STP, 1 mol gas = 22,4 L.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.oksidasi_alkena_kmno4",
+   "title": "KMnO₄ pada alkena: dingin encer vs panas pekat",
+   "body": "KMnO₄ dingin dan encer (basa) mengubah alkena menjadi diol vicinal (1,2-diol) lewat adisi syn: dua OH pada sisi yang sama (alkena siklik memberi cis-diol). Ungu MnO₄⁻ hilang dan muncul endapan cokelat MnO₂ (uji Baeyer untuk ikatan rangkap). Persamaan: 3 C=C + 2 MnO₄⁻ + 4 H₂O → 3 diol + 2 MnO₂ + 2 OH⁻. Contoh: etena menghasilkan etana-1,2-diol. KMnO₄ panas dan pekat memutus ikatan C=C: karbon =CH₂ menjadi CO₂, =CHR menjadi asam karboksilat RCOOH, =CR₂ menjadi keton. Contoh: propena menghasilkan asam asetat dan CO₂.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.ozonolisis",
+   "title": "Ozonolisis reduktif: memutus C=C menjadi C=O",
+   "body": "Alkena + O₃, lalu pereduksi (Zn/H₂O atau (CH₃)₂S) memutus seluruh ikatan C=C dan memberi dua senyawa karbonil: karbon =CR₂ menjadi keton, =CHR menjadi aldehida, dan =CH₂ menjadi metanal (HCHO). Karena tahap kedua bersifat reduktif, aldehida tidak teroksidasi lebih lanjut (beda dengan KMnO₄ panas). Satu C=C memakai 1 mol O₃. Alkena siklik menghasilkan satu molekul dengan dua gugus C=O. Letak ikatan rangkap ditentukan dengan menyambung karbon C=O kedua produk, membuang O, dan membentuk C=C di antaranya. Contoh: 2-butena menghasilkan dua molekul etanal.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.epoksidasi",
+   "title": "Epoksidasi alkena dengan mCPBA",
+   "body": "Perasam seperti asam m-kloroperoksibenzoat (mCPBA) mengubah alkena menjadi epoksida (oksirana), yaitu cincin tiga anggota C–O–C. Satu atom O dipindahkan ke ikatan C=C dalam satu tahap serempak tanpa karbokation; asam m-klorobenzoat terbentuk sebagai produk samping. Perbandingan mol alkena : mCPBA = 1 : 1. Penambahan O bersifat syn, sehingga posisi relatif gugus tidak berubah: cis-alkena menghasilkan epoksida cis. Mr mCPBA murni = 172,5; mCPBA dagang hanya sekitar 70–77% murni. Contoh: etena menghasilkan oksirana.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.diena_konjugasi",
+   "title": "Diena terkonjugasi: adisi 1,2 dan 1,4",
+   "body": "Diena terkonjugasi punya dua ikatan C=C yang dipisahkan tepat satu ikatan tunggal (C=C–C=C), misalnya 1,3-butadiena. Elektron π terdelokalisasi sehingga diena ini lebih stabil daripada diena dengan ikatan rangkap yang lebih berjauhan. Adisi 1 mol HBr: H⁺ menyerang ujung C1 dan terbentuk karbokation alil teresonansi dengan muatan positif terbagi pada C2 dan C4. Br⁻ menyerang C2 (adisi 1,2: 3-bromo-1-butena) atau C4 (adisi 1,4: 1-bromo-2-butena, rangkap pindah ke C2=C3). Pada −80 °C produk 1,2 dominan (terbentuk lebih cepat, kontrol kinetik); pada sekitar 40 °C produk 1,4 dominan (lebih stabil, kontrol termodinamika). Alkena dengan lebih banyak gugus alkil pada C=C lebih stabil, dan karbokation tersier lebih stabil daripada primer; pada 2,3-dimetil-1,3-butadiena, protonasi C1 memberi karbokation alil tersier, dan adduk 1,4 (C2=C3 berisi empat gugus alkil) paling stabil.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.diels_alder",
+   "title": "Reaksi Diels–Alder: diena + dienofil → sikloheksena",
+   "body": "Diels–Alder: diena terkonjugasi bereaksi dengan dienofil (alkena atau alkuna; paling reaktif bila membawa gugus penarik elektron seperti C=O, misalnya anhidrida maleat) membentuk cincin sikloheksena. Dua ikatan σ baru terbentuk serempak dalam satu tahap, dan ikatan rangkap baru berada di antara C2 dan C3 diena. Diena harus berada pada konformasi s-cis. Seluruh atom pereaksi masuk ke produk, jadi Mr produk = Mr diena + Mr dienofil. Substituen yang cis pada dienofil tetap cis pada cincin. Contoh: 1,3-butadiena + etena menghasilkan sikloheksena.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.sifat_alkuna",
+   "title": "Alkuna: ikatan C≡C dan H terminal yang asam",
+   "body": "Alkuna (CₙH₂ₙ₋₂) memiliki ikatan rangkap tiga C≡C: satu ikatan σ dan dua ikatan π. Karbon C≡C berhibridisasi sp (karakter s 50%; sp² 33%; sp³ 25%), sehingga atom yang terikat pada C≡C terletak pada satu garis lurus (180°). Ikatan C≡C (±120 pm) lebih pendek daripada C=C (±134 pm) dan C–C (±154 pm).\nOrbital sp berkarakter s tinggi, yaitu dekat inti, sehingga anion R–C≡C⁻ stabil. Maka H pada karbon sp (alkuna terminal, R–C≡C–H) bersifat asam: pKa ≈ 25, jauh lebih asam daripada alkena (≈ 44) dan alkana (≈ 50), tetapi lebih lemah daripada air (15,7). Basa dapat mendeprotonasinya hampir sempurna hanya jika pKa asam konjugatnya jauh di atas 25: OH⁻ dan RO⁻ (≈ 16) tidak cukup, NaNH₂ (asam konjugat NH₃, pKa ≈ 35) cukup. Alkuna internal tidak punya H pada karbon sp.\nContoh: propuna, H–C≡C–CH₃: C1 dan C2 sp; hanya H pada C1 yang asam.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.adisi_alkuna",
+   "title": "Adisi HX dan X₂ pada alkuna",
+   "body": "Alkuna memiliki dua ikatan π sehingga dapat mengadisi pereaksi dua kali. Satu ekivalen HX atau X₂ menghasilkan haloalkena (C=C tersisa); dua ekivalen menghasilkan haloalkana jenuh. Mol pereaksi = 1 atau 2 × mol alkuna.\nHX mengikuti aturan Markovnikov: H ke karbon sp yang memiliki lebih banyak H. Adisi kedua menaruh X kedua pada karbon yang sudah berhalogen, sehingga terbentuk gem-dihalida (dua X pada satu karbon).\nX₂ (Br₂, Cl₂): satu ekivalen menghasilkan 1,2-dihaloalkena, terutama trans (adisi anti); dua ekivalen menghasilkan tetrahaloalkana.\nContoh: propuna + 2 HBr → 2,2-dibromopropana.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.hidrasi_alkuna",
+   "title": "Hidrasi alkuna: enol dan tautomer keto",
+   "body": "Alkuna + H₂O dengan H₂SO₄ dan katalis HgSO₄ menghasilkan enol (gugus OH pada karbon C=C). Adisi mengikuti Markovnikov: OH ke karbon sp yang memiliki lebih sedikit H. Enol tidak stabil dan segera bertautomerisasi menjadi senyawa karbonil: satu H berpindah dari O ke karbon, dan ikatan rangkap bergeser menjadi C=O. Tautomer adalah isomer yang berbeda dalam posisi atom H (setimbang); ini bukan resonansi, yang hanya mengubah letak elektron. Bentuk keto jauh lebih stabil.\nHasil: alkuna terminal → metil keton (kecuali etuna → etanal, suatu aldehida); alkuna internal simetris → satu keton; alkuna tak simetris → campuran dua keton. Mol keton = mol alkuna (1 : 1).\nContoh: propuna → CH₃–C(OH)=CH₂ → propanon.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.reduksi_alkuna",
+   "title": "Reduksi alkuna: Lindlar, Na/NH₃, dan H₂/Pt",
+   "body": "Hasil reduksi alkuna bergantung pada pereaksi:\n• H₂ + katalis Lindlar (Pd yang diracuni dengan CaCO₃, Pb(OAc)₂, dan kuinolina): katalis kurang aktif sehingga berhenti pada alkena. 1 mol H₂, adisi syn → cis-alkena.\n• Na (atau Li) dalam NH₃ cair pada sekitar −33 °C: adisi anti (melalui radikal anion) → trans-alkena.\n• H₂ berlebih + Pt, Pd, atau Ni: tidak berhenti pada alkena; 2 mol H₂ per mol alkuna → alkana (tanpa isomer cis/trans).\nContoh: 2-butuna + H₂/Lindlar → cis-2-butena; + Na/NH₃ → trans-2-butena; + 2 H₂/Pt → butana.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.asetilida",
+   "title": "Ion asetilida: nukleofil dan uji alkuna terminal",
+   "body": "Alkuna terminal (pKa ≈ 25) diubah oleh NaNH₂ dalam NH₃ cair menjadi ion asetilida (alkunida): R–C≡C–H + NaNH₂ → R–C≡C⁻ Na⁺ + NH₃. NH₂⁻ bertindak sebagai basa; asam konjugatnya NH₃ (pKa ≈ 35). Per mol H terminal diperlukan 1 mol NaNH₂.\nAsetilida adalah nukleofil kuat: ia menyerang alkil halida metil atau primer lewat SN2 → R–C≡C–R' + Br⁻, sehingga rantai memanjang dan alkuna terminal menjadi internal. Halida sekunder atau tersier terutama menghasilkan alkena (eliminasi), sebab asetilida juga basa kuat.\nUji: alkuna terminal + [Ag(NH₃)₂]⁺ (pereaksi Tollens) → endapan putih perak alkunida, R–C≡C–Ag (1 : 1); alkuna internal tidak bereaksi karena tak memiliki H asam.\nContoh: etuna → (NaNH₂) HC≡C⁻ → (+ CH₃Br) propuna.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.pembuatan_alkena",
+   "title": "Pembuatan alkena: dehidrasi alkohol dan dehidrohalogenasi",
+   "body": "1) Dehidrasi alkohol: alkohol + H₂SO₄ pekat atau H₃PO₄ pekat, dipanaskan → alkena + H₂O (eliminasi melalui karbokation). Kemudahan: alkohol 3° > 2° > 1° (karbokation 3° paling stabil), sehingga alkohol 3° cukup dengan suhu lebih rendah. Asam encer dan air justru membalikkan reaksi (hidrasi).\n2) Dehidrohalogenasi: haloalkana + basa kuat (KOH dalam etanol), dipanaskan → alkena + HX (sebagai garam). KOH dalam air terutama menghasilkan substitusi (alkohol).\nAturan Zaitsev: bila beberapa alkena mungkin, yang dominan adalah alkena paling tersubstitusi (paling stabil); untuk alkena 2-substituen bentuk trans lebih banyak daripada cis. Cis dan trans adalah dua isomer yang berbeda.\nContoh: 2-butanol dengan H₂SO₄ pekat, panas → terutama 2-butena (trans > cis), sedikit 1-butena.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.penentuan_struktur_hidrokarbon",
+   "title": "Menentukan struktur hidrokarbon dari data reaksi",
+   "body": "Langkah: (1) Hitung DBE dari rumus CₓHᵧ: DBE = (2x + 2 − y)/2; tiap ikatan C=C atau cincin bernilai 1, ikatan C≡C bernilai 2. (2) Br₂/CCl₄ luntur (dalam gelap) berarti ada C=C atau C≡C; cincin jenuh tidak melunturkannya. (3) Hidrogenasi sempurna menyerap 1 mol H₂ per ikatan π (alkena 1, alkuna 2); cincin tidak menyerap H₂. DBE dikurangi jumlah π = jumlah cincin. (4) Ozonolisis reduktif (O₃, lalu Zn/H₂O) memutus C=C menjadi dua C=O: =CH₂ → metanal, =CHR → aldehida, =CR₂ → keton. Sambungkan karbon C=O untuk menyusun alkena. Satu produk dikarbonil berarti alkena siklik.\nContoh: C₆H₁₂ yang pada ozonolisis menghasilkan 2 mol propanon adalah (CH₃)₂C=C(CH₃)₂ (2,3-dimetil-2-butena).",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.metatesis_alkena",
+   "title": "Metatesis olefin: pertukaran gugus alkilidena",
+   "body": "Katalis logam-karbena (Grubbs: Ru; Schrock: Mo) memutus dua ikatan C=C lalu menyusunnya kembali dengan saling menukar gugus alkilidena (=CHR). Aturan: R1CH=CHR2 + R3CH=CHR4 ⇌ R1CH=CHR3 + R2CH=CHR4. Mekanismenya adisi [2+2] yang membentuk cincin logam-siklobutana, bukan radikal. Jumlah dan jenis ikatan C=C sebelum dan sesudah reaksi sama, sehingga ΔH hampir nol dan reaksi berupa kesetimbangan. Pada penutupan cincin (RCM) dari suatu diena, etena lepas sebagai gas dan kesetimbangan bergeser ke produk. Contoh: 2 propena (CH3CH=CH2) ⇌ 2-butena + etena. Nobel Kimia 2005: Chauvin, Grubbs, Schrock.",
+   "picture": null
+  },
+  {
+   "atom": "kim.hidrokarbon.siklopropanasi_karbena",
+   "title": "Karbena dan siklopropanasi",
+   "body": "Karbena (:CR2) adalah karbon netral berelektron valensi 6 (dua ikatan, satu pasangan bebas, orbital p kosong), sehingga bersifat elektrofil dan menyerang C=C yang kaya elektron. Adisi berlangsung serentak dalam satu tahap sehingga terbentuk cincin siklopropana dan konfigurasi cis/trans alkena dipertahankan (stereospesifik). Sumber karbena: CH2N2 dengan cahaya atau panas (lepas N2); CHCl3 + KOH menghasilkan :CCl2; CH2I2 + Zn(Cu) (Simmons-Smith) menghasilkan karbenoid ICH2ZnI. Contoh: cis-2-butena + :CH2 → cis-1,2-dimetilsiklopropana. Stoikiometri alkena : sumber karbena = 1 : 1. Ar: H = 1, C = 12, Cl = 35,5, I = 127.",
+   "picture": null
+  }
+ ]
+}
