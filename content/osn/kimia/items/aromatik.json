@@ -1,0 +1,3247 @@
+{
+ "items": [
+  {
+   "id": "kim.aromatik.struktur_benzena.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.struktur_benzena"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang struktur benzena (C₆H₆).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Keenam atom C dan keenam atom H benzena terletak pada satu bidang datar.",
+     "truth": true,
+     "atom": "kim.aromatik.struktur_benzena",
+     "why": "Setiap C sp² berikatan trigonal planar, sehingga seluruh atom cincin dan atom H berada dalam satu bidang."
+    },
+    {
+     "text": "Benzena berada dalam kesetimbangan cepat antara dua struktur Kekulé yang saling berubah.",
+     "truth": false,
+     "atom": "kim.aromatik.struktur_benzena",
+     "why": "Dua struktur Kekulé hanyalah gambaran resonansi; molekul sebenarnya satu hibrida dengan elektron π terdelokalisasi, tidak ada perubahan bolak-balik.",
+     "true_version": "Benzena adalah satu hibrida resonansi; dua struktur Kekulé bukan spesi nyata yang berganti.",
+     "misconception": "Menganggap struktur resonansi sebagai molekul nyata yang saling berubah dalam kesetimbangan."
+    },
+    {
+     "text": "Sudut ikatan C–C–C dalam cincin benzena sekitar 120°.",
+     "truth": true,
+     "atom": "kim.aromatik.struktur_benzena",
+     "why": "Geometri trigonal planar karbon sp² memberi sudut 120°, sesuai segienam beraturan."
+    },
+    {
+     "text": "Setiap atom C pada benzena berhibridisasi sp³ karena karbon bervalensi empat.",
+     "truth": false,
+     "atom": "kim.aromatik.struktur_benzena",
+     "why": "Setiap C hanya mengikat tiga atom (dua C dan satu H) dan menyisakan satu orbital p untuk sistem π, jadi hibridisasinya sp².",
+     "true_version": "Setiap atom C pada benzena berhibridisasi sp² (tiga ikatan σ dan satu orbital p untuk sistem π).",
+     "misconception": "Mengira karena karbon bervalensi empat maka hibridisasinya otomatis sp³, tanpa melihat bahwa satu orbital p dipakai untuk ikatan π."
+    }
+   ],
+   "explanation": "Benzena adalah cincin datar dengan karbon sp² dan satu hibrida resonansi; sudutnya 120°, bukan sudut tetrahedral, dan tidak ada kesetimbangan antarstruktur Kekulé."
+  },
+  {
+   "id": "kim.aromatik.struktur_benzena.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.struktur_benzena"
+   ],
+   "stem": "Awan elektron π benzena terbentuk dari tumpang tindih ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "orbital sp² keenam karbon yang terletak di bidang cincin",
+     "misconception": "Mencampuradukkan orbital hibrida σ dengan orbital p pembentuk π."
+    },
+    {
+     "text": "enam orbital p, masing-masing tegak lurus bidang cincin"
+    },
+    {
+     "text": "tiga orbital p, hanya dari karbon pada ikatan rangkap Kekulé",
+     "misconception": "Memakai satu struktur Kekulé sebagai gambaran nyata sehingga hanya tiga C yang dianggap ikut π."
+    },
+    {
+     "text": "enam orbital p yang terletak dalam bidang dan menghadap pusat",
+     "misconception": "Salah membayangkan arah orbital p: dikira berada dalam bidang cincin, padahal tegak lurus bidang."
+    },
+    {
+     "text": "enam orbital sp³ yang tersusun melingkar di sekeliling cincin",
+     "misconception": "Mengira karbon benzena sp³ sehingga orbital hibrida sp³ yang membentuk awan π."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Setiap C sp² menyisakan satu orbital p tegak lurus bidang. Keenamnya tumpang tindih di atas dan di bawah cincin dan membentuk awan π tunggal yang melingkupi seluruh cincin."
+  },
+  {
+   "id": "kim.aromatik.struktur_benzena.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.struktur_benzena"
+   ],
+   "stem": "Berapa jumlah ikatan σ dan jumlah elektron π terdelokalisasi dalam satu molekul benzena (C₆H₆)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "6 ikatan σ dan 3 elektron π terdelokalisasi",
+     "misconception": "Hanya menghitung ikatan C–C (melupakan 6 ikatan C–H) dan menghitung tiga ikatan π sebagai tiga elektron."
+    },
+    {
+     "text": "6 ikatan σ dan 6 elektron π terdelokalisasi",
+     "misconception": "Hanya menghitung ikatan σ C–C dan melupakan enam ikatan σ C–H."
+    },
+    {
+     "text": "12 ikatan σ dan 3 elektron π terdelokalisasi",
+     "misconception": "Menghitung σ dengan benar, tetapi mengira tiga ikatan π hanya berisi tiga elektron (satu per ikatan)."
+    },
+    {
+     "text": "12 ikatan σ dan 6 elektron π terdelokalisasi"
+    },
+    {
+     "text": "15 ikatan σ dan 6 elektron π terdelokalisasi",
+     "misconception": "Menghitung tiga ikatan π pada struktur Kekulé sebagai tambahan ikatan σ."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ada 6 ikatan σ C–C dan 6 ikatan σ C–H, jadi 12 σ. Tiap C sp² menyumbang satu elektron p, sehingga ada 6 elektron π terdelokalisasi."
+  },
+  {
+   "id": "kim.aromatik.aturan_huckel.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.aturan_huckel"
+   ],
+   "stem": "[18]Annulena (C₁₈H₁₈) adalah cincin 18 karbon dengan ikatan rangkap dan tunggal berselang-seling yang dapat berbentuk datar. Berapa nilai n pada rumus 4n + 2 untuk jumlah elektron π-nya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3",
+     "misconception": "Membagi 18 dengan 6 (seperti benzena), bukan menyelesaikan 4n + 2 = 18."
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "4,5",
+     "misconception": "Memakai 4n = 18 dan lupa mengurangkan 2, sehingga n tidak bulat."
+    },
+    {
+     "text": "8",
+     "misconception": "Mengurangi 2 lalu membagi dengan 2 (seperti rumus 2n + 2), bukan dengan 4."
+    },
+    {
+     "text": "9",
+     "misconception": "Menyamakan n dengan jumlah ikatan rangkap C=C (9)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "[18]Annulena punya 9 ikatan C=C, jadi 18 elektron π. 4n + 2 = 18 menghasilkan n = 4, bilangan bulat, sehingga cincin datar terkonjugasinya aromatik."
+  },
+  {
+   "id": "kim.aromatik.aturan_huckel.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.aturan_huckel"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang aturan Hückel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Cincin datar terkonjugasi penuh dengan 6 elektron π memenuhi aturan Hückel dengan n = 1.",
+     "truth": true,
+     "atom": "kim.aromatik.aturan_huckel",
+     "why": "4(1) + 2 = 6, sehingga syarat jumlah elektron terpenuhi."
+    },
+    {
+     "text": "Cincin dengan 10 elektron π pasti aromatik, apa pun bentuk dan konjugasinya.",
+     "truth": false,
+     "atom": "kim.aromatik.aturan_huckel",
+     "why": "Jumlah elektron hanyalah satu dari empat syarat; cincin yang tidak datar atau tidak terkonjugasi penuh tidak aromatik.",
+     "true_version": "Aromatik memerlukan cincin yang siklik, datar, dan terkonjugasi penuh, selain 4n + 2 elektron π.",
+     "misconception": "Hanya memeriksa jumlah elektron π dan mengabaikan syarat siklik, datar, dan terkonjugasi penuh."
+    },
+    {
+     "text": "Cincin yang jumlah elektron π-nya 4, 8, atau 12 tidak memenuhi aturan Hückel.",
+     "truth": true,
+     "atom": "kim.aromatik.aturan_huckel",
+     "why": "Jumlah itu berbentuk 4n, bukan 4n + 2 (2, 6, 10, 14, ...)."
+    },
+    {
+     "text": "Toluena memiliki 6 elektron π dalam cincinnya (tiga ikatan C=C), sehingga memenuhi 4n + 2 dengan n = 1.",
+     "truth": true,
+     "atom": "kim.aromatik.aturan_huckel",
+     "why": "Gugus –CH₃ tidak menambah elektron π cincin; cincin tetap punya 6 C sp² dengan 6 elektron π."
+    }
+   ],
+   "explanation": "Aromatik menuntut empat syarat sekaligus. Jumlah elektron π harus 4n + 2 (2, 6, 10, 14, ...), bukan kelipatan empat, dan jumlah itu saja belum cukup."
+  },
+  {
+   "id": "kim.aromatik.aturan_huckel.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.aturan_huckel"
+   ],
+   "stem": "Sebanyak {m} g antrasena (C₁₄H₁₀; tiga cincin benzena menyatu, 14 atom C semuanya sp² dalam sistem terkonjugasi; Ar C = 12, H = 1) Hitung jumlah elektron π dalam sampel itu, dinyatakan dalam mol elektron.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      50,
+      1
+     ]
+    },
+    "answer": "14 * m / 178",
+    "steps": [
+     {
+      "text": "Mr C₁₄H₁₀ = 14 × 12 + 10 × 1 = 178",
+      "expr": "14 * 12 + 10"
+     },
+     {
+      "text": "mol antrasena = {m} / 178",
+      "expr": "m / 178"
+     },
+     {
+      "text": "mol elektron π = 14 × mol antrasena (14 C sp², 1 elektron π tiap C)",
+      "expr": "14 * m / 178"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap C sp² menyumbang satu elektron π, jadi satu molekul antrasena punya 14 elektron π (4n + 2 dengan n = 3, aromatik). Mol elektron π = 14 × (massa / 178)."
+  },
+  {
+   "id": "kim.aromatik.antiaromatik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.antiaromatik"
+   ],
+   "stem": "Sikloheptatriena (C₇H₈) adalah cincin tujuh karbon dengan tiga ikatan C=C dan satu karbon CH₂. Klasifikasi yang tepat untuknya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "aromatik, karena 6 elektron π memenuhi 4n + 2 dengan n = 1",
+     "misconception": "Menghitung elektron π saja tanpa memeriksa bahwa karbon CH₂ sp³ memutus konjugasi cincin."
+    },
+    {
+     "text": "aromatik, karena punya ikatan rangkap dan tunggal berselang-seling seperti benzena",
+     "misconception": "Menganggap ikatan rangkap berselang-seling pada cincin sudah cukup untuk aromatik."
+    },
+    {
+     "text": "nonaromatik, karena C sp³ (CH₂) memutus konjugasi cincin"
+    },
+    {
+     "text": "antiaromatik, karena jumlah karbon cincin (7) bukan bentuk 4n + 2",
+     "misconception": "Menerapkan 4n + 2 pada jumlah atom cincin, bukan jumlah elektron π."
+    },
+    {
+     "text": "antiaromatik, karena atom H pada CH₂ menambah elektron π hingga 8 = 4n",
+     "misconception": "Menghitung elektron ikatan C–H pada CH₂ sebagai elektron π."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Karbon CH₂ berhibridisasi sp³ dan tidak punya orbital p, sehingga konjugasi cincin terputus. Cincin tidak terkonjugasi penuh, jadi nonaromatik walaupun tiga C=C memberi 6 elektron π."
+  },
+  {
+   "id": "kim.aromatik.antiaromatik.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.antiaromatik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang senyawa antiaromatik dan nonaromatik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sikloheksana (C₆H₁₂) nonaromatik karena tidak memiliki elektron π terkonjugasi dalam cincinnya.",
+     "truth": true,
+     "atom": "kim.aromatik.antiaromatik",
+     "why": "Semua karbonnya sp³ sehingga tidak ada sistem π terkonjugasi; syarat aromatik tidak terpenuhi."
+    },
+    {
+     "text": "Siklopentadiena (C₅H₆) antiaromatik karena memiliki 4 elektron π dari dua ikatan C=C.",
+     "truth": false,
+     "atom": "kim.aromatik.antiaromatik",
+     "why": "Karbon CH₂ sp³ memutus konjugasi sehingga cincin tidak terkonjugasi penuh; siklopentadiena nonaromatik.",
+     "true_version": "Siklopentadiena nonaromatik karena atom C sp³ (CH₂) memutus konjugasi cincin.",
+     "misconception": "Menghitung elektron π (4 = 4n) tanpa memeriksa bahwa cincin harus terkonjugasi penuh."
+    },
+    {
+     "text": "Cincin datar terkonjugasi penuh dengan 8 elektron π bersifat antiaromatik dan kurang stabil dibanding analog rantai terbuka.",
+     "truth": true,
+     "atom": "kim.aromatik.antiaromatik",
+     "why": "8 = 4n (n = 2) pada cincin datar terkonjugasi penuh memenuhi definisi antiaromatik, yang mendestabilkan senyawa."
+    },
+    {
+     "text": "Semua senyawa siklik yang tidak aromatik pasti antiaromatik.",
+     "truth": false,
+     "atom": "kim.aromatik.antiaromatik",
+     "why": "Antiaromatik menuntut cincin datar, terkonjugasi penuh, dan 4n elektron π. Cincin seperti sikloheksana atau siklopentadiena gagal syarat konjugasi, jadi nonaromatik, bukan antiaromatik.",
+     "true_version": "Cincin yang tidak aromatik bisa antiaromatik (4n elektron π, datar, terkonjugasi) atau nonaromatik (gagal syarat siklik, datar, atau terkonjugasi penuh).",
+     "misconception": "Menganggap hanya ada dua kategori, aromatik dan antiaromatik, tanpa kategori nonaromatik."
+    }
+   ],
+   "explanation": "Antiaromatik menuntut cincin datar terkonjugasi penuh dengan 4n elektron π. Cincin yang gagal salah satu syarat struktur tergolong nonaromatik, bukan antiaromatik."
+  },
+  {
+   "id": "kim.aromatik.antiaromatik.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.antiaromatik"
+   ],
+   "stem": "Siklooktatetraena (C₈H₈; Ar C = 12, H = 1) direduksi menjadi dianion aromatik C₈H₈²⁻ dengan menerima 2 elektron per molekul. Hitung muatan listrik total elektron yang diterima oleh {m} g siklooktatetraena (F = 96.485 C/mol).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      20,
+      1
+     ]
+    },
+    "answer": "2 * m / 104 * F",
+    "steps": [
+     {
+      "text": "Mr C₈H₈ = 8 × 12 + 8 × 1 = 104",
+      "expr": "8 * 12 + 8"
+     },
+     {
+      "text": "mol C₈H₈ = {m} / 104",
+      "expr": "m / 104"
+     },
+     {
+      "text": "mol elektron = 2 × mol C₈H₈",
+      "expr": "2 * m / 104"
+     },
+     {
+      "text": "Q = mol elektron × F",
+      "expr": "2 * m / 104 * F"
+     }
+    ],
+    "unit": "C",
+    "tolerance": 0.01
+   },
+   "explanation": "Tiap molekul menerima 2 elektron menjadi dianion datar 10 elektron π yang aromatik. Muatan = 2 × (massa / 104) × 96.485."
+  },
+  {
+   "id": "kim.aromatik.aromatik_heterosiklik.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.aromatik_heterosiklik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang heterosiklik aromatik berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Piridina tidak aromatik karena atom N berbeda dari atom C.",
+     "truth": false,
+     "atom": "kim.aromatik.aromatik_heterosiklik",
+     "why": "Aromatisitas ditentukan oleh syarat siklik, datar, terkonjugasi penuh, dan 6 elektron π; heteroatom tidak melarangnya.",
+     "true_version": "Piridina aromatik: cincin datar terkonjugasi penuh dengan 6 elektron π dari tiga ikatan rangkap.",
+     "misconception": "Mengira cincin hanya bisa aromatik bila seluruh atomnya karbon."
+    },
+    {
+     "text": "Piridina bersifat basa karena pasangan bebas N berada di orbital sp² dalam bidang cincin dan dapat mengikat H⁺.",
+     "truth": true,
+     "atom": "kim.aromatik.aromatik_heterosiklik",
+     "why": "Pasangan bebas itu tidak termasuk sistem π, sehingga tersedia untuk menerima proton tanpa mengganggu aromatisitas."
+    },
+    {
+     "text": "Furan memiliki 8 elektron π karena kedua pasangan bebas O ikut dalam sistem π.",
+     "truth": false,
+     "atom": "kim.aromatik.aromatik_heterosiklik",
+     "why": "Pasangan bebas O yang kedua berada di orbital sp² dalam bidang cincin, tegak lurus orbital p, sehingga tidak tumpang tindih dengan sistem π; hanya pasangan pertama ikut bersama dua ikatan C=C (4 + 2 = 6 elektron π).",
+     "true_version": "Hanya satu pasangan bebas O yang ikut π, sehingga furan memiliki 6 elektron π.",
+     "misconception": "Mengira semua pasangan bebas heteroatom ikut dalam sistem π."
+    },
+    {
+     "text": "Pirola sama basanya dengan piridina karena keduanya memiliki atom N berpasangan bebas.",
+     "truth": false,
+     "atom": "kim.aromatik.aromatik_heterosiklik",
+     "why": "Pasangan bebas N pirola terpakai dalam sistem π aromatik sehingga tidak tersedia untuk mengikat H⁺; pirola jauh lebih lemah basa.",
+     "true_version": "Pirola jauh lebih lemah basa daripada piridina karena pasangan bebas N-nya ikut sistem π.",
+     "misconception": "Mengira setiap N berpasangan bebas otomatis bersifat basa."
+    }
+   ],
+   "explanation": "Aromatik tidak menuntut cincin hanya berisi karbon. Letak pasangan bebas heteroatom (di bidang atau di orbital p) menentukan jumlah elektron π dan kebasaan."
+  },
+  {
+   "id": "kim.aromatik.aromatik_heterosiklik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.aromatik_heterosiklik"
+   ],
+   "stem": "Berapa elektron π yang disumbangkan atom N ke sistem π aromatik piridina dan pirola?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Piridina 0 elektron π, pirola 2 elektron π",
+     "misconception": "Mengira N piridina tidak menyumbang apa pun karena pasangan bebasnya di bidang, lupa bahwa ikatan C=N memberi 1 elektron."
+    },
+    {
+     "text": "Piridina 1 elektron π, pirola 1 elektron π",
+     "misconception": "Menganggap setiap atom cincin selalu menyumbang tepat 1 elektron, tanpa melihat pasangan bebas pirola."
+    },
+    {
+     "text": "Piridina 1 elektron π, pirola 2 elektron π"
+    },
+    {
+     "text": "Piridina 2 elektron π, pirola 1 elektron π",
+     "misconception": "Menukar peran: pasangan bebas piridina dikira ikut π dan N pirola dikira hanya memberi 1 elektron."
+    },
+    {
+     "text": "Piridina 2 elektron π, pirola 2 elektron π",
+     "misconception": "Mengira pasangan bebas N selalu ikut π pada kedua senyawa."
+    }
+   ],
+   "answer": "C",
+   "explanation": "N piridina sp² menyumbang 1 elektron lewat ikatan C=N, pasangan bebasnya di bidang. N pirola menyumbang pasangan bebasnya (2 elektron) lewat orbital p; dua C=C memberi 4, jadi total 6."
+  },
+  {
+   "id": "kim.aromatik.aromatik_heterosiklik.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.aromatik_heterosiklik"
+   ],
+   "stem": "Sebanyak {m} g piridina (C₅H₅N; Ar C = 12, H = 1, N = 14) dinetralkan dengan larutan HCl {c} M; tiap molekul piridina mengikat satu H⁺ membentuk ion piridinium. Hitung volume HCl yang diperlukan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      10,
+      1
+     ],
+     "c": [
+      0.8,
+      2,
+      1
+     ]
+    },
+    "answer": "m / 79 / c * 1000",
+    "steps": [
+     {
+      "text": "Mr C₅H₅N = 5 × 12 + 5 × 1 + 14 = 79",
+      "expr": "5 * 12 + 5 + 14"
+     },
+     {
+      "text": "mol piridina = {m} / 79 (= mol H⁺ yang diperlukan)",
+      "expr": "m / 79"
+     },
+     {
+      "text": "V = mol / {c} M × 1000",
+      "expr": "m / 79 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Pasangan bebas N piridina di bidang cincin mengikat satu H⁺, jadi mol HCl = mol piridina. Volume = (massa / 79) / c, dikali 1000 untuk mL."
+  },
+  {
+   "id": "kim.aromatik.ion_aromatik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.ion_aromatik"
+   ],
+   "stem": "Manakah deskripsi yang benar untuk anion siklopropenil (C₃H₃⁻), cincin datar tiga karbon dengan satu ikatan C=C dan satu karbon bermuatan negatif?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 elektron π, aromatik karena n = 0",
+     "misconception": "Mengabaikan pasangan bebas C⁻ sehingga hanya menghitung elektron C=C."
+    },
+    {
+     "text": "3 elektron π, nonaromatik karena tiap karbon menyumbang satu elektron",
+     "misconception": "Menganggap setiap atom cincin menyumbang tepat 1 elektron, tanpa memperhitungkan C⁻ yang menyumbang 2."
+    },
+    {
+     "text": "4 elektron π, nonaromatik karena ion bermuatan tidak dapat aromatik",
+     "misconception": "Mengira aromatisitas hanya dimiliki molekul netral."
+    },
+    {
+     "text": "4 elektron π, antiaromatik karena 4 = 4n dengan n = 1"
+    },
+    {
+     "text": "6 elektron π, aromatik karena muatan negatif menambah dua elektron",
+     "misconception": "Menghitung muatan negatif sebagai tambahan 2 elektron di atas pasangan bebasnya (hitung ganda)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Satu C=C memberi 2 elektron dan pasangan bebas C⁻ di orbital p memberi 2, total 4 elektron π = 4n (n = 1) pada cincin datar terkonjugasi penuh, jadi antiaromatik."
+  },
+  {
+   "id": "kim.aromatik.ion_aromatik.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.ion_aromatik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ion aromatik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Siklopentadiena jauh lebih asam daripada siklopentana karena anion hasil deprotonasinya aromatik.",
+     "truth": true,
+     "atom": "kim.aromatik.ion_aromatik",
+     "why": "Basa konjugat C₅H₅⁻ distabilkan oleh 6 elektron π terdelokalisasi, sehingga H⁺ mudah dilepas dari CH₂."
+    },
+    {
+     "text": "Karbon bermuatan positif dalam cincin kation menyumbang 2 elektron ke sistem π, sama seperti karbon anion.",
+     "truth": false,
+     "atom": "kim.aromatik.ion_aromatik",
+     "why": "Elektron π yang dihitung adalah elektron yang benar-benar ada di orbital p: orbital p kosong pada karbon kation tidak membawa elektron, sedangkan karbon anion membawa pasangan bebas di orbital p.",
+     "true_version": "Orbital p kosong pada karbon kation menyumbang 0 elektron ke sistem π.",
+     "misconception": "Menyamakan jumlah elektron karbon kation dan karbon anion."
+    },
+    {
+     "text": "Kation siklopropenil (C₃H₃⁺) aromatik dengan 2 elektron π (n = 0).",
+     "truth": true,
+     "atom": "kim.aromatik.ion_aromatik",
+     "why": "Satu C=C memberi 2 elektron dan C⁺ memberi 0; 2 = 4(0) + 2 pada cincin datar terkonjugasi penuh."
+    },
+    {
+     "text": "Ion bermuatan tidak mungkin aromatik karena aturan Hückel hanya berlaku untuk molekul netral.",
+     "truth": false,
+     "atom": "kim.aromatik.ion_aromatik",
+     "why": "Aturan yang sama berlaku untuk ion: kation tropilium dan anion siklopentadienil aromatik.",
+     "true_version": "Ion yang siklik, datar, terkonjugasi penuh, dan 4n + 2 elektron π juga aromatik.",
+     "misconception": "Menganggap aturan Hückel hanya berlaku untuk spesi netral."
+    }
+   ],
+   "explanation": "Ion dapat aromatik. Hitung elektron π dengan benar: karbon kation 0, karbon anion 2, setiap C=C 2, lalu periksa 4n + 2."
+  },
+  {
+   "id": "kim.aromatik.ion_aromatik.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.ion_aromatik"
+   ],
+   "stem": "Sebanyak {m} g siklopentadiena (C₅H₆; Ar C = 12, H = 1) direaksikan dengan NaH berlebih menjadi natrium siklopentadienida (NaC₅H₅, Ar Na = 23) dan gas H₂. Jika rendemen reaksi {y}%, berapa gram garam yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      30,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 66 * 88 * y / 100",
+    "steps": [
+     {
+      "text": "Mr C₅H₆ = 5 × 12 + 6 = 66; Mr NaC₅H₅ = 23 + 5 × 12 + 5 = 88",
+      "expr": "5 * 12 + 6"
+     },
+     {
+      "text": "mol C₅H₆ = {m} / 66 (= mol garam teoretis)",
+      "expr": "m / 66"
+     },
+     {
+      "text": "massa garam = mol × 88 × {y}/100",
+      "expr": "m / 66 * 88 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "NaH menarik H⁺ dari CH₂ dan menghasilkan anion aromatik 6 elektron π (perbandingan 1 : 1). Massa = (m / 66) × 88 × rendemen."
+  },
+  {
+   "id": "kim.aromatik.reaktivitas_benzena.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.reaktivitas_benzena"
+   ],
+   "stem": "Air brom (cokelat) dikocok pada suhu kamar tanpa katalis dengan sikloheksena dalam satu tabung dan benzena dalam tabung lain. Pengamatan yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "warna hilang pada kedua tabung, lebih lambat pada benzena",
+     "misconception": "Mengira benzena tetap mengalami adisi seperti alkena, hanya lebih lambat."
+    },
+    {
+     "text": "warna hilang pada sikloheksena, tetap pada benzena"
+    },
+    {
+     "text": "warna hilang pada benzena, tetap pada sikloheksena",
+     "misconception": "Mengira benzena lebih reaktif karena memiliki tiga ikatan rangkap."
+    },
+    {
+     "text": "warna tetap pada kedua tabung karena keduanya siklik",
+     "misconception": "Mengira ikatan rangkap dalam cincin tidak reaktif terhadap brom."
+    },
+    {
+     "text": "warna hilang pada kedua tabung dengan kecepatan sama",
+     "misconception": "Menganggap tiga ikatan rangkap benzena sama dengan ikatan rangkap alkena."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Sikloheksena memiliki C=C terlokalisasi sehingga brom beradisi dan warna hilang. Benzena memiliki elektron π terdelokalisasi yang dipertahankan, sehingga tanpa katalis tidak bereaksi."
+  },
+  {
+   "id": "kim.aromatik.reaktivitas_benzena.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.reaktivitas_benzena"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang reaktivitas benzena.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Terhadap elektrofil kuat, benzena umumnya mengalami substitusi karena produknya tetap aromatik.",
+     "truth": true,
+     "atom": "kim.aromatik.reaktivitas_benzena",
+     "why": "Substitusi mempertahankan 6 elektron π terdelokalisasi, sehingga energi stabilisasi aromatik tidak hilang."
+    },
+    {
+     "text": "Benzena tidak mengalami adisi karena tidak memiliki ikatan rangkap sama sekali.",
+     "truth": false,
+     "atom": "kim.aromatik.reaktivitas_benzena",
+     "why": "Benzena punya elektron π; yang menahan adisi adalah hilangnya stabilisasi aromatik, bukan ketiadaan ikatan rangkap.",
+     "true_version": "Benzena tidak beradisi karena adisi merusak sistem π aromatik yang stabil (± 150 kJ/mol).",
+     "misconception": "Mengira kelembaman benzena disebabkan oleh tidak adanya elektron π."
+    },
+    {
+     "text": "KMnO₄ encer dingin tidak mengoksidasi benzena, berbeda dengan sikloheksena.",
+     "truth": true,
+     "atom": "kim.aromatik.reaktivitas_benzena",
+     "why": "Ikatan π benzena terdelokalisasi dan stabil, sehingga tidak bereaksi seperti C=C alkena."
+    },
+    {
+     "text": "Pada reaksi substitusi benzena, produk tetap memiliki 6 elektron π terdelokalisasi dalam cincinnya.",
+     "truth": true,
+     "atom": "kim.aromatik.reaktivitas_benzena",
+     "why": "Hanya satu H yang diganti; sistem π cincin tidak berubah."
+    }
+   ],
+   "explanation": "Benzena lebih memilih substitusi karena menjaga aromatisitas. Adisi merusak sistem π terdelokalisasi, bukan karena benzena tidak punya elektron π."
+  },
+  {
+   "id": "kim.aromatik.reaktivitas_benzena.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.reaktivitas_benzena"
+   ],
+   "stem": "Reaksi benzena manakah yang produk utamanya tetap berupa cincin aromatik?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Adisi H₂ dengan katalis dan tekanan tinggi menghasilkan sikloheksana",
+     "misconception": "Memilih reaksi benzena yang memang dikenal (hidrogenasi) tanpa memeriksa bahwa produknya, sikloheksana, tidak aromatik."
+    },
+    {
+     "text": "Adisi Br₂ tanpa katalis menghasilkan dibromosikloheksadiena",
+     "misconception": "Memperlakukan benzena seperti alkena yang menambahkan Br₂ pada ikatan rangkapnya."
+    },
+    {
+     "text": "Nitrasi dengan HNO₃/H₂SO₄ menghasilkan nitrobenzena"
+    },
+    {
+     "text": "Adisi Cl₂ dengan sinar UV menghasilkan heksaklorosikloheksana",
+     "misconception": "Mengira adisi tiga Cl₂ tidak mengubah cincin menjadi nonaromatik."
+    },
+    {
+     "text": "Oksidasi KMnO₄ dingin menghasilkan diol pada ikatan rangkap",
+     "misconception": "Menganggap benzena dapat dihidroksilasi seperti alkena dan cincinnya tetap."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Nitrasi adalah substitusi: satu H diganti –NO₂ dan sistem 6 elektron π tetap. Semua pilihan lain adalah adisi atau oksidasi yang merusak cincin aromatik."
+  },
+  {
+   "id": "kim.aromatik.mekanisme_sear.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.mekanisme_sear"
+   ],
+   "stem": "Tahap penentu laju (paling lambat) pada substitusi elektrofilik aromatik benzena ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pelepasan H⁺ dari ion arenium oleh suatu basa",
+     "misconception": "Mengira pemulihan aromatisitas yang lambat; padahal tahap itu cepat."
+    },
+    {
+     "text": "serangan elektron π benzena pada E⁺ membentuk ion arenium"
+    },
+    {
+     "text": "serangan nukleofil pada ion arenium menghasilkan produk adisi",
+     "misconception": "Menyamakan tahap kedua dengan adisi nukleofil pada karbokation alkena."
+    },
+    {
+     "text": "perpindahan E dari satu karbon ke karbon tetangga dalam cincin",
+     "misconception": "Mengira penataan ulang posisi E pada cincin adalah tahap utama."
+    },
+    {
+     "text": "pembentukan E⁺ dari pereaksinya tanpa melibatkan benzena",
+     "misconception": "Mengira tahap penentu laju selalu pembentukan pereaksi, bukan reaksi dengan benzena."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Serangan awal merusak aromatisitas dan membentuk ion arenium berenergi tinggi, sehingga energi aktivasinya paling besar. Pelepasan H⁺ yang memulihkan aromatisitas berlangsung cepat."
+  },
+  {
+   "id": "kim.aromatik.mekanisme_sear.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.mekanisme_sear"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ion arenium dan mekanisme SEAr.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karbon yang mengikat elektrofil dalam ion arenium berhibridisasi sp³.",
+     "truth": true,
+     "atom": "kim.aromatik.mekanisme_sear",
+     "why": "Karbon itu mengikat empat atom (dua C, H, dan E), sehingga tidak lagi memiliki orbital p untuk sistem π."
+    },
+    {
+     "text": "Ion arenium bersifat aromatik karena masih memiliki 6 elektron π.",
+     "truth": false,
+     "atom": "kim.aromatik.mekanisme_sear",
+     "why": "Dua elektron π benzena dipakai membentuk ikatan σ baru dengan elektrofil, sehingga tersisa 4 elektron π; karena itu ion arenium kurang stabil daripada benzena dan tahap berikutnya memulihkan aromatisitas.",
+     "true_version": "Ion arenium memiliki 4 elektron π pada lima karbon sp² dan tidak aromatik karena ada karbon sp³.",
+     "misconception": "Mengira cincin tetap memiliki 6 elektron π setelah elektrofil terikat."
+    },
+    {
+     "text": "Muatan positif ion arenium terlokalisasi pada karbon yang mengikat elektrofil.",
+     "truth": false,
+     "atom": "kim.aromatik.mekanisme_sear",
+     "why": "Karbon sp³ tidak memiliki orbital p, jadi muatan + menyebar lewat resonansi ke karbon orto dan para di antara lima karbon sp²; penyebaran ini menstabilkan ion arenium.",
+     "true_version": "Muatan positif terdelokalisasi pada tiga karbon (orto dan para terhadap C sp³).",
+     "misconception": "Menganggap muatan berada pada karbon yang diserang, bukan terdelokalisasi."
+    },
+    {
+     "text": "Pada tahap pertama, elektron π benzena berperan sebagai nukleofil terhadap elektrofil.",
+     "truth": true,
+     "atom": "kim.aromatik.mekanisme_sear",
+     "why": "Benzena menyumbangkan pasangan elektron π kepada E⁺ dan membentuk ikatan σ baru."
+    }
+   ],
+   "explanation": "Ion arenium memiliki karbon sp³, hanya 4 elektron π, dan muatan terdelokalisasi pada tiga karbon. Benzena berperan sebagai nukleofil."
+  },
+  {
+   "id": "kim.aromatik.mekanisme_sear.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.mekanisme_sear"
+   ],
+   "stem": "Urutan peristiwa yang benar pada substitusi elektrofilik aromatik benzena adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pelepasan H⁺ dari benzena, lalu E⁺ terikat pada karbon yang kosong",
+     "misconception": "Membalik urutan: dikira H⁺ lepas lebih dulu sebelum elektrofil menyerang."
+    },
+    {
+     "text": "elektron π menyerang E⁺, terbentuk ion arenium, lalu H⁺ lepas"
+    },
+    {
+     "text": "serangan nukleofil pada benzena, lalu elektrofil lepas dari cincin",
+     "misconception": "Membalik peran: benzena dianggap elektrofil yang diserang nukleofil."
+    },
+    {
+     "text": "serangan E⁺, lalu adisi nukleofil pada ion arenium hingga produk adisi",
+     "misconception": "Menganggap tahap kedua adalah adisi nukleofil seperti pada alkena."
+    },
+    {
+     "text": "E⁺ terikat dan H⁺ lepas serentak dalam satu tahap tanpa zat antara",
+     "misconception": "Mengira SEAr satu tahap tanpa ion arenium sebagai zat antara."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Elektron π menyerang E⁺ (tahap lambat) membentuk ion arenium sebagai zat antara, lalu H⁺ dilepas (tahap cepat) sehingga aromatisitas pulih."
+  },
+  {
+   "id": "kim.aromatik.nitrasi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.nitrasi"
+   ],
+   "stem": "Elektrofil yang menyerang cincin benzena pada nitrasi dengan HNO₃ pekat dan H₂SO₄ pekat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NO₃⁻, anion nitrat hasil ionisasi HNO₃",
+     "misconception": "Mengira HNO₃ cukup terionisasi menjadi nitrat, yang justru anion (nukleofil)."
+    },
+    {
+     "text": "NO⁺, ion nitrosonium yang terbentuk dari HNO₃",
+     "misconception": "Mencampuradukkan dengan NO⁺ pada diazotasi (NaNO₂/HCl)."
+    },
+    {
+     "text": "NO₂⁺, ion nitronium hasil protonasi HNO₃"
+    },
+    {
+     "text": "SO₃, hasil dehidrasi H₂SO₄ pekat oleh HNO₃",
+     "misconception": "Mencampuradukkan dengan sulfonasi, tempat SO₃ menjadi elektrofil."
+    },
+    {
+     "text": "H₃O⁺, ion hidronium dari H₂SO₄ pekat",
+     "misconception": "Mengira ion H⁺ dari asam kuat yang menyerang cincin pada nitrasi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "H₂SO₄ memprotonasi HNO₃ lalu H₂O dilepas, menghasilkan NO₂⁺. Hanya kation nitronium yang elektrofil cukup kuat untuk diserang benzena dan menambahkan –NO₂."
+  },
+  {
+   "id": "kim.aromatik.nitrasi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.nitrasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang nitrasi benzena dengan HNO₃ pekat dan H₂SO₄ pekat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "H₂SO₄ habis terpakai dan ikut menjadi bagian produk organik.",
+     "truth": false,
+     "atom": "kim.aromatik.nitrasi",
+     "why": "H₂SO₄ hanya diperlukan untuk membentuk NO₂⁺ dan diregenerasi pada tahap pelepasan H⁺; produk organik adalah nitrobenzena.",
+     "true_version": "H₂SO₄ berperan sebagai katalis dan diregenerasi; ia tidak ada dalam produk.",
+     "misconception": "Mengira H₂SO₄ adalah pereaksi yang habis dan masuk ke produk."
+    },
+    {
+     "text": "Ion nitronium (NO₂⁺) berbentuk bengkok seperti NO₂⁻.",
+     "truth": false,
+     "atom": "kim.aromatik.nitrasi",
+     "why": "NO₂⁺ tidak memiliki pasangan bebas pada N sehingga linear (O=N=O⁺), berbeda dari NO₂⁻ yang bengkok.",
+     "true_version": "NO₂⁺ berbentuk linear (O=N=O⁺).",
+     "misconception": "Menyamakan geometri NO₂⁺ dengan NO₂⁻ yang bengkok."
+    },
+    {
+     "text": "Tiap gugus –NO₂ yang masuk ke cincin memerlukan 1 mol HNO₃ dan menghasilkan 1 mol H₂O.",
+     "truth": true,
+     "atom": "kim.aromatik.nitrasi",
+     "why": "Persamaan neto C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O berperbandingan mol 1 : 1."
+    },
+    {
+     "text": "H₂SO₄ yang lebih asam memprotonasi HNO₃, sehingga dalam campuran itu HNO₃ berperan sebagai basa.",
+     "truth": true,
+     "atom": "kim.aromatik.nitrasi",
+     "why": "Protonasi HNO₃ oleh H₂SO₄ adalah langkah awal pembentukan NO₂⁺."
+    }
+   ],
+   "explanation": "Nitrasi menghasilkan elektrofil NO₂⁺ (linear) dari protonasi HNO₃ oleh H₂SO₄, yang bertindak sebagai katalis dan tidak habis; stoikiometri netonya 1 mol HNO₃ per –NO₂."
+  },
+  {
+   "id": "kim.aromatik.nitrasi.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.nitrasi"
+   ],
+   "stem": "Sebanyak {m} g toluena (C₇H₈; Ar C = 12, H = 1) dimononitrasi dengan HNO₃/H₂SO₄ menjadi campuran mononitrotoluena (C₇H₇NO₂; Ar N = 14, O = 16). Jika rendemen total {y}%, berapa gram mononitrotoluena yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      30,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 92 * 137 * y / 100",
+    "steps": [
+     {
+      "text": "Mr C₇H₈ = 7 × 12 + 8 = 92; Mr C₇H₇NO₂ = 7 × 12 + 7 + 14 + 32 = 137",
+      "expr": "7 * 12 + 8"
+     },
+     {
+      "text": "mol toluena = {m} / 92 (= mol produk teoretis, 1 : 1)",
+      "expr": "m / 92"
+     },
+     {
+      "text": "massa produk = mol × 137 × {y}/100",
+      "expr": "m / 92 * 137 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Mononitrasi mengganti satu H dengan –NO₂ (perbandingan 1 : 1). Massa produk = (m / 92) × 137 × rendemen."
+  },
+  {
+   "id": "kim.aromatik.nitrasi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.nitrasi"
+   ],
+   "stem": "Mononitrasi {m} g naftalena (C₁₀H₈; Ar C = 12, H = 1) memakai HNO₃ murni sesuai persamaan C₁₀H₈ + HNO₃ → C₁₀H₇NO₂ + H₂O. Hitung massa HNO₃ minimum yang diperlukan (Mr HNO₃ = 63).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      40,
+      1
+     ]
+    },
+    "answer": "m / 128 * 63",
+    "steps": [
+     {
+      "text": "Mr C₁₀H₈ = 10 × 12 + 8 = 128",
+      "expr": "10 * 12 + 8"
+     },
+     {
+      "text": "mol naftalena = {m} / 128 (= mol HNO₃, 1 : 1)",
+      "expr": "m / 128"
+     },
+     {
+      "text": "massa HNO₃ = mol × 63",
+      "expr": "m / 128 * 63"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap gugus –NO₂ memerlukan 1 mol HNO₃, jadi mol HNO₃ = mol naftalena. Massa HNO₃ = (m / 128) × 63."
+  },
+  {
+   "id": "kim.aromatik.halogenasi_aromatik.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.halogenasi_aromatik"
+   ],
+   "stem": "Benzena direaksikan dengan halogen. Tentukan benar atau salah tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Selain halobenzena, reaksi juga menghasilkan hidrogen halida (HX) sebagai produk sampingan.",
+     "truth": true,
+     "why": "Satu H cincin diganti X, dan H tersebut berpasangan dengan X⁻ dari FeX₄⁻ menjadi HX.",
+     "atom": "kim.aromatik.halogenasi_aromatik"
+    },
+    {
+     "text": "FeBr₃ ikut terpakai habis sehingga harus ada dalam jumlah mol yang setara dengan benzena.",
+     "truth": false,
+     "why": "FeBr₄⁻ menyerahkan Br⁻ kepada H⁺ sehingga terbentuk HBr dan FeBr₃ kembali pada langkah akhir, sehingga ia berperan sebagai katalis.",
+     "true_version": "FeBr₃ terbentuk kembali di akhir reaksi, sehingga hanya jumlah kecil yang diperlukan.",
+     "misconception": "Katalis dianggap pereaksi yang dikonsumsi secara stoikiometris.",
+     "atom": "kim.aromatik.halogenasi_aromatik"
+    },
+    {
+     "text": "Dengan katalis FeBr₃, Br₂ beradisi pada benzena sehingga cincin kehilangan aromatisitasnya.",
+     "truth": false,
+     "why": "Setelah elektrofil menyerang, H⁺ dilepas dari ion arenium sehingga cincin aromatik pulih; yang berubah adalah substitusi H oleh Br, bukan adisi.",
+     "true_version": "Dengan FeBr₃, benzena mengalami substitusi menjadi bromobenzena dan HBr; aromatisitas dipertahankan.",
+     "misconception": "Benzena dianggap bereaksi seperti alkena, yaitu beradisi pada ikatan rangkapnya.",
+     "atom": "kim.aromatik.halogenasi_aromatik"
+    },
+    {
+     "text": "Bromin murni tidak menghilangkan warnanya ketika dicampur benzena pada suhu kamar, dan reaksi baru berjalan setelah ditambah FeBr₃.",
+     "truth": true,
+     "why": "Cincin benzena stabil secara aromatik dan Br₂ nonpolar bukan elektrofil yang cukup kuat; asam Lewis diperlukan untuk mengaktifkannya.",
+     "atom": "kim.aromatik.halogenasi_aromatik"
+    }
+   ],
+   "explanation": "Halogenasi benzena adalah substitusi elektrofilik: asam Lewis mengaktifkan X₂, cincin disubstitusi (bukan diadisi), HX terbentuk dan katalis diregenerasi."
+  },
+  {
+   "id": "kim.aromatik.halogenasi_aromatik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.halogenasi_aromatik"
+   ],
+   "stem": "Benzena dicampur Cl₂ dan disinari cahaya UV tanpa katalis asam Lewis. Produk utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Klorobenzena, C₆H₅Cl, dan HCl",
+     "misconception": "Cahaya UV dianggap sama saja dengan katalis, sehingga benzena selalu tersubstitusi."
+    },
+    {
+     "text": "Tidak bereaksi, benzena tetap utuh",
+     "misconception": "Karena aromatik stabil, dianggap benzena tidak bereaksi sama sekali tanpa katalis asam Lewis."
+    },
+    {
+     "text": "1,2-Diklorobenzena, C₆H₄Cl₂, dan HCl",
+     "misconception": "Dianggap Cl₂ menggantikan dua atom H cincin sekaligus di bawah penyinaran."
+    },
+    {
+     "text": "Heksaklorosikloheksana, C₆H₆Cl₆"
+    },
+    {
+     "text": "Benzil klorida, C₆H₅CH₂Cl, dan HCl",
+     "misconception": "Mencampuradukkan dengan klorinasi radikal rantai samping toluena, seolah benzena punya gugus –CH₃ yang bisa diklorinasi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Tanpa asam Lewis, Cl₂ tidak membentuk elektrofil. Di bawah UV, Cl₂ terpecah menjadi radikal Cl• yang beradisi ke ikatan rangkap cincin hingga terbentuk C₆H₆Cl₆ (tiga molekul Cl₂ ditambahkan)."
+  },
+  {
+   "id": "kim.aromatik.halogenasi_aromatik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.halogenasi_aromatik"
+   ],
+   "stem": "Pada klorinasi benzena dengan Cl₂ dan AlCl₃, fungsi AlCl₃ adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "basa yang lebih dulu mengambil H⁺ dari cincin benzena tersebut",
+     "misconception": "Dianggap AlCl₃ bekerja sebagai basa yang lebih dulu mendeprotonasi benzena."
+    },
+    {
+     "text": "asam Lewis penarik elektron Cl₂ hingga Cl menjadi elektrofil"
+    },
+    {
+     "text": "pelarut yang membantu melarutkan Cl₂ ke dalam fase benzena",
+     "misconception": "Dianggap fungsinya hanya fisik, membantu kelarutan, bukan mengaktifkan Cl₂."
+    },
+    {
+     "text": "pereduksi yang mengubah Cl₂ menjadi Cl⁻ penyerang cincin benzena",
+     "misconception": "Dianggap yang menyerang cincin adalah ion Cl⁻ nukleofil, seperti pada reaksi adisi."
+    },
+    {
+     "text": "pereaksi yang menyumbang Al ke cincin hingga terbentuk fenilaluminium",
+     "misconception": "Dianggap Al ikut menggantikan H cincin dan menjadi bagian produk."
+    }
+   ],
+   "answer": "B",
+   "explanation": "AlCl₃ adalah asam Lewis: ia menerima pasangan elektron dari Cl₂ (Cl–Cl···AlCl₃), memolarisasi ikatan sehingga satu atom Cl menjadi elektrofil kuat yang menyerang cincin benzena."
+  },
+  {
+   "id": "kim.aromatik.halogenasi_aromatik.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.halogenasi_aromatik"
+   ],
+   "stem": "Sebanyak {m} g benzena (C₆H₆) direaksikan dengan Cl₂ berlebih dan katalis AlCl₃ hingga menjadi klorobenzena (C₆H₅Cl) dengan rendemen {y} %. Hitung massa klorobenzena yang diperoleh (Ar C = 12, H = 1, Cl = 35,5).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      25,
+      1
+     ],
+     "y": [
+      50,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 78 * y / 100 * 112.5",
+    "steps": [
+     {
+      "text": "Mr C₆H₆ = 6 × 12 + 6 × 1 = 78; mol benzena = {m} / 78",
+      "expr": "m / 78"
+     },
+     {
+      "text": "Mol klorobenzena teoretis = mol benzena (perbandingan 1 : 1); dengan rendemen {y} %: mol × {y} / 100",
+      "expr": "m / 78 * y / 100"
+     },
+     {
+      "text": "Mr C₆H₅Cl = 72 + 5 + 35,5 = 112,5; massa = mol × 112,5",
+      "expr": "m / 78 * y / 100 * 112.5"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Persamaan: C₆H₆ + Cl₂ → C₆H₅Cl + HCl (1 : 1). Hitung mol benzena, kalikan rendemen, lalu kalikan Mr klorobenzena 112,5."
+  },
+  {
+   "id": "kim.aromatik.sulfonasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.sulfonasi"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang sulfonasi benzena.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Memanaskan asam benzenasulfonat dengan H₂SO₄ encer atau uap air dapat mengembalikannya menjadi benzena.",
+     "truth": true,
+     "why": "Karena reaksi reversibel, kelebihan air menggeser kesetimbangan ke arah benzena dan H₂SO₄ (desulfonasi).",
+     "atom": "kim.aromatik.sulfonasi"
+    },
+    {
+     "text": "Jika dipakai H₂SO₄ pekat, reaksi menghasilkan air sebagai produk sampingan di samping asam benzenasulfonat.",
+     "truth": true,
+     "why": "Atom H cincin bergabung dengan gugus OH dari asam sulfat menjadi H₂O.",
+     "atom": "kim.aromatik.sulfonasi"
+    },
+    {
+     "text": "Pada asam benzenasulfonat, gugus –SO₃H terikat pada cincin melalui atom oksigen (C–O–SO₂–OH).",
+     "truth": false,
+     "why": "Elektrofil SO₃ menyerang dengan atom S-nya, sehingga ikatan baru yang terbentuk pada cincin ialah C–S.",
+     "true_version": "Gugus –SO₃H terikat langsung pada cincin melalui atom belerang (ikatan C–S).",
+     "misconception": "Dianggap produknya ester sulfat, karena O dari asam sulfat yang mengikat cincin.",
+     "atom": "kim.aromatik.sulfonasi"
+    },
+    {
+     "text": "Elektrofil pada sulfonasi adalah SO₃, yang miskin elektron karena atom S terikat pada oksigen yang elektronegatif.",
+     "truth": true,
+     "why": "Tiga atom O menarik elektron dari S sehingga S bermuatan parsial positif dan diserang cincin kaya elektron.",
+     "atom": "kim.aromatik.sulfonasi"
+    }
+   ],
+   "explanation": "Sulfonasi adalah SEAr dengan elektrofil SO₃, membentuk ikatan C–S, menghasilkan air bila memakai H₂SO₄, dan reversibel dengan asam encer panas."
+  },
+  {
+   "id": "kim.aromatik.sulfonasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.sulfonasi"
+   ],
+   "stem": "Produk utama reaksi benzena dengan oleum (H₂SO₄ + SO₃) adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "fenil hidrogen sulfat, C₆H₅–O–SO₃H",
+     "misconception": "Dianggap oksigen asam sulfat yang menyerang cincin sehingga terbentuk ester sulfat."
+    },
+    {
+     "text": "asam benzoat, C₆H₅COOH",
+     "misconception": "Dikira gugus asam yang dipasang pada cincin selalu berupa gugus karboksil."
+    },
+    {
+     "text": "asam benzenasulfonat, C₆H₅SO₃H"
+    },
+    {
+     "text": "tiofenol, C₆H₅SH",
+     "misconception": "Dianggap atom S menggantikan H dan oksigennya hilang."
+    },
+    {
+     "text": "sikloheksana-1,2-disulfonat",
+     "misconception": "Dianggap SO₃ beradisi pada ikatan rangkap cincin seperti pada alkena."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pada oleum, SO₃ menyerang cincin dengan atom S sehingga terbentuk ikatan C–S; hasilnya asam benzenasulfonat, C₆H₅–SO₃H, dan aromatisitas dipertahankan."
+  },
+  {
+   "id": "kim.aromatik.sulfonasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.sulfonasi"
+   ],
+   "stem": "Dibandingkan H₂SO₄ pekat biasa, oleum membuat sulfonasi benzena lebih tuntas karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "SO₃ di dalamnya mengikat air hasil reaksi sehingga kesetimbangan ke kanan"
+    },
+    {
+     "text": "oleum adalah basa yang lebih kuat sehingga mudah mengambil H⁺ dari cincin",
+     "misconception": "Dianggap oleum lebih basa, padahal ia asam yang jauh lebih kuat."
+    },
+    {
+     "text": "oleum mengandung air lebih banyak sehingga pereaksi lebih encer dan bercampur",
+     "misconception": "Dianggap air membantu reaksi, padahal air menggeser kesetimbangan ke kiri."
+    },
+    {
+     "text": "oleum bertindak sebagai katalis asam Lewis seperti FeBr₃ dan tidak bereaksi",
+     "misconception": "Dianggap sulfonasi memerlukan katalis asam Lewis, dan SO₃ hanya katalis."
+    },
+    {
+     "text": "oleum menjadikan reaksi tak reversibel dengan memutus cincin benzena",
+     "misconception": "Dianggap reaksi menjadi satu arah karena cincin terbuka, padahal cincin tetap utuh."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Sulfonasi dengan H₂SO₄ melepas air yang mengencerkan asam dan menggeser kesetimbangan ke kiri. SO₃ dalam oleum bereaksi dengan air (SO₃ + H₂O → H₂SO₄) dan sekaligus menjadi elektrofil, sehingga produk terus terbentuk."
+  },
+  {
+   "id": "kim.aromatik.sulfonasi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.sulfonasi"
+   ],
+   "stem": "Sebanyak {m} g asam benzenasulfonat (C₆H₅SO₃H) dipanaskan dengan H₂SO₄ encer hingga {y} % darinya terdesulfonasi menjadi benzena (C₆H₆). Hitung massa benzena yang terbentuk (Ar C = 12, H = 1, S = 32, O = 16).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      40,
+      1
+     ],
+     "y": [
+      40,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 158 * y / 100 * 78",
+    "steps": [
+     {
+      "text": "Mr C₆H₅SO₃H = 72 + 5 + 32 + 48 + 1 = 158; mol = {m} / 158",
+      "expr": "m / 158"
+     },
+     {
+      "text": "Mol benzena = mol asam yang bereaksi (1 : 1) = mol × {y} / 100",
+      "expr": "m / 158 * y / 100"
+     },
+     {
+      "text": "Massa benzena = mol × Mr C₆H₆ (78)",
+      "expr": "m / 158 * y / 100 * 78"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Desulfonasi: C₆H₅SO₃H + H₂O → C₆H₆ + H₂SO₄ (1 : 1). Mol asam dikalikan fraksi yang bereaksi, lalu dikalikan 78."
+  },
+  {
+   "id": "kim.aromatik.alkilasi_friedel_crafts.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.alkilasi_friedel_crafts"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang alkilasi Friedel–Crafts.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "AlCl₃ menarik ion klorida dari alkil klorida sehingga terbentuk karbokation yang menjadi elektrofil.",
+     "truth": true,
+     "why": "AlCl₃ adalah asam Lewis; ia menerima Cl⁻ dan menghasilkan R⁺ dan AlCl₄⁻.",
+     "atom": "kim.aromatik.alkilasi_friedel_crafts"
+    },
+    {
+     "text": "Alkilbenzena yang terbentuk kurang reaktif daripada benzena, sehingga reaksi selalu berhenti pada monoalkilasi.",
+     "truth": false,
+     "why": "Gugus alkil menyumbang elektron ke cincin sehingga produk lebih mudah diserang elektrofil daripada benzena.",
+     "true_version": "Alkilbenzena lebih reaktif daripada benzena karena alkil adalah pengaktif, sehingga terjadi polialkilasi.",
+     "misconception": "Disamakan dengan produk asilasi yang bersifat pendeaktif sehingga reaksi berhenti pada tahap pertama.",
+     "atom": "kim.aromatik.alkilasi_friedel_crafts"
+    },
+    {
+     "text": "Nitrobenzena dapat dialkilasi bila AlCl₃ yang dipakai cukup banyak, karena katalis kuat mengatasi deaktivasi.",
+     "truth": false,
+     "why": "Gugus –NO₂ menarik elektron sangat kuat sehingga cincin terlalu miskin elektron untuk menyerang karbokation, berapa pun katalisnya.",
+     "true_version": "Cincin yang terdeaktivasi kuat seperti nitrobenzena tidak bereaksi pada alkilasi Friedel–Crafts.",
+     "misconception": "Dianggap jumlah katalis dapat mengimbangi cincin yang miskin elektron.",
+     "atom": "kim.aromatik.alkilasi_friedel_crafts"
+    },
+    {
+     "text": "Penataan ulang karbokation memindahkan muatan positif ke karbon yang kurang tersubstitusi.",
+     "truth": false,
+     "why": "Karbokation tersier lebih stabil daripada sekunder dan primer, jadi pergeseran terjadi ke arah yang lebih tersubstitusi.",
+     "true_version": "Penataan ulang memindahkan muatan positif ke karbon yang lebih tersubstitusi (lebih stabil).",
+     "misconception": "Urutan kestabilan karbokation dibalik, sehingga yang primer dianggap paling stabil.",
+     "atom": "kim.aromatik.alkilasi_friedel_crafts"
+    }
+   ],
+   "explanation": "Kunci alkilasi: elektrofilnya karbokation (bisa menata ulang), produk lebih reaktif (polialkilasi), dan cincin terdeaktivasi tidak bereaksi."
+  },
+  {
+   "id": "kim.aromatik.alkilasi_friedel_crafts.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.alkilasi_friedel_crafts"
+   ],
+   "stem": "Toluena (metilbenzena) hendak dibuat dari benzena dan klorometana dengan AlCl₃, sambil menekan terbentuknya xilena. Kondisi yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "klorometana dalam jumlah berlebih besar",
+     "misconception": "Dianggap lebih banyak pereaksi alkil memaksa semua benzena menjadi mono-produk, padahal toluena akan dimetilasi lagi."
+    },
+    {
+     "text": "benzena dalam jumlah berlebih besar"
+    },
+    {
+     "text": "suhu dinaikkan setinggi mungkin hingga klorometana habis",
+     "misconception": "Dianggap suhu tinggi menghentikan reaksi lanjutan, padahal toluena makin mudah bereaksi."
+    },
+    {
+     "text": "AlCl₃ dalam jumlah jauh lebih banyak dari benzena",
+     "misconception": "Dianggap katalis berlebih membuat reaksi berhenti pada tahap pertama."
+    },
+    {
+     "text": "air ditambahkan ke campuran sejak awal",
+     "misconception": "Dianggap air mengencerkan campuran sehingga reaksi lanjutan tidak terjadi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Toluena lebih reaktif daripada benzena, sehingga bersaing mendapat karbokation. Dengan benzena sangat berlebih, karbokation hampir selalu bertemu benzena, jadi monoalkilasi dominan. Air justru merusak AlCl₃."
+  },
+  {
+   "id": "kim.aromatik.alkilasi_friedel_crafts.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.alkilasi_friedel_crafts"
+   ],
+   "stem": "Alkil klorida primer berikut yang menghasilkan alkilbenzena tanpa penataan ulang karbokation adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-klorobutana",
+     "misconception": "Dianggap karbokation butil primer tetap di ujung rantai, padahal hidrida bergeser menjadi karbokation sekunder."
+    },
+    {
+     "text": "1-kloro-3-metilbutana",
+     "misconception": "Dianggap percabangan yang sudah ada membuat ion tidak berubah, padahal pergeseran hidrida berurutan (dari C-2, lalu dari C-3) menghasilkan karbokation tersier."
+    },
+    {
+     "text": "1-kloro-2,2-dimetilpropana",
+     "misconception": "Dianggap tanpa hidrogen pada karbon tetangga tidak ada pergeseran, padahal gugus metil dapat bergeser menjadi karbokation tersier."
+    },
+    {
+     "text": "1-kloro-2-metilbutana",
+     "misconception": "Dianggap karbokation primer selalu stabil dan bertahan, padahal hidrida bergeser dari C-2 menjadi karbokation tersier."
+    },
+    {
+     "text": "kloroetana"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pergeseran hidrida atau metil hanya terjadi bila menghasilkan karbokation yang lebih stabil. Pada etil, pergeseran hidrida menghasilkan karbokation primer yang sama, sehingga etilbenzena terbentuk tanpa penataan ulang. Keempat lainnya dapat bergeser menjadi karbokation sekunder atau tersier."
+  },
+  {
+   "id": "kim.aromatik.alkilasi_friedel_crafts.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.alkilasi_friedel_crafts"
+   ],
+   "stem": "Benzena berlebih direaksikan dengan {m} g tert-butil klorida (2-kloro-2-metilpropana, C₄H₉Cl) dengan katalis AlCl₃ hingga menjadi tert-butilbenzena (C₁₀H₁₄) dengan rendemen {y} %. Hitung massa tert-butilbenzena (Ar C = 12, H = 1, Cl = 35,5).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      30,
+      1
+     ],
+     "y": [
+      50,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 92.5 * y / 100 * 134",
+    "steps": [
+     {
+      "text": "Mr C₄H₉Cl = 48 + 9 + 35,5 = 92,5; mol = {m} / 92,5 (pereaksi pembatas, benzena berlebih)",
+      "expr": "m / 92.5"
+     },
+     {
+      "text": "Mol produk teoretis = mol alkil klorida (1 : 1); dengan rendemen {y} %: mol × {y} / 100",
+      "expr": "m / 92.5 * y / 100"
+     },
+     {
+      "text": "Mr C₁₀H₁₄ = 120 + 14 = 134; massa = mol × 134",
+      "expr": "m / 92.5 * y / 100 * 134"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Persamaan: C₆H₆ + (CH₃)₃CCl → C₆H₅C(CH₃)₃ + HCl (1 : 1). Karbokation tersier tidak menata ulang, sehingga hitungan sederhana: mol klorida × rendemen × 134."
+  },
+  {
+   "id": "kim.aromatik.asilasi_friedel_crafts.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.asilasi_friedel_crafts"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang asilasi Friedel–Crafts benzena.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Elektrofil pada asilasi adalah ion asilium, RC≡O⁺, yang terbentuk ketika AlCl₃ menarik Cl⁻ dari asil klorida.",
+     "truth": true,
+     "why": "AlCl₃ sebagai asam Lewis mengambil Cl⁻ dari RCOCl, menghasilkan RCO⁺ dan AlCl₄⁻.",
+     "atom": "kim.aromatik.asilasi_friedel_crafts"
+    },
+    {
+     "text": "Selain asil klorida, anhidrida asam dapat dipakai sebagai sumber gugus asil bersama AlCl₃.",
+     "truth": true,
+     "why": "Anhidrida asam juga dapat diaktifkan oleh AlCl₃ menjadi ion asilium.",
+     "atom": "kim.aromatik.asilasi_friedel_crafts"
+    },
+    {
+     "text": "Produk asilasi Friedel–Crafts berupa aldehida aril, Ar–CHO.",
+     "truth": false,
+     "why": "Atom C karbonil mengikat cincin dan gugus R sekaligus (tanpa H), sehingga produknya keton, bukan aldehida.",
+     "true_version": "Produk asilasi adalah keton aril, Ar–CO–R.",
+     "misconception": "Disamakan dengan reduksi asil klorida yang menghasilkan aldehida.",
+     "atom": "kim.aromatik.asilasi_friedel_crafts"
+    },
+    {
+     "text": "Produk asilasi lebih reaktif daripada benzena sehingga terjadi poliasilasi, seperti pada polialkilasi.",
+     "truth": false,
+     "why": "Gugus C=O menarik elektron dari cincin sehingga keton aril kurang reaktif daripada benzena dan reaksi berhenti pada satu gugus asil.",
+     "true_version": "Keton aril kurang reaktif daripada benzena, sehingga hanya terbentuk produk mono-asilasi.",
+     "misconception": "Sifat produk alkilasi (pengaktif) disalin ke produk asilasi.",
+     "atom": "kim.aromatik.asilasi_friedel_crafts"
+    }
+   ],
+   "explanation": "Asilasi menghasilkan keton aril lewat ion asilium; gugus C=O bersifat pendeaktif sehingga reaksi berhenti pada satu gugus asil."
+  },
+  {
+   "id": "kim.aromatik.asilasi_friedel_crafts.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.asilasi_friedel_crafts"
+   ],
+   "stem": "Butilbenzena rantai lurus (C₆H₅–CH₂CH₂CH₂CH₃) paling andal dibuat dari benzena melalui ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "alkilasi langsung dengan 1-klorobutana dan AlCl₃",
+     "misconception": "Dianggap alkilasi langsung mempertahankan rantai lurus, tanpa melihat penataan ulang karbokation."
+    },
+    {
+     "text": "asilasi dengan butanoil klorida, lalu reduksi Zn(Hg)/HCl"
+    },
+    {
+     "text": "asilasi dengan butanoil klorida dan AlCl₃ saja, tanpa tahap lain",
+     "misconception": "Dianggap produk asilasi sudah berupa alkilbenzena, padahal gugus C=O masih ada."
+    },
+    {
+     "text": "alkilasi langsung dengan 2-klorobutana dan AlCl₃",
+     "misconception": "Dianggap letak Cl pada C-2 tetap menghasilkan rantai lurus, padahal terbentuk sek-butilbenzena."
+    },
+    {
+     "text": "asilasi dengan butanal dan AlCl₃, lalu reduksi Zn(Hg)/HCl, tuntas",
+     "misconception": "Dianggap aldehida dapat menggantikan asil klorida sebagai sumber gugus asil."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Alkilasi 1-klorobutana menghasilkan campuran karena penataan ulang karbokation. Asilasi memakai ion asilium yang tidak menata ulang, lalu C=O keton direduksi menjadi CH₂ dengan Zn(Hg)/HCl sehingga diperoleh butilbenzena rantai lurus."
+  },
+  {
+   "id": "kim.aromatik.asilasi_friedel_crafts.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.asilasi_friedel_crafts"
+   ],
+   "stem": "Pada asilasi Friedel–Crafts, AlCl₃ harus dipakai minimal satu ekuivalen terhadap asil klorida karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "AlCl₃ habis berubah menjadi Al(OH)₃ oleh air yang dihasilkan reaksi itu",
+     "misconception": "Dianggap reaksi menghasilkan air, padahal produk sampingannya HCl."
+    },
+    {
+     "text": "AlCl₃ bereaksi dengan benzena membentuk fenilaluminium klorida di campuran",
+     "misconception": "Dianggap AlCl₃ ikut menggantikan H cincin dan terkonsumsi."
+    },
+    {
+     "text": "AlCl₃ berikatan dengan O karbonil produk sehingga tidak lagi bebas"
+    },
+    {
+     "text": "AlCl₃ menguap dari campuran pada suhu reaksi sehingga harus ditambah lagi",
+     "misconception": "Dianggap sebagian katalis hilang karena menguap."
+    },
+    {
+     "text": "AlCl₃ direduksi oleh asil klorida menjadi logam aluminium padat",
+     "misconception": "Dianggap asil klorida mengubah aluminium menjadi logam."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Atom O karbonil keton adalah basa Lewis yang terikat kuat pada AlCl₃ yang bersifat asam Lewis. Kompleks ini baru lepas pada penambahan air, sehingga AlCl₃ tidak dapat bekerja sebagai katalis dan diperlukan setara dengan asil klorida."
+  },
+  {
+   "id": "kim.aromatik.asilasi_friedel_crafts.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.asilasi_friedel_crafts"
+   ],
+   "stem": "Benzena diasilasi dengan {m} g benzoil klorida (C₆H₅COCl) menjadi benzofenon. AlCl₃ anhidrat dipakai sebanyak {f} ekuivalen terhadap benzoil klorida. Hitung massa AlCl₃ yang ditimbang (Ar C = 12, H = 1, O = 16, Al = 27, Cl = 35,5).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      30,
+      1
+     ],
+     "f": [
+      1,
+      1.2,
+      1
+     ]
+    },
+    "answer": "m / 140.5 * f * 133.5",
+    "steps": [
+     {
+      "text": "Mr C₆H₅COCl = 84 + 5 + 16 + 35,5 = 140,5; mol = {m} / 140,5",
+      "expr": "m / 140.5"
+     },
+     {
+      "text": "Mol AlCl₃ = mol benzoil klorida × {f} ekuivalen",
+      "expr": "m / 140.5 * f"
+     },
+     {
+      "text": "Mr AlCl₃ = 27 + 3 × 35,5 = 133,5; massa = mol × 133,5",
+      "expr": "m / 140.5 * f * 133.5"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "AlCl₃ terikat pada O karbonil keton sehingga dipakai ≥ 1 ekuivalen. Mol AlCl₃ = mol benzoil klorida × ekuivalen, lalu dikalikan Mr 133,5."
+  },
+  {
+   "id": "kim.aromatik.pengaruh_substituen_reaktivitas.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.pengaruh_substituen_reaktivitas"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang pengaruh substituen pada laju SEAr.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gugus –NH₂ mengaktifkan cincin karena pasangan elektron bebas nitrogen dapat didelokalisasi ke cincin.",
+     "truth": true,
+     "why": "Delokalisasi ini menambah kerapatan elektron cincin dan menstabilkan ion arenium.",
+     "atom": "kim.aromatik.pengaruh_substituen_reaktivitas"
+    },
+    {
+     "text": "Benzonitril (C₆H₅CN) bereaksi dengan elektrofil lebih lambat daripada benzena.",
+     "truth": true,
+     "why": "Gugus –CN menarik elektron dari cincin sehingga cincin lebih miskin elektron.",
+     "atom": "kim.aromatik.pengaruh_substituen_reaktivitas"
+    },
+    {
+     "text": "Substituen pengaktif mempercepat SEAr karena ion arenium yang terbentuk menjadi lebih stabil.",
+     "truth": true,
+     "why": "Ion arenium yang lebih stabil terbentuk lebih mudah sehingga reaksi lebih cepat dari benzena.",
+     "atom": "kim.aromatik.pengaruh_substituen_reaktivitas"
+    },
+    {
+     "text": "Gugus –CH₃ adalah pendeaktif karena karbon lebih elektronegatif daripada hidrogen.",
+     "truth": false,
+     "why": "Gugus alkil menyumbang elektron ke cincin melalui induksi dan hiperkonjugasi sehingga ia pengaktif lemah.",
+     "true_version": "Gugus –CH₃ adalah pengaktif lemah karena menyumbang elektron ke cincin.",
+     "misconception": "Dianggap perbedaan keelektronegatifan C dan H membuat –CH₃ menarik elektron dari cincin.",
+     "atom": "kim.aromatik.pengaruh_substituen_reaktivitas"
+    }
+   ],
+   "explanation": "Gugus pemberi elektron mengaktifkan cincin (–OH, –NH₂, –CH₃), gugus penarik elektron mendeaktifkannya (–NO₂, –CN, –COOH)."
+  },
+  {
+   "id": "kim.aromatik.pengaruh_substituen_reaktivitas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.pengaruh_substituen_reaktivitas"
+   ],
+   "stem": "Dengan elektrofil yang sama, senyawa berikut yang bereaksi lebih cepat daripada benzena adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam benzoat, C₆H₅COOH",
+     "misconception": "Dianggap gugus –OH dalam –COOH mengaktifkan cincin seperti –OH pada fenol."
+    },
+    {
+     "text": "benzonitril, C₆H₅CN",
+     "misconception": "Dianggap pasangan elektron bebas N pada –CN disumbangkan ke cincin."
+    },
+    {
+     "text": "nitrobenzena, C₆H₅NO₂",
+     "misconception": "Dianggap pasangan elektron bebas O pada –NO₂ disumbangkan ke cincin."
+    },
+    {
+     "text": "klorobenzena, C₆H₅Cl",
+     "misconception": "Dianggap pasangan elektron bebas Cl yang disumbangkan membuat cincin lebih reaktif."
+    },
+    {
+     "text": "fenol, C₆H₅OH"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Hanya fenol yang memiliki pengaktif kuat (–OH). Keempat lainnya memiliki gugus penarik elektron (–COOH, –CN, –NO₂, –Cl) sehingga lebih lambat daripada benzena."
+  },
+  {
+   "id": "kim.aromatik.pengaruh_substituen_reaktivitas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.pengaruh_substituen_reaktivitas"
+   ],
+   "stem": "Gugus –NO₂ membuat cincin benzena kurang reaktif terhadap elektrofil karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "menarik elektron dari cincin sehingga ion arenium yang terbentuk kurang stabil"
+    },
+    {
+     "text": "menyumbang elektron ke cincin sehingga cincin terlalu jenuh elektron untuk menerima elektrofil",
+     "misconception": "Dianggap kelebihan elektron menghalangi masuknya elektrofil."
+    },
+    {
+     "text": "ukurannya besar sehingga seluruh posisi cincin terhalang secara sterik",
+     "misconception": "Dianggap hambatan ruang menutup semua posisi, padahal –NO₂ hanya satu atom N dengan dua O."
+    },
+    {
+     "text": "membuat cincin tidak lagi datar sehingga kehilangan aromatisitas",
+     "misconception": "Dianggap substituen merusak kedataran cincin."
+    },
+    {
+     "text": "memberi muatan positif penuh yang menolak semua pereaksi",
+     "misconception": "Dianggap –NO₂ menjadikan cincin kation yang menolak semua pereaksi."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Atom N pada –NO₂ bermuatan parsial positif dan menarik elektron dari cincin (induksi dan resonansi). Cincin menjadi miskin elektron dan ion arenium kurang stabil, sehingga SEAr jauh lebih lambat."
+  },
+  {
+   "id": "kim.aromatik.pengarah_orto_para_meta.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.pengarah_orto_para_meta"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang pengarah pada benzena tersubstitusi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada fenol, –OH mengarahkan elektrofil ke orto dan para karena muatan positif ion arenium dapat dibagi ke atom oksigen.",
+     "truth": true,
+     "why": "Pasangan elektron bebas O menstabilkan ion arenium, terutama bila serangan di posisi orto atau para.",
+     "atom": "kim.aromatik.pengarah_orto_para_meta"
+    },
+    {
+     "text": "Pengarah meta berarti substituen kedua masuk ke karbon yang langsung bersebelahan dengan substituen pertama.",
+     "truth": false,
+     "why": "Posisi yang bersebelahan adalah orto (1,2); pada meta ada satu atom karbon di antara kedua substituen.",
+     "true_version": "Pada posisi meta (1,3), ada satu atom karbon di antara kedua substituen.",
+     "misconception": "Posisi meta dan orto tertukar sehingga meta dianggap posisi yang bersebelahan.",
+     "atom": "kim.aromatik.pengarah_orto_para_meta"
+    },
+    {
+     "text": "Gugus –CH₃ mengarahkan elektrofil ke posisi meta karena ia hanya pengaktif lemah.",
+     "truth": false,
+     "why": "Semua pengaktif, juga yang lemah, mengarahkan ke orto dan para; kekuatannya hanya memengaruhi laju.",
+     "true_version": "Gugus –CH₃ mengarahkan elektrofil ke orto dan para.",
+     "misconception": "Dianggap pengaktif lemah mengarahkan seperti pendeaktif, yaitu ke meta.",
+     "atom": "kim.aromatik.pengarah_orto_para_meta"
+    },
+    {
+     "text": "Pada pengarah meta, serangan elektrofil di posisi orto dan para sama sekali tidak terjadi.",
+     "truth": false,
+     "why": "Selektivitas hanya dominan; pada asam benzoat, sebagian kecil isomer orto dan para tetap terbentuk.",
+     "true_version": "Pengarah meta hanya membuat isomer meta dominan; isomer orto dan para tetap terbentuk dalam jumlah kecil.",
+     "misconception": "Dianggap pengarahan bersifat mutlak.",
+     "atom": "kim.aromatik.pengarah_orto_para_meta"
+    }
+   ],
+   "explanation": "Pengaktif mengarahkan ke orto/para, pendeaktif (selain halogen) ke meta; meta berarti posisi 1,3, dan pengarahan bersifat dominan, bukan mutlak."
+  },
+  {
+   "id": "kim.aromatik.pengarah_orto_para_meta.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.pengarah_orto_para_meta"
+   ],
+   "stem": "Benzaldehida (C₆H₅CHO) direaksikan dengan Br₂ dan katalis FeBr₃. Produk utama cincinnya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2-bromobenzaldehida",
+     "misconception": "Dianggap oksigen karbonil dengan pasangan elektron bebas mengarahkan ke orto."
+    },
+    {
+     "text": "3-bromobenzaldehida"
+    },
+    {
+     "text": "4-bromobenzaldehida",
+     "misconception": "Dianggap posisi para dipilih karena paling jauh dari gugus sehingga tidak terhalang."
+    },
+    {
+     "text": "benzoil bromida, C₆H₅COBr",
+     "misconception": "Dianggap Br menggantikan H pada gugus aldehida, bukan pada cincin."
+    },
+    {
+     "text": "2,4-dibromobenzaldehida",
+     "misconception": "Dianggap dua Br langsung masuk ke posisi orto dan para."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Gugus –CHO menarik elektron dan bersifat pendeaktif, sehingga ia mengarahkan elektrofil ke meta. Produk utamanya 3-bromobenzaldehida."
+  },
+  {
+   "id": "kim.aromatik.pengarah_orto_para_meta.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.pengarah_orto_para_meta"
+   ],
+   "stem": "Kelompok gugus yang semuanya mengarahkan elektrofil ke posisi orto dan para adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "–NO₂, –CN, –COOH",
+     "misconception": "Dianggap gugus yang berikatan rangkap atau elektronegatif mengarahkan ke orto dan para."
+    },
+    {
+     "text": "–OH, –CHO, –CH₃",
+     "misconception": "Dianggap –CHO seperti –OH karena memiliki oksigen berpasangan elektron bebas."
+    },
+    {
+     "text": "–OH, –NH₂, –CH₃"
+    },
+    {
+     "text": "–NH₂, –CN, –CH₃",
+     "misconception": "Dianggap –CN seperti –NH₂ karena memiliki nitrogen berpasangan elektron bebas."
+    },
+    {
+     "text": "–CH₃, –COOH, –NO₂",
+     "misconception": "Dianggap semua gugus dengan atom C atau N terikat pada cincin mengarahkan ke orto dan para."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pengarah orto/para adalah pemberi elektron (–OH, –NH₂, –CH₃) dan halogen. –NO₂, –CN, –COOH dan –CHO menarik elektron dan mengarahkan ke meta."
+  },
+  {
+   "id": "kim.aromatik.pengarah_orto_para_meta.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.pengarah_orto_para_meta"
+   ],
+   "stem": "Sebanyak {m} g toluena (C₇H₈) dinitrasi menjadi mononitrotoluena dengan rendemen total {y} %. Campuran isomer yang terbentuk mengandung kira-kira 37 % para (nilai hampiran). Hitung massa 4-nitrotoluena dalam campuran (Ar C = 12, H = 1, N = 14, O = 16).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      30,
+      1
+     ],
+     "y": [
+      50,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 92 * y / 100 * 0.37 * 137",
+    "steps": [
+     {
+      "text": "Mr C₇H₈ = 84 + 8 = 92; mol toluena = {m} / 92",
+      "expr": "m / 92"
+     },
+     {
+      "text": "Mol mononitrotoluena = mol toluena × {y} / 100 (1 : 1)",
+      "expr": "m / 92 * y / 100"
+     },
+     {
+      "text": "Mol isomer para = mol × 0,37; Mr C₇H₇NO₂ = 137; massa = mol × 137",
+      "expr": "m / 92 * y / 100 * 0.37 * 137"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Gugus –CH₃ mengarahkan ke orto dan para. Dari total mononitrotoluena, bagian para ≈ 37 %. Hitung mol toluena, kalikan rendemen dan fraksi para, lalu kalikan Mr 137."
+  },
+  {
+   "id": "kim.aromatik.halogen_pengarah.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.halogen_pengarah"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang halogen pada cincin benzena.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bromobenzena mengarahkan elektrofil ke posisi meta karena Br adalah pendeaktif.",
+     "truth": false,
+     "why": "Halogen adalah pengecualian: walaupun pendeaktif, pasangan elektron bebasnya menstabilkan serangan di orto dan para.",
+     "true_version": "Bromobenzena mengarahkan elektrofil ke orto dan para walaupun Br pendeaktif.",
+     "misconception": "Semua pendeaktif dianggap pengarah meta.",
+     "atom": "kim.aromatik.halogen_pengarah"
+    },
+    {
+     "text": "Karena pasangan elektron bebasnya didonasikan lewat resonansi, klorobenzena bereaksi lebih cepat daripada benzena.",
+     "truth": false,
+     "why": "Efek induksi Cl lebih kuat daripada donasi resonansinya dalam hal laju, sehingga cincin tetap lebih miskin elektron.",
+     "true_version": "Klorobenzena bereaksi lebih lambat daripada benzena karena efek induksi mengalahkan donasi resonansi dalam hal laju.",
+     "misconception": "Donasi resonansi dianggap menentukan laju, padahal resonansi hanya menentukan arah.",
+     "atom": "kim.aromatik.halogen_pengarah"
+    },
+    {
+     "text": "Efek penarik elektron halogen melalui ikatan σ berasal dari keelektronegatifannya yang besar.",
+     "truth": true,
+     "why": "Halogen lebih elektronegatif daripada karbon sehingga menarik kerapatan elektron dari cincin.",
+     "atom": "kim.aromatik.halogen_pengarah"
+    },
+    {
+     "text": "Nitrasi klorobenzena menghasilkan terutama isomer orto dan para, bukan meta.",
+     "truth": true,
+     "why": "Donasi resonansi pasangan elektron bebas Cl hanya menstabilkan ion arenium bila serangan di orto atau para.",
+     "atom": "kim.aromatik.halogen_pengarah"
+    }
+   ],
+   "explanation": "Pada halogen, induksi menentukan laju (lebih lambat), resonansi menentukan arah (orto/para)."
+  },
+  {
+   "id": "kim.aromatik.halogen_pengarah.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.halogen_pengarah"
+   ],
+   "stem": "Klorobenzena bereaksi lebih lambat daripada benzena, tetapi substitusi berikutnya terjadi di orto dan para. Penjelasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "induksi Cl menambah elektron cincin, jadi orto dan para lebih reaktif",
+     "misconception": "Dianggap efek induksi Cl memberi elektron, padahal induksi menariknya."
+    },
+    {
+     "text": "resonansi Cl menarik elektron cincin, jadi meta paling dirugikan",
+     "misconception": "Dianggap resonansi Cl menarik elektron, padahal resonansi menyumbang elektron."
+    },
+    {
+     "text": "Cl besar menghalangi meta secara sterik, jadi laju ikut turun",
+     "misconception": "Dianggap arah ditentukan hambatan ruang semata dan laju turun karenanya."
+    },
+    {
+     "text": "induksi memperlambat reaksi, resonansi menstabilkan orto/para"
+    },
+    {
+     "text": "Cl berikatan rangkap dengan cincin, jadi semua posisi sama reaktif",
+     "misconception": "Dianggap ikatan rangkap membuat semua posisi setara, padahal selektivitas tetap ada."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dua efek halogen bekerja berlawanan: induksi menarik elektron dan memperlambat reaksi, sedangkan resonansi pasangan elektron bebas hanya menstabilkan ion arenium bila serangan di orto atau para."
+  },
+  {
+   "id": "kim.aromatik.halogen_pengarah.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.halogen_pengarah"
+   ],
+   "stem": "Senyawa yang bereaksi lebih lambat daripada benzena dengan elektrofil, tetapi tetap mengarahkan substituen baru ke orto dan para, adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "bromobenzena, C₆H₅Br"
+    },
+    {
+     "text": "fenol, C₆H₅OH",
+     "misconception": "Dianggap pasangan elektron bebas O mendeaktivasi cincin seperti halogen."
+    },
+    {
+     "text": "toluena, C₆H₅CH₃",
+     "misconception": "Dianggap gugus alkil memperlambat reaksi sambil mengarahkan ke orto dan para."
+    },
+    {
+     "text": "nitrobenzena, C₆H₅NO₂",
+     "misconception": "Dianggap semua pendeaktif mengarahkan ke orto dan para seperti halogen."
+    },
+    {
+     "text": "asam benzoat, C₆H₅COOH",
+     "misconception": "Dianggap –COOH, karena memiliki O berpasangan elektron bebas, mengarahkan ke orto dan para seperti halogen."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Halogen adalah satu-satunya kelompok pendeaktif yang tetap mengarahkan ke orto dan para. Fenol dan toluena lebih cepat daripada benzena, sedangkan nitrobenzena dan asam benzoat lambat dan mengarahkan ke meta."
+  },
+  {
+   "id": "kim.aromatik.urutan_reaktivitas_sear.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.urutan_reaktivitas_sear"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang urutan laju SEAr (nitrasi) benzena tersubstitusi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Toluena bereaksi lebih cepat daripada benzena dalam nitrasi.",
+     "truth": true,
+     "why": "Gugus –CH₃ adalah pengaktif lemah sehingga ion arenium lebih stabil daripada pada benzena.",
+     "atom": "kim.aromatik.urutan_reaktivitas_sear"
+    },
+    {
+     "text": "Di antara fenol, toluena, benzena, klorobenzena, dan nitrobenzena, nitrobenzena bereaksi paling lambat.",
+     "truth": true,
+     "why": "Gugus –NO₂ adalah pendeaktif kuat sehingga laju nitrobenzena jauh di bawah benzena.",
+     "atom": "kim.aromatik.urutan_reaktivitas_sear"
+    },
+    {
+     "text": "Fenol bereaksi lebih lambat daripada toluena karena oksigen lebih elektronegatif daripada karbon.",
+     "truth": false,
+     "why": "Pasangan elektron bebas O didonasikan lewat resonansi, yang jauh lebih kuat daripada donasi –CH₃, sehingga –OH pengaktif kuat.",
+     "true_version": "Fenol bereaksi jauh lebih cepat daripada toluena karena –OH adalah pengaktif kuat melalui resonansi.",
+     "misconception": "Hanya keelektronegatifan yang dipertimbangkan, sehingga donasi resonansi diabaikan.",
+     "atom": "kim.aromatik.urutan_reaktivitas_sear"
+    },
+    {
+     "text": "Klorobenzena bereaksi lebih cepat daripada benzena karena Cl memiliki pasangan elektron bebas.",
+     "truth": false,
+     "why": "Tarikan induksi Cl lebih besar daripada donasi resonansinya, sehingga cincin lebih miskin elektron.",
+     "true_version": "Klorobenzena bereaksi lebih lambat daripada benzena karena tarikan induksi Cl mengalahkan donasi resonansi.",
+     "misconception": "Pasangan elektron bebas dianggap selalu menjadikan cincin lebih reaktif.",
+     "atom": "kim.aromatik.urutan_reaktivitas_sear"
+    }
+   ],
+   "explanation": "Urutan: pengaktif kuat > pengaktif lemah > benzena > halogen > pendeaktif kuat."
+  },
+  {
+   "id": "kim.aromatik.urutan_reaktivitas_sear.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.urutan_reaktivitas_sear"
+   ],
+   "stem": "Urutan laju SEAr (dari terbesar) untuk anilina, etilbenzena, benzena, bromobenzena, dan benzonitril yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "anilina > etilbenzena > benzena > bromobenzena > benzonitril"
+    },
+    {
+     "text": "anilina > etilbenzena > bromobenzena > benzena > benzonitril",
+     "misconception": "Dianggap halogen dengan pasangan elektron bebas lebih mengaktifkan daripada hidrogen."
+    },
+    {
+     "text": "etilbenzena > anilina > benzena > bromobenzena > benzonitril",
+     "misconception": "Dianggap pengaktif alkil lebih kuat daripada –NH₂."
+    },
+    {
+     "text": "anilina > etilbenzena > benzena > benzonitril > bromobenzena",
+     "misconception": "Dianggap halogen pendeaktif yang lebih kuat daripada –CN."
+    },
+    {
+     "text": "benzonitril > bromobenzena > benzena > etilbenzena > anilina",
+     "misconception": "Dianggap gugus penarik elektron mempercepat SEAr dan pemberi elektron memperlambatnya."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Urutkan berdasarkan jenis gugus: –NH₂ (pengaktif kuat) > alkil (pengaktif lemah) > –H > –Br (pendeaktif lemah) > –CN (pendeaktif kuat)."
+  },
+  {
+   "id": "kim.aromatik.urutan_reaktivitas_sear.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.urutan_reaktivitas_sear"
+   ],
+   "stem": "Pernyataan perbandingan laju SEAr berikut yang benar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "benzena > fenol",
+     "misconception": "Dianggap –OH elektronegatif menarik elektron sehingga fenol terdeaktivasi."
+    },
+    {
+     "text": "nitrobenzena > klorobenzena",
+     "misconception": "Dianggap –NO₂ lebih reaktif karena mengandung lebih banyak atom dengan pasangan elektron bebas."
+    },
+    {
+     "text": "toluena > klorobenzena"
+    },
+    {
+     "text": "benzena > toluena",
+     "misconception": "Dianggap –CH₃ pendeaktif sehingga toluena lebih lambat daripada benzena."
+    },
+    {
+     "text": "benzonitril > bromobenzena",
+     "misconception": "Dianggap halogen pendeaktif lebih kuat daripada –CN."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Toluena (pengaktif lemah) lebih cepat daripada benzena, sedangkan klorobenzena (pendeaktif lemah) lebih lambat. Pasangan lain terbalik: fenol lebih cepat daripada benzena, klorobenzena lebih cepat daripada nitrobenzena, toluena lebih cepat daripada benzena, dan bromobenzena lebih cepat daripada benzonitril."
+  },
+  {
+   "id": "kim.aromatik.urutan_reaktivitas_sear.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.urutan_reaktivitas_sear"
+   ],
+   "stem": "Pada kondisi tertentu (hipotetis), nitrasi benzena mencapai konversi 50 % dalam {t} menit. Dengan laju relatif nitrasi klorobenzena 0,033 (benzena = 1) pada kondisi yang sama, berapa menit yang diperlukan klorobenzena untuk mencapai konversi yang sama?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "t": [
+      2,
+      10,
+      1
+     ]
+    },
+    "answer": "t / 0.033",
+    "steps": [
+     {
+      "text": "Waktu berbanding terbalik dengan laju: waktu = waktu benzena ÷ laju relatif",
+      "expr": "t / 0.033"
+     },
+     {
+      "text": "Waktu klorobenzena = {t} / 0,033",
+      "expr": "t / 0.033"
+     }
+    ],
+    "unit": "menit",
+    "tolerance": 0.01
+   },
+   "explanation": "Klorobenzena hanya 0,033 kali secepat benzena, jadi memerlukan waktu 1/0,033 ≈ 30 kali lebih lama pada kondisi yang sama."
+  },
+  {
+   "id": "kim.aromatik.disubstitusi_arah.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.disubstitusi_arah"
+   ],
+   "stem": "Satu ekuivalen HNO₃/H₂SO₄ direaksikan dengan 4-metilfenol (p-krosol). Apa produk mononitro utamanya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4-metil-3-nitrofenol",
+     "misconception": "Mengira −CH₃ yang menentukan arah sehingga −NO₂ masuk orto terhadap −CH₃, padahal posisi itu meta terhadap −OH."
+    },
+    {
+     "text": "4-metil-2-nitrofenol"
+    },
+    {
+     "text": "4-metil-2,6-dinitrofenol",
+     "misconception": "Mengira pengaktif kuat membuat kedua posisi orto langsung ternitrasi, padahal yang diminta hanya satu gugus nitro."
+    },
+    {
+     "text": "campuran isomer 2-nitro dan 3-nitro",
+     "misconception": "Mengira tidak ada gugus yang lebih kuat, sehingga kedua arah dianggap sama berpengaruh dan menghasilkan campuran."
+    },
+    {
+     "text": "tidak bereaksi sama sekali",
+     "misconception": "Mengira arah pengarah yang berbeda saling membatalkan sehingga cincin tidak bereaksi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "−OH adalah pengaktif yang lebih kuat daripada −CH₃, jadi −OH menentukan arah. Posisi para terhadap −OH sudah terisi −CH₃, sehingga −NO₂ masuk ke posisi orto terhadap −OH: 4-metil-2-nitrofenol."
+  },
+  {
+   "id": "kim.aromatik.disubstitusi_arah.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.disubstitusi_arah"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang substitusi elektrofilik pada benzena disubstitusi berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada 1,3-dimetilbenzena (m-xilena), posisi 4 diaktifkan oleh kedua gugus −CH₃.",
+     "truth": true,
+     "atom": "kim.aromatik.disubstitusi_arah",
+     "why": "Posisi 4 berada orto terhadap −CH₃ pada C3 dan para terhadap −CH₃ pada C1, sehingga kedua gugus searah menguatkannya."
+    },
+    {
+     "text": "Pada 1,3-dimetilbenzena, posisi 2 (di antara kedua gugus −CH₃) jarang menjadi tempat substitusi.",
+     "truth": true,
+     "atom": "kim.aromatik.disubstitusi_arah",
+     "why": "Posisi 2 secara elektronik juga diaktifkan, tetapi terjepit di antara dua gugus −CH₃ sehingga elektrofil terhalang ruang."
+    },
+    {
+     "text": "Pada 3-nitrotoluena, elektrofil masuk terutama ke posisi 5 karena pendeaktif −NO₂ yang menentukan.",
+     "truth": false,
+     "atom": "kim.aromatik.disubstitusi_arah",
+     "why": "Posisi 5 meta terhadap −NO₂ tetapi juga meta terhadap −CH₃, sehingga tidak diaktifkan. Pengaktif −CH₃ yang lebih kuat menang dan mengarahkan ke posisi orto/para terhadapnya.",
+     "true_version": "Pada 3-nitrotoluena, pengaktif −CH₃ menang sehingga elektrofil masuk ke posisi 4 atau 6 (orto/para terhadap −CH₃).",
+     "misconception": "Mengira gugus pendeaktif selalu lebih menentukan arah karena pengaruh tarik elektronnya besar."
+    },
+    {
+     "text": "Pada 4-klorofenol, elektrofil masuk ke posisi orto terhadap −Cl karena halogen mengalahkan −OH.",
+     "truth": false,
+     "atom": "kim.aromatik.disubstitusi_arah",
+     "why": "−OH adalah pengaktif kuat, sedangkan halogen pendeaktif, sehingga −OH menang. Posisi orto terhadap −OH sekaligus meta terhadap −Cl.",
+     "true_version": "Pada 4-klorofenol, −OH menang sehingga elektrofil masuk ke posisi orto terhadap −OH.",
+     "misconception": "Mengira atom halogen yang besar dan elektronegatif lebih menentukan arah daripada −OH."
+    }
+   ],
+   "explanation": "Langkah umum: cari posisi yang diarahkan kedua gugus; bila berlawanan, ikuti pengaktif terkuat, dan hindari posisi yang terjepit."
+  },
+  {
+   "id": "kim.aromatik.disubstitusi_arah.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.disubstitusi_arah"
+   ],
+   "stem": "Nitrasi m-xilena (1,3-dimetilbenzena) dengan HNO₃/H₂SO₄ dianggap hanya menghasilkan satu mononitro-m-xilena (C₈H₉NO₂, Mr 151,17). Dari {m} g m-xilena (C₈H₁₀, Mr 106,17), dengan rendemen {y} % (data hipotetis), berapa gram produk yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      30,
+      1
+     ],
+     "y": [
+      40,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 106.17 * 151.17 * y / 100",
+    "steps": [
+     {
+      "text": "n m-xilena = {m} / 106,17 mol",
+      "expr": "m / 106.17"
+     },
+     {
+      "text": "massa teoretis = n × 151,17 g",
+      "expr": "m / 106.17 * 151.17"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y} / 100",
+      "expr": "m / 106.17 * 151.17 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan mol m-xilena : produk = 1 : 1. Massa teoretis dikali rendemen memberi massa produk yang diperoleh."
+  },
+  {
+   "id": "kim.aromatik.oksidasi_rantai_samping.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.oksidasi_rantai_samping"
+   ],
+   "stem": "Isopropilbenzena (kumena) dipanaskan dengan KMnO₄ berlebih, lalu diasamkan. Apa produk organik utamanya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asetofenon",
+     "misconception": "Mengira oksidasi berhenti pada keton karena karbon benzilik hanya mengikat satu H."
+    },
+    {
+     "text": "asam benzoat dan asam asetat",
+     "misconception": "Mengira karbon rantai yang terlepas menjadi asam karboksilat tersendiri, bukan CO₂."
+    },
+    {
+     "text": "asam benzoat"
+    },
+    {
+     "text": "tidak bereaksi sama sekali",
+     "misconception": "Mengira cabang pada karbon benzilik membuatnya tahan oksidasi seperti tert-butilbenzena, padahal masih ada satu H benzilik."
+    },
+    {
+     "text": "2-fenil-2-propanol",
+     "misconception": "Mengira oksidasi berhenti pada alkohol tersier di karbon benzilik, tanpa memecah rantai."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Karbon benzilik kumena masih memiliki satu H, sehingga rantai teroksidasi menjadi −COOH dan dua karbon lainnya lepas sebagai CO₂. Produk setelah pengasaman adalah asam benzoat."
+  },
+  {
+   "id": "kim.aromatik.oksidasi_rantai_samping.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.oksidasi_rantai_samping"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang oksidasi alkilbenzena dengan KMnO₄ panas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada oksidasi 1,4-dimetilbenzena berlebih, hanya satu gugus −CH₃ yang menjadi −COOH.",
+     "truth": false,
+     "atom": "kim.aromatik.oksidasi_rantai_samping",
+     "why": "Kedua gugus −CH₃ memiliki H benzilik, jadi keduanya dioksidasi menjadi −COOH.",
+     "true_version": "Pada 1,4-dimetilbenzena berlebih, kedua gugus −CH₃ menjadi −COOH sehingga terbentuk asam benzena-1,4-dikarboksilat.",
+     "misconception": "Mengira oksidasi berhenti setelah satu rantai bereaksi, padahal tiap rantai dengan H benzilik teroksidasi."
+    },
+    {
+     "text": "Dalam suasana basa, KMnO₄ menghasilkan garam benzoat yang harus diasamkan untuk memperoleh asam benzoat.",
+     "truth": true,
+     "atom": "kim.aromatik.oksidasi_rantai_samping",
+     "why": "Asam karboksilat yang terbentuk di medium basa berada sebagai anion karboksilat, sehingga penambahan asam diperlukan untuk memprotonasinya."
+    },
+    {
+     "text": "4-Nitrotoluena dioksidasi menjadi asam 4-nitrobenzoat dengan gugus −NO₂ tetap utuh.",
+     "truth": true,
+     "atom": "kim.aromatik.oksidasi_rantai_samping",
+     "why": "Oksidasi hanya terjadi pada rantai samping yang memiliki H benzilik; gugus nitro pada cincin tidak ikut berubah."
+    },
+    {
+     "text": "Propilbenzena dan toluena menghasilkan produk aromatik yang sama, yaitu asam benzoat.",
+     "truth": true,
+     "atom": "kim.aromatik.oksidasi_rantai_samping",
+     "why": "Pada kedua senyawa karbon benzilik punya H, sehingga seluruh rantai dipangkas sampai karbon benzilik yang menjadi −COOH."
+    }
+   ],
+   "explanation": "Syarat oksidasi adalah adanya H benzilik; tiap rantai yang memenuhinya menjadi −COOH, sedangkan cincin dan gugus lain tidak berubah."
+  },
+  {
+   "id": "kim.aromatik.oksidasi_rantai_samping.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.oksidasi_rantai_samping"
+   ],
+   "stem": "Manakah alkilbenzena berikut yang tahan terhadap KMnO₄ panas sehingga tidak menghasilkan asam benzoat?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "etilbenzena",
+     "misconception": "Mengira hanya gugus metil yang dapat dioksidasi."
+    },
+    {
+     "text": "n-butilbenzena",
+     "misconception": "Mengira rantai yang panjang terlalu sulit dioksidasi."
+    },
+    {
+     "text": "sek-butilbenzena",
+     "misconception": "Mengira karbon benzilik sekunder tidak bisa dioksidasi karena bercabang."
+    },
+    {
+     "text": "tert-butilbenzena"
+    },
+    {
+     "text": "toluena (metilbenzena)",
+     "misconception": "Mengira gugus metil terlalu kecil sehingga tidak termasuk rantai samping yang teroksidasi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hanya tert-butilbenzena yang karbon benzilik-nya tidak memiliki H. Keempat senyawa lain memiliki H benzilik sehingga menghasilkan asam benzoat."
+  },
+  {
+   "id": "kim.aromatik.oksidasi_rantai_samping.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.oksidasi_rantai_samping"
+   ],
+   "stem": "Etilbenzena (C₈H₁₀, Mr 106,17) sebanyak {m} g dioksidasi dengan KMnO₄ panas lalu diasamkan menjadi asam benzoat (C₇H₆O₂, Mr 122,12). Bila rendemen {y} % (data hipotetis), berapa gram asam benzoat yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      35,
+      1
+     ],
+     "y": [
+      40,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 106.17 * 122.12 * y / 100",
+    "steps": [
+     {
+      "text": "n etilbenzena = {m} / 106,17 mol, dan 1 mol etilbenzena memberi 1 mol asam benzoat",
+      "expr": "m / 106.17"
+     },
+     {
+      "text": "massa teoretis = n × 122,12 g",
+      "expr": "m / 106.17 * 122.12"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y} / 100",
+      "expr": "m / 106.17 * 122.12 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Rantai etil menjadi satu gugus −COOH dan satu karbon lepas sebagai CO₂, sehingga perbandingan mol 1 : 1."
+  },
+  {
+   "id": "kim.aromatik.reduksi_nitro.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.reduksi_nitro"
+   ],
+   "stem": "4-Nitrotoluena dipanaskan dengan Sn/HCl, kemudian ditambah NaOH berlebih. Apa produk organik akhirnya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4-metilfenol",
+     "misconception": "Mengira −NO₂ digantikan −OH oleh air dalam medium HCl."
+    },
+    {
+     "text": "4-metilanilinium klorida",
+     "misconception": "Melupakan langkah NaOH, sehingga garam dianggap produk akhir."
+    },
+    {
+     "text": "asam 4-nitrobenzoat",
+     "misconception": "Mencampuradukkan dengan oksidasi rantai samping, padahal Sn/HCl adalah reduktor."
+    },
+    {
+     "text": "4-metilsikloheksilamina",
+     "misconception": "Mengira hidrogen yang dihasilkan Sn/HCl menjenuhkan cincin aromatik juga."
+    },
+    {
+     "text": "4-metilanilina"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Sn/HCl mereduksi −NO₂ menjadi −NH₂ dan menghasilkan garam anilinium. NaOH berlebih mengubah garam itu menjadi amina bebas, yaitu 4-metilanilina (p-toluidina), sedangkan −CH₃ dan cincin tidak berubah."
+  },
+  {
+   "id": "kim.aromatik.reduksi_nitro.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.reduksi_nitro"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang reduksi senyawa nitroaromatik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Anilina hasil reduksi nitrobenzena bersifat pendeaktif cincin seperti nitrobenzena.",
+     "truth": false,
+     "atom": "kim.aromatik.reduksi_nitro",
+     "why": "Pasangan elektron bebas N didonorkan ke cincin sehingga −NH₂ meningkatkan kerapatan elektron cincin, sedangkan −NO₂ menariknya.",
+     "true_version": "Anilina memiliki −NH₂ yang merupakan pengaktif kuat dan pengarah orto/para.",
+     "misconception": "Mengira gugus nitrogen yang berasal dari −NO₂ tetap bersifat penarik elektron."
+    },
+    {
+     "text": "Reduksi dengan Sn/HCl menghasilkan garam anilinium sehingga diperlukan basa kuat untuk membebaskan amina.",
+     "truth": true,
+     "atom": "kim.aromatik.reduksi_nitro",
+     "why": "HCl berlebih mengubah amina menjadi garam anilinium; NaOH berlebih mengembalikannya menjadi amina bebas."
+    },
+    {
+     "text": "Dengan H₂ dan katalis Pd, amina bebas terbentuk langsung tanpa langkah pembebasan dengan NaOH.",
+     "truth": true,
+     "atom": "kim.aromatik.reduksi_nitro",
+     "why": "Reaksi ini tidak melibatkan asam kuat, jadi amina tidak berubah menjadi garam anilinium."
+    },
+    {
+     "text": "Mereduksi gugus nitro menjadi amina dengan H₂/Pd hanya memerlukan 1 mol H₂ per mol gugus −NO₂.",
+     "truth": false,
+     "atom": "kim.aromatik.reduksi_nitro",
+     "why": "Penambahan H₂ melepas dua atom O sebagai air (2 H₂O) dan menambah dua H pada N, sehingga diperlukan 3 H₂ seluruhnya.",
+     "true_version": "Tiap gugus −NO₂ memerlukan 3 mol H₂: Ar−NO₂ + 3 H₂ → Ar−NH₂ + 2 H₂O.",
+     "misconception": "Mengira reduksi nitro sama sederhananya dengan hidrogenasi alkena yang memakai 1 mol H₂."
+    }
+   ],
+   "explanation": "Kunci: reduksi nitro memerlukan 3 H₂ per gugus, menghasilkan amina yang bersifat pengaktif, dan hasil dengan Sn/HCl berupa garam yang harus dinetralkan."
+  },
+  {
+   "id": "kim.aromatik.reduksi_nitro.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.reduksi_nitro"
+   ],
+   "stem": "4-Nitrofenol (C₆H₅NO₃, Mr 139,11) sebanyak {m} g direduksi dengan H₂/Pd menjadi 4-aminofenol (C₆H₇NO, Mr 109,13). Bila rendemen {y} % (data hipotetis), berapa gram 4-aminofenol yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      35,
+      1
+     ],
+     "y": [
+      40,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 139.11 * 109.13 * y / 100",
+    "steps": [
+     {
+      "text": "n 4-nitrofenol = {m} / 139,11 mol; 1 mol nitro memberi 1 mol amina",
+      "expr": "m / 139.11"
+     },
+     {
+      "text": "massa teoretis = n × 109,13 g",
+      "expr": "m / 139.11 * 109.13"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y} / 100",
+      "expr": "m / 139.11 * 109.13 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan mol nitro : amina = 1 : 1; hasil teoretis dikalikan rendemen."
+  },
+  {
+   "id": "kim.aromatik.reduksi_nitro.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.reduksi_nitro"
+   ],
+   "stem": "Sebanyak {m} g 1,3-dinitrobenzena (C₆H₄N₂O₄, Mr 168,11) direduksi sempurna dengan H₂/Pd menjadi 1,3-diaminobenzena (data hipotetis). Berapa mol H₂ yang diperlukan?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      30,
+      1
+     ]
+    },
+    "answer": "6 * m / 168.11",
+    "steps": [
+     {
+      "text": "n dinitrobenzena = {m} / 168,11 mol",
+      "expr": "m / 168.11"
+     },
+     {
+      "text": "tiap molekul punya 2 gugus −NO₂ dan tiap gugus memerlukan 3 H₂, jadi 6 mol H₂ per mol: n H₂ = 6 × n",
+      "expr": "6 * m / 168.11"
+     }
+    ],
+    "unit": "mol",
+    "tolerance": 0.01
+   },
+   "explanation": "Dua gugus nitro × 3 H₂ = 6 mol H₂ per mol 1,3-dinitrobenzena."
+  },
+  {
+   "id": "kim.aromatik.halogenasi_benzilik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.halogenasi_benzilik"
+   ],
+   "stem": "Etilbenzena direaksikan dengan NBS dan cahaya dalam CCl₄. Apa produk monobromo utamanya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "(2-bromoetil)benzena",
+     "misconception": "Mengira radikal Br• mengambil H primer di ujung rantai, padahal H benzilik menghasilkan radikal terstabilkan resonansi."
+    },
+    {
+     "text": "1-bromo-2-etilbenzena",
+     "misconception": "Mengira NBS menyerang cincin pada posisi orto karena gugus etil pengarah orto/para."
+    },
+    {
+     "text": "1-bromo-4-etilbenzena",
+     "misconception": "Mengira NBS bereaksi seperti Br₂/FeBr₃ pada posisi para cincin."
+    },
+    {
+     "text": "(1-bromoetil)benzena"
+    },
+    {
+     "text": "tidak bereaksi (tanpa alkena)",
+     "misconception": "Mengira NBS hanya bereaksi dengan alkena."
+    }
+   ],
+   "answer": "D",
+   "explanation": "NBS/hν bereaksi radikal pada karbon benzilik karena radikal benzilik distabilkan resonansi dengan cincin. Pada etilbenzena karbon benzilik adalah CH₂, sehingga produknya (1-bromoetil)benzena."
+  },
+  {
+   "id": "kim.aromatik.halogenasi_benzilik.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.halogenasi_benzilik"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang bromasi alkilbenzena dengan NBS.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tert-butilbenzena bereaksi dengan NBS/hν membentuk bromida benzilik tersier.",
+     "truth": false,
+     "atom": "kim.aromatik.halogenasi_benzilik",
+     "why": "Karbon benzilik pada tert-butilbenzena tidak punya H untuk diambil Br•, sehingga tidak terjadi bromasi benzilik.",
+     "true_version": "Tert-butilbenzena tidak memiliki H benzilik sehingga tidak bereaksi dengan NBS/hν.",
+     "misconception": "Mengira radikal tersier selalu paling mudah terbentuk sehingga ada karbon benzilik tersier yang diserang tanpa H."
+    },
+    {
+     "text": "Pada propilbenzena, NBS/hν terutama mengganti H di karbon ujung rantai (−CH₃) karena H primer paling mudah lepas.",
+     "truth": false,
+     "atom": "kim.aromatik.halogenasi_benzilik",
+     "why": "Karbon benzilik menghasilkan radikal yang terstabilkan resonansi dengan cincin, sehingga H benzilik lebih mudah lepas daripada H primer di ujung.",
+     "true_version": "Pada propilbenzena, NBS/hν terutama mengganti H pada karbon benzilik, menghasilkan (1-bromopropil)benzena.",
+     "misconception": "Mengira H primer paling mudah diganti karena paling sedikit terhalang."
+    },
+    {
+     "text": "Selain H benzilik, NBS/hν juga mengganti H pada cincin pada posisi orto/para karena cincin kaya elektron.",
+     "truth": false,
+     "atom": "kim.aromatik.halogenasi_benzilik",
+     "why": "Reaksi ini berjalan lewat radikal, bukan lewat elektrofil, sehingga kekayaan elektron cincin tidak menentukan arahnya dan cincin tidak ikut bereaksi.",
+     "true_version": "Cincin benzena tidak ikut bereaksi; NBS/hν hanya mengganti H benzilik.",
+     "misconception": "Mengira semua bromasi aromatik berjalan lewat substitusi elektrofilik pada cincin."
+    },
+    {
+     "text": "Cahaya atau peroksida diperlukan untuk memulai reaksi radikal berantai bromasi benzilik oleh NBS.",
+     "truth": true,
+     "atom": "kim.aromatik.halogenasi_benzilik",
+     "why": "Cahaya atau peroksida memecah ikatan sehingga terbentuk radikal Br• awal yang memulai rantai."
+    }
+   ],
+   "explanation": "Bromasi dengan NBS bersifat radikal dan selektif pada H benzilik; cincin tidak bereaksi dan karbon benzilik tanpa H tidak bisa diganti."
+  },
+  {
+   "id": "kim.aromatik.halogenasi_benzilik.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.halogenasi_benzilik"
+   ],
+   "stem": "Propilbenzena (C₉H₁₂, Mr 120,19) sebanyak {m} g direaksikan dengan NBS/hν hingga monobromasi di karbon benzilik menjadi (1-bromopropil)benzena (C₉H₁₁Br, Mr 199,09). Bila rendemen {y} % (data hipotetis), berapa gram produk yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      30,
+      1
+     ],
+     "y": [
+      40,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 120.19 * 199.09 * y / 100",
+    "steps": [
+     {
+      "text": "n propilbenzena = {m} / 120,19 mol; perbandingan mol 1 : 1",
+      "expr": "m / 120.19"
+     },
+     {
+      "text": "massa teoretis = n × 199,09 g",
+      "expr": "m / 120.19 * 199.09"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y} / 100",
+      "expr": "m / 120.19 * 199.09 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu H benzilik diganti satu Br, sehingga 1 mol propilbenzena memberi 1 mol produk teoretis."
+  },
+  {
+   "id": "kim.aromatik.fenol_reaktivitas.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.fenol_reaktivitas"
+   ],
+   "stem": "4-Metilfenol (p-krosol) direaksikan dengan air brom berlebih pada suhu kamar. Apa produk utamanya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,6-dibromo-4-metilfenol"
+    },
+    {
+     "text": "2,3,5,6-tetrabromo-4-metilfenol",
+     "misconception": "Mengira semua H cincin pasti diganti karena −OH pengaktif kuat."
+    },
+    {
+     "text": "3,5-dibromo-4-metilfenol",
+     "misconception": "Mengira −CH₃ yang menentukan arah sehingga Br masuk orto terhadap −CH₃."
+    },
+    {
+     "text": "2,6-dibromo-4-(bromometil)fenol",
+     "misconception": "Mengira air brom juga mengganti H benzilik pada −CH₃."
+    },
+    {
+     "text": "tidak bereaksi sama sekali",
+     "misconception": "Mengira fenol hanya bereaksi bila posisi para masih kosong."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Posisi para sudah ditempati −CH₃, sehingga dua posisi orto terhadap −OH yang diserang. Produknya 2,6-dibromo-4-metilfenol tanpa katalis dan tanpa pemanasan."
+  },
+  {
+   "id": "kim.aromatik.fenol_reaktivitas.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.fenol_reaktivitas"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang reaksi fenol dan benzena dengan air brom.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fenol dengan air brom berlebih hanya memerlukan 2 mol Br₂ per mol fenol karena hanya dua posisi orto yang teraktivasi.",
+     "truth": false,
+     "atom": "kim.aromatik.fenol_reaktivitas",
+     "why": "−OH mengaktifkan posisi orto dan para, sehingga ketiga posisi diganti dan diperlukan 3 mol Br₂.",
+     "true_version": "Fenol memerlukan 3 mol Br₂ per mol karena posisi orto (dua) dan para (satu) semuanya teraktivasi.",
+     "misconception": "Mengira posisi para tidak ikut diaktifkan oleh −OH."
+    },
+    {
+     "text": "Tiap atom Br yang masuk ke cincin fenol dilepaskan bersama satu molekul HBr sebagai hasil samping.",
+     "truth": true,
+     "atom": "kim.aromatik.fenol_reaktivitas",
+     "why": "Br menggantikan satu H cincin; H itu berpasangan dengan Br lain dari Br₂ sehingga terbentuk HBr."
+    },
+    {
+     "text": "Fenol bereaksi dengan air brom tanpa FeBr₃ karena −OH membuat cincin sangat kaya elektron.",
+     "truth": true,
+     "atom": "kim.aromatik.fenol_reaktivitas",
+     "why": "Pasangan elektron bebas O terdelokalisasi ke cincin sehingga cincin cukup nukleofilik untuk bereaksi dengan Br₂ tanpa pengaktifan oleh asam Lewis."
+    },
+    {
+     "text": "Benzena bereaksi dengan air brom pada suhu kamar membentuk endapan putih seperti fenol.",
+     "truth": false,
+     "atom": "kim.aromatik.fenol_reaktivitas",
+     "why": "Benzena tidak memiliki gugus pengaktif, sehingga cincinnya tidak cukup nukleofilik untuk bereaksi dengan Br₂ tanpa katalis.",
+     "true_version": "Benzena tidak bereaksi dengan air brom tanpa katalis FeBr₃.",
+     "misconception": "Mengira semua senyawa aromatik sama reaktifnya terhadap brom."
+    }
+   ],
+   "explanation": "Fenol sangat teraktivasi: tanpa katalis, tiap posisi orto/para yang bebas dibrominasi, sedangkan benzena tidak bereaksi."
+  },
+  {
+   "id": "kim.aromatik.fenol_reaktivitas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.fenol_reaktivitas"
+   ],
+   "stem": "Air brom berlebih diteteskan ke larutan fenol pada suhu kamar. Apa yang teramati?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "tidak ada perubahan, warna air brom tetap",
+     "misconception": "Mengira fenol seperti benzena sehingga tanpa katalis tidak bereaksi."
+    },
+    {
+     "text": "larutan menjadi ungu",
+     "misconception": "Mengacaukan dengan uji fenol memakai FeCl₃."
+    },
+    {
+     "text": "endapan putih, warna air brom hilang"
+    },
+    {
+     "text": "timbul gelembung gas hidrogen",
+     "misconception": "Mengira fenol bereaksi seperti asam kuat dengan melepas H₂."
+    },
+    {
+     "text": "warna air brom hilang tanpa endapan, adisi",
+     "misconception": "Mengira Br₂ mengadisi cincin seperti pada alkena."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Fenol mengalami substitusi tiga kali menjadi 2,4,6-tribromofenol yang tidak larut dan berwarna putih, sementara Br₂ yang bereaksi membuat warna air brom hilang."
+  },
+  {
+   "id": "kim.aromatik.fenol_reaktivitas.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.fenol_reaktivitas"
+   ],
+   "stem": "4-Klorofenol (C₆H₅ClO, Mr 128,56) sebanyak {m} g direaksikan dengan air brom berlebih sehingga kedua posisi orto terhadap −OH terbrominasi menjadi 2,6-dibromo-4-klorofenol (C₆H₃Br₂ClO, Mr 286,35). Bila rendemen {y} % (data hipotetis), berapa gram produk yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      18,
+      1
+     ],
+     "y": [
+      50,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 128.56 * 286.35 * y / 100",
+    "steps": [
+     {
+      "text": "n 4-klorofenol = {m} / 128,56 mol; posisi para terisi −Cl, jadi 2 Br masuk dan perbandingan mol produk 1 : 1",
+      "expr": "m / 128.56"
+     },
+     {
+      "text": "massa teoretis = n × 286,35 g",
+      "expr": "m / 128.56 * 286.35"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y} / 100",
+      "expr": "m / 128.56 * 286.35 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Dua posisi orto terhadap −OH diganti Br; 1 mol fenol terklorinasi memberi 1 mol produk teoretis, lalu dikalikan rendemen."
+  },
+  {
+   "id": "kim.aromatik.garam_diazonium.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.garam_diazonium"
+   ],
+   "stem": "Benzenadiazonium klorida dingin ditambahkan ke larutan fenol dalam basa lemah. Apa produk utamanya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3-(fenilazo)fenol",
+     "misconception": "Mengira −OH mengarahkan elektrofil diazonium ke posisi meta."
+    },
+    {
+     "text": "bifenil-4-ol",
+     "misconception": "Mengira N₂ lepas dan dua cincin saling terikat langsung."
+    },
+    {
+     "text": "4-(fenilazo)fenol"
+    },
+    {
+     "text": "klorobenzena dan fenol",
+     "misconception": "Mengacaukan kopling azo dengan reaksi Sandmeyer."
+    },
+    {
+     "text": "difenil eter",
+     "misconception": "Mengira oksigen fenol yang menyerang dan N₂ lepas."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ion diazonium adalah elektrofil lemah yang hanya menyerang cincin sangat teraktivasi. Fenol menjadi pasangan kopling di posisi para terhadap −OH, menghasilkan zat warna azo 4-(fenilazo)fenol."
+  },
+  {
+   "id": "kim.aromatik.garam_diazonium.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.garam_diazonium"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang garam diazonium aromatik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Garam diazonium dibuat pada 0–5 °C karena garam tersebut terurai bila suhu naik di atas sekitar 5 °C.",
+     "truth": true,
+     "atom": "kim.aromatik.garam_diazonium",
+     "why": "Di atas sekitar 5 °C garam terurai, sehingga suhu harus dijaga rendah selama pembuatannya."
+    },
+    {
+     "text": "Memanaskan benzenadiazonium klorida dalam air menghasilkan fenol dan gas N₂.",
+     "truth": true,
+     "atom": "kim.aromatik.garam_diazonium",
+     "why": "Gugus N₂⁺ lepas sebagai gas N₂ dan digantikan −OH dari air."
+    },
+    {
+     "text": "Kopling azo menghasilkan senyawa dengan gugus −N=N− yang berwarna.",
+     "truth": true,
+     "atom": "kim.aromatik.garam_diazonium",
+     "why": "Gugus −N=N− menghubungkan dua cincin aromatik dan membentuk zat warna azo."
+    },
+    {
+     "text": "Benzena tanpa substituen dapat langsung dikopling dengan garam diazonium membentuk zat warna azo.",
+     "truth": false,
+     "atom": "kim.aromatik.garam_diazonium",
+     "why": "Ion diazonium elektrofil lemah, sehingga hanya cincin yang sangat teraktivasi seperti fenol atau anilina yang dapat diserangnya.",
+     "true_version": "Kopling azo hanya terjadi pada cincin sangat teraktivasi, misalnya fenol atau anilina.",
+     "misconception": "Mengira ion diazonium sekuat elektrofil NO₂⁺ sehingga dapat menyerang benzena biasa."
+    }
+   ],
+   "explanation": "Garam diazonium aromatik tidak stabil di atas sekitar 5 °C; pemanasan memberi fenol, dan kopling hanya dengan cincin sangat teraktivasi."
+  },
+  {
+   "id": "kim.aromatik.garam_diazonium.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.garam_diazonium"
+   ],
+   "stem": "Sebanyak {m} g 4-metilanilina (C₇H₉N, Mr 107,16) diubah menjadi garam diazonium dengan larutan NaNO₂ {c} M pada 0–5 °C (data hipotetis). Berapa mL larutan NaNO₂ yang diperlukan agar tepat 1 mol NaNO₂ per mol amina?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      20,
+      1
+     ],
+     "c": [
+      0.8,
+      2.0,
+      1
+     ]
+    },
+    "answer": "m / 107.16 / c * 1000",
+    "steps": [
+     {
+      "text": "n amina = {m} / 107,16 mol",
+      "expr": "m / 107.16"
+     },
+     {
+      "text": "n NaNO₂ = n amina (perbandingan 1 : 1)",
+      "expr": "m / 107.16"
+     },
+     {
+      "text": "V = n / {c} M × 1000 mL/L",
+      "expr": "m / 107.16 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan NaNO₂ : amina = 1 : 1, sehingga volume = mol amina dibagi molaritas."
+  },
+  {
+   "id": "kim.aromatik.sintesis_aromatik_urutan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.sintesis_aromatik_urutan"
+   ],
+   "stem": "Manakah urutan yang tepat untuk membuat 3-bromoanilina dari benzena?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "nitrasi, bromasi (Br₂/FeBr₃), reduksi"
+    },
+    {
+     "text": "bromasi (Br₂/FeBr₃), nitrasi, reduksi",
+     "misconception": "Mengira urutan tidak berpengaruh, padahal −Br mengarahkan −NO₂ ke orto/para."
+    },
+    {
+     "text": "nitrasi, reduksi, bromasi (Br₂/FeBr₃)",
+     "misconception": "Mengira −NH₂ tetap pengarah meta karena berasal dari −NO₂."
+    },
+    {
+     "text": "nitrasi, bromasi (Br₂/FeBr₃), oksidasi",
+     "misconception": "Mengira KMnO₄ mengubah −NO₂ menjadi −NH₂."
+    },
+    {
+     "text": "bromasi (NBS/hν), nitrasi, reduksi",
+     "misconception": "Mengira NBS memasukkan Br ke cincin seperti Br₂/FeBr₃."
+    }
+   ],
+   "answer": "A",
+   "explanation": "−NO₂ pengarah meta harus dipasang sebelum Br agar Br masuk ke posisi meta; reduksi dilakukan terakhir karena −NH₂ akan mengarahkan Br ke orto/para."
+  },
+  {
+   "id": "kim.aromatik.sintesis_aromatik_urutan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.sintesis_aromatik_urutan"
+   ],
+   "stem": "Mengapa 3-nitroasetofenon dibuat dengan asilasi Friedel–Crafts benzena lebih dulu, lalu nitrasi, dan bukan nitrasi dulu?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "−NO₂ mengarahkan gugus asil ke orto/para sehingga isomer salah terbentuk",
+     "misconception": "Mengira −NO₂ pengarah orto/para."
+    },
+    {
+     "text": "AlCl₃ mereduksi −NO₂ menjadi −NH₂ sebelum asilasi berlangsung",
+     "misconception": "Mengira katalis asam Lewis dapat mereduksi gugus nitro."
+    },
+    {
+     "text": "Asilasi hanya dapat berlangsung pada alkilbenzena",
+     "misconception": "Mengira reaksi Friedel–Crafts memerlukan cincin beralkil."
+    },
+    {
+     "text": "Cincin nitrobenzena terlalu terdeaktivasi sehingga asilasi gagal"
+    },
+    {
+     "text": "−NO₂ bereaksi lebih dulu dengan asil klorida membentuk amida",
+     "misconception": "Mengira gugus nitro bersifat nukleofil terhadap asil klorida."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Cincin nitrobenzena sangat terdeaktivasi oleh −NO₂, sehingga asilasi Friedel–Crafts tidak berjalan. Asilasi dilakukan dulu, lalu −C(=O)CH₃ (pengarah meta) mengarahkan −NO₂ ke posisi meta."
+  },
+  {
+   "id": "kim.aromatik.sintesis_aromatik_urutan.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.sintesis_aromatik_urutan"
+   ],
+   "stem": "Tentukan benar atau salah tiap pernyataan tentang urutan sintesis senyawa aromatik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam 3-nitrobenzoat dari toluena diperoleh dengan nitrasi lebih dulu, lalu oksidasi −CH₃.",
+     "truth": false,
+     "atom": "kim.aromatik.sintesis_aromatik_urutan",
+     "why": "−CH₃ pengarah orto/para sehingga nitrasi toluena menghasilkan isomer orto dan para. Oksidasi harus lebih dulu agar −COOH (pengarah meta) mengarahkan −NO₂ ke meta.",
+     "true_version": "Asam 3-nitrobenzoat diperoleh dengan oksidasi toluena menjadi asam benzoat lebih dulu, lalu nitrasi.",
+     "misconception": "Mengira arah substitusi tidak dipengaruhi urutan karena gugus akhir sama."
+    },
+    {
+     "text": "Setelah −NO₂ direduksi menjadi −NH₂, gugus tersebut tetap mengarahkan substituen berikutnya ke meta.",
+     "truth": false,
+     "atom": "kim.aromatik.sintesis_aromatik_urutan",
+     "why": "−NH₂ adalah pengaktif kuat yang mengarahkan ke orto/para, berbeda dengan −NO₂ yang mengarahkan ke meta.",
+     "true_version": "Setelah reduksi, −NH₂ mengarahkan substituen berikutnya ke orto/para.",
+     "misconception": "Mengira arah pengarah ditentukan oleh asal gugus, bukan oleh gugus yang ada sekarang."
+    },
+    {
+     "text": "Untuk membuat 1-bromo-4-nitrobenzena dari benzena, bromasi dilakukan sebelum nitrasi.",
+     "truth": true,
+     "atom": "kim.aromatik.sintesis_aromatik_urutan",
+     "why": "−Br pengarah orto/para sehingga −NO₂ yang masuk kemudian terletak para terhadap Br, dan isomer para dipisahkan dari orto."
+    },
+    {
+     "text": "Sintesis tiga langkah dengan rendemen 80 % tiap langkah memberi rendemen total 80 %.",
+     "truth": false,
+     "atom": "kim.aromatik.sintesis_aromatik_urutan",
+     "why": "Rendemen total adalah hasil kali rendemen tiap langkah, yaitu 0,8 × 0,8 × 0,8 ≈ 0,51.",
+     "true_version": "Rendemen total tiga langkah dengan 80 % tiap langkah adalah sekitar 51 %.",
+     "misconception": "Mengira rendemen total sama dengan rendemen satu langkah, bukan hasil kali semua langkah."
+    }
+   ],
+   "explanation": "Pengarah menentukan urutan: pasang gugus yang mengarahkan ke posisi yang diinginkan lebih dulu; ubah gugus (oksidasi/reduksi) pada saat yang tepat."
+  },
+  {
+   "id": "kim.aromatik.sintesis_aromatik_urutan.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.sintesis_aromatik_urutan"
+   ],
+   "stem": "Asam 4-nitrobenzoat (C₇H₅NO₄, Mr 167,12) dibuat dari {m} g toluena (C₇H₈, Mr 92,14) dalam dua langkah: nitrasi dengan pemisahan isomer para (rendemen {y1} %), lalu oksidasi −CH₃ dengan KMnO₄ (rendemen {y2} %) (data hipotetis). Berapa gram asam 4-nitrobenzoat yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      30,
+      1
+     ],
+     "y1": [
+      30,
+      60,
+      0
+     ],
+     "y2": [
+      60,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 92.14 * 167.12 * y1 / 100 * y2 / 100",
+    "steps": [
+     {
+      "text": "n toluena = {m} / 92,14 mol; tiap langkah 1 : 1",
+      "expr": "m / 92.14"
+     },
+     {
+      "text": "massa teoretis = n × 167,12 g",
+      "expr": "m / 92.14 * 167.12"
+     },
+     {
+      "text": "rendemen total = ({y1} / 100) × ({y2} / 100); massa = massa teoretis × rendemen total",
+      "expr": "m / 92.14 * 167.12 * y1 / 100 * y2 / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Nitrasi dan oksidasi masing-masing 1 : 1 dalam mol; rendemen total adalah hasil kali kedua rendemen."
+  },
+  {
+   "id": "kim.aromatik.snar.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.snar"
+   ],
+   "stem": "Senyawa manakah yang bereaksi paling cepat dengan natrium metoksida (CH₃ONa) melalui SNAr pada kondisi yang sama?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-kloro-4-metilbenzena",
+     "misconception": "Menganggap gugus metil pengaktif membantu penyerangan nukleofil; padahal metil pendonor elektron dan membuat cincin makin tidak menarik bagi nukleofil."
+    },
+    {
+     "text": "1-kloro-3,5-dinitrobenzena",
+     "misconception": "Menghitung jumlah gugus −NO₂ saja tanpa memeriksa posisi; −NO₂ yang meta terhadap klorin tidak dapat menstabilkan kompleks Meisenheimer lewat resonansi."
+    },
+    {
+     "text": "1-kloro-2,4-dinitrobenzena"
+    },
+    {
+     "text": "1-kloro-4-nitrobenzena",
+     "misconception": "Mengira satu −NO₂ para sudah paling optimal; dua −NO₂ (orto dan para) menstabilkan muatan negatif intermediat lebih banyak sehingga lebih cepat."
+    },
+    {
+     "text": "1-kloro-4-metoksi-3-nitrobenzena",
+     "misconception": "Melihat adanya −NO₂ lalu menganggap cincin teraktivasi; −NO₂ di posisi meta terhadap klorin tidak menstabilkan intermediat, dan −OCH₃ pendonor menambah lambat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Kecepatan SNAr bergantung pada stabilitas kompleks Meisenheimer. Pada 1-kloro-2,4-dinitrobenzena, dua gugus −NO₂ berada orto dan para terhadap klorin sehingga muatan negatif intermediat diserap keduanya. Senyawa dengan −NO₂ meta atau tanpa penarik elektron jauh lebih lambat."
+  },
+  {
+   "id": "kim.aromatik.snar.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.snar"
+   ],
+   "stem": "Mengapa gugus −NO₂ pada posisi orto atau para terhadap halogen mempercepat SNAr, sedangkan pada posisi meta pengaruhnya kecil?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Muatan negatif intermediat dapat berada pada karbon pembawa −NO₂ lalu menyebar ke atom O gugus itu"
+    },
+    {
+     "text": "Gugus −NO₂ orto/para mendonorkan elektron ke karbon ipso sehingga ikatan C–Cl menjadi lebih lemah dan putus",
+     "misconception": "Mengira −NO₂ adalah pendonor elektron; padahal −NO₂ menarik elektron dan justru menstabilkan muatan negatif."
+    },
+    {
+     "text": "Gugus −NO₂ orto/para menghalangi sterik sisi belakang karbon sehingga Nu⁻ menyerang dari sisi yang searah",
+     "misconception": "Menerapkan pola SN2 (serangan belakang) pada cincin aromatik; pada SNAr nukleofil menyerang dari atas bidang cincin dan halangan sterik bukan penyebab percepatan."
+    },
+    {
+     "text": "Gugus −NO₂ meta merusak sekstet π sehingga cincin tidak lagi aromatik sebelum nukleofil menyerang",
+     "misconception": "Menganggap posisi meta mematikan aromatisitas; cincin tetap aromatik, hanya resonansi muatan negatif tidak mencapai karbon pembawa −NO₂ pada posisi meta."
+    },
+    {
+     "text": "Halida lepas lebih dahulu menjadi kation aril yang distabilkan −NO₂ orto/para, lalu nukleofil menyerang",
+     "misconception": "Mencampur SNAr dengan SN1; kation aril sangat tidak stabil dan SNAr dimulai dari serangan nukleofil, bukan lepasnya halida."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pada tahap adisi, muatan negatif tersebar ke karbon orto dan para terhadap karbon yang diserang. Hanya −NO₂ di posisi orto atau para yang menempel pada karbon bermuatan itu dan dapat menyerapnya lewat resonansi; di posisi meta tidak ada struktur resonansi demikian."
+  },
+  {
+   "id": "kim.aromatik.snar.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.aromatik.snar"
+   ],
+   "exam_only": false,
+   "stem": "Sebanyak {m} g 1-kloro-2,4-dinitrobenzena (M = 202,55 g/mol) direaksikan dengan NaOH berlebih, lalu campuran diasamkan sehingga terbentuk 2,4-dinitrofenol (M = 184,11 g/mol) menurut perbandingan mol 1:1. Jika rendemen reaksi {y} %, berapa gram 2,4-dinitrofenol yang diperoleh?",
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      10,
+      2
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 202.55 * 184.11 * y / 100",
+    "steps": [
+     {
+      "text": "n pereaksi = {m} g / 202,55 g/mol",
+      "expr": "m / 202.55"
+     },
+     {
+      "text": "Massa teoretis = n × 184,11 g/mol",
+      "expr": "m / 202.55 * 184.11"
+     },
+     {
+      "text": "Massa nyata = massa teoretis × {y} / 100",
+      "expr": "m / 202.55 * 184.11 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "SNAr mengganti −Cl dengan −OH dengan perbandingan mol 1:1. Hitung mol pereaksi, ubah ke massa produk memakai M produk, lalu kalikan dengan rendemen."
+  },
+  {
+   "id": "kim.aromatik.snar.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.snar"
+   ],
+   "stem": "Pada SNAr terhadap 1-halo-2,4-dinitrobenzena, halogen manakah yang memberi laju paling tinggi dan apa alasannya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "I, karena ikatan C–I paling lemah dan I⁻ gugus pergi yang terbaik",
+     "misconception": "Memakai tren SN2/SN1 (kekuatan ikatan dan gugus pergi) sebagai penentu laju, padahal tahap lambat SNAr adalah adisi sehingga putusnya ikatan C–X belum menentukan."
+    },
+    {
+     "text": "Br, karena Br lebih mudah terpolarisasi daripada Cl dan F saat lepas",
+     "misconception": "Menganggap polarisabilitas menentukan laju; polarisabilitas penting bila ikatan C–X putus pada tahap lambat, sedangkan di SNAr yang menentukan adalah daya tarik elektron halogen."
+    },
+    {
+     "text": "Cl, karena kompromi terbaik antara elektronegativitas dan kemudahan lepas",
+     "misconception": "Mengira ada nilai tengah yang optimal; karena tahap lambatnya adalah adisi, laju terus naik dengan elektronegativitas, jadi F lebih cepat daripada Cl."
+    },
+    {
+     "text": "F, karena paling elektronegatif sehingga adisi yang lambat dipercepat"
+    },
+    {
+     "text": "Sama saja, karena ikatan C–X belum putus pada tahap yang lambat",
+     "misconception": "Menyimpulkan halogen tidak berpengaruh karena ikatan C–X belum putus; padahal halogen mengubah muatan positif karbon ipso lewat efek induksi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Tahap penentu laju SNAr adalah serangan nukleofil pada karbon ipso. Fluor paling elektronegatif, sehingga karbon itu paling positif dan keadaan transisi paling stabil. Urutan lajunya F > Cl ≈ Br > I, berlawanan dengan SN2."
+  },
+  {
+   "id": "kim.aromatik.snar.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.snar"
+   ],
+   "exam_only": false,
+   "stem": "Perhatikan reaksi substitusi nukleofilik pada cincin benzena. Tentukan benar atau salah tiap pernyataan.",
+   "statements": [
+    {
+     "text": "Gugus −NO₂ memperlambat SNAr karena menarik elektron dari cincin, seperti memperlambat substitusi elektrofilik.",
+     "truth": false,
+     "atom": "kim.aromatik.snar",
+     "why": "Penarik elektron memperlambat SEAr tetapi mempercepat SNAr, karena cincin yang miskin elektron dan intermediat anionik lebih stabil.",
+     "true_version": "Gugus −NO₂ orto/para mempercepat SNAr karena menstabilkan kompleks Meisenheimer.",
+     "misconception": "Mengira pengaruh penarik elektron selalu memperlambat reaksi cincin, tanpa melihat jenis reagen (nukleofil atau elektrofil)."
+    },
+    {
+     "text": "Kompleks Meisenheimer adalah zat antara bermuatan negatif yang untuk sementara kehilangan aromatisitas cincin.",
+     "truth": true,
+     "atom": "kim.aromatik.snar",
+     "why": "Karbon yang diserang menjadi sp³, sehingga sistem π cincin terputus dan muatan negatif tersebar pada karbon lain."
+    },
+    {
+     "text": "SNAr berlangsung dalam satu tahap serempak, nukleofil menyerang dari sisi belakang ikatan C–halogen seperti pada SN2.",
+     "truth": false,
+     "atom": "kim.aromatik.snar",
+     "why": "SNAr adalah proses dua tahap lewat zat antara; serangan belakang pada karbon cincin mustahil.",
+     "true_version": "SNAr berlangsung dua tahap: adisi nukleofil membentuk kompleks Meisenheimer, lalu halida lepas (eliminasi).",
+     "misconception": "Menganggap substitusi pada karbon sp² sama dengan SN2 satu tahap."
+    },
+    {
+     "text": "Klorobenzena tanpa gugus penarik elektron praktis tidak bereaksi dengan NaOH encer pada suhu ruang.",
+     "truth": true,
+     "atom": "kim.aromatik.snar",
+     "why": "Tanpa penarik elektron di posisi orto/para, intermediat anionik tidak stabil sehingga SNAr tidak berjalan."
+    }
+   ],
+   "explanation": "Kunci SNAr: nukleofil menyerang cincin miskin elektron, intermediat Meisenheimer distabilkan −NO₂ orto/para. Pengaruh penarik elektron berbalik dibandingkan dengan SEAr."
+  },
+  {
+   "id": "kim.aromatik.benzuna.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.benzuna"
+   ],
+   "stem": "Perlakuan manakah yang dapat mengubah klorobenzena menjadi benzuna sebagai zat antara?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaOH 0,1 M dalam air pada suhu 25 °C",
+     "misconception": "Mengira basa kuat apa pun cukup; NaOH encer pada suhu ruang tidak cukup kuat mengambil H aril yang sangat tidak asam."
+    },
+    {
+     "text": "NaNH₂ dalam NH₃ cair pada −33 °C"
+    },
+    {
+     "text": "CH₃ONa pekat dalam CH₃OH pada 25 °C",
+     "misconception": "Menyamakan nukleofil/basa sedang dengan basa sangat kuat; metoksida tidak cukup basa untuk mengeliminasi HCl dari cincin aromatik."
+    },
+    {
+     "text": "Br₂ dengan katalis FeBr₃ pada 25 °C",
+     "misconception": "Mengira reagen yang bereaksi dengan aril halida membentuk benzuna; ini kondisi substitusi elektrofilik yang menghasilkan halobenzena tersubstitusi."
+    },
+    {
+     "text": "HNO₃ pekat dengan H₂SO₄ pekat, 50 °C",
+     "misconception": "Menyamakan pembentukan zat antara reaktif dengan kondisi asam kuat; campuran nitrasi menghasilkan NO₂⁺ yang menyerang cincin, bukan menarik H lewat eliminasi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Benzuna terbentuk bila basa sangat kuat seperti NH₂⁻ mengambil H orto sambil halida lepas. Basa yang lebih lemah atau reagen elektrofilik tidak menghasilkan eliminasi ini."
+  },
+  {
+   "id": "kim.aromatik.benzuna.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.benzuna"
+   ],
+   "stem": "2-bromotoluena direaksikan dengan NaNH₂ dalam NH₃ cair. Produk amina yang terbentuk melalui benzuna adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hanya 2-metilanilina, NH₂ langsung menggantikan Br",
+     "misconception": "Menganggap NH₂ hanya menggantikan Br di tempatnya (substitusi langsung); benzuna dapat diserang pada kedua ujung."
+    },
+    {
+     "text": "hanya 3-metilanilina, NH₂ masuk ke karbon yang kehilangan H",
+     "misconception": "Menganggap hanya satu ujung benzuna yang diserang; NH₂⁻ dapat menyerang kedua karbon benzuna."
+    },
+    {
+     "text": "campuran 3-metilanilina dan 4-metilanilina",
+     "misconception": "Menyalin pola produk 4-klorotoluena tanpa menggambar benzuna; benzuna dari 2-bromotoluena melibatkan C1 dan C6, bukan posisi para terhadap metil."
+    },
+    {
+     "text": "tidak bereaksi karena gugus metil pendonor tidak mengaktifkan cincin",
+     "misconception": "Mengira reaksi memerlukan penarik elektron seperti pada SNAr; benzuna tidak memerlukan itu, hanya H orto dan basa kuat."
+    },
+    {
+     "text": "campuran 2-metilanilina dan 3-metilanilina"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Satu-satunya H orto terhadap Br ada pada C6 (C2 membawa −CH₃), sehingga benzuna terbentuk antara C1 dan C6. NH₂⁻ menyerang C1 (menghasilkan 2-metilanilina) atau C6 (menghasilkan 3-metilanilina)."
+  },
+  {
+   "id": "kim.aromatik.benzuna.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.benzuna"
+   ],
+   "stem": "Aril halida manakah yang tidak dapat bereaksi dengan NaNH₂ dalam NH₃ cair melalui mekanisme benzuna?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2-kloro-1,3-dimetilbenzena"
+    },
+    {
+     "text": "1-bromo-3,5-dimetoksibenzena",
+     "misconception": "Mengira dua gugus −OCH₃ pendonor mencegah reaksi; masih ada H orto pada C2 dan C6 dan benzuna tidak memerlukan penarik elektron."
+    },
+    {
+     "text": "1-kloro-2-metil-4-metoksibenzena",
+     "misconception": "Mengira gugus metil di sebelah halogen menghalangi eliminasi; masih ada satu H orto pada sisi lain yang dapat diambil."
+    },
+    {
+     "text": "1-kloro-4-metoksi-3-metilbenzena",
+     "misconception": "Mengira gugus −OCH₃ dan −CH₃ bersama menutup eliminasi; masih ada H orto pada C6 (sisi yang jauh dari metil) dan juga pada C2, sehingga benzuna dapat terbentuk."
+    },
+    {
+     "text": "3-klorotoluena",
+     "misconception": "Mengira posisi meta terhadap metil menutup eliminasi; ada H orto di C2 dan C6 terhadap klorin sehingga benzuna dapat terbentuk."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Benzuna memerlukan H pada karbon orto terhadap halogen. Pada 2-kloro-1,3-dimetilbenzena kedua posisi orto dari Cl dipegang −CH₃, sehingga tidak ada H yang dapat diambil. Senyawa lain masing-masing masih punya minimal satu H orto."
+  },
+  {
+   "id": "kim.aromatik.benzuna.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.aromatik.benzuna"
+   ],
+   "stem": "Mengapa benzuna sangat reaktif walaupun cincinnya tetap aromatik?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Cincin kehilangan sekstet π dan menjadi antiaromatik karena ikatan tambahan",
+     "misconception": "Mengira ikatan ketiga mengganggu sistem π cincin; sekstet π tetap utuh karena ikatan ketiga berada di bidang cincin."
+    },
+    {
+     "text": "Karbon benzuna linear sp seperti alkuna sehingga ikatannya kuat dan stabil",
+     "misconception": "Menganggap benzuna seperti alkuna linear; di cincin sudut ikatan terpaksa sekitar 120°, bukan 180°, sehingga ikatan tegang."
+    },
+    {
+     "text": "Benzuna adalah kation aril yang bermuatan positif pada salah satu karbon cincin",
+     "misconception": "Menyamakan zat antara reaktif dengan kation; benzuna netral, bukan kation aril."
+    },
+    {
+     "text": "Ikatan ketiga dari orbital sp² sebidang cincin yang tumpang tindihnya buruk"
+    },
+    {
+     "text": "Hidrogen pada benzuna bermuatan negatif sehingga cincin mudah bereaksi dengan elektrofil",
+     "misconception": "Mengira kereaktifan berasal dari muatan negatif pada hidrogen; benzuna netral dan reaktivitasnya berasal dari ikatan tegang yang lemah."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ikatan ketiga benzuna terbentuk dari orbital sp² yang berada dalam bidang cincin dan hanya sedikit tumpang tindih sehingga lemah dan tegang. Sekstet π aromatik tegak lurus bidang cincin dan tidak terganggu."
+  },
+  {
+   "id": "kim.aromatik.benzuna.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.aromatik.benzuna"
+   ],
+   "exam_only": false,
+   "stem": "Perhatikan reaksi aril halida dengan basa sangat kuat dan zat antara benzuna. Tentukan benar atau salah tiap pernyataan.",
+   "statements": [
+    {
+     "text": "Benzuna terbentuk dari aril halida biasa bila dipakai basa lemah seperti NaHCO₃ dalam air.",
+     "truth": false,
+     "atom": "kim.aromatik.benzuna",
+     "why": "Basa lemah tidak mampu mengambil H aril yang sangat tidak asam.",
+     "true_version": "Benzuna memerlukan basa sangat kuat seperti NaNH₂ dalam NH₃ cair.",
+     "misconception": "Menganggap sembarang basa dapat mengeliminasi HX dari aril halida."
+    },
+    {
+     "text": "Benzuna dapat ditangkap oleh furan melalui reaksi Diels–Alder.",
+     "truth": true,
+     "atom": "kim.aromatik.benzuna",
+     "why": "Ikatan ketiga yang tegang bereaksi sebagai dienofil terhadap diena seperti furan."
+    },
+    {
+     "text": "Mekanisme benzuna adalah adisi nukleofil lebih dahulu lalu eliminasi halida, sama seperti SNAr.",
+     "truth": false,
+     "atom": "kim.aromatik.benzuna",
+     "why": "Pada benzuna urutan langkahnya terbalik: halida lepas dahulu bersama H orto, baru nukleofil menyerang.",
+     "true_version": "Mekanisme benzuna adalah eliminasi HX lebih dahulu, lalu adisi nukleofil.",
+     "misconception": "Menyamakan mekanisme benzuna dengan SNAr sehingga urutan langkahnya tertukar."
+    },
+    {
+     "text": "Benzuna yang berasal dari halobenzena tanpa substituen lain menghasilkan satu jenis anilina saja bila diserang NH₂⁻.",
+     "truth": true,
+     "atom": "kim.aromatik.benzuna",
+     "why": "Kedua ujung benzuna setara sehingga serangan di mana pun memberi produk yang sama."
+    }
+   ],
+   "explanation": "Benzuna terbentuk lewat eliminasi HX oleh basa sangat kuat, lalu nukleofil menyerang adisi; zat antara dapat ditangkap diena. Benzuna simetris memberi satu produk."
+  }
+ ]
+}
