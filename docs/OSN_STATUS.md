@@ -8,7 +8,7 @@ Everything listed under "Done" is live in the app. Nothing is half-merged in the
 | | Topics in the plan | Done and live | Not written |
 |---|---|---|---|
 | Biologi | 44 | 11 | 33 |
-| Kimia | 41 | 38 | 3 |
+| Kimia | 41 | 39 | 2 |
 
 A topic is "live" when it has study cards, practice questions, and a review file saying a second AI
 fact-checked every card and question (every verdict `ok`). Topics without a review file stay hidden
@@ -20,8 +20,8 @@ newly released topics.
 **Biologi (11):** biomolekul, struktur_sel, membran, enzim, respirasi_sel, siklus_sel, dna_protein,
 regulasi_gen, sinyal_sel, bioteknologi, mikroba_virus.
 
-**Kimia (38):** dasar, atom, kuantum, konfigurasi, periodik, ikatan, lewis, vsepr, orbital_molekul,
-antarmolekul, stoikiometri, larutan, gas, termokimia, kinetika, kesetimbangan, termodinamika, asam_basa, buffer_hidrolisis, titrasi, kelarutan, redoks, elektrokimia, kompleks, analisis, hidrogen_blok_s, blok_p, transisi, organik_dasar, isomer, reaktivitas_organik, hidrokarbon, aromatik, substitusi_eliminasi, alkohol_eter, karbonil, asam_karboksilat, sintesis.
+**Kimia (39):** dasar, atom, kuantum, konfigurasi, periodik, ikatan, lewis, vsepr, orbital_molekul,
+antarmolekul, stoikiometri, larutan, gas, termokimia, kinetika, kesetimbangan, termodinamika, asam_basa, buffer_hidrolisis, titrasi, kelarutan, redoks, elektrokimia, kompleks, analisis, hidrogen_blok_s, blok_p, transisi, organik_dasar, isomer, reaktivitas_organik, hidrokarbon, aromatik, substitusi_eliminasi, alkohol_eter, karbonil, asam_karboksilat, sintesis, polimer.
 
 Each topic contains OSN-K atoms and the OSN-P (provincial) atoms that belong to it, all checked.
 Release commits are in `git log` (search "OSN content:"). Counts per release are in
@@ -29,8 +29,8 @@ Release commits are in `git log` (search "OSN content:"). Counts per release are
 
 ## Not done
 
-**Kimia, in the order we would do them (3):**
-polimer, biomolekul, spektroskopi.
+**Kimia, in the order we would do them (2):**
+biomolekul, spektroskopi.
 
 **Biologi, in the order we would do them (33):** jaringan_tumbuhan, fotosintesis, transpor_tumbuhan,
 reproduksi_tumbuhan, hormon_tumbuhan, jaringan_hewan, pencernaan, respirasi_hewan, sirkulasi, imunitas,

@@ -1,0 +1,1971 @@
+{
+ "items": [
+  {
+   "id": "kim.polimer.monomer_polimer.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.monomer_polimer"
+   ],
+   "stem": "Tentukan benar atau salah tentang monomer dan polimer.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Polimer adalah molekul besar yang tersusun dari banyak unit ulang yang terikat secara kovalen.",
+     "truth": true,
+     "atom": "kim.polimer.monomer_polimer",
+     "why": "Ikatan kovalen antarunit membuat rantai itu satu molekul utuh, bukan kumpulan molekul yang hanya berdekatan."
+    },
+    {
+     "text": "Suatu molekul hanya dapat menjadi monomer jika memiliki ikatan rangkap C=C.",
+     "truth": false,
+     "atom": "kim.polimer.monomer_polimer",
+     "why": "Monomer juga dapat berupa molekul dengan dua gugus fungsi, misalnya asam dikarboksilat dan diol, tanpa ikatan rangkap sama sekali.",
+     "true_version": "Molekul dapat menjadi monomer bila punya dua tempat berikatan; ikatan rangkap C=C hanya salah satu bentuknya, gugus fungsi ganda juga dapat.",
+     "misconception": "Syarat monomer polimerisasi adisi dianggap berlaku untuk semua monomer."
+    },
+    {
+     "text": "Polimer sebenarnya hanya campuran fisik molekul-molekul monomer yang saling menempel.",
+     "truth": false,
+     "atom": "kim.polimer.monomer_polimer",
+     "why": "Dalam polimer, atom antarunit disatukan ikatan kovalen yang tidak terlepas dengan sekadar pemisahan fisik seperti penyaringan.",
+     "true_version": "Polimer adalah satu molekul besar; monomernya terikat kovalen sepanjang rantai.",
+     "misconception": "Polimer dikira campuran monomer yang hanya terikat gaya antarmolekul."
+    },
+    {
+     "text": "Pada polimer adisi, unit ulang memiliki rumus molekul yang sama dengan monomernya.",
+     "truth": true,
+     "atom": "kim.polimer.monomer_polimer",
+     "why": "Tidak ada atom yang lepas saat monomer bergabung, hanya ikatan π yang berubah menjadi ikatan σ, sehingga jenis dan jumlah atom unit ulang sama."
+    }
+   ],
+   "explanation": "Polimer ialah molekul besar berikatan kovalen dari unit ulang; monomer tidak harus berikatan rangkap, tetapi harus punya sekurangnya dua tempat berikatan."
+  },
+  {
+   "id": "kim.polimer.monomer_polimer.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.monomer_polimer"
+   ],
+   "stem": "Syarat umum agar suatu molekul dapat berperan sebagai monomer pembentuk rantai polimer adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Memiliki massa molekul relatif lebih dari 10.000",
+     "misconception": "Ukuran besar adalah ciri polimer; monomer dikira sudah berupa molekul besar."
+    },
+    {
+     "text": "Memiliki dua atau lebih tempat untuk berikatan"
+    },
+    {
+     "text": "Mengandung ikatan rangkap C=C di dalam molekulnya",
+     "misconception": "Syarat polimerisasi adisi dianggap berlaku untuk semua monomer, padahal monomer kondensasi memakai gugus fungsi."
+    },
+    {
+     "text": "Mengandung satu gugus fungsi reaktif pada ujung molekul",
+     "misconception": "Satu gugus fungsi dikira cukup, padahal satu tempat berikatan hanya menutup ujung rantai."
+    },
+    {
+     "text": "Berwujud gas pada suhu kamar sehingga mudah bereaksi",
+     "misconception": "Wujud dikira menentukan kemampuan berpolimer, padahal stirena cair dan asam tereftalat padat tetap menjadi monomer."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Rantai hanya dapat tumbuh bila setiap molekul menyediakan dua tempat berikatan: dua ujung (gugus fungsi ganda) atau ikatan rangkap yang terbuka. Molekul dengan satu tempat saja menghentikan rantai."
+  },
+  {
+   "id": "kim.polimer.monomer_polimer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.monomer_polimer"
+   ],
+   "stem": "Suatu rantai polimer digambarkan sebagai …–CH₂–CH(C₂H₅)–CH₂–CH(C₂H₅)–CH₂–CH(C₂H₅)–… Bagian terkecil yang berulang (unit ulang) rantai ini adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "–CH(C₂H₅)–",
+     "misconception": "Hanya atom C yang bercabang dipandang sebagai unit, sehingga CH₂ pada rantai utama terlupa."
+    },
+    {
+     "text": "–CH₂–CH(C₂H₅)–CH₂–",
+     "misconception": "Tiga atom C rantai diambil, padahal CH₂ ketiga sudah bagian unit berikutnya sehingga pola tidak berulang rapi."
+    },
+    {
+     "text": "–CH(C₂H₅)–CH₂–CH(C₂H₅)–",
+     "misconception": "Segmen tak beraturan diambil sebagai unit, padahal ujungnya tidak sama sehingga tidak dapat disambung berulang."
+    },
+    {
+     "text": "–CH₂–CH(C₂H₅)–"
+    },
+    {
+     "text": "–CH₂–CH(C₂H₅)–CH₂–CH(C₂H₅)–",
+     "misconception": "Dua unit digabung sebagai satu unit, padahal unit ulang harus bagian terkecil yang berulang."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Unit ulang ialah bagian terkecil yang bila disambung berulang menghasilkan seluruh rantai: dua atom C rantai utama dengan satu gugus etil, –CH₂–CH(C₂H₅)–."
+  },
+  {
+   "id": "kim.polimer.polimer_alam_sintetis.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.polimer_alam_sintetis"
+   ],
+   "stem": "Tentukan benar atau salah tentang polimer alam dan sintetis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kapas hampir seluruhnya terdiri atas selulosa, yaitu polimer alam dari tumbuhan.",
+     "truth": true,
+     "atom": "kim.polimer.polimer_alam_sintetis",
+     "why": "Serat kapas ialah dinding sel tumbuhan yang hampir murni selulosa, rantai panjang unit glukosa."
+    },
+    {
+     "text": "Selulosa berfungsi sebagai cadangan makanan pada tumbuhan, seperti halnya pati.",
+     "truth": false,
+     "atom": "kim.polimer.polimer_alam_sintetis",
+     "why": "Selulosa berbentuk serat kaku yang tidak dicerna tumbuhan sebagai bahan bakar; cadangan energinya ialah pati.",
+     "true_version": "Selulosa menyusun dinding sel (struktural); cadangan makanan tumbuhan adalah pati.",
+     "misconception": "Dua polimer dari monomer yang sama dikira berfungsi sama."
+    },
+    {
+     "text": "Karet alam dari getah pohon karet bukan polimer karena dibuat oleh makhluk hidup, bukan di pabrik.",
+     "truth": false,
+     "atom": "kim.polimer.polimer_alam_sintetis",
+     "why": "Definisi polimer hanya menyangkut struktur rantai dari unit berulang, bukan tempat pembuatannya.",
+     "true_version": "Karet alam adalah polimer alam yang tersusun dari unit isoprena.",
+     "misconception": "Polimer dikira hanya ada sebagai bahan buatan manusia."
+    },
+    {
+     "text": "Nilon termasuk polimer alam karena sifat seratnya mirip sutra.",
+     "truth": false,
+     "atom": "kim.polimer.polimer_alam_sintetis",
+     "why": "Kemiripan sifat tidak menentukan asal; nilon disintesis dari monomer hasil industri kimia.",
+     "true_version": "Nilon adalah polimer sintetis; sutra yang merupakan protein alam.",
+     "misconception": "Kemiripan sifat dengan serat alam dikira berarti asal yang sama."
+    }
+   ],
+   "explanation": "Polimer alam berasal dari makhluk hidup (pati, selulosa, protein, karet alam), polimer sintetis dibuat manusia; keduanya sama-sama polimer."
+  },
+  {
+   "id": "kim.polimer.polimer_alam_sintetis.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimer_alam_sintetis"
+   ],
+   "stem": "Pasangan polimer alam dan monomer penyusunnya yang benar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Karet alam – etilena",
+     "misconception": "Karet dikira tersusun dari monomer alkena paling sederhana seperti plastik, padahal monomernya isoprena."
+    },
+    {
+     "text": "Protein – glukosa",
+     "misconception": "Protein dikira dari gula seperti karbohidrat, padahal monomernya asam amino."
+    },
+    {
+     "text": "Selulosa – glukosa"
+    },
+    {
+     "text": "Pati – asam amino",
+     "misconception": "Pati dikira mengandung nitrogen seperti protein, padahal ia karbohidrat dari glukosa."
+    },
+    {
+     "text": "Wol – isoprena",
+     "misconception": "Wol dikira polimer hidrokarbon seperti karet, padahal wol adalah protein dari asam amino."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Selulosa adalah polimer glukosa. Karet alam dibentuk dari isoprena, sedangkan protein, termasuk wol, dibentuk dari asam amino, dan pati dari glukosa."
+  },
+  {
+   "id": "kim.polimer.polimer_alam_sintetis.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimer_alam_sintetis"
+   ],
+   "stem": "Protein terbentuk dari penggabungan asam amino lewat ikatan …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "peptida, –CO–NH–"
+    },
+    {
+     "text": "glikosida, C–O–C antargula",
+     "misconception": "Ikatan antarunit pada pati dan selulosa dipukul rata untuk semua polimer alam."
+    },
+    {
+     "text": "ester, –CO–O–",
+     "misconception": "Penggabungan gugus –COOH dikira selalu dengan –OH seperti pada poliester."
+    },
+    {
+     "text": "hidrogen antargugus polar",
+     "misconception": "Ikatan hidrogen yang menjaga bentuk protein dikira ikatan yang menyambung rantai."
+    },
+    {
+     "text": "ion antar-asam amino",
+     "misconception": "Muatan zwitterion asam amino dikira penyambung rantai, padahal ikatan kovalen yang menyambungnya."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Gugus –COOH satu asam amino bereaksi dengan gugus –NH₂ asam amino lain membentuk ikatan peptida (amida) sambil melepas air; ikatan hidrogen dan ionik hanya mengatur bentuk rantai."
+  },
+  {
+   "id": "kim.polimer.polimerisasi_adisi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.polimerisasi_adisi"
+   ],
+   "stem": "Tentukan benar atau salah tentang polimerisasi adisi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Polimerisasi stirena secara adisi tidak melepas produk samping, sehingga massa polistirena sama dengan massa stirena yang bereaksi.",
+     "truth": true,
+     "atom": "kim.polimer.polimerisasi_adisi",
+     "why": "Semua atom monomer tetap berada dalam rantai; hukum kekekalan massa menyatakan massa polimer tidak berubah dari massa monomer."
+    },
+    {
+     "text": "Alkena yang mengandung atom Cl atau F tidak dapat berpolimerisasi adisi.",
+     "truth": false,
+     "atom": "kim.polimer.polimerisasi_adisi",
+     "why": "Selama ada ikatan rangkap C=C yang dapat terbuka, atom lain pada monomer tidak menghalangi adisi.",
+     "true_version": "Alkena berhalogen dapat berpolimerisasi adisi; contohnya PVC dari kloroetena dan teflon dari tetrafluoroetena.",
+     "misconception": "Atom selain C dan H pada monomer dikira mencegah polimerisasi adisi."
+    },
+    {
+     "text": "Polietena dan polistirena sama-sama termasuk polimer adisi.",
+     "truth": true,
+     "atom": "kim.polimer.polimerisasi_adisi",
+     "why": "Keduanya terbentuk dari monomer yang membuka ikatan rangkap C=C-nya dan tidak melepas molekul kecil."
+    },
+    {
+     "text": "Polistirena memiliki gugus fenil (cincin benzena) yang menggantung pada rantai utama C–C.",
+     "truth": true,
+     "atom": "kim.polimer.polimerisasi_adisi",
+     "why": "Hanya ikatan rangkap vinil stirena yang bereaksi; cincin aromatik yang stabil tidak ikut berubah dan menjadi cabang samping."
+    }
+   ],
+   "explanation": "Polimerisasi adisi memerlukan ikatan rangkap yang terbuka; tidak ada atom yang lepas, dan substituen seperti Cl, F, atau fenil dapat tetap menempel pada rantai."
+  },
+  {
+   "id": "kim.polimer.polimerisasi_adisi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimerisasi_adisi"
+   ],
+   "stem": "Monomer pembentuk teflon (PTFE) adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,1-difluoroetena, CH₂=CF₂",
+     "misconception": "Fluorin dikira cukup dua atom saja pada monomer teflon, padahal teflon tersusun dari unit CF₂–CF₂ penuh."
+    },
+    {
+     "text": "Fluoroetena, CH₂=CHF",
+     "misconception": "Teflon dikira berasal dari monomer sejenis PVC dengan Cl diganti F, sehingga hanya satu F."
+    },
+    {
+     "text": "Heksafluoroetana, CF₃–CF₃",
+     "misconception": "Teflon dikira dari senyawa perfluoro jenuh, padahal adisi memerlukan ikatan rangkap."
+    },
+    {
+     "text": "Kloroetena, CH₂=CHCl",
+     "misconception": "Teflon dikira sama dengan PVC karena keduanya polimer halogen."
+    },
+    {
+     "text": "Tetrafluoroetena, CF₂=CF₂"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Teflon dibentuk dari n CF₂=CF₂ menjadi –(CF₂–CF₂)n–; setiap atom H etena digantikan F. Monomer harus tak jenuh agar dapat beradisi."
+  },
+  {
+   "id": "kim.polimer.polimerisasi_adisi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimerisasi_adisi"
+   ],
+   "stem": "Pada polimerisasi adisi alkena, perubahan ikatan yang terjadi tiap monomer bergabung ke rantai adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "satu ikatan σ C–C putus dan terbentuk satu ikatan π baru",
+     "misconception": "Arah perubahan dibalik: ikatan σ dikira berubah jadi π."
+    },
+    {
+     "text": "satu ikatan π C=C putus dan terbentuk satu ikatan σ C–C baru"
+    },
+    {
+     "text": "ikatan σ C–H putus dan gas hidrogen dilepas ke udara",
+     "misconception": "Adisi dikira sama dengan dehidrogenasi yang melepas H₂."
+    },
+    {
+     "text": "ikatan σ dan ikatan π C=C putus seluruhnya tanpa ikatan baru",
+     "misconception": "Pemutusan seluruh ikatan rangkap dikira terjadi, padahal ikatan σ C–C tetap menyambung rantai."
+    },
+    {
+     "text": "ikatan π C=C tetap utuh dan terbentuk ikatan ion antarmonomer",
+     "misconception": "Monomer dikira terikat gaya ion padahal polimer adisi bersambung ikatan kovalen."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Satu monomer yang bergabung mengorbankan satu ikatan π (lebih lemah) dan memperoleh satu ikatan σ C–C yang lebih kuat; tidak ada atom yang lepas."
+  },
+  {
+   "id": "kim.polimer.mekanisme_polimerisasi_radikal.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.mekanisme_polimerisasi_radikal"
+   ],
+   "stem": "Tentukan benar atau salah tentang polimerisasi radikal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada propagasi, tiap penambahan satu monomer menghasilkan satu radikal baru tambahan sehingga jumlah radikal terus bertambah.",
+     "truth": false,
+     "atom": "kim.polimer.mekanisme_polimerisasi_radikal",
+     "why": "Radikal lama habis dipakai untuk membentuk ikatan σ dengan monomer, dan radikal baru muncul di ujung rantai yang lebih panjang; jumlahnya per rantai tetap.",
+     "true_version": "Pada propagasi radikal berpindah ke ujung rantai yang baru sehingga tiap rantai tumbuh selalu membawa satu radikal.",
+     "misconception": "Reaksi berantai dikira menggandakan radikal di setiap langkah."
+    },
+    {
+     "text": "Zat antara pada polimerisasi radikal etena adalah karbokation, yaitu rantai bermuatan positif di ujungnya.",
+     "truth": false,
+     "atom": "kim.polimer.mekanisme_polimerisasi_radikal",
+     "why": "Spesies tumbuh membawa satu elektron tak berpasangan dan tidak bermuatan; karbokation muncul dalam adisi elektrofilik seperti HX pada alkena.",
+     "true_version": "Zat antara polimerisasi radikal adalah radikal bebas (elektron tak berpasangan), bukan ion.",
+     "misconception": "Semua adisi pada alkena dikira berlangsung lewat karbokation."
+    },
+    {
+     "text": "Terminasi dapat terjadi ketika dua rantai beradikal bertemu dan elektron tak berpasangannya membentuk satu ikatan σ.",
+     "truth": true,
+     "atom": "kim.polimer.mekanisme_polimerisasi_radikal",
+     "why": "Dua elektron tunggal berpasangan sehingga tidak ada radikal yang tersisa untuk melanjutkan pertumbuhan."
+    },
+    {
+     "text": "Radikal bebas dari inisiator terbentuk lewat pemutusan homolitik ikatan lemah, misalnya ikatan O–O pada peroksida.",
+     "truth": true,
+     "atom": "kim.polimer.mekanisme_polimerisasi_radikal",
+     "why": "Pada pemutusan homolitik tiap atom O membawa satu elektron dari pasangan ikatan; ikatan O–O lemah sehingga cukup dengan pemanasan atau cahaya."
+    }
+   ],
+   "explanation": "Polimerisasi radikal: radikal dari inisiator memulai rantai, radikal ujung rantai menambah monomer tanpa menambah jumlah radikal, dan dua radikal yang bertemu menghentikannya."
+  },
+  {
+   "id": "kim.polimer.mekanisme_polimerisasi_radikal.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.mekanisme_polimerisasi_radikal"
+   ],
+   "stem": "Pada polimerisasi radikal etena, reaksi ~CH₂–CH₂• + CH₂=CH₂ → ~CH₂–CH₂–CH₂–CH₂• (~ = bagian rantai yang sudah terbentuk) termasuk tahap …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Inisiasi, karena radikal menyerang ikatan rangkap monomer",
+     "misconception": "Tiap serangan radikal pada C=C dikira inisiasi, padahal inisiasi memakai radikal dari inisiator, bukan radikal rantai."
+    },
+    {
+     "text": "Propagasi, karena radikal ujung rantai menambah monomer"
+    },
+    {
+     "text": "Terminasi, karena radikal bertemu dan rantai berhenti tumbuh",
+     "misconception": "Pertumbuhan rantai yang menyisakan radikal dikira menghentikan reaksi."
+    },
+    {
+     "text": "Substitusi radikal, karena satu atom H diganti atom lain",
+     "misconception": "Radikal pada hidrokarbon dikira selalu menyebabkan substitusi seperti halogenasi alkana."
+    },
+    {
+     "text": "Disproporsionasi, karena rantai melepas satu atom hidrogen",
+     "misconception": "Pelepasan H antar radikal dikira ciri semua tahap akhir, padahal rantai di sini bertambah panjang."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Rantai bertambah dua atom C dan radikal berpindah ke ujung baru: itulah propagasi. Inisiasi memakai radikal dari inisiator, terminasi menghilangkan radikal."
+  },
+  {
+   "id": "kim.polimer.mekanisme_polimerisasi_radikal.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.mekanisme_polimerisasi_radikal"
+   ],
+   "stem": "Radikal R• menyerang stirena, CH₂=CH–C₆H₅. Hasil serangan yang paling mungkin adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "R• menyerang C bercincin; radikal pada CH₂ ujung kurang stabil",
+     "misconception": "Letak serangan dibalik, sehingga radikal primer yang kurang stabil dikira terbentuk."
+    },
+    {
+     "text": "R• menyerang cincin benzena dulu karena cincin kaya elektron π",
+     "misconception": "Cincin aromatik dikira lebih reaktif daripada ikatan rangkap vinil, padahal cincin stabil dan tak diserang."
+    },
+    {
+     "text": "R• menyerang CH₂ ujung; radikal pada C bercincin terstabilkan resonansi"
+    },
+    {
+     "text": "R• menyerang kedua atom C sekaligus membentuk cincin tiga anggota",
+     "misconception": "Adisi pada C=C dikira membentuk cincin kecil, bukan rantai."
+    },
+    {
+     "text": "R• menyerang CH₂ ujung; radikal bercincin tak stabil sehingga rantai berhenti",
+     "misconception": "Radikal benzilik dikira tidak stabil, padahal resonansi cincin menstabilkannya dan rantai tumbuh."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Radikal menyerang ujung CH₂ karena radikal yang terbentuk pada C yang mengikat cincin benzena distabilkan resonansi, sehingga rantai tumbuh dengan substituen berselang-seling di tiap dua C."
+  },
+  {
+   "id": "kim.polimer.polimerisasi_kondensasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.polimerisasi_kondensasi"
+   ],
+   "stem": "Tentukan benar atau salah tentang polimerisasi kondensasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Massa polimer kondensasi sama dengan jumlah massa monomer yang bereaksi.",
+     "truth": false,
+     "atom": "kim.polimer.polimerisasi_kondensasi",
+     "why": "Sebagian atom meninggalkan sistem sebagai molekul kecil, sehingga massa yang tersisa dalam rantai berkurang sebesar massa molekul itu.",
+     "true_version": "Massa polimer kondensasi lebih kecil daripada jumlah massa monomernya karena ada molekul kecil yang lepas.",
+     "misconception": "Hukum kekekalan massa dikira berarti polimer menampung semua massa monomer, padahal produk samping ikut ke luar rantai."
+    },
+    {
+     "text": "Reaksi satu gugus –COOH dengan satu gugus –OH membentuk satu ikatan ester dan melepas satu molekul air.",
+     "truth": true,
+     "atom": "kim.polimer.polimerisasi_kondensasi",
+     "why": "Gugus –OH dari asam bergabung dengan H dari alkohol menjadi H₂O, dan sisanya, –CO–O–, menjadi penghubung ester."
+    },
+    {
+     "text": "Pada polimerisasi kondensasi, banyaknya molekul kecil yang dilepas sama dengan banyaknya ikatan baru yang terbentuk antarmonomer.",
+     "truth": true,
+     "atom": "kim.polimer.polimerisasi_kondensasi",
+     "why": "Tiap ikatan ester atau amida yang terbentuk menyertakan satu molekul kecil yang keluar dari sistem."
+    },
+    {
+     "text": "Monomer yang bereaksi pada polimerisasi kondensasi harus memiliki ikatan rangkap C=C.",
+     "truth": false,
+     "atom": "kim.polimer.polimerisasi_kondensasi",
+     "why": "Gugus –COOH, –OH, dan –NH₂ sudah cukup menyambung rantai lewat ikatan ester atau amida.",
+     "true_version": "Monomer kondensasi memerlukan dua gugus fungsi; ikatan rangkap C=C tidak diperlukan.",
+     "misconception": "Syarat polimerisasi adisi dikira berlaku juga untuk kondensasi."
+    }
+   ],
+   "explanation": "Kondensasi menyambung monomer lewat gugus fungsi dan melepas molekul kecil, sehingga massa polimer lebih kecil daripada jumlah massa monomernya."
+  },
+  {
+   "id": "kim.polimer.polimerisasi_kondensasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimerisasi_kondensasi"
+   ],
+   "stem": "Molekul kecil yang dilepas ketika diasil klorida bereaksi dengan diamina membentuk poliamida adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Air (hidrogen oksida), H₂O",
+     "misconception": "Semua kondensasi dikira melepas air, padahal gugus –COCl tidak punya –OH untuk diambil."
+    },
+    {
+     "text": "Amonia (nitrogen hidrida), NH₃",
+     "misconception": "Gugus amina dikira lepas sebagai NH₃, padahal N tinggal dalam rantai sebagai ikatan amida."
+    },
+    {
+     "text": "Klorin diatomik, Cl₂",
+     "misconception": "Atom Cl dikira lepas sebagai gas Cl₂, padahal ia melepas bersama H sebagai halida."
+    },
+    {
+     "text": "Hidrogen klorida, HCl"
+    },
+    {
+     "text": "Gas hidrogen diatomik, H₂",
+     "misconception": "Pembentukan ikatan dikira melepas gas hidrogen seperti pada dehidrogenasi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Gugus –COCl melepas Cl, gugus –NH₂ melepas H; keduanya membentuk HCl, sedangkan C=O dan N berikatan membentuk amida."
+  },
+  {
+   "id": "kim.polimer.polimerisasi_kondensasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimerisasi_kondensasi"
+   ],
+   "stem": "Senyawa yang dapat berpolimerisasi kondensasi seorang diri (tanpa monomer lain) adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃CH(OH)CH₃",
+     "misconception": "Satu gugus –OH dikira cukup untuk membentuk rantai, padahal monomer harus punya dua gugus fungsi."
+    },
+    {
+     "text": "CH₃(CH₂)₂COOH",
+     "misconception": "Satu gugus –COOH dikira cukup; ia hanya membentuk ester atau amida tunggal."
+    },
+    {
+     "text": "CH₂=CH–CH₂CH₃",
+     "misconception": "Alkena dikira ikut kondensasi padahal ia berpolimerisasi lewat adisi."
+    },
+    {
+     "text": "CH₃COO(CH₂)₃CH₃",
+     "misconception": "Ester dikira memiliki gugus fungsi ganda, padahal gugusnya sudah terpakai membentuk ikatan ester."
+    },
+    {
+     "text": "H₂N(CH₂)₃COOH"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Hanya molekul A–B, yang memuat dua gugus fungsi berbeda (–NH₂ dan –COOH), dapat saling menyambung seorang diri: ujung –NH₂ satu molekul bereaksi dengan ujung –COOH molekul lain."
+  },
+  {
+   "id": "kim.polimer.poliester_poliamida.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.poliester_poliamida"
+   ],
+   "stem": "Tentukan benar atau salah tentang PET dan nilon.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Nilon-6 dibuat dari dua monomer berbeda, yaitu suatu diamina dan suatu asam dikarboksilat, seperti nilon-6,6.",
+     "truth": false,
+     "atom": "kim.polimer.poliester_poliamida",
+     "why": "Satu angka pada nama menandakan satu jenis monomer berkarbon enam; dua angka berarti dua monomer.",
+     "true_version": "Nilon-6 berasal dari satu monomer enam atom C, yaitu asam 6-aminoheksanoat atau kaprolaktam.",
+     "misconception": "Semua nilon dikira dibuat dari pasangan diamina dan diasam."
+    },
+    {
+     "text": "Gugus penghubung pada PET adalah ikatan ester, hasil reaksi gugus –OH dengan gugus –COOH.",
+     "truth": true,
+     "atom": "kim.polimer.poliester_poliamida",
+     "why": "Diol menyumbang –OH dan asam tereftalat menyumbang –COOH; hasilnya –CO–O– di antara unit."
+    },
+    {
+     "text": "Pembentukan satu unit ulang nilon-6,6 dari satu molekul diamina dan satu molekul asam dikarboksilat melepas dua molekul air.",
+     "truth": true,
+     "atom": "kim.polimer.poliester_poliamida",
+     "why": "Dua gugus –NH₂ bereaksi dengan dua gugus –COOH, dan tiap ikatan amida yang terbentuk melepas satu H₂O."
+    },
+    {
+     "text": "Unit ulang PET mengandung cincin benzena yang berasal dari monomer asam dikarboksilatnya.",
+     "truth": true,
+     "atom": "kim.polimer.poliester_poliamida",
+     "why": "Cincin aromatik pada asam tereftalat tidak ikut bereaksi sehingga tetap ada di setiap unit ulang."
+    }
+   ],
+   "explanation": "Poliester terhubung ikatan ester (–CO–O–) dan poliamida ikatan amida (–CO–NH–); angka pada nama nilon menunjukkan jumlah C monomernya."
+  },
+  {
+   "id": "kim.polimer.poliester_poliamida.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.poliester_poliamida"
+   ],
+   "stem": "Pasangan monomer yang bereaksi membentuk nilon-6,6 adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Heksana-1,6-diamina dan asam heksanadioat"
+    },
+    {
+     "text": "Heksana-1,6-diamina dan asam tereftalat, aromatik",
+     "misconception": "Dua gugus fungsi benar tetapi asam diganti asam aromatik dari PET."
+    },
+    {
+     "text": "Heksana-1,6-diol dan asam heksanadioat",
+     "misconception": "Gugus –NH₂ dikira sama dengan –OH, sehingga yang terbentuk poliester, bukan poliamida."
+    },
+    {
+     "text": "Propana-1,3-diamina dan asam propanadioat",
+     "misconception": "Angka 6,6 dibaca sebagai jumlah total atom C kedua monomer."
+    },
+    {
+     "text": "Heksilamina dan asam heksanoat",
+     "misconception": "Monomer dengan satu gugus fungsi dikira dapat membentuk rantai, padahal hanya membentuk satu amida."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Nilon-6,6 ialah poliamida dengan dua monomer: diamina berkarbon enam dan asam dikarboksilat berkarbon enam, tiap monomer berfungsi ganda."
+  },
+  {
+   "id": "kim.polimer.poliester_poliamida.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.poliester_poliamida"
+   ],
+   "stem": "Unit ulang nilon-6 adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "–[NH–(CH₂)₆–CO]–",
+     "misconception": "Atom C gugus karbonil dihitung terpisah dari lima CH₂ sehingga rantai dikira tujuh karbon."
+    },
+    {
+     "text": "–[NH–(CH₂)₅–CO]–"
+    },
+    {
+     "text": "–[NH–(CH₂)₄–CO]–",
+     "misconception": "Atom C karbonil tidak dihitung dalam enam karbon sehingga hanya empat CH₂ yang ditulis."
+    },
+    {
+     "text": "–[O–(CH₂)₅–CO]–",
+     "misconception": "Ikatan amida dikira sama dengan ester sehingga N diganti O."
+    },
+    {
+     "text": "–[NH–(CH₂)₅–NH–CO]–",
+     "misconception": "Ikatan amida dituliskan dengan gugus –NH ganda yang tidak sesuai satu monomer asam amino."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Nilon-6 punya satu monomer dengan enam C: lima CH₂ ditambah satu C karbonil, sehingga unit ulangnya –[NH–(CH₂)₅–CO]– (rumus C₆H₁₁NO)."
+  },
+  {
+   "id": "kim.polimer.poliester_poliamida.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.polimer.poliester_poliamida"
+   ],
+   "stem": "Sebanyak {m} g asam heksanadioat, HOOC(CH₂)₄COOH, bereaksi sempurna dengan heksana-1,6-diamina berlebih, H₂N(CH₂)₆NH₂, membentuk nilon-6,6 (nilai hipotetis; abaikan gugus ujung rantai). Berapa gram nilon-6,6 yang terbentuk? (Ar H = 1; C = 12; N = 14; O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      30,
+      1
+     ]
+    },
+    "answer": "m / 146 * 226",
+    "steps": [
+     {
+      "text": "Mr asam = 6 × 12 + 10 × 1 + 4 × 16 = 146",
+      "expr": "6*12+10*1+4*16"
+     },
+     {
+      "text": "Mr diamina = 6 × 12 + 16 × 1 + 2 × 14 = 116",
+      "expr": "6*12+16*1+2*14"
+     },
+     {
+      "text": "Mr unit ulang = 146 + 116 – 2 × 18 = 226",
+      "expr": "146+116-2*18"
+     },
+     {
+      "text": "massa nilon = {m} / 146 × 226",
+      "expr": "m / 146 * 226"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu mol asam heksanadioat menghasilkan satu mol unit ulang. Mr unit ulang = Mr asam + Mr diamina – 2 × Mr H₂O (dua ikatan amida), sehingga massa nilon = massa asam × (226/146)."
+  },
+  {
+   "id": "kim.polimer.poliester_poliamida.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.polimer.poliester_poliamida"
+   ],
+   "stem": "Pada pembuatan nilon-6,6, {m} g heksana-1,6-diamina, H₂N(CH₂)₆NH₂, bereaksi sempurna dengan asam heksanadioat berlebih (nilai hipotetis). Berapa gram air yang dilepas? (Ar H = 1; C = 12; N = 14; O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      4,
+      30,
+      1
+     ]
+    },
+    "answer": "m / 116 * 2 * 18",
+    "steps": [
+     {
+      "text": "Mr diamina = 6 × 12 + 16 × 1 + 2 × 14 = 116",
+      "expr": "6*12+16*1+2*14"
+     },
+     {
+      "text": "mol diamina = {m} / 116",
+      "expr": "m / 116"
+     },
+     {
+      "text": "tiap diamina membentuk dua ikatan amida, jadi mol H₂O = 2 × mol diamina; massa H₂O = {m} / 116 × 2 × 18",
+      "expr": "m / 116 * 2 * 18"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap molekul diamina menyumbang dua gugus –NH₂ yang masing-masing membentuk satu ikatan amida dan melepas satu H₂O, jadi air = 2 × mol diamina × 18 g/mol."
+  },
+  {
+   "id": "kim.polimer.monomer_dari_polimer.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.monomer_dari_polimer"
+   ],
+   "stem": "Tentukan benar atau salah tentang menentukan monomer dari struktur polimer.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Monomer dari polimer –(CH₂–CH(CN))n– adalah CH₂=CH–CN.",
+     "truth": true,
+     "atom": "kim.polimer.monomer_dari_polimer",
+     "why": "Dua C rantai satu unit ulang digabung kembali lewat ikatan rangkap, dan gugus –CN tetap sebagai substituen."
+    },
+    {
+     "text": "Poliester dipecah menjadi monomernya pada ikatan C–C rantai utama, seperti pada polimer adisi.",
+     "truth": false,
+     "atom": "kim.polimer.monomer_dari_polimer",
+     "why": "Rantai poliester tersusun dari –CO–O– yang bisa dihidrolisis; ikatan C–C di antara CH₂ tidak dipecah untuk mendapatkan monomer.",
+     "true_version": "Poliester dipecah pada ikatan ester –CO–O–, menghasilkan asam karboksilat dan alkohol.",
+     "misconception": "Cara memotong polimer adisi dikira berlaku untuk semua polimer."
+    },
+    {
+     "text": "Poliamida dengan unit –[NH–(CH₂)₄–NH–CO–(CH₂)₆–CO]– dibentuk dari butana-1,4-diamina dan asam oktanadioat.",
+     "truth": true,
+     "atom": "kim.polimer.monomer_dari_polimer",
+     "why": "Ruas NH–(CH₂)₄–NH berasal dari diamina empat C, dan ruas CO–(CH₂)₆–CO dari asam berkarbon delapan (enam CH₂ ditambah dua C karbonil)."
+    },
+    {
+     "text": "Pemecahan ikatan amida –CO–NH– dalam poliamida menghasilkan alkohol dan asam karboksilat.",
+     "truth": false,
+     "atom": "kim.polimer.monomer_dari_polimer",
+     "why": "Bagian N menjadi gugus amina setelah ikatan putus, bukan gugus hidroksil.",
+     "true_version": "Pemecahan ikatan amida menghasilkan asam karboksilat dan amina.",
+     "misconception": "Ikatan amida dikira terurai seperti ikatan ester."
+    }
+   ],
+   "explanation": "Polimer adisi dibuka pada dua C rantai menjadi C=C; polimer kondensasi dipecah pada ikatan ester atau amida dengan menambah air."
+  },
+  {
+   "id": "kim.polimer.monomer_dari_polimer.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.monomer_dari_polimer"
+   ],
+   "stem": "Polimer –(CH₂–C(CH₃)₂)n– berasal dari monomer …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Propena, CH₂=CH–CH₃",
+     "misconception": "Gugus metil kedua tidak diperhitungkan sehingga unit ulang dikira hanya satu CH₃."
+    },
+    {
+     "text": "2-metilpropana, CH(CH₃)₃",
+     "misconception": "Monomer dikira alkana yang punya rumus kerangka sama, padahal adisi memerlukan C=C."
+    },
+    {
+     "text": "But-2-ena, CH₃–CH=CH–CH₃",
+     "misconception": "Jumlah empat C monomer disamakan tanpa melihat letak cabang metil pada polimer."
+    },
+    {
+     "text": "2-metilpropena, CH₂=C(CH₃)₂"
+    },
+    {
+     "text": "Isoprena (diena), CH₂=C(CH₃)–CH=CH₂",
+     "misconception": "Pola C dengan cabang metil dikira berasal dari monomer karet, padahal unit ulang punya hanya dua C rantai."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Satu unit ulang punya dua C rantai: CH₂ dan C dengan dua gugus metil. Mengubah ikatan C–C itu menjadi C=C menghasilkan CH₂=C(CH₃)₂."
+  },
+  {
+   "id": "kim.polimer.monomer_dari_polimer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.monomer_dari_polimer"
+   ],
+   "stem": "Polimer –[O–CH₂–CH₂–CH₂–O–CO–(CH₂)₄–CO]– dibentuk dari monomer …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "propana-1,3-diamina dan asam heksanadioat",
+     "misconception": "Atom O di rantai dikira berasal dari gugus amina sehingga monomernya diamina."
+    },
+    {
+     "text": "propana-1,3-diol dan asam pentanadioat",
+     "misconception": "Hanya satu atom C karbonil yang dihitung pada asam, sehingga rantainya dikira lima karbon."
+    },
+    {
+     "text": "propana-1,3-diol dan asam heksanadioat"
+    },
+    {
+     "text": "propan-1-ol dan asam heksanadioat",
+     "misconception": "Ruas –O–(CH₂)₃–O– dikira berasal dari alkohol dengan satu –OH."
+    },
+    {
+     "text": "propana-1,3-diol dan asam butanadioat",
+     "misconception": "Empat CH₂ dibaca sebagai empat karbon asam tanpa menghitung dua C karbonil."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ikatan ester –CO–O– diputus: ruas –O–(CH₂)₃–O– menjadi diol berkarbon tiga, ruas –CO–(CH₂)₄–CO– menjadi asam berkarbon enam."
+  },
+  {
+   "id": "kim.polimer.monomer_dari_polimer.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.polimer.monomer_dari_polimer"
+   ],
+   "stem": "Polimer –(CH₂–CHCl)n– seberat {m} g (nilai hipotetis) disusun dari monomer kloroetena. Berapa gram klorin yang terkandung di dalamnya? (Ar H = 1; C = 12; Cl = 35,5)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      10,
+      50,
+      1
+     ]
+    },
+    "answer": "m * 35.5 / (2 * 12 + 3 * 1 + 35.5)",
+    "steps": [
+     {
+      "text": "monomernya CH₂=CHCl; Mr unit ulang = Mr monomer = 2 × 12 + 3 × 1 + 35,5 = 62,5",
+      "expr": "2*12+3*1+35.5"
+     },
+     {
+      "text": "fraksi massa Cl = 35,5 / 62,5",
+      "expr": "35.5 / (2*12+3*1+35.5)"
+     },
+     {
+      "text": "massa Cl = {m} × 35,5 / 62,5",
+      "expr": "m * 35.5 / (2*12+3*1+35.5)"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Pada polimer adisi unit ulang berumus sama dengan monomer (C₂H₃Cl, Mr 62,5), sehingga setiap 62,5 g polimer mengandung 35,5 g Cl."
+  },
+  {
+   "id": "kim.polimer.monomer_dari_polimer.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.polimer.monomer_dari_polimer"
+   ],
+   "stem": "Poliester –[O–CH₂–CH₂–O–CO–CH₂–CH₂–CO]– sebanyak {m} g dihidrolisis sempurna menjadi etana-1,2-diol dan asam butanadioat, HOOC–CH₂–CH₂–COOH (nilai hipotetis). Berapa gram asam butanadioat yang diperoleh? (Ar H = 1; C = 12; O = 16)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      40,
+      1
+     ]
+    },
+    "answer": "m / 144 * 118",
+    "steps": [
+     {
+      "text": "unit ulang C₆H₈O₄: Mr = 6 × 12 + 8 × 1 + 4 × 16 = 144",
+      "expr": "6*12+8*1+4*16"
+     },
+     {
+      "text": "Mr asam butanadioat C₄H₆O₄ = 4 × 12 + 6 × 1 + 4 × 16 = 118",
+      "expr": "4*12+6*1+4*16"
+     },
+     {
+      "text": "tiap unit ulang menghasilkan satu molekul asam; massa asam = {m} / 144 × 118",
+      "expr": "m / 144 * 118"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap unit ulang menghasilkan satu molekul asam butanadioat setelah ikatan esternya dihidrolisis, sehingga massa asam = massa polimer × (118/144)."
+  },
+  {
+   "id": "kim.polimer.kopolimer.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.kopolimer"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang homopolimer dan kopolimer.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada kopolimer cangkok, rantai utama tersusun dari satu jenis monomer dan cabangnya dari jenis monomer lain.",
+     "truth": true,
+     "atom": "kim.polimer.kopolimer",
+     "why": "Itulah definisi cangkok: cabang berbeda jenis dari tulang punggung rantai."
+    },
+    {
+     "text": "Kopolimer bergantian memiliki unit monomer A dan B yang berselang-seling satu demi satu sepanjang rantai.",
+     "truth": true,
+     "atom": "kim.polimer.kopolimer",
+     "why": "Pola –A–B–A–B– yang teratur adalah ciri khas kopolimer bergantian, berbeda dari pola acak."
+    },
+    {
+     "text": "Karet SBR tergolong kopolimer karena dibuat dari dua monomer yang berbeda, yaitu stirena dan 1,3-butadiena.",
+     "truth": true,
+     "atom": "kim.polimer.kopolimer",
+     "why": "Rantai SBR memuat dua jenis unit ulang, jadi syarat kopolimer (lebih dari satu jenis monomer) terpenuhi."
+    },
+    {
+     "text": "Pada kopolimer blok, unit A dan B berselang-seling satu demi satu seperti –A–B–A–B–.",
+     "truth": false,
+     "atom": "kim.polimer.kopolimer",
+     "why": "Pola selang-seling satu demi satu adalah kopolimer bergantian; kopolimer blok memiliki deretan panjang A yang disambung deretan panjang B.",
+     "true_version": "Pada kopolimer blok, deretan panjang unit A disambung dengan deretan panjang unit B, misalnya –A–A–A–B–B–B–.",
+     "misconception": "Menukar definisi kopolimer blok dengan kopolimer bergantian."
+    }
+   ],
+   "explanation": "Homopolimer: satu jenis monomer. Kopolimer: dua jenis atau lebih, dengan pola acak, bergantian, blok, atau cangkok."
+  },
+  {
+   "id": "kim.polimer.kopolimer.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.kopolimer"
+   ],
+   "stem": "Suatu rantai kopolimer dari monomer A dan B memiliki urutan –B–A–A–B–A–B–B–B–A–B–A–A– tanpa pola yang berulang. Jenis kopolimernya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Kopolimer bergantian",
+     "misconception": "Mengira dua monomer berbeda dalam satu rantai pasti berselang-seling; padahal bergantian menuntut pola A–B–A–B yang teratur."
+    },
+    {
+     "text": "Kopolimer blok",
+     "misconception": "Mengira dua monomer berbeda terpisah dalam deretan panjang; padahal pada urutan ini deretan sejenisnya pendek dan tidak teratur."
+    },
+    {
+     "text": "Kopolimer cangkok",
+     "misconception": "Mengira setiap kopolimer punya cabang dari monomer kedua; padahal urutan ini adalah rantai lurus tanpa cabang."
+    },
+    {
+     "text": "Kopolimer acak"
+    },
+    {
+     "text": "Homopolimer",
+     "misconception": "Menganggap semua unit ulang sama karena ditulis dengan huruf A dan B; padahal ada dua jenis monomer berbeda."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dua jenis monomer tersusun tanpa pola teratur: kopolimer acak."
+  },
+  {
+   "id": "kim.polimer.kopolimer.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.kopolimer"
+   ],
+   "stem": "Di antara polimer berikut, yang tergolong homopolimer adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "SBR (karet ban)",
+     "misconception": "Mengira SBR dibuat dari satu monomer karena disebut satu jenis karet; padahal ia dibuat dari stirena dan 1,3-butadiena."
+    },
+    {
+     "text": "PVC (pipa paralon)"
+    },
+    {
+     "text": "ABS (plastik keras)",
+     "misconception": "Mengira ABS homopolimer karena namanya satu singkatan; padahal ia dibuat dari tiga monomer berbeda."
+    },
+    {
+     "text": "Saran (pembungkus)",
+     "misconception": "Mengira saran homopolimer karena kedua monomernya berklorin; padahal vinilidena klorida dan vinil klorida adalah monomer berbeda."
+    },
+    {
+     "text": "Poli(etena-ko-propena)",
+     "misconception": "Mengira hanya polimer yang tampak ditulis sederhana yang kopolimer; padahal awalan 'ko' menandakan dua monomer."
+    }
+   ],
+   "answer": "B",
+   "explanation": "PVC dibuat dari satu monomer saja, vinil klorida. Semua pilihan lain memakai dua monomer atau lebih."
+  },
+  {
+   "id": "kim.polimer.massa_molar_polimer.01",
+   "kind": "calc",
+   "atoms": [
+    "kim.polimer.massa_molar_polimer"
+   ],
+   "stem": "Sebanyak {c} µmol rantai polipropena hipotetis, (–C₃H₆–)ₙ dengan n rata-rata {n}. (Ar C = 12, H = 1.) Hitung massa sampel itu dalam gram.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      20,
+      100,
+      0
+     ],
+     "n": [
+      1000,
+      3000,
+      0
+     ]
+    },
+    "answer": "c*n*(3*12+6*1)/1000000",
+    "steps": [
+     {
+      "text": "Mr unit ulang C₃H₆ = 3 × 12 + 6 × 1 = 42",
+      "expr": "3*12+6*1"
+     },
+     {
+      "text": "Mr polimer = {n} × 42",
+      "expr": "n*(3*12+6*1)"
+     },
+     {
+      "text": "massa = {c} µmol × Mr polimer = {c} × 10⁻⁶ mol × Mr polimer",
+      "expr": "c*n*(3*12+6*1)/1000000"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.02
+   },
+   "explanation": "Massa = mol rantai × Mr polimer, dan Mr polimer = n × Mr unit ulang (C₃H₆ = 42). 1 µmol = 10⁻⁶ mol."
+  },
+  {
+   "id": "kim.polimer.massa_molar_polimer.02",
+   "kind": "calc",
+   "atoms": [
+    "kim.polimer.massa_molar_polimer"
+   ],
+   "stem": "Sebanyak {m} g PVC hipotetis, (–C₂H₃Cl–)ₙ, mengandung {c} µmol rantai polimer. (Ar C = 12, H = 1, Cl = 35,5.) Hitung derajat polimerisasi rata-ratanya.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      8,
+      0
+     ],
+     "c": [
+      50,
+      100,
+      0
+     ]
+    },
+    "answer": "m/(c/1000000)/(2*12+3*1+35.5)",
+    "steps": [
+     {
+      "text": "Mr polimer = massa ÷ mol rantai = {m} g ÷ ({c} × 10⁻⁶ mol)",
+      "expr": "m/(c/1000000)"
+     },
+     {
+      "text": "Mr unit ulang C₂H₃Cl = 2 × 12 + 3 × 1 + 35,5 = 62,5",
+      "expr": "2*12+3*1+35.5"
+     },
+     {
+      "text": "n = Mr polimer ÷ 62,5",
+      "expr": "m/(c/1000000)/(2*12+3*1+35.5)"
+     }
+    ],
+    "unit": "unit ulang",
+    "tolerance": 0.02
+   },
+   "explanation": "Mr polimer = massa ÷ mol rantai; n = Mr polimer ÷ Mr unit ulang (62,5)."
+  },
+  {
+   "id": "kim.polimer.massa_molar_polimer.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.polimer.massa_molar_polimer"
+   ],
+   "stem": "Sebanyak {m} g polistirena hipotetis, (–C₈H₈–)ₙ dengan n rata-rata {n}, dilarutkan dalam toluena. (Ar C = 12, H = 1.) Hitung jumlah rantai polimer dalam µmol.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      20,
+      1
+     ],
+     "n": [
+      300,
+      1000,
+      0
+     ]
+    },
+    "answer": "m/(n*(8*12+8*1))*1000000",
+    "steps": [
+     {
+      "text": "Mr unit ulang C₈H₈ = 8 × 12 + 8 × 1 = 104",
+      "expr": "8*12+8*1"
+     },
+     {
+      "text": "Mr polimer = {n} × 104",
+      "expr": "n*(8*12+8*1)"
+     },
+     {
+      "text": "mol rantai = {m} g / Mr polimer",
+      "expr": "m/(n*(8*12+8*1))"
+     },
+     {
+      "text": "dalam µmol = mol × 1.000.000",
+      "expr": "m/(n*(8*12+8*1))*1000000"
+     }
+    ],
+    "unit": "µmol",
+    "tolerance": 0.02
+   },
+   "explanation": "Satu mol rantai bermassa Mr polimer = n × 104 g. Jumlah mol rantai = massa ÷ Mr polimer, lalu dikalikan 10⁶ untuk µmol."
+  },
+  {
+   "id": "kim.polimer.massa_molar_polimer.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.massa_molar_polimer"
+   ],
+   "stem": "Poli(etilena tereftalat) hipotetis memiliki n rata-rata 150. Ia dibuat dari asam tereftalat (Mr 166) dan etilena glikol (Mr 62) dengan pelepasan 2 molekul H₂O (Mr 18) tiap unit ulang. Massa molar rata-rata polimer itu mendekati ... g/mol.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "9.300",
+     "misconception": "Hanya memakai Mr etilena glikol (62 × 150); mengabaikan monomer asam tereftalat dalam unit ulang."
+    },
+    {
+     "text": "24.900",
+     "misconception": "Hanya memakai Mr asam tereftalat (166 × 150); mengabaikan etilena glikol dalam unit ulang."
+    },
+    {
+     "text": "28.800"
+    },
+    {
+     "text": "31.500",
+     "misconception": "Hanya mengurangi satu molekul H₂O per unit ulang (210 × 150); padahal dua ikatan ester terbentuk per unit sehingga dua H₂O lepas."
+    },
+    {
+     "text": "34.200",
+     "misconception": "Menjumlahkan Mr kedua monomer tanpa mengurangi air (228 × 150); padahal air dilepas pada kondensasi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Unit ulang = 166 + 62 − 2 × 18 = 192. Mr = 150 × 192 = 28.800 g/mol."
+  },
+  {
+   "id": "kim.polimer.massa_molar_polimer.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.massa_molar_polimer"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang derajat polimerisasi dan massa molar polimer.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika derajat polimerisasi suatu polimer dilipatduakan, massa molarnya juga menjadi dua kali lipat.",
+     "truth": true,
+     "atom": "kim.polimer.massa_molar_polimer",
+     "why": "Mr = n × Mr unit ulang, dan Mr unit ulang tetap, jadi Mr sebanding dengan n."
+    },
+    {
+     "text": "Polietena dan polistirena yang massa molarnya sama pasti memiliki derajat polimerisasi yang sama.",
+     "truth": false,
+     "atom": "kim.polimer.massa_molar_polimer",
+     "why": "Unit ulang polistirena jauh lebih berat daripada unit ulang polietena, jadi untuk Mr yang sama polistirena punya lebih sedikit unit.",
+     "true_version": "Untuk massa molar yang sama, polietena memiliki derajat polimerisasi lebih besar daripada polistirena karena unit ulangnya lebih ringan.",
+     "misconception": "Mengira n hanya bergantung pada Mr polimer, tanpa memperhitungkan Mr unit ulang."
+    },
+    {
+     "text": "Derajat polimerisasi adalah massa molar polimer yang dinyatakan dalam g/mol.",
+     "truth": false,
+     "atom": "kim.polimer.massa_molar_polimer",
+     "why": "Derajat polimerisasi hanya menghitung banyaknya unit ulang per rantai, sehingga tidak bersatuan.",
+     "true_version": "Derajat polimerisasi adalah banyak unit ulang per rantai dan tidak memiliki satuan; massa molar-lah yang bersatuan g/mol.",
+     "misconception": "Mencampuradukkan jumlah unit ulang dengan massa molar polimer."
+    },
+    {
+     "text": "Massa molar polimer yang dilaporkan untuk suatu sampel adalah nilai rata-rata, karena rantai dalam sampel tidak semuanya sama panjang.",
+     "truth": true,
+     "atom": "kim.polimer.massa_molar_polimer",
+     "why": "Polimerisasi menghasilkan rantai dengan panjang bervariasi, sehingga hanya rata-rata yang bermakna."
+    }
+   ],
+   "explanation": "n dihitung dari Mr polimer dibagi Mr unit ulang, jadi n bergantung pada jenis unit ulangnya dan keduanya adalah rata-rata."
+  },
+  {
+   "id": "kim.polimer.termoplastik_termoset.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.termoplastik_termoset"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang plastik termoplastik dan termoset.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semakin banyak ikatan silang, polimer menjadi semakin lunak dan semakin mudah larut.",
+     "truth": false,
+     "atom": "kim.polimer.termoplastik_termoset",
+     "why": "Jaringan yang lebih rapat membatasi gerak rantai sehingga bahan lebih kaku dan sukar larut.",
+     "true_version": "Semakin banyak ikatan silang, polimer semakin kaku dan semakin sukar larut.",
+     "misconception": "Mengira penambahan sambungan antarrantai melonggarkan struktur polimer."
+    },
+    {
+     "text": "Ikatan silang pada termoset berupa gaya antarmolekul lemah yang putus ketika bahan dipanaskan.",
+     "truth": false,
+     "atom": "kim.polimer.termoplastik_termoset",
+     "why": "Ikatan silang adalah ikatan kovalen antarrantai; memutuskannya perlu energi jauh lebih besar sehingga bahan hangus lebih dulu daripada melunak.",
+     "true_version": "Ikatan silang pada termoset adalah ikatan kovalen antarrantai, sehingga bahan tidak melunak saat dipanaskan.",
+     "misconception": "Menyamakan ikatan silang dengan gaya antarmolekul biasa antarrantai."
+    },
+    {
+     "text": "Polimer yang rantainya banyak bercabang tergolong termoset karena cabang-cabangnya saling menghalangi.",
+     "truth": false,
+     "atom": "kim.polimer.termoplastik_termoset",
+     "why": "Cabang tidak menyambung rantai yang satu dengan yang lain; tanpa ikatan silang kovalen, rantai tetap dapat bergerak saat dipanaskan.",
+     "true_version": "Polimer yang bercabang tanpa ikatan silang tetap termoplastik, sebab cabang bukan ikatan silang.",
+     "misconception": "Menyamakan percabangan rantai dengan ikatan silang."
+    },
+    {
+     "text": "Plastik termoset dibentuk dari prapolimer yang kemudian mengeras (curing) karena terbentuk ikatan silang.",
+     "truth": true,
+     "atom": "kim.polimer.termoplastik_termoset",
+     "why": "Curing menyambung rantai-rantai menjadi jaringan 3D yang tidak dapat dilebur lagi."
+    }
+   ],
+   "explanation": "Ikatan silang kovalen membuat jaringan tiga dimensi yang tetap; tanpa ikatan silang bahan dapat dilunakkan dan dibentuk ulang."
+  },
+  {
+   "id": "kim.polimer.termoplastik_termoset.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.termoplastik_termoset"
+   ],
+   "stem": "Polimer yang dapat dilebur lalu dicetak ulang berkali-kali tanpa merusak strukturnya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Bakelit (fenol-formaldehida)",
+     "misconception": "Mengira plastik yang keras dapat dilebur ulang; padahal bakelit berikatan silang sehingga hangus, bukan meleleh."
+    },
+    {
+     "text": "Melamin-formaldehida",
+     "misconception": "Mengira bahan peralatan makan dapat dilebur ulang; padahal jaringan ikatan silangnya tidak dapat dilelehkan."
+    },
+    {
+     "text": "Resin epoksi mengeras",
+     "misconception": "Mengira perekat yang sudah keras dapat dilunakkan dengan panas; padahal epoksi mengeras karena ikatan silang kovalen."
+    },
+    {
+     "text": "Karet tervulkanisasi",
+     "misconception": "Mengira karet elastis berarti dapat dilelehkan; padahal jembatan belerang antarrantai membuatnya tidak dapat dicetak ulang."
+    },
+    {
+     "text": "Poli(vinil klorida), PVC"
+    }
+   ],
+   "answer": "E",
+   "explanation": "PVC adalah termoplastik: rantainya tidak berikatan silang kovalen sehingga melunak dan dapat dicetak ulang. Keempat pilihan lain berikatan silang."
+  },
+  {
+   "id": "kim.polimer.termoplastik_termoset.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.termoplastik_termoset"
+   ],
+   "stem": "Bahan X melunak pada 120 °C dan dapat dicetak ulang, sedangkan bahan Y tetap padat dan menghitam pada 300 °C tanpa melunak. Simpulan struktur yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "X berikatan silang kovalen, Y rantainya terpisah",
+     "misconception": "Membalik hubungan: mengira ikatan silang membuat bahan mudah melunak."
+    },
+    {
+     "text": "X dan Y sama-sama berikatan silang, Y hanya lebih panjang",
+     "misconception": "Mengira panjang rantai saja yang menentukan melunak atau tidaknya; padahal jaringan ikatan silang yang mencegah pelunakan."
+    },
+    {
+     "text": "X polimer alam dan Y polimer sintetis",
+     "misconception": "Mengira asal polimer menentukan sifat termal; padahal yang menentukan adalah ada tidaknya ikatan silang."
+    },
+    {
+     "text": "X terikat gaya antarmolekul, Y berikatan silang kovalen"
+    },
+    {
+     "text": "Kedua bahan tanpa ikatan silang; Y hanya lebih banyak cabang",
+     "misconception": "Mengira percabangan banyak sudah membuat bahan tidak melunak; padahal cabang tidak menyambung antarrantai."
+    }
+   ],
+   "answer": "D",
+   "explanation": "X melunak: rantai hanya terikat gaya antarmolekul (termoplastik). Y tidak melunak lalu hangus: jaringan ikatan silang kovalen (termoset)."
+  },
+  {
+   "id": "kim.polimer.sifat_polimer_struktur.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.sifat_polimer_struktur"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang hubungan struktur dan sifat polimer.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Polimer yang rantainya sangat banyak bercabang lebih mudah mengkristal karena cabang memperbanyak titik kontak antarrantai.",
+     "truth": false,
+     "atom": "kim.polimer.sifat_polimer_struktur",
+     "why": "Cabang bersifat menghalangi rantai saling mendekat teratur sehingga kristalinitas turun.",
+     "true_version": "Rantai yang sangat banyak bercabang lebih sukar mengkristal karena cabang menghalangi rantai tersusun rapat dan teratur.",
+     "misconception": "Mengira cabang menambah kontak antarrantai padahal cabang menimbulkan penghalang ruang."
+    },
+    {
+     "text": "Meningkatnya kristalinitas membuat massa jenis polimer turun karena rantai menjadi lebih renggang.",
+     "truth": false,
+     "atom": "kim.polimer.sifat_polimer_struktur",
+     "why": "Rantai yang teratur justru lebih rapat sehingga volume per massa mengecil.",
+     "true_version": "Meningkatnya kristalinitas menaikkan massa jenis polimer karena rantai tersusun lebih rapat.",
+     "misconception": "Mengira keteraturan susunan berarti jarak antarrantai lebih besar."
+    },
+    {
+     "text": "Daerah kristal pada polimer menghamburkan cahaya, sehingga polimer berkristalinitas tinggi cenderung tampak buram.",
+     "truth": true,
+     "atom": "kim.polimer.sifat_polimer_struktur",
+     "why": "Batas antara daerah kristal dan amorf membiaskan cahaya sehingga bahan tidak tembus pandang."
+    },
+    {
+     "text": "Polimer berkristalinitas tinggi cenderung lebih kaku dan memiliki titik leleh lebih tinggi daripada polimer yang sama berkristalinitas rendah.",
+     "truth": true,
+     "atom": "kim.polimer.sifat_polimer_struktur",
+     "why": "Rantai yang tersusun rapat dan teratur memiliki gaya tarik antarrantai lebih besar, sehingga lebih sulit digerakkan atau dilelehkan."
+    }
+   ],
+   "explanation": "Susunan rantai yang rapat dan teratur (kristalinitas) menaikkan kekerasan, titik leleh, dan massa jenis, serta membuat polimer buram; cabang melawan keteraturan itu."
+  },
+  {
+   "id": "kim.polimer.sifat_polimer_struktur.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.sifat_polimer_struktur"
+   ],
+   "stem": "Nilon-6,6 melebur pada suhu jauh lebih tinggi daripada polietena. Penyebab utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "rantai nilon lebih bercabang sehingga saling mengait",
+     "misconception": "Mengira cabang menaikkan titik leleh; padahal cabang menurunkan keteraturan dan gaya tarik antarrantai."
+    },
+    {
+     "text": "ikatan C–C pada nilon lebih kuat daripada pada polietena",
+     "misconception": "Mengira peleburan memutus ikatan kovalen rantai; padahal yang diatasi adalah gaya antarrantai, dan ikatan C–C kedua polimer setara."
+    },
+    {
+     "text": "rantai nilon berikatan silang kovalen satu sama lain",
+     "misconception": "Mengira nilon adalah termoset; padahal nilon termoplastik dan rantainya terpisah."
+    },
+    {
+     "text": "gugus amida membentuk ikatan hidrogen N–H···O=C antarrantai"
+    },
+    {
+     "text": "polietena mengandung gugus polar yang menolak rantai lain",
+     "misconception": "Mengira polietena polar; padahal polietena hanya hidrokarbon nonpolar dengan gaya London."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Gugus amida –CO–NH– membentuk ikatan hidrogen antarrantai, jauh lebih kuat daripada gaya London pada polietena, sehingga leburnya memerlukan suhu lebih tinggi."
+  },
+  {
+   "id": "kim.polimer.sifat_polimer_struktur.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.sifat_polimer_struktur"
+   ],
+   "stem": "Kapas (serat selulosa) kuat dan tidak larut dalam air meskipun rantainya sarat gugus –OH. Alasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "gugus –OH berikatan ion antarrantai sehingga rantai terkunci",
+     "misconception": "Mengira gugus –OH membentuk ikatan ion; padahal –OH adalah gugus polar kovalen yang berikatan hidrogen."
+    },
+    {
+     "text": "selulosa berikatan silang kovalen melalui jembatan belerang",
+     "misconception": "Mencampuradukkan selulosa dengan karet tervulkanisasi; padahal selulosa tidak mengandung belerang."
+    },
+    {
+     "text": "ikatan hidrogen antarrantai yang banyak sulit diputus air"
+    },
+    {
+     "text": "gugus –OH nonpolar sehingga tolak-menolak dengan air",
+     "misconception": "Mengira –OH nonpolar; padahal –OH polar dan dapat berikatan hidrogen dengan air."
+    },
+    {
+     "text": "rantai selulosa amorf dan sangat bercabang",
+     "misconception": "Mengira selulosa bercabang dan amorf; padahal rantainya lurus sehingga dapat tersusun rapat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ikatan hidrogen antarrantai yang rapat dan teratur menahan rantai selulosa tetap bersama, sehingga air tidak dapat memisahkannya."
+  },
+  {
+   "id": "kim.polimer.karet_vulkanisasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.karet_vulkanisasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang karet alam dan vulkanisasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada vulkanisasi, jembatan antarrantai karet dibentuk oleh atom belerang.",
+     "truth": true,
+     "atom": "kim.polimer.karet_vulkanisasi",
+     "why": "Belerang yang ditambahkan menyambung rantai-rantai poliisoprena melalui jembatan –S– atau –S–S–."
+    },
+    {
+     "text": "Karet alam mentah menjadi lebih lengket dan lebih lunak setelah divulkanisasi karena ikatan silang menambah gaya lekat.",
+     "truth": false,
+     "atom": "kim.polimer.karet_vulkanisasi",
+     "why": "Ikatan silang membatasi gerak rantai sehingga karet menjadi lebih kuat, elastis, dan tidak lengket.",
+     "true_version": "Karet tervulkanisasi lebih kuat, elastis, dan tidak lengket dibandingkan karet mentah.",
+     "misconception": "Mengira ikatan silang menambah kelengketan dan kelunakan."
+    },
+    {
+     "text": "Ikatan rangkap C=C yang tersisa pada tiap unit poliisoprena menjadi tempat terbentuknya ikatan silang saat vulkanisasi.",
+     "truth": true,
+     "atom": "kim.polimer.karet_vulkanisasi",
+     "why": "Atom karbon di sekitar C=C bereaksi dengan belerang sehingga rantai tersambung."
+    },
+    {
+     "text": "Karet alam adalah polimer dari isoprena, yaitu 2-metil-1,3-butadiena.",
+     "truth": true,
+     "atom": "kim.polimer.karet_vulkanisasi",
+     "why": "Isoprena (C₅H₈) berpolimerisasi adisi membentuk poliisoprena."
+    }
+   ],
+   "explanation": "Karet alam adalah poliisoprena; vulkanisasi dengan belerang membuat ikatan silang pada C=C yang tersisa."
+  },
+  {
+   "id": "kim.polimer.karet_vulkanisasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.karet_vulkanisasi"
+   ],
+   "stem": "Sebuah lembaran karet alam mentah (tanpa vulkanisasi) dipanaskan hingga cukup hangat. Perubahan yang paling mungkin terjadi adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "menjadi lunak dan lengket"
+    },
+    {
+     "text": "menjadi keras seperti ebonit",
+     "misconception": "Mengira pemanasan saja membuat karet mengeras seperti ebonit; padahal ebonit memerlukan belerang berlebih."
+    },
+    {
+     "text": "menjadi elastis dan tidak lengket",
+     "misconception": "Mengira pemanasan menghasilkan sifat karet tervulkanisasi; padahal tanpa belerang tidak ada ikatan silang."
+    },
+    {
+     "text": "terbentuk ikatan silang belerang",
+     "misconception": "Mengira panas sendiri membentuk jembatan –S–S–; padahal belerang harus ditambahkan."
+    },
+    {
+     "text": "berubah menjadi gutta-perca",
+     "misconception": "Mengira panas mengubah cis menjadi trans; padahal gutta-perca adalah isomer alami yang berbeda."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tanpa ikatan silang, rantai karet mudah bergeser sehingga karet mentah melunak dan lengket saat hangat."
+  },
+  {
+   "id": "kim.polimer.karet_vulkanisasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.karet_vulkanisasi"
+   ],
+   "stem": "Karet dipanaskan dengan belerang berlebih (sekitar 30 % massa). Produk yang diperoleh adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "karet SBR yang elastis",
+     "misconception": "Mengira belerang berlebih mengubah karet alam menjadi karet sintetis SBR; padahal SBR dibuat dari stirena dan butadiena."
+    },
+    {
+     "text": "lateks yang lebih encer",
+     "misconception": "Mengira belerang melarutkan atau mengencerkan karet; padahal belerang membentuk ikatan silang."
+    },
+    {
+     "text": "poliisoprena trans yang lunak",
+     "misconception": "Mengira belerang mengubah konfigurasi cis menjadi trans; padahal ia membentuk ikatan silang."
+    },
+    {
+     "text": "karet lengket tanpa ikatan silang",
+     "misconception": "Mengira lebih banyak belerang membuat karet lebih lengket; padahal ikatan silang yang banyak menghilangkan kelengketan."
+    },
+    {
+     "text": "ebonit, keras dan tidak elastis"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ikatan silang belerang yang sangat banyak membatasi gerak rantai: karet menjadi ebonit, keras dan tidak elastis."
+  },
+  {
+   "id": "kim.polimer.taktisitas.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.taktisitas"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang taktisitas polimer.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Polipropena ataktik memiliki kristalinitas paling tinggi di antara ketiga bentuk taktisitasnya.",
+     "truth": false,
+     "atom": "kim.polimer.taktisitas",
+     "why": "Susunan gugus –CH₃ yang acak menghalangi rantai tersusun teratur sehingga ataktik bersifat amorf.",
+     "true_version": "Polipropena ataktik bersifat amorf dan paling rendah kristalinitasnya; isotaktik dan sindiotaktik lebih mudah mengkristal.",
+     "misconception": "Mengira ketidakteraturan susunan gugus samping membantu rantai mengemas."
+    },
+    {
+     "text": "Polietena tidak memiliki taktisitas karena tiap karbon rantainya hanya mengikat atom H sebagai gugus samping.",
+     "truth": true,
+     "atom": "kim.polimer.taktisitas",
+     "why": "Tanpa gugus samping R selain H, tidak ada pusat stereo semu yang susunan ruangnya dapat berbeda."
+    },
+    {
+     "text": "Pada polipropena isotaktik, semua gugus –CH₃ berada pada sisi yang sama dari rantai utama yang digambar zigzag.",
+     "truth": true,
+     "atom": "kim.polimer.taktisitas",
+     "why": "Itulah definisi isotaktik: gugus samping seluruhnya pada satu sisi."
+    },
+    {
+     "text": "Polipropena isotaktik dan sindiotaktik adalah isomer konstitusi karena urutan ikatan atomnya berbeda.",
+     "truth": false,
+     "atom": "kim.polimer.taktisitas",
+     "why": "Keduanya memiliki urutan ikatan yang sama; yang berbeda hanya susunan ruang gugus –CH₃, jadi keduanya stereoisomer.",
+     "true_version": "Polipropena isotaktik dan sindiotaktik memiliki urutan ikatan yang sama dan berbeda dalam susunan ruang, sehingga merupakan stereoisomer.",
+     "misconception": "Menyamakan perbedaan susunan ruang dengan perbedaan urutan ikatan atom."
+    }
+   ],
+   "explanation": "Taktisitas menyangkut susunan ruang gugus samping R pada polimer vinil: isotaktik satu sisi, sindiotaktik berselang-seling, ataktik acak."
+  },
+  {
+   "id": "kim.polimer.taktisitas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.taktisitas"
+   ],
+   "stem": "Rantai polipropena digambar zigzag dengan gugus –CH₃ pada karbon berurutan berada bergantian di atas dan di bawah bidang rantai. Taktisitas rantai ini adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ataktik, karena posisi –CH₃ tampak berganti-ganti",
+     "misconception": "Mengira posisi yang berganti-ganti berarti acak; padahal polanya teratur berselang-seling."
+    },
+    {
+     "text": "isotaktik, karena tiap karbon rantai mengikat satu –CH₃",
+     "misconception": "Mengira adanya satu gugus samping tiap karbon sudah berarti isotaktik; padahal yang menentukan adalah sisi tempat gugus itu berada."
+    },
+    {
+     "text": "sindiotaktik, karena –CH₃ berselang-seling dua sisi"
+    },
+    {
+     "text": "tidak bertaktisitas, karena sisi atas dan bawah saling meniadakan",
+     "misconception": "Mengira susunan di dua sisi saling meniadakan; padahal polipropena memiliki taktisitas dan pola ini justru teratur."
+    },
+    {
+     "text": "kopolimer bergantian, karena posisi –CH₃ bergantian",
+     "misconception": "Mengacaukan pola ruang berselang-seling dengan kopolimer bergantian; padahal polimernya tetap homopolimer dari propena."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Gugus samping yang berselang-seling di atas dan di bawah rantai teratur disebut sindiotaktik."
+  },
+  {
+   "id": "kim.polimer.taktisitas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.taktisitas"
+   ],
+   "stem": "Polipropena yang dibuat tanpa kontrol stereokimia menghasilkan susunan –CH₃ acak. Sifat bahan yang dihasilkan adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "keras, kristalin, dan titik lelehnya tinggi",
+     "misconception": "Mengira polipropena pasti sekeras bentuk komersialnya; padahal itu sifat bentuk isotaktik yang teratur."
+    },
+    {
+     "text": "amorf, lunak, lengket, dan sukar mengkristal"
+    },
+    {
+     "text": "cair kental pada suhu kamar karena rantainya sangat pendek",
+     "misconception": "Mengira susunan acak memutus rantai menjadi pendek; padahal taktisitas tidak mengubah panjang rantai."
+    },
+    {
+     "text": "sangat elastis karena berikatan silang",
+     "misconception": "Mengira susunan acak menimbulkan ikatan silang; padahal taktisitas tidak melibatkan ikatan silang."
+    },
+    {
+     "text": "lunak tetapi tidak larut dan tidak dapat dilebur",
+     "misconception": "Mengira susunan acak menghasilkan jaringan tak leleh seperti termoset; padahal ataktik tidak berikatan silang dan mudah melunak."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Gugus samping acak (ataktik) mencegah rantai mengemas teratur, sehingga bahan amorf, lunak, dan lengket."
+  },
+  {
+   "id": "kim.polimer.polimer_biodegradable.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.polimer_biodegradable"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang polimer biodegradable dan sampah plastik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mikroplastik adalah plastik yang telah terurai sempurna menjadi CO₂ dan H₂O oleh mikroba.",
+     "truth": false,
+     "atom": "kim.polimer.polimer_biodegradable",
+     "why": "Mikroplastik adalah partikel plastik berukuran kurang dari 5 mm hasil fragmentasi; strukturnya masih polimer dan tidak hilang.",
+     "true_version": "Mikroplastik adalah serpihan plastik berukuran kurang dari 5 mm yang masih berupa polimer dan bertahan di lingkungan.",
+     "misconception": "Mengira pecahnya plastik menjadi partikel kecil sama dengan terurai sempurna oleh mikroba."
+    },
+    {
+     "text": "Ikatan ester pada rantai PLA dapat dihidrolisis sehingga rantainya terputus menjadi potongan-potongan kecil.",
+     "truth": true,
+     "atom": "kim.polimer.polimer_biodegradable",
+     "why": "Hidrolisis ester oleh air atau enzim memutus rantai poliester menjadi oligomer dan asam laktat."
+    },
+    {
+     "text": "PLA terurai sama cepatnya di tanah kebun atau laut seperti di kompos industri.",
+     "truth": false,
+     "atom": "kim.polimer.polimer_biodegradable",
+     "why": "Penguraian PLA memerlukan suhu sekitar 55–60 °C dan mikroba kompos industri; di tanah atau laut berlangsung sangat lambat.",
+     "true_version": "PLA terurai baik di kompos industri bersuhu sekitar 55–60 °C, tetapi jauh lebih lambat di tanah kebun atau laut.",
+     "misconception": "Mengira label biodegradable berlaku sama untuk semua lingkungan."
+    },
+    {
+     "text": "Plastik yang dibuat dari bahan nabati seperti tebu pasti biodegradable.",
+     "truth": false,
+     "atom": "kim.polimer.polimer_biodegradable",
+     "why": "Sifat terurai ditentukan oleh struktur rantai, bukan asal bahan baku; plastik berbahan tebu yang rantainya C–C nonpolar tetap tidak terurai.",
+     "true_version": "Asal bahan baku nabati tidak menjamin biodegradable; yang menentukan adalah apakah rantainya memuat ikatan yang dapat diuraikan mikroba.",
+     "misconception": "Menyamakan bio-based dengan biodegradable."
+    }
+   ],
+   "explanation": "Biodegradable ditentukan oleh struktur rantai dan kondisi lingkungan; plastik yang tidak terurai hanya terfragmentasi menjadi mikroplastik."
+  },
+  {
+   "id": "kim.polimer.polimer_biodegradable.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimer_biodegradable"
+   ],
+   "stem": "Polietena dapat bertahan di lingkungan hingga ratusan tahun, sedangkan PLA terurai di kompos industri. Penyebab perbedaan ini yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "PLA berikatan silang kovalen sehingga mudah putus",
+     "misconception": "Mengira ikatan silang membuat polimer mudah terurai; padahal PLA termoplastik dan terurai karena ikatan ester."
+    },
+    {
+     "text": "polietena memiliki ikatan ester yang tidak dapat dihidrolisis",
+     "misconception": "Mengira polietena berikatan ester; padahal polietena hanya mengandung ikatan C–C dan C–H."
+    },
+    {
+     "text": "massa molar polietena lebih kecil daripada PLA",
+     "misconception": "Mengira ukuran rantai menentukan keterurain; padahal yang menentukan adalah jenis ikatan dalam rantai."
+    },
+    {
+     "text": "polietena larut sempurna dalam air sehingga tidak terurai",
+     "misconception": "Mengira polietena larut dalam air; padahal polietena nonpolar dan tidak larut."
+    },
+    {
+     "text": "rantai C–C nonpolar polietena tak dapat dihidrolisis enzim"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Enzim mikroba dapat memutus ikatan ester pada PLA, tetapi tidak dapat memutus rantai C–C nonpolar polietena."
+  },
+  {
+   "id": "kim.polimer.polimer_biodegradable.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimer_biodegradable"
+   ],
+   "stem": "Monomer yang dikondensasikan menjadi poli(asam laktat), PLA, adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam asetat, CH₃COOH",
+     "misconception": "Mengira monomer PLA asam karboksilat sederhana; padahal asam asetat tidak punya gugus –OH kedua untuk membentuk ester."
+    },
+    {
+     "text": "asam akrilat, CH₂=CHCOOH",
+     "misconception": "Mengira PLA polimer adisi dari alkena; padahal PLA poliester kondensasi."
+    },
+    {
+     "text": "asam glikolat, HOCH₂COOH",
+     "misconception": "Mengacaukan PLA dengan poli(asam glikolat); padahal gugus samping PLA adalah –CH₃."
+    },
+    {
+     "text": "asam laktat, CH₃CH(OH)COOH"
+    },
+    {
+     "text": "asam malonat, HOOCCH₂COOH",
+     "misconception": "Mengira poliester memerlukan diasam; padahal PLA terbentuk dari satu molekul hidroksiasam."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Asam laktat memiliki gugus –OH dan –COOH sekaligus, sehingga molekulnya saling berkondensasi membentuk poliester PLA."
+  },
+  {
+   "id": "kim.polimer.polimer_konduktif.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimer_konduktif"
+   ],
+   "stem": "Setelah didoping, polimer manakah yang dapat menjadi konduktor listrik?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Polietena",
+     "misconception": "Menganggap semua rantai karbon polimer dapat menghantar listrik, padahal rantai jenuhnya tidak terkonjugasi."
+    },
+    {
+     "text": "Polipirol"
+    },
+    {
+     "text": "Polistirena",
+     "misconception": "Menganggap cincin benzena pada rantai samping cukup untuk konduksi, padahal rantai utamanya jenuh dan tidak terkonjugasi."
+    },
+    {
+     "text": "Poli(vinil klorida)",
+     "misconception": "Mengira atom Cl yang elektronegatif menyediakan pembawa muatan, padahal rantai utamanya jenuh tanpa konjugasi."
+    },
+    {
+     "text": "Politetrafluoroetena",
+     "misconception": "Mengira ikatan C–F yang sangat polar membuat polimer menghantar, padahal rantai jenuh tanpa konjugasi adalah isolator."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Polipirol memiliki rantai utama terkonjugasi sehingga dapat menjadi konduktif setelah doping. Keempat polimer lain memiliki rantai utama jenuh: tidak ada elektron π yang tersebar sepanjang rantai, sehingga doping tidak membuatnya konduktif."
+  },
+  {
+   "id": "kim.polimer.polimer_konduktif.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimer_konduktif"
+   ],
+   "stem": "Poliasetilena didoping dengan logam natrium. Pernyataan yang benar tentang proses ini ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Rantai teroksidasi karena Na menarik elektron dari rantai",
+     "misconception": "Membalik arah transfer elektron: logam alkali adalah pereduksi, bukan penarik elektron."
+    },
+    {
+     "text": "Rantai jenuh karena Na menambahkan H pada ikatan rangkap",
+     "misconception": "Mengira doping adalah reaksi adisi pada ikatan rangkap (hidrogenasi), padahal doping hanya memindahkan elektron."
+    },
+    {
+     "text": "Rantai tereduksi karena menerima elektron dari atom Na"
+    },
+    {
+     "text": "Rantai tetap netral karena Na menggantikan H pada tiap C",
+     "misconception": "Mengira doping adalah substitusi atom pada rantai, padahal kerangka CH tidak berubah."
+    },
+    {
+     "text": "Rantai saling terikat karena Na menjadi jembatan antar-rantai",
+     "misconception": "Menyamakan doping dengan ikatan silang (seperti vulkanisasi), padahal dopan hanya bertukar elektron."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Natrium adalah pereduksi: atom Na menyerahkan elektron ke rantai dan menjadi Na⁺ sebagai ion lawan. Rantai yang kelebihan elektron bermuatan negatif dan muatan itu dapat bergerak sepanjang rantai terkonjugasi."
+  },
+  {
+   "id": "kim.polimer.polimer_konduktif.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.polimer_konduktif"
+   ],
+   "stem": "Doping pada poliasetilena meningkatkan konduktivitasnya karena doping ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "menggantikan sebagian atom C rantai dengan atom unsur lain",
+     "misconception": "Mengira dopan menggantikan atom C rantai, padahal pada poliasetilena kerangka karbon tidak diganti."
+    },
+    {
+     "text": "mengubah seluruh ikatan rangkap rantai menjadi ikatan tunggal",
+     "misconception": "Mengira doping menghilangkan konjugasi, padahal konjugasi justru dibutuhkan untuk konduksi."
+    },
+    {
+     "text": "membuat ikatan silang yang menghubungkan rantai-rantai polimer",
+     "misconception": "Mencampuradukkan doping dengan ikatan silang, padahal dopan tidak membentuk ikatan kovalen antar-rantai."
+    },
+    {
+     "text": "memindahkan elektron antara dopan dan rantai (redoks)"
+    },
+    {
+     "text": "menambah derajat polimerisasi sehingga rantai menjadi lebih panjang",
+     "misconception": "Mengira kenaikan konduktivitas berasal dari rantai yang lebih panjang, padahal doping tidak menambah unit monomer."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pada poliasetilena, dopan bereaksi redoks dengan rantai: elektron berpindah dari rantai ke dopan pengoksidasi atau dari dopan pereduksi ke rantai. Kerangka karbon tetap dan konjugasi tetap ada."
+  },
+  {
+   "id": "kim.polimer.polimer_konduktif.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.polimer_konduktif"
+   ],
+   "stem": "Perhatikan pernyataan tentang polimer konduktif. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Polianilina dapat menjadi konduktif setelah didoping.",
+     "truth": true,
+     "atom": "kim.polimer.polimer_konduktif",
+     "why": "Rantai utamanya mengandung cincin dan atom N yang terkonjugasi, sehingga pembawa muatan yang timbul oleh doping dapat bergerak."
+    },
+    {
+     "text": "Penelitian polimer konduktif oleh Shirakawa, MacDiarmid, dan Heeger memperoleh Nobel Kimia tahun 2000.",
+     "truth": true,
+     "atom": "kim.polimer.polimer_konduktif",
+     "why": "Penemuan bahwa poliasetilena terdoping dapat menghantar listrik diakui dengan penghargaan tersebut."
+    },
+    {
+     "text": "Poliasetilena murni tanpa doping hanya menghantar listrik dengan lemah.",
+     "truth": true,
+     "atom": "kim.polimer.polimer_konduktif",
+     "why": "Walaupun konjugasi ada, hampir tidak ada pembawa muatan bebas sebelum rantai dioksidasi atau direduksi."
+    },
+    {
+     "text": "Polimer konduktif harus mengandung atom logam di rantai utamanya agar dapat menghantar listrik.",
+     "truth": false,
+     "atom": "kim.polimer.polimer_konduktif",
+     "why": "Poliasetilena, polianilina, dan politiofena menghantar tanpa logam di rantai; yang diperlukan ialah konjugasi dan dopan.",
+     "true_version": "Polimer konduktif tidak memerlukan atom logam di rantai; rantai karbon terkonjugasi yang didoping sudah cukup.",
+     "misconception": "Menganggap hanya logam yang dapat menghantar arus sehingga polimer konduktif pasti memuat logam."
+    }
+   ],
+   "explanation": "Polimer konduktif membutuhkan dua hal: rantai terkonjugasi dan doping yang menciptakan pembawa muatan. Logam tidak diperlukan."
+  },
+  {
+   "id": "kim.polimer.ziegler_natta.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.ziegler_natta"
+   ],
+   "stem": "Sistem katalis Ziegler-Natta yang klasik terdiri atas ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "AlCl₃ + CH₃Cl",
+     "misconception": "Mencampuradukkan dengan katalis Friedel-Crafts yang juga berbasis aluminium, padahal itu untuk alkilasi cincin aromatik."
+    },
+    {
+     "text": "Benzoil peroksida",
+     "misconception": "Menyamakan dengan inisiator radikal untuk polimerisasi adisi biasa, padahal itu bukan katalis logam transisi."
+    },
+    {
+     "text": "Ni halus + H₂",
+     "misconception": "Mengaitkan katalis logam transisi dengan hidrogenasi, padahal Ni/H₂ mereduksi ikatan rangkap dan tidak menyambungkan monomer."
+    },
+    {
+     "text": "PdCl₂ + CuCl₂",
+     "misconception": "Mengira setiap pasangan garam logam transisi menjadi katalis polimerisasi, padahal ini pasangan untuk oksidasi etena menjadi etanal."
+    },
+    {
+     "text": "TiCl₄ + Al(C₂H₅)₃"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Sistem Ziegler-Natta klasik memadukan senyawa titanium (TiCl₄ atau TiCl₃) dengan kokatalis trietilaluminium."
+  },
+  {
+   "id": "kim.polimer.ziegler_natta.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.ziegler_natta"
+   ],
+   "stem": "Rantai polimer tumbuh pada katalis Ziegler-Natta melalui tahap ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pembentukan radikal bebas yang menyerang monomer berikutnya",
+     "misconception": "Menganggap semua polimerisasi adisi alkena berjalan lewat radikal, padahal katalis Ziegler-Natta bekerja secara koordinasi."
+    },
+    {
+     "text": "koordinasi monomer ke Ti lalu penyisipan ke ikatan Ti–C"
+    },
+    {
+     "text": "kondensasi dua monomer dengan melepas molekul H₂O",
+     "misconception": "Menyamakan penyambungan monomer dengan kondensasi, padahal alkena tidak melepas molekul kecil saat bergabung."
+    },
+    {
+     "text": "protonasi alkena menjadi karbokation yang diserang monomer",
+     "misconception": "Mencampuradukkan dengan polimerisasi kationik oleh asam, padahal Ziegler-Natta tidak memakai H⁺."
+    },
+    {
+     "text": "pembukaan cincin monomer siklik oleh nukleofil kuat",
+     "misconception": "Mengira katalis logam ini bekerja pada monomer siklik, padahal monomernya alkena seperti etena dan propena."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Alkena terkoordinasi ke pusat Ti lalu menyisip ke ikatan Ti–C dari rantai yang sedang tumbuh; satu siklus menambah satu unit monomer."
+  },
+  {
+   "id": "kim.polimer.ziegler_natta.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.polimer.ziegler_natta"
+   ],
+   "stem": "Dalam katalis Ziegler-Natta, peran Al(C₂H₅)₃ ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pelarut inert bagi senyawa titanium padat",
+     "misconception": "Menganggap senyawa organoaluminium hanya medium, padahal ia bereaksi dengan Ti."
+    },
+    {
+     "text": "inisiator radikal yang memulai rantai",
+     "misconception": "Mengira Al(C₂H₅)₃ menghasilkan radikal seperti peroksida, padahal ia tidak bekerja lewat radikal."
+    },
+    {
+     "text": "pengalkilasi Ti agar terbentuk ikatan Ti–C"
+    },
+    {
+     "text": "komonomer yang masuk ke rantai sebagai unit ulang",
+     "misconception": "Mengira gugus etil ikut menjadi unit ulang, padahal unit ulang hanya berasal dari alkena."
+    },
+    {
+     "text": "terminator yang menghentikan pertumbuhan rantai",
+     "misconception": "Menafsirkan zat pereaksi tambahan sebagai penghenti rantai, padahal ia justru mengaktifkan Ti."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Al(C₂H₅)₃ memindahkan gugus etil ke Ti, sehingga terbentuk ikatan Ti–C tempat monomer menyisip dan rantai tumbuh."
+  },
+  {
+   "id": "kim.polimer.ziegler_natta.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.polimer.ziegler_natta"
+   ],
+   "stem": "Perhatikan pernyataan tentang polimerisasi alkena dengan katalis Ziegler-Natta. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Senyawa titanium dalam katalis ini berupa padatan yang tidak larut dalam medium reaksi (katalis heterogen).",
+     "truth": true,
+     "atom": "kim.polimer.ziegler_natta",
+     "why": "Reaksi berlangsung pada permukaan padatan, tempat monomer terkoordinasi ke Ti."
+    },
+    {
+     "text": "Propena yang dipolimerisasi dengan katalis Ziegler-Natta menghasilkan polipropena yang sebagian besar isotaktik.",
+     "truth": true,
+     "atom": "kim.polimer.ziegler_natta",
+     "why": "Permukaan katalis mengarahkan setiap monomer masuk dengan orientasi sama, sehingga gugus metil terletak di sisi yang sama."
+    },
+    {
+     "text": "Katalis Ziegler-Natta bekerja efektif hanya pada tekanan sangat tinggi, seperti proses radikal untuk LDPE.",
+     "truth": false,
+     "atom": "kim.polimer.ziegler_natta",
+     "why": "Justru kelebihannya adalah dapat bekerja pada kondisi jauh lebih ringan, sebab jalur koordinasi–penyisipan berenergi aktivasi lebih rendah.",
+     "true_version": "Katalis Ziegler-Natta bekerja pada tekanan dan suhu jauh lebih rendah daripada proses radikal.",
+     "misconception": "Menganggap semua polimerisasi etena memerlukan tekanan ribuan atm seperti proses radikal."
+    },
+    {
+     "text": "Polimerisasi Ziegler-Natta dapat dijalankan dalam air sebagai pelarut karena katalisnya stabil terhadap air.",
+     "truth": false,
+     "atom": "kim.polimer.ziegler_natta",
+     "why": "Ikatan Al–C dan Ti–C bereaksi dengan air sehingga katalis mati; pelarut yang dipakai adalah hidrokarbon kering.",
+     "true_version": "Polimerisasi Ziegler-Natta harus dilakukan tanpa air dan tanpa O₂, dalam pelarut hidrokarbon kering.",
+     "misconception": "Mengira katalis logam transisi selalu tahan air seperti banyak reaksi lain yang berlangsung dalam air."
+    }
+   ],
+   "explanation": "Katalis Ziegler-Natta padat, berbasis Ti dan Al, bekerja lewat koordinasi–penyisipan pada kondisi ringan, tetapi harus dijaga dari air dan oksigen."
+  }
+ ]
+}
