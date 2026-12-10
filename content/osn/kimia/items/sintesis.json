@@ -1,0 +1,1378 @@
+{
+ "items": [
+  {
+   "id": "kim.sintesis.peta_reaksi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.sintesis.peta_reaksi"
+   ],
+   "stem": "Perhatikan peta interkonversi gugus fungsi. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pemanasan 2-propanol dengan H₂SO₄ pekat menghasilkan propena.",
+     "truth": true,
+     "atom": "kim.sintesis.peta_reaksi",
+     "why": "Gugus –OH dan satu H dari karbon tetangganya lepas sebagai H₂O, sehingga terbentuk ikatan rangkap C=C."
+    },
+    {
+     "text": "Hidrolisis etil propanoat dengan NaOH(aq) panas langsung menghasilkan asam propanoat bebas.",
+     "truth": false,
+     "atom": "kim.sintesis.peta_reaksi",
+     "why": "NaOH berlebih menetralkan asam yang terbentuk, sehingga yang ada dalam campuran adalah anion propanoat; asam baru muncul setelah campuran diasamkan.",
+     "true_version": "Hidrolisis etil propanoat dengan NaOH(aq) panas menghasilkan natrium propanoat dan etanol; asam propanoat baru terbentuk setelah ditambah H₃O⁺.",
+     "misconception": "Mengabaikan peran basa dan menganggap hidrolisis ester selalu langsung memberi asam bebas."
+    },
+    {
+     "text": "1-Bromobutana dapat diubah menjadi 1-butanol dengan NaOH(aq).",
+     "truth": true,
+     "atom": "kim.sintesis.peta_reaksi",
+     "why": "Ion OH⁻ menyerang karbon primer yang mengikat Br lewat substitusi, dan Br⁻ lepas sebagai gugus pergi."
+    },
+    {
+     "text": "Reduksi 3-pentanon dengan NaBH₄ menghasilkan alkohol primer.",
+     "truth": false,
+     "atom": "kim.sintesis.peta_reaksi",
+     "why": "Karbon karbonil pada keton sudah mengikat dua karbon; setelah menerima satu H, karbon itu mengikat dua karbon dan satu H sehingga alkoholnya sekunder.",
+     "true_version": "Reduksi 3-pentanon dengan NaBH₄ menghasilkan 3-pentanol, alkohol sekunder.",
+     "misconception": "Menyangka hasil reduksi karbonil adalah alkohol primer apa pun jenis karbonilnya."
+    }
+   ],
+   "explanation": "Peta gugus fungsi menyatakan pereaksi tiap perubahan: dehidrasi alkohol memberi alkena, reduksi keton memberi alkohol sekunder, hidrolisis ester dengan basa memberi garam karboksilat, dan substitusi dengan NaOH(aq) mengubah alkil halida menjadi alkohol."
+  },
+  {
+   "id": "kim.sintesis.peta_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.peta_reaksi"
+   ],
+   "stem": "Propena diubah menjadi 2-propanol dalam satu langkah. Pereaksi yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H₂ berlebih dengan katalis Pt",
+     "misconception": "Mengira adisi H₂ memberikan alkohol; padahal H₂/Pt hanya menjenuhkan C=C menjadi propana."
+    },
+    {
+     "text": "KOH dalam etanol, dipanaskan",
+     "misconception": "Mengira basa kuat menambahkan –OH pada alkena; padahal KOH/etanol hanya mengeliminasi HX dari alkil halida."
+    },
+    {
+     "text": "H₂O dengan katalis H₂SO₄"
+    },
+    {
+     "text": "K₂Cr₂O₇ dalam H₂SO₄ encer",
+     "misconception": "Mengira pembentukan alkohol dari alkena adalah oksidasi dengan K₂Cr₂O₇; padahal alkohol sekunder yang terbentuk pun akan dioksidasi menjadi keton."
+    },
+    {
+     "text": "NaBH₄ dalam etanol, suhu kamar",
+     "misconception": "Mengira NaBH₄ mereduksi C=C; padahal sumber hidrida ini hanya menyerang karbon karbonil."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hidrasi alkena memakai H₂O dengan katalis asam; H masuk ke karbon yang lebih banyak H (Markovnikov) sehingga OH berada pada C2 dan terbentuk 2-propanol. Pereaksi lain tidak mengubah C=C menjadi alkohol."
+  },
+  {
+   "id": "kim.sintesis.peta_reaksi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.peta_reaksi"
+   ],
+   "stem": "1-Propanol akan diubah menjadi propanal dan reaksi harus berhenti pada aldehida. Pereaksi yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H₂SO₄ pekat, 170 °C",
+     "misconception": "Mengira asam pekat panas mengoksidasi alkohol; padahal dehidrasi menghasilkan propena."
+    },
+    {
+     "text": "K₂Cr₂O₇ berlebih dalam H₂SO₄, direfluks",
+     "misconception": "Tidak membedakan oksidator kuat dari PCC; oksidator kuat berlebih melanjutkan aldehida menjadi asam propanoat."
+    },
+    {
+     "text": "NaBH₄ dalam etanol",
+     "misconception": "Mengira NaBH₄ mengoksidasi alkohol; padahal ia mereduksi karbonil menjadi alkohol."
+    },
+    {
+     "text": "H₂ dengan katalis Pt",
+     "misconception": "Mengira hidrogenasi mengubah gugus –OH; padahal H₂/Pt tidak mengubah alkohol jenuh."
+    },
+    {
+     "text": "PCC dalam CH₂Cl₂ tanpa air"
+    }
+   ],
+   "answer": "E",
+   "explanation": "PCC dalam pelarut tanpa air mengoksidasi alkohol primer hanya sampai aldehida. Tanpa air, aldehida tidak membentuk hidrat yang mudah teroksidasi menjadi asam."
+  },
+  {
+   "id": "kim.sintesis.peta_reaksi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.sintesis.peta_reaksi"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g sikloheksanol (Mr = 100) didehidrasi dengan H₂SO₄ pekat menjadi sikloheksena dengan rendemen {y1}%. Sikloheksena itu dihidrogenasi dengan H₂/Pt menjadi sikloheksana (Mr = 84) dengan rendemen {y2}%. Hitung massa sikloheksana yang diperoleh.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      40,
+      1
+     ],
+     "y1": [
+      70,
+      90,
+      0
+     ],
+     "y2": [
+      80,
+      98,
+      0
+     ]
+    },
+    "answer": "m / 100 * y1 / 100 * y2 / 100 * 84",
+    "steps": [
+     {
+      "text": "n sikloheksanol = {m} / 100",
+      "expr": "m / 100"
+     },
+     {
+      "text": "n sikloheksena = n sikloheksanol × {y1}/100 (perbandingan 1 : 1)",
+      "expr": "m / 100 * y1 / 100"
+     },
+     {
+      "text": "n sikloheksana = n sikloheksena × {y2}/100; massa = n × 84",
+      "expr": "m / 100 * y1 / 100 * y2 / 100 * 84"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Dehidrasi dan hidrogenasi masing-masing berlangsung dengan perbandingan mol 1 : 1, sehingga mol akhir adalah mol awal dikalikan kedua rendemen, lalu dikalikan Mr sikloheksana."
+  },
+  {
+   "id": "kim.sintesis.pereaksi_ke_produk.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.pereaksi_ke_produk"
+   ],
+   "stem": "2-Metil-2-butanol direaksikan berurutan dengan (1) H₂SO₄ pekat, panas; lalu (2) HBr. Produk akhirnya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-bromo-2-metilbutana",
+     "misconception": "Menganggap dehidrasi memberi alkena ujung dan Br masuk ke karbon ujung (kebalikan Markovnikov)."
+    },
+    {
+     "text": "2-bromo-3-metilbutana",
+     "misconception": "Menaruh Br pada karbon yang sudah mengikat H pada alkena hasil dehidrasi (kebalikan Markovnikov), bukan pada karbon tersier."
+    },
+    {
+     "text": "2-metil-2-butanol",
+     "misconception": "Menganggap air yang dilepas pada langkah 1 diadisi kembali oleh asam pada langkah 2 sehingga alkohol semula terbentuk lagi."
+    },
+    {
+     "text": "2-bromo-2-metilbutana"
+    },
+    {
+     "text": "2-metil-2-butena",
+     "misconception": "Berhenti pada langkah 1 dan menganggap HBr tidak mengubah alkena."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Langkah 1 adalah dehidrasi: menurut Zaitsev alkena utamanya 2-metil-2-butena. Langkah 2 adalah adisi HBr: H masuk ke C3 yang mengikat H, Br masuk ke C2 tersier (Markovnikov), memberi 2-bromo-2-metilbutana (C₅H₁₁Br)."
+  },
+  {
+   "id": "kim.sintesis.pereaksi_ke_produk.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.pereaksi_ke_produk"
+   ],
+   "stem": "Untuk mengubah 1-propanol menjadi 2-propanol, urutan pereaksi yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "PCC; lalu NaBH₄ dalam etanol",
+     "misconception": "Mengira oksidasi lalu reduksi memindahkan –OH ke karbon kedua; padahal propanal direduksi kembali menjadi 1-propanol."
+    },
+    {
+     "text": "HBr; lalu NaOH(aq), dipanaskan",
+     "misconception": "Mengira substitusi memindahkan posisi gugus; padahal OH⁻ hanya menggantikan Br pada karbon primer yang sama."
+    },
+    {
+     "text": "H₂SO₄ pekat, panas; lalu H₂O, H⁺"
+    },
+    {
+     "text": "K₂Cr₂O₇/H⁺ berlebih; lalu NaBH₄",
+     "misconception": "Mengira NaBH₄ dapat mereduksi asam karboksilat yang terbentuk; padahal pereduksi itu tidak mereduksi asam."
+    },
+    {
+     "text": "HBr; lalu KOH dalam etanol, panas",
+     "misconception": "Mengira eliminasi langsung menghasilkan alkohol; padahal produknya propena."
+    }
+   ],
+   "answer": "C",
+   "explanation": "1-Propanol didehidrasi menjadi propena (H₂SO₄ pekat, panas). Adisi H₂O/H⁺ menurut Markovnikov menaruh OH pada karbon tengah sehingga terbentuk 2-propanol."
+  },
+  {
+   "id": "kim.sintesis.pereaksi_ke_produk.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.sintesis.pereaksi_ke_produk"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan mengenai hasil urutan pereaksi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pemanasan 2-bromobutana dengan KOH dalam etanol menghasilkan 2-butena sebagai produk utama.",
+     "truth": true,
+     "atom": "kim.sintesis.pereaksi_ke_produk",
+     "why": "Alkena yang paling tersubstitusi lebih stabil dan menjadi produk utama; ikatan rangkap di tengah rantai mengikat dua gugus alkil, sedangkan 1-butena hanya satu."
+    },
+    {
+     "text": "2-Butanol yang didehidrasi dengan H₂SO₄ pekat panas, lalu dihidrasi dengan H₂O/H⁺, menghasilkan terutama 2-butanol.",
+     "truth": true,
+     "atom": "kim.sintesis.pereaksi_ke_produk",
+     "why": "Dehidrasi menurut Zaitsev memberi 2-butena; adisi air pada ikatan rangkap simetris itu menaruh OH pada C2 (atau C3 yang setara), jadi kembali 2-butanol."
+    },
+    {
+     "text": "1-Butanol yang dioksidasi dengan PCC lalu direduksi dengan NaBH₄ dalam etanol kembali menjadi 1-butanol.",
+     "truth": true,
+     "atom": "kim.sintesis.pereaksi_ke_produk",
+     "why": "Butanal hasil PCC adalah aldehida, dan hidrida dari NaBH₄ mengubah C=O aldehida kembali menjadi CH₂OH."
+    },
+    {
+     "text": "Adisi HBr pada 1-butena menghasilkan 1-bromobutana sebagai produk utama.",
+     "truth": false,
+     "atom": "kim.sintesis.pereaksi_ke_produk",
+     "why": "Proton ditambahkan pada C1 yang mengikat dua H sehingga terbentuk karbokation sekunder di C2, yang lebih stabil daripada karbokation primer; Br⁻ lalu menyerang C2.",
+     "true_version": "Adisi HBr pada 1-butena menghasilkan 2-bromobutana sebagai produk utama.",
+     "misconception": "Menyangka Br masuk ke karbon ujung ikatan rangkap karena karbon itu mengikat lebih banyak H."
+    }
+   ],
+   "explanation": "Kerjakan tiap langkah: eliminasi memberi alkena yang paling tersubstitusi, adisi mengikuti Markovnikov, dan oksidasi diikuti reduksi dapat mengembalikan alkohol semula."
+  },
+  {
+   "id": "kim.sintesis.pereaksi_ke_produk.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.sintesis.pereaksi_ke_produk"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g 1-butanol (Mr = 74) dioksidasi dengan K₂Cr₂O₇/H⁺ berlebih menjadi asam butanoat (Mr = 88) dengan rendemen {y1}%. Asam butanoat itu diesterifikasi dengan metanol berlebih (katalis H₂SO₄ pekat) menjadi metil butanoat (Mr = 102) dengan rendemen {y2}%. Hitung massa metil butanoat yang diperoleh.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      4,
+      30,
+      1
+     ],
+     "y1": [
+      70,
+      90,
+      0
+     ],
+     "y2": [
+      50,
+      80,
+      0
+     ]
+    },
+    "answer": "m / 74 * y1 / 100 * y2 / 100 * 102",
+    "steps": [
+     {
+      "text": "n 1-butanol = {m} / 74",
+      "expr": "m / 74"
+     },
+     {
+      "text": "n asam butanoat = n 1-butanol × {y1}/100 (1 : 1)",
+      "expr": "m / 74 * y1 / 100"
+     },
+     {
+      "text": "n metil butanoat = n asam × {y2}/100; massa = n × 102",
+      "expr": "m / 74 * y1 / 100 * y2 / 100 * 102"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Oksidasi 1-butanol dengan oksidator berlebih berhenti pada asam butanoat, dan esterifikasi mengikat satu molekul metanol per molekul asam. Setiap tahap 1 : 1, jadi mol akhir adalah mol 1-butanol dikalikan kedua rendemen."
+  },
+  {
+   "id": "kim.sintesis.senyawa_antara.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.senyawa_antara"
+   ],
+   "stem": "Perhatikan skema: propanon → (NaBH₄) X → (H₂SO₄ pekat, panas) Y → (Br₂) Z. Senyawa Z adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,3-dibromopropana",
+     "misconception": "Mengira Br₂ menempel pada dua karbon ujung rantai, bukan pada dua karbon ikatan rangkap yang bersebelahan."
+    },
+    {
+     "text": "2,2-dibromopropana",
+     "misconception": "Mengira kedua atom Br masuk ke karbon yang sama, seperti adisi kedua HX pada alkuna."
+    },
+    {
+     "text": "1,2-dibromopropana"
+    },
+    {
+     "text": "2-bromopropana",
+     "misconception": "Menyamakan Br₂ dengan HBr sehingga hanya satu atom Br yang masuk dan diarahkan Markovnikov."
+    },
+    {
+     "text": "1-bromopropana",
+     "misconception": "Menyamakan Br₂ dengan HBr dan menaruh satu Br pada karbon ujung."
+    }
+   ],
+   "answer": "C",
+   "explanation": "NaBH₄ mereduksi propanon menjadi X = 2-propanol; dehidrasi memberi Y = propena; Br₂ mengadisi C=C pada dua karbon bersebelahan sehingga Z = 1,2-dibromopropana (C₃H₆Br₂)."
+  },
+  {
+   "id": "kim.sintesis.senyawa_antara.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.senyawa_antara"
+   ],
+   "stem": "Senyawa X (C₃H₈O) menghasilkan propena bila dipanaskan dengan H₂SO₄ pekat. Oksidasi X dengan K₂Cr₂O₇/H⁺ berlebih menghasilkan Y, yang bereaksi dengan etanol (katalis H⁺) membentuk ester. Senyawa Y adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam etanoat",
+     "misconception": "Mengira oksidasi memutus ikatan C–C sehingga satu karbon hilang."
+    },
+    {
+     "text": "asam propanoat"
+    },
+    {
+     "text": "propanal",
+     "misconception": "Berhenti pada aldehida dan mengabaikan kata 'berlebih' pada oksidator."
+    },
+    {
+     "text": "propanon",
+     "misconception": "Mengira X adalah 2-propanol karena dehidrasinya juga memberi propena, padahal keton tidak membentuk ester."
+    },
+    {
+     "text": "propil propanoat",
+     "misconception": "Menganggap Y sudah berupa ester dari X dan asam, padahal ester terbentuk sesudah Y dibuat dan memakai etanol."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Y dapat membentuk ester sehingga Y adalah asam karboksilat. Asam hanya dihasilkan dari alkohol primer; maka X adalah 1-propanol (dehidrasinya memberi propena) dan Y adalah asam propanoat."
+  },
+  {
+   "id": "kim.sintesis.senyawa_antara.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.sintesis.senyawa_antara"
+   ],
+   "stem": "Skema: siklopentanol → (H₂SO₄ pekat, panas) X → (HBr) Y → (KOH dalam etanol, panas) Z. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Senyawa X dan Z adalah senyawa yang sama.",
+     "truth": true,
+     "atom": "kim.sintesis.senyawa_antara",
+     "why": "Langkah terakhir mengeliminasi HBr dari Y, kebalikan adisi HBr, sehingga alkena semula terbentuk lagi."
+    },
+    {
+     "text": "Senyawa Y adalah alkil halida sekunder.",
+     "truth": true,
+     "atom": "kim.sintesis.senyawa_antara",
+     "why": "Atom Br terikat pada karbon cincin yang mengikat dua karbon lain."
+    },
+    {
+     "text": "Senyawa Y masih memiliki ikatan rangkap C=C.",
+     "truth": false,
+     "atom": "kim.sintesis.senyawa_antara",
+     "why": "Adisi HBr memakai ikatan π, jadi ikatan rangkap hilang dan Y berumus C₅H₉Br yang hanya memiliki cincin.",
+     "true_version": "Senyawa Y tidak memiliki ikatan rangkap C=C; ikatan π dipakai pada adisi HBr.",
+     "misconception": "Menganggap adisi tidak mengurangi jumlah ikatan rangkap pada alkena."
+    },
+    {
+     "text": "Pembentukan X dari siklopentanol merupakan reaksi oksidasi.",
+     "truth": false,
+     "atom": "kim.sintesis.senyawa_antara",
+     "why": "Pada pembentukan X, –OH dan H dari karbon tetangga lepas sebagai air tanpa perubahan bilangan oksidasi karbon; H₂SO₄ pekat bertindak sebagai katalis asam dan penarik air.",
+     "true_version": "Pembentukan X dari siklopentanol merupakan reaksi dehidrasi (eliminasi H₂O).",
+     "misconception": "Menganggap asam sulfat pekat yang panas pasti mengoksidasi alkohol."
+    }
+   ],
+   "explanation": "Tentukan satu per satu: X adalah siklopentena (dehidrasi), Y adalah bromosiklopentana (adisi HBr), dan Z adalah siklopentena (eliminasi HBr)."
+  },
+  {
+   "id": "kim.sintesis.senyawa_antara.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.sintesis.senyawa_antara"
+   ],
+   "stem": "Skema hipotetis: 1-butena → (HBr) X → (KOH dalam etanol, panas) Y (produk utama) → (H₂, Pt) Z. Reaksi dimulai dari {m} g 1-butena (Mr = 56) dan rendemen keseluruhan {y}%. Hitung massa Z yang diperoleh (Ar C = 12, H = 1).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      40,
+      1
+     ],
+     "y": [
+      40,
+      80,
+      0
+     ]
+    },
+    "answer": "m / 56 * y / 100 * 58",
+    "steps": [
+     {
+      "text": "X = 2-bromobutana, Y = 2-butena, Z = butana (C₄H₁₀): Mr Z = 4 × 12 + 10 × 1 = 58",
+      "expr": "58"
+     },
+     {
+      "text": "n 1-butena = {m} / 56",
+      "expr": "m / 56"
+     },
+     {
+      "text": "n Z = n 1-butena × {y}/100; massa Z = n × 58",
+      "expr": "m / 56 * y / 100 * 58"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap tahap berlangsung 1 : 1, dan karena Z (butana, Mr 58) berumus C₄H₁₀, massa Z adalah mol 1-butena dikalikan rendemen total dan 58."
+  },
+  {
+   "id": "kim.sintesis.penentuan_struktur_reaksi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.penentuan_struktur_reaksi"
+   ],
+   "stem": "Senyawa X (C₅H₁₂O) tidak mengubah warna jingga K₂Cr₂O₇/H⁺ dan menghasilkan alkena C₅H₁₀ bila dipanaskan dengan H₂SO₄ pekat. Senyawa X adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-pentanol",
+     "misconception": "Mengira alkohol rantai lurus tidak teroksidasi; padahal alkohol primer teroksidasi dan warna berubah."
+    },
+    {
+     "text": "2-metil-2-butanol"
+    },
+    {
+     "text": "2-pentanol",
+     "misconception": "Mengira oksidasi alkohol sekunder berhenti pada keton sehingga tidak terlihat perubahan warna; padahal oksidator sudah bereaksi dan warna menjadi hijau."
+    },
+    {
+     "text": "2,2-dimetil-1-propanol",
+     "misconception": "Mengira karbon tetangga tanpa H menghalangi oksidasi; padahal karbon karbinolnya masih mengikat dua H dan teroksidasi."
+    },
+    {
+     "text": "3-metil-2-butanol",
+     "misconception": "Mengira cabang di dekat karbon karbinol menghalangi oksidasi; padahal karbon karbinolnya masih mengikat satu H."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tidak teroksidasi berarti alkohol tersier. Satu-satunya alkohol tersier berumus C₅H₁₂O adalah 2-metil-2-butanol; dehidrasinya memberi C₅H₁₀ sesuai data."
+  },
+  {
+   "id": "kim.sintesis.penentuan_struktur_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.penentuan_struktur_reaksi"
+   ],
+   "stem": "Hidrokarbon P (C₆H₁₂) mengalami ozonolisis (1. O₃; 2. Zn/H₂O) dan hanya menghasilkan propanal. P adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-heksena",
+     "misconception": "Menganggap bagian rantai tiga karbon dari ujung menjadi propanal dan melupakan bahwa C=C di ujung menyisakan lima karbon di sisi lain."
+    },
+    {
+     "text": "2-heksena",
+     "misconception": "Mengira 2-heksena memberi propanal karena menghitung tiga karbon dari satu sisi C=C; padahal pemutusan C=C pada C2 memberi etanal dan butanal."
+    },
+    {
+     "text": "2-metil-2-pentena",
+     "misconception": "Menganggap cabang metil tidak mengubah produk karbonil, padahal karbon bercabang menjadi propanon."
+    },
+    {
+     "text": "3-heksena"
+    },
+    {
+     "text": "sikloheksana",
+     "misconception": "Menganggap DU = 1 cukup dipenuhi cincin dan mengabaikan bahwa ozonolisis memerlukan C=C."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Satu produk saja berarti alkena simetris. Dua propanal berasal dari pemutusan C=C di tengah rantai C₆: CH₃CH₂CH=CHCH₂CH₃, yaitu 3-heksena. Sikloheksana tidak punya C=C."
+  },
+  {
+   "id": "kim.sintesis.penentuan_struktur_reaksi.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.sintesis.penentuan_struktur_reaksi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang penentuan struktur dari rumus dan data reaksi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Senyawa C₄H₉Br dapat memiliki satu ikatan rangkap C=C.",
+     "truth": false,
+     "atom": "kim.sintesis.penentuan_struktur_reaksi",
+     "why": "Atom Br dihitung seperti H; C₄H₉Br setara C₄H₁₀ yang berderajat ketidakjenuhan 0, sehingga tidak ada ikatan rangkap maupun cincin.",
+     "true_version": "Senyawa C₄H₉Br berderajat ketidakjenuhan 0, jadi tidak memiliki C=C.",
+     "misconception": "Tidak menghitung atom Br sebagai pengganti H dalam rumus DU."
+    },
+    {
+     "text": "Hidrokarbon C₆H₁₀ yang mengadisi 2 mol H₂ per mol pasti merupakan alkuna.",
+     "truth": false,
+     "atom": "kim.sintesis.penentuan_struktur_reaksi",
+     "why": "Dua mol H₂ hanya menunjukkan dua ikatan π ekuivalen; satu C≡C atau dua C=C (diena) sama-sama menyerap 2 mol H₂.",
+     "true_version": "Hidrokarbon C₆H₁₀ yang mengadisi 2 mol H₂ per mol dapat berupa alkuna atau diena.",
+     "misconception": "Menyamakan penyerapan 2 mol H₂ dengan ikatan rangkap tiga."
+    },
+    {
+     "text": "Senyawa C₆H₁₂O yang tidak bereaksi dengan Tollens pasti suatu keton.",
+     "truth": false,
+     "atom": "kim.sintesis.penentuan_struktur_reaksi",
+     "why": "DU = 1 dapat dipenuhi oleh C=O keton, tetapi juga oleh cincin (alkohol siklik) atau C=C (alkenol), dan tidak bereaksinya Tollens tidak membedakan ketiganya.",
+     "true_version": "Senyawa C₆H₁₂O yang tidak bereaksi dengan Tollens dapat berupa keton, alkohol siklik, atau alkenol.",
+     "misconception": "Menyangka DU = 1 pada senyawa beroksigen berarti ada C=O, dan bukan aldehida berarti keton."
+    },
+    {
+     "text": "Senyawa C₆H₁₂O yang memberi cermin perak dengan pereaksi Tollens mengandung gugus –CHO.",
+     "truth": true,
+     "atom": "kim.sintesis.penentuan_struktur_reaksi",
+     "why": "Tollens hanya mengoksidasi aldehida; satu-satunya oksigen dan satu-satunya DU pada C₆H₁₂O dipakai oleh gugus C=O aldehida."
+    }
+   ],
+   "explanation": "Hitung DU dari rumus (halogen dihitung seperti H), lalu pakai data reaksi; satu data sering belum cukup untuk memastikan satu gugus fungsi."
+  },
+  {
+   "id": "kim.sintesis.penentuan_struktur_reaksi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.sintesis.penentuan_struktur_reaksi"
+   ],
+   "stem": "Hidrokarbon X (C₆H₁₀, Mr = 82) menghasilkan heksana tak bercabang bila dihidrogenasi sempurna dan bereaksi dengan Br₂ hingga jenuh. Dalam percobaan hipotetis, {m} g X direaksikan dengan larutan Br₂ {c} M dalam CCl₄. Hitung volume larutan Br₂ yang diperlukan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      4,
+      1
+     ],
+     "c": [
+      0.4,
+      1.0,
+      2
+     ]
+    },
+    "answer": "m / 82 * 2 / c * 1000",
+    "steps": [
+     {
+      "text": "DU = (2×6 + 2 − 10)/2 = 2; tanpa cincin berarti 2 ikatan π, jadi 2 mol Br₂ per mol X",
+      "expr": "2"
+     },
+     {
+      "text": "n X = {m} / 82",
+      "expr": "m / 82"
+     },
+     {
+      "text": "n Br₂ = 2 × n X; V = n / {c} × 1000 mL",
+      "expr": "m / 82 * 2 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Heksana tak bercabang berarti tidak ada cincin, sehingga DU = 2 berarti dua ikatan π. Tiap ikatan π mengadisi satu Br₂, jadi mol Br₂ = 2 × mol X, lalu volume = mol / molaritas."
+  },
+  {
+   "id": "kim.sintesis.pembentukan_ikatan_cc.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.pembentukan_ikatan_cc"
+   ],
+   "stem": "Propuna (CH₃C≡CH) direaksikan dengan NaNH₂, lalu dengan CH₃CH₂Br. Produk utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-pentena",
+     "misconception": "Menganggap NaNH₂ juga mereduksi sebagian ikatan rangkap tiga setelah alkilasi."
+    },
+    {
+     "text": "1-pentuna",
+     "misconception": "Menganggap basa melepas H dari gugus CH₃ (bukan dari ≡C–H) sehingga gugus etil terikat pada karbon metil."
+    },
+    {
+     "text": "2-butuna",
+     "misconception": "Salah menghitung rantai: hanya satu gugus metil dari bromoetana yang dianggap bergabung."
+    },
+    {
+     "text": "2-pentuna"
+    },
+    {
+     "text": "pentana",
+     "misconception": "Menganggap NaNH₂ mereduksi seperti H₂/Pt sehingga ikatan rangkap tiga dijenuhkan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "NaNH₂ melepas H yang paling asam, yaitu ≡C–H, membentuk CH₃C≡C⁻. Ion ini menyerang karbon primer CH₃CH₂Br (SN2), sehingga terbentuk CH₃C≡C–CH₂CH₃, yaitu 2-pentuna (C₅H₈)."
+  },
+  {
+   "id": "kim.sintesis.pembentukan_ikatan_cc.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.pembentukan_ikatan_cc"
+   ],
+   "stem": "Manakah reaksi berikut yang TIDAK membentuk ikatan C–C baru?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃MgBr + propanon, lalu H₃O⁺",
+     "misconception": "Menganggap pereaksi Grignard hanya bertindak sebagai basa dan tidak menyerang karbon karbonil."
+    },
+    {
+     "text": "bromoetana + NaCN",
+     "misconception": "Tidak menghitung karbon dari CN⁻ sebagai karbon yang terikat pada rantai, sehingga dikira hanya pertukaran gugus."
+    },
+    {
+     "text": "etanal + HCN dengan sedikit basa",
+     "misconception": "Menganggap adisi HCN hanya menambah gugus –OH dan –CN tanpa ikatan C–C baru."
+    },
+    {
+     "text": "benzena + CH₃COCl dengan katalis AlCl₃",
+     "misconception": "Menganggap substitusi pada cincin hanya menukar H dengan atom lain tanpa ikatan C–C baru."
+    },
+    {
+     "text": "etanol + HBr dengan H₂SO₄ pekat"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pada etanol + HBr, ikatan C–O diganti ikatan C–Br; tidak ada ikatan C–C baru. Reaksi lain menyambungkan karbon nukleofil (R⁻ pada Grignard, CN⁻ pada NaCN dan HCN) atau karbon cincin benzena (pada asilasi) ke karbon elektrofil."
+  },
+  {
+   "id": "kim.sintesis.pembentukan_ikatan_cc.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.sintesis.pembentukan_ikatan_cc"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang reaksi pembentuk ikatan C–C.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam aldol silang, benzaldehida dapat berperan sebagai sumber enolat.",
+     "truth": false,
+     "atom": "kim.sintesis.pembentukan_ikatan_cc",
+     "why": "Benzaldehida tidak punya karbon α yang mengikat H, jadi tidak dapat melepas H-α dan hanya bertindak sebagai penerima nukleofil.",
+     "true_version": "Dalam aldol silang, benzaldehida hanya berperan sebagai elektrofil (penerima enolat).",
+     "misconception": "Menganggap semua aldehida dapat membentuk enolat."
+    },
+    {
+     "text": "Asetilida dapat dibuat dengan NaNH₂ dari alkena terminal seperti propena.",
+     "truth": false,
+     "atom": "kim.sintesis.pembentukan_ikatan_cc",
+     "why": "H pada alkena (pKa ≈ 44) jauh kurang asam daripada H pada alkuna terminal (≈ 25), sehingga NaNH₂ tidak melepasnya menjadi anion yang stabil.",
+     "true_version": "Asetilida dibuat dengan NaNH₂ dari alkuna terminal, bukan dari alkena.",
+     "misconception": "Menganggap semua hidrokarbon takjenuh dengan H di ujung rantai cukup asam."
+    },
+    {
+     "text": "Pada kondensasi aldol, ikatan C–C baru terbentuk antara C-α satu molekul dan C karbonil molekul lain.",
+     "truth": true,
+     "atom": "kim.sintesis.pembentukan_ikatan_cc",
+     "why": "Enolat dari C-α bersifat nukleofil dan menyerang karbon karbonil yang δ+; karbon bermuatan bertemu karbon elektrofil."
+    },
+    {
+     "text": "Alkilasi Friedel-Crafts dengan CH₃Cl dan AlCl₃ tidak berlangsung pada nitrobenzena.",
+     "truth": true,
+     "atom": "kim.sintesis.pembentukan_ikatan_cc",
+     "why": "Gugus nitro menarik elektron kuat sehingga cincin terlalu miskin elektron untuk menyerang karbokation."
+    }
+   ],
+   "explanation": "Ikatan C–C terbentuk bila karbon nukleofil bertemu karbon elektrofil; nukleofil karbon itu harus dapat terbentuk (alkuna terminal, C-α) dan cincin aromatik harus cukup kaya elektron untuk Friedel-Crafts."
+  },
+  {
+   "id": "kim.sintesis.pembentukan_ikatan_cc.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.sintesis.pembentukan_ikatan_cc"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g bromobenzena (Mr = 157) diubah menjadi fenilmagnesium bromida dengan Mg berlebih dalam eter kering, lalu direaksikan dengan propanon berlebih dan ditambah H₃O⁺ sehingga terbentuk 2-fenil-2-propanol (C₉H₁₂O). Rendemen keseluruhan {y}%. Hitung massa 2-fenil-2-propanol (Ar C = 12, H = 1, O = 16).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      30,
+      1
+     ],
+     "y": [
+      50,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 157 * y / 100 * 136",
+    "steps": [
+     {
+      "text": "Mr C₉H₁₂O = 9 × 12 + 12 × 1 + 16 = 136",
+      "expr": "136"
+     },
+     {
+      "text": "n bromobenzena = {m} / 157",
+      "expr": "m / 157"
+     },
+     {
+      "text": "n produk = n × {y}/100 (1 : 1); massa = n × 136",
+      "expr": "m / 157 * y / 100 * 136"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu mol bromobenzena memberi satu mol pereaksi Grignard, dan satu mol itu menghasilkan satu mol alkohol tersier. Mr 2-fenil-2-propanol dihitung dari C₉H₁₂O, lalu dikalikan rendemen."
+  },
+  {
+   "id": "kim.sintesis.memperpanjang_rantai.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.memperpanjang_rantai"
+   ],
+   "stem": "Bromoetana akan diubah menjadi 1-propanol (satu atom C lebih panjang). Urutan pereaksi yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaCN; lalu H₃O⁺, dipanaskan",
+     "misconception": "Mengira hidrolisis nitril menghasilkan alkohol; padahal produknya asam propanoat."
+    },
+    {
+     "text": "NaCN; lalu LiAlH₄, lalu H₃O⁺",
+     "misconception": "Mengira LiAlH₄ mereduksi –C≡N menjadi –CH₂OH seperti karbonil; padahal produknya amina."
+    },
+    {
+     "text": "Mg dalam eter kering; CO₂; H₃O⁺",
+     "misconception": "Menganggap CO₂ berperan seperti aldehida dan menghasilkan alkohol; padahal produknya asam propanoat."
+    },
+    {
+     "text": "Mg dalam eter kering; HCHO; H₃O⁺"
+    },
+    {
+     "text": "Mg dalam eter kering; etanal; H₃O⁺",
+     "misconception": "Menganggap pereaksi karbonil hanya menambah satu C; padahal etanal menambah dua C (produk 2-butanol)."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Bromoetana menjadi CH₃CH₂MgBr; ia menyerang karbon HCHO sehingga rantai bertambah satu C dan setelah H₃O⁺ terbentuk CH₃CH₂CH₂OH (1-propanol)."
+  },
+  {
+   "id": "kim.sintesis.memperpanjang_rantai.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.memperpanjang_rantai"
+   ],
+   "stem": "2-Pentanon dipanaskan dengan I₂ berlebih dalam NaOH(aq). Selain endapan kuning CHI₃, produk organik utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "natrium etanoat",
+     "misconception": "Mengira haloform memutus lebih dari satu ikatan C–C sehingga hanya tersisa dua karbon."
+    },
+    {
+     "text": "natrium propanoat",
+     "misconception": "Mengira dua karbon hilang: gugus metil dan karbon karbonil."
+    },
+    {
+     "text": "natrium butanoat"
+    },
+    {
+     "text": "natrium pentanoat",
+     "misconception": "Menganggap haloform hanya mengoksidasi tanpa mengurangi jumlah C."
+    },
+    {
+     "text": "2-pentanol",
+     "misconception": "Mengira I₂/NaOH adalah pereduksi yang mengubah keton menjadi alkohol."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pada reaksi haloform gugus CH₃–CO– dari 2-pentanon terbelah: CH₃ menjadi CHI₃ dan sisanya menjadi garam karboksilat CH₃CH₂CH₂COO⁻ (butanoat), satu C lebih pendek."
+  },
+  {
+   "id": "kim.sintesis.memperpanjang_rantai.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.sintesis.memperpanjang_rantai"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang perubahan jumlah atom C.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "CH₃CH₂MgBr dengan etilena oksida, lalu H₃O⁺, menambahkan satu atom C pada gugus etil.",
+     "truth": false,
+     "atom": "kim.sintesis.memperpanjang_rantai",
+     "why": "Etilena oksida mengandung dua karbon dan kedua-duanya masuk ke rantai, sehingga produk adalah 1-butanol.",
+     "true_version": "CH₃CH₂MgBr dengan etilena oksida, lalu H₃O⁺, menambahkan dua atom C (menghasilkan 1-butanol).",
+     "misconception": "Menghitung hanya satu karbon karena cincin epoksida dikira bereaksi seperti HCHO."
+    },
+    {
+     "text": "Adisi HCN pada propanal menghasilkan sianohidrin dengan satu atom C lebih banyak daripada propanal.",
+     "truth": true,
+     "atom": "kim.sintesis.memperpanjang_rantai",
+     "why": "Karbon dari CN⁻ terikat pada karbon karbonil sehingga rantai bertambah satu atom C."
+    },
+    {
+     "text": "Butanamida (C₃H₇CONH₂) dengan Br₂ dan NaOH menghasilkan butilamina (C₄H₉NH₂).",
+     "truth": false,
+     "atom": "kim.sintesis.memperpanjang_rantai",
+     "why": "Dalam degradasi Hofmann karbon karbonil dilepas sebagai karbonat, sehingga amina memiliki satu C lebih sedikit daripada amidanya.",
+     "true_version": "Butanamida dengan Br₂ dan NaOH menghasilkan propilamina (C₃H₇NH₂).",
+     "misconception": "Menganggap gugus C=O hanya diganti oleh N tanpa ada karbon yang hilang."
+    },
+    {
+     "text": "2-Bromo-2-metilpropana bereaksi dengan NaCN menghasilkan 2,2-dimetilpropananitril sebagai produk utama.",
+     "truth": false,
+     "atom": "kim.sintesis.memperpanjang_rantai",
+     "why": "Halida tersier terhalang untuk SN2 dan CN⁻ yang basa mengambil H sehingga terbentuk isobutena.",
+     "true_version": "2-Bromo-2-metilpropana dengan NaCN terutama menghasilkan alkena (isobutena) lewat eliminasi.",
+     "misconception": "Menganggap NaCN dapat menyubstitusi alkil halida jenis apa pun."
+    }
+   ],
+   "explanation": "Menambah C: sianida pada halida primer atau sekunder, CO₂ atau HCHO pada Grignard, dan HCN pada karbonil; mengurangi C: haloform dan Hofmann."
+  },
+  {
+   "id": "kim.sintesis.memperpanjang_rantai.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.sintesis.memperpanjang_rantai"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g 1-bromobutana (Mr = 137) diubah menjadi butilmagnesium bromida dengan Mg berlebih dalam eter kering, lalu direaksikan dengan CO₂ padat berlebih dan ditambah H₃O⁺ sehingga terbentuk asam pentanoat (C₅H₁₀O₂). Rendemen keseluruhan {y}%. Hitung massa asam pentanoat (Ar C = 12, H = 1, O = 16).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      40,
+      1
+     ],
+     "y": [
+      50,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 137 * y / 100 * 102",
+    "steps": [
+     {
+      "text": "Mr C₅H₁₀O₂ = 5 × 12 + 10 × 1 + 2 × 16 = 102",
+      "expr": "102"
+     },
+     {
+      "text": "n 1-bromobutana = {m} / 137",
+      "expr": "m / 137"
+     },
+     {
+      "text": "n asam = n × {y}/100 (1 : 1); massa = n × 102",
+      "expr": "m / 137 * y / 100 * 102"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu mol halida menghasilkan satu mol Grignard dan satu mol asam yang lebih panjang satu C. Massa dihitung dengan Mr C₅H₁₀O₂ dan rendemen."
+  },
+  {
+   "id": "kim.sintesis.gugus_pelindung.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.gugus_pelindung"
+   ],
+   "stem": "4-Bromobutanal akan diubah menjadi asam 5-oksopentanoat (OHC–CH₂CH₂CH₂–COOH) lewat pereaksi Grignard. Urutan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Mg dalam eter kering; CO₂ padat; H₃O⁺, tanpa pelindung",
+     "misconception": "Mengira pereaksi Grignard tidak menyerang gugus –CHO dalam molekulnya sendiri."
+    },
+    {
+     "text": "etilena glikol, H⁺; Mg dalam eter kering; CO₂; H₃O⁺"
+    },
+    {
+     "text": "Mg dalam eter kering; etilena glikol, H⁺; CO₂; H₃O⁺",
+     "misconception": "Menganggap pelindung boleh dipasang sesudah pereaksi Grignard terbentuk, padahal Grignard sudah menyerang –CHO sebelum terlindungi."
+    },
+    {
+     "text": "etilena glikol, H⁺; Mg dalam eter kering; CO₂, tanpa H₃O⁺",
+     "misconception": "Mengira asetal terlepas sendiri dan tidak perlu dilepas; padahal tanpa asam produk masih terlindung dan berupa garam."
+    },
+    {
+     "text": "etilena glikol, H⁺; Mg dalam eter kering; CO₂; NaOH(aq)",
+     "misconception": "Mengira asetal dilepas oleh basa seperti ester; padahal asetal tahan basa dan hanya dilepas oleh asam."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Aldehida dilindungi dahulu sebagai asetal siklik, sehingga Mg membentuk Grignard dari C–Br dan CO₂ memberi karboksilat. H₃O⁺ di akhir memprotonasi karboksilat dan sekaligus menghidrolisis asetal kembali menjadi –CHO."
+  },
+  {
+   "id": "kim.sintesis.gugus_pelindung.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.gugus_pelindung"
+   ],
+   "stem": "3-Butin-1-ol (HC≡C–CH₂CH₂OH) akan diubah menjadi 3-pentin-1-ol (CH₃C≡C–CH₂CH₂OH) dengan melindungi gugus –OH sebagai silil eter. Urutan pereaksi yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaNH₂; CH₃I; TBSCl, imidazol; TBAF",
+     "misconception": "Mengira alkuna lebih asam daripada alkohol sehingga basa hanya menyerang alkuna dan pelindung dapat dipasang belakangan."
+    },
+    {
+     "text": "TBSCl, imidazol; NaNH₂; CH₃I; NaOH(aq)",
+     "misconception": "Mengira silil eter dilepas oleh basa seperti ester; padahal silil eter tahan basa."
+    },
+    {
+     "text": "etilena glikol, H⁺; NaNH₂; CH₃I; H₃O⁺",
+     "misconception": "Mengira asetal dengan etilena glikol melindungi alkohol; padahal asetal hanya melindungi karbonil."
+    },
+    {
+     "text": "TBSCl, imidazol; NaNH₂; CH₃I",
+     "misconception": "Lupa melepas pelindung pada akhir sehingga produk tetap berupa silil eter."
+    },
+    {
+     "text": "TBSCl, imidazol; NaNH₂; CH₃I; TBAF"
+    }
+   ],
+   "answer": "E",
+   "explanation": "–OH lebih asam daripada ≡C–H, jadi harus dilindungi dahulu sebagai silil eter. Setelah NaNH₂ dan CH₃I memanjangkan alkuna, ion fluorida (TBAF) melepas silil eter dan –OH kembali."
+  },
+  {
+   "id": "kim.sintesis.gugus_pelindung.03",
+   "kind": "bs",
+   "atoms": [
+    "kim.sintesis.gugus_pelindung"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang gugus pelindung.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembentukan asetal siklik dari keton dan etilena glikol dengan katalis asam melepas satu molekul air.",
+     "truth": true,
+     "atom": "kim.sintesis.gugus_pelindung",
+     "why": "Dua gugus –OH glikol masing-masing mengikat karbon karbonil dan keduanya menggantikan O karbonil, sehingga O karbonil lepas bersama dua H sebagai H₂O."
+    },
+    {
+     "text": "Dalam pembentukan silil eter dengan TBSCl, basa seperti imidazol berfungsi menetralkan HCl yang dilepas.",
+     "truth": true,
+     "atom": "kim.sintesis.gugus_pelindung",
+     "why": "Penggantian H pada –OH oleh gugus silil melepas HCl; basa mengikat asam itu sehingga reaksi berjalan ke produk."
+    },
+    {
+     "text": "Asetal dilepas dengan NaOH(aq) encer pada suhu kamar.",
+     "truth": false,
+     "atom": "kim.sintesis.gugus_pelindung",
+     "why": "Asetal adalah eter yang tidak punya karbon karbonil elektrofilik, sehingga ion OH⁻ tidak dapat menyerangnya; protonasi oleh asam diperlukan agar O pergi.",
+     "true_version": "Asetal dilepas dengan H₃O⁺ (hidrolisis asam), bukan dengan basa.",
+     "misconception": "Menyamakan asetal dengan ester yang dihidrolisis oleh basa."
+    },
+    {
+     "text": "Gugus pelindung dipasang sesudah reaksi utama selesai agar tidak mengganggu reaksi itu.",
+     "truth": false,
+     "atom": "kim.sintesis.gugus_pelindung",
+     "why": "Pelindung harus sudah menutup gugus sensitif ketika pereaksi utama ditambahkan; bila dipasang belakangan, gugus itu sudah bereaksi lebih dulu.",
+     "true_version": "Gugus pelindung dipasang sebelum reaksi utama dan dilepas sesudahnya.",
+     "misconception": "Mengacaukan pemasangan pelindung dengan pelepasannya."
+    }
+   ],
+   "explanation": "Urutan kerja gugus pelindung adalah pasang, reaksi utama, lepas. Asetal dibuat dengan alkohol dan asam serta dilepas asam; silil eter dibuat dengan TBSCl dan basa."
+  },
+  {
+   "id": "kim.sintesis.gugus_pelindung.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.sintesis.gugus_pelindung"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g sikloheksanon (Mr = 98) dilindungi sebagai asetal siklik dengan etilena glikol (Mr = 62) berlebih dan katalis asam; satu molekul air dilepas tiap molekul asetal. Rendemen {y}%. Hitung massa asetal siklik yang diperoleh.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      30,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 98 * (98 + 62 - 18) * y / 100",
+    "steps": [
+     {
+      "text": "Mr asetal = 98 + 62 − 18 = 142 (1 keton + 1 glikol − 1 H₂O)",
+      "expr": "98 + 62 - 18"
+     },
+     {
+      "text": "n sikloheksanon = {m} / 98",
+      "expr": "m / 98"
+     },
+     {
+      "text": "n asetal = n × {y}/100; massa = n × 142",
+      "expr": "m / 98 * (98 + 62 - 18) * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu keton bereaksi dengan satu glikol dan melepas satu H₂O, sehingga Mr asetal = 98 + 62 − 18 = 142; mol keton dikalikan rendemen dan 142 memberi massa asetal."
+  },
+  {
+   "id": "kim.sintesis.retrosintesis.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.retrosintesis"
+   ],
+   "stem": "3-Etil-3-pentanol, (CH₃CH₂)₃C–OH, dibuat dari satu ester dan pereaksi Grignard berlebih, lalu H₃O⁺. Pasangan ester dan Grignard manakah yang tepat?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "etil etanoat dan CH₃CH₂MgBr",
+     "misconception": "Mengira satu gugus etil alkohol berasal dari ester; padahal ester etanoat memberi gugus metil pada C karbinol, sehingga produknya 3-metil-3-pentanol."
+    },
+    {
+     "text": "etil metanoat dan CH₃CH₂MgBr",
+     "misconception": "Mengira ester apa pun memberi alkohol tersier; ester metanoat memberi H pada C karbinol sehingga produknya alkohol sekunder 3-pentanol."
+    },
+    {
+     "text": "metil butanoat dan CH₃MgBr",
+     "misconception": "Menganggap gugus asil ester ikut terbawa dan hanya menghitung dua gugus dari Grignard; produknya 2-metil-2-pentanol, bukan target."
+    },
+    {
+     "text": "etil propanoat dan CH₃CH₂MgBr"
+    },
+    {
+     "text": "etil propanoat dan CH₃MgBr",
+     "misconception": "Menukar gugus dari Grignard; dua gugus metil menghasilkan 2-metil-2-butanol, bukan tiga gugus etil."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ester RCOOR' menerima dua RMgX: gugus asil menjadi C karbinol dan membawa R-nya, sedangkan dua R baru berasal dari Grignard. Tiga gugus etil pada C karbinol berarti asilnya propanoil dan Grignardnya etil."
+  },
+  {
+   "id": "kim.sintesis.retrosintesis.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.retrosintesis"
+   ],
+   "stem": "4-Hidroksi-4-fenilbutan-2-on, C₆H₅CH(OH)CH₂COCH₃, dianalisis secara retrosintesis dengan memutus ikatan Cα–C(OH) (aldol). Pasangan karbonil manakah yang tepat?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "benzaldehida dan propanon"
+    },
+    {
+     "text": "asetofenon dan etanal",
+     "misconception": "Salah menentukan ikatan yang diputus: gugus keton diletakkan pada C-fenil sehingga produk aldolnya 3-hidroksi-1-fenilbutan-1-on, isomer yang berbeda."
+    },
+    {
+     "text": "benzaldehida dan etanal",
+     "misconception": "Mengira tiap gugus karbonil hanya bisa berpasangan dengan etanal; hasilnya hanya sembilan karbon (C₉H₁₀O₂) dan tanpa gugus keton."
+    },
+    {
+     "text": "asetofenon dan metanal",
+     "misconception": "Menganggap gugus –CH₂OH terminal berasal dari metanal; hasilnya 3-hidroksi-1-fenilpropan-1-on (C₉H₁₀O₂), bukan target."
+    },
+    {
+     "text": "benzaldehida dan butanon",
+     "misconception": "Memakai keton yang salah panjang rantai; produknya mengandung sebelas karbon (C₁₁H₁₄O₂), bukan sepuluh."
+    }
+   ],
+   "answer": "A",
+   "explanation": "β-Hidroksi karbonil diputus pada ikatan Cα–C(OH): C(OH) berasal dari karbonil elektrofil (benzaldehida), sedangkan CH₂COCH₃ berasal dari enolat propanon. Asetofenon + etanal juga berjumlah 10 C, tetapi menghasilkan isomer C₆H₅COCH₂CH(OH)CH₃ dengan –OH pada C-metil, bukan target."
+  },
+  {
+   "id": "kim.sintesis.retrosintesis.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.retrosintesis"
+   ],
+   "stem": "Asam 3-metilbutanoat disintesis dari satu alkil halida melalui Mg dalam eter, lalu CO₂, kemudian H₃O⁺. Halida awal yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-klorobutana",
+     "misconception": "Mengira rantai butil lurus dapat bercabang setelah karboksilasi; hasilnya asam pentanoat tanpa cabang."
+    },
+    {
+     "text": "2-klorobutana",
+     "misconception": "Menghitung C pada rantai tanpa memperhatikan posisi gugus yang bertukar; hasilnya asam 2-metilbutanoat."
+    },
+    {
+     "text": "1-kloro-2-metilpropana"
+    },
+    {
+     "text": "2-kloro-2-metilpropana",
+     "misconception": "Menganggap cabang metil dapat tetap di C yang sama dengan Mg; hasilnya asam 2,2-dimetilpropanoat."
+    },
+    {
+     "text": "1-kloro-3-metilbutana",
+     "misconception": "Lupa bahwa CO₂ menambah satu C; dengan halida lima karbon hasilnya asam 4-metilpentanoat (enam C)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Karboksilasi Grignard menambah satu C: R–MgX menjadi R–COOH. Asam 3-metilbutanoat, (CH₃)₂CHCH₂COOH, memiliki R = CH₂CH(CH₃)₂ (isobutil), sehingga halidanya 1-kloro-2-metilpropana."
+  },
+  {
+   "id": "kim.sintesis.retrosintesis.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.retrosintesis"
+   ],
+   "stem": "3-Metil-3-heksanol, C₇H₁₆O, hendak dibuat dalam satu langkah dari keton dan Grignard. Pasangan manakah yang benar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3-pentanon dan CH₃MgBr",
+     "misconception": "Salah menghitung jumlah karbon; pasangan ini hanya berjumlah enam C dan menghasilkan 3-metil-3-pentanol."
+    },
+    {
+     "text": "2-butanon dan CH₃CH₂CH₂MgBr"
+    },
+    {
+     "text": "2-pentanon dan CH₃MgBr",
+     "misconception": "Menaruh gugus metil dan propil pada sisi yang salah; produknya 2-metil-2-pentanol karena dua gugus metil terikat pada C karbinol."
+    },
+    {
+     "text": "3-heksanon dan CH₃CH₂MgBr",
+     "misconception": "Menambah gugus etil, bukan metil, ke keton enam karbon; produknya 3-etil-3-heksanol (C₈H₁₈O)."
+    },
+    {
+     "text": "2-heksanon dan CH₃MgBr",
+     "misconception": "Menganggap keton enam karbon plus metil sama dengan target; produknya 2-metil-2-heksanol, dengan C karbinol di posisi 2."
+    }
+   ],
+   "answer": "B",
+   "explanation": "C karbinol 3-metil-3-heksanol mengikat gugus metil, etil, dan propil. Keton menyumbang dua gugus tersebut, Grignard menyumbang gugus ketiga: 2-butanon (metil + etil) dengan propil-MgBr menghasilkan struktur target."
+  },
+  {
+   "id": "kim.sintesis.retrosintesis.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.sintesis.retrosintesis"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g bromoetana (C₂H₅Br, Mr = 109) diubah menjadi CH₃CH₂MgBr dengan rendemen {y1}%. Grignard tersebut dibiarkan bereaksi dengan sikloheksanon berlebih dan setelah H₃O⁺ diperoleh 1-etilsikloheksanol (C₈H₁₆O, Mr = 128) dengan rendemen {y2}% terhadap Grignard. Hitung massa 1-etilsikloheksanol.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      30,
+      1
+     ],
+     "y1": [
+      80,
+      95,
+      0
+     ],
+     "y2": [
+      60,
+      85,
+      0
+     ]
+    },
+    "answer": "m / 109 * y1 / 100 * y2 / 100 * 128",
+    "steps": [
+     {
+      "text": "n bromoetana = {m} / 109",
+      "expr": "m / 109"
+     },
+     {
+      "text": "n Grignard = n bromoetana × {y1}/100",
+      "expr": "m / 109 * y1 / 100"
+     },
+     {
+      "text": "n produk = n Grignard × {y2}/100 (perbandingan 1 : 1)",
+      "expr": "m / 109 * y1 / 100 * y2 / 100"
+     },
+     {
+      "text": "massa produk = n × 128",
+      "expr": "m / 109 * y1 / 100 * y2 / 100 * 128"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap mol bromoetana memberi paling banyak satu mol Grignard, dan satu mol Grignard menyerang satu mol keton menjadi satu mol alkohol tersier. Rendemen kedua langkah dikalikan berurutan, lalu mol akhir dikali Mr 128."
+  },
+  {
+   "id": "kim.sintesis.kemoselektivitas.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.kemoselektivitas"
+   ],
+   "stem": "Metil 4-formilbenzoat, C₉H₈O₃, direduksi dengan NaBH₄ dalam metanol pada suhu kamar. Produk utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "(4-(hidroksimetil)fenil)metanol",
+     "misconception": "Menganggap NaBH₄ mereduksi ester seperti LiAlH₄; kedua gugus menjadi –CH₂OH."
+    },
+    {
+     "text": "metil 4-(hidroksimetil)benzoat"
+    },
+    {
+     "text": "asam 4-(hidroksimetil)benzoat",
+     "misconception": "Mengira pereaksi basa merusak ester menjadi asam; NaBH₄ adalah reduktor, bukan pereaksi hidrolisis."
+    },
+    {
+     "text": "metil 4-metilbenzoat",
+     "misconception": "Menganggap reduksi karbonil berhenti pada –CH₃ (deoksigenasi); NaBH₄ hanya mengubah C=O menjadi C–OH."
+    },
+    {
+     "text": "metil 4-(hidroksimetil)sikloheksanakarboksilat",
+     "misconception": "Mengira hidrida juga menghidrogenasi cincin benzena; cincin aromatik tidak direduksi NaBH₄."
+    }
+   ],
+   "answer": "B",
+   "explanation": "NaBH₄ hanya mengenai aldehida; ester dan cincin aromatik tidak berubah. Maka –CHO menjadi –CH₂OH sedangkan –COOCH₃ tetap, memberi metil 4-(hidroksimetil)benzoat."
+  },
+  {
+   "id": "kim.sintesis.kemoselektivitas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.kemoselektivitas"
+   ],
+   "stem": "4-Penten-1-ol, CH₂=CHCH₂CH₂CH₂OH, direaksikan dengan PCC dalam CH₂Cl₂. Produk utama yang terbentuk adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam pent-4-enoat, C₅H₈O₂",
+     "misconception": "Mengira PCC sekuat oksidator berair yang membawa alkohol primer sampai asam; PCC berhenti pada aldehida."
+    },
+    {
+     "text": "asam pentanadioat, C₅H₈O₄",
+     "misconception": "Mengira C=C ikut terpotong dan teroksidasi; pemotongan itu ciri khas KMnO₄ panas, bukan PCC."
+    },
+    {
+     "text": "4,5-epoksipentanal, C₅H₈O₂",
+     "misconception": "Menganggap PCC dapat mengepoksidasi C=C seperti peroksiasam; PCC tidak menyerang alkena."
+    },
+    {
+     "text": "5-hidroksipentanal, C₅H₁₀O₂",
+     "misconception": "Menganggap alkena dihidrasi atau direduksi bersama oksidasi; PCC tidak menambah atom pada ikatan rangkap."
+    },
+    {
+     "text": "pent-4-enal, C₅H₈O"
+    }
+   ],
+   "answer": "E",
+   "explanation": "PCC mengoksidasi alkohol primer hanya sampai aldehida tanpa merusak C=C. Hasilnya CH₂=CHCH₂CH₂CHO, pent-4-enal (C₅H₈O)."
+  },
+  {
+   "id": "kim.sintesis.kemoselektivitas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.kemoselektivitas"
+   ],
+   "stem": "Benzamida, C₆H₅CONH₂, direaksikan dengan LiAlH₄ dalam eter kering, lalu H₃O⁺ (kerja akhir). Produk utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "benzilamina"
+    },
+    {
+     "text": "benzil alkohol",
+     "misconception": "Menyamakan amida dengan ester, sehingga C=O menjadi CH₂OH; amida kehilangan oksigennya dan menjadi amina."
+    },
+    {
+     "text": "benzaldehida",
+     "misconception": "Mengira reduksi berhenti pada aldehida; LiAlH₄ tidak berhenti di tahap itu."
+    },
+    {
+     "text": "asam benzoat",
+     "misconception": "Menganggap H₃O⁺ pada kerja akhir hanya menghidrolisis amida; LiAlH₄ lebih dulu mereduksi."
+    },
+    {
+     "text": "benzamida tanpa berubah",
+     "misconception": "Menyamakan LiAlH₄ dengan NaBH₄ yang tidak bereaksi dengan amida."
+    }
+   ],
+   "answer": "A",
+   "explanation": "LiAlH₄ mereduksi amida menjadi amina (C=O menjadi CH₂): C₆H₅CONH₂ menjadi C₆H₅CH₂NH₂, benzilamina."
+  },
+  {
+   "id": "kim.sintesis.kemoselektivitas.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.sintesis.kemoselektivitas"
+   ],
+   "stem": "(4-Metilfenil)metanol dipanaskan dengan KMnO₄ berlebih dalam suasana basa, lalu diasamkan dengan H₃O⁺. Produk akhir yang terbentuk adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam 4-metilbenzoat",
+     "misconception": "Hanya mengoksidasi alkohol benzilik dan melupakan –CH₃ benzilik, yang juga dioksidasi KMnO₄ panas."
+    },
+    {
+     "text": "4-metilbenzaldehida",
+     "misconception": "Mengira KMnO₄ berhenti pada aldehida seperti PCC; KMnO₄ panas membawa sampai asam."
+    },
+    {
+     "text": "asam 4-(hidroksimetil)benzoat",
+     "misconception": "Mengira hanya –CH₃ yang dioksidasi dan –CH₂OH dibiarkan; alkohol primer lebih mudah dioksidasi dari –CH₃."
+    },
+    {
+     "text": "asam benzena-1,4-dikarboksilat"
+    },
+    {
+     "text": "asam 4-formilbenzoat",
+     "misconception": "Mengira oksidasi berhenti di aldehida pada salah satu sisi; KMnO₄ panas menuntaskan ke asam."
+    }
+   ],
+   "answer": "D",
+   "explanation": "KMnO₄ panas mengubah alkohol primer menjadi asam dan juga mengoksidasi rantai samping benzilik dengan H menjadi –COOH. Kedua posisi menjadi –COOH: asam tereftalat, C₈H₆O₄."
+  },
+  {
+   "id": "kim.sintesis.kemoselektivitas.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.sintesis.kemoselektivitas"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g metil heks-5-enoat (C₇H₁₂O₂, Mr = 128) direduksi dengan LiAlH₄ dalam eter kering, lalu H₃O⁺; hanya gugus ester yang direduksi (C=C terisolasi tetap) sehingga terbentuk heks-5-en-1-ol (C₆H₁₂O, Mr = 100) dengan rendemen {y}%. Hitung massa produk.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      20,
+      1
+     ],
+     "y": [
+      70,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 128 * 100 * y / 100",
+    "steps": [
+     {
+      "text": "n ester = {m} / 128",
+      "expr": "m / 128"
+     },
+     {
+      "text": "n alkohol teoretis = n ester (1 : 1); massa teoretis = n × 100",
+      "expr": "m / 128 * 100"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 128 * 100 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "LiAlH₄ mereduksi ester menjadi alkohol primer tanpa menyentuh C=C terisolasi, sehingga tiap mol ester memberi satu mol alkohol; massa teoretis dikalikan rendemen."
+  }
+ ]
+}
