@@ -1,0 +1,3359 @@
+{
+ "items": [
+  {
+   "id": "kim.alkohol_eter.klasifikasi_alkohol.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.klasifikasi_alkohol"
+   ],
+   "stem": "Tentukan benar atau salah tentang penggolongan alkohol berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "2,2-dimetil-1-propanol, (CH₃)₃CCH₂OH, adalah alkohol tersier karena mengandung atom C yang terikat pada empat atom C.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.klasifikasi_alkohol",
+     "why": "Gugus (CH₃)₃C– hanya tetangga C pengikat –OH; C pengikat –OH sendiri adalah CH₂ dengan dua atom H, jadi bukan C kuarterner.",
+     "true_version": "2,2-dimetil-1-propanol, (CH₃)₃CCH₂OH, adalah alkohol primer karena C pengikat –OH hanya terikat pada satu atom C.",
+     "misconception": "Tingkat alkohol ditentukan oleh ada tidaknya C kuarterner atau cabang di mana saja dalam molekul, bukan oleh tetangga C dari C pengikat –OH."
+    },
+    {
+     "text": "Sikloheksanol adalah alkohol sekunder.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.klasifikasi_alkohol",
+     "why": "C pengikat –OH dalam cincin terikat pada dua atom C cincin dan satu atom H."
+    },
+    {
+     "text": "3-pentanol, CH₃CH₂CH(OH)CH₂CH₃, adalah alkohol tersier karena gugus –OH terletak di tengah rantai.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.klasifikasi_alkohol",
+     "why": "C pengikat –OH masih mengikat satu atom H, sedangkan alkohol tersier harus tanpa H pada C itu.",
+     "true_version": "3-pentanol adalah alkohol sekunder karena C pengikat –OH terikat pada dua atom C.",
+     "misconception": "Makin ke tengah letak –OH dalam rantai, makin tinggi tingkat alkoholnya, sehingga posisi tengah dianggap tersier."
+    },
+    {
+     "text": "2-metil-1-propanol, (CH₃)₂CHCH₂OH, adalah alkohol primer.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.klasifikasi_alkohol",
+     "why": "C pengikat –OH (CH₂) hanya terikat pada satu atom C lain (CH); cabang metil berada pada C tetangga dan tidak ikut dihitung."
+    }
+   ],
+   "explanation": "Tingkat alkohol hanya ditentukan oleh jumlah atom C yang terikat langsung pada C pengikat –OH: satu berarti primer, dua sekunder, tiga tersier."
+  },
+  {
+   "id": "kim.alkohol_eter.klasifikasi_alkohol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.klasifikasi_alkohol"
+   ],
+   "stem": "Pasangan alkohol manakah yang keduanya merupakan alkohol sekunder?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2-propanol dan 2-metil-2-propanol",
+     "misconception": "Menganggap –OH pada C nomor 2 otomatis sekunder, tanpa menghitung tiga gugus CH₃ yang terikat pada C karbinol 2-metil-2-propanol."
+    },
+    {
+     "text": "2-metil-1-propanol dan 2-butanol",
+     "misconception": "Menganggap cabang metil di dekat C karbinol menaikkan 2-metil-1-propanol menjadi sekunder, padahal C karbinolnya CH₂ hanya terikat pada satu atom C."
+    },
+    {
+     "text": "3-pentanol dan sikloheksanol"
+    },
+    {
+     "text": "1-butanol dan 3-metil-2-butanol",
+     "misconception": "Menghitung semua atom C dalam rantai, bukan hanya yang terikat langsung pada C karbinol, sehingga 1-butanol dianggap sekunder."
+    },
+    {
+     "text": "2,2-dimetil-1-propanol dan 2-propanol",
+     "misconception": "Menganggap C kuarterner di sebelah C karbinol membuat 2,2-dimetil-1-propanol sekunder, padahal C karbinolnya hanya terikat pada satu atom C."
+    }
+   ],
+   "answer": "C",
+   "explanation": "3-pentanol: C karbinol terikat pada dua C (sekunder); sikloheksanol: C karbinol terikat pada dua C cincin (sekunder). 2-metil-2-propanol tersier; 2-metil-1-propanol, 1-butanol, dan 2,2-dimetil-1-propanol primer."
+  },
+  {
+   "id": "kim.alkohol_eter.klasifikasi_alkohol.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.klasifikasi_alkohol"
+   ],
+   "stem": "Pada alkohol manakah atom C yang mengikat gugus –OH tidak mengikat atom H sama sekali?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2-propanol",
+     "misconception": "Mengira C karbinol 2-propanol tanpa H karena diapit dua gugus CH₃, padahal masih mengikat satu H."
+    },
+    {
+     "text": "3-pentanol",
+     "misconception": "Menyamakan letak –OH di tengah rantai dengan C karbinol tanpa H, padahal C itu masih mengikat satu H."
+    },
+    {
+     "text": "sikloheksanol",
+     "misconception": "Mengira C cincin yang mengikat –OH sudah penuh oleh dua C cincin, padahal ia masih mengikat satu H."
+    },
+    {
+     "text": "2,2-dimetil-1-propanol",
+     "misconception": "Mengacaukan C kuarterner (tanpa H) di sebelahnya dengan C karbinol, yang sebenarnya CH₂ dengan dua H."
+    },
+    {
+     "text": "2-metil-2-butanol"
+    }
+   ],
+   "answer": "E",
+   "explanation": "C karbinol tanpa H berarti terikat pada tiga atom C, yaitu alkohol tersier. Hanya 2-metil-2-butanol, CH₃CH₂C(CH₃)₂OH, yang demikian."
+  },
+  {
+   "id": "kim.alkohol_eter.sifat_fisik_alkohol.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.sifat_fisik_alkohol"
+   ],
+   "stem": "Tentukan benar atau salah tentang titik didih alkohol.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Titik didih 1-heksanol lebih tinggi daripada 1-butanol karena rantai karbon yang lebih panjang memperbesar gaya London.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.sifat_fisik_alkohol",
+     "why": "Kedua alkohol membentuk ikatan hidrogen, tetapi rantai yang lebih panjang menambah gaya London sehingga energi untuk menguapkan lebih besar."
+    },
+    {
+     "text": "Ikatan hidrogen antarmolekul alkohol terjadi antara atom H pada gugus –OH satu molekul dan atom O pada molekul lain.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.sifat_fisik_alkohol",
+     "why": "H yang terikat pada O sangat positif parsial dan tertarik oleh pasangan elektron bebas O molekul tetangga."
+    },
+    {
+     "text": "Alkohol dan alkana yang Mr-nya hampir sama mendidih pada suhu hampir sama karena titik didih hanya ditentukan oleh Mr.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.sifat_fisik_alkohol",
+     "why": "Mr sama tidak menjamin gaya antarmolekul sama; kekuatannya bergantung pada jenis interaksi (London, dipol-dipol, atau ikatan hidrogen).",
+     "true_version": "Alkohol mendidih jauh lebih tinggi daripada alkana ber-Mr hampir sama karena antarmolekul alkohol membentuk ikatan hidrogen.",
+     "misconception": "Titik didih hanya ditentukan oleh massa molekul relatif, sehingga jenis gugus fungsi tidak berpengaruh."
+    },
+    {
+     "text": "2-propanol mendidih lebih tinggi daripada 1-propanol karena –OH di tengah rantai membuat molekul lebih polar.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.sifat_fisik_alkohol",
+     "why": "Pada isomer, titik didih menurun dari primer ke sekunder; 1-propanol mendidih sekitar 97 °C dan 2-propanol sekitar 82 °C karena cabang membuat molekul lebih ringkas.",
+     "true_version": "1-propanol mendidih lebih tinggi daripada 2-propanol karena molekul sekunder lebih ringkas, sehingga luas kontak dan ikatan hidrogennya lebih kecil.",
+     "misconception": "Gugus –OH di tengah rantai membuat molekul lebih polar sehingga ikatan hidrogennya lebih kuat dan titik didihnya lebih tinggi."
+    }
+   ],
+   "explanation": "Ikatan hidrogen menaikkan titik didih alkohol di atas alkana dan eter ber-Mr sama; di antara alkohol, panjang rantai dan percabangan mengatur selisihnya."
+  },
+  {
+   "id": "kim.alkohol_eter.sifat_fisik_alkohol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.sifat_fisik_alkohol"
+   ],
+   "stem": "Di antara senyawa berikut yang Mr-nya hampir sama (72–74), manakah yang titik didihnya paling tinggi?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "pentana",
+     "misconception": "Mengira rantai karbon terpanjang berarti titik didih tertinggi, tanpa memperhitungkan ikatan hidrogen."
+    },
+    {
+     "text": "1-butanol"
+    },
+    {
+     "text": "dietil eter",
+     "misconception": "Mengira atom O yang polar membuat eter membentuk ikatan hidrogen sesamanya seperti alkohol."
+    },
+    {
+     "text": "metil propil eter",
+     "misconception": "Mengira eter tak simetris cukup polar sehingga antarmolekulnya membentuk ikatan hidrogen sekuat alkohol."
+    },
+    {
+     "text": "2-metilbutana",
+     "misconception": "Mengira molekul bercabang yang lebih padat memiliki gaya antarmolekul lebih kuat."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Hanya 1-butanol yang punya –OH sehingga membentuk ikatan hidrogen antarmolekul; pentana dan 2-metilbutana hanya bergaya London, kedua eter bergaya dipol-dipol."
+  },
+  {
+   "id": "kim.alkohol_eter.sifat_fisik_alkohol.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.sifat_fisik_alkohol"
+   ],
+   "stem": "2-metil-2-butanol (C₅H₁₂O) mendidih pada 102 °C, sedangkan 1-pentanol (C₅H₁₂O) mendidih pada 138 °C. Penjelasan yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2-metil-2-butanol tidak memiliki gugus –OH sehingga tidak dapat membentuk ikatan hidrogen antarmolekul.",
+     "misconception": "Mengira C karbinol tanpa H berarti molekulnya tanpa H pada O, padahal gugus –OH tetap ada."
+    },
+    {
+     "text": "2-metil-2-butanol memiliki Mr yang lebih kecil daripada 1-pentanol.",
+     "misconception": "Mengira isomer memiliki Mr berbeda; kedua senyawa sama-sama C₅H₁₂O sehingga Mr-nya sama."
+    },
+    {
+     "text": "2-metil-2-butanol bersifat nonpolar, sedangkan 1-pentanol bersifat polar karena memiliki –OH.",
+     "misconception": "Mengira cabang metil menghilangkan kepolaran gugus –OH."
+    },
+    {
+     "text": "Molekul bercabang lebih ringkas sehingga luas kontaknya lebih kecil."
+    },
+    {
+     "text": "1-pentanol memiliki lebih banyak gugus –OH per molekul daripada isomernya yang bercabang.",
+     "misconception": "Mengira kedua isomer berbeda jumlah gugus –OH, padahal masing-masing hanya memiliki satu."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kedua isomer memiliki satu –OH dan Mr sama. Alkohol tersier lebih bulat sehingga luas kontak dan ikatan hidrogennya berkurang, titik didihnya lebih rendah."
+  },
+  {
+   "id": "kim.alkohol_eter.alkohol_asam_basa.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.alkohol_asam_basa"
+   ],
+   "stem": "Tentukan benar atau salah tentang sifat asam-basa etanol dan alkohol lain.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Di dalam air, ion etoksida bereaksi kembali membentuk etanol dan OH⁻.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.alkohol_asam_basa",
+     "why": "Alkoksida adalah basa yang cukup kuat sehingga mengambil H⁺ dari air dan kembali menjadi alkohol."
+    },
+    {
+     "text": "Etanol murni mengubah lakmus biru menjadi merah karena gugus –OH-nya melepas H⁺.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.alkohol_asam_basa",
+     "why": "Lakmus merah hanya oleh asam yang cukup kuat melepas H⁺; larutan etanol tetap netral karena pKa sekitar 16, setara air.",
+     "true_version": "Etanol tidak mengubah warna lakmus karena keasamannya sangat lemah.",
+     "misconception": "Setiap senyawa yang memiliki ikatan O–H bersifat asam yang terdeteksi oleh lakmus."
+    },
+    {
+     "text": "Metanol, alkohol primer, sekunder, dan tersier memiliki keasaman yang sama karena semuanya memiliki gugus –OH.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.alkohol_asam_basa",
+     "why": "Gugus alkil menyumbang elektron dan menghalangi solvasi anion alkoksida, sehingga keasaman berbeda menurut jenis alkohol.",
+     "true_version": "Keasaman menurun dari metanol ke alkohol primer, sekunder, lalu tersier.",
+     "misconception": "Keasaman hanya ditentukan oleh adanya gugus –OH, bukan oleh gugus alkil di sekitarnya."
+    },
+    {
+     "text": "Etanol dan air memiliki keasaman yang hampir sama (pKa sekitar 16), sehingga alkohol hanya asam yang sangat lemah.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.alkohol_asam_basa",
+     "why": "pKa etanol sekitar 16 dan air 15,7, jadi gugus –OH alkohol hanya sedikit melepas H⁺."
+    }
+   ],
+   "explanation": "Alkohol adalah asam sangat lemah (setara air); hanya basa yang jauh lebih kuat dari OH⁻, seperti NaH, membentuk alkoksida secara hampir sempurna, dan alkil memperlemah keasamannya."
+  },
+  {
+   "id": "kim.alkohol_eter.alkohol_asam_basa.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.alkohol_asam_basa"
+   ],
+   "stem": "Pereaksi manakah yang mengubah etanol menjadi ion etoksida secara hampir sempurna?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaH"
+    },
+    {
+     "text": "NaOH",
+     "misconception": "Mengira OH⁻ sebagai basa kuat cukup untuk deprotonasi alkohol sampai tuntas, padahal basa konjugat etanol hampir sekuat OH⁻."
+    },
+    {
+     "text": "NaHCO₃",
+     "misconception": "Mengira basa lemah seperti natrium bikarbonat sudah cukup untuk melepas H⁺ dari alkohol."
+    },
+    {
+     "text": "HCl",
+     "misconception": "Mengira asam kuat memicu pelepasan H⁺ dari alkohol, padahal asam hanya memprotonasi atom O."
+    },
+    {
+     "text": "NaCl",
+     "misconception": "Mengira garam natrium dapat menukar H pada –OH dengan Na tanpa sifat basa."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Hanya basa yang jauh lebih kuat daripada alkoksida yang mendeprotonasi alkohol tuntas. NaH menghasilkan H₂ (asam konjugatnya sangat lemah) sehingga reaksinya berjalan sempurna; NaOH menghasilkan kesetimbangan."
+  },
+  {
+   "id": "kim.alkohol_eter.alkohol_asam_basa.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.alkohol_asam_basa"
+   ],
+   "stem": "Alkohol tersier kurang asam dibandingkan metanol. Alasan yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Tiga gugus alkil menarik elektron dari O sehingga ikatan O–H menjadi lebih kuat.",
+     "misconception": "Mengira gugus alkil bersifat penarik elektron."
+    },
+    {
+     "text": "Alkohol tersier tidak memiliki atom H pada gugus –OH sehingga tidak terionisasi.",
+     "misconception": "Menyamakan tidak adanya H pada C karbinol dengan tidak adanya H pada gugus –OH."
+    },
+    {
+     "text": "Alkohol tersier membentuk ikatan hidrogen lebih banyak sehingga H-nya sukar lepas.",
+     "misconception": "Mengira percabangan menambah ikatan hidrogen antarmolekul dan ini menurunkan keasaman."
+    },
+    {
+     "text": "Massa molekul alkohol tersier lebih besar sehingga lebih sukar terionisasi.",
+     "misconception": "Mengira keasaman ditentukan oleh massa molekul."
+    },
+    {
+     "text": "Alkil menyumbang elektron dan menghalangi solvasi sehingga anion kurang stabil."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Alkil bersifat penyumbang elektron dan menghalangi molekul pelarut menstabilkan alkoksida; makin banyak alkil, makin tidak stabil anionnya dan makin lemah keasaman alkoholnya."
+  },
+  {
+   "id": "kim.alkohol_eter.alkohol_asam_basa.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.alkohol_asam_basa"
+   ],
+   "stem": "Etanol ditambahkan ke dalam asam kuat. Pernyataan yang paling tepat tentang peran etanol dan spesi yang terbentuk adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Etanol bertindak sebagai asam dan menghasilkan ion etoksida, CH₃CH₂O⁻.",
+     "misconception": "Menganggap setiap O–H melepas H⁺ ketika bertemu asam, padahal asam kuat memprotonasi O."
+    },
+    {
+     "text": "Etanol bertindak sebagai basa dan menghasilkan ion oksonium, CH₃CH₂OH₂⁺."
+    },
+    {
+     "text": "Etanol bertindak sebagai basa dan langsung menghasilkan karbokation etil, CH₃CH₂⁺.",
+     "misconception": "Mengira penerimaan H⁺ langsung melepas gugus –OH, padahal terbentuk oksonium terlebih dulu."
+    },
+    {
+     "text": "Etanol bertindak sebagai basa dan menghasilkan ion etoksida, CH₃CH₂O⁻.",
+     "misconception": "Mengira basa yang menerima H⁺ menghasilkan anion alkoksida."
+    },
+    {
+     "text": "Etanol tidak bereaksi karena atom O-nya tidak memiliki pasangan elektron bebas.",
+     "misconception": "Mengira O alkohol tidak punya pasangan elektron bebas, padahal ia punya dua."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Atom O etanol punya pasangan elektron bebas sehingga menerima H⁺ dan menjadi ion oksonium CH₃CH₂OH₂⁺; peran ini adalah basa lemah, bukan asam."
+  },
+  {
+   "id": "kim.alkohol_eter.reaksi_alkohol_na.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.reaksi_alkohol_na"
+   ],
+   "stem": "Tentukan benar atau salah tentang reaksi alkohol dengan logam natrium.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gas H₂ yang terbentuk dari reaksi etanol dengan natrium berasal dari atom H pada C pengikat –OH.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.reaksi_alkohol_na",
+     "why": "Na menggantikan H pada gugus –OH (ikatan O–H); atom H pada C tidak ikut bereaksi.",
+     "true_version": "Gas H₂ yang terbentuk dari reaksi etanol dengan natrium berasal dari atom H pada gugus –OH.",
+     "misconception": "Atom H yang lepas pada reaksi alkohol selalu berasal dari C pengikat –OH, seperti pada oksidasi."
+    },
+    {
+     "text": "Atom H pada gugus –OH alkohol dapat digantikan oleh Na karena H tersebut bersifat asam lemah.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.reaksi_alkohol_na",
+     "why": "Na melepas H₂ dari –OH dan membentuk ion alkoksida RO⁻Na⁺."
+    },
+    {
+     "text": "Sebanyak 0,20 mol 1-propanol yang bereaksi dengan natrium berlebih menghasilkan 0,10 mol gas H₂.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.reaksi_alkohol_na",
+     "why": "2 ROH → 1 H₂, jadi mol H₂ = ½ × 0,20 = 0,10 mol."
+    },
+    {
+     "text": "Reaksi etanol dengan natrium menghasilkan etana, CH₃CH₃, dan natrium hidroksida.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.reaksi_alkohol_na",
+     "why": "Na menggantikan H dari –OH, bukan gugus –OH seluruhnya; ikatan C–O tidak putus dan hasilnya natrium etoksida serta H₂.",
+     "true_version": "Reaksi etanol dengan natrium menghasilkan natrium etoksida, CH₃CH₂ONa, dan gas H₂.",
+     "misconception": "Natrium menggantikan seluruh gugus –OH, yang lepas sebagai NaOH, mirip substitusi pada haloalkana."
+    }
+   ],
+   "explanation": "Na hanya mengganti H pada –OH sehingga terbentuk alkoksida dan H₂ (2 mol alkohol per 1 mol H₂); eter tanpa –OH tidak bereaksi."
+  },
+  {
+   "id": "kim.alkohol_eter.reaksi_alkohol_na.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.reaksi_alkohol_na"
+   ],
+   "stem": "Senyawa isomer C₄H₁₀O manakah yang tidak melepaskan gas bila direaksikan dengan logam natrium?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-butanol",
+     "misconception": "Mengira alkohol rantai lurus yang lebih panjang terlalu kurang asam untuk bereaksi dengan Na."
+    },
+    {
+     "text": "dietil eter"
+    },
+    {
+     "text": "2-butanol",
+     "misconception": "Mengira hanya alkohol primer yang bereaksi karena –OH di ujung rantai paling asam."
+    },
+    {
+     "text": "2-metil-2-propanol",
+     "misconception": "Mengira alkohol tersier tidak bereaksi karena terhalang tiga gugus alkil, padahal hanya lebih lambat."
+    },
+    {
+     "text": "2-metil-1-propanol",
+     "misconception": "Mengira cabang metil menutup gugus –OH sehingga tidak dapat bereaksi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Semua alkohol (primer, sekunder, tersier) bereaksi dengan Na dan melepas H₂. Dietil eter hanya memiliki ikatan C–O–C tanpa H asam, sehingga tidak bereaksi."
+  },
+  {
+   "id": "kim.alkohol_eter.reaksi_alkohol_na.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.reaksi_alkohol_na"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g 1-butanol (C₄H₉OH, Mr = 74) bereaksi sempurna dengan natrium berlebih menurut 2 C₄H₉OH + 2 Na → 2 C₄H₉ONa + H₂. Hitung volume gas H₂ yang terbentuk pada STP (1 mol gas = 22,4 L).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      50,
+      1
+     ]
+    },
+    "answer": "m / 74 / 2 * 22.4",
+    "steps": [
+     {
+      "text": "n 1-butanol = {m} / 74",
+      "expr": "m / 74"
+     },
+     {
+      "text": "n H₂ = ½ × n alkohol",
+      "expr": "m / 74 / 2"
+     },
+     {
+      "text": "V H₂ = n × 22,4 L/mol",
+      "expr": "m / 74 / 2 * 22.4"
+     }
+    ],
+    "unit": "L",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol 1-butanol = massa/74. Dari persamaan, 2 mol alkohol menghasilkan 1 mol H₂, jadi n H₂ = ½ n alkohol. Volume pada STP = n × 22,4 L."
+  },
+  {
+   "id": "kim.alkohol_eter.reaksi_alkohol_na.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.reaksi_alkohol_na"
+   ],
+   "stem": "Etanol berlebih bereaksi dengan natrium dan melepaskan {V} L gas H₂ (STP, 1 mol = 22,4 L) dalam percobaan hipotetis. Hitung massa natrium etoksida (C₂H₅ONa, Mr = 68) yang terbentuk.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      0.2,
+      5,
+      2
+     ]
+    },
+    "answer": "V / 22.4 * 2 * 68",
+    "steps": [
+     {
+      "text": "n H₂ = {V} / 22,4",
+      "expr": "V / 22.4"
+     },
+     {
+      "text": "n C₂H₅ONa = 2 × n H₂ (2 RONa per 1 H₂)",
+      "expr": "V / 22.4 * 2"
+     },
+     {
+      "text": "massa = n × 68",
+      "expr": "V / 22.4 * 2 * 68"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol H₂ = V/22,4. Persamaan 2 ROH + 2 Na → 2 RONa + H₂ memberi 2 mol alkoksida per 1 mol H₂. Massa = mol × 68."
+  },
+  {
+   "id": "kim.alkohol_eter.pembuatan_alkohol.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.pembuatan_alkohol"
+   ],
+   "stem": "Tentukan benar atau salah tentang pembuatan alkohol.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fermentasi glukosa oleh ragi menghasilkan etanol dan gas karbon dioksida.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.pembuatan_alkohol",
+     "why": "C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂."
+    },
+    {
+     "text": "Hidrasi propena dengan H⁺/H₂O menghasilkan 1-propanol sebagai produk utama karena –OH terikat pada C ujung.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.pembuatan_alkohol",
+     "why": "Karbokation sekunder di C tengah lebih stabil daripada karbokation primer di C ujung, sehingga air terikat pada C tengah.",
+     "true_version": "Hidrasi propena dengan H⁺/H₂O menghasilkan 2-propanol sebagai produk utama.",
+     "misconception": "–OH ditambahkan pada C ikatan rangkap yang sudah banyak H (kebalikan aturan Markovnikov)."
+    },
+    {
+     "text": "Reduksi 3-pentanon dengan NaBH₄ menghasilkan alkohol sekunder, 3-pentanol.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.pembuatan_alkohol",
+     "why": "Keton direduksi menjadi alkohol sekunder; C karbonil mendapat satu H dan tetap terikat pada dua C."
+    },
+    {
+     "text": "Reduksi propanal dengan LiAlH₄ menghasilkan alkohol sekunder, 2-propanol.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.pembuatan_alkohol",
+     "why": "C karbonil aldehida terikat pada satu C; setelah direduksi tetap berikatan dengan satu C, jadi alkohol primer.",
+     "true_version": "Reduksi propanal dengan LiAlH₄ menghasilkan alkohol primer, 1-propanol.",
+     "misconception": "Hasil reduksi karbonil adalah alkohol sekunder, tanpa membedakan aldehida dan keton."
+    }
+   ],
+   "explanation": "Jenis alkohol hasil sintesis ditentukan oleh bahan awal: hidrasi mengikuti aturan Markovnikov, aldehida direduksi menjadi primer, keton menjadi sekunder."
+  },
+  {
+   "id": "kim.alkohol_eter.pembuatan_alkohol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.pembuatan_alkohol"
+   ],
+   "stem": "Reaksi manakah yang menghasilkan alkohol primer sebagai produk utama?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "hidrasi propena dengan H⁺/H₂O",
+     "misconception": "Mengira –OH menempel pada C ujung (kebalikan aturan Markovnikov)."
+    },
+    {
+     "text": "reduksi 2-butanon dengan NaBH₄",
+     "misconception": "Menyamakan hasil reduksi keton dengan aldehida sehingga dianggap primer."
+    },
+    {
+     "text": "hidrolisis 1-bromobutana dengan NaOH berair"
+    },
+    {
+     "text": "hidrasi 2-metilpropena dengan H⁺/H₂O",
+     "misconception": "Mengira –OH masuk pada C ujung (=CH₂) sehingga terbentuk alkohol primer."
+    },
+    {
+     "text": "hidrolisis 2-bromopropana dengan NaOH berair",
+     "misconception": "Mengira OH⁻ menyerang C ujung sehingga –OH berpindah dari C nomor 2."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hidrolisis 1-bromobutana menggantikan Br pada C ujung dengan –OH, menghasilkan 1-butanol (primer). Hidrasi propena menghasilkan 2-propanol, hidrasi 2-metilpropena menghasilkan tersier, reduksi 2-butanon sekunder, dan hidrolisis 2-bromopropana sekunder."
+  },
+  {
+   "id": "kim.alkohol_eter.pembuatan_alkohol.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.pembuatan_alkohol"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g glukosa (C₆H₁₂O₆, Mr = 180) difermentasi oleh ragi menurut C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ dengan rendemen {y} %. Hitung massa etanol (Mr = 46) yang diperoleh.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      10,
+      50,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 180 * 2 * 46 * y / 100",
+    "steps": [
+     {
+      "text": "n glukosa = {m} / 180",
+      "expr": "m / 180"
+     },
+     {
+      "text": "n etanol teoretis = 2 × n glukosa",
+      "expr": "m / 180 * 2"
+     },
+     {
+      "text": "massa teoretis = n × 46",
+      "expr": "m / 180 * 2 * 46"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 180 * 2 * 46 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Setiap mol glukosa menghasilkan 2 mol etanol. Massa teoretis = 2 × (m/180) × 46, kemudian dikalikan rendemen."
+  },
+  {
+   "id": "kim.alkohol_eter.pembuatan_alkohol.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.pembuatan_alkohol"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g 2-butanon (C₄H₈O, Mr = 72) direduksi dengan NaBH₄ menjadi 2-butanol (C₄H₁₀O, Mr = 74) dengan rendemen {y} %. Hitung massa 2-butanol yang diperoleh.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      50,
+      1
+     ],
+     "y": [
+      50,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 72 * 74 * y / 100",
+    "steps": [
+     {
+      "text": "n 2-butanon = {m} / 72",
+      "expr": "m / 72"
+     },
+     {
+      "text": "massa teoretis 2-butanol = n × 74 (1 : 1)",
+      "expr": "m / 72 * 74"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 72 * 74 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Reduksi karbonil berlangsung 1 mol keton : 1 mol alkohol. Massa teoretis = (m/72) × 74, lalu dikalikan rendemen."
+  },
+  {
+   "id": "kim.alkohol_eter.oksidasi_alkohol.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.oksidasi_alkohol"
+   ],
+   "stem": "Tentukan benar atau salah tentang oksidasi alkohol.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Oksidasi 3-pentanol menghasilkan 3-pentanon, yang tidak teroksidasi lebih lanjut dalam kondisi yang sama.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.oksidasi_alkohol",
+     "why": "Alkohol sekunder menjadi keton; C karbonil keton tidak mengikat H sehingga oksidasi berhenti."
+    },
+    {
+     "text": "2-metil-2-propanol dioksidasi menjadi keton karena C pengikat –OH-nya terikat pada tiga gugus alkil.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.oksidasi_alkohol",
+     "why": "Membentuk C=O menuntut pelepasan H dari C karbinol; tanpa H, C itu hanya bisa berubah dengan memutus ikatan C–C.",
+     "true_version": "2-metil-2-propanol tidak teroksidasi dalam kondisi biasa karena C pengikat –OH tidak mengikat atom H.",
+     "misconception": "Tiga gugus alkil pada C karbinol memudahkan terbentuknya C=O seperti pada alkohol sekunder."
+    },
+    {
+     "text": "Aldehida hasil oksidasi alkohol primer dapat dihentikan pada tahap aldehida bila segera didestilasi keluar dari campuran.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.oksidasi_alkohol",
+     "why": "Aldehida bertitik didih lebih rendah daripada alkoholnya sehingga menguap keluar sebelum teroksidasi lebih lanjut menjadi asam."
+    },
+    {
+     "text": "Pada oksidasi 2-propanol menjadi propanon, bilangan oksidasi C pengikat –OH naik dari 0 menjadi +1.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.oksidasi_alkohol",
+     "why": "C pengikat –OH kehilangan satu H dan mengikat O dengan ikatan rangkap; bilangan oksidasinya naik dari 0 menjadi +2.",
+     "true_version": "Pada oksidasi 2-propanol menjadi propanon, bilangan oksidasi C pengikat –OH naik dari 0 menjadi +2.",
+     "misconception": "Bilangan oksidasi C hanya naik satu satuan karena hanya satu atom H yang lepas."
+    }
+   ],
+   "explanation": "Banyaknya H pada C karbinol menentukan: primer hingga asam, sekunder hingga keton, tersier tidak teroksidasi."
+  },
+  {
+   "id": "kim.alkohol_eter.oksidasi_alkohol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.oksidasi_alkohol"
+   ],
+   "stem": "Oksidasi sempurna 1-pentanol dengan oksidator kuat berlebih menghasilkan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "asam pentanoat"
+    },
+    {
+     "text": "pentanal",
+     "misconception": "Mengira aldehida adalah produk akhir oksidasi alkohol primer."
+    },
+    {
+     "text": "2-pentanon",
+     "misconception": "Mengira –OH berpindah ke C nomor 2 lalu membentuk keton."
+    },
+    {
+     "text": "asam butanoat",
+     "misconception": "Mengira oksidasi sempurna memutus rantai dan melepas satu C sebagai CO₂."
+    },
+    {
+     "text": "1-pentena",
+     "misconception": "Mencampuradukkan oksidasi dengan dehidrasi (pelepasan H₂O)."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Alkohol primer dioksidasi dua tahap: RCH₂OH → RCHO → RCOOH. Rantai karbon tetap utuh, sehingga hasilnya asam pentanoat."
+  },
+  {
+   "id": "kim.alkohol_eter.oksidasi_alkohol.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.oksidasi_alkohol"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g 1-propanol (Mr = 60) dioksidasi terkendali dan propanal (CH₃CH₂CHO, Mr = 58) segera didestilasi keluar dengan rendemen {y} %. Hitung massa propanal yang diperoleh.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      50,
+      1
+     ],
+     "y": [
+      40,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 60 * 58 * y / 100",
+    "steps": [
+     {
+      "text": "n 1-propanol = {m} / 60",
+      "expr": "m / 60"
+     },
+     {
+      "text": "massa teoretis propanal = n × 58 (1 : 1)",
+      "expr": "m / 60 * 58"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 60 * 58 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Oksidasi hingga aldehida berlangsung 1 mol alkohol : 1 mol aldehida. Massa teoretis = (m/60) × 58, dikalikan rendemen."
+  },
+  {
+   "id": "kim.alkohol_eter.oksidasi_alkohol.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.oksidasi_alkohol"
+   ],
+   "stem": "Campuran hipotetis {a} g etanol (Mr = 46) dan {b} g 2-metil-2-propanol (Mr = 74) dioksidasi sempurna dengan oksidator kuat berlebih dalam kondisi biasa (rendemen 100 %). Hitung massa asam asetat (CH₃COOH, Mr = 60) yang terbentuk.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      5,
+      25,
+      1
+     ],
+     "b": [
+      5,
+      25,
+      1
+     ]
+    },
+    "answer": "a / 46 * 60",
+    "steps": [
+     {
+      "text": "n etanol = {a} / 46 (alkohol tersier tidak teroksidasi, jadi tidak dihitung)",
+      "expr": "a / 46"
+     },
+     {
+      "text": "n asam asetat = n etanol (1 : 1)",
+      "expr": "a / 46"
+     },
+     {
+      "text": "massa asam asetat = n × 60",
+      "expr": "a / 46 * 60"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Alkohol tersier tidak teroksidasi, sehingga massa 2-metil-2-propanol tidak berpengaruh. Etanol primer dioksidasi menjadi asam asetat dengan perbandingan 1 : 1; massa = (a/46) × 60."
+  },
+  {
+   "id": "kim.alkohol_eter.oksidator_alkohol.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.oksidator_alkohol"
+   ],
+   "stem": "Tentukan benar atau salah tentang oksidator alkohol.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Larutan K₂Cr₂O₇ yang diasamkan berubah dari jingga menjadi hijau ketika dipanaskan dengan etanol berlebih.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.oksidator_alkohol",
+     "why": "Cr(VI) jingga direduksi menjadi Cr³⁺ hijau ketika etanol dioksidasi."
+    },
+    {
+     "text": "Larutan K₂Cr₂O₇ asam tetap jingga ketika dicampur dengan 2-metil-2-propanol.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.oksidator_alkohol",
+     "why": "Alkohol tersier tidak punya H pada C pengikat –OH sehingga tidak teroksidasi dan Cr(VI) tidak tereduksi."
+    },
+    {
+     "text": "KMnO₄ yang diasamkan mengoksidasi 2-butanol hingga menjadi asam karboksilat.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.oksidator_alkohol",
+     "why": "Alkohol sekunder hanya teroksidasi menjadi keton, yang tidak teroksidasi lebih lanjut.",
+     "true_version": "KMnO₄ yang diasamkan mengoksidasi 2-butanol menjadi 2-butanon.",
+     "misconception": "Oksidator kuat selalu membawa alkohol sampai asam karboksilat, apa pun tingkat alkoholnya."
+    },
+    {
+     "text": "Warna ungu KMnO₄ yang diasamkan tidak berubah setelah dicampur dengan alkohol primer.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.oksidator_alkohol",
+     "why": "KMnO₄ mengoksidasi alkohol primer dan tereduksi menjadi Mn²⁺ yang hampir tak berwarna, sehingga warna ungu memudar.",
+     "true_version": "Warna ungu KMnO₄ yang diasamkan memudar setelah dicampur dengan alkohol primer.",
+     "misconception": "KMnO₄ tidak bereaksi dengan alkohol sehingga warna ungunya bertahan."
+    }
+   ],
+   "explanation": "Dikromat dan KMnO₄ mengoksidasi alkohol primer dan sekunder (primer hingga asam), tetapi PCC tanpa air berhenti pada aldehida dan alkohol tersier tidak bereaksi."
+  },
+  {
+   "id": "kim.alkohol_eter.oksidator_alkohol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.oksidator_alkohol"
+   ],
+   "stem": "Pereaksi dan kondisi manakah yang paling tepat untuk mengubah 1-heksanol menjadi heksanal (bukan asam heksanoat)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "K₂Cr₂O₇ dalam H₂SO₄ encer berlebih, dipanaskan lama",
+     "misconception": "Mengira dikromat asam hanya mengoksidasi alkohol primer sampai aldehida."
+    },
+    {
+     "text": "KMnO₄ dalam H₂SO₄ encer berlebih, dipanaskan lama",
+     "misconception": "Mengira KMnO₄ hanya mengoksidasi alkohol primer sampai aldehida."
+    },
+    {
+     "text": "NaBH₄ dalam etanol pada suhu kamar",
+     "misconception": "Mengira NaBH₄ adalah oksidator karena bereaksi dengan gugus karbonil."
+    },
+    {
+     "text": "PCC dalam diklorometana tanpa air, suhu kamar"
+    },
+    {
+     "text": "logam Na dalam pelarut tanpa air",
+     "misconception": "Mengira pelepasan H₂ oleh Na adalah dehidrogenasi alkohol menjadi aldehida."
+    }
+   ],
+   "answer": "D",
+   "explanation": "PCC tanpa air berhenti pada aldehida. Dikromat dan KMnO₄ berair berlebih melanjutkan hingga asam, NaBH₄ adalah pereduksi, dan Na hanya membentuk alkoksida."
+  },
+  {
+   "id": "kim.alkohol_eter.oksidator_alkohol.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.oksidator_alkohol"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g etanol (Mr = 46) dioksidasi sempurna menjadi asam asetat oleh larutan K₂Cr₂O₇ {c} M yang diasamkan (3 C₂H₅OH : 2 Cr₂O₇²⁻). Hitung volume larutan K₂Cr₂O₇ yang diperlukan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      3.5,
+      1
+     ],
+     "c": [
+      0.4,
+      1,
+      1
+     ]
+    },
+    "answer": "m / 46 * 2 / 3 / c * 1000",
+    "steps": [
+     {
+      "text": "n etanol = {m} / 46",
+      "expr": "m / 46"
+     },
+     {
+      "text": "n Cr₂O₇²⁻ = 2/3 × n etanol",
+      "expr": "m / 46 * 2 / 3"
+     },
+     {
+      "text": "V = n / {c} M, dalam mL",
+      "expr": "m / 46 * 2 / 3 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Oksidasi hingga asam memerlukan 2 mol Cr₂O₇²⁻ per 3 mol alkohol primer (12 elektron). Volume = n/M × 1000 mL."
+  },
+  {
+   "id": "kim.alkohol_eter.oksidator_alkohol.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.oksidator_alkohol"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g sikloheksanol (Mr = 100) dioksidasi menjadi sikloheksanon oleh PCC (Mr = 215,6) dengan perbandingan 1 : 1. Hitung massa PCC minimum yang diperlukan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      15,
+      1
+     ]
+    },
+    "answer": "m / 100 * 215.6",
+    "steps": [
+     {
+      "text": "n sikloheksanol = {m} / 100",
+      "expr": "m / 100"
+     },
+     {
+      "text": "n PCC = n alkohol (1 : 1)",
+      "expr": "m / 100"
+     },
+     {
+      "text": "massa PCC = n × 215,6",
+      "expr": "m / 100 * 215.6"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "PCC mengoksidasi alkohol sekunder menjadi keton dengan 1 mol PCC per mol alkohol; massa PCC = (m/100) × 215,6."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_lucas.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.uji_lucas"
+   ],
+   "stem": "Tentukan benar atau salah tentang uji Lucas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Reagen Lucas terdiri atas ZnCl₂ anhidrat yang dilarutkan dalam HCl pekat.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.uji_lucas",
+     "why": "ZnCl₂ membantu –OH lepas sebagai H₂O, dan HCl menyediakan ion Cl⁻."
+    },
+    {
+     "text": "Pada suhu kamar, 1-butanol menjadi keruh dalam waktu kurang dari satu menit dengan reagen Lucas.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.uji_lucas",
+     "why": "Alkohol primer membentuk karbokation primer yang tidak stabil, sehingga tidak keruh pada suhu kamar.",
+     "true_version": "Pada suhu kamar, 1-butanol tetap jernih dengan reagen Lucas.",
+     "misconception": "Penggantian –OH oleh Cl⁻ makin cepat pada alkohol yang makin kurang terhalang, seperti pada SN2, sehingga primer paling cepat."
+    },
+    {
+     "text": "Kekeruhan pada uji Lucas disebabkan terbentuknya endapan seng hidroksida, Zn(OH)₂.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.uji_lucas",
+     "why": "Reagen sangat asam (HCl pekat), sehingga hidroksida logam tidak dapat mengendap.",
+     "true_version": "Kekeruhan pada uji Lucas disebabkan terbentuknya alkil klorida (RCl) yang tidak larut dalam reagen.",
+     "misconception": "Zn²⁺ bereaksi dengan gugus –OH alkohol membentuk endapan hidroksida."
+    },
+    {
+     "text": "2-butanol menjadi keruh dengan reagen Lucas setelah beberapa menit pada suhu kamar.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.uji_lucas",
+     "why": "Karbokation sekunder lebih stabil daripada primer tetapi kurang stabil daripada tersier, sehingga reaksinya sedang."
+    }
+   ],
+   "explanation": "Uji Lucas membedakan golongan alkohol dari laju terbentuknya alkil klorida keruh: tersier seketika, sekunder beberapa menit, primer tidak keruh."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_lucas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.uji_lucas"
+   ],
+   "stem": "Dalam uji Lucas, alkohol tersier bereaksi paling cepat karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ion Cl⁻ paling mudah menyerang C karbinol tersier dari belakang karena gugus alkilnya kecil.",
+     "misconception": "Mengira mekanismenya SN2 dengan serangan belakang; padahal gugus alkil besar justru menghalangi."
+    },
+    {
+     "text": "alkohol tersier paling polar sehingga paling mudah larut dalam reagen.",
+     "misconception": "Mengira laju ditentukan oleh kelarutan, bukan oleh kestabilan karbokation."
+    },
+    {
+     "text": "karbokation tersier yang terbentuk paling stabil, sehingga pelepasan H₂O paling mudah."
+    },
+    {
+     "text": "ikatan O–H alkohol tersier paling lemah sehingga H⁺ paling mudah lepas.",
+     "misconception": "Mengira kecepatan ditentukan oleh keasaman O–H, padahal alkohol tersier justru paling lemah asam."
+    },
+    {
+     "text": "alkohol tersier lebih mudah dioksidasi oleh HCl pekat.",
+     "misconception": "Mencampuradukkan uji Lucas dengan reaksi oksidasi alkohol."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Tahap penentu laju adalah pembentukan karbokation setelah –OH lepas sebagai H₂O. Karbokation tersier paling stabil, sehingga alkohol tersier paling cepat berubah menjadi alkil klorida."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_lucas.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.uji_lucas"
+   ],
+   "stem": "Reagen Lucas hipotetis sebanyak {V} mL dibuat dengan konsentrasi ZnCl₂ {c} M (Ar Zn = 65, Cl = 35,5). Hitung massa ZnCl₂ anhidrat yang diperlukan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      20,
+      100,
+      0
+     ],
+     "c": [
+      4,
+      8,
+      1
+     ]
+    },
+    "answer": "c * V / 1000 * 136",
+    "steps": [
+     {
+      "text": "Mr ZnCl₂ = 65 + 2 × 35,5 = 136",
+      "expr": "65 + 2 * 35.5"
+     },
+     {
+      "text": "n ZnCl₂ = {c} × {V}/1000",
+      "expr": "c * V / 1000"
+     },
+     {
+      "text": "massa = n × 136",
+      "expr": "c * V / 1000 * 136"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Mol = M × V (L), massa = mol × Mr. Mr ZnCl₂ = 65 + 2 × 35,5 = 136."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_lucas.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.uji_lucas"
+   ],
+   "stem": "Dalam percobaan hipotetis, {m} g 2-metil-2-propanol (C₄H₉OH, Mr = 74) bereaksi dengan reagen Lucas menjadi 2-kloro-2-metilpropana (C₄H₉Cl, Mr = 92,5) menurut ROH + HCl → RCl + H₂O dengan rendemen {y} %. Hitung massa alkil klorida yang terbentuk.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      40,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 74 * 92.5 * y / 100",
+    "steps": [
+     {
+      "text": "n alkohol = {m} / 74",
+      "expr": "m / 74"
+     },
+     {
+      "text": "massa teoretis RCl = n × 92,5 (1 : 1)",
+      "expr": "m / 74 * 92.5"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 74 * 92.5 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Reaksi berlangsung 1 mol alkohol : 1 mol alkil klorida. Massa teoretis = (m/74) × 92,5, lalu dikalikan rendemen."
+  },
+  {
+   "id": "kim.alkohol_eter.alkohol_ke_haloalkana.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.alkohol_ke_haloalkana"
+   ],
+   "stem": "Alkohol tidak bereaksi dengan NaBr dalam air netral, tetapi bereaksi dengan HBr pekat membentuk haloalkana. Penyebab utama perbedaan ini adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Br⁻ dari HBr pekat jauh lebih nukleofilik daripada Br⁻ dari NaBr",
+     "misconception": "Ion Br⁻ dari HBr dikira berbeda daya nukleofiliknya dari Br⁻ dalam NaBr, padahal ionnya sama; yang berbeda adalah H⁺ yang memprotonasi –OH."
+    },
+    {
+     "text": "H⁺ memprotonasi –OH menjadi –OH₂⁺ sehingga H₂O lepas sebagai gugus pergi"
+    },
+    {
+     "text": "ikatan C–O alkohol bersifat nonpolar sehingga tidak diserang Br⁻ tanpa asam",
+     "misconception": "Ikatan C–O dikira nonpolar; padahal polar, hambatan sebenarnya ialah OH⁻ gugus pergi yang sangat buruk."
+    },
+    {
+     "text": "air netral segera menghidrolisis R–Br yang terbentuk kembali menjadi alkohol",
+     "misconception": "Haloalkana dikira langsung terhidrolisis kembali oleh air netral; hidrolisis berjalan lambat, dan kendala sebenarnya ada pada –OH sebagai gugus pergi buruk."
+    },
+    {
+     "text": "Na⁺ mengikat alkohol membentuk alkoksida sehingga –OH tidak dapat diganti",
+     "misconception": "Na⁺ dikira membentuk alkoksida dengan alkohol; alkoksida hanya terbentuk dengan logam Na atau basa sangat kuat, bukan dari garam NaBr."
+    }
+   ],
+   "answer": "B",
+   "explanation": "OH⁻ adalah basa kuat sehingga gugus pergi yang sangat buruk. Asam kuat memprotonasi –OH menjadi –OH₂⁺, dan yang lepas adalah H₂O (molekul netral yang stabil). Karena itu Br⁻ dapat menggantikannya. Tanpa asam, garam NaBr tidak mengubah –OH."
+  },
+  {
+   "id": "kim.alkohol_eter.alkohol_ke_haloalkana.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.alkohol_ke_haloalkana"
+   ],
+   "stem": "Alkohol diubah menjadi klorida dengan SOCl₂. Selain haloalkana, hasil samping reaksi ini adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H₂O dan SO₂, seperti pada reaksi dengan HCl pekat",
+     "misconception": "Hasil samping disamakan dengan reaksi alkohol dan HX yang menghasilkan H₂O; pada SOCl₂ oksigen alkohol berakhir dalam SO₂."
+    },
+    {
+     "text": "H₃PO₃ dan HCl, seperti pada reaksi dengan PBr₃",
+     "misconception": "Hasil samping PBr₃ (H₃PO₃) tertukar dengan SOCl₂, padahal SOCl₂ tidak mengandung fosfor."
+    },
+    {
+     "text": "H₂SO₄ dan H₂, karena SOCl₂ mengoksidasi alkohol",
+     "misconception": "SOCl₂ dikira oksidator seperti dikromat; ia hanya mengganti –OH dengan –Cl, dan belerangnya tetap +4."
+    },
+    {
+     "text": "SO₃ dan Cl₂, yang tetap larut dalam campuran",
+     "misconception": "Belerang dikira dioksidasi menjadi SO₃ dan klor dilepas sebagai Cl₂, padahal klor berakhir sebagai R–Cl dan HCl."
+    },
+    {
+     "text": "SO₂ dan HCl, dua gas yang lepas dari campuran"
+    }
+   ],
+   "answer": "E",
+   "explanation": "R–OH + SOCl₂ → R–Cl + SO₂ + HCl. Kedua hasil samping adalah gas yang meninggalkan campuran, sehingga produk mudah dimurnikan dan kesetimbangan terdorong ke produk."
+  },
+  {
+   "id": "kim.alkohol_eter.alkohol_ke_haloalkana.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.alkohol_ke_haloalkana"
+   ],
+   "stem": "Sebanyak {m} g 2-propanol (Mr = 60) diubah menjadi 2-bromopropana dengan PBr₃ (Mr = 271) menurut 3 R–OH + PBr₃ → 3 R–Br + H₃PO₃. Hitung massa PBr₃ minimum yang diperlukan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      30,
+      1
+     ]
+    },
+    "answer": "m / 60 / 3 * 271",
+    "steps": [
+     {
+      "text": "mol 2-propanol = {m} / 60",
+      "expr": "m / 60"
+     },
+     {
+      "text": "mol PBr₃ = mol alkohol / 3",
+      "expr": "m / 60 / 3"
+     },
+     {
+      "text": "massa PBr₃ = mol × 271",
+      "expr": "m / 60 / 3 * 271"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Perbandingan mol alkohol : PBr₃ adalah 3 : 1 karena satu PBr₃ memberi tiga Br. Hitung mol alkohol dari massanya, bagi 3, lalu kalikan dengan Mr PBr₃."
+  },
+  {
+   "id": "kim.alkohol_eter.alkohol_ke_haloalkana.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.alkohol_ke_haloalkana"
+   ],
+   "stem": "Pada suhu kamar, alkohol yang paling cepat bereaksi dengan HBr pekat menjadi haloalkana adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-pentanol",
+     "misconception": "Alkohol rantai lurus dikira paling mudah diserang; padahal alkohol primer tidak dapat membentuk karbokation yang cukup stabil lewat SN1."
+    },
+    {
+     "text": "2-metil-2-butanol"
+    },
+    {
+     "text": "2-pentanol",
+     "misconception": "Alkohol sekunder dikira paling reaktif; karbokation sekunder kurang stabil daripada karbokation tersier."
+    },
+    {
+     "text": "3-metil-1-butanol",
+     "misconception": "Percabangan dikira mempercepat reaksi, padahal –OH-nya tetap pada karbon primer sehingga karbokation primer tidak terbentuk."
+    },
+    {
+     "text": "3-pentanol",
+     "misconception": "Posisi –OH di tengah rantai dikira paling mudah lepas; ia hanya alkohol sekunder dengan karbokation sekunder."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Alkohol 3° bereaksi paling cepat dengan HX karena lewat karbokation tersier yang paling stabil (SN1). Urutan kereaktivitas alkohol: 3° > 2° > 1°. 2-Metil-2-butanol adalah satu-satunya alkohol tersier dalam pilihan."
+  },
+  {
+   "id": "kim.alkohol_eter.alkohol_ke_haloalkana.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.alkohol_ke_haloalkana"
+   ],
+   "stem": "3-Metil-2-butanol dengan HBr pekat panas memberi campuran yang kaya 2-bromo-2-metilbutana, karena karbokation sekunder bergeser menjadi tersier. Pereaksi yang mengubahnya menjadi 2-bromo-3-metilbutana tanpa penataan ulang adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "PBr₃ pada suhu rendah"
+    },
+    {
+     "text": "H₂SO₄ pekat, dipanaskan 180 °C",
+     "misconception": "H₂SO₄ dikira dapat memasang Br; ia tidak mengandung bromin dan hanya mendehidrasi alkohol menjadi alkena."
+    },
+    {
+     "text": "NaBr dalam air, suhu kamar",
+     "misconception": "Garam bromida netral dikira cukup untuk mengganti –OH; tanpa protonasi OH⁻ tidak dapat lepas dan tidak terjadi reaksi."
+    },
+    {
+     "text": "HBr pekat, dipanaskan lebih lama",
+     "misconception": "Pemanasan lebih lama dikira meningkatkan selektivitas, padahal justru memberi lebih banyak produk hasil penataan ulang lewat karbokation."
+    },
+    {
+     "text": "HBr pekat dengan ZnCl₂ (pereaksi Lucas)",
+     "misconception": "ZnCl₂ dikira mencegah penataan ulang; ia justru membantu pelepasan –OH dan mendorong pembentukan karbokation."
+    }
+   ],
+   "answer": "A",
+   "explanation": "PBr₃ mengubah –OH menjadi gugus pergi yang baik lewat ester fosfit dan diserang Br⁻ secara SN2. Tidak terbentuk karbokation, sehingga tidak ada pergeseran hidrida. Pereaksi berbasis HX melewati karbokation sekunder yang dapat bergeser."
+  },
+  {
+   "id": "kim.alkohol_eter.dehidrasi_alkohol.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.dehidrasi_alkohol"
+   ],
+   "stem": "Kondisi yang paling tepat untuk mengubah 1-propanol menjadi propena adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "NaOH pekat, 25 °C",
+     "misconception": "Alkohol dikira dieliminasi oleh basa seperti haloalkana; OH⁻ gugus pergi buruk sehingga basa tidak mendehidrasi alkohol."
+    },
+    {
+     "text": "H₂SO₄ pekat, 25 °C",
+     "misconception": "Asam pekat dikira cukup pada suhu kamar; pada suhu ini eliminasi tidak berjalan, hanya terjadi protonasi atau ester sulfat."
+    },
+    {
+     "text": "H₂SO₄ pekat, 140 °C, alkohol berlebih",
+     "misconception": "Suhu menengah dikira memberi alkena; dengan alkohol berlebih pada suhu ini hasil utama adalah eter."
+    },
+    {
+     "text": "H₂SO₄ pekat, 180 °C"
+    },
+    {
+     "text": "H₂SO₄ encer, 180 °C",
+     "misconception": "Asam encer dikira sama saja dengan asam pekat; air berlebih menggeser kesetimbangan kembali ke alkohol, sedangkan asam pekat mengikat air."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Alkena dari alkohol primer terbentuk dengan asam pekat pada suhu tinggi (±170–180 °C). Pada ±140 °C dengan alkohol berlebih terbentuk eter, asam encer tidak mendehidrasi, dan basa tidak dapat melepaskan –OH."
+  },
+  {
+   "id": "kim.alkohol_eter.dehidrasi_alkohol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.dehidrasi_alkohol"
+   ],
+   "stem": "Di antara alkohol berikut, yang mengalami dehidrasi menjadi alkena pada suhu paling rendah dengan H₂SO₄ pekat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-heksanol",
+     "misconception": "Alkohol primer dikira paling mudah karena –OH di ujung rantai; padahal karbokation primer paling tidak stabil sehingga perlu suhu tertinggi."
+    },
+    {
+     "text": "2-metil-1-pentanol",
+     "misconception": "Percabangan dikira memudahkan dehidrasi; –OH-nya tetap pada karbon primer."
+    },
+    {
+     "text": "2-heksanol",
+     "misconception": "Alkohol sekunder dikira paling mudah; karbokation sekunder kurang stabil daripada tersier sehingga perlu suhu lebih tinggi."
+    },
+    {
+     "text": "3-metil-3-pentanol"
+    },
+    {
+     "text": "3-heksanol",
+     "misconception": "–OH di tengah rantai dikira paling mudah lepas; ia tetap alkohol sekunder."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dehidrasi lewat karbokation. Karbokation tersier paling stabil, sehingga alkohol tersier (3-metil-3-pentanol) didehidrasi pada suhu paling rendah, sedangkan alkohol primer memerlukan suhu paling tinggi."
+  },
+  {
+   "id": "kim.alkohol_eter.dehidrasi_alkohol.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.dehidrasi_alkohol"
+   ],
+   "stem": "Pemanasan 2-metil-2-propanol dengan H₂SO₄ pekat menghasilkan 2-metilpropena, bukan eter, terutama karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "alkohol tersier tidak dapat diprotonasi oleh H₂SO₄ pekat panas",
+     "misconception": "Alkohol tersier dikira tidak bereaksi dengan asam; protonasi –OH tetap terjadi, dan karbokation tersier justru mudah terbentuk."
+    },
+    {
+     "text": "karbokation tersier lebih cepat melepas H⁺ daripada diserang alkohol"
+    },
+    {
+     "text": "alkohol tersier tidak punya atom H pada karbon yang bersebelahan dengan –OH",
+     "misconception": "Alkohol tersier dikira tidak punya H yang dapat dilepas; gugus CH₃ di sekitar karbon –OH tetap punya H."
+    },
+    {
+     "text": "eter yang terbentuk segera terurai oleh air menjadi alkohol kembali",
+     "misconception": "Eter dikira terbentuk lalu terhidrolisis seketika; penyebab sebenarnya adalah karbokation tersier lebih memilih melepas H⁺."
+    },
+    {
+     "text": "eter hanya dapat terbentuk dari metanol dan etanol, bukan dari alkohol lain",
+     "misconception": "Eter dikira hanya dari metanol; alkohol primer lain juga membentuk eter, tetapi alkohol tersier memilih eliminasi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Karbokation tersier mudah melepas H⁺ dari karbon tetangga menjadi alkena, dan karbon tersier terlalu terhalang (sterik) untuk diserang alkohol lain. Pembentukan eter lewat SN2 cocok untuk alkohol primer."
+  },
+  {
+   "id": "kim.alkohol_eter.dehidrasi_alkohol.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.dehidrasi_alkohol"
+   ],
+   "stem": "Sebanyak {V} mL sikloheksanol cair (ρ = 0,96 g/mL; Mr = 100) didehidrasi dengan H₃PO₄ pekat menjadi sikloheksena (Mr = 82) dengan rendemen {y} %. Hitung massa sikloheksena yang diperoleh.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      10,
+      60,
+      0
+     ],
+     "y": [
+      50,
+      90,
+      0
+     ]
+    },
+    "answer": "V * 0.96 / 100 * 82 * y / 100",
+    "steps": [
+     {
+      "text": "massa alkohol = {V} × 0,96",
+      "expr": "V * 0.96"
+     },
+     {
+      "text": "mol alkohol = massa / 100",
+      "expr": "V * 0.96 / 100"
+     },
+     {
+      "text": "massa teoretis sikloheksena = mol × 82",
+      "expr": "V * 0.96 / 100 * 82"
+     },
+     {
+      "text": "massa nyata = teoretis × {y} / 100",
+      "expr": "V * 0.96 / 100 * 82 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Dehidrasi 1 mol alkohol menghasilkan 1 mol alkena + 1 mol H₂O. Hitung massa alkohol dari volume dan massa jenis, ubah ke mol, hitung massa alkena teoretis, lalu kalikan dengan rendemen."
+  },
+  {
+   "id": "kim.alkohol_eter.dehidrasi_alkohol.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.dehidrasi_alkohol"
+   ],
+   "stem": "Perbedaan mendasar antara dehidrasi alkohol yang menghasilkan eter dan yang menghasilkan alkena adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "eter dari dua molekul alkohol, alkena dari satu molekul alkohol"
+    },
+    {
+     "text": "eter melepas dua H₂O per molekul eter, alkena hanya melepas satu H₂O",
+     "misconception": "Jumlah air dihitung salah; pembentukan eter melepas satu H₂O dari dua molekul alkohol."
+    },
+    {
+     "text": "eter terbentuk dari adisi alkohol pada alkena yang sudah ada",
+     "misconception": "Eter dikira hasil adisi alkena dengan alkohol; pada kondisi ini eter terbentuk langsung dari dua molekul alkohol."
+    },
+    {
+     "text": "alkena melepas H₂O, eter justru menambah H₂O pada alkohol",
+     "misconception": "Pembentukan eter dikira hidrasi (penambahan air); sebenarnya tetap melepas H₂O."
+    },
+    {
+     "text": "keduanya melepas H₂O dari satu molekul alkohol, hanya suhunya berbeda",
+     "misconception": "Hasil dikira hanya dibedakan oleh suhu dengan jumlah molekul alkohol sama; eter menggabungkan dua molekul alkohol."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Alkena: R–CH₂CH₂–OH → R–CH=CH₂ + H₂O (satu alkohol). Eter: 2 R–OH → R–O–R + H₂O (dua alkohol bergabung dan melepas satu H₂O). Suhu lebih rendah dan alkohol berlebih mendukung eter."
+  },
+  {
+   "id": "kim.alkohol_eter.produk_dehidrasi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.produk_dehidrasi"
+   ],
+   "stem": "Alkena mayor dari dehidrasi 2-heksanol dengan H₂SO₄ pekat pada 180 °C adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-heksena",
+     "misconception": "Alkena terminal dikira mayor; menurut Zaitsev ikatan rangkap di dalam rantai lebih tersubstitusi dan lebih stabil."
+    },
+    {
+     "text": "2-heksanon",
+     "misconception": "Dehidrasi dikira mengubah –CH(OH)– menjadi C=O; itu hasil oksidasi, bukan dehidrasi."
+    },
+    {
+     "text": "di(2-heksil) eter",
+     "misconception": "Eter dikira hasil utama; eter terbentuk pada suhu lebih rendah, pada 180 °C yang mayor adalah alkena."
+    },
+    {
+     "text": "heksana",
+     "misconception": "Dikira O digantikan H sehingga terbentuk alkana; dehidrasi hanya melepas H₂O dan membentuk C=C."
+    },
+    {
+     "text": "2-heksena"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Karbokation sekunder di C-2 melepas H⁺ dari C-3 (2-heksena, disubstitusi) atau dari C-1 (1-heksena, monosubstitusi). Zaitsev: alkena yang lebih tersubstitusi, 2-heksena, adalah mayor."
+  },
+  {
+   "id": "kim.alkohol_eter.produk_dehidrasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.produk_dehidrasi"
+   ],
+   "stem": "Dehidrasi 2-metil-2-pentanol menghasilkan 2-metil-1-pentena dan 2-metil-2-pentena. Alkena mayor dan alasannya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2-metil-1-pentena, karena ikatan rangkap terminal paling stabil",
+     "misconception": "Ikatan rangkap terminal dikira paling stabil; makin banyak gugus alkil pada C=C makin stabil."
+    },
+    {
+     "text": "2-metil-1-pentena dan 2-metil-2-pentena sama banyak, karena kedua ikatan rangkap setara",
+     "misconception": "Stabilitas alkena dikira tidak bergantung pada substitusi; alkena tri jauh lebih stabil daripada di sehingga lebih banyak."
+    },
+    {
+     "text": "2-metil-2-pentena, karena ikatan rangkapnya tersubstitusi tiga dan paling stabil"
+    },
+    {
+     "text": "2-metil-2-pentena, karena terbentuk dari lepasnya H dari gugus CH₃",
+     "misconception": "Alasan salah: lepasnya H dari gugus CH₃ justru menghasilkan 2-metil-1-pentena; 2-metil-2-pentena berasal dari H pada C-3."
+    },
+    {
+     "text": "tidak ada alkena, karena alkohol tersier tidak dapat didehidrasi",
+     "misconception": "Alkohol tersier dikira kebal seperti pada oksidasi; sebaliknya alkohol tersier paling mudah didehidrasi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Karbokation tersier di C-2 dapat melepas H⁺ dari CH₃ (alkena disubstitusi, 2-metil-1-pentena) atau dari C-3 (alkena trisubstitusi, 2-metil-2-pentena). Zaitsev: alkena yang lebih tersubstitusi lebih stabil dan menjadi mayor."
+  },
+  {
+   "id": "kim.alkohol_eter.produk_dehidrasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.produk_dehidrasi"
+   ],
+   "stem": "Di antara alkena C₅H₁₀ berikut, yang paling stabil adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-pentena",
+     "misconception": "Rantai lurus tanpa cabang dikira paling stabil; ikatan rangkap terminal hanya satu gugus alkil."
+    },
+    {
+     "text": "2-metil-1-butena",
+     "misconception": "Adanya cabang dikira otomatis menstabilkan; ikatan rangkapnya hanya disubstitusi dua."
+    },
+    {
+     "text": "cis-2-pentena",
+     "misconception": "Ikatan rangkap di tengah rantai dikira paling stabil; bentuk cis bertolakan sterik dan hanya disubstitusi dua."
+    },
+    {
+     "text": "trans-2-pentena",
+     "misconception": "Isomer trans dikira paling stabil mutlak; ia lebih stabil daripada cis tetapi hanya disubstitusi dua."
+    },
+    {
+     "text": "2-metil-2-butena"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Kestabilan alkena naik dengan jumlah gugus alkil pada C=C: tetra > tri > di > mono. 2-Metil-2-butena trisubstitusi, yang lain disubstitusi dua atau satu."
+  },
+  {
+   "id": "kim.alkohol_eter.produk_dehidrasi.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.produk_dehidrasi"
+   ],
+   "stem": "Dehidrasi 3,3-dimetil-2-butanol dengan H₂SO₄ pekat panas menghasilkan alkena mayor ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,3-dimetil-2-butena"
+    },
+    {
+     "text": "3,3-dimetil-1-butena",
+     "misconception": "Dikira tidak ada penataan ulang; karbokation sekunder bergeser menjadi tersier sebelum melepas H⁺."
+    },
+    {
+     "text": "2,3-dimetil-1-butena",
+     "misconception": "Penataan ulang dikira benar tetapi alkena kurang tersubstitusi dipilih; Zaitsev memilih yang tetra-tersubstitusi."
+    },
+    {
+     "text": "2-heksena",
+     "misconception": "Kerangka dikira memanjang; penataan ulang hanya memindahkan H atau CH₃ dan jumlah serta rantai C tetap."
+    },
+    {
+     "text": "3,3-dimetil-2-butanon",
+     "misconception": "Dehidrasi dikira mengoksidasi alkohol sekunder menjadi keton; oksidasi memerlukan oksidator."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Karbokation sekunder CH₃–CH⁺–C(CH₃)₃ menggeser satu gugus CH₃ dari C-3 sehingga menjadi karbokation tersier (CH₃)₂CH–C⁺(CH₃)₂. Pelepasan H⁺ dari C–H di sebelahnya memberi 2,3-dimetil-2-butena, alkena tetra-tersubstitusi yang paling stabil."
+  },
+  {
+   "id": "kim.alkohol_eter.produk_dehidrasi.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.produk_dehidrasi"
+   ],
+   "stem": "Sebanyak {m} g 3-metil-2-butanol (Mr = 88) didehidrasi dengan H₂SO₄ pekat panas menjadi campuran alkena C₅H₁₀ (Mr = 70) dengan rendemen total {y} %. Alkena mayor menurut Zaitsev, 2-metil-2-butena, membentuk {f} % (hipotetis) dari campuran itu. Hitung massa 2-metil-2-butena.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      5,
+      50,
+      1
+     ],
+     "y": [
+      40,
+      90,
+      0
+     ],
+     "f": [
+      60,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 88 * 70 * y / 100 * f / 100",
+    "steps": [
+     {
+      "text": "mol alkohol = {m} / 88",
+      "expr": "m / 88"
+     },
+     {
+      "text": "massa campuran alkena = mol × 70 × {y} / 100",
+      "expr": "m / 88 * 70 * y / 100"
+     },
+     {
+      "text": "massa 2-metil-2-butena = campuran × {f} / 100",
+      "expr": "m / 88 * 70 * y / 100 * f / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu mol alkohol menghasilkan satu mol alkena (semua isomer C₅H₁₀ bermassa molar 70). Kalikan massa teoretis dengan rendemen total, lalu dengan fraksi alkena mayor."
+  },
+  {
+   "id": "kim.alkohol_eter.tiol.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.tiol"
+   ],
+   "stem": "1-Propanatiol (Mr 76) mendidih pada 68 °C, sedangkan 1-propanol (Mr 60) pada 97 °C. Penyebab perbedaan ini adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ikatan S–H lebih pendek daripada O–H sehingga molekul tiol lebih rapat",
+     "misconception": "Panjang ikatan dibalik; ikatan S–H justru lebih panjang, dan panjang ikatan bukan penentu titik didih di sini."
+    },
+    {
+     "text": "ikatan hidrogen S–H···S lebih lemah karena S kurang elektronegatif"
+    },
+    {
+     "text": "tiol membentuk ikatan hidrogen sama kuat, tetapi bentuknya bercabang",
+     "misconception": "Bentuk molekul dikira pembeda; 1-propanatiol berantai lurus, sama seperti 1-propanol."
+    },
+    {
+     "text": "tiol bermassa lebih besar sehingga gaya London-nya lebih lemah",
+     "misconception": "Massa lebih besar dikira melemahkan gaya London; justru memperkuatnya, dan perbedaan ini disebabkan ikatan hidrogen."
+    },
+    {
+     "text": "tiol nonpolar sempurna sehingga tidak memiliki gaya antarmolekul",
+     "misconception": "Tiol dikira nonpolar total; ia punya gaya London dan dipol lemah, hanya ikatan hidrogennya yang sangat lemah."
+    }
+   ],
+   "answer": "B",
+   "explanation": "S lebih besar dan kurang elektronegatif (2,6) daripada O (3,4), sehingga S–H···S jauh lebih lemah daripada O–H···O. Tiol mendidih lebih rendah walaupun Mr-nya lebih besar."
+  },
+  {
+   "id": "kim.alkohol_eter.tiol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.tiol"
+   ],
+   "stem": "Etanatiol (pKa ≈ 10,6) lebih asam daripada etanol (pKa ≈ 16). Alasan utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "basa konjugatnya lebih stabil karena S besar dan terpolarisasi"
+    },
+    {
+     "text": "ikatan S–H lebih kuat sehingga H⁺ lebih mudah lepas dari tiol",
+     "misconception": "Ikatan lebih kuat dikira lebih mudah putus; ikatan S–H justru lebih lemah, itulah sebabnya H⁺ mudah lepas."
+    },
+    {
+     "text": "etanatiol membentuk ikatan hidrogen lebih kuat dengan air",
+     "misconception": "Ikatan hidrogen dikira penentu keasaman; tiol justru membentuk ikatan hidrogen yang lemah."
+    },
+    {
+     "text": "S lebih elektronegatif daripada O sehingga ikatan S–H lebih polar",
+     "misconception": "Keelektronegatifan dibalik; S kurang elektronegatif daripada O, kekuatan asam ditentukan oleh kestabilan basa konjugat."
+    },
+    {
+     "text": "Mr etanatiol lebih besar sehingga lebih mudah terionisasi",
+     "misconception": "Massa molekul dikira menentukan keasaman; yang menentukan adalah kestabilan basa konjugat."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Keasaman ditentukan oleh kestabilan basa konjugat. Muatan negatif pada S (atom besar, mudah terpolarisasi) lebih stabil daripada pada O, dan ikatan S–H lebih lemah. Karena itu tiol melepas H⁺ lebih mudah dan membentuk tiolat dengan NaOH encer."
+  },
+  {
+   "id": "kim.alkohol_eter.tiol.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.tiol"
+   ],
+   "stem": "Metanatiol (CH₃SH) dioksidasi ringan oleh I₂. Produk organik yang terbentuk adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃–S–CH₃",
+     "misconception": "Reaksi dikira seperti dehidrasi alkohol menjadi eter; oksidasi ringan tiol menggabungkan dua atom S menjadi ikatan S–S."
+    },
+    {
+     "text": "HCOOH",
+     "misconception": "Oksidasi tiol dikira seperti metanol menjadi asam karboksilat; yang teroksidasi adalah belerang, bukan karbon."
+    },
+    {
+     "text": "CH₃–S–S–CH₃"
+    },
+    {
+     "text": "CH₃SO₃H",
+     "misconception": "Oksidasi ringan dikira langsung menghasilkan asam sulfonat; asam sulfonat memerlukan oksidator kuat."
+    },
+    {
+     "text": "CH₃–O–S–CH₃",
+     "misconception": "Disulfida dikira mengandung atom O di antara dua gugus; ikatan yang terbentuk adalah S–S langsung."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Oksidasi ringan menggabungkan dua tiol menjadi disulfida: 2 CH₃SH + I₂ → CH₃–S–S–CH₃ + 2 HI. Ikatan S–S dapat direduksi kembali menjadi tiol."
+  },
+  {
+   "id": "kim.alkohol_eter.tiol.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.tiol"
+   ],
+   "stem": "Diketahui pKa etanol ≈ 16 dan pKa etanatiol ≈ 10,6, dengan Ka = 10⁻ᵖᴷᵃ. Ka etanatiol kira-kira ... kali Ka etanol.",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4,0 × 10⁻⁶",
+     "misconception": "Perbandingan dibalik (Ka etanol dibagi Ka etanatiol); pKa lebih kecil berarti asam lebih kuat."
+    },
+    {
+     "text": "1,5",
+     "misconception": "Hanya membagi angka pKa (16 : 10,6) tanpa memakai pangkat sepuluh."
+    },
+    {
+     "text": "5,4",
+     "misconception": "Selisih pKa dipakai langsung sebagai faktor perkalian, padahal 1 satuan pKa berarti 10 kali."
+    },
+    {
+     "text": "2,5 × 10⁵"
+    },
+    {
+     "text": "6,3 × 10¹⁰",
+     "misconception": "Selisih pKa digandakan; selisih 5,4 satuan berarti 10⁵ᐧ⁴ kali, bukan kelipatan dua dari itu."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ka etanatiol / Ka etanol = 10⁻¹⁰·⁶ / 10⁻¹⁶ = 10⁵·⁴ ≈ 2,5 × 10⁵. Setiap selisih 1 satuan pKa memberi faktor 10 pada Ka."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_iodoform.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.uji_iodoform"
+   ],
+   "stem": "Alkohol berikut yang memberi uji iodoform positif adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-pentanol",
+     "misconception": "Setiap alkohol dikira positif; alkohol primer selain etanol tidak punya gugus CH₃–CH(OH)–."
+    },
+    {
+     "text": "3-pentanol",
+     "misconception": "–OH sekunder dikira cukup; –OH harus berada pada karbon yang mengikat CH₃, sedangkan pada 3-pentanol terikat dua gugus etil."
+    },
+    {
+     "text": "2-metil-2-butanol",
+     "misconception": "Alkohol tersier dikira dapat teroksidasi menjadi keton; ia tidak dioksidasi dan tidak memiliki CH₃–CH(OH)–."
+    },
+    {
+     "text": "3-metil-1-butanol",
+     "misconception": "Adanya gugus CH₃ dalam molekul dikira cukup; yang diperlukan adalah CH₃ pada karbon yang mengikat –OH."
+    },
+    {
+     "text": "2-pentanol"
+    }
+   ],
+   "answer": "E",
+   "explanation": "2-Pentanol mengandung CH₃–CH(OH)–R, dioksidasi I₂/NaOH menjadi metil keton lalu membentuk CHI₃. Keempat alkohol lain tidak memiliki gugus CH₃–CH(OH)–."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_iodoform.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.uji_iodoform"
+   ],
+   "stem": "Senyawa berikut yang TIDAK memberi uji iodoform positif adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "etanal",
+     "misconception": "Etanal dikira negatif karena aldehida; etanal memiliki CH₃–CO–H sehingga positif."
+    },
+    {
+     "text": "etanol",
+     "misconception": "Etanol dikira negatif karena alkohol primer; ia satu-satunya alkohol primer yang positif karena menjadi etanal."
+    },
+    {
+     "text": "2-butanon",
+     "misconception": "Keton dikira negatif jika rantai lebih panjang dari aseton; 2-butanon punya CH₃–CO– sehingga positif."
+    },
+    {
+     "text": "2-propanol",
+     "misconception": "Alkohol sekunder dikira negatif seperti 3-pentanol; 2-propanol punya CH₃–CH(OH)– sehingga positif."
+    },
+    {
+     "text": "3-pentanon"
+    }
+   ],
+   "answer": "E",
+   "explanation": "3-Pentanon, CH₃CH₂–CO–CH₂CH₃, tidak memiliki gugus CH₃–CO–, jadi negatif. Etanal, etanol, 2-butanon, dan 2-propanol semuanya memiliki CH₃–CO– atau CH₃–CH(OH)–."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_iodoform.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.uji_iodoform"
+   ],
+   "stem": "Pasangan isomer C₄H₁₀O yang dapat dibedakan dengan uji iodoform adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-butanol dan 2-metil-1-propanol",
+     "misconception": "Keduanya dikira berbeda karena strukturnya berbeda; keduanya alkohol primer tanpa CH₃–CH(OH)– sehingga sama-sama negatif."
+    },
+    {
+     "text": "1-butanol dan 2-metil-2-propanol",
+     "misconception": "Alkohol primer dan tersier dikira memberi hasil berbeda; keduanya tidak memiliki CH₃–CH(OH)– dan sama-sama negatif."
+    },
+    {
+     "text": "2-metil-1-propanol dan 2-metil-2-propanol",
+     "misconception": "Alkohol primer dan tersier dikira dapat dibedakan; keduanya sama-sama negatif."
+    },
+    {
+     "text": "dietil eter dan 1-butanol",
+     "misconception": "Eter dan alkohol dikira mudah dibedakan karena gugus fungsinya berbeda; padahal tidak satu pun memiliki CH₃–CH(OH)– atau CH₃–CO–, sehingga keduanya negatif."
+    },
+    {
+     "text": "2-butanol dan 2-metil-1-propanol"
+    }
+   ],
+   "answer": "E",
+   "explanation": "2-Butanol, CH₃–CH(OH)–CH₂CH₃, positif (endapan kuning CHI₃). 2-Metil-1-propanol tidak memiliki CH₃–CH(OH)– sehingga negatif. Pasangan lain sama-sama negatif."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_iodoform.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.uji_iodoform"
+   ],
+   "stem": "Pada uji iodoform yang positif, yang teramati adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "endapan putih yang larut dalam NaOH berlebih",
+     "misconception": "Endapan putih dikira tanda positif; hasil positif berupa padatan berwarna kuning."
+    },
+    {
+     "text": "larutan berwarna ungu pekat",
+     "misconception": "Warna ungu dikira hasil uji ini; ungu adalah warna uji FeCl₃ untuk fenol."
+    },
+    {
+     "text": "endapan kuning berbau antiseptik"
+    },
+    {
+     "text": "endapan merah bata",
+     "misconception": "Endapan merah bata dikira tanda positif; itu hasil uji lain untuk aldehida, bukan iodoform."
+    },
+    {
+     "text": "cermin perak pada dinding tabung",
+     "misconception": "Cermin perak dikira tanda positif; itu hasil uji Tollens untuk aldehida."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hasil positif adalah endapan kuning pucat iodoform (CHI₃) dengan bau khas antiseptik. Warna ungu, endapan merah bata, dan cermin perak adalah hasil uji lain."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_iodoform.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.uji_iodoform"
+   ],
+   "stem": "Sebanyak {m} g 2-propanol (Mr = 60) direaksikan dengan I₂ berlebih dalam NaOH sehingga diperoleh endapan iodoform CHI₃ (Mr = 394) dengan rendemen {y} %. Hitung massa iodoform yang diperoleh.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      8,
+      1
+     ],
+     "y": [
+      40,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 60 * 394 * y / 100",
+    "steps": [
+     {
+      "text": "mol 2-propanol = {m} / 60",
+      "expr": "m / 60"
+     },
+     {
+      "text": "mol CHI₃ teoretis = mol 2-propanol (1 : 1)",
+      "expr": "m / 60"
+     },
+     {
+      "text": "massa teoretis CHI₃ = mol × 394",
+      "expr": "m / 60 * 394"
+     },
+     {
+      "text": "massa nyata = teoretis × {y} / 100",
+      "expr": "m / 60 * 394 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "2-Propanol dioksidasi menjadi aseton, lalu 1 mol aseton menghasilkan 1 mol CHI₃. Jadi mol CHI₃ teoretis sama dengan mol alkohol; kalikan dengan Mr dan rendemen."
+  },
+  {
+   "id": "kim.alkohol_eter.polialkohol.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.polialkohol"
+   ],
+   "stem": "Nama IUPAC gliserol adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,2-etanadiol",
+     "misconception": "Gliserol dikira etilena glikol; senyawa itu hanya punya dua karbon dan dua gugus –OH."
+    },
+    {
+     "text": "1,2,3-propanatriol"
+    },
+    {
+     "text": "1,3-propanadiol",
+     "misconception": "Gliserol dikira diol dengan –OH di ujung rantai; ada –OH ketiga pada karbon tengah."
+    },
+    {
+     "text": "1,2-propanadiol",
+     "misconception": "Gliserol dikira hanya punya dua gugus –OH pada rantai tiga karbon; gliserol punya tiga."
+    },
+    {
+     "text": "1,2,3,4-butanatetrol",
+     "misconception": "Rantai karbon dikira empat; gliserol hanya punya tiga karbon dan tiga –OH."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Gliserol punya rantai tiga karbon (propana) dan tiga gugus –OH pada C-1, C-2, dan C-3: 1,2,3-propanatriol, C₃H₅(OH)₃."
+  },
+  {
+   "id": "kim.alkohol_eter.polialkohol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.polialkohol"
+   ],
+   "stem": "Cairan pendingin mobil di daerah dingin mengandung zat yang larut dalam air, bertitik didih tinggi (197 °C) sehingga tidak mudah menguap, dan menurunkan titik beku air. Zat itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "dietil eter",
+     "misconception": "Eter dikira cocok sebagai antibeku; eter bertitik didih rendah (35 °C), sangat mudah menguap dan sedikit larut dalam air."
+    },
+    {
+     "text": "etanol",
+     "misconception": "Etanol dikira cocok; titik didihnya 78 °C sehingga mudah menguap pada mesin panas."
+    },
+    {
+     "text": "etilena glikol"
+    },
+    {
+     "text": "metanol",
+     "misconception": "Metanol dikira cocok; titik didihnya hanya 65 °C dan sangat beracun serta mudah terbakar."
+    },
+    {
+     "text": "2-propanol",
+     "misconception": "Alkohol sekunder dikira cocok; titik didihnya 82 °C, terlalu mudah menguap."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Etilena glikol memiliki dua gugus –OH, titik didih 197 °C, dan larut dalam air, sehingga dipakai sebagai antibeku pendingin radiator. Alkohol lain dan eter mendidih jauh lebih rendah."
+  },
+  {
+   "id": "kim.alkohol_eter.polialkohol.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.polialkohol"
+   ],
+   "stem": "Gliserol (Mr 92) mendidih pada 290 °C, sedangkan pentana (Mr 72) pada 36 °C. Penyebab utama perbedaan ini adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Mr gliserol hanya sedikit lebih besar sehingga gaya London-nya jauh lebih kuat",
+     "misconception": "Selisih massa kecil dikira cukup menjelaskan selisih 250 °C; penyebabnya ikatan hidrogen."
+    },
+    {
+     "text": "gliserol berupa senyawa ionik",
+     "misconception": "Gliserol dikira senyawa ionik; ia molekul kovalen, tetapi dengan banyak gugus –OH."
+    },
+    {
+     "text": "gliserol bereaksi dengan dirinya membentuk polimer saat dipanaskan",
+     "misconception": "Titik didih tinggi dikira karena polimerisasi saat dipanaskan; penyebabnya ikatan hidrogen, bukan reaksi kimia."
+    },
+    {
+     "text": "gliserol memiliki rantai karbon lebih panjang daripada pentana",
+     "misconception": "Rantai gliserol dikira lebih panjang; gliserol hanya punya tiga karbon, pentana lima."
+    },
+    {
+     "text": "gliserol punya tiga gugus –OH sehingga ikatan hidrogennya sangat banyak"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Tiap molekul gliserol punya tiga gugus –OH sehingga membentuk banyak ikatan hidrogen antarmolekul yang kuat. Pentana hanya memiliki gaya London lemah."
+  },
+  {
+   "id": "kim.alkohol_eter.polialkohol.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.polialkohol"
+   ],
+   "stem": "Pada pembuatan sabun dari lemak dan NaOH, alkohol polihidroksi yang dihasilkan sebagai hasil samping adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "gliserol"
+    },
+    {
+     "text": "etilena glikol",
+     "misconception": "Etilena glikol dikira hasil hidrolisis lemak; ia dibuat dari etena, sedangkan lemak menghasilkan gliserol."
+    },
+    {
+     "text": "metanol",
+     "misconception": "Hidrolisis lemak dikira menghasilkan metanol; metanol berasal dari proses lain, bukan dari lemak."
+    },
+    {
+     "text": "1-propanol",
+     "misconception": "Hasil dikira alkohol primer biasa; lemak adalah triester gliserol sehingga hasil sampingnya triol."
+    },
+    {
+     "text": "etanol",
+     "misconception": "Hasil dikira etanol karena sabun dan fermentasi; lemak adalah triester gliserol, bukan sumber etanol."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Lemak dan minyak adalah triester gliserol dengan tiga asam lemak. Hidrolisis basa (penyabunan) menghasilkan garam asam lemak (sabun) dan gliserol."
+  },
+  {
+   "id": "kim.alkohol_eter.kegunaan_alkohol.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.kegunaan_alkohol"
+   ],
+   "stem": "Etanol 70% lebih efektif sebagai antiseptik daripada etanol 96%, karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "etanol 96% bersifat asam sehingga merusak kulit lebih dahulu",
+     "misconception": "Kadar tinggi dikira membuat etanol bersifat asam; etanol hampir netral dan keasamannya tidak berkaitan dengan efek antiseptik."
+    },
+    {
+     "text": "air membantu etanol menembus sel dan memperlambat penguapan"
+    },
+    {
+     "text": "etanol 96% tidak dapat larut dalam air di dalam sel",
+     "misconception": "Etanol 96% dikira tidak larut dalam air sel; etanol bercampur sempurna dengan air pada semua kadar."
+    },
+    {
+     "text": "etanol 70% mengandung metanol yang ikut membunuh kuman",
+     "misconception": "Kadar 70% dikira berarti ada metanol tambahan; 70% hanyalah etanol yang diencerkan dengan air."
+    },
+    {
+     "text": "etanol 70% bereaksi dengan air membentuk eter yang lebih aktif",
+     "misconception": "Etanol dikira bereaksi dengan air; pencampuran hanya fisik dan tidak menghasilkan eter."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Air dalam etanol 70% memperlambat penguapan dan membantu etanol menembus dinding sel kuman sehingga protein lebih efektif dirusak. Etanol 96% menguap cepat dan sulit menembus."
+  },
+  {
+   "id": "kim.alkohol_eter.kegunaan_alkohol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.kegunaan_alkohol"
+   ],
+   "stem": "Metanol sangat berbahaya bila tertelan karena tubuh mengubahnya menjadi ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "etanal dan asam asetat, seperti pada metabolisme etanol",
+     "misconception": "Metabolisme metanol dikira sama dengan etanol; hasil metanol adalah formaldehida dan asam format."
+    },
+    {
+     "text": "karbon monoksida yang mengikat hemoglobin",
+     "misconception": "Metanol dikira menghasilkan CO seperti pembakaran tidak sempurna; di tubuh hasilnya formaldehida dan asam format."
+    },
+    {
+     "text": "dimetil eter yang bersifat bius",
+     "misconception": "Dikira terbentuk eter di tubuh; eter tidak terbentuk dari metanol dalam metabolisme."
+    },
+    {
+     "text": "karbon dioksida dan air sehingga tubuh dehidrasi",
+     "misconception": "Dikira langsung teroksidasi tuntas menjadi zat tak berbahaya; zat antaranya yang beracun."
+    },
+    {
+     "text": "formaldehida dan asam format yang merusak saraf mata"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Metanol dioksidasi dalam hati menjadi formaldehida lalu asam format. Keduanya beracun dan merusak saraf optik, menyebabkan kebutaan, bahkan kematian."
+  },
+  {
+   "id": "kim.alkohol_eter.kegunaan_alkohol.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.kegunaan_alkohol"
+   ],
+   "stem": "Spiritus untuk bahan bakar tidak boleh diminum karena ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "berisi air dengan hanya sedikit etanol di dalamnya",
+     "misconception": "Spiritus dikira kebanyakan air; kadar etanolnya tinggi, bahayanya dari zat tambahan."
+    },
+    {
+     "text": "etanolnya berbeda rumus dari etanol dalam minuman",
+     "misconception": "Etanol bahan bakar dikira senyawa lain; rumusnya sama (C₂H₅OH), yang berbeda adalah denaturan."
+    },
+    {
+     "text": "berisi etanol yang dicampur metanol dan zat pahit"
+    },
+    {
+     "text": "berasal dari fermentasi bahan yang sudah busuk",
+     "misconception": "Bahaya dikira karena bahan baku fermentasi; bahayanya dari zat denaturan yang sengaja ditambahkan."
+    },
+    {
+     "text": "berupa alkohol berantai panjang yang beracun",
+     "misconception": "Spiritus dikira alkohol rantai panjang; ia etanol terdenaturasi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Spiritus adalah etanol terdenaturasi: ditambah metanol (beracun), zat pahit, dan pewarna agar tidak diminum."
+  },
+  {
+   "id": "kim.alkohol_eter.kegunaan_alkohol.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.kegunaan_alkohol"
+   ],
+   "stem": "Bioetanol yang dicampurkan ke bensin sebagai bahan bakar terbarukan dibuat terutama dengan ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "fermentasi gula atau pati oleh ragi"
+    },
+    {
+     "text": "hidrolisis lemak dengan NaOH",
+     "misconception": "Hidrolisis lemak dikira menghasilkan etanol; hasilnya sabun dan gliserol."
+    },
+    {
+     "text": "oksidasi metanol dengan udara",
+     "misconception": "Oksidasi metanol dikira memberi etanol; hasilnya formaldehida."
+    },
+    {
+     "text": "hidrasi etena menjadi etilena glikol",
+     "misconception": "Etilena glikol dikira etanol; ia diol dengan dua –OH dan bukan bahan bakar nabati."
+    },
+    {
+     "text": "distilasi minyak bumi tanpa fermentasi",
+     "misconception": "Bioetanol dikira berasal dari minyak bumi; ia berasal dari biomassa."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Bioetanol dibuat dengan fermentasi gula atau pati oleh ragi, lalu didistilasi."
+  },
+  {
+   "id": "kim.alkohol_eter.kegunaan_alkohol.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.kegunaan_alkohol"
+   ],
+   "stem": "Untuk membuat {V} mL etanol 70% (v/v) dipakai etanol {c} % (v/v) yang diencerkan dengan air hingga volume akhir {V} mL. Hitung volume etanol {c} % yang diperlukan.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "V": [
+      50,
+      250,
+      0
+     ],
+     "c": [
+      92,
+      99,
+      0
+     ]
+    },
+    "answer": "70 * V / c",
+    "steps": [
+     {
+      "text": "K₁V₁ = K₂V₂ → {c} × V₁ = 70 × {V}",
+      "expr": "70 * V / c"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Volume etanol murni dalam larutan tetap saat pengenceran: K₁V₁ = K₂V₂. Maka V₁ = 70 × V₂ / K₁."
+  },
+  {
+   "id": "kim.alkohol_eter.fenol_sifat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.fenol_sifat"
+   ],
+   "stem": "Perhatikan perbandingan fenol (C₆H₅OH) dan etanol (C₂H₅OH).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fenol bereaksi dengan NaHCO₃ dan melepaskan gas CO₂, seperti asam karboksilat.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.fenol_sifat",
+     "why": "pKa fenol (≈ 10) jauh di atas pKa H₂CO₃, sehingga H⁺ fenol tidak cukup kuat untuk mengubah HCO₃⁻ menjadi H₂CO₃ dan CO₂.",
+     "true_version": "Fenol lebih lemah daripada H₂CO₃, sehingga tidak melepaskan CO₂ dari NaHCO₃.",
+     "misconception": "Fenol dianggap sekuat asam karboksilat hanya karena sama-sama disebut asam."
+    },
+    {
+     "text": "Natrium fenoksida adalah garam ionik yang larut dalam air.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.fenol_sifat",
+     "why": "Garam itu terdiri atas ion Na⁺ dan C₆H₅O⁻ yang terhidrasi, berbeda dengan fenol netral yang hanya sedikit larut."
+    },
+    {
+     "text": "Muatan negatif pada ion fenoksida tersebar ke cincin benzena melalui resonansi.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.fenol_sifat",
+     "why": "Pasangan elektron pada O berdelokalisasi ke posisi orto dan para cincin, sehingga basa konjugat stabil dan fenol mudah melepas H⁺."
+    },
+    {
+     "text": "Etanol bereaksi dengan larutan NaOH encer semudah fenol.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.fenol_sifat",
+     "why": "Ion etoksida tidak punya penstabil resonansi, jadi basa konjugatnya sangat kuat dan kesetimbangan hampir seluruhnya tetap di sisi etanol.",
+     "true_version": "Etanol (pKa ≈ 16) pada dasarnya tidak bereaksi dengan NaOH encer; hanya fenol yang cukup asam.",
+     "misconception": "Semua senyawa ber-gugus –OH dianggap sama asamnya, sehingga semuanya dikira bereaksi dengan basa kuat."
+    }
+   ],
+   "explanation": "Keasaman fenol berasal dari stabilitas ion fenoksida (resonansi). Karena itu fenol lebih asam daripada alkohol, tetapi tetap lebih lemah daripada asam karboksilat dan H₂CO₃."
+  },
+  {
+   "id": "kim.alkohol_eter.fenol_sifat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.fenol_sifat"
+   ],
+   "stem": "Mengapa fenol lebih asam daripada sikloheksanol?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Atom O pada fenol lebih elektronegatif daripada O pada sikloheksanol",
+     "misconception": "Mengira keasaman ditentukan oleh elektronegativitas O yang dianggap berbeda; padahal O sama, bedanya ada pada kestabilan basa konjugat."
+    },
+    {
+     "text": "Ion fenoksida distabilkan resonansi karena muatan menyebar ke cincin"
+    },
+    {
+     "text": "Fenol membentuk ikatan hidrogen yang lebih kuat sehingga H mudah lepas",
+     "misconception": "Mengira ikatan hidrogen antarmolekul melepaskan H⁺ ke larutan; padahal ikatan hidrogen tidak mengubah kestabilan ion hasil ionisasi."
+    },
+    {
+     "text": "Cincin benzena menyumbang elektron ke O sehingga ikatan O–H melemah",
+     "misconception": "Mengira cincin benzena mendorong elektron ke O seperti gugus alkil; padahal delokalisasi justru menstabilkan anion setelah H⁺ lepas."
+    },
+    {
+     "text": "Fenol bermassa molekul lebih besar sehingga lebih mudah terionisasi",
+     "misconception": "Mengira Mr yang lebih besar membuat zat lebih asam; keasaman ditentukan oleh kestabilan basa konjugat, bukan Mr."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ion fenoksida distabilkan resonansi (muatan negatif terdelokalisasi ke cincin), sedangkan ion sikloheksoksida tidak. Basa konjugat yang lebih stabil berarti asam yang lebih kuat."
+  },
+  {
+   "id": "kim.alkohol_eter.fenol_sifat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.fenol_sifat"
+   ],
+   "stem": "Larutan dalam dietil eter berisi fenol dan sikloheksanol dikocok dengan larutan NaOH encer, lalu lapisan air dipisahkan. Zat organik yang terutama berpindah ke lapisan air adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Fenol yang tidak berubah",
+     "misconception": "Mengira fenol berpindah hanya karena polar; padahal yang masuk lapisan air adalah garamnya hasil reaksi dengan NaOH."
+    },
+    {
+     "text": "Sikloheksanol yang tidak berubah",
+     "misconception": "Mengira alkohol yang polar larut sendiri dalam air; padahal sikloheksanol berantai C6 hampir tidak larut dan tidak bereaksi dengan NaOH."
+    },
+    {
+     "text": "Fenol dan sikloheksanol sekaligus",
+     "misconception": "Mengira kedua senyawa –OH sama reaktifnya terhadap NaOH sehingga keduanya masuk lapisan air."
+    },
+    {
+     "text": "Natrium fenoksida"
+    },
+    {
+     "text": "Natrium sikloheksoksida",
+     "misconception": "Mengira alkohol juga diubah menjadi garam oleh NaOH seperti fenol, padahal sikloheksanol tidak cukup asam."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Fenol cukup asam sehingga bereaksi dengan NaOH menjadi natrium fenoksida yang ionik dan larut dalam air. Sikloheksanol tidak bereaksi sehingga tetap di lapisan eter."
+  },
+  {
+   "id": "kim.alkohol_eter.fenol_sifat.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.fenol_sifat"
+   ],
+   "stem": "Sebuah larutan fenol dalam air berkonsentrasi {c} M. Ka fenol = 1,0 × 10⁻¹⁰ (abaikan ionisasi air). Hitung pH larutan itu.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      0.02,
+      0.5,
+      2
+     ]
+    },
+    "answer": "-log(sqrt(1e-10 * c))",
+    "steps": [
+     {
+      "text": "[H⁺] = √(Ka × c) = √(1,0 × 10⁻¹⁰ × {c})",
+      "expr": "sqrt(1e-10 * c)"
+     },
+     {
+      "text": "pH = −log [H⁺]",
+      "expr": "-log(sqrt(1e-10 * c))"
+     }
+    ],
+    "unit": "",
+    "tolerance": 0.01
+   },
+   "explanation": "Fenol adalah asam lemah, jadi [H⁺] ≈ √(Ka × c) lalu pH = −log [H⁺]. Makin pekat larutannya, makin rendah pH-nya."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_fecl3.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.uji_fecl3"
+   ],
+   "stem": "Senyawa berikut dilarutkan dalam air lalu ditetesi larutan FeCl₃ netral. Senyawa yang menghasilkan warna ungu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Benzil alkohol (C₆H₅CH₂OH)",
+     "misconception": "Mengira semua senyawa yang punya cincin benzena dan –OH adalah fenol; padahal –OH benzil alkohol terikat pada C sp³, bukan pada cincin."
+    },
+    {
+     "text": "Dietil eter (C₂H₅OC₂H₅)",
+     "misconception": "Mengira atom O pada eter cukup untuk membentuk kompleks dengan Fe³⁺ berwarna ungu."
+    },
+    {
+     "text": "Fenol (C₆H₅OH)"
+    },
+    {
+     "text": "Propan-2-ol (CH₃CHOHCH₃)",
+     "misconception": "Mengira semua gugus –OH, termasuk –OH alkohol alifatik, memberi warna ungu."
+    },
+    {
+     "text": "Sikloheksanol (C₆H₁₁OH)",
+     "misconception": "Mengira cincin 6 karbon sama dengan cincin benzena sehingga –OH-nya dianggap fenolik; padahal cincinnya jenuh (bukan aromatik)."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hanya fenol yang punya –OH terikat langsung pada cincin aromatik dan membentuk kompleks ungu dengan Fe³⁺. Benzil alkohol dan sikloheksanol bukan fenol."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_fecl3.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.uji_fecl3"
+   ],
+   "stem": "Tentang pelaksanaan dan hasil uji FeCl₃ netral.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Uji FeCl₃ positif ditandai terbentuknya endapan putih.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.uji_fecl3",
+     "why": "Uji ini bergantung pada pembentukan kompleks larut berwarna, bukan pengendapan senyawa tak larut.",
+     "true_version": "Uji FeCl₃ positif ditandai warna ungu pada larutan, bukan endapan putih.",
+     "misconception": "Uji FeCl₃ dikira menghasilkan endapan, karena tertukar dengan uji lain untuk fenol yang menghasilkan endapan."
+    },
+    {
+     "text": "Larutan FeCl₃ netral berwarna kuning pucat, dan perubahan menjadi ungu menandakan uji positif.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.uji_fecl3",
+     "why": "Warna ungu berasal dari kompleks baru Fe(III)–fenolat, sedangkan warna kuning pucat adalah warna pereaksi FeCl₃ sendiri."
+    },
+    {
+     "text": "Larutan fenol memberi warna ungu, tetapi larutan dietil eter tetap kuning pucat.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.uji_fecl3",
+     "why": "Hanya fenol yang punya –OH fenolik untuk membentuk kompleks dengan Fe³⁺; eter tidak punya –OH sama sekali."
+    },
+    {
+     "text": "Gliserol (propana-1,2,3-triol) memberi warna ungu karena memiliki tiga gugus –OH.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.uji_fecl3",
+     "why": "Banyaknya gugus –OH alifatik tidak menolong, sebab tidak ada –OH yang terikat pada cincin aromatik untuk membentuk fenolat.",
+     "true_version": "Gliserol tidak memberi warna ungu; yang menentukan adalah –OH terikat pada cincin aromatik, bukan jumlah –OH.",
+     "misconception": "Makin banyak gugus –OH dalam molekul, makin pasti uji FeCl₃ positif."
+    }
+   ],
+   "explanation": "Uji FeCl₃ adalah uji warna (kuning pucat menjadi ungu) khusus untuk –OH fenolik. Jumlah –OH alifatik tidak berpengaruh, dan tidak ada endapan."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_fecl3.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.uji_fecl3"
+   ],
+   "stem": "Ke dalam larutan senyawa aromatik X ditambahkan beberapa tetes FeCl₃ netral dan timbul warna ungu. Simpulan yang paling tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "X memiliki gugus karbonil yang terikat pada cincin",
+     "misconception": "Mengira warna ungu adalah ciri senyawa karbonil, padahal uji ini mendeteksi –OH fenolik."
+    },
+    {
+     "text": "X memiliki ikatan rangkap C=C di luar cincin",
+     "misconception": "Mengira warna ungu menandakan alkena, padahal alkena diuji dengan air bromin atau KMnO₄."
+    },
+    {
+     "text": "X adalah alkohol primer dengan –OH pada rantai samping",
+     "misconception": "Mengira alkohol primer, termasuk yang –OH-nya pada rantai samping cincin, memberi kompleks ungu dengan Fe³⁺."
+    },
+    {
+     "text": "X adalah eter aromatik seperti anisol",
+     "misconception": "Mengira eter aromatik, karena punya cincin dan O, membentuk kompleks ungu seperti fenol."
+    },
+    {
+     "text": "X memiliki gugus –OH yang terikat langsung pada cincin"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Warna ungu dengan FeCl₃ adalah ciri gugus –OH fenolik, yaitu –OH yang terikat langsung pada cincin aromatik."
+  },
+  {
+   "id": "kim.alkohol_eter.uji_fecl3.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.uji_fecl3"
+   ],
+   "stem": "Larutan uji dibuat dengan melarutkan {m} g fenol (Mr = 94) dalam air hingga volume {V} mL. Sebanyak 2,0 mL larutan itu diambil dan ditetesi FeCl₃ untuk uji ungu. Berapa mmol fenol dalam 2,0 mL larutan yang diuji?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.5,
+      2,
+      1
+     ],
+     "V": [
+      50,
+      100,
+      0
+     ]
+    },
+    "answer": "m / 94 * 2 / V * 1000",
+    "steps": [
+     {
+      "text": "mol fenol total = {m} / 94",
+      "expr": "m / 94"
+     },
+     {
+      "text": "konsentrasi = mol / ({V}/1000 L)",
+      "expr": "m / 94 / (V / 1000)"
+     },
+     {
+      "text": "mmol dalam 2,0 mL = M × 2,0 mL",
+      "expr": "m / 94 / (V / 1000) * 2"
+     }
+    ],
+    "unit": "mmol",
+    "tolerance": 0.01
+   },
+   "explanation": "Hitung dulu mol fenol dari massa dan Mr, lalu konsentrasinya, kemudian jumlah zat dalam alikuot 2,0 mL (mmol = M × mL)."
+  },
+  {
+   "id": "kim.alkohol_eter.eter_sifat.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.eter_sifat"
+   ],
+   "stem": "Tentang sifat fisik dan kimia eter.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Berbeda dari sikapnya terhadap basa, eter dapat diputus oleh HI pekat.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.eter_sifat",
+     "why": "HI adalah asam halida kuat: O eter diprotonasi, lalu I⁻ dapat menyerang karbon di sebelahnya."
+    },
+    {
+     "text": "Eter lebih reaktif daripada alkohol karena ikatan C–O–C mudah putus oleh basa dan oksidator ringan.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.eter_sifat",
+     "why": "Ikatan C–O–C tidak punya H asam maupun H yang mudah dioksidasi, sehingga eter lembam terhadap pereaksi itu.",
+     "true_version": "Eter relatif lembam terhadap basa dan oksidator ringan, sehingga dipakai sebagai pelarut.",
+     "misconception": "Eter dikira reaktif karena ikatan C–O dianggap lemah, padahal justru stabil terhadap basa dan oksidator ringan."
+    },
+    {
+     "text": "Antarmolekul eter hanya memiliki gaya dipol–dipol lemah dan gaya London.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.eter_sifat",
+     "why": "Eter tidak punya O–H sehingga tidak ada ikatan hidrogen; C–O–C polar lemah (dipol–dipol), ditambah gaya London antarrantai karbon."
+    },
+    {
+     "text": "Eter berantai karbon panjang dapat membentuk ikatan hidrogen sesama molekulnya.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.eter_sifat",
+     "why": "Panjang rantai tidak menambah H pada O; semua H eter terikat pada C, sehingga tidak ada donor ikatan hidrogen.",
+     "true_version": "Eter, berapa pun panjang rantainya, tidak membentuk ikatan hidrogen sesama molekulnya karena tidak ada H yang terikat pada O.",
+     "misconception": "Ikatan hidrogen dikira muncul bila molekul cukup besar, padahal syaratnya adalah H yang terikat pada O, N, atau F."
+    }
+   ],
+   "explanation": "Eter tak punya O–H, jadi tidak ada ikatan hidrogen sesama molekul dan titik didihnya rendah (mirip alkana). Eter lembam terhadap basa dan oksidator ringan, tetapi dapat diputus oleh HI pekat."
+  },
+  {
+   "id": "kim.alkohol_eter.eter_sifat.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.eter_sifat"
+   ],
+   "stem": "Dietil eter (Mr = 74) mendidih pada 35 °C, sedangkan butan-1-ol (Mr = 74) pada 118 °C. Penyebab perbedaan itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ikatan C–O dalam eter lebih lemah sehingga mudah putus saat mendidih",
+     "misconception": "Mengira mendidih berarti memutus ikatan kovalen; padahal yang diatasi adalah gaya antarmolekul."
+    },
+    {
+     "text": "molekul eter lebih ringan daripada molekul butan-1-ol",
+     "misconception": "Mengira titik didih ditentukan massa; padahal keduanya Mr 74, jadi bukan massa yang berbeda."
+    },
+    {
+     "text": "eter tidak punya pasangan elektron bebas pada atom O",
+     "misconception": "Mengira O pada eter tidak punya pasangan elektron bebas; padahal punya, tetapi tidak ada H pada O untuk ikatan hidrogen sesama molekul."
+    },
+    {
+     "text": "eter bersifat nonpolar sehingga tidak ada gaya tarik antarmolekul sama sekali",
+     "misconception": "Mengira eter nonpolar murni; padahal C–O–C bersudut dan polar sedikit sehingga ada dipol–dipol lemah plus gaya London."
+    },
+    {
+     "text": "antarmolekul eter tidak membentuk ikatan hidrogen karena tidak ada O–H"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Butan-1-ol punya O–H sehingga membentuk ikatan hidrogen antarmolekul yang kuat. Dietil eter tidak punya O–H, jadi hanya dipol–dipol lemah dan gaya London, dan titik didihnya jauh lebih rendah."
+  },
+  {
+   "id": "kim.alkohol_eter.eter_sifat.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.eter_sifat"
+   ],
+   "stem": "Pentana praktis tidak larut dalam air, sedangkan dietil eter sedikit larut. Alasan yang tepat adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "atom O eter dapat menerima ikatan hidrogen dari molekul air"
+    },
+    {
+     "text": "eter dapat memberikan ikatan hidrogen kepada air melalui H pada atom O",
+     "misconception": "Mengira eter punya H pada O seperti alkohol sehingga dapat mendonorkan ikatan hidrogen."
+    },
+    {
+     "text": "eter terionisasi dalam air menjadi ion yang terhidrasi",
+     "misconception": "Mengira eter terurai menjadi ion di air seperti garam; padahal eter tetap molekul netral."
+    },
+    {
+     "text": "eter bereaksi dengan air membentuk alkohol yang mudah larut",
+     "misconception": "Mengira eter terhidrolisis oleh air menjadi alkohol; padahal eter lembam terhadap air."
+    },
+    {
+     "text": "pentana lebih polar daripada eter sehingga sukar bercampur dengan air",
+     "misconception": "Membalik kepolaran: pentana dianggap lebih polar daripada eter, padahal pentana nonpolar."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Atom O eter punya pasangan elektron bebas yang dapat menerima ikatan hidrogen dari H₂O, sedangkan pentana tidak punya atom yang mampu berikatan hidrogen dengan air."
+  },
+  {
+   "id": "kim.alkohol_eter.pemutusan_eter.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.pemutusan_eter"
+   ],
+   "stem": "Etil fenil eter (C₆H₅OCH₂CH₃) dipanaskan dengan HBr pekat berlebih. Produk organiknya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C₆H₅Br dan CH₃CH₂OH",
+     "misconception": "Mengira Br⁻ menyerang karbon cincin dan melepaskan alkohol; padahal karbon sp² tidak diserang SN2 sehingga yang terbentuk fenol."
+    },
+    {
+     "text": "C₆H₅Br dan CH₃CH₂Br",
+     "misconception": "Mengira HBr berlebih juga mengubah fenol menjadi bromobenzena; padahal ikatan C–O fenol sangat sukar putus."
+    },
+    {
+     "text": "C₆H₅OH dan CH₂=CH₂",
+     "misconception": "Mengira eter dengan asam pekat panas menghasilkan alkena seperti dehidrasi alkohol."
+    },
+    {
+     "text": "C₆H₅OH dan CH₃CH₂Br"
+    },
+    {
+     "text": "C₆H₅OH dan CH₃CH₂OH",
+     "misconception": "Mengira asam halida hanya menghidrolisis eter dan tidak membawa halogen; padahal HBr berlebih mengubah alkohol alifatik menjadi bromida."
+    }
+   ],
+   "answer": "D",
+   "explanation": "O diprotonasi, lalu Br⁻ menyerang karbon sp³ (CH₂) sehingga terbentuk bromoetana. Karbon cincin tidak diserang, jadi fenol terbentuk dan tidak berubah lagi."
+  },
+  {
+   "id": "kim.alkohol_eter.pemutusan_eter.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.pemutusan_eter"
+   ],
+   "stem": "Tentang pemutusan eter oleh asam halida pekat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dengan 1 ekuivalen HX, eter dialkil langsung berubah menjadi dua haloalkana.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.pemutusan_eter",
+     "why": "Satu ekuivalen HX hanya menyediakan satu halida, sehingga hanya satu ikatan C–O yang putus dan sisanya berupa alkohol.",
+     "true_version": "Dengan 1 ekuivalen HX, eter dialkil menghasilkan satu haloalkana dan satu alkohol; dua haloalkana hanya dengan HX berlebih.",
+     "misconception": "Eter dikira diubah seluruhnya menjadi haloalkana sekaligus, tanpa memperhatikan jumlah HX yang tersedia."
+    },
+    {
+     "text": "Tahap pertama pemutusan eter adalah serangan I⁻ langsung ke atom O.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.pemutusan_eter",
+     "why": "Gugus pergi harus baik; –OR sendiri gugus pergi buruk, jadi O harus diprotonasi lebih dulu menjadi R–OH⁺–R'.",
+     "true_version": "Tahap pertama adalah protonasi atom O eter oleh HI; baru sesudahnya I⁻ menyerang karbon.",
+     "misconception": "Langkah protonasi dilewati dan nukleofil dikira menyerang O secara langsung."
+    },
+    {
+     "text": "tert-Butil metil eter dengan HI menghasilkan tert-butil iodida dan metanol.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.pemutusan_eter",
+     "why": "Gugus tersier membentuk karbokation yang stabil setelah protonasi, sehingga jalur SN1 mengalahkan serangan SN2 pada CH₃."
+    },
+    {
+     "text": "HI lebih efektif daripada HBr dalam memutus eter.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.pemutusan_eter",
+     "why": "I⁻ adalah nukleofil yang lebih baik dan HI asam yang lebih kuat daripada HBr, sehingga serangan pada eter terprotonasi lebih cepat."
+    }
+   ],
+   "explanation": "Pemutusan eter perlu O diprotonasi dulu dan I⁻ atau Br⁻ sebagai nukleofil. Tempat serangan ditentukan jenis gugus alkil (primer/metil SN2, tersier SN1), dan jumlah HX menentukan apakah alkohol berhenti atau ikut menjadi halida."
+  },
+  {
+   "id": "kim.alkohol_eter.pemutusan_eter.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.pemutusan_eter"
+   ],
+   "stem": "Sebanyak {m} g dietil eter (C₂H₅OC₂H₅, Mr = 74) dipanaskan dengan HI pekat berlebih hingga seluruh eter menjadi iodoetana (C₂H₅I, Mr = 156) dan air. Jika rendemen reaksi {y}%, berapa gram iodoetana yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      12,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 74 * 2 * 156 * y / 100",
+    "steps": [
+     {
+      "text": "mol eter = {m} / 74",
+      "expr": "m / 74"
+     },
+     {
+      "text": "dengan HI berlebih: C₂H₅OC₂H₅ + 2 HI → 2 C₂H₅I + H₂O, mol C₂H₅I = 2 × mol eter",
+      "expr": "m / 74 * 2"
+     },
+     {
+      "text": "massa teoretis = mol × 156",
+      "expr": "m / 74 * 2 * 156"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 74 * 2 * 156 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu molekul eter menghasilkan dua iodoetana bila HI berlebih (alkohol hasil ikut diubah menjadi iodida). Kalikan dengan rendemen untuk massa yang benar-benar diperoleh."
+  },
+  {
+   "id": "kim.alkohol_eter.pemutusan_eter.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.pemutusan_eter"
+   ],
+   "stem": "Tetrahidropiran (eter siklik C₅H₁₀O, cincin enam anggota) dipanaskan dengan HBr pekat berlebih. Produk organiknya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "5-bromopentan-1-ol",
+     "misconception": "Mengira alkohol hasil pemutusan pertama tidak ikut bereaksi meski HBr berlebih; itu hanya hasil bila HBr 1 ekuivalen."
+    },
+    {
+     "text": "1,5-dibromopentana"
+    },
+    {
+     "text": "bromosikloheksana",
+     "misconception": "Mengira Br menggantikan O dengan cincin tetap tertutup; padahal ikatan C–O putus dan cincin terbuka."
+    },
+    {
+     "text": "pentana-1,5-diol",
+     "misconception": "Mengira pemutusan oleh asam halida menghasilkan diol, seperti hidrolisis oleh air, tanpa membawa Br."
+    },
+    {
+     "text": "1,2-dibromopentana",
+     "misconception": "Mengira Br dapat berpindah ke posisi 1 dan 2; padahal Br menempel pada karbon yang semula terikat O (posisi 1 dan 5)."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Dengan HBr berlebih, kedua ikatan C–O tetrahidropiran diputus sehingga cincin terbuka dan kedua ujung menjadi bromida: BrCH₂CH₂CH₂CH₂CH₂Br."
+  },
+  {
+   "id": "kim.alkohol_eter.epoksida_reaksi.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.epoksida_reaksi"
+   ],
+   "stem": "Stirena oksida (feniloksirana: cincin epoksida dengan C₆H₅ pada salah satu karbonnya, karbon lainnya CH₂) direaksikan dengan CH₃ONa dalam CH₃OH. Produk utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1,2-dimetoksi-1-feniletana",
+     "misconception": "Mengira dua gugus CH₃O ditambahkan sekaligus pada kedua karbon epoksida, padahal satu nukleofil menyerang satu karbon dan O menjadi OH."
+    },
+    {
+     "text": "1-feniletana-1,2-diol",
+     "misconception": "Mengira nukleofil yang menyerang adalah air/HO⁻, padahal nukleofil dalam reaksi ini adalah CH₃O⁻."
+    },
+    {
+     "text": "2-metoksi-1-feniletanol"
+    },
+    {
+     "text": "2-metoksi-2-feniletanol",
+     "misconception": "Mengira nukleofil basa menyerang karbon yang lebih tersubstitusi (benzilik) seperti dalam suasana asam; padahal basa menyerang CH₂."
+    },
+    {
+     "text": "tidak bereaksi; epoksida tetap utuh",
+     "misconception": "Mengira cincin epoksida stabil terhadap basa seperti eter biasa; padahal cincin tegang terbuka oleh nukleofil kuat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dalam suasana basa, CH₃O⁻ menyerang karbon yang kurang terhalang, yaitu CH₂, sehingga O pada karbon benzilik menjadi OH: C₆H₅CH(OH)CH₂OCH₃ (2-metoksi-1-feniletanol)."
+  },
+  {
+   "id": "kim.alkohol_eter.epoksida_reaksi.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.epoksida_reaksi"
+   ],
+   "stem": "Tentang pembukaan cincin epoksida.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam suasana basa, epoksida lebih dulu diprotonasi sebelum diserang nukleofil.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.epoksida_reaksi",
+     "why": "Dalam basa tidak ada asam yang tersedia untuk memprotonasi O; regangan cincin sudah cukup agar nukleofil kuat dapat menyerang.",
+     "true_version": "Dalam suasana basa, nukleofil kuat menyerang cincin langsung; proton baru diambil sesudahnya dari pelarut.",
+     "misconception": "Mekanisme suasana asam dianggap berlaku juga dalam basa, termasuk langkah protonasi di awal."
+    },
+    {
+     "text": "Dalam suasana asam, nukleofil lemah seperti H₂O dapat membuka cincin epoksida yang telah diprotonasi.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.epoksida_reaksi",
+     "why": "Protonasi mengubah O menjadi gugus pergi yang baik, sehingga nukleofil lemah pun cukup untuk menyerang."
+    },
+    {
+     "text": "Epoksida lebih mudah dibuka daripada eter biasa karena cincin tiga anggotanya tegang.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.epoksida_reaksi",
+     "why": "Sudut ikatan dalam cincin tiga jauh di bawah sudut ideal, dan pembukaan cincin melepaskan regangan itu."
+    },
+    {
+     "text": "Pembukaan epoksida oleh H₃O⁺ menghasilkan alkena.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.epoksida_reaksi",
+     "why": "Air adalah nukleofil yang menyerang karbon epoksida, sehingga produk memiliki dua gugus –OH, bukan ikatan rangkap C=C.",
+     "true_version": "Pembukaan epoksida oleh air dan asam menghasilkan diol vicinal (1,2-diol).",
+     "misconception": "Epoksida dengan asam dianggap kehilangan air (dehidrasi) seperti alkohol."
+    }
+   ],
+   "explanation": "Epoksida terbuka karena regangan cincin. Asam mengaktifkannya dengan protonasi (nukleofil lemah cukup, produk diol bila air), sedangkan basa memakai nukleofil kuat langsung."
+  },
+  {
+   "id": "kim.alkohol_eter.epoksida_reaksi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.epoksida_reaksi"
+   ],
+   "stem": "1-Metil-1,2-epoksisikloheksana (karbon 1 tersier, karbon 2 sekunder) direaksikan dengan CH₃OH berasam (H⁺ katalitik). Produk utamanya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1-metilsikloheksana-1,2-diol",
+     "misconception": "Mengira air dari asam atau pelarut menjadi nukleofil, padahal nukleofil adalah CH₃OH sehingga ada gugus OCH₃ dalam produk."
+    },
+    {
+     "text": "2-metoksi-1-metilsikloheksan-1-ol",
+     "misconception": "Mengira nukleofil menyerang karbon yang kurang tersubstitusi seperti dalam basa, padahal dalam asam serangan pada karbon yang lebih tersubstitusi."
+    },
+    {
+     "text": "2-metilsikloheksanon",
+     "misconception": "Mengira epoksida bereaksi dengan asam menjadi keton melalui penataan ulang, padahal dalam metanol nukleofil menyerang cincin."
+    },
+    {
+     "text": "2-metoksi-2-metilsikloheksan-1-ol"
+    },
+    {
+     "text": "1-metilsikloheksena",
+     "misconception": "Mengira epoksida dengan asam kehilangan O seperti dehidrasi, menghasilkan alkena."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dalam asam, O diprotonasi dan CH₃OH menyerang karbon yang lebih tersubstitusi (tersier, bermuatan positif parsial lebih besar). Hasilnya OCH₃ pada C tersier dan OH pada C sekunder."
+  },
+  {
+   "id": "kim.alkohol_eter.epoksida_reaksi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.epoksida_reaksi"
+   ],
+   "stem": "Sebanyak {m} g sikloheksena oksida (Mr = 98) dibuka dengan air berasam menjadi sikloheksana-1,2-diol (Mr = 116). Jika rendemennya {y}%, berapa gram diol yang diperoleh?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      30,
+      1
+     ],
+     "y": [
+      60,
+      95,
+      0
+     ]
+    },
+    "answer": "m / 98 * 116 * y / 100",
+    "steps": [
+     {
+      "text": "mol epoksida = {m} / 98",
+      "expr": "m / 98"
+     },
+     {
+      "text": "epoksida + H₂O → diol (1 : 1), mol diol teoretis sama",
+      "expr": "m / 98"
+     },
+     {
+      "text": "massa teoretis = mol × 116",
+      "expr": "m / 98 * 116"
+     },
+     {
+      "text": "massa nyata = massa teoretis × {y}/100",
+      "expr": "m / 98 * 116 * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Pembukaan cincin oleh air menambahkan satu H₂O per epoksida, jadi perbandingan mol 1 : 1. Massa diol = mol × Mr × rendemen."
+  },
+  {
+   "id": "kim.alkohol_eter.eter_mahkota.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.eter_mahkota"
+   ],
+   "stem": "Eter mahkota yang paling cocok untuk mengikat ion K⁺ secara selektif adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "12-mahkota-4",
+     "misconception": "Mengira kation harus dibungkus rapat oleh cincin kecil; padahal rongga 12-mahkota-4 terlalu kecil untuk K⁺ (cocok untuk Li⁺)."
+    },
+    {
+     "text": "15-mahkota-5",
+     "misconception": "Mengira K⁺ cocok dengan rongga yang sedikit lebih kecil; padahal rongga 15-mahkota-5 sesuai untuk Na⁺."
+    },
+    {
+     "text": "18-mahkota-6"
+    },
+    {
+     "text": "24-mahkota-8",
+     "misconception": "Mengira cincin yang makin besar selalu mengikat lebih kuat; padahal rongganya terlalu besar sehingga kontak ion–dipol lemah."
+    },
+    {
+     "text": "30-mahkota-10",
+     "misconception": "Mengira makin banyak atom O selalu lebih baik; padahal ikatan terbaik terjadi bila ukuran rongga sesuai ukuran kation."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Rongga 18-mahkota-6 berukuran sesuai dengan ion K⁺, sehingga keenam atom O dapat berdekatan dengan kation dan ikatan ion–dipolnya paling kuat."
+  },
+  {
+   "id": "kim.alkohol_eter.eter_mahkota.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.eter_mahkota"
+   ],
+   "stem": "Tentang eter mahkota, misalnya 18-mahkota-6.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Nama 18-mahkota-6 menyatakan cincin 18 atom yang mengandung 6 atom O.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.eter_mahkota",
+     "why": "Angka pertama adalah jumlah seluruh atom cincin, angka kedua jumlah atom O di dalamnya."
+    },
+    {
+     "text": "Eter mahkota tidak dapat membuat garam anorganik larut dalam pelarut nonpolar.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.eter_mahkota",
+     "why": "Kompleks kation–eter mahkota memiliki bagian luar –CH₂– yang nonpolar, sehingga larut dalam pelarut nonpolar bersama anionnya.",
+     "true_version": "Eter mahkota membuat garam seperti KMnO₄ dapat larut dalam benzena karena bagian luar kompleks nonpolar.",
+     "misconception": "Garam dianggap selalu tidak larut dalam pelarut nonpolar, meskipun kationnya terbungkus eter mahkota."
+    },
+    {
+     "text": "Kation terikat di bagian luar cincin, pada gugus –CH₂– yang mengelilingi cincin.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.eter_mahkota",
+     "why": "Gugus –CH₂– nonpolar tidak dapat menarik kation; pasangan elektron bebas O yang berada di sisi rongga yang menarik kation.",
+     "true_version": "Kation terikat di dalam rongga oleh atom O melalui gaya ion–dipol.",
+     "misconception": "Kation dibayangkan menempel di permukaan luar cincin, padahal atom O mengarah ke dalam rongga."
+    },
+    {
+     "text": "Satu molekul 18-mahkota-6 dapat mengikat satu ion K⁺ di rongganya.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.eter_mahkota",
+     "why": "Rongga hanya cukup untuk satu kation yang diapit enam atom O."
+    }
+   ],
+   "explanation": "Eter mahkota mengikat kation di rongga lewat atom O dan luar kompleksnya nonpolar, sehingga garamnya dapat larut dalam pelarut nonpolar."
+  },
+  {
+   "id": "kim.alkohol_eter.eter_mahkota.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.eter_mahkota"
+   ],
+   "stem": "Padatan KI tidak larut dalam heksana, tetapi larut setelah ditambah sedikit 18-mahkota-6. Penjelasannya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "heksana bereaksi dengan KI membentuk senyawa baru yang larut",
+     "misconception": "Mengira garam larut karena bereaksi dengan pelarut; padahal tidak ada reaksi, hanya pembentukan kompleks dengan kation."
+    },
+    {
+     "text": "18-mahkota-6 mengubah K⁺ menjadi atom K netral yang larut",
+     "misconception": "Mengira eter mahkota mereduksi kation; padahal K⁺ tetap berupa ion di dalam rongga."
+    },
+    {
+     "text": "18-mahkota-6 menaikkan kepolaran heksana sehingga garam ionik larut",
+     "misconception": "Mengira eter mahkota mengubah kepolaran pelarut; padahal ia membungkus kation, bukan mengubah pelarut."
+    },
+    {
+     "text": "kompleks K⁺ yang bagian luarnya nonpolar sehingga larut dalam heksana"
+    },
+    {
+     "text": "18-mahkota-6 menarik anion I⁻ ke dalam rongganya",
+     "misconception": "Mengira rongga eter mahkota mengikat anion; padahal atom O (bermuatan parsial negatif) menarik kation, bukan anion."
+    }
+   ],
+   "answer": "D",
+   "explanation": "18-mahkota-6 membungkus K⁺ di rongganya dengan bagian luar –CH₂– yang nonpolar. Kompleks itu larut dalam heksana bersama I⁻ sebagai pasangan ion."
+  },
+  {
+   "id": "kim.alkohol_eter.eter_mahkota.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.eter_mahkota"
+   ],
+   "stem": "Sebanyak {m} g KBr (Mr = 119) akan dilarutkan dalam pelarut nonpolar dengan 18-mahkota-6 (Mr = 264) yang mengikat K⁺ dengan perbandingan 1 : 1. Berapa gram 18-mahkota-6 yang diperlukan paling sedikit?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      1,
+      8,
+      1
+     ]
+    },
+    "answer": "m / 119 * 264",
+    "steps": [
+     {
+      "text": "mol KBr = {m} / 119 (sama dengan mol K⁺)",
+      "expr": "m / 119"
+     },
+     {
+      "text": "mol eter mahkota = mol K⁺ (1 : 1)",
+      "expr": "m / 119"
+     },
+     {
+      "text": "massa eter mahkota = mol × 264",
+      "expr": "m / 119 * 264"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu eter mahkota mengikat satu K⁺, jadi mol eter mahkota sama dengan mol KBr. Massanya mol × 264."
+  },
+  {
+   "id": "kim.alkohol_eter.membedakan_alkohol_eter.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.membedakan_alkohol_eter"
+   ],
+   "stem": "Sampel cair isomer C₄H₁₀O ditambah logam Na: terbentuk gelembung gas. Pada uji lain, sampel itu dengan K₂Cr₂O₇/H⁺ tetap jingga setelah dipanaskan. Sampel itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "butan-1-ol (alkohol primer)",
+     "misconception": "Mengira alkohol primer tidak teroksidasi; padahal primer berubah jingga menjadi hijau dengan K₂Cr₂O₇/H⁺."
+    },
+    {
+     "text": "butan-2-ol (alkohol sekunder)",
+     "misconception": "Mengira alkohol sekunder tidak dioksidasi; padahal sekunder menjadi keton dan warna berubah hijau."
+    },
+    {
+     "text": "dietil eter (eter simetris)",
+     "misconception": "Mengira gelembung gas dapat berasal dari eter karena adanya atom O; padahal eter tidak punya O–H."
+    },
+    {
+     "text": "2-metilpropan-2-ol (alkohol tersier)"
+    },
+    {
+     "text": "metil propil eter (eter tak simetris)",
+     "misconception": "Mengira eter tak simetris cukup polar untuk bereaksi dengan Na; padahal tidak ada H asam pada eter."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Gelembung H₂ dengan Na menunjukkan ada O–H (alkohol). Tidak berubahnya warna K₂Cr₂O₇ menunjukkan alkohol tidak dapat dioksidasi, yaitu alkohol tersier."
+  },
+  {
+   "id": "kim.alkohol_eter.membedakan_alkohol_eter.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.membedakan_alkohol_eter"
+   ],
+   "stem": "Perhatikan isomer C₃H₈O: propan-2-ol dan metil etil eter (CH₃OCH₂CH₃).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Propan-2-ol menghasilkan gelembung gas dengan logam Na, sedangkan metil etil eter tidak.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.membedakan_alkohol_eter",
+     "why": "Propan-2-ol punya O–H yang dapat diganti Na menghasilkan H₂; metil etil eter tidak punya H pada O."
+    },
+    {
+     "text": "Propan-2-ol mengubah K₂Cr₂O₇/H⁺ dari jingga menjadi hijau, sedangkan metil etil eter tidak.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.membedakan_alkohol_eter",
+     "why": "Alkohol sekunder dioksidasi menjadi keton dan Cr(VI) tereduksi menjadi Cr(III); eter tidak teroksidasi."
+    },
+    {
+     "text": "HI pekat panas hanya bereaksi dengan alkohol, sehingga dapat dipakai sebagai uji pembeda.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.membedakan_alkohol_eter",
+     "why": "Eter pun diprotonasi dan diputus oleh HI pekat, sehingga kedua senyawa menghasilkan haloalkana dan hasilnya tidak membedakan.",
+     "true_version": "HI pekat memutus eter dan mengubah alkohol menjadi haloalkana, sehingga tidak selektif.",
+     "misconception": "Eter dianggap lembam terhadap semua asam, termasuk HI pekat."
+    },
+    {
+     "text": "Titik didih metil etil eter lebih tinggi daripada propan-2-ol karena eter lebih polar.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.membedakan_alkohol_eter",
+     "why": "Propan-2-ol membentuk ikatan hidrogen antarmolekul, sedangkan eter tidak, sehingga propan-2-ol mendidih lebih tinggi.",
+     "true_version": "Titik didih propan-2-ol lebih tinggi daripada metil etil eter karena ikatan hidrogen.",
+     "misconception": "Titik didih dikira ditentukan oleh kepolaran ikatan C–O saja, tanpa memperhitungkan ikatan hidrogen."
+    }
+   ],
+   "explanation": "Pembeda alkohol dan eter isomer adalah gugus O–H: Na menguji adanya O–H, K₂Cr₂O₇ menguji oksidasi alkohol primer/sekunder. HI pekat tidak selektif."
+  },
+  {
+   "id": "kim.alkohol_eter.membedakan_alkohol_eter.03",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.membedakan_alkohol_eter"
+   ],
+   "stem": "Sebuah sampel hipotetis seberat {m} g adalah campuran propan-1-ol (Mr = 60) dan metil etil eter (Mr = 60). Sampel mengandung {w}% massa propan-1-ol. Sampel direaksikan dengan Na berlebih pada 25 °C dan 1 atm (volume molar gas 24,5 L/mol). Berapa mL gas H₂ yang terbentuk?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      0.2,
+      0.8,
+      1
+     ],
+     "w": [
+      20,
+      80,
+      0
+     ]
+    },
+    "answer": "m * w / 100 / 60 * 0.5 * 24.5 * 1000",
+    "steps": [
+     {
+      "text": "massa propan-1-ol = {m} × {w}/100 g; mol = massa / 60",
+      "expr": "m * w / 100 / 60"
+     },
+     {
+      "text": "2 ROH + 2 Na → 2 RONa + H₂, jadi mol H₂ = 0,5 × mol alkohol (eter tidak bereaksi)",
+      "expr": "m * w / 100 / 60 * 0.5"
+     },
+     {
+      "text": "volume H₂ = mol × 24,5 L/mol × 1000 mL/L",
+      "expr": "m * w / 100 / 60 * 0.5 * 24.5 * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Hanya alkohol yang menghasilkan H₂ (setengah mol per mol alkohol); eter isomernya tidak bereaksi. Hitung mol alkohol dari massa dan Mr, lalu volume H₂ dari volume molar."
+  },
+  {
+   "id": "kim.alkohol_eter.pinakol.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.pinakol"
+   ],
+   "stem": "Sebuah diol vicinal dipanaskan dengan H₂SO₄ encer sehingga mengalami penataan ulang pinakol. Nilailah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setelah H₂O lepas, karbon yang ditinggalkannya menjadi karbanion.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.pinakol",
+     "why": "Gugus pergi H₂O membawa pasangan elektron ikatan C–O, sehingga karbon kekurangan elektron dan bermuatan positif.",
+     "true_version": "Setelah H₂O lepas, karbon yang ditinggalkannya menjadi karbokation.",
+     "misconception": "Menganggap karbon mendapat elektron ketika gugus pergi lepas, padahal gugus pergi membawa pasangan elektron ikatan."
+    },
+    {
+     "text": "Gugus pada karbon bertetangga berpindah ke karbon positif bersama pasangan elektron ikatannya.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.pinakol",
+     "why": "Inilah pergeseran 1,2 yang memindahkan muatan positif ke karbon yang membawa OH."
+    },
+    {
+     "text": "Produk akhirnya alkena, seperti pada dehidrasi alkohol biasa.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.pinakol",
+     "why": "Karbokation menjalani pergeseran 1,2 menjadi ion karbonil terprotonasi, bukan melepas H⁺ dari karbon tetangga; hasil akhirnya C=O.",
+     "true_version": "Produk akhirnya keton atau aldehida.",
+     "misconception": "Menyamakan semua reaksi asam kuat pada alkohol dengan dehidrasi yang selalu menghasilkan alkena."
+    },
+    {
+     "text": "Rumus molekul produk karbonil sama dengan rumus diol awal dikurangi satu molekul H₂O.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.pinakol",
+     "why": "Hanya satu H₂O yang lepas; gugus yang bergeser tetap berada dalam molekul."
+    }
+   ],
+   "explanation": "Pada penataan ulang pinakol, satu H₂O lepas dan sebuah gugus bergeser ke karbon positif sehingga terbentuk karbonil, bukan alkena."
+  },
+  {
+   "id": "kim.alkohol_eter.pinakol.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.pinakol"
+   ],
+   "stem": "Dalam H₂SO₄ encer, 2-metilpropana-1,2-diol (CH₃)₂C(OH)–CH₂OH mengalami penataan ulang pinakol. Apa produk utamanya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,2-dimetiloksirana",
+     "misconception": "Menganggap diol dalam asam menutup cincin menjadi eter siklik tiga anggota."
+    },
+    {
+     "text": "2-metilpropena",
+     "misconception": "Menganggap reaksi asam pada alkohol hanya dehidrasi menjadi alkena."
+    },
+    {
+     "text": "2-metilpropanal"
+    },
+    {
+     "text": "Propanon dan metanal",
+     "misconception": "Menganggap asam memutus ikatan C–C antara dua karbon ber-OH seperti pemutusan diol oleh periodat."
+    },
+    {
+     "text": "Asam 2-metilpropanoat",
+     "misconception": "Menganggap aldehida yang terbentuk langsung dioksidasi oleh asam sulfat menjadi asam karboksilat."
+    }
+   ],
+   "answer": "C",
+   "explanation": "OH tersier (C2) lepas dan membentuk karbokation tersier. Satu H dari CH₂OH bergeser ke C2, sehingga CH₂OH menjadi gugus CH=O⁺H yang melepas H⁺ menjadi aldehida (CH₃)₂CH–CHO."
+  },
+  {
+   "id": "kim.alkohol_eter.pinakol.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.pinakol"
+   ],
+   "stem": "Manakah diol berikut yang dapat mengalami penataan ulang pinakol dengan asam kuat?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3-metilpentana-2,3-diol"
+    },
+    {
+     "text": "Butana-1,4-diol",
+     "misconception": "Menganggap OH pada dua ujung rantai saling bertetangga sehingga dianggap diol vicinal."
+    },
+    {
+     "text": "Propana-1,3-diol",
+     "misconception": "Menganggap dua OH yang terpisah satu karbon masih cukup dekat untuk pergeseran 1,2."
+    },
+    {
+     "text": "Butana-1,3-diol",
+     "misconception": "Menganggap OH pada karbon 1 dan 3 cukup dekat untuk pergeseran 1,2, padahal keduanya tidak pada karbon bertetangga."
+    },
+    {
+     "text": "Pentana-2,4-diol",
+     "misconception": "Menganggap dua OH sekunder sudah memadai tanpa memeriksa bahwa keduanya tidak berada pada karbon bertetangga."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Penataan ulang pinakol memerlukan dua OH pada karbon bertetangga (1,2-diol): satu lepas sebagai H₂O, karbon yang lain menjadi C=O. Hanya 3-metilpentana-2,3-diol yang memenuhi syarat itu."
+  },
+  {
+   "id": "kim.alkohol_eter.pinakol.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.alkohol_eter.pinakol"
+   ],
+   "stem": "Dalam H₂SO₄ encer, 2-metilbutana-2,3-diol kehilangan H₂O dari OH di C2 lebih dahulu, bukan dari OH di C3. Alasan yang benar ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "OH pada C3 sekunder sehingga tidak dapat diprotonasi sama sekali",
+     "misconception": "Menganggap OH sekunder tidak bersifat basa sehingga tidak dapat menerima H⁺."
+    },
+    {
+     "text": "karbokation tersier di C2 lebih stabil daripada sekunder di C3"
+    },
+    {
+     "text": "OH⁻ lebih mudah lepas dari karbon yang membawa lebih banyak metil",
+     "misconception": "Menganggap yang lepas adalah OH⁻, padahal gugus pergi sebenarnya H₂O setelah OH diprotonasi."
+    },
+    {
+     "text": "karbokation pada C3 tidak dapat mengalami pergeseran 1,2",
+     "misconception": "Menganggap karbokation sekunder tidak dapat menata ulang, padahal selektivitas ditentukan oleh kestabilan karbokation."
+    },
+    {
+     "text": "C2 bersifat nukleofil sehingga mengusir gugus OH",
+     "misconception": "Menganggap karbon pembawa OH bersifat nukleofil, padahal setelah gugus pergi lepas karbon itu elektrofilik."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Gugus yang lepas ialah yang menghasilkan karbokation lebih stabil. Kation tersier di C2 lebih stabil daripada kation sekunder di C3, sehingga C2 kehilangan H₂O dan C3 kemudian menjadi karbonil."
+  },
+  {
+   "id": "kim.alkohol_eter.pinakol.05",
+   "kind": "bs",
+   "atoms": [
+    "kim.alkohol_eter.pinakol"
+   ],
+   "stem": "Mengenai mekanisme penataan ulang pinakol dari diol vicinal, nilailah pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pemanasan diol vicinal dengan NaOH pekat memberi keton yang sama.",
+     "truth": false,
+     "atom": "kim.alkohol_eter.pinakol",
+     "why": "OH⁻ gugus pergi yang buruk dan basa tidak memprotonasi OH, sehingga tidak ada karbokation yang terbentuk.",
+     "true_version": "Penataan ulang pinakol memerlukan asam; dengan basa tidak terjadi.",
+     "misconception": "Menganggap pemanasan dengan katalis apa saja, termasuk basa, cukup untuk melepas OH dari diol."
+    },
+    {
+     "text": "Pasangan elektron bebas O pada OH yang tersisa menstabilkan karbon positif setelah pergeseran.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.pinakol",
+     "why": "Ion karbonil terprotonasi (oksokarbenium) lebih stabil karena semua atom bermuatan memiliki oktet."
+    },
+    {
+     "text": "Asam kuat hanya berperan sebagai katalis, karena H⁺ dilepas kembali pada tahap akhir.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.pinakol",
+     "why": "H⁺ yang dipakai pada protonasi OH dikembalikan ketika ion karbonil terprotonasi melepas H⁺."
+    },
+    {
+     "text": "Karbon yang tidak kehilangan OH menjadi atom karbon karbonil (C=O) pada produk.",
+     "truth": true,
+     "atom": "kim.alkohol_eter.pinakol",
+     "why": "OH yang tersisa pada karbon tetangga menjadi C=O setelah melepas H⁺."
+    }
+   ],
+   "explanation": "Reaksi dipicu protonasi OH oleh asam. Ion karbonil terprotonasi yang terbentuk melepas H⁺ sehingga asam kembali; basa tidak dapat memulai reaksi."
+  },
+  {
+   "id": "kim.alkohol_eter.pinakol.06",
+   "kind": "calc",
+   "atoms": [
+    "kim.alkohol_eter.pinakol"
+   ],
+   "stem": "Sebanyak {m} g 1,2-dimetilsiklopentana-1,2-diol (Mr = 130,19) diberi H₂SO₄ encer dan dipanaskan sehingga mengalami penataan ulang pinakol menjadi sebuah keton dengan rendemen {y}%. Berapa massa keton yang diperoleh? (Mr H₂O = 18,02)",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      20,
+      1
+     ],
+     "y": [
+      50,
+      90,
+      0
+     ]
+    },
+    "answer": "m / 130.19 * y / 100 * (130.19 - 18.02)",
+    "steps": [
+     {
+      "text": "n diol = {m} / 130,19",
+      "expr": "m / 130.19"
+     },
+     {
+      "text": "Mr keton = Mr diol − Mr H₂O (hanya H₂O yang lepas, gugus yang bergeser tetap dalam molekul) = 130,19 − 18,02 = 112,17",
+      "expr": "130.19 - 18.02"
+     },
+     {
+      "text": "massa keton = n × Mr × {y}/100",
+      "expr": "m / 130.19 * (130.19 - 18.02) * y / 100"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Satu mol diol menghasilkan satu mol keton (selisih Mr = 18, yaitu H₂O). Hitung mol diol, kalikan rendemen, lalu kalikan Mr keton."
+  }
+ ]
+}
