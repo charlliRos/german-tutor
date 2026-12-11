@@ -1,0 +1,136 @@
+{
+ "cards": [
+  {
+   "atom": "kim.spektroskopi.spektrum_elektromagnetik",
+   "title": "Daerah spektrum elektromagnetik dan transisinya",
+   "body": "Energi foton E = hν = hc/λ: makin pendek λ (makin tinggi frekuensi), makin besar energinya. Tiap daerah cocok dengan satu jenis transisi:\n• gelombang radio (± 60–900 MHz): pembalikan spin inti ¹H dalam medan magnet (NMR)\n• gelombang mikro: rotasi molekul\n• inframerah (2,5–25 µm): vibrasi ikatan (IR)\n• tampak (400–700 nm) dan UV (200–400 nm): transisi elektron valensi (UV-Vis)\n• sinar-X: elektron kulit dalam.\nUrutan energi naik: radio < mikro < IR < tampak < UV < sinar-X.\nContoh: foton IR 10 µm dan foton UV 250 nm; rasio λ = 10.000/250 = 40, jadi foton UV 40 kali lebih berenergi.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.ir_prinsip",
+   "title": "Prinsip spektroskopi inframerah",
+   "body": "Molekul menyerap foton IR bila energinya sama dengan selisih tingkat vibrasi ikatan (regangan atau tekukan), dan hanya bila getaran itu mengubah momen dipol ikatan. Ikatan non-polar simetris (N≡N, O=O) tidak menyerap IR.\nPosisi pita dinyatakan sebagai bilangan gelombang ṽ = 1/λ (cm⁻¹) = 10⁷/λ(nm) = 10⁴/λ(µm); rentang lazim 4000–400 cm⁻¹. Ikatan makin kuat (rangkap tiga > rangkap dua > tunggal) dan atom makin ringan (H) → ṽ makin besar. Daerah di atas ± 1500 cm⁻¹ untuk gugus fungsi, di bawahnya daerah sidik jari.\nContoh: pita C≡C pada 2200 cm⁻¹ berarti λ = 10⁷/2200 ≈ 4.545 nm = 4,5 µm.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.ir_serapan_khas",
+   "title": "Serapan IR khas gugus fungsi",
+   "body": "Hafalkan peta ṽ (cm⁻¹):\n• O–H alkohol/fenol 3200–3600, lebar kuat (ikatan hidrogen); O–H asam karboksilat 2500–3300, sangat lebar\n• N–H 3300–3500, lebih tajam: amina primer dua pita, sekunder satu, tersier tidak ada\n• C–H: sp² (=C–H) sedikit di atas 3000; sp³ 2850–3000 (sedikit di bawah)\n• C≡C dan C≡N 2100–2260\n• C=O 1680–1750, tajam dan kuat\n• C=C 1620–1680, lebih lemah; C–O 1000–1300.\nContoh etanol: pita lebar ± 3350 (O–H), ± 2950 (C–H sp³), ± 1050 (C–O), tanpa pita ± 1700.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.ir_membedakan",
+   "title": "Membedakan alkohol, keton, asam, ester dari IR",
+   "body": "Langkah: (1) ada pita C=O tajam kuat ± 1700–1750? (2) ada pita O–H? (3) ada pita C–O kuat 1000–1300?\n• Tanpa C=O, O–H lebar 3200–3600 + C–O ± 1050–1150: alkohol.\n• C=O ± 1715 tanpa O–H dan tanpa C–O kuat: keton (aldehida: C=O ± 1725 plus dua pita C–H lemah ± 2720 dan 2820).\n• C=O ± 1710 + O–H sangat lebar 2500–3300 (menutupi C–H): asam karboksilat.\n• C=O lebih tinggi ± 1735–1750 + C–O kuat, tanpa O–H: ester.\nHilang/munculnya pita O–H memantau reaksi. Hanya asam yang bereaksi 1 : 1 dengan NaOH pada titrasi dingin; ester tidak ikut bereaksi.\nContoh: pita 3350 lebar dan 1050, tanpa pita 1700, jadi alkohol.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.uv_vis_prinsip",
+   "title": "UV-Vis: transisi elektronik dan konjugasi",
+   "body": "Foton UV-tampak (200–800 nm) mengeksitasi elektron dari orbital terisi ke orbital kosong. Transisi lazim: π→π* dan n→π* (pasangan elektron bebas, misalnya pada C=O); σ→σ* butuh UV vakum (< 200 nm), sehingga alkana jenuh tidak menyerap di UV dekat. Kromofor adalah gugus yang memiliki elektron π atau n (C=C, C=O, cincin benzena).\nMakin panjang sistem ikatan rangkap berselang-seling (konjugasi), makin kecil selisih energi orbital, sehingga λmaks bergeser ke panjang gelombang lebih besar (pergeseran merah, batokromik). Zat yang menyerap pada 400–700 nm tampak berwarna.\nKuantitatif: A = εbc (Lambert-Beer).\nContoh: etena 165 nm, 1,3-butadiena 217 nm, 1,3,5-heksatriena 258 nm.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.ms_prinsip",
+   "title": "Prinsip spektrometri massa (ion molekul, fragmen, puncak dasar)",
+   "body": "Dalam spektrometer massa EI (70 eV), molekul M ditembak elektron dan kehilangan satu elektron: M → M⁺• + e⁻. Ion molekul M⁺ memiliki m/z = Mr (muatan 1+, isotop paling melimpah). Ion yang tidak stabil memecah menjadi fragmen: hanya kation yang terdeteksi, sedangkan radikal/molekul netral yang lepas tidak terlihat.\nSumbu x: m/z; sumbu y: kelimpahan relatif. Puncak dasar = puncak tertinggi (100%), ion paling stabil; tidak harus M⁺. Puncak M+1 kecil berasal dari ¹³C (± 1,1% per atom C). Cl: M dan M+2 ≈ 3 : 1; Br: ≈ 1 : 1.\nContoh propana: M⁺ = 44, puncak dasar 29 (C₂H₅⁺).",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.ms_fragmen",
+   "title": "Fragmen umum dan penentuan struktur dari MS",
+   "body": "Selisih M − x (massa yang lepas):\n• M−15: •CH₃; M−17: •OH; M−18: H₂O (alkohol)\n• M−28: CO atau C₂H₄; M−29: •C₂H₅ atau •CHO; M−31: •OCH₃.\nPuncak fragmen: m/z 29 C₂H₅⁺; 43 CH₃CO⁺ (metil keton) atau C₃H₇⁺; 57 C₄H₉⁺; 77 C₆H₅⁺ (fenil); 91 C₇H₇⁺ (benzil, alkilbenzena); 105 C₆H₅CO⁺ (benzoil). Pemutusan terjadi dekat gugus fungsi dan menghasilkan kation paling stabil.\nContoh 2-propanol: M⁺ = 60 (kecil), puncak dasar 45 = M−15 karena lepasnya •CH₃ → CH₃CH=OH⁺.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.ms_rumus_molekul",
+   "title": "Rumus molekul dari M⁺ dan derajat ketidakjenuhan",
+   "body": "Puncak M⁺ memberi massa molekul nominal (C = 12, H = 1, N = 14, O = 16). Aturan nitrogen: M⁺ ganjil berarti jumlah atom N ganjil (1, 3, …); M⁺ genap berarti N berjumlah 0 atau genap. Derajat ketidakjenuhan (DBE) = C − H/2 − X/2 + N/2 + 1, dengan X = halogen (dihitung seperti H); atom O dan S tidak memengaruhi. Satu DBE = satu cincin atau satu ikatan rangkap dua; ikatan rangkap tiga = 2 DBE; cincin benzena = 4 DBE. Contoh: M⁺ = 86 dan hanya C, H, O: C₅H₁₀O (60 + 10 + 16 = 86) memiliki DBE = 5 − 5 + 1 = 1, jadi ada satu C=O, C=C, atau cincin.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.nmr_prinsip",
+   "title": "1H NMR: spin inti dalam medan magnet dan TMS",
+   "body": "Inti ¹H memiliki spin sehingga berperilaku seperti magnet kecil. Dalam medan magnet kuat, spinnya dapat sejajar (energi rendah) atau berlawanan (energi tinggi) dengan medan; selisih energinya sesuai gelombang radio (puluhan sampai ratusan MHz). Bila frekuensi radio sama dengan selisih itu, inti menyerap energi (resonansi). Inti ¹²C dan ¹⁶O tidak berspin sehingga tidak menghasilkan sinyal. Elektron di sekitar H memperisai inti; atom elektronegatif menarik elektron sehingga H kurang terperisai dan resonansi pada geseran δ lebih besar (downfield). Acuannya TMS, Si(CH₃)₄, δ = 0 ppm: 12 H ekivalen memberi satu singlet tajam, dan karena Si kurang elektronegatif daripada C, H-nya sangat terperisai. δ dalam ppm tidak bergantung pada kekuatan medan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.nmr_lingkungan",
+   "title": "Jumlah lingkungan H yang berbeda",
+   "body": "Jumlah sinyal ¹H NMR sama dengan jumlah kelompok H yang tidak ekivalen. H ekivalen bila dapat saling ditukar oleh simetri molekul (bidang cermin, sumbu putar) atau oleh putaran bebas gugus CH₃. Uji: ganti satu H dengan Cl; jika dua pengganti menghasilkan senyawa yang sama, kedua H ekivalen. Contoh: 2-metilpropana (CH₃)₃CH memiliki 9 H dari tiga CH₃ yang ekivalen dan 1 H pada CH, jadi 2 sinyal. Untuk rantai lurus simetris CH₃(CH₂)ₙCH₃, CH₂ yang berpasangan terhadap titik tengah ekivalen, sehingga jumlah sinyal = 1 (CH₃) + setengah jumlah CH₂ (dibulatkan ke atas). Pada cincin benzena tersubstitusi, H pada posisi orto, meta, dan para terhadap substituen berbeda.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.nmr_geseran_kimia",
+   "title": "Geseran kimia: efek elektronegativitas dan daerah khas",
+   "body": "Atom elektronegatif (O, N, halogen) menarik elektron dari H di dekatnya, sehingga H kurang terperisai dan δ naik; efeknya melemah bila jarak ke atom itu bertambah. Daerah khas (ppm): H alkil 0,8–1,7; H–C–C=O, alilik, atau benzilik 2,0–3,0; H–C–O atau H–C–halogen 3,3–4,5; H alkena 4,5–6,5; H aromatik 6,5–8,0; H aldehida 9–10; H asam karboksilat 10–12. Contoh deret CH₃–X: X = I 2,2; Br 2,7; Cl 3,0; F 4,3 (makin elektronegatif, makin besar). Konversi: δ (ppm) = Δν (Hz) / frekuensi spektrometer (MHz). Contoh: sinyal 1.080 Hz dari TMS pada 300 MHz memiliki δ = 3,6.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.nmr_integrasi",
+   "title": "Integrasi: perbandingan jumlah H",
+   "body": "Luas sinyal ¹H NMR sebanding dengan jumlah H yang menghasilkannya. Pada spektrum, luas ditampilkan sebagai kurva integral berbentuk tangga; tinggi anak tangga menunjukkan luas relatifnya, bukan tinggi puncak. Hasil dilaporkan sebagai perbandingan bilangan bulat terkecil. Bila rumus molekul diketahui, kalikan perbandingan itu sampai jumlahnya sama dengan jumlah H seluruh molekul. Contoh: C₄H₈O₂ dengan tinggi integral 16 : 24 : 24 mm menjadi 2 : 3 : 3 (jumlah 8 = jumlah H), jadi sinyal berasal dari 2 H, 3 H, dan 3 H. Jika perbandingan terkecil berjumlah 4 padahal molekul punya 8 H, semua angka dikalikan 2.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.nmr_pemecahan",
+   "title": "Pemecahan spin-spin: aturan n + 1",
+   "body": "Sinyal sebuah H dibelah oleh H pada atom C tetangga (H–C–C–H). Bila ada n H tetangga yang ekivalen, sinyalnya pecah menjadi n + 1 garis: n = 0 singlet, 1 doblet (1 : 1), 2 triplet (1 : 2 : 1), 3 kuartet (1 : 3 : 3 : 1; intensitas mengikuti segitiga Pascal), 4 kuintet, 5 sekstet, 6 septet. H yang ekivalen tidak saling membelah. Atom C tanpa H (misalnya C=O atau C kuarterner) dan atom O memutus pemecahan. Bila H tetangga berada di kedua sisi dan kopling dianggap sama, n = jumlah seluruh H tetangga. Contoh: pada 1,1-dikloroetana CH₃CHCl₂, CH₃ dibelah 1 H sehingga doblet, dan CH dibelah 3 H sehingga kuartet.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.nmr_pola_khas",
+   "title": "Pola khas: etil, isopropil, tert-butil",
+   "body": "Etil –CH₂CH₃: CH₃ triplet (3 H) dan CH₂ kuartet (2 H); kuartet lebih downfield bila CH₂ terikat O, C=O, atau halogen (≈ 4,1 pada ester O–CH₂, ≈ 2,3 bila CH₂ terikat C=O). Isopropil –CH(CH₃)₂: dua CH₃ ekivalen memberi satu doblet 6 H, dan CH memberi septet 1 H yang lebih downfield. Tert-butil –C(CH₃)₃: sembilan H ekivalen dan karbon kuarterner tidak punya H, sehingga hanya satu singlet 9 H. Contoh: kloroetana CH₃CH₂Cl memberi triplet 3 H (≈ 1,5) dan kuartet 2 H (≈ 3,6); 2-kloropropana memberi doblet 6 H (≈ 1,5) dan septet 1 H (≈ 4,1).",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.nmr_oh_nh",
+   "title": "Sinyal OH/NH: lebar dan hilang dengan D2O",
+   "body": "Proton pada O–H dan N–H (proton yang dapat bertukar) berbeda dari proton C–H.\n\n• Sinyalnya sering lebar dan biasanya singlet, sebab pertukaran proton antar molekul yang cepat menghapus pemecahan spin-spin dengan H tetangga.\n• Geseran kimianya tidak tetap: bergantung pada konsentrasi, pelarut, dan suhu (ikatan hidrogen). Kisaran: alkohol 1–5 ppm, fenol 4–7, amina 0,5–5, amida 5–8, COOH 10–12.\n• Uji D2O: teteskan D2O ke sampel, kocok, rekam ulang. H pada O–H/N–H bertukar dengan D (R–OH + D2O ⇌ R–OD + HOD) dan D tidak tampak di spektrum 1H, sehingga sinyal OH/NH hilang. Sinyal C–H tidak berubah.\n\nContoh: etanol memberi triplet (CH3), kuartet (CH2), dan singlet lebar (OH). Setelah D2O, hanya singlet OH yang hilang.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.c13_nmr",
+   "title": "13C NMR: jumlah sinyal dan daerah geseran",
+   "body": "Pada 13C NMR (dekopling proton) setiap lingkungan C yang berbeda memberi satu singlet; C yang ekivalen karena simetri memberi satu sinyal bersama. Jumlah sinyal = jumlah lingkungan C. Luas puncak tidak dipakai untuk menghitung jumlah C.\n\nDaerah geseran (ppm, TMS = 0):\n• C sp3 alkil: 0–50\n• C sp3 yang mengikat O (C–O): 50–90\n• C sp (alkuna): 65–90\n• C sp2 alkena dan aromatik: 100–150\n• C=O asam, ester, amida: 160–185\n• C=O aldehida dan keton: 190–220\n\nGeseran (ppm) = selisih frekuensi sinyal terhadap TMS (Hz) / frekuensi spektrometer (MHz).\n\nContoh: 2-butanon, CH3COCH2CH3, memberi 4 sinyal: C=O ~209, CH2 ~37, CH3 pada C=O ~29, CH3 etil ~8.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.nmr_menebak_struktur",
+   "title": "Menebak struktur dari 1H NMR dan rumus molekul",
+   "body": "Langkah:\n1. Hitung DBE = (2C + 2 − H − X + N)/2 (O tidak dihitung; X = halogen).\n2. Jumlah sinyal = jumlah jenis H.\n3. Integrasi → jumlah H tiap sinyal (jumlahkan = H pada rumus).\n4. Geseran → jenis lingkungan (mis. CH3–O ~3,3–4; H–C=O 9–10; COOH 10–12).\n5. Pemecahan (n + 1) → tetangga. Pola khas: triplet + kuartet = etil; doblet 6H + septet = isopropil; singlet 9H = tert-butil.\n6. Rakit, lalu cek rumus dan DBE.\n\nContoh: C4H8O2 (DBE = 1), sinyal δ 1,1 (triplet, 3H), 2,3 (kuartet, 2H), 3,7 (singlet, 3H). Etil (CH3CH2–) dan CH3–O tanpa tetangga; sisa C=O → CH3CH2COOCH3 (metil propanoat).",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.gabungan_spektrum",
+   "title": "Gabungan MS, IR, dan NMR",
+   "body": "Setiap spektrum memberi satu jenis petunjuk. Urutan kerja:\n1. MS: M⁺ → Mr dan rumus molekul. M⁺ ganjil berarti jumlah atom N ganjil. Hitung DBE.\n2. IR: gugus fungsi (C=O ~1700, O–H lebar ~3300, COOH lebar 2500–3300 + C=O ~1710).\n3. 1H NMR: jumlah H, tetangga, dan lingkungan (kerangka).\n4. Susun struktur yang cocok dengan semua data; satu data saja jarang cukup (mis. C=O 1715 bisa keton, aldehida, atau asam).\n\nContoh: M⁺ m/z 74; IR lebar 2500–3300 dan 1710; NMR δ 1,15 (triplet, 3H), 2,38 (kuartet, 2H), 11,5 (singlet lebar, 1H). C3H6O2, DBE = 1; COOH + etil → CH3CH2COOH (asam propanoat).",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.gabungan_dengan_reaksi",
+   "title": "Spektrum ditambah data reaksi",
+   "body": "Data reaksi mempersempit pilihan struktur dan melengkapi spektrum.\n• Tollens (cermin perak) positif → aldehida; keton negatif.\n• I2/NaOH (iodoform, endapan kuning) positif → CH3–C=O atau CH3–CH(OH)–.\n• K2Cr2O7/H⁺: alkohol primer → aldehida/asam, sekunder → keton, tersier tidak bereaksi.\n• NaHCO3 melepas gas CO2 → gugus COOH.\n• Hidrolisis dengan NaOH → ester menghasilkan garam karboksilat + alkohol.\n\nCara kerja: spektrum → gugus dan kerangka; reaksi → memastikan atau memilih di antara kandidat.\n\nContoh: X (C4H10O) punya IR O–H lebar; NMR: triplet 3H, doblet 3H, multiplet 2H, multiplet 1H, singlet lebar 1H (hilang D2O). Oksidasi X memberi Y (C4H8O) yang tidak membentuk cermin perak tetapi iodoform positif. X alkohol sekunder dengan CH3CH(OH)–: 2-butanol; Y 2-butanon.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.nilai_rf",
+   "title": "Urutan Rf dari kepolaran",
+   "body": "Pada TLC dengan pelat silika gel (fase diam polar) dan eluen yang kurang polar, senyawa yang lebih polar berikatan lebih kuat dengan silika, bergerak lebih lambat, Rf lebih kecil. Senyawa kurang polar mudah terbawa eluen dan Rf-nya lebih besar.\n\nUrutan kepolaran gugus (naik): alkana < eter, ester < keton, aldehida < alkohol < asam karboksilat. Donor ikatan hidrogen (O–H) menaikkan kepolaran. Ikatan hidrogen intramolekul (mis. o-nitrofenol) menurunkan interaksi dengan silika sehingga Rf lebih besar daripada isomer p-.\n\nEluen lebih polar menaikkan Rf semua noda. Pada kolom silika, senyawa paling nonpolar keluar pertama.\n\nContoh (Rf hipotetis): toluena 0,85 > benzaldehida 0,60 > benzil alkohol 0,35 > asam benzoat 0,10. Jarak noda = Rf × jarak pelarut.",
+   "picture": null
+  },
+  {
+   "atom": "kim.spektroskopi.kopling_j",
+   "title": "Tetapan kopling J dan pemecahan kompleks",
+   "picture": null,
+   "body": "Tetapan kopling J adalah jarak antar-garis dalam satu multiplet, dinyatakan dalam Hz (bukan ppm). J tidak bergantung pada kuat medan, sedangkan jarak dalam ppm menyempit di medan kuat: selisih (Hz) = selisih δ (ppm) × frekuensi spektrometer (MHz). Contoh: dua garis doblet pada δ 7,66 dan 7,62 (400 MHz): J = 0,04 × 400 = 16 Hz, sesuai H alkena trans.\n\nAlkena: J trans (11–18 Hz) > J cis (6–12 Hz) > J geminal (0–3 Hz). Aromatik: orto 7–9 Hz, meta 1–3 Hz, para ≈ 0–1 Hz (sering tak terlihat).\n\nH yang berpasangan dengan dua H tetangga ber-J berbeda tampil sebagai dd (doblet dari doblet): 4 garis berintensitas 1 : 1 : 1 : 1. Dengan tiga J berbeda: ddd, 8 garis (2ⁿ garis untuk n J berbeda). Jarak garis terluar = jumlah semua J. Bila semua J sama, berlaku aturan n+1 (dua tetangga: triplet 1 : 2 : 1)."
+  },
+  {
+   "atom": "kim.spektroskopi.nmr_2d",
+   "title": "DEPT dan NMR dua dimensi",
+   "picture": null,
+   "body": "DEPT mengelompokkan ¹³C menurut jumlah H yang terikat (spektrum 1D). DEPT-135: CH₃ dan CH ke atas, CH₂ ke bawah; C tanpa H (kuartener, C=O) tidak muncul. DEPT-90: hanya CH. DEPT-45: semua C ber-H ke atas. Contoh: etil asetat (CH₃COOCH₂CH₃) pada DEPT-135 memberi dua puncak CH₃ ke atas dan satu CH₂ ke bawah; C=O hilang.\n\nNMR 2D memetakan korelasi pada dua sumbu. COSY (¹H–¹H, homonuklir): puncak diagonal = spektrum 1D biasa; puncak silang di luar diagonal menandai H yang saling berpasangan (2–3 ikatan). HSQC (¹H–¹³C, heteronuklir): H dengan C yang terikat langsung. HMBC (¹H–¹³C): H dengan C berjarak 2–3 ikatan, sehingga C kuartener terlihat. NOESY: H yang dekat di ruang, bukan lewat ikatan."
+  }
+ ]
+}

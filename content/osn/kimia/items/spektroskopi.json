@@ -1,0 +1,3376 @@
+{
+ "items": [
+  {
+   "id": "kim.spektroskopi.spektrum_elektromagnetik.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.spektrum_elektromagnetik"
+   ],
+   "stem": "Radiasi elektromagnetik manakah yang energinya paling cocok untuk membuat ikatan C–H dalam molekul organik bergetar tanpa mengeksitasi elektronnya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Gelombang radio, karena fotonnya berenergi paling kecil dan paling lembut",
+     "misconception": "Mengira energi paling kecil paling cocok; gelombang radio hanya membalik spin inti, terlalu lemah untuk vibrasi ikatan."
+    },
+    {
+     "text": "Sinar tampak, karena warna cahaya berkaitan dengan getaran ikatan",
+     "misconception": "Mengira cahaya tampak menyebabkan vibrasi; padahal energinya mengeksitasi elektron valensi."
+    },
+    {
+     "text": "Inframerah, karena energi fotonnya setara dengan selisih tingkat vibrasi"
+    },
+    {
+     "text": "Ultraviolet, karena ikatan kovalen hanya dapat digetarkan oleh foton kuat",
+     "misconception": "Mengira vibrasi butuh energi besar; foton UV justru mengeksitasi elektron."
+    },
+    {
+     "text": "Sinar-X, karena ikatan C–H sangat kuat dan sulit digetarkan",
+     "misconception": "Mengira kekuatan ikatan menuntut foton berenergi tertinggi; sinar-X mengeksitasi elektron kulit dalam."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Vibrasi ikatan memerlukan energi foton inframerah (2,5–25 µm). Radio terlalu lemah, sedangkan tampak, UV dan sinar-X cukup kuat untuk mengubah keadaan elektron."
+  },
+  {
+   "id": "kim.spektroskopi.spektrum_elektromagnetik.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.spektrum_elektromagnetik"
+   ],
+   "stem": "Urutan daerah spektrum elektromagnetik dari energi foton terkecil ke terbesar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ultraviolet < tampak < inframerah < gelombang radio",
+     "misconception": "Mengurutkan menurut panjang gelombang (terbalik); energi foton berbanding terbalik dengan λ."
+    },
+    {
+     "text": "gelombang radio < inframerah < ultraviolet < tampak",
+     "misconception": "Mengira ultraviolet berada di sisi merah dari cahaya tampak; UV justru di sisi ungu, energinya lebih besar."
+    },
+    {
+     "text": "gelombang radio < inframerah < tampak < ultraviolet"
+    },
+    {
+     "text": "inframerah < gelombang radio < tampak < ultraviolet",
+     "misconception": "Mengira frekuensi radio lebih tinggi daripada inframerah; radio justru berfrekuensi paling rendah."
+    },
+    {
+     "text": "gelombang radio < tampak < inframerah < ultraviolet",
+     "misconception": "Mengira inframerah lebih berenergi daripada cahaya tampak karena memberi rasa panas."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dari radio, inframerah, tampak, hingga UV frekuensi dan energi foton naik (λ turun), sehingga urutan yang benar adalah radio < IR < tampak < UV."
+  },
+  {
+   "id": "kim.spektroskopi.spektrum_elektromagnetik.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.spektrum_elektromagnetik"
+   ],
+   "stem": "Sampel senyawa organik ditempatkan dalam medan magnet kuat lalu disinari gelombang radio. Apa yang terjadi pada sampel ketika foton radio diserap?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Elektron valensi tereksitasi ke orbital kosong",
+     "misconception": "Mengira semua penyerapan foton menggeser elektron; foton radio terlalu lemah untuk itu."
+    },
+    {
+     "text": "Ikatan kovalen dalam molekul meregang lebih cepat",
+     "misconception": "Mengira foton radio menggetarkan ikatan; vibrasi butuh energi inframerah."
+    },
+    {
+     "text": "Molekul terionisasi lalu terurai menjadi fragmen",
+     "misconception": "Mengira penyerapan menghasilkan ion; ionisasi bukan efek foton radio (itu spektrometri massa)."
+    },
+    {
+     "text": "Spin inti ¹H berbalik dari keadaan energi rendah ke tinggi"
+    },
+    {
+     "text": "Molekul berotasi lebih cepat sebagai satu kesatuan",
+     "misconception": "Mengira radio memutar molekul; rotasi molekul berkaitan dengan gelombang mikro."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dalam medan magnet inti ¹H memiliki dua tingkat energi spin; selisihnya setara dengan foton radio sehingga penyerapan membalik spin inti."
+  },
+  {
+   "id": "kim.spektroskopi.spektrum_elektromagnetik.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.spektrum_elektromagnetik"
+   ],
+   "stem": "Pernyataan berikut tentang energi foton dan jenis transisinya. Tentukan benar atau salahnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Transisi spin inti ¹H memerlukan energi foton yang lebih kecil daripada transisi vibrasi ikatan.",
+     "truth": true,
+     "atom": "kim.spektroskopi.spektrum_elektromagnetik",
+     "why": "Foton radio untuk NMR berenergi jauh di bawah foton inframerah yang menggerakkan vibrasi."
+    },
+    {
+     "text": "Gelombang mikro berenergi cukup untuk mengeksitasi elektron valensi molekul organik.",
+     "truth": false,
+     "atom": "kim.spektroskopi.spektrum_elektromagnetik",
+     "why": "Energi gelombang mikro hanya setara dengan tingkat rotasi, jauh di bawah selisih tingkat elektronik.",
+     "true_version": "Gelombang mikro hanya cukup untuk membuat molekul berotasi; eksitasi elektron valensi memerlukan foton UV atau tampak.",
+     "misconception": "Mengira makin 'panas' radiasinya makin dapat mengeksitasi elektron; padahal gelombang mikro berenergi rendah."
+    },
+    {
+     "text": "Foton 600 nm memiliki energi lebih besar daripada foton 2.000 nm.",
+     "truth": true,
+     "atom": "kim.spektroskopi.spektrum_elektromagnetik",
+     "why": "E = hc/λ, jadi λ lebih pendek berarti energi lebih besar; 600 nm kurang dari sepertiga 2.000 nm."
+    },
+    {
+     "text": "Energi foton ultraviolet lebih besar daripada energi foton cahaya tampak.",
+     "truth": true,
+     "atom": "kim.spektroskopi.spektrum_elektromagnetik",
+     "why": "UV berada di sisi frekuensi lebih tinggi, di luar ujung ungu cahaya tampak."
+    }
+   ],
+   "explanation": "Energi foton naik dari radio ke sinar-X; tiap daerah hanya cukup untuk jenis transisi tertentu."
+  },
+  {
+   "id": "kim.spektroskopi.ir_prinsip.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ir_prinsip"
+   ],
+   "stem": "Pita regang O–H muncul pada ṽ sekitar 3300 cm⁻¹, sedangkan pita regang C–O pada sekitar 1100 cm⁻¹. Apa penyebab utamanya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ikatan O–H lebih panjang sehingga bergetar lebih cepat",
+     "misconception": "Mengira ikatan lebih panjang bergetar lebih cepat; ikatan lebih panjang cenderung lebih lemah dan bukan penyebab utama di sini."
+    },
+    {
+     "text": "Ikatan O–H lebih lemah sehingga memerlukan lebih banyak energi",
+     "misconception": "Mengira ikatan lemah menyerap pada ṽ tinggi; ikatan lebih kuat yang cenderung berṽ tinggi."
+    },
+    {
+     "text": "Ikatan O–H lebih polar daripada ikatan C–O yang hampir nonpolar",
+     "misconception": "Mengira kepolaran menentukan posisi pita; polaritas hanya memengaruhi intensitas, dan C–O juga polar."
+    },
+    {
+     "text": "Atom H jauh lebih ringan sehingga ikatan O–H bergetar lebih cepat"
+    },
+    {
+     "text": "Oksigen pada O–H memiliki lebih banyak elektron valensi bebas",
+     "misconception": "Mengira jumlah pasangan elektron bebas mengatur frekuensi getaran; yang berperan massa atom dan kekuatan ikatan."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Frekuensi vibrasi naik bila atom yang terikat ringan; atom H sangat ringan sehingga regangan O–H, N–H dan C–H berada pada ṽ tinggi."
+  },
+  {
+   "id": "kim.spektroskopi.ir_prinsip.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ir_prinsip"
+   ],
+   "stem": "Molekul diatomik manakah yang TIDAK menyerap radiasi inframerah ketika ikatannya meregang?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CO, karena ikatan rangkap tiga terlalu kuat untuk bergetar",
+     "misconception": "Mengira ikatan rangkap tiga yang kuat tidak bergetar; CO polar dan getarannya mengubah momen dipol."
+    },
+    {
+     "text": "HCl, karena atom Cl jauh lebih berat daripada H",
+     "misconception": "Mengira perbedaan massa menghalangi penyerapan; HCl polar sehingga aktif IR."
+    },
+    {
+     "text": "NO, karena molekulnya memiliki elektron tak berpasangan",
+     "misconception": "Mengira elektron tak berpasangan menonaktifkan IR; NO polar dan aktif IR."
+    },
+    {
+     "text": "HF, karena ikatannya terlalu polar untuk bergetar",
+     "misconception": "Mengira makin polar makin tidak dapat menyerap; ikatan polar justru kuat menyerap IR."
+    },
+    {
+     "text": "N₂, karena regangannya tidak mengubah momen dipol"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Penyerapan IR menuntut perubahan momen dipol selama getaran. N₂ simetris dan nonpolar, sehingga regangannya tidak menyerap IR."
+  },
+  {
+   "id": "kim.spektroskopi.ir_prinsip.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ir_prinsip"
+   ],
+   "stem": "Sebuah pita IR memiliki panjang gelombang 5,0 µm. Berapa bilangan gelombangnya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "200 cm⁻¹",
+     "misconception": "Memakai 10³/λ dengan λ dalam µm; konversi µm ke cm memerlukan 10⁴."
+    },
+    {
+     "text": "2.000 cm⁻¹"
+    },
+    {
+     "text": "5.000 cm⁻¹",
+     "misconception": "Mengalikan λ dengan 10³ alih-alih membaginya; bilangan gelombang berbanding terbalik dengan λ."
+    },
+    {
+     "text": "20.000 cm⁻¹",
+     "misconception": "Memakai 10⁵/λ karena menganggap 1 µm = 10⁻⁵ cm; yang benar 10⁻⁴ cm."
+    },
+    {
+     "text": "50.000 cm⁻¹",
+     "misconception": "Mengalikan λ dengan 10⁴, bukan membagi 10⁴ dengan λ."
+    }
+   ],
+   "answer": "B",
+   "explanation": "ṽ = 10⁴/λ(µm) = 10⁴/5,0 = 2.000 cm⁻¹."
+  },
+  {
+   "id": "kim.spektroskopi.ir_prinsip.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.ir_prinsip"
+   ],
+   "stem": "Pernyataan tentang spektroskopi inframerah berikut ini.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pita di bawah ± 1500 cm⁻¹ (daerah sidik jari) dipakai untuk menetapkan gugus fungsi satu per satu secara pasti.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ir_prinsip",
+     "why": "Pita di daerah ini sangat banyak dan saling tumpang tindih sehingga tidak dapat ditetapkan satu per satu.",
+     "true_version": "Daerah sidik jari dipakai membandingkan pola keseluruhan dengan spektrum acuan; gugus fungsi dikenali dari pita di atas ± 1500 cm⁻¹.",
+     "misconception": "Mengira seluruh pita IR sama andalnya untuk menentukan gugus fungsi."
+    },
+    {
+     "text": "Makin besar bilangan gelombang suatu pita, makin besar pula panjang gelombang radiasi yang diserap.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ir_prinsip",
+     "why": "ṽ adalah kebalikan dari λ, sehingga keduanya berubah berlawanan arah.",
+     "true_version": "Makin besar bilangan gelombang, makin pendek panjang gelombang dan makin besar energi fotonnya.",
+     "misconception": "Mengira bilangan gelombang berbanding lurus dengan panjang gelombang."
+    },
+    {
+     "text": "Getaran ikatan yang tidak mengubah momen dipol tidak menyerap radiasi inframerah.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ir_prinsip",
+     "why": "Medan listrik foton hanya dapat berinteraksi dengan dipol yang berosilasi."
+    },
+    {
+     "text": "Ikatan rangkap dua C=O menyerap pada bilangan gelombang lebih tinggi daripada ikatan tunggal C–O.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ir_prinsip",
+     "why": "Ikatan rangkap lebih kuat daripada ikatan tunggal sehingga konstanta gaya dan frekuensi getarnya lebih besar."
+    }
+   ],
+   "explanation": "Pita IR muncul bila getaran mengubah momen dipol; ṽ naik bila ikatan makin kuat dan atom makin ringan, dan berkebalikan dengan λ."
+  },
+  {
+   "id": "kim.spektroskopi.ir_serapan_khas.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ir_serapan_khas"
+   ],
+   "stem": "Spektrum IR suatu senyawa memperlihatkan pita tajam berintensitas sedang pada 2250 cm⁻¹, tanpa pita lebar di atas 3100 cm⁻¹ dan tanpa pita pada 1700 cm⁻¹. Gugus apa yang paling mungkin ada?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Gugus karbonil C=O",
+     "misconception": "Mengira C=O menyerap di 2250; C=O menyerap tajam dan kuat pada ± 1700."
+    },
+    {
+     "text": "Gugus hidroksil –OH bebas",
+     "misconception": "Mengira O–H menyerap di daerah ini; O–H berada di 3200–3600 dan lebar."
+    },
+    {
+     "text": "Ikatan rangkap dua C=C",
+     "misconception": "Mengira C=C menyerap di 2250; C=C ± 1650."
+    },
+    {
+     "text": "Gugus amina primer –NH₂",
+     "misconception": "Mengira N–H menyerap di 2250; N–H berada di 3300–3500."
+    },
+    {
+     "text": "Gugus nitril –C≡N"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ikatan rangkap tiga (C≡N atau C≡C) menyerap pada 2100–2260 cm⁻¹, daerah yang kosong dari gugus lain; tidak ada C=O maupun O–H, jadi ini nitril."
+  },
+  {
+   "id": "kim.spektroskopi.ir_serapan_khas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ir_serapan_khas"
+   ],
+   "stem": "Suatu senyawa memberi dua pita tajam sedang pada 3400 dan 3320 cm⁻¹ serta tidak ada pita pada 1700 cm⁻¹. Senyawa yang cocok adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "alkohol, sebab semua pita di atas 3200 berasal dari O–H",
+     "misconception": "Mengira semua pita di atas 3200 pasti O–H; O–H lebar, bukan dua pita tajam."
+    },
+    {
+     "text": "alkena, sebab C–H sp² di atas 3000 selalu berpasangan",
+     "misconception": "Mengira pita =C–H berupa pasangan di 3400; =C–H hanya sedikit di atas 3000."
+    },
+    {
+     "text": "amina primer, sebab N–H memberi dua pita regang"
+    },
+    {
+     "text": "amina sekunder, sebab N–H hanya memberi satu pita",
+     "misconception": "Mengira amina sekunder memberi dua pita; ia hanya satu pita N–H."
+    },
+    {
+     "text": "amina tersier, sebab ada tiga gugus alkil pada N",
+     "misconception": "Mengira amina tersier menunjukkan pita N–H; tersier tidak memiliki ikatan N–H."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Amina primer (R–NH₂) memiliki regangan N–H simetris dan asimetris sehingga tampak dua pita tajam pada 3300–3500 cm⁻¹. Amina sekunder satu pita, tersier tidak ada."
+  },
+  {
+   "id": "kim.spektroskopi.ir_serapan_khas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ir_serapan_khas"
+   ],
+   "stem": "Ikatan manakah yang menyerap pada bilangan gelombang paling tinggi?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "C≡N (nitril)",
+     "misconception": "Mengira rangkap tiga selalu paling tinggi; O–H tetap lebih tinggi karena atom H ringan."
+    },
+    {
+     "text": "C=O (karbonil)",
+     "misconception": "Mengira ikatan C=O yang kuat paling tinggi; di sini kalah dari ikatan ke H."
+    },
+    {
+     "text": "C=C (alkena)",
+     "misconception": "Mengira C=C tinggi; pita C=C hanya ± 1650."
+    },
+    {
+     "text": "C–H (alkana)",
+     "misconception": "Mengira C–H paling tinggi; C–H sp³ di bawah 3000, lebih rendah dari O–H."
+    },
+    {
+     "text": "O–H (alkohol)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Ikatan ke hidrogen menyerap di atas 2800 cm⁻¹; O–H alkohol (3200–3600) lebih tinggi daripada C–H (≈ 2900), sedangkan C≡N, C=O dan C=C berada di bawah 2300."
+  },
+  {
+   "id": "kim.spektroskopi.ir_serapan_khas.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.ir_serapan_khas"
+   ],
+   "stem": "Pernyataan tentang serapan IR khas berikut ini.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pita =C–H alkena muncul sedikit di atas 3000 cm⁻¹, sedangkan C–H alkana sedikit di bawahnya.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ir_serapan_khas",
+     "why": "Karbon sp² mengikat H lebih kuat daripada karbon sp³, sehingga pita regangannya lebih tinggi."
+    },
+    {
+     "text": "Pita C=O dan C=C sama-sama muncul di sekitar 1650 cm⁻¹ sehingga keduanya sulit dibedakan.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ir_serapan_khas",
+     "why": "C=O menyerap lebih tinggi dan jauh lebih kuat karena ikatannya sangat polar.",
+     "true_version": "C=O muncul pada ± 1700–1750 cm⁻¹ dengan pita kuat dan tajam, sedangkan C=C ± 1650 cm⁻¹ dan lebih lemah.",
+     "misconception": "Mengira semua ikatan rangkap dua menyerap di daerah yang sama."
+    },
+    {
+     "text": "Pita O–H asam karboksilat (2500–3300 cm⁻¹) lebih lebar daripada pita O–H alkohol (3200–3600 cm⁻¹).",
+     "truth": true,
+     "atom": "kim.spektroskopi.ir_serapan_khas",
+     "why": "Ikatan hidrogen dimer asam karboksilat lebih kuat dan beragam, sehingga pita regangannya melebar dan menutupi pita C–H."
+    },
+    {
+     "text": "Pita O–H alkohol tajam dan sempit seperti pita N–H amina.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ir_serapan_khas",
+     "why": "Ikatan hidrogen antarmolekul alkohol memiliki rentang kekuatan lebar sehingga pitanya melebar.",
+     "true_version": "Pita O–H alkohol lebar dan kuat (3200–3600 cm⁻¹); pita N–H lebih tajam.",
+     "misconception": "Mengira O–H dan N–H identik bentuk pitanya."
+    }
+   ],
+   "explanation": "Untuk membaca IR, ingat letak dan bentuk pita: pita ke H di atas 2800, rangkap tiga di 2100–2260, C=O ± 1700, C=C ± 1650."
+  },
+  {
+   "id": "kim.spektroskopi.ir_membedakan.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ir_membedakan"
+   ],
+   "stem": "Spektrum IR suatu senyawa memperlihatkan pita sangat lebar dari 2500 sampai 3300 cm⁻¹ yang menutupi pita C–H, dan pita tajam kuat pada 1710 cm⁻¹. Senyawa itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "heksan-2-on",
+     "misconception": "Mengira C=O ± 1710 cukup menetapkan keton; keton tidak memiliki pita O–H sangat lebar."
+    },
+    {
+     "text": "asam butanoat"
+    },
+    {
+     "text": "heksan-2-ol",
+     "misconception": "Mengira pita O–H lebar berarti alkohol; alkohol tidak memiliki C=O pada 1710."
+    },
+    {
+     "text": "etil butanoat",
+     "misconception": "Mengira C=O ± 1710 berarti ester; ester berada ± 1735–1750 dan tanpa O–H."
+    },
+    {
+     "text": "heksanal",
+     "misconception": "Mengira pita lebar dan C=O berasal dari aldehida; aldehida tidak punya O–H lebar, hanya C–H lemah ± 2720."
+    }
+   ],
+   "answer": "B",
+   "explanation": "O–H sangat lebar (2500–3300) bersama C=O ± 1710 khas asam karboksilat berdimer; alkohol tidak memiliki C=O, sedangkan keton, aldehida dan ester tidak memiliki O–H."
+  },
+  {
+   "id": "kim.spektroskopi.ir_membedakan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ir_membedakan"
+   ],
+   "stem": "Pasangan senyawa manakah yang paling mudah dibedakan dengan memeriksa ada tidaknya pita lebar 3200–3600 cm⁻¹ bersama pita kuat ± 1700 cm⁻¹?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "propan-1-ol dan propan-2-ol",
+     "misconception": "Mengira posisi gugus –OH menggeser pita O–H secara jelas; keduanya sama-sama alkohol."
+    },
+    {
+     "text": "asam etanoat dan asam propanoat",
+     "misconception": "Mengira panjang rantai mengubah pola pita; keduanya sama-sama asam karboksilat."
+    },
+    {
+     "text": "sikloheksanol dan sikloheksanon"
+    },
+    {
+     "text": "etil etanoat dan metil propanoat",
+     "misconception": "Mengira ester berbeda dapat dibedakan dari C=O; keduanya ester isomer dengan pita serupa."
+    },
+    {
+     "text": "butanon dan pentan-3-on",
+     "misconception": "Mengira keton berbeda memberi pita C=O berbeda jauh; keduanya keton dengan pita ± 1715."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Sikloheksanol memiliki O–H lebar tanpa C=O, sedangkan sikloheksanon memiliki C=O ± 1715 tanpa O–H. Pasangan lain memiliki gugus fungsi yang sama sehingga polanya hampir identik."
+  },
+  {
+   "id": "kim.spektroskopi.ir_membedakan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ir_membedakan"
+   ],
+   "stem": "Spektrum IR cairan harum menunjukkan pita tajam sangat kuat pada 1745 cm⁻¹ dan pita kuat pada 1240 cm⁻¹, tanpa pita apa pun di atas 3100 cm⁻¹. Golongan senyawa yang paling mungkin adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "alkohol",
+     "misconception": "Mengira pita kuat 1240 (C–O) berarti alkohol; alkohol memiliki O–H lebar dan tidak memiliki C=O."
+    },
+    {
+     "text": "keton",
+     "misconception": "Mengira semua C=O berarti keton; keton ± 1715 dan tidak memiliki C–O kuat."
+    },
+    {
+     "text": "asam karboksilat",
+     "misconception": "Mengira C=O dan C–O berarti asam; asam harus memiliki O–H sangat lebar."
+    },
+    {
+     "text": "ester"
+    },
+    {
+     "text": "amina primer",
+     "misconception": "Mengira pita kuat di bawah 1300 berasal dari C–N; amina primer memiliki dua pita N–H di atas 3300 dan tidak memiliki C=O."
+    }
+   ],
+   "answer": "D",
+   "explanation": "C=O pada ± 1745 (lebih tinggi daripada keton), C–O kuat di 1000–1300, dan tidak ada O–H menunjukkan ester."
+  },
+  {
+   "id": "kim.spektroskopi.ir_membedakan.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.ir_membedakan"
+   ],
+   "stem": "Pernyataan tentang penggunaan IR untuk memantau dan membedakan senyawa karbonil dan hidroksil.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Adanya pita C=O kuat pada ± 1715 cm⁻¹ saja sudah cukup untuk memastikan senyawa itu keton.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ir_membedakan",
+     "why": "Aldehida, asam dan ester juga memiliki C=O di daerah dekat itu sehingga pita ini belum membedakan.",
+     "true_version": "Pita C=O saja belum cukup; keton harus tanpa O–H, tanpa C–O kuat dan tanpa C–H aldehida ± 2720 cm⁻¹.",
+     "misconception": "Mengira satu pita C=O menetapkan keton."
+    },
+    {
+     "text": "Aldehida tidak dapat dibedakan dari keton karena keduanya hanya memiliki pita C=O.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ir_membedakan",
+     "why": "Aldehida mempunyai ikatan C–H pada gugus –CHO yang memberi pita tambahan.",
+     "true_version": "Aldehida dikenali dari dua pita C–H lemah ± 2720 dan 2820 cm⁻¹ yang tidak ada pada keton.",
+     "misconception": "Mengira pita C=O satu-satunya pembeda."
+    },
+    {
+     "text": "Oksidasi alkohol sekunder menjadi keton ditandai hilangnya pita O–H lebar dan munculnya pita C=O ± 1715 cm⁻¹.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ir_membedakan",
+     "why": "Produk tidak lagi memiliki O–H dan memiliki gugus C=O baru."
+    },
+    {
+     "text": "Hidrolisis ester menjadi asam karboksilat dan alkohol menghasilkan campuran tanpa pita O–H.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ir_membedakan",
+     "why": "Asam dan alkohol sama-sama mengandung gugus O–H sehingga muncul pita lebar.",
+     "true_version": "Campuran hasil hidrolisis memperlihatkan pita O–H lebar karena asam dan alkohol mengandung –OH.",
+     "misconception": "Mengira produk hidrolisis mengikuti pola ester asalnya."
+    }
+   ],
+   "explanation": "Penetapan memerlukan kombinasi pita: C=O ada atau tidak, O–H ada atau tidak, dan C–O kuat atau tidak."
+  },
+  {
+   "id": "kim.spektroskopi.ir_membedakan.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.ir_membedakan"
+   ],
+   "stem": "IR campuran {m} g (hipotetis) asam etanoat dan etil etanoat menunjukkan O–H sangat lebar 2500–3300 cm⁻¹ dan C=O, jadi ada asam karboksilat; ester tidak bereaksi dengan NaOH pada titrasi dingin. Seluruh sampel dititrasi dengan NaOH {c} M dan memerlukan {V} mL. Berapa persen massa asam etanoat (Mr = 60) dalam sampel?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      3,
+      5,
+      1
+     ],
+     "c": [
+      0.5,
+      1,
+      2
+     ],
+     "V": [
+      20,
+      30,
+      1
+     ]
+    },
+    "answer": "c * V / 1000 * 60 / m * 100",
+    "steps": [
+     {
+      "text": "n NaOH = {c} M × {V} mL / 1000 = n asam (1 : 1)",
+      "expr": "c * V / 1000"
+     },
+     {
+      "text": "massa asam = n × 60 g/mol",
+      "expr": "c * V / 1000 * 60"
+     },
+     {
+      "text": "persen massa = massa asam / {m} g × 100",
+      "expr": "c * V / 1000 * 60 / m * 100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Hanya asam karboksilat yang dititrasi, 1 mol NaOH per mol asam. Massa asam dibagi massa sampel dikali 100 memberi persen massa."
+  },
+  {
+   "id": "kim.spektroskopi.uv_vis_prinsip.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.uv_vis_prinsip"
+   ],
+   "stem": "Di antara senyawa berikut, manakah yang memiliki λmaks terbesar?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "propena",
+     "misconception": "Mengira gugus alkil menggeser serapan jauh; tanpa konjugasi λmaks tetap pendek."
+    },
+    {
+     "text": "etena",
+     "misconception": "Mengira alkena paling sederhana paling bergeser; etena hanya satu C=C tanpa konjugasi sehingga λmaks pendek."
+    },
+    {
+     "text": "1,3,5,7-oktatetraena"
+    },
+    {
+     "text": "1,3-pentadiena",
+     "misconception": "Mengira dua ikatan rangkap sudah paling panjang; konjugasi empat ikatan lebih panjang."
+    },
+    {
+     "text": "1,4-pentadiena",
+     "misconception": "Menganggap dua ikatan rangkap selalu terkonjugasi; pada 1,4-pentadiena ada satu CH₂ pemisah sehingga tidak terkonjugasi."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Makin panjang sistem terkonjugasi, makin besar λmaks. Oktatetraena memiliki empat C=C berselang-seling, lebih panjang daripada pentadiena atau alkena tunggal."
+  },
+  {
+   "id": "kim.spektroskopi.uv_vis_prinsip.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.uv_vis_prinsip"
+   ],
+   "stem": "Mengapa λmaks suatu senyawa bergeser ke panjang gelombang lebih besar ketika konjugasinya diperpanjang?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Konjugasi membuat molekul lebih berat sehingga menyerap foton lebih lama",
+     "misconception": "Mengira massa molekul menentukan λmaks; yang berubah adalah tingkat energi orbital."
+    },
+    {
+     "text": "Celah π dan π* mengecil, sehingga energi foton yang diserap lebih kecil"
+    },
+    {
+     "text": "Celah π dan π* membesar, sehingga energi foton yang diserap lebih besar",
+     "misconception": "Mengira konjugasi memperlebar celah energi; celah itu mengecil."
+    },
+    {
+     "text": "Konjugasi menambah elektron valensi sehingga energi ionisasi naik",
+     "misconception": "Mengira jumlah elektron valensi bertambah; konjugasi hanya mendelokalisasi elektron π yang sudah ada."
+    },
+    {
+     "text": "Ikatan rangkap makin pendek sehingga bergetar pada frekuensi lebih rendah",
+     "misconception": "Mencampuradukkan UV-Vis dengan vibrasi IR; UV-Vis menyangkut transisi elektron."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Delokalisasi elektron π pada sistem terkonjugasi menurunkan energi π* dan menaikkan π, sehingga ΔE mengecil, λ = hc/ΔE membesar."
+  },
+  {
+   "id": "kim.spektroskopi.uv_vis_prinsip.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.uv_vis_prinsip"
+   ],
+   "stem": "Gugus manakah yang merupakan kromofor (menyerap kuat di daerah UV dekat atau tampak)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "–CH₃",
+     "misconception": "Mengira banyak ikatan σ menyerap UV; ikatan σ hanya menyerap di bawah 200 nm."
+    },
+    {
+     "text": "–CH₂–",
+     "misconception": "Mengira ikatan tunggal C–C menyerap di UV dekat; transisi σ→σ* memerlukan energi sangat besar."
+    },
+    {
+     "text": "C–C",
+     "misconception": "Mengira semua ikatan kovalen menyerap UV dekat; hanya yang memiliki elektron π atau n."
+    },
+    {
+     "text": "C=O"
+    },
+    {
+     "text": "C–H",
+     "misconception": "Mengira H mudah mengeksitasi elektron; C–H tidak memiliki elektron π atau n."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kromofor memiliki elektron π atau n yang dapat dieksitasi oleh foton UV-tampak; C=O memiliki keduanya (π→π* dan n→π*)."
+  },
+  {
+   "id": "kim.spektroskopi.uv_vis_prinsip.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.uv_vis_prinsip"
+   ],
+   "stem": "Pernyataan tentang spektroskopi UV-Vis berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Senyawa yang menyerap kuat di sekitar 500 nm tampak berwarna.",
+     "truth": true,
+     "atom": "kim.spektroskopi.uv_vis_prinsip",
+     "why": "500 nm berada di daerah cahaya tampak sehingga sebagian warna cahaya putih diserap."
+    },
+    {
+     "text": "Pada ε dan lebar sel yang sama, larutan 0,02 M menghasilkan absorbansi dua kali larutan 0,01 M.",
+     "truth": true,
+     "atom": "kim.spektroskopi.uv_vis_prinsip",
+     "why": "Absorbansi berbanding lurus dengan konsentrasi menurut A = εbc."
+    },
+    {
+     "text": "Heksana menyerap kuat pada 250 nm karena memiliki banyak ikatan C–H.",
+     "truth": false,
+     "atom": "kim.spektroskopi.uv_vis_prinsip",
+     "why": "Heksana hanya memiliki ikatan σ, yang memerlukan foton berenergi lebih besar daripada UV dekat.",
+     "true_version": "Heksana tidak menyerap di UV dekat; transisi σ→σ* terjadi di bawah 200 nm.",
+     "misconception": "Mengira banyaknya ikatan menjamin penyerapan UV dekat."
+    },
+    {
+     "text": "Memperbesar konsentrasi larutan senyawa kromofor menggeser λmaks ke nilai yang lebih besar.",
+     "truth": false,
+     "atom": "kim.spektroskopi.uv_vis_prinsip",
+     "why": "λmaks ditentukan oleh selisih tingkat energi molekul, bukan oleh jumlah partikel.",
+     "true_version": "Konsentrasi lebih besar menaikkan absorbansi (A = εbc) tetapi λmaks tetap.",
+     "misconception": "Mengira konsentrasi mengubah posisi pita."
+    }
+   ],
+   "explanation": "UV-Vis hanya melihat transisi elektron yang melibatkan elektron π atau n; posisi pita bergantung pada struktur, sedangkan tinggi pita bergantung pada konsentrasi."
+  },
+  {
+   "id": "kim.spektroskopi.ms_prinsip.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ms_prinsip"
+   ],
+   "stem": "Spektrum massa suatu senyawa organik menunjukkan puncak pada m/z 29 (55%), 43 (100%), 57 (30%), dan 86 (15%). Berapa Mr senyawa itu?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "29",
+     "misconception": "Menganggap puncak m/z terkecil sebagai Mr; itu fragmen."
+    },
+    {
+     "text": "43",
+     "misconception": "Menganggap puncak dasar sebagai ion molekul; puncak dasar hanya yang paling melimpah."
+    },
+    {
+     "text": "57",
+     "misconception": "Menganggap puncak ketiga sebagai Mr; yang dicari ion dengan m/z terbesar (di luar isotop)."
+    },
+    {
+     "text": "86"
+    },
+    {
+     "text": "100",
+     "misconception": "Menyamakan kelimpahan relatif 100% dengan m/z."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ion molekul adalah ion dengan m/z terbesar (di luar puncak isotop kecil), sehingga Mr = 86. Puncak dasar (43) hanya yang paling melimpah."
+  },
+  {
+   "id": "kim.spektroskopi.ms_prinsip.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ms_prinsip"
+   ],
+   "stem": "Ion molekul suatu senyawa memecah menjadi sebuah kation fragmen dan sebuah radikal netral. Apa yang tercatat pada spektrum massa?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "kation fragmen saja, pada m/z-nya sendiri"
+    },
+    {
+     "text": "radikal netral saja, sebab ia yang terlepas",
+     "misconception": "Mengira yang lepas yang terdeteksi; tanpa muatan, radikal tak dipercepat dan tidak dibelokkan medan."
+    },
+    {
+     "text": "kation fragmen dan radikal netral, masing-masing satu puncak",
+     "misconception": "Mengira semua pecahan tercatat; hanya pecahan bermuatan yang terdeteksi."
+    },
+    {
+     "text": "hanya ion molekul awal, karena fragmen cepat berekombinasi",
+     "misconception": "Mengira fragmen bergabung kembali sebelum terdeteksi; fragmen terdeteksi sebagai puncaknya sendiri."
+    },
+    {
+     "text": "tidak ada puncak, karena pemecahan menghilangkan semua muatan",
+     "misconception": "Mengira pemecahan menetralkan muatan; muatan 1+ ikut ke salah satu pecahan."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Detektor hanya menghitung ion bermuatan. Dari dua pecahan, hanya yang membawa muatan positif muncul sebagai puncak."
+  },
+  {
+   "id": "kim.spektroskopi.ms_prinsip.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ms_prinsip"
+   ],
+   "stem": "Spektrum massa suatu senyawa organik memperlihatkan dua puncak ion molekul, pada m/z 108 dan 110, dengan tinggi hampir sama (≈ 1 : 1). Atom apa yang diduga ada?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "satu atom klorin",
+     "misconception": "Mengira dua puncak M dan M+2 selalu klorin; klorin memberi ≈ 3 : 1."
+    },
+    {
+     "text": "satu atom brom"
+    },
+    {
+     "text": "dua atom karbon-13",
+     "misconception": "Mengira M+2 berasal dari dua ¹³C; kelimpahan ¹³C hanya ± 1,1% per C, jauh dari 1 : 1."
+    },
+    {
+     "text": "satu atom iod",
+     "misconception": "Mengira halogen berat memberi pola M dan M+2; iod hanya memiliki satu isotop alami (¹²⁷I) sehingga tanpa M+2."
+    },
+    {
+     "text": "satu atom fluor",
+     "misconception": "Mengira fluor memberi pasangan puncak; fluor monoisotop (¹⁹F) sehingga tanpa M+2."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Brom memiliki dua isotop, ⁷⁹Br dan ⁸¹Br, kelimpahan hampir sama, sehingga muncul puncak M dan M+2 dengan perbandingan ≈ 1 : 1."
+  },
+  {
+   "id": "kim.spektroskopi.ms_prinsip.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.ms_prinsip"
+   ],
+   "stem": "Pernyataan tentang spektrometri massa berikut ini.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Puncak dasar suatu senyawa tidak selalu berimpit dengan puncak ion molekul.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ms_prinsip",
+     "why": "Puncak dasar adalah ion yang paling melimpah, sering fragmen yang lebih stabil daripada M⁺."
+    },
+    {
+     "text": "Puncak kecil pada M+1 terutama disebabkan oleh adanya isotop ¹³C dalam sebagian molekul.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ms_prinsip",
+     "why": "Sekitar 1,1% atom karbon alami adalah ¹³C sehingga sebagian molekul lebih berat 1 u."
+    },
+    {
+     "text": "Ion molekul M⁺• memiliki massa yang lebih besar daripada molekul netralnya karena menerima satu elektron.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ms_prinsip",
+     "why": "Ionisasi EI melepaskan elektron, bukan menambah; massa elektron hampir tidak berarti.",
+     "true_version": "Ion molekul terbentuk dengan melepas satu elektron dari molekul, sehingga bermuatan 1+ dengan massa praktis sama.",
+     "misconception": "Mengira muatan positif berasal dari tambahan elektron."
+    },
+    {
+     "text": "Untuk ion bermuatan 1+, nilai m/z sama dengan massa ion dalam satuan u.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ms_prinsip",
+     "why": "m/z dibagi muatan 1 sehingga angkanya sama dengan massa."
+    }
+   ],
+   "explanation": "Spektrometri massa mengukur m/z ion positif: M⁺ menunjukkan Mr, fragmen memberi petunjuk struktur, dan isotop memberi puncak tambahan."
+  },
+  {
+   "id": "kim.spektroskopi.ms_fragmen.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ms_fragmen"
+   ],
+   "stem": "Spektrum senyawa aromatik menunjukkan ion molekul pada m/z 92 dan puncak dasar pada m/z 91. Senyawa yang paling sesuai adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "benzena",
+     "misconception": "Mengira cincin aromatik cukup menjelaskan 91; benzena Mr 78, bukan 92."
+    },
+    {
+     "text": "fenol",
+     "misconception": "Mengira cincin dengan –OH memberi 91; fenol Mr 94, bukan 92."
+    },
+    {
+     "text": "toluena"
+    },
+    {
+     "text": "benzaldehida",
+     "misconception": "Mengira puncak 91 berasal dari benzoil; benzaldehida Mr 106."
+    },
+    {
+     "text": "stirena",
+     "misconception": "Mengira ikatan rangkap pada rantai samping menghasilkan 91; stirena Mr 104."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Mr 92 sesuai C₇H₈ (toluena), dan puncak dasar 91 adalah C₇H₇⁺ (benzil/tropilium) hasil lepasnya H dari gugus CH₃."
+  },
+  {
+   "id": "kim.spektroskopi.ms_fragmen.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ms_fragmen"
+   ],
+   "stem": "Suatu senyawa aromatik memiliki ion molekul m/z 120, puncak dasar m/z 105, dan puncak kuat m/z 77. Senyawa itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "benzaldehida",
+     "misconception": "Mengira 105 berasal dari lepasnya H dari benzaldehida; benzaldehida Mr 106, bukan 120."
+    },
+    {
+     "text": "asam benzoat",
+     "misconception": "Mengira 105 dan 77 khas asam benzoat; Mr asam benzoat 122."
+    },
+    {
+     "text": "etilbenzena",
+     "misconception": "Mengira etilbenzena memberi puncak dasar 105; Mr etilbenzena 106 dan puncak dasarnya 91 (M−15), bukan 105."
+    },
+    {
+     "text": "propilbenzena",
+     "misconception": "Mengira Mr 120 cukup; propilbenzena berpuncak dasar 91 (benzil), bukan 105 (benzoil)."
+    },
+    {
+     "text": "asetofenon"
+    }
+   ],
+   "answer": "E",
+   "explanation": "M−15 = 105 adalah C₆H₅CO⁺ (benzoil) hasil lepasnya •CH₃; lepasnya CO (28) memberi 77, C₆H₅⁺ (fenil). Mr 120 dan 105 sesuai C₆H₅COCH₃."
+  },
+  {
+   "id": "kim.spektroskopi.ms_fragmen.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ms_fragmen"
+   ],
+   "stem": "Suatu senyawa memberi ion molekul pada m/z 74 dan puncak fragmen pada m/z 56. Fragmen apa yang hilang dari ion molekul?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "radikal •CH₃",
+     "misconception": "Mengira selisih ≈ 15; selisihnya 18."
+    },
+    {
+     "text": "radikal •OH",
+     "misconception": "Mengira selisih 17 (•OH); selisih sebenarnya 18."
+    },
+    {
+     "text": "molekul H₂O"
+    },
+    {
+     "text": "molekul CO",
+     "misconception": "Mengira selisih 28 (CO); selisih sebenarnya 18."
+    },
+    {
+     "text": "radikal •C₂H₅",
+     "misconception": "Mengira selisih 29 (•C₂H₅); selisih sebenarnya 18."
+    }
+   ],
+   "answer": "C",
+   "explanation": "74 − 56 = 18 = H₂O. Lepasnya air (M−18) lazim pada alkohol, sehingga senyawa tersebut kemungkinan alkohol."
+  },
+  {
+   "id": "kim.spektroskopi.ms_fragmen.04",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.ms_fragmen"
+   ],
+   "stem": "Pernyataan tentang fragmen spektrum massa berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Selisih M−28 hanya dapat berasal dari lepasnya molekul CO.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ms_fragmen",
+     "why": "C₂H₄ juga memiliki massa 28.",
+     "true_version": "M−28 dapat berasal dari lepasnya CO atau C₂H₄.",
+     "misconception": "Mengira satu selisih massa selalu menunjukkan satu zat."
+    },
+    {
+     "text": "Lepasnya radikal etil dari ion molekul menghasilkan puncak pada M−29.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ms_fragmen",
+     "why": "Massa C₂H₅ = 29, sehingga ion yang tersisa bermassa M − 29."
+    },
+    {
+     "text": "Puncak pada m/z 29 lazim berasal dari kation etil C₂H₅⁺.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ms_fragmen",
+     "why": "C₂H₅⁺ bermassa 2 × 12 + 5 = 29 dan cukup stabil."
+    },
+    {
+     "text": "Puncak pada m/z 43 hanya dapat berasal dari kation asetil CH₃CO⁺.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ms_fragmen",
+     "why": "C₃H₇⁺ (propil) juga bermassa 3 × 12 + 7 = 43.",
+     "true_version": "m/z 43 dapat berupa CH₃CO⁺ (keton metil) atau C₃H₇⁺ (propil).",
+     "misconception": "Mengira satu nilai m/z hanya cocok dengan satu fragmen."
+    }
+   ],
+   "explanation": "Satu nilai m/z atau selisih massa bisa mewakili lebih dari satu fragmen, sehingga dipasangkan dengan Mr dan gugus yang cocok."
+  },
+  {
+   "id": "kim.spektroskopi.ms_fragmen.05",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.ms_fragmen"
+   ],
+   "stem": "Spektrum massa suatu metil keton jenuh tak bercabang R–CO–CH₃ (R = CₙH₂ₙ₊₁, n = {n}) memiliki puncak dasar pada m/z 43 (CH₃CO⁺). Berapa mmol keton itu dalam sampel {m} g (hipotetis)?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      2,
+      6,
+      0
+     ],
+     "m": [
+      1,
+      5,
+      1
+     ]
+    },
+    "answer": "m / (14 * n + 44) * 1000",
+    "steps": [
+     {
+      "text": "massa R = 14 × {n} + 1 g/mol (CₙH₂ₙ₊₁)",
+      "expr": "14 * n + 1"
+     },
+     {
+      "text": "Mr = 43 + massa R (M⁺ = CH₃CO⁺ + R)",
+      "expr": "14 * n + 44"
+     },
+     {
+      "text": "n = {m} g / Mr × 1000 mmol/mol",
+      "expr": "m / (14 * n + 44) * 1000"
+     }
+    ],
+    "unit": "mmol",
+    "tolerance": 0.01
+   },
+   "explanation": "Ion molekul = CH₃CO⁺ (43) + R; untuk ion 1+ m/z M⁺ = Mr, jadi mmol = massa / Mr × 1000."
+  },
+  {
+   "id": "kim.spektroskopi.ms_rumus_molekul.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.ms_rumus_molekul"
+   ],
+   "stem": "Pernyataan tentang derajat ketidakjenuhan (DBE) dari rumus molekul:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Senyawa C₂H₃Cl (vinil klorida) memiliki DBE = 1, karena atom Cl dihitung seperti H.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ms_rumus_molekul",
+     "why": "DBE = 2 − (3 + 1)/2 + 1 = 1; ini sesuai dengan satu ikatan rangkap C=C."
+    },
+    {
+     "text": "Satu ikatan rangkap tiga hanya setara 1 DBE, sama seperti satu ikatan rangkap dua.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ms_rumus_molekul",
+     "why": "Ikatan rangkap tiga mengandung dua ikatan π sehingga mengurangi 4 H, yaitu setara 2 DBE.",
+     "true_version": "Satu ikatan rangkap tiga setara 2 DBE.",
+     "misconception": "Menganggap satu ikatan rangkap (dua atau tiga) selalu satu unit ketidakjenuhan tanpa menghitung jumlah ikatan π."
+    },
+    {
+     "text": "Alkana C₆H₁₄ memiliki DBE = 0, sehingga tidak mengandung cincin maupun ikatan rangkap.",
+     "truth": true,
+     "atom": "kim.spektroskopi.ms_rumus_molekul",
+     "why": "DBE = 6 − 14/2 + 1 = 0; rumus CnH2n+2 adalah rumus senyawa jenuh asiklik."
+    },
+    {
+     "text": "Rumus C₄H₈O memiliki DBE = 2 karena atom O menambah satu ikatan rangkap.",
+     "truth": false,
+     "atom": "kim.spektroskopi.ms_rumus_molekul",
+     "why": "Atom O tidak muncul dalam rumus DBE; C₄H₈O memiliki DBE = 4 − 4 + 1 = 1, artinya hanya satu cincin atau satu ikatan rangkap.",
+     "true_version": "C₄H₈O memiliki DBE = 1; atom O tidak memengaruhi nilai DBE.",
+     "misconception": "Atom O dianggap menambah DBE seperti ikatan rangkap C=O yang ditulis terpisah dari rumus."
+    }
+   ],
+   "explanation": "DBE = C − H/2 − X/2 + N/2 + 1. Halogen dihitung seperti H, O tidak dihitung, dan rangkap tiga bernilai 2."
+  },
+  {
+   "id": "kim.spektroskopi.ms_rumus_molekul.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ms_rumus_molekul"
+   ],
+   "stem": "Suatu senyawa hipotetis berumus C₉H₁₀O₂. Berapa DBE-nya?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3",
+     "misconception": "Mengurangkan jumlah O dari hitungan (C − H/2 − O + 1), seolah O diperlakukan seperti halogen."
+    },
+    {
+     "text": "4",
+     "misconception": "Lupa menambahkan 1 pada rumus (hanya C − H/2)."
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "6",
+     "misconception": "Menambahkan ½ untuk setiap atom O, memperlakukan O seperti N."
+    },
+    {
+     "text": "7",
+     "misconception": "Menghitung atom O sebagai C (C = 11 dalam rumus) sehingga hasilnya membesar."
+    }
+   ],
+   "answer": "C",
+   "explanation": "DBE = 9 − 10/2 + 1 = 5 (misalnya satu cincin benzena = 4 ditambah satu C=O). Atom O tidak ikut dihitung."
+  },
+  {
+   "id": "kim.spektroskopi.ms_rumus_molekul.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.ms_rumus_molekul"
+   ],
+   "stem": "Spektrum massa suatu senyawa yang mengandung C, H, N, dan O menunjukkan M⁺ pada m/z 87. Kesimpulan yang tepat mengenai atom N adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Jumlah atom N hanya mungkin 0 atau genap",
+     "misconception": "Membalik aturan nitrogen: dikira massa ganjil berarti N genap."
+    },
+    {
+     "text": "Jumlah atom N pasti ganjil (1, 3, dan seterusnya)"
+    },
+    {
+     "text": "Tidak ada N, sebab M⁺ senyawa organik selalu genap",
+     "misconception": "Mengira massa molekul senyawa organik selalu genap sehingga massa ganjil tidak berasal dari N."
+    },
+    {
+     "text": "Ada tepat dua atom N, sebab M⁺ bernilai ganjil",
+     "misconception": "Mengira ganjilnya massa menuntut tepat sepasang atom N."
+    },
+    {
+     "text": "Tidak dapat disimpulkan karena ada atom O",
+     "misconception": "Mengira aturan nitrogen batal bila senyawa juga mengandung oksigen."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Menurut aturan nitrogen, M⁺ ganjil hanya muncul bila jumlah atom N ganjil. Oksigen tidak mengubah paritas massa."
+  },
+  {
+   "id": "kim.spektroskopi.ms_rumus_molekul.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.ms_rumus_molekul"
+   ],
+   "stem": "Dalam soal hipotetis, suatu senyawa hanya mengandung C, H, dan satu atom O, dengan {c} atom C dan DBE = {d}. Berapa m/z M⁺ (massa nominal) senyawa itu?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "c": [
+      5,
+      12,
+      0
+     ],
+     "d": [
+      0,
+      3,
+      0
+     ]
+    },
+    "answer": "12 * c + (2 * c + 2 - 2 * d) + 16",
+    "steps": [
+     {
+      "text": "Jumlah H dari DBE = C − H/2 + 1: H = 2 × {c} + 2 − 2 × {d}",
+      "expr": "2 * c + 2 - 2 * d"
+     },
+     {
+      "text": "M⁺ = 12 × {c} + H + 16 (satu atom O)",
+      "expr": "12 * c + (2 * c + 2 - 2 * d) + 16"
+     }
+    ],
+    "unit": "m/z",
+    "tolerance": 0.001
+   },
+   "explanation": "Dari DBE = C − H/2 + 1 diperoleh H = 2C + 2 − 2DBE (O tidak memengaruhi). Massa nominal = 12C + H + 16."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_prinsip.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nmr_prinsip"
+   ],
+   "stem": "Pernyataan tentang prinsip ¹H NMR:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Resonansi terjadi bila energi gelombang radio jauh lebih besar daripada selisih energi dua keadaan spin inti.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_prinsip",
+     "why": "Penyerapan hanya terjadi bila energi foton sama dengan selisih energi kedua keadaan spin; foton yang jauh lebih energetik tidak diserap.",
+     "true_version": "Resonansi terjadi bila frekuensi radio tepat sesuai dengan selisih energi dua keadaan spin inti.",
+     "misconception": "Mengira makin besar energi radio makin pasti diserap, seperti pada ionisasi."
+    },
+    {
+     "text": "Spektrometer 600 MHz memberi geseran kimia (ppm) dua kali lebih besar daripada spektrometer 300 MHz untuk proton yang sama.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_prinsip",
+     "why": "Geseran δ dalam ppm dinormalkan terhadap frekuensi spektrometer, sehingga hanya jarak dalam Hz yang berubah.",
+     "true_version": "Nilai δ (ppm) proton yang sama tetap sama pada 300 maupun 600 MHz; hanya selisih dalam Hz yang menjadi dua kali lipat.",
+     "misconception": "Mencampuradukkan satuan Hz dengan ppm sehingga dikira ppm ikut membesar bersama medan."
+    },
+    {
+     "text": "Inti ¹²C tidak berspin sehingga tidak menyerap gelombang radio dalam NMR.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_prinsip",
+     "why": "Inti dengan spin nol tidak punya dua keadaan energi dalam medan magnet, jadi tidak dapat beresonansi."
+    },
+    {
+     "text": "Dalam medan magnet, inti ¹H hanya dapat menempati satu keadaan energi.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_prinsip",
+     "why": "Spin ½ memberi dua keadaan; tanpa dua keadaan, tidak ada transisi yang dapat diserap.",
+     "true_version": "Inti ¹H dalam medan magnet menempati dua keadaan energi (sejajar dan berlawanan dengan medan).",
+     "misconception": "Mengira medan magnet memaksa semua spin ke arah yang sama sehingga tidak ada pilihan keadaan."
+    }
+   ],
+   "explanation": "NMR bergantung pada inti berspin dalam medan magnet yang menyerap radio saat selisih energi spin cocok; δ dalam ppm bebas dari medan."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_prinsip.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_prinsip"
+   ],
+   "stem": "Alasan TMS dipakai sebagai acuan δ = 0 dalam ¹H NMR adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "12 H ekivalen yang sangat terperisai memberi satu singlet tajam di δ = 0"
+    },
+    {
+     "text": "H-nya paling kurang terperisai sehingga sinyalnya terletak jauh di sisi downfield",
+     "misconception": "Terbalik: mengira acuan harus H yang paling kurang terperisai."
+    },
+    {
+     "text": "Intinya tidak berspin sehingga tidak mengganggu sinyal sampel",
+     "misconception": "Mengira TMS dipilih karena tidak berspin, padahal H-nya berspin dan justru menghasilkan sinyal acuan."
+    },
+    {
+     "text": "Setiap H-nya berbeda sehingga memberi banyak puncak acuan",
+     "misconception": "Mengira banyak puncak berbeda lebih berguna sebagai acuan daripada satu singlet."
+    },
+    {
+     "text": "Si lebih elektronegatif daripada C sehingga H-nya terdeshield kuat",
+     "misconception": "Mengira Si lebih elektronegatif daripada C."
+    }
+   ],
+   "answer": "A",
+   "explanation": "TMS memiliki 12 H ekivalen yang sangat terperisai (Si kurang elektronegatif daripada C), sehingga memberi satu singlet kuat di δ = 0 di ujung kanan spektrum."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_prinsip.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_prinsip"
+   ],
+   "stem": "Dibandingkan H pada CH₃ dalam etana (CH₃CH₃), H pada CH₃ dalam fluorometana (CH₃F) muncul pada ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "δ lebih kecil, karena F menarik elektron dan menambah perisai H",
+     "misconception": "Mengira tarikan elektron oleh atom elektronegatif memperbanyak perisai pada H."
+    },
+    {
+     "text": "δ lebih besar, karena F menarik elektron sehingga H kurang terperisai"
+    },
+    {
+     "text": "δ yang sama, karena hanya inti H yang terdeteksi sehingga F tidak berpengaruh",
+     "misconception": "Mengira atom F tidak memengaruhi H karena hanya inti H yang tampak dalam spektrum."
+    },
+    {
+     "text": "δ lebih kecil, karena sinyal bergeser mendekati TMS bila ada halogen",
+     "misconception": "Mengira kehadiran halogen selalu menggeser sinyal ke arah TMS."
+    },
+    {
+     "text": "Tidak muncul, karena H pada CH₃F tidak berspin",
+     "misconception": "Mengira H yang dekat F kehilangan spin sehingga tidak bisa beresonansi."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Atom F yang elektronegatif menarik elektron dari H pada CH₃, sehingga H kurang terperisai dan beresonansi pada δ lebih besar (downfield)."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_lingkungan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nmr_lingkungan"
+   ],
+   "stem": "Jumlah sinyal ¹H NMR untuk senyawa berikut (setiap lingkungan H yang berbeda dihitung satu sinyal):",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "1-Bromopropana (CH₃CH₂CH₂Br) memberikan tiga sinyal.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_lingkungan",
+     "why": "CH₃, CH₂ tengah, dan CH₂–Br berada pada lingkungan yang berbeda dan tidak dapat saling ditukar oleh simetri."
+    },
+    {
+     "text": "Toluena (metilbenzena) memiliki empat lingkungan H: CH₃, H orto, H meta, dan H para.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_lingkungan",
+     "why": "Dua H orto ekivalen, dua H meta ekivalen, dan satu H para, tetapi ketiga kelompok ini tidak dapat ditukar oleh simetri."
+    },
+    {
+     "text": "Benzena (C₆H₆) memberikan satu sinyal.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_lingkungan",
+     "why": "Keenam H dapat saling ditukar oleh simetri cincin sehingga hanya ada satu lingkungan."
+    },
+    {
+     "text": "p-Xilena (1,4-dimetilbenzena) memberikan empat sinyal karena memiliki dua CH₃ dan empat H cincin.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_lingkungan",
+     "why": "Dua CH₃ ekivalen oleh simetri dan keempat H cincin juga ekivalen, jadi hanya ada dua sinyal.",
+     "true_version": "p-Xilena memberikan dua sinyal: satu untuk kedua CH₃ dan satu untuk keempat H cincin.",
+     "misconception": "Menghitung setiap gugus atau atom secara terpisah tanpa memperhatikan simetri molekul."
+    }
+   ],
+   "explanation": "Hitung jumlah sinyal dengan mencari H yang dapat ditukar oleh simetri; jangan menghitung per atom atau per gugus."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_lingkungan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_lingkungan"
+   ],
+   "stem": "Berapa jumlah sinyal ¹H NMR yang diharapkan dari m-xilena (1,3-dimetilbenzena)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2",
+     "misconception": "Menggabungkan semua H cincin menjadi satu sinyal dan CH₃ menjadi satu."
+    },
+    {
+     "text": "3",
+     "misconception": "Memakai pola simetri p-xilena atau o-xilena untuk senyawa meta."
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5",
+     "misconception": "Menghitung H4 dan H6 sebagai dua lingkungan padahal keduanya ekivalen oleh simetri."
+    },
+    {
+     "text": "6",
+     "misconception": "Menghitung kedua CH₃ sebagai dua lingkungan dan keempat H cincin masing-masing sendiri."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ada CH₃ (6 H), H2 di antara dua CH₃, H4 dan H6 yang ekivalen, serta H5, jadi empat sinyal."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_lingkungan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_lingkungan"
+   ],
+   "stem": "Manakah senyawa yang memberikan tepat satu sinyal ¹H NMR?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,3-Dimetilbutana",
+     "misconception": "Menganggap semua CH₃ ekivalen sehingga CH pada ujung rantai terabaikan; padahal ada CH₃ dan CH sehingga 2 sinyal."
+    },
+    {
+     "text": "3-Pentanon",
+     "misconception": "Menganggap simetri cermin membuat semua H ekivalen, padahal CH₃ dan CH₂ berbeda."
+    },
+    {
+     "text": "2,2-Dimetilbutana",
+     "misconception": "Menganggap ketiga CH₃ pada karbon kuarterner ekivalen sehingga semua H sama, padahal CH₃ dan CH₂ etil berbeda (3 sinyal)."
+    },
+    {
+     "text": "Dietil eter",
+     "misconception": "Menganggap simetri di sekitar atom O membuat CH₃ dan CH₂ ekivalen."
+    },
+    {
+     "text": "2,2-Dimetilpropana"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Hanya C(CH₃)₄ yang keempat gugus CH₃-nya ekivalen oleh simetri tetrahedral dan setiap CH₃ berputar bebas, sehingga seluruh 12 H sama."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_lingkungan.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.nmr_lingkungan"
+   ],
+   "stem": "Dalam soal hipotetis, sebuah n-alkana tak bercabang memiliki {N} atom karbon. Berapa jumlah sinyal ¹H NMR-nya, bila setiap lingkungan H yang berbeda memberi satu sinyal?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "N": [
+      4,
+      12,
+      0
+     ]
+    },
+    "answer": "1 + round((N - 2) / 2 + 0.25)",
+    "steps": [
+     {
+      "text": "Jumlah gugus CH₂ = {N} − 2",
+      "expr": "N - 2"
+     },
+     {
+      "text": "CH₂ yang berpasangan terhadap titik tengah ekivalen: sinyal CH₂ = setengah jumlah CH₂, dibulatkan ke atas",
+      "expr": "round((N - 2) / 2 + 0.25)"
+     },
+     {
+      "text": "Jumlah sinyal = 1 (kedua CH₃) + sinyal CH₂",
+      "expr": "1 + round((N - 2) / 2 + 0.25)"
+     }
+    ],
+    "unit": "sinyal",
+    "tolerance": 0.001
+   },
+   "explanation": "Kedua CH₃ ujung ekivalen (1 sinyal). CH₂ yang berjarak sama dari ujung ekivalen, sehingga jumlah sinyal CH₂ = setengah jumlah CH₂ dibulatkan ke atas."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_geseran_kimia.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nmr_geseran_kimia"
+   ],
+   "stem": "Pernyataan tentang geseran kimia ¹H:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "H pada ikatan rangkap C=C (alkena) muncul di bawah δ 2 bersama H alkil.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_geseran_kimia",
+     "why": "H alkena berada pada karbon sp² sehingga muncul pada sekitar δ 4,5–6,5.",
+     "true_version": "H alkena muncul pada sekitar δ 4,5–6,5.",
+     "misconception": "Menganggap semua H yang terikat karbon memiliki geseran yang sama dengan H alkil."
+    },
+    {
+     "text": "H pada gugus –COOH muncul sekitar δ 3–4 seperti H–C–O karena keduanya terikat O.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_geseran_kimia",
+     "why": "H asam karboksilat sangat terdeshield oleh C=O dan O sehingga muncul pada sekitar δ 10–12.",
+     "true_version": "H pada gugus –COOH muncul pada sekitar δ 10–12.",
+     "misconception": "Menyamakan semua H yang dekat O ke daerah H–C–O tanpa melihat pengaruh C=O."
+    },
+    {
+     "text": "Sinyal CH₂ yang terikat langsung pada O (misalnya –CH₂–O–) muncul pada δ lebih besar daripada CH₂ dalam rantai alkana.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_geseran_kimia",
+     "why": "Atom O menarik elektron dari H pada karbon yang diikatnya sehingga H kurang terperisai."
+    },
+    {
+     "text": "H pada gugus –CHO (aldehida) muncul pada daerah δ sekitar 9–10, jauh lebih besar daripada H alkil.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_geseran_kimia",
+     "why": "H aldehida terikat C=O yang sangat menarik elektron sehingga H sangat terdeshield."
+    }
+   ],
+   "explanation": "Daerah geseran mengikuti hibridisasi karbon dan keberadaan atom elektronegatif atau C=O di dekat H."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_geseran_kimia.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_geseran_kimia"
+   ],
+   "stem": "Urutan δ yang meningkat untuk empat H dalam satu molekul (1) CH₃ alkil, (2) H pada OCH₃, (3) H aromatik, (4) H aldehida adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "(1) < (2) < (3) < (4)"
+    },
+    {
+     "text": "(1) < (3) < (2) < (4)",
+     "misconception": "Mengira pengaruh atom O pada OCH₃ lebih kuat daripada efek cincin aromatik."
+    },
+    {
+     "text": "(2) < (1) < (3) < (4)",
+     "misconception": "Mengira atom O menambah perisai sehingga OCH₃ berada di bawah CH₃ alkil."
+    },
+    {
+     "text": "(1) < (2) < (4) < (3)",
+     "misconception": "Menukar posisi H aldehida dan H aromatik."
+    },
+    {
+     "text": "(3) < (1) < (2) < (4)",
+     "misconception": "Mengira H aromatik sangat terperisai oleh elektron π sehingga berada di δ rendah."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Urutannya: CH₃ alkil (≈ 1) < OCH₃ (≈ 3,3–4) < H aromatik (6,5–8) < H aldehida (9–10)."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_geseran_kimia.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_geseran_kimia"
+   ],
+   "stem": "Pada 1-kloropropana, Cl–CH₂–CH₂–CH₃, H yang muncul pada δ paling besar adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "H pada CH₃ ujung, karena letaknya paling jauh dari Cl",
+     "misconception": "Mengira makin jauh dari atom elektronegatif, δ makin besar."
+    },
+    {
+     "text": "H pada CH₂ tengah, karena diapit dua gugus alkil lain",
+     "misconception": "Mengira banyaknya gugus tetangga, bukan kedekatan dengan Cl, menentukan δ."
+    },
+    {
+     "text": "H pada CH₂ yang terikat Cl, sebab paling dekat dengan Cl"
+    },
+    {
+     "text": "Ketiganya sama, karena semuanya H alkil dalam satu molekul",
+     "misconception": "Mengira semua H dalam satu molekul alkil memiliki geseran yang sama."
+    },
+    {
+     "text": "H pada CH₃ ujung, karena jumlah H-nya paling banyak (3 H)",
+     "misconception": "Mengira jumlah H pada gugus menaikkan δ."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Efek tarikan elektron Cl melemah dengan jarak: H pada C yang terikat Cl paling terdeshield (≈ 3,5), lalu CH₂ tengah, lalu CH₃ (≈ 1,0)."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_geseran_kimia.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.nmr_geseran_kimia"
+   ],
+   "stem": "Dalam spektrum ¹H NMR hipotetis yang direkam pada spektrometer {f} MHz, sinyal CH₃ alkil muncul pada δ {a} ppm dan sinyal H aldehida pada δ {b} ppm. Berapa jarak kedua sinyal dalam Hz?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "f": [
+      60,
+      600,
+      0
+     ],
+     "a": [
+      0.9,
+      1.7,
+      1
+     ],
+     "b": [
+      9.2,
+      9.9,
+      1
+     ]
+    },
+    "answer": "(b - a) * f",
+    "steps": [
+     {
+      "text": "Selisih geseran Δδ = {b} − {a}",
+      "expr": "b - a"
+     },
+     {
+      "text": "Δν (Hz) = Δδ × frekuensi spektrometer ({f} MHz)",
+      "expr": "(b - a) * f"
+     }
+    ],
+    "unit": "Hz",
+    "tolerance": 0.01
+   },
+   "explanation": "Karena δ (ppm) = Δν (Hz) / f (MHz), selisih δ dikalikan frekuensi spektrometer memberi jarak sinyal dalam Hz."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_integrasi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nmr_integrasi"
+   ],
+   "stem": "Pernyataan tentang integrasi sinyal ¹H NMR:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sinyal dengan puncak paling tinggi pasti berasal dari jumlah H paling banyak.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_integrasi",
+     "why": "Jumlah H sebanding dengan luas sinyal; singlet yang tajam dapat tinggi walau H-nya sedikit, sedangkan multiplet melebar sehingga puncaknya rendah.",
+     "true_version": "Jumlah H sebanding dengan luas (integral) sinyal, bukan tinggi puncaknya.",
+     "misconception": "Menyamakan tinggi puncak dengan luas sehingga tidak memperhitungkan lebar sinyal."
+    },
+    {
+     "text": "Dalam senyawa dengan 12 H, perbandingan integral 1 : 3 berarti sinyalnya berasal dari 3 H dan 9 H.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_integrasi",
+     "why": "Jumlah perbandingan 1 + 3 = 4 harus dikalikan 3 untuk memperoleh 12 H, sehingga 1 : 3 menjadi 3 : 9."
+    },
+    {
+     "text": "Perbandingan integral 3 : 2 berarti molekul itu mengandung tepat 5 H.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_integrasi",
+     "why": "Perbandingan hanya menunjukkan jumlah relatif; jumlah H sebenarnya adalah kelipatannya, misalnya 6 H dan 4 H bila rumus molekul memuat 10 H.",
+     "true_version": "Perbandingan 3 : 2 hanya menunjukkan jumlah relatif; jumlah H sebenarnya kelipatannya dan ditentukan dari rumus molekul.",
+     "misconception": "Menganggap angka perbandingan integral sama dengan jumlah H sebenarnya."
+    },
+    {
+     "text": "Dua gugus CH₃ yang ekivalen oleh simetri memberi satu sinyal dengan integral setara 6 H.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_integrasi",
+     "why": "Integral menjumlahkan semua H ekivalen yang menghasilkan sinyal yang sama."
+    }
+   ],
+   "explanation": "Integral memberi perbandingan jumlah H; skala sebenarnya diperoleh dari rumus molekul."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_integrasi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_integrasi"
+   ],
+   "stem": "Senyawa hipotetis C₆H₁₂O₂ memberi tiga sinyal dengan tinggi integral 12 mm : 18 mm : 6 mm. Jumlah H untuk ketiga sinyal itu berturut-turut adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 H, 3 H, 1 H",
+     "misconception": "Berhenti pada perbandingan terkecil tanpa menyesuaikan dengan 12 H dalam rumus."
+    },
+    {
+     "text": "4 H, 6 H, 2 H"
+    },
+    {
+     "text": "6 H, 9 H, 3 H",
+     "misconception": "Mengalikan perbandingan dengan 3 sehingga jumlah H menjadi 18, tidak cocok dengan rumus."
+    },
+    {
+     "text": "12 H, 18 H, 6 H",
+     "misconception": "Menganggap tinggi integral dalam mm sama dengan jumlah H."
+    },
+    {
+     "text": "4 H, 4 H, 4 H",
+     "misconception": "Membagi 12 H sama rata dan mengabaikan data integral."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Perbandingan 12 : 18 : 6 = 2 : 3 : 1 berjumlah 6, sedangkan molekul punya 12 H, jadi dikalikan 2 menjadi 4 : 6 : 2."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_integrasi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_integrasi"
+   ],
+   "stem": "1,4-Dimetoksibenzena memberi dua singlet, yaitu OCH₃ dan H cincin. Perbandingan integral OCH₃ : H cincin adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2 : 3",
+     "misconception": "Menukar urutan, membandingkan H cincin dengan H OCH₃."
+    },
+    {
+     "text": "1 : 1",
+     "misconception": "Menganggap dua singlet selalu berintegral sama."
+    },
+    {
+     "text": "3 : 2"
+    },
+    {
+     "text": "2 : 1",
+     "misconception": "Menghitung dua gugus OCH₃ berbanding satu cincin, bukan jumlah H."
+    },
+    {
+     "text": "3 : 1",
+     "misconception": "Membandingkan 3 H satu CH₃ dengan satu H cincin, mengabaikan simetri."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dua OCH₃ ekivalen memberi 6 H, empat H cincin ekivalen memberi 4 H; 6 : 4 = 3 : 2."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_integrasi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.nmr_integrasi"
+   ],
+   "stem": "Dalam spektrum hipotetis sebuah senyawa, sinyal CH₂ (2 H) memiliki tinggi integral {a} mm. Berapa tinggi integral yang diharapkan untuk sinyal CH₃ (3 H) pada spektrum yang sama?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      10,
+      30,
+      1
+     ]
+    },
+    "answer": "a / 2 * 3",
+    "steps": [
+     {
+      "text": "Tinggi integral per H = {a} / 2",
+      "expr": "a / 2"
+     },
+     {
+      "text": "Tinggi integral CH₃ = 3 × tinggi per H",
+      "expr": "a / 2 * 3"
+     }
+    ],
+    "unit": "mm",
+    "tolerance": 0.01
+   },
+   "explanation": "Tinggi integral sebanding dengan jumlah H pada skala yang sama, sehingga tinggi per H dari sinyal CH₂ dikalikan 3."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_pemecahan.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nmr_pemecahan"
+   ],
+   "stem": "Pernyataan tentang pemecahan spin-spin:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "CH₃ pada gugus asetil CH₃C(=O)– yang terikat C=O tanpa H tetangga muncul sebagai singlet.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_pemecahan",
+     "why": "Karbon karbonil tidak membawa H, sehingga CH₃ tidak memiliki H tetangga untuk membelahnya."
+    },
+    {
+     "text": "Sinyal H yang memiliki 2 H tetangga ekivalen berupa doblet.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_pemecahan",
+     "why": "Jumlah garis = n + 1 = 3, jadi sinyalnya triplet.",
+     "true_version": "Sinyal H dengan 2 H tetangga ekivalen berupa triplet.",
+     "misconception": "Mengira jumlah garis sama dengan jumlah H tetangga (n), bukan n + 1."
+    },
+    {
+     "text": "Dua H dalam gugus CH₂ yang sama tidak saling membelah sinyalnya.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_pemecahan",
+     "why": "H yang ekivalen oleh simetri tidak menimbulkan pemecahan satu sama lain."
+    },
+    {
+     "text": "Sinyal H yang memiliki 4 H tetangga ekivalen terdiri dari lima garis (kuintet).",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_pemecahan",
+     "why": "n + 1 = 4 + 1 = 5 garis."
+    }
+   ],
+   "explanation": "Jumlah garis = n + 1 dengan n jumlah H tetangga ekivalen pada atom C yang berdekatan; H ekivalen dan karbon tanpa H tidak memecah."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_pemecahan.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_pemecahan"
+   ],
+   "stem": "Pada 2-butanon, CH₃C(=O)CH₂CH₃, sinyal CH₂ berbentuk ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "singlet",
+     "misconception": "Mengira C=O di sebelah CH₂ memutus semua pemecahan."
+    },
+    {
+     "text": "doblet",
+     "misconception": "Menghitung hanya satu H tetangga."
+    },
+    {
+     "text": "triplet",
+     "misconception": "Memakai 2 H milik CH₂ sendiri sebagai jumlah tetangga."
+    },
+    {
+     "text": "kuartet"
+    },
+    {
+     "text": "septet",
+     "misconception": "Ikut menghitung 3 H dari CH₃ asetil di seberang C=O sehingga n menjadi 6."
+    }
+   ],
+   "answer": "D",
+   "explanation": "CH₂ hanya bertetangga dengan CH₃ ujung (3 H), jadi n + 1 = 4 garis (kuartet). CH₃ asetil terpisah oleh C=O tanpa H."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_pemecahan.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_pemecahan"
+   ],
+   "stem": "Intensitas relatif garis-garis dalam sebuah kuartet adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "1 : 1 : 1 : 1",
+     "misconception": "Mengira semua garis dalam multiplet berintensitas sama."
+    },
+    {
+     "text": "1 : 2 : 1",
+     "misconception": "Memakai pola triplet untuk kuartet."
+    },
+    {
+     "text": "1 : 2 : 2 : 1",
+     "misconception": "Menebak pola simetris empat garis (1 dan 2 di tiap sisi) tanpa memakai segitiga Pascal."
+    },
+    {
+     "text": "1 : 3 : 3 : 1"
+    },
+    {
+     "text": "1 : 4 : 6 : 4 : 1",
+     "misconception": "Memakai pola kuintet untuk kuartet."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Intensitas mengikuti segitiga Pascal: n = 3 memberi 1 : 3 : 3 : 1."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_pemecahan.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.nmr_pemecahan"
+   ],
+   "stem": "Sebuah H dalam senyawa hipotetis terikat pada karbon yang diapit dua karbon tetangga. Karbon tetangga pertama membawa {a} H dan karbon tetangga kedua membawa {b} H (semua kopling dianggap sama). Berapa jumlah garis pada sinyal H tersebut?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      1,
+      3,
+      0
+     ],
+     "b": [
+      1,
+      3,
+      0
+     ]
+    },
+    "answer": "a + b + 1",
+    "steps": [
+     {
+      "text": "Jumlah H tetangga n = {a} + {b}",
+      "expr": "a + b"
+     },
+     {
+      "text": "Jumlah garis = n + 1",
+      "expr": "a + b + 1"
+     }
+    ],
+    "unit": "garis",
+    "tolerance": 0.001
+   },
+   "explanation": "Karena semua kopling dianggap sama, H tetangga di kedua sisi dijumlahkan, lalu jumlah garis = n + 1."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_pola_khas.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nmr_pola_khas"
+   ],
+   "stem": "Pernyataan tentang pola khas ¹H NMR:",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gugus isopropil memberi dua doblet 3 H terpisah karena kedua CH₃ berada pada karbon yang berbeda.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_pola_khas",
+     "why": "Kedua CH₃ terikat pada CH yang sama dan ekivalen oleh simetri, jadi muncul sebagai satu doblet 6 H.",
+     "true_version": "Gugus isopropil memberi satu doblet 6 H untuk kedua CH₃ dan satu septet 1 H untuk CH.",
+     "misconception": "Menghitung setiap CH₃ sebagai lingkungan terpisah walau keduanya ekivalen."
+    },
+    {
+     "text": "Gugus etil pada O dalam CH₃CH₂–O–R memberi triplet 3 H dan kuartet 2 H.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_pola_khas",
+     "why": "CH₃ dibelah 2 H menjadi triplet, CH₂ dibelah 3 H menjadi kuartet; atom O hanya menggeser kuartet ke δ lebih besar."
+    },
+    {
+     "text": "Ketiga CH₃ dalam gugus tert-butil memberi satu singlet karena karbon kuarterner di tengahnya tidak membawa H.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_pola_khas",
+     "why": "Tanpa H tetangga pada karbon pusat, tidak ada pemecahan, dan sembilan H ekivalen oleh simetri."
+    },
+    {
+     "text": "CH₂ dalam gugus etil berbentuk triplet karena CH₂ memiliki 2 H.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_pola_khas",
+     "why": "Pola ditentukan oleh jumlah H tetangga (3 H pada CH₃), bukan H milik CH₂ sendiri, sehingga CH₂ berupa kuartet.",
+     "true_version": "CH₂ dalam gugus etil berbentuk kuartet karena dibelah 3 H pada CH₃ tetangga.",
+     "misconception": "Memakai jumlah H milik gugus itu sendiri, bukan jumlah H tetangga, dalam aturan n + 1."
+    }
+   ],
+   "explanation": "Etil = triplet + kuartet, isopropil = doblet 6 H + septet 1 H, tert-butil = singlet 9 H."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_pola_khas.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_pola_khas"
+   ],
+   "stem": "Senyawa C₅H₁₂O memberi dua singlet dengan integral 9 H dan 3 H. Strukturnya adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃CH₂CH₂CH₂CH₂OH",
+     "misconception": "Hanya mencocokkan rumus C₅H₁₂O; rantai lurus memberi triplet dan multiplet, bukan dua singlet 9 H dan 3 H."
+    },
+    {
+     "text": "(CH₃)₂CH–O–CH₂CH₃",
+     "misconception": "Hanya mencocokkan rumus C₅H₁₂O; isopropil memberi doblet 6 H dan septet, etil memberi triplet dan kuartet, bukan singlet."
+    },
+    {
+     "text": "(CH₃)₃C–O–CH₃"
+    },
+    {
+     "text": "(CH₃)₃C–CH₂OH",
+     "misconception": "Menganggap CH₂ dan OH bergabung menjadi satu sinyal 3 H."
+    },
+    {
+     "text": "CH₃CH₂–O–CH₂CH₂CH₃",
+     "misconception": "Mengira satu eter lurus memberi dua sinyal dengan 9 H dan 3 H."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Singlet 9 H menandakan tert-butil, dan singlet 3 H tanpa tetangga H menandakan OCH₃ yang terpisah oleh atom O dari karbon kuarterner."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_pola_khas.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_pola_khas"
+   ],
+   "stem": "Suatu ester C₄H₈O₂ memberi kuartet 2 H (δ ≈ 4,1), triplet 3 H (δ ≈ 1,2), dan singlet 3 H (δ ≈ 2,0). Senyawa itu adalah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Metil propanoat, CH₃CH₂COOCH₃",
+     "misconception": "Mengabaikan geseran: mengira kuartet–triplet etil pada C=O dapat berada di δ 4,1."
+    },
+    {
+     "text": "Propil format, HCOOCH₂CH₂CH₃",
+     "misconception": "Hanya mencocokkan rumus C₄H₈O₂ dan gugus –O–CH₂–; propil memberi triplet, sekstet, triplet, bukan kuartet, dan format memberi singlet 1 H, bukan 3 H."
+    },
+    {
+     "text": "Etil asetat, CH₃COOCH₂CH₃"
+    },
+    {
+     "text": "Isopropil format, HCOOCH(CH₃)₂",
+     "misconception": "Mengira septet dan doblet isopropil dapat tampak sebagai kuartet dan triplet."
+    },
+    {
+     "text": "Asam butanoat, CH₃CH₂CH₂COOH",
+     "misconception": "Mengabaikan geseran: asam butanoat tidak punya kuartet 2 H di δ 4,1 dan singlet 3 H; H –COOH muncul di δ 10–12."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Kuartet + triplet menandakan etil; kuartet pada δ 4,1 menandakan CH₂ terikat O, dan singlet 3 H pada δ 2,0 adalah CH₃ pada C=O: etil asetat."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_pola_khas.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.nmr_pola_khas"
+   ],
+   "stem": "Ester tert-butil hipotetis CH₃(CH₂)ₙCOOC(CH₃)₃ memiliki n = {n}. Berapa persen luas integral total yang berasal dari singlet tert-butil?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "n": [
+      1,
+      6,
+      0
+     ]
+    },
+    "answer": "9 / (2 * n + 12) * 100",
+    "steps": [
+     {
+      "text": "H total = 3 + 2 × {n} + 9 = 2 × {n} + 12",
+      "expr": "2 * n + 12"
+     },
+     {
+      "text": "Persentase integral tert-butil = 9 / H total × 100",
+      "expr": "9 / (2 * n + 12) * 100"
+     }
+    ],
+    "unit": "%",
+    "tolerance": 0.01
+   },
+   "explanation": "Singlet tert-butil mewakili 9 H dari seluruh H molekul; luas integral sebanding dengan jumlah H."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_oh_nh.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nmr_oh_nh"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sinyal proton O–H dan N–H pada spektrum 1H NMR.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Posisi sinyal O–H suatu alkohol sama persis berapa pun konsentrasi larutannya.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_oh_nh",
+     "why": "Makin pekat larutan, makin banyak ikatan hidrogen yang menarik elektron dari H, sehingga sinyal bergeser ke geseran lebih besar.",
+     "true_version": "Posisi sinyal O–H bergeser menurut konsentrasi, pelarut, dan suhu karena perubahan ikatan hidrogen.",
+     "misconception": "Mengira H pada O memiliki geseran tetap seperti H pada C."
+    },
+    {
+     "text": "Setelah penambahan D2O, sinyal OCH3 pada metil etanoat ikut hilang karena H-nya bertukar dengan D.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_oh_nh",
+     "why": "H pada C tidak cukup asam dan tidak melepas proton cepat, sehingga tidak bertukar dengan D2O pada kondisi ini.",
+     "true_version": "Hanya H pada O–H dan N–H yang bertukar dengan D; sinyal OCH3 tetap ada.",
+     "misconception": "Mengira semua H di dekat atom O ikut bertukar dengan D."
+    },
+    {
+     "text": "Sinyal N–H amina primer seperti propilamina biasanya melebar dan hilang bila sampel dikocok dengan D2O.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_oh_nh",
+     "why": "Proton pada N juga dapat bertukar dengan deuterium: R–NH2 + D2O → R–ND2 + HOD, dan R–ND2 tidak memberi sinyal 1H."
+    },
+    {
+     "text": "Sinyal H pada gugus –COOH asam karboksilat muncul pada geseran sangat besar (sekitar 10–12 ppm) dan berbentuk lebar.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_oh_nh",
+     "why": "Proton itu terikat pada O yang juga berdekatan dengan C=O dan sering berikatan hidrogen sebagai dimer, sehingga sangat kehilangan perlindungan elektron (deshielded)."
+    }
+   ],
+   "explanation": "Hanya proton pada heteroatom (O–H, N–H) yang bertukar dengan D2O; sinyalnya lebar, posisinya berubah menurut kondisi, dan hilang setelah D2O, sedangkan sinyal C–H tetap."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_oh_nh.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_oh_nh"
+   ],
+   "stem": "Spektrum 1H NMR 2-propanol, (CH3)2CH–OH, direkam, lalu setetes D2O ditambahkan, sampel dikocok, dan spektrum direkam ulang. Perubahan yang diamati adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Doblet 6H menghilang karena H pada kedua gugus CH3 bertukar dengan D",
+     "misconception": "Mengira semua H yang berada dekat gugus OH ikut bertukar dengan D."
+    },
+    {
+     "text": "Septet 1H menghilang karena H pada C yang mengikat OH bertukar dengan D",
+     "misconception": "Mengira H pada karbon yang mengikat OH bertukar; padahal H–C tidak bertukar."
+    },
+    {
+     "text": "Singlet lebar 1H menghilang karena H pada OH bertukar dengan D"
+    },
+    {
+     "text": "Ketiga sinyal tetap karena D2O hanya pelarut dan tidak bereaksi dengan sampel",
+     "misconception": "Mengira D2O inert dan tidak bertukar dengan proton OH."
+    },
+    {
+     "text": "Semua sinyal menghilang karena seluruh H dalam molekul diganti oleh D",
+     "misconception": "Mengira D2O mengganti semua H dalam molekul, bukan hanya H pada O dan N."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hanya H pada OH yang bertukar dengan D (R–OH → R–OD), sehingga singlet OH hilang. H pada CH3 dan CH terikat pada karbon dan tidak bertukar, jadi doblet 6H dan septet 1H tetap."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_oh_nh.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_oh_nh"
+   ],
+   "stem": "Pada 1-propanol, CH3CH2CH2OH, sinyal H dari gugus OH biasanya berupa singlet lebar walaupun OH berdekatan dengan gugus CH2. Penjelasan yang paling tepat adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Atom O tidak bersifat magnetik, sehingga H pada OH tidak dapat berkopling",
+     "misconception": "Mengira kopling H–O–C–H bergantung pada spin atom O, padahal kopling terjadi antar-H melalui ikatan."
+    },
+    {
+     "text": "Elektron bebas pada O melindungi H sehingga kopling dengan CH2 tidak terjadi",
+     "misconception": "Mengira perlindungan elektron (shielding) menghapus kopling spin-spin."
+    },
+    {
+     "text": "Empat ikatan memisahkan H pada O dari H pada CH2 sehingga kopling terlalu kecil",
+     "misconception": "Salah menghitung jarak: H–O–C–H hanya terpisah tiga ikatan."
+    },
+    {
+     "text": "Sinyal itu berasal dari air pengotor, sebab H pada OH tidak memberi sinyal sendiri",
+     "misconception": "Mengira hanya H yang terikat pada C yang dapat memberi sinyal NMR."
+    },
+    {
+     "text": "Proton OH bertukar cepat antar molekul, sehingga kopling dengan CH2 hilang"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Pertukaran proton OH antar molekul yang cepat membuat inti H pada O tidak 'merasakan' keadaan spin H pada CH2 secara tetap, sehingga pemecahan hilang dan sinyal melebar menjadi singlet."
+  },
+  {
+   "id": "kim.spektroskopi.c13_nmr.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.c13_nmr"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang spektrum 13C NMR dengan dekopling proton.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "2-Metilpropana, (CH3)3CH, memberi 2 sinyal 13C.",
+     "truth": true,
+     "atom": "kim.spektroskopi.c13_nmr",
+     "why": "Tiga CH3 ekivalen karena simetri sehingga satu sinyal, dan CH tengah satu sinyal lagi; empat C menghasilkan dua lingkungan."
+    },
+    {
+     "text": "Sinyal 13C yang luasnya dua kali lipat berarti ada dua karbon dalam lingkungan itu, seperti pada integrasi 1H.",
+     "truth": false,
+     "atom": "kim.spektroskopi.c13_nmr",
+     "why": "Pada spektrum 13C terdekopling, intensitas dipengaruhi relaksasi dan efek lain; karbon tanpa H (misalnya C=O) umumnya memberi puncak lebih lemah walau jumlahnya sama.",
+     "true_version": "Luas puncak 13C tidak sebanding dengan jumlah C; jumlah C ditentukan dari rumus molekul dan simetri.",
+     "misconception": "Menerapkan aturan integrasi 1H pada spektrum 13C."
+    },
+    {
+     "text": "Karbon sp3 pada gugus CH3–O muncul pada daerah sekitar 50–90 ppm.",
+     "truth": true,
+     "atom": "kim.spektroskopi.c13_nmr",
+     "why": "Atom O elektronegatif menarik elektron dari C sehingga C kurang terlindungi dan bergeser ke geseran lebih besar daripada alkil biasa."
+    },
+    {
+     "text": "Metilbenzena (toluena) memberi 5 sinyal 13C.",
+     "truth": true,
+     "atom": "kim.spektroskopi.c13_nmr",
+     "why": "Karbon ipso, orto (2 C), meta (2 C), dan para berbeda, ditambah satu sinyal CH3: 4 sinyal cincin + 1 = 5."
+    }
+   ],
+   "explanation": "Jumlah sinyal 13C mengikuti jumlah lingkungan C (simetri), tidak mengikuti luas puncak, dan posisinya ditentukan terutama oleh atom elektronegatif dan hibridisasi."
+  },
+  {
+   "id": "kim.spektroskopi.c13_nmr.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.c13_nmr"
+   ],
+   "stem": "Berapa jumlah sinyal yang diharapkan pada spektrum 13C NMR 1,4-dimetilbenzena (p-xilena)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2",
+     "misconception": "Menganggap seluruh cincin sebagai satu sinyal ditambah satu sinyal CH3."
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4",
+     "misconception": "Menganggap empat CH aromatik terbagi dua kelompok yang berbeda, padahal semuanya ekivalen."
+    },
+    {
+     "text": "6",
+     "misconception": "Menghitung enam C cincin tanpa simetri dan melupakan karbon CH3."
+    },
+    {
+     "text": "8",
+     "misconception": "Menghitung semua karbon sebagai berbeda tanpa memakai simetri."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pada p-xilena ada bidang simetri: dua C ipso yang mengikat CH3 ekivalen (1 sinyal), empat CH aromatik ekivalen (1 sinyal), dan dua CH3 ekivalen (1 sinyal), sehingga 3 sinyal."
+  },
+  {
+   "id": "kim.spektroskopi.c13_nmr.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.c13_nmr"
+   ],
+   "stem": "Spektrum 13C NMR manakah yang paling mungkin memperlihatkan satu sinyal pada δ di atas 200 ppm?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Metil etanoat",
+     "misconception": "Menganggap C=O ester sama dengan C=O keton; ester muncul sekitar 170 ppm."
+    },
+    {
+     "text": "Asam butanoat",
+     "misconception": "Menganggap C=O asam karboksilat berada di atas 190 ppm; asam muncul sekitar 180 ppm."
+    },
+    {
+     "text": "Benzena",
+     "misconception": "Menganggap C sp2 aromatik sangat terdeshield seperti karbonil; benzena hanya sekitar 128 ppm."
+    },
+    {
+     "text": "Sikloheksanon"
+    },
+    {
+     "text": "1-Butanol",
+     "misconception": "Menganggap C–OH sangat terdeshield seperti C=O; C–O alkohol sekitar 60 ppm."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hanya karbonil keton (dan aldehida) yang muncul pada 190–220 ppm. C=O ester dan asam berada sekitar 160–185 ppm, C aromatik sekitar 100–150 ppm, dan C–O alkohol sekitar 50–90 ppm."
+  },
+  {
+   "id": "kim.spektroskopi.c13_nmr.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.c13_nmr"
+   ],
+   "stem": "Pada spektrometer NMR dengan frekuensi 13C {f} MHz, karbon karbonil sebuah keton muncul pada geseran kimia {d} ppm. Berapa Hz sinyal itu berada di atas sinyal TMS?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "d": [
+      190,
+      215,
+      0
+     ],
+     "f": [
+      75,
+      150,
+      0
+     ]
+    },
+    "answer": "d * f",
+    "steps": [
+     {
+      "text": "Selisih frekuensi (Hz) = geseran (ppm) × frekuensi spektrometer (MHz) = {d} × {f}",
+      "expr": "d * f"
+     }
+    ],
+    "unit": "Hz",
+    "tolerance": 0.01
+   },
+   "explanation": "Geseran δ (ppm) = selisih frekuensi (Hz) / frekuensi spektrometer (MHz), jadi selisih frekuensi = δ × frekuensi spektrometer. Dalam satuan ppm, posisi sinyal sama pada spektrometer berbeda, tetapi jarak dalam Hz berubah."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_menebak_struktur.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nmr_menebak_struktur"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penentuan struktur dari data 1H NMR dan rumus molekul.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Rumus C3H6O memiliki DBE = 0 karena memuat atom oksigen.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_menebak_struktur",
+     "why": "Dalam rumus DBE atom O tidak dihitung; (2×3 + 2 − 6)/2 = 1, jadi ada satu cincin atau satu ikatan rangkap (mis. C=O).",
+     "true_version": "Rumus C3H6O mempunyai DBE = 1; atom O tidak mempengaruhi perhitungan DBE.",
+     "misconception": "Mengira O ikut mengurangi DBE seperti halogen."
+    },
+    {
+     "text": "Singlet 9H biasanya berasal dari tiga gugus CH3 ekivalen yang terikat pada satu atom C yang tidak memiliki H (tert-butil).",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_menebak_struktur",
+     "why": "Tanpa H tetangga tidak ada pemecahan, jadi sembilan H ekivalen memberi satu singlet kuat; ini dapat terjadi bila CH3-nya terikat pada C kuarterner."
+    },
+    {
+     "text": "Bila perbandingan integrasi tiga sinyal adalah 1 : 2 : 3, molekul itu pasti hanya memiliki 6 H.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_menebak_struktur",
+     "why": "Integrasi hanya memberi perbandingan; jumlah H sebenarnya diperoleh dengan menyesuaikannya pada rumus molekul, misalnya 1 : 2 : 3 menjadi 2 : 4 : 6 bila ada 12 H.",
+     "true_version": "Integrasi memberi perbandingan H; jumlah H sebenarnya diperoleh dari rumus molekul.",
+     "misconception": "Mengira angka perbandingan integrasi sama dengan jumlah H sebenarnya."
+    },
+    {
+     "text": "Singlet 3H pada δ 3,3 berasal dari gugus CH3 yang terikat pada C alkil biasa.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_menebak_struktur",
+     "why": "CH3 pada C alkil biasa muncul sekitar 0,9–1,3 ppm; geseran 3,3 menandakan atom elektronegatif langsung terikat, yaitu CH3–O.",
+     "true_version": "Singlet 3H pada δ ~3,3 menunjukkan CH3 yang terikat pada oksigen (CH3–O).",
+     "misconception": "Mengira semua CH3 berada di daerah alkil."
+    }
+   ],
+   "explanation": "Rumus molekul memberi DBE dan jumlah H; integrasi hanya memberi perbandingan; geseran dan pemecahan memberi jenis lingkungan dan tetangga."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_menebak_struktur.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_menebak_struktur"
+   ],
+   "stem": "Senyawa C4H8O2 memberi spektrum 1H NMR: δ 1,2 (doblet, 6H), δ 2,6 (septet, 1H), dan δ 11,6 (singlet lebar, 1H, hilang dengan D2O). Struktur yang cocok adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Asam butanoat",
+     "misconception": "Menafsirkan doblet 6H sebagai CH3 dan CH2 tanpa memakai pola doblet-septet."
+    },
+    {
+     "text": "Propil metanoat",
+     "misconception": "Hanya mencocokkan rumus C4H8O2 dan mengabaikan singlet 11,6 ppm yang khas COOH."
+    },
+    {
+     "text": "Etil etanoat (etil asetat)",
+     "misconception": "Memilih ester umum tanpa memeriksa perbandingan integrasi 6 : 1 : 1 dan pola sinyalnya."
+    },
+    {
+     "text": "3-Hidroksi-2-butanon",
+     "misconception": "Menganggap singlet lebar 1H sebagai OH alkohol dan septet sebagai CH pembawa OH."
+    },
+    {
+     "text": "Asam 2-metilpropanoat"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Doblet 6H + septet 1H adalah gugus isopropil (CH3)2CH–. Singlet 11,6 yang hilang dengan D2O adalah COOH. Sisa: (CH3)2CH–COOH, DBE = 1 sesuai C4H8O2."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_menebak_struktur.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_menebak_struktur"
+   ],
+   "stem": "Senyawa C9H12 memberi 1H NMR: δ 7,2 (multiplet, 5H), δ 2,9 (septet, 1H), δ 1,25 (doblet, 6H). Struktur yang cocok adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Isopropilbenzena"
+    },
+    {
+     "text": "Propilbenzena",
+     "misconception": "Mengira septet-doblet adalah bagian rantai n-propil, padahal n-propil memberi triplet, sekstet, dan triplet."
+    },
+    {
+     "text": "1,2,3-Trimetilbenzena",
+     "misconception": "Hanya mencocokkan DBE = 4 dan rumus, mengabaikan septet dan 5H aromatik (cincin ini hanya 3H aromatik)."
+    },
+    {
+     "text": "1-Etil-4-metilbenzena",
+     "misconception": "Menganggap doblet 6H berasal dari dua gugus CH3 berbeda, padahal etil memberi kuartet dan triplet."
+    },
+    {
+     "text": "1,3,5-Trimetilbenzena",
+     "misconception": "Hanya mencocokkan rumus dan simetri cincin, mengabaikan septet dan 5H aromatik."
+    }
+   ],
+   "answer": "A",
+   "explanation": "DBE = (2×9 + 2 − 12)/2 = 4 (cincin benzena). 5H aromatik berarti cincin monosubstitusi; doblet 6H + septet 1H adalah isopropil. Jadi isopropilbenzena."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_menebak_struktur.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.nmr_menebak_struktur"
+   ],
+   "stem": "Senyawa C4H8O2 adalah ester yang memiliki gugus etil terikat pada O dan gugus CH3 terikat pada C=O. Spektrum 1H NMR-nya memperlihatkan triplet, singlet, dan kuartet; tinggi total kurva integrasi seluruh sinyal adalah {t} mm (untuk 8 H). Berapa tinggi kurva integrasi untuk kuartet?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "t": [
+      40,
+      120,
+      0
+     ]
+    },
+    "answer": "t * 2 / 8",
+    "steps": [
+     {
+      "text": "Tinggi per H = {t} / 8",
+      "expr": "t / 8"
+     },
+     {
+      "text": "Kuartet berasal dari CH2 etil (2 H): tinggi = 2 × ({t} / 8)",
+      "expr": "2 * t / 8"
+     }
+    ],
+    "unit": "mm",
+    "tolerance": 0.01
+   },
+   "explanation": "Tinggi integrasi sebanding dengan jumlah H. Kuartet (n + 1 = 4, tetangga 3 H) adalah CH2 dari etil, yaitu 2 H dari 8 H total, sehingga tingginya 2/8 dari total."
+  },
+  {
+   "id": "kim.spektroskopi.gabungan_spektrum.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.gabungan_spektrum"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penentuan struktur dari gabungan data MS, IR, dan NMR.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pita IR O–H lebar di sekitar 3300 cm⁻¹ dan sinyal 1H yang hilang dengan D2O membuktikan bahwa senyawa itu asam karboksilat.",
+     "truth": false,
+     "atom": "kim.spektroskopi.gabungan_spektrum",
+     "why": "Alkohol juga memberi O–H lebar dan sinyal yang hilang dengan D2O; asam karboksilat baru dipastikan jika ada C=O dan sinyal 10–12 ppm.",
+     "true_version": "Pita O–H lebar dan sinyal hilang dengan D2O hanya menandakan gugus OH; asam karboksilat perlu bukti tambahan (C=O ~1710 dan δ 10–12).",
+     "misconception": "Mengira O–H lebar hanya dimiliki asam karboksilat."
+    },
+    {
+     "text": "IR dan NMR saling melengkapi: IR menunjukkan gugus fungsi, sedangkan NMR menunjukkan susunan C–H dan hubungan antar gugus.",
+     "truth": true,
+     "atom": "kim.spektroskopi.gabungan_spektrum",
+     "why": "IR peka terhadap ikatan polar (C=O, O–H), sedangkan NMR mengungkap lingkungan tiap H dan tetangganya sehingga kerangka dapat disusun."
+    },
+    {
+     "text": "Senyawa C, H, N, O yang memiliki M⁺ pada m/z ganjil mengandung jumlah atom N ganjil.",
+     "truth": true,
+     "atom": "kim.spektroskopi.gabungan_spektrum",
+     "why": "Aturan nitrogen: N bervalensi ganjil (3) mengubah paritas jumlah H yang diperlukan, sehingga massa nominal molekul ganjil bila jumlah N ganjil."
+    },
+    {
+     "text": "Serapan IR kuat di sekitar 1715 cm⁻¹ saja sudah cukup untuk memastikan senyawa itu keton.",
+     "truth": false,
+     "atom": "kim.spektroskopi.gabungan_spektrum",
+     "why": "Aldehida dan asam karboksilat juga menyerap kuat di sekitar 1700–1725 cm⁻¹; NMR (mis. H–C=O pada δ 9–10 atau COOH pada δ 10–12) diperlukan untuk membedakannya dari keton.",
+     "true_version": "Serapan C=O hanya menunjukkan ada gugus karbonil; jenisnya ditentukan dengan data NMR/MS tambahan.",
+     "misconception": "Menganggap satu bilangan gelombang C=O menentukan jenis karbonil."
+    }
+   ],
+   "explanation": "Satu spektrum jarang menentukan struktur sendirian; MS memberi rumus, IR memberi gugus fungsi, NMR memberi kerangka."
+  },
+  {
+   "id": "kim.spektroskopi.gabungan_spektrum.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.gabungan_spektrum"
+   ],
+   "stem": "Senyawa murni memberi data: MS M⁺ m/z 102; IR kuat 1735 cm⁻¹ tanpa pita lebar 2500–3600; 1H NMR δ 0,95 (triplet, 3H), 1,65 (sekstet, 2H), 2,05 (singlet, 3H), 4,0 (triplet, 2H). Struktur yang cocok adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Etil propanoat",
+     "misconception": "Mengenali ester dari IR tetapi tidak memeriksa singlet 3H pada δ 2,05 dan sekstet 2H."
+    },
+    {
+     "text": "Propil etanoat"
+    },
+    {
+     "text": "Metil butanoat",
+     "misconception": "Menganggap singlet 3H sebagai OCH3, padahal OCH3 sekitar δ 3,7 sedangkan δ 2,05 khas CH3–C=O."
+    },
+    {
+     "text": "Asam pentanoat",
+     "misconception": "Hanya memakai M⁺ 102 dan mengabaikan tiadanya pita OH lebar dan sinyal COOH δ 10–12."
+    },
+    {
+     "text": "Isopropil etanoat",
+     "misconception": "Menganggap singlet 3H sudah cukup dan mengabaikan pola sekstet dan triplet yang menunjukkan propil lurus."
+    }
+   ],
+   "answer": "B",
+   "explanation": "C5H10O2 (DBE 1) + C=O ester tanpa OH. Singlet 3H di 2,05 = CH3C=O; triplet 2H di 4,0 = OCH2 yang bertetangga CH2 (sekstet) dan CH3 (triplet). Maka CH3COOCH2CH2CH3."
+  },
+  {
+   "id": "kim.spektroskopi.gabungan_spektrum.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.gabungan_spektrum"
+   ],
+   "stem": "Senyawa C8H8O memberi data: MS M⁺ m/z 120; IR kuat 1685 cm⁻¹, tanpa pita OH; 1H NMR δ 2,6 (singlet, 3H), δ 7,4–8,0 (multiplet, 5H), tidak ada sinyal pada δ 9–10. Struktur yang cocok adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "4-Metilbenzaldehida",
+     "misconception": "Mengabaikan bahwa aldehida memberi sinyal δ 9–10 dan bahwa cincin para-tersubstitusi hanya punya 4H aromatik."
+    },
+    {
+     "text": "Fenilasetaldehida",
+     "misconception": "Mengabaikan tiadanya sinyal aldehida (δ 9–10) dan bahwa CH2 di antara cincin dan CHO tidak dapat menjadi singlet 3H."
+    },
+    {
+     "text": "2-Metilbenzaldehida",
+     "misconception": "Menganggap 5H aromatik dapat berasal dari cincin tersubstitusi dua kali; cincin ini hanya memiliki 4H."
+    },
+    {
+     "text": "Oksiran-2-ilbenzena (stirena oksida)",
+     "misconception": "Hanya mencocokkan rumus C8H8O dan mengabaikan IR C=O 1685 dan singlet 3H CH3."
+    },
+    {
+     "text": "Asetofenon (1-feniletanon)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "DBE = 5 (cincin + C=O). 5H aromatik berarti cincin monosubstitusi; singlet 3H di δ 2,6 adalah CH3–C=O tanpa tetangga H; C=O terkonjugasi menyerap sekitar 1685. Maka C6H5–CO–CH3."
+  },
+  {
+   "id": "kim.spektroskopi.gabungan_spektrum.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.gabungan_spektrum"
+   ],
+   "stem": "Senyawa murni Q memberi data: MS M⁺ m/z 86; IR kuat 1715 cm⁻¹ tanpa pita OH; 1H NMR hanya dua sinyal, yaitu triplet 6H dan kuartet 4H. Sebanyak {m} g Q (hipotetis) dibakar sempurna. Hitung massa CO2 yang terbentuk (Mr CO2 = 44).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      10,
+      1
+     ]
+    },
+    "answer": "m / 86 * 5 * 44",
+    "steps": [
+     {
+      "text": "Mol Q = {m} / 86 (Mr Q = M⁺ = 86; Q = 3-pentanon, C5H10O)",
+      "expr": "m / 86"
+     },
+     {
+      "text": "Mol CO2 = 5 × mol Q (5 atom C per molekul)",
+      "expr": "5 * m / 86"
+     },
+     {
+      "text": "Massa CO2 = mol CO2 × 44",
+      "expr": "m / 86 * 5 * 44"
+     }
+    ],
+    "unit": "g",
+    "tolerance": 0.01
+   },
+   "explanation": "Dua gugus etil ekivalen (triplet 6H dan kuartet 4H) dengan C=O (IR 1715) dan Mr 86 menghasilkan CH3CH2COCH2CH3 (C5H10O). Setiap molekul menghasilkan 5 CO2 pada pembakaran sempurna."
+  },
+  {
+   "id": "kim.spektroskopi.gabungan_dengan_reaksi.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.gabungan_dengan_reaksi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penggunaan data reaksi bersama spektrum.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Senyawa karbonil C=O (IR ~1720) yang membentuk cermin perak dengan pereaksi Tollens adalah aldehida, bukan keton.",
+     "truth": true,
+     "atom": "kim.spektroskopi.gabungan_dengan_reaksi",
+     "why": "Pereaksi Tollens adalah oksidator lemah yang hanya mengoksidasi gugus –CHO menjadi karboksilat; keton tidak teroksidasi."
+    },
+    {
+     "text": "Alkohol yang tidak dapat dioksidasi oleh K2Cr2O7 asam pasti alkohol primer.",
+     "truth": false,
+     "atom": "kim.spektroskopi.gabungan_dengan_reaksi",
+     "why": "Alkohol primer justru paling mudah dioksidasi; yang tidak dapat dioksidasi adalah alkohol tersier karena C pembawa OH tidak memiliki H.",
+     "true_version": "Alkohol yang tidak teroksidasi oleh K2Cr2O7 asam adalah alkohol tersier.",
+     "misconception": "Mengira alkohol primer paling sulit dioksidasi karena gugus OH-nya berada di ujung rantai."
+    },
+    {
+     "text": "Gas CO2 yang dilepas ketika sampel ditambah larutan NaHCO3 menunjukkan adanya gugus –COOH.",
+     "truth": true,
+     "atom": "kim.spektroskopi.gabungan_dengan_reaksi",
+     "why": "Asam karboksilat (pKa sekitar 5) lebih kuat daripada asam karbonat sehingga mengubah HCO3⁻ menjadi CO2; alkohol (pKa sekitar 16) tidak melakukannya."
+    },
+    {
+     "text": "Hidrolisis dengan NaOH yang menghasilkan garam karboksilat dan alkohol menandakan bahwa senyawa semula adalah ester.",
+     "truth": true,
+     "atom": "kim.spektroskopi.gabungan_dengan_reaksi",
+     "why": "Gugus ester RCOOR' terpecah pada ikatan asil-oksigen: RCOO⁻ Na⁺ + R'OH."
+    }
+   ],
+   "explanation": "Setiap pereaksi bereaksi dengan gugus tertentu: Tollens dengan aldehida, K2Cr2O7 dengan alkohol primer dan sekunder, NaHCO3 dengan asam karboksilat, NaOH(aq) dengan ester."
+  },
+  {
+   "id": "kim.spektroskopi.gabungan_dengan_reaksi.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.gabungan_dengan_reaksi"
+   ],
+   "stem": "Senyawa G (C3H6O) memberi data: IR 1715 cm⁻¹ kuat tanpa pita OH; tidak membentuk cermin perak dengan Tollens; memberi endapan kuning dengan I2/NaOH; 1H NMR hanya satu singlet 6H pada δ 2,1. Struktur G adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Propanal",
+     "misconception": "Mengabaikan hasil negatif Tollens dan singlet 6H; propanal memberi cermin perak, triplet, kuartet, dan sinyal CHO."
+    },
+    {
+     "text": "2-Propen-1-ol",
+     "misconception": "Hanya mencocokkan rumus C3H6O dan mengabaikan IR C=O tanpa OH."
+    },
+    {
+     "text": "Propanon"
+    },
+    {
+     "text": "Metoksietena (metil vinil eter)",
+     "misconception": "Hanya mencocokkan rumus dan mengabaikan IR C=O serta singlet 6H."
+    },
+    {
+     "text": "Siklopropanol",
+     "misconception": "Hanya mencocokkan rumus dan mengabaikan IR C=O dan tiadanya pita OH."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Tidak ada OH dan C=O pada 1715; Tollens negatif berarti keton; iodoform positif berarti CH3–C=O; satu singlet 6H berarti dua CH3 ekivalen: CH3COCH3 (propanon)."
+  },
+  {
+   "id": "kim.spektroskopi.gabungan_dengan_reaksi.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.gabungan_dengan_reaksi"
+   ],
+   "stem": "Ester W (C5H10O2) dihidrolisis dengan NaOH(aq). Garam yang terbentuk adalah natrium etanoat, dan alkohol V yang dihasilkan dioksidasi oleh K2Cr2O7 asam menjadi keton. 1H NMR W: δ 2,0 (singlet, 3H), 1,2 (doblet, 6H), 5,0 (septet, 1H). Struktur W adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Propil etanoat",
+     "misconception": "Menganggap alkohol primer juga dioksidasi menjadi keton dan mengabaikan doblet 6H dan septet."
+    },
+    {
+     "text": "Etil propanoat",
+     "misconception": "Mengira garam yang terbentuk berasal dari bagian propanoat, sehingga tertukar antara bagian asam dan alkohol."
+    },
+    {
+     "text": "Isopropil etanoat"
+    },
+    {
+     "text": "Metil 2-metilpropanoat",
+     "misconception": "Memakai doblet 6H dan septet sebagai isopropil tetapi menaruhnya di sisi asam, tanpa memeriksa garam etanoat."
+    },
+    {
+     "text": "Asam pentanoat",
+     "misconception": "Hanya mencocokkan rumus C5H10O2 dan mengabaikan hidrolisis yang menghasilkan alkohol."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Garam etanoat berarti bagian asam adalah CH3CO–; alkohol V yang menghasilkan keton adalah alkohol sekunder (2-propanol). NMR: singlet 3H = CH3C=O, doblet 6H + septet = isopropil. W = CH3COOCH(CH3)2."
+  },
+  {
+   "id": "kim.spektroskopi.gabungan_dengan_reaksi.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.gabungan_dengan_reaksi"
+   ],
+   "stem": "Ester Z (rumus C6H12O2, satu gugus ester; IR 1735 cm⁻¹ tanpa OH) sebanyak {m} g dihidrolisis sempurna dengan larutan NaOH {c} M. Hitung volume NaOH minimum yang diperlukan (mL). Ar C = 12, H = 1, O = 16.",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "m": [
+      2,
+      12,
+      1
+     ],
+     "c": [
+      0.5,
+      2.0,
+      1
+     ]
+    },
+    "answer": "m / 116 / c * 1000",
+    "steps": [
+     {
+      "text": "Mr C6H12O2 = 6×12 + 12×1 + 2×16",
+      "expr": "6*12 + 12*1 + 2*16"
+     },
+     {
+      "text": "Mol ester = {m} / 116",
+      "expr": "m / 116"
+     },
+     {
+      "text": "Volume NaOH (mL) = mol / {c} × 1000 (1 mol NaOH per mol ester)",
+      "expr": "m / 116 / c * 1000"
+     }
+    ],
+    "unit": "mL",
+    "tolerance": 0.01
+   },
+   "explanation": "Hidrolisis satu gugus ester memakai 1 mol NaOH per mol ester: RCOOR' + NaOH → RCOONa + R'OH. Volume = mol / konsentrasi."
+  },
+  {
+   "id": "kim.spektroskopi.nilai_rf.01",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nilai_rf"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang urutan Rf senyawa organik pada pelat silika gel dengan eluen kurang polar.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Heksana hampir tidak tertahan pada silika gel sehingga Rf-nya sangat besar pada eluen nonpolar.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nilai_rf",
+     "why": "Alkana tidak memiliki gugus polar; hanya gaya dispersi lemah dengan silika sehingga lebih suka berada dalam eluen."
+    },
+    {
+     "text": "1-Butanol dan asam butanoat memiliki rantai karbon yang sama panjang sehingga Rf keduanya hampir sama.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nilai_rf",
+     "why": "Asam karboksilat memiliki C=O dan O–H sehingga jauh lebih polar dan berikatan hidrogen lebih kuat dengan silika, sehingga Rf lebih kecil.",
+     "true_version": "Asam butanoat lebih polar daripada 1-butanol sehingga Rf-nya lebih kecil.",
+     "misconception": "Menganggap kepolaran hanya ditentukan panjang rantai karbon."
+    },
+    {
+     "text": "Ester lebih tertahan (Rf lebih kecil) daripada alkohol karena ester memiliki dua atom oksigen.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nilai_rf",
+     "why": "Alkohol memiliki O–H yang dapat mendonorkan dan menerima ikatan hidrogen, sedangkan ester hanya menerima, sehingga alkohol lebih kuat tertahan.",
+     "true_version": "Alkohol lebih polar daripada ester sehingga Rf alkohol lebih kecil.",
+     "misconception": "Mengira makin banyak atom O makin polar tanpa memperhatikan O–H."
+    },
+    {
+     "text": "Pada kromatografi kolom silika dengan eluen nonpolar, senyawa yang paling nonpolar keluar paling dahulu.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nilai_rf",
+     "why": "Senyawa nonpolar paling lemah teradsorpsi sehingga paling mudah dibawa eluen melewati kolom."
+    }
+   ],
+   "explanation": "Pada silika, makin polar senyawa (terutama makin banyak O–H atau COOH), makin kuat tertahan dan makin kecil Rf."
+  },
+  {
+   "id": "kim.spektroskopi.nilai_rf.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nilai_rf"
+   ],
+   "stem": "Campuran sikloheksana, 2-pentanon, 1-pentanol, dan asam pentanoat dielusi pada pelat silika gel dengan eluen heksana–etil asetat. Urutan Rf dari yang terbesar adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "sikloheksana > 2-pentanon > 1-pentanol > asam pentanoat"
+    },
+    {
+     "text": "asam pentanoat > 1-pentanol > 2-pentanon > sikloheksana",
+     "misconception": "Mengira senyawa paling polar paling mudah terbawa eluen sehingga Rf terbesar."
+    },
+    {
+     "text": "sikloheksana > 1-pentanol > 2-pentanon > asam pentanoat",
+     "misconception": "Menganggap alkohol kurang polar daripada keton karena mengabaikan O–H pendonor ikatan hidrogen."
+    },
+    {
+     "text": "sikloheksana > 2-pentanon > asam pentanoat > 1-pentanol",
+     "misconception": "Menganggap alkohol lebih polar daripada asam karboksilat."
+    },
+    {
+     "text": "sikloheksana = 2-pentanon = 1-pentanol = asam pentanoat",
+     "misconception": "Mengira Rf hanya ditentukan jumlah karbon yang hampir sama."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Kepolaran naik: alkana < keton < alkohol < asam karboksilat. Makin polar, makin kuat tertahan silika, makin kecil Rf."
+  },
+  {
+   "id": "kim.spektroskopi.nilai_rf.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nilai_rf"
+   ],
+   "stem": "Dua noda senyawa polar pada pelat silika gel dielusi dengan heksana–etil asetat 19 : 1 dan hanya naik sedikit dari garis awal (Rf sekitar 0,05). Perubahan yang paling tepat agar Rf naik menjadi sekitar 0,3 adalah …",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "memakai pelat silika yang dua kali lebih tinggi",
+     "misconception": "Mengira jarak lari yang lebih jauh menaikkan Rf, padahal Rf adalah perbandingan dan tetap."
+    },
+    {
+     "text": "mengganti eluen menjadi heksana–etil asetat 99 : 1",
+     "misconception": "Mengira eluen yang lebih nonpolar lebih baik membawa zat polar."
+    },
+    {
+     "text": "mengganti heksana dengan pentana pada campuran yang sama",
+     "misconception": "Menganggap pergantian satu alkana dengan alkana lain mengubah kepolaran eluen secara berarti."
+    },
+    {
+     "text": "mengganti eluen menjadi heksana–etil asetat 1 : 1"
+    },
+    {
+     "text": "mengurangi jumlah sampel yang ditotolkan di garis awal",
+     "misconception": "Mengira jumlah sampel menentukan Rf."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Eluen yang lebih polar bersaing lebih kuat dengan senyawa untuk situs polar silika, sehingga senyawa polar lebih mudah terbawa dan Rf naik. Menambah etil asetat dari 5 % menjadi 50 % menaikkan kepolaran eluen."
+  },
+  {
+   "id": "kim.spektroskopi.nilai_rf.04",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.nilai_rf"
+   ],
+   "stem": "Pada pelat silika, garis awal berada {g} cm dari tepi bawah dan garis depan pelarut {f} cm dari tepi bawah. Pada eluen itu 2-pentanon memiliki Rf {a} dan 1-pentanol memiliki Rf {b} (nilai hipotetis). Berapa cm jarak antara pusat kedua noda?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "g": [
+      1.0,
+      2.0,
+      1
+     ],
+     "f": [
+      8.0,
+      12.0,
+      1
+     ],
+     "a": [
+      0.55,
+      0.75,
+      2
+     ],
+     "b": [
+      0.2,
+      0.4,
+      2
+     ]
+    },
+    "answer": "(a - b) * (f - g)",
+    "steps": [
+     {
+      "text": "Jarak pelarut dari garis awal = {f} − {g}",
+      "expr": "f - g"
+     },
+     {
+      "text": "Jarak noda 2-pentanon = {a} × jarak pelarut",
+      "expr": "a * (f - g)"
+     },
+     {
+      "text": "Jarak noda 1-pentanol = {b} × jarak pelarut",
+      "expr": "b * (f - g)"
+     },
+     {
+      "text": "Jarak antar noda = selisih keduanya",
+      "expr": "(a - b) * (f - g)"
+     }
+    ],
+    "unit": "cm",
+    "tolerance": 0.01
+   },
+   "explanation": "Jarak tempuh noda = Rf × jarak pelarut, diukur dari garis awal. Keton kurang polar daripada alkohol sehingga Rf-nya lebih besar dan noda keton lebih jauh dari garis awal."
+  },
+  {
+   "id": "kim.spektroskopi.kopling_j.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.kopling_j"
+   ],
+   "stem": "Dalam spektrum ¹H NMR suatu alkena RCH=CHR′, kedua H vinil saling berpasangan dengan J = 9 Hz. Struktur yang paling sesuai ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Isomer trans (E) pada ikatan rangkap C=C",
+     "misconception": "Mengira setiap kopling antar-H vinil menandakan trans, padahal J trans umumnya 11–18 Hz dan 9 Hz berada di daerah cis."
+    },
+    {
+     "text": "Dua H geminal pada satu karbon alkena",
+     "misconception": "Menyamakan kopling antar-H pada alkena dengan kopling geminal, padahal J geminal hanya 0–3 Hz dan stem menyebut dua karbon berbeda."
+    },
+    {
+     "text": "Isomer cis (Z) pada ikatan rangkap C=C"
+    },
+    {
+     "text": "Dua H orto pada cincin benzena",
+     "misconception": "Terpaku pada angka 9 Hz yang mirip J orto aromatik (7–9 Hz) tanpa memperhatikan bahwa kerangkanya alkena."
+    },
+    {
+     "text": "Tidak dapat ditentukan dari nilai J saja",
+     "misconception": "Mengira J tidak membedakan isomer geometri, padahal J cis dan trans berbeda rentang."
+    }
+   ],
+   "answer": "C",
+   "explanation": "J antar-H vinil pada alkena: trans 11–18 Hz, cis 6–12 Hz. Nilai 9 Hz jatuh di daerah cis dan jauh di bawah rentang trans."
+  },
+  {
+   "id": "kim.spektroskopi.kopling_j.02",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.kopling_j"
+   ],
+   "stem": "Tetapan kopling J antara H pada kerangka alkena dan cincin benzena:",
+   "statements": [
+    {
+     "text": "Pada cincin benzena, J antara H meta sekitar 8 Hz, sama besar dengan J antara H orto.",
+     "truth": false,
+     "atom": "kim.spektroskopi.kopling_j",
+     "why": "Kopling meta merambat lewat empat ikatan sehingga jauh lebih lemah daripada kopling orto yang hanya tiga ikatan.",
+     "true_version": "J meta hanya sekitar 1–3 Hz, jauh lebih kecil daripada J orto (7–9 Hz).",
+     "misconception": "Semua kopling dalam cincin aromatik dianggap sama besar."
+    },
+    {
+     "text": "J antara dua H para pada cincin benzena sangat kecil (sekitar 0–1 Hz) sehingga sering tidak teramati.",
+     "truth": true,
+     "atom": "kim.spektroskopi.kopling_j",
+     "why": "Kopling melemah cepat bila jumlah ikatan pemisah bertambah; antara H para terdapat lima ikatan."
+    },
+    {
+     "text": "Dalam satu molekul alkena, J antara dua H trans lebih besar daripada J antara dua H cis.",
+     "truth": true,
+     "atom": "kim.spektroskopi.kopling_j",
+     "why": "Sudut dihedral 180° pada H–C=C–H menghasilkan kopling yang lebih efektif daripada sudut 0°."
+    },
+    {
+     "text": "Dua H geminal pada gugus =CH₂ alkena memiliki J kecil, sekitar 0–3 Hz.",
+     "truth": true,
+     "atom": "kim.spektroskopi.kopling_j",
+     "why": "Pada karbon sp² kopling geminal melemah; kedekatan dua ikatan saja tidak menjamin J besar."
+    }
+   ],
+   "exam_only": false,
+   "explanation": "J turun bila jumlah ikatan pemisah bertambah, dan pada alkena bergantung pada orientasi H (trans > cis > geminal)."
+  },
+  {
+   "id": "kim.spektroskopi.kopling_j.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.kopling_j"
+   ],
+   "stem": "Benzena 1,2,4-trisubstitusi memiliki tiga H aromatik, yaitu di C-3, C-5, dan C-6 (C-1, C-2, C-4 membawa substituen). Dengan resolusi tinggi, H pada C-3 tampak sebagai ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "singlet tajam tanpa kopling apa pun",
+     "misconception": "Mengira H tanpa tetangga orto tidak berkopling sama sekali dan mengabaikan kopling meta ke H di C-5."
+    },
+    {
+     "text": "dd dengan J ≈ 8 Hz dan 2 Hz",
+     "misconception": "Menyamakan H pada C-3 dengan H pada C-5 dan menghitung tetangga orto yang sebenarnya tidak ada."
+    },
+    {
+     "text": "doblet dengan J ≈ 8 Hz",
+     "misconception": "Mengira H pada C-3 berpasangan dengan H orto, padahal C-2 dan C-4 membawa substituen."
+    },
+    {
+     "text": "triplet dengan J ≈ 8 Hz",
+     "misconception": "Menerapkan aturan n+1 dengan dua tetangga orto, padahal kedua karbon tetangga tidak mengikat H."
+    },
+    {
+     "text": "doblet dengan J ≈ 2 Hz"
+    }
+   ],
+   "answer": "E",
+   "explanation": "H pada C-3 tidak punya H orto (C-2 dan C-4 tersubstitusi); hanya H pada C-5 yang meta terhadapnya, sehingga muncul doblet dengan J meta ≈ 2 Hz."
+  },
+  {
+   "id": "kim.spektroskopi.kopling_j.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.kopling_j"
+   ],
+   "stem": "Sebuah doblet H diukur pada spektrometer 300 MHz lalu pada 600 MHz. Dibanding pengukuran 300 MHz, jarak dua garis doblet pada 600 MHz ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "dua kali dalam Hz dan dua kali dalam ppm",
+     "misconception": "Mengira medan yang lebih kuat melebarkan semua jarak, baik dalam Hz maupun dalam ppm."
+    },
+    {
+     "text": "dua kali dalam Hz, tetapi sama dalam ppm",
+     "misconception": "Menganggap J berskala dengan frekuensi spektrometer seperti geseran dalam Hz."
+    },
+    {
+     "text": "setengahnya dalam Hz, tetapi sama dalam ppm",
+     "misconception": "Mengira medan kuat memampatkan multiplet dalam Hz, dan membalik arah skala frekuensi."
+    },
+    {
+     "text": "sama dalam Hz, tetapi setengahnya dalam ppm"
+    },
+    {
+     "text": "sama dalam Hz dan sama dalam ppm",
+     "misconception": "Menganggap ppm bebas dari medan sehingga berlaku juga untuk jarak garis, tanpa membagi dengan frekuensi spektrometer."
+    }
+   ],
+   "answer": "D",
+   "explanation": "J tetap dalam Hz. Dalam ppm jarak = J / frekuensi, sehingga pada 600 MHz nilainya setengah dari nilai pada 300 MHz."
+  },
+  {
+   "id": "kim.spektroskopi.kopling_j.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.kopling_j"
+   ],
+   "stem": "Sebuah H berpasangan dengan tiga H tetangga yang J-nya berbeda semua (misalnya 15, 8, dan 2 Hz). Pola sinyal H tersebut ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "ddd dengan 8 garis"
+    },
+    {
+     "text": "kuartet dengan 4 garis",
+     "misconception": "Menerapkan aturan n+1 untuk tiga tetangga padahal J-nya berbeda sehingga garis tidak bertumpuk."
+    },
+    {
+     "text": "dd dengan 4 garis",
+     "misconception": "Menghitung hanya dua kopling dan mengabaikan kopling ketiga."
+    },
+    {
+     "text": "ddd dengan 6 garis",
+     "misconception": "Menjumlahkan 2 + 2 + 2 padahal tiap kopling mengalikan jumlah garis dengan 2."
+    },
+    {
+     "text": "triplet dengan 3 garis",
+     "misconception": "Menganggap hanya tiga garis terbentuk karena ada tiga tetangga, tanpa menghitung pembelahan bertingkat."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tiap kopling dengan J berbeda membelah setiap garis menjadi dua: 2 × 2 × 2 = 8 garis, yaitu ddd."
+  },
+  {
+   "id": "kim.spektroskopi.kopling_j.06",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.kopling_j"
+   ],
+   "stem": "Hx pada cincin benzena hanya berpasangan dengan satu H orto (J = 8 Hz) dan satu H meta (J = 2 Hz); kopling lain diabaikan.",
+   "statements": [
+    {
+     "text": "Pada spektrometer 600 MHz sinyal Hx menjadi delapan garis.",
+     "truth": false,
+     "atom": "kim.spektroskopi.kopling_j",
+     "why": "Jumlah garis ditentukan oleh jumlah dan J tetangga, bukan oleh frekuensi spektrometer.",
+     "true_version": "Sinyal Hx tetap empat garis; medan kuat hanya memisahkan sinyal-sinyal berbeda lebih jauh dalam ppm.",
+     "misconception": "Medan yang lebih kuat memecah sinyal menjadi lebih banyak garis."
+    },
+    {
+     "text": "Seandainya J orto dan J meta sama besar, sinyal Hx tampil sebagai triplet.",
+     "truth": true,
+     "atom": "kim.spektroskopi.kopling_j",
+     "why": "Dua tetangga ber-J sama mengikuti n+1 sehingga dua garis tengah bertumpuk, intensitas 1 : 2 : 1."
+    },
+    {
+     "text": "Keempat garis sinyal dd memiliki intensitas 1 : 3 : 3 : 1 seperti kuartet.",
+     "truth": false,
+     "atom": "kim.spektroskopi.kopling_j",
+     "why": "Tiap doblet dibelah doblet lain dengan intensitas sama, tidak ada garis yang bertumpuk.",
+     "true_version": "Keempat garis sinyal dd berintensitas sama, 1 : 1 : 1 : 1.",
+     "misconception": "Mengira setiap sinyal dengan empat garis berpola segitiga Pascal."
+    },
+    {
+     "text": "Sinyal Hx berupa dd yang terdiri atas empat garis.",
+     "truth": true,
+     "atom": "kim.spektroskopi.kopling_j",
+     "why": "Dua kopling berbeda masing-masing membelah garis menjadi dua, jadi 2 × 2 = 4 garis."
+    }
+   ],
+   "exam_only": false,
+   "explanation": "Jumlah garis berasal dari 2 untuk tiap J berbeda, dan tumpukan garis hanya terjadi bila J sama."
+  },
+  {
+   "id": "kim.spektroskopi.kopling_j.07",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.kopling_j"
+   ],
+   "stem": "Pada spektrum yang direkam pada {f} MHz (data hipotetis), sebuah doblet H alkena memiliki garis pada δ {a} dan δ {b} ppm. Hitung tetapan kopling J (Hz).",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "a": [
+      5.8,
+      5.82,
+      3
+     ],
+     "b": [
+      5.775,
+      5.78,
+      3
+     ],
+     "f": [
+      300,
+      400,
+      0
+     ]
+    },
+    "answer": "(a-b)*f",
+    "steps": [
+     {
+      "text": "Selisih δ = {a} − {b} (ppm)",
+      "expr": "a-b"
+     },
+     {
+      "text": "J = selisih δ × {f} MHz (Hz)",
+      "expr": "(a-b)*f"
+     }
+    ],
+    "unit": "Hz",
+    "tolerance": 0.01
+   },
+   "explanation": "Selisih dua garis dalam ppm dikalikan frekuensi spektrometer dalam MHz memberi selisih dalam Hz, yaitu J."
+  },
+  {
+   "id": "kim.spektroskopi.kopling_j.08",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.kopling_j"
+   ],
+   "stem": "Sebuah H alkena terminal berpasangan dengan H trans (J = {Jt} Hz) dan H cis (J = {Jc} Hz) pada spektrometer {f} MHz (data hipotetis), sehingga tampil sebagai dd. Berapa jarak antara garis terluar dalam ppm?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "Jt": [
+      14,
+      18,
+      1
+     ],
+     "Jc": [
+      8,
+      11,
+      1
+     ],
+     "f": [
+      300,
+      500,
+      0
+     ]
+    },
+    "answer": "(Jt+Jc)/f",
+    "steps": [
+     {
+      "text": "Jarak garis terluar = {Jt} + {Jc} (Hz)",
+      "expr": "Jt+Jc"
+     },
+     {
+      "text": "Dalam ppm = (J total) / {f} MHz",
+      "expr": "(Jt+Jc)/f"
+     }
+    ],
+    "unit": "ppm",
+    "tolerance": 0.01
+   },
+   "explanation": "Jarak garis terluar dd sama dengan jumlah kedua J; dibagi frekuensi spektrometer (MHz) untuk menyatakannya dalam ppm."
+  },
+  {
+   "id": "kim.spektroskopi.kopling_j.09",
+   "kind": "calc",
+   "atoms": [
+    "kim.spektroskopi.kopling_j"
+   ],
+   "stem": "Pusat sebuah doblet aromatik berada pada δ {d} ppm dengan J = {J} Hz pada {f} MHz (data hipotetis). Berapa posisi garis di sisi δ lebih tinggi, dalam Hz dari TMS?",
+   "exam_only": false,
+   "template": {
+    "vars": {
+     "d": [
+      6.5,
+      7.5,
+      2
+     ],
+     "J": [
+      7,
+      9,
+      1
+     ],
+     "f": [
+      300,
+      500,
+      0
+     ]
+    },
+    "answer": "d*f+J/2",
+    "steps": [
+     {
+      "text": "Posisi pusat = {d} × {f} (Hz dari TMS)",
+      "expr": "d*f"
+     },
+     {
+      "text": "Garis kiri = pusat + J/2 = pusat + {J}/2",
+      "expr": "d*f+J/2"
+     }
+    ],
+    "unit": "Hz",
+    "tolerance": 0.0005
+   },
+   "explanation": "Pusat doblet dikonversi ke Hz dengan mengalikan δ dan frekuensi; kedua garis terletak J/2 di kiri dan kanan pusat."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_2d.01",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_2d"
+   ],
+   "stem": "Berapa puncak ke atas dan ke bawah pada spektrum DEPT-135 2-metilbutana (CH₃–CH(CH₃)–CH₂–CH₃)?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "3 ke atas, 1 ke bawah"
+    },
+    {
+     "text": "4 ke atas, 0 ke bawah",
+     "misconception": "Mengira DEPT-135 menampilkan semua C ber-H ke atas (itu DEPT-45) sehingga CH₂ tidak terbalik."
+    },
+    {
+     "text": "2 ke atas, 2 ke bawah",
+     "misconception": "Mengira CH ikut ke bawah bersama CH₂ padahal hanya CH₂ yang terbalik di DEPT-135."
+    },
+    {
+     "text": "4 ke atas, 1 ke bawah",
+     "misconception": "Menghitung dua CH₃ pada C-2 sebagai dua sinyal, padahal keduanya ekivalen karena simetri."
+    },
+    {
+     "text": "1 ke atas, 3 ke bawah",
+     "misconception": "Membalik aturan fase: mengira CH₃ dan CH ke bawah dan CH₂ ke atas."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Ada empat jenis C: CH₃ (dua CH₃ pada C-2 ekivalen), CH, CH₂, dan CH₃ ujung. CH₃ dan CH ke atas (3 sinyal), CH₂ ke bawah (1 sinyal)."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_2d.02",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_2d"
+   ],
+   "stem": "Sebuah sinyal ¹³C muncul ke bawah pada DEPT-135 dan tidak ada pada DEPT-90. Jenis karbon tersebut ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "CH₃",
+     "misconception": "Mengira CH₃ berfase terbalik karena memiliki H terbanyak; padahal CH₃ ke atas di DEPT-135."
+    },
+    {
+     "text": "CH₂"
+    },
+    {
+     "text": "CH",
+     "misconception": "Mengira CH berfase negatif di DEPT-135, padahal CH ke atas dan justru muncul di DEPT-90."
+    },
+    {
+     "text": "C kuartener",
+     "misconception": "Mengira C tanpa H tampil dengan fase terbalik, padahal tidak muncul sama sekali."
+    },
+    {
+     "text": "C karbonil keton",
+     "misconception": "Mengira karbon karbonil mendapat perlakuan khusus berupa puncak negatif di DEPT, padahal ia tidak muncul."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Hanya CH₂ muncul ke bawah pada DEPT-135 dan hilang di DEPT-90 (yang hanya menampilkan CH)."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_2d.03",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_2d"
+   ],
+   "stem": "Spektrum DEPT-90 senyawa manakah yang menunjukkan tepat dua sinyal?",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "2,3-dimetilbutana",
+     "misconception": "Menghitung dua CH sebagai dua sinyal padahal keduanya ekivalen karena simetri."
+    },
+    {
+     "text": "3-metilpentana",
+     "misconception": "Mengira DEPT-90 juga menampilkan CH₂ sehingga CH dan CH₂ dihitung dua sinyal."
+    },
+    {
+     "text": "2,2-dimetilbutana",
+     "misconception": "Mengira DEPT-90 menampilkan C kuartener dan CH₂, padahal senyawa ini tidak punya CH sama sekali."
+    },
+    {
+     "text": "2,3-dimetilpentana"
+    },
+    {
+     "text": "1,4-dimetilbenzena (p-xilena)",
+     "misconception": "Menghitung karbon cincin pembawa CH₃ (kuartener) sebagai sinyal tambahan di samping CH aromatik."
+    }
+   ],
+   "answer": "D",
+   "explanation": "DEPT-90 hanya menampilkan CH. 2,3-dimetilpentana punya dua CH berbeda lingkungan (C-2 dan C-3); pilihan lain memberi 1 sinyal (2,3-dimetilbutana, 3-metilpentana, p-xilena) atau 0 (2,2-dimetilbutana)."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_2d.04",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_2d"
+   ],
+   "stem": "Pada spektrum COSY 1-propanol (CH₃–CH₂–CH₂–OH), H diberi label Ha (CH₃), Hb (CH₂ tengah), dan Hc (OCH₂); abaikan H pada OH. Puncak silang di luar diagonal yang diharapkan ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "Ha–Hc saja",
+     "misconception": "Mengira korelasi menghubungkan dua ujung rantai, padahal Ha dan Hc terpisah empat ikatan."
+    },
+    {
+     "text": "Ha–Hb, Hb–Hc, dan Ha–Hc",
+     "misconception": "Mengira semua H dalam satu molekul saling berkorelasi tanpa batas jumlah ikatan."
+    },
+    {
+     "text": "Hb–Hc saja",
+     "misconception": "Hanya menghitung tetangga OCH₂ dan melupakan bahwa CH₃ juga berpasangan dengan CH₂ tengah."
+    },
+    {
+     "text": "Tidak ada, sebab ketiganya berbeda lingkungan",
+     "misconception": "Mengira H berbeda lingkungan tidak saling berpasangan, padahal kopling terjadi justru antar-H yang berbeda."
+    },
+    {
+     "text": "Ha–Hb dan Hb–Hc"
+    }
+   ],
+   "answer": "E",
+   "explanation": "COSY menunjukkan H yang berpasangan lewat dua–tiga ikatan. Ha berpasangan dengan Hb, dan Hb dengan Hc; Ha dan Hc terlalu jauh."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_2d.05",
+   "kind": "mc",
+   "atoms": [
+    "kim.spektroskopi.nmr_2d"
+   ],
+   "stem": "Sebuah keton menunjukkan singlet 3H pada δ 2,1 (CH₃–C=O). Karbon karbonilnya (δ 207) tidak muncul di DEPT-135. Teknik yang menghubungkan H metil dengan C=O tersebut ialah ...",
+   "exam_only": false,
+   "options": [
+    {
+     "text": "COSY: korelasi ¹H–¹H lewat dua–tiga ikatan",
+     "misconception": "Mengira COSY melibatkan karbon, padahal COSY hanya menghubungkan H dengan H."
+    },
+    {
+     "text": "DEPT-135: karbon tanpa H tampil negatif",
+     "misconception": "Mengira DEPT menampilkan karbon tanpa H dengan fase terbalik, padahal DEPT hanya melihat C ber-H dan tidak 2D."
+    },
+    {
+     "text": "HMBC: korelasi ¹H–¹³C lewat dua–tiga ikatan"
+    },
+    {
+     "text": "HSQC: korelasi ¹H–¹³C lewat satu ikatan",
+     "misconception": "Mengira HSQC menampilkan semua korelasi H–C, padahal HSQC hanya untuk C yang terikat langsung."
+    },
+    {
+     "text": "NOESY: korelasi ¹H–¹H lewat ruang",
+     "misconception": "Mengira NOESY menghubungkan H dengan karbon di dekatnya, padahal NOESY menghubungkan H dengan H."
+    }
+   ],
+   "answer": "C",
+   "explanation": "H metil dan C=O berjarak dua ikatan (H–C–C), tanpa H di karbonil. Hanya HMBC menampilkan korelasi ¹H–¹³C berjarak 2–3 ikatan, termasuk ke karbon kuartener."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_2d.06",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nmr_2d"
+   ],
+   "stem": "Mengenai DEPT dan spektrum 2D untuk senyawa organik sederhana:",
+   "statements": [
+    {
+     "text": "Puncak silang HMBC terutama menunjukkan H dengan karbon yang terikat langsung padanya.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_2d",
+     "why": "Korelasi satu ikatan sengaja ditekan di HMBC agar korelasi jarak jauh terlihat.",
+     "true_version": "HMBC menampilkan korelasi ¹H–¹³C berjarak dua–tiga ikatan; korelasi satu ikatan adalah ciri HSQC.",
+     "misconception": "HMBC dan HSQC memberi informasi yang sama."
+    },
+    {
+     "text": "DEPT-45 menampilkan semua karbon yang mengikat H (CH, CH₃, CH₂) sebagai puncak ke atas.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_2d",
+     "why": "Pada sudut pulsa 45° ketiganya berfase sama; pembalikan CH₂ baru terjadi pada 135°."
+    },
+    {
+     "text": "Pada HSQC, gugus CH₃ yang ketiga H-nya ekivalen memberi satu puncak silang dengan karbon metilnya.",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_2d",
+     "why": "Ketiga H punya δ yang sama dan terikat pada satu C, sehingga hanya ada satu pasangan koordinat."
+    },
+    {
+     "text": "Puncak diagonal dalam spektrum COSY menunjukkan bahwa dua H berbeda saling berpasangan.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_2d",
+     "why": "Puncak diagonal terletak di titik tempat δ sumbu horizontal sama dengan δ sumbu vertikal, jadi tiap H hanya berkorelasi dengan dirinya sendiri; pasangan H yang berbeda baru tampak pada puncak silang di luar diagonal.",
+     "true_version": "Puncak diagonal sama dengan spektrum ¹H 1D; pasangan H ditunjukkan puncak silang di luar diagonal.",
+     "misconception": "Setiap puncak pada spektrum COSY, termasuk diagonal, menandai pasangan H."
+    }
+   ],
+   "exam_only": false,
+   "explanation": "DEPT memilah C berdasarkan jumlah H; COSY, HSQC, dan HMBC masing-masing menghubungkan pasangan inti dengan jarak ikatan tertentu."
+  },
+  {
+   "id": "kim.spektroskopi.nmr_2d.07",
+   "kind": "bs",
+   "atoms": [
+    "kim.spektroskopi.nmr_2d"
+   ],
+   "stem": "Mengenai jenis spektrum NMR berikut:",
+   "statements": [
+    {
+     "text": "COSY bersifat homonuklir (¹H–¹H), sedangkan HSQC dan HMBC bersifat heteronuklir (¹H–¹³C).",
+     "truth": true,
+     "atom": "kim.spektroskopi.nmr_2d",
+     "why": "COSY menghubungkan dua inti sejenis; HSQC dan HMBC menghubungkan ¹H dengan ¹³C."
+    },
+    {
+     "text": "DEPT adalah spektrum dua dimensi yang menyajikan δH pada satu sumbu dan δC pada sumbu lain.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_2d",
+     "why": "DEPT memakai urutan pulsa khusus untuk membedakan CH₃, CH₂, dan CH, tetapi hasilnya tetap deretan puncak ¹³C pada satu sumbu δ; hanya HSQC dan HMBC memiliki dua sumbu geseran.",
+     "true_version": "DEPT adalah spektrum ¹³C 1D; yang menyajikan δH dan δC pada dua sumbu ialah HSQC atau HMBC.",
+     "misconception": "DEPT termasuk NMR 2D karena memberi informasi H dan C."
+    },
+    {
+     "text": "Puncak silang NOESY hanya muncul antara H yang terikat pada atom karbon bertetangga.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_2d",
+     "why": "Efek NOE berasal dari interaksi dipol antar inti yang saling dekat di ruang (kira-kira kurang dari 5 Å), sehingga jumlah ikatan di antaranya tidak berperan; yang bergantung pada ikatan adalah COSY.",
+     "true_version": "NOESY menunjukkan H yang dekat di ruang, walaupun terpisah banyak ikatan.",
+     "misconception": "NOESY memberi informasi yang sama dengan COSY."
+    },
+    {
+     "text": "HSQC memberi puncak silang untuk setiap karbon dalam molekul, termasuk C=O keton.",
+     "truth": false,
+     "atom": "kim.spektroskopi.nmr_2d",
+     "why": "C=O keton tidak mengikat H sehingga tidak punya pasangan H terikat langsung.",
+     "true_version": "HSQC hanya menampilkan karbon yang mengikat H secara langsung; C kuartener dan C=O tanpa H tidak muncul.",
+     "misconception": "HSQC memetakan semua karbon."
+    }
+   ],
+   "exam_only": false,
+   "explanation": "Satu dimensi vs dua dimensi, dan homo vs heteronuklir, adalah cara paling cepat membedakan teknik-teknik ini."
+  }
+ ]
+}
