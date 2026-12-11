@@ -1,0 +1,232 @@
+{
+ "cards": [
+  {
+   "atom": "kim.biomolekul.asam_amino_struktur",
+   "title": "Struktur asam amino α",
+   "body": "Asam amino α memiliki atom karbon pusat (Cα) yang mengikat empat gugus: gugus amino (–NH₂), gugus karboksil (–COOH), atom H, dan rantai samping R. Rumus umum: H₂N–CH(R)–COOH. Satu-satunya bagian yang berbeda antar asam amino adalah R. Contoh: alanin, R = –CH₃, rumus CH₃CH(NH₂)COOH. Pada glisin R = H, sehingga Cα mengikat dua atom H dan tidak kiral; asam amino penyusun protein lainnya kiral. Prolin istimewa: rantai sampingnya melingkar ke atom N dan membentuk cincin, sehingga N-nya berupa amina sekunder. Huruf α berarti gugus amino terikat pada karbon yang bersebelahan dengan –COOH; pada asam 3-aminopropanoat (β) gugus amino terikat pada Cβ.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.asam_amino_golongan",
+   "title": "Golongan asam amino menurut rantai samping",
+   "body": "Rantai samping R menentukan sifat asam amino pada pH sekitar 7. Nonpolar (hidrofob): Gly, Ala, Val, Leu, Ile, Pro, Met, Phe, Trp. Polar tak bermuatan: Ser, Thr, Cys, Tyr, Asn, Gln (R berisi –OH, –SH, atau amida –CONH₂). Asam (R membawa –COO⁻): asam aspartat (Asp) dan asam glutamat (Glu). Basa (R membawa muatan +): lisin (Lys), arginin (Arg), dan histidin (His, rantai samping bercincin imidazol; sebagian terprotonasi). Contoh: lisin, R = –(CH₂)₄NH₂, gugus amino yang menerima H⁺ sehingga golongannya basa. Asn dan Gln adalah amida dari Asp dan Glu, tetapi tidak bersifat asam.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.zwitterion",
+   "title": "Ion zwitter dan bentuk asam amino menurut pH",
+   "body": "Gugus –COOH bersifat asam (pKa₁ ≈ 2), gugus –NH₃⁺/–NH₂ bersifat basa (pKa₂ ≈ 9–10). Dalam air, H⁺ berpindah dari –COOH ke –NH₂ sehingga terbentuk ion zwitter ⁺H₃N–CH(R)–COO⁻: satu molekul dengan muatan + dan –, muatan bersih nol. Karena seperti garam internal, asam amino padat berupa kristal bertitik leleh tinggi (> 200 °C), larut dalam air, dan sukar larut dalam pelarut nonpolar. Bentuk dominan: pH < pKa₁, kation ⁺H₃N–CH(R)–COOH (+1); pKa₁ < pH < pKa₂, zwitterion (0); pH > pKa₂, anion H₂N–CH(R)–COO⁻ (–1). Contoh: glisin, pKa₁ = 2,34 dan pKa₂ = 9,60; pada pH 1 dominan kation, pada pH 6 zwitterion.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.titik_isoelektrik",
+   "title": "Titik isoelektrik (pI)",
+   "body": "Titik isoelektrik (pI) adalah pH saat muatan bersih asam amino nol. Rantai samping tak terion: pI = (pKa₁ + pKa₂)/2. Rantai samping terion: rata-ratakan dua pKa yang mengapit bentuk netral. Rantai samping asam (Asp, Glu): bentuk netral ada antara pKa₁ dan pKaR, jadi pI = (pKa₁ + pKaR)/2, nilainya di bawah 6. Rantai samping basa (Lys, Arg, His): pI = (pKa₂ + pKaR)/2, nilainya di atas 7. Pada pH = pI kelarutan dalam air paling kecil. Contoh: glisin, pKa₁ = 2,34 dan pKa₂ = 9,60, maka pI = (2,34 + 9,60)/2 = 5,97.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.muatan_pada_ph",
+   "title": "Muatan bersih pada pH tertentu dan elektroforesis",
+   "body": "Gugus terprotonasi bila pH < pKa dan terdeprotonasi bila pH > pKa. Saat pH = pKa, bentuk terprotonasi dan terdeprotonasi sama banyak; tiap selisih satu satuan pH mengubah rasio 10 kali: [basa]/[asam] = 10^(pH – pKa), dan % basa = 100/(1 + 10^(pKa – pH)). Muatan bersih: pH < pI positif, pH = pI nol, pH > pI negatif. Elektroforesis: pH < pI bergerak ke katode (–), pH > pI ke anode (+), pH = pI diam. Perkiraan peptida pada pH 7: ujung N (+1), ujung C (–1), Asp/Glu (–1), Lys/Arg (+1), His dianggap netral. Contoh: asam amino netral (pI ≈ 6): pH 1 muatan +1, pH 6 muatan 0, pH 12 muatan –1.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.asam_amino_l",
+   "title": "Asam amino alami berkonfigurasi L",
+   "body": "Asam amino α kiral punya dua enantiomer, D dan L. Pada proyeksi Fischer dengan –COOH di atas dan R di bawah, –NH₂ di kiri = L, di kanan = D. Huruf L menyatakan konfigurasi, bukan arah putar cahaya terpolarisasi. Protein tersusun dari asam amino L saja. Menurut aturan CIP prioritasnya –NH₂ > –COOH > R > H, sehingga L umumnya (S); contoh L-alanin = (S)-2-aminopropanoat. Pengecualian: L-sistein berkonfigurasi (R) karena –CH₂SH (S,H,H) berprioritas di atas –COOH (O,O,O). Treonin punya dua pusat kiral; L-treonin = (2S,3R). Glisin tidak kiral. Kemurnian enantiomer: ee = (L – D)/(L + D) × 100%.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.ikatan_peptida",
+   "title": "Ikatan peptida",
+   "body": "Ikatan peptida (–CO–NH–) terbentuk lewat kondensasi gugus –COOH satu asam amino dengan gugus –NH₂ α asam amino lain, melepas satu H₂O. Contoh: Gly + Ala → Gly-Ala + H₂O. Peptida ditulis dari ujung N (gugus α-amino bebas, kiri) ke ujung C (gugus α-karboksil bebas, kanan). Peptida dengan n residu memiliki n – 1 ikatan peptida dan Mr = ΣMr asam amino – (n – 1) × 18. Pasangan elektron bebas N beresonansi dengan C=O, sehingga ikatan C–N berciri rangkap parsial: lebih pendek, tidak dapat berputar bebas, dan atom O=C–N–H terletak sebidang (umumnya trans).",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.urutan_peptida",
+   "title": "Menuliskan dan menghitung urutan peptida",
+   "body": "Urutan ditulis dari ujung N ke ujung C, sehingga dua peptida dengan komposisi sama tetapi urutan berbeda adalah isomer (Mr sama). Cara menghitung banyak urutan: (1) n asam amino berbeda, masing-masing sekali: n!; (2) komposisi dengan pengulangan: n!/(a! × b! × …) untuk a, b residu identik; (3) tiap posisi boleh diisi k jenis: k^n; (4) memilih r dari n jenis berbeda tanpa pengulangan: n × (n – 1) × … × (n – r + 1). Contoh: tripeptida dari Gly, Ala, Ser, masing-masing sekali, memiliki 3! = 6 urutan.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.hidrolisis_peptida",
+   "title": "Hidrolisis peptida dan urutan dari fragmen",
+   "body": "Hidrolisis memutus ikatan peptida (C–N amida) dengan menambahkan air: –OH dari air masuk ke karbon karbonil (menjadi –COOH) dan H masuk ke N (menjadi –NH₂). Peptida dengan n residu memerlukan n – 1 H₂O untuk hidrolisis sempurna, sehingga Mr peptida = jumlah Mr asam amino – (n – 1) × 18, dan massa asam amino hasil = massa peptida + massa air. Contoh: Mr Gly-Ala = 75 + 89 – 18 = 146. Hidrolisis total hanya memberi komposisi, bukan urutan. Urutan diperoleh dari hidrolisis parsial: fragmen yang tumpang tindih disambung lewat residu yang sama. Fragmen Ala-Val, Val-Leu-Ser, Ser-Gly menghasilkan Ala-Val-Leu-Ser-Gly (ditulis dari ujung N).",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.struktur_protein",
+   "title": "Struktur primer, sekunder, tersier, kuarterner",
+   "body": "Primer: urutan asam amino yang dihubungkan ikatan peptida. Sekunder: pola lipatan tulang punggung yang dimantapkan ikatan hidrogen antara C=O dan N–H, yaitu heliks α (satu rantai berputar, ikatan H antara residu ke-n dan ke-n + 4, rantai samping R menghadap keluar) dan lembaran β (ikatan H antara untai yang berdampingan). Tersier: pelipatan tiga dimensi seluruh satu rantai oleh interaksi rantai samping: jembatan disulfida (–S–S–), ikatan ionik, ikatan hidrogen, dan interaksi hidrofobik (rantai nonpolar berkumpul di bagian dalam, jauh dari air). Kuarterner: perakitan dua rantai atau lebih (subunit) menjadi satu protein. Contoh: hemoglobin terdiri atas empat subunit (kuarterner), mioglobin hanya satu rantai sehingga berhenti pada tersier.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.denaturasi",
+   "title": "Denaturasi protein (panas, pH, logam berat)",
+   "body": "Denaturasi adalah hilangnya struktur sekunder, tersier, dan kuarterner tanpa memutus ikatan peptida, sehingga struktur primer tetap. Interaksi lemah (ikatan hidrogen, ionik, hidrofobik) rusak, rantai membuka, bentuk khasnya hilang, fungsi biologis (misalnya aktivitas enzim) hilang, dan protein sering menggumpal serta mengendap. Penyebab: panas (energi kinetik memutus interaksi lemah), asam atau basa kuat (mengubah muatan rantai samping sehingga ikatan ionik dan hidrogen terganggu), ion logam berat seperti Hg²⁺, Pb²⁺, Ag⁺ (mengikat gugus –SH dan –COO⁻ rantai samping), serta etanol 70%. Contoh: putih telur yang direbus berubah dari cair bening menjadi padat putih. Antidot keracunan logam berat: putih telur atau susu, karena protein di dalamnya mengikat logam lebih dahulu.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.uji_protein",
+   "title": "Uji biuret, xantoproteat, ninhidrin",
+   "body": "Biuret: larutan protein + NaOH + tetes CuSO₄ menghasilkan warna ungu (kompleks Cu²⁺ dengan N ikatan peptida); positif bila ada sedikitnya dua ikatan peptida (tripeptida ke atas), negatif untuk asam amino bebas dan dipeptida. Xantoproteat: + HNO₃ pekat, dipanaskan, menghasilkan warna kuning (nitrasi cincin benzena pada Tyr, Trp; Phe lebih lambat); ditambah basa menjadi jingga; positif hanya bila ada asam amino aromatik. Ninhidrin: dipanaskan dengan ninhidrin menghasilkan warna biru-ungu bila ada gugus α-amino bebas (asam amino, peptida, protein); prolin (amino sekunder) memberi kuning-oranye. Intensitas warna biuret sebanding dengan konsentrasi protein (A = k·c), sehingga konsentrasi sampel dapat dihitung dari satu larutan standar.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.enzim",
+   "title": "Enzim sebagai katalis biologis; sisi aktif",
+   "body": "Enzim (umumnya protein) adalah katalis biologis: mempercepat reaksi dengan menurunkan energi aktivasi, tanpa mengubah ΔH atau letak kesetimbangan, dan tidak habis terpakai. Substrat terikat pada sisi aktif, kantong kecil pada permukaan enzim yang bentuk dan sifat kimia rantai sampingnya komplementer dengan substrat. Terbentuk kompleks enzim–substrat, lalu produk dilepas. Inilah dasar spesifisitas (model kunci–gembok; pada induced fit sisi aktif menyesuaikan diri). Aktivitas bergantung pada suhu dan pH optimum; di luar itu struktur tiga dimensi, termasuk sisi aktif, rusak. Pada [S] rendah laju naik seiring [S], lalu mendatar bila semua enzim jenuh. Contoh: katalase menguraikan H₂O₂ menjadi H₂O dan O₂.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.karbohidrat_klasifikasi",
+   "title": "Karbohidrat: monosakarida, disakarida, polisakarida; aldosa dan ketosa",
+   "body": "Karbohidrat adalah polihidroksi aldehida atau polihidroksi keton (atau senyawa yang menghasilkannya saat dihidrolisis), umumnya Cₙ(H₂O)ₙ; deoksiribosa (C₅H₁₀O₄) adalah pengecualian. Menurut jumlah unit: monosakarida (satu unit, tidak dapat dihidrolisis lagi: glukosa, fruktosa, galaktosa, ribosa), disakarida (dua unit: sukrosa, maltosa, laktosa), polisakarida (banyak unit: amilum, selulosa, glikogen). Menurut gugus karbonil: aldosa (–CHO di C1) dan ketosa (C=O keton, umumnya di C2). Menurut jumlah C: triosa (3), pentosa (5), heksosa (6). Contoh: glukosa adalah aldoheksosa, fruktosa ketoheksosa, keduanya C₆H₁₂O₆. Penggabungan n monosakarida melepas n – 1 H₂O.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.monosakarida_struktur",
+   "title": "Struktur Fischer glukosa, fruktosa, galaktosa, ribosa",
+   "body": "Proyeksi Fischer: rantai karbon vertikal dengan C1 (paling teroksidasi) di atas. Bentuk D bila –OH pada karbon kiral terjauh dari C1 berada di kanan. Posisi –OH pada C2 sampai C5: D-glukosa kanan, kiri, kanan, kanan (aldoheksosa); D-galaktosa kanan, kiri, kiri, kanan (beda dari glukosa hanya di C4). D-fruktosa adalah ketoheksosa: C1 = CH₂OH, C2 = C=O, –OH di C3 kiri, C4 kanan, C5 kanan. D-ribosa adalah aldopentosa C₅H₁₀O₅ dengan –OH C2, C3, C4 semuanya di kanan. Rumus molekul dihitung dari gambar: CHO = C, H, O; setiap CHOH = 1 C, 2 H, 1 O; CH₂OH = 1 C, 3 H, 1 O. Contoh D-glukosa: CHO + 4 CHOH + CH₂OH = C₆H₁₂O₆.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.d_l_gula",
+   "title": "Gula D dan L dari pusat kiral terjauh",
+   "body": "Pada proyeksi Fischer, rantai C ditulis vertikal dengan gugus karbonil di atas. Seri D atau L ditentukan oleh pusat kiral terjauh dari karbonil (C-5 pada heksosa, C-4 pada pentosa): –OH di kanan berarti D, di kiri berarti L. Contoh: D-glukosa memiliki –OH pada C-2 sampai C-5 berturut-turut di kanan, kiri, kanan, kanan. Enantiomernya, L-glukosa, membalik semua pusat kiral. D-galaktosa berbeda dari D-glukosa hanya di C-4. Gula alami hampir semuanya seri D. Huruf D/L menyatakan konfigurasi, bukan arah putar cahaya: D-glukosa +52,7°, D-fruktosa −92° (kesetimbangan). Rotasi teramati α = [α]·l·c (l dm, c g/mL).",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.bentuk_siklik",
+   "title": "Bentuk siklik: piranosa, furanosa, anomer α dan β",
+   "body": "Gugus karbonil monosakarida bereaksi dengan –OH dalam molekul yang sama menjadi hemiasetal siklik (hemiketal pada ketosa). Ukuran cincin = jumlah C dari karbonil sampai C yang –OH-nya menyerang, ditambah satu O. Pada glukosa, –OH C-5 menyerang C-1: cincin enam anggota (piranosa). Pada pentosa (–OH C-4) atau fruktosa (–OH C-5): cincin lima anggota (furanosa). Karbon karbonil menjadi pusat kiral baru (karbon anomerik): terbentuk dua anomer, diastereomer yang hanya berbeda di situ. Pada Haworth gula-D, CH₂OH di atas; –OH anomerik di bawah = α, di atas = β. Contoh: β-D-glukopiranosa. Dengan CH₃OH dan H⁺, hemiasetal menjadi asetal (metil glikosida) + H₂O.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.mutarotasi",
+   "title": "Mutarotasi glukosa",
+   "body": "Mutarotasi adalah perubahan rotasi optik larutan gula yang baru dilarutkan sampai mencapai nilai tetap. α-D-glukopiranosa murni memiliki [α] = +112°, β-D-glukopiranosa murni +18,7°. Dalam air, cincin membuka menjadi bentuk rantai terbuka (aldehida, kurang dari 0,1%) lalu menutup lagi ke dua arah, sehingga α dan β saling berubah. Pada kesetimbangan [α] = +52,7°, sekitar 36% α dan 64% β; β lebih banyak karena semua substituen cincinnya ekuatorial. Hanya C-1 yang berubah, C-5 tetap seri D. Asam atau basa mempercepat prosesnya. Mutarotasi hanya terjadi bila –OH anomerik bebas (hemiasetal/hemiketal), tidak pada glikosida.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.gula_pereduksi",
+   "title": "Gula pereduksi",
+   "body": "Gula pereduksi memiliki gugus aldehida bebas atau dapat membentuknya: hemiasetal/hemiketal di karbon anomeriknya masih bebas sehingga cincin dapat membuka. Gula ini mereduksi Cu²⁺ (Fehling/Benedict; endapan merah bata Cu₂O) dan Ag⁺ (Tollens; cermin perak), sedangkan –CHO teroksidasi menjadi –COOH. Semua monosakarida pereduksi, termasuk fruktosa (ketosa) karena dalam basa berisomerisasi lewat enediol menjadi aldosa. Maltosa dan laktosa pereduksi karena satu C anomeriknya bebas. Sukrosa bukan pereduksi: kedua C anomeriknya terikat satu sama lain. Stoikiometri: 1 mol –CHO → 2 mol Ag, atau 1 mol Cu₂O. Contoh: 1 mol glukosa menghasilkan 2 mol Ag.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.disakarida",
+   "title": "Disakarida dan ikatan glikosida",
+   "body": "Disakarida terbentuk dari dua monosakarida yang berikatan glikosida: –OH pada karbon anomerik satu unit bereaksi dengan –OH unit lain sambil melepas H₂O. Rumusnya C₁₂H₂₂O₁₁ (dua heksosa dikurangi satu H₂O); hidrolisis memerlukan 1 mol H₂O per mol. Maltosa: glukosa + glukosa, α-1,4. Laktosa (gula susu): galaktosa + glukosa, β-1,4. Sukrosa (gula tebu): glukosa + fruktosa, ikatan C-1 glukosa dengan C-2 fruktosa (α-1,β-2). Hidrolisis sukrosa menghasilkan gula invert, campuran glukosa dan fruktosa yang memutar ke kiri karena fruktosa lebih levo daripada glukosa dekstro. Contoh: maltosa = α-D-glukopiranosil-(1→4)-D-glukopiranosa.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.polisakarida",
+   "title": "Polisakarida: amilosa, amilopektin, glikogen, selulosa",
+   "body": "Polisakarida adalah polimer glukosa berikatan glikosida; hidrolisis lengkapnya menghasilkan glukosa. Amilosa (pati): rantai lurus α-1,4 berbentuk heliks. Amilopektin (pati): α-1,4 dengan cabang α-1,6 kira-kira tiap 25 unit. Glikogen, simpanan energi hewan (hati dan otot): mirip amilopektin tetapi lebih rapat bercabang (kira-kira tiap 10 unit). Selulosa, penyusun dinding sel tumbuhan: rantai lurus β-1,4 yang berikatan hidrogen antarrantai membentuk serat kuat; manusia tidak mencernanya karena amilase hanya memutus ikatan α. Rantai lurus n unit C₆H₁₀O₅ bermassa molar M ≈ 162n + 18 dan memiliki n − 1 ikatan glikosida.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.uji_karbohidrat",
+   "title": "Uji Molisch, iodin, dan Seliwanoff",
+   "body": "Molisch (umum): H₂SO₄ pekat mendehidrasi karbohidrat menjadi furfural (pentosa) atau 5-hidroksimetilfurfural, HMF (heksosa; lepas 3 H₂O), yang bereaksi dengan α-naftol membentuk cincin ungu di batas dua lapisan. Semua karbohidrat positif, termasuk sukrosa dan pati. Iodin (amilum): I₂ dalam KI memberi biru tua dengan amilosa (heliks menjebak ion poliiodida), ungu kemerahan dengan amilopektin, cokelat kemerahan dengan glikogen; selulosa tidak berwarna. Warna hilang saat dipanaskan dan kembali saat didinginkan. Seliwanoff (ketosa): resorsinol dalam HCl pekat, dipanaskan; ketosa cepat menjadi HMF sehingga merah ceri dalam 1–2 menit, aldosa jauh lebih lambat. Sukrosa positif karena asam menghidrolisisnya menjadi fruktosa.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.jumlah_stereoisomer_gula",
+   "title": "Menghitung jumlah stereoisomer aldosa dan ketosa",
+   "body": "Pusat kiral adalah atom C yang mengikat empat gugus berbeda. Pada monosakarida rantai terbuka tak bercabang dengan n atom C: aldosa memiliki n − 2 pusat kiral (C1 gugus –CHO dan C terujung –CH₂OH tidak kiral); ketosa memiliki n − 3 (C=O di C2, serta kedua ujung rantai, tidak kiral). Dengan k pusat kiral, jumlah stereoisomer = 2^k, separuhnya seri D dan separuhnya seri L. Contoh: aldopentosa (n = 5) memiliki 3 pusat kiral, jadi 2³ = 8 stereoisomer, yaitu 4 seri D (termasuk D-ribosa) dan 4 seri L. Gugus karbonil membuat kedua ujung rantai berbeda, sehingga tidak ada bentuk meso. Perhitungan ini untuk bentuk rantai terbuka.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.lipid_klasifikasi",
+   "title": "Klasifikasi lipid",
+   "body": "Lipid adalah biomolekul yang dikelompokkan karena sifat kelarutannya: sukar larut dalam air, larut dalam pelarut nonpolar (eter, heksana). Strukturnya beragam. (1) Triasilgliserol (lemak dan minyak): ester gliserol dengan 3 asam lemak, RCOO–CH₂–CH(OOCR′)–CH₂–OOCR″; bila hanya 2 atau 1 gugus –OH gliserol teresterkan, disebut diasil- atau monoasilgliserol. (2) Fosfolipid: gliserol, 2 asam lemak, dan gugus fosfat yang terikat alkohol polar seperti kolin. (3) Steroid: kerangka 4 cincin menyatu (tiga sikloheksana, satu siklopentana), contoh kolesterol; bukan ester gliserol. (4) Lilin: ester asam lemak rantai panjang dengan alkohol monohidrat rantai panjang.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.asam_lemak",
+   "title": "Asam lemak jenuh dan tak jenuh",
+   "body": "Asam lemak adalah asam karboksilat rantai panjang tak bercabang (umumnya 12–22 atom C, jumlah genap). Asam lemak jenuh tidak punya C=C (rumus CₙH₂ₙO₂), misalnya asam stearat C₁₇H₃₅COOH. Asam lemak tak jenuh punya satu atau lebih C=C, misalnya asam oleat C₁₇H₃₃COOH (satu C=C); setiap C=C mengurangi 2 atom H. Pada asam lemak alami C=C umumnya berkonfigurasi cis, yang membengkokkan rantai sehingga molekul tidak dapat tersusun rapat; gaya London antarmolekul lebih lemah dan titik leleh lebih rendah (oleat ± 13 °C, stearat ± 70 °C). Isomer trans berbentuk lebih lurus sehingga dapat berkemas rapat dan titik lelehnya lebih tinggi daripada isomer cis-nya. Pada rantai jenuh, makin panjang rantai, makin tinggi titik leleh.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.saponifikasi",
+   "title": "Saponifikasi dan bilangan penyabunan",
+   "body": "Saponifikasi adalah hidrolisis triasilgliserol dengan basa kuat: triasilgliserol + 3 NaOH → gliserol + 3 RCOONa (sabun). Perbandingan mol lemak : basa = 1 : 3. NaOH menghasilkan sabun keras, KOH sabun lunak. Hidrolisis dengan asam justru menghasilkan asam lemak bebas, bukan sabun. Bilangan penyabunan (SN) adalah mg KOH yang diperlukan untuk menyabunkan 1 g lemak: SN = 3 × 56,1 × 1000 / Mr. Contoh: tristearin (Mr 891): SN = 3 × 56,1 × 1000 / 891 ≈ 189 mg/g. Lemak dengan Mr kecil (asam lemak rantai pendek) memiliki SN lebih besar karena tiap gram mengandung lebih banyak mol ester.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.bilangan_iodin",
+   "title": "Bilangan iodin dan hidrogenasi",
+   "body": "Bilangan iodin (BI) adalah massa iodin (gram) yang beradisi pada 100 g lemak atau minyak; ukuran tingkat ketidakjenuhan. Satu C=C mengikat satu I₂ (Mr 254), sehingga untuk triasilgliserol dengan k ikatan C=C: BI = k × 254 × 100 / Mr. Contoh: triolein (3 C=C, Mr 885): BI = 3 × 254 × 100 / 885 ≈ 86. Makin tinggi BI, makin tak jenuh; lemak jenuh murni BI ≈ 0. Hidrogenasi: C=C + H₂ → C–C dengan katalis Ni. Hidrogenasi parsial minyak nabati menghasilkan margarin yang lebih padat (BI turun, titik leleh naik); sebagian C=C cis dapat berubah menjadi trans.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.misel_sabun",
+   "title": "Sabun, misel, dan detergen",
+   "body": "Anion sabun, misalnya natrium palmitat C₁₅H₃₁COO⁻Na⁺, punya dua bagian: kepala –COO⁻ bersifat ionik (hidrofilik, larut air) dan ekor hidrokarbon bersifat nonpolar (hidrofobik, larut minyak). Di air, ekor saling berkumpul ke dalam dan kepala menghadap air membentuk misel; kotoran berminyak terperangkap di inti hidrofobik. Sabun juga menurunkan tegangan permukaan air. Muatan negatif pada permukaan misel menyebabkan misel saling tolak, sehingga membentuk koloid stabil. Dalam air sadah, Ca²⁺ dan Mg²⁺ mengendapkan anion sabun sebagai garam tak larut (kerak). Detergen sintetis (misalnya alkilbenzena sulfonat) tetap larut dengan Ca²⁺ sehingga tetap bekerja.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.fosfolipid_bilayer",
+   "title": "Fosfolipid dan bilayer membran",
+   "body": "Fosfolipid memiliki satu kepala hidrofilik (fosfat + alkohol polar seperti kolin) dan dua ekor asam lemak hidrofobik. Dua ekor membuat molekul berbentuk silinder, terlalu tebal untuk misel bulat, sehingga di air membentuk lapisan ganda (bilayer): kepala menghadap air di kedua sisi, ekor di tengah. Bilayer terbentuk spontan tanpa ikatan kovalen antarmolekul, dan dapat menutup menjadi liposom. Inti hidrofobik menghalangi ion dan molekul polar, tetapi gas nonpolar kecil (O₂, CO₂) mudah lewat. Ekor tak jenuh bertekuk (cis) menjaga membran tetap cair (fluid).",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.nukleotida",
+   "title": "Nukleotida: basa, gula, fosfat",
+   "body": "Nukleotida adalah monomer asam nukleat. Satu nukleotida terdiri dari tiga bagian: (1) basa nitrogen, (2) gula pentosa (5 karbon): deoksiribosa pada DNA dan ribosa pada RNA, dan (3) satu sampai tiga gugus fosfat. Atom karbon gula diberi nomor 1′ sampai 5′. Basa terikat pada C1′, gugus fosfat pada C5′. Gabungan basa + gula tanpa fosfat disebut nukleosida. Dalam satu rantai, nukleotida disambung oleh ikatan fosfodiester antara gugus –OH pada C3′ satu gula dan fosfat pada C5′ gula berikutnya. Contoh: adenosin monofosfat (AMP) = adenin + ribosa + 1 fosfat, sedangkan adenosin (tanpa fosfat) adalah nukleosida.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.basa_nitrogen",
+   "title": "Basa purin dan pirimidin",
+   "body": "Basa nitrogen dibagi dua golongan menurut kerangka cincinnya. Purin berkerangka cincin ganda (cincin enam menyatu dengan cincin lima): adenin (A, C₅H₅N₅) dan guanin (G, C₅H₅N₅O). Pirimidin berkerangka satu cincin enam: sitosin (C, C₄H₅N₃O), timin (T, C₅H₆N₂O₂), dan urasil (U, C₄H₄N₂O₂). Timin adalah 5-metilurasil, yaitu urasil dengan gugus –CH₃ pada C-5. Pengingat: purin = A dan G (\"Pure As Gold\"); pirimidin = C, T, U (\"CUT\"). Contoh: adenin purin karena memiliki cincin ganda, sedangkan urasil pirimidin karena hanya satu cincin.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.dna_rna",
+   "title": "DNA dan RNA",
+   "body": "DNA dan RNA sama-sama polinukleotida, tetapi berbeda dalam tiga hal. Gula: DNA memakai deoksiribosa (C₅H₁₀O₄, tanpa –OH pada C2′), RNA memakai ribosa (C₅H₁₀O₅, ada –OH pada C2′). Basa: DNA mengandung A, G, C, T; RNA mengandung A, G, C, U (urasil menggantikan timin). Untai: DNA kromosom umumnya dua untai berpilin (heliks ganda); RNA umumnya satu untai. Gugus 2′-OH membuat RNA lebih mudah terhidrolisis daripada DNA. Contoh: selisih ribosa dan deoksiribosa tepat satu atom O, yaitu O pada C2′.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.pasangan_basa",
+   "title": "Pasangan basa dan aturan Chargaff",
+   "body": "Dua untai DNA dipegang ikatan hidrogen antarbasa komplementer: A–T dengan 2 ikatan H, G–C dengan 3 ikatan H. Pasangan selalu satu purin dengan satu pirimidin, sehingga lebar heliks seragam. Aturan Chargaff (DNA untai ganda): jumlah A = T dan G = C, maka purin (A + G) = pirimidin (T + C), dan %A + %T + %G + %C = 100%. Banyaknya pasangan A–T sama dengan jumlah A, banyaknya G–C sama dengan jumlah G, sehingga ikatan H = 2·n(A) + 3·n(G). Makin banyak G–C, makin tinggi suhu yang diperlukan untuk memisahkan untai. Contoh: fragmen 10 pasang basa dengan 4 pasangan A–T dan 6 pasangan G–C memiliki 4×2 + 6×3 = 26 ikatan H.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.heliks_ganda",
+   "title": "Heliks ganda dan untai antiparalel",
+   "body": "DNA terdiri dari dua untai polinukleotida yang saling melilit membentuk heliks ganda putar kanan (bentuk B). Tulang punggung gula–fosfat berada di luar; basa bertumpuk di dalam, berpasangan lewat ikatan hidrogen dan distabilkan interaksi tumpukan. Kedua untai antiparalel: satu untai berarah 5′→3′, pasangannya 3′→5′. Ujung 5′ memiliki fosfat bebas, ujung 3′ memiliki –OH bebas pada C3′. Urutan ditulis dari 5′ ke 3′. Pada bentuk B, jarak antarpasangan basa 0,34 nm, satu putaran sekitar 10 pasang basa (3,4 nm), diameter sekitar 2 nm. Contoh: untai 5′-ATGC-3′ berpasangan dengan 3′-TACG-5′, ditulis 5′-GCAT-3′.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.atp_energi",
+   "title": "ATP sebagai pembawa energi",
+   "body": "ATP (adenosin trifosfat) adalah nukleotida dari adenin, ribosa, dan tiga gugus fosfat (α, β, γ) yang dihubungkan ikatan fosfoanhidrida. Hidrolisis gugus fosfat ujung: ATP + H₂O → ADP + Pᵢ, dengan ΔG°′ sekitar −30,5 kJ/mol (pH 7). Energi dilepas bukan karena memutus ikatan itu (memutus ikatan selalu butuh energi), melainkan karena produk lebih stabil: tolakan antar muatan negatif fosfat berkurang, Pᵢ terstabilkan resonansi, dan produk lebih terhidrasi. Sel tidak menimbun ATP; ADP terus diubah kembali menjadi ATP. Contoh: otot yang berkontraksi menghidrolisis ATP dan energinya dipakai untuk gerak.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.replikasi_transkripsi",
+   "title": "Replikasi dan transkripsi",
+   "body": "Replikasi DNA bersifat semikonservatif: kedua untai induk dipisah, masing-masing menjadi cetakan untuk untai baru yang komplementer (A–T, G–C), disintesis 5′→3′ oleh DNA polimerase. Hasilnya dua DNA anak, masing-masing berisi satu untai lama dan satu untai baru. Transkripsi menyalin satu untai cetakan DNA menjadi RNA oleh RNA polimerase; pasangannya A→U, T→A, G→C, C→G, RNA dipanjangkan 5′→3′ dengan membaca cetakan 3′→5′. Contoh: cetakan 3′-TACGGA-5′ ditranskripsi menjadi RNA 5′-AUGCCU-3′.",
+   "picture": null
+  },
+  {
+   "atom": "kim.biomolekul.vitamin_hormon",
+   "title": "Steroid, vitamin, dan hormon",
+   "picture": null,
+   "body": "Steroid adalah lipid berkerangka empat cincin menyatu: tiga cincin sikloheksana dan satu cincin siklopentana. Kerangka inti ini berisi 17 atom C (gugus metil dan rantai samping tidak dihitung). Kolesterol (C27H46O, satu gugus –OH pada C-3) adalah prekursor hormon steroid (testosteron, estradiol, progesteron, kortisol), asam empedu, dan vitamin D; vitamin D3 terbentuk di kulit dari 7-dehidrokolesterol oleh sinar UV. Hormon steroid nonpolar: menembus membran sel dan berikatan dengan reseptor di dalam sel. Insulin adalah hormon polipeptida yang polar, bekerja lewat reseptor di permukaan sel. Vitamin larut lemak (A, D, E, K) larut dalam lemak dan dapat ditimbun di tubuh; vitamin larut air (B kompleks dan C, asam askorbat C6H8O6) kelebihannya dibuang lewat urin. Contoh: kolesterol → pregnenolon → progesteron → testosteron."
+  },
+  {
+   "atom": "kim.biomolekul.metabolisme",
+   "title": "Gambaran glikolisis dan respirasi",
+   "picture": null,
+   "body": "Glikolisis terjadi di sitosol dan tidak memerlukan O2: satu glukosa (C6) menjadi 2 piruvat (C3), hasil neto 2 ATP dan 2 NADH (2 ATP dipakai, 4 ATP terbentuk). Jika ada O2, piruvat masuk mitokondria dan diubah menjadi asetil-KoA (melepas CO2), lalu siklus Krebs di matriks melepas CO2 dan membentuk NADH dan FADH2. Keduanya menyerahkan elektron ke rantai transpor elektron di membran dalam mitokondria; O2 menjadi akseptor elektron terakhir dan direduksi menjadi H2O. Proses ini (fosforilasi oksidatif) menghasilkan total sekitar 30–32 ATP per glukosa. Dari 6 CO2 per glukosa, 2 dilepas saat piruvat menjadi asetil-KoA dan 4 pada siklus Krebs. Tanpa O2, piruvat difermentasi menjadi laktat (otot) atau etanol dan CO2 (ragi); fungsinya meregenerasi NAD+ agar glikolisis berlanjut, dengan hasil tetap 2 ATP."
+  }
+ ]
+}
