@@ -107,6 +107,8 @@ class FinishedOnTheNextDay(unittest.TestCase):
     def test_extra_practice_over_midnight_leaves_the_new_day_its_first_warmup(self):
         self.ctx.profile.count(TODAY, warmups=1)  # today's real warm-up is done: this one is extra
         self.ctx.profile.data.pop("resume")
+        for wid in self.ctx.content.words:  # words already started, so there is something to practise
+            self.ctx.profile.word_state(wid).update(box=2, due=TODAY.isoformat())
         with mock.patch("app.warmup.quiz", lambda *a, **k: WRONG), mock.patch("app.warmup.repeat_until_right"), \
                 console.capture():
             warmup.run_warmup(self.ctx)
