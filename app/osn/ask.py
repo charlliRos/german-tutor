@@ -7,6 +7,7 @@ the German ladder's CORRECT / ALMOST / WRONG: right + yakin = CORRECT, right + r
 """
 from __future__ import annotations
 
+import math
 import re
 from dataclasses import dataclass, field
 
@@ -14,7 +15,7 @@ from rich.markup import escape
 
 from .. import ui
 from ..answers import ALMOST, CORRECT, WRONG
-from .answers import check_bs, check_number, parse_number
+from .answers import check_bs, check_number, parse_number, unit_factor
 from .content import LETTERS, Card, Item, Subject
 from .evaluate import instantiate
 
@@ -146,6 +147,11 @@ def _step_line(step: dict, template: dict, values: dict, with_value: bool = True
     return f"{text} = {fmt_number(step['value'])}" if with_value else f"{text} = ?"
 
 
+def _right_in_unit(text: str, value: float, drawn: dict) -> bool:
+    """check_number for a value given in the answer's unit: the unit's power of ten may be typed with it."""
+    return any(check_number(text, v, drawn["tolerance"]) for v in (value, value * unit_factor(drawn["unit"])))
+
+
 def _ask_calc(item: Item, drawn: dict, faded: int) -> tuple[str, bool]:
     """The kid's answer and whether it is right. With `faded` the last steps are blank and are the questions."""
     steps = drawn["steps"]
@@ -153,7 +159,7 @@ def _ask_calc(item: Item, drawn: dict, faded: int) -> tuple[str, bool]:
     if not faded:
         ui.console.print(f"[hint]{escape(NUMBER_HINT)}[/]")
         text = _ask_number(f"Jawaban ({drawn['unit']}):" if drawn["unit"] else "Jawaban:")
-        return text, bool(text) and check_number(text, drawn["answer"], drawn["tolerance"])
+        return text, bool(text) and _right_in_unit(text, drawn["answer"], drawn)
     ui.console.print("[bold]Lengkapi langkahnya:[/]")
     for n, step in enumerate(steps[:len(steps) - faded], 1):
         ui.console.print(f"  {n}. {_step_line(step, item.template, drawn['values'])}")
@@ -163,7 +169,9 @@ def _ask_calc(item: Item, drawn: dict, faded: int) -> tuple[str, bool]:
         ui.console.print(f"  {n}. {_step_line(step, item.template, drawn['values'], with_value=False)}")
         text = _ask_number(f"Langkah {n}:")
         typed.append(text)
-        if text and check_number(text, step["value"], drawn["tolerance"]):
+        in_unit = math.isclose(step["value"], drawn["answer"])  # only then is the step in the answer's unit
+        if text and (_right_in_unit(text, step["value"], drawn) if in_unit
+                     else check_number(text, step["value"], drawn["tolerance"])):
             ui.console.print(f"     [good]{ui.icon('ok')}[/]")
         else:
             right = False

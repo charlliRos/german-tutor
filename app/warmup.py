@@ -19,7 +19,7 @@ from .content import BANK_LABELS, Word, words_sharing_english
 from .sentences import Gap
 from .verbs import VerbResult
 from .speaking import hear, speak_and_compare, take_diagnostics
-from .ui import console, icon
+from .ui import QuitSession, console, icon
 
 AUTO_NEXT = "auto_next"  # quiz(): correct, and no key press needed to continue
 ONCE_MORE = "once_more"  # quiz(): "my answer was right too": counts as correct, but comes back once more today
@@ -233,23 +233,24 @@ def _result(ctx, word: Word, answer: str, check: Check, second_chance: bool, say
     border = {"good": "green", "almost": "dark_orange", "bad": "red"}[style]
     console.print(Panel(word_details(word, hook_for(ctx, word) if check.outcome != CORRECT else ""),
                         border_style=border, padding=(0, 2)))
-    if say:
-        hear(ctx, say, slow=say == word.de)
+    with ui.graded(check.outcome):
+        if say:
+            hear(ctx, say, slow=say == word.de)
 
-    if check.outcome == CORRECT and ctx.settings.get("auto_next_on_correct", True):
-        console.print("[hint]Next one in a moment… (Enter = go now)[/]")
-        return AUTO_NEXT  # the caller saves the result first, then pauses a moment and goes straight on
-    options = {"": "next"}
-    if check.overridable and answer and check.outcome != CORRECT:
-        options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
-        ui.claim_line()
-    if _listen_options(ctx, word, options, auto=auto_seconds(ctx, "wrong")) == ui.CLAIM_KEY:
-        LAST_TRY["guessed"] = False  # a claim ("my answer was right too") is not a guess
-        console.print("[good]OK, counted as correct.[/]" + ("" if second_chance else
-                      " [hint]It comes back once more at the end.[/]"))
-        sfx.play(ctx.audio, "right")
-        return ONCE_MORE
-    return check.outcome
+        if check.outcome == CORRECT and ctx.settings.get("auto_next_on_correct", True):
+            console.print("[hint]Next one in a moment… (Enter = go now)[/]")
+            return AUTO_NEXT  # the caller saves the result first, then pauses a moment and goes straight on
+        options = {"": "next"}
+        if check.overridable and answer and check.outcome != CORRECT:
+            options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
+            ui.claim_line()
+        if _listen_options(ctx, word, options, auto=auto_seconds(ctx, "wrong")) == ui.CLAIM_KEY:
+            LAST_TRY["guessed"] = False  # a claim ("my answer was right too") is not a guess
+            console.print("[good]OK, counted as correct.[/]" + ("" if second_chance else
+                          " [hint]It comes back once more at the end.[/]"))
+            sfx.play(ctx.audio, "right")
+            return ONCE_MORE
+        return check.outcome
 
 
 def read_aloud(ctx, word: Word) -> bool:
@@ -462,9 +463,15 @@ def run_warmup(ctx) -> WarmupResult | None:
                 ui.clear()
                 ui.title(f"{ctx.step}Word {pos} of {queue_total}", sub)
         queue.pop(0)
+        stopped = None  # a stop on the result screen: the grade is saved first
         if not spoken:
             LAST_TRY.update(skipped=False, guessed=False)
-            outcome = auto = ask_word(ctx, word, kind)
+            try:
+                outcome = auto = ask_word(ctx, word, kind)
+            except QuitSession as stop:
+                if not hasattr(stop, "outcome"):
+                    raise  # stopped before answering
+                stopped, outcome, auto = stop, stop.outcome, None
             claimed = outcome == ONCE_MORE
             if claimed and word not in not_yet:
                 not_yet.append(word)  # an answer the app didn't know: one more go, so it can't skip a word
@@ -488,7 +495,7 @@ def run_warmup(ctx) -> WarmupResult | None:
             streak = streak + 1 if outcome == CORRECT and not claimed else 0
             _bookmark(ctx, mark, queue, queue_total, streak, skips, result, not_yet)  # graded: never asked twice
             if outcome == WRONG and kind != "again":
-                if srs.is_leech(state):
+                if srs.is_leech(state) and not stopped:
                     ask_hook(ctx, word)
             # Effort: right answers in a row make the warm-up shorter; guesses and many "?" make it longer.
             if streak and streak % STREAK == 0 and _drop_practice(queue):
@@ -498,12 +505,14 @@ def run_warmup(ctx) -> WarmupResult | None:
                 queue.insert(min(len(queue), AGAIN_AFTER), (wid, "again"))
                 queue_total += 1
                 _bookmark(ctx, mark, queue, queue_total, streak, skips, result, not_yet)  # kept if they quit now
-                if skips >= SKIPS_IN_A_ROW:
+                if skips >= SKIPS_IN_A_ROW and not stopped:
                     _look_again(ctx, word, skips)
         if wid in reading_queue:
             reading_queue.remove(wid)  # met again: done (it stays in the normal repetition schedule)
         # The bookmark moves past this word and keeps the counts so far (and any drop or requeue).
         _bookmark(ctx, mark, queue, queue_total, streak, skips, result, not_yet)
+        if stopped:
+            raise stopped
         if auto == AUTO_NEXT:
             ui.pause(auto_seconds(ctx, "right"), skippable=True)
 

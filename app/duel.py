@@ -56,7 +56,8 @@ def grade(question: dict, answer: str) -> str:
     if not answer:
         return WRONG
     known = {f.name for f in fields(Word)}
-    word = Word(**{k: v for k, v in question["word"].items() if k in known})
+    # "bank": challenges saved by older versions don't carry it
+    word = Word(**{"bank": "daily", **{k: v for k, v in question["word"].items() if k in known}})
     check = check_german(answer, word) if question["direction"] == "en2de" else check_english(answer, word)
     return check.outcome
 
@@ -536,7 +537,7 @@ def known_kids(ctx) -> list[str]:
 
 def _compact(questions: list[dict]) -> list[dict]:
     """Only what's needed to ask and check a word: keeps the announcements small."""
-    keep = ("id", "de", "en", "pos", "de_alt")
+    keep = ("id", "bank", "de", "en", "pos", "de_alt")
     return [{"direction": q["direction"], "word": {k: q["word"][k] for k in keep if k in q["word"]}} for q in questions]
 
 

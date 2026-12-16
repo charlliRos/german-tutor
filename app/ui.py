@@ -4,6 +4,7 @@ from __future__ import annotations
 import os
 import sys
 import time
+from contextlib import contextmanager
 
 from rich import box
 from rich.console import Console
@@ -64,6 +65,17 @@ def plural(n: int, word: str) -> str:
 
 class QuitSession(Exception):
     """The user typed q (or pressed Ctrl+C / closed input) to leave the current activity."""
+
+
+@contextmanager
+def graded(outcome: str):
+    """Around the screen shown after an answer is graded: a stop there carries the grade (stop.outcome),
+    so the caller can save it before stopping."""
+    try:
+        yield
+    except QuitSession as stop:
+        stop.outcome = outcome
+        raise
 
 
 NEWS = [None]  # main.py sets this: news from the others on the Wi-Fi, shown at the top of the next screen

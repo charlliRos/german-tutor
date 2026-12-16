@@ -205,6 +205,23 @@ class CalcTest(AskCase):
         _, out = self.run_item(item, ["0,25"])
         self.assertIn("langkah 1", out)
 
+    def test_unit_with_a_power_of_ten_may_be_typed_with_it(self):
+        item = calc_item(answer="4.97", steps=[{"text": "E", "expr": "4.97"}])
+        item.template["unit"] = "× 10⁻¹⁹ J"
+        for text, right in (("4,97", True), ("4,97 × 10⁻¹⁹ J", True), ("4,97×10^-19", True),
+                            ("4.97e-19 J", True), ("4,97 × 10⁻¹⁸ J", False), ("5,97×10^-19", False)):
+            with self.subTest(text):
+                result, _ = self.run_item(item, [text])
+                self.assertEqual(result.right, right)
+
+    def test_faded_final_step_takes_the_unit_power_but_earlier_steps_do_not(self):
+        item = calc_item(answer="2", steps=[{"text": "a", "expr": "7"}, {"text": "b", "expr": "2"}])
+        item.template["unit"] = "10⁹ s⁻¹"
+        result, _ = self.run_item(item, ["7", "2×10^9 s⁻¹"], faded=2)
+        self.assertTrue(result.right)
+        result, _ = self.run_item(item, ["7×10^9", "2"], faded=2)
+        self.assertFalse(result.right)
+
     def test_bad_template_does_not_crash(self):
         item = calc_item(answer="m / 0")
         result, out = self.run_item(item, [])

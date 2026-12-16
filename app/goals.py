@@ -67,7 +67,7 @@ def choose(ctx) -> None:
     answer = ui.ask(f"Numbers, e.g. 1 3 6 (Enter = no favourites):", wait_for_quiet=False)
     picked = []
     for token in answer.replace(",", " ").split():
-        if token.isdigit() and 1 <= int(token) <= len(TOPICS) and TOPICS[int(token) - 1] not in picked:
+        if token.isdecimal() and 1 <= int(token) <= len(TOPICS) and TOPICS[int(token) - 1] not in picked:
             picked.append(TOPICS[int(token) - 1])
     ctx.profile.data["target"] = target
     ctx.profile.data["topics"] = picked[:MAX_TOPICS]

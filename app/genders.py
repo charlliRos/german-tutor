@@ -11,7 +11,7 @@ from rich.text import Text
 from . import attempts, repeats, resume, sfx, srs, ui
 from .answers import CORRECT, WRONG, normalize
 from .speaking import hear
-from .ui import console, icon
+from .ui import QuitSession, console, icon
 from .verbs import NEXT_SECONDS, WRONG_SECONDS, VerbResult
 
 ARTICLES = ("der", "die", "das")
@@ -112,17 +112,18 @@ def card(ctx, word, heading: str, repeat: bool = False) -> str:
     else:
         console.print(f"[bad]{icon('bad')} Not quite.[/]" if chosen != "?" else "[hint]Here it is:[/]")
         sfx.play(ctx.audio, "wrong")
-    console.print(Panel(Text(word.de + plural, style="de.word"), border_style="green" if right else "red",
-                        padding=(0, 2)))
-    if not right and (tip := rule_tip(noun, article)):
-        console.print(f"[note]{tip}[/]")
-    hear(ctx, word.de)
-    if right:
-        console.print("[hint]Next one in a moment… (Enter = go now)[/]")
-        ui.pause(NEXT_SECONDS, skippable=True)
-    else:
-        ui.timed_keys({"": "next"}, WRONG_SECONDS)
-    return CORRECT if right else WRONG
+    with ui.graded(CORRECT if right else WRONG):
+        console.print(Panel(Text(word.de + plural, style="de.word"), border_style="green" if right else "red",
+                            padding=(0, 2)))
+        if not right and (tip := rule_tip(noun, article)):
+            console.print(f"[note]{tip}[/]")
+        hear(ctx, word.de)
+        if right:
+            console.print("[hint]Next one in a moment… (Enter = go now)[/]")
+            ui.pause(NEXT_SECONDS, skippable=True)
+        else:
+            ui.timed_keys({"": "next"}, WRONG_SECONDS)
+        return CORRECT if right else WRONG
 
 
 def log(ctx, word, context: str, outcome: str, scheduled: bool = False) -> str:
@@ -146,7 +147,13 @@ def run_genders(ctx, first_today: bool) -> VerbResult:
     ids = [wid for wid in resume.extras_todo(ctx, "genders", ids)
            if wid in ctx.content.words and eligible(ctx.content.words[wid])]
     for i, wid in enumerate(ids, 1):
-        outcome = card(ctx, ctx.content.words[wid], f"der, die, das {i} of {len(ids)}")
+        stopped = None
+        try:
+            outcome = card(ctx, ctx.content.words[wid], f"der, die, das {i} of {len(ids)}")
+        except QuitSession as stop:
+            if not hasattr(stop, "outcome"):
+                raise  # stopped before answering
+            stopped, outcome = stop, stop.outcome
         srs.apply_result(states.setdefault(wid, srs.new_state()), outcome, ctx.today)
         log(ctx, ctx.content.words[wid], "genders.due", outcome, scheduled=True)
         result.total += 1
@@ -156,6 +163,8 @@ def run_genders(ctx, first_today: bool) -> VerbResult:
         ctx.profile.count(ctx.today, genders=1, genders_right=int(outcome == CORRECT))
         resume.extras_done(ctx, "genders", wid)
         ctx.profile.save()
+        if stopped:
+            raise stopped
     return result
 
 

@@ -204,7 +204,7 @@ def choose_profile(name: str | None, texts: dict | None = None, save_new: bool =
         answer = ui.ask(prompt)
         if not answer and last:
             return last
-        if answer.isdigit():
+        if answer.isdecimal():
             if 1 <= int(answer) <= len(profiles):
                 return profiles[int(answer) - 1]
             console.print(f"[warn]{t['no_number'].format(n=answer)}" +
@@ -474,6 +474,7 @@ def menu(ctx: Context) -> None:
             pass
     message = ""
     while True:
+        ctx.today = date.today()  # the last activity may have run past midnight
         share(ctx, "on the menu")
         ui.clear()
         console.print(banner(ctx.profile.name, facts(ctx), width=console.width))

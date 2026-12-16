@@ -75,7 +75,7 @@ def choose_book(ctx) -> str:
         answer = ui.ask("Book number (Enter to keep the current one):")
         if not answer:
             return ""
-        if not (answer.isdigit() and 1 <= int(answer) <= len(books)):
+        if not (answer.isdecimal() and 1 <= int(answer) <= len(books)):
             console.print(f"[warn]'{ui.escape(answer)}' isn't a book number. Pick 1–{len(books)}, "
                           "or press Enter.[/]")
             continue

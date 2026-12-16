@@ -679,33 +679,40 @@ def writing(ctx, exam: Exam, part: Part) -> None:
         console.print(f"[good]{words} words.[/] [hint](target: about {part.words[1]})[/]")
     ui.side_by_side("Your text", text, "A model answer", part.model_de)
     covered, found = 0, []
-    if text and not pasted:
-        report = writing_check.check(text, part, exam.level, ctx.content)
-        found = report.points_found
-        table = Table(title="What an examiner looks at (the app's estimate)", title_justify="left", box=None,
-                      padding=(0, 2), show_header=False)
-        for c in report.checks:
-            table.add_row(f"[good]{icon('ok')}[/]" if c.ok else f"[almost]{icon('almost')}[/]", c.label,
-                          f"[hint]{ui.escape(c.detail)}[/]")
-        console.print(table)
-        console.print("Did your text do this? Points the app found are ticked already.")
-        for n, point in enumerate(part.points):
-            if n < len(found) and found[n]:
-                console.print(f"  [good]{icon('ok')}[/] [de]{ui.escape(point)}[/]")
-                covered += 1
-            else:
-                console.print(f"  [de]{ui.escape(point)}[/]")
-                covered += ui.keys(SELF_CHECK) == "y"
+    stopped = None
+    try:
+        if text and not pasted:
+            report = writing_check.check(text, part, exam.level, ctx.content)
+            found = report.points_found
+            table = Table(title="What an examiner looks at (the app's estimate)", title_justify="left", box=None,
+                          padding=(0, 2), show_header=False)
+            for c in report.checks:
+                table.add_row(f"[good]{icon('ok')}[/]" if c.ok else f"[almost]{icon('almost')}[/]", c.label,
+                              f"[hint]{ui.escape(c.detail)}[/]")
+            console.print(table)
+            console.print("Did your text do this? Points the app found are ticked already.")
+            for n, point in enumerate(part.points):
+                if n < len(found) and found[n]:
+                    console.print(f"  [good]{icon('ok')}[/] [de]{ui.escape(point)}[/]")
+                    covered += 1
+                else:
+                    console.print(f"  [de]{ui.escape(point)}[/]")
+                    covered += ui.keys(SELF_CHECK) == "y"
+    except QuitSession as stop:
+        stopped = stop  # at the self-check: the text is kept, the part isn't done
     attempts.note(text, task="writing", pasted=pasted)
     attempts.record(ctx.profile, ctx.today, item=item_id(exam, part), item_version=attempts.version(
                         part.task_de, part.points), competency="exam.writing",
                     subcompetency=f"{exam.level}/{part.id}", context=f"exam.{exam.id}",
                     score=({"kind": "estimated", "raw": covered, "max": len(part.points),
                             "confidence": attempts.SELF_CONFIDENCE, "needs_review": True, "label": "points covered"}
-                           if text and not pasted else attempts.no_response("pasted" if pasted else "skipped")),
-                    grader=attempts.SELF if text and not pasted else GRADER,
+                           if text and not pasted and not stopped else
+                           attempts.no_response("pasted" if pasted else "not graded" if text else "skipped")),
+                    grader=attempts.SELF if text and not pasted and not stopped else GRADER,
                     words=words, minutes=round((time.monotonic() - started) / 60),
                     points_found_by_app=sum(found) if found else None)
+    if stopped:
+        raise stopped
     _save(ctx, exam, part, covered, len(part.points))
     console.print(f"[good]{covered} of {len(part.points)} points covered.[/]" if text and not pasted else "")
     ui.keys({"": "done"})

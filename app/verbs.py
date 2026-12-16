@@ -15,7 +15,7 @@ from . import attempts, repeats, resume, sfx, srs, ui
 from .answers import ALMOST, CORRECT, WRONG, Check, _distance, normalize
 from .content import Verb, VerbHit, bare_word, person_forms, trim_around
 from .speaking import hear
-from .ui import console, icon
+from .ui import QuitSession, console, icon
 
 KINDS = {"past": "Past tense", "perfect": "Perfect tense"}
 NEXT_SECONDS = 1.5   # after a right answer, then the next question starts by itself
@@ -197,31 +197,32 @@ def card(ctx, key: str, heading: str, repeat: bool = False) -> str:
                         WRONG: ("bad", f"{icon('bad')} Not quite")}[check.outcome]
         console.print(f"[{style}]{label}[/] {ui.escape(check.message or '')}")
         sfx.play(ctx.audio, {CORRECT: "right", ALMOST: "almost", WRONG: "wrong"}[check.outcome])
-    forms = Text.assemble((verb.inf, "de.word"), "  –  ", (verb.past, "de.word"), "  –  ", (verb.perfect, "de.word"))
-    console.print(Panel(forms, title="The forms", border_style="green" if check.outcome == CORRECT else "red",
-                        padding=(0, 2)))
-    if hit:
-        console.print(Text.assemble(("in the book: ", "hint"), (trim_around(hit.sentence, hit.form), "italic cyan")))
-    hear(ctx, f"{verb.inf}. {verb.past}. {verb.perfect}.")
-    if check.outcome == CORRECT:
-        console.print("[hint]Next one in a moment… (Enter = go now)[/]")
-        ui.pause(NEXT_SECONDS, skippable=True)
-    else:
-        options = {"": "next"}
-        if answer and check.overridable:
-            options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
-            ui.claim_line()
-        if ctx.audio.can_speak:
-            options["r"] = "hear the forms again"
-        choice = ui.timed_keys(options, WRONG_SECONDS)  # goes on by itself; a key stops the clock
-        while choice == "r":
-            hear(ctx, f"{verb.inf}. {verb.past}. {verb.perfect}.")
-            choice = ui.keys(options)
-        if choice == "o":
-            console.print("[good]OK, counted as correct.[/] [hint]It comes back once more at the end.[/]")
-            sfx.play(ctx.audio, "right")
-            return ONCE_MORE
-    return check.outcome
+    with ui.graded(check.outcome):
+        forms = Text.assemble((verb.inf, "de.word"), "  –  ", (verb.past, "de.word"), "  –  ", (verb.perfect, "de.word"))
+        console.print(Panel(forms, title="The forms", border_style="green" if check.outcome == CORRECT else "red",
+                            padding=(0, 2)))
+        if hit:
+            console.print(Text.assemble(("in the book: ", "hint"), (trim_around(hit.sentence, hit.form), "italic cyan")))
+        hear(ctx, f"{verb.inf}. {verb.past}. {verb.perfect}.")
+        if check.outcome == CORRECT:
+            console.print("[hint]Next one in a moment… (Enter = go now)[/]")
+            ui.pause(NEXT_SECONDS, skippable=True)
+        else:
+            options = {"": "next"}
+            if answer and check.overridable:
+                options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
+                ui.claim_line()
+            if ctx.audio.can_speak:
+                options["r"] = "hear the forms again"
+            choice = ui.timed_keys(options, WRONG_SECONDS)  # goes on by itself; a key stops the clock
+            while choice == "r":
+                hear(ctx, f"{verb.inf}. {verb.past}. {verb.perfect}.")
+                choice = ui.keys(options)
+            if choice == "o":
+                console.print("[good]OK, counted as correct.[/] [hint]It comes back once more at the end.[/]")
+                sfx.play(ctx.audio, "right")
+                return ONCE_MORE
+        return check.outcome
 
 
 def teach(ctx, key: str, heading: str) -> None:
@@ -261,7 +262,13 @@ def run_verbs(ctx, first_today: bool) -> VerbResult:
         is_new = states.get(key, {}).get("seen", 0) == 0
         if is_new:
             teach(ctx, key, f"Verb forms {i} of {len(keys)}")
-        outcome = card(ctx, key, f"Verb forms {i} of {len(keys)}")
+        stopped = None
+        try:
+            outcome = card(ctx, key, f"Verb forms {i} of {len(keys)}")
+        except QuitSession as stop:
+            if not hasattr(stop, "outcome"):
+                raise  # stopped before answering
+            stopped, outcome = stop, stop.outcome
         if outcome == ONCE_MORE:
             result.missed.append(key)  # an answer the app didn't know: one more go, so it can't skip a card
             outcome = CORRECT
@@ -278,6 +285,8 @@ def run_verbs(ctx, first_today: bool) -> VerbResult:
         ctx.profile.count(ctx.today, verbs=1, verbs_right=int(outcome == CORRECT))
         resume.extras_done(ctx, "verbs", key)
         ctx.profile.save()
+        if stopped:
+            raise stopped
     return result
 
 

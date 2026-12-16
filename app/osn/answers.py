@@ -5,6 +5,7 @@ Nothing here raises on what a student types: an answer that can't be read is Non
 Numbers follow Indonesian style: the comma is the decimal point ("1,5" = 1.5) and dots group thousands
 ("1.000" = 1000, "1.234.567", "1.000,5" = 1000.5). With no comma, a dot is still a decimal point when a 0
 comes before it or the digits after it aren't groups of exactly 3 ("0.25", "1.5", "0.125", "1.2345").
+When checking an answer, a lone dot before exactly 3 digits ("4.745") counts under either reading.
 """
 from __future__ import annotations
 
@@ -20,7 +21,7 @@ _NUMBER = re.compile(
     rf"(?P<m>{_MANTISSA})?\s*"
     r"(?:(?<=\d)[eE](?P<e>[+-]?\d+)"                                   # 1,2e-3
     r"|(?:(?<=[\d\s])[×xX*·]\s*)?(?<![\d.,])10\s*(?:\^|\*\*)\s*(?P<p>[+-]?\d+))?"  # 1,2×10^-3, 10^-3
-    r"\s*(?P<rest>(?![\s\d^*×·+\-.,]|[eE][+-]?(?:\d|$)).*)$",  # a unit, or nothing
+    r"\s*(?P<rest>(?![\s\d^*×·+\-.,]|[eE](?:[+-]?\d|[+-]$)|(?<!\s)[eE]$).*)$",  # a unit ("e" after a space), or nothing
     re.DOTALL,
 )
 
@@ -28,7 +29,7 @@ _NUMBER = re.compile(
 _THOUSANDS = re.compile(r"[1-9]\d{0,2}(?:\.\d{3})+")
 
 
-def _mantissa(text: str) -> float | None:
+def _mantissa(text: str, dot_decimal: bool = False) -> float | None:
     sign = ""
     if text[0] in "+-":
         sign, text = text[0], text[1:]
@@ -36,7 +37,7 @@ def _mantissa(text: str) -> float | None:
         if text.count(",") != 1 or text.rindex(".") > text.index(","):
             return None
         text = text.replace(".", "")
-    elif _THOUSANDS.fullmatch(text):  # 1.000, 12.500, 1.234.567 (but 0.125 and 1.25 are decimals)
+    elif _THOUSANDS.fullmatch(text) and not (dot_decimal and text.count(".") == 1):  # 1.000, 12.500, 1.234.567 (but 0.125 and 1.25 are decimals)
         text = text.replace(".", "")
     if text.count(",") + text.count(".") > 1:
         return None
@@ -46,9 +47,9 @@ def _mantissa(text: str) -> float | None:
         return None
 
 
-def parse_number(text: str) -> float | None:
+def parse_number(text: str, dot_decimal: bool = False) -> float | None:
     """The number a student typed ("0,25 M", "1,2×10^-3", "6.02e23"); a trailing unit is ignored. None
-    when it can't be read."""
+    when it can't be read. dot_decimal reads a lone dot as the decimal point even before 3 digits."""
     if not isinstance(text, str):
         return None
     text = text.strip().translate(_MINUSES)
@@ -60,7 +61,7 @@ def parse_number(text: str) -> float | None:
     if match["m"] is None:
         value = 1.0
     else:
-        value = _mantissa(match["m"])
+        value = _mantissa(match["m"], dot_decimal)
         if value is None:
             return None
     exponent = match["e"] if match["e"] is not None else match["p"]
@@ -74,14 +75,18 @@ def parse_number(text: str) -> float | None:
     return value if math.isfinite(value) else None
 
 
+def unit_factor(unit: str) -> float:
+    """The power of ten a unit starts with ("× 10⁻¹⁹ J" -> 1e-19, "10⁹ s⁻¹" -> 1e9), else 1."""
+    match = re.match(r"\s*(?:×\s*)?10([⁺⁻]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+)", unit)
+    return 10.0 ** int(match[1].translate(_SUPERSCRIPTS)) if match else 1.0
+
+
 def check_number(text: str, answer: float, tolerance: float) -> bool:
     """True when `text` reads as a number within `tolerance` of `answer`: relative (0.01 = 1%), or
     absolute when the answer is 0."""
-    value = parse_number(text)
-    if value is None:
-        return False
     allowed = tolerance if answer == 0 else tolerance * abs(answer)
-    return abs(value - answer) <= allowed * (1 + 1e-9)
+    values = (parse_number(text), parse_number(text, dot_decimal=True))
+    return any(v is not None and abs(v - answer) <= allowed * (1 + 1e-9) for v in values)
 
 
 def normalize_formula(text: str) -> str:

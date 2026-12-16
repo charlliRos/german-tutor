@@ -184,6 +184,24 @@ class ParseNumberTests(unittest.TestCase):
 
 
 class CheckNumberTests(unittest.TestCase):
+    def test_check_accepts_either_reading_of_a_dot_before_three_digits(self):
+        for text, answer in (("4.745", 4.745), ("-4.745", -4.745), ("4.745 M", 4.745), ("4.745e-3", 0.004745),
+                             ("4.745×10^-3", 0.004745), ("1.000", 1000), ("12.500", 12500),
+                             ("1.234.567", 1234567)):
+            with self.subTest(text):
+                self.assertTrue(check_number(text, answer, 0.01))
+        self.assertFalse(check_number("1.234.567", 1.234567, 0.01))
+        self.assertFalse(check_number("1.234,5", 1.2345, 0.01))
+        self.assertFalse(check_number("4.745", 47.45, 0.01))
+
+    def test_unit_e_after_a_space_is_a_unit_but_a_half_typed_exponent_is_not(self):
+        self.assertEqual(parse_number("0,76 e"), 0.76)
+        self.assertEqual(parse_number("0,76 elektron"), 0.76)
+        self.assertEqual(parse_number("1,5e-3"), 0.0015)
+        for text in ("1,5e", "1,5e-", "1,5 e-3", "1,5 e-"):
+            with self.subTest(text):
+                self.assertIsNone(parse_number(text))
+
     def test_relative_tolerance(self):
         self.assertTrue(check_number("0,25 M", 0.2512, 0.01))
         self.assertTrue(check_number("0,2512", 0.2512, 0.01))

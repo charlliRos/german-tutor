@@ -8,6 +8,8 @@ A few a day in the warm-up; misses come back at the end until they're right.
 """
 from __future__ import annotations
 
+import re
+import unicodedata
 from dataclasses import asdict, dataclass
 
 from rich.panel import Panel
@@ -17,7 +19,7 @@ from . import attempts, repeats, resume, sfx, ui
 from .answers import CORRECT, WRONG, normalize
 from .content import bare_word
 from .speaking import hear
-from .ui import console, icon
+from .ui import QuitSession, console, icon
 from .verbs import NEXT_SECONDS, WRONG_SECONDS, VerbResult
 
 DEFINITE = {"der", "die", "das", "den", "dem", "des"}
@@ -27,6 +29,9 @@ ADJ_ENDINGS = ("e", "en", "em", "er", "es")
 DATIVE = {"mit", "bei", "nach", "von", "zu", "aus", "seit", "gegenüber"}
 ACCUSATIVE = {"für", "durch", "gegen", "ohne", "um"}
 TWO_WAY = {"in", "an", "auf", "über", "unter", "vor", "hinter", "neben", "zwischen"}
+ADVERBS = {"früher", "später"}  # "war früher Boxer": not an adjective with an ending
+# listed with an ending already: cut off, so the whole ending is asked (nächst___ -> es, not nächste___ -> s)
+LISTED_WITH_E = {"nächste", "letzte", "oberste", "andere", "besondere", "innere", "äußere", "mittlere"}
 ORDER_WORDS = (4, 9)  # sentence length for putting words in order
 _CAPITAL_PRONOUNS = {"sie", "ihnen", "ihr", "ihre", "ihren", "ich"}  # capital, but not a noun (Was meinen Sie?)
 
@@ -91,8 +96,12 @@ def ending_items(sentence: str, adjectives: set[str]) -> list[Item]:
     parts = sentence.split()
     items = []
     for i, part in enumerate(parts[:-1]):
+        part = unicodedata.normalize("NFC", part)
         word = bare_word(part)
-        if part != part.strip(",.;:!?") or not _is_noun(parts[i + 1]) or part[:1].isupper():
+        lead = max(part.lower().find(word), 0)  # an opening quote stays in front of the stem
+        if part != part.strip(",.;:!?") or not _is_noun(parts[i + 1]) or part[lead:lead + 1].isupper():
+            continue
+        if word in ADVERBS or (i and bare_word(parts[i - 1]) == "ich"):  # "ich heiße Mia" is a verb
             continue
         for adj in adjectives:
             if not word.startswith(adj):
@@ -100,10 +109,17 @@ def ending_items(sentence: str, adjectives: set[str]) -> list[Item]:
             ending = word[len(adj):]
             if ending not in (("n", "m", "r", "s") if adj.endswith("e") else ADJ_ENDINGS):  # müde -> müden
                 continue
-            shown = " ".join(parts[:i] + [part[:len(adj)] + "___"] + parts[i + 1:])
+            shown = " ".join(parts[:i] + [part[:lead + len(adj)] + "___"] + parts[i + 1:])
             items.append(Item("ending", sentence, shown, ending, ENDING_TIP, full=word))
             break
     return items
+
+
+def adjective_stems(words) -> set[str]:
+    """The adjectives as they're written in sentences (umlauts and ß kept, unlike normalize())."""
+    plain = (unicodedata.normalize("NFC", re.sub(r"\([^)]*\)", "", w.de)).strip().lower()
+             for w in words if w.pos == "adj")
+    return {a[:-1] if a in LISTED_WITH_E else a for a in plain if len(a) >= 3 and a.isalpha()}
 
 
 def order_item(sentence: str, rng) -> Item | None:
@@ -154,8 +170,7 @@ def make_items(ctx, count: int, focus: list[str] | None = None) -> list[Item]:
     the grammar being learned now), the rest keeps the others fresh."""
     words = pool(ctx)
     ctx.rng.shuffle(words)
-    adjectives = {normalize(w.de) for w in ctx.content.words.values()
-                  if w.pos == "adj" and len(normalize(w.de)) >= 3 and " " not in normalize(w.de)}
+    adjectives = adjective_stems(ctx.content.words.values())
     kinds = ["article", "ending", "order"]
     if focus:
         kinds = [k for k in focus for _ in range(max(1, round(7 / len(focus))))] + kinds
@@ -235,24 +250,25 @@ def question(ctx, item: Item, heading: str, repeat: bool = False) -> str:
     else:
         console.print((f"[bad]{icon('bad')} Not quite.[/] " if answer else "[hint]Here it is:[/] ") + ui.escape(message))
         sfx.play(ctx.audio, "wrong")
-    console.print(Panel(Text(item.sentence, style="de"), title="The sentence",
-                        border_style="green" if outcome == CORRECT else "red", padding=(0, 2)))
-    if outcome != CORRECT and item.tip:
-        console.print(f"[note]{ui.escape(item.tip)}[/]")
-    hear(ctx, item.sentence, slow=False)
-    if outcome == CORRECT:
-        console.print("[hint]Next one in a moment… (Enter = go now)[/]")
-        ui.pause(NEXT_SECONDS, skippable=True)
+    with ui.graded(outcome):
+        console.print(Panel(Text(item.sentence, style="de"), title="The sentence",
+                            border_style="green" if outcome == CORRECT else "red", padding=(0, 2)))
+        if outcome != CORRECT and item.tip:
+            console.print(f"[note]{ui.escape(item.tip)}[/]")
+        hear(ctx, item.sentence, slow=False)
+        if outcome == CORRECT:
+            console.print("[hint]Next one in a moment… (Enter = go now)[/]")
+            ui.pause(NEXT_SECONDS, skippable=True)
+            return outcome
+        options = {"": "next"}
+        if answer:  # e.g. another correct word order: the kid may claim it (logged next to the check's verdict)
+            options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
+            ui.claim_line()
+        if ui.timed_keys(options, WRONG_SECONDS) == ui.CLAIM_KEY:
+            console.print("[good]OK, counted as correct.[/]")
+            sfx.play(ctx.audio, "right")
+            return CORRECT
         return outcome
-    options = {"": "next"}
-    if answer:  # e.g. another correct word order: the kid may claim it (logged next to the check's verdict)
-        options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
-        ui.claim_line()
-    if ui.timed_keys(options, WRONG_SECONDS) == ui.CLAIM_KEY:
-        console.print("[good]OK, counted as correct.[/]")
-        sfx.play(ctx.audio, "right")
-        return CORRECT
-    return outcome
 
 
 def log(ctx, item: Item, context: str, outcome: str) -> str:
@@ -273,7 +289,14 @@ def run_grammar(ctx, first_today: bool) -> VerbResult:
     items = make_items(ctx, int(ctx.settings["grammar_per_day"]), focus_kinds(ctx))
     items = [Item(**d) for d in resume.extras_todo(ctx, "grammar", [asdict(item) for item in items])]
     for i, item in enumerate(items, 1):
-        outcome = log(ctx, item, "grammar.daily", question(ctx, item, f"Grammar {i} of {len(items)}"))
+        stopped = None
+        try:
+            outcome = question(ctx, item, f"Grammar {i} of {len(items)}")
+        except QuitSession as stop:
+            if not hasattr(stop, "outcome"):
+                raise  # stopped before answering
+            stopped, outcome = stop, stop.outcome
+        log(ctx, item, "grammar.daily", outcome)
         result.total += 1
         result.right += outcome == CORRECT
         if outcome != CORRECT:
@@ -281,6 +304,8 @@ def run_grammar(ctx, first_today: bool) -> VerbResult:
         ctx.profile.count(ctx.today, grammar=1, grammar_right=int(outcome == CORRECT))
         resume.extras_done(ctx, "grammar", asdict(item))
         ctx.profile.save()
+        if stopped:
+            raise stopped
     return result
 
 
