@@ -67,7 +67,7 @@ def tone_practice(ctx: lesson.ZhContext) -> None:
 def word_cards(ctx: lesson.ZhContext) -> None:
     ui.clear()
     ui.title("Word cards")
-    level = ui.keys({"1": "HSK 1", "2": "HSK 2", "3": "HSK 3", "": "back"})
+    level = ui.keys({**{str(n): f"HSK {n}" for n in sorted({w.level for w in ctx.words})}, "": "back"})
     if not level:
         return
     shown = [w for w in ctx.words if w.level == int(level)]
@@ -91,7 +91,7 @@ def progress(ctx: lesson.ZhContext) -> None:
     ui.clear()
     ui.title("My progress")
     states = lesson.state(ctx.profile)["words"]
-    for level in (1, 2, 3):
+    for level in sorted({w.level for w in ctx.words}):
         ids = [w.id for w in ctx.words if w.level == level]
         started = sum(1 for i in ids if i in states)
         learned = sum(1 for i in ids if states.get(i, {}).get("box", 0) >= srs.LEARNED_BOX)

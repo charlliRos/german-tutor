@@ -28,3 +28,6 @@ AI help; no native speaker has read them. A sentence may use words one level abo
 
 `stories.json` also holds one serial reader per level (8 chapters each, ids `r<level>-<n>`), read in order; like the
 example sentences, a chapter may use words one level above its own.
+
+Levels 4 to 6 were added on 2026-12-16: words, dictionary meanings and recordings, all unread by a person. Their example
+sentences are still to be written.

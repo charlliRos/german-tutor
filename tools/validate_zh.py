@@ -145,7 +145,7 @@ def check_example(row: tuple, by_id: dict, words: dict) -> list[str]:
 
 def check_examples() -> list[str]:
     problems = []
-    for level in (1, 2, 3):
+    for level in sorted({w["level"] for w in read("words.json")}):
         by_id = {w["id"]: w for w in read("words.json") if w["level"] == level}
         words = lexicon(level + 1, EXTRA)  # an example may lean one level up: its pinyin and English are shown
         for word_id, rest in read_examples(level).items():
