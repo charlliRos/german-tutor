@@ -10,11 +10,12 @@ from rich.panel import Panel
 
 from .. import attempts, srs, ui
 from ..answers import CORRECT, WRONG
-from . import exam, flags, grammar, hanzi, lesson, pinyin, recordings, stories, words
+from . import exam, flags, grammar, hanzi, lesson, pinyin, recordings, speak, stories, words
 from .words import Word
 
 MENU = {"1": "Today's lesson", "2": "Tone practice", "3": "Grammar", "4": "Stories", "5": "Exam practice",
-        "6": "Word cards", "7": "My progress", "8": "Writing practice"}
+        "6": "Word cards", "7": "My progress", "8": "Writing practice",
+        "9": "Speaking practice"}
 WRITE_ROUNDS = 10
 TONE_ROUNDS = 10
 PAGE = 15
@@ -187,7 +188,7 @@ def run(profile, settings: dict, audio, today: date | None = None, after=lambda:
             message = ""
         choice = ""
         try:
-            choice = ui.keys({**MENU, "": "leave"}, hint="[hint]Pick 1–8, or Enter to leave.[/]")
+            choice = ui.keys({**MENU, "": "leave"}, hint="[hint]Pick 1–9, or Enter to leave.[/]")
             if choice == "1":
                 lesson.run_lesson(ctx)
             elif choice == "2":
@@ -204,6 +205,8 @@ def run(profile, settings: dict, audio, today: date | None = None, after=lambda:
                 progress(ctx)
             elif choice == "8":
                 writing(ctx)
+            elif choice == "9":
+                speak.run(ctx)
             else:
                 return
         except ui.QuitSession:

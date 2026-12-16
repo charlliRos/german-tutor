@@ -113,14 +113,14 @@ def _countdown(ctx) -> None:
     ui.flush_input()
 
 
-def _record(ctx, text: str, long_text: bool):
+def _record(ctx, text: str, long_text: bool, seconds: float | None = None):
     try:
         if long_text:
             _countdown(ctx)
             console.print(f"[rec]{icon('rec')} Recording, read it out loud now![/] Press Enter when you're finished.")
             recording = ctx.audio.record_until(lambda: ui.ask(""))
         else:
-            seconds = record_seconds_for(ctx, text)
+            seconds = seconds or record_seconds_for(ctx, text)
             _countdown(ctx)
             with console.status("") as status:
                 def tick(left: float) -> bool:

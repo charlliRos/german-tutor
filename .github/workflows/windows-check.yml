@@ -6,7 +6,7 @@ name: windows-check
 on:
   workflow_dispatch:
   push:
-    branches: ["paste-lock", "german-paste-lock"]
+    branches: ["paste-lock", "german-paste-lock", "chinese-speaking"]
 
 jobs:
   windows:
@@ -19,7 +19,13 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install -r requirements.txt
       - run: python tools/check_paste_lock.py
-      - run: python -m unittest tests.test_zh tests.test_paste_lock
+      - run: python tools/download_speech_model.py
+        if: always()
+      - run: python tools/check_zh_speech.py
+        if: always()
+        env:
+          PYTHONUTF8: "1"
+      - run: python -m unittest tests.test_zh tests.test_paste_lock tests.test_zh_speaking
         if: always()
         env:
           PYTHONUTF8: "1"

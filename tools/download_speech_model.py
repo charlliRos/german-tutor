@@ -1,4 +1,4 @@
-"""Download the offline German speech recognizer (Vosk small model, ~45 MB) into voices/ (one time).
+"""Download the offline speech recognizers (Vosk small models, German and Chinese, ~45 MB each) into voices/ (one time).
 
 It lets the app check that a word or text was really said out loud. Usage: python tools/download_speech_model.py
 """
@@ -10,23 +10,32 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from app.config import VOICES_DIR  # noqa: E402
-from app.listen import MODEL_DIR, MODEL_NAME  # noqa: E402
+from app import listen  # noqa: E402
+from app.zh import heard  # noqa: E402
 from tools.download_voice import download  # noqa: E402
 
-URL = f"https://alphacephei.com/vosk/models/{MODEL_NAME}.zip"
+URL = "https://alphacephei.com/vosk/models/{}.zip"
 
 
-def main() -> int:
-    if MODEL_DIR.exists():
-        print(f"  {MODEL_NAME}: already there")
-        return 0
+def _fetch(name: str, folder: Path) -> None:
+    if folder.exists():
+        print(f"  {name}: already there")
+        return
     VOICES_DIR.mkdir(exist_ok=True)
-    archive = VOICES_DIR / f"{MODEL_NAME}.zip"
-    download(URL, archive)
+    archive = VOICES_DIR / f"{name}.zip"
+    download(URL.format(name), archive)
     with zipfile.ZipFile(archive) as z:
         z.extractall(VOICES_DIR)
     archive.unlink()
-    print(f"  {MODEL_NAME}: ready")
+    print(f"  {name}: ready")
+
+
+def main() -> int:
+    _fetch(listen.MODEL_NAME, listen.MODEL_DIR)
+    try:  # German speaking works without the Chinese one, so a failure here doesn't stop the setup
+        _fetch(heard.MODEL_NAME, heard.MODEL_DIR)
+    except OSError as exc:
+        print(f"The Chinese speech checker couldn't be downloaded ({exc}). Run 'gtutor update' later.")
     return 0
 
 

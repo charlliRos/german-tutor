@@ -94,7 +94,8 @@ def _download_missing() -> None:
         if not (VOICES_DIR / f"{voice}.onnx").exists():
             console.print(f"Downloading the {language} voice…")
             subprocess.run([sys.executable, str(ROOT / "tools" / "download_voice.py"), voice], cwd=ROOT)
-    from .listen import MODEL_DIR
-    if not MODEL_DIR.exists():
+    from . import listen
+    from .zh import heard
+    if not (listen.MODEL_DIR.exists() and heard.MODEL_DIR.exists()):
         console.print("Downloading the speech checker…")
         subprocess.run([sys.executable, str(ROOT / "tools" / "download_speech_model.py")], cwd=ROOT)

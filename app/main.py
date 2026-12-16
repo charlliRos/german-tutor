@@ -141,8 +141,8 @@ ZH_PROFILE_TEXTS = {**PROFILE_TEXTS, "title": "中文 Chinese class: who is lear
 
 
 def zh_settings(settings: dict) -> dict:
-    """The same settings with the Chinese voice; no speech check (the offline checker can't hear tones)."""
-    return {**settings, "voice": settings["zh_voice"], "voice_lang": "zh", "speech_check": False,
+    """The same settings with the Chinese voice (its speech check hears words, not tones: see zh/heard.py)."""
+    return {**settings, "voice": settings["zh_voice"], "voice_lang": "zh",
             "word_speed": settings["zh_speed"], "text_speed": settings["zh_speed"]}
 
 

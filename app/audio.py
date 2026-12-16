@@ -91,7 +91,10 @@ class Audio:
         if self.sd:
             self._init_voice()
         if self.can_record and settings.get("speech_check", True):
-            from . import listen
+            if settings.get("voice_lang") == "zh":
+                from .zh import heard as listen
+            else:
+                from . import listen
             self.listener, problem = listen.load()
             if problem:
                 self.problems.append(problem)
