@@ -10,11 +10,11 @@ from unittest import mock
 
 from rich.console import Console
 
-from app import report, speaking, ui
+from app import report, speaking, telemetry, ui
 from app.audio import Audio
 from app.answers import ALMOST, CORRECT, WRONG
 from app.profile import Profile
-from app.zh import daily, exam, grammar, lesson, menu, pinyin, quiz, recordings, stories, words
+from app.zh import daily, exam, flags, grammar, lesson, menu, pinyin, quiz, recordings, stories, words
 from tools import validate_zh
 
 TODAY = date(2026, 12, 16)
@@ -151,6 +151,78 @@ class Lesson(unittest.TestCase):
             self.assertEqual(len(options), 4)
             self.assertEqual(options.count(getattr(word, field)), 1)
 
+
+class LooksWrong(unittest.TestCase):
+    def setUp(self):
+        Lesson.setUp(self)
+
+    def press(self, keys, typed=""):
+        return (mock.patch.object(ui, "keys", side_effect=list(keys)),
+                mock.patch.object(ui, "ask", return_value=typed))
+
+    def marked(self):
+        return list(lesson.state(self.profile).get("flags", {}).values())
+
+    def test_the_flag_is_saved_with_the_note_and_the_prompt_comes_back(self):
+        word = self.ctx.words[0]
+        keys, ask = self.press(["w", "r"], "bad English")
+        with keys as shown, ask:
+            chosen = flags.keys(self.ctx, {"": "next", "r": "again"}, "word", word.id, word)
+        self.assertEqual(chosen, "r")
+        self.assertIn(flags.KEY, shown.call_args_list[0].args[0])
+        self.assertNotIn(flags.KEY, shown.call_args_list[1].args[0])
+        [flag] = self.marked()
+        self.assertEqual((flag["item"], flag["where"], flag["note"]), (word.id, "word", "bad English"))
+        self.assertIn(word.hanzi, flag["text"])
+        logged = telemetry.telemetry_path(self.profile).read_text(encoding="utf-8")
+        self.assertIn('"content_flag"', logged)
+        self.assertIn("bad English", logged)
+
+    def test_stopping_at_the_note_keeps_the_flag(self):
+        word = self.ctx.words[0]
+        with mock.patch.object(ui, "keys", return_value="w"), \
+                mock.patch.object(ui, "ask", side_effect=ui.QuitSession):
+            with self.assertRaises(ui.QuitSession):
+                flags.keys(self.ctx, {"": "next"}, "word", word.id, word)
+        self.assertEqual(len(self.marked()), 1)
+
+    def test_a_wrong_answer_can_be_flagged_and_stays_wrong(self):
+        keys, ask = self.press(["?", "w", ""])
+        with keys, ask:
+            self.assertEqual(lesson.ask(self.ctx, self.ctx.words[0], "meaning", "1"), WRONG)
+        self.assertEqual(self.marked()[0]["where"], "lesson.meaning")
+
+    def test_the_new_word_card_offers_it(self):
+        keys, ask = self.press(["w", ""])
+        with keys, ask:
+            lesson.show_card(self.ctx, self.ctx.words[0], "1")
+        self.assertEqual(self.marked()[0]["where"], "card")
+
+    def test_word_cards_take_w_and_a_number(self):
+        with mock.patch.object(ui, "keys", return_value="1"), \
+                mock.patch.object(ui, "ask", side_effect=["w 2", "tone", "b"]):
+            menu.word_cards(self.ctx)
+        shown = [w for w in self.ctx.words if w.level == 1]
+        self.assertEqual(self.marked()[0]["item"], shown[1].id)
+
+    def test_an_exam_question_is_picked_by_number(self):
+        e = quiz.content("exams")[0]
+        with mock.patch.object(exam, "_ask", return_value=""), \
+                mock.patch.object(ui, "keys", side_effect=["w", ""]), \
+                mock.patch.object(ui, "ask", side_effect=["1", "two right answers"]):
+            exam.run_exam(self.ctx, e)
+        self.assertEqual(self.marked()[0]["item"], f"zh.{e['id']}.reading.1")
+
+    def test_the_report_lists_it_until_the_content_changes(self):
+        word = self.ctx.words[0]
+        keys, ask = self.press(["w", ""], "bad English")
+        with keys, ask:
+            flags.keys(self.ctx, {"": "next"}, "word", word.id, word)
+        lines = "\n".join(report.zh_lines(self.profile, TODAY))
+        self.assertIn("looks wrong", lines)
+        self.assertIn("bad English", lines)
+        self.marked()[0]["version"] = "gone"
+        self.assertNotIn("looks wrong", "\n".join(report.zh_lines(self.profile, TODAY)))
 
 if __name__ == "__main__":
     unittest.main()
