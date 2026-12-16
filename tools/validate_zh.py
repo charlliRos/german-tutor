@@ -14,6 +14,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ZH = ROOT / "content" / "zh"
 PUNCTUATION = "，。？！、：；“”‘’（）… ,.?!"
+EXAMPLES = ZH / "examples"
+# everyday words and names the sentences may use although the list puts them higher or not at all
+EXTRA = {"小明": "xiao3 ming2", "小红": "xiao3 hong2", "小王": "xiao3 wang2", "小李": "xiao3 li3", "王": "wang2"}
 
 
 def read(name: str):
@@ -119,9 +122,39 @@ def check_exams(exams: list[dict]) -> list[str]:
     return problems
 
 
+def read_examples(level: int) -> dict[str, tuple[str, str, str]]:
+    """word id -> (sentence, pinyin, English)."""
+    path = EXAMPLES / f"hsk{level}.tsv"
+    if not path.exists():
+        return {}
+    return {r[0]: (r[1], r[2], r[3]) for r in (line.split("\t") for line in path.read_text(encoding="utf-8").splitlines())}
+
+
+def check_example(row: tuple, by_id: dict, words: dict) -> list[str]:
+    word_id, sentence, pinyin, english = row
+    word = by_id.get(word_id)
+    if word is None:
+        return [f"{word_id}: not a word of this level"]
+    if word["hanzi"] not in sentence:
+        return [f"{word['hanzi']}: not in its sentence {sentence}"]
+    if not english.strip():
+        return [f"{word['hanzi']}: no English"]
+    return check_text(sentence, pinyin, words)
+
+
+def check_examples() -> list[str]:
+    problems = []
+    for level in (1, 2, 3):
+        by_id = {w["id"]: w for w in read("words.json") if w["level"] == level}
+        words = lexicon(level + 1, EXTRA)  # an example may lean one level up: its pinyin and English are shown
+        for word_id, rest in read_examples(level).items():
+            problems += check_example((word_id, *rest), by_id, words)
+    return problems
+
+
 def check_all() -> list[str]:
     return (check_grammar(read("grammar.json")) + check_stories(read("stories.json"))
-            + check_exams(read("exams.json")))
+            + check_exams(read("exams.json")) + check_examples())
 
 
 if __name__ == "__main__":

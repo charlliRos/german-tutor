@@ -142,7 +142,7 @@ class Lesson(unittest.TestCase):
     def test_every_question_kind_can_be_built_without_sound(self):
         for word in self.ctx.words[:60]:
             for box in range(6):
-                self.assertIn(lesson.kind_for(self.ctx, word, box), ("meaning", "recall", "pinyin", "measure"))
+                self.assertIn(lesson.kind_for(self.ctx, word, box), ("meaning", "recall", "pinyin", "measure", "gap", "sentence"))
 
     def test_choices_hold_the_answer_once(self):
         word = self.ctx.words[0]
@@ -337,3 +337,27 @@ class Study(unittest.TestCase):
             exam.run_exam(self.ctx, exam_)
         self.assertIn("Listening was left out", self.out.getvalue())
         self.assertIn(f"0 of {len(exam_['reading']) + len(exam_['order'])} =", self.out.getvalue())
+
+
+class Sentences(unittest.TestCase):
+    def setUp(self):
+        Study.setUp(self)
+        self.word = next(w for w in self.ctx.words if w.example and w.level == 1)
+
+    def test_every_hsk1_word_has_a_sentence_containing_it(self):
+        for w in self.ctx.words:
+            if w.level == 1:
+                self.assertTrue(w.example and w.hanzi in w.example[0], w.hanzi)
+
+    def test_fill_the_gap_hides_the_word(self):
+        with mock.patch.object(lesson, "_pick", return_value=self.word.hanzi) as pick, \
+                mock.patch.object(ui, "pause"), mock.patch.object(lesson, "hear"):
+            self.assertEqual(lesson.ask(self.ctx, self.word, "gap", "x"), CORRECT)
+        self.assertIn(self.word.hanzi, pick.call_args.args[0])
+        self.assertIn(self.word.example[0].replace(self.word.hanzi, "___"), self.out.getvalue())
+
+    def test_hearing_a_sentence(self):
+        with mock.patch.object(lesson, "_pick", return_value=self.word.example[2]), \
+                mock.patch.object(ui, "pause"), mock.patch.object(lesson, "hear"):
+            self.assertEqual(lesson.ask(self.ctx, self.word, "sentence", "x"), CORRECT)
+        speaking.hear.assert_called_with(self.ctx, self.word.example[0])

@@ -68,7 +68,8 @@ def plan(ctx: ZhContext) -> tuple[list[Word], list[Word]]:
 # ----- one question -------------------------------------------------------------------------------------------
 
 def kind_for(ctx: ZhContext, word: Word, box: int) -> str:
-    """New words are recognised; known ones are recalled, typed in pinyin, heard, or given a measure word."""
+    """New words are recognised; known ones are recalled, typed in pinyin, heard, put back in their sentence, or
+    given a measure word."""
     if box <= 1:
         return "meaning"
     kinds = ["recall", "pinyin"]
@@ -76,6 +77,10 @@ def kind_for(ctx: ZhContext, word: Word, box: int) -> str:
         kinds.append("measure")
     if can_listen(ctx, word):
         kinds += ["listen", "pinyin"]
+    if word.example:
+        kinds.append("gap")
+        if ctx.audio is not None and ctx.audio.can_speak:
+            kinds.append("sentence")
     return ctx.rng.choice(kinds)
 
 
@@ -115,6 +120,9 @@ def details(word: Word) -> str:
              escape(word.en)]
     if word.measure:
         lines.append(f"[hint]measure word:[/] {escape(' / '.join(word.measure))}")
+    if word.example:
+        sentence, said, english = word.example
+        lines += ["", escape(sentence), f"[hint]{escape(pinyin.marks(said))}[/]", escape(english)]
     return "\n".join(lines)
 
 
@@ -148,6 +156,19 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
     elif kind == "recall":
         ui.console.print(f"Which one means [bold]{escape(word.en)}[/]?")
         outcome = CORRECT if _pick(choices(ctx, word, "hanzi")) == word.hanzi else WRONG
+    elif kind == "gap":
+        sentence, _, english = word.example
+        ui.console.print(f"[hint]{escape(english)}[/]\n  [bold]{escape(sentence.replace(word.hanzi, '___'))}[/]")
+        options = [o for o in choices(ctx, word, "hanzi") if o == word.hanzi or o not in sentence]
+        outcome = CORRECT if _pick(options) == word.hanzi else WRONG
+    elif kind == "sentence":
+        sentence, _, english = word.example
+        others = sorted({w.example[2] for w in ctx.words if w.example and w.level == word.level} - {english})
+        options = ctx.rng.sample(others, min(CHOICES - 1, len(others))) + [english]
+        ctx.rng.shuffle(options)
+        ui.console.print("Listen to the sentence. What does it mean?")
+        speaking.hear(ctx, sentence)
+        outcome = CORRECT if _pick(options) == english else WRONG
     elif kind == "measure":
         ui.console.print(f"Which measure word goes with {shown} ({escape(word.en)})?\n  一 ___ {escape(word.hanzi)}")
         others = sorted({m for w in ctx.words for m in w.measure} - set(word.measure))
