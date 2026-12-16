@@ -1,4 +1,5 @@
 """The Chinese class: typed pinyin, the word list, the daily lesson, tone practice."""
+import contextlib
 import io
 import random
 import tempfile
@@ -273,6 +274,24 @@ class Writing(unittest.TestCase):
     def test_something_copied_before_the_question_counts_too(self):
         with mock.patch.object(hanzi, "clipboard", side_effect=["他", "x", "", ""]), self.typed("他", "我"):
             self.assertEqual(hanzi.read(), "我")
+
+    def test_the_clipboard_is_locked_and_old_keys_dropped_before_typing(self):
+        events = []
+
+        @contextlib.contextmanager
+        def lock():
+            events.append("lock")
+            yield True
+            events.append("unlock")
+
+        for read in (lambda: hanzi.read(), lambda: hanzi.ask_pinyin("?")):
+            events.clear()
+            with mock.patch.object(hanzi, "locked_clipboard", lock), \
+                    mock.patch.object(ui, "flush_input", side_effect=lambda: events.append("flush")), \
+                    mock.patch.object(hanzi, "clipboard", side_effect=AssertionError("not needed when locked")), \
+                    mock.patch.object(ui, "ask", side_effect=lambda *a, **k: events.append("ask") or "他"):
+                read()
+            self.assertEqual(events, ["lock", "flush", "ask", "unlock"])
 
     def test_pasting_cannot_pass_the_typing_check(self):
         with mock.patch.object(hanzi, "clipboard", return_value="中文"), \
