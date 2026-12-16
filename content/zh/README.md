@@ -1,5 +1,10 @@
 # Chinese class content
 
+`audio/` and `audio.json` are built by `python tools/build_zh_audio.py <audio-cmn folder>`: real recordings from
+[audio-cmn](https://github.com/hugolpz/audio-cmn) (CC BY-SA 4.0): words read by Yue Tan (recording: Nicolas Vion),
+syllables read by Chen Wang, prepared by Hugo Lopez. Words are joined from syllables where there is no recording of
+their own.
+
 `words.json` is built by `python tools/build_zh.py <folder with hsk30.csv and cedict.txt>`; don't edit it by hand.
 Put better meanings in `overrides.json`. `starter.json` is the order of the first words.
 

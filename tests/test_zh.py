@@ -14,7 +14,7 @@ from app import speaking, ui
 from app.audio import Audio
 from app.answers import ALMOST, CORRECT, WRONG
 from app.profile import Profile
-from app.zh import lesson, menu, pinyin, words
+from app.zh import lesson, menu, pinyin, recordings, words
 
 TODAY = date(2026, 12, 16)
 
@@ -179,10 +179,10 @@ class Menu(unittest.TestCase):
 
     def test_tone_practice_needs_the_voice(self):
         _, printed = self.run_menu(["2", "", ""])
-        self.assertIn("needs the Chinese voice", printed)
+        self.assertIn("needs sound", printed)
 
     def test_tone_practice_grades_the_numbers(self):
-        audio = types.SimpleNamespace(can_speak=True, can_record=False, problems=[])
+        audio = types.SimpleNamespace(can_speak=True, can_record=False, problems=[], sd=object(), play=lambda *a, **k: True)
         with mock.patch.object(menu, "tone_pool", return_value=[w for w in words.load() if w.hanzi == "你"]):
             profile, printed = self.run_menu(["2", "", "", ""], asked=["3"], audio=audio)
         self.assertIn("1 of 1 right", printed)
@@ -221,3 +221,25 @@ class TonePool(unittest.TestCase):
         ctx = types.SimpleNamespace(words=words.load(), profile=types.SimpleNamespace(data={}))
         ctx.words = [w for w in ctx.words if w.hanzi in ("玩儿", "我")]
         self.assertEqual([w.hanzi for w in menu.tone_pool(ctx)], ["我"])
+
+
+class Recordings(unittest.TestCase):
+    def test_nearly_every_word_has_one_and_the_files_are_there(self):
+        index = recordings.index()
+        self.assertGreater(len(index), 0.95 * len(words.load()))
+        for files in index.values():
+            for name in files:
+                self.assertTrue((words.ZH_DIR / "audio" / name).exists(), name)
+
+    def test_one_syllable_words_use_the_syllable_with_their_tone(self):
+        self.assertEqual(recordings.index()["zh:书:shu1"], ["shu1.mp3"])
+        self.assertEqual(recordings.index()["zh:树:shu4"], ["shu4.mp3"])
+
+    def test_a_recording_loads(self):
+        sound, rate = recordings.load(next(w for w in words.load() if w.hanzi == "书"))
+        self.assertGreater(len(sound) / rate, 0.2)
+
+    def test_no_listening_questions_without_a_recording(self):
+        word = words.Word("zh:none:a1", "无", "a1", "none", 1, "N")
+        ctx = types.SimpleNamespace(audio=types.SimpleNamespace(sd=object()))
+        self.assertFalse(lesson.can_listen(ctx, word))

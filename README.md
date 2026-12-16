@@ -26,8 +26,8 @@ No AI at runtime. After setup it needs no internet. Speech is generated offline 
 
 Choose **4** on the first screen. Simplified characters, HSK levels 1 to 3: a daily lesson (8 new words plus
 reviews: meaning, character, pinyin typed with tone numbers like `ni3 hao3`, listening, measure words), tone
-practice, word cards and progress. Sources and limits: [content/zh/README.md](content/zh/README.md). Spoken tones
-are not checked.
+practice, word cards and progress. Sources and limits: [content/zh/README.md](content/zh/README.md). Words are played
+from real recordings. Spoken tones are not checked.
 
 ## Analytics (internal use)
 

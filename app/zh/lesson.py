@@ -14,7 +14,7 @@ from rich.panel import Panel
 
 from .. import attempts, speaking, srs, ui
 from ..answers import ALMOST, CORRECT, WRONG
-from . import pinyin
+from . import pinyin, recordings
 from .words import Word
 
 NEW_PER_DAY = 8
@@ -74,7 +74,7 @@ def kind_for(ctx: ZhContext, word: Word, box: int) -> str:
     kinds = ["recall", "pinyin"]
     if word.measure:
         kinds.append("measure")
-    if ctx.audio.can_speak:
+    if can_listen(ctx, word):
         kinds += ["listen", "pinyin"]
     return ctx.rng.choice(kinds)
 
@@ -91,8 +91,23 @@ def choices(ctx: ZhContext, word: Word, field: str) -> list[str]:
     return options
 
 
+def can_listen(ctx: ZhContext, word: Word) -> bool:
+    """A real recording and somewhere to play it. Questions about sound and tones are only asked then: the
+    computer voice says tones 1 and 4 alike."""
+    return getattr(ctx.audio, "sd", None) is not None and word.id in recordings.index()
+
+
 def hear(ctx: ZhContext, word: Word) -> None:
-    speaking.hear(ctx, word.hanzi)
+    """The recording; the computer voice only when there is none."""
+    clip = recordings.load(word) if getattr(ctx.audio, "sd", None) is not None else None
+    if clip is None:
+        speaking.hear(ctx, word.hanzi)
+        return
+    try:
+        ctx.audio.play(*clip, stop_when=ui.key_pressed)
+    except KeyboardInterrupt:
+        ui.console.print("[hint](stopped)[/]")
+    ui.drop_enters()
 
 
 def details(word: Word) -> str:
@@ -169,7 +184,7 @@ def show_card(ctx: ZhContext, word: Word, heading: str) -> None:
     ui.console.print(Panel(details(word), expand=False, padding=(1, 3), border_style="cyan"))
     hear(ctx, word)
     options = {"": "next"}
-    if ctx.audio.can_speak:
+    if can_listen(ctx, word) or ctx.audio.can_speak:
         options["r"] = "hear it again"
     if ctx.audio.can_record:
         options["s"] = "say it and compare"

@@ -9,7 +9,7 @@ from rich.panel import Panel
 
 from .. import attempts, srs, ui
 from ..answers import CORRECT, WRONG
-from . import lesson, pinyin, words
+from . import lesson, pinyin, recordings, words
 from .words import Word
 
 MENU = {"1": "Today's lesson", "2": "Tone practice", "3": "Word cards", "4": "My progress"}
@@ -21,15 +21,15 @@ CHART = "Tones: 1 high and flat · 2 rising · 3 low (dips) · 4 falling · 5 sh
 def tone_pool(ctx: lesson.ZhContext) -> list[Word]:
     """Words for listening to tones: the ones already met, topped up with the first ones to be taught."""
     met = lesson.state(ctx.profile)["words"]
-    plain = [w for w in ctx.words if " r5" not in w.pinyin]  # wanr is one syllable: no sensible tone count
+    plain = [w for w in ctx.words if " r5" not in w.pinyin and w.id in recordings.index()]  # wanr is one syllable: no sensible tone count
     pool = [w for w in plain if w.id in met]
     pool += [w for w in plain if w.id not in met][:max(0, 3 * TONE_ROUNDS - len(pool))]
     return pool
 
 
 def tone_practice(ctx: lesson.ZhContext) -> None:
-    if not ctx.audio.can_speak:
-        ui.console.print("[warn]Tone practice needs the Chinese voice. Run gtutor update, then check your sound.[/]")
+    if getattr(ctx.audio, "sd", None) is None or not recordings.index():
+        ui.console.print("[warn]Tone practice needs sound. Check your speakers or headphones.[/]")
         ui.keys({"": "back"})
         return
     pool = tone_pool(ctx)
