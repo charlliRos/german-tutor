@@ -9,6 +9,7 @@ if not exist .venv\Scripts\python.exe (
 .venv\Scripts\python -m pip install --upgrade pip || goto :error
 .venv\Scripts\python -m pip install -r requirements.txt || goto :error
 .venv\Scripts\python tools\download_voice.py || goto :error
+.venv\Scripts\python tools\download_voice.py zh_CN-huayan-medium || echo The Chinese voice can be downloaded later: gtutor update
 .venv\Scripts\python tools\download_speech_model.py || goto :error
 
 rem Put bin\ on the user PATH so "gtutor" starts the app from any terminal.

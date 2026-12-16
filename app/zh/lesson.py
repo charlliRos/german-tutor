@@ -1,0 +1,246 @@
+"""Today's Chinese lesson: the words that are due, a few new ones, then the misses again until right.
+
+Progress lives in profile.data["zh"]: {"words": {word id: srs state}, "days": {date: counts}}. It is kept apart
+from the German course. Only the first answer of a day moves a word's box.
+"""
+from __future__ import annotations
+
+from collections.abc import Callable
+from dataclasses import dataclass
+from datetime import date, timedelta
+
+from rich.markup import escape
+from rich.panel import Panel
+
+from .. import attempts, speaking, srs, ui
+from ..answers import ALMOST, CORRECT, WRONG
+from . import pinyin
+from .words import Word
+
+NEW_PER_DAY = 8
+MAX_REVIEWS = 60
+MAX_TRIES = 5   # a missed word comes back at most this often in one lesson
+CHOICES = 4
+GRADER = "zh-v1"
+
+
+@dataclass
+class ZhContext:
+    settings: dict
+    words: list[Word]
+    profile: object
+    rng: object
+    today: date
+    audio: object = None
+    clock: Callable[[], date] | None = None  # the day a finished lesson counts for (None: today)
+
+
+def state(profile) -> dict:
+    zh = profile.data.setdefault("zh", {})
+    zh.setdefault("words", {})
+    zh.setdefault("days", {})
+    return zh
+
+
+def streak(profile, today: date) -> int:
+    """Days in a row with a finished Chinese lesson (today may still be open)."""
+    days = {d for d, c in state(profile)["days"].items() if c.get("done")}
+    d = today if today.isoformat() in days else today - timedelta(days=1)
+    n = 0
+    while d.isoformat() in days:
+        n, d = n + 1, d - timedelta(days=1)
+    return n
+
+
+def day_counts(ctx: ZhContext) -> dict:
+    return state(ctx.profile)["days"].setdefault(ctx.today.isoformat(), {"new": 0, "answered": 0, "right": 0})
+
+
+def plan(ctx: ZhContext) -> tuple[list[Word], list[Word]]:
+    """(words due for review, new words still to teach today)."""
+    states, today = state(ctx.profile)["words"], ctx.today.isoformat()
+    due = sorted((w for w in ctx.words if w.id in states and states[w.id]["due"] <= today),
+                 key=lambda w: states[w.id]["due"])
+    room = max(0, int(ctx.settings.get("zh_new_words", NEW_PER_DAY)) - day_counts(ctx)["new"])
+    return due[:MAX_REVIEWS], [w for w in ctx.words if w.id not in states][:room]
+
+
+# ----- one question -------------------------------------------------------------------------------------------
+
+def kind_for(ctx: ZhContext, word: Word, box: int) -> str:
+    """New words are recognised; known ones are recalled, typed in pinyin, heard, or given a measure word."""
+    if box <= 1:
+        return "meaning"
+    kinds = ["recall", "pinyin"]
+    if word.measure:
+        kinds.append("measure")
+    if ctx.audio.can_speak:
+        kinds += ["listen", "pinyin"]
+    return ctx.rng.choice(kinds)
+
+
+def choices(ctx: ZhContext, word: Word, field: str) -> list[str]:
+    """The right `field` and three others from words of the same level and kind where there are enough."""
+    right = getattr(word, field)
+    alike = [w for w in ctx.words if w.level == word.level and w.pos == word.pos and len(w.hanzi) == len(word.hanzi)]
+    pool = sorted({getattr(w, field) for w in alike if w.id != word.id} - {right})
+    if len(pool) < CHOICES - 1:
+        pool = sorted({getattr(w, field) for w in ctx.words if w.level == word.level} - {right})
+    options = ctx.rng.sample(pool, CHOICES - 1) + [right]
+    ctx.rng.shuffle(options)
+    return options
+
+
+def hear(ctx: ZhContext, word: Word) -> None:
+    speaking.hear(ctx, word.hanzi)
+
+
+def details(word: Word) -> str:
+    lines = [f"[bold]{escape(word.hanzi)}[/]   [key]{escape(pinyin.marks(word.pinyin))}[/]   [hint]{escape(word.pinyin)}[/]",
+             escape(word.en)]
+    if word.measure:
+        lines.append(f"[hint]measure word:[/] {escape(' / '.join(word.measure))}")
+    return "\n".join(lines)
+
+
+def _pick(options: list[str]) -> str:
+    for i, option in enumerate(options, 1):
+        ui.console.print(f"  [key]{i}[/] {escape(option)}")
+    numbers = {str(i): o for i, o in enumerate(options, 1)}
+    key = ui.keys({**{n: "" for n in numbers}, "?": ""},
+                  hint=f"[hint]Type 1–{len(options)}, or ? if you don't know.[/]")
+    return numbers.get(key, "")
+
+
+def _type_pinyin() -> str:
+    while True:
+        typed = ui.ask("Pinyin with tone numbers (like ni3 hao3):")
+        if typed:
+            return "" if typed == ui.DONT_KNOW else typed
+        ui.console.print(f"[hint]Type your answer, or {ui.DONT_KNOW} if you don't know.[/]")
+
+
+def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
+    """Ask, show whether it was right, and return CORRECT, ALMOST (only a tone wrong) or WRONG."""
+    ui.clear()
+    ui.title(heading)
+    shown = f"[bold]{escape(word.hanzi)}[/]"
+    if kind == "meaning":
+        ui.console.print(Panel(f"{shown}   {escape(pinyin.marks(word.pinyin))}", expand=False, padding=(1, 3)))
+        hear(ctx, word)
+        ui.console.print("What does it mean?")
+        outcome = CORRECT if _pick(choices(ctx, word, "en")) == word.en else WRONG
+    elif kind == "recall":
+        ui.console.print(f"Which one means [bold]{escape(word.en)}[/]?")
+        outcome = CORRECT if _pick(choices(ctx, word, "hanzi")) == word.hanzi else WRONG
+    elif kind == "measure":
+        ui.console.print(f"Which measure word goes with {shown} ({escape(word.en)})?\n  一 ___ {escape(word.hanzi)}")
+        others = sorted({m for w in ctx.words for m in w.measure} - set(word.measure))
+        options = ctx.rng.sample(others, CHOICES - 1) + [word.measure[0]]
+        ctx.rng.shuffle(options)
+        outcome = CORRECT if _pick(options) in word.measure else WRONG
+    else:
+        if kind == "listen":
+            ui.console.print("Listen, and type what you hear.")
+            hear(ctx, word)
+        else:
+            ui.console.print(Panel(f"{shown}\n[hint]{escape(word.en)}[/]", expand=False, padding=(1, 3)))
+        outcome = pinyin.check(_type_pinyin(), word.pinyin)
+
+    message = {CORRECT: f"[good]{ui.icon('ok')} Right![/]",
+               ALMOST: f"[warn]{ui.icon('almost')} Right sounds, but check the tones.[/]",
+               WRONG: f"[bad]{ui.icon('bad')} Not quite.[/]"}[outcome]
+    ui.console.print(message)
+    ui.console.print(Panel(details(word), expand=False, padding=(0, 2),
+                           border_style="green" if outcome == CORRECT else "red"))
+    hear(ctx, word)
+    with ui.graded(outcome):
+        if outcome == CORRECT:
+            ui.pause(1.5, skippable=True)
+        else:
+            ui.keys({"": "next"})
+    return outcome
+
+
+def show_card(ctx: ZhContext, word: Word, heading: str) -> None:
+    """A new word: look, listen, say it after the voice."""
+    ui.clear()
+    ui.title(heading, "New word")
+    ui.console.print(Panel(details(word), expand=False, padding=(1, 3), border_style="cyan"))
+    hear(ctx, word)
+    options = {"": "next"}
+    if ctx.audio.can_speak:
+        options["r"] = "hear it again"
+    if ctx.audio.can_record:
+        options["s"] = "say it and compare"
+    while True:
+        choice = ui.keys(options)
+        if choice == "r":
+            hear(ctx, word)
+        elif choice == "s":
+            recording = speaking.record_for(ctx, speaking.record_seconds_for(ctx, word.hanzi))
+            if recording is not None:
+                ctx.audio.play(*recording)
+                hear(ctx, word)
+        else:
+            return
+
+
+# ----- the lesson ---------------------------------------------------------------------------------------------
+
+def _answer(ctx: ZhContext, word: Word, kind: str, outcome: str, first: bool, context: str) -> None:
+    states = state(ctx.profile)["words"]
+    if first:
+        srs.apply_result(states.setdefault(word.id, srs.new_state()), outcome, ctx.today)
+        counts = day_counts(ctx)
+        counts["answered"] += 1
+        counts["right"] += outcome == CORRECT
+    attempts.record(ctx.profile, ctx.today, item=word.id, item_version=attempts.version(word.pinyin, word.en),
+                    competency=f"zh.{kind}", subcompetency=f"hsk{word.level}", context=context,
+                    score=attempts.graded(outcome), grader=GRADER)
+    ctx.profile.save()
+
+
+def run_lesson(ctx: ZhContext) -> None:
+    due, new = plan(ctx)
+    ctx.rng.shuffle(due)
+    queue = [(w, False) for w in due] + [(w, True) for w in new]
+    if not queue:
+        ui.console.print("[good]Nothing is due. Come back tomorrow![/]")
+    tries: dict[str, int] = {}
+    done = 0
+    while queue:
+        word, is_new = queue.pop(0)
+        heading = f"Word {done + 1} of {done + 1 + len(queue)}"
+        first = word.id not in tries
+        if is_new and first:
+            show_card(ctx, word, heading)
+            day_counts(ctx)["new"] += 1
+        box = state(ctx.profile)["words"].get(word.id, {}).get("box", 0)
+        kind = kind_for(ctx, word, box)
+        stopped = None
+        try:
+            outcome = ask(ctx, word, kind, heading)
+        except ui.QuitSession as stop:
+            if not hasattr(stop, "outcome"):
+                if is_new and first:
+                    day_counts(ctx)["new"] -= 1  # shown but never asked: it is new again next time
+                ctx.profile.save()
+                raise
+            stopped, outcome = stop, stop.outcome
+        tries[word.id] = tries.get(word.id, 0) + 1
+        _answer(ctx, word, kind, outcome, first, "zh.lesson")
+        if stopped:
+            raise stopped
+        if outcome != CORRECT and tries[word.id] < MAX_TRIES:
+            queue.insert(min(len(queue), 3), (word, False))
+        else:
+            done += 1
+    counts = day_counts(ctx)
+    if ctx.clock:
+        ctx.today = ctx.clock()  # a lesson finished after midnight counts for the new day
+    day_counts(ctx)["done"] = True
+    ctx.profile.save()
+    ui.console.print(f"[good]Lesson done![/] {counts['right']} of {counts['answered']} right the first time. "
+                     f"Days in a row: {streak(ctx.profile, ctx.today)}")
+    ui.keys({"": "back to the menu"})

@@ -1,6 +1,7 @@
-"""Download the offline German Piper voice into voices/ (one time, ~63 MB).
+"""Download an offline Piper voice into voices/ (one time, ~63 MB each).
 
-Usage: python tools/download_voice.py [voice-name]   (default: the voice in config)
+Usage: python tools/download_voice.py [voice-name]   (default: the German voice in config)
+The Chinese voice: python tools/download_voice.py zh_CN-huayan-medium
 Browse other voices: https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE
 """
 from __future__ import annotations
@@ -13,7 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from app.config import VOICES_DIR, load_settings  # noqa: E402
 
-BASE = "https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/{speaker}/{quality}/{name}{ext}?download=true"
+BASE = "https://huggingface.co/rhasspy/piper-voices/resolve/main/{family}/{region}/{speaker}/{quality}/{name}{ext}?download=true"
 
 
 # SHA-256 of the files the app is tested with. A file listed here must match, or it isn't installed.
@@ -21,6 +22,8 @@ BASE = "https://huggingface.co/rhasspy/piper-voices/resolve/main/de/de_DE/{speak
 CHECKSUMS = {
     "de_DE-thorsten-medium.onnx": "fd270eb3d1ebf91d763f8a0f949b1b1bebdfefaea18c3aaf8577dd34536e064f",
     "de_DE-thorsten-medium.onnx.json": "e5bb7410dcbbcc0be6f4544f6bc66612b315ab5cb3099ec44bb46d860bc7cca9",
+    "zh_CN-huayan-medium.onnx": "9929917bf8cabb26fd528ea44d3a6699c11e87317a14765312420be230be0f3d",
+    "zh_CN-huayan-medium.onnx.json": "d521dc45504a8ccc99e325822b35946dd701840bfb07e3dbb31a40929ed6a82b",
     "vosk-model-small-de-0.15.zip": "b7e53c90b1f0a38456f4cd62b366ecd58803cd97cd42b06438e2c131713d5e43",
 }
 
@@ -51,7 +54,7 @@ def download(url: str, target: Path) -> None:
 def main() -> int:
     name = sys.argv[1] if len(sys.argv) > 1 else load_settings()["voice"]
     try:
-        _, speaker, quality = name.split("-")  # de_DE-thorsten-medium
+        region, speaker, quality = name.split("-")  # de_DE-thorsten-medium
     except ValueError:
         print(f"Voice names look like de_DE-thorsten-medium, got {name!r}")
         return 1
@@ -61,7 +64,7 @@ def main() -> int:
         if target.exists() and target.stat().st_size > 0:
             print(f"  {target.name}: already there")
             continue
-        download(BASE.format(speaker=speaker, quality=quality, name=name, ext=ext), target)
+        download(BASE.format(family=region.split("_")[0], region=region, speaker=speaker, quality=quality, name=name, ext=ext), target)
     return 0
 
 

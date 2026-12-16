@@ -9,6 +9,7 @@ cd "$(dirname "$0")"
 .venv/bin/python -m pip install -r requirements.txt
 # The voice and the speech checker can be downloaded later (gtutor update): the app works without them.
 .venv/bin/python tools/download_voice.py || echo "Couldn't download the German voice now: run 'gtutor update' later."
+.venv/bin/python tools/download_voice.py zh_CN-huayan-medium || echo "Couldn't download the Chinese voice now: run 'gtutor update' later."
 .venv/bin/python tools/download_speech_model.py || echo "Couldn't download the speech checker now: run 'gtutor update' later."
 
 # "gtutor" command in ~/.local/bin (on PATH by default on most distributions).

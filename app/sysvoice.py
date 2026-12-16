@@ -58,6 +58,9 @@ try {
 """
 
 
+LANGUAGES = {"de": ("German", "Deutsch"), "zh": ("Chinese", "中文")}
+
+
 class WindowsVoice:
     """speak(text, speed) -> (float32 samples, sample rate). Raises RuntimeError if it can't."""
 
@@ -75,7 +78,7 @@ class WindowsVoice:
         first = self._proc.stdout.readline().strip()
         if not first.startswith("READY"):
             self.close()
-            raise RuntimeError("no German Windows voice is installed" if first == "NOVOICE" else first or "no answer")
+            raise RuntimeError(f"no {LANGUAGES[language][0]} Windows voice is installed" if first == "NOVOICE" else first or "no answer")
         self.name = first[6:]
         self._dir = Path(tempfile.mkdtemp(prefix="gtutor-voice-"))
         self._n = 0
@@ -152,7 +155,7 @@ class MacVoice(_CommandVoice):
         voices = subprocess.run(["say", "-v", "?"], capture_output=True, text=True, timeout=20).stdout.splitlines()
         german = [line.split()[0] for line in voices if f" {language}_" in line or f" {language}-" in line]
         if not german:
-            raise RuntimeError("no German voice is installed (System Settings → Accessibility → Spoken Content)")
+            raise RuntimeError(f"no {LANGUAGES[language][0]} voice is installed (System Settings → Accessibility → Spoken Content)")
         super().__init__()
         self.name = german[0]
 
@@ -181,9 +184,10 @@ def open_voice(language: str = "de"):
     return EspeakVoice(language)
 
 
-def install_hint() -> str:
+def install_hint(language: str = "de") -> str:
+    name, native = LANGUAGES[language]
     if os.name == "nt":
-        return "add Windows' German voice: Settings → Time & language → Speech → Add voices → Deutsch"
+        return f"add Windows' {name} voice: Settings → Time & language → Speech → Add voices → {native}"
     if sys.platform == "darwin":
-        return "add a German voice: System Settings → Accessibility → Spoken Content → System voice → Manage voices"
+        return f"add a {name} voice: System Settings → Accessibility → Spoken Content → System voice → Manage voices"
     return "install espeak-ng (e.g. sudo apt install espeak-ng)"

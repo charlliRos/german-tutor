@@ -19,6 +19,7 @@ from .config import load_settings
 from .content import Content, load_content, words_in_reach
 from .mascot import banner, celebration
 from .osn import content as osn_content, menu as osn_menu
+from .zh import menu as zh_menu
 from .profile import Profile
 from .report import goal_level, print_translation, run_report, skill_lines
 from .reading import choose_book, run_reading
@@ -119,6 +120,15 @@ PROFILE_TEXTS = {  # the name chooser (German route); OSN_PROFILE_TEXTS replaces
     "type_name_again": "Type your name.",
     "empty": "Type your name to start (or q to quit).",
 }
+ZH_PROFILE_TEXTS = {**PROFILE_TEXTS, "title": "中文 Chinese class: who is learning today?"}
+
+
+def zh_settings(settings: dict) -> dict:
+    """The same settings with the Chinese voice; no speech check (the offline checker can't hear tones)."""
+    return {**settings, "voice": settings["zh_voice"], "voice_lang": "zh", "speech_check": False,
+            "word_speed": settings["zh_speed"], "text_speed": settings["zh_speed"]}
+
+
 OSN_PROFILE_TEXTS = {
     "title": "Siapa yang belajar hari ini?",
     "damaged_profile": "File kemajuan {name} rusak dan tidak bisa dibaca. Minta orang tua melihat data/profiles/.",
@@ -148,11 +158,12 @@ OSN_SUBJECTS = {"2": "biologi", "3": "kimia"}
 
 
 def choose_class(preview: bool = False) -> str:
-    """The front page: "gtutor" (German), "biologi" or "kimia". An OSN class opens once its syllabus.json says
+    """The front page: "gtutor" (German), "biologi", "kimia" or "chinese". An OSN class opens once its syllabus.json says
     "released": true (osn.content.is_released, which never raises); until then it is "coming soon", unless
     preview (gtutor --osn-preview) opens it anyway."""
     hint = "   ".join([f"[key]{ui.escape('[Enter/1]')}[/] GTutor"]
-                       + [f"[key]{ui.escape(f'[{k}]')}[/] {name}" for k, name in OSN_CLASSES.items()])
+                       + [f"[key]{ui.escape(f'[{k}]')}[/] {name}" for k, name in OSN_CLASSES.items()]
+                       + [f"[key]{ui.escape('[4]')}[/] Chinese"])
     while True:
         released = {k: osn_content.is_released(OSN_SUBJECTS[k], osn_content.OSN_DIR) for k in OSN_CLASSES}
         ui.clear()
@@ -161,9 +172,12 @@ def choose_class(preview: bool = False) -> str:
             "  [key]1[/] GTutor: German   [hint]← Enter[/]\n"
             + "\n".join(f"  [key]{k}[/] {name:<16}" + ("" if released[k] else
                                                      " [hint]preview[/]" if preview else " [hint]coming soon[/]")
-                        for k, name in OSN_CLASSES.items()),
+                        for k, name in OSN_CLASSES.items())
+            + "\n  [key]4[/] Chinese 中文",
             border_style="cyan", padding=(1, 2), expand=False))
-        choice = ui.keys({"": "GTutor", "1": "GTutor", **OSN_CLASSES}, hint=hint)
+        choice = ui.keys({"": "GTutor", "1": "GTutor", **OSN_CLASSES, "4": "Chinese"}, hint=hint)
+        if choice == "4":
+            return "chinese"
         if choice not in OSN_CLASSES:
             return "gtutor"
         if released[choice] or preview:
@@ -593,6 +607,17 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if not args.profile and not args.command:
             chosen = choose_class(args.osn_preview)
+        if chosen == "chinese":
+            profile = choose_profile(args.profile, texts=ZH_PROFILE_TEXTS)
+            analytics = telemetry.begin(profile, settings)
+            if profile.is_new:
+                profile.data["osn_first"] = True  # the German course still welcomes this kid later
+                profile.save()
+            with console.status("Loading the Chinese voice…"):
+                audio = Audio(zh_settings(settings), enabled=not args.no_audio)
+            ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
+            zh_menu.run(profile, settings, audio)
+            return 0
         if chosen != "gtutor":  # an OSN class: no German voice, welcome, placement, goals or Wi-Fi sharing
             preview = args.osn_preview
             profile = choose_profile(args.profile, texts=OSN_PROFILE_TEXTS, save_new=not preview)
@@ -629,7 +654,7 @@ def main(argv: list[str] | None = None) -> int:
     except (KeyboardInterrupt, QuitSession):
         pass
     except Exception:  # a bug or a broken computer part: keep the progress, tell the kid calmly, log the details
-        crash_note(indonesian=chosen != "gtutor")
+        crash_note(indonesian=chosen in OSN_SUBJECTS.values())
     finally:
         unlock()
         if ctx is not None and ctx.presence:
@@ -637,12 +662,14 @@ def main(argv: list[str] | None = None) -> int:
             friends, addresses, challenges = ctx.presence.keep()
             ctx.profile.data.update(friends=friends, friend_addresses=addresses, challenges=challenges)
             ctx.presence.stop()
-        if profile and not (chosen != "gtutor" and args.osn_preview):  # an OSN preview saves nothing
+        if profile and not (chosen in OSN_SUBJECTS.values() and args.osn_preview):  # an OSN preview saves nothing
             profile.save()
         if analytics:
             analytics.end()
-        if chosen != "gtutor":
+        if chosen in OSN_SUBJECTS.values():
             console.print("\n[bold cyan]Sampai jumpa![/]")
-    if chosen == "gtutor":
+    if chosen == "chinese":
+        console.print("\n[bold cyan]再见![/] [green]Bye![/]")
+    elif chosen == "gtutor":
         console.print("\n[bold cyan]Tschüss![/] [green]Bye![/]")
     return 0

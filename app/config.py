@@ -56,6 +56,9 @@ DEFAULTS = {
     "share_on_wifi": "ask",
     "word_record_seconds": 3,
     "voice": "de_DE-thorsten-medium",
+    "zh_voice": "zh_CN-huayan-medium",
+    "zh_speed": 1.15,
+    "zh_new_words": 8,
     # "auto": the offline Piper voice, or the computer's own German voice if Piper can't run here (e.g. Windows
     # Smart App Control blocks it); "piper" or "system" to choose one.
     "voice_engine": "auto",

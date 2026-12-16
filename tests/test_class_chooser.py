@@ -25,6 +25,11 @@ class ChooseClassTest(unittest.TestCase):
     def test_one_picks_gtutor(self):
         self.assertEqual(self.run_chooser(["1"])[0], "gtutor")
 
+    def test_four_picks_chinese(self):
+        result, printed, _ = self.run_chooser(["4"])
+        self.assertEqual(result, "chinese")
+        self.assertIn("Chinese", printed)
+
     def test_osn_shows_coming_soon_then_back(self):
         result, printed, pressed = self.run_chooser(["2", "", "3", "", "1"])
         self.assertEqual(result, "gtutor")

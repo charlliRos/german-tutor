@@ -89,10 +89,11 @@ def run_update() -> int:
 
 
 def _download_missing() -> None:
-    voice = load_settings()["voice"]
-    if not (VOICES_DIR / f"{voice}.onnx").exists():
-        console.print("Downloading the German voice…")
-        subprocess.run([sys.executable, str(ROOT / "tools" / "download_voice.py"), voice], cwd=ROOT)
+    settings = load_settings()
+    for language, voice in (("German", settings["voice"]), ("Chinese", settings["zh_voice"])):
+        if not (VOICES_DIR / f"{voice}.onnx").exists():
+            console.print(f"Downloading the {language} voice…")
+            subprocess.run([sys.executable, str(ROOT / "tools" / "download_voice.py"), voice], cwd=ROOT)
     from .listen import MODEL_DIR
     if not MODEL_DIR.exists():
         console.print("Downloading the speech checker…")

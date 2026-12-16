@@ -141,11 +141,19 @@ class Audio:
         elif problem or engine == "system":
             self._init_system_voice(problem)
 
+    @property
+    def language(self) -> str:
+        return {"zh": "Chinese"}.get(self.settings.get("voice_lang", "de"), "German")
+
+    @property
+    def test_word(self) -> str:
+        return "你好" if self.settings.get("voice_lang") == "zh" else "Hallo"
+
     def _init_piper(self) -> str:
         """Load the Piper voice and say a word silently to be sure it runs. '' if it works, else why not."""
         model = VOICES_DIR / f"{self.settings['voice']}.onnx"
         if not model.exists():
-            return "The German voice isn't downloaded yet (run: gtutor update)."
+            return f"The {self.language} voice isn't downloaded yet (run: gtutor update)."
         try:
             from piper import PiperVoice
             from piper.config import SynthesisConfig
@@ -153,21 +161,21 @@ class Audio:
             self._synthesis_config = SynthesisConfig
         except Exception as exc:
             self.voice = None
-            return BLOCKED_VOICE if blocked(exc) else f"The offline German voice can't run here ({exc})."
+            return BLOCKED_VOICE if blocked(exc) else f"The offline {self.language} voice can't run here ({exc})."
         try:
-            self.synthesize("Hallo", 1.0)  # the pronunciation helper only loads now: a blocked file fails here
+            self.synthesize(self.test_word, 1.0)  # the pronunciation helper only loads now: a blocked file fails here
             return ""
         except Exception as exc:
             self._cache.clear()
-            problem = BLOCKED_VOICE if blocked(exc) else f"The offline German voice can't run here ({exc})."
+            problem = BLOCKED_VOICE if blocked(exc) else f"The offline {self.language} voice can't run here ({exc})."
         # The pronunciation helper is blocked, but the voice itself (Microsoft-signed onnxruntime) runs: use the
         # prepared pronunciations (app/phonemes.py) instead of the helper.
         from .phonemes import PhonemeCache
-        cache = PhonemeCache.load()
+        cache = PhonemeCache.load() if self.language == "German" else None
         if cache is not None:
             self.voice.phonemize = cache.phonemize
             try:
-                self.synthesize("Hallo", 1.0)
+                self.synthesize(self.test_word, 1.0)
                 return ""
             except Exception:
                 self._cache.clear()
@@ -177,14 +185,14 @@ class Audio:
     def _init_system_voice(self, piper_problem: str) -> None:
         from . import sysvoice
         try:
-            self.sysvoice = sysvoice.open_voice("de")
+            self.sysvoice = sysvoice.open_voice(self.settings.get("voice_lang", "de"))
         except Exception as exc:
-            self.problems.append(f"{piper_problem or 'The system voice was chosen in config.json.'} No German system "
-                                 f"voice either ({exc}). To get sound, {sysvoice.install_hint()}, then restart the "
+            self.problems.append(f"{piper_problem or 'The system voice was chosen in config.json.'} No {self.language} system "
+                                 f"voice either ({exc}). To get sound, {sysvoice.install_hint(self.settings.get("voice_lang", "de"))}, then restart the "
                                  "app. Everything else works without sound.")
             return
         if piper_problem:
-            self.problems.append(f"{piper_problem} Using the computer's German voice ({self.sysvoice.name}) instead.")
+            self.problems.append(f"{piper_problem} Using the computer's {self.language} voice ({self.sysvoice.name}) instead.")
 
     @property
     def can_speak(self) -> bool:

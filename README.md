@@ -22,6 +22,13 @@ Fritz the Dackel and Pip the robin say hello when it starts.
 
 No AI at runtime. After setup it needs no internet. Speech is generated offline with [Piper](https://github.com/OHF-Voice/piper1-gpl); the speech check uses the offline [Vosk](https://alphacephei.com/vosk/) small German model (~45 MB, downloaded by setup and `gtutor update`). A look back that is read aloud or shadowed only counts when the speech check heard it; the parent report shows how many speaking turns were heard.
 
+## Chinese class (in development)
+
+Choose **4** on the first screen. Simplified characters, HSK levels 1 to 3: a daily lesson (8 new words plus
+reviews: meaning, character, pinyin typed with tone numbers like `ni3 hao3`, listening, measure words), tone
+practice, word cards and progress. Sources and limits: [content/zh/README.md](content/zh/README.md). Spoken tones
+are not checked.
+
 ## Analytics (internal use)
 
 For the developers only: the app can send each kid's answer log and session times to a server, to see how the kids
