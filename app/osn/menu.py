@@ -205,6 +205,7 @@ def run(subject: str, profile, settings: dict, preview: bool, today: date | None
                           hint="[hint]Ketik nomornya (1–5), Enter = keluar.[/]")
         if choice in ("", "q"):
             return
+        ctx.today = today or date.today()  # after the wait: the menu may have been left open overnight
         try:
             if choice == "1":
                 lesson.run_lesson(ctx)

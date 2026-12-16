@@ -5,7 +5,7 @@ import random
 import tempfile
 import types
 import unittest
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from unittest import mock
 
@@ -121,6 +121,33 @@ class MenuTest(Case):
             self.run_menu(["1", "", ""])
         run.assert_called_once()
         self.assertEqual(run.call_args[0][0].subject.name, "demo")
+
+    def test_window_left_open_overnight_lesson_counts_for_the_new_day(self):
+        """The menu stays open after day 1's lesson; the next lesson must be recorded on day 2 (the streak)."""
+        class Clock(date):
+            now = TODAY
+
+            @classmethod
+            def today(cls):
+                return cls.now
+
+        seen = []
+
+        def fake_lesson(ctx):
+            seen.append(ctx.today)
+            return {}
+
+        keys = ["1", "", "1", "", ""]
+
+        def fake_keys(*a, **k):
+            if seen:
+                Clock.now = TODAY + timedelta(days=1)  # the night passes while the app waits
+            return keys.pop(0)
+
+        with mock.patch("app.osn.menu.date", Clock), mock.patch("app.osn.lesson.run_lesson", fake_lesson), \
+                mock.patch("app.ui.keys", fake_keys), console.capture():
+            menu.run("demo", self.profile, self.settings, False, rng=random.Random(1))
+        self.assertEqual(seen, [TODAY, TODAY + timedelta(days=1)])
 
     def test_quit_in_lesson_back_to_menu(self):
         with mock.patch("app.osn.lesson.run_lesson", side_effect=QuitSession):
