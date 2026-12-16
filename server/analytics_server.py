@@ -173,6 +173,11 @@ class Store:
                        COUNT(*) AS answers
                    FROM events WHERE type = 'attempt' AND competency = 'speaking.pronunciation' AND fraction = 0
                    GROUP BY learner, why ORDER BY learner, answers DESC"""),
+            # The Chinese class on its own (its answers are in the tables above too).
+            "chinese": self.query(
+                f"""SELECT learner, COUNT(*) AS answers, ROUND(100.0 * AVG(fraction), 1) AS accuracy,
+                       COUNT(DISTINCT day) AS days_practised, MAX(day) AS last_day
+                    FROM events WHERE {attempts} AND context LIKE 'zh.%' GROUP BY learner ORDER BY learner"""),
             "needs_attention": self.needs_attention(attempts),
             "sessions": self.query(
                 """SELECT learner, day, ROUND(seconds / 60.0, 1) AS minutes, at
@@ -217,6 +222,7 @@ fetch('/api/summary', {headers:{'X-API-Key': key}}).then(r => r.ok ? r.json() : 
   document.getElementById('out').innerHTML =
     '<h2>Needs attention</h2>'+table(d.needs_attention,['learner','why','last_day'])+
     '<h2>Learners</h2>'+table(d.learners,['learner','answers','accuracy','days_practised','sessions','minutes_in_app','last_seen'])+
+    '<h2>Chinese class</h2>'+table(d.chinese||[],['learner','answers','accuracy','days_practised','last_day'])+
     '<h2>Last 30 days</h2>'+table(d.daily.slice().reverse(),['learner','day','answers','accuracy'])+
     '<h2>Skills, weakest first (accuracy %)</h2>'+table(d.competencies,['learner','competency','answers','accuracy'])+
     '<h2>Hardest items (5+ answers)</h2>'+table(d.hardest_items,['learner','item','answers','accuracy'])+

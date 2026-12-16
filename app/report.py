@@ -117,7 +117,12 @@ def _overview(profiles: list[Profile], content: Content, today: date) -> Table:
     narrow = console.width < 100  # then only the practice columns, so nothing is cut off
     t = Table(title="Overview · last 7 days", title_justify="left")
     t.add_column("Kid", no_wrap=True, max_width=12 if narrow else 16, overflow="ellipsis")
-    for col in ("Last practised", "Practised", "Time") + (() if narrow else ("In a row", "Learned")):
+    chinese = any(p.chinese_days() for p in profiles)
+    columns = ("Last practised", "Practised", "Time") + (() if narrow else ("In a row", "Learned"))
+    if chinese:
+        columns += ("Chinese",) + (() if narrow else ("Chinese in a row",))
+        t.caption, t.caption_justify = "Chinese: days with a finished lesson. The other columns are German.", "left"
+    for col in columns:
         t.add_column(col, no_wrap=True)
     for p in profiles:
         days, time = _period(p, today, 7)
@@ -125,6 +130,11 @@ def _overview(profiles: list[Profile], content: Content, today: date) -> Table:
                "–" if time == NOT_RECORDED else time.split(" (")[0]]
         if not narrow:
             row += [ui.plural(p.streak(today), "day"), f"{_word_counts(p, content)[1]} words"]
+        if chinese:
+            first = (today - timedelta(days=6)).isoformat()
+            row.append(f"{sum(1 for d in p.chinese_days() if first <= d <= today.isoformat())} of 7 days")
+            if not narrow:
+                row.append(ui.plural(p.chinese_streak(today), "day"))
         t.add_row(*row)
     return t
 

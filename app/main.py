@@ -88,6 +88,23 @@ def crash_note(indonesian: bool = False) -> None:
                   f"{ui.escape(where)}[/]")
 
 
+def start_sharing(ctx: Context, chinese: bool = False) -> None:
+    """Find the others on the Wi-Fi, if this kid or the parent allows it."""
+    if not sharing_allowed(ctx):
+        return
+    ctx.presence = presence.Presence(ctx.profile.name)
+    ctx.presence.in_chinese = chinese
+    ctx.presence.remember(ctx.profile.data.get("friends", {}), ctx.profile.data.get("friend_addresses", []),
+                          ctx.profile.data.get("challenges", {}))
+    problem = ctx.presence.start()
+    if problem:
+        ctx.audio.problems.append(problem)
+        ctx.presence = None
+    else:
+        share(ctx, "learning Chinese" if chinese else "on the menu")
+        ui.NEWS[0] = ctx.presence.take_news
+
+
 def sharing_allowed(ctx: Context) -> bool:
     """Wi-Fi sharing: the parent's setting if it's true/false, else this kid's own answer (asked once)."""
     setting = ctx.settings.get("share_on_wifi", "ask")
@@ -101,7 +118,7 @@ def sharing_allowed(ctx: Context) -> bool:
             "online, get news like \"Ben just finished a warm-up\", and can challenge each other to duels.\n\n"
             "[bold]It sends your name and your results to every computer on the Wi-Fi.[/] At home that's fine. "
             "On school or public Wi-Fi, strangers could see them.\n\n"
-            "[hint]You can change this any time in menu 8.[/]"), border_style="magenta", padding=(1, 2)))
+            "[hint]You can change this any time in the German class, menu 8.[/]"), border_style="magenta", padding=(1, 2)))
         choice = ui.keys({"y": "yes, I'm on my home Wi-Fi", "n": "no"})
         ctx.profile.data["share_on_wifi"] = choice == "y"
         ctx.profile.save()
@@ -615,7 +632,14 @@ def main(argv: list[str] | None = None) -> int:
             with console.status("Loading the Chinese voice…"):
                 audio = Audio(zh_settings(settings), enabled=not args.no_audio)
             ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
-            zh_menu.run(profile, settings, audio)
+            ctx = Context(settings, content, profile, audio, random.Random(), date.today(), clock=date.today)
+            start_sharing(ctx, chinese=True)
+
+            def tell_others() -> None:
+                ctx.today = date.today()
+                share(ctx, "learning Chinese")
+
+            zh_menu.run(profile, settings, audio, after=tell_others)
             return 0
         if chosen != "gtutor":  # an OSN class: no German voice, welcome, placement, goals or Wi-Fi sharing
             preview = args.osn_preview
@@ -633,17 +657,7 @@ def main(argv: list[str] | None = None) -> int:
             audio = Audio(settings, enabled=not args.no_audio)
         ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
         ctx = Context(settings, content, profile, audio, random.Random(), date.today(), clock=date.today)
-        if sharing_allowed(ctx):
-            ctx.presence = presence.Presence(profile.name)
-            ctx.presence.remember(profile.data.get("friends", {}), profile.data.get("friend_addresses", []),
-                                  profile.data.get("challenges", {}))
-            problem = ctx.presence.start()
-            if problem:
-                audio.problems.append(problem)
-                ctx.presence = None
-            else:
-                share(ctx, "on the menu")
-                ui.NEWS[0] = ctx.presence.take_news
+        start_sharing(ctx)
         if args.command == "host":
             duel.run_host(ctx, args.port)
         elif args.command == "join":
