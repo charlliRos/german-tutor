@@ -1,12 +1,15 @@
 """Writing in Chinese characters, typed with the computer's own Chinese keyboard.
 
 The line is read the normal way (not key by key like German answers): a Chinese keyboard sends a whole phrase at
-once, which the German paste guard would take for a paste. Pasting is caught another way: on Linux and macOS the
-terminal marks pasted text; on Windows the answer is compared with what is on the clipboard."""
+once, which the German paste guard would take for a paste. Pasting is stopped another way: on Linux and macOS the
+terminal marks pasted text; on Windows the clipboard is locked while the line is typed, so there is nothing to paste
+(and if another program is holding it, the answer is compared with what it holds instead)."""
 from __future__ import annotations
 
 import os
+import time
 import unicodedata
+from contextlib import contextmanager
 
 from .. import ui
 from ..answers import ALMOST, CORRECT, WRONG
@@ -66,6 +69,49 @@ def clipboard() -> str:
         return ""
 
 
+@contextmanager
+def locked_clipboard():
+    """Windows lets one program at a time use the clipboard: while we hold it open, no window can copy or paste.
+    Yields False where that isn't possible. Windows frees it by itself if the app is closed."""
+    window = None
+    held = False
+    if os.name == "nt":
+        try:
+            import ctypes
+            from ctypes import wintypes
+            user32 = ctypes.WinDLL("user32")
+            user32.CreateWindowExW.restype = wintypes.HWND
+            user32.CreateWindowExW.argtypes = [wintypes.DWORD, wintypes.LPCWSTR, wintypes.LPCWSTR, wintypes.DWORD,
+                                               ctypes.c_int, ctypes.c_int, ctypes.c_int, ctypes.c_int,
+                                               wintypes.HWND, wintypes.HMENU, wintypes.HINSTANCE, wintypes.LPVOID]
+            user32.OpenClipboard.argtypes = user32.DestroyWindow.argtypes = [wintypes.HWND]
+            # an invisible window of our own to own the lock (-3 = HWND_MESSAGE)
+            window = user32.CreateWindowExW(0, "STATIC", None, 0, 0, 0, 0, 0, wintypes.HWND(-3), None, None, None)
+            for _ in range(20):  # another program may be using it for a moment
+                held = bool(window and user32.OpenClipboard(window))
+                if held:
+                    break
+                time.sleep(0.05)
+        except Exception:
+            held = False
+    try:
+        yield held
+    finally:
+        if held:
+            user32.CloseClipboard()
+        if window:
+            user32.DestroyWindow(window)
+
+
+def _guarded(prompt: str, **how) -> tuple[str, list[str]]:
+    """One typed line with pasting shut off, and what could still have been pasted from (when not locked)."""
+    with locked_clipboard() as held:
+        ui.flush_input()  # keys, or a paste, sent while the sound was still playing
+        before = "" if held else clipboard()
+        typed = ui.ask(prompt, **how)
+        return typed, [] if held else [before, clipboard()]
+
+
 def _from_clipboard(typed: str, copied: str) -> bool:
     """The answer is in the copied text, or a copied phrase is in the answer."""
     typed, copied = strip(typed), strip(copied)
@@ -74,18 +120,16 @@ def _from_clipboard(typed: str, copied: str) -> bool:
 
 def ask(prompt: str) -> str | None:
     """One typed line, or None if it was pasted."""
-    before = clipboard()
     marking = os.name != "nt" and ui.console.is_terminal
     if marking:
         ui.console.file.write("\x1b[?2004h")
         ui.console.file.flush()
     try:
-        typed = ui.ask(prompt)
+        typed, copied = _guarded(prompt)
     finally:
         if marking:
             ui.console.file.write("\x1b[?2004l")
             ui.console.file.flush()
-    copied = (before, clipboard())  # copied before the question, or while it was open
     if PASTE_MARK not in typed and not any(_from_clipboard(typed, c) for c in copied):
         return typed
     ui.flush_input()  # the other lines of a long paste
@@ -96,11 +140,10 @@ def ask(prompt: str) -> str | None:
 
 def ask_pinyin(prompt: str) -> str:
     """A typed pinyin or tone answer, '' if it was pasted. Read key by key, which catches long pastes and the
-    terminal's paste marks; on Windows a short paste is caught by the clipboard."""
-    before = clipboard()
-    typed = ui.ask(prompt, typed=True)
+    terminal's paste marks; on Windows the clipboard is locked."""
+    typed, could = _guarded(prompt, typed=True)
     plain = strip(typed).lower()
-    for copied in (strip(before).lower(), strip(clipboard()).lower()):
+    for copied in (strip(c).lower() for c in could):
         if plain and copied and (plain == copied or len(plain) >= 4 and plain in copied):
             ui.refuse_paste()
             return ""
