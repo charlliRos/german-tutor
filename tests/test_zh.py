@@ -346,8 +346,7 @@ class Sentences(unittest.TestCase):
 
     def test_every_word_has_a_sentence_containing_it(self):
         for w in self.ctx.words:
-            if w.level <= 3:  # HSK 4-6 sentences are still being written
-                self.assertTrue(w.example and w.hanzi in w.example[0], w.hanzi)
+            self.assertTrue(w.example and w.hanzi in w.example[0], w.hanzi)
 
     def test_fill_the_gap_hides_the_word(self):
         with mock.patch.object(lesson, "_pick", return_value=self.word.hanzi) as pick, \

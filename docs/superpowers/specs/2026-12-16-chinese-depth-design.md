@@ -8,7 +8,7 @@ Asked for by the user on 2026-12-16 ("do it all"). Branch `chinese-depth`; merge
 - [x] A2. The daily lesson also has a story (or a look-back at one already read) and a part of a practice exam.
 - [x] B. Longer graded readers, read over several days; three practice exams per level.
 - [x] E. Parent report for Chinese; grammar from 31 to about 46 points.
-- [ ] C. HSK 4, then 5 and 6: words, meanings, recordings, sentences.
+- [x] C. HSK 4, then 5 and 6: words, meanings, recordings, sentences.
 - [ ] D. Speaking (only if a test shows the offline Chinese speech check tells right from wrong) and typed writing.
 
 ## Rules
