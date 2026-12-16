@@ -38,7 +38,7 @@ MAX_INVITES = 4         # duel challenges waiting
 MAX_FRIENDS = 12        # kids whose results are kept (the one heard from longest ago makes room)
 MAX_CHALLENGES = 40     # asynchronous challenges kept
 MAX_CHALLENGES_PER_KID = 8
-FIELDS = ("warmups", "words", "right", "paragraphs", "minutes")
+FIELDS = ("warmups", "words", "right", "paragraphs", "minutes", "chinese", "chinese_row")
 
 
 def day_summary(counts: dict) -> dict:
@@ -48,14 +48,17 @@ def day_summary(counts: dict) -> dict:
 
 def today_summary(profile, today) -> dict:
     """What the others see of today's practice (streak included)."""
-    return {"date": today.isoformat(), **day_summary(profile.day(today)), "streak": profile.streak(today)}
+    return {"date": today.isoformat(), **day_summary(profile.day(today)), "streak": profile.streak(today),
+            "chinese": int(today.isoformat() in profile.chinese_days()), "chinese_row": profile.chinese_streak(today)}
 
 
 def history(profile, today, days: int = HISTORY_DAYS) -> dict:
     """{date: summary} for the practice days of the last `days` days (today's may be updated separately)."""
     first = date_minus(today, days - 1)
-    return {d: day_summary(c) for d, c in profile.data["days"].items()
-            if first <= d <= today.isoformat() and (c.get("warmups") or c.get("units"))}
+    german = {d for d, c in profile.data["days"].items() if c.get("warmups") or c.get("units")}
+    chinese = profile.chinese_days()
+    return {d: {**day_summary(profile.data["days"].get(d, {})), "chinese": int(d in chinese)}
+            for d in sorted(german | chinese) if first <= d <= today.isoformat()}
 
 
 def date_minus(today, days: int) -> str:
@@ -175,6 +178,9 @@ def describe(name: str, t: dict) -> str:
         parts.append(f"{t['minutes']} min")
     if t.get("streak"):
         parts.append(f"{t['streak']} day{'s' if t['streak'] != 1 else ''} in a row")
+    if t.get("chinese"):
+        row = t.get("chinese_row", 0)
+        parts.append("Chinese lesson" + (f" ({row} day{'s' if row != 1 else ''} in a row in Chinese)" if row else ""))
     return " · ".join(parts) or "just started"
 
 
@@ -185,6 +191,7 @@ class Presence:
         self.port = port
         self.duel_port = duel_port
         self.status = "on the menu"
+        self.in_chinese = False  # duels are in the German class: news says where to find them
         self.today: dict = {}
         self.invite: dict | None = None     # my open challenge: {"id", "to", "until"}
         self.reply: dict | None = None      # my answer to someone's challenge: {"id", "accept"}
@@ -298,13 +305,13 @@ class Presence:
             theirs = challenge_score(incoming, other)
             self.news.append(f"{other} challenges you: {len(incoming['questions'])} words"
                              + (f", {other} scored {theirs}. Beat it!" if theirs is not None else ".")
-                             + " Play it any time in menu 8.")
+                             + f" Play it any time in {self._menu_8()}.")
             return
         if other in incoming["answers"] and other not in known["answers"]:
             known["answers"][other] = incoming["answers"][other]  # answers are written once, never changed
             result = challenge_result(known, self.name)
             self.news.append(f"{other} played your challenge: {result}" if result
-                             else f"{other} played the challenge: your turn! (menu 8)")
+                             else f"{other} played the challenge: your turn! ({self._menu_8()})")
 
     def friend_day(self, name: str, iso: str) -> dict | None:
         with self._lock:
@@ -398,7 +405,10 @@ class Presence:
                 self.invites[invite["id"]] = {"from": peer_id, "name": name, "ip": ip,
                                               "port": port if isinstance(port, int) else lan.PORT,
                                               "until": time.time() + INVITE_SECONDS}
-                self.news.append(f"{name} challenges you to a duel! Go to the menu and choose 8 to accept.")
+                self.news.append(f"{name} challenges you to a duel! Go to {self._menu_8()} to accept.")
+
+    def _menu_8(self) -> str:
+        return "the German class, menu 8" if self.in_chinese else "menu 8"
 
     def _news_about(self, name: str, days: dict, streak: int) -> None:
         """Compare their days with what we knew (kept in the profile): news only for what's new."""
@@ -415,7 +425,8 @@ class Presence:
             now, before = days[iso], known.get(iso)
             known[iso] = now
             if iso == today:
-                done = [what for what, key in (("a warm-up", "warmups"), ("a new paragraph", "paragraphs"))
+                done = [what for what, key in (("a warm-up", "warmups"), ("a new paragraph", "paragraphs"),
+                                                ("a Chinese lesson", "chinese"))
                         if now[key] > (before or {}).get(key, 0)]
                 if done and before is not None:
                     self.news.append(f"{name} just finished {' and '.join(done)}: "
@@ -423,7 +434,7 @@ class Presence:
                 elif done:
                     self.news.append(f"{name} has practised today already: "
                                      f"{describe(name, {**now, 'streak': streak})}.")
-            elif before is None and not first_meeting and (now["warmups"] or now["paragraphs"]):
+            elif before is None and not first_meeting and (now["warmups"] or now["paragraphs"] or now["chinese"]):
                 missed.append(f"{weekday(iso)}: {describe(name, now)}")
         if missed:
             self.news.append(f"While you were away, {name} practised on " + "; ".join(missed[-3:]) + ".")

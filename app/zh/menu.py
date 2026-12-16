@@ -173,8 +173,8 @@ def banner(ctx: lesson.ZhContext) -> Panel:
                  border_style="red", padding=(1, 2), expand=False)
 
 
-def run(profile, settings: dict, audio, today: date | None = None) -> None:
-    """The menu until the kid leaves."""
+def run(profile, settings: dict, audio, today: date | None = None, after=lambda: None) -> None:
+    """The menu until the kid leaves. after(): called after each activity (to tell the others on the Wi-Fi)."""
     ctx = lesson.ZhContext(settings, words.load(), profile, random.Random(), today or date.today(), audio=audio,
                            clock=None if today else date.today)
     message = ""
@@ -210,4 +210,5 @@ def run(profile, settings: dict, audio, today: date | None = None) -> None:
             if not choice:
                 return
             message = "[hint]Stopped. Your progress is saved.[/]"
+        after()
         ctx.profile.save()

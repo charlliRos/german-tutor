@@ -203,6 +203,20 @@ class Profile:
             d -= timedelta(days=1)
         return n
 
+    def chinese_days(self) -> set[str]:
+        """Days with a finished Chinese lesson (kept apart from the German days)."""
+        days = (self.data.get("zh") or {}).get("days") or {}
+        return {d for d, c in days.items() if c.get("done")}
+
+    def chinese_streak(self, today: date) -> int:
+        """Days in a row with a finished Chinese lesson (today may still be open)."""
+        days = self.chinese_days()
+        d = today if today.isoformat() in days else today - timedelta(days=1)
+        n = 0
+        while d.isoformat() in days:
+            n, d = n + 1, d - timedelta(days=1)
+        return n
+
     def add_journal(self, entry: dict) -> None:
         self.journal_path.parent.mkdir(parents=True, exist_ok=True)
         with self.journal_path.open("a", encoding="utf-8") as f:

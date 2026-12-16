@@ -45,12 +45,7 @@ def state(profile) -> dict:
 
 def streak(profile, today: date) -> int:
     """Days in a row with a finished Chinese lesson (today may still be open)."""
-    days = {d for d, c in state(profile)["days"].items() if c.get("done")}
-    d = today if today.isoformat() in days else today - timedelta(days=1)
-    n = 0
-    while d.isoformat() in days:
-        n, d = n + 1, d - timedelta(days=1)
-    return n
+    return profile.chinese_streak(today)
 
 
 def day_counts(ctx: ZhContext) -> dict:
