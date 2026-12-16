@@ -1,21 +1,25 @@
-"""Windows only: check for real that nothing can be pasted while a Chinese answer is being typed.
+"""Windows only: check for real that nothing can be pasted into an answer, Chinese or German.
 
   python tools/check_paste_lock.py
 
 1. While the clipboard is locked, other programs can't open, read or set it.
 2. In a real console window, the console's own Paste command puts the copied text on the line when the clipboard
-   is free, and nothing when it is locked."""
+   is free, and nothing when it is locked.
+3. The same for the input German answers are read with, also for a paste made just before the question."""
 from __future__ import annotations
 
+import contextlib
 import ctypes
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 from ctypes import wintypes
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from app import clipboard, ui  # noqa: E402
 from app.zh import hanzi  # noqa: E402
 
 OPEN = "import ctypes; u = ctypes.windll.user32; ok = u.OpenClipboard(None); ok and u.CloseClipboard(); print(ok)"
@@ -55,13 +59,43 @@ def paste_child(mode: str, out: str) -> None:
     user32.GetClassNameW(kernel32.GetConsoleWindow(), name, 80)
     Path(out + ".window").write_text(name.value, encoding="utf-8")
 
-    def paste_and_read() -> str:
+    def post_paste() -> None:
         user32.PostMessageW(kernel32.GetConsoleWindow(), 0x0111, 0xFFF1, 0)  # WM_COMMAND: the menu's Paste
+
+    def paste_and_read() -> str:
+        post_paste()
         time.sleep(2)
         press_enter()
         return stdin.readline().strip()
 
-    if mode == "locked":
+    def german(during: bool) -> str:
+        """The input German answers are read with; the keys arrive while it waits."""
+        def keys() -> None:
+            time.sleep(1)
+            if during:
+                post_paste()
+                time.sleep(2)
+            press_enter()
+
+        sys.stdin = stdin
+        thread = threading.Thread(target=keys)
+        thread.start()
+        line = ui._read_typed("?")
+        thread.join()
+        return line
+
+    if mode.startswith("german"):
+        if mode == "german-unlocked":  # how it was before: a short paste is under the paste guard's limit
+            clipboard.locked_clipboard = lambda: contextlib.nullcontext(False)
+        if mode == "german-early":
+            post_paste()
+            time.sleep(2)
+            seen = ui.waiting_text()
+            line = german(during=False)
+            line = f"{seen}|{line}|{ui.paste_count()}"
+        else:
+            line = german(during=True)
+    elif mode == "locked":
         with hanzi.locked_clipboard() as held:
             line = paste_and_read() if held else "could not lock"
     else:
@@ -108,6 +142,12 @@ def main() -> int:
         check("the console can paste when not locked", True)
         locked = paste("locked")
         check("the console can't paste while locked", locked == "", repr(locked))
+        before = paste("german-unlocked")
+        check("without the lock a short paste gets into a German answer", before == "PASTED", repr(before))
+        german = paste("german")
+        check("a German answer can't be pasted into", german == "", repr(german))
+        early = paste("german-early")
+        check("a paste made just before a German question is thrown away", early == "PASTED||1", repr(early))
     return 1 if failures else 0
 
 

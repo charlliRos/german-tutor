@@ -15,6 +15,7 @@ from rich.table import Table
 from rich.text import Text
 from rich.theme import Theme
 
+from . import clipboard
 from .foul import is_foul, is_gibberish
 
 # Named styles that stay readable on dark AND light terminal backgrounds (no yellow, no dim).
@@ -207,22 +208,27 @@ def lock_console():
         return lambda: None
 
 
-def typing_waiting() -> bool:
-    """Windows: True if the next waiting key is a letter (the kid has started typing an answer), not Enter.
-    It only looks, so the prompt still gets every key. Elsewhere keys only arrive with Enter: False."""
+def waiting_text() -> str:
+    """Windows: the characters typed but not read yet. It only looks, so the prompt still gets every key.
+    Elsewhere keys only arrive with Enter: ''."""
     if os.name != "nt" or not sys.stdin or not sys.stdin.isatty():
-        return False
+        return ""
     try:
         import ctypes
         from ctypes import wintypes
         kernel32 = ctypes.windll.kernel32
-        records, count = (_input_record() * 64)(), wintypes.DWORD()
-        if not kernel32.PeekConsoleInputW(kernel32.GetStdHandle(-10), records, 64, ctypes.byref(count)):
-            return False
-        chars = [r.key.char for r in records[: count.value] if r.type == 1 and r.key.down and r.key.char != "\x00"]
-        return bool(chars) and chars[0] not in "\r\n"
+        records, count = (_input_record() * 256)(), wintypes.DWORD()
+        if not kernel32.PeekConsoleInputW(kernel32.GetStdHandle(-10), records, 256, ctypes.byref(count)):
+            return ""
+        return "".join(r.key.char for r in records[: count.value] if r.type == 1 and r.key.down and r.key.char != "\x00")
     except Exception:
-        return False
+        return ""
+
+
+def typing_waiting() -> bool:
+    """Windows: True if the next waiting key is a letter (the kid has started typing an answer), not Enter."""
+    text = waiting_text()
+    return bool(text) and text[0] not in "\r\n"
 
 
 def drop_enters() -> None:
@@ -497,12 +503,20 @@ def _read_typed_posix(editor: _LineEditor, on_idle=None) -> str:
 
 
 def _read_typed(prompt: str, on_idle=None) -> str:
-    """Like input(), but pasted text is thrown away (see PASTE_BURST). on_idle(editor) runs every
+    """Like input(), but pasted text is thrown away (see PASTE_BURST), and on Windows the clipboard is locked
+    while the line is typed, so that a short paste can't get through either. on_idle(editor) runs every
     IDLE_EVERY seconds while nothing is typed (e.g. to redraw a live scoreboard with editor.redraw_above)."""
     if not console.is_terminal or not sys.stdin or not sys.stdin.isatty():
         return console.input(f"[bold]{prompt}[/] " if prompt else "")
     editor = _LineEditor(prompt)
-    return (_read_typed_windows if os.name == "nt" else _read_typed_posix)(editor, on_idle)
+    reader = _read_typed_windows if os.name == "nt" else _read_typed_posix
+    copied = clipboard.text().strip()  # read before the lock
+    with clipboard.locked_clipboard():
+        # pasted before the lock, while a sound was playing: those keys are still waiting
+        if len(copied) >= 2 and copied in waiting_text():
+            flush_input()
+            refuse_paste()
+        return reader(editor, on_idle)
 
 
 def _read(prompt: str, wait_for_quiet: bool = True, typed: bool = False, on_idle=None) -> str:
