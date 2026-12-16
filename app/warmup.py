@@ -509,7 +509,8 @@ def run_warmup(ctx) -> WarmupResult | None:
 
     resume.clear(ctx, "warmup")
     # Every word is graded: the warm-up counts now, even if they stop during the repeats.
-    resume.finishing_day(ctx)
+    if first_today:  # extra practice never uses up the next day's first warm-up
+        resume.finishing_day(ctx)
     ctx.profile.count(ctx.today, warmups=1)
     ctx.profile.save()
     run_extras(ctx, result, first_today)

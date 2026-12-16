@@ -104,6 +104,14 @@ class FinishedOnTheNextDay(unittest.TestCase):
         self.assertEqual(self.ctx.profile.data["resume"]["date"], self.TOMORROW.isoformat())
         self.assertEqual(self.ctx.profile.data["resume"]["lesson"], "warmup")  # the lesson carries on
 
+    def test_extra_practice_over_midnight_leaves_the_new_day_its_first_warmup(self):
+        self.ctx.profile.count(TODAY, warmups=1)  # today's real warm-up is done: this one is extra
+        self.ctx.profile.data.pop("resume")
+        with mock.patch("app.warmup.quiz", lambda *a, **k: WRONG), mock.patch("app.warmup.repeat_until_right"), \
+                console.capture():
+            warmup.run_warmup(self.ctx)
+        self.assertEqual(self.ctx.profile.day(self.TOMORROW).get("warmups", 0), 0)
+
     def test_paragraph_counts_for_the_day_it_is_finished(self):
         with mock.patch("app.reading._three_rounds", return_value=({}, {})), console.capture():
             reading.lesson(self.ctx, self.ctx.content.books[0], set())
