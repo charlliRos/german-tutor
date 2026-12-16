@@ -423,7 +423,7 @@ class Voice(unittest.TestCase):
         from app.config import load_settings
         settings = main.zh_settings(load_settings())
         self.assertEqual(settings["voice"], "zh_CN-huayan-medium")
-        self.assertFalse(settings["speech_check"])
+        self.assertTrue(settings.get("speech_check", True))  # words are checked, never tones
         audio = Audio(settings, enabled=False)
         self.assertEqual((audio.language, audio.test_word), ("Chinese", "你好"))
 

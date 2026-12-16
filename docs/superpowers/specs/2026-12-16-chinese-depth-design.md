@@ -10,7 +10,10 @@ Asked for by the user on 2026-12-16 ("do it all"). Branch `chinese-depth`; merge
 - [x] E. Parent report for Chinese; grammar from 31 to about 46 points.
 - [x] C. HSK 4, then 5 and 6: words, meanings, recordings, sentences.
 - [x] D1. Typed writing in characters (2026-12-17): off until the kid has typed 中文 on that computer.
-- [ ] D2. Speaking (only if a test shows the offline Chinese speech check tells right from wrong).
+- [x] D2. Speaking (2026-12-17, approved). Test on the word recordings: told the expected word, the small Chinese Vosk
+  model accepts the right word 84-98% and another word 1-6%, but wrong tones 51-86%; listening freely it rejects wrong
+  tones but accepts the right word only 30-82%. So: words and sentences are checked by their sounds, tones by the kid's
+  ear, practice only (no schedule, no accuracy). Not tried: children's voices, real microphones.
 
 ## Rules
 - Single words are played from recordings; the computer voice reads sentences only. No tone is graded by ear.

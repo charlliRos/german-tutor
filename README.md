@@ -26,13 +26,16 @@ No AI at runtime. After setup it needs no internet. Speech is generated offline 
 
 Choose **2** on the first screen. Simplified characters, HSK words of levels 1 to 6 (an example sentence for every word; grammar, stories and exams for every level): a daily lesson (8 new words plus
 reviews: meaning, character, pinyin typed with tone numbers like `ni3 hao3`, listening, measure words), tone
-practice, grammar, stories, exam practice, word cards and progress. There are 91 grammar points; each of the six levels
+practice, grammar, stories, exam practice, word cards, progress, writing and speaking practice. There are 91 grammar points; each of the six levels
 also has 5 short stories, one serial reader of 8 chapters and three practice exams of 30 questions. The exams are in the HSK style but are
 not official papers: no pictures, no handwriting. Grammar already studied is reviewed with 2 questions at the end of
 the daily lesson. Each word has an example sentence, used on its card and in fill-the-gap and listening questions.
 Once a kid knows 40 words the daily lesson also brings a story, which comes back after 1, 3, 7, 16 and 35 days (read
-again or heard), and from 150 words five practice-exam questions. Words are played from real recordings; sentences are read by the computer voice. Spoken tones are
-not checked. Most of the content has not been read by a native speaker: **w** ("this looks wrong") on a new-word
+again or heard), and from 150 words five practice-exam questions. Words are played from real recordings; sentences are read by the computer voice. **Speaking practice** (menu 9) uses the words already learned
+and their sentences: the kid hears one, says it, and hears their recording next to the real one. The computer checks
+the words, **not the tones** (told what to listen for, it accepts wrong tones about half the time or more), so it is
+practice only: it doesn't move the review schedule or count into accuracy. `gtutor update` downloads the Chinese
+speech checker (about 44 MB). Most of the content has not been read by a native speaker: **w** ("this looks wrong") on a new-word
 card, after a wrong answer, in stories, grammar and exams (in word cards: `w 3`) marks it, with an optional note; the
 marks are listed in the parent report until that content changes. Sources and limits: [content/zh/README.md](content/zh/README.md).
 
