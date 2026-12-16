@@ -40,8 +40,8 @@ marks are listed in the parent report until that content changes. Sources and li
 Windows: Settings → Time & language → Language & region → Add a language → Chinese (Simplified); Windows key + Space
 switches keyboards. Menu 8 first asks the kid to type 中文, and only then are writing questions asked: write a word
 (heard, with its English) or a sentence you hear, in the menu and in the daily lesson. Answers must be characters;
-punctuation doesn't count, and a different character with the same sound counts as almost. Pasting is refused (on
-Windows: an answer that is on the clipboard is not accepted).
+punctuation doesn't count, and a different character with the same sound counts as almost. Pasting is blocked, also
+for typed pinyin: on Windows the clipboard is locked while an answer is being typed.
 
 ## Analytics (internal use)
 
