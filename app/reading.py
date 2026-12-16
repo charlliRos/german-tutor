@@ -611,6 +611,7 @@ def lesson(ctx, book: Book, learned_now: set[str] | None = None) -> bool:
     state["next"] = unit.n + 1
     ctx.profile.data["current_book"] = book.id
     if counted:
+        resume.finishing_day(ctx)
         ctx.profile.count(ctx.today, units=1)
     _schedule_reviews(ctx, book, unit, (CAUGHT_EXTRA_SESSIONS if state.pop("caught", False) else 0)
                       + (1 if state.pop("prove_missed", False) else 0))

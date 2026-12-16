@@ -10,6 +10,18 @@ ignored (and dropped). The same design as de-tutor's (crates/de-tutor-core/src/p
 from __future__ import annotations
 
 
+def finishing_day(ctx) -> None:
+    """A warm-up or paragraph is just being finished: it counts for the day it is now. The app may have waited at
+    a question overnight; today's bookmark comes along, so the lesson carries on. ctx.clock None: tests."""
+    clock = getattr(ctx, "clock", None)
+    if clock is None or clock() == ctx.today:
+        return
+    mark = ctx.profile.data.get("resume")
+    if mark and mark.get("date") == ctx.today.isoformat():
+        mark["date"] = clock().isoformat()
+    ctx.today = clock()
+
+
 def today(ctx) -> dict | None:
     """Today's bookmark, or None. Another day's is dropped."""
     mark = ctx.profile.data.get("resume")

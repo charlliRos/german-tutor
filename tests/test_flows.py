@@ -73,6 +73,44 @@ class QuitMidLesson(unittest.TestCase):
         self.assertEqual(ctx.profile.day(TODAY).get("units", 0), 0)
 
 
+class FinishedOnTheNextDay(unittest.TestCase):
+    """Left open mid-lesson and finished the next day: it counts for the day it's finished (the streak)."""
+
+    TOMORROW = TODAY + timedelta(days=1)
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        for target, value in (("app.ui.clear", lambda: None), ("app.ui.keys", lambda options: ""),
+                              ("app.warmup.show_card", lambda *a: None)):
+            patcher = mock.patch(target, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        self.ctx = make_ctx(tmp.name)
+        self.ctx.clock = lambda: self.TOMORROW  # the night passed while a question was waiting
+        self.ctx.profile.data["resume"] = {"date": TODAY.isoformat(), "lesson": "warmup"}
+
+    def test_warmup_counts_for_the_day_it_is_finished(self):
+        def quiz(ctx, word, direction, second_chance=False):
+            if second_chance:
+                raise QuitSession
+            return WRONG
+
+        with mock.patch("app.warmup.quiz", quiz), console.capture():
+            with self.assertRaises(QuitSession):
+                warmup.run_warmup(self.ctx)
+        self.assertEqual(self.ctx.profile.day(self.TOMORROW).get("warmups"), 1)
+        self.assertEqual(self.ctx.today, self.TOMORROW)
+        self.assertEqual(self.ctx.profile.data["resume"]["date"], self.TOMORROW.isoformat())
+        self.assertEqual(self.ctx.profile.data["resume"]["lesson"], "warmup")  # the lesson carries on
+
+    def test_paragraph_counts_for_the_day_it_is_finished(self):
+        with mock.patch("app.reading._three_rounds", return_value=({}, {})), console.capture():
+            reading.lesson(self.ctx, self.ctx.content.books[0], set())
+        self.assertEqual(self.ctx.profile.day(self.TOMORROW).get("units"), 1)
+        self.assertEqual(self.ctx.profile.day(TODAY).get("units", 0), 0)
+
+
 class Repetition(unittest.TestCase):
     """A new paragraph in 3 rounds, then look backs in the next 2 sessions and on days 1, 3, 7, 16, 35."""
 

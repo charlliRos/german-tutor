@@ -5,6 +5,7 @@ import argparse
 import os
 import random
 import sys
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date
 
@@ -36,6 +37,7 @@ class Context:
     audio: Audio
     rng: random.Random
     today: date
+    clock: Callable[[], date] | None = None  # where a finished warm-up or paragraph gets its day (None: today)
     step: str = ""  # e.g. "Today 1/2 · " in front of screen titles during the full lesson
     presence: presence.Presence | None = None  # the others on the same Wi-Fi (None: sharing is off)
     repeat_seconds: float = 0.0  # time spent so far in "again until it sticks" rounds (see repeats.py)
@@ -605,7 +607,7 @@ def main(argv: list[str] | None = None) -> int:
         with console.status("Waking up Fritz (loading the German voice)…"):
             audio = Audio(settings, enabled=not args.no_audio)
         ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
-        ctx = Context(settings, content, profile, audio, random.Random(), date.today())
+        ctx = Context(settings, content, profile, audio, random.Random(), date.today(), clock=date.today)
         if sharing_allowed(ctx):
             ctx.presence = presence.Presence(profile.name)
             ctx.presence.remember(profile.data.get("friends", {}), profile.data.get("friend_addresses", []),

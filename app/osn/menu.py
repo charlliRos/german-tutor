@@ -192,7 +192,8 @@ def welcome(ctx) -> None:
 def run(subject: str, profile, settings: dict, preview: bool, today: date | None = None, rng=None) -> None:
     """The OSN menu for `subject` ("biologi" / "kimia") until the kid leaves (Enter or q)."""
     subj = content.for_kids(content.load_subject(subject, root=content.OSN_DIR), content.OSN_DIR, preview)
-    ctx = lesson.OsnContext(settings, subj, profile, rng or random.Random(), today or date.today(), preview)
+    ctx = lesson.OsnContext(settings, subj, profile, rng or random.Random(), today or date.today(), preview,
+                            None if today else date.today)
     if not subj.atoms:
         ui.console.print(f"[warn]Materi {escape(subj.title or subject)} belum bisa dibuka. "
                          "Minta orang tua melihat content/osn/.[/]")

@@ -12,6 +12,7 @@ preview (teacher preview): the lesson runs on a copy of the state; nothing is sa
 from __future__ import annotations
 
 import time
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date, timedelta
 
@@ -39,6 +40,7 @@ class OsnContext:
     rng: object
     today: date
     preview: bool = False
+    clock: Callable[[], date] | None = None  # the day a finished lesson counts for in the streak (None: today)
 
 
 def _blank_day() -> dict:
@@ -331,8 +333,9 @@ class _Lesson:
     def celebrate(self) -> None:
         """The lesson ran to the end: today counts for the streak; Fritz & Pip cheer for each milestone newly
         reached (one page). Preview: shown, nothing saved (self.st is a copy)."""
-        milestones.finish_lesson(self.st, self.ctx.today)
-        lines = milestones.reached(self.subj, self.st, self.ctx.today)
+        day = self.ctx.clock() if self.ctx.clock else self.ctx.today  # left open overnight: the finishing day
+        milestones.finish_lesson(self.st, day)
+        lines = milestones.reached(self.subj, self.st, day)
         self.save()
         if lines:
             ui.console.print()

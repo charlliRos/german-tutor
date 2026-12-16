@@ -149,6 +149,13 @@ class MenuTest(Case):
             menu.run("demo", self.profile, self.settings, False, rng=random.Random(1))
         self.assertEqual(seen, [TODAY, TODAY + timedelta(days=1)])
 
+    def test_lesson_finished_after_midnight_counts_for_the_new_day(self):
+        ctx = self.ctx()
+        ctx.clock = lambda: TODAY + timedelta(days=1)
+        with mock.patch("app.osn.milestones.reached", return_value=[]):
+            lesson._Lesson(ctx).celebrate()
+        self.assertEqual(self.state()["lesson_days"], [(TODAY + timedelta(days=1)).isoformat()])
+
     def test_quit_in_lesson_back_to_menu(self):
         with mock.patch("app.osn.lesson.run_lesson", side_effect=QuitSession):
             self.run_menu(["1", ""])
