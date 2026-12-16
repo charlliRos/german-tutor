@@ -26,8 +26,8 @@ No AI at runtime. After setup it needs no internet. Speech is generated offline 
 
 Choose **2** on the first screen. Simplified characters, HSK levels 1 to 3: a daily lesson (8 new words plus
 reviews: meaning, character, pinyin typed with tone numbers like `ni3 hao3`, listening, measure words), tone
-practice, grammar, stories, exam practice, word cards and progress. For each of the three levels there are 10 grammar
-points (HSK 2 has one more), 5 short stories, one serial reader of 8 chapters and three practice exams of 30 questions. The exams are in the HSK style but are
+practice, grammar, stories, exam practice, word cards and progress. There are 46 grammar points; each of the three levels
+also has 5 short stories, one serial reader of 8 chapters and three practice exams of 30 questions. The exams are in the HSK style but are
 not official papers: no pictures, no handwriting. Grammar already studied is reviewed with 2 questions at the end of
 the daily lesson. Each word has an example sentence, used on its card and in fill-the-gap and listening questions.
 Once a kid knows 40 words the daily lesson also brings a story, which comes back after 1, 3, 7, 16 and 35 days (read
