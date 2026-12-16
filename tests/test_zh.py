@@ -10,7 +10,7 @@ from unittest import mock
 
 from rich.console import Console
 
-from app import speaking, ui
+from app import report, speaking, ui
 from app.audio import Audio
 from app.answers import ALMOST, CORRECT, WRONG
 from app.profile import Profile
@@ -396,3 +396,21 @@ class DailyParts(unittest.TestCase):
         seen = lesson.state(self.profile)["exam_seen"]
         self.assertEqual(len(seen), 2 * daily.EXAM_QUESTIONS)
         self.assertEqual(len(set(seen)), len(seen))
+
+
+class ParentReport(unittest.TestCase):
+    def setUp(self):
+        Study.setUp(self)
+
+    def test_nothing_for_a_kid_who_never_started_chinese(self):
+        self.assertEqual(report.zh_lines(self.profile, TODAY), [])
+
+    def test_words_days_and_exams(self):
+        zh = lesson.state(self.profile)
+        zh["words"] = {w.id: {"box": 5, "due": "9999"} for w in self.ctx.words[:10]}
+        zh["days"] = {TODAY.isoformat(): {"new": 8, "answered": 8, "right": 6, "done": True}}
+        zh["exams"] = {"e2-mock3": 70}
+        text = "\n".join(report.zh_lines(self.profile, TODAY))
+        self.assertIn("10 of 497 started, [good]10 learned", text)
+        self.assertIn("1 lessons finished, 6 of 8", text)
+        self.assertIn("HSK 2 no. 3 70%", text)
