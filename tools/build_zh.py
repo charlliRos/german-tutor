@@ -66,7 +66,9 @@ def build(source: Path, overrides: dict) -> list[dict]:
                 continue
             pinyin = numbered(key[key.index("[") + 1:-1])
             wid = f"zh:{hanzi}:{pinyin.replace(' ', '')}"
-            en = overrides.get(wid) or overrides.get(hanzi) or meaning(senses, row["POS"])
+            # an override written for a character is about its first reading; another reading needs one for its id
+            first = not any(w.startswith(f"zh:{hanzi}:") for w in seen)
+            en = overrides.get(wid) or (first and overrides.get(hanzi)) or meaning(senses, row["POS"])
             if wid in seen or not en:
                 if not en:
                     lost.append(hanzi)
