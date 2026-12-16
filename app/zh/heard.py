@@ -43,9 +43,19 @@ def _sounds() -> dict[str, str]:
 
 
 def said_it(heard: str, hanzi: str, pinyin: str) -> bool:
-    """A word needs all its syllables heard together; a sentence SENTENCE_SHARE of them."""
-    got = [_sounds().get(c, c) for c in heard if c.isalpha()]
-    want = syllables(pinyin)
+    """A word needs all its syllables heard together; a sentence SENTENCE_SHARE of them.
+
+    Many characters have several readings (睡觉 / 觉得), so the expected text's characters are read as its own
+    pinyin says; _sounds() is only for other characters, heard in their place."""
+    chars, want = [c for c in hanzi if c.isalpha()], syllables(pinyin)
+    own: dict[str, str] = {}
+    if len(chars) == len(want):
+        for c, s in zip(chars, want):
+            own.setdefault(c, s)
+    read = lambda c: own.get(c) or _sounds().get(c, c)  # noqa: E731
+    got = [read(c) for c in heard if c.isalpha()]
+    if own:
+        want = [read(c) for c in chars]  # the same reading on both sides for a character that comes twice
     if not got or not want:
         return False
     if len(want) <= 4:

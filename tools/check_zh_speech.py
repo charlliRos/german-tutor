@@ -9,7 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from app.zh import heard, recordings, words  # noqa: E402
 
-WORDS = ("喜欢", "妈妈", "买", "学校", "朋友", "不但")
+WORDS = ("喜欢", "妈妈", "买", "学校", "朋友", "不但", "睡觉", "便宜", "音乐")
 
 
 def main() -> int:

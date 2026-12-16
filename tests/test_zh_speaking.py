@@ -28,6 +28,14 @@ class Sounds(unittest.TestCase):
         self.assertFalse(heard.said_it("", "喜欢", "xi3 huan5"))
         self.assertFalse(heard.said_it("的", "喜欢", "xi3 huan5"))
 
+    def test_every_word_and_sentence_counts_when_heard_exactly(self):
+        """A character with several readings (睡觉 / 觉得, 便宜 / 方便) must not be judged by the wrong one."""
+        for hanzi, said in (("睡觉", "shui4 jiao4"), ("便宜", "pian2 yi5"), ("音乐", "yin1 yue4"),
+                            ("一点儿", "yi1 dian3 r5")):
+            self.assertTrue(heard.said_it(hanzi, hanzi, said), hanzi)
+        self.assertEqual([w.id for w in words.load() if not heard.said_it(w.hanzi, w.hanzi, w.pinyin)], [])
+        self.assertEqual([zh for zh, said, _ in words.examples().values() if not heard.said_it(zh, zh, said)], [])
+
     def test_a_sentence_needs_most_of_its_syllables(self):
         zh, py = "我爱我的妈妈。", "wo3 ai4 wo3 de5 ma1 ma5"
         self.assertTrue(heard.said_it("我爱我的妈妈", zh, py))
