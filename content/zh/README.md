@@ -30,6 +30,6 @@ AI help; no native speaker has read them. A sentence may use words one level abo
 example sentences, a chapter may use words one level above its own.
 
 Levels 4 to 6 were added on 2026-12-16: words, dictionary meanings and recordings and example sentences, all unread by a person.
-Level 4 got grammar points, stories, a serial reader and exams on 2026-12-17, written with AI help and unread by a
-person; levels 5 and 6 have none yet. Add more with `python tools/zh_content.py <level> <draft> <cedict.txt>` (the
+Levels 4 and 5 got grammar points, stories, serial readers and exams on 2026-12-17, written with AI help and unread by a
+person; level 6 has none yet. Add more with `python tools/zh_content.py <level> <draft> <cedict.txt>` (the
 draft format is described at the top of the tool).

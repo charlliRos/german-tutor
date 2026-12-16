@@ -40,7 +40,11 @@ USUAL = {"了": "le5", "的": "de5", "得": "de5", "地": "de5", "着": "zhe5", 
          "假": "jia4", "间": "jian1", "空": "kong4", "差": "cha4", "转": "zhuan3", "数": "shu4", "背": "bei4",
          "干": "gan4", "分": "fen1", "兴": "xing4", "几": "ji3", "没": "mei2", "上": "shang4", "给": "gei3",
          "便宜": "pian2 yi5", "长大": "zhang3 da4", "长得": "zhang3 de5", "睡着": "shui4 zhao2", "着急": "zhao2 ji2"}
-FIXED = {"社长": "she4 zhang3"}  # words read differently from their parts
+# phrases in which one character has a reading of its own: (phrase, the character, its reading)
+FIXED = [("社长", "长", "zhang3"), ("为人所", "为", "wei2"), ("为大家所", "为", "wei2"), ("为人们所", "为", "wei2"),
+         ("为表面现象所", "为", "wei2"), ("为广大读者所", "为", "wei2"), ("为目的", "为", "wei2"), ("为单位", "为", "wei2"),
+         ("他为榜样", "为", "wei2"), ("人为乐", "为", "wei2"), ("得给家里", "得", "dei3"), ("快去还", "还", "huan2"),
+         ("还钱", "还", "huan2"), ("随地扔", "地", "di4")]
 MEASURE = re.compile(r"[一两二三四五六七八九十几这那每]只(?![是有要好能会想不见])")
 
 
@@ -115,9 +119,9 @@ class Reader:
                 said += reading.split()
         for m in MEASURE.finditer(text):
             said[m.end() - 1] = "zhi1"
-        for word, said_as in FIXED.items():
-            for m in re.finditer(word, text):
-                said[m.start():m.end()] = said_as.split()
+        for phrase, char, said_as in FIXED:
+            for m in re.finditer(phrase, text):
+                said[m.start() + phrase.index(char)] = said_as
         for i, position in enumerate(chars):
             if position in forced:
                 said[i] = forced[position]
