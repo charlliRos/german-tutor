@@ -18,6 +18,6 @@ Put better meanings in `overrides.json`. `starter.json` is the order of the firs
 ## Grammar, stories and practice exams
 
 `grammar.json`, `stories.json` and `exams.json` were written for this app with AI help. The HSK 1 samples were read by
-a native speaker; the rest has not been yet. `python tools/validate_zh.py` checks that each uses only words up to its
-level, that the pinyin matches the word list and that each question has one answer among its options. It cannot tell
+a native speaker; the rest has not been yet. `python tools/validate_zh.py` checks that each splits into listed words up to its
+level (plus a few names and everyday words noted in the item; a compound of listed words also passes), that the pinyin matches the word list and that each question has one answer among its options. It cannot tell
 whether a sentence sounds natural or whether a second option would also fit.
