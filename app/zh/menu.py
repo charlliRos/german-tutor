@@ -10,11 +10,12 @@ from rich.panel import Panel
 
 from .. import attempts, srs, ui
 from ..answers import CORRECT, WRONG
-from . import exam, flags, grammar, lesson, pinyin, recordings, stories, words
+from . import exam, flags, grammar, hanzi, lesson, pinyin, recordings, stories, words
 from .words import Word
 
 MENU = {"1": "Today's lesson", "2": "Tone practice", "3": "Grammar", "4": "Stories", "5": "Exam practice",
-        "6": "Word cards", "7": "My progress"}
+        "6": "Word cards", "7": "My progress", "8": "Writing practice"}
+WRITE_ROUNDS = 10
 TONE_ROUNDS = 10
 PAGE = 15
 CHART = "Tones: 1 high and flat · 2 rising · 3 low (dips) · 4 falling · 5 short and light"
@@ -107,6 +108,62 @@ def progress(ctx: lesson.ZhContext) -> None:
     ui.keys({"": "back"})
 
 
+def _check_typing(ctx: lesson.ZhContext) -> None:
+    """Writing questions are only asked once characters have really arrived from this computer."""
+    ui.clear()
+    ui.title("Writing practice", "Chinese keyboard")
+    ui.console.print(Panel(hanzi.setup_steps(), expand=False, padding=(1, 2), border_style="cyan"))
+    if hanzi.has_characters(ui.ask("To try it, type 中文 (zhongwen), or press Enter to go back:")):
+        lesson.state(ctx.profile)["can_type"] = True
+        ctx.profile.save()
+        ui.console.print("[good]It works. Writing questions are now on, here and in the daily lesson.[/]")
+    else:
+        ui.console.print("[hint]No Chinese characters arrived, so writing stays off.[/]")
+    ui.keys({"": "back to the menu"})
+
+
+def writing(ctx: lesson.ZhContext) -> None:
+    if not lesson.state(ctx.profile).get("can_type"):
+        _check_typing(ctx)
+        return
+    ui.clear()
+    ui.title("Writing practice")
+    options = {"1": "write words"}
+    if ctx.audio.can_speak:
+        options["2"] = "write sentences you hear"
+    choice = ui.keys({**options, "x": "turn writing questions off", "": "back"})
+    if choice == "x":
+        lesson.state(ctx.profile)["can_type"] = False
+        ctx.profile.save()
+    if choice not in ("1", "2"):
+        return
+    kind = "write" if choice == "1" else "dictation"
+    met = lesson.state(ctx.profile)["words"]
+    usable = [w for w in ctx.words if kind == "write" or w.example]
+    pool = [w for w in usable if w.id in met]
+    pool += [w for w in usable if w.id not in met][:max(0, WRITE_ROUNDS - len(pool))]
+    asked = ctx.rng.sample(pool, min(WRITE_ROUNDS, len(pool)))
+    right = 0
+    for n, word in enumerate(asked, 1):
+        try:
+            outcome = lesson.ask(ctx, word, kind, f"Writing {n} of {len(asked)}")
+        except ui.QuitSession as stop:
+            if hasattr(stop, "outcome"):
+                _record_writing(ctx, word, kind, stop.outcome)
+            raise
+        right += outcome == CORRECT
+        _record_writing(ctx, word, kind, outcome)
+    ui.console.print(f"[good]{right} of {len(asked)} right.[/]")
+    ui.keys({"": "back to the menu"})
+
+
+def _record_writing(ctx: lesson.ZhContext, word: Word, kind: str, outcome: str) -> None:
+    attempts.record(ctx.profile, ctx.today, item=word.id, item_version=attempts.version(word.pinyin, word.en),
+                    competency=f"zh.{kind}", subcompetency=f"hsk{word.level}", context="zh.writing",
+                    score=attempts.graded(outcome), grader=lesson.GRADER)
+    ctx.profile.save()
+
+
 def banner(ctx: lesson.ZhContext) -> Panel:
     due, new = lesson.plan(ctx)
     problems = "".join(f"\n[warn]{escape(p)}[/]" for p in ctx.audio.problems)
@@ -130,7 +187,7 @@ def run(profile, settings: dict, audio, today: date | None = None) -> None:
             message = ""
         choice = ""
         try:
-            choice = ui.keys({**MENU, "": "leave"}, hint="[hint]Pick 1–7, or Enter to leave.[/]")
+            choice = ui.keys({**MENU, "": "leave"}, hint="[hint]Pick 1–8, or Enter to leave.[/]")
             if choice == "1":
                 lesson.run_lesson(ctx)
             elif choice == "2":
@@ -145,6 +202,8 @@ def run(profile, settings: dict, audio, today: date | None = None) -> None:
                 word_cards(ctx)
             elif choice == "7":
                 progress(ctx)
+            elif choice == "8":
+                writing(ctx)
             else:
                 return
         except ui.QuitSession:

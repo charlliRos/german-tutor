@@ -4,6 +4,7 @@ from __future__ import annotations
 import os
 import sys
 import time
+import unicodedata
 from contextlib import contextmanager
 
 from rich import box
@@ -666,7 +667,7 @@ def keys(options: dict[str, str], hint: str | None = None, quit_hint: str = QUIT
         hint += "   " + quit_hint
     while True:
         console.print(hint)
-        raw = _read(">").strip().lower()
+        raw = unicodedata.normalize("NFKC", _read(">")).strip().lower()  # a Chinese keyboard's wide keys
         if raw in options:
             return raw
         if raw in QUIT_WORDS:
@@ -681,11 +682,11 @@ CLAIM_KEY = "o"
 CLAIM_LABEL = "my answer was right too"
 
 
-def claim_line() -> None:
+def claim_line(then: str = "then it counts; the word comes back once more to be sure") -> None:
     """The "my answer was right too" option on its own bright line, so nobody misses it (the timed hint line
     below it is long and grey)."""
     console.print(f"[key]{escape('[' + CLAIM_KEY + ']')}[/] [bold]My answer was right too[/] "
-                  "[hint](then it counts; the word comes back once more to be sure)[/]")
+                  f"[hint]({then})[/]")
 
 
 def title(heading: str, sub: str = "") -> None:

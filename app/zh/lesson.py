@@ -14,7 +14,7 @@ from rich.panel import Panel
 
 from .. import attempts, speaking, srs, ui
 from ..answers import ALMOST, CORRECT, WRONG
-from . import flags, pinyin, recordings
+from . import flags, hanzi, pinyin, recordings
 from .words import Word
 
 NEW_PER_DAY = 8
@@ -81,6 +81,10 @@ def kind_for(ctx: ZhContext, word: Word, box: int) -> str:
         kinds.append("gap")
         if ctx.audio is not None and ctx.audio.can_speak:
             kinds.append("sentence")
+    if state(ctx.profile).get("can_type"):
+        kinds.append("write")
+        if box >= 3 and word.example and ctx.audio is not None and ctx.audio.can_speak:
+            kinds.append("dictation")
     return ctx.rng.choice(kinds)
 
 
@@ -169,6 +173,22 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
         ui.console.print("Listen to the sentence. What does it mean?")
         speaking.hear(ctx, sentence)
         outcome = CORRECT if _pick(options) == english else WRONG
+    elif kind == "write":
+        play = (lambda: hear(ctx, word)) if can_listen(ctx, word) else None
+        ui.console.print(f"Write it in characters: [bold]{escape(word.en)}[/]")
+        if play:
+            ui.console.print(f"[hint]{hanzi.REPLAY} = hear it again · {ui.DONT_KNOW} = don't know[/]")
+            play()
+        else:
+            ui.console.print(f"[key]{escape(pinyin.marks(word.pinyin))}[/]")
+        outcome = hanzi.grade_word(ctx.words, hanzi.read(play), word)
+    elif kind == "dictation":
+        sentence, _, english = word.example
+        ui.console.print(f"Listen, and write the sentence in characters.\n[hint]{escape(english)}[/]")
+        ui.console.print(f"[hint]{hanzi.REPLAY} = hear it again · {ui.DONT_KNOW} = don't know[/]")
+        speaking.hear(ctx, sentence)
+        typed = hanzi.read(lambda: speaking.hear(ctx, sentence))
+        outcome = hanzi.grade_sentence(typed, sentence)
     elif kind == "measure":
         ui.console.print(f"Which measure word goes with {shown} ({escape(word.en)})?\n  一 ___ {escape(word.hanzi)}")
         others = sorted({m for w in ctx.words for m in w.measure} - set(word.measure))
@@ -186,6 +206,9 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
     message = {CORRECT: f"[good]{ui.icon('ok')} Right![/]",
                ALMOST: f"[warn]{ui.icon('almost')} Right sounds, but check the tones.[/]",
                WRONG: f"[bad]{ui.icon('bad')} Not quite.[/]"}[outcome]
+    written = kind in ("write", "dictation")
+    if written and outcome == ALMOST:
+        message = f"[warn]{ui.icon('almost')} Same sound, but a different character.[/]"
     ui.console.print(message)
     ui.console.print(Panel(details(word), expand=False, padding=(0, 2),
                            border_style="green" if outcome == CORRECT else "red"))
@@ -194,7 +217,12 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
         if outcome == CORRECT:
             ui.pause(1.5, skippable=True)
         else:
-            flags.keys(ctx, {"": "next"}, f"lesson.{kind}", word.id, word)
+            options = {"": "next"}
+            if written:
+                options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
+                ui.claim_line("then it counts")
+            if flags.keys(ctx, options, f"lesson.{kind}", word.id, word) == ui.CLAIM_KEY:
+                outcome = CORRECT
     return outcome
 
 

@@ -9,7 +9,8 @@ Asked for by the user on 2026-12-16 ("do it all"). Branch `chinese-depth`; merge
 - [x] B. Longer graded readers, read over several days; three practice exams per level.
 - [x] E. Parent report for Chinese; grammar from 31 to about 46 points.
 - [x] C. HSK 4, then 5 and 6: words, meanings, recordings, sentences.
-- [ ] D. Speaking (only if a test shows the offline Chinese speech check tells right from wrong) and typed writing.
+- [x] D1. Typed writing in characters (2026-12-17): off until the kid has typed 中文 on that computer.
+- [ ] D2. Speaking (only if a test shows the offline Chinese speech check tells right from wrong).
 
 ## Rules
 - Single words are played from recordings; the computer voice reads sentences only. No tone is graded by ear.
