@@ -25,3 +25,6 @@ whether a sentence sounds natural or whether a second option would also fit.
 `examples/hsk<level>.tsv` holds one example sentence for each word (word id, sentence, pinyin, English), written with
 AI help; no native speaker has read them. A sentence may use words one level above its own. Add or replace one with
 `python tools/zh_examples.py <level> <draft>` (draft lines: `word|sentence|English`).
+
+`stories.json` also holds one serial reader per level (8 chapters each, ids `r<level>-<n>`), read in order; like the
+example sentences, a chapter may use words one level above its own.

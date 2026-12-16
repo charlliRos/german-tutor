@@ -98,7 +98,8 @@ def check_grammar(points: list[dict]) -> list[str]:
 def check_stories(stories: list[dict]) -> list[str]:
     problems = []
     for story in stories:
-        words = lexicon(story["level"], story.get("names", {}))
+        # a serial reader's chapter may lean one level up, like the example sentences
+        words = lexicon(story["level"] + ("reader" in story), story.get("names", {}))
         for s in [story["title"], *story["sentences"]]:
             problems += check_text(s["zh"], s["py"], words)
         for n, q in enumerate(story["questions"]):
