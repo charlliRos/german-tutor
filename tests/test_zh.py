@@ -206,3 +206,18 @@ class Voice(unittest.TestCase):
                 mock.patch.object(download_voice.sys, "argv", ["x", "zh_CN-huayan-medium"]):
             self.assertEqual(download_voice.main(), 0)
         self.assertIn("/resolve/main/zh/zh_CN/huayan/medium/zh_CN-huayan-medium.onnx", seen[-1])
+
+    def test_the_backup_voice_is_mandarin(self):
+        from app import sysvoice
+        voices = types.SimpleNamespace(stdout="Sinji  zh_HK  # x\nMeijia zh_TW  # x\nTingting  zh_CN  # x\n")
+        with mock.patch.object(sysvoice.sys, "platform", "darwin"), \
+                mock.patch.object(sysvoice.shutil, "which", return_value="say"), \
+                mock.patch.object(sysvoice.subprocess, "run", return_value=voices):
+            self.assertEqual(sysvoice.MacVoice("zh").name, "Tingting")
+
+
+class TonePool(unittest.TestCase):
+    def test_erhua_words_are_left_out(self):
+        ctx = types.SimpleNamespace(words=words.load(), profile=types.SimpleNamespace(data={}))
+        ctx.words = [w for w in ctx.words if w.hanzi in ("玩儿", "我")]
+        self.assertEqual([w.hanzi for w in menu.tone_pool(ctx)], ["我"])

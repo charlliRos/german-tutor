@@ -59,6 +59,10 @@ try {
 
 
 LANGUAGES = {"de": ("German", "Deutsch"), "zh": ("Chinese", "中文")}
+# what each system calls the voice wanted; a bare "zh" could give a Cantonese or Taiwanese one
+WINDOWS_LOCALE = {"zh": "zh-CN"}
+MAC_LOCALE = {"zh": "zh_CN"}
+ESPEAK_VOICE = {"zh": "cmn"}
 
 
 class WindowsVoice:
@@ -67,7 +71,7 @@ class WindowsVoice:
     def __init__(self, language: str = "de") -> None:
         if os.name != "nt":
             raise RuntimeError("the Windows voice only exists on Windows")
-        env = {**os.environ, "GTUTOR_VOICE_LANG": language}
+        env = {**os.environ, "GTUTOR_VOICE_LANG": WINDOWS_LOCALE.get(language, language)}
         self._proc = subprocess.Popen(
             ["powershell", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-Command", "-"],
             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, encoding="utf-8",
@@ -153,7 +157,9 @@ class MacVoice(_CommandVoice):
         if sys.platform != "darwin" or not shutil.which("say"):
             raise RuntimeError("macOS 'say' isn't available")
         voices = subprocess.run(["say", "-v", "?"], capture_output=True, text=True, timeout=20).stdout.splitlines()
-        german = [line.split()[0] for line in voices if f" {language}_" in line or f" {language}-" in line]
+        locale = MAC_LOCALE.get(language)
+        wanted = [f" {locale}"] if locale else [f" {language}_", f" {language}-"]
+        german = [line.split()[0] for line in voices if any(w in line for w in wanted)]
         if not german:
             raise RuntimeError(f"no {LANGUAGES[language][0]} voice is installed (System Settings → Accessibility → Spoken Content)")
         super().__init__()
@@ -172,7 +178,7 @@ class EspeakVoice(_CommandVoice):
         self.language, self.name = language, f"{Path(self._exe).name} ({language})"
 
     def command(self, text: str, speed: float, path: Path) -> list[str]:
-        return [self._exe, "-v", self.language, "-s", str(int(150 * speed)), "-w", str(path), text]
+        return [self._exe, "-v", ESPEAK_VOICE.get(self.language, self.language), "-s", str(int(150 * speed)), "-w", str(path), text]
 
 
 def open_voice(language: str = "de"):

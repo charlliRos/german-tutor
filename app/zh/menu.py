@@ -21,8 +21,9 @@ CHART = "Tones: 1 high and flat · 2 rising · 3 low (dips) · 4 falling · 5 sh
 def tone_pool(ctx: lesson.ZhContext) -> list[Word]:
     """Words for listening to tones: the ones already met, topped up with the first ones to be taught."""
     met = lesson.state(ctx.profile)["words"]
-    pool = [w for w in ctx.words if w.id in met]
-    pool += [w for w in ctx.words if w.id not in met][:max(0, 3 * TONE_ROUNDS - len(pool))]
+    plain = [w for w in ctx.words if " r5" not in w.pinyin]  # wanr is one syllable: no sensible tone count
+    pool = [w for w in plain if w.id in met]
+    pool += [w for w in plain if w.id not in met][:max(0, 3 * TONE_ROUNDS - len(pool))]
     return pool
 
 
