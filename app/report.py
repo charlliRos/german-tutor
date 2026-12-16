@@ -277,6 +277,10 @@ def claim_lines(profile: Profile, content: Content) -> list[str]:
         if c.item.startswith("zh:"):  # Chinese writing: "zh:<characters>:<pinyin>"
             word = c.item.split(":")[1]
             asked = f"write {word}" if c.task == "write" else f"write the sentence with {word}"
+        elif c.item.startswith("zh."):  # Chinese grammar: "zh.<point id>"
+            from .zh import quiz
+            titles = {p["id"]: p["title"] for p in quiz.content("grammar")}
+            asked = f"Chinese grammar: {titles.get(c.item[3:], c.item)}"
         elif c.kind == "grammar":  # "<word>|grammar.<kind>": the word's German and the kind of question
             wid, kind = c.item.split("|grammar.", 1)
             w = content.words.get(wid)
@@ -428,7 +432,7 @@ def osn_lines(profile: Profile, subjects: dict, today: date | None = None, setti
 def zh_lines(profile: Profile, today: date) -> list[str]:
     """The Chinese class, for a kid who has started it: words per level, days, grammar, stories, exams."""
     zh = profile.data.get("zh")
-    if not isinstance(zh, dict) or not (zh.get("words") or zh.get("exams") or zh.get("stories") or zh.get("flags")):
+    if not isinstance(zh, dict) or not (zh.get("words") or zh.get("exams") or zh.get("stories") or zh.get("flags") or zh.get("grammar")):
         return []
     from .zh import flags, lesson, words
     lines = ["[bold]Chinese[/]"]

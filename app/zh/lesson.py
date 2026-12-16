@@ -89,13 +89,18 @@ def kind_for(ctx: ZhContext, word: Word, box: int) -> str:
     return ctx.rng.choice(kinds)
 
 
+def senses(word: Word) -> set[str]:
+    return {s.strip().lower() for s in word.en.split(";")}
+
+
 def choices(ctx: ZhContext, word: Word, field: str) -> list[str]:
     """The right `field` and three others from words of the same level and kind where there are enough."""
-    right = getattr(word, field)
-    alike = [w for w in ctx.words if w.level == word.level and w.pos == word.pos and len(w.hanzi) == len(word.hanzi)]
-    pool = sorted({getattr(w, field) for w in alike if w.id != word.id} - {right})
+    right, mine = getattr(word, field), senses(word)
+    other = [w for w in ctx.words if w.level == word.level and not senses(w) & mine]  # nothing that is also right
+    alike = [w for w in other if w.pos == word.pos and len(w.hanzi) == len(word.hanzi)]
+    pool = sorted({getattr(w, field) for w in alike} - {right})
     if len(pool) < CHOICES - 1:
-        pool = sorted({getattr(w, field) for w in ctx.words if w.level == word.level} - {right})
+        pool = sorted({getattr(w, field) for w in other} - {right})
     options = ctx.rng.sample(pool, CHOICES - 1) + [right]
     ctx.rng.shuffle(options)
     return options
@@ -142,7 +147,7 @@ def _pick(options: list[str]) -> str:
 
 def _type_pinyin() -> str:
     while True:
-        typed = ui.ask("Pinyin with tone numbers (like ni3 hao3):")
+        typed = hanzi.ask_pinyin("Pinyin with tone numbers (like ni3 hao3):")
         if typed:
             return "" if typed == ui.DONT_KNOW else typed
         ui.console.print(f"[hint]Type your answer, or {ui.DONT_KNOW} if you don't know.[/]")
@@ -196,7 +201,7 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
         outcome = hanzi.grade_sentence(typed, sentence)
     elif kind == "measure":
         ui.console.print(f"Which measure word goes with {shown} ({escape(word.en)})?\n  一 ___ {escape(word.hanzi)}")
-        others = sorted({m for w in ctx.words for m in w.measure} - set(word.measure))
+        others = sorted({m for w in ctx.words for m in w.measure} - set(word.measure) - {"个"})  # 个 goes with nearly any noun
         options = ctx.rng.sample(others, CHOICES - 1) + [word.measure[0]]
         ctx.rng.shuffle(options)
         outcome = CORRECT if _pick(options) in word.measure else WRONG

@@ -624,3 +624,66 @@ class ParentReport(unittest.TestCase):
         self.assertIn("10 of 497 started, [good]10 learned", text)
         self.assertIn("1 lessons finished, 6 of 8", text)
         self.assertIn("HSK 2 no. 3 70%", text)
+
+
+class Audit(unittest.TestCase):
+    def setUp(self):
+        Lesson.setUp(self)
+
+    def word(self, hanzi_):
+        return next(w for w in self.ctx.words if w.hanzi == hanzi_)
+
+    def test_no_choice_means_the_same_as_the_asked_word(self):
+        for asked, twins in (("你", {"您", "你们"}), ("听到", {"听见"}), ("汉语", {"中文"})):
+            word = self.word(asked)
+            for seed in range(150):
+                self.ctx.rng = random.Random(seed)
+                self.assertFalse(twins & set(lesson.choices(self.ctx, word, "hanzi")), asked)
+
+    def test_the_general_measure_word_is_never_a_wrong_choice(self):
+        word = next(w for w in self.ctx.words if w.measure and "个" not in w.measure)
+        offered = []
+        with mock.patch.object(lesson, "_pick", side_effect=lambda options: offered.extend(options) or ""), \
+                mock.patch.object(ui, "keys", return_value=""):
+            for _ in range(100):
+                lesson.ask(self.ctx, word, "measure", "1")
+        self.assertNotIn("个", offered)
+
+    def test_pinyin_cannot_be_pasted(self):
+        with mock.patch.object(ui, "ask", side_effect=["ni3 hao3", "ni3"]) as asked, \
+                mock.patch.object(hanzi, "clipboard", side_effect=["ni3 hao3", "ni3 hao3", "", ""]):
+            self.assertEqual(lesson._type_pinyin(), "ni3")
+        self.assertTrue(all(c.kwargs.get("typed") for c in asked.call_args_list))
+
+    def test_a_grammar_claim_reaches_the_parent(self):
+        point = quiz.content("grammar")[0]
+        item = next(i for i in point["items"] if i["kind"] == "order")
+        with mock.patch.object(quiz, "put_in_order", return_value="".join(reversed(item["chunks"]))), \
+                mock.patch.object(ui, "keys", return_value=ui.CLAIM_KEY):
+            self.assertTrue(grammar.ask(self.ctx, point, item, "1"))
+        [claim] = claims.collect([self.profile], {})
+        self.assertFalse(claim.can_add)
+        with mock.patch.object(claims, "load_reviewed", return_value={}):
+            lines = "\n".join(report.claim_lines(self.profile, types.SimpleNamespace(words={})))
+        self.assertIn(point["title"], lines)
+
+    def test_an_exam_question_has_one_id_in_the_exam_and_in_the_lesson(self):
+        e = quiz.content("exams")[0]
+        with mock.patch.object(exam, "_ask", return_value=""), mock.patch.object(ui, "keys", return_value=""):
+            exam.run_exam(self.ctx, e)
+        ids = {event["item"] for event in attempts.read(self.profile) if event["type"] == "attempt"}
+        self.assertIn(f"zh.{e['id']}.order.1", ids)
+
+    def test_grammar_alone_shows_in_the_report(self):
+        lesson.state(self.profile)["grammar"] = {"g1-x": {"box": 1, "due": "2026-12-20"}}
+        self.assertTrue(report.zh_lines(self.profile, TODAY))
+
+    def test_grammar_and_exams_are_picked_by_level(self):
+        top = max(p["level"] for p in quiz.content("grammar"))
+        with mock.patch.object(ui, "keys", side_effect=[str(top), ""]), \
+                mock.patch.object(grammar, "explain") as explained, mock.patch.object(grammar, "practise"):
+            grammar.run(self.ctx)
+        self.assertEqual(explained.call_args.args[1]["level"], top)
+        with mock.patch.object(ui, "keys", side_effect=["2", "1"]), mock.patch.object(exam, "run_exam") as ran:
+            exam.run(self.ctx)
+        self.assertEqual(ran.call_args.args[1]["level"], 2)

@@ -62,11 +62,13 @@ def ask(ctx, point: dict, item: dict, heading: str) -> bool:
     if not ok and given and item["kind"] == "order":  # there can be another good order
         options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
         ui.claim_line("then it counts")
+    claim = {}
     if flags.keys(ctx, options, "grammar", f"zh.{point['id']}", item) == ui.CLAIM_KEY:
         ok = True
+        claim = {"claimed_correct": True, "machine_verdict": WRONG, "task": "grammar"}
     attempts.record(ctx.profile, ctx.today, item=f"zh.{point['id']}", item_version=attempts.version(item),
                     competency="zh.grammar", subcompetency=point["id"], context="zh.grammar",
-                    score=attempts.graded(CORRECT if ok else WRONG), grader=lesson.GRADER, response=given)
+                    score=attempts.graded(CORRECT if ok else WRONG), grader=lesson.GRADER, response=given, **claim)
     return ok
 
 
@@ -100,7 +102,10 @@ def review(ctx) -> None:
 
 def run(ctx) -> None:
     points = quiz.content("grammar")
-    point = next_point(ctx, points)
+    level = quiz.level_menu(ctx, "Grammar", points, states(ctx), "studied")
+    if not level:
+        return
+    point = next_point(ctx, [p for p in points if p["level"] == level])
     if point is None:
         ui.console.print("[good]No grammar is due today.[/]")
         ui.keys({"": "back"})

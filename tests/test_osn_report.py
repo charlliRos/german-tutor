@@ -2,7 +2,7 @@
 import json
 import tempfile
 import unittest
-from datetime import date, timedelta
+from datetime import date, datetime, time, timedelta
 from pathlib import Path
 from unittest import mock
 
@@ -18,10 +18,10 @@ P_ATOM = "demo.sel.transport_aktif"
 
 
 def session(profile, day: date, minutes: float, subject: str = "demo", mode: str = "lesson") -> None:
-    """An osn_session line as the lesson writes it, at noon UTC of `day`."""
+    """An osn_session line as the lesson writes it, at local noon of `day`."""
     path = telemetry.telemetry_path(profile)
     with path.open("a", encoding="utf-8") as f:
-        f.write(json.dumps({"v": 1, "type": "osn_session", "at": f"{day.isoformat()}T12:00:00+00:00",
+        f.write(json.dumps({"v": 1, "type": "osn_session", "at": datetime.combine(day, time(12)).astimezone().isoformat(),
                             "learner": profile.name, "subject": subject, "mode": mode, "minutes": minutes}) + "\n")
 
 

@@ -36,6 +36,19 @@ def pick(options: list[str], extra: dict[str, str] | None = None) -> str:
     return numbers.get(key, key if key in (extra or {}) else "")
 
 
+def level_menu(ctx, title: str, items: list[dict], done: dict, word: str) -> int:
+    """Pick an HSK level, showing how much of it is done; 0 to go back."""
+    ui.clear()
+    ui.title(title)
+    levels = sorted({i["level"] for i in items})
+    for level in levels:
+        ids = [i["id"] for i in items if i["level"] == level]
+        ui.console.print(f"  [key]{level}[/] HSK {level}  [hint]{sum(i in done for i in ids)} of {len(ids)} {word}[/]")
+    choice = ui.keys({**{str(n): "" for n in levels}, "": "back"},
+                     hint="[hint]Pick a level, or Enter to go back.[/]")
+    return int(choice or 0)
+
+
 def put_in_order(ctx, chunks: list[str]) -> str:
     """Show the chunks mixed up and numbered; the sentence the kid builds from the numbers ('' for "don't know")."""
     mixed = shuffled(ctx, chunks)
