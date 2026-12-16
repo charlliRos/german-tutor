@@ -24,7 +24,7 @@ No AI at runtime. After setup it needs no internet. Speech is generated offline 
 
 ## Chinese class (in development)
 
-Choose **2** on the first screen. Simplified characters, HSK words of levels 1 to 6 (sentences, grammar, stories and exams for levels 1 to 3 so far): a daily lesson (8 new words plus
+Choose **2** on the first screen. Simplified characters, HSK words of levels 1 to 6 (an example sentence for every word; grammar, stories and exams for levels 1 to 3): a daily lesson (8 new words plus
 reviews: meaning, character, pinyin typed with tone numbers like `ni3 hao3`, listening, measure words), tone
 practice, grammar, stories, exam practice, word cards and progress. There are 46 grammar points; each of the three levels
 also has 5 short stories, one serial reader of 8 chapters and three practice exams of 30 questions. The exams are in the HSK style but are
