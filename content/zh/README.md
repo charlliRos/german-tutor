@@ -29,7 +29,7 @@ AI help; no native speaker has read them. A sentence may use words one level abo
 `stories.json` also holds one serial reader per level (8 chapters each, ids `r<level>-<n>`), read in order; like the
 example sentences, a chapter may use words one level above its own.
 
-Levels 4 to 6 were added on 2026-12-16: words, dictionary meanings and recordings and example sentences, all unread by a person.
-Levels 4 and 5 got grammar points, stories, serial readers and exams on 2026-12-17, written with AI help and unread by a
-person; level 6 has none yet. Add more with `python tools/zh_content.py <level> <draft> <cedict.txt>` (the
-draft format is described at the top of the tool).
+Levels 4 to 6 were added on 2026-12-16: words, dictionary meanings, recordings and example sentences. Their grammar
+points, stories, serial readers and practice exams followed on 2026-12-17. All of it was written with AI help and is
+unread by a person. Add more with `python tools/zh_content.py <level> <draft> <cedict.txt>` (the draft format is
+described at the top of the tool).

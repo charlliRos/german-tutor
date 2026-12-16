@@ -478,6 +478,11 @@ class Content(unittest.TestCase):
     def test_the_shipped_grammar_stories_and_exams_pass_the_checks(self):
         self.assertEqual(validate_zh.check_all(), [])
 
+    def test_a_phrase_cannot_take_the_wrong_reading(self):
+        words_ = validate_zh.lexicon(6, {})
+        self.assertEqual(validate_zh.check_text("睡不着", "shui4 bu4 zhao2", words_), [])
+        self.assertTrue(validate_zh.check_text("睡不着", "shui4 bu4 zhe5", words_))
+
     def test_the_checker_catches_bad_content(self):
         words_ = validate_zh.lexicon(1, {})
         self.assertEqual(validate_zh.check_text("我喝茶。", "wo3 he1 cha2", words_), [])
