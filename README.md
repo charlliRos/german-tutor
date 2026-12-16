@@ -55,7 +55,7 @@ resume where they stopped after being offline, and never slow the app down. The 
 SQLite and shows a dashboard at `/?key=<secret>`. Set it up with `GTUTOR_ANALYTICS_KEY=<admin secret> [GTUTOR_ANALYTICS_UPLOAD_KEY=<upload secret>] python3
 server/analytics_server.py --host <address> --port 8765`.
 
-The dashboard counts days since practice in the server's local date: start it with the kids' time zone
+Chinese answers count in all its tables, and also get a table of their own (Chinese class). The dashboard counts days since practice in the server's local date: start it with the kids' time zone
 (for example `TZ=Asia/Jakarta`).
 
 ## Install

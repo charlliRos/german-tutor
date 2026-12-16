@@ -39,6 +39,7 @@ class ParentOverview(unittest.TestCase):
         self.assertIn("Chinese in a row", text)
         self.assertIn("2 of 7 days", text)
         self.assertIn("2 days", text)
+        self.assertNotIn("never", text)  # a kid who only does Chinese has practised
 
     def test_a_narrow_window_keeps_the_count(self):
         text = overview([german_kid(), chinese_kid()], width=80)
