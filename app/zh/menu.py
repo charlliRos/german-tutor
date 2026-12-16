@@ -160,7 +160,7 @@ def writing(ctx: lesson.ZhContext) -> None:
 def _record_writing(ctx: lesson.ZhContext, word: Word, kind: str, outcome: str) -> None:
     attempts.record(ctx.profile, ctx.today, item=word.id, item_version=attempts.version(word.pinyin, word.en),
                     competency=f"zh.{kind}", subcompetency=f"hsk{word.level}", context="zh.writing",
-                    score=attempts.graded(outcome), grader=lesson.GRADER)
+                    score=attempts.graded(outcome), grader=lesson.GRADER, **ctx.last)
     ctx.profile.save()
 
 
