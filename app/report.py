@@ -422,6 +422,41 @@ def osn_lines(profile: Profile, subjects: dict, today: date | None = None, setti
     return lines + [""] if lines else []
 
 
+def zh_lines(profile: Profile, today: date) -> list[str]:
+    """The Chinese class, for a kid who has started it: words per level, days, grammar, stories, exams."""
+    zh = profile.data.get("zh")
+    if not isinstance(zh, dict) or not (zh.get("words") or zh.get("exams") or zh.get("stories")):
+        return []
+    from .zh import lesson, words
+    lines = ["[bold]Chinese[/]"]
+    states, everything = zh.get("words") or {}, words.load()
+    for level in sorted({w.level for w in everything}):
+        ids = [w.id for w in everything if w.level == level]
+        started = sum(1 for i in ids if i in states)
+        if started:
+            learned = sum(1 for i in ids if states.get(i, {}).get("box", 0) >= srs.LEARNED_BOX)
+            lines.append(f"  HSK {level} words: {started} of {len(ids)} started, [good]{learned} learned[/]")
+    days = zh.get("days") or {}
+    week = [(today - timedelta(days=n)).isoformat() for n in range(7)]
+    finished = sum(1 for d in week if days.get(d, {}).get("done"))
+    answered = sum(days.get(d, {}).get("answered", 0) for d in week)
+    right = sum(days.get(d, {}).get("right", 0) for d in week)
+    lines.append(f"  Last 7 days: {finished} lessons finished, {right} of {answered} words right the first time · "
+                 f"days in a row: {lesson.streak(profile, today)}")
+    lines.append(f"  Stories read: {len(zh.get('stories') or {})} · grammar points studied: {len(zh.get('grammar') or {})}")
+    exams = zh.get("exams") or {}
+    if exams:
+        lines.append("  Best practice-exam scores (60% passes): "
+                     + " · ".join(f"{escape_exam(k)} {v}%" for k, v in sorted(exams.items())))
+    return lines + [""]
+
+
+def escape_exam(exam_id: str) -> str:
+    """'e2-mock3' -> 'HSK 2 no. 3'."""
+    level, _, number = exam_id.partition("-mock")
+    return ui.escape(f"HSK {level.lstrip('e')} no. {number or 1}")
+
+
 def _report(profile: Profile, content: Content, today: date, subjects: dict | None = None,
             settings: dict | None = None) -> None:
     name = ui.escape(profile.name)
@@ -431,6 +466,8 @@ def _report(profile: Profile, content: Content, today: date, subjects: dict | No
     console.print(_repetition(profile, content, today))
     console.print()
     for line in osn_lines(profile, subjects or {}, today, settings):
+        console.print(line)
+    for line in zh_lines(profile, today):
         console.print(line)
     for line in skill_lines(profile, content, today):
         console.print(line)

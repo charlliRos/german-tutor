@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ZH = Path(__file__).resolve().parent.parent / "content" / "zh"
-LEVELS = ("1", "2", "3")
+LEVELS = ("1", "2", "3", "4", "5", "6")
 ENTRY = re.compile(r"^(\S+) (\S+) \[([^\]]*)\] /(.*)/\s*$")
 SKIP = re.compile(r"^(surname |variant of|old variant|erhua (variant|form) of|CL:|see |\(archaic\)|\(old\)|abbr\. for|also pr\.|used in )", re.I)
 
@@ -66,7 +66,7 @@ def build(source: Path, overrides: dict) -> list[dict]:
                 continue
             pinyin = numbered(key[key.index("[") + 1:-1])
             wid = f"zh:{hanzi}:{pinyin.replace(' ', '')}"
-            en = overrides.get(hanzi) or meaning(senses, row["POS"])
+            en = overrides.get(wid) or overrides.get(hanzi) or meaning(senses, row["POS"])
             if wid in seen or not en:
                 if not en:
                     lost.append(hanzi)

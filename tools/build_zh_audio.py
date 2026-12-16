@@ -38,13 +38,15 @@ def plan(word: dict, source: Path, shared: Counter) -> list[tuple[str, Path]]:
 
 def main(source: Path) -> int:
     words = json.loads((ZH / "words.json").read_text(encoding="utf-8"))
-    shared = Counter(w["hanzi"] for w in words)
+    # a word's readings, counted up to its own level (at least 3): adding higher levels must not change the
+    # recordings lower words already have
+    counts = {top: Counter(w["hanzi"] for w in words if w["level"] <= top) for top in {max(3, w["level"]) for w in words}}
     target = ZH / "audio"
     shutil.rmtree(target, ignore_errors=True)
     target.mkdir()
     index, without = {}, []
     for word in words:
-        parts = plan(word, source, shared)
+        parts = plan(word, source, counts[max(3, word["level"])])
         if not parts:
             without.append(word["hanzi"])
             continue

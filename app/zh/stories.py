@@ -49,23 +49,29 @@ def run_story(ctx, story: dict) -> None:
                         competency="zh.reading", subcompetency=f"hsk{story['level']}", context="zh.story",
                         score=attempts.graded(CORRECT if ok else WRONG), grader=lesson.GRADER, response=given)
         ui.keys({"": "next"})
-    lesson.state(ctx.profile).setdefault("stories", {})[story["id"]] = {
-        "right": right, "of": len(story["questions"]), "date": ctx.today.isoformat()}
+    lesson.state(ctx.profile).setdefault("stories", {}).setdefault(story["id"], {}).update(
+        right=right, of=len(story["questions"]), date=ctx.today.isoformat())
     ctx.profile.save()
     ui.console.print(f"[good]{right} of {len(story['questions'])} right.[/]")
     ui.keys({"": "back to the menu"})
 
 
 def run(ctx) -> None:
-    stories = sorted(quiz.content("stories"), key=lambda s: s["level"])
+    all_stories = quiz.content("stories")
+    levels = sorted({s["level"] for s in all_stories})
     ui.clear()
     ui.title("Stories")
+    level = ui.keys({**{str(n): f"HSK {n}" for n in levels}, "": "back"})
+    if not level:
+        return
+    stories = [s for s in all_stories if s["level"] == int(level)]
+    ui.clear()
+    ui.title("Stories", f"HSK {level}")
     read_before = lesson.state(ctx.profile).get("stories", {})
     for i, s in enumerate(stories, 1):
         done = read_before.get(s["id"])
         mark = f"  [hint]read: {done['right']}/{done['of']}[/]" if done else ""
-        ui.console.print(f"  [key]{i}[/] HSK {s['level']}  [bold]{escape(s['title']['zh'])}[/]  "
-                         f"[hint]{escape(s['title']['en'])}[/]{mark}")
+        ui.console.print(f"  [key]{i}[/] [bold]{escape(s['title']['zh'])}[/]  [hint]{escape(s['title']['en'])}[/]{mark}")
     choice = ui.keys({**{str(i): "" for i in range(1, len(stories) + 1)}, "": "back"},
                      hint="[hint]Pick a number, or Enter to go back.[/]")
     if choice:

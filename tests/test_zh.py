@@ -10,11 +10,11 @@ from unittest import mock
 
 from rich.console import Console
 
-from app import speaking, ui
+from app import report, speaking, ui
 from app.audio import Audio
 from app.answers import ALMOST, CORRECT, WRONG
 from app.profile import Profile
-from app.zh import exam, grammar, lesson, menu, pinyin, quiz, recordings, stories, words
+from app.zh import daily, exam, grammar, lesson, menu, pinyin, quiz, recordings, stories, words
 from tools import validate_zh
 
 TODAY = date(2026, 12, 16)
@@ -65,7 +65,7 @@ class WordList(unittest.TestCase):
         self.assertGreater(len(all_words), 2000)
         self.assertEqual(len({w.id for w in all_words}), len(all_words))
         for w in all_words:
-            self.assertTrue(w.hanzi and w.en and w.level in (1, 2, 3), w.id)
+            self.assertTrue(w.hanzi and w.en and w.level in range(1, 7), w.id)
             self.assertRegex(w.pinyin, r"^[a-z]+[1-5]( [a-z]+[1-5])*$", w.id)
 
     def test_every_starter_word_exists_and_comes_first(self):
@@ -142,7 +142,7 @@ class Lesson(unittest.TestCase):
     def test_every_question_kind_can_be_built_without_sound(self):
         for word in self.ctx.words[:60]:
             for box in range(6):
-                self.assertIn(lesson.kind_for(self.ctx, word, box), ("meaning", "recall", "pinyin", "measure"))
+                self.assertIn(lesson.kind_for(self.ctx, word, box), ("meaning", "recall", "pinyin", "measure", "gap", "sentence"))
 
     def test_choices_hold_the_answer_once(self):
         word = self.ctx.words[0]
@@ -337,3 +337,85 @@ class Study(unittest.TestCase):
             exam.run_exam(self.ctx, exam_)
         self.assertIn("Listening was left out", self.out.getvalue())
         self.assertIn(f"0 of {len(exam_['reading']) + len(exam_['order'])} =", self.out.getvalue())
+
+
+class Sentences(unittest.TestCase):
+    def setUp(self):
+        Study.setUp(self)
+        self.word = next(w for w in self.ctx.words if w.example and w.level == 1)
+
+    def test_every_word_has_a_sentence_containing_it(self):
+        for w in self.ctx.words:
+            if w.level <= 3:  # HSK 4-6 sentences are still being written
+                self.assertTrue(w.example and w.hanzi in w.example[0], w.hanzi)
+
+    def test_fill_the_gap_hides_the_word(self):
+        with mock.patch.object(lesson, "_pick", return_value=self.word.hanzi) as pick, \
+                mock.patch.object(ui, "pause"), mock.patch.object(lesson, "hear"):
+            self.assertEqual(lesson.ask(self.ctx, self.word, "gap", "x"), CORRECT)
+        self.assertIn(self.word.hanzi, pick.call_args.args[0])
+        self.assertIn(self.word.example[0].replace(self.word.hanzi, "___"), self.out.getvalue())
+
+    def test_hearing_a_sentence(self):
+        with mock.patch.object(lesson, "_pick", return_value=self.word.example[2]), \
+                mock.patch.object(ui, "pause"), mock.patch.object(lesson, "hear"):
+            self.assertEqual(lesson.ask(self.ctx, self.word, "sentence", "x"), CORRECT)
+        speaking.hear.assert_called_with(self.ctx, self.word.example[0])
+
+
+class DailyParts(unittest.TestCase):
+    def setUp(self):
+        Study.setUp(self)
+
+    def know(self, n):
+        lesson.state(self.profile)["words"] = {w.id: {"box": 2, "due": "9999"} for w in self.ctx.words[:n]}
+
+    def test_beginners_get_only_the_words(self):
+        self.know(daily.STORY_FROM - 1)
+        with mock.patch.object(stories, "run_story") as story, mock.patch.object(daily, "exam_part") as part:
+            daily.extras(self.ctx)
+        self.assertFalse(story.called or part.called)
+
+    def test_a_story_is_new_first_and_comes_back_later(self):
+        self.know(daily.STORY_FROM)
+        with mock.patch.object(quiz, "pick", return_value=""):
+            daily.story_part(self.ctx)
+        (story_id, state), = lesson.state(self.profile)["stories"].items()
+        self.assertEqual(state["due"], (TODAY + timedelta(days=1)).isoformat())
+        self.ctx.today = TODAY + timedelta(days=1)
+        self.assertEqual(daily.due_look_back(self.ctx, quiz.content("stories"))["id"], story_id)
+        with mock.patch.object(quiz, "pick", return_value="") as pick:
+            daily.story_part(self.ctx)
+        self.assertEqual(pick.call_count, daily.HEARD)
+        self.assertEqual(state["due"], (self.ctx.today + timedelta(days=3)).isoformat())
+
+    def test_exam_questions_are_not_repeated_until_all_are_seen(self):
+        self.know(daily.EXAM_FROM)
+        with mock.patch.object(quiz, "pick", return_value=""), mock.patch.object(quiz, "put_in_order", return_value=""):
+            daily.exam_part(self.ctx)
+            daily.exam_part(self.ctx)
+        seen = lesson.state(self.profile)["exam_seen"]
+        self.assertEqual(len(seen), 2 * daily.EXAM_QUESTIONS)
+        self.assertEqual(len(set(seen)), len(seen))
+
+    def test_higher_words_keep_the_highest_stories_and_exams(self):
+        lesson.state(self.profile)["words"] = {next(w.id for w in self.ctx.words if w.level == 5): {}}
+        self.assertEqual(daily.level(self.ctx), 3)
+
+
+class ParentReport(unittest.TestCase):
+    def setUp(self):
+        Study.setUp(self)
+
+    def test_nothing_for_a_kid_who_never_started_chinese(self):
+        self.assertEqual(report.zh_lines(self.profile, TODAY), [])
+
+    def test_words_days_and_exams(self):
+        zh = lesson.state(self.profile)
+        zh["words"] = {w.id: {"box": 5, "due": "9999"} for w in self.ctx.words[:10]}
+        zh["days"] = {TODAY.isoformat(): {"new": 8, "answered": 8, "right": 6, "done": True}}
+        zh["exams"] = {"e2-mock3": 70}
+        text = "\n".join(report.zh_lines(self.profile, TODAY))
+        self.assertIn("10 of 497 started, [good]10 learned", text)
+        self.assertIn("1 lessons finished, 6 of 8", text)
+        self.assertIn("HSK 2 no. 3 70%", text)

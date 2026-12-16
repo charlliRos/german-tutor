@@ -21,3 +21,13 @@ Put better meanings in `overrides.json`. `starter.json` is the order of the firs
 a native speaker; the rest has not been yet. `python tools/validate_zh.py` checks that each splits into listed words up to its
 level (plus a few names and everyday words noted in the item; a compound of listed words also passes), that the pinyin matches the word list and that each question has one answer among its options. It cannot tell
 whether a sentence sounds natural or whether a second option would also fit.
+
+`examples/hsk<level>.tsv` holds one example sentence for each word (word id, sentence, pinyin, English), written with
+AI help; no native speaker has read them. A sentence may use words one level above its own. Add or replace one with
+`python tools/zh_examples.py <level> <draft>` (draft lines: `word|sentence|English`).
+
+`stories.json` also holds one serial reader per level (8 chapters each, ids `r<level>-<n>`), read in order; like the
+example sentences, a chapter may use words one level above its own.
+
+Levels 4 to 6 were added on 2026-12-16: words, dictionary meanings and recordings, all unread by a person. Their example
+sentences are still to be written.

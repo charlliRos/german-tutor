@@ -1019,6 +1019,441 @@
   ]
  },
  {
+  "id": "g1-you",
+  "level": 1,
+  "title": "有 and 没有: having, there is",
+  "explain": "有 (yǒu) means to have, or there is. Its negative is always 没有, never 不有. Place + 有 + thing says what is there.",
+  "examples": [
+   {
+    "zh": "我有两个弟弟。",
+    "py": "wo3 you3 liang3 ge4 di4 di5",
+    "en": "I have two younger brothers."
+   },
+   {
+    "zh": "桌子上有一本书。",
+    "py": "zhuo1 zi5 shang4 you3 yi1 ben3 shu1",
+    "en": "There is a book on the table."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "我___有钱。",
+    "options": [
+     "没",
+     "不",
+     "很"
+    ],
+    "answer": "没",
+    "py": "wo3 mei2 you3 qian2",
+    "en": "I have no money.",
+    "why": "有 is negated with 没."
+   },
+   {
+    "kind": "gap",
+    "zh": "房间里___三个人。",
+    "options": [
+     "有",
+     "是",
+     "在"
+    ],
+    "answer": "有",
+    "py": "fang2 jian1 li3 you3 san1 ge4 ren2",
+    "en": "There are three people in the room.",
+    "why": "Place + 有 + thing."
+   },
+   {
+    "kind": "gap",
+    "zh": "我的书___桌子上。",
+    "options": [
+     "在",
+     "有",
+     "是"
+    ],
+    "answer": "在",
+    "py": "wo3 de5 shu1 zai4 zhuo1 zi5 shang4",
+    "en": "My book is on the table.",
+    "why": "Thing + 在 + place."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "学校里",
+     "有",
+     "一个",
+     "图书馆"
+    ],
+    "answers": [
+     "学校里有一个图书馆"
+    ],
+    "py": "xue2 xiao4 li3 you3 yi1 ge4 tu2 shu1 guan3",
+    "en": "There is a library in the school."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "你",
+     "有",
+     "没有",
+     "哥哥"
+    ],
+    "answers": [
+     "你有没有哥哥"
+    ],
+    "py": "ni3 you3 mei2 you3 ge1 ge5",
+    "en": "Do you have an older brother?"
+   }
+  ]
+ },
+ {
+  "id": "g1-hen-adj",
+  "level": 1,
+  "title": "很 + adjective: describing",
+  "explain": "Chinese needs no \"is\" before an adjective: 我很忙 (I am busy). 很 is often only filling and not strongly \"very\". Say no with 不.",
+  "examples": [
+   {
+    "zh": "今天很热。",
+    "py": "jin1 tian1 hen3 re4",
+    "en": "It is hot today."
+   },
+   {
+    "zh": "这个菜不好吃。",
+    "py": "zhe4 ge4 cai4 bu4 hao3 chi1",
+    "en": "This dish is not tasty."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "我妈妈___忙。",
+    "options": [
+     "很",
+     "是",
+     "有"
+    ],
+    "answer": "很",
+    "py": "wo3 ma1 ma5 hen3 mang2",
+    "en": "My mum is busy.",
+    "why": "Adjectives take 很, not 是."
+   },
+   {
+    "kind": "gap",
+    "zh": "这本书___贵。",
+    "options": [
+     "不",
+     "没",
+     "是"
+    ],
+    "answer": "不",
+    "py": "zhe4 ben3 shu1 bu4 gui4",
+    "en": "This book is not expensive.",
+    "why": "Adjectives are negated with 不."
+   },
+   {
+    "kind": "gap",
+    "zh": "这个学校___大了！",
+    "options": [
+     "太",
+     "很",
+     "是"
+    ],
+    "answer": "太",
+    "py": "zhe4 ge4 xue2 xiao4 tai4 da4 le5",
+    "en": "This school is so big!",
+    "why": "太 ... 了."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "他的",
+     "房间",
+     "很",
+     "干净"
+    ],
+    "answers": [
+     "他的房间很干净"
+    ],
+    "py": "ta1 de5 fang2 jian1 hen3 gan1 jing4",
+    "en": "His room is clean."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "今天",
+     "天气",
+     "不",
+     "好"
+    ],
+    "answers": [
+     "今天天气不好"
+    ],
+    "py": "jin1 tian1 tian1 qi4 bu4 hao3",
+    "en": "The weather is not good today."
+   }
+  ]
+ },
+ {
+  "id": "g1-dou-ye",
+  "level": 1,
+  "title": "也 and 都: also, all",
+  "explain": "也 (yě) also and 都 (dōu) all stand before the verb, never at the end. Together: 也都.",
+  "examples": [
+   {
+    "zh": "我也是学生。",
+    "py": "wo3 ye3 shi4 xue2 sheng5",
+    "en": "I am a student too."
+   },
+   {
+    "zh": "我们都喜欢唱歌。",
+    "py": "wo3 men5 dou1 xi3 huan5 chang4 ge1",
+    "en": "We all like singing."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "他喜欢打球，我___喜欢。",
+    "options": [
+     "也",
+     "都",
+     "很"
+    ],
+    "answer": "也",
+    "py": "ta1 xi3 huan5 da3 qiu2 wo3 ye3 xi3 huan5",
+    "en": "He likes ball games and so do I.",
+    "why": "Too: 也."
+   },
+   {
+    "kind": "gap",
+    "zh": "爸爸和妈妈___是老师。",
+    "options": [
+     "都",
+     "也",
+     "很"
+    ],
+    "answer": "都",
+    "py": "ba4 ba5 he2 ma1 ma5 dou1 shi4 lao3 shi1",
+    "en": "Dad and Mum are both teachers.",
+    "why": "Both, all: 都."
+   },
+   {
+    "kind": "gap",
+    "zh": "你去，我___去。",
+    "options": [
+     "也",
+     "都",
+     "很"
+    ],
+    "answer": "也",
+    "py": "ni3 qu4 wo3 ye3 qu4",
+    "en": "If you go, I'll go too.",
+    "why": "也 = also."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "我们",
+     "都",
+     "是",
+     "中国人"
+    ],
+    "answers": [
+     "我们都是中国人"
+    ],
+    "py": "wo3 men5 dou1 shi4 zhong1 guo2 ren2",
+    "en": "We are all Chinese."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "我",
+     "也",
+     "想",
+     "喝水"
+    ],
+    "answers": [
+     "我也想喝水"
+    ],
+    "py": "wo3 ye3 xiang3 he1 shui3",
+    "en": "I'd like water too."
+   }
+  ]
+ },
+ {
+  "id": "g1-bie-qing",
+  "level": 1,
+  "title": "请 and 别: please, don't",
+  "explain": "请 (qǐng) + verb asks politely. 别 (bié) + verb tells someone not to. 不要 also means don't.",
+  "examples": [
+   {
+    "zh": "请坐。",
+    "py": "qing3 zuo4",
+    "en": "Please sit down."
+   },
+   {
+    "zh": "别走！",
+    "py": "bie2 zou3",
+    "en": "Don't go!"
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "___进，请进！",
+    "options": [
+     "请",
+     "别",
+     "很"
+    ],
+    "answer": "请",
+    "py": "qing3 jin4 qing3 jin4",
+    "en": "Come in, come in!",
+    "why": "A polite invitation: 请."
+   },
+   {
+    "kind": "gap",
+    "zh": "弟弟在睡觉，你___说话。",
+    "options": [
+     "别",
+     "请",
+     "很"
+    ],
+    "answer": "别",
+    "py": "di4 di5 zai4 shui4 jiao4 ni3 bie2 shuo1 hua4",
+    "en": "My brother is asleep, don't talk.",
+    "why": "Stop someone: 别."
+   },
+   {
+    "kind": "gap",
+    "zh": "外边下雨了，你___出去了。",
+    "options": [
+     "别",
+     "请",
+     "没"
+    ],
+    "answer": "别",
+    "py": "wai4 bian5 xia4 yu3 le5 ni3 bie2 chu1 qu4 le5",
+    "en": "It's raining, don't go out.",
+    "why": "别 ... 了."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "请",
+     "你",
+     "再",
+     "说一次"
+    ],
+    "answers": [
+     "请你再说一次"
+    ],
+    "py": "qing3 ni3 zai4 shuo1 yi1 ci4",
+    "en": "Please say it once more."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "上课",
+     "别",
+     "看",
+     "手机"
+    ],
+    "answers": [
+     "上课别看手机"
+    ],
+    "py": "shang4 ke4 bie2 kan4 shou3 ji1",
+    "en": "Don't look at your phone in class."
+   }
+  ]
+ },
+ {
+  "id": "g1-he-gen",
+  "level": 1,
+  "title": "和 and 跟: and, with",
+  "explain": "和 (hé) joins two nouns: 我和你. 跟 ... 一起 means together with. Don't use 和 to join two sentences.",
+  "examples": [
+   {
+    "zh": "我和他是同学。",
+    "py": "wo3 he2 ta1 shi4 tong2 xue2",
+    "en": "He and I are classmates."
+   },
+   {
+    "zh": "我跟妈妈一起去。",
+    "py": "wo3 gen1 ma1 ma5 yi1 qi3 qu4",
+    "en": "I'm going with Mum."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "我喜欢米饭___面包。",
+    "options": [
+     "和",
+     "也",
+     "都"
+    ],
+    "answer": "和",
+    "py": "wo3 xi3 huan5 mi3 fan4 he2 mian4 bao1",
+    "en": "I like rice and bread.",
+    "why": "Two nouns: 和."
+   },
+   {
+    "kind": "gap",
+    "zh": "我___你一起去。",
+    "options": [
+     "跟",
+     "也",
+     "都"
+    ],
+    "answer": "跟",
+    "py": "wo3 gen1 ni3 yi1 qi3 qu4",
+    "en": "I'll go with you.",
+    "why": "跟 ... 一起."
+   },
+   {
+    "kind": "gap",
+    "zh": "爸爸___妈妈都很忙。",
+    "options": [
+     "和",
+     "也",
+     "很"
+    ],
+    "answer": "和",
+    "py": "ba4 ba5 he2 ma1 ma5 dou1 hen3 mang2",
+    "en": "Dad and Mum are both busy.",
+    "why": "和 joins nouns."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "他",
+     "跟",
+     "朋友",
+     "一起",
+     "打球"
+    ],
+    "answers": [
+     "他跟朋友一起打球"
+    ],
+    "py": "ta1 gen1 peng2 you5 yi1 qi3 da3 qiu2",
+    "en": "He plays ball with friends."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "我",
+     "有",
+     "一个哥哥和一个妹妹"
+    ],
+    "answers": [
+     "我有一个哥哥和一个妹妹"
+    ],
+    "py": "wo3 you3 yi1 ge4 ge1 ge5 he2 yi1 ge4 mei4 mei5",
+    "en": "I have a brother and a sister."
+   }
+  ]
+ },
+ {
   "id": "g2-guo",
   "level": 2,
   "title": "过: ever done",
@@ -2125,6 +2560,441 @@
   ]
  },
  {
+  "id": "g2-verb-verb",
+  "level": 2,
+  "title": "看看, 看一下: just a little",
+  "explain": "Doubling a verb, or adding 一下 after it, makes it light and polite: 你看看, 等一下.",
+  "examples": [
+   {
+    "zh": "你看看这本书。",
+    "py": "ni3 kan4 kan4 zhe4 ben3 shu1",
+    "en": "Have a look at this book."
+   },
+   {
+    "zh": "请等一下。",
+    "py": "qing3 deng3 yi1 xia4",
+    "en": "Please wait a moment."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "我可以问一___吗？",
+    "options": [
+     "下",
+     "本",
+     "口"
+    ],
+    "answer": "下",
+    "py": "wo3 ke3 yi3 wen4 yi1 xia4 ma5",
+    "en": "May I ask something?",
+    "why": "Verb + 一下."
+   },
+   {
+    "kind": "gap",
+    "zh": "周末我喜欢看___书。",
+    "options": [
+     "看",
+     "一",
+     "过"
+    ],
+    "answer": "看",
+    "py": "zhou1 mo4 wo3 xi3 huan5 kan4 kan4 shu1",
+    "en": "At weekends I like to do a bit of reading.",
+    "why": "Doubled verb: 看看书."
+   },
+   {
+    "kind": "gap",
+    "zh": "请大家想___想。",
+    "options": [
+     "一",
+     "不",
+     "没"
+    ],
+    "answer": "一",
+    "py": "qing3 da4 jia1 xiang3 yi1 xiang3",
+    "en": "Everyone, have a think.",
+    "why": "想一想 = 想想."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "请",
+     "帮我",
+     "看",
+     "一下"
+    ],
+    "answers": [
+     "请帮我看一下"
+    ],
+    "py": "qing3 bang1 wo3 kan4 yi1 xia4",
+    "en": "Please have a look for me."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "咱们",
+     "出去",
+     "走走",
+     "吧"
+    ],
+    "answers": [
+     "咱们出去走走吧"
+    ],
+    "py": "zan2 men5 chu1 qu4 zou3 zou3 ba5",
+    "en": "Let's go out for a stroll."
+   }
+  ]
+ },
+ {
+  "id": "g2-hui-future",
+  "level": 2,
+  "title": "会: will",
+  "explain": "会 (huì) also says what is likely to happen: 明天会下雨. Often with 的 at the end: 他会来的.",
+  "examples": [
+   {
+    "zh": "明天会很冷。",
+    "py": "ming2 tian1 hui4 hen3 leng3",
+    "en": "It will be cold tomorrow."
+   },
+   {
+    "zh": "放心，他会来的。",
+    "py": "fang4 xin1 ta1 hui4 lai2 de5",
+    "en": "Don't worry, he will come."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "天阴了，可能___下雨。",
+    "options": [
+     "会",
+     "在",
+     "过"
+    ],
+    "answer": "会",
+    "py": "tian1 yin1 le5 ke3 neng2 hui4 xia4 yu3",
+    "en": "It's clouded over; it may rain.",
+    "why": "Likely: 会."
+   },
+   {
+    "kind": "gap",
+    "zh": "你放心，我不___忘的。",
+    "options": [
+     "会",
+     "在",
+     "着"
+    ],
+    "answer": "会",
+    "py": "ni3 fang4 xin1 wo3 bu4 hui4 wang4 de5",
+    "en": "Don't worry, I won't forget.",
+    "why": "不会 ... 的."
+   },
+   {
+    "kind": "gap",
+    "zh": "他已经走___，你别等了。",
+    "options": [
+     "了",
+     "会",
+     "着"
+    ],
+    "answer": "了",
+    "py": "ta1 yi3 jing1 zou3 le5 ni3 bie2 deng3 le5",
+    "en": "He has already gone, don't wait.",
+    "why": "Already happened: 了."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "明天",
+     "会",
+     "下雪",
+     "吗"
+    ],
+    "answers": [
+     "明天会下雪吗"
+    ],
+    "py": "ming2 tian1 hui4 xia4 xue3 ma5",
+    "en": "Will it snow tomorrow?"
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "我",
+     "会",
+     "给你",
+     "打电话的"
+    ],
+    "answers": [
+     "我会给你打电话的"
+    ],
+    "py": "wo3 hui4 gei3 ni3 da3 dian4 hua4 de5",
+    "en": "I will phone you."
+   }
+  ]
+ },
+ {
+  "id": "g2-youyou",
+  "level": 2,
+  "title": "又 and 再: again",
+  "explain": "又 (yòu) again, for something that has happened. 再 (zài) again, for something still to come.",
+  "examples": [
+   {
+    "zh": "他又来晚了。",
+    "py": "ta1 you4 lai2 wan3 le5",
+    "en": "He is late again."
+   },
+   {
+    "zh": "请再说一遍。",
+    "py": "qing3 zai4 shuo1 yi1 bian4",
+    "en": "Please say it again."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "昨天下雨，今天___下雨了。",
+    "options": [
+     "又",
+     "再",
+     "才"
+    ],
+    "answer": "又",
+    "py": "zuo2 tian1 xia4 yu3 jin1 tian1 you4 xia4 yu3 le5",
+    "en": "It rained yesterday and again today.",
+    "why": "Has happened: 又."
+   },
+   {
+    "kind": "gap",
+    "zh": "明天请你___来一次。",
+    "options": [
+     "再",
+     "又",
+     "才"
+    ],
+    "answer": "再",
+    "py": "ming2 tian1 qing3 ni3 zai4 lai2 yi1 ci4",
+    "en": "Please come again tomorrow.",
+    "why": "Still to come: 再."
+   },
+   {
+    "kind": "gap",
+    "zh": "你怎么___忘了带书？",
+    "options": [
+     "又",
+     "再",
+     "还是会"
+    ],
+    "answer": "又",
+    "py": "ni3 zen3 me5 you4 wang4 le5 dai4 shu1",
+    "en": "Why have you forgotten your book again?",
+    "why": "Happened again: 又."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "我们",
+     "下次",
+     "再",
+     "见面"
+    ],
+    "answers": [
+     "我们下次再见面"
+    ],
+    "py": "wo3 men5 xia4 ci4 zai4 jian4 mian4",
+    "en": "We'll meet again next time."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "他",
+     "又",
+     "买了",
+     "一本书"
+    ],
+    "answers": [
+     "他又买了一本书"
+    ],
+    "py": "ta1 you4 mai3 le5 yi1 ben3 shu1",
+    "en": "He bought another book."
+   }
+  ]
+ },
+ {
+  "id": "g2-cong-zou",
+  "level": 2,
+  "title": "Direction words: 往, 向",
+  "explain": "往 / 向 + direction + verb says which way: 往前走 go forward, 向右看 look right.",
+  "examples": [
+   {
+    "zh": "往前走。",
+    "py": "wang3 qian2 zou3",
+    "en": "Go straight on."
+   },
+   {
+    "zh": "请向左看。",
+    "py": "qing3 xiang4 zuo3 kan4",
+    "en": "Please look to the left."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "你一直___前走就到了。",
+    "options": [
+     "往",
+     "从",
+     "离"
+    ],
+    "answer": "往",
+    "py": "ni3 yi1 zhi2 wang3 qian2 zou3 jiu4 dao4 le5",
+    "en": "Go straight on and you're there.",
+    "why": "Direction: 往."
+   },
+   {
+    "kind": "gap",
+    "zh": "他___我点了点头。",
+    "options": [
+     "向",
+     "从",
+     "离"
+    ],
+    "answer": "向",
+    "py": "ta1 xiang4 wo3 dian3 le5 dian3 tou2",
+    "en": "He nodded to me.",
+    "why": "Towards someone: 向."
+   },
+   {
+    "kind": "gap",
+    "zh": "我家___公园很近。",
+    "options": [
+     "离",
+     "往",
+     "向"
+    ],
+    "answer": "离",
+    "py": "wo3 jia1 li2 gong1 yuan2 hen3 jin4",
+    "en": "My home is near the park.",
+    "why": "Distance: 离."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "到路口",
+     "往",
+     "右",
+     "走"
+    ],
+    "answers": [
+     "到路口往右走"
+    ],
+    "py": "dao4 lu4 kou3 wang3 you4 zou3",
+    "en": "At the junction go right."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "请",
+     "大家",
+     "向",
+     "前看"
+    ],
+    "answers": [
+     "请大家向前看"
+    ],
+    "py": "qing3 da4 jia1 xiang4 qian2 kan4",
+    "en": "Everyone, look ahead."
+   }
+  ]
+ },
+ {
+  "id": "g2-shi-de",
+  "level": 2,
+  "title": "是……的: how, when, where",
+  "explain": "For something already done, 是 ... 的 stresses how, when or where: 我是坐火车来的.",
+  "examples": [
+   {
+    "zh": "我是昨天到的。",
+    "py": "wo3 shi4 zuo2 tian1 dao4 de5",
+    "en": "It was yesterday that I arrived."
+   },
+   {
+    "zh": "你是怎么来的？",
+    "py": "ni3 shi4 zen3 me5 lai2 de5",
+    "en": "How did you get here?"
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "我___坐飞机来的。",
+    "options": [
+     "是",
+     "在",
+     "有"
+    ],
+    "answer": "是",
+    "py": "wo3 shi4 zuo4 fei1 ji1 lai2 de5",
+    "en": "I came by plane.",
+    "why": "是 ... 的."
+   },
+   {
+    "kind": "gap",
+    "zh": "这本书是在北京买___。",
+    "options": [
+     "的",
+     "了",
+     "过"
+    ],
+    "answer": "的",
+    "py": "zhe4 ben3 shu1 shi4 zai4 bei3 jing1 mai3 de5",
+    "en": "This book was bought in Beijing.",
+    "why": "是 ... 的."
+   },
+   {
+    "kind": "gap",
+    "zh": "你是什么时候回来___？",
+    "options": [
+     "的",
+     "吗",
+     "过"
+    ],
+    "answer": "的",
+    "py": "ni3 shi4 shen2 me5 shi2 hou5 hui2 lai5 de5",
+    "en": "When was it you got back?",
+    "why": "是 ... 的."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "他",
+     "是",
+     "从中国",
+     "来的"
+    ],
+    "answers": [
+     "他是从中国来的"
+    ],
+    "py": "ta1 shi4 cong2 zhong1 guo2 lai2 de5",
+    "en": "He comes from China."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "我们",
+     "是",
+     "去年",
+     "认识的"
+    ],
+    "answers": [
+     "我们是去年认识的"
+    ],
+    "py": "wo3 men5 shi4 qu4 nian2 ren4 shi5 de5",
+    "en": "It was last year that we met."
+   }
+  ]
+ },
+ {
   "id": "g3-ba",
   "level": 3,
   "title": "把: what you do with something",
@@ -3132,5 +4002,440 @@
   "names": {
    "小明": "xiao3 ming2"
   }
+ },
+ {
+  "id": "g3-lian",
+  "level": 3,
+  "title": "连……都: even",
+  "explain": "连 (lián) A 都/也 + verb: even A. It points at the least expected thing.",
+  "examples": [
+   {
+    "zh": "连小孩儿都知道。",
+    "py": "lian2 xiao3 hai2 r5 dou1 zhi1 dao4",
+    "en": "Even a child knows that."
+   },
+   {
+    "zh": "他忙得连饭也没吃。",
+    "py": "ta1 mang2 de5 lian2 fan4 ye3 mei2 chi1",
+    "en": "He was so busy he didn't even eat."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "这个字连老师___不认识。",
+    "options": [
+     "都",
+     "就",
+     "才"
+    ],
+    "answer": "都",
+    "py": "zhe4 ge4 zi4 lian2 lao3 shi1 dou1 bu4 ren4 shi5",
+    "en": "Even the teacher doesn't know this character.",
+    "why": "连 ... 都."
+   },
+   {
+    "kind": "gap",
+    "zh": "___星期天他都工作。",
+    "options": [
+     "连",
+     "把",
+     "被"
+    ],
+    "answer": "连",
+    "py": "lian2 xing1 qi1 tian1 ta1 dou1 gong1 zuo4",
+    "en": "He works even on Sundays.",
+    "why": "连 ... 都."
+   },
+   {
+    "kind": "gap",
+    "zh": "他紧张得连话___说不出来。",
+    "options": [
+     "都",
+     "就",
+     "才"
+    ],
+    "answer": "都",
+    "py": "ta1 jin3 zhang1 de5 lian2 hua4 dou1 shuo1 bu4 chu1 lai2",
+    "en": "He was so nervous he couldn't even speak.",
+    "why": "连 ... 都."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "他",
+     "连",
+     "自己的名字",
+     "都",
+     "忘了"
+    ],
+    "answers": [
+     "他连自己的名字都忘了"
+    ],
+    "py": "ta1 lian2 zi4 ji3 de5 ming2 zi5 dou1 wang4 le5",
+    "en": "He even forgot his own name."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "我",
+     "忙得",
+     "连",
+     "水也没喝"
+    ],
+    "answers": [
+     "我忙得连水也没喝"
+    ],
+    "py": "wo3 mang2 de5 lian2 shui3 ye3 mei2 he1",
+    "en": "I was so busy I didn't even drink water."
+   }
+  ]
+ },
+ {
+  "id": "g3-yi-jiu",
+  "level": 3,
+  "title": "一……就: as soon as",
+  "explain": "一 A 就 B: as soon as A happens, B follows.",
+  "examples": [
+   {
+    "zh": "他一回家就看电视。",
+    "py": "ta1 yi1 hui2 jia1 jiu4 kan4 dian4 shi4",
+    "en": "He watches TV as soon as he gets home."
+   },
+   {
+    "zh": "我一看就明白了。",
+    "py": "wo3 yi1 kan4 jiu4 ming2 bai5 le5",
+    "en": "I understood at a glance."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "我一下课___回家。",
+    "options": [
+     "就",
+     "才",
+     "都"
+    ],
+    "answer": "就",
+    "py": "wo3 yi1 xia4 ke4 jiu4 hui2 jia1",
+    "en": "I go home as soon as class ends.",
+    "why": "一 ... 就."
+   },
+   {
+    "kind": "gap",
+    "zh": "他___喝酒就脸红。",
+    "options": [
+     "一",
+     "才",
+     "还"
+    ],
+    "answer": "一",
+    "py": "ta1 yi1 he1 jiu3 jiu4 lian3 hong2",
+    "en": "His face goes red the moment he drinks.",
+    "why": "一 ... 就."
+   },
+   {
+    "kind": "gap",
+    "zh": "天一黑，街上的灯___亮了。",
+    "options": [
+     "就",
+     "才",
+     "再"
+    ],
+    "answer": "就",
+    "py": "tian1 yi1 hei1 jie1 shang4 de5 deng1 jiu4 liang4 le5",
+    "en": "As soon as it got dark the street lamps came on.",
+    "why": "一 ... 就."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "妈妈",
+     "一",
+     "到家",
+     "就做饭"
+    ],
+    "answers": [
+     "妈妈一到家就做饭"
+    ],
+    "py": "ma1 ma5 yi1 dao4 jia1 jiu4 zuo4 fan4",
+    "en": "Mum cooks as soon as she gets home."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "他",
+     "一听",
+     "就",
+     "笑了"
+    ],
+    "answers": [
+     "他一听就笑了"
+    ],
+    "py": "ta1 yi1 ting1 jiu4 xiao4 le5",
+    "en": "He laughed as soon as he heard it."
+   }
+  ]
+ },
+ {
+  "id": "g3-vde-bu",
+  "level": 3,
+  "title": "得/不: can or can't",
+  "explain": "Verb + 得 + result = can; verb + 不 + result = can't: 看得见 can see, 看不见 can't see. 吃得了 / 吃不了: can or can't eat it all.",
+  "examples": [
+   {
+    "zh": "黑板上的字你看得清楚吗？",
+    "py": "hei1 ban3 shang4 de5 zi4 ni3 kan4 de5 qing1 chu5 ma5",
+    "en": "Can you make out the writing on the board?"
+   },
+   {
+    "zh": "东西太多，我拿不了。",
+    "py": "dong1 xi5 tai4 duo1 wo3 na2 bu4 le5",
+    "en": "There's too much, I can't carry it."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "你说得太快，我听___懂。",
+    "options": [
+     "不",
+     "没",
+     "得不"
+    ],
+    "answer": "不",
+    "py": "ni3 shuo1 de5 tai4 kuai4 wo3 ting1 bu4 dong3",
+    "en": "You speak too fast; I can't follow.",
+    "why": "听不懂."
+   },
+   {
+    "kind": "gap",
+    "zh": "这么多作业，今天做___完吗？",
+    "options": [
+     "得",
+     "的",
+     "了"
+    ],
+    "answer": "得",
+    "py": "zhe4 me5 duo1 zuo4 ye4 jin1 tian1 zuo4 de5 wan2 ma5",
+    "en": "Can all this homework be finished today?",
+    "why": "做得完."
+   },
+   {
+    "kind": "gap",
+    "zh": "门太小，桌子搬不___去。",
+    "options": [
+     "进",
+     "好",
+     "见"
+    ],
+    "answer": "进",
+    "py": "men2 tai4 xiao3 zhuo1 zi5 ban1 bu4 jin4 qu4",
+    "en": "The door is too small; the table won't go in.",
+    "why": "搬不进去."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "我",
+     "找不到",
+     "我的",
+     "手机"
+    ],
+    "answers": [
+     "我找不到我的手机"
+    ],
+    "py": "wo3 zhao3 bu4 dao4 wo3 de5 shou3 ji1",
+    "en": "I can't find my phone."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "这么多饭",
+     "我",
+     "吃不了"
+    ],
+    "answers": [
+     "这么多饭我吃不了"
+    ],
+    "py": "zhe4 me5 duo1 fan4 wo3 chi1 bu4 le5",
+    "en": "I can't eat this much."
+   }
+  ]
+ },
+ {
+  "id": "g3-yuqi",
+  "level": 3,
+  "title": "虽然, 不管, 既然",
+  "explain": "虽然 A 但是 B: although. 不管 A 都 B: whatever A, still B. 既然 A 就 B: since A, then B.",
+  "examples": [
+   {
+    "zh": "不管天气怎么样，他都跑步。",
+    "py": "bu4 guan3 tian1 qi4 zen3 me5 yang4 ta1 dou1 pao3 bu4",
+    "en": "He runs whatever the weather."
+   },
+   {
+    "zh": "虽然很难，但是很有意思。",
+    "py": "sui1 ran2 hen3 nan2 dan4 shi4 hen3 you3 yi4 si5",
+    "en": "Although hard, it is interesting."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "___多忙，他都要看书。",
+    "options": [
+     "不管",
+     "虽然",
+     "因为"
+    ],
+    "answer": "不管",
+    "py": "bu4 guan3 duo1 mang2 ta1 dou1 yao4 kan4 shu1",
+    "en": "However busy, he reads.",
+    "why": "不管 ... 都."
+   },
+   {
+    "kind": "gap",
+    "zh": "___你不喜欢，就别买了。",
+    "options": [
+     "要是",
+     "不管",
+     "虽然"
+    ],
+    "answer": "要是",
+    "py": "yao4 shi5 ni3 bu4 xi3 huan5 jiu4 bie2 mai3 le5",
+    "en": "If you don't like it, don't buy it.",
+    "why": "要是 ... 就."
+   },
+   {
+    "kind": "gap",
+    "zh": "___下雨了，但是我们还是去了。",
+    "options": [
+     "虽然",
+     "不管",
+     "如果"
+    ],
+    "answer": "虽然",
+    "py": "sui1 ran2 xia4 yu3 le5 dan4 shi4 wo3 men5 hai2 shi5 qu4 le5",
+    "en": "Although it rained, we still went.",
+    "why": "虽然 ... 但是."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "不管",
+     "谁",
+     "来",
+     "我都欢迎"
+    ],
+    "answers": [
+     "不管谁来我都欢迎"
+    ],
+    "py": "bu4 guan3 shei2 lai2 wo3 dou1 huan1 ying2",
+    "en": "Whoever comes is welcome."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "虽然",
+     "他很小",
+     "但是",
+     "很懂事"
+    ],
+    "answers": [
+     "虽然他很小但是很懂事"
+    ],
+    "py": "sui1 ran2 ta1 hen3 xiao3 dan4 shi4 hen3 dong3 shi4",
+    "en": "Though young, he is sensible."
+   }
+  ]
+ },
+ {
+  "id": "g3-bi-yue",
+  "level": 3,
+  "title": "一天比一天: day by day",
+  "explain": "一天比一天 + adjective: more so every day. Also 一年比一年.",
+  "examples": [
+   {
+    "zh": "天气一天比一天热。",
+    "py": "tian1 qi4 yi1 tian1 bi3 yi1 tian1 re4",
+    "en": "It gets hotter every day."
+   },
+   {
+    "zh": "生活一年比一年好。",
+    "py": "sheng1 huo2 yi1 nian2 bi3 yi1 nian2 hao3",
+    "en": "Life is better every year."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "他的汉语一天___一天好。",
+    "options": [
+     "比",
+     "跟",
+     "和"
+    ],
+    "answer": "比",
+    "py": "ta1 de5 han4 yu3 yi1 tian1 bi3 yi1 tian1 hao3",
+    "en": "His Chinese is better every day.",
+    "why": "一天比一天."
+   },
+   {
+    "kind": "gap",
+    "zh": "天气越来___暖和。",
+    "options": [
+     "越",
+     "比",
+     "更"
+    ],
+    "answer": "越",
+    "py": "tian1 qi4 yue4 lai2 yue4 nuan3 huo5",
+    "en": "It is getting warmer and warmer.",
+    "why": "越来越."
+   },
+   {
+    "kind": "gap",
+    "zh": "今天比昨天___冷。",
+    "options": [
+     "更",
+     "很",
+     "太"
+    ],
+    "answer": "更",
+    "py": "jin1 tian1 bi3 zuo2 tian1 geng4 leng3",
+    "en": "Today is even colder than yesterday.",
+    "why": "更 with 比."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "来这儿的人",
+     "一年",
+     "比一年",
+     "多"
+    ],
+    "answers": [
+     "来这儿的人一年比一年多"
+    ],
+    "py": "lai2 zhe4 r5 de5 ren2 yi1 nian2 bi3 yi1 nian2 duo1",
+    "en": "More people come here every year."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "他",
+     "长得",
+     "一天比一天",
+     "高"
+    ],
+    "answers": [
+     "他长得一天比一天高"
+    ],
+    "py": "ta1 chang2 de5 yi1 tian1 bi3 yi1 tian1 gao1",
+    "en": "He grows taller by the day."
+   }
+  ]
  }
 ]

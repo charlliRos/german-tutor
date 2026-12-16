@@ -19,6 +19,17 @@ class Word:
     level: int
     pos: str
     measure: tuple[str, ...] = ()
+    example: tuple[str, str, str] | None = None  # sentence, its pinyin, English
+
+
+def examples() -> dict[str, tuple[str, str, str]]:
+    """word id -> example sentence (content/zh/examples/*.tsv)."""
+    out = {}
+    for path in sorted((ZH_DIR / "examples").glob("*.tsv")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            word_id, sentence, said, english = line.split("\t")
+            out[word_id] = (sentence, said, english)
+    return out
 
 
 def starters() -> list[str]:
@@ -40,4 +51,6 @@ def load() -> list[Word]:
         return (w["level"], len(w["hanzi"]), _FIRST_POS.index(pos) if pos in _FIRST_POS else len(_FIRST_POS), 0)
 
     keyed = [(order(w), i, w) for i, w in enumerate(raw)]
-    return [Word(**{**w, "measure": tuple(w["measure"])}) for _, _, w in sorted(keyed, key=lambda k: k[:2])]
+    sentences = examples()
+    return [Word(**{**w, "measure": tuple(w["measure"])}, example=sentences.get(w["id"]))
+            for _, _, w in sorted(keyed, key=lambda k: k[:2])]
