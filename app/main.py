@@ -153,30 +153,29 @@ def open_profile(name: str, texts: dict | None = None, save_new: bool = True) ->
         return None
 
 
-OSN_CLASSES = {"2": "OSN Biologi", "3": "OSN Kimia"}
-OSN_SUBJECTS = {"2": "biologi", "3": "kimia"}
+OSN_CLASSES = {"3": "OSN Biologi", "4": "OSN Kimia"}
+OSN_SUBJECTS = {"3": "biologi", "4": "kimia"}
 
 
 def choose_class(preview: bool = False) -> str:
     """The front page: "gtutor" (German), "biologi", "kimia" or "chinese". An OSN class opens once its syllabus.json says
     "released": true (osn.content.is_released, which never raises); until then it is "coming soon", unless
     preview (gtutor --osn-preview) opens it anyway."""
-    hint = "   ".join([f"[key]{ui.escape('[Enter/1]')}[/] GTutor"]
-                       + [f"[key]{ui.escape(f'[{k}]')}[/] {name}" for k, name in OSN_CLASSES.items()]
-                       + [f"[key]{ui.escape('[4]')}[/] Chinese"])
+    hint = "   ".join([f"[key]{ui.escape('[Enter/1]')}[/] GTutor", f"[key]{ui.escape('[2]')}[/] Chinese"]
+                       + [f"[key]{ui.escape(f'[{k}]')}[/] {name}" for k, name in OSN_CLASSES.items()])
     while True:
         released = {k: osn_content.is_released(OSN_SUBJECTS[k], osn_content.OSN_DIR) for k in OSN_CLASSES}
         ui.clear()
         console.print(Panel(
             "[bold]GTutor[/]\n[bold cyan]Pilih kelas[/] · [green]Choose your class[/]\n\n"
             "  [key]1[/] GTutor: German   [hint]← Enter[/]\n"
+            "  [key]2[/] Chinese 中文\n"
             + "\n".join(f"  [key]{k}[/] {name:<16}" + ("" if released[k] else
                                                      " [hint]preview[/]" if preview else " [hint]coming soon[/]")
-                        for k, name in OSN_CLASSES.items())
-            + "\n  [key]4[/] Chinese 中文",
+                        for k, name in OSN_CLASSES.items()),
             border_style="cyan", padding=(1, 2), expand=False))
-        choice = ui.keys({"": "GTutor", "1": "GTutor", **OSN_CLASSES, "4": "Chinese"}, hint=hint)
-        if choice == "4":
+        choice = ui.keys({"": "GTutor", "1": "GTutor", "2": "Chinese", **OSN_CLASSES}, hint=hint)
+        if choice == "2":
             return "chinese"
         if choice not in OSN_CLASSES:
             return "gtutor"

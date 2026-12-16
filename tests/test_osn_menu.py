@@ -318,15 +318,15 @@ class ChooserReleaseTest(unittest.TestCase):
         return result, out.get()
 
     def test_unreleased_no_preview_coming_soon(self):
-        result, out = self.run_chooser(["2", "", "1"])
+        result, out = self.run_chooser(["3", "", "1"])
         self.assertEqual(result, "gtutor")
         self.assertIn("Coming soon", out)
 
     def test_unreleased_with_preview_opens(self):
-        self.assertEqual(self.run_chooser(["2"], preview=True)[0], "biologi")
+        self.assertEqual(self.run_chooser(["3"], preview=True)[0], "biologi")
 
     def test_released_opens(self):
-        result, out = self.run_chooser(["3"], released=("kimia",))
+        result, out = self.run_chooser(["4"], released=("kimia",))
         self.assertEqual(result, "kimia")
         self.assertNotIn("Coming soon", out)
 
@@ -337,7 +337,7 @@ class ChooserReleaseTest(unittest.TestCase):
                 (Path(tmp) / name / "syllabus.json").write_text("{not json", encoding="utf-8")
             profile = types.SimpleNamespace(save=lambda: None, is_new=False, data={}, name="anna")
             with mock.patch("app.osn.content.OSN_DIR", Path(tmp)), \
-                    mock.patch.object(main.ui, "keys", side_effect=["2", "", "1"]), \
+                    mock.patch.object(main.ui, "keys", side_effect=["3", "", "1"]), \
                     mock.patch.object(main.ui, "clear"), \
                     mock.patch.object(main, "choose_profile", return_value=profile), \
                     mock.patch.object(main, "load_settings", return_value={}), \

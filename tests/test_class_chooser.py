@@ -25,13 +25,13 @@ class ChooseClassTest(unittest.TestCase):
     def test_one_picks_gtutor(self):
         self.assertEqual(self.run_chooser(["1"])[0], "gtutor")
 
-    def test_four_picks_chinese(self):
-        result, printed, _ = self.run_chooser(["4"])
+    def test_two_picks_chinese(self):
+        result, printed, _ = self.run_chooser(["2"])
         self.assertEqual(result, "chinese")
         self.assertIn("Chinese", printed)
 
     def test_osn_shows_coming_soon_then_back(self):
-        result, printed, pressed = self.run_chooser(["2", "", "3", "", "1"])
+        result, printed, pressed = self.run_chooser(["3", "", "4", "", "1"])
         self.assertEqual(result, "gtutor")
         self.assertIn("OSN Biologi", printed)
         self.assertIn("OSN Kimia", printed)
@@ -40,7 +40,7 @@ class ChooseClassTest(unittest.TestCase):
 
     def test_screen_cleared_before_each_screen(self):
         with mock.patch.object(main.ui, "clear") as clear:
-            self.run_chooser(["2", "", "1"])
+            self.run_chooser(["3", "", "1"])
         self.assertEqual(clear.call_count, 3)  # chooser, coming soon, chooser again
 
     def test_hint_names_each_class_once(self):
