@@ -10,6 +10,7 @@ from ..answers import CORRECT, WRONG
 from . import lesson, pinyin, quiz
 
 MAX_TRIES = 3
+IN_LESSON = 2  # grammar questions at the end of the daily lesson
 
 
 def states(ctx) -> dict:
@@ -87,6 +88,14 @@ def practise(ctx, point: dict) -> None:
     ctx.profile.save()
     ui.console.print(f"[good]{right} of {total} right the first time.[/]")
     ui.keys({"": "back to the menu"})
+
+
+def review(ctx) -> None:
+    """A few questions on points already studied, after the day's words. The points' schedule is left alone."""
+    done = states(ctx)
+    pool = [(p, i) for p in quiz.content("grammar") if p["id"] in done for i in p["items"]]
+    for n, (point, item) in enumerate(ctx.rng.sample(pool, min(IN_LESSON, len(pool))), 1):
+        ask(ctx, point, item, f"Grammar review {n} of {min(IN_LESSON, len(pool))}")
 
 
 def run(ctx) -> None:

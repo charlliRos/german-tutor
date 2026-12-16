@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -37,28 +38,25 @@ def _fits(said: list[str], readings: list[list[str]]) -> bool:
 
 
 def check_text(zh: str, pinyin: str | None, words: dict) -> list[str]:
-    """Problems with one piece of Chinese: every part must split into known words (longest first), and the
+    """Problems with one piece of Chinese: every part must split into known words, and the
     pinyin (when given) must have their readings in order."""
     text = "".join(c for c in zh if c not in PUNCTUATION and c != "_")
     said = pinyin.split() if pinyin is not None else None
     if said is not None and len(said) != len(text):
         return [f"{zh}: {len(said)} pinyin syllables for {len(text)} characters"]
-    problems, i = [], 0
     longest = max(map(len, words))
-    while i < len(text):
-        found = None
-        for n in range(min(longest, len(text) - i), 0, -1):
-            part = text[i:i + n]
-            if part in words and (said is None or _fits(said[i:i + n], words[part])):
-                found = n
-                break
-        if not found:
-            known = any(text[i:i + n] in words for n in range(1, longest + 1))
-            problems.append(f"{zh}: {'pinyin does not fit' if known else 'word above the level or unknown'} "
-                            f"at '{text[i]}'" + (f" ({said[i]})" if said else ""))
-            found = 1
-        i += found
-    return problems
+
+    @lru_cache(maxsize=None)
+    def reads(i: int) -> bool:
+        """Can the rest of the text be split into known words with these readings?"""
+        return i == len(text) or any(
+            reads(i + n) for n in range(1, min(longest, len(text) - i) + 1)
+            if text[i:i + n] in words and (said is None or _fits(said[i:i + n], words[text[i:i + n]])))
+
+    if reads(0):
+        return []
+    known = all(any(c in w for w in words) for c in text)
+    return [f"{zh}: {'pinyin does not fit' if known else 'word above the level or unknown'}"]
 
 
 def check_choice(where: str, q: dict) -> list[str]:

@@ -295,6 +295,15 @@ class Study(unittest.TestCase):
         self.assertEqual(grammar.states(self.ctx)[point["id"]]["box"], 1)
         self.assertIsNone(grammar.next_point(self.ctx, [point]))
 
+    def test_the_lesson_reviews_only_grammar_already_studied(self):
+        with mock.patch.object(grammar, "ask") as ask:
+            grammar.review(self.ctx)
+            self.assertEqual(ask.call_count, 0)
+            point = quiz.content("grammar")[0]
+            grammar.states(self.ctx)[point["id"]] = {}
+            grammar.review(self.ctx)
+        self.assertEqual([c.args[1]["id"] for c in ask.call_args_list], [point["id"]] * grammar.IN_LESSON)
+
     def test_put_in_order(self):
         with mock.patch.object(ui, "ask", side_effect=["1 1", "?"]):
             self.assertEqual(quiz.put_in_order(self.ctx, ["我", "很", "好"]), "")
@@ -315,13 +324,16 @@ class Study(unittest.TestCase):
         with mock.patch.object(quiz, "pick", side_effect=lambda options, extra=None: next(right)), \
                 mock.patch.object(quiz, "put_in_order", side_effect=lambda *a: next(orders)):
             exam.run_exam(self.ctx, exam_)
-        self.assertIn("8 of 9 = 89%", self.out.getvalue())
-        self.assertIn("Pass", self.out.getvalue())
-        self.assertEqual(lesson.state(self.profile)["exams"][exam_["id"]], 89)
+        total = sum(len(exam_[part]) for part in exam.PARTS)
+        percent = round(100 * (total - 1) / total)
+        self.assertIn(f"{total - 1} of {total} = {percent}%", self.out.getvalue())
+        self.assertIn(f"It's: {exam_['listening'][0]['answer']}", self.out.getvalue())
+        self.assertEqual(lesson.state(self.profile)["exams"][exam_["id"]], percent)
 
     def test_exam_without_sound_leaves_listening_out(self):
         self.ctx.audio.can_speak = False
         with mock.patch.object(quiz, "pick", return_value=""), mock.patch.object(quiz, "put_in_order", return_value=""):
-            exam.run_exam(self.ctx, quiz.content("exams")[0])
+            exam_ = quiz.content("exams")[0]
+            exam.run_exam(self.ctx, exam_)
         self.assertIn("Listening was left out", self.out.getvalue())
-        self.assertIn("0 of 5", self.out.getvalue())
+        self.assertIn(f"0 of {len(exam_['reading']) + len(exam_['order'])} =", self.out.getvalue())
