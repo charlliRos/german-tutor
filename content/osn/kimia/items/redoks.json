@@ -508,11 +508,11 @@
    "exam_only": false,
    "statements": [
     {
-     "text": "Biloks rata-rata Fe dalam Fe3O4 adalah +2,5, yaitu rata-rata dari +2 dan +3.",
+     "text": "Biloks rata-rata C dalam C3H8 adalah −2,5, yaitu rata-rata dari −3 dan −2.",
      "truth": false,
      "atom": "kim.redoks.biloks_rata_rata",
-     "why": "Rata-rata sederhana mengabaikan jumlah atom: Fe3O4 mengandung 1 Fe²⁺ dan 2 Fe³⁺ sehingga rata-ratanya +8/3.",
-     "true_version": "Biloks rata-rata Fe dalam Fe3O4 adalah +8/3 (sekitar +2,67).",
+     "why": "Rata-rata sederhana mengabaikan jumlah atom: C3H8 mengandung dua C berbiloks −3 dan satu C berbiloks −2, sehingga rata-ratanya −8/3.",
+     "true_version": "Biloks rata-rata C dalam C3H8 adalah −8/3 (sekitar −2,67).",
      "misconception": "Biloks rata-rata sama dengan rata-rata sederhana dua nilai biloks tanpa memperhatikan jumlah atom."
     },
     {
@@ -522,10 +522,10 @@
      "why": "4x − 12 = −2 sehingga x = +2,5; dua S berbiloks 0 dan dua S berbiloks +5."
     },
     {
-     "text": "Dalam S2O3²⁻, satu atom S berbiloks +6 dan satu atom S berbiloks −2.",
+     "text": "Dalam KO₂, biloks rata-rata O adalah −½ karena muatan ion superoksida terbagi pada dua atom O.",
      "truth": true,
      "atom": "kim.redoks.biloks_rata_rata",
-     "why": "Struktur tiosulfat mirip sulfat dengan satu S menggantikan O; rata-rata (+6 − 2)/2 = +2."
+     "why": "K berbiloks +1, sehingga 1 + 2x = 0 dan x = −½; muatan −1 pada ion O₂⁻ terbagi pada kedua atom O."
     },
     {
      "text": "Dalam Pb3O4, semua atom Pb berbiloks +4 seperti dalam PbO2.",
@@ -544,12 +544,12 @@
    "atoms": [
     "kim.redoks.biloks_rata_rata"
    ],
-   "stem": "Ion politionat mengandung n atom S dan 6 atom O dengan muatan 2− (rumus S_nO6²⁻), dengan n = {n}. Berapa bilangan oksidasi rata-rata S dalam ion tersebut?",
+   "stem": "Ion politionat mengandung n atom S dan 6 atom O dengan muatan 2− (rumus SₙO6²⁻), dengan n = {n}. Berapa bilangan oksidasi rata-rata S dalam ion tersebut?",
    "exam_only": false,
    "template": {
     "vars": {
      "n": [
-      2,
+      5,
       6,
       0
      ]
@@ -1706,10 +1706,10 @@
      "misconception": "Hanya satu atom O yang dihitung, padahal H₂O₂ memuat dua atom O yang berubah biloks."
     },
     {
-     "text": "Satu mol C₂O₄²⁻ yang dioksidasi menjadi CO₂ melepas 2 mol elektron.",
+     "text": "Satu mol SO₃²⁻ yang dioksidasi menjadi SO₄²⁻ melepas 2 mol elektron.",
      "truth": true,
      "atom": "kim.redoks.mol_elektron",
-     "why": "Dua atom C masing-masing naik dari +3 ke +4."
+     "why": "Biloks S naik dari +4 pada SO₃²⁻ menjadi +6 pada SO₄²⁻, jadi 2 mol elektron dilepas."
     },
     {
      "text": "Satu mol Cr₂O₇²⁻ yang direduksi menjadi Cr³⁺ menerima 3 mol elektron.",

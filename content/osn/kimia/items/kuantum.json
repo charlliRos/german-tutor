@@ -999,7 +999,7 @@
    "template": {
     "vars": {
      "nh": [
-      3,
+      4,
       7,
       0
      ]
@@ -1269,12 +1269,12 @@
    "template": {
     "vars": {
      "Z": [
-      1,
       4,
+      6,
       0
      ],
      "n": [
-      1,
+      2,
       3,
       0
      ]
@@ -3147,7 +3147,7 @@
      "atom": "kim.kuantum.energi_orbital_polielektron",
      "why": "Elektron 2s menembus lebih dekat ke inti dan kurang terperisai, sehingga 2s justru lebih rendah.",
      "true_version": "Pada atom litium, orbital 2s berenergi lebih rendah daripada 2p karena elektron 2s menembus lebih dekat ke inti dan kurang terperisai.",
-     "misconception": "Elektron s lebih jauh dari inti daripada elektron p dalam kulit yang sama."
+     "misconception": "Menentukan energi orbital hanya dari jarak rata-rata ke inti dan mengabaikan penetrasi elektron 2s ke dekat inti."
     },
     {
      "text": "Pada atom berelektron banyak, subkulit 3s, 3p, dan 3d tetap berenergi sama seperti pada atom hidrogen.",
@@ -3158,10 +3158,10 @@
      "misconception": "Energi orbital hanya bergantung pada n pada semua atom, seperti pada hidrogen."
     },
     {
-     "text": "Orbital 4s terisi sebelum 3d karena nilai n + l untuk 4s (4) lebih kecil daripada untuk 3d (5).",
+     "text": "Orbital 5s terisi sebelum 4d karena nilai n + l untuk 5s (5) lebih kecil daripada untuk 4d (6).",
      "truth": true,
      "atom": "kim.kuantum.energi_orbital_polielektron",
-     "why": "Menurut aturan n + l, subkulit dengan n + l lebih kecil terisi lebih dahulu."
+     "why": "5s: n + l = 5 + 0 = 5; 4d: n + l = 4 + 2 = 6. Subkulit dengan n + l lebih kecil terisi lebih dahulu."
     }
    ],
    "explanation": "Pada atom berelektron banyak energi bergantung pada n dan l: dalam satu kulit s < p < d < f karena penetrasi dan perisaian. Urutan pengisian: n + l kecil dahulu; jika n + l sama, n kecil dahulu."

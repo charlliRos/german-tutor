@@ -45,7 +45,7 @@
   {
    "atom": "kim.gas.mr_gas_ideal",
    "title": "Massa molar gas dari PV = (m/M)RT",
-   "body": "Karena n = m/M, persamaan gas ideal menjadi PV = (m/M)RT, sehingga M = mRT/(PV). Dengan m dalam gram, P dalam atm, V dalam liter, T dalam kelvin, dan R = 0,08206 L atm/(mol K), M keluar dalam g/mol. Contoh: 3,2 g gas menempati 2,0 L pada 1,0 atm dan 27 °C: M = 3,2 × 0,08206 × 300 / (1,0 × 2,0) = 39 g/mol (mendekati Ar). Syarat: gas berperilaku ideal.",
+   "body": "Karena n = m/M, persamaan gas ideal menjadi PV = (m/M)RT, sehingga M = mRT/(PV). Dengan m dalam gram, P dalam atm, V dalam liter, T dalam kelvin, dan R = 0,08206 L atm/(mol K), M keluar dalam g/mol. Contoh: 3,2 g gas menempati 2,0 L pada 1,0 atm dan 27 °C: M = 3,2 × 0,08206 × 300 / (1,0 × 2,0) = 39 g/mol (mendekati massa molar argon, 40 g/mol). Syarat: gas berperilaku ideal.",
    "picture": null
   },
   {
@@ -147,7 +147,7 @@
   {
    "atom": "kim.gas.arti_a_b_vdw",
    "title": "Arti tetapan a dan b",
-   "body": "a mengukur kekuatan gaya tarik antarmolekul. Makin besar a, makin kuat tarik-menarik, makin mudah gas dicairkan. Tarikan ini mengurangi tekanan yang terukur, sehingga a·n²/V² dikurangkan dari tekanan (P + an²/V²). Satuan a: L² atm mol⁻².\n\nb adalah volume yang tidak dapat dipakai molekul lain (volume terkecualikan) per mol; b kira-kira empat kali volume molekul sendiri per mol. Ia mengurangi volume bebas: V − nb. Satuan b: L mol⁻¹.\n\nContoh: NH₃ (a besar, ikatan hidrogen) jauh lebih mudah dicairkan daripada He (a sangat kecil).",
+   "body": "a mengukur kekuatan gaya tarik antarmolekul. Makin besar a, makin kuat tarik-menarik, makin mudah gas dicairkan. Tarikan ini mengurangi tekanan yang terukur, sehingga a·n²/V² ditambahkan pada tekanan terukur untuk mengoreksinya: (P + an²/V²). Satuan a: L² atm mol⁻².\n\nb adalah volume yang tidak dapat dipakai molekul lain (volume terkecualikan) per mol; b kira-kira empat kali volume molekul sendiri per mol. Ia mengurangi volume bebas: V − nb. Satuan b: L mol⁻¹.\n\nContoh: NH₃ (a besar, ikatan hidrogen) jauh lebih mudah dicairkan daripada He (a sangat kecil).",
    "picture": null
   },
   {

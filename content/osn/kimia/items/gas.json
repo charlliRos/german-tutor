@@ -857,31 +857,31 @@
    "atoms": [
     "kim.gas.mr_gas_ideal"
    ],
-   "stem": "Sebanyak 3,2 g gas menempati 2,0 L pada 1,0 atm dan 27 °C. Massa molar gas tersebut kira-kira ... (R = 0,08206 L atm/(mol K))",
+   "stem": "Sebanyak 4,0 g gas menempati 1,5 L pada 1,0 atm dan 27 °C. Massa molar gas tersebut kira-kira ... (R = 0,08206 L atm/(mol K))",
    "exam_only": false,
    "options": [
     {
-     "text": "39 g/mol"
+     "text": "66 g/mol"
     },
     {
-     "text": "79 g/mol",
-     "misconception": "Lupa membagi dengan volume 2,0 L."
+     "text": "98 g/mol",
+     "misconception": "Lupa membagi dengan volume 1,5 L."
     },
     {
-     "text": "3,5 g/mol",
+     "text": "5,9 g/mol",
      "misconception": "Memakai suhu 27 (°C) bukan 300 K."
     },
     {
-     "text": "3,99 × 10³ g/mol",
+     "text": "6,65 × 10³ g/mol",
      "misconception": "Memakai R = 8,314 dengan satuan atm dan L."
     },
     {
-     "text": "0,025 g/mol",
+     "text": "0,015 g/mol",
      "misconception": "Membalik rumus menjadi M = PV/(mRT)."
     }
    ],
    "answer": "A",
-   "explanation": "M = mRT/(PV) = 3,2 × 0,08206 × 300 / (1,0 × 2,0) ≈ 39 g/mol."
+   "explanation": "M = mRT/(PV) = 4,0 × 0,08206 × 300 / (1,0 × 1,5) ≈ 66 g/mol."
   },
   {
    "id": "kim.gas.mr_gas_ideal.03",
@@ -2787,21 +2787,21 @@
    "atoms": [
     "kim.gas.faktor_kompresibilitas"
    ],
-   "stem": "Sebanyak 1,00 mol metana pada 300 K dan 50,0 atm menempati volume {V} L. Hitung faktor kompresibilitas Z gas tersebut (R = 0,08206 L atm/(mol K)).",
+   "stem": "Sebanyak 2,00 mol metana pada 300 K dan 50,0 atm menempati volume {V} L. Hitung faktor kompresibilitas Z gas tersebut (R = 0,08206 L atm/(mol K)).",
    "exam_only": false,
    "template": {
     "vars": {
      "V": [
-      0.43,
-      0.46,
+      0.88,
+      0.94,
       2
      ]
     },
-    "answer": "50 * V / (1 * 0.08206 * 300)",
+    "answer": "50 * V / (2 * 0.08206 * 300)",
     "steps": [
      {
-      "text": "nRT = 1,00 × 0,08206 × 300 (L atm)",
-      "expr": "1 * 0.08206 * 300"
+      "text": "nRT = 2,00 × 0,08206 × 300 (L atm)",
+      "expr": "2 * 0.08206 * 300"
      },
      {
       "text": "PV = 50,0 × {V} (L atm)",
@@ -2809,7 +2809,7 @@
      },
      {
       "text": "Z = PV / nRT",
-      "expr": "50 * V / (1 * 0.08206 * 300)"
+      "expr": "50 * V / (2 * 0.08206 * 300)"
      }
     ],
     "unit": "",
@@ -2936,7 +2936,7 @@
      }
     ],
     "unit": "atm",
-    "tolerance": 0.01
+    "tolerance": 0.003
    },
    "explanation": "Hitung volume bebas V − nb, tekanan 'tanpa tarikan', lalu kurangkan koreksi tarikan an²/V²."
   },

@@ -478,31 +478,31 @@
    "atoms": [
     "kim.titrasi.titrasi_hitung"
    ],
-   "stem": "Sebanyak 20,0 mL larutan asam oksalat (diprotik) dititrasi dengan NaOH 0,100 M, dan titik ekivalen tercapai pada 24,0 mL. Molaritas asam oksalat adalah ...",
+   "stem": "Sebanyak 20,0 mL larutan asam oksalat (diprotik) dititrasi dengan NaOH 0,100 M, dan titik ekivalen tercapai pada 32,0 mL. Molaritas asam oksalat adalah ...",
    "exam_only": false,
    "options": [
     {
-     "text": "0,0833 M",
+     "text": "0,0625 M",
      "misconception": "Volume asam dan basa tertukar, dan valensi diabaikan."
     },
     {
-     "text": "0,120 M",
+     "text": "0,160 M",
      "misconception": "Valensi asam oksalat diabaikan (dianggap monoprotik)."
     },
     {
-     "text": "0,0300 M",
+     "text": "0,0400 M",
      "misconception": "Valensi 2 dipakai dua kali pada pembagi."
     },
     {
-     "text": "0,240 M",
+     "text": "0,320 M",
      "misconception": "Valensi 2 dikalikan pada ruas basa (mol OH⁻ dihitung dua kali), padahal valensi 2 milik asam."
     },
     {
-     "text": "0,0600 M"
+     "text": "0,0800 M"
     }
    ],
    "answer": "E",
-   "explanation": "2 × M × 20,0 = 1 × 0,100 × 24,0, jadi M = 2,40 / 40,0 = 0,0600 M."
+   "explanation": "2 × M × 20,0 = 1 × 0,100 × 32,0, jadi M = 3,20 / 40,0 = 0,0800 M."
   },
   {
    "id": "kim.titrasi.titrasi_hitung.03",
@@ -2989,7 +2989,7 @@
    "atoms": [
     "kim.titrasi.titrasi_potensiometri_turunan"
    ],
-   "stem": "Dari data titrasi potensiometri, turunan kedua Δ²pH/ΔV² bernilai +{a} pada V = 24,75 mL dan −{b} pada V = 25,25 mL (satuan pH/mL²). Dengan interpolasi linear, tentukan volume TE (tempat turunan kedua = 0).",
+   "stem": "Dari data titrasi potensiometri, turunan kedua Δ²pH/ΔV² bernilai +{a} pada V = 24,75 mL dan −{b} pada V = 25,25 mL (satuan pH/mL²). Dengan interpolasi linear, tentukan volume TE (tempat turunan kedua = 0). Tulis jawaban dengan 2 angka di belakang koma.",
    "exam_only": false,
    "template": {
     "vars": {
@@ -3020,7 +3020,7 @@
      }
     ],
     "unit": "mL",
-    "tolerance": 0.01
+    "tolerance": 0.00025
    },
    "explanation": "Turunan kedua berubah dari positif ke negatif; nol berada pada fraksi a/(a+b) dari selang antara kedua titik. Volume TE = V1 + (V2 − V1) × a/(a + b)."
   },

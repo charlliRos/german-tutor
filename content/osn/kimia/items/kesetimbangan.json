@@ -1626,7 +1626,7 @@
    "atoms": [
     "kim.kesetimbangan.konsentrasi_setimbang"
    ],
-   "stem": "Pada reaksi H₂(g) + I₂(g) ⇌ 2HI(g), Kc = 36. Mula-mula [H₂] = [I₂] = 0,50 M dan [HI] = 0. Tentukan benar (B) atau salah (S).",
+   "stem": "Pada reaksi H₂(g) + I₂(g) ⇌ 2HI(g), Kc = 16. Mula-mula [H₂] = [I₂] = 0,60 M dan [HI] = 0. Tentukan benar (B) atau salah (S).",
    "exam_only": false,
    "statements": [
     {
@@ -1636,24 +1636,24 @@
      "why": "Konsentrasi tidak dapat negatif, sehingga akar seperti itu tidak bermakna fisik."
     },
     {
-     "text": "Bila x adalah [H₂] yang bereaksi, [H₂] pada setimbang = 0,50 − x.",
+     "text": "Bila x adalah [H₂] yang bereaksi, [H₂] pada setimbang = 0,60 − x.",
      "truth": true,
      "atom": "kim.kesetimbangan.konsentrasi_setimbang",
      "why": "H₂ berkoefisien 1, sehingga berkurang sebanyak x."
     },
     {
-     "text": "Karena K = 36 besar, reaksi berjalan sampai seluruh H₂ habis.",
+     "text": "Karena K = 16 besar, reaksi berjalan sampai seluruh H₂ habis.",
      "truth": false,
      "atom": "kim.kesetimbangan.konsentrasi_setimbang",
-     "why": "Reaksi reversibel; setimbang tercapai dengan H₂ masih tersisa. Di sini x = 0,375 sehingga [H₂] = 0,125 M.",
-     "true_version": "[H₂] setimbang masih 0,125 M, tidak habis.",
+     "why": "Reaksi reversibel; setimbang tercapai dengan H₂ masih tersisa. Di sini x = 0,40 sehingga [H₂] = 0,20 M.",
+     "true_version": "[H₂] setimbang masih 0,20 M, tidak habis.",
      "misconception": "K besar berarti pereaksi habis sepenuhnya."
     },
     {
      "text": "Persamaan dapat diselesaikan dengan menarik akar kedua sisi karena ungkapan K berbentuk kuadrat sempurna.",
      "truth": true,
      "atom": "kim.kesetimbangan.konsentrasi_setimbang",
-     "why": "K = (2x)²/(0,50 − x)² = [2x/(0,50 − x)]², sehingga akar K = 6 = 2x/(0,50 − x)."
+     "why": "K = (2x)²/(0,60 − x)² = [2x/(0,60 − x)]², sehingga akar K = 4 = 2x/(0,60 − x)."
     }
    ],
    "explanation": "Susun MRS dengan x, masukkan ke K, selesaikan, buang akar yang memberi konsentrasi negatif; K besar tidak berarti tuntas."

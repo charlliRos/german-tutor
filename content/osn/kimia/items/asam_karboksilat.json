@@ -357,7 +357,7 @@
      "text": "Etanol bereaksi dengan larutan NaOH encer membentuk natrium etoksida dan air.",
      "truth": false,
      "atom": "kim.asam_karboksilat.garam_karboksilat",
-     "why": "Etanol jauh lebih lemah daripada air, sehingga etoksida segera ditarik H⁺-nya oleh air dan kesetimbangan tidak menguntungkan produk.",
+     "why": "Keasaman etanol (pKa ≈ 16) tidak melebihi air, dan air jauh lebih banyak dalam larutan encer, sehingga hampir tidak ada etoksida yang terbentuk.",
      "true_version": "Etanol tidak bereaksi nyata dengan larutan NaOH encer; hanya asam karboksilat dan fenol yang melakukannya.",
      "misconception": "Semua senyawa bergugus –OH dikira bersifat asam dan menetralkan basa."
     },
@@ -368,12 +368,12 @@
      "why": "Ion benzoat bermuatan dan berinteraksi kuat dengan air, jauh lebih mudah larut daripada molekul asam netralnya."
     },
     {
-     "text": "Garam natrium karboksilat sukar larut dalam air sehingga mengendap saat asam dinetralkan.",
+     "text": "Larutan asam etanoat tidak dapat dibedakan dari larutan fenol dengan NaHCO₃, karena keduanya menghasilkan gelembung CO₂.",
      "truth": false,
      "atom": "kim.asam_karboksilat.garam_karboksilat",
-     "why": "Garam natrium karboksilat adalah senyawa ionik yang larut dalam air, sehingga tidak mengendap.",
-     "true_version": "Garam natrium karboksilat umumnya larut dalam air, sehingga asam yang sukar larut menjadi larut setelah dinetralkan.",
-     "misconception": "Hasil netralisasi dikira selalu mengendap seperti banyak garam anorganik tertentu."
+     "why": "Hanya asam yang lebih kuat daripada H₂CO₃ yang melepaskan CO₂ dari NaHCO₃; asam etanoat demikian, fenol (pKa ≈ 10) tidak.",
+     "true_version": "Asam etanoat menghasilkan gelembung CO₂ dengan NaHCO₃, sedangkan fenol tidak, sehingga keduanya dapat dibedakan.",
+     "misconception": "Semua senyawa yang bersifat asam dikira dapat melepaskan CO₂ dari NaHCO₃."
     },
     {
      "text": "Fenol larut dalam larutan NaOH encer karena terbentuk natrium fenoksida.",
@@ -422,31 +422,31 @@
    "atoms": [
     "kim.asam_karboksilat.garam_karboksilat"
    ],
-   "stem": "Sebanyak 2 mol asam etanoat bereaksi sempurna dengan Na₂CO₃ secukupnya hingga seluruh asam habis dan semua CO₂ terlepas sebagai gas. Jumlah CO₂ yang dilepaskan adalah … mol.",
+   "stem": "Sebanyak 3 mol asam etanoat bereaksi sempurna dengan Na₂CO₃ secukupnya hingga seluruh asam habis dan semua CO₂ terlepas sebagai gas. Jumlah CO₂ yang dilepaskan adalah … mol.",
    "exam_only": false,
    "options": [
     {
-     "text": "0,5",
+     "text": "0,75",
      "misconception": "Persamaan dikira memerlukan 4 mol asam untuk setiap mol CO₂."
     },
     {
-     "text": "1"
-    },
-    {
-     "text": "2",
-     "misconception": "Perbandingan asam : CO₂ dikira 1 : 1 seperti pada NaHCO₃, padahal karbonat menerima dua H⁺."
+     "text": "1,5"
     },
     {
      "text": "3",
+     "misconception": "Perbandingan asam : CO₂ dikira 1 : 1 seperti pada NaHCO₃, padahal karbonat menerima dua H⁺."
+    },
+    {
+     "text": "4,5",
      "misconception": "Jumlah mol garam dan CO₂ dijumlahkan seolah-olah semuanya gas."
     },
     {
-     "text": "4",
+     "text": "6",
      "misconception": "Tiap mol asam dikira menghasilkan 2 mol CO₂ karena karbonat bermuatan 2–."
     }
    ],
    "answer": "B",
-   "explanation": "2 CH₃COOH + Na₂CO₃ → 2 CH₃COONa + H₂O + CO₂: dua mol asam menghasilkan satu mol CO₂."
+   "explanation": "2 CH₃COOH + Na₂CO₃ → 2 CH₃COONa + H₂O + CO₂: tiga mol asam menghasilkan 1,5 mol CO₂."
   },
   {
    "id": "kim.asam_karboksilat.garam_karboksilat.04",
@@ -768,12 +768,12 @@
      "misconception": "Semua turunan asam dikira dapat saling dipertukarkan hanya dengan menambah asam atau basa biasa."
     },
     {
-     "text": "Amida terhidrolisis dalam air netral pada suhu kamar dengan laju mirip asil klorida karena atom N bersifat basa.",
+     "text": "Asil klorida paling lambat bereaksi dengan air di antara turunan asam karena Cl⁻ adalah basa yang sangat lemah.",
      "truth": false,
      "atom": "kim.asam_karboksilat.reaktivitas_turunan",
-     "why": "Atom N amida tidak basa karena pasangan bebasnya terdelokalisasi; gugus pergi yang sangat buruk membuat hidrolisis amida memerlukan pemanasan dengan asam kuat atau basa kuat.",
-     "true_version": "Amida sangat lambat terhidrolisis; diperlukan pemanasan dengan asam kuat atau basa kuat.",
-     "misconception": "Kehadiran N dikira membuat amida mudah diserang air, padahal N amida tidak basa dan gugus perginya buruk."
+     "why": "Basa yang sangat lemah justru gugus pergi yang baik, sehingga asil klorida adalah turunan yang paling reaktif.",
+     "true_version": "Asil klorida paling cepat bereaksi dengan air karena Cl⁻ adalah basa lemah dan gugus pergi yang baik.",
+     "misconception": "Basa lemah dikira sebagai gugus pergi yang buruk."
     }
    ],
    "explanation": "Reaktivitas ditentukan oleh gugus pergi dan resonansi; ke arah kurang reaktif mudah, ke arah lebih reaktif perlu pereaksi khusus."
@@ -1469,7 +1469,7 @@
     },
     {
      "text": "CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH",
-     "misconception": "Mengira reaksi ester dengan alkohol-basa adalah pertukaran gugus; ini saponifikasi."
+     "misconception": "Mengira setiap reaksi ester yang melepaskan alkohol adalah transesterifikasi; dengan NaOH yang terbentuk garam, jadi ini saponifikasi."
     },
     {
      "text": "CH₃CH₂COOCH₃ + C₂H₅OH → CH₃CH₂COOC₂H₅ + CH₃OH"
@@ -1892,7 +1892,7 @@
      "misconception": "Mengira reduksi berhenti pada aldehida seperti reduksi parsial."
     },
     {
-     "text": "2-metilbutan-1-amina",
+     "text": "3-metilbutan-1-amina",
      "misconception": "Menghitung karbon nitril dua kali sehingga rantai bertambah satu karbon."
     },
     {
@@ -2593,7 +2593,7 @@
     },
     {
      "text": "asam 2-feniletanoat (C₆H₅CH₂COOH)",
-     "misconception": "Mengira gugus keton direduksi menjadi CH₂ pada pemanasan, padahal hanya COOH yang hilang."
+     "misconception": "Mengira yang lepas adalah gugus keton (sebagai CO) sedangkan COOH tetap tinggal, padahal yang lepas adalah COOH sebagai CO₂."
     },
     {
      "text": "1-feniletanon (C₆H₅COCH₃)"
@@ -2708,7 +2708,7 @@
     },
     {
      "text": "dietilamina < etildimetilamina < butilamina",
-     "misconception": "Menganggap trimetilamina masih membentuk ikatan hidrogen antarmolekul lewat atom N-nya."
+     "misconception": "Mengira etildimetilamina, yang punya tiga gugus alkil, mendidih lebih tinggi daripada dietilamina; lupa bahwa hanya dietilamina yang punya N–H untuk berikatan hidrogen."
     },
     {
      "text": "etildimetilamina < dietilamina < butilamina"
@@ -3480,7 +3480,7 @@
    "atoms": [
     "kim.asam_karboksilat.sintesis_malonat"
    ],
-   "stem": "Dalam percobaan hipotetis, {m} g etil asetoasetat (C₆H₁₀O₃) dialkilasi dengan NaOC₂H₅ dan bromoetana berlebih, lalu dihidrolisis dan dipanaskan hingga dekarboksilasi menghasilkan 2-pentanon (C₅H₁₀O). Rendemen keseluruhan {y}%. Hitung massa 2-pentanon. (Ar: H = 1, C = 12, O = 16.)",
+   "stem": "Dalam percobaan hipotetis, {m} g etil asetoasetat (C₆H₁₀O₃) direaksikan dengan 1 ekuivalen NaOC₂H₅ lalu 1 ekuivalen bromoetana (monoalkilasi), lalu dihidrolisis dan dipanaskan hingga dekarboksilasi menghasilkan 2-pentanon (C₅H₁₀O). Rendemen keseluruhan {y}%. Hitung massa 2-pentanon. (Ar: H = 1, C = 12, O = 16.)",
    "exam_only": false,
    "template": {
     "vars": {

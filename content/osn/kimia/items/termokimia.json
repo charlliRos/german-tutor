@@ -2316,7 +2316,7 @@
    "atoms": [
     "kim.termokimia.kapasitas_kalorimeter"
    ],
-   "stem": "Kapasitas kalor bom adalah 1,50 kJ/K dan bom berisi 1.000 g air (c = 4,18 J/g K). Setelah pembakaran sampel, suhu naik 2,00 K. Berapakah kalor yang dilepas sampel?",
+   "stem": "Kapasitas kalor bom adalah 1,50 kJ/K dan bom direndam dalam 1.000 g air (c = 4,18 J/g K). Setelah pembakaran sampel, suhu naik 2,00 K. Berapakah kalor yang dilepas sampel?",
    "exam_only": false,
    "options": [
     {
@@ -3392,40 +3392,40 @@
    "atoms": [
     "kim.termokimia.energi_ikatan_dari_dh"
    ],
-   "stem": "Untuk N₂(g) + 3H₂(g) → 2NH₃(g), ΔH = −{d} kJ. Energi ikatan N≡N = {nn} kJ/mol dan H–H = 436 kJ/mol. Hitung energi ikatan rata-rata N–H (kJ/mol).",
+   "stem": "Untuk N₂H₄(g) → N₂(g) + 2H₂(g), ΔH = −{d} kJ. Energi ikatan N≡N = {nn} kJ/mol, H–H = 436 kJ/mol, dan N–H = 391 kJ/mol. Hitung energi ikatan tunggal N–N (kJ/mol) dalam hidrazin (H₂N–NH₂).",
    "exam_only": false,
    "template": {
     "vars": {
      "d": [
-      80,
-      110,
+      90,
+      100,
       0
      ],
      "nn": [
-      930,
-      960,
+      940,
+      950,
       0
      ]
     },
-    "answer": "(nn + 3 * 436 + d) / 6",
+    "answer": "nn - 692 - d",
     "steps": [
      {
-      "text": "Diputus: 1 N≡N + 3 H–H = {nn} + 3 × 436",
-      "expr": "nn + 3 * 436"
+      "text": "Diputus: 1 N–N + 4 N–H = x + 4 × 391",
+      "expr": "4 * 391"
      },
      {
-      "text": "−{d} = (diputus) − 6x, sehingga 6x = (diputus) + {d}",
-      "expr": "nn + 3 * 436 + d"
+      "text": "Terbentuk: 1 N≡N + 2 H–H = {nn} + 2 × 436",
+      "expr": "nn + 2 * 436"
      },
      {
-      "text": "x = 6x / 6",
-      "expr": "(nn + 3 * 436 + d) / 6"
+      "text": "−{d} = (x + 4 × 391) − (terbentuk), sehingga x = terbentuk − 4 × 391 − {d}",
+      "expr": "nn - 692 - d"
      }
     ],
     "unit": "kJ/mol",
     "tolerance": 0.002
    },
-   "explanation": "Enam ikatan N–H terbentuk. ΔH = (nn + 3×436) − 6x, sehingga x = (nn + 1.308 + d)/6."
+   "explanation": "ΔH = Σ putus − Σ terbentuk: −d = (x + 1.564) − (nn + 872), sehingga x = nn − 692 − d."
   },
   {
    "id": "kim.termokimia.energi_ikatan_fasa.01",
@@ -3694,7 +3694,7 @@
     },
     {
      "text": "ionisasi Na(g)",
-     "misconception": "Memilih tahap bernilai besar tanpa memperhatikan bahwa tandanya positif."
+     "misconception": "Mengira ionisasi melepas energi (−496) dan pembentukan kisi menyerap energi (tertukar dengan pemutusan kisi)."
     },
     {
      "text": "atomisasi ½Cl₂(g)",
@@ -3705,7 +3705,7 @@
      "misconception": "Memilih afinitas elektron karena bertanda negatif, padahal energi kisi jauh lebih negatif."
     },
     {
-     "text": "pembentukan kisi dari Na⁺(g) dan Cl⁻(g)"
+     "text": "pembentukan kisi NaCl(s)"
     }
    ],
    "answer": "E",
@@ -3885,31 +3885,31 @@
    "atoms": [
     "kim.termokimia.born_haber_divalen"
    ],
-   "stem": "Untuk MgO(s): ΔHf° = −602 kJ/mol; atomisasi Mg = +148; EI₁ Mg = +738; EI₂ Mg = +1.451; ½O₂ → O = +249; AE₁ O = −141; AE₂ O = {ae2} kJ/mol (semua dalam kJ/mol). Hitung energi kisi MgO dalam kJ/mol.",
+   "stem": "Untuk CaO(s): ΔHf° = −635 kJ/mol; atomisasi Ca = +178; EI₁ Ca = +590; EI₂ Ca = +1.145; ½O₂ → O = +249; AE₁ O = −141; AE₂ O = {ae2} kJ/mol (semua dalam kJ/mol). Hitung energi kisi CaO dalam kJ/mol.",
    "exam_only": false,
    "template": {
     "vars": {
      "ae2": [
-      700,
-      800,
+      744,
+      798,
       0
      ]
     },
-    "answer": "-602 - (148 + 738 + 1451 + 249 - 141 + ae2)",
+    "answer": "-635 - (178 + 590 + 1145 + 249 - 141 + ae2)",
     "steps": [
      {
-      "text": "Jumlah tahap selain kisi = 148 + 738 + 1451 + 249 − 141 + {ae2}",
-      "expr": "148 + 738 + 1451 + 249 - 141 + ae2"
+      "text": "Jumlah tahap selain kisi = 178 + 590 + 1145 + 249 − 141 + {ae2}",
+      "expr": "178 + 590 + 1145 + 249 - 141 + ae2"
      },
      {
-      "text": "U = −602 − (jumlah tahap)",
-      "expr": "-602 - (148 + 738 + 1451 + 249 - 141 + ae2)"
+      "text": "U = −635 − (jumlah tahap)",
+      "expr": "-635 - (178 + 590 + 1145 + 249 - 141 + ae2)"
      }
     ],
     "unit": "kJ/mol",
     "tolerance": 0.01
    },
-   "explanation": "U = ΔHf° − (atomisasi Mg + EI₁ + EI₂ + atomisasi O + AE₁ + AE₂). AE₂ positif, jadi ikut menambah jumlah tahap endoterm. Hasil sekitar −3.800 kJ/mol."
+   "explanation": "U = ΔHf° − (atomisasi Ca + EI₁ + EI₂ + atomisasi O + AE₁ + AE₂). AE₂ positif, jadi ikut menambah jumlah tahap endoterm. Hasil sekitar −3.400 kJ/mol."
   },
   {
    "id": "kim.termokimia.born_haber_divalen.02",
@@ -4025,25 +4025,25 @@
    "atoms": [
     "kim.termokimia.entalpi_pelarutan_siklus"
    ],
-   "stem": "Energi yang diperlukan untuk memutus kisi NaCl menjadi ion gas = {u} kJ/mol. Entalpi hidrasi Na⁺ = −406 kJ/mol dan Cl⁻ = −377 kJ/mol. Hitung ΔH pelarutan NaCl dalam kJ/mol.",
+   "stem": "Energi yang diperlukan untuk memutus kisi KCl menjadi ion gas = {u} kJ/mol. Entalpi hidrasi K⁺ = −322 kJ/mol dan Cl⁻ = −377 kJ/mol. Hitung ΔH pelarutan KCl dalam kJ/mol.",
    "exam_only": false,
    "template": {
     "vars": {
      "u": [
-      785,
-      795,
+      713,
+      720,
       0
      ]
     },
-    "answer": "u - 406 - 377",
+    "answer": "u - 322 - 377",
     "steps": [
      {
-      "text": "ΔH pelarutan = kisi + hidrasi Na⁺ + hidrasi Cl⁻",
-      "expr": "u - 406 - 377"
+      "text": "ΔH pelarutan = kisi + hidrasi K⁺ + hidrasi Cl⁻",
+      "expr": "u - 322 - 377"
      },
      {
-      "text": "= {u} − 406 − 377",
-      "expr": "u - 406 - 377"
+      "text": "= {u} − 322 − 377",
+      "expr": "u - 322 - 377"
      }
     ],
     "unit": "kJ/mol",
@@ -4172,7 +4172,7 @@
    "options": [
     {
      "text": "Cs⁺ > Li⁺ > Ca²⁺",
-     "misconception": "Mengira ion besar lebih kuat dihidrasi dan mengabaikan muatan."
+     "misconception": "Membalik seluruh tren: mengira ion dengan rapat muatan paling kecil paling kuat dihidrasi."
     },
     {
      "text": "Li⁺ > Ca²⁺ > Cs⁺",
@@ -4239,31 +4239,31 @@
    "atoms": [
     "kim.termokimia.entalpi_hidrasi_tren"
    ],
-   "stem": "Entalpi hidrasi Mg²⁺ (−1.920 kJ/mol) jauh lebih negatif daripada Na⁺ (−406 kJ/mol). Penjelasan yang paling tepat adalah ...",
+   "stem": "Entalpi hidrasi Sr²⁺ (−1.443 kJ/mol) jauh lebih negatif daripada Rb⁺ (−297 kJ/mol). Penjelasan yang paling tepat adalah ...",
    "exam_only": false,
    "options": [
     {
-     "text": "Mg²⁺ memiliki jari-jari lebih besar sehingga lebih banyak molekul air dapat mengelilinginya",
+     "text": "Sr²⁺ memiliki jari-jari lebih besar sehingga lebih banyak molekul air dapat mengelilinginya",
      "misconception": "Mengira ion yang lebih besar hidrasinya lebih kuat"
     },
     {
-     "text": "Mg²⁺ lebih berat sehingga menarik air dengan gaya gravitasi lebih besar",
+     "text": "Sr²⁺ lebih berat sehingga menarik air dengan gaya gravitasi lebih besar",
      "misconception": "Mengaitkan hidrasi dengan massa ion"
     },
     {
-     "text": "Mg²⁺ memiliki lebih banyak elektron sehingga tolakan elektron dengan air lebih besar",
-     "misconception": "Mengira Mg²⁺ memiliki lebih banyak elektron; padahal kedua ion berelektron 10"
+     "text": "Sr²⁺ memiliki lebih banyak elektron sehingga tolakan elektron dengan air lebih besar",
+     "misconception": "Mengira Sr²⁺ memiliki lebih banyak elektron; padahal kedua ion berelektron 36"
     },
     {
      "text": "Hidrasi hanya bergantung pada jumlah ion, bukan sifat ionnya",
      "misconception": "Menganggap hidrasi tidak terpengaruh muatan dan ukuran"
     },
     {
-     "text": "Mg²⁺ memiliki muatan lebih besar dan jari-jari lebih kecil sehingga rapat muatannya jauh lebih besar"
+     "text": "Sr²⁺ bermuatan lebih besar dan lebih kecil, sehingga rapat muatannya jauh lebih besar"
     }
    ],
    "answer": "E",
-   "explanation": "Mg²⁺ dan Na⁺ sama-sama 10 elektron, tetapi muatan 2+ dan jari-jari lebih kecil membuat rapat muatan Mg²⁺ jauh lebih besar dan interaksi ion–dipol air lebih kuat."
+   "explanation": "Sr²⁺ dan Rb⁺ sama-sama 36 elektron, tetapi muatan 2+ dan jari-jari lebih kecil membuat rapat muatan Sr²⁺ jauh lebih besar dan interaksi ion–dipol air lebih kuat."
   },
   {
    "id": "kim.termokimia.entalpi_netralisasi_asam_lemah.01",

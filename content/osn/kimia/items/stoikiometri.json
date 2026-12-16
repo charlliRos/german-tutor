@@ -1704,8 +1704,8 @@
    "template": {
     "vars": {
      "mr": [
-      178.0,
-      182.0,
+      88.0,
+      92.0,
       1
      ]
     },
@@ -1869,17 +1869,17 @@
     "vars": {
      "m": [
       1.5,
-      2.5,
+      1.8,
       2
      ],
      "a": [
-      1.0,
-      3.0,
+      2.2,
+      2.8,
       2
      ],
      "b": [
-      0.5,
-      1.8,
+      0.9,
+      1.2,
       2
      ]
     },
@@ -1899,7 +1899,7 @@
      }
     ],
     "unit": "g",
-    "tolerance": 0.05
+    "tolerance": 0.01
    },
    "explanation": "Seluruh C sampel ada di CO₂ (12 g C per 44 g CO₂) dan seluruh H ada di H₂O (2 g H per 18 g H₂O). Massa O adalah sisa massa sampel setelah massa C dan H dikurangkan."
   },
@@ -2632,10 +2632,10 @@
      "misconception": "Rendemen total adalah rata-rata rendemen tiap tahap."
     },
     {
-     "text": "Jika tahap 1 dengan rendemen 80% dan tahap 2 dengan rendemen 50%, rendemen total sintesis dua tahap itu adalah 40%.",
+     "text": "Jika tahap 1 dengan rendemen 75% dan tahap 2 dengan rendemen 60%, rendemen total sintesis dua tahap itu adalah 45%.",
      "truth": true,
      "atom": "kim.stoikiometri.reaksi_berurutan",
-     "why": "0,80 × 0,50 = 0,40; rendemen tahap dikalikan."
+     "why": "0,75 × 0,60 = 0,45; rendemen tahap dikalikan."
     },
     {
      "text": "Jika 1 mol zat awal menghasilkan 1 mol zat antara dan 1 mol zat antara menghasilkan 2 mol produk akhir (rendemen 100%), maka 3 mol zat awal menghasilkan 6 mol produk akhir.",
@@ -3854,16 +3854,16 @@
      "misconception": "Ca dikira dua kali Mg, lalu jumlah karbonat disesuaikan menjadi tiga agar muatan seimbang, tanpa menghitung mol dari massa."
     },
     {
-     "text": "CaMgCO₃",
-     "misconception": "Karbonat dihitung sebagai satu gugus karena hanya ada satu jenis anion, padahal molnya dua kali Ca."
+     "text": "Ca₃Mg(CO₃)₄",
+     "misconception": "Ar tertukar (massa Ca dibagi 24, massa Mg dibagi 40), rasio sekitar 2,8 : 1 dibulatkan menjadi 3 : 1, lalu karbonat disesuaikan agar muatan seimbang."
     },
     {
-     "text": "Ca₂Mg₂(CO₃)₂",
-     "misconception": "Rasio mol Ca : Mg dibuat 2 : 2 dengan mengira tiap unsur dikalikan dua."
+     "text": "CaMg₂(CO₃)₃",
+     "misconception": "Mol Mg dihitung 0,20 karena Ar Mg dipakai 12 (nomor atom), lalu jumlah karbonat dijadikan 3 agar muatan seimbang."
     },
     {
-     "text": "Ca₂Mg(CO₃)₂",
-     "misconception": "Mol Ca dihitung 0,20 karena Ar Ca dipakai 20."
+     "text": "Ca₅Mg₃(CO₃)₈",
+     "misconception": "Perbandingan massa Ca : Mg (4,0 : 2,4 = 5 : 3) langsung dipakai sebagai perbandingan mol tanpa membagi dengan Ar, lalu karbonat disesuaikan agar muatan seimbang."
     }
    ],
    "answer": "A",
@@ -3907,39 +3907,39 @@
    "atoms": [
     "kim.stoikiometri.rumus_mineral_kompleks"
    ],
-   "stem": "Garam rangkap KAl(SO₄)₂·xH₂O mengandung {p}% massa air. Tentukan nilai x (bulatkan ke bilangan bulat). (Ar K = 39, Al = 27, S = 32, O = 16, H = 1)",
+   "stem": "Garam rangkap (NH₄)₂Fe(SO₄)₂·xH₂O mengandung {p}% massa air. Tentukan nilai x (bulatkan ke bilangan bulat). (Ar Fe = 56, S = 32, O = 16, N = 14, H = 1)",
    "exam_only": false,
    "template": {
     "vars": {
      "p": [
-      45,
-      46,
+      27.2,
+      27.9,
       1
      ]
     },
-    "answer": "round(258 * p / (100 - p) / 18)",
+    "answer": "round(284 * p / (100 - p) / 18)",
     "steps": [
      {
-      "text": "Mr KAl(SO₄)₂ = 39 + 27 + 2(32 + 64) = 258",
-      "expr": "39 + 27 + 2 * (32 + 4 * 16)"
+      "text": "Mr (NH₄)₂Fe(SO₄)₂ = 2(18) + 56 + 2(32 + 64) = 284",
+      "expr": "2 * 18 + 56 + 2 * (32 + 4 * 16)"
      },
      {
       "text": "Per 100 g: air = {p} g, mol H₂O = {p}/18",
       "expr": "p / 18"
      },
      {
-      "text": "Anhidrat = 100 − {p} g, mol = (100 − {p})/258",
-      "expr": "(100 - p) / 258"
+      "text": "Anhidrat = 100 − {p} g, mol = (100 − {p})/284",
+      "expr": "(100 - p) / 284"
      },
      {
       "text": "x = mol H₂O / mol anhidrat, dibulatkan",
-      "expr": "round(258 * p / (100 - p) / 18)"
+      "expr": "round(284 * p / (100 - p) / 18)"
      }
     ],
     "unit": "",
     "tolerance": 0.01
    },
-   "explanation": "x = mol H₂O : mol anhidrat. Dari persen massa air dan Mr anhidrat 258 diperoleh x mendekati bilangan bulat."
+   "explanation": "x = mol H₂O : mol anhidrat. Dari persen massa air dan Mr anhidrat 284 diperoleh x mendekati bilangan bulat."
   },
   {
    "id": "kim.stoikiometri.rumus_mineral_kompleks.06",

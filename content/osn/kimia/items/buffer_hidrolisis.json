@@ -647,7 +647,7 @@
     "vars": {
      "a": [
       2,
-      8,
+      5,
       1
      ]
     },
@@ -667,7 +667,7 @@
      }
     ],
     "unit": "",
-    "tolerance": 0.01
+    "tolerance": 0.001
    },
    "explanation": "Ubah Ka dan Kb menjadi pKa dan pKb lalu pakai pH ≈ ½(pKw + pKa − pKb). Hasil di atas 7 karena Kb NH₃ lebih besar daripada Ka HCN."
   },
@@ -2238,7 +2238,7 @@
      "text": "Jika diencerkan hingga sangat encer (misalnya 10⁻⁶ M), pH penyangga tidak lagi tetap karena pendekatan pH = pKa + log([A⁻]/[HA]) tidak berlaku lagi.",
      "truth": true,
      "atom": "kim.buffer_hidrolisis.buffer_pengenceran",
-     "why": "Pada konsentrasi sangat kecil [H⁺] dari air tidak lagi dapat diabaikan dibanding komponen penyangga."
+     "why": "Bila konsentrasi jauh lebih kecil daripada Ka, CH3COOH terionisasi hampir seluruhnya, sehingga [A⁻] dan [HA] tidak lagi sama dengan konsentrasi awalnya; pada pengenceran yang lebih ekstrem, H⁺ dari air juga ikut berpengaruh dan pH mendekati 7."
     },
     {
      "text": "Kapasitas penyangga tidak berubah setelah pengenceran karena pH-nya tetap.",
@@ -2249,7 +2249,7 @@
      "misconception": "Menyamakan pH yang tetap dengan kapasitas yang tetap."
     },
     {
-     "text": "Pada pengenceran penyangga dengan air, jumlah mol CH3COOH dan CH3COO⁻ tidak berubah; hanya volume larutan yang bertambah.",
+     "text": "Pada pengenceran penyangga 10 kali dengan air, jumlah mol CH3COOH dan CH3COO⁻ praktis tidak berubah; hanya volume larutan yang bertambah.",
      "truth": true,
      "atom": "kim.buffer_hidrolisis.buffer_pengenceran",
      "why": "Air pengencer tidak mengandung kedua zat dan tidak bereaksi dengan keduanya; mol tetap, konsentrasi turun."
