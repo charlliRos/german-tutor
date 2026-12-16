@@ -425,9 +425,9 @@ def osn_lines(profile: Profile, subjects: dict, today: date | None = None, setti
 def zh_lines(profile: Profile, today: date) -> list[str]:
     """The Chinese class, for a kid who has started it: words per level, days, grammar, stories, exams."""
     zh = profile.data.get("zh")
-    if not isinstance(zh, dict) or not (zh.get("words") or zh.get("exams") or zh.get("stories")):
+    if not isinstance(zh, dict) or not (zh.get("words") or zh.get("exams") or zh.get("stories") or zh.get("flags")):
         return []
-    from .zh import lesson, words
+    from .zh import flags, lesson, words
     lines = ["[bold]Chinese[/]"]
     states, everything = zh.get("words") or {}, words.load()
     for level in sorted({w.level for w in everything}):
@@ -448,6 +448,12 @@ def zh_lines(profile: Profile, today: date) -> list[str]:
     if exams:
         lines.append("  Best practice-exam scores (60% passes): "
                      + " · ".join(f"{escape_exam(k)} {v}%" for k, v in sorted(exams.items())))
+    marked = flags.live(profile)
+    if marked:
+        lines.append(f"  [warn]Marked 'this looks wrong': {len(marked)}[/]")
+        for f in marked:
+            note = f" — [bold]{ui.escape(f['note'])}[/]" if f["note"] else ""
+            lines.append(f"    {f['date']} {f['where']}{note}\n      [hint]{ui.escape(f['text'])}[/]")
     return lines + [""]
 
 

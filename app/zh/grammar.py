@@ -7,7 +7,7 @@ from rich.panel import Panel
 
 from .. import attempts, srs, ui
 from ..answers import CORRECT, WRONG
-from . import lesson, pinyin, quiz
+from . import flags, lesson, pinyin, quiz
 
 MAX_TRIES = 3
 IN_LESSON = 2  # grammar questions at the end of the daily lesson
@@ -36,7 +36,7 @@ def explain(ctx, point: dict) -> None:
     examples = "\n\n".join(_line(e) for e in point["examples"])
     ui.console.print(Panel(f"{escape(point['explain'])}\n\n{examples}", expand=False, padding=(1, 2),
                            border_style="cyan"))
-    ui.keys({"": "practise"})
+    flags.keys(ctx, {"": "practise"}, "grammar.explain", f"zh.{point['id']}", point)
 
 
 def ask(ctx, point: dict, item: dict, heading: str) -> bool:
@@ -62,7 +62,7 @@ def ask(ctx, point: dict, item: dict, heading: str) -> bool:
     if not ok and given and item["kind"] == "order":  # there can be another good order
         options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
         ui.claim_line()
-    if ui.keys(options) == ui.CLAIM_KEY:
+    if flags.keys(ctx, options, "grammar", f"zh.{point['id']}", item) == ui.CLAIM_KEY:
         ok = True
     attempts.record(ctx.profile, ctx.today, item=f"zh.{point['id']}", item_version=attempts.version(item),
                     competency="zh.grammar", subcompetency=point["id"], context="zh.grammar",

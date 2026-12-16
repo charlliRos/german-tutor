@@ -14,7 +14,7 @@ from rich.panel import Panel
 
 from .. import attempts, speaking, srs, ui
 from ..answers import ALMOST, CORRECT, WRONG
-from . import pinyin, recordings
+from . import flags, pinyin, recordings
 from .words import Word
 
 NEW_PER_DAY = 8
@@ -194,7 +194,7 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
         if outcome == CORRECT:
             ui.pause(1.5, skippable=True)
         else:
-            ui.keys({"": "next"})
+            flags.keys(ctx, {"": "next"}, f"lesson.{kind}", word.id, word)
     return outcome
 
 
@@ -209,9 +209,13 @@ def show_card(ctx: ZhContext, word: Word, heading: str) -> None:
         options["r"] = "hear it again"
     if ctx.audio.can_record:
         options["s"] = "say it and compare"
+    options[flags.KEY] = flags.LABEL
     while True:
         choice = ui.keys(options)
-        if choice == "r":
+        if choice == flags.KEY:
+            flags.mark(ctx, "card", word.id, word)
+            del options[flags.KEY]
+        elif choice == "r":
             hear(ctx, word)
         elif choice == "s":
             recording = speaking.record_for(ctx, speaking.record_seconds_for(ctx, word.hanzi))

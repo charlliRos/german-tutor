@@ -6,7 +6,7 @@ from rich.panel import Panel
 
 from .. import attempts, ui
 from ..answers import CORRECT, WRONG
-from . import lesson, pinyin, quiz
+from . import flags, lesson, pinyin, quiz
 
 
 def read(ctx, story: dict) -> None:
@@ -25,7 +25,8 @@ def read(ctx, story: dict) -> None:
             ui.console.print(Panel(body, expand=False, padding=(1, 3)))
             if play:
                 quiz.say(ctx, s["zh"])
-            choice = ui.keys({"": "next", "p": "pinyin", "t": "English", "r": "hear it again"})
+            choice = flags.keys(ctx, {"": "next", "p": "pinyin", "t": "English", "r": "hear it again"},
+                                "story", f"zh.{story['id']}.s{n}", s)
             if choice == "":
                 break
             play = choice == "r"
@@ -48,7 +49,7 @@ def run_story(ctx, story: dict) -> None:
         attempts.record(ctx.profile, ctx.today, item=f"zh.{story['id']}.{n}", item_version=attempts.version(q),
                         competency="zh.reading", subcompetency=f"hsk{story['level']}", context="zh.story",
                         score=attempts.graded(CORRECT if ok else WRONG), grader=lesson.GRADER, response=given)
-        ui.keys({"": "next"})
+        flags.keys(ctx, {"": "next"}, "story.question", f"zh.{story['id']}.{n}", q)
     lesson.state(ctx.profile).setdefault("stories", {}).setdefault(story["id"], {}).update(
         right=right, of=len(story["questions"]), date=ctx.today.isoformat())
     ctx.profile.save()

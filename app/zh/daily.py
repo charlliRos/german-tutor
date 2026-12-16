@@ -6,7 +6,7 @@ from datetime import timedelta
 
 from .. import attempts, ui
 from ..answers import CORRECT, WRONG
-from . import exam, lesson, quiz, stories
+from . import exam, flags, lesson, quiz, stories
 
 STORY_FROM = 40    # words started before the lesson brings stories
 EXAM_FROM = 150    # ... and exam questions
@@ -66,7 +66,7 @@ def hear_back(ctx, story: dict) -> None:
                         competency="zh.listening", subcompetency=f"hsk{story['level']}", context="zh.lookback",
                         score=attempts.graded(CORRECT if given == s["en"] else WRONG), grader=lesson.GRADER,
                         response=given)
-        ui.keys({"": "next"})
+        flags.keys(ctx, {"": "next"}, "story.lookback", f"zh.{story['id']}.heard", s)
 
 
 def story_part(ctx) -> None:
@@ -112,7 +112,7 @@ def exam_part(ctx) -> None:
                         competency=f"zh.exam.{part}", subcompetency=f"hsk{e['level']}", context="zh.lesson",
                         score=attempts.graded(CORRECT if ok else WRONG), grader=lesson.GRADER, response=given)
         ctx.profile.save()
-        ui.keys({"": "next"})
+        flags.keys(ctx, {"": "next"}, f"exam.{part}", f"zh.{e['id']}.{part}.{i}", q)
 
 
 def extras(ctx) -> None:

@@ -7,7 +7,7 @@ from rich.panel import Panel
 
 from .. import attempts, ui
 from ..answers import CORRECT, WRONG
-from . import lesson, quiz
+from . import flags, lesson, quiz
 
 PASS = 60
 PARTS = {"listening": "Listening", "reading": "Reading", "order": "Word order"}
@@ -71,7 +71,12 @@ def run_exam(ctx, exam: dict) -> None:
     ctx.profile.save()
     ui.console.print(f"[bold]{right} of {len(questions)} = {percent}%[/]  "
                      + (f"[good]Pass[/] (needs {PASS}%)" if percent >= PASS else f"[warn]Not yet[/] (needs {PASS}%)"))
-    ui.keys({"": "back to the menu"})
+    if ui.keys({"": "back to the menu", flags.KEY: "a question looks wrong"}) == flags.KEY:
+        typed = ui.ask(f"Which question? (1-{len(questions)}, Enter to skip)")
+        if typed.isdecimal() and 1 <= int(typed) <= len(questions):
+            part, q = questions[int(typed) - 1]
+            number = sum(1 for p, _ in questions[:int(typed)] if p == part)
+            flags.mark(ctx, f"exam.{part}", f"zh.{exam['id']}.{part}.{number}", q)
 
 
 def run(ctx) -> None:

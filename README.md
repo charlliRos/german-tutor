@@ -32,7 +32,9 @@ not official papers: no pictures, no handwriting. Grammar already studied is rev
 the daily lesson. Each word has an example sentence, used on its card and in fill-the-gap and listening questions.
 Once a kid knows 40 words the daily lesson also brings a story, which comes back after 1, 3, 7, 16 and 35 days (read
 again or heard), and from 150 words five practice-exam questions. Words are played from real recordings; sentences are read by the computer voice. Spoken tones are
-not checked. Sources and limits: [content/zh/README.md](content/zh/README.md).
+not checked. Most of the content has not been read by a native speaker: **w** ("this looks wrong") on a new-word
+card, after a wrong answer, in stories, grammar and exams (in word cards: `w 3`) marks it, with an optional note; the
+marks are listed in the parent report until that content changes. Sources and limits: [content/zh/README.md](content/zh/README.md).
 
 ## Analytics (internal use)
 
