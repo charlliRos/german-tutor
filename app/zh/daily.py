@@ -18,7 +18,8 @@ HEARD = 3          # sentences in a listening look-back
 def level(ctx) -> int:
     """The level of the words the kid is on: the highest one started."""
     started = lesson.state(ctx.profile)["words"]
-    return max((w.level for w in ctx.words if w.id in started), default=1)
+    top = max(e["level"] for e in quiz.content("exams"))  # higher words have no stories or exams yet
+    return min(top, max((w.level for w in ctx.words if w.id in started), default=1))
 
 
 def _done(ctx) -> dict:
