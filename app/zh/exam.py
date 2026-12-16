@@ -53,10 +53,12 @@ def run_exam(ctx, exam: dict) -> None:
     ui.title(f"{exam['title']}: result")
     if "listening" not in parts and exam.get("listening"):
         ui.console.print("[warn]Listening was left out: there is no sound on this computer.[/]")
+    numbers = dict.fromkeys(PARTS, 0)
     for n, ((part, q), answer) in enumerate(zip(questions, given), 1):
+        numbers[part] += 1
         ok = _right(part, q, answer)
         right += ok
-        attempts.record(ctx.profile, ctx.today, item=f"zh.{exam['id']}.{part}.{n}", item_version=attempts.version(q),
+        attempts.record(ctx.profile, ctx.today, item=f"zh.{exam['id']}.{part}.{numbers[part]}", item_version=attempts.version(q),
                         competency=f"zh.exam.{part}", subcompetency=f"hsk{exam['level']}", context="zh.exam",
                         score=attempts.graded(CORRECT if ok else WRONG), grader=lesson.GRADER, response=answer)
         if ok:
@@ -80,10 +82,14 @@ def run_exam(ctx, exam: dict) -> None:
 
 
 def run(ctx) -> None:
-    exams = sorted(quiz.content("exams"), key=lambda e: e["level"])
-    ui.clear()
-    ui.title("Exam practice", "HSK style")
+    every = quiz.content("exams")
     best = lesson.state(ctx.profile).get("exams", {})
+    level = quiz.level_menu(ctx, "Exam practice", every, best, "tried")
+    if not level:
+        return
+    exams = [e for e in every if e["level"] == level]
+    ui.clear()
+    ui.title("Exam practice", f"HSK {level}")
     for i, e in enumerate(exams, 1):
         score = f"  [hint]best: {best[e['id']]}%[/]" if e["id"] in best else ""
         ui.console.print(f"  [key]{i}[/] {escape(e['title'])}{score}")

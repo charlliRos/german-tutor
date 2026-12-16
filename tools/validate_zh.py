@@ -26,8 +26,10 @@ def read(name: str):
 def lexicon(level: int, names: dict[str, str]) -> dict[str, list[list[str]]]:
     """word -> its accepted readings, from the word list up to `level` plus the content's own names."""
     out: dict[str, list[list[str]]] = {}
-    for w in read("words.json"):
-        if w["level"] <= level:
+    listed = read("words.json")
+    known = {w["hanzi"] for w in listed if w["level"] <= level}
+    for w in listed:
+        if w["hanzi"] in known:  # any listed reading of a known word: 只 is zhi3 at HSK 2, zhi1 only at HSK 3
             out.setdefault(w["hanzi"], []).append(w["pinyin"].split())
     for hanzi, pinyin in names.items():
         out.setdefault(hanzi, []).append(pinyin.split())

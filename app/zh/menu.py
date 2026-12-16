@@ -46,7 +46,7 @@ def tone_practice(ctx: lesson.ZhContext) -> None:
         example = "3" if count == 1 else " ".join(["3", "4", "1", "2"][:count])
         while True:
             lesson.hear(ctx, word)
-            typed = ui.ask(f"Which tones? Type {count} number(s), like {example} (r = hear again):")
+            typed = hanzi.ask_pinyin(f"Which tones? Type {count} number(s), like {example} (r = hear again):")
             if typed and typed.lower() != "r":
                 break
         said = "".join(c for c in typed if c in "12345")

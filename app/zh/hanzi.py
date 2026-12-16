@@ -94,6 +94,19 @@ def ask(prompt: str) -> str | None:
     return None
 
 
+def ask_pinyin(prompt: str) -> str:
+    """A typed pinyin or tone answer, '' if it was pasted. Read key by key, which catches long pastes and the
+    terminal's paste marks; on Windows a short paste is caught by the clipboard."""
+    before = clipboard()
+    typed = ui.ask(prompt, typed=True)
+    plain = strip(typed).lower()
+    for copied in (strip(before).lower(), strip(clipboard()).lower()):
+        if plain and copied and (plain == copied or len(plain) >= 4 and plain in copied):
+            ui.refuse_paste()
+            return ""
+    return typed
+
+
 def read(replay=None) -> str:
     """The typed characters, or '' for "don't know". With `replay`, Enter on its own plays the sound again (a
     letter like r would become a character on a Chinese keyboard). Pinyin letters are not graded, only pointed out."""
