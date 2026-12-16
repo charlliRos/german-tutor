@@ -51,6 +51,10 @@ def paste_child(mode: str, out: str) -> None:
     kernel32.GetConsoleWindow.restype = wintypes.HWND
     user32.PostMessageW.argtypes = [wintypes.HWND, wintypes.UINT, wintypes.WPARAM, wintypes.LPARAM]
 
+    name = ctypes.create_unicode_buffer(80)
+    user32.GetClassNameW(kernel32.GetConsoleWindow(), name, 80)
+    Path(out + ".window").write_text(name.value, encoding="utf-8")
+
     def paste_and_read() -> str:
         user32.PostMessageW(kernel32.GetConsoleWindow(), 0x0111, 0xFFF1, 0)  # WM_COMMAND: the menu's Paste
         time.sleep(2)
@@ -67,8 +71,15 @@ def paste_child(mode: str, out: str) -> None:
 
 def paste(mode: str) -> str:
     out = Path(tempfile.mkdtemp()) / "line.txt"
-    subprocess.run([sys.executable, __file__, mode, str(out)], creationflags=subprocess.CREATE_NEW_CONSOLE,
-                   timeout=60)
+    # conhost.exe is the classic console, the one that has the Paste command
+    subprocess.run(["conhost.exe", sys.executable, __file__, mode, str(out)],
+                   creationflags=subprocess.CREATE_NEW_CONSOLE, timeout=60)
+    for _ in range(60):  # conhost may return before the program in it has finished
+        if out.exists():
+            break
+        time.sleep(0.5)
+    window = Path(str(out) + ".window")
+    print(f"     ({mode}: console window class {window.read_text(encoding='utf-8') if window.exists() else None!r})")
     return out.read_text(encoding="utf-8") if out.exists() else "(the window wrote nothing)"
 
 

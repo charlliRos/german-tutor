@@ -89,6 +89,9 @@ class Lesson(unittest.TestCase):
             patch = mock.patch.object(ui, name)
             patch.start()
             self.addCleanup(patch.stop)
+        unlocked = mock.patch.object(hanzi, "locked_clipboard", lambda: contextlib.nullcontext(False))  # not the real one
+        unlocked.start()
+        self.addCleanup(unlocked.stop)
 
     def play(self, answer):
         """Run the lesson; `answer(word, kind, options)` gives what the kid types at each question."""
