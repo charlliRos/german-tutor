@@ -1,4 +1,5 @@
-"""The Chinese class menu: today's lesson, tone practice, word cards, progress."""
+"""The Chinese class menu: today's lesson, tone practice, grammar, stories, exam practice, word cards,
+progress."""
 from __future__ import annotations
 
 import random
@@ -9,10 +10,11 @@ from rich.panel import Panel
 
 from .. import attempts, srs, ui
 from ..answers import CORRECT, WRONG
-from . import lesson, pinyin, recordings, words
+from . import exam, grammar, lesson, pinyin, recordings, stories, words
 from .words import Word
 
-MENU = {"1": "Today's lesson", "2": "Tone practice", "3": "Word cards", "4": "My progress"}
+MENU = {"1": "Today's lesson", "2": "Tone practice", "3": "Grammar", "4": "Stories", "5": "Exam practice",
+        "6": "Word cards", "7": "My progress"}
 TONE_ROUNDS = 10
 PAGE = 15
 CHART = "Tones: 1 high and flat · 2 rising · 3 low (dips) · 4 falling · 5 short and light"
@@ -122,14 +124,20 @@ def run(profile, settings: dict, audio, today: date | None = None) -> None:
             message = ""
         choice = ""
         try:
-            choice = ui.keys({**MENU, "": "leave"}, hint="[hint]Pick 1–4, or Enter to leave.[/]")
+            choice = ui.keys({**MENU, "": "leave"}, hint="[hint]Pick 1–7, or Enter to leave.[/]")
             if choice == "1":
                 lesson.run_lesson(ctx)
             elif choice == "2":
                 tone_practice(ctx)
             elif choice == "3":
-                word_cards(ctx)
+                grammar.run(ctx)
             elif choice == "4":
+                stories.run(ctx)
+            elif choice == "5":
+                exam.run(ctx)
+            elif choice == "6":
+                word_cards(ctx)
+            elif choice == "7":
                 progress(ctx)
             else:
                 return

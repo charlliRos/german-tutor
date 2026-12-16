@@ -14,7 +14,8 @@ from app import speaking, ui
 from app.audio import Audio
 from app.answers import ALMOST, CORRECT, WRONG
 from app.profile import Profile
-from app.zh import lesson, menu, pinyin, recordings, words
+from app.zh import exam, grammar, lesson, menu, pinyin, quiz, recordings, stories, words
+from tools import validate_zh
 
 TODAY = date(2026, 12, 16)
 
@@ -169,12 +170,12 @@ class Menu(unittest.TestCase):
         return profile, out.getvalue()
 
     def test_progress_and_leaving(self):
-        _, printed = self.run_menu(["4", "", ""])
+        _, printed = self.run_menu(["7", "", ""])
         self.assertIn("HSK 1: 0 started", printed)
         self.assertIn("8 new", printed)
 
     def test_word_cards(self):
-        _, printed = self.run_menu(["3", "1", ""], asked=["", "2", "b"])
+        _, printed = self.run_menu(["6", "1", ""], asked=["", "2", "b"])
         self.assertIn("HSK 1", printed)
 
     def test_tone_practice_needs_the_voice(self):
@@ -243,3 +244,84 @@ class Recordings(unittest.TestCase):
         word = words.Word("zh:none:a1", "无", "a1", "none", 1, "N")
         ctx = types.SimpleNamespace(audio=types.SimpleNamespace(sd=object()))
         self.assertFalse(lesson.can_listen(ctx, word))
+
+
+class Content(unittest.TestCase):
+    def test_the_shipped_grammar_stories_and_exams_pass_the_checks(self):
+        self.assertEqual(validate_zh.check_all(), [])
+
+    def test_the_checker_catches_bad_content(self):
+        words_ = validate_zh.lexicon(1, {})
+        self.assertEqual(validate_zh.check_text("我喝茶。", "wo3 he1 cha2", words_), [])
+        self.assertIn("above the level", validate_zh.check_text("经济", "jing1 ji4", words_)[0])
+        self.assertIn("pinyin does not fit", validate_zh.check_text("我喝茶", "wo3 he1 cha1", words_)[0])
+        self.assertIn("syllables", validate_zh.check_text("我喝茶", "wo3 he1", words_)[0])
+        self.assertTrue(validate_zh.check_choice("x", {"options": ["a", "a"], "answer": "a"}))
+        self.assertTrue(validate_zh.check_order("x", {"chunks": ["我", "好"], "answers": ["我很好"]}))
+
+
+class Study(unittest.TestCase):
+    """Grammar, stories and exam practice, played through by a kid who always picks the right answer."""
+
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.profile = Profile(Path(folder.name) / "kid.json", {"name": "Kid", "days": {}, "words": {}})
+        self.ctx = lesson.ZhContext({}, words.load(), self.profile, random.Random(2), TODAY,
+                                    audio=types.SimpleNamespace(can_speak=True))
+        self.out = io.StringIO()
+        for patch in (mock.patch.object(ui, "console", Console(file=self.out, width=100, theme=ui.THEME)),
+                      mock.patch.object(ui, "clear"), mock.patch.object(speaking, "hear"),
+                      mock.patch.object(ui, "keys", return_value="")):
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    def test_grammar(self):
+        point = quiz.content("grammar")[0]
+        answers = {i["zh"]: i["answer"] for i in point["items"] if i["kind"] == "gap"}
+        orders = {tuple(sorted(i["chunks"])): i["answers"][0] for i in point["items"] if i["kind"] == "order"}
+        printed = []
+        with mock.patch.object(quiz, "pick", side_effect=lambda options, extra=None: answers[printed[-1]]), \
+                mock.patch.object(quiz, "put_in_order", side_effect=lambda c, chunks: orders[tuple(sorted(chunks))]):
+            original = grammar.ask
+
+            def ask(ctx, p, item, heading):
+                printed.append(item.get("zh", ""))
+                return original(ctx, p, item, heading)
+
+            with mock.patch.object(grammar, "ask", side_effect=ask):
+                grammar.practise(self.ctx, point)
+        self.assertIn(f"{len(point['items'])} of {len(point['items'])} right", self.out.getvalue())
+        self.assertEqual(grammar.states(self.ctx)[point["id"]]["box"], 1)
+        self.assertIsNone(grammar.next_point(self.ctx, [point]))
+
+    def test_put_in_order(self):
+        with mock.patch.object(ui, "ask", side_effect=["1 1", "?"]):
+            self.assertEqual(quiz.put_in_order(self.ctx, ["我", "很", "好"]), "")
+
+    def test_story(self):
+        story = quiz.content("stories")[0]
+        right = iter(q["answer"] for q in story["questions"])
+        with mock.patch.object(quiz, "pick", side_effect=lambda options, extra=None: next(right)):
+            stories.run_story(self.ctx, story)
+        self.assertEqual(lesson.state(self.profile)["stories"][story["id"]]["right"], len(story["questions"]))
+
+    def test_exam_passes_and_lists_mistakes(self):
+        exam_ = quiz.content("exams")[0]
+        choose = [q["answer"] for part in ("listening", "reading") for q in exam_[part]]
+        choose[0] = ""
+        right = iter(choose)
+        orders = iter(q["answers"][0] for q in exam_["order"])
+        with mock.patch.object(quiz, "pick", side_effect=lambda options, extra=None: next(right)), \
+                mock.patch.object(quiz, "put_in_order", side_effect=lambda *a: next(orders)):
+            exam.run_exam(self.ctx, exam_)
+        self.assertIn("8 of 9 = 89%", self.out.getvalue())
+        self.assertIn("Pass", self.out.getvalue())
+        self.assertEqual(lesson.state(self.profile)["exams"][exam_["id"]], 89)
+
+    def test_exam_without_sound_leaves_listening_out(self):
+        self.ctx.audio.can_speak = False
+        with mock.patch.object(quiz, "pick", return_value=""), mock.patch.object(quiz, "put_in_order", return_value=""):
+            exam.run_exam(self.ctx, quiz.content("exams")[0])
+        self.assertIn("Listening was left out", self.out.getvalue())
+        self.assertIn("0 of 5", self.out.getvalue())

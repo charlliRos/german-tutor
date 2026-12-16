@@ -1,0 +1,114 @@
+[
+ {
+  "id": "g1-bu-mei",
+  "level": 1,
+  "title": "不 and 没: saying no",
+  "explain": "不 (bù) says something is not so, or that someone doesn't or won't do it: habits, wishes, the future, and 是.\n没 (méi) says something hasn't happened, or with 有 that there isn't any. 有 is always 没有, never 不有.",
+  "examples": [
+   {
+    "zh": "我不喝茶。",
+    "py": "wo3 bu4 he1 cha2",
+    "en": "I don't drink tea."
+   },
+   {
+    "zh": "我没有书。",
+    "py": "wo3 mei2 you3 shu1",
+    "en": "I don't have a book."
+   },
+   {
+    "zh": "昨天他没来。",
+    "py": "zuo2 tian1 ta1 mei2 lai2",
+    "en": "He didn't come yesterday."
+   }
+  ],
+  "items": [
+   {
+    "kind": "gap",
+    "zh": "他___是老师，是学生。",
+    "options": [
+     "不",
+     "没"
+    ],
+    "answer": "不",
+    "py": "ta1 bu4 shi4 lao3 shi1 shi4 xue2 sheng5",
+    "en": "He isn't a teacher, he is a student.",
+    "why": "是 is always denied with 不."
+   },
+   {
+    "kind": "gap",
+    "zh": "我___有钱。",
+    "options": [
+     "不",
+     "没"
+    ],
+    "answer": "没",
+    "py": "wo3 mei2 you3 qian2",
+    "en": "I have no money.",
+    "why": "有 is always denied with 没."
+   },
+   {
+    "kind": "gap",
+    "zh": "昨天我___去学校。",
+    "options": [
+     "不",
+     "没"
+    ],
+    "answer": "没",
+    "py": "zuo2 tian1 wo3 mei2 qu4 xue2 xiao4",
+    "en": "I didn't go to school yesterday.",
+    "why": "Something that did not happen in the past: 没."
+   },
+   {
+    "kind": "gap",
+    "zh": "明天我___去学校。",
+    "options": [
+     "不",
+     "没"
+    ],
+    "answer": "不",
+    "py": "ming2 tian1 wo3 bu4 qu4 xue2 xiao4",
+    "en": "I'm not going to school tomorrow.",
+    "why": "The future: 不."
+   },
+   {
+    "kind": "gap",
+    "zh": "爸爸___喝茶，他喝水。",
+    "options": [
+     "不",
+     "没"
+    ],
+    "answer": "不",
+    "py": "ba4 ba5 bu4 he1 cha2 ta1 he1 shui3",
+    "en": "Dad doesn't drink tea, he drinks water.",
+    "why": "A habit: 不."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "我",
+     "没有",
+     "妹妹"
+    ],
+    "answers": [
+     "我没有妹妹"
+    ],
+    "py": "wo3 mei2 you3 mei4 mei5",
+    "en": "I don't have a younger sister."
+   },
+   {
+    "kind": "order",
+    "chunks": [
+     "她",
+     "不",
+     "喜欢",
+     "吃肉"
+    ],
+    "answers": [
+     "她不喜欢吃肉"
+    ],
+    "py": "ta1 bu4 xi3 huan5 chi1 rou4",
+    "en": "She doesn't like eating meat."
+   }
+  ]
+ }
+]
