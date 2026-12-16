@@ -16,7 +16,7 @@ from pathlib import Path
 ZH = Path(__file__).resolve().parent.parent / "content" / "zh"
 LEVELS = ("1", "2", "3", "4", "5", "6")
 ENTRY = re.compile(r"^(\S+) (\S+) \[([^\]]*)\] /(.*)/\s*$")
-SKIP = re.compile(r"^(surname |variant of|old variant|erhua (variant|form) of|CL:|see |\(archaic\)|\(old\)|abbr\. for|also pr\.|used in |\(slang\)|\(dialect\)|\(vulgar\)|dialect\)|\(derog|\(Tw\)|prostitute|mistress of|illicit affair)", re.I)
+SKIP = re.compile(r"^(surname |variant of|old variant|erhua (variant|form) of|CL:|see |\(archaic\)|\(old\)|abbr\. for|also pr\.|used in )", re.I)
 
 
 def numbered(pinyin: str) -> str:
