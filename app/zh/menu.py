@@ -113,7 +113,7 @@ def _check_typing(ctx: lesson.ZhContext) -> None:
     ui.clear()
     ui.title("Writing practice", "Chinese keyboard")
     ui.console.print(Panel(hanzi.setup_steps(), expand=False, padding=(1, 2), border_style="cyan"))
-    if hanzi.has_characters(ui.ask("To try it, type 中文 (zhongwen), or press Enter to go back:")):
+    if hanzi.has_characters(hanzi.ask("To try it, type 中文 (zhongwen), or press Enter to go back:") or ""):
         lesson.state(ctx.profile)["can_type"] = True
         ctx.profile.save()
         ui.console.print("[good]It works. Writing questions are now on, here and in the daily lesson.[/]")

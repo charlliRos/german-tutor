@@ -116,7 +116,7 @@ class Store:
 
     def needs_attention(self, attempts: str) -> list[dict]:
         """Learners who haven't practised for 3+ days, or whose accuracy this week is 10+ points under the week before."""
-        today = datetime.now(timezone.utc).date()
+        today = date.today()  # "day" is each learner's local date: run the server in their time zone (TZ=...)
         iso = lambda n: (today - timedelta(days=n)).isoformat()  # noqa: E731
         rows = self.query(
             f"""SELECT learner, MAX(day) AS last_day,
@@ -136,7 +136,7 @@ class Store:
         return out
 
     def summary(self, days: int = 30) -> dict:
-        since = (datetime.now(timezone.utc) - timedelta(days=days)).date().isoformat()
+        since = (date.today() - timedelta(days=days)).isoformat()
         # Answers nobody checked (a speaking turn without a speech checker) don't count towards accuracy.
         attempts = ("type = 'attempt' AND fraction IS NOT NULL "
                     "AND COALESCE(json_extract(payload, '$.grader'), '') != 'unchecked'")

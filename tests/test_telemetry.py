@@ -1,8 +1,11 @@
 """Analytics upload: answers and session events reach the server once, offline loses nothing."""
 import json
+import os
 import tempfile
 import threading
+import time
 import unittest
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -177,6 +180,21 @@ class Telemetry(unittest.TestCase):
         self.assertIn("no practice for 4 days", row["why"])
         self.assertIn("accuracy fell", row["why"])
         self.assertEqual(summary["learners"][0]["accuracy"], round(100 * 6 / 10, 1))  # the unchecked one is left out
+
+    @unittest.skipUnless(hasattr(time, "tzset"), "needs a settable time zone")
+    def test_days_since_practice_are_counted_in_local_dates(self):
+        # a zone whose date differs from UTC's right now, as Jakarta's does until 07:00
+        zone = "Etc/GMT-14" if datetime.now(timezone.utc).hour >= 10 else "Etc/GMT+12"
+        self.addCleanup(time.tzset)  # runs after TZ is put back
+        with mock.patch.dict(os.environ, {"TZ": zone}):
+            time.tzset()
+            day = (date.today() - timedelta(days=3)).isoformat()
+            with self.profile.attempts_path.open("a", encoding="utf-8") as f:
+                f.write(json.dumps({"type": "attempt", "id": "z", "date": day, "item": "w",
+                                    "score": {"kind": "dichotomous", "correct": True}}) + "\n")
+            self.assertTrue(self.uploader.flush())
+            (row,) = self._summary()["needs_attention"]
+        self.assertEqual(row["why"], "no practice for 3 days")
 
     def test_offline_keeps_the_queue_and_resumes(self):
         self._attempt(1)

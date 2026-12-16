@@ -253,6 +253,33 @@ class Writing(unittest.TestCase):
         with mock.patch.object(ui, "_read", return_value="\uff11"):
             self.assertEqual(ui.keys({"1": "one"}), "1")
 
+    def test_pasted_text_is_thrown_away_and_asked_again(self):
+        with self.typed("\x1b[200~他\x1b[201~", "我"), mock.patch.object(ui, "flush_input") as flushed:
+            before = ui.paste_count()
+            self.assertEqual(hanzi.read(), "我")
+        self.assertEqual(ui.paste_count(), before + 1)
+        flushed.assert_called()  # the later lines of a long paste
+
+    def test_what_is_on_the_clipboard_cannot_be_the_answer(self):
+        for clip, typed in (("他", "他"), ("他很好。", "他很好"), ("他很好", "我说他很好"), ("他是我同学", "他")):
+            with mock.patch.object(hanzi, "clipboard", return_value=clip), self.typed(typed, "我们"):
+                self.assertEqual(hanzi.read(), "我们", (clip, typed))
+
+    def test_an_unrelated_clipboard_is_left_alone(self):
+        for clip in ("", "hello", "的", "今天天气很好"):
+            with mock.patch.object(hanzi, "clipboard", return_value=clip), self.typed("他说的"):
+                self.assertEqual(hanzi.read(), "他说的", clip)
+
+    def test_something_copied_before_the_question_counts_too(self):
+        with mock.patch.object(hanzi, "clipboard", side_effect=["他", "x", "", ""]), self.typed("他", "我"):
+            self.assertEqual(hanzi.read(), "我")
+
+    def test_pasting_cannot_pass_the_typing_check(self):
+        with mock.patch.object(hanzi, "clipboard", return_value="中文"), \
+                self.typed("中文"), mock.patch.object(ui, "keys", return_value=""):
+            menu.writing(self.ctx)
+        self.assertFalse(lesson.state(self.profile).get("can_type"))
+
     def test_what_was_typed_and_a_claim_reach_the_parent(self):
         with self.typed("我"), mock.patch.object(ui, "keys", return_value=ui.CLAIM_KEY), \
                 mock.patch.object(lesson, "show_card"):
