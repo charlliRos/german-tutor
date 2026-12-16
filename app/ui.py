@@ -315,6 +315,14 @@ def paste_count() -> int:
     return _pastes[0]
 
 
+def refuse_paste(what: str = "Pasted text is thrown away. Type it yourself.") -> None:
+    """Count, show and buzz a paste."""
+    _pastes[0] += 1
+    console.print(f"[bad]{icon('bad')} No pasting![/] [warn]{what}[/]")
+    if BUZZ[0]:
+        BUZZ[0]()
+
+
 class _LineEditor:
     """Echoes typed keys after the prompt and can take the last one back, also across a wrapped line.
     The cursor is always right after the text, never in the pending-wrap spot at the end of a row."""
@@ -372,17 +380,13 @@ class _LineEditor:
 
     def pasted(self, since: float) -> None:
         """Throw away a paste (and the keys just before it that belong to it) and say so."""
-        _pastes[0] += 1
         self.can_redraw = False  # the warning now sits between the prompt and what was above it
         cutoff = since - PASTE_START
         while self.times and self.times[-1] >= cutoff:
             self.chars.pop()
             self.times.pop()
         console.file.write("\r\n")
-        console.print(f"[bad]{icon('bad')} No pasting![/] [warn]Pasted text is thrown away and counts as "
-                      "skipping. Type it yourself.[/]")
-        if BUZZ[0]:
-            BUZZ[0]()
+        refuse_paste("Pasted text is thrown away and counts as skipping. Type it yourself.")
         self.start()
 
     def finish(self) -> str:

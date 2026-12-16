@@ -1,7 +1,8 @@
 """Writing in Chinese characters, typed with the computer's own Chinese keyboard.
 
 The line is read the normal way (not key by key like German answers): a Chinese keyboard sends a whole phrase at
-once, which the paste guard would throw away."""
+once, which the German paste guard would take for a paste. Pasting is caught another way: on Linux and macOS the
+terminal marks pasted text; on Windows the answer is compared with what is on the clipboard."""
 from __future__ import annotations
 
 import os
@@ -33,11 +34,74 @@ def strip(text: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKC", text) if c.isalnum())
 
 
+PASTE_MARK = "\x1b[20"  # a terminal wraps pasted text in ESC[200~ ... ESC[201~
+
+
+def clipboard() -> str:
+    """Windows: the copied text. '' elsewhere, or when there is none."""
+    if os.name != "nt":
+        return ""
+    try:
+        import ctypes
+        from ctypes import wintypes
+        user32, kernel32 = ctypes.WinDLL("user32"), ctypes.WinDLL("kernel32")
+        user32.OpenClipboard.argtypes = [wintypes.HWND]
+        user32.GetClipboardData.argtypes, user32.GetClipboardData.restype = [wintypes.UINT], wintypes.HANDLE
+        kernel32.GlobalLock.argtypes, kernel32.GlobalLock.restype = [wintypes.HANDLE], ctypes.c_void_p
+        kernel32.GlobalUnlock.argtypes = [wintypes.HANDLE]
+        if not user32.OpenClipboard(None):
+            return ""
+        try:
+            handle = user32.GetClipboardData(13)  # CF_UNICODETEXT
+            pointer = kernel32.GlobalLock(handle) if handle else None
+            if not pointer:
+                return ""
+            try:
+                return ctypes.wstring_at(pointer)
+            finally:
+                kernel32.GlobalUnlock(handle)
+        finally:
+            user32.CloseClipboard()
+    except Exception:
+        return ""
+
+
+def _from_clipboard(typed: str, copied: str) -> bool:
+    """The answer is in the copied text, or a copied phrase is in the answer."""
+    typed, copied = strip(typed), strip(copied)
+    return bool(typed) and has_characters(copied) and (typed in copied or (len(copied) >= 3 and copied in typed))
+
+
+def ask(prompt: str) -> str | None:
+    """One typed line, or None if it was pasted."""
+    before = clipboard()
+    marking = os.name != "nt" and ui.console.is_terminal
+    if marking:
+        ui.console.file.write("\x1b[?2004h")
+        ui.console.file.flush()
+    try:
+        typed = ui.ask(prompt)
+    finally:
+        if marking:
+            ui.console.file.write("\x1b[?2004l")
+            ui.console.file.flush()
+    copied = (before, clipboard())  # copied before the question, or while it was open
+    if PASTE_MARK not in typed and not any(_from_clipboard(typed, c) for c in copied):
+        return typed
+    ui.flush_input()  # the other lines of a long paste
+    ui.refuse_paste("Type it with the Chinese keyboard. (If you did, copy some English word and type again.)"
+                    if os.name == "nt" else "Type it with the Chinese keyboard.")
+    return None
+
+
 def read(replay=None) -> str:
     """The typed characters, or '' for "don't know". With `replay`, Enter on its own plays the sound again (a
     letter like r would become a character on a Chinese keyboard). Pinyin letters are not graded, only pointed out."""
     while True:
-        typed = unicodedata.normalize("NFKC", ui.ask("Characters:")).strip()
+        line = ask("Characters:")
+        if line is None:
+            continue
+        typed = unicodedata.normalize("NFKC", line).strip()
         if typed.lower() in ui.QUIT_WORDS:  # full-width ｑ: ui.ask only knows the plain one
             raise ui.QuitSession
         if typed == ui.DONT_KNOW:

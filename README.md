@@ -40,7 +40,8 @@ marks are listed in the parent report until that content changes. Sources and li
 Windows: Settings → Time & language → Language & region → Add a language → Chinese (Simplified); Windows key + Space
 switches keyboards. Menu 8 first asks the kid to type 中文, and only then are writing questions asked: write a word
 (heard, with its English) or a sentence you hear, in the menu and in the daily lesson. Answers must be characters;
-punctuation doesn't count, and a different character with the same sound counts as almost.
+punctuation doesn't count, and a different character with the same sound counts as almost. Pasting is refused (on
+Windows: an answer that is on the clipboard is not accepted).
 
 ## Analytics (internal use)
 
@@ -53,6 +54,9 @@ to `config.json`, never committed) or the environment variables `GTUTOR_ANALYTIC
 resume where they stopped after being offline, and never slow the app down. The server (`server/analytics_server.py`, standard library only) stores every event once in
 SQLite and shows a dashboard at `/?key=<secret>`. Set it up with `GTUTOR_ANALYTICS_KEY=<admin secret> [GTUTOR_ANALYTICS_UPLOAD_KEY=<upload secret>] python3
 server/analytics_server.py --host <address> --port 8765`.
+
+The dashboard counts days since practice in the server's local date: start it with the kids' time zone
+(for example `TZ=Asia/Jakarta`).
 
 ## Install
 
