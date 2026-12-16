@@ -61,7 +61,7 @@ def ask(ctx, point: dict, item: dict, heading: str) -> bool:
     options = {"": "next"}
     if not ok and given and item["kind"] == "order":  # there can be another good order
         options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
-        ui.claim_line()
+        ui.claim_line("then it counts")
     if flags.keys(ctx, options, "grammar", f"zh.{point['id']}", item) == ui.CLAIM_KEY:
         ok = True
     attempts.record(ctx.profile, ctx.today, item=f"zh.{point['id']}", item_version=attempts.version(item),

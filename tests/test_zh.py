@@ -14,7 +14,7 @@ from app import report, speaking, telemetry, ui
 from app.audio import Audio
 from app.answers import ALMOST, CORRECT, WRONG
 from app.profile import Profile
-from app.zh import daily, exam, flags, grammar, lesson, menu, pinyin, quiz, recordings, stories, words
+from app.zh import daily, exam, flags, grammar, hanzi, lesson, menu, pinyin, quiz, recordings, stories, words
 from tools import validate_zh
 
 TODAY = date(2026, 12, 16)
@@ -223,6 +223,93 @@ class LooksWrong(unittest.TestCase):
         self.assertIn("bad English", lines)
         self.marked()[0]["version"] = "gone"
         self.assertNotIn("looks wrong", "\n".join(report.zh_lines(self.profile, TODAY)))
+
+
+class Writing(unittest.TestCase):
+    def setUp(self):
+        Lesson.setUp(self)
+        self.word = next(w for w in self.ctx.words if w.hanzi == "他")
+
+    def typed(self, *lines):
+        return mock.patch.object(ui, "ask", side_effect=list(lines))
+
+    def test_characters_are_read_and_punctuation_dropped(self):
+        with self.typed("他 很 好。"):
+            self.assertEqual(hanzi.read(), "他很好")
+
+    def test_pinyin_letters_and_nothing_are_asked_again(self):
+        with self.typed("", "ta", "他"):
+            self.assertEqual(hanzi.read(), "他")
+
+    def test_full_width_keys_from_a_chinese_keyboard_work(self):
+        with self.typed("\uff1f"):
+            self.assertEqual(hanzi.read(), "")
+        with self.typed("\uff52", "他"):
+            replay = mock.Mock()
+            self.assertEqual(hanzi.read(replay), "他")
+            replay.assert_called_once()
+        with self.typed("\uff51"), self.assertRaises(ui.QuitSession):
+            hanzi.read()
+        with mock.patch.object(ui, "_read", return_value="\uff11"):
+            self.assertEqual(ui.keys({"1": "one"}), "1")
+
+    def test_grading_a_word(self):
+        self.assertEqual(hanzi.grade_word(self.ctx.words, "他", self.word), CORRECT)
+        self.assertEqual(hanzi.grade_word(self.ctx.words, "她", self.word), ALMOST)
+        self.assertEqual(hanzi.grade_word(self.ctx.words, "我", self.word), WRONG)
+        self.assertEqual(hanzi.grade_word(self.ctx.words, "", self.word), WRONG)
+
+    def test_grading_a_sentence_ignores_punctuation(self):
+        self.assertEqual(hanzi.grade_sentence("我很好", "我很好。"), CORRECT)
+        self.assertEqual(hanzi.grade_sentence("我好", "我很好。"), WRONG)
+
+    def test_writing_a_word_in_the_lesson(self):
+        with self.typed("他"), mock.patch.object(ui, "keys", return_value=""):
+            self.assertEqual(lesson.ask(self.ctx, self.word, "write", "1"), CORRECT)
+
+    def test_a_wrong_character_can_be_claimed(self):
+        with self.typed("我"), mock.patch.object(ui, "keys", return_value=ui.CLAIM_KEY):
+            self.assertEqual(lesson.ask(self.ctx, self.word, "write", "1"), CORRECT)
+
+    def test_writing_a_heard_sentence(self):
+        sentence = self.word.example[0]
+        with self.typed(sentence), mock.patch.object(speaking, "hear") as heard, \
+                mock.patch.object(ui, "keys", return_value=""):
+            self.assertEqual(lesson.ask(self.ctx, self.word, "dictation", "1"), CORRECT)
+        heard.assert_any_call(self.ctx, sentence)
+
+    def test_the_lesson_asks_to_write_only_once_typing_works(self):
+        def kinds():
+            return {lesson.kind_for(self.ctx, self.word, 3) for _ in range(200)}
+        self.assertNotIn("write", kinds())
+        lesson.state(self.profile)["can_type"] = True
+        self.assertIn("write", kinds())
+        self.assertNotIn("dictation", kinds())  # no voice here
+        self.ctx.audio.can_speak = True
+        self.assertIn("dictation", kinds())
+
+    def test_the_typing_check_turns_writing_on(self):
+        with self.typed("zhongwen"), mock.patch.object(ui, "keys", return_value=""):
+            menu.writing(self.ctx)
+        self.assertFalse(lesson.state(self.profile).get("can_type"))
+        with self.typed("\u4e2d\u6587"), mock.patch.object(ui, "keys", return_value=""):
+            menu.writing(self.ctx)
+        self.assertTrue(lesson.state(self.profile)["can_type"])
+
+    def test_a_round_of_words_is_recorded_and_moves_no_box(self):
+        lesson.state(self.profile)["can_type"] = True
+        with mock.patch.object(lesson, "ask", return_value=CORRECT) as asked, \
+                mock.patch.object(ui, "keys", side_effect=["1", ""]):
+            menu.writing(self.ctx)
+        self.assertEqual(asked.call_count, menu.WRITE_ROUNDS)
+        self.assertEqual({c.args[2] for c in asked.call_args_list}, {"write"})
+        self.assertEqual(lesson.state(self.profile)["words"], {})
+
+    def test_it_can_be_turned_off(self):
+        lesson.state(self.profile)["can_type"] = True
+        with mock.patch.object(ui, "keys", return_value="x"):
+            menu.writing(self.ctx)
+        self.assertFalse(lesson.state(self.profile)["can_type"])
 
 if __name__ == "__main__":
     unittest.main()

@@ -36,6 +36,12 @@ not checked. Most of the content has not been read by a native speaker: **w** ("
 card, after a wrong answer, in stories, grammar and exams (in word cards: `w 3`) marks it, with an optional note; the
 marks are listed in the parent report until that content changes. Sources and limits: [content/zh/README.md](content/zh/README.md).
 
+**Writing in characters** (menu 8): the kid types Chinese with the computer's own Chinese keyboard. To add it on
+Windows: Settings → Time & language → Language & region → Add a language → Chinese (Simplified); Windows key + Space
+switches keyboards. Menu 8 first asks the kid to type 中文, and only then are writing questions asked: write a word
+(heard, with its English) or a sentence you hear, in the menu and in the daily lesson. Answers must be characters;
+punctuation doesn't count, and a different character with the same sound counts as almost.
+
 ## Analytics (internal use)
 
 For the developers only: the app can send each kid's answer log and session times to a server, to see how the kids
