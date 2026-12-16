@@ -277,8 +277,9 @@ def run_lesson(ctx: ZhContext) -> None:
         ctx.today = ctx.clock()  # a lesson finished after midnight counts for the new day
     day_counts(ctx)["done"] = True
     ctx.profile.save()
-    from . import grammar  # it builds on this module
+    from . import daily, grammar  # they build on this module
     grammar.review(ctx)
+    daily.extras(ctx)
     ui.console.print(f"[good]Lesson done![/] {counts['right']} of {counts['answered']} right the first time. "
                      f"Days in a row: {streak(ctx.profile, ctx.today)}")
     ui.keys({"": "back to the menu"})

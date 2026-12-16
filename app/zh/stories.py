@@ -49,8 +49,8 @@ def run_story(ctx, story: dict) -> None:
                         competency="zh.reading", subcompetency=f"hsk{story['level']}", context="zh.story",
                         score=attempts.graded(CORRECT if ok else WRONG), grader=lesson.GRADER, response=given)
         ui.keys({"": "next"})
-    lesson.state(ctx.profile).setdefault("stories", {})[story["id"]] = {
-        "right": right, "of": len(story["questions"]), "date": ctx.today.isoformat()}
+    lesson.state(ctx.profile).setdefault("stories", {}).setdefault(story["id"], {}).update(
+        right=right, of=len(story["questions"]), date=ctx.today.isoformat())
     ctx.profile.save()
     ui.console.print(f"[good]{right} of {len(story['questions'])} right.[/]")
     ui.keys({"": "back to the menu"})

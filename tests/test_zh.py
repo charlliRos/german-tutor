@@ -14,7 +14,7 @@ from app import speaking, ui
 from app.audio import Audio
 from app.answers import ALMOST, CORRECT, WRONG
 from app.profile import Profile
-from app.zh import exam, grammar, lesson, menu, pinyin, quiz, recordings, stories, words
+from app.zh import daily, exam, grammar, lesson, menu, pinyin, quiz, recordings, stories, words
 from tools import validate_zh
 
 TODAY = date(2026, 12, 16)
@@ -360,3 +360,39 @@ class Sentences(unittest.TestCase):
                 mock.patch.object(ui, "pause"), mock.patch.object(lesson, "hear"):
             self.assertEqual(lesson.ask(self.ctx, self.word, "sentence", "x"), CORRECT)
         speaking.hear.assert_called_with(self.ctx, self.word.example[0])
+
+
+class DailyParts(unittest.TestCase):
+    def setUp(self):
+        Study.setUp(self)
+
+    def know(self, n):
+        lesson.state(self.profile)["words"] = {w.id: {"box": 2, "due": "9999"} for w in self.ctx.words[:n]}
+
+    def test_beginners_get_only_the_words(self):
+        self.know(daily.STORY_FROM - 1)
+        with mock.patch.object(stories, "run_story") as story, mock.patch.object(daily, "exam_part") as part:
+            daily.extras(self.ctx)
+        self.assertFalse(story.called or part.called)
+
+    def test_a_story_is_new_first_and_comes_back_later(self):
+        self.know(daily.STORY_FROM)
+        with mock.patch.object(quiz, "pick", return_value=""):
+            daily.story_part(self.ctx)
+        (story_id, state), = lesson.state(self.profile)["stories"].items()
+        self.assertEqual(state["due"], (TODAY + timedelta(days=1)).isoformat())
+        self.ctx.today = TODAY + timedelta(days=1)
+        self.assertEqual(daily.due_look_back(self.ctx, quiz.content("stories"))["id"], story_id)
+        with mock.patch.object(quiz, "pick", return_value="") as pick:
+            daily.story_part(self.ctx)
+        self.assertEqual(pick.call_count, daily.HEARD)
+        self.assertEqual(state["due"], (self.ctx.today + timedelta(days=3)).isoformat())
+
+    def test_exam_questions_are_not_repeated_until_all_are_seen(self):
+        self.know(daily.EXAM_FROM)
+        with mock.patch.object(quiz, "pick", return_value=""), mock.patch.object(quiz, "put_in_order", return_value=""):
+            daily.exam_part(self.ctx)
+            daily.exam_part(self.ctx)
+        seen = lesson.state(self.profile)["exam_seen"]
+        self.assertEqual(len(seen), 2 * daily.EXAM_QUESTIONS)
+        self.assertEqual(len(set(seen)), len(seen))

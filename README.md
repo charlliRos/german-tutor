@@ -29,7 +29,9 @@ reviews: meaning, character, pinyin typed with tone numbers like `ni3 hao3`, lis
 practice, grammar, stories, exam practice, word cards and progress. For each of the three levels there are 10 grammar
 points (HSK 2 has one more), 5 stories and one practice exam of 30 questions. The exams are in the HSK style but are
 not official papers: no pictures, no handwriting. Grammar already studied is reviewed with 2 questions at the end of
-the daily lesson. Words are played from real recordings; sentences are read by the computer voice. Spoken tones are
+the daily lesson. Each word has an example sentence, used on its card and in fill-the-gap and listening questions.
+Once a kid knows 40 words the daily lesson also brings a story, which comes back after 1, 3, 7, 16 and 35 days (read
+again or heard), and from 150 words five practice-exam questions. Words are played from real recordings; sentences are read by the computer voice. Spoken tones are
 not checked. Sources and limits: [content/zh/README.md](content/zh/README.md).
 
 ## Analytics (internal use)
