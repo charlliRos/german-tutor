@@ -19,6 +19,11 @@ EXAMPLES = ZH / "examples"
 EXTRA = {"小明": "xiao3 ming2", "小红": "xiao3 hong2", "小王": "xiao3 wang2", "小李": "xiao3 li3", "王": "wang2"}
 
 
+# phrases whose splitting into listed words would let a wrong reading through: (phrase, place, syllable)
+PHRASES = [("睡不着", 2, "zhao2"), ("睡着", 1, "zhao2"), ("着急", 0, "zhao2"), ("出差", 1, "chai1"), ("长大", 0, "zhang3"),
+           ("长得", 0, "zhang3"), ("觉得", 0, "jue2"), ("睡觉", 1, "jiao4"), ("银行", 1, "hang2"), ("重新", 0, "chong2")]
+
+
 def read(name: str):
     return json.loads((ZH / name).read_text(encoding="utf-8"))
 
@@ -49,6 +54,12 @@ def check_text(zh: str, pinyin: str | None, words: dict) -> list[str]:
     said = pinyin.split() if pinyin is not None else None
     if said is not None and len(said) != len(text):
         return [f"{zh}: {len(said)} pinyin syllables for {len(text)} characters"]
+    for phrase, place, syllable in PHRASES if said is not None else ():
+        at = text.find(phrase)
+        while at >= 0:
+            if said[at + place] != syllable:
+                return [f"{zh}: {phrase} is read with {syllable}"]
+            at = text.find(phrase, at + 1)
     longest = max(map(len, words))
 
     @lru_cache(maxsize=None)

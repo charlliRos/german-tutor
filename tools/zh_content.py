@@ -44,7 +44,9 @@ USUAL = {"了": "le5", "的": "de5", "得": "de5", "地": "de5", "着": "zhe5", 
 FIXED = [("社长", "长", "zhang3"), ("为人所", "为", "wei2"), ("为大家所", "为", "wei2"), ("为人们所", "为", "wei2"),
          ("为表面现象所", "为", "wei2"), ("为广大读者所", "为", "wei2"), ("为目的", "为", "wei2"), ("为单位", "为", "wei2"),
          ("他为榜样", "为", "wei2"), ("人为乐", "为", "wei2"), ("得给家里", "得", "dei3"), ("快去还", "还", "huan2"),
-         ("还钱", "还", "huan2"), ("随地扔", "地", "di4")]
+         ("还钱", "还", "huan2"), ("随地扔", "地", "di4"), ("他得负责", "得", "dei3"), ("那得看", "得", "dei3"),
+         ("钱还给", "还", "huan2"), ("款还清", "还", "huan2"), ("馆还书", "还", "huan2"), ("通借通还", "还", "huan2"),
+         ("应大家", "应", "ying4"), ("在地里", "地", "di4"), ("睡不着", "着", "zhao2"), ("出差", "差", "chai1")]
 MEASURE = re.compile(r"[一两二三四五六七八九十几这那每]只(?![是有要好能会想不见])")
 
 
@@ -122,6 +124,8 @@ class Reader:
         for phrase, char, said_as in FIXED:
             for m in re.finditer(phrase, text):
                 said[m.start() + phrase.index(char)] = said_as
+                if phrase not in self.words and phrase in self.dictionary:  # the checker needs to know it too
+                    self.names[phrase] = " ".join(said[m.start():m.end()])
         for i, position in enumerate(chars):
             if position in forced:
                 said[i] = forced[position]
