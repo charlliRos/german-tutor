@@ -226,7 +226,7 @@ def build(level: int, draft: str, dictionary: dict[str, str]) -> dict[str, list[
                 spoken, question = _split(rest)
                 said = []
                 for part in spoken.split("/"):
-                    text, pinyin = reader.read(part)
+                    text, pinyin = reader.read(part.strip())
                     said.append({"zh": text, "py": pinyin, "en": ""})
                 parts["listening" if tag == "L" else "reading"].append({"lines": said, **_choice(question)})
             out["exams"].append(entry | {"names": reader.names} | parts)
