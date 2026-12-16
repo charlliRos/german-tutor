@@ -10,7 +10,7 @@ from unittest import mock
 
 from rich.console import Console
 
-from app import report, speaking, telemetry, ui
+from app import attempts, claims, report, speaking, telemetry, ui
 from app.audio import Audio
 from app.answers import ALMOST, CORRECT, WRONG
 from app.profile import Profile
@@ -244,7 +244,7 @@ class Writing(unittest.TestCase):
     def test_full_width_keys_from_a_chinese_keyboard_work(self):
         with self.typed("\uff1f"):
             self.assertEqual(hanzi.read(), "")
-        with self.typed("\uff52", "他"):
+        with self.typed("", "他"):
             replay = mock.Mock()
             self.assertEqual(hanzi.read(replay), "他")
             replay.assert_called_once()
@@ -252,6 +252,26 @@ class Writing(unittest.TestCase):
             hanzi.read()
         with mock.patch.object(ui, "_read", return_value="\uff11"):
             self.assertEqual(ui.keys({"1": "one"}), "1")
+
+    def test_what_was_typed_and_a_claim_reach_the_parent(self):
+        with self.typed("我"), mock.patch.object(ui, "keys", return_value=ui.CLAIM_KEY), \
+                mock.patch.object(lesson, "show_card"):
+            outcome = lesson.ask(self.ctx, self.word, "write", "1")
+        lesson._answer(self.ctx, self.word, "write", outcome, True, "zh.lesson")
+        [claim] = claims.collect([self.profile], {})
+        self.assertEqual((claim.task, claim.response, claim.can_add), ("write", "我", False))
+        with mock.patch.object(claims, "load_reviewed", return_value={}):
+            lines = "\n".join(report.claim_lines(self.profile, types.SimpleNamespace(words={})))
+        self.assertIn("write 他", lines)
+        self.assertIn("我", lines)
+
+    def test_a_typed_answer_is_logged_without_a_claim(self):
+        with self.typed("我"), mock.patch.object(ui, "keys", return_value=""):
+            outcome = lesson.ask(self.ctx, self.word, "write", "1")
+        lesson._answer(self.ctx, self.word, "write", outcome, True, "zh.lesson")
+        [event] = [e for e in attempts.read(self.profile) if e["type"] == "attempt"]
+        self.assertEqual(event["response"], "我")
+        self.assertEqual(claims.collect([self.profile], {}), [])
 
     def test_grading_a_word(self):
         self.assertEqual(hanzi.grade_word(self.ctx.words, "他", self.word), CORRECT)

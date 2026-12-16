@@ -10,7 +10,6 @@ import unicodedata
 from .. import ui
 from ..answers import ALMOST, CORRECT, WRONG
 
-REPLAY = "r"
 SETUP = {
     "nt": "1. Windows Settings → Time & language → Language & region → Add a language → Chinese (Simplified).\n"
           "2. Press the Windows key + Space to switch between English and Chinese.\n"
@@ -35,21 +34,21 @@ def strip(text: str) -> str:
 
 
 def read(replay=None) -> str:
-    """The typed characters, or '' for "don't know". With `replay`, r plays the sound again. Pinyin letters
-    (the keyboard is still on English) are not graded, only pointed out."""
+    """The typed characters, or '' for "don't know". With `replay`, Enter on its own plays the sound again (a
+    letter like r would become a character on a Chinese keyboard). Pinyin letters are not graded, only pointed out."""
     while True:
         typed = unicodedata.normalize("NFKC", ui.ask("Characters:")).strip()
         if typed.lower() in ui.QUIT_WORDS:  # full-width ｑ: ui.ask only knows the plain one
             raise ui.QuitSession
         if typed == ui.DONT_KNOW:
             return ""
-        if replay and typed.lower() == REPLAY:
+        if replay and not typed:
             replay()
         elif has_characters(typed):
             return strip(typed)
         elif typed:
-            ui.console.print("[hint]Those are letters. Switch the keyboard to Chinese (Windows key + Space, "
-                             "or Shift for 中/英).[/]")
+            ui.console.print("[hint]Those are letters. Pick the characters with Space or a number, then press "
+                             "Enter. Keyboard still English? Windows key + Space, or Shift for 中/英.[/]")
         else:
             ui.console.print(f"[hint]Type the characters, or {ui.DONT_KNOW} if you don't know.[/]")
 

@@ -6,7 +6,7 @@ from the German course. Only the first answer of a day moves a word's box.
 from __future__ import annotations
 
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, timedelta
 
 from rich.markup import escape
@@ -33,6 +33,7 @@ class ZhContext:
     today: date
     audio: object = None
     clock: Callable[[], date] | None = None  # the day a finished lesson counts for (None: today)
+    last: dict = field(default_factory=dict)  # extra facts about the last answer, for its log line
 
 
 def state(profile) -> dict:
@@ -149,6 +150,7 @@ def _type_pinyin() -> str:
 
 def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
     """Ask, show whether it was right, and return CORRECT, ALMOST (only a tone wrong) or WRONG."""
+    ctx.last = {}
     ui.clear()
     ui.title(heading)
     shown = f"[bold]{escape(word.hanzi)}[/]"
@@ -177,17 +179,20 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
         play = (lambda: hear(ctx, word)) if can_listen(ctx, word) else None
         ui.console.print(f"Write it in characters: [bold]{escape(word.en)}[/]")
         if play:
-            ui.console.print(f"[hint]{hanzi.REPLAY} = hear it again · {ui.DONT_KNOW} = don't know[/]")
+            ui.console.print(f"[hint]Enter = hear it again · {ui.DONT_KNOW} = don't know[/]")
             play()
         else:
             ui.console.print(f"[key]{escape(pinyin.marks(word.pinyin))}[/]")
-        outcome = hanzi.grade_word(ctx.words, hanzi.read(play), word)
+        typed = hanzi.read(play)
+        ctx.last = {"task": kind, "response": typed}
+        outcome = hanzi.grade_word(ctx.words, typed, word)
     elif kind == "dictation":
         sentence, _, english = word.example
         ui.console.print(f"Listen, and write the sentence in characters.\n[hint]{escape(english)}[/]")
-        ui.console.print(f"[hint]{hanzi.REPLAY} = hear it again · {ui.DONT_KNOW} = don't know[/]")
+        ui.console.print(f"[hint]Enter = hear it again · {ui.DONT_KNOW} = don't know[/]")
         speaking.hear(ctx, sentence)
         typed = hanzi.read(lambda: speaking.hear(ctx, sentence))
+        ctx.last = {"task": kind, "response": typed}
         outcome = hanzi.grade_sentence(typed, sentence)
     elif kind == "measure":
         ui.console.print(f"Which measure word goes with {shown} ({escape(word.en)})?\n  一 ___ {escape(word.hanzi)}")
@@ -222,6 +227,7 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
                 options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
                 ui.claim_line("then it counts")
             if flags.keys(ctx, options, f"lesson.{kind}", word.id, word) == ui.CLAIM_KEY:
+                ctx.last.update(claimed_correct=True, machine_verdict=outcome)
                 outcome = CORRECT
     return outcome
 
@@ -265,7 +271,7 @@ def _answer(ctx: ZhContext, word: Word, kind: str, outcome: str, first: bool, co
         counts["right"] += outcome == CORRECT
     attempts.record(ctx.profile, ctx.today, item=word.id, item_version=attempts.version(word.pinyin, word.en),
                     competency=f"zh.{kind}", subcompetency=f"hsk{word.level}", context=context,
-                    score=attempts.graded(outcome), grader=GRADER)
+                    score=attempts.graded(outcome), grader=GRADER, **ctx.last)
     ctx.profile.save()
 
 

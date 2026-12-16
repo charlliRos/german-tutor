@@ -274,7 +274,10 @@ def claim_lines(profile: Profile, content: Content) -> list[str]:
     lines = [f"[bold]Answers {ui.escape(profile.name)} said were right[/] [hint](review them with: "
              "python tools/review_claims.py; accepted ones count for everyone from then on)[/]"]
     for c in open_claims[:CLAIMS_SHOWN]:
-        if c.kind == "grammar":  # "<word>|grammar.<kind>": the word's German and the kind of question
+        if c.item.startswith("zh:"):  # Chinese writing: "zh:<characters>:<pinyin>"
+            word = c.item.split(":")[1]
+            asked = f"write {word}" if c.task == "write" else f"write the sentence with {word}"
+        elif c.kind == "grammar":  # "<word>|grammar.<kind>": the word's German and the kind of question
             wid, kind = c.item.split("|grammar.", 1)
             w = content.words.get(wid)
             asked = f"{w.de if w else wid} · grammar: {kind}"
