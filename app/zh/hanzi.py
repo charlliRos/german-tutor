@@ -7,12 +7,12 @@ terminal marks pasted text; on Windows the clipboard is locked while the line is
 from __future__ import annotations
 
 import os
-import time
 import unicodedata
-from contextlib import contextmanager
 
 from .. import ui
 from ..answers import ALMOST, CORRECT, WRONG
+from ..clipboard import locked_clipboard
+from ..clipboard import text as clipboard
 
 SETUP = {
     "nt": "1. Windows Settings → Time & language → Language & region → Add a language → Chinese (Simplified).\n"
@@ -38,69 +38,6 @@ def strip(text: str) -> str:
 
 
 PASTE_MARK = "\x1b[20"  # a terminal wraps pasted text in ESC[200~ ... ESC[201~
-
-
-def clipboard() -> str:
-    """Windows: the copied text. '' elsewhere, or when there is none."""
-    if os.name != "nt":
-        return ""
-    try:
-        import ctypes
-        from ctypes import wintypes
-        user32, kernel32 = ctypes.WinDLL("user32"), ctypes.WinDLL("kernel32")
-        user32.OpenClipboard.argtypes = [wintypes.HWND]
-        user32.GetClipboardData.argtypes, user32.GetClipboardData.restype = [wintypes.UINT], wintypes.HANDLE
-        kernel32.GlobalLock.argtypes, kernel32.GlobalLock.restype = [wintypes.HANDLE], ctypes.c_void_p
-        kernel32.GlobalUnlock.argtypes = [wintypes.HANDLE]
-        if not user32.OpenClipboard(None):
-            return ""
-        try:
-            handle = user32.GetClipboardData(13)  # CF_UNICODETEXT
-            pointer = kernel32.GlobalLock(handle) if handle else None
-            if not pointer:
-                return ""
-            try:
-                return ctypes.wstring_at(pointer)
-            finally:
-                kernel32.GlobalUnlock(handle)
-        finally:
-            user32.CloseClipboard()
-    except Exception:
-        return ""
-
-
-@contextmanager
-def locked_clipboard():
-    """Windows lets one program at a time use the clipboard: while we hold it open, no window can copy or paste.
-    Yields False where that isn't possible. Windows frees it by itself if the app is closed."""
-    window = None
-    held = False
-    if os.name == "nt":
-        try:
-            import ctypes
-            from ctypes import wintypes
-            user32 = ctypes.WinDLL("user32")
-            user32.CreateWindowExW.restype = wintypes.HWND
-            user32.CreateWindowExW.argtypes = [wintypes.DWORD, wintypes.LPCWSTR, wintypes.LPCWSTR, wintypes.DWORD,
-                                               ctypes.c_int, ctypes.c_int, ctypes.c_int, ctypes.c_int,
-                                               wintypes.HWND, wintypes.HMENU, wintypes.HINSTANCE, wintypes.LPVOID]
-            user32.OpenClipboard.argtypes = user32.DestroyWindow.argtypes = [wintypes.HWND]
-            # an invisible window of our own to own the lock (-3 = HWND_MESSAGE)
-            window = user32.CreateWindowExW(0, "STATIC", None, 0, 0, 0, 0, 0, wintypes.HWND(-3), None, None, None)
-            for _ in range(20):  # another program may be using it for a moment
-                held = bool(window and user32.OpenClipboard(window))
-                if held:
-                    break
-                time.sleep(0.05)
-        except Exception:
-            held = False
-    try:
-        yield held
-    finally:
-        if held:
-            user32.CloseClipboard()
-        if window:
-            user32.DestroyWindow(window)
 
 
 def _guarded(prompt: str, **how) -> tuple[str, list[str]]:
