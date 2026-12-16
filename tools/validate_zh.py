@@ -77,6 +77,8 @@ def check_text(zh: str, pinyin: str | None, words: dict) -> list[str]:
 
 def check_choice(where: str, q: dict) -> list[str]:
     options = q.get("options", [])
+    if any(not str(option).strip() for option in options):
+        return [f"{where}: an option is empty"]
     if len(options) < 2 or len(set(options)) != len(options) or options.count(q.get("answer")) != 1:
         return [f"{where}: needs different options with the answer among them"]
     return []

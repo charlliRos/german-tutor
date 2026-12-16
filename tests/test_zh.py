@@ -490,6 +490,7 @@ class Content(unittest.TestCase):
         self.assertIn("pinyin does not fit", validate_zh.check_text("我喝茶", "wo3 he1 cha1", words_)[0])
         self.assertIn("syllables", validate_zh.check_text("我喝茶", "wo3 he1", words_)[0])
         self.assertTrue(validate_zh.check_choice("x", {"options": ["a", "a"], "answer": "a"}))
+        self.assertTrue(validate_zh.check_choice("x", {"options": ["", "a"], "answer": ""}))
         self.assertTrue(validate_zh.check_order("x", {"chunks": ["我", "好"], "answers": ["我很好"]}))
 
 
