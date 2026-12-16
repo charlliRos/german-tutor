@@ -626,8 +626,10 @@ class DailyParts(unittest.TestCase):
         self.assertEqual(len(set(seen)), len(seen))
 
     def test_higher_words_keep_the_highest_stories_and_exams(self):
-        lesson.state(self.profile)["words"] = {next(w.id for w in self.ctx.words if w.level == 5): {}}
-        self.assertEqual(daily.level(self.ctx), 3)
+        lesson.state(self.profile)["words"] = {next(w.id for w in self.ctx.words if w.level == 6): {}}
+        top = max(e["level"] for e in quiz.content("exams"))
+        self.assertGreaterEqual(top, 4)
+        self.assertEqual(daily.level(self.ctx), top)
 
 
 class ParentReport(unittest.TestCase):
