@@ -89,7 +89,6 @@ def practise(ctx, point: dict) -> None:
                      ctx.today)
     ctx.profile.save()
     ui.console.print(f"[good]{right} of {total} right the first time.[/]")
-    ui.keys({"": "back to the menu"})
 
 
 def review(ctx) -> None:
@@ -105,10 +104,18 @@ def run(ctx) -> None:
     level = quiz.level_menu(ctx, "Grammar", points, states(ctx), "studied")
     if not level:
         return
-    point = next_point(ctx, [p for p in points if p["level"] == level])
-    if point is None:
-        ui.console.print("[good]No grammar is due today.[/]")
-        ui.keys({"": "back"})
-        return
-    explain(ctx, point)
-    practise(ctx, point)
+    here = [p for p in points if p["level"] == level]
+    while True:
+        point = next_point(ctx, here)
+        if point is None:
+            ui.console.print("[good]No more grammar is due today at this level.[/]")
+            ui.keys({"": "back"})
+            return
+        explain(ctx, point)
+        practise(ctx, point)
+        if next_point(ctx, here) is None:
+            ui.console.print("[good]That was the last one for today at this level.[/]")
+            ui.keys({"": "back to the menu"})
+            return
+        if ui.keys({"": "next point", "b": "back to the menu"}) == "b":
+            return

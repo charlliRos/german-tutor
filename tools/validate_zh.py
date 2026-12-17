@@ -138,6 +138,28 @@ def check_exams(exams: list[dict]) -> list[str]:
     return problems
 
 
+LONGEST_SHARE = 45  # percent of a level's comprehension questions whose right answer is strictly the longest option
+
+
+def check_answer_length(stories: list[dict], exams: list[dict]) -> list[str]:
+    """A right answer that is usually the longest option can be guessed without reading. Chance with three
+    options is about 33%."""
+    asked: dict[int, list[bool]] = {}
+    for story in stories:
+        asked.setdefault(story["level"], []).extend(_longest(q) for q in story["questions"])
+    for exam in exams:
+        asked.setdefault(exam["level"], []).extend(_longest(q) for part in ("listening", "reading")
+                                                   for q in exam.get(part, []))
+    return [f"HSK {level}: the right answer is the longest option in {round(100 * sum(flags) / len(flags))}% of "
+            f"{len(flags)} questions (at most {LONGEST_SHARE}%): lengthen the wrong options"
+            for level, flags in sorted(asked.items()) if 100 * sum(flags) / len(flags) > LONGEST_SHARE]
+
+
+def _longest(q: dict) -> bool:
+    lengths = sorted(len(o) for o in q["options"])
+    return len(q["answer"]) == lengths[-1] > lengths[-2]
+
+
 def read_examples(level: int) -> dict[str, tuple[str, str, str]]:
     """word id -> (sentence, pinyin, English)."""
     path = EXAMPLES / f"hsk{level}.tsv"
@@ -170,7 +192,8 @@ def check_examples() -> list[str]:
 
 def check_all() -> list[str]:
     return (check_grammar(read("grammar.json")) + check_stories(read("stories.json"))
-            + check_exams(read("exams.json")) + check_examples())
+            + check_exams(read("exams.json")) + check_examples()
+            + check_answer_length(read("stories.json"), read("exams.json")))
 
 
 if __name__ == "__main__":
