@@ -711,7 +711,7 @@ class Audit(unittest.TestCase):
 
     def test_grammar_and_exams_are_picked_by_level(self):
         top = max(p["level"] for p in quiz.content("grammar"))
-        with mock.patch.object(ui, "keys", side_effect=[str(top), ""]), \
+        with mock.patch.object(ui, "keys", side_effect=[str(top), "b"]), \
                 mock.patch.object(grammar, "explain") as explained, mock.patch.object(grammar, "practise"):
             grammar.run(self.ctx)
         self.assertEqual(explained.call_args.args[1]["level"], top)
@@ -756,3 +756,39 @@ class SecondAudit(unittest.TestCase):
         self.assertIn("grammar 1 of 15", printed)
         self.assertIn("stories 0 of 13", printed)
         self.assertIn("exams 1 of 3 (best 80%)", printed)
+
+
+class GrammarFlow(unittest.TestCase):
+    def setUp(self):
+        Study.setUp(self)
+
+    def test_the_next_point_follows_until_the_kid_goes_back(self):
+        level = 1
+        shown = []
+        with mock.patch.object(ui, "keys", side_effect=[str(level), "", "", "b"]), \
+                mock.patch.object(grammar, "explain", side_effect=lambda ctx, p: shown.append(p["id"])), \
+                mock.patch.object(grammar, "practise", side_effect=lambda ctx, p: grammar.states(ctx).setdefault(
+                    p["id"], {"box": 1, "due": "2099-01-01"})):
+            grammar.run(self.ctx)
+        self.assertEqual(len(shown), 3)  # level menu, then "next point" twice, then back
+        self.assertEqual(len(set(shown)), 3)
+
+    def test_the_last_point_ends_the_round(self):
+        points = [p for p in quiz.content("grammar") if p["level"] == 1]
+        for p in points[:-1]:
+            grammar.states(self.ctx)[p["id"]] = {"box": 1, "due": "2099-01-01"}
+        with mock.patch.object(ui, "keys", side_effect=["1", "", ""]) as keys, \
+                mock.patch.object(grammar, "explain"), \
+                mock.patch.object(grammar, "practise", side_effect=lambda ctx, p: grammar.states(ctx).setdefault(
+                    p["id"], {"box": 1, "due": "2099-01-01"})):
+            grammar.run(self.ctx)
+        self.assertIn("last one for today", self.out.getvalue())
+
+
+class AnswerLength(unittest.TestCase):
+    def test_a_right_answer_that_is_usually_the_longest_is_caught(self):
+        q = {"options": ["A place to talk as well as books", "Cheaper", "Bigger"], "answer": "A place to talk as well as books"}
+        story = {"level": 1, "questions": [q] * 10}
+        self.assertTrue(validate_zh.check_answer_length([story], []))
+        q2 = {"options": ["Yes", "Maybe not today", "No"], "answer": "Yes"}
+        self.assertEqual(validate_zh.check_answer_length([{"level": 1, "questions": [q2] * 10}], []), [])
