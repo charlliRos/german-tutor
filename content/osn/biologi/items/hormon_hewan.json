@@ -1,0 +1,2358 @@
+{
+ "items": [
+  {
+   "id": "bio.hormon_hewan.hormon_jenis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hormon_jenis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hormon peptida dan steroid.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hormon steroid larut lemak sehingga dapat menembus membran plasma sel target.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Steroid berasal dari kolesterol dan bersifat nonpolar sehingga berdifusi melewati lapisan fosfolipid."
+    },
+    {
+     "text": "Hormon steroid disimpan dalam vesikel sekretori dan dilepas lewat eksositosis saat dibutuhkan.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Steroid tidak disimpan dalam vesikel; dibuat dari kolesterol saat dibutuhkan lalu langsung berdifusi keluar sel.",
+     "true_version": "Hormon peptida disimpan dalam vesikel sekretori dan dilepas lewat eksositosis, sedangkan steroid dibuat saat dibutuhkan dan langsung berdifusi keluar sel.",
+     "misconception": "Menyamakan cara pelepasan hormon steroid dengan hormon peptida."
+    },
+    {
+     "text": "Insulin adalah hormon steroid sehingga reseptornya terletak di sitoplasma.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Insulin adalah hormon peptida; reseptornya di membran plasma.",
+     "true_version": "Insulin adalah hormon peptida sehingga reseptornya terletak di membran plasma.",
+     "misconception": "Mengira semua hormon penting yang mengatur metabolisme adalah steroid."
+    },
+    {
+     "text": "Hormon peptida terikat pada reseptor di permukaan sel target.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Peptida bersifat polar dan besar sehingga tidak dapat menembus membran; reseptornya ada di membran."
+    }
+   ],
+   "explanation": "Sifat kimia menentukan letak reseptor: peptida polar, reseptor di membran; steroid nonpolar, menembus membran dan reseptor di dalam sel."
+  },
+  {
+   "id": "bio.hormon_hewan.hormon_jenis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hormon_jenis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang cara kerja hormon.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hormon peptida beredar dalam darah terikat pada protein pembawa karena tidak larut air.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Peptida larut air sehingga beredar bebas; hormon steroidlah yang umumnya memerlukan protein pembawa.",
+     "true_version": "Hormon steroid, bukan peptida, umumnya beredar dalam darah terikat pada protein pembawa karena tidak larut air.",
+     "misconception": "Mengira sifat larut air dan larut lemak tertukar antara kedua golongan hormon."
+    },
+    {
+     "text": "Kompleks hormon steroid–reseptor bekerja di membran plasma dengan membuka kanal ion.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Kompleks steroid–reseptor masuk ke inti dan mengatur transkripsi gen.",
+     "true_version": "Kompleks hormon steroid–reseptor bekerja di inti sel dengan mengatur transkripsi gen tertentu.",
+     "misconception": "Menganggap semua hormon bekerja lewat reseptor membran dan kanal ion."
+    },
+    {
+     "text": "Kortisol dan estrogen adalah hormon steroid yang dibuat dari kolesterol.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Hormon kortikosteroid dan hormon kelamin semuanya turunan kolesterol."
+    },
+    {
+     "text": "Hormon peptida umumnya menimbulkan efek lebih lambat daripada steroid karena harus mengubah transkripsi gen.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Peptida bekerja cepat lewat messenger kedua yang mengaktifkan protein yang sudah ada; steroid yang mengubah ekspresi gen sehingga lebih lambat.",
+     "true_version": "Hormon steroid umumnya menimbulkan efek lebih lambat daripada peptida karena harus mengubah transkripsi gen.",
+     "misconception": "Menukar kecepatan kerja kedua golongan hormon."
+    }
+   ],
+   "explanation": "Peptida: reseptor membran, messenger kedua, cepat. Steroid: reseptor intrasel, atur gen, lambat dan lama."
+  },
+  {
+   "id": "bio.hormon_hewan.hormon_jenis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hormon_jenis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hormon dan sel targetnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hormon peptida dapat menembus lapisan fosfolipid ganda karena ukurannya kecil.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Peptida polar dan relatif besar sehingga tidak dapat menembus bagian hidrofobik membran.",
+     "true_version": "Hormon peptida tidak dapat menembus lapisan fosfolipid ganda karena bersifat polar dan relatif besar.",
+     "misconception": "Mengira semua hormon dapat menembus membran bila ukurannya kecil."
+    },
+    {
+     "text": "Tiroksin (T₄) berasal dari asam amino tirosin, tetapi reseptornya berada di dalam sel.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Hormon tiroid termasuk kelompok khusus: bukan peptida maupun steroid, tetapi dapat masuk sel dan berikatan dengan reseptor intrasel."
+    },
+    {
+     "text": "Sel hanya merespons suatu hormon jika memiliki reseptor yang sesuai untuk hormon itu.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Kekhasan respons ditentukan oleh reseptor, bukan oleh hormon yang beredar ke seluruh tubuh."
+    },
+    {
+     "text": "Glukagon bekerja lewat reseptor di membran dan messenger kedua seperti cAMP.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_jenis",
+     "why": "Glukagon adalah hormon peptida sehingga memakai jalur reseptor membran dan messenger kedua."
+    }
+   ],
+   "explanation": "Tiga fakta benar: glukagon peptida, tiroksin berreseptor intrasel, dan respons ditentukan reseptor. Peptida tidak menembus membran."
+  },
+  {
+   "id": "bio.hormon_hewan.kelenjar_endokrin.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.kelenjar_endokrin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kelenjar endokrin manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kelenjar adrenal terletak di dalam jaringan ginjal.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Adrenal berada di atas (di kutub atas) setiap ginjal, bukan di dalamnya.",
+     "true_version": "Kelenjar adrenal terletak di atas setiap ginjal.",
+     "misconception": "Mengira adrenal bagian dari ginjal karena letaknya berdekatan."
+    },
+    {
+     "text": "Kelenjar tiroid terletak di leher bagian depan dan menghasilkan tiroksin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Tiroid berada di depan trakea dan menghasilkan T₃ dan T₄."
+    },
+    {
+     "text": "Kelenjar paratiroid menghasilkan kalsitonin.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Paratiroid menghasilkan hormon paratiroid (PTH); kalsitonin dihasilkan sel parafolikel tiroid.",
+     "true_version": "Kelenjar paratiroid menghasilkan hormon paratiroid (PTH), sedangkan kalsitonin dihasilkan tiroid.",
+     "misconception": "Menyangka hormon penurun kalsium berasal dari kelenjar yang namanya mirip."
+    },
+    {
+     "text": "Pankreas berfungsi sebagai kelenjar eksokrin sekaligus endokrin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Sel asinus membuat enzim pencernaan yang dialirkan lewat saluran; pulau Langerhans melepas insulin dan glukagon ke darah."
+    }
+   ],
+   "explanation": "Tiroid di leher, paratiroid di belakang tiroid, adrenal di atas ginjal, pankreas bersifat endokrin sekaligus eksokrin."
+  },
+  {
+   "id": "bio.hormon_hewan.kelenjar_endokrin.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.kelenjar_endokrin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kelenjar endokrin dan letaknya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hipofisis terletak di dasar otak, tepat di bawah hipotalamus.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Hipofisis tergantung pada tangkai di bawah hipotalamus."
+    },
+    {
+     "text": "Kelenjar endokrin tidak memiliki saluran; hormonnya dilepas langsung ke cairan jaringan dan darah.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Inilah perbedaan utama dengan kelenjar eksokrin yang memakai saluran."
+    },
+    {
+     "text": "Kelenjar pineal terletak di leher di dekat tiroid.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Pineal berada di otak (di bagian epitalamus) dan menghasilkan melatonin.",
+     "true_version": "Kelenjar pineal terletak di otak dan menghasilkan melatonin.",
+     "misconception": "Mengira semua kelenjar endokrin berada di leher atau batang tubuh."
+    },
+    {
+     "text": "Testis dan ovarium termasuk kelenjar endokrin selain menghasilkan gamet.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Gonad melepas hormon kelamin ke darah."
+    }
+   ],
+   "explanation": "Hanya pineal yang salah letak; pineal ada di otak."
+  },
+  {
+   "id": "bio.hormon_hewan.kelenjar_endokrin.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.kelenjar_endokrin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hipotalamus berfungsi endokrin karena sebagian neuronnya melepas hormon ke darah.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Hipotalamus, bagian otak, mensekresi hormon pelepas, hormon penghambat, ADH, dan oksitosin."
+    },
+    {
+     "text": "Kelenjar ludah dan kelenjar keringat termasuk kelenjar endokrin karena menghasilkan sekret.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Keduanya mengalirkan sekret lewat saluran sehingga eksokrin.",
+     "true_version": "Kelenjar ludah dan kelenjar keringat termasuk kelenjar eksokrin karena sekretnya dialirkan lewat saluran.",
+     "misconception": "Menganggap semua kelenjar yang menghasilkan sekret adalah endokrin."
+    },
+    {
+     "text": "Testis tidak menghasilkan hormon; fungsinya hanya membentuk sperma.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Sel Leydig testis menghasilkan testosteron.",
+     "true_version": "Testis menghasilkan sperma dan hormon testosteron.",
+     "misconception": "Mengira organ reproduksi hanya menghasilkan gamet."
+    },
+    {
+     "text": "Pulau Langerhans pankreas menghasilkan enzim pencernaan tripsin.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kelenjar_endokrin",
+     "why": "Tripsin dibuat oleh sel asinus pankreas (eksokrin); pulau Langerhans menghasilkan insulin dan glukagon.",
+     "true_version": "Pulau Langerhans pankreas menghasilkan insulin dan glukagon, sedangkan tripsin dibuat sel asinus.",
+     "misconception": "Mencampur fungsi eksokrin dan endokrin pankreas."
+    }
+   ],
+   "explanation": "Hipotalamus berfungsi endokrin; testis menghasilkan testosteron; pulau Langerhans menghasilkan hormon, bukan enzim."
+  },
+  {
+   "id": "bio.hormon_hewan.hipotalamus_hipofisis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hipotalamus_hipofisis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hubungan hipotalamus dan hipofisis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hipofisis anterior dihubungkan dengan hipotalamus oleh akson neuron yang melepas hormon di hipofisis anterior.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Akson neurosekretori dari hipotalamus berakhir di hipofisis posterior, bukan anterior.",
+     "true_version": "Akson neurosekretori dari hipotalamus berakhir di hipofisis posterior, sedangkan hipofisis anterior dihubungkan lewat sistem porta.",
+     "misconception": "Menyamakan cara hipotalamus mengatur kedua bagian hipofisis."
+    },
+    {
+     "text": "Hormon pelepas dari hipotalamus mencapai hipofisis anterior melalui darah, bukan melalui akson.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Sistem porta adalah jalur darah, bukan jalur saraf."
+    },
+    {
+     "text": "Hipofisis posterior membuat sendiri ADH dan oksitosin di dalam selnya.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "ADH dan oksitosin dibuat di badan sel neuron hipotalamus lalu dilepas di hipofisis posterior.",
+     "true_version": "ADH dan oksitosin dibuat di hipotalamus dan dilepas dari hipofisis posterior.",
+     "misconception": "Mengira tempat pelepasan hormon sama dengan tempat pembuatannya."
+    },
+    {
+     "text": "Hipotalamus dan hipofisis anterior dihubungkan oleh pembuluh darah sistem porta hipofisis.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Hormon pelepas dan penghambat diangkut lewat sistem porta ini."
+    }
+   ],
+   "explanation": "Anterior: hormon lewat sistem porta. Posterior: akson dari hipotalamus."
+  },
+  {
+   "id": "bio.hormon_hewan.hipotalamus_hipofisis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hipotalamus_hipofisis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaturan hipofisis oleh hipotalamus.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hipofisis disebut kelenjar master karena tidak dikendalikan oleh bagian tubuh lain.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Hipofisis dikendalikan hipotalamus dan umpan balik hormon dari kelenjar target.",
+     "true_version": "Hipofisis disebut kelenjar master karena mengatur banyak kelenjar lain, tetapi ia sendiri dikendalikan hipotalamus.",
+     "misconception": "Mengira kelenjar master berarti tidak diatur oleh bagian mana pun."
+    },
+    {
+     "text": "Hipotalamus hanya menghasilkan hormon perangsang; tidak ada hormon penghambat.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Ada hormon penghambat, mis. somatostatin (menghambat GH) dan dopamin (menghambat prolaktin).",
+     "true_version": "Hipotalamus menghasilkan hormon perangsang dan juga hormon penghambat, mis. somatostatin dan dopamin.",
+     "misconception": "Mengira hipotalamus hanya dapat menaikkan sekresi hipofisis."
+    },
+    {
+     "text": "Hipotalamus mengatur hipofisis anterior dengan impuls saraf langsung sepanjang akson.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Hipofisis anterior diatur hormon pelepas dan penghambat lewat sistem porta.",
+     "true_version": "Hipotalamus mengatur hipofisis anterior dengan hormon pelepas dan penghambat lewat sistem porta.",
+     "misconception": "Menganggap pengaturan oleh otak selalu lewat impuls saraf."
+    },
+    {
+     "text": "Neurosekresi adalah pelepasan hormon ke darah oleh sel saraf.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Neuron neurosekretori melepas hormon, bukan neurotransmiter, ke pembuluh darah."
+    }
+   ],
+   "explanation": "Hipotalamus mengatur hipofisis anterior dengan hormon lewat sistem porta (perangsang maupun penghambat); hipofisis sendiri dikendalikan hipotalamus."
+  },
+  {
+   "id": "bio.hormon_hewan.hipotalamus_hipofisis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hipotalamus_hipofisis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dopamin dari hipotalamus menghambat sekresi prolaktin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Prolaktin diatur terutama oleh hambatan dari hipotalamus."
+    },
+    {
+     "text": "Hipofisis anterior berasal dari jaringan kelenjar, sedangkan hipofisis posterior berasal dari jaringan saraf.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Adenohipofisis berbeda asal dari neurohipofisis."
+    },
+    {
+     "text": "Hormon pelepas dari hipotalamus langsung merangsang kelenjar tiroid melepas tiroksin.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Hormon pelepas bekerja pada hipofisis anterior, yang melepas hormon tropik untuk kelenjar target.",
+     "true_version": "Hormon pelepas dari hipotalamus merangsang hipofisis anterior, yang melepas hormon tropik untuk kelenjar target.",
+     "misconception": "Melewatkan tingkat hipofisis dalam sumbu hormon."
+    },
+    {
+     "text": "Sistem porta memungkinkan hormon pelepas langsung ke hipofisis anterior tanpa tersebar ke seluruh sirkulasi.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipotalamus_hipofisis",
+     "why": "Jalur porta pendek sehingga hormon hipotalamus cukup dalam jumlah kecil."
+    }
+   ],
+   "explanation": "Hipofisis anterior diatur hormon (termasuk hambatan dopamin), jaras berlapis: hipotalamus, hipofisis, kelenjar target."
+  },
+  {
+   "id": "bio.hormon_hewan.hipofisis_anterior.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hipofisis_anterior"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hormon hipofisis anterior.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "ACTH merangsang korteks adrenal melepas kortisol.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "ACTH bekerja pada korteks adrenal."
+    },
+    {
+     "text": "Prolaktin merangsang pengeluaran ASI saat bayi menyusu.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "Prolaktin merangsang pembentukan ASI; pengeluaran ASI dirangsang oksitosin.",
+     "true_version": "Prolaktin merangsang pembentukan ASI, sedangkan pengeluarannya dirangsang oksitosin.",
+     "misconception": "Menyamakan pembentukan ASI dengan pengeluarannya."
+    },
+    {
+     "text": "TSH merangsang kelenjar tiroid.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "TSH adalah hormon tropik untuk tiroid."
+    },
+    {
+     "text": "FSH dan LH dihasilkan oleh gonad.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "FSH dan LH dihasilkan hipofisis anterior; gonad menghasilkan hormon kelamin.",
+     "true_version": "FSH dan LH dihasilkan hipofisis anterior dan bekerja pada gonad.",
+     "misconception": "Mengira nama hormon kelamin berarti dibuat di organ kelamin."
+    }
+   ],
+   "explanation": "TSH dan ACTH adalah hormon tropik; FSH dan LH berasal dari hipofisis; prolaktin membentuk ASI."
+  },
+  {
+   "id": "bio.hormon_hewan.hipofisis_anterior.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hipofisis_anterior"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "ADH dihasilkan oleh hipofisis anterior.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "ADH dibuat di hipotalamus dan dilepas dari hipofisis posterior.",
+     "true_version": "ADH dibuat di hipotalamus dan dilepas dari hipofisis posterior.",
+     "misconception": "Mengira semua hormon hipofisis berasal dari bagian anterior."
+    },
+    {
+     "text": "Pada laki-laki, FSH merangsang sel Leydig membuat testosteron.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "Sel Leydig dirangsang LH; FSH bekerja pada sel Sertoli untuk spermatogenesis.",
+     "true_version": "Pada laki-laki, LH merangsang sel Leydig membuat testosteron, sedangkan FSH mendukung spermatogenesis.",
+     "misconception": "Menukar fungsi FSH dan LH."
+    },
+    {
+     "text": "LH hanya terdapat pada perempuan.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "Laki-laki juga membuat LH, yang merangsang sel Leydig membuat testosteron.",
+     "true_version": "LH terdapat pada laki-laki dan perempuan.",
+     "misconception": "Mengira hormon gonadotropin spesifik jenis kelamin."
+    },
+    {
+     "text": "Hipofisis anterior menghasilkan GH, TSH, ACTH, FSH, LH, dan prolaktin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "Keenam hormon itu adalah hormon utama hipofisis anterior."
+    }
+   ],
+   "explanation": "Hanya satu pernyataan benar: daftar keenam hormon hipofisis anterior."
+  },
+  {
+   "id": "bio.hormon_hewan.hipofisis_anterior.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hipofisis_anterior"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada perempuan, FSH merangsang pematangan folikel di ovarium.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "FSH memacu perkembangan folikel."
+    },
+    {
+     "text": "Lonjakan LH memicu ovulasi.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "Ovulasi dipicu puncak LH pertengahan siklus."
+    },
+    {
+     "text": "Hormon yang merangsang kelenjar endokrin lain, mis. TSH dan ACTH, disebut hormon tropik.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "Hormon tropik bekerja pada kelenjar target."
+    },
+    {
+     "text": "Prolaktin termasuk hormon tropik yang merangsang kelenjar tiroid.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_anterior",
+     "why": "Prolaktin bekerja langsung pada kelenjar susu, bukan pada kelenjar endokrin lain.",
+     "true_version": "Prolaktin bekerja langsung pada kelenjar susu untuk membentuk ASI.",
+     "misconception": "Menganggap semua hormon hipofisis anterior bersifat tropik."
+    }
+   ],
+   "explanation": "FSH, LH, dan TSH berperan seperti dijelaskan; prolaktin bekerja langsung pada kelenjar susu."
+  },
+  {
+   "id": "bio.hormon_hewan.hipofisis_posterior.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hipofisis_posterior"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hormon hipofisis posterior.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Oksitosin merangsang pembentukan ASI di kelenjar susu.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "Pembentukan ASI dirangsang prolaktin; oksitosin merangsang pengeluaran ASI.",
+     "true_version": "Oksitosin merangsang pengeluaran ASI, sedangkan prolaktin merangsang pembentukannya.",
+     "misconception": "Menyamakan pembentukan dan pengeluaran ASI."
+    },
+    {
+     "text": "ADH menyebabkan urin lebih encer dan lebih banyak.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "ADH meningkatkan penyerapan air sehingga urin menjadi lebih pekat dan sedikit.",
+     "true_version": "ADH menyebabkan urin lebih pekat dan lebih sedikit.",
+     "misconception": "Mengira ADH 'membuang' air."
+    },
+    {
+     "text": "ADH meningkatkan reabsorpsi air di tubulus distal dan duktus koligentes ginjal.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "ADH membuat dinding tubulus lebih permeabel terhadap air."
+    },
+    {
+     "text": "Oksitosin merangsang kontraksi otot polos rahim saat persalinan.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "Oksitosin memperkuat kontraksi uterus."
+    }
+   ],
+   "explanation": "ADH menahan air; oksitosin mengontraksikan rahim dan mengeluarkan ASI."
+  },
+  {
+   "id": "bio.hormon_hewan.hipofisis_posterior.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hipofisis_posterior"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Alkohol menghambat pelepasan ADH sehingga urin menjadi lebih banyak.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "Kurangnya ADH menurunkan reabsorpsi air."
+    },
+    {
+     "text": "Pada diabetes insipidus, urin mengandung banyak glukosa seperti pada diabetes melitus.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "Diabetes insipidus karena kekurangan ADH; urin sangat encer tanpa glukosa berlebih.",
+     "true_version": "Pada diabetes insipidus urin sangat banyak dan encer tanpa glukosa berlebih.",
+     "misconception": "Mengira kedua penyakit 'diabetes' sama penyebabnya."
+    },
+    {
+     "text": "Isapan bayi saat menyusu menghambat pelepasan oksitosin.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "Isapan merangsang saraf sensorik sehingga hipotalamus mendorong pelepasan oksitosin dan ASI keluar.",
+     "true_version": "Isapan bayi saat menyusu merangsang pelepasan oksitosin.",
+     "misconception": "Mengira pelepasan hormon hanya dikendalikan hormon lain, bukan refleks saraf."
+    },
+    {
+     "text": "ADH dan oksitosin adalah hormon steroid karena dibuat di otak.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "Keduanya peptida kecil dengan sembilan asam amino.",
+     "true_version": "ADH dan oksitosin adalah hormon peptida.",
+     "misconception": "Mengira hormon dari otak bersifat steroid."
+    }
+   ],
+   "explanation": "Alkohol menekan ADH; diabetes insipidus tanpa glukosa; isapan memicu oksitosin; keduanya peptida."
+  },
+  {
+   "id": "bio.hormon_hewan.hipofisis_posterior.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hipofisis_posterior"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hipofisis posterior melepas ADH dan oksitosin atas perintah hormon pelepas lewat sistem porta.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "Pelepasannya diatur impuls saraf dari neuron hipotalamus; sistem porta untuk hipofisis anterior.",
+     "true_version": "Hipofisis posterior melepas ADH dan oksitosin atas impuls neuron hipotalamus, bukan lewat sistem porta.",
+     "misconception": "Menyamakan pengaturan kedua bagian hipofisis."
+    },
+    {
+     "text": "Badan sel penghasil ADH dan oksitosin berada di hipotalamus, ujung aksonnya di hipofisis posterior.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "Hormon diangkut lewat akson lalu dilepas ke darah dari ujung akson."
+    },
+    {
+     "text": "Saat persalinan, kontraksi rahim dan pelepasan oksitosin saling memperkuat (umpan balik positif).",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "Regangan leher rahim merangsang oksitosin, yang menguatkan kontraksi."
+    },
+    {
+     "text": "Naiknya osmolaritas darah merangsang osmoreseptor hipotalamus sehingga ADH dilepas.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hipofisis_posterior",
+     "why": "Dehidrasi memicu pelepasan ADH."
+    }
+   ],
+   "explanation": "Hormon dibuat di hipotalamus, dilepas saat ada impuls saraf; sistem porta hanya untuk hipofisis anterior."
+  },
+  {
+   "id": "bio.hormon_hewan.sumbu_tiroid.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.sumbu_tiroid"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sumbu pengaturan tiroid.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "TRH langsung merangsang tiroid melepas T₃ dan T₄.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "TRH merangsang hipofisis melepas TSH, lalu TSH merangsang tiroid.",
+     "true_version": "TRH merangsang hipofisis melepas TSH, dan TSH yang merangsang tiroid.",
+     "misconception": "Melewatkan satu tingkat dalam sumbu."
+    },
+    {
+     "text": "Kadar T₄ tinggi dalam darah menghambat pelepasan TSH.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "Ini umpan balik negatif pada hipofisis."
+    },
+    {
+     "text": "TSH dihasilkan oleh hipotalamus.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "TSH dihasilkan hipofisis anterior.",
+     "true_version": "TSH dihasilkan hipofisis anterior.",
+     "misconception": "Mengira hormon penghambat/pelepas dan hormon hipofisis berasal dari tempat sama."
+    },
+    {
+     "text": "TRH dari hipotalamus merangsang hipofisis anterior melepas TSH.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "TRH adalah hormon pelepas bagi TSH."
+    }
+   ],
+   "explanation": "Urutannya TRH, TSH, T₃/T₄, dengan umpan balik negatif."
+  },
+  {
+   "id": "bio.hormon_hewan.sumbu_tiroid.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.sumbu_tiroid"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kadar T₄ tinggi meningkatkan sekresi TRH melalui umpan balik positif.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "Sumbu tiroid diatur umpan balik negatif; T₄ tinggi menurunkan TRH dan TSH.",
+     "true_version": "Kadar T₄ tinggi menurunkan sekresi TRH dan TSH melalui umpan balik negatif.",
+     "misconception": "Mengira hormon yang sudah tinggi memicu pembuatan lebih banyak."
+    },
+    {
+     "text": "T₃ dan T₄ dibuat oleh hipofisis anterior.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "T₃ dan T₄ dibuat tiroid.",
+     "true_version": "T₃ dan T₄ dibuat oleh kelenjar tiroid.",
+     "misconception": "Mengira hormon tiroid berasal dari kelenjar pengaturnya."
+    },
+    {
+     "text": "Umpan balik negatif membuat kadar T₄ terus naik.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "Umpan balik negatif menjaga kadar T₄ tetap stabil.",
+     "true_version": "Umpan balik negatif menjaga kadar T₄ tetap stabil.",
+     "misconception": "Mengira 'negatif' berarti merugikan atau menurunkan terus."
+    },
+    {
+     "text": "TSH merangsang sel folikel tiroid membuat dan melepas T₃ dan T₄.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "TSH adalah hormon tropik untuk tiroid."
+    }
+   ],
+   "explanation": "Hanya TSH merangsang tiroid yang benar; sisanya salah letak atau salah jenis umpan balik."
+  },
+  {
+   "id": "bio.hormon_hewan.sumbu_tiroid.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.sumbu_tiroid"
+   ],
+   "stem": "Seorang pasien minum tiroksin sintetis dosis tinggi dalam waktu lama. Tentukan benar (B) atau salah (S) setiap pernyataan tentang sumbu tiroidnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tiroidnya membesar karena TSH sangat tinggi.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "TSH rendah sehingga tiroid cenderung mengecil dan kurang aktif.",
+     "true_version": "Tiroidnya cenderung mengecil dan kurang aktif karena TSH rendah.",
+     "misconception": "Mengira kadar hormon tinggi dari luar tidak memengaruhi hipofisis."
+    },
+    {
+     "text": "Kadar TSH dalam darahnya turun.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "T₄ tinggi menghambat hipofisis."
+    },
+    {
+     "text": "Kadar TRH dari hipotalamusnya turun.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "T₄ tinggi menghambat juga hipotalamus."
+    },
+    {
+     "text": "Pembuatan T₄ oleh tiroidnya sendiri menurun.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.sumbu_tiroid",
+     "why": "TSH rendah membuat tiroid kurang aktif."
+    }
+   ],
+   "explanation": "Tiroksin dari luar menghambat TRH dan TSH, sehingga tiroid kurang aktif."
+  },
+  {
+   "id": "bio.hormon_hewan.tiroid_fungsi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.tiroid_fungsi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tiroksin menaikkan laju metabolisme basal sehingga produksi panas tubuh meningkat.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Tiroksin meningkatkan metabolisme dan panas di banyak sel."
+    },
+    {
+     "text": "Kekurangan iodin dalam makanan membuat kadar tiroksin tinggi sehingga tiroid mengecil.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Tanpa iodin, T3/T4 tidak dapat dibuat; TSH naik dan tiroid membesar.",
+     "true_version": "Kekurangan iodin membuat tiroksin rendah; TSH yang tinggi merangsang tiroid membesar menjadi gondok.",
+     "misconception": "Kelenjar yang membesar pasti menghasilkan hormon berlebih, dan iodin hanya memengaruhi ukuran kelenjar."
+    },
+    {
+     "text": "Iodin diperlukan tiroid sebagai bahan penyusun hormon T3 dan T4.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Molekul T3 dan T4 mengandung atom iodin."
+    },
+    {
+     "text": "Kalsitonin dari sel parafolikel tiroid menaikkan kadar kalsium darah.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Kalsitonin menurunkan Ca²⁺ darah.",
+     "true_version": "Kalsitonin menurunkan kadar kalsium darah.",
+     "misconception": "Awalan kalsi- pada namanya berarti hormon itu menambah kalsium darah."
+    }
+   ],
+   "explanation": "Tiroksin menaikkan metabolisme dan butuh iodin; kekurangan iodin menyebabkan gondok lewat TSH yang tinggi. Kalsitonin berasal dari tiroid tetapi bukan bagian dari sumbu tiroksin dan menurunkan Ca²⁺."
+  },
+  {
+   "id": "bio.hormon_hewan.tiroid_fungsi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.tiroid_fungsi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gondok akibat kekurangan iodin selalu disertai kelebihan tiroksin.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Biasanya tiroksin rendah (atau normal rendah), TSH tinggi.",
+     "true_version": "Gondok akibat kekurangan iodin biasanya disertai tiroksin rendah dan TSH tinggi.",
+     "misconception": "Kelenjar yang membesar berarti kelenjar itu terlalu aktif."
+    },
+    {
+     "text": "Penderita hipertiroidisme cenderung berat badan turun, banyak berkeringat, dan tidak tahan panas.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Metabolisme dan panas tubuh berlebih."
+    },
+    {
+     "text": "Kekurangan tiroksin sejak bayi tidak memengaruhi pertumbuhan dan perkembangan otak.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Tiroksin penting bagi perkembangan otak dan tulang.",
+     "true_version": "Kekurangan tiroksin sejak bayi menimbulkan kretinisme: pertumbuhan terhambat dan perkembangan otak terganggu.",
+     "misconception": "Hormon tiroid hanya mengatur metabolisme orang dewasa, bukan pertumbuhan."
+    },
+    {
+     "text": "Hipotiroidisme pada orang dewasa menyebabkan denyut jantung cepat dan tubuh gelisah.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Tiroksin rendah memperlambat metabolisme: lesu, tidak tahan dingin, denyut lambat.",
+     "true_version": "Hipotiroidisme menyebabkan lesu, denyut jantung lambat, dan tidak tahan dingin.",
+     "misconception": "Gangguan tiroid apa pun menimbulkan gejala gelisah dan jantung berdebar."
+    }
+   ],
+   "explanation": "Gejala hipertiroid dan hipotiroid saling berlawanan. Gondok defisiensi iodin berasal dari tiroksin rendah, bukan berlebih, dan tiroksin diperlukan sejak bayi."
+  },
+  {
+   "id": "bio.hormon_hewan.tiroid_fungsi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.tiroid_fungsi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tiroksin meningkatkan konsumsi oksigen di banyak sel tubuh.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Metabolisme sel yang naik memerlukan lebih banyak O2."
+    },
+    {
+     "text": "Pada gondok akibat kekurangan iodin, kadar TSH darah rendah.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Tiroksin rendah tidak menghambat hipofisis, jadi TSH tinggi.",
+     "true_version": "Pada gondok akibat kekurangan iodin, kadar TSH tinggi karena umpan balik negatif melemah.",
+     "misconception": "Kelenjar membesar karena TSH rendah; TSH ikut turun bersama tiroksin."
+    },
+    {
+     "text": "Kalsitonin membantu menurunkan kadar kalsium darah.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Kalsitonin menurunkan Ca²⁺ darah."
+    },
+    {
+     "text": "Garam beriodium digunakan untuk mencegah gondok di daerah yang tanahnya miskin iodin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.tiroid_fungsi",
+     "why": "Iodin tersedia untuk sintesis tiroksin."
+    }
+   ],
+   "explanation": "Iodin dan tiroksin saling terkait; TSH tinggi (bukan rendah) mendorong tiroid membesar saat iodin kurang."
+  },
+  {
+   "id": "bio.hormon_hewan.kalsium.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.kalsium"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "PTH menaikkan kadar kalsium darah dengan merangsang osteoklas melepas kalsium dari tulang.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "Osteoklas menguraikan matriks tulang dan membebaskan Ca²⁺."
+    },
+    {
+     "text": "PTH menurunkan reabsorpsi kalsium di ginjal sehingga lebih banyak kalsium keluar lewat urin.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "PTH meningkatkan reabsorpsi Ca²⁺ di ginjal.",
+     "true_version": "PTH meningkatkan reabsorpsi kalsium di ginjal.",
+     "misconception": "Hormon yang menaikkan Ca²⁺ darah bekerja dengan membuang kalsium lewat urin."
+    },
+    {
+     "text": "PTH merangsang ginjal mengaktifkan vitamin D sehingga penyerapan kalsium di usus meningkat.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "Vitamin D aktif meningkatkan penyerapan Ca²⁺ usus."
+    },
+    {
+     "text": "Kalsitonin merangsang osteoklas sehingga kalsium tulang dilepas ke darah.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "Kalsitonin menghambat osteoklas.",
+     "true_version": "Kalsitonin menghambat osteoklas dan menurunkan kalsium darah.",
+     "misconception": "Kalsitonin dan PTH bekerja searah pada tulang."
+    }
+   ],
+   "explanation": "PTH menaikkan Ca²⁺ lewat tulang, ginjal, dan usus (vitamin D). Kalsitonin berlawanan: menghambat osteoklas."
+  },
+  {
+   "id": "bio.hormon_hewan.kalsium.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.kalsium"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kadar kalsium darah yang rendah merangsang pelepasan kalsitonin.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "Ca²⁺ rendah merangsang PTH; kalsitonin dilepas saat Ca²⁺ tinggi.",
+     "true_version": "Kadar kalsium darah yang rendah merangsang pelepasan PTH.",
+     "misconception": "Kalsitonin dilepas untuk menaikkan kalsium ketika kalsium kurang."
+    },
+    {
+     "text": "Kalsium darah hanya berperan membentuk tulang dan tidak diperlukan untuk kontraksi otot.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "Ca²⁺ juga diperlukan untuk kontraksi otot, pembekuan darah, dan transmisi saraf.",
+     "true_version": "Kalsium darah juga diperlukan untuk kontraksi otot, pembekuan darah, dan transmisi saraf.",
+     "misconception": "Kalsium hanya bahan bangunan tulang dan gigi."
+    },
+    {
+     "text": "Kelebihan PTH dalam jangka panjang membuat tulang semakin padat.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "Kalsium terus ditarik dari tulang sehingga tulang keropos.",
+     "true_version": "Kelebihan PTH dalam jangka panjang membuat tulang keropos karena kalsium terus ditarik dari tulang.",
+     "misconception": "Kalsium berlebih dalam darah berasal dari makanan, sehingga tulang tidak terpengaruh."
+    },
+    {
+     "text": "Pada hipoparatiroidisme, kadar kalsium darah turun dan dapat menimbulkan kram otot atau tetani.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "Ca²⁺ rendah membuat saraf dan otot mudah terangsang."
+    }
+   ],
+   "explanation": "Ca²⁺ rendah menaikkan PTH; PTH berlebih menggerus tulang. Kalsium punya fungsi fisiologis di luar tulang, sehingga kadarnya harus dijaga."
+  },
+  {
+   "id": "bio.hormon_hewan.kalsium.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.kalsium"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kadar kalsium darah yang tinggi menghambat sekresi PTH melalui umpan balik negatif.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "Ca²⁺ tinggi menekan paratiroid."
+    },
+    {
+     "text": "Pada manusia dewasa, kalsitonin adalah pengatur utama kadar kalsium darah.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "PTH adalah pengatur utama; peran kalsitonin pada dewasa kecil.",
+     "true_version": "Pada manusia dewasa, PTH adalah pengatur utama kadar kalsium darah, sedangkan peran kalsitonin kecil.",
+     "misconception": "Dua hormon yang berlawanan pasti berperan sama besar."
+    },
+    {
+     "text": "Kekurangan vitamin D mengurangi penyerapan kalsium di usus sehingga kadar PTH cenderung naik.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "Ca²⁺ turun, paratiroid terangsang."
+    },
+    {
+     "text": "PTH dan kalsitonin bersifat antagonis dalam mengatur kadar kalsium darah.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.kalsium",
+     "why": "PTH menaikkan, kalsitonin menurunkan Ca²⁺."
+    }
+   ],
+   "explanation": "Kalsium diatur oleh umpan balik negatif; PTH dominan pada dewasa."
+  },
+  {
+   "id": "bio.hormon_hewan.insulin_glukagon.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.insulin_glukagon"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Insulin dari sel β pulau Langerhans merangsang sel mengambil glukosa dan hati mengubah glukosa menjadi glikogen.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Itu mekanisme insulin menurunkan glukosa darah."
+    },
+    {
+     "text": "Glukagon merangsang hati mengubah glikogen menjadi glukosa yang dilepas ke darah.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Glikogenolisis menaikkan glukosa darah."
+    },
+    {
+     "text": "Pulau Langerhans menghasilkan enzim pencernaan yang dialirkan ke duodenum.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Enzim dibuat sel asinus (bagian eksokrin); pulau Langerhans melepas hormon ke darah.",
+     "true_version": "Pulau Langerhans menghasilkan hormon yang dilepas langsung ke darah; enzim pencernaan dibuat bagian eksokrin pankreas.",
+     "misconception": "Seluruh pankreas menghasilkan produk yang sama melalui saluran."
+    },
+    {
+     "text": "Insulin dan glukagon bersifat sinergis dalam menaikkan kadar glukosa darah.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Keduanya antagonis: insulin menurunkan, glukagon menaikkan.",
+     "true_version": "Insulin dan glukagon bersifat antagonis: insulin menurunkan dan glukagon menaikkan glukosa darah.",
+     "misconception": "Dua hormon dari organ yang sama bekerja searah."
+    }
+   ],
+   "explanation": "Insulin dan glukagon dari pulau Langerhans bekerja berlawanan untuk menjaga glukosa darah tetap stabil."
+  },
+  {
+   "id": "bio.hormon_hewan.insulin_glukagon.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.insulin_glukagon"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setelah makan karbohidrat, kenaikan glukosa darah merangsang sekresi insulin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Glukosa tinggi mengaktifkan sel β."
+    },
+    {
+     "text": "Saat puasa lama, glukagon meningkat dan hati melakukan glikogenolisis serta glukoneogenesis.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Hati menyuplai glukosa saat tidak ada asupan."
+    },
+    {
+     "text": "Insulin juga merangsang penyimpanan energi sebagai lemak di jaringan adiposa.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Insulin bersifat anabolik."
+    },
+    {
+     "text": "Sel otot dan sel lemak mengambil glukosa tanpa bantuan insulin karena glukosa larut dalam air.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Pengambilan glukosa otot dan lemak bergantung pada transporter GLUT4 yang diatur insulin.",
+     "true_version": "Sel otot dan sel lemak memerlukan insulin untuk memasukkan transporter GLUT4 ke membran sehingga dapat mengambil glukosa.",
+     "misconception": "Glukosa dapat masuk ke semua sel secara bebas karena larut dalam air."
+    }
+   ],
+   "explanation": "Insulin bersifat anabolik (simpan), glukagon katabolik (lepas). Otot dan lemak butuh insulin untuk mengambil glukosa."
+  },
+  {
+   "id": "bio.hormon_hewan.insulin_glukagon.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.insulin_glukagon"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hati tidak ikut mengatur kadar glukosa darah; pengaturan sepenuhnya terjadi di pankreas.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Hati menyimpan dan melepas glukosa sesuai perintah insulin dan glukagon.",
+     "true_version": "Hati menyimpan dan melepas glukosa sesuai perintah hormon pankreas, sehingga ikut mengatur kadar glukosa darah.",
+     "misconception": "Pankreas sendiri mengatur kadar glukosa tanpa organ sasaran."
+    },
+    {
+     "text": "Insulin dan glukagon sama-sama dilepas langsung ke darah tanpa melalui saluran.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Keduanya hormon dari kelenjar endokrin."
+    },
+    {
+     "text": "Glukagon menyebabkan sel menyimpan glukosa sebagai glikogen di otot.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Glukagon memecah glikogen hati; menyimpan glikogen adalah kerja insulin.",
+     "true_version": "Glukagon memecah glikogen hati menjadi glukosa; penyimpanan glikogen dirangsang insulin.",
+     "misconception": "Glukagon dan insulin sama-sama menyimpan glukosa."
+    },
+    {
+     "text": "Kadar glukosa darah yang rendah merangsang sel β melepas insulin untuk menaikkan glukosa.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.insulin_glukagon",
+     "why": "Glukosa rendah menekan insulin dan merangsang sel α melepas glukagon.",
+     "true_version": "Kadar glukosa darah yang rendah merangsang sel α melepas glukagon, sedangkan sekresi insulin ditekan.",
+     "misconception": "Insulin adalah hormon yang menaikkan gula darah."
+    }
+   ],
+   "explanation": "Glukosa rendah memicu glukagon, bukan insulin; hati adalah organ sasaran utama kedua hormon."
+  },
+  {
+   "id": "bio.hormon_hewan.diabetes.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.diabetes"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada tahap awal diabetes tipe 2, kadar insulin darah bisa normal atau tinggi tetapi sel target kurang responsif.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Itulah resistansi insulin."
+    },
+    {
+     "text": "Diabetes tipe 1 disebabkan sistem imun menghancurkan sel β sehingga insulin sangat kurang.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Tipe 1 bersifat autoimun."
+    },
+    {
+     "text": "Diabetes tipe 2 ditandai tidak adanya sel β sejak lahir.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Pada tipe 2 sel target kurang responsif; sel β masih ada dan insulin awalnya normal atau tinggi.",
+     "true_version": "Diabetes tipe 2 ditandai resistansi insulin, sedangkan sel β masih ada.",
+     "misconception": "Semua diabetes disebabkan tidak adanya sel penghasil insulin."
+    },
+    {
+     "text": "Penderita diabetes tipe 1 dapat dikontrol hanya dengan obat yang meningkatkan kepekaan sel terhadap insulin.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Tanpa insulin sendiri, obat sensitisasi tidak cukup; insulin harus disuntikkan.",
+     "true_version": "Penderita diabetes tipe 1 memerlukan insulin dari luar karena hormon itu hampir tidak diproduksi.",
+     "misconception": "Semua diabetes dapat diatasi dengan obat yang menambah kepekaan sel."
+    }
+   ],
+   "explanation": "Tipe 1 kekurangan insulin (autoimun); tipe 2 resistansi insulin."
+  },
+  {
+   "id": "bio.hormon_hewan.diabetes.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.diabetes"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Diabetes tipe 1 biasanya muncul perlahan pada usia lanjut akibat obesitas.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Tipe 1 biasanya muncul mendadak pada anak dan remaja; obesitas terkait tipe 2.",
+     "true_version": "Diabetes tipe 1 biasanya muncul mendadak pada anak atau remaja; obesitas lebih terkait tipe 2.",
+     "misconception": "Obesitas adalah penyebab utama semua jenis diabetes."
+    },
+    {
+     "text": "Sering berkemih pada diabetes terjadi karena hormon ADH berlebih.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Glukosa dalam filtrat menahan air secara osmosis sehingga volume urin naik.",
+     "true_version": "Sering berkemih pada diabetes terjadi karena glukosa dalam filtrat menahan air secara osmosis.",
+     "misconception": "Banyaknya urin selalu disebabkan oleh kadar hormon pengatur air."
+    },
+    {
+     "text": "Pada ketoasidosis diabetik, lemak dipecah menjadi badan keton karena sel tidak dapat memakai glukosa.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Kekurangan insulin parah mengalihkan sel ke lemak."
+    },
+    {
+     "text": "Glukosa muncul dalam urin penderita diabetes karena kadarnya melebihi kapasitas reabsorpsi tubulus ginjal.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Transporter reabsorpsi jenuh."
+    }
+   ],
+   "explanation": "Glukosa tinggi menimbulkan glukosuria dan poliuria osmotik; tanpa insulin tubuh memakai lemak sehingga keton menumpuk."
+  },
+  {
+   "id": "bio.hormon_hewan.diabetes.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.diabetes"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Diabetes tipe 2 dapat diperlambat dengan menurunkan berat badan dan berolahraga karena kepekaan insulin meningkat.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Gaya hidup memengaruhi resistansi insulin."
+    },
+    {
+     "text": "Insulin dapat diminum dalam bentuk tablet karena stabil di saluran pencernaan.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Insulin adalah protein yang dicerna dalam saluran pencernaan sehingga disuntikkan.",
+     "true_version": "Insulin adalah protein yang akan dicerna bila diminum, sehingga umumnya disuntikkan.",
+     "misconception": "Semua hormon dapat diberikan lewat mulut."
+    },
+    {
+     "text": "Pada diabetes tipe 1, sel target sebenarnya masih peka insulin; masalahnya adalah kekurangan insulin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Pemberian insulin langsung efektif."
+    },
+    {
+     "text": "Kadar glukosa darah puasa yang tinggi berulang merupakan salah satu penanda diabetes.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.diabetes",
+     "why": "Itu kriteria diagnosis."
+    }
+   ],
+   "explanation": "Tipe 1 kekurangan hormon, tipe 2 kurang peka; insulin berupa protein sehingga disuntik."
+  },
+  {
+   "id": "bio.hormon_hewan.adrenal.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.adrenal"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Aldosteron meningkatkan reabsorpsi Na⁺ dan ekskresi K⁺ di ginjal.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Aldosteron menjaga keseimbangan elektrolit dan volume darah."
+    },
+    {
+     "text": "Adrenalin dihasilkan oleh korteks adrenal.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Adrenalin dihasilkan medula adrenal.",
+     "true_version": "Adrenalin dihasilkan oleh medula adrenal, bukan korteks.",
+     "misconception": "Semua hormon adrenal berasal dari bagian luar kelenjar."
+    },
+    {
+     "text": "Aldosteron tergolong glukokortikoid karena memengaruhi kadar glukosa.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Aldosteron mineralokortikoid yang mengatur mineral (Na⁺, K⁺).",
+     "true_version": "Aldosteron tergolong mineralokortikoid karena mengatur Na⁺ dan K⁺.",
+     "misconception": "Semua hormon korteks adrenal bekerja pada glukosa."
+    },
+    {
+     "text": "Kortisol tergolong glukokortikoid dan merangsang glukoneogenesis di hati.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Kortisol menaikkan glukosa darah."
+    }
+   ],
+   "explanation": "Medula: adrenalin. Korteks: kortisol (glukokortikoid) dan aldosteron (mineralokortikoid)."
+  },
+  {
+   "id": "bio.hormon_hewan.adrenal.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.adrenal"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Adrenalin meningkatkan denyut jantung dan merangsang pemecahan glikogen.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Efek simpatik cepat."
+    },
+    {
+     "text": "Penyakit Addison disebabkan kelebihan kortisol.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Addison terjadi karena kekurangan hormon korteks adrenal; kelebihan kortisol adalah Cushing.",
+     "true_version": "Penyakit Addison disebabkan kekurangan hormon korteks adrenal.",
+     "misconception": "Penyakit yang bernama kelenjar tertentu pasti berarti hormonnya berlebih."
+    },
+    {
+     "text": "Kelenjar adrenal terletak di bagian atas ginjal.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Nama adrenal berarti dekat ginjal."
+    },
+    {
+     "text": "Kortisol bersifat antiinflamasi dan menekan sistem imun pada kadar tinggi.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Itu alasan kortikosteroid dipakai sebagai obat antiperadangan."
+    }
+   ],
+   "explanation": "Kortisol menekan peradangan; adrenalin memobilisasi energi; Addison berarti kekurangan korteks."
+  },
+  {
+   "id": "bio.hormon_hewan.adrenal.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.adrenal"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kekurangan aldosteron menyebabkan hilangnya Na⁺ dan tekanan darah turun.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Reabsorpsi Na⁺ berkurang sehingga air ikut hilang."
+    },
+    {
+     "text": "Sindrom Cushing disebabkan kekurangan kortisol sehingga gula darah turun.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Cushing karena kortisol berlebih; gula darah naik dan wajah membulat.",
+     "true_version": "Sindrom Cushing disebabkan kelebihan kortisol; gula darah naik.",
+     "misconception": "Setiap sindrom adalah akibat kekurangan hormon."
+    },
+    {
+     "text": "Adrenalin adalah hormon steroid yang dibuat dari kolesterol.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Adrenalin adalah amina turunan tirosin; steroid adrenal berasal dari korteks.",
+     "true_version": "Adrenalin adalah hormon turunan asam amino tirosin, bukan steroid.",
+     "misconception": "Semua hormon adrenal adalah steroid."
+    },
+    {
+     "text": "Pelepasan hormon medula adrenal dikendalikan langsung oleh ACTH dari hipofisis.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.adrenal",
+     "why": "Medula dikendalikan saraf simpatik; ACTH mengendalikan korteks.",
+     "true_version": "Pelepasan hormon medula adrenal dikendalikan saraf simpatik, sedangkan korteks dikendalikan ACTH.",
+     "misconception": "Seluruh adrenal dikendalikan oleh hormon hipofisis."
+    }
+   ],
+   "explanation": "Aldosteron menahan Na⁺; Cushing berarti kortisol berlebih; adrenalin berupa amina; medula dikendalikan saraf."
+  },
+  {
+   "id": "bio.hormon_hewan.stres.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.stres"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada jalur jangka panjang, CRH merangsang pelepasan ACTH yang kemudian merangsang pelepasan kortisol.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "Urutan CRH → ACTH → kortisol."
+    },
+    {
+     "text": "Respons stres jangka panjang dimulai ketika hipofisis melepas CRH yang merangsang adrenal.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "CRH dilepas hipotalamus; hipofisis anterior melepas ACTH.",
+     "true_version": "Pada respons stres jangka panjang, CRH dilepas hipotalamus, lalu hipofisis anterior melepas ACTH.",
+     "misconception": "Hipofisis adalah pusat awal semua jalur hormon stres."
+    },
+    {
+     "text": "Kortisol menurunkan kadar glukosa darah selama stres supaya tubuh hemat energi.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "Kortisol menaikkan glukosa (glukoneogenesis) untuk menyuplai energi.",
+     "true_version": "Kortisol menaikkan kadar glukosa darah selama stres.",
+     "misconception": "Tubuh menghemat energi dengan menurunkan glukosa saat stres."
+    },
+    {
+     "text": "Pada respons stres jangka pendek, saraf simpatik membuat medula adrenal melepas adrenalin dalam hitungan detik.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "Jalur saraf cepat."
+    }
+   ],
+   "explanation": "Jangka pendek: saraf simpatik dan adrenalin. Jangka panjang: CRH, ACTH, kortisol yang menaikkan glukosa."
+  },
+  {
+   "id": "bio.hormon_hewan.stres.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.stres"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "ACTH bekerja pada medula adrenal untuk menghasilkan adrenalin.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "ACTH bekerja pada korteks adrenal untuk menghasilkan kortisol.",
+     "true_version": "ACTH bekerja pada korteks adrenal untuk menghasilkan kortisol.",
+     "misconception": "ACTH merangsang seluruh kelenjar adrenal."
+    },
+    {
+     "text": "Adrenalin memicu respons lambat yang bertahan berminggu-minggu melalui ACTH.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "Adrenalin memicu respons cepat dan singkat lewat saraf simpatik.",
+     "true_version": "Adrenalin memicu respons cepat dan singkat lewat saraf simpatik, bukan lewat ACTH.",
+     "misconception": "Adrenalin adalah bagian dari jalur ACTH."
+    },
+    {
+     "text": "Kortisol tinggi menghambat balik hipotalamus dan hipofisis anterior sehingga CRH dan ACTH menurun.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "Umpan balik negatif membatasi respons."
+    },
+    {
+     "text": "Stres kronis membuat kadar kortisol rendah sehingga sistem imun meningkat.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "Stres kronis menjaga kortisol tinggi dan menekan imun.",
+     "true_version": "Stres kronis menjaga kortisol tinggi sehingga sistem imun tertekan.",
+     "misconception": "Stres menguatkan sistem imun karena tubuh waspada."
+    }
+   ],
+   "explanation": "Kortisol menghambat balik sumbunya; ACTH menuju korteks; adrenalin cepat sementara kortisol lambat dan tahan lama."
+  },
+  {
+   "id": "bio.hormon_hewan.stres.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.stres"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada respons stres jangka pendek, bronkiolus menyempit agar napas hemat.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "Bronkiolus melebar agar lebih banyak O2 masuk.",
+     "true_version": "Pada respons stres jangka pendek, bronkiolus melebar agar lebih banyak O2 masuk.",
+     "misconception": "Tubuh menghemat napas saat bahaya."
+    },
+    {
+     "text": "ACTH adalah hormon steroid yang dilepas korteks adrenal.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "ACTH adalah hormon peptida dari hipofisis anterior.",
+     "true_version": "ACTH adalah hormon peptida yang dilepas hipofisis anterior.",
+     "misconception": "Hormon yang merangsang adrenal berasal dari adrenal."
+    },
+    {
+     "text": "Adrenalin memperlambat aktivitas pencernaan untuk sementara.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "Energi dialihkan dari pencernaan ke otot."
+    },
+    {
+     "text": "Pada respons lawan atau lari, adrenalin melebarkan pupil dan menambah aliran darah ke otot rangka.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.stres",
+     "why": "Efek adrenalin."
+    }
+   ],
+   "explanation": "Adrenalin menyiapkan tubuh untuk bertindak; ACTH adalah peptida hipofisis, bukan steroid adrenal."
+  },
+  {
+   "id": "bio.hormon_hewan.gh.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.gh"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hormon pertumbuhan (GH).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Akromegali terjadi pada anak akibat kelebihan GH sehingga tinggi badannya berlebihan.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "Akromegali terjadi pada orang dewasa; lempeng epifisis sudah menutup.",
+     "true_version": "Akromegali terjadi akibat kelebihan GH pada orang dewasa: tulang tangan, kaki, dan rahang menebal.",
+     "misconception": "Gigantisme dan akromegali adalah penyakit yang sama."
+    },
+    {
+     "text": "GH merangsang hati dan jaringan lain membuat IGF-1 yang memicu pertumbuhan tulang dan otot.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "IGF-1 adalah perantara efek pertumbuhan GH."
+    },
+    {
+     "text": "GH dibuat oleh hipofisis posterior bersama ADH dan oksitosin.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "GH berasal dari hipofisis anterior; posterior hanya melepas ADH dan oksitosin.",
+     "true_version": "GH dibuat dan dilepas oleh hipofisis anterior.",
+     "misconception": "Semua hormon hipofisis berasal dari bagian posterior."
+    },
+    {
+     "text": "Kelebihan GH pada anak yang lempeng epifisisnya masih terbuka dapat menyebabkan gigantisme.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "Tulang panjang masih dapat memanjang, sehingga tinggi badan berlebihan."
+    }
+   ],
+   "explanation": "GH dibuat hipofisis anterior dan bekerja lewat IGF-1. Kelebihan GH pada anak menyebabkan gigantisme; pada dewasa menyebabkan akromegali."
+  },
+  {
+   "id": "bio.hormon_hewan.gh.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.gh"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kelainan akibat GH dan hormon lain.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada orang dewasa dengan kelebihan GH, tulang panjang bertambah panjang karena lempeng epifisis masih terbuka.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "Pada dewasa lempeng epifisis sudah menutup.",
+     "true_version": "Pada orang dewasa lempeng epifisis sudah menutup, sehingga tulang menebal (tangan, kaki, rahang) dan tidak memanjang.",
+     "misconception": "Kelebihan GH selalu memanjangkan tulang pada usia berapa pun."
+    },
+    {
+     "text": "GH meningkatkan kadar glukosa darah, sehingga bersifat antagonis terhadap efek insulin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "GH menurunkan pemakaian glukosa oleh sel dan menaikkan glukosa darah."
+    },
+    {
+     "text": "Kekurangan GH pada anak menyebabkan kekerdilan hipofisis dengan proporsi tubuh yang relatif normal.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "Pertumbuhan terhambat secara merata."
+    },
+    {
+     "text": "Kekerdilan akibat kekurangan GH disebut kretinisme.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "Kretinisme disebabkan kekurangan hormon tiroid pada bayi.",
+     "true_version": "Kretinisme akibat kekurangan hormon tiroid; kekerdilan akibat kekurangan GH disebut kekerdilan hipofisis.",
+     "misconception": "Semua tubuh pendek akibat gangguan hormon disebut kretinisme."
+    }
+   ],
+   "explanation": "Kekurangan GH menyebabkan kekerdilan hipofisis (bukan kretinisme). Pada dewasa, kelebihan GH menebalkan tulang karena lempeng epifisis sudah menutup."
+  },
+  {
+   "id": "bio.hormon_hewan.gh.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.gh"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaturan dan cara kerja GH.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "IGF-1 yang tinggi merangsang hipofisis melepas lebih banyak GH.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "IGF-1 menghambat balik pelepasan GH.",
+     "true_version": "IGF-1 yang tinggi menghambat pelepasan GH (umpan balik negatif).",
+     "misconception": "Hormon efektor selalu memperkuat hormon pemicunya."
+    },
+    {
+     "text": "Pelepasan GH diatur hipotalamus: GHRH merangsang dan somatostatin menghambat.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "Dua hormon hipotalamus mengatur GH secara berlawanan."
+    },
+    {
+     "text": "GH berikatan dengan reseptor di dalam sel karena hormon ini larut lemak.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "GH adalah protein yang larut air.",
+     "true_version": "GH adalah hormon protein yang larut air sehingga berikatan dengan reseptor di membran sel.",
+     "misconception": "Semua hormon hipofisis masuk ke dalam sel."
+    },
+    {
+     "text": "GH hanya bekerja pada tulang dan tidak berpengaruh pada otot atau metabolisme.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.gh",
+     "why": "GH juga bekerja pada otot, hati, dan lemak.",
+     "true_version": "GH bekerja pada banyak jaringan, termasuk tulang, otot, hati, dan jaringan lemak, serta memengaruhi metabolisme.",
+     "misconception": "Nama hormon pertumbuhan berarti hanya memengaruhi tinggi badan."
+    }
+   ],
+   "explanation": "GH diatur GHRH dan somatostatin serta dihambat balik oleh IGF-1. Sebagai hormon protein, GH bekerja lewat reseptor membran pada banyak jaringan."
+  },
+  {
+   "id": "bio.hormon_hewan.melatonin.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.melatonin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang melatonin.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Melatonin disintesis dari kolesterol sehingga tergolong hormon steroid.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Melatonin berasal dari asam amino triptofan lewat serotonin.",
+     "true_version": "Melatonin disintesis dari triptofan melalui serotonin.",
+     "misconception": "Semua hormon yang larut lemak adalah steroid dari kolesterol."
+    },
+    {
+     "text": "Melatonin dihasilkan oleh kelenjar pineal di otak.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Pineal adalah sumber melatonin."
+    },
+    {
+     "text": "Pada manusia, kadar melatonin dalam darah paling tinggi pada malam hari.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Gelap meningkatkan sekresi melatonin."
+    },
+    {
+     "text": "Pelepasan melatonin dirangsang oleh TSH dari hipofisis anterior.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Pineal diatur oleh sinyal saraf dari SCN yang dipengaruhi cahaya, bukan hormon tropik hipofisis.",
+     "true_version": "Pineal dikendalikan oleh sinyal saraf dari nukleus suprakiasmatik yang dipengaruhi cahaya.",
+     "misconception": "Semua kelenjar endokrin dikendalikan hormon tropik hipofisis."
+    }
+   ],
+   "explanation": "Melatonin berasal dari pineal, dibuat dari triptofan, dan dikendalikan oleh jalur cahaya-saraf, bukan oleh hipofisis."
+  },
+  {
+   "id": "bio.hormon_hewan.melatonin.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.melatonin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang melatonin dan ritme sirkadian.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jam utama ritme sirkadian terletak di kelenjar pineal.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Jam utama adalah nukleus suprakiasmatik di hipotalamus.",
+     "true_version": "Jam utama ritme sirkadian adalah nukleus suprakiasmatik di hipotalamus; pineal membuat melatonin atas perintahnya.",
+     "misconception": "Organ penghasil hormon pengatur ritme adalah jam utamanya."
+    },
+    {
+     "text": "Cahaya biru dari layar gawai pada malam hari dapat menekan sekresi melatonin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Cahaya menekan pineal lewat retina dan SCN."
+    },
+    {
+     "text": "Melatonin berfungsi sebagai sinyal gelap yang membantu menyelaraskan ritme sirkadian dengan siklus siang-malam.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Kadar melatonin memberi tahu tubuh tentang waktu."
+    },
+    {
+     "text": "Penerbangan melintasi banyak zona waktu dapat menyebabkan jetlag karena ritme sirkadian tidak selaras dengan waktu setempat.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Jam biologis perlu beberapa hari untuk menyesuaikan diri."
+    }
+   ],
+   "explanation": "Jam utama ada di SCN, bukan di pineal. Cahaya menekan melatonin, dan melatonin menjadi sinyal gelap bagi tubuh."
+  },
+  {
+   "id": "bio.hormon_hewan.melatonin.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.melatonin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang melatonin pada berbagai hewan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Melatonin dikeluarkan pineal lewat saluran khusus menuju usus.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Pineal adalah kelenjar endokrin tanpa saluran; hormon masuk ke darah.",
+     "true_version": "Melatonin dilepas langsung ke darah karena pineal adalah kelenjar endokrin tanpa saluran.",
+     "misconception": "Semua kelenjar memiliki saluran pengeluaran."
+    },
+    {
+     "text": "Pada hewan musiman, lamanya melatonin malam hari menjadi petunjuk panjang hari untuk mengatur musim kawin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Malam yang lebih panjang berarti sekresi melatonin yang lebih lama."
+    },
+    {
+     "text": "Pada manusia, kadar melatonin cenderung menurun seiring bertambahnya usia.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Produksi pineal berkurang pada lansia."
+    },
+    {
+     "text": "Pada hewan nokturnal, kadar melatonin tertinggi pada siang hari ketika mereka tidur.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.melatonin",
+     "why": "Melatonin tertinggi pada malam hari pada hewan siang maupun malam.",
+     "true_version": "Pada hewan nokturnal pun melatonin tertinggi pada malam hari; yang berbeda adalah responsnya.",
+     "misconception": "Melatonin berarti waktu tidur, sehingga puncaknya mengikuti waktu tidur hewan."
+    }
+   ],
+   "explanation": "Melatonin tinggi pada malam hari bagi semua hewan, menurun seiring usia, dan memberi informasi panjang hari pada hewan musiman."
+  },
+  {
+   "id": "bio.hormon_hewan.umpan_balik_hormon.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.umpan_balik_hormon"
+   ],
+   "stem": "Seorang pasien mengalami kerusakan pada kelenjar tiroid sehingga kadar T₄ dalam darah rendah, sedangkan hipotalamus dan hipofisis normal. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kadar TSH pasien tinggi.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "T₄ rendah menghilangkan hambatan balik pada hipofisis."
+    },
+    {
+     "text": "Kadar TRH pasien tinggi.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "Hipotalamus juga tidak terhambat oleh T₄."
+    },
+    {
+     "text": "Pemberian TSH tambahan akan menormalkan kadar T₄ pasien.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "Tiroid yang rusak tidak dapat merespons TSH.",
+     "true_version": "Pemberian TSH tidak menolong; pasien membutuhkan T₄ pengganti.",
+     "misconception": "Menambah hormon pemicu selalu memulihkan hormon akhir."
+    },
+    {
+     "text": "T₄ rendah dengan TSH tinggi menandakan kerusakan pada hipofisis anterior.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "TSH tinggi menunjukkan hipofisis berfungsi; masalahnya di tiroid.",
+     "true_version": "T₄ rendah dengan TSH tinggi menandakan kerusakan pada kelenjar tiroid.",
+     "misconception": "Hormon rendah selalu berarti hipofisis yang rusak."
+    }
+   ],
+   "explanation": "Pada kerusakan kelenjar, hormon akhir rendah, sedangkan TSH dan TRH tinggi karena umpan balik negatif hilang."
+  },
+  {
+   "id": "bio.hormon_hewan.umpan_balik_hormon.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.umpan_balik_hormon"
+   ],
+   "stem": "Seorang pasien mengalami kerusakan hipofisis anterior sehingga tidak dapat membuat TSH, sedangkan hipotalamus dan tiroid normal. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kadar TSH pasien rendah.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "Hipofisis yang rusak tidak membuat TSH."
+    },
+    {
+     "text": "Kadar T₄ pasien rendah.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "Tanpa TSH, tiroid tidak dirangsang."
+    },
+    {
+     "text": "Pemberian TRH tambahan akan menaikkan kadar T₄ pasien kembali.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "Hipofisis rusak tidak dapat merespons TRH.",
+     "true_version": "Pemberian TRH tidak menolong karena hipofisis tidak dapat membuat TSH; TSH atau T₄ perlu diberikan langsung.",
+     "misconception": "Hormon pelepas dapat melewati hipofisis yang rusak."
+    },
+    {
+     "text": "Kadar TRH pasien tinggi karena kadar T₄ yang rendah tidak lagi menghambat hipotalamus.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "Hipotalamus yang normal merasakan T₄ rendah dan melepas TRH lebih banyak."
+    }
+   ],
+   "explanation": "Pada kerusakan hipofisis, TSH dan T₄ rendah, tetapi TRH tinggi. Pemberian TRH tidak membantu."
+  },
+  {
+   "id": "bio.hormon_hewan.umpan_balik_hormon.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.umpan_balik_hormon"
+   ],
+   "stem": "Dua pasien mengalami hipertiroid: pasien X memiliki tumor tiroid yang membuat T₄ berlebihan tanpa bergantung TSH, pasien Y memiliki tumor hipofisis anterior yang membuat TSH berlebihan. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada pasien Y, kadar TSH rendah karena T₄ yang tinggi menghambatnya.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "Sel tumor hipofisis tidak peka terhadap hambatan balik, sehingga TSH tetap tinggi.",
+     "true_version": "Pada pasien Y, kadar TSH tinggi karena sel tumor tidak terhambat oleh T₄.",
+     "misconception": "Umpan balik negatif selalu menekan TSH, termasuk pada tumor penghasilnya."
+    },
+    {
+     "text": "Pada pasien X, kadar TSH rendah.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "T₄ tinggi menghambat hipofisis."
+    },
+    {
+     "text": "Pada pasien Y, kadar T₄ tinggi.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "TSH berlebih merangsang tiroid terus-menerus."
+    },
+    {
+     "text": "Pada pasien X, kadar TRH tinggi.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.umpan_balik_hormon",
+     "why": "T₄ tinggi menghambat hipotalamus, sehingga TRH rendah.",
+     "true_version": "Pada pasien X, kadar TRH rendah karena T₄ tinggi menghambat hipotalamus.",
+     "misconception": "Gangguan di kelenjar tidak memengaruhi hipotalamus."
+    }
+   ],
+   "explanation": "Letak gangguan menentukan arah TSH: tumor tiroid menekan TSH, sedangkan tumor hipofisis penghasil TSH membuat TSH dan T₄ sama-sama tinggi."
+  },
+  {
+   "id": "bio.hormon_hewan.hormon_serangga.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hormon_serangga"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hormon pada serangga.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hormon juvenil dibuat oleh kelenjar protoraks.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Hormon juvenil dibuat oleh korpora alata.",
+     "true_version": "Hormon juvenil dibuat oleh korpora alata; kelenjar protoraks membuat ekdison.",
+     "misconception": "Kedua hormon serangga berasal dari satu kelenjar."
+    },
+    {
+     "text": "Hormon juvenil merangsang terjadinya pergantian kulit.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Pergantian kulit dipicu ekdison; hormon juvenil menentukan hasilnya.",
+     "true_version": "Ekdison memicu pergantian kulit, sedangkan hormon juvenil mempertahankan sifat larva.",
+     "misconception": "Hormon juvenil adalah hormon pergantian kulit."
+    },
+    {
+     "text": "PTTH dari otak merangsang kelenjar protoraks untuk membuat ekdison.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Otak mengatur kelenjar protoraks lewat PTTH."
+    },
+    {
+     "text": "Ekdison merangsang pergantian kulit (ekdisis) pada serangga.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Ekdison adalah hormon pergantian kulit."
+    }
+   ],
+   "explanation": "Ekdison (dari protoraks, diatur PTTH) memicu pergantian kulit; hormon juvenil (dari korpora alata) menentukan hasilnya."
+  },
+  {
+   "id": "bio.hormon_hewan.hormon_serangga.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hormon_serangga"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kadar hormon juvenil dan metamorfosis serangga.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada serangga bermetamorfosis sempurna, ekdison dengan kadar hormon juvenil rendah pada instar akhir menghasilkan pupa.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Rasio JH rendah membuka jalan perubahan bentuk."
+    },
+    {
+     "text": "Menjelang pembentukan pupa, kadar hormon juvenil meningkat.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Kadar hormon juvenil menurun menjelang pupa.",
+     "true_version": "Menjelang pembentukan pupa, kadar hormon juvenil menurun.",
+     "misconception": "Semakin dekat dewasa, semua hormon serangga semakin tinggi."
+    },
+    {
+     "text": "Ekdison hanya terdapat pada serangga bermetamorfosis sempurna, sedangkan belalang tidak memilikinya.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Semua serangga berganti kulit dengan ekdison, termasuk belalang.",
+     "true_version": "Ekdison terdapat pada semua serangga, termasuk belalang yang bermetamorfosis tidak sempurna.",
+     "misconception": "Hormon pergantian kulit hanya diperlukan oleh serangga yang memiliki pupa."
+    },
+    {
+     "text": "Saat kadar hormon juvenil tinggi, ekdison menyebabkan pergantian kulit menjadi larva berikutnya yang lebih besar.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Hormon juvenil mempertahankan tahap larva."
+    }
+   ],
+   "explanation": "Ekdison memicu pergantian kulit pada semua serangga; kadar hormon juvenil menentukan apakah hasilnya larva, pupa, atau dewasa."
+  },
+  {
+   "id": "bio.hormon_hewan.hormon_serangga.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hormon_serangga"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang percobaan dan pemanfaatan hormon serangga.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Senyawa analog hormon juvenil dapat dipakai sebagai insektisida karena mencegah serangga mencapai tahap dewasa.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Kadar JH yang terus tinggi menghalangi metamorfosis."
+    },
+    {
+     "text": "Penyuntikan ekdison pada larva yang kelenjar protoraksnya diangkat dapat memulihkan kemampuan berganti kulit.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Hormon pengganti memulihkan fungsi yang hilang."
+    },
+    {
+     "text": "Pengangkatan korpora alata dari larva instar awal membuat larva tetap menjadi larva dan tumbuh besar.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Tanpa hormon juvenil, larva berubah menjadi pupa lebih awal sebagai individu kecil.",
+     "true_version": "Pengangkatan korpora alata dari larva muda menyebabkan pupasi prematur dan individu dewasa yang kecil.",
+     "misconception": "Menghilangkan hormon juvenil memperpanjang tahap larva."
+    },
+    {
+     "text": "Pemberian hormon juvenil berlebih pada larva instar akhir dapat menunda pupasi.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_serangga",
+     "why": "Hormon juvenil mempertahankan sifat larva."
+    }
+   ],
+   "explanation": "Hormon juvenil menunda perubahan bentuk; ekdison diperlukan agar pergantian kulit terjadi."
+  },
+  {
+   "id": "bio.hormon_hewan.metamorfosis_amfibi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.metamorfosis_amfibi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang metamorfosis berudu menjadi katak.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kekurangan iodin di lingkungan mempercepat metamorfosis berudu.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Iodin dibutuhkan untuk membuat tiroksin; kekurangannya menghambat metamorfosis.",
+     "true_version": "Kekurangan iodin menurunkan produksi tiroksin sehingga metamorfosis terhambat.",
+     "misconception": "Kekurangan iodin merangsang pertumbuhan dengan sendirinya."
+    },
+    {
+     "text": "Berudu yang tiroidnya diangkat tetap bermetamorfosis menjadi katak tepat pada waktunya.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Tanpa tiroksin, berudu tidak bermetamorfosis.",
+     "true_version": "Berudu yang tiroidnya diangkat tidak bermetamorfosis dan tumbuh menjadi berudu besar.",
+     "misconception": "Metamorfosis berjalan otomatis tanpa hormon."
+    },
+    {
+     "text": "Pemberian tiroksin pada berudu mempercepat metamorfosis sehingga terbentuk katak kecil.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Hormon mempercepat perubahan sebelum berudu tumbuh besar."
+    },
+    {
+     "text": "Metamorfosis berudu dipicu oleh hormon tiroid (tiroksin).",
+     "truth": true,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Tiroksin memicu perubahan dari berudu menjadi katak."
+    }
+   ],
+   "explanation": "Metamorfosis katak dipicu tiroksin. Tanpa tiroid atau iodin, berudu tidak bermetamorfosis."
+  },
+  {
+   "id": "bio.hormon_hewan.metamorfosis_amfibi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.metamorfosis_amfibi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang perubahan tubuh saat metamorfosis katak.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ekor berudu diserap melalui kematian sel terprogram (apoptosis) yang dipicu tiroksin.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Hormon memicu penyerapan ekor."
+    },
+    {
+     "text": "Pelepasan tiroksin oleh tiroid dirangsang oleh TSH dari hipofisis anterior.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Sumbu hipotalamus-hipofisis-tiroid juga berlaku pada amfibi."
+    },
+    {
+     "text": "Usus memendek ketika pakan berubah dari tumbuhan (berudu) menjadi hewan (katak).",
+     "truth": true,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Pakan hewani lebih mudah dicerna sehingga usus lebih pendek."
+    },
+    {
+     "text": "Insang berudu tetap dipertahankan pada katak dewasa untuk bernapas di air.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Insang hilang dan paru-paru berkembang.",
+     "true_version": "Insang berudu menghilang dan digantikan paru-paru serta kulit sebagai alat pernapasan katak dewasa.",
+     "misconception": "Katak dewasa tetap bernapas dengan insang."
+    }
+   ],
+   "explanation": "Tiroksin mengatur perubahan menyeluruh: ekor diserap, insang diganti paru-paru, kaki tumbuh, dan usus memendek."
+  },
+  {
+   "id": "bio.hormon_hewan.metamorfosis_amfibi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.metamorfosis_amfibi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang hormon dalam metamorfosis amfibi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tiroksin bekerja lewat reseptor di membran sel karena hormon ini larut air.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Tiroksin larut lemak dan masuk sel, berikatan dengan reseptor inti.",
+     "true_version": "Tiroksin masuk ke dalam sel dan berikatan dengan reseptor di inti sel untuk mengubah ekspresi gen.",
+     "misconception": "Semua hormon turunan asam amino bekerja lewat reseptor membran."
+    },
+    {
+     "text": "Kadar tiroksin berudu meningkat tajam pada puncak metamorfosis.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Lonjakan hormon memicu perubahan besar."
+    },
+    {
+     "text": "Metamorfosis katak dikendalikan oleh ekdison seperti pada serangga.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Ekdison hanya terdapat pada serangga dan artropoda lain; amfibi memakai tiroksin.",
+     "true_version": "Metamorfosis katak dikendalikan oleh tiroksin; ekdison mengatur pergantian kulit serangga.",
+     "misconception": "Semua metamorfosis dikendalikan hormon yang sama."
+    },
+    {
+     "text": "Axolotl yang diberi tiroksin dapat bermetamorfosis menjadi salamander dewasa.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.metamorfosis_amfibi",
+     "why": "Axolotl biasanya mempertahankan sifat larva, tetapi tiroksin memicu perubahan."
+    }
+   ],
+   "explanation": "Tiroksin memicu metamorfosis katak, bekerja lewat reseptor inti, dan berbeda dari ekdison pada serangga."
+  },
+  {
+   "id": "bio.hormon_hewan.prostaglandin.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.prostaglandin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sifat umum prostaglandin.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Prostaglandin bekerja terutama pada sel di sekitar tempat pembentukannya karena cepat dirombak.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Waktu paruhnya sangat pendek sehingga tidak sempat menjangkau jaringan jauh."
+    },
+    {
+     "text": "Prostaglandin dibuat dari asam arakidonat, yaitu asam lemak yang dilepas dari fosfolipid membran sel.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Prostaglandin tergolong eikosanoid, turunan asam lemak 20 karbon."
+    },
+    {
+     "text": "Prostaglandin adalah hormon peptida yang dibuat oleh satu kelenjar khusus dan diangkut darah ke seluruh tubuh.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Prostaglandin berupa lipid dan dibuat oleh banyak jenis sel, bukan oleh satu kelenjar.",
+     "true_version": "Prostaglandin adalah lipid turunan asam lemak yang dibuat oleh banyak jenis sel dan bekerja lokal.",
+     "misconception": "Semua zat sinyal tubuh adalah hormon peptida dari kelenjar endokrin."
+    },
+    {
+     "text": "Prostaglandin disimpan dalam vesikel sel dan dilepas serentak ketika ada rangsangan.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Prostaglandin tidak disimpan; ia disintesis ketika dibutuhkan.",
+     "true_version": "Prostaglandin tidak disimpan, tetapi disintesis sesuai kebutuhan setelah ada rangsangan.",
+     "misconception": "Semua zat sinyal disimpan dalam vesikel seperti neurotransmiter atau hormon peptida."
+    }
+   ],
+   "explanation": "Prostaglandin adalah eikosanoid: lipid turunan asam arakidonat, dibuat oleh banyak jenis sel menurut kebutuhan, tidak disimpan, dan bekerja lokal."
+  },
+  {
+   "id": "bio.hormon_hewan.prostaglandin.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.prostaglandin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang prostaglandin, peradangan, dan obat antiradang.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Di tempat radang, prostaglandin menyebabkan penyempitan pembuluh darah sehingga kulit tampak pucat.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Prostaglandin melebarkan pembuluh darah sehingga daerah radang tampak merah dan hangat.",
+     "true_version": "Prostaglandin melebarkan pembuluh darah di tempat radang sehingga tampak merah dan hangat.",
+     "misconception": "Radang berarti aliran darah ke jaringan berkurang."
+    },
+    {
+     "text": "Prostaglandin di lambung merangsang sekresi asam, sehingga penghambatan COX oleh aspirin menurunkan risiko tukak lambung.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Prostaglandin di lambung justru melindungi mukosa (menambah lendir dan menekan asam); menghambat COX menaikkan risiko tukak.",
+     "true_version": "Prostaglandin melindungi mukosa lambung, sehingga penghambatan COX oleh aspirin menaikkan risiko tukak lambung.",
+     "misconception": "Prostaglandin hanya berperan merugikan, jadi menghambatnya selalu menguntungkan."
+    },
+    {
+     "text": "Aspirin dan ibuprofen mengurangi nyeri radang dengan menghambat enzim siklooksigenase (COX).",
+     "truth": true,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "COX mengubah asam arakidonat menjadi prostaglandin; bila dihambat, prostaglandin berkurang."
+    },
+    {
+     "text": "Aspirin bekerja dengan menghambat fosfolipase A2 sehingga asam arakidonat tidak terlepas dari membran.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Aspirin menghambat COX, bukan fosfolipase A2.",
+     "true_version": "Aspirin menghambat enzim COX yang mengubah asam arakidonat menjadi prostaglandin.",
+     "misconception": "Obat antiradang bekerja pada tahap paling awal, yaitu pelepasan asam arakidonat."
+    }
+   ],
+   "explanation": "Aspirin dan ibuprofen menghambat COX sehingga prostaglandin berkurang: radang, nyeri, dan demam mereda. Namun prostaglandin juga melindungi lambung, sehingga obat ini dapat memicu tukak."
+  },
+  {
+   "id": "bio.hormon_hewan.prostaglandin.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.prostaglandin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang prostaglandin dan rahim.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Prostaglandin membantu pematangan (pelunakan) leher rahim menjelang persalinan.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Prostaglandin E2 melunakkan serviks agar dapat membuka."
+    },
+    {
+     "text": "Prostaglandin sintetik dapat dipakai dokter untuk membantu memicu persalinan.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Prostaglandin merangsang kontraksi otot polos rahim dan melunakkan serviks."
+    },
+    {
+     "text": "Obat penghambat sintesis prostaglandin dapat meredakan nyeri haid.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Kadar prostaglandin yang tinggi di rahim menimbulkan kontraksi kuat dan nyeri; penghambatan COX menguranginya."
+    },
+    {
+     "text": "Kontraksi rahim saat persalinan hanya diatur oleh oksitosin, sehingga prostaglandin tidak berperan.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Prostaglandin lokal di rahim ikut memperkuat kontraksi bersama oksitosin.",
+     "true_version": "Kontraksi rahim saat persalinan diperkuat oleh oksitosin dan prostaglandin lokal.",
+     "misconception": "Satu fungsi hanya diatur oleh satu zat sinyal."
+    }
+   ],
+   "explanation": "Prostaglandin merangsang kontraksi otot polos rahim dan melunakkan serviks, bekerja bersama oksitosin. Karena itu analognya dipakai untuk memicu persalinan, dan penghambat COX meredakan nyeri haid."
+  },
+  {
+   "id": "bio.hormon_hewan.prostaglandin.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.prostaglandin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jenis prostaglandin dan eikosanoid terkait.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tromboksan A2, turunan asam arakidonat yang dibuat trombosit, mendorong penggumpalan trombosit.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Tromboksan A2 menyempitkan pembuluh dan menggumpalkan trombosit."
+    },
+    {
+     "text": "Aspirin dosis rendah dipakai untuk mencegah pembekuan darah karena meningkatkan sintesis tromboksan A2.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Aspirin menurunkan tromboksan A2 dengan menghambat COX trombosit.",
+     "true_version": "Aspirin dosis rendah mencegah penggumpalan karena menghambat COX trombosit sehingga tromboksan A2 berkurang.",
+     "misconception": "Obat pencegah pembekuan harus menambah zat pembeku darah."
+    },
+    {
+     "text": "Prostasiklin (PGI2) dari dinding pembuluh darah menghambat penggumpalan trombosit dan melebarkan pembuluh.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Prostasiklin berefek berlawanan dengan tromboksan A2."
+    },
+    {
+     "text": "Prostaglandin hanya dibuat di jaringan reproduksi, sehingga tidak ditemukan di lambung atau pembuluh darah.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.prostaglandin",
+     "why": "Hampir semua jaringan, termasuk lambung dan pembuluh darah, membuat prostaglandin.",
+     "true_version": "Hampir semua jaringan tubuh, termasuk lambung dan pembuluh darah, membuat prostaglandin.",
+     "misconception": "Nama prostaglandin berarti hanya terkait kelenjar prostat dan organ reproduksi."
+    }
+   ],
+   "explanation": "Eikosanoid turunan asam arakidonat meliputi prostaglandin, prostasiklin, dan tromboksan. Aspirin dosis rendah menekan tromboksan A2 trombosit sehingga mengurangi penggumpalan."
+  },
+  {
+   "id": "bio.hormon_hewan.hormon_kalsitriol.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hormon_kalsitriol"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pembentukan kalsitriol.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hati menambahkan gugus hidroksil pertama pada vitamin D3 sehingga terbentuk kalsidiol, bentuk beredar utama.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Hidroksilasi pertama terjadi di posisi C-25 di hati."
+    },
+    {
+     "text": "Bila kulit terpapar sinar matahari cukup, vitamin D langsung berfungsi sebagai hormon, sehingga gagal ginjal berat tidak mengganggu status vitamin D.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Vitamin D3 belum aktif; ia perlu diaktifkan di ginjal, sehingga gagal ginjal tetap menurunkan kalsitriol.",
+     "true_version": "Vitamin D3 harus dihidroksilasi di hati dan ginjal agar aktif; gagal ginjal berat menurunkan kalsitriol.",
+     "misconception": "Vitamin D yang dibuat di kulit sudah merupakan hormon aktif."
+    },
+    {
+     "text": "Ginjal mengubah kalsidiol menjadi kalsitriol dengan enzim 1α-hidroksilase.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Hidroksilasi kedua di ginjal menghasilkan bentuk aktif."
+    },
+    {
+     "text": "Kulit membentuk vitamin D3 dari 7-dehidrokolesterol dengan bantuan sinar UV-B.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Sinar UV-B mengubah prekursor kolesterol di kulit menjadi vitamin D3."
+    }
+   ],
+   "explanation": "Vitamin D3 dari kulit diaktifkan dua tahap: di hati menjadi kalsidiol, di ginjal menjadi kalsitriol. Tanpa ginjal yang sehat, sinar matahari saja tidak cukup."
+  },
+  {
+   "id": "bio.hormon_hewan.hormon_kalsitriol.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hormon_kalsitriol"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang fungsi dan pengaturan kalsitriol.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena kalsitriol menaikkan Ca²⁺ darah, PTH menghambat pembentukannya di ginjal.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "PTH merangsang 1α-hidroksilase ginjal sehingga kalsitriol bertambah ketika Ca²⁺ darah turun.",
+     "true_version": "PTH merangsang enzim 1α-hidroksilase di ginjal sehingga pembentukan kalsitriol meningkat.",
+     "misconception": "Dua zat yang sama-sama menaikkan Ca²⁺ darah tidak mungkin saling merangsang."
+    },
+    {
+     "text": "Kadar kalsitriol yang tinggi menekan sekresi PTH sebagai umpan balik negatif.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Kalsitriol menghambat gen PTH di kelenjar paratiroid."
+    },
+    {
+     "text": "Kalsitriol meningkatkan penyerapan Ca²⁺ dan fosfat di usus halus.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Ini fungsi utama kalsitriol."
+    },
+    {
+     "text": "Kalsitriol menurunkan kadar Ca²⁺ darah dengan mengurangi penyerapan kalsium di usus.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Kalsitriol menaikkan kadar Ca²⁺ darah dengan meningkatkan penyerapannya.",
+     "true_version": "Kalsitriol menaikkan kadar Ca²⁺ darah dengan meningkatkan penyerapan kalsium di usus.",
+     "misconception": "Kalsitriol bekerja berlawanan dengan PTH, seperti kalsitonin."
+    }
+   ],
+   "explanation": "Kalsitriol menaikkan Ca²⁺ dan fosfat lewat penyerapan usus. PTH merangsang pembentukannya di ginjal, dan kalsitriol menekan PTH balik."
+  },
+  {
+   "id": "bio.hormon_hewan.hormon_kalsitriol.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hormon_kalsitriol"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sifat kalsitriol dan kekurangannya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kalsitriol hanya menaikkan penyerapan Ca²⁺, sedangkan kadar fosfat darah justru turun.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Kalsitriol menaikkan penyerapan Ca²⁺ dan fosfat sekaligus.",
+     "true_version": "Kalsitriol menaikkan penyerapan Ca²⁺ dan fosfat di usus.",
+     "misconception": "Kalsitriol hanya berurusan dengan kalsium."
+    },
+    {
+     "text": "Kalsitriol berupa sekosteroid yang larut lemak dan mengikat reseptor di dalam sel.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Seperti hormon steroid, ia melintasi membran dan mengatur ekspresi gen."
+    },
+    {
+     "text": "Pada orang dewasa, kekurangan vitamin D menimbulkan rakitis yang sama seperti pada anak.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Pada dewasa yang tulangnya sudah selesai tumbuh, kekurangan ini menyebabkan osteomalasia.",
+     "true_version": "Kekurangan vitamin D pada anak menyebabkan rakitis, sedangkan pada orang dewasa menyebabkan osteomalasia.",
+     "misconception": "Rakitis dan osteomalasia adalah nama lain untuk penyakit yang sama pada semua umur."
+    },
+    {
+     "text": "Pada gagal ginjal kronis kadar kalsitriol meningkat karena ginjal tidak dapat membuangnya.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Gagal ginjal menurunkan 1α-hidroksilase sehingga kalsitriol turun.",
+     "true_version": "Pada gagal ginjal kronis kadar kalsitriol turun karena 1α-hidroksilase ginjal berkurang.",
+     "misconception": "Organ yang rusak selalu membuat hormon menumpuk."
+    }
+   ],
+   "explanation": "Kalsitriol adalah hormon bergaya steroid (larut lemak, reseptor intrasel). Ia menaikkan Ca²⁺ dan fosfat; kekurangannya menimbulkan rakitis pada anak dan osteomalasia pada dewasa."
+  },
+  {
+   "id": "bio.hormon_hewan.hormon_kalsitriol.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.hormon_hewan.hormon_kalsitriol"
+   ],
+   "stem": "Seorang pasien gagal ginjal kronis stadium akhir memiliki kadar vitamin D3 normal. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kadar kalsitriol pasien rendah sehingga penyerapan Ca²⁺ di ususnya berkurang.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Tanpa 1α-hidroksilase ginjal, kalsitriol tidak cukup terbentuk."
+    },
+    {
+     "text": "Kadar PTH pasien cenderung tinggi karena Ca²⁺ darah rendah dan penekan PTH berkurang.",
+     "truth": true,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Hipokalsemia dan kalsitriol rendah sama-sama merangsang paratiroid."
+    },
+    {
+     "text": "Pemberian vitamin D3 biasa dalam dosis besar akan memulihkan kalsitriol karena hati dapat menyelesaikan seluruh pengaktifan.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Hati hanya melakukan hidroksilasi pertama; langkah akhir di ginjal tetap terhambat, sehingga perlu kalsitriol atau analog aktifnya.",
+     "true_version": "Karena hidroksilasi akhir terjadi di ginjal, pasien perlu kalsitriol atau analog aktif, bukan sekadar vitamin D3.",
+     "misconception": "Hati dapat menggantikan semua fungsi ginjal."
+    },
+    {
+     "text": "Gangguan utama pasien terletak pada hidroksilasi pertama vitamin D yang terjadi di ginjal.",
+     "truth": false,
+     "atom": "bio.hormon_hewan.hormon_kalsitriol",
+     "why": "Hidroksilasi pertama terjadi di hati; yang terganggu adalah hidroksilasi kedua di ginjal.",
+     "true_version": "Hidroksilasi pertama terjadi di hati, sedangkan hidroksilasi kedua yang terganggu terjadi di ginjal.",
+     "misconception": "Ginjal melakukan semua tahap pengaktifan vitamin D."
+    }
+   ],
+   "explanation": "Pada gagal ginjal, 1α-hidroksilase berkurang sehingga kalsitriol turun, Ca²⁺ darah rendah, dan PTH naik. Pemberian vitamin D3 biasa tidak cukup."
+  }
+ ]
+}
