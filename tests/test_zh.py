@@ -758,6 +758,21 @@ class SecondAudit(unittest.TestCase):
         self.assertIn("exams 1 of 3 (best 80%)", printed)
 
 
+    def test_dictionary_shorthand_is_written_out(self):
+        for w in self.ctx.words:
+            self.assertIsNone(re.search(r"\b(sb|sth)\b", w.en), f"{w.hanzi}: {w.en}")
+        from tools import build_zh
+        self.assertEqual(build_zh.plain("to let sb do sth; sb's turn"), "to let someone do something; someone's turn")
+
+    def test_common_grammar_words_carry_their_main_use(self):
+        gloss = {(w.hanzi, w.pinyin): w.en for w in self.ctx.words}
+        self.assertIn("passive", gloss[("被", "bei4")])
+        self.assertIn("object before the verb", gloss[("把", "ba3")])
+        self.assertIn("only then", gloss[("才", "cai2")])
+        self.assertNotIn("actually", gloss[("所", "suo3")])
+        self.assertTrue(gloss[("或", "huo4")].startswith("or"))
+
+
 class GrammarFlow(unittest.TestCase):
     def setUp(self):
         Study.setUp(self)

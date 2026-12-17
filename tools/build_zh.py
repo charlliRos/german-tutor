@@ -24,6 +24,11 @@ def numbered(pinyin: str) -> str:
     return " ".join(pinyin.lower().replace("u:", "v").split())
 
 
+def plain(text: str) -> str:
+    """The dictionary's "sb" and "sth" are written out."""
+    return re.sub(r"\bsth\b", "something", re.sub(r"\bsb\b", "someone", text))
+
+
 def meaning(senses: list[str], pos: str) -> str:
     good = [s.replace("(bound form) ", "").replace("(coll.) ", "") for s in senses if not SKIP.search(s)]
     good = [re.sub(r"\s*\([^()]*\)\s*$", "", s).strip() or s for s in good]
@@ -36,7 +41,7 @@ def meaning(senses: list[str], pos: str) -> str:
             out.append(s)
         if len(out) == 3:
             break
-    return "; ".join(out)
+    return plain("; ".join(out))
 
 
 def measures(senses: list[str]) -> list[str]:
@@ -68,7 +73,7 @@ def build(source: Path, overrides: dict) -> list[dict]:
             wid = f"zh:{hanzi}:{pinyin.replace(' ', '')}"
             # an override written for a character is about its first reading; another reading needs one for its id
             first = not any(w.startswith(f"zh:{hanzi}:") for w in seen)
-            en = overrides.get(wid) or (first and overrides.get(hanzi)) or meaning(senses, row["POS"])
+            en = plain(overrides.get(wid) or (first and overrides.get(hanzi)) or meaning(senses, row["POS"]))
             if wid in seen or not en:
                 if not en:
                     lost.append(hanzi)
