@@ -281,6 +281,9 @@ def run_lesson(ctx: ZhContext) -> None:
     queue = [(w, False) for w in due] + [(w, True) for w in new]
     if not queue:
         ui.console.print("[good]Nothing is due. Come back tomorrow![/]")
+        if day_counts(ctx).get("done"):  # today's lesson is finished: no second helping of stories and exams
+            ui.keys({"": "back to the menu"})
+            return
     tries: dict[str, int] = {}
     done = 0
     while queue:

@@ -2,6 +2,7 @@
 import contextlib
 import io
 import random
+import re
 import tempfile
 import types
 import unittest
@@ -717,3 +718,41 @@ class Audit(unittest.TestCase):
         with mock.patch.object(ui, "keys", side_effect=["2", "1"]), mock.patch.object(exam, "run_exam") as ran:
             exam.run(self.ctx)
         self.assertEqual(ran.call_args.args[1]["level"], 2)
+
+
+class SecondAudit(unittest.TestCase):
+    def setUp(self):
+        Lesson.setUp(self)
+
+    def test_meanings_carry_no_leftovers_of_the_dictionary_markup(self):
+        leftovers = re.compile(r"\(\s*\)|\s\)|\(\s|\(CL:|pr\. \[|\(Note|\s;|;\s*$|\(abbr\. for\s*\)|\bends in\s*;|\+ …|(?<!\()\bfor\s*\)")
+        for w in self.ctx.words:
+            self.assertIsNone(leftovers.search(w.en), f"{w.hanzi}: {w.en}")
+            self.assertLessEqual(len(w.en), 120, f"{w.hanzi}: {w.en}")
+
+    def test_a_story_read_from_the_menu_comes_back_later(self):
+        story = quiz.content("stories")[0]
+        with mock.patch.object(ui, "keys", side_effect=["1", "1"]), mock.patch.object(stories, "run_story") as ran:
+            ran.side_effect = lambda ctx, s: lesson.state(self.profile).setdefault("stories", {}).setdefault(s["id"], {})
+            stories.run(self.ctx)
+        done = lesson.state(self.profile)["stories"][story["id"]]
+        self.assertEqual((done["step"], done["due"]), (1, (TODAY + timedelta(days=1)).isoformat()))
+
+    def test_a_second_lesson_with_nothing_due_adds_no_story_or_exam(self):
+        lesson.day_counts(self.ctx)["done"] = True
+        self.ctx.settings["zh_new_words"] = 0
+        with mock.patch.object(ui, "keys", return_value=""), mock.patch.object(daily, "extras") as extras, \
+                mock.patch.object(grammar, "review") as review:
+            lesson.run_lesson(self.ctx)
+        extras.assert_not_called()
+        review.assert_not_called()
+
+    def test_progress_shows_grammar_stories_and_exams(self):
+        lesson.state(self.profile).update(grammar={quiz.content("grammar")[0]["id"]: {}},
+                                          exams={quiz.content("exams")[0]["id"]: 80})
+        with mock.patch.object(ui, "keys", return_value=""):
+            menu.progress(self.ctx)
+        printed = ui.console.file.getvalue()
+        self.assertIn("grammar 1 of 15", printed)
+        self.assertIn("stories 0 of 13", printed)
+        self.assertIn("exams 1 of 3 (best 80%)", printed)

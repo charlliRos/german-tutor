@@ -681,8 +681,8 @@ def main(argv: list[str] | None = None) -> int:
             analytics.end()
         if chosen in OSN_SUBJECTS.values():
             console.print("\n[bold cyan]Sampai jumpa![/]")
-    if chosen == "chinese":
-        console.print("\n[bold cyan]再见![/] [green]Bye![/]")
-    elif chosen == "gtutor":
+        elif chosen == "chinese":  # also when the menu ends normally (the return above skips what follows)
+            console.print("\n[bold cyan]再见![/] [green]Bye![/]")
+    if chosen == "gtutor":
         console.print("\n[bold cyan]Tschüss![/] [green]Bye![/]")
     return 0

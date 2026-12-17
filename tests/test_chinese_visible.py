@@ -106,6 +106,22 @@ class ChineseClassLaunch(unittest.TestCase):
         self.assertEqual(kid.data["friends"], {"Ben": {}})
         network.stop.assert_called_once()
 
+    def test_leaving_the_menu_says_goodbye_once(self):
+        kid = chinese_kid()
+        kid.data["share_on_wifi"] = False
+        out = io.StringIO()
+        with mock.patch.object(main, "choose_class", return_value="chinese"), \
+                mock.patch.object(main, "choose_profile", return_value=kid), \
+                mock.patch.object(main, "crash_note", side_effect=AssertionError("the app crashed")), \
+                mock.patch.object(main.telemetry, "begin", return_value=None), \
+                mock.patch.object(main, "Audio", return_value=mock.Mock(problems=[])), \
+                mock.patch.object(main, "console", Console(file=out, theme=main.ui.THEME)), \
+                mock.patch.object(main.zh_menu, "run"), mock.patch.object(main.ui, "lock_console", return_value=lambda: None), \
+                mock.patch.object(main.ui, "NEWS", [None]), mock.patch.object(main.ui, "BUZZ", [None]), \
+                mock.patch.object(Profile, "save"):
+            self.assertEqual(main.main([]), 0)
+        self.assertEqual(out.getvalue().count("再见"), 1)
+
 
 class Dashboard(unittest.TestCase):
     def test_chinese_is_counted_on_its_own(self):
