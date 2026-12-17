@@ -10,7 +10,7 @@ from rich.panel import Panel
 
 from .. import attempts, srs, ui
 from ..answers import CORRECT, WRONG
-from . import exam, flags, grammar, hanzi, lesson, pinyin, recordings, speak, stories, words
+from . import exam, flags, grammar, hanzi, lesson, pinyin, quiz, recordings, speak, stories, words
 from .words import Word
 
 MENU = {"1": "Today's lesson", "2": "Tone practice", "3": "Grammar", "4": "Stories", "5": "Exam practice",
@@ -99,11 +99,23 @@ def progress(ctx: lesson.ZhContext) -> None:
     ui.clear()
     ui.title("My progress")
     states = lesson.state(ctx.profile)["words"]
+    grammar_points, all_stories, all_exams = quiz.content("grammar"), quiz.content("stories"), quiz.content("exams")
     for level in sorted({w.level for w in ctx.words}):
         ids = [w.id for w in ctx.words if w.level == level]
         started = sum(1 for i in ids if i in states)
         learned = sum(1 for i in ids if states.get(i, {}).get("box", 0) >= srs.LEARNED_BOX)
         ui.console.print(f"  HSK {level}: {started} started · {learned} learned · of {len(ids)} words")
+    ui.console.print()
+    zh = lesson.state(ctx.profile)
+    for level in sorted({w.level for w in ctx.words}):
+        studied = sum(1 for p in grammar_points if p["level"] == level and p["id"] in zh.get("grammar", {}))
+        read = sum(1 for s in all_stories if s["level"] == level and s["id"] in zh.get("stories", {}))
+        tried = [zh.get("exams", {})[e["id"]] for e in all_exams if e["level"] == level and e["id"] in zh.get("exams", {})]
+        ui.console.print(
+            f"  HSK {level}: grammar {studied} of {sum(p['level'] == level for p in grammar_points)} · "
+            f"stories {read} of {sum(s['level'] == level for s in all_stories)} · "
+            f"exams {len(tried)} of {sum(e['level'] == level for e in all_exams)}"
+            + (f" (best {max(tried)}%)" if tried else ""))
     ui.console.print(f"Days in a row: {lesson.streak(ctx.profile, ctx.today)}")
     ui.console.print("[hint]learned = right several times, days apart[/]")
     ui.keys({"": "back"})

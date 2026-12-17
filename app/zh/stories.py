@@ -76,4 +76,8 @@ def run(ctx) -> None:
     choice = ui.keys({**{str(i): "" for i in range(1, len(stories) + 1)}, "": "back"},
                      hint="[hint]Pick a number, or Enter to go back.[/]")
     if choice:
-        run_story(ctx, stories[int(choice) - 1])
+        story = stories[int(choice) - 1]
+        run_story(ctx, story)
+        from . import daily  # it builds on this module
+        if "step" not in lesson.state(ctx.profile)["stories"][story["id"]]:  # a story read here comes back too
+            daily.schedule(ctx, story)
