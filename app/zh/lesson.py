@@ -12,13 +12,12 @@ from datetime import date, timedelta
 from rich.markup import escape
 from rich.panel import Panel
 
-from .. import attempts, speaking, srs, ui
+from .. import attempts, config, speaking, srs, ui
 from ..answers import ALMOST, CORRECT, WRONG
 from . import flags, hanzi, pinyin, recordings
 from .words import Word
 
 NEW_PER_DAY = 8
-MAX_REVIEWS = 60
 MAX_TRIES = 5   # a missed word comes back at most this often in one lesson
 CHOICES = 4
 GRADER = "zh-v1"
@@ -52,13 +51,38 @@ def day_counts(ctx: ZhContext) -> dict:
     return state(ctx.profile)["days"].setdefault(ctx.today.isoformat(), {"new": 0, "answered": 0, "right": 0})
 
 
+def lesson_size(ctx: ZhContext) -> int:
+    """Words in today's lesson: what fits in the day's minutes at this kid's pace, growing slowly with the days
+    practised: the same rule as the German warm-up (srs.warmup_size), so the two classes are about as long."""
+    settings = {**config.DEFAULTS, **ctx.settings}
+    today = ctx.today.isoformat()
+    practised = sum(1 for d, c in state(ctx.profile)["days"].items() if d < today and c.get("done"))
+    return srs.warmup_size(settings, srs.session_minutes(settings, ctx.profile.data, ctx.today),
+                           attempts.seconds_per_item(ctx.profile, context_prefix="zh.lesson"), practised)
+
+
 def plan(ctx: ZhContext) -> tuple[list[Word], list[Word]]:
-    """(words due for review, new words still to teach today)."""
+    """(words due for review, new words still to teach today). Due words come first (most overdue first); new
+    words only take the room they leave, as in the German warm-up."""
     states, today = state(ctx.profile)["words"], ctx.today.isoformat()
     due = sorted((w for w in ctx.words if w.id in states and states[w.id]["due"] <= today),
                  key=lambda w: states[w.id]["due"])
     room = max(0, int(ctx.settings.get("zh_new_words", NEW_PER_DAY)) - day_counts(ctx)["new"])
-    return due[:MAX_REVIEWS], [w for w in ctx.words if w.id not in states][:room]
+    new = [w for w in ctx.words if w.id not in states][:min(room, max(0, lesson_size(ctx) - len(due)))]
+    return due[:max(0, lesson_size(ctx) - len(new))], new
+
+
+def extra_practice(ctx: ZhContext, due: list[Word], new: list[Word]) -> list[Word]:
+    """Words already started but not due, to fill the lesson up to its size: the ones that keep slipping and
+    the least recent first. Only in the day's first lesson. They never move a word's box up (srs.apply_practice)."""
+    if day_counts(ctx).get("done"):
+        return []
+    states, today = state(ctx.profile)["words"], ctx.today.isoformat()
+    taken = {w.id for w in due}
+    rest = [w for w in ctx.words if w.id in states and w.id not in taken]
+    rest.sort(key=lambda w: (states[w.id].get("last") == today, not srs.is_leech(states[w.id]),
+                             states[w.id].get("box", 0), states[w.id].get("last") or ""))
+    return rest[:max(0, lesson_size(ctx) - len(due) - len(new))]
 
 
 # ----- one question -------------------------------------------------------------------------------------------
@@ -262,10 +286,14 @@ def show_card(ctx: ZhContext, word: Word, heading: str) -> None:
 
 # ----- the lesson ---------------------------------------------------------------------------------------------
 
-def _answer(ctx: ZhContext, word: Word, kind: str, outcome: str, first: bool, context: str) -> None:
+def _answer(ctx: ZhContext, word: Word, kind: str, outcome: str, first: bool, context: str,
+            practice: bool = False) -> None:
     states = state(ctx.profile)["words"]
     if first:
-        srs.apply_result(states.setdefault(word.id, srs.new_state()), outcome, ctx.today)
+        if practice:
+            srs.apply_practice(states.setdefault(word.id, srs.new_state()), outcome, ctx.today)
+        else:
+            srs.apply_result(states.setdefault(word.id, srs.new_state()), outcome, ctx.today)
         counts = day_counts(ctx)
         counts["answered"] += 1
         counts["right"] += outcome == CORRECT
@@ -277,8 +305,10 @@ def _answer(ctx: ZhContext, word: Word, kind: str, outcome: str, first: bool, co
 
 def run_lesson(ctx: ZhContext) -> None:
     due, new = plan(ctx)
+    more = extra_practice(ctx, due, new)
     ctx.rng.shuffle(due)
-    queue = [(w, False) for w in due] + [(w, True) for w in new]
+    practice_ids = {w.id for w in more}
+    queue = [(w, False) for w in due + more] + [(w, True) for w in new]
     if not queue:
         ui.console.print("[good]Nothing is due. Come back tomorrow![/]")
         if day_counts(ctx).get("done"):  # today's lesson is finished: no second helping of stories and exams
@@ -306,7 +336,7 @@ def run_lesson(ctx: ZhContext) -> None:
                 raise
             stopped, outcome = stop, stop.outcome
         tries[word.id] = tries.get(word.id, 0) + 1
-        _answer(ctx, word, kind, outcome, first, "zh.lesson")
+        _answer(ctx, word, kind, outcome, first, "zh.lesson", word.id in practice_ids)
         if stopped:
             raise stopped
         if outcome != CORRECT and tries[word.id] < MAX_TRIES:

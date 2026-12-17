@@ -12,7 +12,7 @@ from unittest import mock
 
 from rich.console import Console
 
-from app import attempts, claims, report, speaking, telemetry, ui
+from app import attempts, claims, config, report, speaking, srs, telemetry, ui
 from app.audio import Audio
 from app.answers import ALMOST, CORRECT, WRONG
 from app.profile import Profile
@@ -124,6 +124,26 @@ class Lesson(unittest.TestCase):
         self.play(lambda word, kind: CORRECT)
         self.play(lambda word, kind: CORRECT)
         self.assertEqual(len(lesson.state(self.profile)["words"]), 3)
+
+    def test_the_lesson_is_as_long_as_the_german_warm_up(self):
+        from app import srs
+        self.assertEqual(lesson.lesson_size(self.ctx), srs.warmup_size(
+            {**config.DEFAULTS}, srs.session_minutes(config.DEFAULTS, {}, TODAY), srs.DEFAULT_SECONDS, 0))
+        self.assertGreaterEqual(lesson.lesson_size(self.ctx), 45)
+
+    def test_known_words_that_are_not_due_fill_the_lesson_and_keep_their_box(self):
+        states = lesson.state(self.profile)["words"]
+        later = (TODAY + timedelta(days=20)).isoformat()
+        for w in self.ctx.words[:12]:
+            states[w.id] = {**srs.new_state(), "box": 3, "due": later}
+        self.ctx.settings["zh_new_words"] = 0
+        asked = []
+        self.play(lambda word, kind: asked.append(word.id) or CORRECT)
+        self.assertEqual(sorted(asked), sorted(w.id for w in self.ctx.words[:12]))
+        self.assertTrue(all(s["box"] == 3 and s["due"] == later for s in states.values()))
+        asked.clear()
+        self.play(lambda word, kind: asked.append(word.id) or CORRECT)  # the day is done: no second helping
+        self.assertEqual(asked, [])
 
     def test_due_words_come_back_the_next_day(self):
         self.play(lambda word, kind: CORRECT)
