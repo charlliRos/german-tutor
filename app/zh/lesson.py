@@ -106,6 +106,21 @@ def extra_practice(ctx: ZhContext, due: list[Word], new: list[Word]) -> list[Wor
     return rest[:max(0, lesson_size(ctx) - len(due) - len(new))]
 
 
+def bonus_plan(ctx: ZhContext) -> tuple[list[Word], list[Word], list[Word]]:
+    """A second lesson on the same day: (due words not asked yet today, other known words not asked yet today,
+    a new batch of unseen words). Nothing asked earlier today comes back."""
+    states, today = state(ctx.profile)["words"], ctx.today.isoformat()
+    size = lesson_size(ctx)
+    fresh = [w for w in ctx.words if w.id in states and states[w.id].get("last") != today]
+    new = [w for w in ctx.words if w.id not in states][:min(new_per_day(ctx), size)]
+    due = sorted((w for w in fresh if states[w.id]["due"] <= today), key=lambda w: states[w.id]["due"])
+    due = due[:max(0, size - len(new))]
+    taken = {w.id for w in due}
+    rest = [w for w in fresh if w.id not in taken and w.id not in {n.id for n in new}]
+    rest.sort(key=lambda w: (not srs.is_leech(states[w.id]), states[w.id].get("box", 0), states[w.id].get("last") or ""))
+    return due, rest[:max(0, size - len(due) - len(new))], new
+
+
 # ----- one question -------------------------------------------------------------------------------------------
 
 def kind_for(ctx: ZhContext, word: Word, box: int) -> str:
@@ -330,14 +345,18 @@ def _answer(ctx: ZhContext, word: Word, kind: str, outcome: str, first: bool, co
 
 
 def run_lesson(ctx: ZhContext) -> None:
-    due, new = plan(ctx)
-    more = extra_practice(ctx, due, new)
+    bonus = bool(day_counts(ctx).get("done"))  # today's lesson is finished: a second one gives other words
+    if bonus:
+        due, more, new = bonus_plan(ctx)
+    else:
+        due, new = plan(ctx)
+        more = extra_practice(ctx, due, new)
     ctx.rng.shuffle(due)
     practice_ids = {w.id for w in more}
     queue = [(w, False, None) for w in due + more] + [(w, True, None) for w in new]
     if not queue:
         ui.console.print("[good]Nothing is due. Come back tomorrow![/]")
-        if day_counts(ctx).get("done"):  # today's lesson is finished: no second helping of stories and exams
+        if bonus:  # nothing left that was not asked today: no second helping of stories and exams
             ui.keys({"": "back to the menu"})
             return
     tries: dict[str, int] = {}

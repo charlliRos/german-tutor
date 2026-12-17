@@ -338,14 +338,24 @@ class QuitTest(LessonCase):
         self.assertNotIn(MASSA, self.atoms())
         self.assertEqual(len(self.logged("osn.new")), 2)  # one check before the break, one after
 
-    def test_finished_lesson_is_not_redone_the_same_day(self):
+    def test_a_second_lesson_the_same_day_asks_nothing_asked_earlier(self):
         self.seed(membran=(2, TODAY), massa=(3, TODAY + timedelta(days=5)))
-        self.run_lesson(Answerer(), cap=1)
+        first = Answerer()
+        self.run_lesson(first, cap=1)
         self.profile = Profile.load(self.path)
-        again = Answerer()
-        summary = self.run_lesson(again, cap=1)
-        self.assertEqual(again.calls, [])
+        before = {k: list(v) for k, v in self.today().items() if isinstance(v, list)}
+        second = Answerer()
+        summary = self.run_lesson(second, cap=1)
         self.assertTrue(summary["done"])
+        self.assertTrue(second.calls)  # there is more to do: a new batch of atoms
+        self.assertFalse(set(first.ids()) & set(second.ids()))  # no question comes back
+        self.profile = Profile.load(self.path)
+        for part in ("reviewed", "new", "exam"):
+            self.assertEqual(self.today()[part][:len(before[part])], before[part])
+        self.assertEqual(len(set(self.today()["new"])), len(self.today()["new"]))
+        third = Answerer()
+        self.run_lesson(third, cap=1)
+        self.assertFalse(set(third.ids()) & set(first.ids() + second.ids()))
 
     def test_quit_after_reviews_skips_them_on_continue(self):
         self.seed(membran=(2, TODAY), massa=(2, TODAY))

@@ -187,6 +187,15 @@ class SpacedRepetition(unittest.TestCase):
         plan = srs.plan_session(states, words, self.SETTINGS, self.today, size=15, new_allowed=0)
         self.assertEqual((len(plan.new), len(plan.reviews), len(plan.practice)), (0, 12, 3))
 
+    def test_a_second_round_the_same_day_skips_words_asked_today(self):
+        words = {f"d{i}": Word(f"d{i}", "daily", f"w{i}", ["x"], "verb", rank=i) for i in range(30)}
+        today = self.today.isoformat()
+        states = {f"d{i}": {"box": 2, "due": "2026-02-01", "last": today if i < 5 else "2026-01-05"} for i in range(10)}
+        plan = srs.plan_session(states, words, self.SETTINGS, self.today, size=20, new_allowed=3, skip_asked_today=True)
+        asked_today = {f"d{i}" for i in range(5)}
+        self.assertTrue(asked_today.isdisjoint(plan.reviews + plan.practice + plan.new))
+        self.assertEqual((len(plan.new), len(plan.practice)), (3, 5))  # a new batch, and the other started words
+
     def test_the_goal_caps_the_level_and_topics_go_first(self):
         from app import goals
         words = {f"w{i}": Word(f"w{i}", "daily", f"w{i}", ["x"], "verb", rank=i,

@@ -371,9 +371,11 @@ def run_warmup(ctx) -> WarmupResult | None:
         size = todays_size(ctx)
         due_now = sum(1 for s in states.values() if s.get("box", 0) >= 1 and s.get("due") and s["due"] <= ctx.today.isoformat())
         new_cap, why = srs.new_words_today(ctx.settings, size, ctx.profile.data["days"], states, ctx.today, due_now)
-        new_allowed = max(0, new_cap - today.get("new", 0)) if first_today else 0
+        # A second round the same day: another batch of new words and only words not asked yet today.
+        new_allowed = max(0, new_cap - today.get("new", 0)) if first_today else max(0, new_cap)
         plan = srs.plan_session(states, words, goals.settings_for(ctx.settings, ctx.profile.data), ctx.today, size,
-                                new_allowed, goals.allowed_words(words, ctx.profile.data), goals.topics(ctx.profile.data))
+                                new_allowed, goals.allowed_words(words, ctx.profile.data), goals.topics(ctx.profile.data),
+                                skip_asked_today=not first_today)
         # Key words of paragraphs already read come on top, in the day's first warm-up: new ones as new words,
         # known ones once more (extra practice) even if they aren't due.
         if not ctx.profile.data.get("reading_words_filled"):  # profiles from before: their paragraphs' words too
@@ -395,7 +397,8 @@ def run_warmup(ctx) -> WarmupResult | None:
         plan.reviews = [wid for wid in plan.reviews if wid not in again]
         plan.practice = [wid for wid in plan.practice if wid not in again]
         if plan.total + len(again) == 0:
-            console.print("[warn]Nothing to practise yet. Do a normal warm-up first.[/]")
+            console.print("[warn]Nothing to practise yet. Do a normal warm-up first.[/]" if first_today else
+                          "[good]You have practised every word that fits today. Come back tomorrow![/]")
             return None
 
         result = WarmupResult(extra_practice=not first_today)
@@ -415,8 +418,8 @@ def run_warmup(ctx) -> WarmupResult | None:
                        if plan.new else "You [bold]type[/] every word.")
                       + " Each screen says what to do at the top.")
         if result.extra_practice:
-            console.print("[hint]You've already done today's warm-up, so this round is extra practice: "
-                          "words you miss come back sooner, words you know stay on schedule.[/]")
+            console.print("[hint]You've already done today's warm-up, so this is a second round: other words than "
+                          "this morning, no word comes back. Words you miss come back sooner.[/]")
         console.print(ui.umlaut_tip())
         ui.keys({"": "start"})
         cards, cards_total = list(plan.new), len(plan.new)

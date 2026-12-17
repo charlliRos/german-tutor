@@ -153,20 +153,22 @@ def reading_words_due(words: dict, queue: list[str], count: int) -> list[str]:
 
 
 def plan_session(states: dict, words: dict, settings: dict, today: date, size: int, new_allowed: int,
-                 allowed: set[str] | None = None, topics: tuple[str, ...] = ()) -> Plan:
+                 allowed: set[str] | None = None, topics: tuple[str, ...] = (), skip_asked_today: bool = False) -> Plan:
     """Fill a warm-up of `size` words: due reviews come first (most overdue first); new words (up to
     `new_allowed`) only take the room the reviews leave, so the words already started never pile up
     unreviewed. Then extra practice on words already started (weakest, least recent first). New words never
     go over `new_allowed`: early on, when few words have been started, the warm-up is simply shorter."""
     t = today.isoformat()
     shares = settings["bank_shares"]
-    due = [wid for wid, s in states.items()
+    # skip_asked_today: a second round the same day only gives words that were not asked yet today
+    states_left = {wid: s for wid, s in states.items() if not (skip_asked_today and s.get("last") == t)}
+    due = [wid for wid, s in states_left.items()
            if wid in words and s.get("box", 0) >= 1 and s.get("due") and s["due"] <= t]
     due.sort(key=lambda wid: (states[wid]["due"], states[wid]["box"]))
     new = pick_new_words(states, words, min(max(new_allowed, 0), max(0, size - len(due))), shares, allowed, topics)
     reviews = due[: size - len(new)]
     taken = set(reviews)
-    started = [wid for wid, s in states.items() if wid in words and s.get("box", 0) >= 1 and wid not in taken]
+    started = [wid for wid, s in states_left.items() if wid in words and s.get("box", 0) >= 1 and wid not in taken]
     started.sort(key=lambda wid: (states[wid].get("last") == t, not is_leech(states[wid]), states[wid]["box"], states[wid].get("last") or ""))
     practice = started[: size - len(new) - len(reviews)]
     return Plan(reviews, new, practice, waiting=len(due) - len(reviews))

@@ -78,6 +78,20 @@ class _Lesson:
         if not self.ctx.preview:
             self.ctx.profile.save()
 
+    def rounds(self) -> int:
+        """1 for the day's lesson; one more for each second (third...) lesson started after it was finished."""
+        return self.day.get("round", 1)
+
+    def start_bonus(self) -> None:
+        """Today's lesson is finished and the kid wants more: another round with a new batch of atoms and other
+        reviews and exam questions. Nothing answered earlier today comes back (reviewed, new and exam atoms stay
+        excluded); streak and schedule are unchanged."""
+        self.day["round"] = self.rounds() + 1
+        self.day.setdefault("cap0", self.day["cap"] or 0)
+        self.day["cap"] = len(self.day["new"]) + self.day["cap0"]
+        self.day["finished"] = []
+        self.save()
+
     def plan_cap(self) -> int:
         """Today's new-atom cap, worked out once a day (a second start the same day keeps it)."""
         if self.day["cap"] is None:
@@ -193,7 +207,7 @@ class _Lesson:
     def reviews(self) -> None:
         """Due atoms, most overdue first, one question each, as many as fit the review share of the day."""
         skipped: set[str] = set()
-        while len(self.day["reviewed"]) < self.per_part:
+        while len(self.day["reviewed"]) < self.per_part * self.rounds():
             due = [a for a in schedule.due_atoms(self.atoms, self.ctx.today, self.ctx.rng)
                    if a in self.subj.atoms and a not in self.day["reviewed"] and a not in skipped]
             if not due:
@@ -267,7 +281,7 @@ class _Lesson:
         """Questions in the OSN-K formats on atoms started before today and not asked yet today, weakest first."""
         kinds = self.subj.exam_format.kinds or None
         asked_today = set(self.day["reviewed"]) | set(self.day["new"])
-        while len(self.day["exam"]) < self.per_part:
+        while len(self.day["exam"]) < self.per_part * self.rounds():
             todo = [a for a, s in self.atoms.items()
                     if a in self.subj.atoms and s.get("box", 0) >= 1 and a not in asked_today and a not in self.day["exam"]]
             if not todo:
@@ -312,6 +326,9 @@ class _Lesson:
     def run(self) -> dict:
         steps = {"review": self.reviews, "new": self.new_atoms, "exam": self.exam_set, "misses": self.misses}
         self.plan_cap()  # before the reviews: overdue counts what was behind when the day began
+        bonus = bool(self.day.get("done")) and all(part in self.day["finished"] for part in PARTS)
+        if bonus:
+            self.start_bonus()
         try:
             for part in PARTS:
                 if part not in self.day["finished"]:
@@ -326,6 +343,9 @@ class _Lesson:
             self.save()
             ui.console.print()
             ui.console.print("[good]Pelajaran hari ini selesai. Hebat![/]")
+        elif bonus or self.answered:
+            ui.console.print()
+            ui.console.print("[good]Pelajaran tambahan selesai. Hebat![/]")
         self.log(done=True)
         self.celebrate()
         return self.summary()

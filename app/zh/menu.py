@@ -178,8 +178,11 @@ def _record_writing(ctx: lesson.ZhContext, word: Word, kind: str, outcome: str) 
 
 
 def banner(ctx: lesson.ZhContext) -> Panel:
-    due, new = lesson.plan(ctx)
-    more = lesson.extra_practice(ctx, due, new)
+    if lesson.day_counts(ctx).get("done"):  # a second lesson today gives other words
+        due, more, new = lesson.bonus_plan(ctx)
+    else:
+        due, new = lesson.plan(ctx)
+        more = lesson.extra_practice(ctx, due, new)
     problems = "".join(f"\n[warn]{escape(p)}[/]" for p in ctx.audio.problems)
     return Panel(f"[bold]中文 Chinese class[/]\n{escape(ctx.profile.name)} · days in a row: "
                  f"{lesson.streak(ctx.profile, ctx.today)}\nToday: {len(due)} to review, {len(new)} new"

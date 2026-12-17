@@ -120,11 +120,6 @@ class Lesson(unittest.TestCase):
         self.assertEqual(len(asked), 12)  # per word: the first question, the miss again, two follow-ups
         self.assertTrue(all(s["box"] == 1 and s["wrong"] == 1 for s in lesson.state(self.profile)["words"].values()))
 
-    def test_a_second_lesson_the_same_day_adds_no_new_words(self):
-        self.play(lambda word, kind: CORRECT)
-        self.play(lambda word, kind: CORRECT)
-        self.assertEqual(len(lesson.state(self.profile)["words"]), 3)
-
     def test_the_lesson_is_as_long_as_the_german_warm_up(self):
         from app import srs
         self.assertEqual(lesson.lesson_size(self.ctx), srs.warmup_size(
@@ -144,6 +139,17 @@ class Lesson(unittest.TestCase):
         asked.clear()
         self.play(lambda word, kind: asked.append(word.id) or CORRECT)  # the day is done: no second helping
         self.assertEqual(asked, [])
+
+    def test_a_second_lesson_the_same_day_gives_other_words(self):
+        first, second = [], []
+        self.play(lambda word, kind: first.append(word.id) or CORRECT)
+        self.play(lambda word, kind: second.append(word.id) or CORRECT)
+        self.assertTrue(first and second)
+        self.assertFalse(set(first) & set(second))  # nothing asked earlier today comes back
+        self.assertEqual(lesson.streak(self.profile, self.ctx.today), 1)  # still one day
+        third = []
+        self.play(lambda word, kind: third.append(word.id) or CORRECT)
+        self.assertFalse(set(third) & (set(first) | set(second)))
 
     def test_a_new_word_is_asked_again_in_two_other_ways_in_its_first_lesson(self):
         kinds = {}
