@@ -1,0 +1,2394 @@
+{
+ "items": [
+  {
+   "id": "bio.indra.reseptor_jenis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.reseptor_jenis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jenis reseptor.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Manusia memiliki elektroreseptor yang dapat mendeteksi medan listrik lemah dari otot hewan lain.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Elektroreseptor ada pada hewan seperti hiu dan platipus, bukan manusia.",
+     "true_version": "Manusia tidak memiliki elektroreseptor; hiu dan platipus memilikinya.",
+     "misconception": "Semua jenis reseptor dimiliki oleh semua hewan, termasuk manusia."
+    },
+    {
+     "text": "Reseptor pada telapak kaki yang merespons tekanan berat badan termasuk mekanoreseptor.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Tekanan adalah rangsangan mekanik."
+    },
+    {
+     "text": "Sel pengecap pada lidah termasuk mekanoreseptor karena bersentuhan langsung dengan makanan.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Sel pengecap mendeteksi molekul zat kimia terlarut, sehingga ia kemoreseptor.",
+     "true_version": "Sel pengecap pada lidah adalah kemoreseptor.",
+     "misconception": "Reseptor digolongkan menurut tempat kontaknya, bukan menurut jenis rangsangan."
+    },
+    {
+     "text": "Nosiseptor menanggapi rangsangan yang merusak atau berpotensi merusak jaringan, misalnya panas ekstrem.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Nosiseptor adalah reseptor nyeri."
+    }
+   ],
+   "explanation": "Reseptor digolongkan menurut jenis rangsangan: tekanan (mekano-), zat kimia (kemo-), suhu (termo-), cahaya (foto-), kerusakan jaringan (nosi-), dan medan listrik (elektro-). Elektroreseptor tidak dimiliki manusia."
+  },
+  {
+   "id": "bio.indra.reseptor_jenis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.reseptor_jenis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang letak dan peran reseptor.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hipotalamus mengandung neuron yang peka terhadap suhu darah yang melewatinya.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Termoreseptor tidak hanya di kulit; hipotalamus memantau suhu inti tubuh."
+    },
+    {
+     "text": "Badan karotis dan badan aorta memiliki kemoreseptor yang peka terhadap perubahan O2, CO2, dan pH darah.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Kemoreseptor sirkulasi ini memberi masukan untuk pengaturan napas."
+    },
+    {
+     "text": "Sel batang dan sel kerucut pada retina sama-sama termasuk fotoreseptor.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Keduanya mengubah energi cahaya menjadi sinyal listrik."
+    },
+    {
+     "text": "Nosiseptor baru aktif setelah jaringan benar-benar terluka dan berdarah.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Nosiseptor aktif oleh rangsangan yang berpotensi merusak, sebelum atau saat kerusakan terjadi.",
+     "true_version": "Nosiseptor aktif oleh rangsangan yang merusak atau berpotensi merusak jaringan, tidak menunggu luka berdarah.",
+     "misconception": "Nyeri hanya muncul sesudah luka nyata terbentuk."
+    }
+   ],
+   "explanation": "Reseptor tersebar luas: termoreseptor sentral ada di hipotalamus, kemoreseptor darah di badan karotis dan aorta, dan nosiseptor memberi peringatan sebelum kerusakan parah."
+  },
+  {
+   "id": "bio.indra.reseptor_jenis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.reseptor_jenis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengelompokan reseptor.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pendengaran termasuk mekanoresepsi karena sel rambut telinga dalam dibengkokkan oleh getaran.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Rangsangan yang dideteksi sel rambut adalah gerakan mekanik."
+    },
+    {
+     "text": "Kemoreseptor hanya mendeteksi zat kimia dari luar tubuh, seperti bau dan rasa.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Kemoreseptor juga mendeteksi zat kimia internal, misalnya CO2 dan pH darah.",
+     "true_version": "Kemoreseptor mendeteksi zat kimia dari luar maupun dalam tubuh.",
+     "misconception": "Kemoreseptor identik dengan indra pengecap dan pembau."
+    },
+    {
+     "text": "Hiu mendeteksi mangsa yang bersembunyi dengan termoreseptor yang mengukur panas tubuh mangsa.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Hiu memakai elektroreseptor untuk mendeteksi medan listrik lemah dari otot mangsa.",
+     "true_version": "Hiu mendeteksi mangsa dengan elektroreseptor yang peka medan listrik.",
+     "misconception": "Mendeteksi mangsa tersembunyi pasti lewat suhu tubuhnya."
+    },
+    {
+     "text": "Reseptor dikelompokkan menurut jenis energi rangsangan yang diubahnya menjadi sinyal saraf.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_jenis",
+     "why": "Inilah dasar pembagian mekano-, kemo-, termo-, foto-, dan elektroreseptor."
+    }
+   ],
+   "explanation": "Pengelompokan reseptor didasarkan pada jenis rangsangan. Kemoreseptor tidak terbatas pada pengecap dan pembau, dan elektroreseptor dimiliki hewan tertentu seperti hiu."
+  },
+  {
+   "id": "bio.indra.transduksi_sensorik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.transduksi_sensorik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang potensial reseptor.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Potensial reseptor bersifat berjenjang: makin kuat rangsangan, makin besar perubahan potensial membran.",
+     "truth": true,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Besarnya potensial reseptor sebanding dengan kekuatan rangsangan."
+    },
+    {
+     "text": "Transduksi sensorik adalah pengubahan energi rangsangan menjadi perubahan potensial membran.",
+     "truth": true,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Itulah definisi transduksi pada reseptor."
+    },
+    {
+     "text": "Rangsangan yang lebih kuat menghasilkan potensial aksi yang amplitudonya lebih besar pada akson sensorik.",
+     "truth": false,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Amplitudo potensial aksi tetap; rangsangan kuat meningkatkan frekuensinya.",
+     "true_version": "Rangsangan yang lebih kuat menghasilkan potensial aksi yang lebih sering, dengan amplitudo tetap.",
+     "misconception": "Kekuatan rangsangan dikodekan oleh tinggi potensial aksi."
+    },
+    {
+     "text": "Potensial reseptor mengikuti prinsip semua-atau-tidak seperti potensial aksi.",
+     "truth": false,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Potensial reseptor berjenjang; hanya potensial aksi yang semua-atau-tidak.",
+     "true_version": "Potensial reseptor bersifat berjenjang, sedangkan potensial aksi bersifat semua-atau-tidak.",
+     "misconception": "Semua perubahan listrik pada saraf mengikuti prinsip semua-atau-tidak."
+    }
+   ],
+   "explanation": "Potensial reseptor berjenjang dan sebanding dengan rangsangan, sedangkan potensial aksi di akson semua-atau-tidak. Kekuatan rangsangan dikodekan oleh frekuensi potensial aksi."
+  },
+  {
+   "id": "bio.indra.transduksi_sensorik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.transduksi_sensorik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang adaptasi sensorik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Adaptasi sensorik adalah penurunan respons terhadap rangsangan yang berlangsung terus-menerus.",
+     "truth": true,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Respons berkurang walau rangsangan tetap ada."
+    },
+    {
+     "text": "Setelah lama berada di ruangan berbau, bau tidak tercium lagi karena molekul bau berhenti sampai ke hidung.",
+     "truth": false,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Molekul bau tetap ada; yang berkurang adalah respons akibat adaptasi sensorik.",
+     "true_version": "Bau tidak tercium lagi karena adaptasi sensorik, walau molekul bau masih ada.",
+     "misconception": "Rangsangan yang terus ada pasti terasa terus dengan kekuatan sama."
+    },
+    {
+     "text": "Nosiseptor cenderung beradaptasi sangat sedikit sehingga nyeri tetap terasa selama rangsangan merusak berlanjut.",
+     "truth": true,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Ini bernilai peringatan bagi tubuh."
+    },
+    {
+     "text": "Reseptor tonik beradaptasi cepat sehingga hanya merespons perubahan rangsangan.",
+     "truth": false,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Reseptor fasik beradaptasi cepat; reseptor tonik beradaptasi lambat.",
+     "true_version": "Reseptor fasik beradaptasi cepat dan merespons perubahan, sedangkan reseptor tonik beradaptasi lambat.",
+     "misconception": "Istilah tonik dan fasik tertukar."
+    }
+   ],
+   "explanation": "Adaptasi menurunkan respons terhadap rangsangan menetap. Reseptor fasik cepat beradaptasi, reseptor tonik lambat, dan nosiseptor hampir tidak beradaptasi."
+  },
+  {
+   "id": "bio.indra.transduksi_sensorik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.transduksi_sensorik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang transduksi dan adaptasi sensorik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Adaptasi sensorik terjadi karena reseptor rusak permanen akibat rangsangan berkepanjangan.",
+     "truth": false,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Adaptasi bersifat sementara; respons pulih setelah rangsangan berubah atau hilang.",
+     "true_version": "Adaptasi sensorik bersifat sementara dan pulih, bukan kerusakan permanen.",
+     "misconception": "Penurunan respons berarti reseptor rusak."
+    },
+    {
+     "text": "Rangsangan di bawah ambang menghasilkan potensial aksi kecil yang amplitudonya sebanding dengan rangsangan.",
+     "truth": false,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Di bawah ambang tidak terbentuk potensial aksi sama sekali.",
+     "true_version": "Rangsangan di bawah ambang tidak menghasilkan potensial aksi.",
+     "misconception": "Potensial aksi dapat berukuran kecil atau besar."
+    },
+    {
+     "text": "Jika potensial reseptor pada neuron sensorik mencapai ambang, terbentuk potensial aksi yang menjalar ke sistem saraf pusat.",
+     "truth": true,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Ambang menentukan terbentuknya potensial aksi."
+    },
+    {
+     "text": "Potensial reseptor menjalar sepanjang akson sensorik tanpa melemah seperti potensial aksi.",
+     "truth": false,
+     "atom": "bio.indra.transduksi_sensorik",
+     "why": "Potensial berjenjang melemah seiring jarak; potensial aksi tidak.",
+     "true_version": "Potensial reseptor melemah seiring jarak, sehingga hanya potensial aksi yang menjalar jauh tanpa melemah.",
+     "misconception": "Semua sinyal listrik pada saraf menjalar tanpa melemah."
+    }
+   ],
+   "explanation": "Potensial aksi baru terbentuk bila ambang tercapai dan sifatnya semua-atau-tidak. Potensial reseptor melemah seiring jarak, dan adaptasi sensorik bersifat sementara."
+  },
+  {
+   "id": "bio.indra.mata_struktur.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.mata_struktur"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang bagian-bagian mata.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bagian bening yang menutupi iris dan pupil di depan mata disebut sklera.",
+     "truth": false,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Bagian bening itu kornea; sklera adalah bagian putih yang tidak bening.",
+     "true_version": "Bagian bening yang menutupi iris dan pupil adalah kornea; sklera adalah bagian putih mata.",
+     "misconception": "Sklera adalah lapisan bening di depan mata."
+    },
+    {
+     "text": "Humor aqueus mengisi ruang besar di belakang lensa dan menjaga bentuk bola mata.",
+     "truth": false,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Ruang di belakang lensa diisi humor vitreus; humor aqueus mengisi ruang di depan lensa.",
+     "true_version": "Humor vitreus mengisi ruang besar di belakang lensa; humor aqueus berada di depan lensa.",
+     "misconception": "Kedua cairan mata dapat saling bertukar fungsi dan letak."
+    },
+    {
+     "text": "Kornea memberi sebagian besar daya bias yang memfokuskan cahaya masuk ke mata.",
+     "truth": true,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Perbedaan indeks bias antara udara dan kornea sangat besar."
+    },
+    {
+     "text": "Retina adalah lapisan terdalam dinding bola mata.",
+     "truth": true,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Retina berada di sisi dalam, di atas koroid dan sklera."
+    }
+   ],
+   "explanation": "Kornea membiaskan cahaya paling banyak dan retina adalah lapisan terdalam. Humor vitreus mengisi ruang di belakang lensa, bukan humor aqueus."
+  },
+  {
+   "id": "bio.indra.mata_struktur.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.mata_struktur"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang iris, pupil, fovea, dan bintik buta.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada cahaya terang, pupil melebar agar retina menerima lebih banyak cahaya.",
+     "truth": false,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Pada cahaya terang pupil mengecil untuk membatasi cahaya yang masuk.",
+     "true_version": "Pada cahaya terang pupil mengecil; pada cahaya redup pupil melebar.",
+     "misconception": "Pupil melebar saat terang supaya penglihatan lebih jelas."
+    },
+    {
+     "text": "Bintik buta tidak peka cahaya karena di daerah itu tidak terdapat fotoreseptor.",
+     "truth": true,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Di diskus optik hanya ada akson yang keluar dari mata."
+    },
+    {
+     "text": "Fovea terletak di pusat makula dan menjadi tempat penglihatan paling tajam.",
+     "truth": true,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Di fovea kerucut sangat padat."
+    },
+    {
+     "text": "Iris mengandung otot polos yang mengubah diameter pupil.",
+     "truth": true,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Otot iris mengatur banyaknya cahaya yang masuk."
+    }
+   ],
+   "explanation": "Iris mengatur lebar pupil: mengecil saat terang dan melebar saat redup. Fovea memberi ketajaman terbaik, sedangkan bintik buta tidak memiliki fotoreseptor."
+  },
+  {
+   "id": "bio.indra.mata_struktur.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.mata_struktur"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang lensa, pupil, koroid, dan retina.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Lensa mata bening, elastis, dan terletak di belakang iris.",
+     "truth": true,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Posisi dan sifat itu memungkinkannya mengubah bentuk."
+    },
+    {
+     "text": "Koroid kaya pembuluh darah dan pigmen yang menyerap cahaya berlebih.",
+     "truth": true,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Pigmen koroid mengurangi pantulan di dalam bola mata."
+    },
+    {
+     "text": "Bintik buta terletak di fovea, tempat sel kerucut paling padat.",
+     "truth": false,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Bintik buta adalah diskus optik, tempat saraf optik keluar, dan terpisah dari fovea.",
+     "true_version": "Bintik buta adalah diskus optik, bukan fovea; fovea adalah tempat penglihatan tertajam.",
+     "misconception": "Bintik buta dan fovea adalah daerah yang sama."
+    },
+    {
+     "text": "Pupil adalah jaringan berotot yang berkontraksi untuk mengatur cahaya yang masuk.",
+     "truth": false,
+     "atom": "bio.indra.mata_struktur",
+     "why": "Pupil hanya lubang; yang berkontraksi adalah otot iris.",
+     "true_version": "Pupil adalah lubang di tengah iris; otot iris yang berkontraksi mengatur lebarnya.",
+     "misconception": "Pupil adalah jaringan, bukan lubang."
+    }
+   ],
+   "explanation": "Lensa elastis di belakang iris, pupil hanyalah lubang, dan koroid menyuplai darah serta menyerap cahaya. Bintik buta dan fovea adalah dua daerah yang berbeda."
+  },
+  {
+   "id": "bio.indra.akomodasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.akomodasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang akomodasi mata.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Saat melihat benda dekat, ligamen suspensori menegang dan menarik lensa menjadi cembung.",
+     "truth": false,
+     "atom": "bio.indra.akomodasi",
+     "why": "Saat melihat dekat zonula mengendur, sehingga lensa elastis menjadi lebih cembung.",
+     "true_version": "Saat melihat benda dekat, ligamen suspensori mengendur sehingga lensa menjadi lebih cembung.",
+     "misconception": "Lensa menjadi cembung karena ditarik, bukan karena tarikan melonggar."
+    },
+    {
+     "text": "Saat melihat benda dekat, otot siliaris berkontraksi.",
+     "truth": true,
+     "atom": "bio.indra.akomodasi",
+     "why": "Kontraksi membuat tegangan pada lensa berkurang."
+    },
+    {
+     "text": "Akomodasi bekerja dengan mengubah jarak antara lensa dan retina.",
+     "truth": false,
+     "atom": "bio.indra.akomodasi",
+     "why": "Akomodasi mengubah kelengkungan lensa; jarak lensa ke retina tetap.",
+     "true_version": "Akomodasi mengubah kelengkungan lensa, bukan jarak lensa ke retina.",
+     "misconception": "Fokus diatur seperti kamera yang menggeser lensa maju-mundur."
+    },
+    {
+     "text": "Saat melihat benda jauh, lensa menjadi lebih pipih dibandingkan saat melihat benda dekat.",
+     "truth": true,
+     "atom": "bio.indra.akomodasi",
+     "why": "Zonula yang menegang menarik lensa menjadi lebih pipih."
+    }
+   ],
+   "explanation": "Pada penglihatan dekat: siliaris berkontraksi, zonula mengendur, lensa cembung. Pada penglihatan jauh terjadi kebalikannya. Yang berubah adalah kelengkungan lensa."
+  },
+  {
+   "id": "bio.indra.akomodasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.akomodasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang daya bias lensa.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada mata normal yang rileks, bayangan benda jauh jatuh tepat di retina.",
+     "truth": true,
+     "atom": "bio.indra.akomodasi",
+     "why": "Mata normal tidak perlu berakomodasi untuk benda jauh."
+    },
+    {
+     "text": "Dengan bertambahnya usia, lensa makin kaku sehingga titik dekat bergeser menjauh.",
+     "truth": true,
+     "atom": "bio.indra.akomodasi",
+     "why": "Lensa yang kaku sulit menjadi cembung."
+    },
+    {
+     "text": "Makin besar kelengkungan lensa, makin besar daya bias lensa.",
+     "truth": true,
+     "atom": "bio.indra.akomodasi",
+     "why": "Lensa yang lebih cembung membelokkan sinar lebih kuat."
+    },
+    {
+     "text": "Melihat benda jauh membutuhkan kontraksi otot siliaris yang kuat.",
+     "truth": false,
+     "atom": "bio.indra.akomodasi",
+     "why": "Melihat jauh terjadi dengan otot siliaris yang rileks.",
+     "true_version": "Melihat benda jauh terjadi saat otot siliaris rileks.",
+     "misconception": "Melihat jauh lebih berat sehingga memerlukan kerja otot lebih besar."
+    }
+   ],
+   "explanation": "Daya bias bergantung pada kelengkungan lensa. Mata normal melihat jauh dalam keadaan rileks, dan kelenturan lensa menurun seiring usia."
+  },
+  {
+   "id": "bio.indra.akomodasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.akomodasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang otot siliaris dan akomodasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Makin dekat benda yang dilihat, makin besar daya bias lensa yang dibutuhkan agar bayangan tetap jatuh di retina.",
+     "truth": true,
+     "atom": "bio.indra.akomodasi",
+     "why": "Sinar dari benda dekat lebih menyebar sehingga perlu dibiaskan lebih kuat."
+    },
+    {
+     "text": "Otot siliaris berbentuk cincin, sehingga saat berkontraksi ia mengurangi tegangan serabut zonula pada lensa.",
+     "truth": true,
+     "atom": "bio.indra.akomodasi",
+     "why": "Lingkaran yang menyempit mendekatkan perlekatan zonula ke lensa."
+    },
+    {
+     "text": "Saat membaca dalam waktu lama, otot siliaris terus berkontraksi sehingga mata dapat terasa lelah.",
+     "truth": true,
+     "atom": "bio.indra.akomodasi",
+     "why": "Kontraksi terus-menerus membuat otot letih."
+    },
+    {
+     "text": "Akomodasi dilakukan oleh iris yang mengubah bentuk lensa.",
+     "truth": false,
+     "atom": "bio.indra.akomodasi",
+     "why": "Iris mengatur pupil; bentuk lensa diubah oleh otot siliaris.",
+     "true_version": "Otot siliaris mengubah bentuk lensa, sedangkan iris mengatur lebar pupil.",
+     "misconception": "Iris dan otot siliaris punya fungsi yang sama."
+    }
+   ],
+   "explanation": "Otot siliaris yang berkontraksi mengendurkan zonula sehingga lensa cembung; iris bukan pelaku akomodasi. Benda dekat memerlukan daya bias lebih besar dan kerja otot lebih lama."
+  },
+  {
+   "id": "bio.indra.batang_kerucut.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.batang_kerucut"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sel batang dan sel kerucut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel batang mengandung rodopsin dan peka terhadap cahaya redup.",
+     "truth": true,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Rodopsin sangat peka sehingga sel batang berfungsi pada cahaya redup."
+    },
+    {
+     "text": "Pada retina manusia, sel kerucut jauh lebih banyak daripada sel batang.",
+     "truth": false,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Sel batang (sekitar 120 juta) jauh lebih banyak daripada sel kerucut (sekitar 6 juta).",
+     "true_version": "Retina manusia memiliki jauh lebih banyak sel batang daripada sel kerucut.",
+     "misconception": "Karena penglihatan siang hari terasa dominan, kerucut pasti lebih banyak."
+    },
+    {
+     "text": "Fovea terdiri atas sel kerucut yang sangat padat dan hampir tanpa sel batang.",
+     "truth": true,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Ini mendukung ketajaman tinggi dan warna di fovea."
+    },
+    {
+     "text": "Sel kerucut berperan dalam penglihatan warna.",
+     "truth": true,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Jenis kerucut dengan opsin berbeda memungkinkan pembedaan warna."
+    }
+   ],
+   "explanation": "Sel batang: banyak, rodopsin, peka cahaya redup, tanpa warna. Sel kerucut: lebih sedikit, warna, terang, terkonsentrasi di fovea."
+  },
+  {
+   "id": "bio.indra.batang_kerucut.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.batang_kerucut"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang fungsi sel batang dan sel kerucut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel kerucut memberi ketajaman tinggi di fovea karena tiap kerucut berhubungan hampir langsung dengan satu sel bipolar.",
+     "truth": true,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Konvergensi minimal mempertahankan detail."
+    },
+    {
+     "text": "Banyak sel batang bersinaps pada satu sel bipolar, sehingga ketajaman penglihatan batang lebih tinggi daripada kerucut.",
+     "truth": false,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Konvergensi itu menaikkan sensitivitas tetapi menurunkan ketajaman.",
+     "true_version": "Konvergensi banyak sel batang pada satu sel bipolar meningkatkan sensitivitas tetapi menurunkan ketajaman.",
+     "misconception": "Makin banyak sel yang bergabung, makin tajam gambar."
+    },
+    {
+     "text": "Di ruang yang sangat gelap, benda terlihat keabu-abuan karena hanya sel batang yang berfungsi.",
+     "truth": true,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Sel batang tidak membedakan warna."
+    },
+    {
+     "text": "Untuk melihat bintang yang sangat redup, sebaiknya menatap langsung ke arahnya agar bayangan jatuh di fovea.",
+     "truth": false,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Fovea hampir tanpa sel batang; bintang redup lebih mudah terlihat bila dilihat sedikit ke samping.",
+     "true_version": "Bintang yang sangat redup lebih mudah terlihat bila bayangannya jatuh di luar fovea, tempat sel batang banyak.",
+     "misconception": "Bagian retina yang paling tajam juga paling peka pada cahaya redup."
+    }
+   ],
+   "explanation": "Sel batang: sensitif tetapi kurang tajam dan tanpa warna. Sel kerucut: tajam dan berwarna di cahaya terang. Karena fovea minim sel batang, benda redup lebih mudah terlihat dari sudut mata."
+  },
+  {
+   "id": "bio.indra.batang_kerucut.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.batang_kerucut"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang rodopsin dan adaptasi gelap.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Rodopsin adalah pigmen utama sel kerucut.",
+     "truth": false,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Rodopsin ada pada sel batang; sel kerucut memakai fotopigmen lain.",
+     "true_version": "Rodopsin adalah pigmen sel batang, sedangkan sel kerucut memiliki fotopigmen lain.",
+     "misconception": "Semua fotoreseptor memakai rodopsin."
+    },
+    {
+     "text": "Kekurangan vitamin A dapat mengganggu pembentukan rodopsin sehingga penglihatan pada cahaya redup menurun.",
+     "truth": true,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Retinal, komponen rodopsin, berasal dari vitamin A."
+    },
+    {
+     "text": "Setelah masuk dari tempat terang ke ruang gelap, mata langsung melihat jelas karena sel batang segera aktif.",
+     "truth": false,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Adaptasi gelap lambat (puluhan menit) karena rodopsin harus terbentuk kembali.",
+     "true_version": "Adaptasi gelap memerlukan waktu puluhan menit karena rodopsin harus dibentuk kembali.",
+     "misconception": "Sel batang aktif seketika setelah cahaya hilang."
+    },
+    {
+     "text": "Pada cahaya yang sangat terang, sel batang sebagian besar jenuh sehingga sel kerucut yang dominan berperan.",
+     "truth": true,
+     "atom": "bio.indra.batang_kerucut",
+     "why": "Sel batang terlalu peka sehingga tidak merespons berjenjang pada cahaya terang."
+    }
+   ],
+   "explanation": "Rodopsin adalah pigmen sel batang yang dibuat dari vitamin A dan pulih lambat setelah terpapar cahaya terang. Pada cahaya terang sel kerucut yang bekerja."
+  },
+  {
+   "id": "bio.indra.fototransduksi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.fototransduksi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang fototransduksi pada sel batang.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel batang melepas glutamat paling banyak saat terkena cahaya terang.",
+     "truth": false,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Pelepasan glutamat paling banyak dalam gelap; cahaya menguranginya.",
+     "true_version": "Sel batang melepas glutamat paling banyak dalam gelap, dan cahaya mengurangi pelepasan glutamat.",
+     "misconception": "Rangsangan membuat sel melepas lebih banyak neurotransmiter."
+    },
+    {
+     "text": "Retinal adalah protein yang menjadi bagian dari rodopsin.",
+     "truth": false,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Retinal adalah turunan vitamin A, bukan protein; proteinnya adalah opsin.",
+     "true_version": "Retinal adalah turunan vitamin A; bagian protein rodopsin adalah opsin.",
+     "misconception": "Semua komponen rodopsin adalah protein."
+    },
+    {
+     "text": "Pada fototransduksi, energi foton langsung membuka kanal ion tanpa perantara molekul lain.",
+     "truth": false,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Ada kaskade: rodopsin, transdusin, enzim pemecah cGMP, lalu kanal menutup.",
+     "true_version": "Fototransduksi melalui kaskade pembawa pesan (transdusin, penurunan cGMP) yang menutup kanal Na+.",
+     "misconception": "Cahaya bekerja langsung pada kanal ion."
+    },
+    {
+     "text": "Cahaya mengubah retinal dari bentuk 11-cis menjadi all-trans.",
+     "truth": true,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Perubahan bentuk retinal memulai fototransduksi."
+    }
+   ],
+   "explanation": "Cahaya mengubah retinal, memicu kaskade yang menurunkan cGMP, dan menutup kanal Na+. Sel batang justru melepas glutamat paling banyak dalam gelap."
+  },
+  {
+   "id": "bio.indra.fototransduksi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.fototransduksi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang respons listrik sel batang.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel batang menghasilkan potensial aksi ketika terkena cahaya.",
+     "truth": false,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Respons sel batang berupa potensial berjenjang, bukan potensial aksi.",
+     "true_version": "Sel batang menanggapi cahaya dengan perubahan potensial berjenjang, tidak dengan potensial aksi.",
+     "misconception": "Setiap sel saraf yang aktif menghasilkan potensial aksi."
+    },
+    {
+     "text": "Rodopsin yang teraktivasi mengaktifkan protein G bernama transdusin.",
+     "truth": true,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Transdusin meneruskan sinyal ke enzim pemecah cGMP."
+    },
+    {
+     "text": "Cahaya menurunkan pelepasan neurotransmiter dari sel batang.",
+     "truth": true,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Hiperpolarisasi mengurangi pelepasan glutamat."
+    },
+    {
+     "text": "Dalam gelap, kanal Na+ pada sel batang tertutup sehingga sel mengalami hiperpolarisasi.",
+     "truth": false,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Dalam gelap kanal Na+ terbuka oleh cGMP sehingga sel agak terdepolarisasi.",
+     "true_version": "Dalam gelap kanal Na+ pada sel batang terbuka, sehingga sel agak terdepolarisasi.",
+     "misconception": "Sel yang tidak dirangsang berada dalam keadaan hiperpolarisasi."
+    }
+   ],
+   "explanation": "Cahaya menghasilkan hiperpolarisasi berjenjang pada sel batang, bukan depolarisasi atau potensial aksi, dan menurunkan pelepasan glutamat."
+  },
+  {
+   "id": "bio.indra.fototransduksi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.fototransduksi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang retinal dan segmen luar sel batang.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Rodopsin tertanam pada membran cakram di segmen luar sel batang.",
+     "truth": true,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Banyak cakram memperluas permukaan untuk menyerap foton."
+    },
+    {
+     "text": "Retinal disintesis dari vitamin A.",
+     "truth": true,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Kekurangan vitamin A menurunkan produksi rodopsin."
+    },
+    {
+     "text": "Setelah menyerap foton, retinal tetap berbentuk all-trans sehingga rodopsin tidak dapat digunakan lagi.",
+     "truth": false,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Retinal diubah kembali menjadi 11-cis sehingga rodopsin diregenerasi.",
+     "true_version": "Retinal diubah kembali menjadi 11-cis sehingga rodopsin dapat dibentuk lagi.",
+     "misconception": "Perubahan retinal tidak dapat dipulihkan."
+    },
+    {
+     "text": "Fototransduksi terjadi di dalam sel bipolar yang menerima cahaya langsung.",
+     "truth": false,
+     "atom": "bio.indra.fototransduksi",
+     "why": "Fototransduksi terjadi di fotoreseptor, di segmen luarnya.",
+     "true_version": "Fototransduksi terjadi di segmen luar fotoreseptor, bukan di sel bipolar.",
+     "misconception": "Sel bipolar adalah sel yang menyerap cahaya."
+    }
+   ],
+   "explanation": "Rodopsin di segmen luar sel batang memuat retinal dari vitamin A. Retinal diregenerasi menjadi 11-cis setelah menyerap foton."
+  },
+  {
+   "id": "bio.indra.lapisan_retina.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.lapisan_retina"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jalur sinyal di retina.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Akson sel ganglion membentuk saraf optik.",
+     "truth": true,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Saraf optik adalah kumpulan akson sel ganglion."
+    },
+    {
+     "text": "Cahaya harus melewati lapisan sel ganglion dan sel bipolar sebelum mencapai fotoreseptor.",
+     "truth": true,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Retina vertebrata 'terbalik'."
+    },
+    {
+     "text": "Sel ganglion menerima sinyal langsung dari fotoreseptor tanpa sel perantara pada jalur utama.",
+     "truth": false,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Jalur utama melalui sel bipolar: fotoreseptor, bipolar, lalu ganglion.",
+     "true_version": "Pada jalur utama, sinyal dari fotoreseptor melewati sel bipolar sebelum mencapai sel ganglion.",
+     "misconception": "Fotoreseptor bersinaps langsung ke sel ganglion."
+    },
+    {
+     "text": "Sel horizontal dan sel amakrin menghubungkan sel-sel retina secara lateral.",
+     "truth": true,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Keduanya bukan bagian dari jalur utama, melainkan memodulasi sinyal."
+    }
+   ],
+   "explanation": "Jalur utama: fotoreseptor, sel bipolar, sel ganglion, saraf optik. Fotoreseptor ada di lapisan paling belakang, sehingga cahaya melewati lapisan lain lebih dulu."
+  },
+  {
+   "id": "bio.indra.lapisan_retina.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.lapisan_retina"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang organisasi retina.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Urutan jalur sinyal di retina adalah fotoreseptor, sel ganglion, sel bipolar, lalu saraf optik.",
+     "truth": false,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Urutan yang benar: fotoreseptor, sel bipolar, sel ganglion, saraf optik.",
+     "true_version": "Urutan jalur sinyal di retina adalah fotoreseptor, sel bipolar, sel ganglion, lalu saraf optik.",
+     "misconception": "Sel ganglion lebih dekat ke fotoreseptor daripada sel bipolar."
+    },
+    {
+     "text": "Hanya akson sel ganglion yang meninggalkan retina menuju otak.",
+     "truth": true,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Sel lain di retina hanya bekerja di dalam retina."
+    },
+    {
+     "text": "Sel bipolar menghasilkan potensial aksi untuk mengirim sinyal ke sel ganglion.",
+     "truth": false,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Sel bipolar memakai potensial berjenjang; potensial aksi pertama muncul di sel ganglion.",
+     "true_version": "Sel bipolar memakai potensial berjenjang; potensial aksi muncul pada sel ganglion.",
+     "misconception": "Semua neuron retina menghasilkan potensial aksi."
+    },
+    {
+     "text": "Jumlah akson saraf optik kira-kira sama banyak dengan jumlah fotoreseptor.",
+     "truth": false,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Sekitar 126 juta fotoreseptor menyalurkan sinyal ke sekitar 1 juta akson, terjadi konvergensi.",
+     "true_version": "Jumlah akson saraf optik jauh lebih sedikit daripada jumlah fotoreseptor karena terjadi konvergensi.",
+     "misconception": "Setiap fotoreseptor punya jalur sendiri ke otak."
+    }
+   ],
+   "explanation": "Hanya sel ganglion yang menghasilkan potensial aksi dan mengirim akson ke otak; ada konvergensi besar dari fotoreseptor ke saraf optik."
+  },
+  {
+   "id": "bio.indra.lapisan_retina.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.lapisan_retina"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang lapisan-lapisan retina.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel bipolar menerima sinyal dari fotoreseptor dan meneruskannya ke sel ganglion.",
+     "truth": true,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Itulah perannya pada jalur utama."
+    },
+    {
+     "text": "Fotoreseptor terletak di lapisan terdalam retina, yang berhadapan dengan rongga humor vitreus.",
+     "truth": false,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Fotoreseptor berada di lapisan paling luar (belakang), menempel pada epitel berpigmen.",
+     "true_version": "Fotoreseptor berada di lapisan paling belakang retina, jauh dari rongga vitreus.",
+     "misconception": "Fotoreseptor adalah lapisan retina yang pertama dilewati cahaya."
+    },
+    {
+     "text": "Sinyal pada retina hanya mengalir searah dari fotoreseptor ke ganglion tanpa dipengaruhi sel lain.",
+     "truth": false,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Sel horizontal dan amakrin memodulasi sinyal secara lateral.",
+     "true_version": "Sel horizontal dan amakrin memodulasi sinyal sehingga alirannya tidak murni searah.",
+     "misconception": "Retina hanya meneruskan sinyal tanpa pengolahan."
+    },
+    {
+     "text": "Satu sel ganglion dapat menerima masukan dari banyak fotoreseptor melalui sel bipolar.",
+     "truth": true,
+     "atom": "bio.indra.lapisan_retina",
+     "why": "Ini disebut konvergensi."
+    }
+   ],
+   "explanation": "Fotoreseptor di lapisan paling belakang, lalu bipolar, lalu ganglion. Sel lateral memodulasi sinyal, dan banyak fotoreseptor bergabung ke satu ganglion."
+  },
+  {
+   "id": "bio.indra.gangguan_mata.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.gangguan_mata"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang gangguan penglihatan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Miopia dapat terjadi karena bola mata terlalu panjang sehingga bayangan jatuh di depan retina.",
+     "truth": true,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Panjang bola mata berlebih menggeser fokus ke depan retina."
+    },
+    {
+     "text": "Penderita hipermetropia melihat benda dekat dengan jelas tetapi benda jauh kabur.",
+     "truth": false,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Pada hipermetropia benda dekat kabur karena bayangan jatuh di belakang retina.",
+     "true_version": "Penderita hipermetropia mengalami kesulitan melihat benda dekat, bukan benda jauh.",
+     "misconception": "Rabun dekat berarti hanya melihat dengan baik pada jarak dekat."
+    },
+    {
+     "text": "Buta warna disebabkan oleh kelainan pada sel kerucut.",
+     "truth": true,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Sel kerucut adalah fotoreseptor penglihatan warna."
+    },
+    {
+     "text": "Semua penderita buta warna hanya melihat hitam dan putih.",
+     "truth": false,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Bentuk tersering adalah merah-hijau; penglihatan hitam-putih total sangat jarang.",
+     "true_version": "Buta warna umumnya sebagian, misalnya merah-hijau; melihat hanya hitam-putih sangat jarang.",
+     "misconception": "Buta warna berarti tidak melihat warna sama sekali."
+    }
+   ],
+   "explanation": "Miopia: bayangan di depan retina. Hipermetropia: bayangan di belakang retina dan benda dekat kabur. Buta warna adalah gangguan kerucut dan umumnya parsial."
+  },
+  {
+   "id": "bio.indra.gangguan_mata.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.gangguan_mata"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang koreksi dan penyebab gangguan mata.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Titik jauh penderita miopia lebih dekat daripada titik jauh mata normal.",
+     "truth": true,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Benda yang lebih jauh dari titik jauh itu tampak kabur."
+    },
+    {
+     "text": "Lensa cekung menyebarkan sinar sehingga bayangan penderita miopia bergeser ke retina.",
+     "truth": true,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Lensa cekung (divergen) mengurangi daya bias total."
+    },
+    {
+     "text": "Hipermetropia terjadi karena lensa mata terlalu cembung.",
+     "truth": false,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Hipermetropia terjadi karena bola mata terlalu pendek atau lensa kurang cembung.",
+     "true_version": "Hipermetropia terjadi karena bola mata terlalu pendek atau lensa kurang cembung.",
+     "misconception": "Daya bias yang berlebih menyebabkan semua gangguan fokus."
+    },
+    {
+     "text": "Buta warna merah-hijau lebih sering ditemukan pada laki-laki daripada perempuan.",
+     "truth": true,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Gen penyebabnya resesif dan terpaut kromosom X."
+    }
+   ],
+   "explanation": "Miopia dikoreksi lensa cekung, sedangkan hipermetropia disebabkan daya bias yang kurang dan dikoreksi lensa cembung. Buta warna merah-hijau terpaut X."
+  },
+  {
+   "id": "bio.indra.gangguan_mata.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.gangguan_mata"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang miopia, hipermetropia, dan buta warna.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada hipermetropia, bayangan benda jauh jatuh di belakang retina bila mata tidak berakomodasi.",
+     "truth": true,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Daya bias mata terlalu lemah."
+    },
+    {
+     "text": "Miopia hanya disebabkan oleh bola mata yang terlalu pendek.",
+     "truth": false,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Miopia disebabkan bola mata terlalu panjang atau lensa terlalu cembung.",
+     "true_version": "Miopia disebabkan bola mata terlalu panjang atau lensa terlalu cembung.",
+     "misconception": "Penyebab miopia hanya satu."
+    },
+    {
+     "text": "Pada buta warna merah-hijau, sel batang tidak berfungsi.",
+     "truth": false,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Kelainannya pada sel kerucut; sel batang normal.",
+     "true_version": "Pada buta warna merah-hijau, yang terganggu adalah sel kerucut, bukan sel batang.",
+     "misconception": "Penglihatan warna bergantung pada sel batang."
+    },
+    {
+     "text": "Perempuan menderita buta warna merah-hijau jika kedua kromosom X-nya membawa alel penyebabnya.",
+     "truth": true,
+     "atom": "bio.indra.gangguan_mata",
+     "why": "Alelnya resesif dan terpaut X."
+    }
+   ],
+   "explanation": "Hipermetropia: daya bias kurang (bayangan di belakang retina). Miopia punya lebih dari satu penyebab. Buta warna merah-hijau melibatkan sel kerucut dan alel resesif terpaut X."
+  },
+  {
+   "id": "bio.indra.mata_majemuk.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.mata_majemuk"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang mata majemuk.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hanya serangga yang bermata majemuk; krustasea seperti udang dan kepiting bermata sederhana.",
+     "truth": false,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Krustasea juga bermata majemuk (sering pada tangkai mata).",
+     "true_version": "Krustasea seperti udang dan kepiting juga bermata majemuk.",
+     "misconception": "Mata majemuk khas serangga saja."
+    },
+    {
+     "text": "Mata majemuk tersusun atas satuan-satuan yang disebut omatidium.",
+     "truth": true,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Omatidium adalah unit penyusun mata majemuk."
+    },
+    {
+     "text": "Mata majemuk membentuk satu bayangan utuh yang tajam pada satu retina tunggal, seperti mata kamera.",
+     "truth": false,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Mata majemuk tidak punya retina tunggal; tiap omatidium punya fotoreseptor sendiri.",
+     "true_version": "Mata majemuk membentuk citra mosaik dari masukan banyak omatidium, tanpa satu retina tunggal.",
+     "misconception": "Mata majemuk bekerja sama seperti mata kamera vertebrata."
+    },
+    {
+     "text": "Tiap omatidium memiliki struktur pengumpul cahaya sendiri (kornea dan kerucut kristalin) serta sel fotoreseptor di bawahnya.",
+     "truth": true,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Setiap omatidium adalah unit optik lengkap yang berdiri sendiri."
+    }
+   ],
+   "explanation": "Mata majemuk terdiri atas banyak omatidium, tiap omatidium unit optik tersendiri, dan citra yang terbentuk berupa mosaik. Artropoda selain serangga, misalnya krustasea, juga memilikinya."
+  },
+  {
+   "id": "bio.indra.mata_majemuk.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.mata_majemuk"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang cara kerja dan ketajaman mata majemuk.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Makin banyak omatidium pada luas mata tertentu, makin halus detail yang dapat dibedakan.",
+     "truth": true,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Jumlah omatidium menentukan jumlah titik (piksel) citra."
+    },
+    {
+     "text": "Tiap omatidium membentuk satu bayangan lengkap dari seluruh pemandangan, lalu otak menumpuk ribuan bayangan itu.",
+     "truth": false,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Omatidium menangkap cahaya dari arah sempit saja.",
+     "true_version": "Tiap omatidium pada dasarnya menyumbang satu titik (piksel) terang-gelap atau warna pada citra mosaik.",
+     "misconception": "Setiap omatidium membentuk gambar utuh sendiri."
+    },
+    {
+     "text": "Capung memiliki ribuan omatidium pada tiap matanya.",
+     "truth": true,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Capung termasuk serangga dengan omatidium sangat banyak."
+    },
+    {
+     "text": "Mata majemuk umumnya beresolusi lebih rendah daripada mata kamera vertebrata, tetapi peka terhadap gerakan.",
+     "truth": true,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Citra mosaik kurang detail, tetapi perubahan cahaya antaromatidium cepat terdeteksi."
+    }
+   ],
+   "explanation": "Resolusi mata majemuk ditentukan oleh jumlah omatidium; tiap omatidium hanya menyumbang satu titik pada citra mosaik."
+  },
+  {
+   "id": "bio.indra.mata_majemuk.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.mata_majemuk"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang mata majemuk dan hewan yang memilikinya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Omatidium semuanya mengarah ke arah yang sama sehingga medan pandang mata majemuk sempit.",
+     "truth": false,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Omatidium tersusun pada permukaan cembung dan menghadap berbagai arah.",
+     "true_version": "Omatidium mengarah ke berbagai arah sehingga medan pandang mata majemuk sangat luas.",
+     "misconception": "Banyak omatidium berarti banyak pandangan ke arah yang sama."
+    },
+    {
+     "text": "Laba-laba memiliki mata majemuk seperti serangga.",
+     "truth": false,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Laba-laba (araknida) bermata sederhana (oselus), umumnya delapan.",
+     "true_version": "Laba-laba memiliki beberapa mata sederhana (oselus), bukan mata majemuk.",
+     "misconception": "Semua artropoda bermata majemuk."
+    },
+    {
+     "text": "Mata majemuk mengubah bentuk lensanya untuk berakomodasi seperti mata manusia.",
+     "truth": false,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Lensa omatidium berbentuk tetap; mata majemuk tidak berakomodasi.",
+     "true_version": "Lensa omatidium tetap; mata majemuk tidak berakomodasi dengan mengubah bentuk lensa.",
+     "misconception": "Semua mata memfokus dengan mengubah bentuk lensa."
+    },
+    {
+     "text": "Banyak serangga dapat melihat sinar ultraviolet yang tidak terlihat oleh manusia.",
+     "truth": true,
+     "atom": "bio.indra.mata_majemuk",
+     "why": "Fotoreseptor banyak serangga peka terhadap panjang gelombang ultraviolet."
+    }
+   ],
+   "explanation": "Mata majemuk punya medan pandang luas, lensa tetap, dan pada serangga sering peka ultraviolet. Laba-laba bukan contohnya."
+  },
+  {
+   "id": "bio.indra.telinga.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.telinga"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang letak bagian telinga manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Koklea terletak di telinga tengah dekat osikel.",
+     "truth": false,
+     "atom": "bio.indra.telinga",
+     "why": "Koklea adalah bagian telinga dalam.",
+     "true_version": "Koklea terletak di telinga dalam.",
+     "misconception": "Koklea berada di rongga telinga tengah karena dekat dengan osikel."
+    },
+    {
+     "text": "Membran timpani membatasi telinga luar dan telinga tengah.",
+     "truth": true,
+     "atom": "bio.indra.telinga",
+     "why": "Timpani adalah selaput di ujung dalam saluran telinga luar."
+    },
+    {
+     "text": "Tuba Eustachius menghubungkan rongga telinga tengah dengan faring dan membantu menyamakan tekanan udara.",
+     "truth": true,
+     "atom": "bio.indra.telinga",
+     "why": "Saat menelan atau menguap, tuba membuka sehingga tekanan menjadi seimbang."
+    },
+    {
+     "text": "Tiga osikel (martil, landasan, sanggurdi) terletak di telinga dalam yang berisi cairan.",
+     "truth": false,
+     "atom": "bio.indra.telinga",
+     "why": "Osikel berada di rongga telinga tengah yang berisi udara.",
+     "true_version": "Tiga osikel terletak di telinga tengah yang berisi udara.",
+     "misconception": "Tulang pendengaran berada di telinga dalam bersama koklea."
+    }
+   ],
+   "explanation": "Urutan dari luar: telinga luar, membran timpani, telinga tengah (osikel, berisi udara), telinga dalam (koklea dan organ keseimbangan, berisi cairan)."
+  },
+  {
+   "id": "bio.indra.telinga.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.telinga"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penghantaran getaran melalui osikel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Getaran dari membran timpani diteruskan berturut-turut oleh martil, landasan, dan sanggurdi.",
+     "truth": true,
+     "atom": "bio.indra.telinga",
+     "why": "Itu urutan rantai osikel dari timpani ke telinga dalam."
+    },
+    {
+     "text": "Sanggurdi adalah osikel terbesar dan martil yang terkecil.",
+     "truth": false,
+     "atom": "bio.indra.telinga",
+     "why": "Sanggurdi merupakan tulang terkecil di tubuh manusia.",
+     "true_version": "Sanggurdi adalah osikel terkecil (tulang terkecil di tubuh), martil lebih besar.",
+     "misconception": "Nama osikel menunjukkan ukuran: sanggurdi besar karena menopang."
+    },
+    {
+     "text": "Osikel memperkecil tekanan getaran sebelum mencapai telinga dalam agar telinga dalam terlindung.",
+     "truth": false,
+     "atom": "bio.indra.telinga",
+     "why": "Osikel menguatkan getaran; luas timpani jauh lebih besar daripada jendela oval.",
+     "true_version": "Osikel memperbesar tekanan getaran karena luas membran timpani jauh lebih besar daripada jendela oval.",
+     "misconception": "Fungsi osikel hanya melindungi, sehingga getaran diperlemah."
+    },
+    {
+     "text": "Getaran dari osikel memasuki telinga dalam melalui jendela bundar.",
+     "truth": false,
+     "atom": "bio.indra.telinga",
+     "why": "Sanggurdi menempel pada jendela oval; jendela bundar meredam getaran cairan.",
+     "true_version": "Getaran memasuki telinga dalam melalui jendela oval; jendela bundar meredam getaran cairan.",
+     "misconception": "Jendela bundar dan jendela oval berfungsi sama sebagai pintu masuk."
+    }
+   ],
+   "explanation": "Rantai osikel martil-landasan-sanggurdi memperkuat getaran dan menyalurkannya ke jendela oval telinga dalam."
+  },
+  {
+   "id": "bio.indra.telinga.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.telinga"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang telinga dalam dan telinga tengah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Saat pilek, tuba Eustachius dapat tersumbat sehingga tekanan udara telinga tengah berbeda dari luar dan telinga terasa penuh.",
+     "truth": true,
+     "atom": "bio.indra.telinga",
+     "why": "Tuba yang tersumbat tidak dapat menyamakan tekanan."
+    },
+    {
+     "text": "Telinga dalam mengandung koklea untuk pendengaran, serta vestibulum dan saluran setengah lingkaran untuk keseimbangan.",
+     "truth": true,
+     "atom": "bio.indra.telinga",
+     "why": "Telinga dalam menampung organ pendengaran sekaligus keseimbangan."
+    },
+    {
+     "text": "Telinga luar mengubah getaran suara menjadi impuls saraf.",
+     "truth": false,
+     "atom": "bio.indra.telinga",
+     "why": "Pengubahan menjadi impuls dilakukan sel rambut di koklea.",
+     "true_version": "Telinga luar hanya mengumpulkan dan menyalurkan gelombang suara; transduksi terjadi di koklea.",
+     "misconception": "Karena suara pertama kali masuk lewat telinga luar, di sana sinyal saraf dihasilkan."
+    },
+    {
+     "text": "Telinga dalam berisi cairan, yaitu perilimfa dan endolimfa.",
+     "truth": true,
+     "atom": "bio.indra.telinga",
+     "why": "Struktur telinga dalam diisi cairan, berbeda dengan telinga tengah yang berisi udara."
+    }
+   ],
+   "explanation": "Telinga luar menghantarkan, telinga tengah menguatkan dan menyamakan tekanan, telinga dalam mengubah getaran menjadi sinyal saraf."
+  },
+  {
+   "id": "bio.indra.koklea.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.koklea"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang struktur koklea.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel rambut pengubah getaran menjadi sinyal saraf terletak di organ Corti pada membran basilar.",
+     "truth": true,
+     "atom": "bio.indra.koklea",
+     "why": "Organ Corti berada di atas membran basilar."
+    },
+    {
+     "text": "Rambut (stereosilia) sel rambut bersentuhan dengan membran tektoria, dan membengkok ketika membran basilar bergetar.",
+     "truth": true,
+     "atom": "bio.indra.koklea",
+     "why": "Gerakan relatif membran basilar terhadap tektoria membengkokkan rambut."
+    },
+    {
+     "text": "Sel rambut koklea adalah neuron yang mengirim potensial aksi langsung ke otak melalui akson panjang.",
+     "truth": false,
+     "atom": "bio.indra.koklea",
+     "why": "Sel rambut adalah sel reseptor, bukan neuron; ia memicu neuron sensorik.",
+     "true_version": "Sel rambut adalah sel reseptor yang melepas neurotransmiter ke ujung neuron saraf koklearis.",
+     "misconception": "Semua sel yang menghasilkan sinyal saraf adalah neuron."
+    },
+    {
+     "text": "Membran basilar adalah selaput yang memisahkan telinga luar dan telinga tengah.",
+     "truth": false,
+     "atom": "bio.indra.koklea",
+     "why": "Pemisah itu membran timpani; membran basilar ada di dalam koklea.",
+     "true_version": "Membran timpani memisahkan telinga luar dan tengah; membran basilar berada di dalam koklea.",
+     "misconception": "Nama membran yang mirip menunjukkan fungsi sama."
+    }
+   ],
+   "explanation": "Getaran menggerakkan membran basilar, sel rambut organ Corti membengkok dan merangsang neuron saraf koklearis."
+  },
+  {
+   "id": "bio.indra.koklea.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.koklea"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pemrosesan nada dalam koklea.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kerusakan sel rambut koklea pada manusia dewasa akan pulih sendiri karena sel rambut terus diganti.",
+     "truth": false,
+     "atom": "bio.indra.koklea",
+     "why": "Sel rambut mamalia tidak beregenerasi.",
+     "true_version": "Sel rambut koklea mamalia tidak beregenerasi, sehingga kerusakannya menyebabkan ketulian sensorineural yang menetap.",
+     "misconception": "Semua sel sensorik diganti secara rutin."
+    },
+    {
+     "text": "Kenyaringan suara menentukan bagian membran basilar yang bergetar, bukan frekuensinya.",
+     "truth": false,
+     "atom": "bio.indra.koklea",
+     "why": "Lokasi getaran ditentukan frekuensi; kenyaringan memengaruhi besar getaran.",
+     "true_version": "Frekuensi menentukan bagian membran basilar yang bergetar; kenyaringan memengaruhi besar getaran dan jumlah sel rambut yang aktif.",
+     "misconception": "Suara keras dan suara tinggi sama-sama berarti sinyal kuat."
+    },
+    {
+     "text": "Di dalam koklea, getaran suara merambat sebagai gelombang tekanan dalam cairan.",
+     "truth": true,
+     "atom": "bio.indra.koklea",
+     "why": "Koklea berisi perilimfa dan endolimfa."
+    },
+    {
+     "text": "Bagian pangkal koklea, tempat membran basilar sempit dan kaku, paling peka terhadap nada tinggi.",
+     "truth": true,
+     "atom": "bio.indra.koklea",
+     "why": "Kekakuan membran di pangkal membuatnya bergetar pada frekuensi tinggi."
+    }
+   ],
+   "explanation": "Frekuensi dipetakan sepanjang membran basilar: nada tinggi di pangkal, nada rendah di ujung. Kenyaringan menentukan amplitudo getaran."
+  },
+  {
+   "id": "bio.indra.koklea.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.koklea"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang koklea.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Nada rendah menimbulkan getaran maksimum membran basilar di dekat ujung (apeks) koklea.",
+     "truth": true,
+     "atom": "bio.indra.koklea",
+     "why": "Bagian apeks lebar dan lentur sehingga peka terhadap frekuensi rendah."
+    },
+    {
+     "text": "Impuls dari koklea dibawa ke otak oleh saraf koklearis, bagian dari saraf kranial VIII (vestibulokoklearis).",
+     "truth": true,
+     "atom": "bio.indra.koklea",
+     "why": "Saraf VIII membawa sinyal pendengaran dan keseimbangan."
+    },
+    {
+     "text": "Koklea berbentuk tiga saluran setengah lingkaran yang saling tegak lurus.",
+     "truth": false,
+     "atom": "bio.indra.koklea",
+     "why": "Koklea berbentuk spiral; saluran setengah lingkaran adalah organ keseimbangan.",
+     "true_version": "Koklea berbentuk spiral seperti rumah siput; tiga saluran setengah lingkaran adalah organ keseimbangan.",
+     "misconception": "Semua struktur melengkung di telinga dalam adalah koklea."
+    },
+    {
+     "text": "Paparan suara sangat keras yang berulang dapat merusak sel rambut koklea dan menyebabkan ketulian.",
+     "truth": true,
+     "atom": "bio.indra.koklea",
+     "why": "Sel rambut rentan terhadap getaran berlebihan."
+    }
+   ],
+   "explanation": "Apeks untuk nada rendah, pangkal untuk nada tinggi; sel rambut yang rusak oleh bising tidak pulih; sinyalnya dibawa saraf VIII."
+  },
+  {
+   "id": "bio.indra.keseimbangan.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.keseimbangan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang saluran setengah lingkaran.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Saluran setengah lingkaran mendeteksi percepatan rotasi (putaran) kepala.",
+     "truth": true,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Gerak endolimfa saat kepala berputar membengkokkan sel rambut."
+    },
+    {
+     "text": "Tiap telinga hanya memiliki satu saluran setengah lingkaran, sehingga hanya satu arah putaran yang dapat dideteksi.",
+     "truth": false,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Ada tiga saluran yang saling tegak lurus.",
+     "true_version": "Tiap telinga memiliki tiga saluran setengah lingkaran yang saling tegak lurus, sehingga putaran pada tiga bidang terdeteksi.",
+     "misconception": "Nama 'saluran' dalam bentuk tunggal berarti satu saja."
+    },
+    {
+     "text": "Di pangkal tiap saluran setengah lingkaran terdapat ampula yang berisi sel rambut tertanam dalam kupula.",
+     "truth": true,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Kupula bergeser oleh aliran endolimfa."
+    },
+    {
+     "text": "Sel rambut keseimbangan terletak di koklea bersama organ Corti.",
+     "truth": false,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Koklea untuk pendengaran; sel rambut keseimbangan di vestibulum dan saluran setengah lingkaran.",
+     "true_version": "Sel rambut keseimbangan terletak di vestibulum dan saluran setengah lingkaran, bukan di koklea.",
+     "misconception": "Semua sel rambut telinga dalam berada di koklea."
+    }
+   ],
+   "explanation": "Tiga saluran setengah lingkaran, masing-masing dengan ampula dan kupula, mendeteksi putaran kepala pada tiga bidang."
+  },
+  {
+   "id": "bio.indra.keseimbangan.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.keseimbangan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang utrikulus, sakulus, dan keseimbangan secara umum.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Utrikulus dan sakulus memiliki otolit (kristal kalsium karbonat) yang membengkokkan sel rambut saat kepala miring.",
+     "truth": true,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Otolit tertarik gravitasi dan menggeser lapisan gelatin."
+    },
+    {
+     "text": "Utrikulus dan sakulus mendeteksi terutama putaran kepala, sedangkan saluran setengah lingkaran mendeteksi gravitasi.",
+     "truth": false,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Peran keduanya terbalik.",
+     "true_version": "Utrikulus dan sakulus mendeteksi gravitasi dan percepatan linear; saluran setengah lingkaran mendeteksi putaran.",
+     "misconception": "Semua organ vestibulum mendeteksi gerakan yang sama."
+    },
+    {
+     "text": "Jika kepala berputar dengan kecepatan tetap dalam waktu lama, saluran setengah lingkaran tetap memberi sinyal putaran yang sama kuat.",
+     "truth": false,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Cairan akhirnya ikut berputar sehingga kupula kembali tegak dan sinyal berkurang.",
+     "true_version": "Saat berputar dengan kecepatan tetap, endolimfa akhirnya ikut bergerak, kupula kembali tegak, dan sinyal berkurang; yang terdeteksi terutama perubahan kecepatan putaran.",
+     "misconception": "Saluran mengukur kecepatan putaran, bukan percepatan."
+    },
+    {
+     "text": "Otak mengintegrasikan masukan dari organ vestibular, penglihatan, dan proprioseptor untuk menjaga keseimbangan.",
+     "truth": true,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Keseimbangan hasil kombinasi beberapa sumber informasi."
+    }
+   ],
+   "explanation": "Saluran setengah lingkaran peka terhadap percepatan rotasi, utrikulus dan sakulus terhadap gravitasi dan percepatan linear; otak menggabungkan beberapa masukan."
+  },
+  {
+   "id": "bio.indra.keseimbangan.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.keseimbangan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang utrikulus dan sakulus.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Utrikulus terutama peka terhadap gerak vertikal (naik-turun), sedangkan sakulus terutama peka terhadap gerak horizontal.",
+     "truth": false,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Peran ini terbalik.",
+     "true_version": "Utrikulus terutama peka terhadap gerak horizontal, sedangkan sakulus terutama peka terhadap gerak vertikal.",
+     "misconception": "Orientasi horizontal dan vertikal kedua organ tertukar."
+    },
+    {
+     "text": "Sinyal dari organ vestibular dibawa ke otak oleh cabang vestibular saraf kranial VIII.",
+     "truth": true,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Saraf VIII memiliki cabang koklear dan vestibular."
+    },
+    {
+     "text": "Utrikulus dan sakulus peka terhadap percepatan linear, misalnya saat lift mulai bergerak naik.",
+     "truth": true,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Otolit yang lembam tertinggal sehingga rambut terbengkok."
+    },
+    {
+     "text": "Ketika kepala dimiringkan, gravitasi menarik otolit sehingga sel rambut utrikulus atau sakulus terbengkokkan.",
+     "truth": true,
+     "atom": "bio.indra.keseimbangan",
+     "why": "Pembengkokan rambut memicu sinyal tentang posisi kepala."
+    }
+   ],
+   "explanation": "Otolit pada utrikulus dan sakulus memberi informasi posisi kepala dan percepatan linear; utrikulus terutama horizontal, sakulus terutama vertikal."
+  },
+  {
+   "id": "bio.indra.gurat_sisi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.gurat_sisi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang gurat sisi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gurat sisi ikan mendeteksi cahaya sehingga membantu ikan melihat di air keruh.",
+     "truth": false,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Gurat sisi bukan fotoreseptor; ia mekanoreseptor.",
+     "true_version": "Gurat sisi adalah mekanoreseptor yang mendeteksi gerak air, bukan cahaya.",
+     "misconception": "Garis sepanjang tubuh ikan berfungsi untuk melihat."
+    },
+    {
+     "text": "Mamalia laut seperti lumba-lumba memiliki gurat sisi yang berfungsi sama seperti pada ikan.",
+     "truth": false,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Mamalia tidak memiliki gurat sisi.",
+     "true_version": "Mamalia, termasuk lumba-lumba, tidak memiliki gurat sisi.",
+     "misconception": "Hewan air selalu punya gurat sisi."
+    },
+    {
+     "text": "Gurat sisi ikan mendeteksi getaran dan aliran air di sekitar tubuh.",
+     "truth": true,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Itulah fungsi utamanya sebagai mekanoreseptor."
+    },
+    {
+     "text": "Reseptor gurat sisi adalah neuromast yang berisi sel rambut mirip sel rambut telinga dalam.",
+     "truth": true,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Keduanya sel rambut mekanoreseptor."
+    }
+   ],
+   "explanation": "Gurat sisi adalah barisan neuromast bersel rambut yang peka terhadap gerak air; ia dimiliki ikan dan amfibi akuatik, bukan mamalia."
+  },
+  {
+   "id": "bio.indra.gurat_sisi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.gurat_sisi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kegunaan gurat sisi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ikan yang tidak memiliki gurat sisi tidak dapat mendengar sama sekali.",
+     "truth": false,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Ikan juga memiliki telinga dalam dengan otolit untuk mendengar.",
+     "true_version": "Ikan mendengar dengan telinga dalam (otolit); gurat sisi mendeteksi getaran air di dekat tubuh.",
+     "misconception": "Gurat sisi adalah satu-satunya organ pendengar ikan."
+    },
+    {
+     "text": "Gerak air membengkokkan sel rambut gurat sisi, yang kemudian melepaskan neurotransmiter ke neuron sensorik.",
+     "truth": true,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Itu langkah transduksi mekanoreseptor."
+    },
+    {
+     "text": "Gurat sisi membantu ikan yang berenang bergerombol menjaga jarak dengan tetangganya.",
+     "truth": true,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Ikan merasakan gerak air yang ditimbulkan ikan lain."
+    },
+    {
+     "text": "Ikan dapat merasakan mangsa atau pemangsa yang mendekat lewat gelombang tekanan di air, bahkan dalam gelap.",
+     "truth": true,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Gurat sisi tidak memerlukan cahaya."
+    }
+   ],
+   "explanation": "Gurat sisi menolong ikan merasakan lingkungan lewat gerak air; pendengaran ikan dibantu telinga dalam."
+  },
+  {
+   "id": "bio.indra.gurat_sisi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.gurat_sisi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang gurat sisi dan indra air lainnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada neuromast gurat sisi, ujung sel rambut tertanam dalam kupula bergelatin yang menonjol ke air.",
+     "truth": true,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Kupula membengkok oleh gerak air."
+    },
+    {
+     "text": "Hiu mendeteksi medan listrik mangsa dengan gurat sisinya.",
+     "truth": false,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Elektroresepsi hiu dilakukan ampula Lorenzini.",
+     "true_version": "Hiu mendeteksi medan listrik dengan ampula Lorenzini; gurat sisi mendeteksi gerak air.",
+     "misconception": "Semua indra di sisi tubuh ikan adalah gurat sisi."
+    },
+    {
+     "text": "Sel rambut gurat sisi terletak dalam saluran tertutup tanpa kontak dengan air, sehingga hanya merasakan getaran tubuh ikan sendiri.",
+     "truth": false,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Saluran gurat sisi berpori dan berhubungan dengan air luar.",
+     "true_version": "Saluran gurat sisi berpori sehingga gerak air luar dapat diteruskan ke neuromast.",
+     "misconception": "Reseptor harus terlindung penuh dari lingkungan."
+    },
+    {
+     "text": "Gurat sisi mendeteksi zat kimia terlarut dari mangsa yang jauh.",
+     "truth": false,
+     "atom": "bio.indra.gurat_sisi",
+     "why": "Zat kimia dideteksi kemoreseptor (pembau dan pengecap).",
+     "true_version": "Gurat sisi adalah mekanoreseptor; zat kimia dideteksi kemoreseptor pembau dan pengecap.",
+     "misconception": "Semua reseptor ikan peka kimia."
+    }
+   ],
+   "explanation": "Gurat sisi berhubungan dengan air lewat pori dan mengindra gerak air; elektroresepsi dan kemoresepsi dilakukan organ lain."
+  },
+  {
+   "id": "bio.indra.pengecap_pembau.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.pengecap_pembau"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang indra pengecap manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Lima rasa dasar manusia adalah manis, asin, asam, pahit, dan umami.",
+     "truth": true,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Itulah rasa dasar yang dikenal."
+    },
+    {
+     "text": "Rasa manis hanya dapat dirasakan di ujung lidah dan rasa pahit hanya di pangkal lidah.",
+     "truth": false,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Semua bagian lidah yang punya kuncup pengecap dapat merasakan semua rasa dasar.",
+     "true_version": "Semua rasa dasar dapat dirasakan di seluruh bagian lidah yang memiliki kuncup pengecap; perbedaan kepekaan antarbagian kecil.",
+     "misconception": "Peta lidah dengan daerah rasa terpisah itu benar."
+    },
+    {
+     "text": "Umami dipicu oleh glutamat, misalnya dari monosodium glutamat (MSG).",
+     "truth": true,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Reseptor umami mengikat glutamat."
+    },
+    {
+     "text": "Kuncup pengecap hanya terdapat pada permukaan lidah.",
+     "truth": false,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Kuncup pengecap juga ada di langit-langit, faring, dan epiglotis.",
+     "true_version": "Kuncup pengecap juga ada di langit-langit, faring, dan epiglotis.",
+     "misconception": "Pengecap identik dengan lidah."
+    }
+   ],
+   "explanation": "Ada lima rasa dasar, dan kuncup pengecap tersebar di rongga mulut dan faring, tidak terpisah menurut daerah lidah."
+  },
+  {
+   "id": "bio.indra.pengecap_pembau.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.pengecap_pembau"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang indra pembau manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tiap neuron penciuman memiliki semua jenis reseptor bau, sehingga satu neuron mengenali semua bau.",
+     "truth": false,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Tiap neuron mengekspresikan satu jenis reseptor.",
+     "true_version": "Tiap neuron penciuman mengekspresikan satu jenis reseptor bau; otak mengenali bau dari pola neuron yang aktif.",
+     "misconception": "Satu neuron mengenali semua bau."
+    },
+    {
+     "text": "Reseptor bau adalah protein terkopel protein G pada silia neuron penciuman; ikatan molekul bau memicu kaskade yang membuka kanal ion.",
+     "truth": true,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Transduksi penciuman melibatkan protein G."
+    },
+    {
+     "text": "Neuron penciuman manusia tidak pernah diganti sepanjang hidup.",
+     "truth": false,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Neuron penciuman diganti secara berkala dari sel punca.",
+     "true_version": "Neuron penciuman diganti secara berkala dari sel punca basal.",
+     "misconception": "Semua neuron tidak dapat diganti."
+    },
+    {
+     "text": "Neuron penciuman terletak di dalam bulbus olfaktorius dan molekul bau langsung mencapainya dari lubang hidung.",
+     "truth": false,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Neuron berada di epitel atap rongga hidung; aksonnya menuju bulbus.",
+     "true_version": "Neuron penciuman berada di epitel olfaktori atap rongga hidung; aksonnya menembus lempeng kribriformis ke bulbus olfaktorius.",
+     "misconception": "Reseptor bau berada di otak."
+    }
+   ],
+   "explanation": "Penciuman memakai reseptor GPCR di epitel atap hidung; satu neuron satu jenis reseptor, dan neuron penciuman diganti secara berkala."
+  },
+  {
+   "id": "bio.indra.pengecap_pembau.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.pengecap_pembau"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang cara kerja pengecap dan pembau.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Rasa manis, pahit, dan umami dideteksi oleh reseptor terkopel protein G pada sel pengecap.",
+     "truth": true,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Ketiganya berjalan lewat protein G."
+    },
+    {
+     "text": "Semua zat pahit dikenali satu jenis reseptor pahit.",
+     "truth": false,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Ada puluhan jenis reseptor pahit (T2R).",
+     "true_version": "Ada puluhan jenis reseptor pahit sehingga beragam zat dapat dikenali.",
+     "misconception": "Satu rasa berarti satu reseptor."
+    },
+    {
+     "text": "Cita rasa makanan sepenuhnya ditentukan kuncup pengecap; penciuman tidak berperan.",
+     "truth": false,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Penciuman berperan besar; hidung tersumbat membuat makanan terasa hambar.",
+     "true_version": "Cita rasa makanan sangat dipengaruhi penciuman; saat hidung tersumbat makanan terasa hambar.",
+     "misconception": "Rasa makanan sama dengan rasa dasar pada lidah."
+    },
+    {
+     "text": "Rasa asin dan asam terutama dideteksi lewat kanal ion yang dilalui ion Na+ dan H+.",
+     "truth": true,
+     "atom": "bio.indra.pengecap_pembau",
+     "why": "Ion langsung masuk melalui kanal."
+    }
+   ],
+   "explanation": "Pengecap memakai GPCR (manis, pahit, umami) dan kanal ion (asin, asam); penciuman ikut membentuk cita rasa."
+  },
+  {
+   "id": "bio.indra.reseptor_kulit.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.reseptor_kulit"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang reseptor kulit.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Korpuskel Pacini berlapis-lapis dan peka terhadap tekanan kuat serta getaran.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Pacini terletak lebih dalam dan menangkap tekanan dalam."
+    },
+    {
+     "text": "Ujung jari memiliki sedikit korpuskel Meissner agar tidak terlalu peka.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Ujung jari padat Meissner sehingga sangat peka.",
+     "true_version": "Ujung jari padat korpuskel Meissner sehingga sangat peka terhadap sentuhan.",
+     "misconception": "Bagian yang aktif dilindungi dengan reseptor sedikit."
+    },
+    {
+     "text": "Korpuskel Meissner terletak dekat permukaan kulit dan peka terhadap sentuhan ringan.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Meissner adalah reseptor sentuhan halus."
+    },
+    {
+     "text": "Ujung saraf bebas hanya mendeteksi nyeri; kulit tidak memiliki reseptor suhu.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Ujung saraf bebas juga mendeteksi suhu.",
+     "true_version": "Ujung saraf bebas mendeteksi nyeri dan suhu (ada yang peka dingin, ada yang peka hangat).",
+     "misconception": "Reseptor suhu tidak ada di kulit."
+    }
+   ],
+   "explanation": "Meissner: sentuhan ringan; Pacini: tekanan kuat dan getaran; ujung saraf bebas: nyeri dan suhu."
+  },
+  {
+   "id": "bio.indra.reseptor_kulit.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.reseptor_kulit"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jenis reseptor kulit.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Korpuskel Pacini beradaptasi lambat sehingga terus mengirim sinyal kuat selama tekanan menetap.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Pacini beradaptasi cepat.",
+     "true_version": "Korpuskel Pacini beradaptasi cepat; ia merespons terutama saat tekanan atau getaran mulai.",
+     "misconception": "Reseptor tekanan selalu memberi sinyal selama tekanan ada."
+    },
+    {
+     "text": "Reseptor dingin dan hangat sama, suhu dihitung dari frekuensi impuls satu jenis reseptor.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Ada reseptor dingin dan hangat yang terpisah.",
+     "true_version": "Ada reseptor dingin dan reseptor hangat yang terpisah.",
+     "misconception": "Satu reseptor mengukur seluruh rentang suhu."
+    },
+    {
+     "text": "Reseptor sentuhan dan tekanan di kulit adalah mekanoreseptor, sedangkan reseptor suhu adalah termoreseptor.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Penggolongan menurut jenis rangsang."
+    },
+    {
+     "text": "Sebagian ujung saraf bebas di kulit berfungsi sebagai nosiseptor.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Nosiseptor mendeteksi rangsang yang merusak jaringan."
+    }
+   ],
+   "explanation": "Reseptor kulit digolongkan menurut rangsang; Pacini beradaptasi cepat dan dingin-hangat punya reseptor terpisah."
+  },
+  {
+   "id": "bio.indra.reseptor_kulit.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.reseptor_kulit"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang reseptor kulit.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Rasa panas atau dingin ekstrem dideteksi oleh mekanoreseptor Pacini.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Suhu dideteksi termoreseptor; suhu ekstrem juga oleh nosiseptor.",
+     "true_version": "Suhu dideteksi termoreseptor ujung saraf bebas, dan suhu ekstrem juga oleh nosiseptor; Pacini mendeteksi tekanan dan getaran.",
+     "misconception": "Tekanan berat sama dengan suhu ekstrem."
+    },
+    {
+     "text": "Rasa gatal dan nyeri dideteksi oleh korpuskel Meissner.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Nyeri dideteksi ujung saraf bebas.",
+     "true_version": "Rasa nyeri dideteksi ujung saraf bebas; Meissner untuk sentuhan ringan.",
+     "misconception": "Reseptor sentuhan menangkap semua sensasi kulit."
+    },
+    {
+     "text": "Ujung jari mampu membedakan dua titik sentuhan yang berdekatan karena kerapatan reseptor sentuhan di sana tinggi.",
+     "truth": true,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Kerapatan reseptor menentukan ketajaman sentuhan."
+    },
+    {
+     "text": "Korpuskel Pacini hanya terdapat di kulit dan tidak ditemukan di organ lain.",
+     "truth": false,
+     "atom": "bio.indra.reseptor_kulit",
+     "why": "Pacini juga ada di sendi dan di sekitar organ dalam.",
+     "true_version": "Korpuskel Pacini juga ditemukan di sendi dan jaringan sekitar organ dalam.",
+     "misconception": "Reseptor kulit tidak ada di tempat lain."
+    }
+   ],
+   "explanation": "Tiap sensasi kulit punya reseptor tertentu: sentuhan ringan Meissner, tekanan Pacini, nyeri dan suhu ujung saraf bebas."
+  },
+  {
+   "id": "bio.indra.indra_khusus.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.indra_khusus"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ekolokasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua kelelawar, termasuk pemakan buah, hanya bergantung pada ekolokasi ultrasonik karena buta.",
+     "truth": false,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Kelelawar tidak buta; pemakan buah umumnya mengandalkan penglihatan dan penciuman.",
+     "true_version": "Kelelawar tidak buta; kelelawar pemakan buah umumnya mengandalkan penglihatan dan penciuman.",
+     "misconception": "Semua hewan nokturnal buta dan bergantung pada ekolokasi."
+    },
+    {
+     "text": "Lumba-lumba memakai ekolokasi di air untuk mendeteksi mangsa dan rintangan.",
+     "truth": true,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Bunyi merambat baik di air."
+    },
+    {
+     "text": "Ekolokasi kelelawar memakai gelombang cahaya inframerah yang dipantulkan mangsa.",
+     "truth": false,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Ekolokasi memakai bunyi, bukan cahaya.",
+     "true_version": "Ekolokasi memakai bunyi (ultrasonik pada kelelawar), bukan cahaya inframerah.",
+     "misconception": "Navigasi malam pasti memakai radiasi panas."
+    },
+    {
+     "text": "Kelelawar pemakan serangga memancarkan bunyi ultrasonik lalu mengolah gema yang kembali untuk menemukan mangsa.",
+     "truth": true,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Gema memberi informasi jarak dan arah mangsa."
+    }
+   ],
+   "explanation": "Ekolokasi adalah indra berbasis bunyi dan gema, dipakai kelelawar pemakan serangga dan lumba-lumba."
+  },
+  {
+   "id": "bio.indra.indra_khusus.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.indra_khusus"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang elektroresepsi dan magnetoresepsi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Magnetoresepsi adalah kemampuan mendeteksi medan listrik di air.",
+     "truth": false,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Magnetoresepsi mendeteksi medan magnet.",
+     "true_version": "Magnetoresepsi adalah kemampuan mendeteksi medan magnet Bumi; medan listrik adalah elektroresepsi.",
+     "misconception": "Kedua istilah itu berarti sama."
+    },
+    {
+     "text": "Platipus mendeteksi mangsa dengan ekolokasi lewat paruhnya.",
+     "truth": false,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Paruh platipus berisi elektroreseptor.",
+     "true_version": "Paruh platipus berisi elektroreseptor yang mendeteksi listrik dari otot mangsa.",
+     "misconception": "Semua hewan yang berburu di air memakai ekolokasi."
+    },
+    {
+     "text": "Hiu mendeteksi medan listrik lemah dari otot mangsa dengan ampula Lorenzini (elektroresepsi).",
+     "truth": true,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Ampula Lorenzini adalah elektroreseptor."
+    },
+    {
+     "text": "Burung migrasi bernavigasi hanya dengan melihat matahari dan bintang; medan magnet Bumi tidak berpengaruh.",
+     "truth": false,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Banyak burung migrasi juga memakai medan magnet Bumi sebagai kompas.",
+     "true_version": "Banyak burung migrasi memakai medan magnet Bumi sebagai kompas, selain matahari dan bintang.",
+     "misconception": "Navigasi hanya berbasis penglihatan."
+    }
+   ],
+   "explanation": "Elektroresepsi mendeteksi medan listrik (hiu, platipus); magnetoresepsi mendeteksi medan magnet Bumi (burung migrasi, penyu)."
+  },
+  {
+   "id": "bio.indra.indra_khusus.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.indra_khusus"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang indra khusus hewan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Organ lubang ular lubang terletak di antara mata dan lubang hidung.",
+     "truth": true,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Itu letak anatomi organ lubang pada ular lubang."
+    },
+    {
+     "text": "Organ lubang ular berfungsi sebagai hidung kedua; ular mendeteksi bau lewat organ lubang itu dan lidah bercabang.",
+     "truth": false,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Organ lubang mendeteksi panas; bau diproses organ Jacobson.",
+     "true_version": "Organ lubang mendeteksi inframerah; lidah bercabang membawa partikel bau ke organ Jacobson.",
+     "misconception": "Organ khusus di kepala ular pasti untuk menghidu."
+    },
+    {
+     "text": "Penyu laut dan sejumlah hewan lain memakai medan magnet Bumi untuk menentukan arah dalam navigasi.",
+     "truth": true,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Magnetoresepsi membantu penjelajahan jauh."
+    },
+    {
+     "text": "Organ lubang pada ular lubang mendeteksi radiasi inframerah (panas) dari mangsa berdarah panas.",
+     "truth": true,
+     "atom": "bio.indra.indra_khusus",
+     "why": "Organ lubang adalah termoreseptor inframerah."
+    }
+   ],
+   "explanation": "Organ lubang ular mendeteksi panas; magnetoresepsi dipakai untuk navigasi; bau pada ular melalui lidah dan organ Jacobson."
+  },
+  {
+   "id": "bio.indra.proprioseptor.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.proprioseptor"
+   ],
+   "stem": "Perhatikan gelendong otot pada otot rangka manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peregangan mendadak otot meningkatkan frekuensi impuls dari gelendong otot dan memicu kontraksi otot yang sama.",
+     "truth": true,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Itulah dasar refleks regang, misalnya refleks patela."
+    },
+    {
+     "text": "Gelendong otot tersusun sejajar dengan serabut otot rangka biasa dan peka terhadap perubahan panjang otot.",
+     "truth": true,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Letak paralel membuatnya ikut diregangkan saat otot diregangkan, sehingga mengukur panjang."
+    },
+    {
+     "text": "Pada refleks regang, neuron sensorik dari gelendong otot bersinaps dengan banyak interneuron sebelum mencapai neuron motorik.",
+     "truth": false,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Refleks regang adalah satu-satunya refleks monosinaptik klasik: hanya satu sinaps antara neuron sensorik dan neuron motorik.",
+     "true_version": "Pada refleks regang, neuron sensorik dari gelendong otot langsung bersinaps pada neuron motorik alfa otot yang sama (monosinaptik).",
+     "misconception": "Semua refleks harus melewati interneuron, atau melewati otak, sebelum otot bergerak."
+    },
+    {
+     "text": "Gelendong otot mendeteksi besarnya tegangan (gaya) yang ditimbulkan otot pada tendonnya.",
+     "truth": false,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Tegangan dideteksi organ tendon Golgi, bukan gelendong otot.",
+     "true_version": "Gelendong otot mendeteksi panjang otot dan kecepatan perubahannya; tegangan dideteksi organ tendon Golgi.",
+     "misconception": "Gelendong otot dan organ tendon Golgi mengukur besaran yang sama, yaitu tegangan."
+    }
+   ],
+   "explanation": "Gelendong otot mengukur panjang otot dan kecepatan perubahannya; refleks regang bersifat monosinaptik, tanpa interneuron."
+  },
+  {
+   "id": "bio.indra.proprioseptor.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.proprioseptor"
+   ],
+   "stem": "Perhatikan organ tendon Golgi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Organ tendon Golgi tertanam di dalam kapsul sendi dan mengukur sudut sendi.",
+     "truth": false,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Organ tendon Golgi berada di tendon dekat sambungannya dengan otot, bukan di kapsul sendi.",
+     "true_version": "Organ tendon Golgi terletak pada sambungan otot dengan tendon dan mengukur tegangan otot.",
+     "misconception": "Semua reseptor proprioseptif terletak di sendi, sehingga organ tendon Golgi mengukur sudut sendi."
+    },
+    {
+     "text": "Gelendong otot dan organ tendon Golgi sama-sama tergolong mekanoreseptor.",
+     "truth": true,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Keduanya mengubah deformasi mekanis (regangan atau tarikan) menjadi sinyal saraf."
+    },
+    {
+     "text": "Tegangan otot yang sangat besar mengaktifkan organ tendon Golgi, dan interneuron penghambat lalu menurunkan aktivitas neuron motorik otot yang sama.",
+     "truth": true,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Refleks ini melindungi otot dan tendon dari beban berlebih."
+    },
+    {
+     "text": "Organ tendon Golgi peka terhadap tegangan yang dihasilkan otot, bukan terhadap panjang otot.",
+     "truth": true,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Organ ini tersusun seri dengan otot sehingga merasakan gaya tarik pada tendon."
+    }
+   ],
+   "explanation": "Organ tendon Golgi berada di tendon, mengukur tegangan, dan bila tegangan berlebih ia menghambat otot yang sama."
+  },
+  {
+   "id": "bio.indra.proprioseptor.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.proprioseptor"
+   ],
+   "stem": "Perhatikan kerja proprioseptor dan jalur impulsnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Impuls dari proprioseptor hanya sampai ke sumsum tulang belakang dan tidak pernah mencapai otak, sehingga posisi anggota badan tidak dapat disadari.",
+     "truth": false,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Sebagian jalur proprioseptif naik ke serebelum dan korteks, sehingga kita menyadari posisi anggota badan.",
+     "true_version": "Sebagian impuls proprioseptor naik melalui sumsum tulang belakang ke serebelum dan korteks sehingga posisi tubuh dapat disadari dan dikoordinasi.",
+     "misconception": "Refleks yang melibatkan sumsum tulang belakang berarti informasinya tidak dikirim ke otak."
+    },
+    {
+     "text": "Gelendong otot dapat mengirim informasi tentang posisi sendi walaupun mata tertutup.",
+     "truth": true,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Kita dapat menunjuk hidung dengan mata tertutup karena informasi proprioseptif."
+    },
+    {
+     "text": "Ketika refleks regang mengaktifkan otot agonis, otot antagonisnya ikut dirangsang berkontraksi agar gerakan seimbang.",
+     "truth": false,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Otot antagonis dihambat lewat interneuron (inhibisi resiprokal), bukan dirangsang.",
+     "true_version": "Ketika refleks regang mengaktifkan otot agonis, otot antagonisnya dihambat melalui interneuron (inhibisi resiprokal).",
+     "misconception": "Otot yang berpasangan selalu berkontraksi bersamaan agar sendi stabil saat refleks."
+    },
+    {
+     "text": "Neuron motorik gamma mengatur kepekaan gelendong otot dengan mengontraksikan ujung serabut intrafusal.",
+     "truth": true,
+     "atom": "bio.indra.proprioseptor",
+     "why": "Dengan begitu gelendong tetap peka walaupun otot sedang memendek."
+    }
+   ],
+   "explanation": "Neuron gamma menyetel gelendong, informasi proprioseptif juga mencapai otak, dan otot antagonis dihambat saat agonis diaktifkan."
+  },
+  {
+   "id": "bio.indra.penglihatan_warna.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.penglihatan_warna"
+   ],
+   "stem": "Perhatikan kerucut retina dan persepsi warna pada manusia normal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kerucut S merupakan jenis kerucut yang paling banyak jumlahnya dan terkonsentrasi di bagian tengah fovea.",
+     "truth": false,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Kerucut S paling sedikit (sekitar 5-10 persen) dan tidak ada di bagian tengah fovea (foveola).",
+     "true_version": "Kerucut S adalah jenis yang paling sedikit dan tidak terdapat di bagian paling tengah fovea.",
+     "misconception": "Karena fovea paling tajam, semua jenis kerucut, termasuk S, paling padat di sana."
+    },
+    {
+     "text": "Manusia normal memiliki tiga jenis kerucut yang berbeda dalam panjang gelombang yang paling efektif diserapnya, yaitu S, M, dan L.",
+     "truth": true,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Itulah dasar penglihatan trikromatik."
+    },
+    {
+     "text": "Cahaya kuning sekitar 580 nm mengaktifkan kerucut L dan kerucut M dengan kekuatan yang cukup besar pada keduanya, dan otak membaca perbandingan ini sebagai kuning.",
+     "truth": true,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Kuning tidak punya kerucut sendiri; ia dipersepsi dari aktivasi L dan M sekaligus."
+    },
+    {
+     "text": "Setiap warna dilihat oleh satu jenis kerucut khusus: kerucut merah hanya aktif untuk cahaya merah, kerucut hijau hanya untuk cahaya hijau.",
+     "truth": false,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Tiap kerucut merespons rentang panjang gelombang yang luas dan tumpang tindih; warna ditentukan oleh perbandingan respons.",
+     "true_version": "Tiap jenis kerucut merespons rentang panjang gelombang yang luas; warna dipersepsi dari perbandingan respons ketiga jenis kerucut.",
+     "misconception": "Satu jenis kerucut tersambung ke satu warna tertentu, seperti saluran terpisah."
+    }
+   ],
+   "explanation": "Warna berasal dari perbandingan respons tiga jenis kerucut yang respons-nya tumpang tindih; S jarang dan tidak ada di foveola."
+  },
+  {
+   "id": "bio.indra.penglihatan_warna.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.penglihatan_warna"
+   ],
+   "stem": "Perhatikan teori trikromatik dan dasar penglihatan warna.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Menurut teori trikromatik, warna ditentukan oleh jumlah total cahaya yang diserap seluruh kerucut.",
+     "truth": false,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Total cahaya hanya menentukan kecerahan; warna ditentukan oleh perbandingan respons antarjenis kerucut.",
+     "true_version": "Menurut teori trikromatik, warna ditentukan oleh perbandingan respons ketiga jenis kerucut, bukan oleh jumlah total cahaya.",
+     "misconception": "Warna sama dengan seberapa banyak cahaya yang masuk."
+    },
+    {
+     "text": "Gen opsin kerucut S terletak pada kromosom X, sehingga buta warna biru-kuning lebih sering pada laki-laki.",
+     "truth": false,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Gen opsin S berada pada kromosom 7 (autosom); yang terpaut X adalah gen opsin L dan M.",
+     "true_version": "Gen opsin S terletak pada kromosom 7 (autosom), sedangkan gen opsin L dan M terletak pada kromosom X.",
+     "misconception": "Semua gen opsin kerucut terpaut kromosom X."
+    },
+    {
+     "text": "Pada cahaya sangat redup warna terlihat paling jelas karena sel batang mengandung tiga jenis pigmen.",
+     "truth": false,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Sel batang hanya punya satu jenis pigmen (rodopsin), sehingga tidak dapat membedakan warna; dalam cahaya redup penglihatan hampir tanpa warna.",
+     "true_version": "Sel batang hanya memiliki satu jenis pigmen (rodopsin), sehingga dalam cahaya redup warna tidak dapat dibedakan.",
+     "misconception": "Sel batang adalah reseptor warna yang lebih peka daripada kerucut."
+    },
+    {
+     "text": "Satu jenis kerucut saja tidak dapat membedakan panjang gelombang yang berbeda, karena responsnya hanya ditentukan oleh jumlah foton yang diserap.",
+     "truth": true,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Cahaya redup pada panjang gelombang optimal dapat menghasilkan respons yang sama dengan cahaya terang pada panjang gelombang kurang optimal."
+    }
+   ],
+   "explanation": "Satu kerucut tidak cukup untuk warna; yang menentukan adalah perbandingan tiga jenis. Hanya L dan M yang terpaut X."
+  },
+  {
+   "id": "bio.indra.penglihatan_warna.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.penglihatan_warna"
+   ],
+   "stem": "Perhatikan gangguan penglihatan warna dan teori-teori yang menjelaskannya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Teori proses lawan membuktikan bahwa teori trikromatik salah, karena warna ternyata tidak ditentukan oleh tiga jenis kerucut.",
+     "truth": false,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Kedua teori saling melengkapi: trikromatik pada tingkat reseptor (kerucut), proses lawan pada tingkat sel ganglion dan talamus.",
+     "true_version": "Teori trikromatik berlaku pada tingkat kerucut, dan proses lawan (merah-hijau, biru-kuning) berlaku pada pengolahan selanjutnya di sel ganglion dan talamus.",
+     "misconception": "Dua teori penglihatan warna saling bertentangan sehingga hanya satu yang benar."
+    },
+    {
+     "text": "Tritanopia, yaitu hilangnya kerucut S, menyebabkan kesulitan membedakan merah dari hijau.",
+     "truth": false,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Kerucut S menyumbang perbedaan biru-kuning, sehingga tritanopia mengganggu biru-kuning.",
+     "true_version": "Tritanopia (hilangnya kerucut S) menyebabkan kesulitan membedakan biru dari kuning.",
+     "misconception": "Semua bentuk buta warna mengganggu merah-hijau."
+    },
+    {
+     "text": "Karena gen opsin L dan M terdapat pada kromosom X, buta warna merah-hijau lebih sering terjadi pada laki-laki daripada perempuan.",
+     "truth": true,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Laki-laki hanya punya satu kromosom X sehingga satu alel resesif sudah menimbulkan gangguan."
+    },
+    {
+     "text": "Hilangnya fungsi kerucut M (deuteranopia) maupun kerucut L (protanopia) sama-sama menyulitkan membedakan merah dari hijau.",
+     "truth": true,
+     "atom": "bio.indra.penglihatan_warna",
+     "why": "Kerucut L dan M menyumbang perbedaan merah-hijau."
+    }
+   ],
+   "explanation": "Kerucut L/M menyangkut merah-hijau, S menyangkut biru-kuning; trikromatik dan proses lawan bekerja pada tahap yang berbeda."
+  },
+  {
+   "id": "bio.indra.lateral_inhibisi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.lateral_inhibisi"
+   ],
+   "stem": "Perhatikan prinsip inhibisi lateral pada sistem sensorik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada inhibisi lateral, sel yang terangsang kuat menekan aktivitas sel-sel tetangganya.",
+     "truth": true,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Itulah definisi inhibisi lateral."
+    },
+    {
+     "text": "Pada retina, sel horizontal dan sel amakrin berperan dalam inhibisi lateral.",
+     "truth": true,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Sel horizontal bekerja pada tingkat fotoreseptor-bipolar, sel amakrin pada tingkat bipolar-ganglion."
+    },
+    {
+     "text": "Inhibisi lateral membuat tepi antara area terang dan area gelap tampak lebih tegas daripada selisih intensitas cahaya sebenarnya.",
+     "truth": true,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Contohnya pita Mach pada tepi gradasi abu-abu."
+    },
+    {
+     "text": "Inhibisi lateral menambah kepekaan retina terhadap cahaya redup dengan menjumlahkan sinyal banyak fotoreseptor.",
+     "truth": false,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Penjumlahan sinyal (konvergensi) menambah kepekaan; inhibisi lateral justru menekan tetangga untuk menambah kontras.",
+     "true_version": "Inhibisi lateral meningkatkan kontras dan ketajaman tepi, bukan kepekaan absolut terhadap cahaya redup.",
+     "misconception": "Setiap mekanisme di retina yang melibatkan banyak sel bertujuan memperbesar kepekaan."
+    }
+   ],
+   "explanation": "Inhibisi lateral = penekanan tetangga oleh sel yang aktif; efeknya mempertegas kontras, bukan menambah kepekaan."
+  },
+  {
+   "id": "bio.indra.lateral_inhibisi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.lateral_inhibisi"
+   ],
+   "stem": "Perhatikan bidang reseptif sel ganglion retina dan efek inhibisi lateral.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel ganglion berpusat-ON menembak paling kuat jika cahaya jatuh tepat di pusat bidang reseptifnya sementara bagian sekelilingnya gelap.",
+     "truth": true,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Pusat merangsang, sekeliling menghambat."
+    },
+    {
+     "text": "Cahaya yang menyinari seluruh bidang reseptif secara merata menghasilkan respons terbesar pada sel ganglion.",
+     "truth": false,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Rangsangan pusat dan penghambatan sekeliling saling meniadakan sehingga respons terhadap cahaya merata lemah.",
+     "true_version": "Cahaya yang menyinari seluruh bidang reseptif secara merata menghasilkan respons yang lemah karena pusat dan sekeliling saling melawan.",
+     "misconception": "Semakin luas area yang disinari, semakin kuat respons sel."
+    },
+    {
+     "text": "Pada tepi terang-gelap, sel di sisi terang dekat tepi menerima inhibisi dari tetangga lebih sedikit daripada sel di sisi terang yang jauh dari tepi, sehingga sisi terang dekat tepi tampak lebih terang.",
+     "truth": true,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Tetangga di seberang tepi gelap, jadi hanya sedikit menghambat."
+    },
+    {
+     "text": "Inhibisi lateral hanya terjadi di retina; sistem sensorik lain tidak memakai mekanisme ini.",
+     "truth": false,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Mekanisme serupa terdapat pada kulit (diskriminasi dua titik) dan koklea (penajaman nada).",
+     "true_version": "Inhibisi lateral juga terdapat pada sistem sensorik lain, misalnya pada reseptor kulit dan koklea.",
+     "misconception": "Inhibisi lateral adalah ciri khusus penglihatan."
+    }
+   ],
+   "explanation": "Pusat-sekeliling yang berlawanan membuat cahaya merata menghasilkan respons lemah dan tepi menghasilkan respons kuat."
+  },
+  {
+   "id": "bio.indra.lateral_inhibisi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.lateral_inhibisi"
+   ],
+   "stem": "Perhatikan sel-sel retina yang terlibat dalam pengolahan kontras.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel horizontal dan sel amakrin mengirim akson melalui saraf optik ke talamus.",
+     "truth": false,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Hanya akson sel ganglion yang membentuk saraf optik; sel horizontal dan amakrin tidak beraksi jauh.",
+     "true_version": "Hanya akson sel ganglion yang membentuk saraf optik; sel horizontal dan sel amakrin bekerja lokal di dalam retina.",
+     "misconception": "Semua neuron retina yang berperan dalam kontras ikut mengirim sinyal ke otak."
+    },
+    {
+     "text": "Daerah yang diterangi seragam menghasilkan sedikit sinyal, sedangkan perubahan intensitas seperti tepi ditonjolkan, sehingga data yang dikirim ke otak lebih efisien.",
+     "truth": true,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Inhibisi lateral mengurangi informasi berlebih dari area seragam."
+    },
+    {
+     "text": "Sel horizontal bekerja pada sinaps antara fotoreseptor dan sel bipolar, sedangkan sel amakrin bekerja pada sinaps antara sel bipolar dan sel ganglion.",
+     "truth": true,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Dua lapisan sinaps retina masing-masing punya interneuron lateral."
+    },
+    {
+     "text": "Inhibisi lateral membuat dua titik cahaya yang berdekatan lebih sulit dibedakan karena sinyalnya saling bercampur.",
+     "truth": false,
+     "atom": "bio.indra.lateral_inhibisi",
+     "why": "Penekanan tumpang tindih antartetangga justru memisahkan sinyal dan memperjelas pemisahan titik.",
+     "true_version": "Inhibisi lateral menajamkan pemisahan dua titik cahaya yang berdekatan karena tumpang tindih sinyal ditekan.",
+     "misconception": "Interaksi antarsel tetangga selalu mengaburkan informasi."
+    }
+   ],
+   "explanation": "Sel horizontal dan amakrin bekerja lokal dan menajamkan kontras; hanya sel ganglion yang mengirim sinyal ke luar retina."
+  },
+  {
+   "id": "bio.indra.jalur_visual.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.jalur_visual"
+   ],
+   "stem": "Perhatikan lintasan impuls visual dari retina ke otak.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Korteks visual primer terletak di lobus parietal.",
+     "truth": false,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Korteks visual primer terletak di lobus oksipital, di sekitar sulkus kalkarin.",
+     "true_version": "Korteks visual primer terletak di lobus oksipital, sekitar sulkus kalkarin.",
+     "misconception": "Lobus parietal yang mengolah penglihatan karena letaknya di bagian atas kepala."
+    },
+    {
+     "text": "Serabut saraf optik dari separuh nasal kedua retina menyilang di kiasma optikum, sedangkan serabut dari separuh temporal tidak menyilang.",
+     "truth": true,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Penyilangan sebagian ini membuat tiap hemisfer menerima medan pandang sisi seberang."
+    },
+    {
+     "text": "Sebagian besar akson sel ganglion retina bersinaps di nukleus genikulatum lateral sebelum informasi mencapai korteks visual primer.",
+     "truth": true,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Jalur utama: retina, NGL talamus, korteks visual."
+    },
+    {
+     "text": "Nukleus genikulatum lateral terletak di korteks oksipital dan merupakan tempat pengolahan visual tingkat tertinggi.",
+     "truth": false,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Nukleus genikulatum lateral adalah inti di talamus yang merelai informasi ke korteks visual.",
+     "true_version": "Nukleus genikulatum lateral terletak di talamus dan merelai informasi dari retina ke korteks visual primer.",
+     "misconception": "Semua pusat visual berada di korteks serebrum."
+    }
+   ],
+   "explanation": "Urutan: saraf optik, kiasma (nasal menyilang), traktus optikus, NGL di talamus, radiasi optik, korteks visual di lobus oksipital."
+  },
+  {
+   "id": "bio.indra.jalur_visual.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.jalur_visual"
+   ],
+   "stem": "Perhatikan akibat kerusakan pada berbagai titik jalur visual.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kerusakan total saraf optik kiri sebelum kiasma menyebabkan buta pada mata kiri saja.",
+     "truth": true,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Saraf optik kiri membawa seluruh informasi dari mata kiri."
+    },
+    {
+     "text": "Kerusakan traktus optikus kanan menyebabkan buta pada seluruh mata kanan.",
+     "truth": false,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Traktus kanan membawa medan pandang kiri dari kedua mata, sehingga yang hilang adalah medan pandang kiri pada kedua mata.",
+     "true_version": "Kerusakan traktus optikus kanan menghilangkan medan pandang kiri pada kedua mata (hemianopia homonim kiri).",
+     "misconception": "Sisi otak yang rusak selalu membutakan mata di sisi yang sama."
+    },
+    {
+     "text": "Tumor hipofisis yang menekan kiasma optikum paling sering menghilangkan medan pandang sisi yang sama pada kedua mata.",
+     "truth": false,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Tekanan pada kiasma mengenai serabut nasal yang menyilang, sehingga yang hilang adalah medan pandang temporal kedua mata (hemianopia bitemporal).",
+     "true_version": "Tumor hipofisis yang menekan kiasma optikum menyebabkan hemianopia bitemporal, yaitu hilangnya medan pandang temporal pada kedua mata.",
+     "misconception": "Kerusakan di kiasma mempengaruhi satu sisi pandang yang sama pada kedua mata."
+    },
+    {
+     "text": "Nukleus genikulatum lateral kanan hanya menerima serabut dari mata kanan.",
+     "truth": false,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Setiap NGL menerima serabut dari kedua mata, pada lapisan yang terpisah, dan mewakili medan pandang sisi seberang.",
+     "true_version": "Setiap nukleus genikulatum lateral menerima serabut dari kedua mata pada lapisan yang terpisah, mewakili medan pandang sisi seberang.",
+     "misconception": "Sisi otak kanan hanya berurusan dengan mata kanan."
+    }
+   ],
+   "explanation": "Letak lesi menentukan pola kehilangan medan pandang: saraf optik satu mata, kiasma bitemporal, traktus homonim sisi seberang."
+  },
+  {
+   "id": "bio.indra.jalur_visual.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.indra.jalur_visual"
+   ],
+   "stem": "Perhatikan proyeksi medan pandang dan refleks yang berkaitan dengan jalur visual.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Medan pandang kiri dari kedua mata diproyeksikan ke korteks visual hemisfer kanan.",
+     "truth": true,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Karena penyilangan nasal di kiasma, medan pandang selalu diproses di sisi seberang."
+    },
+    {
+     "text": "Traktus optikus kanan membawa serabut dari retina temporal mata kanan dan retina nasal mata kiri.",
+     "truth": true,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Kedua kelompok serabut ini melihat medan pandang kiri."
+    },
+    {
+     "text": "Refleks pupil terhadap cahaya melibatkan area pretektal batang otak, bukan korteks visual.",
+     "truth": true,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Karena itu refleks pupil dapat tetap ada pada kebutaan akibat kerusakan korteks visual."
+    },
+    {
+     "text": "Informasi dari retina mencapai korteks visual langsung melalui saraf optik tanpa sinaps di bagian otak lain.",
+     "truth": false,
+     "atom": "bio.indra.jalur_visual",
+     "why": "Jalur utama bersinaps di nukleus genikulatum lateral talamus sebelum ke korteks visual.",
+     "true_version": "Informasi dari retina bersinaps di nukleus genikulatum lateral talamus sebelum diteruskan ke korteks visual primer.",
+     "misconception": "Saraf optik langsung berakhir di korteks visual."
+    }
+   ],
+   "explanation": "Medan pandang kiri diproses di hemisfer kanan lewat traktus kanan dan NGL; refleks pupil memakai jalur pretektal tersendiri."
+  }
+ ]
+}
