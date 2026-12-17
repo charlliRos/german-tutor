@@ -117,7 +117,7 @@ class Lesson(unittest.TestCase):
             return WRONG if asked.count(word.id) == 1 else CORRECT
 
         self.play(answer)
-        self.assertEqual(len(asked), 6)
+        self.assertEqual(len(asked), 12)  # per word: the first question, the miss again, two follow-ups
         self.assertTrue(all(s["box"] == 1 and s["wrong"] == 1 for s in lesson.state(self.profile)["words"].values()))
 
     def test_a_second_lesson_the_same_day_adds_no_new_words(self):
@@ -145,12 +145,30 @@ class Lesson(unittest.TestCase):
         self.play(lambda word, kind: asked.append(word.id) or CORRECT)  # the day is done: no second helping
         self.assertEqual(asked, [])
 
+    def test_a_new_word_is_asked_again_in_two_other_ways_in_its_first_lesson(self):
+        kinds = {}
+        self.play(lambda word, kind: kinds.setdefault(word.id, []).append(kind) or CORRECT)
+        self.assertEqual(len(kinds), 3)
+        for found in kinds.values():
+            self.assertEqual(found[0], "meaning")
+            self.assertEqual(len(found), 1 + lesson.FOLLOW_UPS)
+            self.assertEqual(len(set(found)), len(found))  # three different ways
+        self.assertTrue(all(s["box"] == 1 and s["right"] == 1 for s in lesson.state(self.profile)["words"].values()))
+
+    def test_new_words_a_day_grow_every_three_days_up_to_the_limit(self):
+        self.ctx.settings.update(zh_new_words=8, zh_new_words_max=10)
+        days = lesson.state(self.profile)["days"]
+        self.assertEqual(lesson.new_per_day(self.ctx), 8)
+        for n in range(1, 10):
+            days[(TODAY - timedelta(days=n)).isoformat()] = {"done": True}
+        self.assertEqual(lesson.new_per_day(self.ctx), 10)  # 8 + 9 // 3 = 11, held at the limit
+
     def test_due_words_come_back_the_next_day(self):
         self.play(lambda word, kind: CORRECT)
         self.ctx.today = TODAY + timedelta(days=1)
         asked = []
         self.play(lambda word, kind: asked.append(word.id) or CORRECT)
-        self.assertEqual(len(asked), 6)  # 3 due + 3 new
+        self.assertEqual(len(asked), 12)  # 3 due + 3 new asked three ways each
         self.assertEqual(lesson.streak(self.profile, self.ctx.today), 2)
 
     def test_quit_keeps_what_was_answered(self):

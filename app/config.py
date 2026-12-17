@@ -58,7 +58,8 @@ DEFAULTS = {
     "voice": "de_DE-thorsten-medium",
     "zh_voice": "zh_CN-huayan-medium",
     "zh_speed": 1.15,
-    "zh_new_words": 8,
+    "zh_new_words": 8,           # new Chinese words a day to begin with; one more every 3 days practised ...
+    "zh_new_words_max": 12,      # ... up to this many
     # "auto": the offline Piper voice, or the computer's own German voice if Piper can't run here (e.g. Windows
     # Smart App Control blocks it); "piper" or "system" to choose one.
     "voice_engine": "auto",

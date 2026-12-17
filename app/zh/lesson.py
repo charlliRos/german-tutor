@@ -17,7 +17,9 @@ from ..answers import ALMOST, CORRECT, WRONG
 from . import flags, hanzi, pinyin, recordings
 from .words import Word
 
-NEW_PER_DAY = 8
+NEW_PER_DAY = 8     # new words on the first days (config "zh_new_words")
+NEW_MAX = 12        # ... one more every 3 days practised, up to this many (config "zh_new_words_max")
+FOLLOW_UPS = 2      # a new word is asked again this many times in other ways, later in the same lesson
 MAX_TRIES = 5   # a missed word comes back at most this often in one lesson
 CHOICES = 4
 GRADER = "zh-v1"
@@ -51,6 +53,17 @@ def day_counts(ctx: ZhContext) -> dict:
     return state(ctx.profile)["days"].setdefault(ctx.today.isoformat(), {"new": 0, "answered": 0, "right": 0})
 
 
+def follow_up_kinds(ctx: ZhContext, word: Word) -> list[str]:
+    """Other ways to ask a word that was just taught as a meaning, different from each other."""
+    kinds = kinds_for(ctx, word, 2)
+    ctx.rng.shuffle(kinds)
+    out: list[str] = []
+    for k in kinds:
+        if k not in out:
+            out.append(k)
+    return out[:FOLLOW_UPS]
+
+
 def lesson_size(ctx: ZhContext) -> int:
     """Words in today's lesson: what fits in the day's minutes at this kid's pace, growing slowly with the days
     practised: the same rule as the German warm-up (srs.warmup_size), so the two classes are about as long."""
@@ -61,13 +74,21 @@ def lesson_size(ctx: ZhContext) -> int:
                            attempts.seconds_per_item(ctx.profile, context_prefix="zh.lesson"), practised)
 
 
+def new_per_day(ctx: ZhContext) -> int:
+    """New words a day: `zh_new_words` to begin with, one more every 3 days practised, up to `zh_new_words_max`."""
+    start = int(ctx.settings.get("zh_new_words", NEW_PER_DAY))
+    today = ctx.today.isoformat()
+    practised = sum(1 for d, c in state(ctx.profile)["days"].items() if d < today and c.get("done"))
+    return max(start, min(int(ctx.settings.get("zh_new_words_max", NEW_MAX)), start + practised // 3)) if start else 0
+
+
 def plan(ctx: ZhContext) -> tuple[list[Word], list[Word]]:
     """(words due for review, new words still to teach today). Due words come first (most overdue first); new
     words only take the room they leave, as in the German warm-up."""
     states, today = state(ctx.profile)["words"], ctx.today.isoformat()
     due = sorted((w for w in ctx.words if w.id in states and states[w.id]["due"] <= today),
                  key=lambda w: states[w.id]["due"])
-    room = max(0, int(ctx.settings.get("zh_new_words", NEW_PER_DAY)) - day_counts(ctx)["new"])
+    room = max(0, new_per_day(ctx) - day_counts(ctx)["new"])
     new = [w for w in ctx.words if w.id not in states][:min(room, max(0, lesson_size(ctx) - len(due)))]
     return due[:max(0, lesson_size(ctx) - len(new))], new
 
@@ -92,6 +113,11 @@ def kind_for(ctx: ZhContext, word: Word, box: int) -> str:
     given a measure word."""
     if box <= 1:
         return "meaning"
+    return ctx.rng.choice(kinds_for(ctx, word, box))
+
+
+def kinds_for(ctx: ZhContext, word: Word, box: int) -> list[str]:
+    """The kinds of question a word of this box can be asked."""
     kinds = ["recall", "pinyin"]
     if word.measure:
         kinds.append("measure")
@@ -105,7 +131,7 @@ def kind_for(ctx: ZhContext, word: Word, box: int) -> str:
         kinds.append("write")
         if box >= 3 and word.example and ctx.audio is not None and ctx.audio.can_speak:
             kinds.append("dictation")
-    return ctx.rng.choice(kinds)
+    return kinds
 
 
 def senses(word: Word) -> set[str]:
@@ -308,7 +334,7 @@ def run_lesson(ctx: ZhContext) -> None:
     more = extra_practice(ctx, due, new)
     ctx.rng.shuffle(due)
     practice_ids = {w.id for w in more}
-    queue = [(w, False) for w in due + more] + [(w, True) for w in new]
+    queue = [(w, False, None) for w in due + more] + [(w, True, None) for w in new]
     if not queue:
         ui.console.print("[good]Nothing is due. Come back tomorrow![/]")
         if day_counts(ctx).get("done"):  # today's lesson is finished: no second helping of stories and exams
@@ -317,14 +343,14 @@ def run_lesson(ctx: ZhContext) -> None:
     tries: dict[str, int] = {}
     done = 0
     while queue:
-        word, is_new = queue.pop(0)
-        heading = f"Word {done + 1} of {done + 1 + len(queue)}"
+        word, is_new, forced = queue.pop(0)
+        heading = f"Question {done + 1} of {done + 1 + len(queue)}"
         first = word.id not in tries
         if is_new and first:
             show_card(ctx, word, heading)
             day_counts(ctx)["new"] += 1
         box = state(ctx.profile)["words"].get(word.id, {}).get("box", 0)
-        kind = kind_for(ctx, word, box)
+        kind = forced or kind_for(ctx, word, box)
         stopped = None
         try:
             outcome = ask(ctx, word, kind, heading)
@@ -335,12 +361,16 @@ def run_lesson(ctx: ZhContext) -> None:
                 ctx.profile.save()
                 raise
             stopped, outcome = stop, stop.outcome
-        tries[word.id] = tries.get(word.id, 0) + 1
+        if not forced:
+            tries[word.id] = tries.get(word.id, 0) + 1
+        if is_new and first:  # the same word again later, asked in other ways
+            for n, k in enumerate(follow_up_kinds(ctx, word)):
+                queue.insert(min(len(queue), 4 + 5 * n), (word, False, k))
         _answer(ctx, word, kind, outcome, first, "zh.lesson", word.id in practice_ids)
         if stopped:
             raise stopped
         if outcome != CORRECT and tries[word.id] < MAX_TRIES:
-            queue.insert(min(len(queue), 3), (word, False))
+            queue.insert(min(len(queue), 3), (word, False, None))
         else:
             done += 1
     counts = day_counts(ctx)
