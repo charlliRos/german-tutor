@@ -1,0 +1,3502 @@
+{
+ "items": [
+  {
+   "id": "bio.genetika_manusia.silsilah_simbol.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.silsilah_simbol"
+   ],
+   "stem": "Perhatikan aturan umum penulisan diagram silsilah manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Generasi diberi nomor Romawi (I, II, III) dari yang tertua di bagian atas, dan anggota tiap generasi diberi nomor Arab.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Penomoran ini memudahkan menyebut individu, misalnya III-2."
+    },
+    {
+     "text": "Persegi dipakai untuk laki-laki dan lingkaran untuk perempuan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Itu simbol baku jenis kelamin dalam silsilah."
+    },
+    {
+     "text": "Simbol yang terisi penuh menandakan individu yang menunjukkan sifat atau penyakit yang sedang ditelusuri.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Isian penuh berarti fenotipe yang ditelusuri tampak pada individu itu."
+    },
+    {
+     "text": "Garis horizontal yang menghubungkan sebuah persegi dan sebuah lingkaran menandakan bahwa keduanya bersaudara kandung.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Garis horizontal di antara persegi dan lingkaran menunjukkan perkawinan; saudara kandung berasal dari garis vertikal yang sama di bawah garis perkawinan.",
+     "true_version": "Garis horizontal antara persegi dan lingkaran menunjukkan perkawinan (pasangan suami-istri).",
+     "misconception": "Garis penghubung dianggap menyatakan hubungan saudara, bukan perkawinan."
+    }
+   ],
+   "explanation": "Kenali dulu arti tiap simbol sebelum menafsirkan pola pewarisan. Bentuk menunjukkan jenis kelamin, isian menunjukkan fenotipe, dan jenis garis menunjukkan hubungan keluarga."
+  },
+  {
+   "id": "bio.genetika_manusia.silsilah_simbol.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.silsilah_simbol"
+   ],
+   "stem": "Perhatikan lambang-lambang tambahan pada diagram silsilah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Garis miring yang melintang pada sebuah simbol menandakan individu tersebut telah meninggal.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Itu lambang baku untuk individu yang sudah wafat."
+    },
+    {
+     "text": "Tanda panah yang menunjuk sebuah simbol menandakan anggota keluarga yang telah meninggal.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Tanda panah menunjuk probandus, yaitu individu yang pertama kali diperiksa dan menjadi titik awal penyusunan silsilah; kematian ditandai garis miring.",
+     "true_version": "Tanda panah menunjuk probandus (individu pertama yang diperiksa); kematian ditandai garis miring.",
+     "misconception": "Panah dikira penanda kematian."
+    },
+    {
+     "text": "Simbol yang separuh terisi menandakan individu yang sakit sebagian atau bergejala ringan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Isian separuh atau titik di tengah menandai pembawa heterozigot yang tidak bergejala; gejala ditandai isian penuh.",
+     "true_version": "Simbol separuh terisi atau bertitik menandakan pembawa (heterozigot) yang tidak bergejala.",
+     "misconception": "Isian separuh dianggap tingkat keparahan, bukan status pembawa."
+    },
+    {
+     "text": "Garis perkawinan ganda (dua garis sejajar) menandakan perkawinan antar kerabat.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Garis ganda menandai konsanguinitas, yang penting untuk sifat resesif langka."
+    }
+   ],
+   "explanation": "Setiap lambang tambahan punya arti tetap. Baca keterangan simbol dengan teliti, lalu bedakan penanda pembawa, penanda kematian, dan penanda probandus."
+  },
+  {
+   "id": "bio.genetika_manusia.silsilah_simbol.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.silsilah_simbol"
+   ],
+   "stem": "Sebuah silsilah memuat tiga generasi dengan individu bernomor, misalnya I-1, II-3, dan III-2.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Garis perkawinan yang menghubungkan dua simbol menandakan bahwa keduanya bersaudara kandung.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Garis perkawinan menghubungkan dua individu yang menikah; saudara kandung dihubungkan oleh garis saudara di atas simbol mereka.",
+     "true_version": "Garis perkawinan yang menghubungkan dua simbol menandakan bahwa keduanya adalah pasangan.",
+     "misconception": "Garis penghubung dikira hubungan darah."
+    },
+    {
+     "text": "Individu bernomor II-3 berarti generasi kedua, urutan ketiga dari kiri.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Angka Romawi menunjukkan generasi, angka Arab menunjukkan urutan dari kiri ke kanan."
+    },
+    {
+     "text": "Individu bernomor II-3 berarti generasi ketiga, urutan kedua dari kiri.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Angka Romawi (pertama) menunjukkan generasi dan angka Arab (kedua) menunjukkan urutan dalam generasi itu.",
+     "true_version": "II-3 berarti generasi kedua, individu ketiga dari kiri.",
+     "misconception": "Urutan penulisan nomor dibalik."
+    },
+    {
+     "text": "Probandus adalah anggota tertua dalam silsilah.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_simbol",
+     "why": "Probandus adalah individu yang pertama kali diperiksa atau yang menjadi sebab silsilah disusun, tidak harus yang tertua.",
+     "true_version": "Probandus adalah individu yang menjadi titik awal penelusuran, bukan yang tertua.",
+     "misconception": "Probandus disamakan dengan leluhur tertua."
+    }
+   ],
+   "explanation": "Nomor silsilah ditulis generasi lebih dulu, lalu urutan. Garis perkawinan menghubungkan pasangan, sedangkan keturunan digambar turun dari garis itu."
+  },
+  {
+   "id": "bio.genetika_manusia.pola_silsilah.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.pola_silsilah"
+   ],
+   "stem": "Sebuah keluarga: pasangan laki-laki dan perempuan yang sama-sama sehat memiliki tiga anak, yaitu satu anak laki-laki sakit dan dua anak perempuan sehat. Anggap penetrasi penuh dan tidak ada mutasi baru.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat ini dapat diwariskan secara resesif.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Orang tua sehat yang punya anak sakit menunjukkan alel sakit tersembunyi pada mereka."
+    },
+    {
+     "text": "Sifat ini pasti tertaut X karena penderitanya laki-laki.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Dengan satu anak laki-laki sakit, pola autosom resesif sama-sama mungkin; satu penderita laki-laki belum membuktikan keterkaitan X.",
+     "true_version": "Satu anak laki-laki sakit dari orang tua sehat sesuai dengan autosom resesif maupun tertaut X resesif.",
+     "misconception": "Penderita laki-laki otomatis dianggap bukti tertaut X."
+    },
+    {
+     "text": "Kedua orang tua pasti pembawa alel sifat ini.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Ibu pasti pembawa pada kedua pola, tetapi ayah pembawa hanya bila sifat itu autosom resesif; pada tertaut X resesif ayah sehat membawa alel normal.",
+     "true_version": "Ibu pasti pembawa; ayah pembawa hanya bila sifatnya autosom resesif.",
+     "misconception": "Semua resesif dianggap seperti autosom, sehingga ayah selalu pembawa."
+    },
+    {
+     "text": "Sifat ini tidak mungkin autosom dominan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Pada sifat dominan dengan penetrasi penuh, anak sakit harus punya orang tua sakit."
+    }
+   ],
+   "explanation": "Orang tua sehat dengan anak sakit membuktikan sifat resesif, tetapi data sedikit tidak cukup membedakan autosom dari tertaut X. Cari petunjuk pembeda, misalnya penderita perempuan atau ayah sakit."
+  },
+  {
+   "id": "bio.genetika_manusia.pola_silsilah.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.pola_silsilah"
+   ],
+   "stem": "Sebuah silsilah: I-1 (laki-laki sakit) menikah dengan I-2 (perempuan sehat). Anak mereka: II-1 (perempuan sakit), II-2 (laki-laki sehat), II-3 (laki-laki sakit). II-1 menikah dengan laki-laki sehat dan memiliki dua anak: III-1 (sakit) dan III-2 (sehat). Anggap penetrasi penuh.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena ada anak sehat dari orang tua sakit, sifat ini pasti resesif.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Orang tua sakit heterozigot (Aa) yang menikah dengan orang sehat (aa) dapat memiliki anak sehat pada sifat dominan.",
+     "true_version": "Orang tua sakit heterozigot dapat memiliki anak sehat pada sifat dominan.",
+     "misconception": "Anak sehat dari orang tua sakit dianggap hanya mungkin pada sifat resesif."
+    },
+    {
+     "text": "Bila sifat ini autosom dominan, individu sehat dalam silsilah ini tetap dapat menurunkan sifat tanpa menunjukkannya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Pada sifat dominan, individu sehat bergenotipe homozigot resesif dan tidak membawa alel penyebab sehingga tidak menurunkannya.",
+     "true_version": "Individu sehat pada sifat dominan tidak membawa alel penyebab dan tidak menurunkannya.",
+     "misconception": "Konsep pembawa resesif diterapkan pada sifat dominan."
+    },
+    {
+     "text": "Pada pola dominan penuh tanpa mutasi baru, setiap penderita memiliki sedikitnya satu orang tua yang sakit.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Alel dominan yang tampak harus berasal dari salah satu orang tua."
+    },
+    {
+     "text": "Pola dalam silsilah ini konsisten dengan autosom dominan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Sifat muncul di tiap generasi dan setiap penderita punya orang tua sakit, ciri khas dominan."
+    }
+   ],
+   "explanation": "Sifat dominan muncul di tiap generasi dan penderita punya orang tua sakit. Bila sifat dominan, individu yang sehat tidak membawa alel penyebab, sedangkan penderita heterozigot bisa memiliki anak sehat; silsilah ini juga masih sesuai dengan autosom resesif."
+  },
+  {
+   "id": "bio.genetika_manusia.pola_silsilah.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.pola_silsilah"
+   ],
+   "stem": "Sebuah silsilah: I-1 (laki-laki sehat) menikah dengan I-2 (perempuan sehat); mereka punya empat anak: II-1 dan II-2 (laki-laki sakit) serta II-3 dan II-4 (perempuan sehat). II-3 menikah dengan laki-laki sehat dan memiliki tiga anak: III-1 (laki-laki sakit), III-2 (perempuan sehat), dan III-3 (laki-laki sehat).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pola yang paling sesuai ialah tertaut X resesif.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Penderita hanya laki-laki, lahir dari ibu sehat, dan sifat melompat generasi lewat perempuan sehat."
+    },
+    {
+     "text": "Bila sifat ini tertaut X resesif, anak laki-laki sakit II-1 menerima alel sakit dari ayahnya I-1.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Anak laki-laki menerima kromosom Y dari ayah dan kromosom X dari ibu; alel sakit berasal dari ibu pembawa.",
+     "true_version": "Anak laki-laki menerima kromosom X, tempat alel sakit berada, dari ibunya.",
+     "misconception": "Anak laki-laki dikira mewarisi X dari ayah."
+    },
+    {
+     "text": "Ibu I-2 pasti pembawa alel sifat ini.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Ia memiliki anak laki-laki sakit padahal sendiri sehat, sehingga membawa alel resesif."
+    },
+    {
+     "text": "Bila sifat ini tertaut X resesif, anak perempuan I-2 tidak mungkin sakit selama ayahnya (I-1) sehat.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pola_silsilah",
+     "why": "Anak perempuan menerima X ayah yang membawa alel normal."
+    }
+   ],
+   "explanation": "Pada tertaut X resesif, anak laki-laki mendapat X dari ibu dan Y dari ayah. Anak perempuan sakit memerlukan ayah sakit, dan sifat dapat melompat generasi lewat ibu pembawa."
+  },
+  {
+   "id": "bio.genetika_manusia.peluang_silsilah.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.peluang_silsilah"
+   ],
+   "stem": "Seorang laki-laki sehat dan seorang perempuan sehat akan menikah. Masing-masing memiliki seorang saudara kandung penderita penyakit autosom resesif, sedangkan kedua orang tua masing-masing sehat. Tidak ada riwayat penyakit lain.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang anak pertama mereka menderita penyakit itu adalah 1/9.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "2/3 × 2/3 × 1/4 = 4/36 = 1/9."
+    },
+    {
+     "text": "Bila anak pertama pasangan itu menderita penyakit tersebut, peluang anak kedua menderita adalah 1/9.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Anak sakit membuktikan kedua orang tua pembawa, sehingga peluang anak berikutnya menjadi 1/4.",
+     "true_version": "Setelah lahir anak sakit, kedua orang tua pasti pembawa dan peluang anak kedua sakit adalah 1/4.",
+     "misconception": "Informasi baru tentang genotipe orang tua tidak diperhitungkan."
+    },
+    {
+     "text": "Peluang masing-masing calon pasangan itu menjadi pembawa adalah 2/3.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Individu sehat dari Aa × Aa adalah AA, Aa, atau Aa, sehingga 2 dari 3 genotipe sehat adalah pembawa."
+    },
+    {
+     "text": "Peluang anak laki-laki mereka menderita penyakit itu dua kali lebih besar daripada anak perempuan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Sifat autosom tidak dipengaruhi jenis kelamin, sehingga peluang sama untuk anak laki-laki dan perempuan, yaitu 1/9.",
+     "true_version": "Peluang anak laki-laki dan perempuan menderita sama, yaitu 1/9.",
+     "misconception": "Penyakit dikira lebih sering pada laki-laki, seperti sifat tertaut X."
+    }
+   ],
+   "explanation": "Hitung peluang tiap orang tua menjadi pembawa lebih dulu, lalu kalikan dengan 1/4. Setelah ada anak sakit, status pembawa menjadi pasti dan peluang berubah."
+  },
+  {
+   "id": "bio.genetika_manusia.peluang_silsilah.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.peluang_silsilah"
+   ],
+   "stem": "Seorang perempuan sehat memiliki ayah penderita hemofilia A (tertaut X resesif). Ia menikah dengan laki-laki sehat yang tidak membawa alel hemofilia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang seorang anak perempuan mereka menjadi pembawa tanpa gejala adalah 1/2.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Anak perempuan menerima X normal dari ayah dan X ibu yang separuhnya membawa alel hemofilia."
+    },
+    {
+     "text": "Peluang anak mereka (jenis kelamin belum diketahui) menderita hemofilia adalah 1/2.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Peluang anak laki-laki 1/2 × peluang sakit 1/2 = 1/4; anak perempuan tidak sakit.",
+     "true_version": "Peluang anak (jenis kelamin belum diketahui) menderita hemofilia adalah 1/4.",
+     "misconception": "Peluang jenis kelamin (1/2) tidak dikalikan."
+    },
+    {
+     "text": "Perempuan itu pasti pembawa alel hemofilia.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Ayahnya XhY pasti mewariskan Xh kepada putrinya, sedangkan ia sendiri sehat."
+    },
+    {
+     "text": "Peluang seorang anak laki-laki mereka menderita hemofilia adalah 1/2.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Anak laki-laki menerima X dari ibu pembawa; separuh membawa Xh."
+    }
+   ],
+   "explanation": "Pada tertaut X resesif dengan ibu pembawa dan ayah sehat, anak laki-laki sakit 1/2, anak perempuan tidak sakit tetapi separuhnya pembawa. Bedakan peluang dengan syarat jenis kelamin dan tanpa syarat."
+  },
+  {
+   "id": "bio.genetika_manusia.peluang_silsilah.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.peluang_silsilah"
+   ],
+   "stem": "Seorang laki-laki heterozigot (Aa) menderita penyakit autosom dominan langka dan menikah dengan perempuan normal (aa).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika anak pertama mereka sakit, peluang anak kedua sakit adalah 1/4.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Tiap kelahiran bebas; peluang tiap anak sakit tetap 1/2.",
+     "true_version": "Peluang anak kedua sakit tetap 1/2 meskipun anak pertama sakit.",
+     "misconception": "Peluang dikalikan seolah kedua anak harus sakit."
+    },
+    {
+     "text": "Peluang paling sedikit satu dari dua anak mereka menderita penyakit itu adalah 3/4.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Peluang kedua anak sehat = 1/2 × 1/2 = 1/4, sehingga peluang paling sedikit satu sakit = 1 − 1/4 = 3/4."
+    },
+    {
+     "text": "Peluang kedua anak mereka sehat adalah 1/2.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Peluang tiap anak sehat 1/2, dan dua kejadian bebas dikalikan: 1/2 × 1/2 = 1/4.",
+     "true_version": "Peluang kedua anak sehat adalah 1/4.",
+     "misconception": "Peluang tiap anak tidak dikalikan untuk dua anak."
+    },
+    {
+     "text": "Peluang tiap anak menderita penyakit itu adalah 3/4 karena sifat dominan selalu memberi perbandingan 3 : 1.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.peluang_silsilah",
+     "why": "Perbandingan 3 : 1 berlaku untuk Aa × Aa; di sini Aa × aa menghasilkan 1 : 1 sehingga peluang 1/2.",
+     "true_version": "Aa × aa menghasilkan anak sakit dengan peluang 1/2.",
+     "misconception": "Semua persilangan dominan dianggap menghasilkan 3 : 1."
+    }
+   ],
+   "explanation": "Tentukan genotipe orang tua (Aa × aa → 1/2 sakit), lalu gunakan kaidah perkalian untuk kejadian bebas dan kaidah komplemen untuk 'paling sedikit satu'."
+  },
+  {
+   "id": "bio.genetika_manusia.penyakit_autosom_resesif.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.penyakit_autosom_resesif"
+   ],
+   "stem": "Perhatikan penyakit-penyakit autosom resesif berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fibrosis kistik berkaitan dengan gen CFTR pada kanal klorida sehingga lendir menjadi kental.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Gangguan transpor klorida membuat sekresi kelenjar lengket dan kental."
+    },
+    {
+     "text": "Albinisme terjadi karena melanin tidak terbentuk akibat enzim tirosinase tidak berfungsi.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Tanpa tirosinase, tirosin tidak diubah menjadi melanin."
+    },
+    {
+     "text": "Seorang penderita albinisme selalu lahir dari orang tua yang keduanya juga albino.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Orang tua pembawa heterozigot yang tampak normal dapat memiliki anak albino.",
+     "true_version": "Anak albino umumnya lahir dari orang tua pembawa yang berpenampilan normal.",
+     "misconception": "Penyakit resesif dianggap hanya muncul bila orang tua juga sakit."
+    },
+    {
+     "text": "Fenilketonuria disebabkan kekurangan enzim fenilalanin hidroksilase sehingga fenilalanin menumpuk.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Fenilalanin tidak diubah menjadi tirosin dan kadarnya meningkat."
+    }
+   ],
+   "explanation": "Ketiga penyakit ini disebabkan gen resesif yang menyebabkan enzim atau protein tidak berfungsi. Anak sakit biasanya lahir dari orang tua pembawa yang tampak normal."
+  },
+  {
+   "id": "bio.genetika_manusia.penyakit_autosom_resesif.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.penyakit_autosom_resesif"
+   ],
+   "stem": "Perhatikan sifat umum penyakit autosom resesif pada manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penyakit autosom resesif lebih sering mengenai laki-laki daripada perempuan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Gen terletak pada autosom sehingga peluang terkena sama pada kedua jenis kelamin.",
+     "true_version": "Penyakit autosom resesif mengenai laki-laki dan perempuan sama sering.",
+     "misconception": "Kelainan genetik dianggap lebih banyak pada laki-laki."
+    },
+    {
+     "text": "Perkawinan antar kerabat meningkatkan peluang anak terkena penyakit autosom resesif langka.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Kerabat lebih mungkin mewarisi alel resesif yang sama dari leluhur."
+    },
+    {
+     "text": "Dua orang tua pembawa yang tampak normal memiliki peluang 1/4 untuk mendapat anak penderita.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Aa × Aa menghasilkan 1/4 aa."
+    },
+    {
+     "text": "Penderita fenilketonuria tidak dapat dicegah gejalanya karena kerusakan akibat gen tidak dapat dipengaruhi lingkungan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Diet rendah fenilalanin sejak lahir mencegah kerusakan otak sehingga gejala dapat dicegah.",
+     "true_version": "Diet rendah fenilalanin sejak lahir mencegah gejala berat fenilketonuria.",
+     "misconception": "Penyakit genetik dianggap tidak dapat dimodifikasi lingkungan."
+    }
+   ],
+   "explanation": "Peluang penyakit autosom resesif tidak bergantung jenis kelamin, naik pada perkawinan kerabat, dan gejalanya kadang dapat dicegah dengan pengaturan lingkungan, misalnya makanan."
+  },
+  {
+   "id": "bio.genetika_manusia.penyakit_autosom_resesif.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.penyakit_autosom_resesif"
+   ],
+   "stem": "Tentukan pernyataan tentang penyakit keturunan resesif berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Albinisme, fenilketonuria, dan fibrosis kistik diwariskan secara autosom resesif.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Ketiganya baru muncul pada genotipe homozigot resesif dan gennya terletak pada autosom."
+    },
+    {
+     "text": "Anak albino dari orang tua yang berpigmen normal menunjukkan bahwa kedua orang tuanya heterozigot.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Anak aa harus menerima satu alel a dari tiap orang tua."
+    },
+    {
+     "text": "Fibrosis kistik merupakan kelainan darah yang mirip talasemia.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Fibrosis kistik adalah kelainan kanal klorida pada sel kelenjar penghasil lendir (paru, pankreas), bukan kelainan hemoglobin.",
+     "true_version": "Fibrosis kistik adalah kelainan kanal klorida yang mengentalkan lendir di paru dan pankreas.",
+     "misconception": "Dua penyakit resesif dikira sama jenisnya."
+    },
+    {
+     "text": "Fenilketonuria disebabkan enzim tirosinase tidak berfungsi.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+     "why": "Fenilketonuria akibat kurangnya fenilalanin hidroksilase; tirosinase berkaitan dengan albinisme.",
+     "true_version": "Fenilketonuria disebabkan kekurangan fenilalanin hidroksilase.",
+     "misconception": "Dua enzim pada jalur tirosin tertukar."
+    }
+   ],
+   "explanation": "Hafalkan pasangan penyakit dan penyebabnya: albinisme–tirosinase, fenilketonuria–fenilalanin hidroksilase, fibrosis kistik–kanal klorida CFTR."
+  },
+  {
+   "id": "bio.genetika_manusia.penyakit_autosom_dominan.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.penyakit_autosom_dominan"
+   ],
+   "stem": "Perhatikan penyakit autosom dominan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Akondroplasia adalah bentuk dwarfisme yang diwariskan secara autosom dominan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Satu alel dominan mengganggu pertumbuhan tulang rawan sehingga tulang panjang memendek."
+    },
+    {
+     "text": "Penderita Huntington pasti memiliki kedua orang tua penderita.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Cukup satu orang tua heterozigot untuk menurunkan alel dominan.",
+     "true_version": "Penderita Huntington cukup memiliki satu orang tua yang menderita.",
+     "misconception": "Sifat dominan dikira memerlukan alel dari kedua orang tua."
+    },
+    {
+     "text": "Polidaktili adalah sifat resesif karena jarang ditemukan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Polidaktili ditentukan alel dominan; jarang tidaknya suatu sifat tidak menentukan dominan atau resesif.",
+     "true_version": "Polidaktili diwariskan secara autosom dominan walaupun jarang.",
+     "misconception": "Sifat yang langka dianggap resesif."
+    },
+    {
+     "text": "Penyakit Huntington menyebabkan degenerasi sel saraf di otak dan gejalanya umumnya muncul pada usia dewasa.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Gejala awal biasanya tampak pada usia sekitar 30–50 tahun."
+    }
+   ],
+   "explanation": "Ingat tiga contoh dominan: Huntington, akondroplasia, dan polidaktili. Dominan hanya berarti satu alel cukup memunculkan sifat, bukan sifat itu umum."
+  },
+  {
+   "id": "bio.genetika_manusia.penyakit_autosom_dominan.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.penyakit_autosom_dominan"
+   ],
+   "stem": "Perhatikan pewarisan penyakit autosom dominan pada manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Individu normal dalam keluarga akondroplasia dapat menjadi pembawa yang menurunkan alel penyakit ke anaknya tanpa gejala.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Individu normal bergenotipe homozigot resesif dan tidak memiliki alel penyebab, sehingga tidak menurunkannya.",
+     "true_version": "Individu normal pada penyakit dominan tidak membawa alel penyebab dan tidak menurunkannya.",
+     "misconception": "Konsep pembawa pada sifat resesif diterapkan pada sifat dominan."
+    },
+    {
+     "text": "Pada akondroplasia, individu homozigot dominan umumnya sangat parah atau fatal.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Dua alel dominan memperparah gangguan pertumbuhan tulang."
+    },
+    {
+     "text": "Gejala Huntington biasanya tampak sejak lahir sehingga penderita tidak sempat menurunkan alelnya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Gejala umumnya muncul pada usia dewasa, sering setelah penderita memiliki anak.",
+     "true_version": "Gejala Huntington umumnya muncul pada usia dewasa sehingga alel dapat diwariskan sebelum gejala tampak.",
+     "misconception": "Penyakit genetik dianggap selalu tampak sejak lahir."
+    },
+    {
+     "text": "Seorang penderita Huntington heterozigot yang menikah dengan orang normal memiliki peluang 1/2 untuk mendapat anak penderita.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Hhx hh menghasilkan 1/2 Hh."
+    }
+   ],
+   "explanation": "Penderita dominan heterozigot menurunkan alel ke separuh anaknya. Individu yang tidak bergejala tidak membawa alel dominan penyebab, kecuali bila gejala baru muncul belakangan seperti pada Huntington."
+  },
+  {
+   "id": "bio.genetika_manusia.penyakit_autosom_dominan.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.penyakit_autosom_dominan"
+   ],
+   "stem": "Perhatikan ciri-ciri pola pewarisan penyakit autosom dominan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada sifat autosom dominan dengan penetrasi penuh, penyakit tidak melompati generasi.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Penderita punya orang tua sakit, sehingga sifat tampak di tiap generasi."
+    },
+    {
+     "text": "Penyakit autosom dominan lebih sering mengenai laki-laki.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Gen berada pada autosom sehingga kedua jenis kelamin terkena sama sering.",
+     "true_version": "Penyakit autosom dominan mengenai laki-laki dan perempuan sama sering.",
+     "misconception": "Pewarisan autosom disamakan dengan tertaut X."
+    },
+    {
+     "text": "Dua orang tua penderita Huntington heterozigot tidak mungkin memiliki anak yang sehat.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Hh × Hh menghasilkan 1/4 hh yang sehat.",
+     "true_version": "Dua orang tua heterozigot dapat memiliki anak sehat (hh) dengan peluang 1/4.",
+     "misconception": "Sifat dominan dianggap pasti diteruskan kepada semua anak."
+    },
+    {
+     "text": "Penyakit Huntington bersifat tertaut X dominan karena menyerang sistem saraf.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+     "why": "Gen penyebab Huntington terletak pada autosom (kromosom 4); jenis jaringan yang terkena tidak menentukan letak gen.",
+     "true_version": "Penyakit Huntington bersifat autosom dominan.",
+     "misconception": "Penyakit saraf dikira terpaut kromosom X."
+    }
+   ],
+   "explanation": "Penyakit autosom dominan: kedua jenis kelamin sama sering terkena, tidak melompati generasi, dan pasangan heterozigot masih dapat memiliki anak sehat."
+  },
+  {
+   "id": "bio.genetika_manusia.sel_sabit.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.sel_sabit"
+   ],
+   "stem": "Perhatikan dasar molekuler anemia sel sabit.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Asam amino valin bersifat nonpolar sehingga hemoglobin mutan dapat menggumpal saat kadar oksigen rendah.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Gumpalan HbS mengubah eritrosit menjadi bentuk sabit."
+    },
+    {
+     "text": "Mutasi ini menyebabkan perubahan satu asam amino tanpa mengubah jumlah total asam amino β-globin.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Substitusi menggantikan satu asam amino dengan yang lain sehingga panjang rantai tetap."
+    },
+    {
+     "text": "Penyebabnya ialah substitusi satu basa yang mengganti asam glutamat dengan valin pada rantai β-globin.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Itulah mutasi titik pada kodon keenam gen β-globin."
+    },
+    {
+     "text": "Anemia sel sabit disebabkan hilangnya seluruh gen β-globin akibat delesi.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Penyebabnya mutasi titik (substitusi) pada gen β-globin yang tetap utuh.",
+     "true_version": "Anemia sel sabit disebabkan substitusi satu basa pada gen β-globin.",
+     "misconception": "Semua kelainan hemoglobin dianggap akibat delesi gen."
+    }
+   ],
+   "explanation": "Anemia sel sabit adalah contoh mutasi titik jenis missense: satu basa berubah, satu asam amino berganti (Glu → Val), dan sifat protein berubah."
+  },
+  {
+   "id": "bio.genetika_manusia.sel_sabit.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.sel_sabit"
+   ],
+   "stem": "Perhatikan penjelasan tentang anemia sel sabit berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Individu heterozigot HbAHbS umumnya tidak menunjukkan gejala berat.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Satu alel normal menghasilkan cukup HbA untuk mempertahankan fungsi."
+    },
+    {
+     "text": "Alel HbS tetap tinggi di daerah endemik malaria karena heterozigot lebih tahan terhadap Plasmodium falciparum.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Heterozigot memiliki keunggulan seleksi sehingga alel HbS bertahan."
+    },
+    {
+     "text": "Eritrosit penderita berbentuk sabit sepanjang waktu pada semua kondisi.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Pembentukan sabit terutama terjadi pada kadar oksigen rendah; pada oksigen cukup, eritrosit dapat tampak mendekati normal.",
+     "true_version": "Eritrosit penderita terutama menjadi sabit saat kadar oksigen rendah.",
+     "misconception": "Bentuk sabit dianggap permanen."
+    },
+    {
+     "text": "Mutasi penyebab anemia sel sabit terjadi pada rantai α-globin.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Mutasi terjadi pada gen β-globin.",
+     "true_version": "Mutasi anemia sel sabit terjadi pada rantai β-globin.",
+     "misconception": "Rantai α dan β tertukar."
+    }
+   ],
+   "explanation": "Gejala berat hanya pada homozigot HbSHbS, sedangkan heterozigot mendapat keuntungan berupa ketahanan terhadap malaria."
+  },
+  {
+   "id": "bio.genetika_manusia.sel_sabit.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.sel_sabit"
+   ],
+   "stem": "Dua orang dewasa yang sama-sama heterozigot HbAHbS menikah dan tinggal di daerah endemik malaria.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Alel HbS akan segera hilang di daerah malaria karena homozigot HbSHbS sakit berat.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Heterozigot yang tahan malaria mempertahankan alel HbS dalam populasi (keunggulan heterozigot).",
+     "true_version": "Alel HbS dipertahankan di daerah malaria oleh keunggulan heterozigot.",
+     "misconception": "Seleksi terhadap homozigot dikira menghilangkan alel sepenuhnya."
+    },
+    {
+     "text": "Peluang anak mereka bergenotipe heterozigot adalah 1/2.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Rasio genotipe 1 HbAHbA : 2 HbAHbS : 1 HbSHbS."
+    },
+    {
+     "text": "Peluang anak mereka menderita anemia sel sabit adalah 1/4.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "HbAHbS × HbAHbS menghasilkan 1/4 HbSHbS."
+    },
+    {
+     "text": "Anak bergenotipe HbAHbA paling tahan malaria karena hemoglobinnya normal.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.sel_sabit",
+     "why": "Heterozigot HbAHbS yang lebih tahan malaria; HbAHbA tidak mendapat keunggulan ini.",
+     "true_version": "Heterozigot HbAHbS memiliki ketahanan lebih terhadap malaria, bukan HbAHbA.",
+     "misconception": "Hemoglobin normal dianggap paling menguntungkan di semua lingkungan."
+    }
+   ],
+   "explanation": "Dua heterozigot memberi rasio 1 : 2 : 1. Keunggulan heterozigot di daerah malaria menjaga alel HbS tetap ada walaupun homozigotnya sakit."
+  },
+  {
+   "id": "bio.genetika_manusia.talasemia.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.talasemia"
+   ],
+   "stem": "Perhatikan penjelasan tentang talasemia berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Talasemia disebabkan substitusi satu asam amino pada β-globin yang membuat eritrosit berbentuk sabit.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Itu penjelasan anemia sel sabit; pada talasemia yang terganggu ialah jumlah rantai globin yang dibuat.",
+     "true_version": "Talasemia ditandai berkurangnya sintesis rantai globin, bukan substitusi asam amino penyebab sel sabit.",
+     "misconception": "Talasemia dan anemia sel sabit dianggap sama."
+    },
+    {
+     "text": "Talasemia hanya ditemukan di Afrika sehingga jarang di Indonesia.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Talasemia cukup sering ditemukan di Indonesia dan Asia Tenggara serta sekitar Laut Tengah.",
+     "true_version": "Talasemia banyak ditemukan di Indonesia dan Asia Tenggara.",
+     "misconception": "Penyakit darah turunan dikira hanya di Afrika."
+    },
+    {
+     "text": "Talasemia terjadi karena sintesis salah satu rantai globin berkurang atau tidak ada.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Ketidakseimbangan rantai globin menurunkan jumlah hemoglobin."
+    },
+    {
+     "text": "Pada α-talasemia, sintesis rantai α-globin yang berkurang.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Nama jenis talasemia mengikuti rantai globin yang terganggu."
+    }
+   ],
+   "explanation": "Talasemia adalah kekurangan sintesis rantai globin, berbeda dari anemia sel sabit yang disebabkan substitusi asam amino. Penyakit ini banyak dijumpai di Indonesia."
+  },
+  {
+   "id": "bio.genetika_manusia.talasemia.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.talasemia"
+   ],
+   "stem": "Perhatikan gejala dan pewarisan talasemia β.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Transfusi darah menyembuhkan talasemia secara genetik sehingga penderita tidak lagi memiliki alel talasemia.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Transfusi hanya mengatasi anemia; genotipe penderita tidak berubah dan alel tetap dapat diwariskan.",
+     "true_version": "Transfusi mengatasi gejala anemia tetapi tidak mengubah genotipe penderita.",
+     "misconception": "Pengobatan gejala dikira mengubah gen."
+    },
+    {
+     "text": "Dua orang pembawa talasemia β memiliki peluang 1/4 untuk mendapat anak talasemia mayor.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Pewarisan autosom resesif: Aa × Aa menghasilkan 1/4 aa."
+    },
+    {
+     "text": "Pembawa talasemia β selalu menderita anemia berat seperti penderita homozigot.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Pembawa heterozigot umumnya tanpa gejala atau anemia ringan; anemia berat khas bentuk mayor.",
+     "true_version": "Pembawa talasemia β umumnya tanpa gejala atau hanya anemia ringan.",
+     "misconception": "Heterozigot dianggap sama parah dengan homozigot."
+    },
+    {
+     "text": "Penderita talasemia mayor biasanya mengalami anemia berat dan memerlukan transfusi darah berkala.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Produksi hemoglobin sangat kurang dan eritrosit mudah rusak."
+    }
+   ],
+   "explanation": "Talasemia mayor berat dan memerlukan transfusi, sedangkan pembawa umumnya ringan. Pewarisannya autosom resesif sehingga peluang dua pembawa mendapat anak sakit 1/4."
+  },
+  {
+   "id": "bio.genetika_manusia.talasemia.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.talasemia"
+   ],
+   "stem": "Perhatikan fakta berikut tentang talasemia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pemeriksaan pembawa sebelum menikah tidak berguna karena pembawa pasti bergejala berat.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Pembawa sering tanpa gejala berat, sehingga baru ketahuan lewat pemeriksaan darah atau DNA.",
+     "true_version": "Pembawa sering tanpa gejala sehingga perlu pemeriksaan darah atau DNA untuk mengetahuinya.",
+     "misconception": "Pembawa dikira pasti tampak sakit."
+    },
+    {
+     "text": "Gen yang menyandi rantai β-globin terletak pada kromosom 16.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Gen β-globin terletak pada kromosom 11, sedangkan gen α-globin pada kromosom 16.",
+     "true_version": "Gen β-globin pada kromosom 11; gen α-globin pada kromosom 16.",
+     "misconception": "Letak gen α dan β tertukar."
+    },
+    {
+     "text": "Talasemia diwariskan secara autosom resesif sehingga laki-laki dan perempuan sama sering terkena.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Gen globin terletak pada autosom (kromosom 11 dan 16)."
+    },
+    {
+     "text": "Eritrosit penderita talasemia berukuran lebih besar dari normal karena hemoglobinnya berlebihan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.talasemia",
+     "why": "Hemoglobin yang kurang membuat eritrosit kecil (mikrositik) dan pucat (hipokrom).",
+     "true_version": "Eritrosit penderita talasemia kecil dan pucat karena hemoglobin kurang.",
+     "misconception": "Anemia dikira berarti sel membesar atau hemoglobin berlebihan."
+    }
+   ],
+   "explanation": "Talasemia adalah kelainan autosom resesif pada gen globin (β: kromosom 11, α: kromosom 16); eritrosit penderita kecil dan pucat, dan pembawa perlu dideteksi lewat pemeriksaan laboratorium."
+  },
+  {
+   "id": "bio.genetika_manusia.aneuploidi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.aneuploidi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sindrom akibat aneuploidi pada manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sindrom Down paling sering terjadi karena nondisjungsi sehingga sel individu memiliki tiga salinan kromosom 21.",
+     "truth": true,
+     "why": "Itulah definisi trisomi 21; nondisjungsi menghasilkan gamet dengan dua kromosom 21.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Monosomi X (45,X) adalah satu-satunya monosomi yang lazim ditemukan pada bayi yang lahir hidup.",
+     "truth": true,
+     "why": "Monosomi autosom umumnya letal pada awal perkembangan; monosomi X masih memungkinkan lahir hidup sebagai sindrom Turner.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Sindrom Klinefelter (47,XXY) terjadi pada perempuan yang memiliki satu kromosom X tambahan.",
+     "truth": false,
+     "why": "Adanya kromosom Y membuat penderita Klinefelter berfenotipe laki-laki.",
+     "true_version": "Sindrom Klinefelter (47,XXY) terjadi pada laki-laki yang memiliki satu kromosom X tambahan.",
+     "misconception": "Menganggap kelebihan X selalu menghasilkan perempuan.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Risiko melahirkan anak Down tidak dipengaruhi usia ibu karena nondisjungsi terjadi secara acak.",
+     "truth": false,
+     "why": "Nondisjungsi pada meiosis oogenesis makin sering pada ibu yang lebih tua, sehingga risikonya naik.",
+     "true_version": "Risiko melahirkan anak Down meningkat seiring bertambahnya usia ibu.",
+     "misconception": "Menganggap karena acak maka peluangnya sama pada semua usia.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    }
+   ],
+   "explanation": "Ingat pasangan sindrom–kariotipe: Down 47,+21; Turner 45,X; Klinefelter 47,XXY. Penentu fenotipe kelamin adalah ada tidaknya Y, dan risiko trisomi 21 naik pada usia ibu lanjut."
+  },
+  {
+   "id": "bio.genetika_manusia.aneuploidi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.aneuploidi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sindrom Turner dan Klinefelter.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penderita sindrom Klinefelter umumnya subur karena memiliki kromosom Y.",
+     "truth": false,
+     "why": "Testis penderita kecil dan spermatogenesis terganggu sehingga umumnya steril.",
+     "true_version": "Penderita sindrom Klinefelter umumnya steril walaupun memiliki kromosom Y.",
+     "misconception": "Menganggap adanya Y menjamin kesuburan.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Sel somatik laki-laki berkariotipe 47,XXY umumnya memiliki satu badan Barr.",
+     "truth": true,
+     "why": "Satu dari dua kromosom X dinonaktifkan menjadi badan Barr (jumlah badan Barr = jumlah X − 1).",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Penderita sindrom Turner umumnya mengalami keterbelakangan mental berat.",
+     "truth": false,
+     "why": "Kecerdasan penderita Turner umumnya normal; cirinya tubuh pendek, leher berselaput, dan gonad tidak berkembang.",
+     "true_version": "Penderita sindrom Turner umumnya berkecerdasan normal, dengan tubuh pendek dan ovarium yang tidak berkembang sempurna.",
+     "misconception": "Menyamakan semua aneuploidi dengan retardasi mental berat.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Sel somatik perempuan berkariotipe 45,X memiliki satu badan Barr karena penderitanya perempuan.",
+     "truth": false,
+     "why": "Hanya ada satu X dan harus tetap aktif, sehingga tidak ada X yang menjadi badan Barr.",
+     "true_version": "Sel somatik perempuan 45,X tidak memiliki badan Barr.",
+     "misconception": "Menganggap semua perempuan pasti punya badan Barr, tanpa menghitung jumlah X.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    }
+   ],
+   "explanation": "Jumlah badan Barr dihitung dari jumlah kromosom X dikurangi satu. Sindrom kromosom kelamin tidak selalu berarti kecerdasan sangat terganggu, dan Klinefelter umumnya steril."
+  },
+  {
+   "id": "bio.genetika_manusia.aneuploidi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.aneuploidi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang trisomi autosom pada manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sindrom Edwards disebabkan trisomi kromosom 18 dan sebagian besar bayi penderitanya meninggal pada tahun pertama.",
+     "truth": true,
+     "why": "Trisomi 18 menimbulkan kelainan multiorgan yang berat.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Sindrom Patau (trisomi 13) antara lain ditandai bibir atau langit-langit sumbing dan jari berlebih (polidaktili).",
+     "truth": true,
+     "why": "Itu ciri khas trisomi 13 yang berat.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Banyak penderita sindrom Down bertahan hidup hingga dewasa, jauh lebih lama daripada kebanyakan penderita sindrom Edwards atau Patau.",
+     "truth": true,
+     "why": "Trisomi 21 melibatkan kromosom kecil dengan gen lebih sedikit sehingga dampaknya lebih ringan.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Trisomi pada kromosom autosom mana pun menghasilkan bayi hidup dengan gejala ringan seperti sindrom Down.",
+     "truth": false,
+     "why": "Hanya trisomi 21, 18, dan 13 yang lazim bertahan sampai lahir; trisomi lain umumnya berakhir sebagai keguguran dini.",
+     "true_version": "Hanya trisomi kromosom tertentu (terutama 21, 18, dan 13) yang lazim menghasilkan bayi lahir hidup; trisomi lain umumnya menyebabkan keguguran.",
+     "misconception": "Menganggap semua trisomi sama ringannya dengan Down.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    }
+   ],
+   "explanation": "Trisomi autosom yang lazim pada bayi lahir hidup adalah 21 (Down), 18 (Edwards), dan 13 (Patau); makin berat dampaknya pada 18 dan 13."
+  },
+  {
+   "id": "bio.genetika_manusia.aneuploidi.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.aneuploidi"
+   ],
+   "stem": "Seorang perempuan penderita sindrom Down (47,XX,+21) menikah dengan laki-laki berkariotipe normal. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Secara teoritis, separuh sel telurnya membawa dua kromosom 21.",
+     "truth": true,
+     "why": "Saat meiosis, tiga kromosom 21 terbagi sehingga sel telur membawa satu atau dua salinan dengan peluang sama.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Anak laki-laki mereka tidak mungkin menderita sindrom Down karena trisomi 21 hanya diwariskan lewat ibu kepada anak perempuan.",
+     "truth": false,
+     "why": "Kromosom 21 adalah autosom sehingga peluangnya sama pada anak laki-laki maupun perempuan.",
+     "true_version": "Anak laki-laki dan perempuan mereka memiliki peluang yang sama untuk menderita sindrom Down.",
+     "misconception": "Menganggap sindrom Down terpaut jenis kelamin.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Anak mereka yang tidak menderita sindrom Down berkariotipe 46 kromosom.",
+     "truth": true,
+     "why": "Sel telur normal (23) bertemu sperma normal (23) menghasilkan zigot 46 kromosom.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    },
+    {
+     "text": "Sindrom Down ibu ini disebabkan mutasi satu gen dominan pada kromosom 21 yang diwariskan kepada anaknya.",
+     "truth": false,
+     "why": "Sindrom Down adalah kelainan jumlah kromosom (trisomi), bukan mutasi satu gen.",
+     "true_version": "Sindrom Down disebabkan kelebihan satu kromosom 21 utuh, bukan mutasi satu gen dominan.",
+     "misconception": "Mengira kelainan bawaan selalu berasal dari satu gen mutan.",
+     "atom": "bio.genetika_manusia.aneuploidi"
+    }
+   ],
+   "explanation": "Individu trisomik menghasilkan dua jenis gamet dalam jumlah seimbang (n dan n + 1). Kromosom 21 adalah autosom, sehingga anak laki-laki dan perempuan berisiko sama."
+  },
+  {
+   "id": "bio.genetika_manusia.karyotipe.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.karyotipe"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pembuatan dan pembacaan kariotipe manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kariotipe dibuat dari sel yang dihentikan pada metafase, misalnya dengan kolkisin, karena kromosom paling terkondensasi dan mudah dihitung.",
+     "truth": true,
+     "why": "Kolkisin menghambat benang gelendong sehingga sel tertahan pada metafase.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Dalam kariotipe, kromosom homolog dipasangkan dan diurutkan menurut ukuran, letak sentromer, dan pola pita.",
+     "truth": true,
+     "why": "Itulah kriteria penyusunan kariotipe.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Kariotipe manusia normal terdiri atas 22 pasang autosom dan 2 kromosom kelamin, total 46 kromosom.",
+     "truth": true,
+     "why": "Jumlah total mencakup kromosom kelamin.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Kariotipe dapat langsung memperlihatkan mutasi titik pada satu pasang basa DNA.",
+     "truth": false,
+     "why": "Kariotipe hanya menampilkan kelainan jumlah dan struktur kromosom yang cukup besar; mutasi titik tidak terlihat.",
+     "true_version": "Kariotipe hanya mendeteksi kelainan jumlah kromosom dan kelainan struktur yang cukup besar; mutasi titik tidak terlihat.",
+     "misconception": "Menganggap kariotipe memiliki resolusi sampai tingkat nukleotida.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    }
+   ],
+   "explanation": "Kariotipe memberi gambaran kromosom utuh: jumlah, ukuran, dan perubahan struktur besar. Ia tidak sanggup menampilkan perubahan satu basa."
+  },
+  {
+   "id": "bio.genetika_manusia.karyotipe.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.karyotipe"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penafsiran kariotipe berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kariotipe 46,XX,del(5p) menunjukkan individu tanpa kelainan kromosom karena jumlahnya tetap 46.",
+     "truth": false,
+     "why": "Jumlah normal tidak menjamin struktur normal; del(5p) berarti lengan pendek kromosom 5 hilang sebagian.",
+     "true_version": "Kariotipe 46,XX,del(5p) menunjukkan perempuan dengan delesi lengan pendek kromosom 5 meskipun jumlah kromosomnya normal.",
+     "misconception": "Menganggap kariotipe normal bila jumlah kromosomnya 46.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Kariotipe 47,XX,+21 menunjukkan perempuan dengan tiga salinan kromosom 21.",
+     "truth": true,
+     "why": "Angka 47 menunjukkan kelebihan satu kromosom, XX perempuan, +21 kromosom 21 tambahan.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Kariotipe 45,X menunjukkan individu laki-laki karena hanya ada satu kromosom kelamin.",
+     "truth": false,
+     "why": "Fenotipe laki-laki ditentukan oleh adanya Y (gen SRY); tanpa Y individu berfenotipe perempuan (sindrom Turner).",
+     "true_version": "Kariotipe 45,X menunjukkan perempuan dengan sindrom Turner karena tidak ada kromosom Y.",
+     "misconception": "Mengira satu kromosom kelamin berarti laki-laki.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Kariotipe 47,XXY menunjukkan laki-laki karena terdapat kromosom Y.",
+     "truth": true,
+     "why": "Kehadiran Y menentukan fenotipe laki-laki walaupun ada dua X.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    }
+   ],
+   "explanation": "Baca urutan: jumlah total, kromosom kelamin, lalu tambahan (+, −, del, t). Jumlah 46 tidak otomatis normal, dan fenotipe kelamin ditentukan oleh Y."
+  },
+  {
+   "id": "bio.genetika_manusia.karyotipe.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.karyotipe"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kromosom kelamin dan badan Barr pada sel somatik berdasarkan kariotipe.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sel somatik berkariotipe 47,XYY umumnya memiliki satu badan Barr karena ada kromosom kelamin tambahan.",
+     "truth": false,
+     "why": "Hanya X yang dinonaktifkan; sel ini hanya memiliki satu X sehingga tidak memiliki badan Barr.",
+     "true_version": "Sel somatik berkariotipe 47,XYY tidak memiliki badan Barr karena hanya ada satu kromosom X.",
+     "misconception": "Mengira setiap kromosom kelamin tambahan menjadi badan Barr.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Sel somatik laki-laki 46,XY tidak memiliki badan Barr.",
+     "truth": true,
+     "why": "Satu-satunya X harus tetap aktif.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Sel somatik berkariotipe 47,XXX umumnya memiliki dua badan Barr.",
+     "truth": true,
+     "why": "Jumlah badan Barr sama dengan jumlah X dikurangi satu.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Sel somatik berkariotipe 48,XXXY umumnya memiliki tiga badan Barr.",
+     "truth": false,
+     "why": "Ada tiga X sehingga dua yang dinonaktifkan; satu X tetap aktif.",
+     "true_version": "Sel somatik berkariotipe 48,XXXY umumnya memiliki dua badan Barr.",
+     "misconception": "Lupa mengurangi satu X yang tetap aktif.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    }
+   ],
+   "explanation": "Rumus: jumlah badan Barr = jumlah kromosom X − 1. Kromosom Y tidak ikut dihitung."
+  },
+  {
+   "id": "bio.genetika_manusia.karyotipe.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.karyotipe"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang istilah dan penulisan dalam kariotipe.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam kariotipe, kromosom 1 adalah yang terkecil dan nomor berikutnya makin besar.",
+     "truth": false,
+     "why": "Penomoran autosom dimulai dari yang terbesar (kromosom 1) dan secara kasar menurun menurut ukuran.",
+     "true_version": "Dalam kariotipe, kromosom 1 adalah yang terbesar dan penomoran berikutnya secara kasar menurun menurut ukuran.",
+     "misconception": "Mengira penomoran naik menurut ukuran.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Kromosom akrosentrik memiliki sentromer di tengah sehingga kedua lengannya hampir sama panjang.",
+     "truth": false,
+     "why": "Sentromer di tengah adalah ciri kromosom metasentrik; pada akrosentrik sentromer dekat ujung sehingga lengan pendeknya sangat pendek.",
+     "true_version": "Kromosom akrosentrik memiliki sentromer dekat salah satu ujung sehingga lengan pendeknya sangat pendek.",
+     "misconception": "Mencampuradukkan akrosentrik dengan metasentrik.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Pewarnaan pita Giemsa (G-banding) menghasilkan pola pita terang-gelap yang khas untuk tiap pasang kromosom.",
+     "truth": true,
+     "why": "Pola pita membantu mengenali tiap kromosom dan menemukan delesi atau translokasi.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    },
+    {
+     "text": "Dalam penulisan kariotipe, huruf p menunjuk lengan pendek kromosom dan huruf q menunjuk lengan panjang.",
+     "truth": true,
+     "why": "Itu konvensi internasional penamaan lengan kromosom.",
+     "atom": "bio.genetika_manusia.karyotipe"
+    }
+   ],
+   "explanation": "Lengan pendek = p, lengan panjang = q. Letak sentromer membedakan metasentrik dan akrosentrik, dan kromosom 1 adalah yang terbesar."
+  },
+  {
+   "id": "bio.genetika_manusia.poliploidi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.poliploidi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang poliploidi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Poliploidi sama dengan trisomi karena keduanya hanya menambah kromosom tertentu.",
+     "truth": false,
+     "why": "Poliploidi menambah seluruh set kromosom, sedangkan trisomi menambah satu kromosom tertentu.",
+     "true_version": "Poliploidi menambah satu set kromosom lengkap, sedangkan trisomi hanya menambah satu kromosom tertentu.",
+     "misconception": "Menyamakan penambahan satu kromosom dengan penambahan satu set.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    },
+    {
+     "text": "Poliploidi adalah keadaan sel memiliki lebih dari dua set kromosom lengkap.",
+     "truth": true,
+     "why": "Yang bertambah adalah seluruh set kromosom, bukan satu-dua kromosom.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    },
+    {
+     "text": "Poliploidi umum pada tumbuhan tetapi jarang pada hewan, dan pada manusia poliploidi umumnya mematikan sebelum atau sesudah lahir.",
+     "truth": true,
+     "why": "Tumbuhan lebih toleran terhadap penggandaan genom; pada hewan sistem penentuan kelamin dan perkembangan mudah terganggu.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    },
+    {
+     "text": "Autopoliploid berasal dari penggandaan set kromosom dalam satu spesies yang sama.",
+     "truth": true,
+     "why": "Awalan auto- berarti dari diri sendiri.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    }
+   ],
+   "explanation": "Poliploidi = kelipatan set kromosom lengkap (euploid); trisomi = kelebihan satu kromosom (aneuploid)."
+  },
+  {
+   "id": "bio.genetika_manusia.poliploidi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.poliploidi"
+   ],
+   "stem": "Semangka tanpa biji (triploid, 3n) dibuat dengan mengawinkan tanaman tetraploid dan diploid. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tanaman tetraploid dapat diperoleh dengan memberi kolkisin pada tunas diploid, karena kolkisin menghambat pembentukan benang gelendong.",
+     "truth": true,
+     "why": "Kromosom sudah menggandakan diri tetapi tidak terpisah, sehingga set kromosom berlipat ganda.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    },
+    {
+     "text": "Semangka triploid steril karena jumlah kromosomnya terlalu sedikit dibanding kedua induknya.",
+     "truth": false,
+     "why": "Triploid memiliki lebih banyak kromosom dari induk diploid; sterilnya karena set ganjil tidak berpasangan rata sehingga gamet tidak seimbang.",
+     "true_version": "Semangka triploid steril karena tiga set kromosom tidak dapat berpasangan dan terbagi rata pada meiosis, sehingga gametnya tidak seimbang.",
+     "misconception": "Mengira steril karena kekurangan kromosom.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    },
+    {
+     "text": "Zigot triploid terbentuk dari peleburan gamet 2n tanaman tetraploid dan gamet n tanaman diploid.",
+     "truth": true,
+     "why": "Tetraploid menghasilkan gamet diploid (2n), diploid menghasilkan gamet haploid (n): 2n + n = 3n.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    },
+    {
+     "text": "Buah semangka triploid terbentuk tanpa serbuk sari sama sekali.",
+     "truth": false,
+     "why": "Bunga triploid tetap perlu diserbuki serbuk sari diploid untuk memicu pembentukan buah (tanpa embrio yang berkembang).",
+     "true_version": "Bunga semangka triploid perlu diserbuki serbuk sari tanaman diploid untuk memicu pembentukan buah, walaupun bijinya tidak berkembang.",
+     "misconception": "Mengira buah tanpa biji tidak memerlukan penyerbukan.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    }
+   ],
+   "explanation": "Alurnya: kolkisin → tetraploid; tetraploid × diploid → triploid; triploid steril karena meiosis tidak seimbang, tetapi penyerbukan tetap diperlukan agar buah terbentuk."
+  },
+  {
+   "id": "bio.genetika_manusia.poliploidi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.poliploidi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang poliploidi pada tanaman budidaya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hibrida antarspesies yang steril tidak pernah dapat menjadi fertil.",
+     "truth": false,
+     "why": "Penggandaan kromosom hibrida membuat setiap kromosom punya pasangan homolog sehingga meiosis normal dan fertil (alopoliploid).",
+     "true_version": "Hibrida antarspesies yang steril dapat menjadi fertil bila kromosomnya menggandakan diri sehingga membentuk alopoliploid.",
+     "misconception": "Menganggap kemandulan hibrida bersifat permanen.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    },
+    {
+     "text": "Gandum roti (2n = 6x = 42) adalah alopoliploid heksaploid hasil penggabungan genom beberapa spesies leluhur.",
+     "truth": true,
+     "why": "Gandum roti berasal dari hibridisasi antarspesies dan penggandaan kromosom.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    },
+    {
+     "text": "Pisang budidaya tanpa biji umumnya tetraploid (4n).",
+     "truth": false,
+     "why": "Pisang budidaya tanpa biji umumnya triploid (3n), sehingga steril dan diperbanyak secara vegetatif.",
+     "true_version": "Pisang budidaya tanpa biji umumnya triploid (3n) dan diperbanyak secara vegetatif.",
+     "misconception": "Mengira tanaman tanpa biji harus tetraploid.",
+     "atom": "bio.genetika_manusia.poliploidi"
+    },
+    {
+     "text": "Poliploid cenderung memiliki sel dan organ yang lebih besar daripada kerabat diploidnya.",
+     "truth": true,
+     "why": "Inti yang lebih banyak DNA cenderung membuat sel lebih besar (gigas).",
+     "atom": "bio.genetika_manusia.poliploidi"
+    }
+   ],
+   "explanation": "Alopoliploid yang fertil lahir dari hibrida steril yang genomnya menggandakan diri; sebaliknya triploid dengan set ganjil steril."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_struktur_kromosom.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_struktur_kromosom"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jenis mutasi struktur kromosom.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Duplikasi terjadi bila dua kromosom homolog saling bertukar segmen yang sama panjang.",
+     "truth": false,
+     "why": "Itu gambaran pindah silang; duplikasi adalah munculnya salinan tambahan suatu segmen.",
+     "true_version": "Duplikasi adalah munculnya salinan tambahan suatu segmen kromosom sehingga gen di dalamnya berlipat.",
+     "misconception": "Mencampuradukkan duplikasi dengan pindah silang.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Delesi adalah hilangnya sebagian segmen kromosom beserta gen-gen di dalamnya.",
+     "truth": true,
+     "why": "Itulah definisi delesi.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Inversi menambah materi genetik karena segmen kromosom tergandakan.",
+     "truth": false,
+     "why": "Pada inversi segmen terputus dan terpasang terbalik 180°, jumlah materi genetik tetap.",
+     "true_version": "Inversi membalik segmen kromosom 180° tanpa mengubah jumlah materi genetik.",
+     "misconception": "Menganggap setiap perubahan struktur menambah atau mengurangi gen.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Translokasi adalah perpindahan segmen kromosom antara dua kromosom homolog.",
+     "truth": false,
+     "why": "Translokasi melibatkan perpindahan segmen ke kromosom non-homolog.",
+     "true_version": "Translokasi adalah perpindahan segmen kromosom ke kromosom non-homolog.",
+     "misconception": "Menganggap translokasi sama dengan pertukaran antarhomolog.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    }
+   ],
+   "explanation": "Delesi = hilang, duplikasi = berlipat, inversi = terbalik, translokasi = pindah ke kromosom non-homolog."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_struktur_kromosom.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_struktur_kromosom"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang akibat mutasi struktur kromosom.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Delesi, duplikasi, dan inversi selalu mengubah jumlah kromosom dalam sel.",
+     "truth": false,
+     "why": "Ketiganya mengubah struktur satu kromosom; jumlah kromosom tetap (misalnya 46).",
+     "true_version": "Delesi, duplikasi, dan inversi mengubah struktur kromosom tanpa mengubah jumlah kromosom dalam sel.",
+     "misconception": "Mencampuradukkan mutasi struktur dengan mutasi jumlah kromosom.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Inversi seimbang pada seseorang sering tidak memengaruhi fenotipenya.",
+     "truth": true,
+     "why": "Jumlah gen tidak berubah, hanya urutannya.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Pembawa translokasi resiprokal seimbang biasanya berfenotipe normal tetapi berisiko menghasilkan gamet tak seimbang yang menyebabkan keguguran atau anak cacat.",
+     "truth": true,
+     "why": "Materi genetik pembawa lengkap, tetapi pemisahan kromosom saat meiosis dapat menghasilkan gamet dengan kelebihan atau kekurangan segmen.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Delesi segmen kromosom yang besar umumnya menguntungkan karena genomnya menjadi lebih ringan.",
+     "truth": false,
+     "why": "Hilangnya banyak gen penting umumnya merugikan atau mematikan.",
+     "true_version": "Delesi segmen kromosom yang besar umumnya merugikan karena hilangnya gen yang diperlukan.",
+     "misconception": "Menganggap kehilangan materi genetik tidak berbahaya.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    }
+   ],
+   "explanation": "Yang menentukan dampak adalah apakah dosis gen berubah. Delesi dan duplikasi mengubahnya; inversi dan translokasi seimbang hanya memindahkan gen, tetapi dapat menimbulkan gamet tak seimbang."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_struktur_kromosom.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_struktur_kromosom"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang mutasi struktur kromosom.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Duplikasi segmen kromosom tidak mungkin memengaruhi fenotipe karena tidak ada gen yang hilang.",
+     "truth": false,
+     "why": "Dosis gen berlebih dapat mengganggu; misalnya duplikasi gen PMP22 pada kromosom 17 menyebabkan penyakit Charcot-Marie-Tooth tipe 1A.",
+     "true_version": "Duplikasi dapat memengaruhi fenotipe karena kelebihan dosis gen dapat mengganggu fungsi sel, misalnya penyakit Charcot-Marie-Tooth tipe 1A.",
+     "misconception": "Menganggap tambahan gen selalu tidak berbahaya.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Kromosom Philadelphia pada leukemia mieloid kronis berasal dari translokasi antara kromosom 9 dan 22 yang membentuk gen fusi BCR-ABL.",
+     "truth": true,
+     "why": "Translokasi t(9;22) menyatukan dua gen menjadi gen fusi yang memacu pembelahan sel.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Gen yang dipindahkan oleh translokasi selalu kehilangan fungsinya karena urutannya rusak.",
+     "truth": false,
+     "why": "Gen dapat tetap utuh; dampaknya bergantung pada titik patah dan letak barunya (dapat mengubah ekspresi, atau membentuk gen fusi).",
+     "true_version": "Gen yang berpindah akibat translokasi dapat tetap utuh; dampaknya bergantung pada titik patah dan letak barunya.",
+     "misconception": "Menganggap setiap translokasi merusak gen.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Inversi perisentrik memuat sentromer di dalam segmen yang terbalik, sedangkan inversi parasentrik tidak.",
+     "truth": true,
+     "why": "Peri- berarti sekeliling sentromer; para- berarti di samping sentromer.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    }
+   ],
+   "explanation": "Ingat contoh nyata: translokasi 9;22 memunculkan gen fusi, dan duplikasi bisa menyebabkan penyakit karena dosis gen berlebih."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_struktur_kromosom.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_struktur_kromosom"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang terjadinya mutasi struktur kromosom.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mutasi struktur kromosom yang terjadi pada sel somatik pasti diwariskan kepada anak.",
+     "truth": false,
+     "why": "Hanya mutasi pada sel germinal (gamet atau selnya) yang dapat diwariskan.",
+     "true_version": "Hanya mutasi struktur kromosom pada sel germinal yang dapat diwariskan kepada anak.",
+     "misconception": "Menganggap semua mutasi, termasuk pada sel tubuh, diturunkan.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Delesi dan duplikasi mengubah dosis gen, sedangkan inversi dan translokasi seimbang hanya mengubah letak gen.",
+     "truth": true,
+     "why": "Dua yang pertama mengubah jumlah materi genetik; dua yang terakhir hanya menyusun ulang.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Radiasi pengion seperti sinar X dapat menyebabkan kromosom patah sehingga memicu mutasi struktur.",
+     "truth": true,
+     "why": "Sinar X merusak rangka DNA, termasuk menimbulkan patah untai ganda.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    },
+    {
+     "text": "Mutasi struktur kromosom bermula dari patahnya kromosom yang kemudian tersambung secara keliru.",
+     "truth": true,
+     "why": "Patahan yang disambung ulang dalam susunan lain menghasilkan delesi, inversi, atau translokasi.",
+     "atom": "bio.genetika_manusia.mutasi_struktur_kromosom"
+    }
+   ],
+   "explanation": "Patah dan sambung keliru adalah dasar semua mutasi struktur; yang diturunkan hanyalah yang terjadi pada jalur sel kelamin."
+  },
+  {
+   "id": "bio.genetika_manusia.translokasi_robertson.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.translokasi_robertson"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang translokasi Robertson.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembawa translokasi Robertson umumnya berfenotipe normal karena lengan pendek kromosom akrosentrik yang hilang hampir tidak memuat gen esensial.",
+     "truth": true,
+     "why": "Lengan pendek tersebut sebagian besar berisi DNA berulang dan gen rRNA yang tersedia dalam banyak salinan.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    },
+    {
+     "text": "Translokasi Robertson adalah penyatuan dua kromosom akrosentrik pada sentromernya, misalnya kromosom 14 dan 21.",
+     "truth": true,
+     "why": "Lengan pendek kromosom akrosentrik hilang sehingga yang tersisa adalah satu kromosom besar.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    },
+    {
+     "text": "Pembawa translokasi Robertson t(14;21) tetap memiliki 46 kromosom karena tidak ada materi penting yang hilang.",
+     "truth": false,
+     "why": "Dua kromosom menyatu menjadi satu sehingga jumlahnya 45, walaupun materi genetik pentingnya lengkap.",
+     "true_version": "Pembawa translokasi Robertson t(14;21) memiliki 45 kromosom dan umumnya berfenotipe normal.",
+     "misconception": "Menyamakan tidak ada kehilangan gen dengan jumlah kromosom tetap.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    },
+    {
+     "text": "Translokasi Robertson terjadi antara kromosom metasentrik besar, misalnya kromosom 1 dan 2.",
+     "truth": false,
+     "why": "Translokasi Robertson hanya melibatkan kromosom akrosentrik: 13, 14, 15, 21, dan 22.",
+     "true_version": "Translokasi Robertson melibatkan kromosom akrosentrik (13, 14, 15, 21, dan 22).",
+     "misconception": "Tidak membedakan kromosom akrosentrik dan metasentrik.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    }
+   ],
+   "explanation": "Ciri kunci: fusi dua kromosom akrosentrik di sentromer, pembawa 45 kromosom, fenotipe normal."
+  },
+  {
+   "id": "bio.genetika_manusia.translokasi_robertson.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.translokasi_robertson"
+   ],
+   "stem": "Seorang perempuan normal pembawa translokasi Robertson t(14;21) menikah dengan laki-laki berkariotipe normal. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Risiko keguguran pasangan ini lebih tinggi karena sebagian zigot menjadi monosomi kromosom 14 atau 21, atau trisomi kromosom 14, yang tidak dapat bertahan hidup.",
+     "truth": true,
+     "why": "Gamet tak seimbang menghasilkan zigot dengan kelebihan atau kekurangan materi kromosom yang letal.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    },
+    {
+     "text": "Ibu pembawa translokasi itu sendiri menderita sindrom Down karena membawa kromosom 21 yang menempel pada kromosom 14.",
+     "truth": false,
+     "why": "Ibu hanya memiliki dua salinan materi kromosom 21 sehingga fenotipenya normal.",
+     "true_version": "Ibu pembawa memiliki dua salinan materi kromosom 21 dan berfenotipe normal.",
+     "misconception": "Mengira letak kromosom 21 yang berpindah menimbulkan penyakit pada pembawa.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    },
+    {
+     "text": "Anak yang menerima kromosom fusi 14;21 dan satu kromosom 21 normal dari ibu, ditambah kromosom dari ayah, menderita sindrom Down dengan 46 kromosom.",
+     "truth": true,
+     "why": "Zigot memiliki tiga salinan materi kromosom 21 (satu dalam fusi, dua bebas) tetapi jumlah kromosomnya tetap 46.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    },
+    {
+     "text": "Risiko anak mereka menderita sindrom Down terjadi hanya bila ibu berusia lanjut.",
+     "truth": false,
+     "why": "Pada Down translokasi risikonya berasal dari status pembawa dan tidak bergantung pada usia ibu.",
+     "true_version": "Pada Down translokasi risiko berasal dari status pembawa orang tua dan tidak bergantung pada usia ibu.",
+     "misconception": "Menyamakan semua kasus Down dengan trisomi 21 yang dipicu usia ibu.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    }
+   ],
+   "explanation": "Pada pembawa translokasi, tiga salinan materi kromosom 21 lewat kromosom fusi menimbulkan Down familial dengan 46 kromosom, dan risiko keguguran juga naik."
+  },
+  {
+   "id": "bio.genetika_manusia.translokasi_robertson.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.translokasi_robertson"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sindrom Down akibat translokasi Robertson.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sindrom Down akibat translokasi dapat berulang dalam satu keluarga, berbeda dengan trisomi 21 bebas yang umumnya kejadian acak.",
+     "truth": true,
+     "why": "Ada orang tua pembawa yang dapat menurunkan kromosom fusi pada beberapa anak.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    },
+    {
+     "text": "Translokasi Robertson menyebabkan sebagian besar kasus sindrom Down, kira-kira 95%.",
+     "truth": false,
+     "why": "Sekitar 95% kasus Down adalah trisomi 21 bebas; translokasi hanya sekitar 3–4%.",
+     "true_version": "Translokasi hanya menyebabkan sebagian kecil kasus Down (kira-kira 3–4%); sebagian besar adalah trisomi 21 bebas.",
+     "misconception": "Melebih-lebihkan peran translokasi dalam sindrom Down.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    },
+    {
+     "text": "Pembawa t(14;21) secara teoritis dapat menghasilkan gamet normal, gamet seimbang pembawa, dan gamet tak seimbang.",
+     "truth": true,
+     "why": "Segregasi kromosom fusi dan kromosom normalnya menghasilkan beberapa kombinasi gamet.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    },
+    {
+     "text": "Bila anak Down ternyata berkariotipe translokasi, pemeriksaan kariotipe kedua orang tua dianjurkan dalam konseling genetik.",
+     "truth": true,
+     "why": "Hasilnya menentukan apakah salah satu orang tua pembawa dan menentukan risiko kehamilan berikutnya.",
+     "atom": "bio.genetika_manusia.translokasi_robertson"
+    }
+   ],
+   "explanation": "Translokasi hanya penyebab minoritas Down, tetapi penting karena dapat diwariskan dan berulang, sehingga kariotipe orang tua perlu diperiksa."
+  },
+  {
+   "id": "bio.genetika_manusia.cri_du_chat.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.cri_du_chat"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sindrom cri du chat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sindrom ini disebabkan trisomi kromosom 5.",
+     "truth": false,
+     "why": "Cri du chat adalah mutasi struktur (delesi), bukan kelebihan kromosom.",
+     "true_version": "Sindrom ini disebabkan delesi sebagian lengan pendek kromosom 5, bukan trisomi.",
+     "misconception": "Mengira semua sindrom kromosom berupa trisomi.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    },
+    {
+     "text": "Nama cri du chat berarti tangisan kucing, merujuk pada tangisan bayi yang melengking seperti kucing mengeong.",
+     "truth": true,
+     "why": "Kelainan laring membuat tangisan bernada tinggi.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    },
+    {
+     "text": "Sindrom ini disebabkan hilangnya sebagian lengan pendek (p) kromosom 5.",
+     "truth": true,
+     "why": "Delesi 5p menghilangkan banyak gen sekaligus.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    },
+    {
+     "text": "Sebagian besar kasus diwariskan dari orang tua yang sendiri menunjukkan gejala yang sama.",
+     "truth": false,
+     "why": "Sebagian besar kasus muncul baru (de novo) pada gamet salah satu orang tua; orang tuanya umumnya normal.",
+     "true_version": "Sebagian besar kasus muncul baru (de novo) pada gamet orang tua yang berfenotipe normal.",
+     "misconception": "Menganggap semua kelainan genetik diwariskan dari orang tua yang sakit.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    }
+   ],
+   "explanation": "Cri du chat = delesi 5p, tangisan seperti kucing, dan umumnya muncul baru (de novo)."
+  },
+  {
+   "id": "bio.genetika_manusia.cri_du_chat.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.cri_du_chat"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang ciri dan kariotipe penderita cri du chat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kariotipe penderita laki-laki dapat ditulis 46,XY,del(5p).",
+     "truth": true,
+     "why": "Angka 46 jumlah total, XY laki-laki, del(5p) delesi lengan pendek kromosom 5.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    },
+    {
+     "text": "Penderita antara lain memiliki kepala kecil (mikrosefali), mata berjarak lebar, tonus otot rendah, dan keterbelakangan mental.",
+     "truth": true,
+     "why": "Itu ciri khas sindrom delesi 5p.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    },
+    {
+     "text": "Penderita cri du chat tidak dapat bertahan hidup lebih dari beberapa bulan seperti pada sindrom Patau.",
+     "truth": false,
+     "why": "Banyak penderita cri du chat bertahan hingga dewasa.",
+     "true_version": "Banyak penderita cri du chat bertahan hidup hingga dewasa, berbeda dengan sindrom Patau yang biasanya meninggal dalam tahun pertama.",
+     "misconception": "Menyamakan prognosis semua sindrom kromosom.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    },
+    {
+     "text": "Sel penderita cri du chat memiliki 45 kromosom karena sebagian kromosom hilang.",
+     "truth": false,
+     "why": "Delesi memperpendek satu kromosom 5; jumlah kromosom tetap 46.",
+     "true_version": "Sel penderita cri du chat tetap memiliki 46 kromosom, dengan satu kromosom 5 yang lebih pendek.",
+     "misconception": "Mengira kehilangan segmen sama dengan kehilangan satu kromosom.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    }
+   ],
+   "explanation": "Delesi hanya memperpendek satu kromosom; jumlah tetap 46. Penderita biasanya bertahan hidup lama dengan gangguan perkembangan."
+  },
+  {
+   "id": "bio.genetika_manusia.cri_du_chat.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.cri_du_chat"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sebab dan sifat sindrom cri du chat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sebagian kecil kasus berasal dari orang tua pembawa translokasi seimbang yang melibatkan kromosom 5.",
+     "truth": true,
+     "why": "Segregasi translokasi dapat menghasilkan gamet dengan delesi 5p.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    },
+    {
+     "text": "Delesi 5p menghilangkan banyak gen berdekatan sekaligus, sehingga penderita menunjukkan sindrom dengan banyak gejala.",
+     "truth": true,
+     "why": "Hilangnya satu segmen yang memuat banyak gen menimbulkan gejala beragam.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    },
+    {
+     "text": "Cri du chat disebabkan mutasi resesif pada satu gen di kromosom 5 sehingga hanya muncul bila kedua alel termutasi.",
+     "truth": false,
+     "why": "Penyebabnya hilangnya segmen berisi banyak gen pada satu kromosom 5, dan satu salinan yang hilang sudah cukup menimbulkan sindrom.",
+     "true_version": "Cri du chat disebabkan hilangnya segmen berisi banyak gen pada satu kromosom 5; hilangnya satu salinan sudah cukup menimbulkan gejala.",
+     "misconception": "Menganggap semua kelainan bawaan adalah mutasi gen tunggal resesif.",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    },
+    {
+     "text": "Cri du chat termasuk mutasi struktur kromosom (delesi), berbeda dari sindrom Down yang merupakan kelainan jumlah kromosom.",
+     "truth": true,
+     "why": "Down = trisomi (jumlah); cri du chat = delesi (struktur).",
+     "atom": "bio.genetika_manusia.cri_du_chat"
+    }
+   ],
+   "explanation": "Cri du chat adalah sindrom delesi (banyak gen hilang sekaligus), bukan penyakit satu gen resesif dan bukan kelainan jumlah kromosom."
+  },
+  {
+   "id": "bio.genetika_manusia.pengulangan_trinukleotida.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.pengulangan_trinukleotida"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penyakit akibat pengulangan trinukleotida.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gejala penyakit Huntington sudah tampak sejak bayi karena ulangan CAG merusak otak sejak lahir.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "Huntington bersifat neurodegeneratif progresif dan umumnya muncul pada usia dewasa.",
+     "true_version": "Gejala Huntington umumnya baru muncul pada usia dewasa (sekitar 30–50 tahun).",
+     "misconception": "Penyakit genetik dianggap selalu bergejala sejak lahir."
+    },
+    {
+     "text": "Jumlah pengulangan trinukleotida selalu tetap dari orang tua ke anak, seperti urutan DNA lainnya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "Ulangan ini tidak stabil dan dapat bertambah panjang ketika diwariskan.",
+     "true_version": "Jumlah pengulangan trinukleotida dapat bertambah dari generasi ke generasi (mutasi dinamis).",
+     "misconception": "Urutan berulang dianggap selalu disalin persis sama pada setiap pewarisan."
+    },
+    {
+     "text": "Pada sindrom fragile X, pengulangan CGG yang berlebih terdapat pada gen FMR1 di kromosom X.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "FMR1 terletak pada kromosom X dan tempat pengulangan CGG yang memanjang."
+    },
+    {
+     "text": "Pada penyakit Huntington, pengulangan CAG yang terlalu panjang pada gen HTT menghasilkan protein dengan rantai poliglutamin yang panjang.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "CAG menyandi glutamin, sehingga pengulangan CAG yang berlebih menghasilkan runtutan glutamin."
+    }
+   ],
+   "explanation": "Penyakit pengulangan trinukleotida disebabkan unit tiga basa yang berulang terlalu banyak (CAG pada HTT, CGG pada FMR1). Jumlah ulangan tidak stabil antargenerasi, dan Huntington bergejala pada usia dewasa."
+  },
+  {
+   "id": "bio.genetika_manusia.pengulangan_trinukleotida.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.pengulangan_trinukleotida"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Antisipasi berarti penyakit cenderung muncul lebih dini atau lebih berat pada generasi berikutnya seiring memanjangnya ulangan trinukleotida.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "Ulangan yang memanjang antargenerasi dikaitkan dengan onset lebih dini."
+    },
+    {
+     "text": "Orang normal memiliki sekitar 5–44 ulangan CGG pada gen FMR1, sedangkan mutasi penuh fragile X melebihi 200 ulangan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "Rentang normal jauh di bawah 200 ulangan yang menjadi ciri mutasi penuh."
+    },
+    {
+     "text": "Penambahan ulangan CGG pada mutasi penuh fragile X membuat protein FMRP dihasilkan lebih banyak.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "Mutasi penuh menyebabkan gen FMR1 dibungkam (termetilasi), sehingga FMRP sangat berkurang atau hilang.",
+     "true_version": "Pada mutasi penuh fragile X, protein FMRP dihasilkan sangat sedikit atau tidak ada.",
+     "misconception": "Ulangan yang lebih banyak dianggap menghasilkan produk gen yang lebih banyak."
+    },
+    {
+     "text": "Perempuan pembawa premutasi fragile X dapat mewariskan alel yang ulangannya meluas menjadi mutasi penuh kepada anaknya.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "Perluasan ulangan CGG dari premutasi menjadi mutasi penuh terjadi terutama lewat pembentukan ovum."
+    }
+   ],
+   "explanation": "Pada fragile X, jumlah ulangan CGG menentukan status: normal, premutasi, atau mutasi penuh. Mutasi penuh membungkam gen sehingga produk gen hilang, dan ulangan dapat meluas antargenerasi."
+  },
+  {
+   "id": "bio.genetika_manusia.pengulangan_trinukleotida.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.pengulangan_trinukleotida"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mutasi pengulangan trinukleotida dapat dilihat langsung dari kariotipe biasa sebagai perubahan jumlah kromosom.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "Perubahan ini hanya beberapa puluh sampai ratusan basa, terlalu kecil untuk tampak pada kariotipe.",
+     "true_version": "Pengulangan trinukleotida hanya dapat dipastikan dengan analisis DNA (misalnya PCR), bukan dari kariotipe biasa.",
+     "misconception": "Semua kelainan genetik dianggap terlihat pada kariotipe."
+    },
+    {
+     "text": "Fragile X hanya mengenai laki-laki karena gen FMR1 terletak pada kromosom Y.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "FMR1 berada pada kromosom X; perempuan juga dapat terkena, biasanya lebih ringan.",
+     "true_version": "Gen FMR1 terletak pada kromosom X, sehingga perempuan juga dapat terkena (umumnya lebih ringan).",
+     "misconception": "Penyakit yang lebih sering pada laki-laki dianggap terpaut kromosom Y."
+    },
+    {
+     "text": "Pada penyakit Huntington, makin sedikit ulangan CAG, makin dini penyakit muncul.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "Hubungannya terbalik: makin banyak ulangan CAG, makin dini onset.",
+     "true_version": "Makin banyak ulangan CAG, makin dini onset penyakit Huntington.",
+     "misconception": "Jumlah ulangan dianggap berbanding terbalik dengan keparahan."
+    },
+    {
+     "text": "Penyakit Huntington diwariskan secara autosom dominan, sehingga anak dari penderita heterozigot memiliki peluang 50% mewarisi alel mutan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+     "why": "Satu alel mutan cukup menimbulkan penyakit; gamet penderita heterozigot membawa alel mutan separuhnya."
+    }
+   ],
+   "explanation": "Huntington autosom dominan (50% risiko dari orang tua heterozigot); fragile X terpaut X dan menyerang kedua jenis kelamin; ulangan trinukleotida terlalu kecil untuk tampak pada kariotipe dan makin banyak ulangan berarti onset makin dini."
+  },
+  {
+   "id": "bio.genetika_manusia.diagnosis_prenatal.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.diagnosis_prenatal"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang amniosentesis dan sampling vilus korion.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sampling vilus korion dapat dilakukan lebih awal dalam kehamilan daripada amniosentesis, sekitar minggu ke-10 sampai ke-13.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "CVS bisa dilakukan pada trimester pertama, sedangkan amniosentesis biasanya setelah minggu ke-15."
+    },
+    {
+     "text": "Vilus korion adalah jaringan dari dinding rahim ibu, sehingga kariotipe yang didapat adalah kariotipe ibu.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "Vilus korion bagian plasenta yang berasal dari zigot, jadi kariotipenya mencerminkan janin.",
+     "true_version": "Vilus korion berasal dari janin, sehingga kariotipenya mencerminkan kariotipe janin.",
+     "misconception": "Plasenta dianggap seluruhnya berasal dari ibu."
+    },
+    {
+     "text": "Amniosentesis mengambil cairan ketuban yang mengandung sel janin, lalu sel itu dibiakkan untuk dibuat kariotipe.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "Sel janin yang terlepas ke cairan ketuban dapat dibiakkan dan dianalisis kromosomnya."
+    },
+    {
+     "text": "Amniosentesis sama sekali tidak berisiko bagi janin karena hanya mengambil cairan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "Amniosentesis adalah prosedur invasif dengan risiko kecil keguguran.",
+     "true_version": "Amniosentesis adalah prosedur invasif yang memiliki risiko kecil keguguran.",
+     "misconception": "Mengambil cairan dianggap tidak mengganggu janin."
+    }
+   ],
+   "explanation": "Amniosentesis dan CVS sama-sama mengambil sel yang berasal dari janin untuk dianalisis, tetapi waktu pengambilan berbeda; keduanya invasif dan memiliki risiko kecil."
+  },
+  {
+   "id": "bio.genetika_manusia.diagnosis_prenatal.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.diagnosis_prenatal"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pemeriksaan USG saja cukup untuk memastikan jumlah kromosom janin sehingga kariotipe tidak diperlukan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "USG hanya menampakkan struktur dan penanda; jumlah kromosom pasti ditentukan dari kariotipe.",
+     "true_version": "USG hanya memberi petunjuk; jumlah kromosom janin dipastikan dengan kariotipe.",
+     "misconception": "USG dianggap dapat melihat kromosom."
+    },
+    {
+     "text": "Konseling genetik hanya dilakukan setelah anak lahir dengan kelainan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "Konseling dapat dilakukan sebelum kehamilan, saat hamil, maupun sesudah anak lahir.",
+     "true_version": "Konseling genetik dapat dilakukan sebelum hamil, saat hamil, maupun setelah anak lahir.",
+     "misconception": "Konseling dianggap hanya untuk mencari penyebab setelah masalah terjadi."
+    },
+    {
+     "text": "Kariotipe janin yang normal menjamin bayi bebas dari semua penyakit genetik.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "Kariotipe hanya menunjukkan kelainan jumlah atau struktur kromosom yang besar, bukan mutasi gen tunggal yang kecil seperti fenilketonuria.",
+     "true_version": "Kariotipe normal hanya menyingkirkan kelainan kromosom besar, bukan semua penyakit genetik.",
+     "misconception": "Kariotipe normal dianggap berarti semua gen normal."
+    },
+    {
+     "text": "Konseling genetik membantu pasangan memahami risiko penyakit keturunan dan pilihan yang tersedia, sedangkan keputusan akhir tetap pada pasangan itu.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "Konselor menjelaskan informasi tanpa memaksa keputusan."
+    }
+   ],
+   "explanation": "Konseling genetik bersifat informatif dan dapat dilakukan kapan saja. USG tidak menggantikan kariotipe, dan kariotipe tidak mendeteksi mutasi gen tunggal kecil."
+  },
+  {
+   "id": "bio.genetika_manusia.diagnosis_prenatal.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.diagnosis_prenatal"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Risiko trisomi 21 meningkat seiring bertambahnya usia ibu, sehingga ibu hamil usia lanjut sering dianjurkan menjalani diagnosis prenatal.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "Nondisjungsi pada pembentukan ovum lebih sering terjadi pada ibu yang lebih tua."
+    },
+    {
+     "text": "Kariotipe dari sel janin hasil amniosentesis dapat menunjukkan trisomi 21, yaitu adanya tiga kromosom 21.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "Kariotipe memperlihatkan jumlah dan bentuk kromosom."
+    },
+    {
+     "text": "Kadar alfa-fetoprotein yang tinggi dalam cairan ketuban dapat menjadi petunjuk adanya cacat tabung saraf pada janin.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "AFP bocor ke cairan ketuban lebih banyak bila tabung saraf tidak menutup."
+    },
+    {
+     "text": "Sampling vilus korion tidak memiliki risiko keguguran, sedangkan amniosentesis berisiko.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.diagnosis_prenatal",
+     "why": "Kedua prosedur invasif memiliki risiko keguguran; risiko CVS sama atau sedikit lebih besar.",
+     "true_version": "Sampling vilus korion dan amniosentesis sama-sama memiliki risiko kecil keguguran.",
+     "misconception": "Prosedur yang lebih awal dianggap lebih aman."
+    }
+   ],
+   "explanation": "Usia ibu menjadi salah satu alasan diagnosis prenatal; kariotipe mendeteksi trisomi, AFP menjadi petunjuk cacat tabung saraf, dan kedua prosedur invasif berisiko kecil."
+  },
+  {
+   "id": "bio.genetika_manusia.buta_warna_hemofilia.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.buta_warna_hemofilia"
+   ],
+   "stem": "Seorang ibu pembawa buta warna (XᴮXᵇ) menikah dengan laki-laki bermata normal (XᴮY). Tentukan benar (B) atau salah (S) setiap pernyataan tentang anak-anak mereka.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua anak perempuan mereka berpenglihatan warna normal.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Ayah menurunkan Xᴮ kepada setiap anak perempuan, sehingga tidak ada yang XᵇXᵇ."
+    },
+    {
+     "text": "Peluang anak mereka (laki-laki atau perempuan) buta warna adalah 50%.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Dari empat kombinasi hanya XᵇY yang buta warna, jadi peluang untuk seluruh anak 1/4 = 25%.",
+     "true_version": "Peluang anak mereka buta warna (tanpa memandang jenis kelamin) adalah 25%.",
+     "misconception": "Peluang pada anak laki-laki dianggap berlaku untuk semua anak."
+    },
+    {
+     "text": "Semua anak perempuan mereka adalah pembawa.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Anak perempuan XᴮXᴮ atau XᴮXᵇ dengan peluang sama, jadi hanya separuh yang pembawa.",
+     "true_version": "Separuh anak perempuan mereka pembawa (XᴮXᵇ) dan separuhnya XᴮXᴮ.",
+     "misconception": "Anak perempuan dari ibu pembawa dianggap pasti pembawa."
+    },
+    {
+     "text": "Peluang seorang anak laki-laki mereka buta warna adalah 50%.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Anak laki-laki menerima X dari ibu: Xᴮ atau Xᵇ dengan peluang sama."
+    }
+   ],
+   "explanation": "Peluang untuk seluruh anak memakai empat kombinasi; peluang untuk anak laki-laki saja memakai dua kombinasi. Ayah normal selalu memberi Xᴮ kepada anak perempuan."
+  },
+  {
+   "id": "bio.genetika_manusia.buta_warna_hemofilia.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.buta_warna_hemofilia"
+   ],
+   "stem": "Seorang laki-laki penderita hemofilia (XʰY) menikah dengan perempuan normal homozigot (XᴴXᴴ). Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika anak perempuan mereka menikah dengan laki-laki normal, peluang anak perempuan dari pasangan itu menderita hemofilia adalah 50%.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Ayah normal selalu memberi Xᴴ kepada anak perempuan sehingga tidak ada anak perempuan yang XʰXʰ.",
+     "true_version": "Anak perempuan dari pasangan itu tidak ada yang menderita hemofilia (peluang 0%); separuhnya pembawa.",
+     "misconception": "Ibu pembawa dianggap menurunkan penyakit kepada separuh anaknya, termasuk anak perempuan."
+    },
+    {
+     "text": "Jika anak perempuan mereka menikah dengan laki-laki normal, peluang anak laki-laki dari pasangan itu menderita hemofilia adalah 50%.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Anak perempuan XᴴXʰ × XᴴY: anak laki-laki XᴴY atau XʰY dengan peluang sama."
+    },
+    {
+     "text": "Semua anak laki-laki mereka normal.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Anak laki-laki menerima Y dari ayah dan Xᴴ dari ibu."
+    },
+    {
+     "text": "Semua anak perempuan mereka adalah pembawa hemofilia.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Ayah menurunkan Xʰ kepada semua anak perempuan dan ibu menurunkan Xᴴ."
+    }
+   ],
+   "explanation": "Ayah yang sakit menurunkan Xʰ hanya kepada anak perempuan. Anak perempuan baru sakit bila mendapat Xʰ dari kedua orang tua."
+  },
+  {
+   "id": "bio.genetika_manusia.buta_warna_hemofilia.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.buta_warna_hemofilia"
+   ],
+   "stem": "Pasangan bermata normal memiliki seorang anak laki-laki buta warna. Tentukan benar (B) atau salah (S) setiap pernyataan tentang pasangan itu dan anak-anak mereka berikutnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ayah bergenotipe pembawa XᴮXᵇ karena buta warna bisa tersembunyi pada laki-laki.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Laki-laki hanya punya satu X (hemizigot), sehingga ayah bermata normal bergenotipe XᴮY.",
+     "true_version": "Ayah bermata normal bergenotipe XᴮY; laki-laki tidak dapat menjadi pembawa.",
+     "misconception": "Laki-laki dianggap dapat menjadi pembawa seperti perempuan."
+    },
+    {
+     "text": "Ibu bergenotipe heterozigot (XᴮXᵇ).",
+     "truth": true,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Anak laki-laki menerima Xᵇ dari ibu, sedangkan ibu sendiri bermata normal."
+    },
+    {
+     "text": "Peluang anak perempuan berikutnya buta warna adalah 25%.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Ayah bergenotipe XᴮY dan pasti menurunkan Xᴮ kepada anak perempuan, sehingga peluangnya 0.",
+     "true_version": "Anak perempuan berikutnya tidak mungkin buta warna (peluang 0%).",
+     "misconception": "Peluang dianggap sama untuk laki-laki dan perempuan."
+    },
+    {
+     "text": "Peluang anak berikutnya laki-laki dan buta warna adalah 1/4.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Peluang laki-laki 1/2 × peluang buta warna pada anak laki-laki 1/2 = 1/4."
+    }
+   ],
+   "explanation": "Anak laki-laki buta warna dari orang tua normal pasti menerima Xᵇ dari ibu pembawa. Ayah normal adalah XᴮY dan tidak dapat menjadi pembawa."
+  },
+  {
+   "id": "bio.genetika_manusia.buta_warna_hemofilia.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.buta_warna_hemofilia"
+   ],
+   "stem": "Seorang ibu pembawa hemofilia (XᴴXʰ) menikah dengan laki-laki penderita hemofilia (XʰY). Tentukan benar (B) atau salah (S) setiap pernyataan tentang anak-anak mereka.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang anak mereka (semua jenis kelamin) menderita hemofilia hanya 25%.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "XʰXʰ (1/4) dan XʰY (1/4) sama-sama sakit, sehingga total 1/2 = 50%.",
+     "true_version": "Peluang anak mereka menderita hemofilia adalah 50%.",
+     "misconception": "Hanya satu sel kotak Punnett yang dianggap menghasilkan penderita."
+    },
+    {
+     "text": "Peluang seorang anak laki-laki mereka menderita hemofilia adalah 50%.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Anak laki-laki menerima Xᴴ atau Xʰ dari ibu dengan peluang sama."
+    },
+    {
+     "text": "Peluang memperoleh anak perempuan pembawa (XᴴXʰ) adalah 50% dari seluruh anak.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "XᴴXʰ hanya 1 dari 4 kombinasi, yaitu 25% dari seluruh anak (50% dari anak perempuan).",
+     "true_version": "Anak perempuan pembawa (XᴴXʰ) berpeluang 25% dari seluruh anak.",
+     "misconception": "Peluang di antara anak perempuan dikira peluang dari seluruh anak."
+    },
+    {
+     "text": "Anak perempuan mereka tidak mungkin menderita hemofilia karena perempuan memiliki dua kromosom X.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+     "why": "Anak perempuan XʰXʰ menerima Xʰ dari ibu dan ayah; peluangnya 50% di antara anak perempuan.",
+     "true_version": "Separuh anak perempuan mereka menderita hemofilia (XʰXʰ).",
+     "misconception": "Perempuan dianggap selalu terlindung oleh X kedua."
+    }
+   ],
+   "explanation": "Gamet ibu Xᴴ atau Xʰ, gamet ayah Xʰ atau Y: XᴴXʰ, XʰXʰ, XᴴY, XʰY masing-masing 1/4. Bedakan peluang untuk seluruh anak dan peluang di antara anak laki-laki atau perempuan."
+  },
+  {
+   "id": "bio.genetika_manusia.golongan_darah_silsilah.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.golongan_darah_silsilah"
+   ],
+   "stem": "Seorang ibu bergolongan darah A dan ayah bergolongan darah B memiliki anak pertama bergolongan darah O. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Genotipe ibu adalah Iᴬi.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Anak ii menerima i dari ibu, sehingga ibu bergolongan A pasti membawa i."
+    },
+    {
+     "text": "Genotipe ayah adalah Iᴮi.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Anak ii menerima i dari ayah, sehingga ayah bergolongan B pasti membawa i."
+    },
+    {
+     "text": "Anak kedua mereka pasti bergolongan darah O seperti kakaknya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Setiap kehamilan bebas; peluang anak O hanya 1/4.",
+     "true_version": "Peluang anak kedua bergolongan O adalah 1/4; A, B, dan AB juga masing-masing 1/4.",
+     "misconception": "Golongan darah anak pertama dianggap menentukan anak berikutnya."
+    },
+    {
+     "text": "Pasangan ini tidak mungkin memiliki anak bergolongan AB karena golongan A dan B saling meniadakan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Iᴬ dan Iᴮ kodominan; peluang anak AB (IᴬIᴮ) adalah 1/4.",
+     "true_version": "Pasangan ini dapat memiliki anak AB dengan peluang 1/4.",
+     "misconception": "Alel A dan B dianggap tidak dapat muncul bersama."
+    }
+   ],
+   "explanation": "Anak O membuktikan kedua orang tua membawa alel i, jadi keduanya heterozigot (Iᴬi dan Iᴮi). Dari persilangan ini keempat golongan darah mungkin muncul dengan peluang sama."
+  },
+  {
+   "id": "bio.genetika_manusia.golongan_darah_silsilah.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.golongan_darah_silsilah"
+   ],
+   "stem": "Seorang ayah bergolongan darah AB menikah dengan ibu bergolongan darah O. Tentukan benar (B) atau salah (S) setiap pernyataan tentang anak-anak mereka.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika anak pertama bergolongan A, anak kedua pasti bergolongan B.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Setiap anak diperoleh independen; peluang A atau B tetap 1/2.",
+     "true_version": "Golongan darah anak kedua tidak ditentukan oleh anak pertama; peluang A dan B masing-masing 1/2.",
+     "misconception": "Hasil kehamilan sebelumnya dianggap mengimbangi hasil berikutnya."
+    },
+    {
+     "text": "Anak mereka dapat bergolongan darah AB karena ayah AB menurunkan kedua alelnya sekaligus.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Setiap gamet hanya membawa satu alel dari ayah (haploid), sehingga anak AB tidak mungkin dari ibu O.",
+     "true_version": "Anak mereka tidak mungkin bergolongan AB, karena gamet ayah hanya membawa Iᴬ atau Iᴮ dan ibu hanya memberi i.",
+     "misconception": "Gamet dianggap membawa kedua alel orang tua."
+    },
+    {
+     "text": "Peluang anak mereka bergolongan darah B adalah 50%.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Gamet ayah Iᴬ atau Iᴮ (masing-masing 1/2), ibu selalu i; B = Iᴮi dengan peluang 1/2."
+    },
+    {
+     "text": "Anak mereka dapat bergolongan darah O karena alel i dapat muncul pada setiap pasangan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Ayah AB tidak memiliki alel i, jadi anak tidak mungkin ii.",
+     "true_version": "Anak mereka tidak mungkin bergolongan O, karena ayah AB tidak memiliki alel i.",
+     "misconception": "Alel i dianggap selalu ada di setiap orang."
+    }
+   ],
+   "explanation": "Gamet ayah AB: Iᴬ atau Iᴮ; gamet ibu O: i. Anak hanya Iᴬi (A) atau Iᴮi (B), masing-masing 1/2, dan setiap kehamilan bersifat independen."
+  },
+  {
+   "id": "bio.genetika_manusia.golongan_darah_silsilah.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.golongan_darah_silsilah"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dua orang tua bergolongan darah A pasti hanya memiliki anak bergolongan darah A.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Jika keduanya Iᴬi, peluang anak O adalah 1/4.",
+     "true_version": "Dua orang tua bergolongan A yang keduanya Iᴬi dapat memiliki anak bergolongan O dengan peluang 1/4.",
+     "misconception": "Fenotipe sama dianggap berarti genotipe sama dan semua anak sama."
+    },
+    {
+     "text": "Anak bergolongan darah O berarti kedua orang tuanya masing-masing membawa alel i, meskipun golongan darah mereka bukan O.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "ii menerima satu i dari tiap orang tua; orang tua A atau B bisa heterozigot."
+    },
+    {
+     "text": "Anak bergolongan darah AB tidak mungkin berasal dari dua orang tua yang keduanya bergolongan darah O.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Orang tua O (ii) tidak memiliki Iᴬ maupun Iᴮ."
+    },
+    {
+     "text": "Jika seorang anak bergolongan darah O, salah satu orang tuanya tidak mungkin bergolongan darah AB.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+     "why": "Orang tua AB (IᴬIᴮ) tidak memiliki alel i untuk diturunkan."
+    }
+   ],
+   "explanation": "Gunakan syarat alel: anak O butuh dua alel i; anak AB butuh Iᴬ dan Iᴮ dari kedua orang tua. Orang tua dengan fenotipe sama dapat memiliki genotipe berbeda."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_gen_penyakit.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_gen_penyakit"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kelainan metabolisme bawaan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fenilketonuria diwariskan secara autosom resesif; gen yang bermutasi menyandi enzim fenilalanin hidroksilase.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Penderita memiliki dua alel mutan pada gen autosom itu."
+    },
+    {
+     "text": "Pada albinisme tirosinase-negatif, enzim tirosinase tidak berfungsi sehingga melanin tidak terbentuk dari tirosin.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Tirosinase mengkatalisis tahap awal pembentukan melanin."
+    },
+    {
+     "text": "Pada fenilketonuria, kadar fenilalanin dalam darah rendah karena enzim yang bermutasi bekerja terlalu aktif.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Enzim kehilangan fungsi, sehingga fenilalanin tidak dipecah dan kadarnya tinggi.",
+     "true_version": "Pada fenilketonuria, kadar fenilalanin darah tinggi karena enzim pengubahnya tidak berfungsi.",
+     "misconception": "Mutasi dianggap selalu membuat enzim terlalu aktif."
+    },
+    {
+     "text": "Fenilketonuria dan albinisme terjadi karena jumlah kromosom penderita berubah sehingga enzim hilang.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Keduanya akibat mutasi pada satu gen; jumlah kromosom penderita tetap 46.",
+     "true_version": "Fenilketonuria dan albinisme disebabkan mutasi gen tunggal, dengan jumlah kromosom tetap normal.",
+     "misconception": "Semua penyakit bawaan dianggap berasal dari kelainan jumlah kromosom."
+    }
+   ],
+   "explanation": "Penyakit metabolisme bawaan berasal dari mutasi gen tunggal yang menghilangkan fungsi enzim sehingga jalur metabolisme terhenti: PKU pada fenilalanin hidroksilase, albinisme pada tirosinase."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_gen_penyakit.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_gen_penyakit"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bayi fenilketonuria yang terdeteksi lewat skrining bayi baru lahir dan diberi diet rendah fenilalanin dapat terhindar dari keterbelakangan mental.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Fenilalanin yang menumpuk merusak otak; membatasi asupannya mencegah kerusakan."
+    },
+    {
+     "text": "Pembawa (heterozigot) fenilketonuria menunjukkan gejala yang sama beratnya karena satu alel mutan sudah cukup menimbulkan penyakit.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Satu alel normal cukup membuat enzim fungsional, sehingga pembawa sehat.",
+     "true_version": "Pembawa fenilketonuria (heterozigot) umumnya sehat karena satu alel normal menghasilkan enzim yang cukup.",
+     "misconception": "Alel mutan dianggap selalu dominan."
+    },
+    {
+     "text": "Albinisme dapat disembuhkan dengan menambah tirosin dalam makanan karena penderita kekurangan bahan baku melanin.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Bahan baku tirosin cukup; yang rusak adalah enzim tirosinase, sehingga tirosin tambahan tidak membantu.",
+     "true_version": "Albinisme tidak disebabkan kekurangan tirosin, melainkan enzim tirosinase yang tidak berfungsi.",
+     "misconception": "Kelainan dianggap akibat kekurangan bahan baku, bukan enzim."
+    },
+    {
+     "text": "Dua orang tua bermata dan berkulit normal tidak mungkin memiliki anak albino.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Jika keduanya pembawa (heterozigot), peluang anak albino adalah 25%.",
+     "true_version": "Dua orang tua normal yang keduanya pembawa dapat memiliki anak albino dengan peluang 25%.",
+     "misconception": "Orang tua normal dianggap tidak mungkin membawa alel resesif."
+    }
+   ],
+   "explanation": "Kelainan ini autosom resesif: pembawa sehat, orang tua normal dapat memiliki anak sakit. Pada PKU kerusakan diatasi dengan membatasi fenilalanin, sedangkan pada albinisme enzim yang rusak, bukan bahan bakunya."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_gen_penyakit.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_gen_penyakit"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gagasan satu gen–satu enzim menyatakan bahwa mutasi pada sebuah gen dapat membuat enzim tertentu tidak berfungsi dan menghentikan satu tahap jalur metabolisme.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Gen menyandi enzim; kerusakannya menghalangi tahap yang dikatalisisnya."
+    },
+    {
+     "text": "Pada fenilketonuria, fenilalanin menumpuk dan sebagian diubah menjadi asam fenilpiruvat yang keluar melalui urine.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Jalur utama terhenti, sehingga jalur samping menghasilkan asam fenilpiruvat."
+    },
+    {
+     "text": "Dua orang tua pembawa albinisme berpeluang 25% memiliki anak albino pada setiap kehamilan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Aa × Aa menghasilkan aa dengan peluang 1/4."
+    },
+    {
+     "text": "Penderita albinisme tidak mampu membuat melanin karena tidak memiliki melanosit sama sekali.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+     "why": "Melanosit ada; yang tidak berfungsi adalah enzim tirosinase di dalamnya.",
+     "true_version": "Penderita albinisme memiliki melanosit, tetapi melanosit itu tidak dapat membuat melanin karena tirosinase tidak berfungsi.",
+     "misconception": "Kekurangan pigmen dianggap berarti tidak ada selnya."
+    }
+   ],
+   "explanation": "Mutasi gen enzim menghentikan jalur metabolisme: bahan sebelum tahap rusak menumpuk. Pada albinisme sel pigmen ada tetapi enzimnya tidak berfungsi."
+  },
+  {
+   "id": "bio.genetika_manusia.nondisjungsi_kelamin.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.nondisjungsi_kelamin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang asal kariotipe 47,XXY dan 47,XYY.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Anak 47,XXY dapat berasal dari sperma XY yang bertemu ovum X.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Sperma yang membawa X dan Y sekaligus ditambah ovum X menghasilkan tiga kromosom kelamin XXY."
+    },
+    {
+     "text": "Anak 47,XYY berasal dari sperma YY yang dihasilkan oleh nondisjungsi meiosis II pada ayah.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Pada meiosis II kromatid Y saudara tidak berpisah sehingga sperma YY."
+    },
+    {
+     "text": "Sperma XY dapat dihasilkan oleh nondisjungsi pada meiosis II.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Pada meiosis II yang berpisah adalah kromatid saudara; kegagalannya menghasilkan XX atau YY, bukan XY.",
+     "true_version": "Sperma XY hanya berasal dari nondisjungsi meiosis I; nondisjungsi meiosis II menghasilkan sperma XX, YY, atau tanpa kromosom kelamin.",
+     "misconception": "X dan Y dianggap bersaudara, bukan homolog."
+    },
+    {
+     "text": "Kariotipe 47,XXY hanya dapat terjadi akibat kelainan pada pembentukan sperma ayah.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Ovum XX dari ibu yang dibuahi sperma Y juga menghasilkan XXY.",
+     "true_version": "Kariotipe 47,XXY dapat berasal dari ayah (sperma XY) atau dari ibu (ovum XX bertemu sperma Y).",
+     "misconception": "Kelainan jumlah kromosom dianggap selalu berasal dari ayah."
+    }
+   ],
+   "explanation": "Tentukan dulu gamet apa yang bertemu: XXY dari ovum X + sperma XY (meiosis I ayah) atau ovum XX + sperma Y (ibu); XYY dari sperma YY (meiosis II ayah)."
+  },
+  {
+   "id": "bio.genetika_manusia.nondisjungsi_kelamin.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.nondisjungsi_kelamin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sindrom Turner (45,X).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sindrom Turner terbentuk bila ovum XX dibuahi oleh sperma Y.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Kombinasi itu menghasilkan XXY (Klinefelter), bukan 45,X.",
+     "true_version": "Ovum XX dibuahi sperma Y menghasilkan 47,XXY (Klinefelter).",
+     "misconception": "Kariotipe XXY dan X dikira sama."
+    },
+    {
+     "text": "Gamet tanpa kromosom kelamin hanya dapat dihasilkan oleh nondisjungsi meiosis I; meiosis II tidak dapat menghasilkannya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Kegagalan pemisahan pada meiosis I maupun II dapat menghasilkan gamet tanpa kromosom kelamin.",
+     "true_version": "Gamet tanpa kromosom kelamin dapat dihasilkan oleh nondisjungsi meiosis I maupun meiosis II.",
+     "misconception": "Nondisjungsi meiosis II dianggap tidak menimbulkan gamet nullisomik."
+    },
+    {
+     "text": "Sindrom Turner dapat terjadi bila ovum normal X dibuahi oleh sperma yang tidak membawa kromosom kelamin.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Ovum X + sperma tanpa kromosom kelamin menghasilkan X saja."
+    },
+    {
+     "text": "Ovum tanpa kromosom X yang dibuahi sperma Y menghasilkan bayi 45,Y yang lahir hidup.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Zigot tanpa X (45,Y) tidak dapat bertahan dan gugur pada tahap awal.",
+     "true_version": "Zigot 45,Y tidak dapat hidup karena tidak memiliki kromosom X; gugur pada awal kehamilan.",
+     "misconception": "Setiap kombinasi gamet dianggap menghasilkan bayi hidup."
+    }
+   ],
+   "explanation": "Sindrom Turner berasal dari satu gamet normal dan satu gamet tanpa kromosom kelamin. Kromosom X mutlak diperlukan untuk bertahan hidup."
+  },
+  {
+   "id": "bio.genetika_manusia.nondisjungsi_kelamin.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.nondisjungsi_kelamin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada nondisjungsi meiosis I ibu, ovum XX yang dihasilkan membawa dua kromosom X yang berasal dari kakek dan nenek dari pihak ibu.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Kedua X berasal dari pasangan homolog yang gagal berpisah."
+    },
+    {
+     "text": "Pada nondisjungsi meiosis II ibu, ovum XX yang dihasilkan membawa dua kromosom X yang identik (kecuali pada segmen pindah silang).",
+     "truth": true,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Dua salinan dari satu kromosom X yang sama masuk ke ovum."
+    },
+    {
+     "text": "Ovum XX yang dibuahi oleh sperma X menghasilkan kariotipe 47,XXX.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Ada tiga kromosom X pada zigot."
+    },
+    {
+     "text": "Nondisjungsi pada meiosis II terjadi karena kromosom homolog gagal berpisah.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+     "why": "Pada meiosis II yang gagal berpisah adalah kromatid saudara; homolog sudah dipisah pada meiosis I.",
+     "true_version": "Nondisjungsi meiosis II terjadi karena kromatid saudara gagal berpisah.",
+     "misconception": "Meiosis I dan II dianggap memisahkan struktur yang sama."
+    }
+   ],
+   "explanation": "Nondisjungsi meiosis I melibatkan kromosom homolog (dua X berbeda asal), nondisjungsi meiosis II melibatkan kromatid saudara (dua X identik)."
+  },
+  {
+   "id": "bio.genetika_manusia.inversi_pindah_silang.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.inversi_pindah_silang"
+   ],
+   "stem": "Seorang individu heterozigot untuk inversi pada satu kromosom. Tentukan benar (B) atau salah (S) tiap pernyataan tentang meiosisnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada profase I, homolog normal dan homolog terinversi membentuk lengkungan (loop) agar segmen yang sama dapat berpasangan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Segmen terbalik hanya bisa berpasangan gen demi gen bila salah satu homolog melengkung membentuk loop."
+    },
+    {
+     "text": "Pindah silang tidak pernah terjadi di dalam segmen terinversi karena kedua homolog tidak dapat berpasangan di sana.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Homolog tetap berpasangan lewat loop, sehingga pindah silang dapat terjadi; yang bermasalah adalah produknya.",
+     "true_version": "Pindah silang dapat terjadi di dalam loop, tetapi kromatid rekombinan yang dihasilkan tidak seimbang sehingga zigotnya umumnya tidak hidup.",
+     "misconception": "Mengira inversi mencegah pindah silang secara fisik, padahal yang tidak muncul adalah keturunan rekombinannya."
+    },
+    {
+     "text": "Pada inversi parasentrik, pindah silang di dalam loop menghasilkan satu kromatid disentrik dan satu fragmen asentrik.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Segmen terinversi tidak memuat sentromer, sehingga tukar potong menghasilkan kromatid dengan dua sentromer dan fragmen tanpa sentromer."
+    },
+    {
+     "text": "Pada inversi perisentrik, kromatid rekombinan membawa semua gen dalam jumlah lengkap sehingga zigotnya berkembang normal.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Kromatid rekombinan perisentrik membawa satu bagian ganda dan satu bagian hilang (duplikasi dan delesi).",
+     "true_version": "Kromatid rekombinan pada inversi perisentrik membawa duplikasi dan delesi, sehingga zigotnya umumnya tidak hidup.",
+     "misconception": "Mengira karena tidak ada gen yang hilang pada kromosom terinversi, semua produk pindah silangnya juga lengkap."
+    }
+   ],
+   "explanation": "Kunci: inversi heterozigot membentuk loop dan pindah silang di dalamnya tetap terjadi, tetapi menghasilkan kromatid tidak seimbang (disentrik/asentrik atau duplikasi-delesi)."
+  },
+  {
+   "id": "bio.genetika_manusia.inversi_pindah_silang.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.inversi_pindah_silang"
+   ],
+   "stem": "Inversi sering dikaitkan dengan 'berkurangnya rekombinasi'. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Inversi hanya mengubah urutan gen pada segmen tertentu; jumlah gen pada kromosom itu tidak berubah.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Segmen dibalik 180° tanpa ada materi yang hilang atau bertambah."
+    },
+    {
+     "text": "Individu homozigot inversi (kedua homolog terinversi sama) membentuk loop inversi saat berpasangan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Kedua homolog memiliki urutan yang sama sehingga dapat berpasangan lurus tanpa loop.",
+     "true_version": "Individu homozigot inversi berpasangan lurus tanpa loop karena kedua homolognya berurutan sama; loop hanya pada heterozigot.",
+     "misconception": "Mengira setiap kromosom terinversi, apa pun genotipnya, selalu membentuk loop."
+    },
+    {
+     "text": "Pada heterozigot inversi, keturunan hidup yang berasal dari pindah silang di dalam segmen terinversi jarang ditemukan, sehingga frekuensi rekombinan tampak menurun.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Gamet rekombinan menghasilkan zigot tidak seimbang yang mati, sehingga hanya sedikit rekombinan yang teramati."
+    },
+    {
+     "text": "Gamet yang membawa kromosom normal utuh atau kromosom terinversi utuh (tanpa pindah silang di loop) tetap seimbang dan dapat menghasilkan zigot hidup.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Gamet nonrekombinan memuat seluruh gen dalam jumlah yang benar."
+    }
+   ],
+   "explanation": "Kunci: inversi tidak menambah atau mengurangi gen; efek pada rekombinasi muncul karena produk pindah silang di dalam loop tidak hidup."
+  },
+  {
+   "id": "bio.genetika_manusia.inversi_pindah_silang.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.inversi_pindah_silang"
+   ],
+   "stem": "Seorang pembawa inversi heterozigot pada satu kromosom autosom tampak sehat. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fragmen asentrik hasil pindah silang inversi parasentrik ditarik rata ke kedua kutub karena memiliki sentromer sendiri.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Fragmen asentrik justru tidak memiliki sentromer, sehingga tidak terikat benang spindel dan umumnya hilang.",
+     "true_version": "Fragmen asentrik tidak memiliki sentromer sehingga tidak ditarik ke kutub dan umumnya hilang.",
+     "misconception": "Mengira setiap potongan kromosom otomatis ikut terdistribusi ke sel anak."
+    },
+    {
+     "text": "Inversi perisentrik hanya mengubah urutan gen, sehingga tidak mungkin mengubah perbandingan panjang lengan pendek dan lengan panjang.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Karena sentromer ada di dalam segmen terbalik, letaknya relatif terhadap ujung kromosom bergeser, dan perbandingan lengan dapat berubah.",
+     "true_version": "Inversi perisentrik dapat mengubah posisi sentromer dan perbandingan panjang kedua lengan.",
+     "misconception": "Mengira inversi tidak pernah mengubah bentuk kromosom karena tidak ada materi yang hilang."
+    },
+    {
+     "text": "Pembawa inversi heterozigot dapat tampak sehat, tetapi sebagian gametnya tidak seimbang sehingga kesuburannya dapat menurun.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Fenotipnya normal bila tidak ada gen penting yang rusak, tetapi pindah silang di loop menghasilkan gamet tidak seimbang."
+    },
+    {
+     "text": "Bila satu pindah silang terjadi di dalam loop inversi perisentrik, dua dari empat kromatid yang terbentuk membawa duplikasi dan delesi.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.inversi_pindah_silang",
+     "why": "Dua kromatid yang ikut bertukar menjadi rekombinan tidak seimbang; dua lainnya tetap parental."
+    }
+   ],
+   "explanation": "Kunci: akibat inversi muncul pada pembawa heterozigot lewat gamet tidak seimbang, sedangkan fenotip pembawa biasanya normal."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_titik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_titik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang jenis mutasi titik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada mutasi diam, kodon berubah menjadi kodon lain yang menyandi asam amino yang sama, misalnya GAA menjadi GAG.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Keduanya menyandi asam glutamat; urutan protein tidak berubah."
+    },
+    {
+     "text": "Mutasi diam tidak mungkin terjadi pada DNA karena setiap perubahan satu basa pasti mengubah asam amino.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Kode genetik degeneratif: banyak asam amino disandi oleh beberapa kodon, biasanya berbeda pada basa ketiga.",
+     "true_version": "Mutasi diam mungkin terjadi karena kode genetik bersifat degeneratif, sehingga perubahan basa dapat menghasilkan asam amino yang sama.",
+     "misconception": "Mengira setiap perubahan basa selalu mengubah asam amino."
+    },
+    {
+     "text": "Pada mutasi nonsense, kodon asam amino berubah menjadi kodon stop sehingga translasi berhenti lebih awal.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Protein yang terbentuk lebih pendek dari normal."
+    },
+    {
+     "text": "Pada mutasi missense, kodon asam amino berubah menjadi kodon stop.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Perubahan menjadi kodon stop adalah ciri mutasi nonsense.",
+     "true_version": "Pada mutasi missense, kodon berubah menjadi kodon yang menyandi asam amino lain.",
+     "misconception": "Menukar pengertian missense dan nonsense."
+    }
+   ],
+   "explanation": "Kunci: bedakan akibat kodon baru: asam amino sama (diam), asam amino lain (salah arti), atau stop (tanpa arti)."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_titik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_titik"
+   ],
+   "stem": "Gunakan tabel kodon untuk menilai tiap pernyataan tentang perubahan pada mRNA berikut (Gln: CAG; Tyr: UAU dan UAC; Glu: GAG; Val: GUG; stop: UAA, UAG, UGA).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perubahan GAG menjadi GUG adalah mutasi missense karena asam glutamat diganti valin.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Satu asam amino diganti asam amino lain; inilah perubahan pada β-globin penderita anemia sel sabit."
+    },
+    {
+     "text": "Mutasi missense selalu menghasilkan protein yang sama sekali tidak berfungsi.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Akibat bergantung pada letak dan sifat asam amino pengganti; ada yang hampir tanpa efek.",
+     "true_version": "Dampak mutasi missense bervariasi, dari hampir tanpa efek sampai hilangnya fungsi protein.",
+     "misconception": "Menganggap semua mutasi yang mengubah asam amino pasti merusak fungsi total."
+    },
+    {
+     "text": "Perubahan UAU menjadi UAC adalah mutasi missense.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Kedua kodon menyandi tirosin, jadi asam amino tidak berubah.",
+     "true_version": "Perubahan UAU menjadi UAC adalah mutasi diam karena keduanya menyandi tirosin.",
+     "misconception": "Menganggap setiap substitusi basa mengubah asam amino."
+    },
+    {
+     "text": "Perubahan CAG menjadi UAG pada mRNA adalah mutasi nonsense.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "CAG menyandi glutamin, UAG adalah kodon stop."
+    }
+   ],
+   "explanation": "Kunci: baca kodon lama dan baru, lalu bandingkan asam aminonya."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_titik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_titik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang mutasi titik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Transisi adalah penggantian purin oleh pirimidin atau sebaliknya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Itu definisi transversi; transisi adalah purin ke purin atau pirimidin ke pirimidin.",
+     "true_version": "Transisi adalah purin diganti purin (A↔G) atau pirimidin diganti pirimidin (C↔T); purin↔pirimidin adalah transversi.",
+     "misconception": "Menukar pengertian transisi dan transversi."
+    },
+    {
+     "text": "Mutasi nonsense di dekat awal gen umumnya menghasilkan protein yang jauh lebih pendek dan lebih berat dampaknya daripada mutasi nonsense di dekat akhir gen.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Semakin awal kodon stop muncul, semakin sedikit asam amino yang terbentuk."
+    },
+    {
+     "text": "Mutasi pada basa ketiga kodon lebih sering menjadi mutasi diam daripada mutasi pada basa pertama atau kedua.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Kodon sinonim umumnya berbeda pada basa ketiga."
+    },
+    {
+     "text": "Mutasi titik berupa penggantian satu pasang basa oleh pasangan basa lain.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_titik",
+     "why": "Itulah definisi substitusi basa tunggal."
+    }
+   ],
+   "explanation": "Kunci: akibat mutasi titik dilihat dari kodon baru dan letaknya pada kodon dan gen."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_geser.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_geser"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang insersi dan delesi nukleotida pada daerah penyandi gen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Delesi dua nukleotida tidak menggeser kerangka baca karena jumlahnya genap.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Yang menentukan adalah kelipatan tiga, bukan genap atau ganjil; dua bukan kelipatan tiga.",
+     "true_version": "Delesi dua nukleotida menggeser kerangka baca karena dua bukan kelipatan tiga.",
+     "misconception": "Mengira genap atau ganjil menentukan pergeseran, bukan kelipatan tiga."
+    },
+    {
+     "text": "Penyisipan tiga nukleotida berurutan selalu menggeser kerangka baca sehingga semua kodon di hilirnya berubah.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Tiga adalah kelipatan tiga, jadi kerangka baca tetap dan hanya satu asam amino bertambah (atau satu kodon berubah).",
+     "true_version": "Penyisipan tiga nukleotida menjaga kerangka baca; hanya menambah satu asam amino tanpa mengubah kodon di hilirnya.",
+     "misconception": "Mengira setiap insersi, berapa pun jumlahnya, menggeser kerangka baca."
+    },
+    {
+     "text": "Mutasi pergeseran rangka hanya mengubah kodon tempat mutasi terjadi, sedangkan kodon lainnya tetap sama.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Pergeseran mengubah pengelompokan basa untuk seluruh kodon di hilir titik mutasi.",
+     "true_version": "Mutasi pergeseran rangka mengubah semua kodon di hilir titik mutasi, bukan hanya satu kodon.",
+     "misconception": "Menyamakan dampak frameshift dengan mutasi substitusi tunggal."
+    },
+    {
+     "text": "Delesi satu nukleotida menggeser kerangka baca sehingga kodon di hilir titik delesi berubah.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Satu basa hilang membuat pengelompokan tiga-tiga bergeser untuk seluruh sisa urutan."
+    }
+   ],
+   "explanation": "Kunci: ukur jumlah basa yang bertambah atau berkurang terhadap kelipatan tiga."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_geser.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_geser"
+   ],
+   "stem": "Sebuah mRNA bagian penyandi dibaca dari awal: 5'-AUG GAA CUG AAA UGA-3' (spasi hanya penanda kodon). Tentukan benar (B) atau salah (S) tiap pernyataan. (Met: AUG; Glu: GAA; Leu: CUG; Lys: AAA; Asn: AAC, AAU; UGA: stop.)",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Urutan normal ini menyandi empat asam amino (Met-Glu-Leu-Lys) sebelum kodon stop.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Kodon UGA adalah stop, jadi hanya empat kodon pertama yang diterjemahkan."
+    },
+    {
+     "text": "Bila nukleotida G ke-4 (huruf G pada GAA) hilang, kodon berikutnya terbaca AAC lalu UGA, sehingga protein hanya Met-Asn.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Urutan baru: AUG AAC UGA AAU GA; kodon stop muncul lebih dini."
+    },
+    {
+     "text": "Bila ketiga nukleotida GAA dihapus seluruhnya, kerangka baca bergeser sehingga semua kodon sesudahnya berubah.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Tiga adalah kelipatan tiga; kodon sesudahnya tetap CUG AAA UGA.",
+     "true_version": "Penghapusan GAA menjaga kerangka baca; protein menjadi Met-Leu-Lys, hanya kehilangan satu asam amino (Glu).",
+     "misconception": "Mengira delesi kodon utuh pun menggeser kerangka."
+    },
+    {
+     "text": "Satu insersi dan satu delesi nukleotida di tempat yang berdekatan dapat memulihkan kerangka baca di hilirnya.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Efek +1 dan −1 saling meniadakan, sehingga hanya segmen di antaranya yang terbaca salah."
+    }
+   ],
+   "explanation": "Kunci: tulis ulang urutan setelah perubahan, kelompokkan tiga-tiga dari AUG, lalu baca kodonnya."
+  },
+  {
+   "id": "bio.genetika_manusia.mutasi_geser.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutasi_geser"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang mutasi insersi/delesi dan akibatnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mutasi pergeseran rangka tidak mungkin menghasilkan protein yang lebih panjang daripada normal.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Bila kodon stop asli ikut berubah, translasi dapat berlanjut sampai kodon stop berikutnya.",
+     "true_version": "Mutasi pergeseran rangka dapat menghasilkan protein yang lebih panjang bila kodon stop asli menjadi kodon lain.",
+     "misconception": "Mengira frameshift selalu memperpendek protein."
+    },
+    {
+     "text": "Pada mutasi pergeseran rangka, asam amino yang berada di hulu titik mutasi juga ikut berubah.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Kodon di hulu sudah terbaca dengan kerangka benar sebelum titik mutasi.",
+     "true_version": "Asam amino di hulu titik mutasi tidak berubah; hanya kodon di hilirnya yang bergeser.",
+     "misconception": "Mengira kerangka baca bergeser untuk seluruh gen, termasuk bagian sebelum mutasi."
+    },
+    {
+     "text": "Pergeseran rangka yang terjadi dekat akhir gen cenderung berdampak lebih ringan daripada yang terjadi dekat awal gen.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Lebih sedikit asam amino yang berubah bila titik mutasi berada di dekat ujung."
+    },
+    {
+     "text": "Delesi tiga pasang basa ΔF508 pada gen CFTR menghilangkan satu asam amino fenilalanin tanpa menggeser kerangka baca.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutasi_geser",
+     "why": "Tiga basa yang hilang adalah kelipatan tiga, jadi kerangka tetap dan hanya satu asam amino hilang."
+    }
+   ],
+   "explanation": "Kunci: pergeseran berlaku ke arah hilir dari titik mutasi, dan hanya jika jumlah basa bukan kelipatan tiga."
+  },
+  {
+   "id": "bio.genetika_manusia.mutagen.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutagen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang mutagen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sinar X hanya menimbulkan mutasi pada sel tubuh (somatik) dan tidak pernah pada sel kelamin.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Radiasi dapat memutasi sel mana pun, termasuk sel germinal, yang kemudian diwariskan.",
+     "true_version": "Sinar X dapat memutasi sel somatik maupun sel germinal; mutasi pada sel germinal dapat diwariskan.",
+     "misconception": "Mengira efek radiasi tidak dapat diturunkan."
+    },
+    {
+     "text": "Sinar X termasuk radiasi pengion yang dapat mematahkan untai DNA.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Energinya cukup tinggi untuk merusak ikatan pada tulang punggung DNA."
+    },
+    {
+     "text": "Dimer timin terbentuk antara timin pada dua untai yang berseberangan dan menggantikan ikatan hidrogen pasangan A–T.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Dimer terbentuk di antara basa bersebelahan pada satu untai, bukan antaruntai.",
+     "true_version": "Dimer timin terbentuk antara dua timin yang bersebelahan pada untai yang sama.",
+     "misconception": "Membayangkan dimer sebagai ikatan silang antaruntai."
+    },
+    {
+     "text": "Sinar UV menyebabkan terbentuknya dimer timin, yaitu ikatan kovalen antara dua timin yang bersebelahan pada untai DNA yang sama.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Itulah kerusakan khas akibat UV."
+    }
+   ],
+   "explanation": "Kunci: kenali kerusakan khas tiap mutagen dan bahwa mutagen bekerja pada sel apa pun yang terpapar."
+  },
+  {
+   "id": "bio.genetika_manusia.mutagen.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutagen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang mutagen kimia dan perbaikan DNA.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Zat interkalasi seperti akridin menyisip di antara pasangan basa dan dapat menyebabkan mutasi pergeseran rangka.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Penyisipan zat itu menyebabkan penambahan atau pengurangan basa saat replikasi."
+    },
+    {
+     "text": "Mutagen menimbulkan mutasi terarah, yaitu cenderung ke arah yang menguntungkan bagi organisme.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Mutagen meningkatkan laju mutasi secara acak; kebanyakan mutasi netral atau merugikan.",
+     "true_version": "Mutagen menimbulkan mutasi yang acak, tidak terarah pada sifat yang menguntungkan.",
+     "misconception": "Mengira organisme 'membutuhkan' mutasi tertentu sehingga mutagen mengarahkannya."
+    },
+    {
+     "text": "Pada penderita xeroderma pigmentosum, perbaikan eksisi nukleotida cacat sehingga kerusakan akibat UV tidak diperbaiki dengan baik.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Karena itu penderita sangat peka terhadap sinar matahari dan rentan kanker kulit."
+    },
+    {
+     "text": "5-bromourasil adalah analog basa yang dapat tersisip ke DNA dan lebih mudah salah berpasangan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Analog basa mirip basa normal sehingga ikut dalam replikasi tetapi menyebabkan kesalahan pasangan."
+    }
+   ],
+   "explanation": "Kunci: mutagen kimia bekerja lewat mekanisme berbeda, sel punya sistem perbaikan, dan mutasi yang timbul tidak terarah."
+  },
+  {
+   "id": "bio.genetika_manusia.mutagen.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mutagen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang mutagen.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sinar UV menembus jauh ke dalam tubuh sehingga merusak DNA organ dalam sama seperti sinar X.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "UV berdaya tembus rendah, sehingga efeknya terutama pada kulit dan mata.",
+     "true_version": "Sinar UV berdaya tembus rendah dan terutama merusak DNA sel kulit, sedangkan sinar X menembus lebih dalam.",
+     "misconception": "Menyamakan daya tembus UV dengan sinar X."
+    },
+    {
+     "text": "Sinar X kurang berbahaya bagi DNA daripada sinar UV karena energinya lebih rendah.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Sinar X berenergi jauh lebih tinggi daripada UV dan merupakan radiasi pengion.",
+     "true_version": "Sinar X berenergi lebih tinggi daripada UV dan dapat mematahkan DNA.",
+     "misconception": "Mengira bahaya radiasi hanya ditentukan oleh seberapa tampak efeknya pada kulit."
+    },
+    {
+     "text": "Benzo[a]piren dalam asap tembakau adalah contoh mutagen kimia.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Senyawa ini membentuk gabungan dengan DNA dan menyebabkan kesalahan replikasi."
+    },
+    {
+     "text": "Dimer timin tidak dapat diperbaiki sel sehingga selalu menjadi mutasi permanen.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mutagen",
+     "why": "Sel memiliki perbaikan eksisi nukleotida yang membuang dimer dan menggantinya.",
+     "true_version": "Dimer timin dapat dibuang oleh perbaikan eksisi nukleotida; hanya yang lolos perbaikan menjadi mutasi.",
+     "misconception": "Mengira kerusakan DNA selalu menjadi mutasi."
+    }
+   ],
+   "explanation": "Kunci: bandingkan daya tembus dan energi mutagen fisik, dan ingat adanya perbaikan DNA."
+  },
+  {
+   "id": "bio.genetika_manusia.silsilah_mitokondria.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.silsilah_mitokondria"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang pewarisan kelainan DNA mitokondria.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mitokondria zigot hampir seluruhnya berasal dari sitoplasma sel telur ibu.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "Sel telur menyumbang sitoplasma, sedangkan mitokondria sperma tidak ikut diwariskan."
+    },
+    {
+     "text": "Ayah penderita kelainan mtDNA menurunkannya kepada semua anaknya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "Ayah tidak menurunkan mtDNA kepada anaknya.",
+     "true_version": "Ayah penderita kelainan mtDNA tidak menurunkannya kepada anak-anaknya.",
+     "misconception": "Mengira kedua orang tua menyumbang mitokondria sama seperti kromosom inti."
+    },
+    {
+     "text": "Pria penderita kelainan mtDNA tidak menurunkan sifat itu kepada anak-anaknya.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "mtDNA anaknya berasal dari ibunya."
+    },
+    {
+     "text": "Kelainan mtDNA dari ibu penderita hanya muncul pada anak perempuannya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "Ibu menurunkan mtDNA kepada anak laki-laki dan perempuan.",
+     "true_version": "Ibu penderita menurunkan kelainan mtDNA kepada anak laki-laki maupun perempuan.",
+     "misconception": "Mengira pewarisan lewat ibu berarti hanya ke anak perempuan, seperti tertaut X."
+    }
+   ],
+   "explanation": "Kunci: mtDNA berasal dari sel telur, sehingga jalurnya hanya lewat ibu."
+  },
+  {
+   "id": "bio.genetika_manusia.silsilah_mitokondria.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.silsilah_mitokondria"
+   ],
+   "stem": "Dalam suatu keluarga, seorang ibu menderita suatu penyakit, ayahnya sehat. Mereka punya empat anak (dua laki-laki, dua perempuan) dan keempatnya menderita. Salah satu anak perempuannya menikah dengan pria sehat dan ketiga anak mereka menderita. Salah satu anak laki-laki penderita menikah dengan perempuan sehat dan punya seorang anak perempuan dan seorang anak laki-laki, keduanya sehat. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Seandainya ayah yang menderita dan ibu sehat (pewarisan mitokondria), semua anak mereka akan terkena.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "Ayah tidak menurunkan mtDNA, sehingga anak-anaknya tidak terkena.",
+     "true_version": "Pada pewarisan mitokondria, ayah penderita dengan ibu sehat tidak punya anak yang terkena.",
+     "misconception": "Menganggap ayah dan ibu berperan sama dalam menurunkan mtDNA."
+    },
+    {
+     "text": "Anak-anak dari anak laki-laki penderita memang diperkirakan sehat pada pola mitokondria.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "Ayah tidak menurunkan mtDNA, sehingga anaknya mendapat mtDNA dari ibu yang sehat."
+    },
+    {
+     "text": "Pola ini sesuai dengan pewarisan mitokondria.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "Semua anak ibu penderita terkena, dan anak laki-laki penderita tidak menurunkan kepada anaknya."
+    },
+    {
+     "text": "Pola ini membuktikan sifat tertaut X dominan karena ibu penderita menurunkan ke semua anaknya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "Pada tertaut X dominan, ayah penderita menurunkan sifat ke semua anak perempuannya; di sini anak perempuan dari anak laki-laki penderita sehat.",
+     "true_version": "Pada tertaut X dominan, anak perempuan dari ayah penderita pasti terkena; karena anak perempuan itu sehat, pola ini tidak sesuai dengan tertaut X dominan.",
+     "misconception": "Mengira penurunan dari ibu ke semua anak otomatis berarti tertaut X."
+    }
+   ],
+   "explanation": "Kunci: periksa dua hal: semua anak ibu penderita terkena, dan anak ayah penderita sehat."
+  },
+  {
+   "id": "bio.genetika_manusia.silsilah_mitokondria.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.silsilah_mitokondria"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tiap pernyataan tentang membaca silsilah penyakit mitokondria.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat tampak pada generasi demi generasi melalui garis perempuan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "Ibu menurunkan ke anak-anaknya, dan anak perempuan menurunkan lagi pada generasi berikutnya."
+    },
+    {
+     "text": "Dalam silsilah mitokondria umumnya tidak ada penurunan sifat dari ayah penderita kepada anaknya.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "Penurunan hanya lewat garis ibu."
+    },
+    {
+     "text": "Pewarisan mitokondria menghasilkan nisbah 3 : 1 pada keturunan seperti pemisahan alel Mendel.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "mtDNA tidak mengalami pemisahan alel pada meiosis seperti gen inti, dan diwariskan hampir seluruhnya dari ibu.",
+     "true_version": "Pewarisan mitokondria tidak mengikuti nisbah Mendel; seluruh anak ibu penderita umumnya mewarisi mtDNA-nya.",
+     "misconception": "Menganggap semua gen, termasuk mtDNA, mengikuti hukum Mendel."
+    },
+    {
+     "text": "Laki-laki dan perempuan dapat sama-sama terkena, karena kedua jenis kelamin menerima mtDNA dari ibu.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.silsilah_mitokondria",
+     "why": "Gen penyebabnya tidak terletak pada kromosom kelamin."
+    }
+   ],
+   "explanation": "Kunci: ciri pewarisan mitokondria adalah garis ibu, tanpa penurunan dari ayah, dan tidak bernisbah Mendel."
+  },
+  {
+   "id": "bio.genetika_manusia.autosom_kelamin_silsilah.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.autosom_kelamin_silsilah"
+   ],
+   "stem": "Ayah dan ibu keduanya sehat. Mereka mempunyai empat anak: seorang anak perempuan penderita, seorang anak laki-laki penderita, dan dua anak sehat. Tentukan benar (B) atau salah (S) tiap pernyataan tentang sifat ini.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat ini bukan tertaut X resesif, karena anak perempuan penderita mensyaratkan ayah juga membawa alel resesif.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Anak perempuan menerima satu X dari ayah; ayah yang sehat tidak membawa alel resesif pada X-nya."
+    },
+    {
+     "text": "Sifat ini dominan karena muncul pada anak laki-laki maupun perempuan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Munculnya pada kedua jenis kelamin tidak menentukan dominan atau resesif; yang menentukan adalah anak penderita dari orang tua sehat.",
+     "true_version": "Anak penderita dari dua orang tua sehat menunjukkan sifat resesif, terlepas dari jenis kelamin anak yang terkena.",
+     "misconception": "Mengira sifat yang muncul pada kedua jenis kelamin otomatis dominan."
+    },
+    {
+     "text": "Sifat ini bersifat resesif.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Dua orang tua sehat memiliki anak penderita, berarti alel sifat tersembunyi pada orang tua."
+    },
+    {
+     "text": "Kedua orang tua pasti pembawa (heterozigot) bila sifat ini autosom resesif.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Anak penderita (aa) menerima satu alel resesif dari masing-masing orang tua, yang sehat sehingga Aa."
+    }
+   ],
+   "explanation": "Kunci: orang tua sehat dengan anak penderita berarti resesif, dan anak perempuan penderita menyingkirkan tertaut X resesif."
+  },
+  {
+   "id": "bio.genetika_manusia.autosom_kelamin_silsilah.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.autosom_kelamin_silsilah"
+   ],
+   "stem": "Seorang ayah penderita menikah dengan ibu sehat. Mereka punya lima anak: tiga anak perempuan semuanya penderita dan dua anak laki-laki keduanya sehat. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada tertaut X dominan, ibu sehat tidak membawa alel sifat sehingga anak penderita memperoleh alelnya dari ayah.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Ibu bergenotipe normal pada X-nya, jadi alel dominan hanya dapat berasal dari ayah."
+    },
+    {
+     "text": "Pola ini mustahil terjadi bila sifatnya autosom dominan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Autosom dominan tetap mungkin secara kebetulan, tetapi pola semua anak perempuan terkena dan semua anak laki-laki sehat jauh lebih sesuai tertaut X dominan.",
+     "true_version": "Pola ini tidak mustahil pada autosom dominan, tetapi lebih sesuai dengan tertaut X dominan.",
+     "misconception": "Mengira pola yang khas satu jenis pewarisan menutup kemungkinan lain secara mutlak."
+    },
+    {
+     "text": "Bila sifat ini tertaut X resesif, ayah penderita menurunkan alelnya hanya kepada anak laki-lakinya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Ayah menurunkan kromosom X kepada semua anak perempuan dan Y kepada anak laki-laki.",
+     "true_version": "Ayah menurunkan kromosom X (dengan alelnya) kepada semua anak perempuan dan tidak kepada anak laki-lakinya.",
+     "misconception": "Mengira ayah menurunkan X kepada anak laki-lakinya."
+    },
+    {
+     "text": "Pola ini sangat sesuai dengan sifat tertaut X dominan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Ayah menurunkan X-nya kepada semua anak perempuan, dan anak laki-laki menerima Y dari ayah."
+    }
+   ],
+   "explanation": "Kunci: ayah menurunkan X ke semua anak perempuan dan Y ke anak laki-laki."
+  },
+  {
+   "id": "bio.genetika_manusia.autosom_kelamin_silsilah.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.autosom_kelamin_silsilah"
+   ],
+   "stem": "Seorang ibu penderita dan ayah sehat mempunyai empat anak: dua anak laki-laki penderita dan dua anak perempuan sehat. Tentukan benar (B) atau salah (S) tiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pola ini sesuai dengan pewarisan mitokondria karena penyakit diturunkan dari ibu.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Pada pewarisan mitokondria, ibu penderita menurunkan sifat ke semua anaknya, termasuk anak perempuan; di sini anak perempuan sehat.",
+     "true_version": "Pada pewarisan mitokondria semua anak ibu penderita terkena; karena anak perempuannya sehat, pola ini tidak sesuai mitokondria.",
+     "misconception": "Mengira setiap penurunan dari ibu adalah pewarisan mitokondria."
+    },
+    {
+     "text": "Pola ini sesuai dengan sifat tertaut X resesif, ibu penderita bergenotipe homozigot resesif.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Ibu menurunkan X resesif kepada semua anak, sehingga semua anak laki-laki terkena; anak perempuan mendapat X normal dari ayah."
+    },
+    {
+     "text": "Anak laki-laki penderita pasti menurunkan sifat ini kepada semua anak laki-lakinya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Anak laki-laki menerima Y dari ayahnya, sehingga ayah tidak menurunkan alel tertaut X kepada anak laki-lakinya.",
+     "true_version": "Pada sifat tertaut X, ayah tidak menurunkan sifatnya kepada anak laki-lakinya; alel itu diturunkan ke anak perempuannya.",
+     "misconception": "Mengira sifat tertaut X berpindah dari ayah ke anak laki-laki."
+    },
+    {
+     "text": "Pada tertaut X resesif, kedua anak perempuan yang sehat itu pasti pembawa (heterozigot).",
+     "truth": true,
+     "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+     "why": "Mereka menerima satu X dari ibu yang membawa alel resesif dan satu X normal dari ayah."
+    }
+   ],
+   "explanation": "Kunci: ibu penderita resesif tertaut X menurunkan sifat ke semua anak laki-laki, dan anak perempuan menjadi pembawa."
+  },
+  {
+   "id": "bio.genetika_manusia.mosaik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mosaik"
+   ],
+   "stem": "Hasil kariotipe seorang anak laki-laki: dari 50 sel darah yang dihitung, 40 sel 46,XY dan 10 sel 47,XY,+21.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena sel darahnya diperiksa, proporsi 10 dari 50 sel pasti sama di semua jaringan tubuh.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Proporsi galur sel dapat berbeda antarjaringan.",
+     "true_version": "Proporsi sel trisomik dapat berbeda antarjaringan, sehingga kariotipe darah belum tentu mewakili jaringan lain.",
+     "misconception": "Kariotipe satu jaringan mewakili seluruh tubuh."
+    },
+    {
+     "text": "Kondisi ini dapat terjadi karena nondisjungsi mitosis pada sel embrio setelah pembuahan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Galur sel berbeda dalam satu individu berasal dari kesalahan mitosis pasca-zigot."
+    },
+    {
+     "text": "Fenotip anak cenderung lebih ringan daripada trisomi 21 penuh, bergantung pada proporsi dan jaringan sel trisomik.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Sel normal yang tetap ada meringankan dampaknya, meski derajatnya bervariasi."
+    },
+    {
+     "text": "Kondisi ini terjadi karena nondisjungsi meiosis pada pembentukan gamet, sebab sebagian gamet dari kejadian itu normal.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Kesalahan meiosis menghasilkan zigot yang seragam; mosaik muncul dari kesalahan mitosis.",
+     "true_version": "Nondisjungsi meiosis menghasilkan zigot dengan kariotipe seragam; mosaik berasal dari nondisjungsi mitosis setelah zigot terbentuk.",
+     "misconception": "Mosaikisme disebabkan oleh nondisjungsi meiosis karena sebagian gametnya normal."
+    }
+   ],
+   "explanation": "Mosaikisme berasal dari kesalahan pembelahan mitosis setelah zigot terbentuk, sehingga galur sel normal dan aneuploid hidup berdampingan. Proporsi dan sebaran galur itu menentukan fenotip, dan satu jaringan belum tentu mewakili jaringan lain."
+  },
+  {
+   "id": "bio.genetika_manusia.mosaik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mosaik"
+   ],
+   "stem": "Sebuah zigot 46,XX mengalami nondisjungsi pada kromosom X (kedua kromatid kakak ke satu kutub) pada pembelahan mitosis pertama.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kedua sel anak tetap 46,XX karena jumlah kromosom total dijaga oleh titik periksa sel.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Nondisjungsi menghasilkan sel anak 47 dan 45.",
+     "true_version": "Nondisjungsi mitosis menghasilkan satu sel kelebihan dan satu sel kekurangan satu kromosom.",
+     "misconception": "Pembelahan mitosis selalu menghasilkan dua sel anak dengan jumlah kromosom yang sama."
+    },
+    {
+     "text": "Semakin awal kesalahan itu terjadi pada perkembangan embrio, semakin besar proporsi tubuh yang berasal dari galur sel abnormal.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Keturunan sel yang salah makin banyak bila kesalahan terjadi lebih dini."
+    },
+    {
+     "text": "Satu sel anak menjadi 47,XXX dan sel anak lainnya 45,X.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Satu kutub menerima dua kromatid X dan kutub lain tidak menerima satu pun."
+    },
+    {
+     "text": "Kedua galur sel itu berasal dari satu zigot yang sama dan memiliki genom inti yang sama kecuali jumlah kromosom X.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Mosaik berasal dari satu zigot; yang berbeda hanya kromosom yang salah terbagi."
+    }
+   ],
+   "explanation": "Nondisjungsi mitosis membagi kromosom tidak merata ke dua sel anak, yang kemudian membentuk dua galur sel dalam satu embrio. Saat kesalahan terjadi menentukan seberapa besar bagian tubuh yang terkena."
+  },
+  {
+   "id": "bio.genetika_manusia.mosaik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mosaik"
+   ],
+   "stem": "Bandingkan Down penuh akibat nondisjungsi meiosis dengan Down mosaik akibat nondisjungsi mitosis pasca-zigot.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada Down penuh akibat nondisjungsi meiosis, zigot sudah trisomik sehingga semua sel tubuh membawa kromosom 21 berlebih.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Gamet aneuploid membentuk zigot yang seluruh turunannya aneuploid."
+    },
+    {
+     "text": "Mosaikisme berarti individu terbentuk dari peleburan dua zigot berbeda.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Itu kimerisme; mosaik berasal dari satu zigot.",
+     "true_version": "Mosaikisme kromosom berasal dari satu zigot yang kemudian membentuk galur sel berbeda; peleburan dua zigot disebut kimerisme.",
+     "misconception": "Mosaik dan kimera adalah hal yang sama."
+    },
+    {
+     "text": "Menghitung kariotipe banyak sel dapat menunjukkan lebih dari satu galur sel pada satu individu.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Mosaik terdeteksi bila beberapa sel menunjukkan kariotipe berbeda."
+    },
+    {
+     "text": "Mosaik yang hanya ada pada sel somatik pasti diwariskan kepada semua anaknya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mosaik",
+     "why": "Yang diwariskan hanya lewat gamet.",
+     "true_version": "Kelainan yang terbatas pada sel somatik tidak diwariskan; hanya galur sel yang membentuk gamet yang dapat diturunkan.",
+     "misconception": "Semua kelainan kromosom pada tubuh diwariskan ke anak."
+    }
+   ],
+   "explanation": "Pembeda utamanya adalah waktu terjadinya kesalahan: sebelum zigot (meiosis) atau sesudahnya (mitosis). Hal ini menentukan apakah semua sel atau sebagian sel yang aneuploid, dan juga apakah kelainan dapat diturunkan."
+  },
+  {
+   "id": "bio.genetika_manusia.disomi_uniparental.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.disomi_uniparental"
+   ],
+   "stem": "Seorang anak dengan kariotipe 46,XX memiliki kedua kromosom 15 dari ibunya dan tidak satu pun dari ayahnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Anak dengan kedua kromosom 15 dari ayah juga mengalami sindrom Prader–Willi.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "UPD ayah menimbulkan Angelman.",
+     "true_version": "Kedua kromosom 15 dari ayah menyebabkan sindrom Angelman, bukan Prader–Willi.",
+     "misconception": "UPD kromosom 15 dari orang tua mana pun menimbulkan sindrom yang sama."
+    },
+    {
+     "text": "Anak ini pasti normal karena jumlah kromosom 15-nya tetap dua, sama dengan orang normal.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "Asal orang tua menentukan ekspresi gen terimprint.",
+     "true_version": "Pada gen terimprint, asal kromosom menentukan ekspresi; dua kromosom 15 dari ibu dapat menimbulkan sindrom Prader–Willi.",
+     "misconception": "Yang penting hanya jumlah salinan kromosom, bukan asal orang tuanya."
+    },
+    {
+     "text": "Gen 15q11–q13 yang kehilangannya menyebabkan Prader–Willi diekspresikan dari kromosom asal ayah.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "Salinan ibu dibungkam, sehingga tanpa kromosom ayah tidak ada ekspresi."
+    },
+    {
+     "text": "Anak ini dapat mengalami sindrom Prader–Willi walaupun tidak ada bagian kromosom yang hilang.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "UPD ibu menghilangkan ekspresi gen asal ayah di 15q11–q13."
+    }
+   ],
+   "explanation": "Pada daerah terimprint, salinan ayah dan ibu tidak setara. Dua salinan dari satu orang tua berarti satu set gen tidak pernah diekspresikan meskipun jumlah kromosom normal."
+  },
+  {
+   "id": "bio.genetika_manusia.disomi_uniparental.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.disomi_uniparental"
+   ],
+   "stem": "Sebuah zigot trisomi 15 memiliki dua kromosom 15 dari ibu dan satu dari ayah. Pada pembelahan awal, satu dari tiga kromosom 15 dibuang secara acak (penyelamatan trisomi); masing-masing punya peluang sama.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila trisomi berasal dari kesalahan meiosis I ibu, dua kromosom 15 ibu yang tersisa adalah homolog yang berbeda (heterodisomi).",
+     "truth": true,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "Meiosis I salah memisahkan homolog, jadi gamet membawa kedua homolog."
+    },
+    {
+     "text": "Penyelamatan trisomi selalu mengembalikan pewarisan normal satu kromosom dari tiap orang tua.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "Hasilnya bergantung pada kromosom yang dibuang.",
+     "true_version": "Penyelamatan trisomi dapat menghasilkan sel normal biparental maupun UPD, bergantung pada kromosom mana yang dibuang.",
+     "misconception": "Koreksi trisomi selalu menghasilkan keadaan normal."
+    },
+    {
+     "text": "Peluang terbentuknya disomi uniparental sebesar 1/2, karena hasilnya hanya UPD atau normal.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "Tiga kromosom dengan peluang sama: hanya membuang kromosom ayah (1 dari 3) menghasilkan UPD.",
+     "true_version": "Peluangnya 1/3, karena hanya pembuangan satu-satunya kromosom ayah dari tiga kromosom yang menghasilkan UPD.",
+     "misconception": "Dua hasil yang mungkin berarti masing-masing berpeluang 1/2."
+    },
+    {
+     "text": "Jika kromosom dari ayah yang dibuang, sel yang tersisa mengalami disomi uniparental asal ibu.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "Tersisa dua kromosom 15 dari ibu."
+    }
+   ],
+   "explanation": "Penyelamatan trisomi adalah kejadian acak atas tiga kromosom. Hasilnya bergantung pada kromosom yang tersisa, dan asal trisomi (meiosis I atau II) menentukan apakah kedua salinan yang tersisa berbeda atau identik."
+  },
+  {
+   "id": "bio.genetika_manusia.disomi_uniparental.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.disomi_uniparental"
+   ],
+   "stem": "Disomi uniparental (UPD) adalah keadaan ketika kedua salinan suatu kromosom berasal dari satu orang tua.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "UPD dapat membuat anak homozigot untuk alel resesif mutan walaupun hanya salah satu orang tua yang pembawa.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "Dua salinan identik dari orang tua pembawa (isodisomi) dapat membuat alel resesif muncul homozigot."
+    },
+    {
+     "text": "UPD pasti menimbulkan kelainan fenotip, sebab selalu ada kromosom yang hilang.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "Jumlah kromosom tidak berkurang; dampak ada bila terdapat gen terimprint atau alel resesif.",
+     "true_version": "UPD tidak mengubah jumlah kromosom dan sering tanpa dampak, kecuali kromosomnya memuat gen terimprint atau alel resesif mutan.",
+     "misconception": "UPD selalu merugikan."
+    },
+    {
+     "text": "UPD kromosom 15 asal ayah dapat menyebabkan sindrom Angelman.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "Tidak ada salinan ibu yang aktif untuk UBE3A."
+    },
+    {
+     "text": "Kariotipe biasa tampak normal pada UPD, sehingga pemeriksaan metilasi atau penanda DNA diperlukan untuk menunjukkannya.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.disomi_uniparental",
+     "why": "Jumlah dan bentuk kromosom normal, hanya asal orang tuanya yang berbeda."
+    }
+   ],
+   "explanation": "UPD mengubah asal orang tua kromosom, bukan jumlahnya. Dampaknya muncul lewat gen terimprint atau lewat alel resesif yang menjadi homozigot, dan penentuannya perlu uji molekuler."
+  },
+  {
+   "id": "bio.genetika_manusia.mitokondria_heteroplasmi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mitokondria_heteroplasmi"
+   ],
+   "stem": "Seorang perempuan pembawa mutasi mtDNA 3243A>G (penyebab MELAS) bersifat heteroplasmik; proporsi mtDNA mutan sekitar 60% di otot tetapi sekitar 10% di sel darah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jaringan dengan kebutuhan ATP tinggi, seperti otot dan otak, lebih peka terhadap mtDNA mutan.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Defek fosforilasi oksidatif paling terasa di jaringan yang bergantung pada ATP."
+    },
+    {
+     "text": "Keparahan penyakit hanya ditentukan oleh ada atau tidaknya mutasi, bukan oleh proporsinya.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Gejala bergantung pada proporsi mutan melewati ambang.",
+     "true_version": "Gejala muncul bila proporsi mtDNA mutan dalam suatu jaringan melewati ambang tertentu (efek ambang).",
+     "misconception": "Satu salinan mutan sudah cukup menimbulkan penyakit penuh."
+    },
+    {
+     "text": "Sel yang masih punya sebagian mtDNA normal selalu berfungsi normal sepenuhnya, berapa pun proporsi mtDNA mutan.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "mtDNA normal hanya mengimbangi sampai ambang.",
+     "true_version": "mtDNA normal dapat mengimbangi hanya selama proporsi mutan di bawah ambang; di atasnya fungsi sel terganggu.",
+     "misconception": "Berapa pun mtDNA normal yang tersisa, sel selalu sehat."
+    },
+    {
+     "text": "Proporsi mtDNA mutan dapat berbeda antarjaringan pada individu yang sama.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Segregasi acak selama perkembangan menghasilkan sebaran berbeda."
+    }
+   ],
+   "explanation": "Heteroplasmi berarti campuran mtDNA mutan dan normal. Dampaknya ditentukan oleh proporsi mutan relatif terhadap ambang di tiap jaringan, bukan sekadar ada atau tidaknya mutasi."
+  },
+  {
+   "id": "bio.genetika_manusia.mitokondria_heteroplasmi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mitokondria_heteroplasmi"
+   ],
+   "stem": "Seorang ibu heteroplasmik untuk mutasi mtDNA memiliki beberapa anak; tingkat keparahan penyakit antaranak berbeda-beda.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada pembentukan sel telur, hanya sebagian mtDNA yang diteruskan ('leher botol'), sehingga proporsi mutan antarsel telur dapat sangat berbeda.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Pengambilan sampel mtDNA yang sedikit menghasilkan proporsi acak."
+    },
+    {
+     "text": "Dua anak dari ibu yang sama dapat berbeda keparahannya meski sama-sama mewarisi mutasi mtDNA tersebut.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Proporsi mutan yang diwarisi berbeda-beda."
+    },
+    {
+     "text": "Ayah yang heteroplasmik meneruskan mtDNA mutan ke anaknya melalui mitokondria sperma.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Mitokondria sperma pada umumnya tidak diwariskan.",
+     "true_version": "Mitokondria diwariskan lewat sitoplasma sel telur; ayah pada umumnya tidak menurunkan mtDNA kepada anak.",
+     "misconception": "mtDNA diwariskan dari kedua orang tua."
+    },
+    {
+     "text": "Proporsi mtDNA mutan dalam sel somatik dapat berubah seiring pembelahan sel karena mtDNA terbagi secara acak ke sel anak.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Segregasi mitosis mtDNA acak, bukan 1:1."
+    }
+   ],
+   "explanation": "Pewarisan mtDNA tidak mengikuti pemisahan kromosom Mendel. Pembagian mtDNA bersifat acak dan melewati leher botol pada oosit, sehingga proporsi mutan berbeda antarsel telur, antaranak, dan antarsel somatik."
+  },
+  {
+   "id": "bio.genetika_manusia.mitokondria_heteroplasmi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_manusia.mitokondria_heteroplasmi"
+   ],
+   "stem": "Seorang laki-laki dan seorang perempuan masing-masing heteroplasmik untuk mutasi mtDNA yang sama.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Anak dari perempuan itu dapat memiliki proporsi mtDNA mutan yang berbeda dari proporsi pada ibunya.",
+     "truth": true,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Leher botol dan segregasi acak mengubah proporsi."
+    },
+    {
+     "text": "Anak dari laki-laki itu berisiko mewarisi mutasi karena sperma membawa mitokondria ke zigot.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Mitokondria sperma tidak diwariskan.",
+     "true_version": "Anak tidak mewarisi mtDNA ayah karena mitokondria zigot berasal dari sel telur.",
+     "misconception": "mtDNA diwariskan juga dari ayah."
+    },
+    {
+     "text": "Karena ada dua jenis mtDNA dalam satu sel, anak dari perempuan itu akan menerima mtDNA mutan dan normal dengan rasio 1:1 seperti pada individu heterozigot.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Salinan mtDNA banyak dan terbagi acak.",
+     "true_version": "Heteroplasmi tidak mengikuti rasio Mendel; proporsi mtDNA mutan yang diteruskan ke anak acak dan dapat berkisar dari rendah sampai tinggi.",
+     "misconception": "Heteroplasmik sama dengan heterozigot sehingga diwariskan 1:1."
+    },
+    {
+     "text": "Gejala orang heteroplasmik tetap sama sepanjang hidup karena proporsi mtDNA mutan tidak pernah berubah.",
+     "truth": false,
+     "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+     "why": "Proporsi dapat bergeser dan gejala sering memburuk seiring usia.",
+     "true_version": "Proporsi mtDNA mutan dalam jaringan dapat bergeser, dan gejala banyak penyakit mtDNA berkembang seiring usia.",
+     "misconception": "Proporsi mutan tetap seumur hidup."
+    }
+   ],
+   "explanation": "Pewarisan mtDNA bersifat maternal dan tidak bernisbah Mendel. Pada heteroplasmi, proporsi mutan dapat berubah antargenerasi dan antarwaktu, sehingga keparahan sulit diprediksi dari proporsi ibu semata."
+  }
+ ]
+}

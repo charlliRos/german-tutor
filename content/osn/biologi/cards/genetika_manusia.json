@@ -1,0 +1,172 @@
+{
+ "cards": [
+  {
+   "atom": "bio.genetika_manusia.silsilah_simbol",
+   "title": "Simbol diagram silsilah",
+   "body": "Silsilah (pedigree) adalah diagram keluarga untuk menelusuri satu sifat. Persegi = laki-laki, lingkaran = perempuan. Simbol terisi penuh = individu yang menunjukkan sifat/penyakit; simbol kosong = tidak menunjukkan; separuh terisi atau bertitik = pembawa (heterozigot) tanpa gejala. Garis horizontal antara dua simbol = perkawinan (garis ganda = perkawinan kerabat); garis vertikal dari garis itu turun ke keturunan. Garis miring melintang = meninggal; tanda panah = probandus (individu pertama yang diperiksa). Generasi diberi angka Romawi (I, II, III), individu dalam satu generasi diberi angka Arab. Contoh: II-3 = generasi kedua, individu ketiga dari kiri.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.pola_silsilah",
+   "title": "Menentukan pola pewarisan dari silsilah",
+   "body": "Langkah: (1) Orang tua sehat menurunkan anak sakit → sifat resesif; semua penderita punya orang tua sakit dan muncul di tiap generasi → dominan. (2) Resesif: bila perempuan sakit punya ayah sehat, pasti autosom; bila hampir semua penderita laki-laki dan sifat melompat generasi lewat ibu pembawa, curiga tertaut X resesif (ayah sakit tidak menurunkan ke anak laki-lakinya). (3) Dominan tertaut X: ayah sakit menurunkan ke semua anak perempuannya, tetapi tidak ke anak laki-lakinya. (4) Mitokondria: semua anak dari ibu sakit terkena, anak dari ayah sakit tidak. Jangan menyimpulkan hanya dari jenis kelamin penderita.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.peluang_silsilah",
+   "title": "Menghitung peluang anak terkena",
+   "body": "Langkah: (1) tentukan pola pewarisan; (2) tentukan genotipe tiap orang tua; (3) kalikan peluang tiap langkah. Sifat resesif: orang sehat yang punya saudara sakit (orang tua sehat) berpeluang 2/3 pembawa, sebab genotipe sehat dari Aa × Aa adalah AA, Aa, Aa. Dua orang itu: 2/3 × 2/3 × 1/4 = 1/9 anak sakit. Bila sudah diketahui pembawa, peluangnya 1/4. Tiap kelahiran bersifat bebas: anak sebelumnya tidak mengubah peluang anak berikutnya. Pada tertaut X, tambahkan peluang jenis kelamin (1/2); misalnya ibu pembawa × ayah sehat: peluang anak laki-laki sakit 1/2, tetapi peluang anak (jenis kelamin belum diketahui) sakit 1/4.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.penyakit_autosom_resesif",
+   "title": "Penyakit autosom resesif",
+   "body": "Penyakit autosom resesif baru muncul pada genotipe homozigot resesif (aa); orang tua pembawa (Aa) tampak normal, dan peluang anak sakit 1/4. Laki-laki dan perempuan sama sering terkena; perkawinan kerabat meningkatkan risiko. Contoh: albinisme (tirosinase tak berfungsi, melanin tak terbentuk); fenilketonuria (enzim fenilalanin hidroksilase kurang, fenilalanin menumpuk; dicegah dengan diet rendah fenilalanin); fibrosis kistik (gen CFTR, kanal klorida rusak, lendir kental di paru dan pankreas); talasemia dan anemia sel sabit (kelainan hemoglobin).",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.penyakit_autosom_dominan",
+   "title": "Penyakit autosom dominan",
+   "body": "Pada penyakit autosom dominan, satu alel dominan (heterozigot) sudah menimbulkan penyakit. Penderita biasanya punya satu orang tua sakit, sifat muncul di tiap generasi, laki-laki dan perempuan sama sering, dan penderita heterozigot × normal memberi 1/2 anak sakit. Contoh: penyakit Huntington (degenerasi saraf otak, gejala umumnya muncul pada usia dewasa); akondroplasia (dwarfisme akibat gangguan pertumbuhan tulang rawan; homozigot dominan umumnya fatal); polidaktili (jari tambahan pada tangan atau kaki). Dominan tidak berarti sering: alel dominan penyakit umumnya langka.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.sel_sabit",
+   "title": "Anemia sel sabit",
+   "body": "Anemia sel sabit disebabkan mutasi titik (substitusi satu basa) pada gen β-globin: asam glutamat (Glu) pada kodon keenam diganti valin (Val). Valin bersifat nonpolar sehingga HbS menggumpal saat kadar oksigen rendah, dan eritrosit berubah menjadi bentuk sabit, tersangkut di pembuluh kecil, dan mudah pecah. Penyakit bersifat autosom resesif: penderita HbSHbS, heterozigot HbAHbS (sifat sabit) umumnya tidak bergejala berat. Heterozigot lebih tahan terhadap malaria (Plasmodium falciparum), sehingga alel HbS tetap tinggi di daerah endemik malaria (keunggulan heterozigot).",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.talasemia",
+   "title": "Talasemia α dan β",
+   "body": "Talasemia adalah kelainan darah turunan autosom resesif akibat berkurangnya (atau tidak adanya) sintesis salah satu rantai globin, bukan perubahan satu asam amino. Pada α-talasemia, rantai α berkurang (gen pada kromosom 16); pada β-talasemia, rantai β berkurang (gen pada kromosom 11). Hemoglobin yang sedikit membuat eritrosit kecil dan pucat (mikrositik, hipokrom), mudah pecah, dan menimbulkan anemia. Bentuk berat (mayor) memerlukan transfusi darah berkala; pembawa heterozigot umumnya ringan atau tanpa gejala. Talasemia sering ditemukan di Indonesia, Asia Tenggara, dan sekitar Laut Tengah.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.aneuploidi",
+   "title": "Aneuploidi: kelebihan atau kekurangan satu kromosom",
+   "body": "Aneuploidi terjadi bila jumlah kromosom berubah satu atau beberapa buah, biasanya karena nondisjungsi saat meiosis. Trisomi berarti ada tiga salinan satu kromosom (2n + 1); monosomi berarti hanya satu salinan (2n − 1).\n\n• Down: trisomi 21, 47,XX,+21 atau 47,XY,+21.\n• Edwards: trisomi 18. Patau: trisomi 13 (keduanya berat, kebanyakan meninggal dini).\n• Turner: 45,X — perempuan, tubuh pendek, ovarium tidak berkembang.\n• Klinefelter: 47,XXY — laki-laki, tinggi, testis kecil, umumnya steril.\n\nTrisomi 21 meningkat risikonya dengan usia ibu.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.karyotipe",
+   "title": "Membaca kariotipe",
+   "body": "Kariotipe adalah susunan kromosom suatu sel yang difoto pada metafase (kromosom paling terkondensasi), lalu dipasangkan dan diurutkan menurut ukuran, letak sentromer, dan pola pita (misalnya pewarnaan Giemsa).\n\nManusia normal: 46 kromosom = 22 pasang autosom + 2 kromosom kelamin.\n\nPenulisan: jumlah total kromosom, koma, kromosom kelamin, lalu kelainannya.\n• 46,XX = perempuan normal; 46,XY = laki-laki normal.\n• 47,XX,+21 = perempuan dengan trisomi 21.\n• 45,X = Turner; 47,XXY = Klinefelter.\n• del(5p) = delesi lengan pendek (p) kromosom 5; q = lengan panjang.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.poliploidi",
+   "title": "Poliploidi: lebih dari dua set kromosom",
+   "body": "Poliploidi (euploidi) adalah keadaan sel memiliki lebih dari dua set kromosom lengkap: 3n triploid, 4n tetraploid, dst. Ini berbeda dari aneuploidi yang hanya menambah/mengurangi satu-dua kromosom.\n\n• Autopoliploid: semua set berasal dari spesies yang sama (penggandaan, misalnya dengan kolkisin).\n• Alopoliploid: set berasal dari spesies berbeda (hibrida lalu penggandaan), misalnya gandum roti 6n = 42.\n\nUmum pada tumbuhan, jarang pada hewan, dan pada manusia letal.\n\nSemangka tanpa biji: tetraploid (4n) × diploid (2n) → triploid (3n) steril, karena set ganjil tidak dapat berpasangan rata saat meiosis.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.mutasi_struktur_kromosom",
+   "title": "Mutasi struktur kromosom",
+   "body": "Perubahan struktur kromosom berawal dari kromosom yang patah lalu tersambung keliru (misalnya akibat radiasi).\n\n• Delesi: segmen hilang.\n• Duplikasi: segmen berlipat (ada salinan tambahan).\n• Inversi: segmen terbalik 180°; perisentrik bila memuat sentromer, parasentrik bila tidak.\n• Translokasi: segmen pindah ke kromosom non-homolog; resiprokal bila saling bertukar.\n\nDelesi dan duplikasi mengubah jumlah gen; inversi dan translokasi seimbang hanya mengubah letak gen, sehingga pembawanya sering normal tetapi berisiko menurunkan gamet tak seimbang.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.translokasi_robertson",
+   "title": "Translokasi Robertson dan Down familial",
+   "body": "Translokasi Robertson: dua kromosom akrosentrik (13, 14, 15, 21, 22) menyatu pada sentromernya; lengan pendek yang hampir tak mengandung gen esensial hilang.\n\nPembawa (misalnya t(14;21)) berfenotipe normal, tetapi hanya memiliki 45 kromosom.\n\nBila pembawa menurunkan kromosom fusi 14;21 bersama satu kromosom 21 normal, zigot memiliki tiga salinan materi kromosom 21: Down translokasi, dengan 46 kromosom. Karena diwariskan dari orang tua pembawa, bisa terulang dalam keluarga (Down familial) dan tidak bergantung pada usia ibu.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.cri_du_chat",
+   "title": "Sindrom cri du chat (delesi 5p)",
+   "body": "Cri du chat (bahasa Prancis: tangisan kucing) disebabkan delesi sebagian lengan pendek (p) kromosom 5, ditulis 46,XX,del(5p) atau 46,XY,del(5p). Jumlah kromosom tetap 46.\n\nCiri: bayi menangis melengking seperti kucing mengeong (kelainan laring), kepala kecil (mikrosefali), wajah bulat dengan mata berjarak lebar, tonus otot rendah, dan keterbelakangan mental. Banyak penderita hidup hingga dewasa.\n\nKebanyakan kasus muncul baru (de novo); sebagian kecil berasal dari orang tua pembawa translokasi seimbang.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.pengulangan_trinukleotida",
+   "title": "Penyakit pengulangan trinukleotida",
+   "body": "Pada beberapa penyakit, satu urutan tiga nukleotida di dalam gen berulang terlalu banyak kali (mutasi dinamis). Huntington: pengulangan CAG pada gen HTT (kromosom 4) menghasilkan protein dengan rantai poliglutamin panjang; diwariskan autosom dominan dan gejalanya muncul pada usia dewasa. Fragile X: pengulangan CGG pada gen FMR1 di kromosom X; pada mutasi penuh (lebih dari 200 ulangan) gen dibungkam sehingga protein FMRP kurang dan terjadi disabilitas intelektual. Jumlah ulangan dapat bertambah dari generasi ke generasi, sehingga gejala bisa muncul lebih dini (antisipasi). Contoh: ulangan CAG ≥ 40 pada HTT hampir pasti menyebabkan Huntington.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.diagnosis_prenatal",
+   "title": "Diagnosis prenatal dan konseling genetik",
+   "body": "Diagnosis prenatal memeriksa janin sebelum lahir. Amniosentesis: jarum mengambil cairan ketuban (sekitar minggu 15–18) yang berisi sel janin; sel dibiakkan lalu dibuat kariotipe, dan cairannya dapat diperiksa kadar alfa-fetoprotein. Sampling vilus korion (CVS): mengambil sedikit jaringan vilus korion, bagian plasenta yang berasal dari janin, lebih awal (sekitar minggu 10–13). Keduanya prosedur invasif dengan risiko kecil keguguran. Konseling genetik menjelaskan risiko penyakit keturunan, hasil pemeriksaan, dan pilihan yang ada, sedangkan keputusan tetap pada pasangan.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.buta_warna_hemofilia",
+   "title": "Peluang anak buta warna atau hemofilia",
+   "body": "Buta warna merah-hijau dan hemofilia diwariskan secara resesif terpaut X. Tulis genotipe dengan X: laki-laki XᴮY (normal) atau XᵇY (buta warna); perempuan XᴮXᴮ (normal), XᴮXᵇ (pembawa), XᵇXᵇ (buta warna). Langkah: (1) tentukan genotipe orang tua, (2) tulis gamet masing-masing, (3) buat kotak Punnett. Peluang \"anak\" dihitung dari semua kombinasi; peluang \"anak laki-laki\" atau \"anak perempuan\" dihitung hanya dari kelompok itu. Contoh: ibu XᴮXᵇ × ayah XᴮY menghasilkan XᴮXᴮ, XᴮXᵇ, XᴮY, XᵇY masing-masing 1/4.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.golongan_darah_silsilah",
+   "title": "Golongan darah dari silsilah",
+   "body": "Golongan darah ABO ditentukan tiga alel: Iᴬ dan Iᴮ (kodominan) serta i (resesif). A = IᴬIᴬ atau Iᴬi; B = IᴮIᴮ atau Iᴮi; AB = IᴬIᴮ; O = ii. Untuk menebak genotipe: anak O (ii) berarti kedua orang tua membawa i; anak AB berarti satu orang tua memberi Iᴬ dan yang lain Iᴮ; orang tua AB tidak dapat punya anak O, dan orang tua O tidak dapat punya anak AB. Contoh: Iᴬi × Iᴮi menghasilkan A, B, AB, dan O masing-masing 1/4.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.mutasi_gen_penyakit",
+   "title": "Mutasi enzim dan kelainan metabolisme bawaan",
+   "body": "Satu gen biasanya menyandi satu enzim (gagasan satu gen–satu enzim). Mutasi gen dapat membuat enzim tidak berfungsi sehingga satu tahap jalur metabolisme terhenti: bahan sebelum tahap itu menumpuk dan hasil sesudahnya kurang. Fenilketonuria (PKU): enzim fenilalanin hidroksilase rusak, fenilalanin tidak diubah menjadi tirosin dan menumpuk, merusak otak bila tidak diatasi; diatasi dengan diet rendah fenilalanin. Albinisme: enzim tirosinase rusak, melanin tidak terbentuk dari tirosin. Keduanya autosom resesif; heterozigot (pembawa) sehat karena satu alel normal cukup membuat enzim.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.nondisjungsi_kelamin",
+   "title": "Asal gamet XXY dan XO dari nondisjungsi",
+   "body": "Nondisjungsi adalah gagalnya pemisahan kromosom saat meiosis. Pada meiosis I, kromosom homolog gagal berpisah; pada meiosis II, kromatid saudara gagal berpisah. Karena X dan Y homolog, sperma XY hanya berasal dari nondisjungsi meiosis I; sperma XX atau YY dari meiosis II. Gamet tanpa kromosom kelamin (O) dapat berasal dari meiosis I maupun II. Penelusuran: XXY = ovum XX + sperma Y, atau ovum X + sperma XY; XO (Turner) = ovum X + sperma O, atau ovum O + sperma X; XXX = ovum XX + sperma X; XYY = ovum X + sperma YY.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.inversi_pindah_silang",
+   "title": "Inversi dan loop inversi",
+   "body": "Inversi membalik urutan gen pada satu segmen kromosom tanpa menambah atau mengurangi gen. Pada heterozigot (satu homolog normal, satu terinversi), homolog hanya dapat berpasangan penuh bila segmen itu membentuk lengkungan (loop inversi) pada profase I. Pindah silang di dalam loop menghasilkan kromatid rekombinan yang tidak seimbang: pada inversi parasentrik (tanpa sentromer di dalam segmen) terbentuk kromatid disentrik dan fragmen asentrik; pada inversi perisentrik (sentromer di dalam segmen) terbentuk kromatid dengan duplikasi dan delesi. Zigot dari gamet itu umumnya tidak hidup, sehingga rekombinan tampak jarang di antara keturunan yang hidup. Contoh: gamet nonrekombinan tetap normal dan hidup.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.mutasi_titik",
+   "title": "Mutasi titik: diam, salah arti, tanpa arti",
+   "body": "Mutasi titik adalah penggantian satu pasang basa. Akibatnya pada protein bergantung pada kodon baru: (1) diam (silent): kodon baru menyandi asam amino yang sama (mis. GAA → GAG, keduanya Glu) karena kode genetik degeneratif; (2) salah arti (missense): kodon baru menyandi asam amino lain (mis. GAG → GUG, Glu → Val, penyebab anemia sel sabit); (3) tanpa arti (nonsense): kodon asam amino menjadi kodon stop (UAA, UAG, UGA), sehingga protein terpotong. Dampak missense bervariasi, dari hampir tanpa efek sampai protein tidak berfungsi.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.mutasi_geser",
+   "title": "Mutasi pergeseran rangka (frameshift)",
+   "body": "Kodon dibaca tiga basa sekali. Insersi atau delesi sejumlah basa yang bukan kelipatan tiga menggeser kerangka baca: semua kodon di hilir titik mutasi berubah, sering muncul kodon stop dini, dan protein menjadi sangat berbeda. Contoh: mRNA AUG GAA CUG AAA UGA (Met-Glu-Leu-Lys). Bila basa G ke-4 hilang, menjadi AUG AAC UGA AAU GA: Met-Asn-stop. Insersi atau delesi kelipatan tiga menjaga kerangka (in-frame): hanya menambah atau menghilangkan asam amino, mis. delesi tiga basa ΔF508 pada gen CFTR menghilangkan satu fenilalanin. Asam amino sebelum titik mutasi tidak berubah.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.mutagen",
+   "title": "Mutagen fisik dan kimia",
+   "body": "Mutagen adalah faktor yang menaikkan laju mutasi; mutasinya acak, tidak terarah. Mutagen fisik: sinar UV menyebabkan dimer timin, yaitu ikatan kovalen antara dua timin yang bersebelahan pada untai yang sama sehingga DNA menekuk dan replikasi terganggu (daya tembus UV rendah, terutama kulit); sinar X dan sinar gamma adalah radiasi pengion berenergi tinggi yang menembus jaringan dan dapat mematahkan DNA. Mutagen kimia: analog basa (5-bromourasil), asam nitrit, agen alkilasi, zat interkalasi (akridin), benzo[a]piren dari asap tembakau. Dimer timin dapat diperbaiki dengan perbaikan eksisi nukleotida; pada xeroderma pigmentosum perbaikan ini cacat.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.silsilah_mitokondria",
+   "title": "Pewarisan mitokondria dalam silsilah",
+   "body": "DNA mitokondria (mtDNA) diwariskan dari ibu, karena mitokondria zigot hampir seluruhnya berasal dari sitoplasma sel telur; mitokondria sperma tidak ikut atau cepat dihilangkan. Ciri silsilah: ibu penderita umumnya menurunkan sifat ke semua anaknya (laki-laki dan perempuan), sedangkan ayah penderita tidak menurunkannya ke anak mana pun. Anak laki-laki penderita dapat terkena tetapi tidak menurunkan ke anaknya. Sifat tampak di setiap generasi lewat jalur perempuan, dan tidak mengikuti nisbah Mendel. Contoh: neuropati optik herediter Leber (LHON).",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.autosom_kelamin_silsilah",
+   "title": "Membedakan autosom dan tertaut X dari silsilah",
+   "body": "Langkah: (1) Dua orang tua sehat punya anak penderita: sifat resesif. Dua orang tua penderita punya anak sehat: sifat dominan. (2) Ayah penderita yang menurunkan sifat ke anak laki-lakinya menyingkirkan tertaut X, karena anak laki-laki menerima Y dari ayah. (3) Anak perempuan penderita dari orang tua sehat menyingkirkan tertaut X resesif, karena ayahnya pasti menderita bila X-nya membawa alel resesif. (4) Ayah penderita dengan semua anak perempuan terkena dan semua anak laki-laki sehat sangat sesuai tertaut X dominan. (5) Ibu penderita resesif tertaut X: semua anak laki-lakinya terkena.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.mosaik",
+   "title": "Mosaikisme kromosom",
+   "body": "Mosaikisme berarti satu individu (dari satu zigot) memiliki dua atau lebih galur sel dengan kariotipe berbeda. Penyebab utamanya nondisjungsi mitosis setelah pembuahan: kromatid kakak gagal berpisah, sehingga satu sel anak kelebihan dan satu sel anak kekurangan satu kromosom. Contoh: zigot 46,XX; nondisjungsi kromosom 21 pada pembelahan awal menghasilkan sel 47,XX,+21 dan sel 45,XX,−21 (monosomi 21 umumnya tidak bertahan). Individu menjadi mosaik 46/47 (Down mosaik). Berbeda dengan nondisjungsi meiosis, yang menghasilkan zigot dengan semua sel aneuploid. Fenotipe mosaik sering lebih ringan, bergantung pada proporsi dan jaringan sel yang abnormal.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.disomi_uniparental",
+   "title": "Disomi uniparental (UPD)",
+   "body": "Disomi uniparental: kedua salinan satu kromosom berasal dari satu orang tua saja, jumlah kromosom tetap 46. Penyebab umum: 'penyelamatan trisomi' (zigot trisomi membuang satu kromosom; bila yang dibuang kromosom orang tua yang hanya menyumbang satu, sisanya UPD). Akibatnya penting bila kromosom memuat gen terimprint. Kromosom 15 (15q11–q13): UPD asal ibu → sindrom Prader–Willi (tidak ada ekspresi gen asal ayah); UPD asal ayah → sindrom Angelman (tidak ada UBE3A aktif asal ibu). UPD juga dapat membuat alel resesif dari satu orang tua pembawa menjadi homozigot (isodisomi). Kariotipe tampak normal; diagnosis lewat uji metilasi atau penanda DNA.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_manusia.mitokondria_heteroplasmi",
+   "title": "Heteroplasmi mtDNA dan efek ambang",
+   "body": "Satu sel memiliki ratusan hingga ribuan salinan mtDNA. Heteroplasmi: mtDNA mutan dan normal ada bersama dalam sel yang sama. Gejala muncul bila proporsi mutan melewati ambang tertentu di suatu jaringan (efek ambang); jaringan berkebutuhan ATP tinggi (otot, otak, jantung) paling peka. Saat pembelahan, mtDNA terbagi acak, dan pada pembentukan oosit terjadi 'leher botol' (hanya sebagian mtDNA diteruskan), sehingga anak dari satu ibu bisa mewarisi proporsi mutan berbeda-beda dan keparahannya bervariasi. Contoh: MELAS (mutasi 3243A>G). mtDNA diwariskan lewat ibu, bukan ayah.",
+   "picture": null
+  }
+ ]
+}
