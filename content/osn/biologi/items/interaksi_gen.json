@@ -1,0 +1,3302 @@
+{
+ "items": [
+  {
+   "id": "bio.interaksi_gen.epistasis_resesif.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_resesif"
+   ],
+   "stem": "Pada tikus, C_ menghasilkan pigmen dan cc menyebabkan albino; A_ agouti dan aa hitam bila ada pigmen. Tikus agouti galur murni (AACC) disilangkan dengan albino galur murni (aacc), lalu F1 disilangkan sesamanya. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "F2 berfenotipe 9 agouti : 3 hitam : 4 albino.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "AaCc × AaCc memberi 9 A_C_ agouti, 3 aaC_ hitam, dan 3 A_cc + 1 aacc albino."
+    },
+    {
+     "text": "Semua tikus albino F2 bergenotipe sama, yaitu aacc.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "Albino F2 adalah A_cc dan aacc, yaitu AAcc, Aacc, dan aacc dengan perbandingan 1 : 2 : 1.",
+     "true_version": "Tikus albino F2 terdiri atas tiga genotipe: AAcc, Aacc, dan aacc.",
+     "misconception": "Fenotipe albino dianggap hanya muncul dari homozigot resesif di kedua lokus."
+    },
+    {
+     "text": "Seluruh F1 berfenotipe agouti.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "F1 bergenotipe AaCc, memiliki alel dominan pada kedua lokus."
+    },
+    {
+     "text": "Kelas albino 4/16 terbentuk dari penggabungan kelas aaC_ dan aacc.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "Kelas aaC_ berpigmen hitam. Albino terdiri atas A_cc (3/16) dan aacc (1/16).",
+     "true_version": "Kelas albino terbentuk dari penggabungan A_cc dan aacc.",
+     "misconception": "Kelas yang digabung dipilih sembarang tanpa melihat gen yang menutupi."
+    }
+   ],
+   "explanation": "Pada epistasis resesif, homozigot resesif cc menutupi pengaruh gen A/a. Kelas fenotipe 9 : 3 : 3 : 1 bergabung menjadi 9 : 3 : 4 karena dua kelas yang memiliki cc berfenotipe sama."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_resesif.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_resesif"
+   ],
+   "stem": "Pada anjing labrador, gen E/e menentukan apakah pigmen diendapkan di bulu: ee berbulu kuning. Bila ada alel E, gen B/b menentukan warna: B_ hitam dan bb cokelat. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Labrador hitam F2 dari EeBb × EeBb terdiri atas empat genotipe berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "Kelas E_B_ meliputi EEBB, EEBb, EeBB, dan EeBb."
+    },
+    {
+     "text": "Anjing ee berbulu kuning, baik bergenotipe BB, Bb, maupun bb.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "Genotipe ee menutupi ekspresi gen B/b."
+    },
+    {
+     "text": "Persilangan Eebb × eeBb menghasilkan anak berbulu hitam dengan peluang 1/2.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "Hitam = E_B_. Peluang E_ = 1/2 (Ee × ee) dan peluang B_ = 1/2 (bb × Bb), jadi 1/2 × 1/2 = 1/4.",
+     "true_version": "Persilangan Eebb × eeBb menghasilkan anak hitam dengan peluang 1/4.",
+     "misconception": "Peluang hanya dihitung dari satu lokus sehingga lokus yang lain diabaikan."
+    },
+    {
+     "text": "Persilangan EeBb × EeBb menghasilkan anak berbulu kuning dengan peluang 1/4.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "Kelas ee berjumlah 3/16 + 1/16 = 4/16 = 1/4."
+    }
+   ],
+   "explanation": "Labrador kuning ditentukan oleh ee tanpa memandang B/b. Peluang fenotipe pada persilangan bukan dihibrid selalu dihitung per lokus lalu dikalikan."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_resesif.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_resesif"
+   ],
+   "stem": "Seekor tikus agouti AaCc diuji silang dengan tikus albino aacc. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Keturunan uji silang ini berfenotipe 1 agouti : 1 hitam : 2 albino.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "AaCc agouti, aaCc hitam, Aacc dan aacc albino, masing-masing 1/4."
+    },
+    {
+     "text": "Keturunan albino dari uji silang ini semuanya bergenotipe aacc.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "Albino terdiri atas Aacc dan aacc dengan perbandingan 1 : 1.",
+     "true_version": "Keturunan albino terdiri atas Aacc dan aacc.",
+     "misconception": "Albino dianggap harus homozigot resesif pada kedua lokus."
+    },
+    {
+     "text": "Persilangan AaCc × aaCc tidak menghasilkan keturunan albino karena kedua induk berpigmen.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "Kedua induk membawa alel c; Cc × Cc memberi cc dengan peluang 1/4 sehingga albino 1/4.",
+     "true_version": "Persilangan AaCc × aaCc menghasilkan keturunan albino dengan peluang 1/4.",
+     "misconception": "Albino dianggap hanya lahir dari induk albino."
+    },
+    {
+     "text": "Pada tikus albino, alel A/a tidak tampak di fenotipe karena cc menghalangi pembentukan pigmen.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif",
+     "why": "Gen A/a baru menentukan warna bila pigmen ada; cc menutup pengaruhnya."
+    }
+   ],
+   "explanation": "Pada uji silang epistasis resesif, tiga fenotipe muncul dengan 1 : 1 : 2. Individu yang tampak sama (albino) dapat berbeda genotipe, dan induk berpigmen dapat membawa alel resesif c."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_dominan.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_dominan"
+   ],
+   "stem": "Pada labu, W_ berbuah putih, wwY_ kuning, dan wwyy hijau. Galur murni WWYY disilangkan dengan wwyy, lalu F1 disilangkan sesamanya. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Labu putih F2 berasal dari gabungan kelas W_Y_ dan W_yy.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "Keduanya memiliki alel W yang menutupi gen Y/y."
+    },
+    {
+     "text": "Labu hijau F2 bergenotipe wwYY.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "Hijau memerlukan homozigot resesif di kedua lokus; wwYY berbuah kuning.",
+     "true_version": "Labu hijau F2 bergenotipe wwyy.",
+     "misconception": "Genotipe resesif dikacaukan dengan homozigot di lokus yang salah."
+    },
+    {
+     "text": "Alel Y menutupi ekspresi gen W/w sehingga labu bergenotipe Y_ berwarna kuning.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "Yang menutupi adalah alel W (putih); Y baru tampak bila genotipe ww.",
+     "true_version": "Alel W menutupi ekspresi gen Y/y sehingga labu W_ berwarna putih.",
+     "misconception": "Arah epistasis terbalik: gen hipostasis dianggap menutupi gen epistasis."
+    },
+    {
+     "text": "F2 berfenotipe 12 putih : 3 kuning : 1 hijau.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "WwYy × WwYy memberi 9 W_Y_ + 3 W_yy putih, 3 wwY_ kuning, 1 wwyy hijau."
+    }
+   ],
+   "explanation": "Pada 12 : 3 : 1, alel dominan W di lokus epistasis menutupi gen Y/y. Gen Y/y baru berpengaruh pada labu ww."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_dominan.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_dominan"
+   ],
+   "stem": "Pada labu, W_ berbuah putih, wwY_ kuning, dan wwyy hijau. Labu putih WwYy disilangkan dengan labu kuning wwYy. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang keturunan berbuah putih adalah 1/2.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "Putih = W_; Ww × ww memberi Ww dengan peluang 1/2."
+    },
+    {
+     "text": "Peluang keturunan berbuah kuning adalah 3/8.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "Kuning = ww dan Y_: 1/2 × 3/4 = 3/8."
+    },
+    {
+     "text": "Peluang keturunan berbuah hijau adalah 1/4.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "Hijau = ww dan yy: 1/2 × 1/4 = 1/8.",
+     "true_version": "Peluang keturunan berbuah hijau adalah 1/8.",
+     "misconception": "Hanya peluang yy yang dihitung sedangkan syarat ww diabaikan."
+    },
+    {
+     "text": "Semua keturunan berbuah putih bergenotipe sama dengan induk putihnya, yaitu WwYy.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "Keturunan putih Ww dapat YY, Yy, atau yy, yaitu tiga genotipe.",
+     "true_version": "Keturunan putih terdiri atas WwYY, WwYy, dan Wwyy.",
+     "misconception": "Satu fenotipe dianggap hanya berasal dari satu genotipe."
+    }
+   ],
+   "explanation": "Hitung peluang per lokus lalu kalikan. Fenotipe tiap kelas ditentukan dengan memeriksa lebih dulu lokus epistasis (W/w)."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_dominan.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_dominan"
+   ],
+   "stem": "Pada labu, W_ berbuah putih, wwY_ kuning, dan wwyy hijau. Galur murni WWYY disilangkan dengan wwyy; F1 disilangkan sesamanya menghasilkan F2. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Seluruh F1 berbuah putih.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "F1 WwYy memiliki alel W."
+    },
+    {
+     "text": "Dari 48 labu F2, diharapkan sekitar 9 berbuah kuning.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "Kuning = 3/16, sehingga 48 × 3/16 = 9."
+    },
+    {
+     "text": "Labu putih F2 meliputi enam genotipe berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "W_ memiliki 2 kemungkinan (WW, Ww) dan Y/y 3 kemungkinan (YY, Yy, yy): 2 × 3 = 6."
+    },
+    {
+     "text": "Labu kuning F2 semuanya bergenotipe wwYY.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_dominan",
+     "why": "Kuning F2 adalah wwYY dan wwYy dengan perbandingan 1 : 2.",
+     "true_version": "Labu kuning F2 terdiri atas wwYY dan wwYy.",
+     "misconception": "Fenotipe kuning dianggap hanya muncul dari homozigot dominan Y."
+    }
+   ],
+   "explanation": "Pada epistasis dominan, kelas putih besar (12/16) karena meliputi semua genotipe W_. Kelas kuning dan hijau hanya ada pada ww."
+  },
+  {
+   "id": "bio.interaksi_gen.komplementer.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.komplementer"
+   ],
+   "stem": "Pada Lathyrus odoratus, bunga ungu muncul bila terdapat alel dominan C dan alel dominan P; genotipe lain berbunga putih. Dua tanaman CcPp disilangkan. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua bunga putih keturunannya bergenotipe ccpp.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "Putih meliputi C_pp, ccP_, dan ccpp, yaitu lima genotipe.",
+     "true_version": "Bunga putih terdiri atas lima genotipe: CCpp, Ccpp, ccPP, ccPp, dan ccpp.",
+     "misconception": "Putih dianggap hanya muncul dari homozigot resesif di kedua lokus."
+    },
+    {
+     "text": "Bunga ungu keturunannya hanya bergenotipe CCPP dan CcPp.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "Ungu adalah C_P_, yaitu CCPP, CCPp, CcPP, dan CcPp.",
+     "true_version": "Bunga ungu terdiri atas empat genotipe: CCPP, CCPp, CcPP, dan CcPp.",
+     "misconception": "Genotipe ungu dianggap hanya homozigot penuh atau heterozigot penuh."
+    },
+    {
+     "text": "Bunga ungu keturunannya memerlukan sekurang-kurangnya satu alel dominan C dan satu alel dominan P.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "Kedua gen harus berfungsi untuk membentuk pigmen ungu."
+    },
+    {
+     "text": "Keturunannya berfenotipe 9 ungu : 7 putih.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "Hanya kelas C_P_ (9/16) berwarna ungu; tiga kelas lainnya putih (3 + 3 + 1 = 7)."
+    }
+   ],
+   "explanation": "Pada gen komplementer, ungu memerlukan alel dominan dari kedua lokus. Kelas putih menggabungkan tiga kelas dengan satu lokus atau keduanya resesif."
+  },
+  {
+   "id": "bio.interaksi_gen.komplementer.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.komplementer"
+   ],
+   "stem": "Dua tanaman Lathyrus berbunga putih galur murni, CCpp dan ccPP, disilangkan. Bunga ungu muncul hanya pada genotipe C_P_. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Seluruh F1 berbunga ungu.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "F1 CcPp memiliki alel dominan di kedua lokus."
+    },
+    {
+     "text": "Persilangan ccPP × ccpp menghasilkan keturunan berbunga ungu.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "Semua keturunan bergenotipe ccPp; tanpa alel C bunga tetap putih.",
+     "true_version": "Persilangan ccPP × ccpp menghasilkan keturunan yang seluruhnya berbunga putih.",
+     "misconception": "Satu alel dominan dianggap cukup untuk menimbulkan warna ungu."
+    },
+    {
+     "text": "Persilangan CcPP × ccPp menghasilkan keturunan berbunga ungu dengan peluang 1/2.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "Ungu = C_P_; Cc × cc memberi C_ 1/2 dan PP × Pp memberi P_ seluruhnya (1): 1/2 × 1 = 1/2."
+    },
+    {
+     "text": "Persilangan CcPp × ccpp menghasilkan 1 keturunan ungu : 3 putih.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "Ungu hanya CcPp: 1/2 × 1/2 = 1/4, sehingga 1 ungu : 3 putih."
+    }
+   ],
+   "explanation": "Dua induk putih dapat menghasilkan keturunan ungu bila genotipenya saling melengkapi. Peluang ungu pada persilangan lain dihitung per lokus: C_ dan P_ harus terpenuhi bersamaan."
+  },
+  {
+   "id": "bio.interaksi_gen.komplementer.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.komplementer"
+   ],
+   "stem": "Lathyrus ungu (C_P_) disilangkan dengan Lathyrus putih dan menghasilkan keturunan 3 ungu : 5 putih. Tentukan benar (B) atau salah (S) setiap pernyataan tentang genotipe induk.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Induk ungu CcPp dan induk putih ccPp dapat menghasilkan perbandingan tersebut.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "Ungu = Cc × cc: 1/2 C_; Pp × Pp: 3/4 P_; 1/2 × 3/4 = 3/8, yaitu 3 ungu : 5 putih."
+    },
+    {
+     "text": "Induk ungu CCPp dan induk putih ccpp menghasilkan 3 ungu : 5 putih.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "Semua keturunan Cc, dan P_ hanya 1/2 (Pp × pp), sehingga ungu 1/2 atau 1 ungu : 1 putih.",
+     "true_version": "Induk CCPp × ccpp menghasilkan 1 ungu : 1 putih.",
+     "misconception": "Satu lokus homozigot dianggap tidak mengubah perbandingan akhir."
+    },
+    {
+     "text": "Induk ungu CcPP dan induk putih ccpp menghasilkan 3 ungu : 5 putih.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "Semua keturunan Pp, dan Cc × cc memberi C_ 1/2; ungu 1/2, yaitu 1 ungu : 1 putih.",
+     "true_version": "Induk CcPP × ccpp menghasilkan 1 ungu : 1 putih.",
+     "misconception": "Perbandingan dengan penyebut 8 dianggap muncul dari setiap uji silang."
+    },
+    {
+     "text": "Dua induk putih tidak mungkin menghasilkan keturunan ungu.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementer",
+     "why": "CCpp × ccPP menghasilkan CcPp ungu karena alel dominan saling melengkapi.",
+     "true_version": "Dua induk putih dapat menghasilkan keturunan ungu bila genotipenya saling melengkapi.",
+     "misconception": "Putih dianggap selalu menurunkan putih."
+    }
+   ],
+   "explanation": "Peluang ungu dihitung per lokus lalu dikalikan; 3/8 berarti satu lokus 1/2 dan lokus lain 3/4."
+  },
+  {
+   "id": "bio.interaksi_gen.duplikat.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.duplikat"
+   ],
+   "stem": "Pada Capsella, buah segitiga dihasilkan bila ada alel dominan A atau B (atau keduanya); buah oval hanya pada aabb. Dua tanaman AaBb disilangkan. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dari 320 keturunan, diharapkan sekitar 20 berbuah oval.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "Oval = 1/16; 320 × 1/16 = 20."
+    },
+    {
+     "text": "Keturunannya berfenotipe 15 segitiga : 1 oval.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "Hanya aabb (1/16) berbuah oval; 15/16 lainnya memiliki sekurang-kurangnya satu alel dominan."
+    },
+    {
+     "text": "Buah segitiga hanya dimiliki keturunan bergenotipe A_B_, yaitu 9/16.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "A_bb dan aaB_ juga berbuah segitiga; seluruhnya 15/16.",
+     "true_version": "Buah segitiga dimiliki keturunan A_B_, A_bb, dan aaB_ (15/16).",
+     "misconception": "Dua alel dominan dianggap harus hadir bersama, seperti pada gen komplementer."
+    },
+    {
+     "text": "Keturunan bergenotipe AaBb berjumlah 1/4 dari seluruh keturunan.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "Aa 1/2 dan Bb 1/2, sehingga 1/2 × 1/2 = 1/4."
+    }
+   ],
+   "explanation": "Pada gen duplikat, satu alel dominan di salah satu lokus cukup. Karena itu tiga dari empat kelas 9 : 3 : 3 : 1 bergabung menjadi satu fenotipe."
+  },
+  {
+   "id": "bio.interaksi_gen.duplikat.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.duplikat"
+   ],
+   "stem": "Pada Capsella, buah segitiga dihasilkan bila ada alel dominan A atau B (atau keduanya); buah oval hanya pada aabb. Tanaman AaBb diuji silang dengan aabb. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Keturunan oval dari uji silang ini dapat bergenotipe Aabb atau aaBb.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "Oval hanya aabb; Aabb dan aaBb memiliki satu alel dominan sehingga segitiga.",
+     "true_version": "Keturunan oval dari uji silang ini hanya bergenotipe aabb.",
+     "misconception": "Satu alel dominan dianggap belum cukup untuk memunculkan fenotipe dominan."
+    },
+    {
+     "text": "Keturunan uji silang ini berfenotipe 3 segitiga : 1 oval.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "AaBb, Aabb, aaBb segitiga dan aabb oval, masing-masing 1/4."
+    },
+    {
+     "text": "Keturunan segitiga dari uji silang ini terdiri atas tiga genotipe.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "AaBb, Aabb, dan aaBb."
+    },
+    {
+     "text": "Peluang buah oval pada uji silang AaBb × aabb sama dengan pada AaBb × AaBb.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "Pada uji silang, oval = 1/4; pada AaBb × AaBb, oval = 1/16.",
+     "true_version": "Peluang oval pada uji silang adalah 1/4, sedangkan pada AaBb × AaBb adalah 1/16.",
+     "misconception": "Peluang resesif dianggap tetap meskipun genotipe induk lain berbeda."
+    }
+   ],
+   "explanation": "Uji silang gen duplikat memberi 3 : 1 (bukan 1 : 1), karena hanya aabb yang oval. Kelas oval menjadi 1/4 pada uji silang dan 1/16 pada F2."
+  },
+  {
+   "id": "bio.interaksi_gen.duplikat.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.duplikat"
+   ],
+   "stem": "Pada Capsella, buah segitiga dihasilkan bila ada alel dominan A atau B (atau keduanya); buah oval hanya pada aabb. Perhatikan beberapa persilangan berikut. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Persilangan AaBb × Aabb menghasilkan buah segitiga dengan peluang 7/8.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "Oval = aa (1/4) × bb (1/2) = 1/8; segitiga = 1 − 1/8 = 7/8."
+    },
+    {
+     "text": "Persilangan Aabb × aaBb menghasilkan buah oval dengan peluang 1/2.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "Oval = aa (1/2) × bb (1/2) = 1/4.",
+     "true_version": "Persilangan Aabb × aaBb menghasilkan buah oval dengan peluang 1/4.",
+     "misconception": "Peluang dua lokus dijumlahkan, bukan dikalikan."
+    },
+    {
+     "text": "Persilangan Aabb × Aabb menghasilkan 15 segitiga : 1 oval.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "Seluruh keturunan bb; oval = aa = 1/4, sehingga 3 segitiga : 1 oval.",
+     "true_version": "Persilangan Aabb × Aabb menghasilkan 3 segitiga : 1 oval.",
+     "misconception": "Setiap persilangan gen duplikat dianggap selalu memberi 15 : 1."
+    },
+    {
+     "text": "Persilangan Aabb × aaBB menghasilkan sebagian keturunan berbuah oval.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.duplikat",
+     "why": "Keturunannya AaBb dan aaBb; semuanya membawa alel B sehingga seluruhnya segitiga.",
+     "true_version": "Persilangan Aabb × aaBB menghasilkan keturunan yang seluruhnya berbuah segitiga.",
+     "misconception": "Induk yang tampak berbeda dianggap pasti menurunkan sebagian resesif."
+    }
+   ],
+   "explanation": "Untuk gen duplikat, hitung peluang aabb: peluang aa dikalikan peluang bb. Peluang segitiga adalah satu dikurangi peluang itu."
+  },
+  {
+   "id": "bio.interaksi_gen.kriptomeri.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.kriptomeri"
+   ],
+   "stem": "Pada Linaria maroccana, A_B_ berbunga ungu, A_bb merah, dan aa (B_ atau bb) putih. Dua tanaman AaBb disilangkan. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bunga merah keturunannya bergenotipe aaB_.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "Merah memerlukan pigmen (A_) dan sel asam (bb); aaB_ berbunga putih.",
+     "true_version": "Bunga merah bergenotipe A_bb.",
+     "misconception": "Huruf dominan dan resesif tertukar antara gen pigmen dan gen pH."
+    },
+    {
+     "text": "Keturunannya berfenotipe 9 ungu : 3 merah : 4 putih.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "A_B_ 9/16, A_bb 3/16, dan aaB_ + aabb = 4/16."
+    },
+    {
+     "text": "Bunga putih keturunannya hanya bergenotipe aabb.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "Putih adalah aaBB, aaBb, dan aabb dengan perbandingan 1 : 2 : 1.",
+     "true_version": "Bunga putih terdiri atas aaBB, aaBb, dan aabb.",
+     "misconception": "Fenotipe putih dianggap harus homozigot resesif di kedua lokus."
+    },
+    {
+     "text": "Pengaruh gen B/b pada warna bunga baru terlihat bila terdapat alel dominan A.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "Tanpa pigmen (aa), bunga putih apa pun alel B/b; ini yang disebut kriptomeri."
+    }
+   ],
+   "explanation": "Pada kriptomeri, gen B/b tersembunyi pada tanaman aa. Karena itu kelas aaB_ dan aabb sama-sama putih, menghasilkan 9 : 3 : 4."
+  },
+  {
+   "id": "bio.interaksi_gen.kriptomeri.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.kriptomeri"
+   ],
+   "stem": "Pada Linaria maroccana, A_B_ berbunga ungu, A_bb merah, dan aa (B_ atau bb) putih. Tanaman AaBb diuji silang dengan tanaman aabb. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Keturunan bergenotipe aabb berbunga merah karena memiliki bb.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "aabb tidak membentuk pigmen sehingga putih; merah memerlukan A_ dan bb.",
+     "true_version": "Keturunan aabb berbunga putih.",
+     "misconception": "Gen pH dianggap menentukan warna merah tanpa memerlukan pigmen."
+    },
+    {
+     "text": "Keturunan uji silang ini berfenotipe 1 ungu : 1 merah : 2 putih.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "AaBb ungu, Aabb merah, aaBb dan aabb putih, masing-masing 1/4."
+    },
+    {
+     "text": "Dari 80 keturunan uji silang ini, diharapkan sekitar 20 berbunga ungu.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "Ungu hanya AaBb: 1/4 × 80 = 20."
+    },
+    {
+     "text": "Keturunan bergenotipe aaBb berbunga putih walaupun membawa alel B.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "Tanpa alel A tidak ada pigmen, sehingga alel B tidak tampak."
+    }
+   ],
+   "explanation": "Kriptomeri: aa menyembunyikan efek gen B/b. Pada uji silang, dua dari empat kelas bergenotipe aa sehingga putih mencapai 1/2."
+  },
+  {
+   "id": "bio.interaksi_gen.kriptomeri.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.kriptomeri"
+   ],
+   "stem": "Pada Linaria maroccana, A_B_ berbunga ungu, A_bb merah, dan aa (B_ atau bb) putih. Tanaman AaBb disilangkan dengan tanaman Aabb. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang keturunan berbunga putih adalah 1/4.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "Putih = aa: peluang 1/4 (Aa × Aa), apa pun genotipe B/b."
+    },
+    {
+     "text": "Semua keturunan berbunga merah bergenotipe Aabb.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "Merah A_bb meliputi AAbb dan Aabb dengan perbandingan 1 : 2.",
+     "true_version": "Keturunan berbunga merah terdiri atas AAbb dan Aabb.",
+     "misconception": "Genotipe merah dianggap sama dengan genotipe induk merahnya."
+    },
+    {
+     "text": "Peluang keturunan bergenotipe aabb adalah 1/4.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "aa = 1/4 dan bb = 1/2, sehingga aabb = 1/8.",
+     "true_version": "Peluang keturunan bergenotipe aabb adalah 1/8.",
+     "misconception": "Peluang bb diabaikan sehingga hanya aa yang dihitung."
+    },
+    {
+     "text": "Peluang keturunan berbunga ungu adalah 3/8.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kriptomeri",
+     "why": "A_ = 3/4 (Aa × Aa) dan B_ = 1/2 (Bb × bb): 3/4 × 1/2 = 3/8."
+    }
+   ],
+   "explanation": "Hitung peluang per lokus: gen A/a menentukan ada tidaknya pigmen, gen B/b menentukan ungu atau merah pada tanaman berpigmen."
+  },
+  {
+   "id": "bio.interaksi_gen.interaksi_jengger.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.interaksi_jengger"
+   ],
+   "stem": "Bentuk jengger ayam ditentukan gen R dan P: R_P_ walnut, R_pp rose, rrP_ pea, dan rrpp single. Dua ayam walnut RrPp disilangkan. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Keturunannya berfenotipe 9 walnut : 3 rose : 3 pea : 1 single.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "Empat kelas fenotipe muncul sesuai 9 R_P_ : 3 R_pp : 3 rrP_ : 1 rrpp."
+    },
+    {
+     "text": "Jengger pea keturunannya bergenotipe R_pp.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "R_pp rose; pea adalah rrP_.",
+     "true_version": "Jengger pea bergenotipe rrP_.",
+     "misconception": "Nama bentuk jengger tertukar dengan genotipenya."
+    },
+    {
+     "text": "Jengger walnut muncul karena alel dominan R dan P hadir bersama.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "Interaksi kedua alel dominan menghasilkan bentuk baru, berbeda dari rose maupun pea."
+    },
+    {
+     "text": "Semua ayam walnut keturunannya bergenotipe RrPp.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "Walnut R_P_ terdiri atas RRPP, RRPp, RrPP, dan RrPp.",
+     "true_version": "Ayam walnut keturunannya terdiri atas empat genotipe: RRPP, RRPp, RrPP, dan RrPp.",
+     "misconception": "Satu fenotipe dianggap hanya berasal dari satu genotipe."
+    }
+   ],
+   "explanation": "Pada jengger ayam, rasio tetap 9 : 3 : 3 : 1 tetapi dua gen berinteraksi sehingga tiap kelas punya bentuk berbeda."
+  },
+  {
+   "id": "bio.interaksi_gen.interaksi_jengger.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.interaksi_jengger"
+   ],
+   "stem": "Bentuk jengger ayam ditentukan gen R dan P: R_P_ walnut, R_pp rose, rrP_ pea, dan rrpp single. Ayam rose galur murni (RRpp) disilangkan dengan ayam pea galur murni (rrPP). Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "F1 yang diuji silang dengan ayam single (rrpp) menghasilkan 3 walnut : 1 single.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "RrPp × rrpp memberi RrPp, Rrpp, rrPp, rrpp: 1 walnut : 1 rose : 1 pea : 1 single.",
+     "true_version": "Uji silang F1 menghasilkan 1 walnut : 1 rose : 1 pea : 1 single.",
+     "misconception": "Uji silang dianggap menghasilkan rasio seperti gen duplikat."
+    },
+    {
+     "text": "Seluruh F1 berjengger walnut.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "F1 RrPp memiliki alel dominan R dan P."
+    },
+    {
+     "text": "F1 yang disilangkan sesamanya menghasilkan F2 hanya dengan tiga fenotipe.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "F2 memiliki empat fenotipe: walnut, rose, pea, dan single.",
+     "true_version": "F2 memiliki empat fenotipe dengan rasio 9 : 3 : 3 : 1.",
+     "misconception": "Rasio dua gen dianggap selalu memiliki tiga kelas seperti epistasis."
+    },
+    {
+     "text": "Pada F1, persilangan dua bentuk jengger berbeda menghasilkan bentuk baru yang tidak dimiliki kedua induk.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "Walnut muncul akibat interaksi R dan P."
+    }
+   ],
+   "explanation": "Interaksi R dan P menghasilkan walnut pada F1. Uji silang pada dua gen yang berinteraksi tanpa epistasis memberi empat kelas sama banyak."
+  },
+  {
+   "id": "bio.interaksi_gen.interaksi_jengger.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.interaksi_jengger"
+   ],
+   "stem": "Bentuk jengger ayam ditentukan gen R dan P: R_P_ walnut, R_pp rose, rrP_ pea, dan rrpp single. Ayam walnut disilangkan dengan ayam single (rrpp). Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila keturunannya 1 walnut : 1 rose : 1 pea : 1 single, induk walnut bergenotipe RrPp.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "Hanya RrPp yang menghasilkan empat macam gamet sama banyak."
+    },
+    {
+     "text": "Ayam walnut RrPP × rrpp menghasilkan 1 walnut : 1 pea.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "Semua keturunan Pp; R_ 1/2 sehingga walnut (Rr) dan pea (rr) masing-masing 1/2."
+    },
+    {
+     "text": "Ayam walnut RRPp × rrpp menghasilkan 1 walnut : 1 pea.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "Semua keturunan Rr; Pp × pp memberi Pp (walnut) dan pp (rose) masing-masing 1/2, jadi tidak ada pea.",
+     "true_version": "Ayam walnut RRPp × rrpp menghasilkan 1 walnut : 1 rose.",
+     "misconception": "Alel dominan R dan P dianggap dapat saling tertukar dalam penentuan fenotipe."
+    },
+    {
+     "text": "Ayam walnut RRPP × rrpp menghasilkan keturunan yang seluruhnya walnut.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.interaksi_jengger",
+     "why": "Semua keturunan RrPp."
+    }
+   ],
+   "explanation": "Untuk menebak genotipe induk walnut, periksa jenis keturunan hasil uji silang dengan single."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_inhibitor.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_inhibitor"
+   ],
+   "stem": "Pada ayam, C_ menghasilkan pigmen dan cc tidak; alel I menghambat pigmen sehingga ayam I_ berbulu putih. Ayam berwarna hanya ii dengan C_. Ayam Leghorn putih CCII disilangkan dengan ayam Wyandotte putih ccii, lalu F1 disilangkan sesamanya. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Seluruh F1 berbulu putih.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "F1 CcIi memiliki alel I yang menghambat pigmen."
+    },
+    {
+     "text": "F2 berfenotipe 13 putih : 3 berwarna.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "Putih = I_C_ (9) + I_cc (3) + iicc (1) = 13; berwarna = iiC_ (3)."
+    },
+    {
+     "text": "Ayam berwarna F2 bergenotipe I_C_.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "I_C_ putih karena I menghambat; berwarna adalah iiC_.",
+     "true_version": "Ayam berwarna F2 bergenotipe iiC_.",
+     "misconception": "Alel dominan C dianggap selalu menghasilkan warna walaupun ada penghambat."
+    },
+    {
+     "text": "Semua ayam putih F2 bergenotipe I_.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "Putih juga iicc (1/16), karena tanpa C tidak ada pigmen.",
+     "true_version": "Ayam putih F2 bergenotipe I_ atau iicc.",
+     "misconception": "Putih dianggap hanya akibat penghambat."
+    }
+   ],
+   "explanation": "Pada 13 : 3, putih meliputi dua sebab: penghambatan oleh I dan tidak adanya pigmen (cc). Warna hanya pada ii dengan C_."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_inhibitor.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_inhibitor"
+   ],
+   "stem": "Pada ayam, C_ menghasilkan pigmen dan cc tidak; alel I menghambat pigmen sehingga ayam I_ berbulu putih. Ayam putih CcIi disilangkan dengan ayam putih Ccii. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua keturunan putih bergenotipe I_.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "Putih juga iicc (peluang 1/2 × 1/4 = 1/8), sebab tanpa C tidak ada pigmen.",
+     "true_version": "Keturunan putih terdiri atas I_ dan iicc.",
+     "misconception": "Putih dianggap hanya akibat penghambatan oleh I."
+    },
+    {
+     "text": "Dari 160 keturunan, diharapkan sekitar 60 berbulu berwarna.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "160 × 3/8 = 60."
+    },
+    {
+     "text": "Semua keturunan berwarna bergenotipe ii.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "I menghambat pigmen sehingga warna hanya muncul pada ii."
+    },
+    {
+     "text": "Peluang keturunan berbulu berwarna adalah 3/8.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "Berwarna = C_ii: 3/4 × 1/2 = 3/8."
+    }
+   ],
+   "explanation": "Peluang berwarna dihitung dari syarat ii dan C_ sekaligus; putih merupakan sisanya."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_inhibitor.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_inhibitor"
+   ],
+   "stem": "Pada ayam, C_ menghasilkan pigmen dan cc tidak; alel I menghambat pigmen sehingga ayam I_ berbulu putih. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ayam berbulu Ii berwarna, sedangkan hanya ayam II yang putih.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "Satu alel I sudah cukup menghambat pigmen sehingga Ii juga putih.",
+     "true_version": "Ayam Ii dan II sama-sama putih.",
+     "misconception": "Penghambat dianggap harus homozigot agar bekerja."
+    },
+    {
+     "text": "Alel I tidak menghasilkan pigmen sendiri; pengaruhnya hanya menghalangi pigmen yang ditentukan gen C.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "Gen penghambat bekerja pada produk gen C."
+    },
+    {
+     "text": "Persilangan CcIi × CcIi menghasilkan 9 putih : 3 berwarna : 4 putih.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "Bila CcIi × CcIi, F2 13 putih : 3 berwarna, bukan 9 : 3 : 4.",
+     "true_version": "Persilangan CcIi × CcIi menghasilkan 13 putih : 3 berwarna.",
+     "misconception": "Rasio gen penghambat dikacaukan dengan epistasis resesif."
+    },
+    {
+     "text": "Persilangan CCii × ccii menghasilkan keturunan berbulu berwarna.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_inhibitor",
+     "why": "Semua keturunan Ccii: ada C dan tanpa I."
+    }
+   ],
+   "explanation": "Gen penghambat I bersifat dominan dan menutupi gen C; ayam berwarna hanya bila tidak ada I."
+  },
+  {
+   "id": "bio.interaksi_gen.identifikasi_rasio.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.identifikasi_rasio"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang jenis interaksi gen yang ditunjukkan oleh rasio fenotipe F2 dari persilangan AaBb × AaBb.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Rasio F2 9:3:3:1 menunjukkan adanya epistasis antara kedua gen.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "Rasio 9:3:3:1 menghasilkan empat fenotipe berbeda; tidak ada kelas yang digabung, jadi tidak ada interaksi: kedua gen bekerja sendiri-sendiri.",
+     "true_version": "Rasio 9:3:3:1 menunjukkan tidak ada interaksi: kedua gen mengendalikan sifat berbeda dan mengikuti pemilahan bebas.",
+     "misconception": "Setiap persilangan dihibrid dengan dominansi penuh dianggap melibatkan epistasis."
+    },
+    {
+     "text": "Rasio F2 15:1 menunjukkan epistasis resesif.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "Epistasis resesif memberi 9:3:4. Rasio 15:1 berasal dari gen duplikat: satu kelas saja (aabb) berbeda dari semua genotipe lain.",
+     "true_version": "Rasio F2 15:1 menunjukkan gen duplikat: satu alel dominan dari salah satu gen sudah cukup untuk fenotipe dominan.",
+     "misconception": "Semua rasio dengan satu kelas kecil dianggap epistasis resesif."
+    },
+    {
+     "text": "Rasio F2 9:7 menunjukkan gen komplementer: fenotipe tertentu hanya muncul bila alel dominan dari kedua gen ada bersamaan.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "Kelas 9 adalah A_B_; semua genotipe lain (3 + 3 + 1 = 7) berfenotipe sama."
+    },
+    {
+     "text": "Rasio F2 9:3:4 menunjukkan epistasis resesif: genotipe homozigot resesif pada satu gen menutupi ekspresi gen yang lain.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "Kelas 4 adalah gabungan aaB_ dan aabb yang fenotipenya sama karena aa menutupi B/b."
+    }
+   ],
+   "explanation": "Semua rasio ini berjumlah 16 karena F1 heterozigot pada dua gen. Rasio 9:3:3:1 adalah dasar tanpa interaksi; interaksi menggabungkan kelas-kelasnya, dan pola penggabungan itulah yang menandai jenis interaksinya."
+  },
+  {
+   "id": "bio.interaksi_gen.identifikasi_rasio.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.identifikasi_rasio"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang rasio F2 yang berjumlah 16 bagian.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Rasio 9:3:4 dan rasio 9:7 sama-sama berjumlah 16 bagian.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "9 + 3 + 4 = 16 dan 9 + 7 = 16; keduanya turunan dari 16 kombinasi gamet."
+    },
+    {
+     "text": "Dari 320 keturunan F2 dengan fenotipe 180 : 60 : 80, rasionya adalah 9:3:4.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "320 : 16 = 20 per bagian; 9 × 20 = 180, 3 × 20 = 60, 4 × 20 = 80."
+    },
+    {
+     "text": "Rasio 12:3:1 dapat dipandang sebagai rasio 9:3:3:1 dengan kelas 9 dan salah satu kelas 3 digabung.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "9 + 3 = 12 (kedua kelas berfenotipe sama), sisanya tetap 3 dan 1."
+    },
+    {
+     "text": "Jumlah 16 bagian pada rasio F2 menunjukkan bahwa F1 heterozigot pada satu gen saja.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "Satu gen heterozigot (Aa × Aa) hanya menghasilkan 4 kombinasi (rasio berjumlah 4). Jumlah 16 berarti dua gen heterozigot.",
+     "true_version": "Jumlah 16 bagian menunjukkan F1 heterozigot pada dua gen, masing-masing menghasilkan 4 kombinasi gamet (4 × 4).",
+     "misconception": "Jumlah bagian rasio tidak dikaitkan dengan banyaknya gen heterozigot."
+    }
+   ],
+   "explanation": "Jumlah bagian 16 berasal dari dua gen heterozigot (4 × 4 gamet). Rasio dengan interaksi selalu dapat ditelusuri kembali ke 9:3:3:1 dengan menggabungkan beberapa kelas."
+  },
+  {
+   "id": "bio.interaksi_gen.identifikasi_rasio.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.identifikasi_rasio"
+   ],
+   "stem": "Individu AaBb diuji silang dengan aabb. Tentukan benar (B) atau salah (S) setiap pernyataan tentang rasio fenotipe keturunan uji silang menurut jenis interaksi gennya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada gen komplementer (F2 9:7), uji silang memberi rasio 1:3.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "Hanya AaBb (1/4) yang berfenotipe dominan; Aabb, aaBb, dan aabb (3/4) berfenotipe sama."
+    },
+    {
+     "text": "Pada gen duplikat (F2 15:1), uji silang memberi rasio 1:1.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "Tiga dari empat genotipe (AaBb, Aabb, aaBb) membawa alel dominan, hanya aabb yang berbeda; rasionya 3:1.",
+     "true_version": "Pada gen duplikat (F2 15:1), uji silang memberi rasio 3:1.",
+     "misconception": "Uji silang dianggap selalu memberi rasio 1:1."
+    },
+    {
+     "text": "Pada epistasis resesif (F2 9:3:4), uji silang memberi rasio 1:1:1:1.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "AaBb dan Aabb berbeda fenotipenya, tetapi aaBb dan aabb sama-sama aa sehingga fenotipenya sama: rasio 1:1:2.",
+     "true_version": "Pada epistasis resesif (F2 9:3:4), uji silang memberi rasio 1:1:2.",
+     "misconception": "Uji silang dihibrid dianggap selalu menghasilkan empat fenotipe berbanding 1:1:1:1."
+    },
+    {
+     "text": "Pada epistasis dominan (F2 12:3:1), uji silang memberi rasio 3:1.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.identifikasi_rasio",
+     "why": "AaBb dan Aabb sama-sama A_ (satu kelas), aaBb kelas kedua, aabb kelas ketiga: rasio 2:1:1.",
+     "true_version": "Pada epistasis dominan (F2 12:3:1), uji silang memberi rasio 2:1:1.",
+     "misconception": "Kelas '12' pada F2 dianggap berarti tiga perempat keturunan uji silang."
+    }
+   ],
+   "explanation": "Uji silang AaBb × aabb menghasilkan empat genotipe sama banyak (AaBb, Aabb, aaBb, aabb). Rasio fenotipenya diperoleh dengan menggabungkan genotipe yang berfenotipe sama menurut jenis interaksinya."
+  },
+  {
+   "id": "bio.interaksi_gen.jalur_biokimia.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.jalur_biokimia"
+   ],
+   "stem": "Pada tumbuhan hipotetis, pigmen dibentuk lewat jalur: bahan dasar tak berwarna —(enzim dari gen A)→ pigmen cokelat —(enzim dari gen B)→ pigmen hitam. Alel A dan B mengkode enzim berfungsi; alel a dan b tidak menghasilkan enzim berfungsi. Kedua gen berada pada kromosom berbeda. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tumbuhan AAbb berwarna cokelat.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Enzim A berfungsi sehingga pigmen cokelat terbentuk, tetapi tanpa enzim B pigmen itu tidak diubah menjadi hitam."
+    },
+    {
+     "text": "Tumbuhan AaBb berwarna lebih pucat daripada AABB karena hanya memiliki separuh alel fungsional.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Satu alel fungsional pada tiap gen umumnya menghasilkan enzim cukup, sehingga AaBb berwarna hitam sama seperti AABB.",
+     "true_version": "Tumbuhan AaBb berwarna hitam, sama seperti AABB, karena satu alel fungsional pada tiap gen sudah cukup.",
+     "misconception": "Heterozigot dianggap selalu menghasilkan fenotipe antara."
+    },
+    {
+     "text": "Dari persilangan AaBb × AaBb, 3/16 keturunan berwarna cokelat.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Cokelat = A_bb = 3/4 × 1/4 = 3/16."
+    },
+    {
+     "text": "Tumbuhan aaBB berwarna hitam karena alel dominan B tetap menghasilkan enzim B.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Tanpa enzim A pigmen cokelat tidak terbentuk, sehingga enzim B tidak mempunyai substrat; tumbuhan berwarna putih.",
+     "true_version": "Tumbuhan aaBB berwarna putih karena langkah pertama terblokir sehingga enzim B tidak mempunyai substrat.",
+     "misconception": "Adanya alel dominan dianggap cukup untuk menghasilkan fenotipe gen tersebut, tanpa memperhatikan urutan jalur."
+    }
+   ],
+   "explanation": "Dalam jalur berurutan, hasil akhir hanya terbentuk bila semua enzim berfungsi. Blokade di langkah awal menghilangkan substrat untuk langkah berikutnya, dan inilah dasar rasio 9:3:4."
+  },
+  {
+   "id": "bio.interaksi_gen.jalur_biokimia.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.jalur_biokimia"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang epistasis yang dijelaskan dengan jalur biokimia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Mutasi yang memblokir langkah awal suatu jalur menutupi pengaruh mutasi pada gen yang enzimnya bekerja di langkah berikutnya.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Zat antara tidak terbentuk, sehingga keadaan langkah berikutnya tidak lagi memengaruhi fenotipe."
+    },
+    {
+     "text": "Epistasis terjadi karena alel dominan satu gen menekan pembentukan enzim dari gen lain secara langsung.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Pada jalur berurutan, epistasis timbul dari urutan kerja enzim: blokade satu langkah menghalangi langkah lainnya, tanpa gen yang menekan gen lain.",
+     "true_version": "Epistasis pada jalur biokimia terjadi karena enzim bekerja berurutan, sehingga blokade satu langkah menghalangi langkah lain.",
+     "misconception": "Epistasis dianggap gen yang secara langsung mematikan gen lain."
+    },
+    {
+     "text": "Bila hanya enzim pada langkah terakhir yang tidak berfungsi, zat antara dapat menumpuk.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Zat antara tetap dibuat oleh langkah awal tetapi tidak dapat diubah lagi menjadi hasil akhir."
+    },
+    {
+     "text": "Alel resesif pada gen enzim umumnya adalah alel yang kehilangan fungsi enzim.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Alel resesif sering tidak menghasilkan enzim atau menghasilkan enzim tidak aktif."
+    }
+   ],
+   "explanation": "Epistasis pada jalur biokimia berasal dari urutan kerja enzim. Gen langkah awal menutupi gen langkah akhir bila blokade awal menghilangkan substrat."
+  },
+  {
+   "id": "bio.interaksi_gen.jalur_biokimia.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.jalur_biokimia"
+   ],
+   "stem": "Pada suatu bunga, bahan dasar tak berwarna —(enzim dari gen A)→ pigmen kuning —(enzim dari gen B)→ pigmen oranye. Alel A dan B mengkode enzim berfungsi; a dan b kehilangan fungsi. Kedua gen pada kromosom berbeda; A_B_ oranye, A_bb kuning, aa__ putih. Individu Aabb disilangkan dengan aaBb. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang keturunan berbunga kuning adalah 1/2.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Kuning = A_bb = Aabb = 1/2 (Aa) × 1/2 (bb) = 1/4.",
+     "true_version": "Peluang keturunan berbunga kuning adalah 1/4.",
+     "misconception": "Peluang dihitung dari gen A saja tanpa memperhitungkan gen B."
+    },
+    {
+     "text": "Keturunan Aabb berbunga kuning, sedangkan keturunan aaBb berbunga putih.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Aabb memiliki enzim A berfungsi tetapi tanpa enzim B (kuning); aaBb tidak memiliki enzim A sehingga enzim B tidak mendapat substrat (putih)."
+    },
+    {
+     "text": "Peluang keturunan berbunga oranye adalah 1/4.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Oranye = AaBb = 1/2 (Aa) × 1/2 (Bb) = 1/4."
+    },
+    {
+     "text": "Peluang keturunan berbunga putih adalah 1/4 karena hanya genotipe aabb yang putih.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.jalur_biokimia",
+     "why": "Semua genotipe aa berwarna putih, apa pun genotipe B: peluang aa = 1/2.",
+     "true_version": "Peluang keturunan berbunga putih adalah 1/2, karena semua genotipe aa berwarna putih.",
+     "misconception": "Fenotipe putih dianggap hanya muncul bila kedua gen homozigot resesif."
+    }
+   ],
+   "explanation": "Gen A bekerja lebih dulu: aa selalu putih. Hitung peluang tiap gen secara terpisah lalu kalikan untuk kelas A_B_ dan A_bb; kelas aa__ cukup dihitung dari peluang aa."
+  },
+  {
+   "id": "bio.interaksi_gen.poligenik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.poligenik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sifat poligenik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat poligenik dikendalikan oleh satu gen yang memiliki banyak alel.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Satu gen dengan banyak alel disebut alel ganda; sifat poligenik melibatkan banyak gen di lokus berbeda.",
+     "true_version": "Sifat poligenik dikendalikan oleh banyak gen di lokus berbeda, bukan satu gen dengan banyak alel.",
+     "misconception": "Alel ganda dan poligenik dianggap sama."
+    },
+    {
+     "text": "Sifat poligenik dikendalikan oleh banyak gen yang pengaruh masing-masingnya kecil dan bersifat aditif.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Efek gen-gen itu dijumlahkan sehingga fenotipe bervariasi secara bertahap."
+    },
+    {
+     "text": "Tinggi badan tidak dipengaruhi lingkungan karena sepenuhnya ditentukan oleh gen.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Sifat poligenik dipengaruhi gen dan lingkungan (misalnya gizi), sehingga fenotipe dipengaruhi keduanya.",
+     "true_version": "Tinggi badan dipengaruhi oleh banyak gen sekaligus lingkungan, misalnya gizi.",
+     "misconception": "Sifat yang diwariskan dianggap tidak dapat dipengaruhi lingkungan."
+    },
+    {
+     "text": "Pada populasi besar, fenotipe sifat poligenik tersebar kontinu dengan bentuk kurva lonceng.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Banyak kelas fenotipe dengan kelas tengah paling umum dan kelas ekstrem paling jarang."
+    }
+   ],
+   "explanation": "Sifat poligenik berbeda dari sifat satu gen: banyak gen beraksi aditif, fenotipe kontinu, dan lingkungan turut berpengaruh."
+  },
+  {
+   "id": "bio.interaksi_gen.poligenik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.poligenik"
+   ],
+   "stem": "Warna kulit dimisalkan dikendalikan tiga gen aditif (A, B, C) pada kromosom berbeda. Tiap alel kapital menambah pigmen sama banyak, alel kecil tidak menambah. AABBCC paling gelap dan aabbcc paling terang. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Individu AaBbCc dan AABbcc memiliki warna kulit yang sama.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Keduanya memiliki tiga alel kapital (AaBbCc: 3; AABbcc: 2 + 1 = 3)."
+    },
+    {
+     "text": "Individu AaBbcc lebih gelap daripada aaBbcc.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "AaBbcc memiliki dua alel kapital, aaBbcc hanya satu."
+    },
+    {
+     "text": "Persilangan AABBCC × aabbcc menghasilkan F1 yang semuanya AaBbCc dan berwarna kulit intermediet.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Setiap F1 menerima tiga alel kapital dan tiga alel kecil, berada di tengah rentang."
+    },
+    {
+     "text": "Pada F2 dari F1 AaBbCc × AaBbCc tidak mungkin muncul keturunan seterang aabbcc.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Kombinasi alel dipilah ulang: aabbcc muncul dengan peluang (1/4)³ = 1/64.",
+     "true_version": "Pada F2 dapat muncul keturunan seterang aabbcc dengan peluang 1/64.",
+     "misconception": "Sifat induk dianggap bercampur secara permanen pada F1 (pewarisan campuran)."
+    }
+   ],
+   "explanation": "Pada pewarisan aditif yang menentukan warna adalah jumlah alel kapital, bukan genotipe tertentu. Alel dipilah ulang tiap generasi sehingga fenotipe ekstrem dapat muncul kembali."
+  },
+  {
+   "id": "bio.interaksi_gen.poligenik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.poligenik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pewarisan sifat poligenik pada manusia dan persilangan galur murni.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dua orang tua bertinggi sedang dapat memiliki anak yang lebih tinggi daripada kedua orang tuanya.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Kombinasi alel penambah dari kedua orang tua dapat menumpuk pada anak."
+    },
+    {
+     "text": "Pada sifat poligenik aditif, F1 dari dua galur murni ekstrem berfenotipe sama dengan salah satu induk.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Efek alel dijumlahkan: F1 heterozigot pada semua gen berada di tengah rentang kedua induk.",
+     "true_version": "Pada sifat poligenik aditif, F1 dari dua galur murni ekstrem berfenotipe intermediet.",
+     "misconception": "Sifat poligenik dianggap mengikuti dominansi penuh seperti sifat satu gen."
+    },
+    {
+     "text": "Pada F2 sifat poligenik, fenotipe dapat dikelompokkan jelas menjadi dua kelas berbanding 3:1.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Sifat poligenik membentuk banyak kelas yang bertahap, bukan dua kelas tegas.",
+     "true_version": "Pada F2 sifat poligenik muncul banyak kelas fenotipe yang bertahap dengan kelas tengah paling banyak.",
+     "misconception": "Semua sifat menurun dianggap mengikuti rasio Mendel sederhana."
+    },
+    {
+     "text": "Variasi kontinu pada sifat poligenik terutama berasal dari mutasi baru pada tiap generasi.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik",
+     "why": "Variasi terutama berasal dari kombinasi baru alel banyak gen yang sudah ada (ditambah pengaruh lingkungan), bukan mutasi baru tiap generasi.",
+     "true_version": "Variasi kontinu pada sifat poligenik terutama berasal dari kombinasi alel banyak gen yang sudah ada serta pengaruh lingkungan.",
+     "misconception": "Variasi dianggap hanya dapat muncul lewat mutasi."
+    }
+   ],
+   "explanation": "Pada pewarisan poligenik aditif F1 intermediet, F2 menyebar bertahap, dan kombinasi alel yang berbeda dapat menghasilkan keturunan di luar kisaran induk."
+  },
+  {
+   "id": "bio.interaksi_gen.poligenik_hitung.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.poligenik_hitung"
+   ],
+   "stem": "Anggap gen-gen bersifat aditif, tiap alel kapital berefek sama, F1 heterozigot di semua gen, dan gen-gen berada pada kromosom berbeda. Tentukan benar (B) atau salah (S) setiap pernyataan tentang jumlah kelas fenotipe F2.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Satu gen aditif menghasilkan tiga kelas fenotipe pada F2 dengan perbandingan 1:2:1.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "Jumlah alel kapital 0, 1, atau 2 (2n + 1 = 3)."
+    },
+    {
+     "text": "Tiga gen aditif menghasilkan 8 kelas fenotipe pada F2.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "Jumlah kelas = 2n + 1 = 7 (0 sampai 6 alel kapital). Angka 8 = 2³ adalah jumlah macam gamet.",
+     "true_version": "Tiga gen aditif menghasilkan 7 kelas fenotipe pada F2.",
+     "misconception": "Jumlah kelas fenotipe disamakan dengan 2ⁿ (jumlah macam gamet)."
+    },
+    {
+     "text": "Bila F2 memiliki 9 kelas fenotipe, jumlah gen aditif yang terlibat adalah 4.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "2n + 1 = 9 sehingga n = 4."
+    },
+    {
+     "text": "Bila F2 memiliki 5 kelas fenotipe, jumlah gen aditif yang terlibat adalah 5.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "2n + 1 = 5 sehingga n = 2, bukan 5.",
+     "true_version": "Bila F2 memiliki 5 kelas fenotipe, jumlah gen aditif yang terlibat adalah 2.",
+     "misconception": "Jumlah kelas fenotipe dianggap sama dengan jumlah gen."
+    }
+   ],
+   "explanation": "Untuk n gen aditif ada 2n + 1 kelas fenotipe (0 sampai 2n alel kapital). Jumlah kelas tidak sama dengan jumlah gen maupun dengan jumlah macam gamet."
+  },
+  {
+   "id": "bio.interaksi_gen.poligenik_hitung.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.poligenik_hitung"
+   ],
+   "stem": "Tiga gen aditif pada kromosom berbeda; tiap alel kapital menambah efek yang sama. F1 AaBbCc disilangkan dengan sesamanya. Tentukan benar (B) atau salah (S) setiap pernyataan tentang peluang keturunan F2.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang keturunan dengan empat atau lebih alel kapital adalah 1/2.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "Dihitung 15 + 6 + 1 = 22 dari 64 = 11/32; kelas tengah (tiga alel) tidak termasuk.",
+     "true_version": "Peluang keturunan dengan empat atau lebih alel kapital adalah 22/64 = 11/32.",
+     "misconception": "Sebaran simetris dianggap berarti separuh keturunan berada di atas kelas tengah."
+    },
+    {
+     "text": "Peluang keturunan dengan lima alel kapital sama dengan peluang keturunan dengan satu alel kapital.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "Sebaran simetris: keduanya 6/64 = 3/32."
+    },
+    {
+     "text": "Peluang keturunan tanpa alel kapital (aabbcc) adalah 1/8.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "Peluangnya (1/4)³ = 1/64; 1/8 = (1/2)³ hanya peluang satu gamet tertentu.",
+     "true_version": "Peluang keturunan aabbcc adalah 1/64.",
+     "misconception": "Peluang kombinasi dihitung dari peluang satu gamet, bukan dari dua gamet."
+    },
+    {
+     "text": "Peluang keturunan dengan tiga alel kapital (kelas tengah) adalah 3/8.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "Koefisien kelas tengah baris 1:6:15:20:15:6:1 adalah 20 dari 64 = 5/16. Angka 3/8 berlaku untuk dua gen (6/16).",
+     "true_version": "Peluang keturunan dengan tiga alel kapital adalah 20/64 = 5/16.",
+     "misconception": "Peluang kelas tengah dua gen dipakai untuk tiga gen."
+    }
+   ],
+   "explanation": "Untuk tiga gen, koefisien F2 adalah 1:6:15:20:15:6:1 dengan total 64. Peluang suatu kelas adalah koefisiennya dibagi 64."
+  },
+  {
+   "id": "bio.interaksi_gen.poligenik_hitung.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.poligenik_hitung"
+   ],
+   "stem": "Dua gen aditif pada kromosom berbeda; tiap alel kapital menambah efek yang sama. F1 AaBb disilangkan dengan sesamanya. Tentukan benar (B) atau salah (S) setiap pernyataan tentang peluang keturunan F2.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang keturunan dengan tiga alel kapital atau lebih adalah 5/16.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "3 alel: 4/16; 4 alel: 1/16; jumlahnya 5/16."
+    },
+    {
+     "text": "Peluang keturunan dengan tepat tiga alel kapital adalah 1/8.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "Koefisien kelas tiga alel adalah 4 dari 16 = 1/4, bukan 1/8.",
+     "true_version": "Peluang keturunan dengan tepat tiga alel kapital adalah 4/16 = 1/4.",
+     "misconception": "Kelas di dekat ekstrem dianggap sama kecilnya dengan kelas ekstrem."
+    },
+    {
+     "text": "Peluang keturunan yang berfenotipe salah satu dari dua ekstrem (tanpa atau dengan empat alel kapital) adalah 1/8.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "Masing-masing 1/16, jadi 1/16 + 1/16 = 2/16 = 1/8."
+    },
+    {
+     "text": "Peluang keturunan dengan dua alel kapital (kelas tengah) adalah 3/8.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.poligenik_hitung",
+     "why": "Koefisien kelas tengah = 6 dari 16 = 3/8."
+    }
+   ],
+   "explanation": "Untuk dua gen, koefisien F2 adalah 1:4:6:4:1 dengan total 16. Peluang kelas gabungan diperoleh dengan menjumlahkan koefisiennya."
+  },
+  {
+   "id": "bio.interaksi_gen.heritabilitas.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.heritabilitas"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang heritabilitas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Heritabilitas 0,6 untuk tinggi badan berarti pada setiap orang 60% tingginya berasal dari gen dan 40% dari lingkungan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "Heritabilitas menyatakan proporsi variasi antarindividu dalam populasi, bukan proporsi sifat pada seorang individu.",
+     "true_version": "Heritabilitas 0,6 berarti 60% variasi tinggi badan antarindividu dalam populasi disebabkan oleh variasi genetik.",
+     "misconception": "Heritabilitas dianggap menunjukkan persentase gen pada sifat seorang individu."
+    },
+    {
+     "text": "Sifat yang heritabilitasnya tinggi tidak dapat diubah oleh perubahan lingkungan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "Heritabilitas hanya menjelaskan sumber variasi; rata-rata sifat tetap dapat bergeser bila lingkungan berubah (misalnya gizi memengaruhi tinggi badan).",
+     "true_version": "Heritabilitas tinggi tidak berarti sifat itu kebal terhadap perubahan lingkungan.",
+     "misconception": "Heritabilitas dianggap menunjukkan sifat tetap atau tidak dapat diubah."
+    },
+    {
+     "text": "Heritabilitas dalam arti luas adalah perbandingan variasi genetik terhadap variasi fenotipe total dalam populasi.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "H² = Vg / Vp."
+    },
+    {
+     "text": "Nilai heritabilitas berlaku untuk populasi tertentu pada lingkungan tertentu dan dapat berubah bila lingkungan berubah.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "Perubahan keragaman lingkungan mengubah Ve, sehingga mengubah H²."
+    }
+   ],
+   "explanation": "Heritabilitas adalah sifat populasi: seberapa besar variasi dalam populasi itu berasal dari gen. Ia bukan ukuran kekuatan gen pada individu dan tidak menentukan apakah lingkungan dapat mengubah sifat."
+  },
+  {
+   "id": "bio.interaksi_gen.heritabilitas.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.heritabilitas"
+   ],
+   "stem": "Dalam suatu populasi tanaman jagung, variasi tinggi tanaman (Vp) 40 cm², variasi akibat lingkungan (Ve) 10 cm², dan Vp = Vg + Ve. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Heritabilitas dalam arti luas populasi itu 0,75.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "H² = 30 / 40 = 0,75."
+    },
+    {
+     "text": "Bila semua tanaman diganti klon yang identik secara genetik, H² menjadi 1.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "Pada klon Vg = 0 sehingga seluruh variasi berasal dari lingkungan dan H² = 0.",
+     "true_version": "Bila semua tanaman identik secara genetik, Vg = 0 dan H² = 0.",
+     "misconception": "Genotipe seragam dianggap berarti sifat sepenuhnya ditentukan gen."
+    },
+    {
+     "text": "Variasi genetik (Vg) populasi itu 30 cm².",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "Vg = Vp − Ve = 40 − 10 = 30 cm²."
+    },
+    {
+     "text": "Bila lingkungan diseragamkan sehingga Ve menjadi 0 sedangkan Vg tetap, H² menjadi 1.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "Vp = Vg = 30 sehingga H² = 30 / 30 = 1."
+    }
+   ],
+   "explanation": "H² = Vg / Vp. Mengurangi variasi lingkungan menaikkan H², sedangkan menghilangkan variasi genetik membuat H² = 0."
+  },
+  {
+   "id": "bio.interaksi_gen.heritabilitas.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.heritabilitas"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penafsiran heritabilitas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat yang heritabilitasnya 0 berarti tidak ada gen yang berperan pada sifat itu.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "H² = 0 hanya berarti tidak ada variasi genetik dalam populasi itu; gen tetap berperan tetapi semua individu memiliki alel yang sama.",
+     "true_version": "Heritabilitas 0 berarti variasi sifat dalam populasi itu tidak disebabkan variasi genetik, bukan berarti gen tidak berperan.",
+     "misconception": "Tidak ada variasi genetik disamakan dengan tidak adanya pengaruh gen."
+    },
+    {
+     "text": "Heritabilitas tinggi untuk tinggi badan di dalam suatu populasi tidak membuktikan bahwa perbedaan rata-rata tinggi antara dua populasi yang berbeda disebabkan oleh gen.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "Heritabilitas menjelaskan variasi di dalam satu populasi; perbedaan antarpopulasi dapat disebabkan lingkungan yang berbeda."
+    },
+    {
+     "text": "Heritabilitas suatu sifat adalah nilai tetap yang sama untuk semua populasi spesies itu.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "Nilainya bergantung pada variasi genetik dan lingkungan populasi serta waktu pengukurannya.",
+     "true_version": "Heritabilitas suatu sifat dapat berbeda antarpopulasi dan antarlingkungan.",
+     "misconception": "Heritabilitas dianggap sebagai konstanta sifat, seperti massa jenis zat."
+    },
+    {
+     "text": "Heritabilitas dapat dihitung untuk satu individu tertentu.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas",
+     "why": "Heritabilitas dihitung dari variasi antarindividu dalam populasi, sehingga membutuhkan banyak individu.",
+     "true_version": "Heritabilitas hanya dapat dihitung untuk populasi, bukan untuk seorang individu.",
+     "misconception": "Heritabilitas dianggap sebagai sifat pribadi."
+    }
+   ],
+   "explanation": "Heritabilitas adalah ukuran untuk populasi pada lingkungan tertentu. Ia tidak berlaku untuk individu, tidak otomatis berlaku antarpopulasi, dan bukan ukuran seberapa 'kuat' gen menentukan sifat."
+  },
+  {
+   "id": "bio.interaksi_gen.lingkungan_fenotipe.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.lingkungan_fenotipe"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang warna bulu kucing siam.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bulu baru yang tumbuh di punggung kucing siam yang terus didinginkan dapat lebih gelap daripada bulu sebelumnya.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Suhu rendah mengaktifkan enzim pigmen pada daerah itu."
+    },
+    {
+     "text": "Kucing siam memiliki genotipe warna bulu yang berbeda pada tiap bagian tubuhnya sehingga warnanya berbeda.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Semua sel satu individu memiliki genotipe yang sama; perbedaan warna berasal dari suhu yang berbeda tiap bagian tubuh.",
+     "true_version": "Semua sel kucing siam memiliki genotipe sama; perbedaan warna bulu disebabkan suhu yang berbeda tiap bagian tubuh.",
+     "misconception": "Perbedaan fenotipe dalam satu individu dianggap selalu berarti perbedaan genotipe."
+    },
+    {
+     "text": "Pada kucing siam, bagian tubuh yang lebih dingin seperti telinga, ujung ekor, dan kaki berbulu lebih gelap.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Enzim pigmen aktif pada suhu rendah."
+    },
+    {
+     "text": "Warna gelap pada ujung tubuh kucing siam berkaitan dengan alel enzim pembentuk pigmen yang peka suhu.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Enzim itu aktif pada suhu rendah dan tidak aktif pada suhu lebih tinggi."
+    }
+   ],
+   "explanation": "Kucing siam memperlihatkan bahwa lingkungan (suhu) bekerja pada enzim yang dikode alel peka suhu. Genotipe sama di seluruh tubuh, tetapi ekspresinya berbeda menurut suhu lokal."
+  },
+  {
+   "id": "bio.interaksi_gen.lingkungan_fenotipe.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.lingkungan_fenotipe"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang warna bunga Hydrangea macrophylla.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Tanaman Hydrangea dengan genotipe sama dapat berbunga biru atau merah muda tergantung keasaman tanah.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Keasaman memengaruhi pigmen bunga walau genotipenya sama."
+    },
+    {
+     "text": "Tanah basa membuat bunga Hydrangea menjadi biru karena aluminium lebih mudah diserap.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Aluminium lebih mudah diserap pada tanah asam sehingga bunga biru; tanah basa cenderung menghasilkan bunga merah muda.",
+     "true_version": "Tanah asam yang aluminiumnya mudah diserap menghasilkan bunga biru; tanah basa cenderung menghasilkan bunga merah muda.",
+     "misconception": "Hubungan keasaman tanah dengan warna bunga terbalik."
+    },
+    {
+     "text": "Perubahan warna bunga Hydrangea akibat tanah menunjukkan bahwa fenotipe adalah hasil interaksi genotipe dan lingkungan.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Genotipe menyediakan kemampuan, lingkungan menentukan hasil."
+    },
+    {
+     "text": "Warna bunga yang berubah akibat tanah akan diwariskan ke keturunan sebagai perubahan genotipe.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Perubahan karena lingkungan tidak mengubah DNA sehingga tidak diwariskan.",
+     "true_version": "Warna yang berubah karena lingkungan tidak mengubah genotipe dan tidak diwariskan.",
+     "misconception": "Sifat yang diperoleh akibat lingkungan dianggap diturunkan."
+    }
+   ],
+   "explanation": "Hydrangea menunjukkan genotipe yang sama dapat berfenotipe berbeda menurut lingkungan. Pengaruh lingkungan itu tidak mengubah DNA dan tidak diwariskan."
+  },
+  {
+   "id": "bio.interaksi_gen.lingkungan_fenotipe.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.lingkungan_fenotipe"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaruh lingkungan terhadap fenotipe.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Genotipe yang sama selalu menghasilkan fenotipe yang sama di semua lingkungan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Banyak sifat bergantung pada lingkungan, misalnya warna bulu hewan peka suhu dan warna bunga Hydrangea.",
+     "true_version": "Genotipe yang sama dapat menghasilkan fenotipe berbeda pada lingkungan berbeda.",
+     "misconception": "Fenotipe dianggap ditentukan genotipe saja."
+    },
+    {
+     "text": "Kulit yang menjadi lebih gelap akibat sinar matahari tidak mengubah genotipe dan tidak diwariskan kepada anak.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Perubahan itu hanya respons individu terhadap lingkungan."
+    },
+    {
+     "text": "Kelinci Himalaya yang dipelihara pada suhu hangat dapat kehilangan warna gelap pada ujung tubuhnya.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Mekanismenya serupa kucing siam: pigmen dibentuk hanya pada suhu rendah."
+    },
+    {
+     "text": "Kucing biasa akan memiliki ujung tubuh gelap seperti kucing siam bila didinginkan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+     "why": "Pola itu hanya muncul pada individu yang memiliki alel enzim peka suhu; tanpa alel itu suhu tidak mengubah warna bulu.",
+     "true_version": "Pola ujung tubuh gelap karena dingin hanya muncul pada individu yang membawa alel enzim peka suhu.",
+     "misconception": "Lingkungan dianggap dapat menggantikan peran gen."
+    }
+   ],
+   "explanation": "Fenotipe = genotipe + lingkungan. Lingkungan dapat mengubah ekspresi, tetapi hanya pada sifat yang genotipenya memungkinkan respons itu, dan perubahannya tidak diwariskan."
+  },
+  {
+   "id": "bio.interaksi_gen.pewarisan_sitoplasma.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.pewarisan_sitoplasma"
+   ],
+   "stem": "Pewarisan DNA mitokondria (mtDNA) pada manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "mtDNA terletak pada kromosom X, sehingga anak perempuan menerimanya dari kedua orang tua.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "mtDNA berada di mitokondria (sitoplasma), bukan di kromosom X.",
+     "true_version": "mtDNA berada di mitokondria dan diwariskan dari ibu kepada semua anaknya, bukan lewat kromosom X.",
+     "misconception": "mtDNA diwariskan seperti gen terpaut X."
+    },
+    {
+     "text": "Zigot memperoleh hampir seluruh mitokondrianya dari sitoplasma sel telur.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "Sel telur menyumbang sitoplasma dan organel; sumbangan sperma sangat kecil atau dieliminasi."
+    },
+    {
+     "text": "Keturunan dari ibu heteroplasmik selalu terbagi 3 normal : 1 mutan karena mtDNA mengikuti segregasi Mendel.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "mtDNA tidak berpasangan homolog dan tidak mengalami meiosis seperti gen inti; pembagiannya acak.",
+     "true_version": "mtDNA tidak mengikuti segregasi Mendel; proporsi mtDNA mutan pada keturunan bervariasi dan tidak berpola 3:1.",
+     "misconception": "Semua sifat genetik, termasuk gen organel, mengikuti rasio Mendel."
+    },
+    {
+     "text": "Seorang ibu yang membawa mutasi mtDNA dapat menurunkannya kepada anak laki-laki maupun anak perempuan.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "Semua anak menerima sitoplasma sel telur ibu, apa pun jenis kelaminnya."
+    }
+   ],
+   "explanation": "Gen organel berada di luar inti dan terbawa sitoplasma sel telur. Karena itu arah pewarisannya hanya dari ibu, tanpa pola segregasi Mendel dan tanpa kaitan dengan kromosom seks."
+  },
+  {
+   "id": "bio.interaksi_gen.pewarisan_sitoplasma.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.pewarisan_sitoplasma"
+   ],
+   "stem": "Dua galur A dan B berbeda dalam satu penanda yang dikendalikan DNA organel (diwariskan lewat sitoplasma). Keduanya disilangkan secara resiprokal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika F1 betina dari persilangan jantan A × betina B dikawinkan dengan jantan sesamanya, F2 berbanding 3 tipe A : 1 tipe B.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "F1 betina membawa organel B, sehingga seluruh F2 bertipe B.",
+     "true_version": "Seluruh F2 bertipe B, mengikuti induk betina F1.",
+     "misconception": "Gen organel akan terpisah 3:1 pada F2."
+    },
+    {
+     "text": "Untuk sifat yang dikendalikan satu gen inti autosom, F1 dari persilangan resiprokal selalu berbeda.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "Untuk gen inti autosom, kedua induk menyumbang alel setara sehingga F1 resiprokal sama.",
+     "true_version": "Untuk gen inti autosom, F1 dari persilangan resiprokal sama.",
+     "misconception": "Persilangan resiprokal selalu memberi hasil berbeda."
+    },
+    {
+     "text": "Keturunan persilangan betina A × jantan B semuanya bersifat A.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "Sitoplasma zigot berasal dari sel telur betina A, sehingga organelnya tipe A."
+    },
+    {
+     "text": "Kedua persilangan resiprokal menghasilkan keturunan yang sama karena kedua induk menyumbang organel setara.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "Sumbangan organel tidak setara; sel telur memberi hampir semuanya.",
+     "true_version": "Hasil resiprokal berbeda: keturunan mengikuti induk betina.",
+     "misconception": "Kedua induk selalu menyumbang gen sama banyak, termasuk gen organel."
+    }
+   ],
+   "explanation": "Pada sifat sitoplasma, tipe keturunan mengikuti induk betina. Pada gen inti autosom, kontribusi kedua induk setara sehingga kedua arah persilangan memberi F1 yang sama."
+  },
+  {
+   "id": "bio.interaksi_gen.pewarisan_sitoplasma.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.pewarisan_sitoplasma"
+   ],
+   "stem": "Seorang perempuan heteroplasmik: sebagian mtDNA dalam selnya mutan (sekitar 30%) dan sebagian lagi normal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pembagian mtDNA ke sel anak terjadi secara acak, tidak 1:1 seperti pemisahan kromosom homolog.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "Mitokondria tersebar acak saat pembelahan sel."
+    },
+    {
+     "text": "Anak-anaknya dapat berbeda satu sama lain dalam proporsi mtDNA mutan yang mereka warisi.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "Sel telur menerima sampel acak dari mtDNA induk, sehingga proporsinya bervariasi."
+    },
+    {
+     "text": "Anak perempuannya pasti sakit, sedangkan anak laki-lakinya pasti sehat.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "Anak laki-laki dan perempuan sama-sama menerima mtDNA dari ibu; jenis kelamin tidak menentukan.",
+     "true_version": "Anak laki-laki dan perempuan sama-sama dapat mewarisi mtDNA mutan.",
+     "misconception": "mtDNA mutan hanya berdampak pada perempuan."
+    },
+    {
+     "text": "Gejala penyakit cenderung muncul bila proporsi mtDNA mutan dalam suatu jaringan melewati ambang tertentu.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+     "why": "Sel masih berfungsi selama mtDNA normal cukup banyak."
+    }
+   ],
+   "explanation": "Pada heteroplasmi, tiap sel membawa campuran mtDNA. Proporsi yang diturunkan dan dampak klinisnya bervariasi antar-anak dan antar-jaringan, tanpa dipengaruhi jenis kelamin anak."
+  },
+  {
+   "id": "bio.interaksi_gen.efek_maternal.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.efek_maternal"
+   ],
+   "stem": "Pada siput Lymnaea peregra, putaran cangkang ke kanan (dekstral, D) dominan terhadap putaran ke kiri (sinistral, d), dan arah putaran ditentukan oleh genotipe induk betina. Siput betina dd (sinistral) dikawinkan dengan jantan DD.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Seluruh F1 bergenotipe Dd.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Betina hanya memberi d dan jantan hanya memberi D."
+    },
+    {
+     "text": "Seluruh F1 bercangkang dekstral karena memiliki alel D yang dominan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Fenotipe F1 mengikuti genotipe ibunya (dd), bukan genotipenya sendiri.",
+     "true_version": "Seluruh F1 bercangkang sinistral, mengikuti genotipe ibu dd.",
+     "misconception": "Fenotipe anak selalu ditentukan genotipenya sendiri."
+    },
+    {
+     "text": "Jika F1 dikawinkan sesamanya, F2 terdiri atas genotipe DD, Dd, dan dd dengan perbandingan 1 : 2 : 1.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Persilangan Dd × Dd mengikuti hukum Mendel untuk genotipe."
+    },
+    {
+     "text": "Pada F2, individu bergenotipe dd bercangkang sinistral karena memiliki dua alel d.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Yang menentukan adalah genotipe ibu F2, yaitu Dd, sehingga semua F2 dekstral.",
+     "true_version": "Individu dd pada F2 tetap dekstral karena ibunya (F1) bergenotipe Dd.",
+     "misconception": "Fenotipe tiap individu mengikuti genotipenya sendiri."
+    }
+   ],
+   "explanation": "Gen maternal diwariskan secara Mendel, tetapi fenotipe anak mengikuti genotipe ibu. Genotipe F1 dan F2 dapat dihitung seperti biasa; fenotipenya dibaca dari genotipe induk betina."
+  },
+  {
+   "id": "bio.interaksi_gen.efek_maternal.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.efek_maternal"
+   ],
+   "stem": "Pada siput Lymnaea (hermafrodit) dengan pewarisan seperti di atas, F2 (1 DD : 2 Dd : 1 dd) berasal dari ibu F1 bergenotipe Dd. Setiap individu F2 dibiarkan melakukan pembuahan sendiri dan menghasilkan jumlah keturunan (F3) yang sama banyak.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Seluruh F3 gabungan terdiri atas dekstral dan sinistral dengan perbandingan 1 : 1.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Ibu DD (¼) dan Dd (½) menghasilkan anak dekstral, ibu dd (¼) menghasilkan anak sinistral: 3 : 1.",
+     "true_version": "Seluruh F3 gabungan berbanding 3 dekstral : 1 sinistral.",
+     "misconception": "Rasio ditentukan oleh persilangan uji (1:1)."
+    },
+    {
+     "text": "Seluruh individu F2 bercangkang dekstral, termasuk yang bergenotipe dd.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Fenotipe F2 ditentukan ibunya yang Dd."
+    },
+    {
+     "text": "F3 dari individu F2 bergenotipe Dd terdiri atas 3 dekstral : 1 sinistral karena genotipe anak 1 DD : 2 Dd : 1 dd.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Ibunya Dd, sehingga seluruh anak dekstral, apa pun genotipe anak.",
+     "true_version": "Seluruh F3 dari ibu Dd bercangkang dekstral.",
+     "misconception": "Fenotipe anak dibaca dari genotipe anak, sehingga muncul 3:1."
+    },
+    {
+     "text": "Seluruh F3 dari individu F2 bergenotipe dd bercangkang sinistral.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Ibunya dd, sehingga anak sinistral meski anak dapat berupa dd."
+    }
+   ],
+   "explanation": "Hitung peluang genotipe ibu pada F2 (¼ DD, ½ Dd, ¼ dd); tiap kelas ibu menentukan fenotipe seluruh anaknya. Rasio 3:1 baru muncul pada generasi yang ibunya F2."
+  },
+  {
+   "id": "bio.interaksi_gen.efek_maternal.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.efek_maternal"
+   ],
+   "stem": "Tentang efek gen maternal (misalnya arah putaran cangkang siput).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Anak yang bergenotipe dd selalu bercangkang sinistral apa pun genotipe ibunya.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Pada efek maternal, fenotipe mengikuti genotipe ibu, bukan genotipe anak.",
+     "true_version": "Anak dd bercangkang dekstral bila ibunya membawa D (misalnya Dd).",
+     "misconception": "Fenotipe tiap individu selalu mengikuti genotipenya sendiri."
+    },
+    {
+     "text": "Fenotipe anak ditentukan oleh produk gen (mRNA atau protein) yang ditimbun ibu dalam sel telur.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Produk ini mengarahkan pembelahan awal zigot."
+    },
+    {
+     "text": "Dua anak dengan genotipe sama dapat berfenotipe berbeda bila genotipe ibu mereka berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Fenotipe bergantung pada genotipe ibu masing-masing."
+    },
+    {
+     "text": "Gen penyebab efek maternal terletak di inti sel dan diwariskan menurut hukum Mendel.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.efek_maternal",
+     "why": "Yang istimewa hanyalah waktu kerja dan sumber produk gen, bukan lokasi gennya."
+    }
+   ],
+   "explanation": "Efek maternal berbeda dari pewarisan sitoplasma: gennya berada di inti dan bersegregasi Mendel, tetapi fenotipe generasi berikut ditentukan oleh genotipe ibu."
+  },
+  {
+   "id": "bio.interaksi_gen.komplementasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.komplementasi"
+   ],
+   "stem": "Dua galur mutan resesif murni dengan fenotipe sama (misalnya tidak dapat membentuk pigmen) disilangkan dalam uji komplementasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika seluruh F1 berfenotipe normal, kedua mutasi terletak pada gen yang berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "F1 menerima satu alel normal untuk tiap gen sehingga fungsi keduanya pulih."
+    },
+    {
+     "text": "F1 normal bergenotipe heterozigot pada kedua gen, dengan satu alel normal tiap gen berasal dari salah satu induk.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "Misalnya aaBB × AAbb menghasilkan AaBb."
+    },
+    {
+     "text": "Uji komplementasi hanya bermakna untuk mutasi resesif.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "Pada mutasi dominan, mutan tetap muncul pada heterozigot sehingga komplementasi tidak dapat dinilai."
+    },
+    {
+     "text": "F1 normal membuktikan bahwa kedua gen tersebut berada pada kromosom yang berbeda.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "Uji ini hanya menentukan sama atau berbeda gen; tidak menunjukkan letak gen.",
+     "true_version": "F1 normal hanya berarti kedua mutasi berada pada gen berbeda; kedua gen bisa saja terpaut pada kromosom yang sama.",
+     "misconception": "Komplementasi memberi informasi letak kromosom."
+    }
+   ],
+   "explanation": "F1 yang normal berarti masing-masing gen masih punya satu alel normal. Dari hasil itu hanya dapat disimpulkan apakah mutasi berada pada gen yang sama atau berbeda."
+  },
+  {
+   "id": "bio.interaksi_gen.komplementasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.komplementasi"
+   ],
+   "stem": "Galur P1 (aaBB) dan galur P2 (AAbb) sama-sama tidak berpigmen. Pigmen hanya terbentuk jika alel dominan A dan B ada bersama (A_B_).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Seluruh F1 dari P1 × P2 berpigmen.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "F1 bergenotipe AaBb sehingga A_B_ terpenuhi."
+    },
+    {
+     "text": "Jika F1 dikawinkan sesamanya, F2 berpigmen : tidak berpigmen = 9 : 7.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "A_B_ = 9/16 dan sisanya 7/16."
+    },
+    {
+     "text": "Silang balik F1 dengan P1 (aaBB) menghasilkan keturunan yang semuanya berpigmen.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "Hanya keturunan yang menerima A dari F1 yang berpigmen (Aa); separuh lainnya aa.",
+     "true_version": "Silang balik F1 × P1 menghasilkan 50% berpigmen (AaBB dan AaBb) dan 50% tidak.",
+     "misconception": "P1 membawa B, jadi semua keturunan pasti berpigmen."
+    },
+    {
+     "text": "Uji silang F1 dengan aabb menghasilkan 50% keturunan berpigmen.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "AaBb × aabb: hanya genotipe AaBb (¼) yang A_B_.",
+     "true_version": "Uji silang F1 × aabb menghasilkan 25% berpigmen dan 75% tidak berpigmen.",
+     "misconception": "Uji silang dihibrid selalu menghasilkan 1:1."
+    }
+   ],
+   "explanation": "Tulis genotipe F1 (AaBb) lalu hitung gametnya. Berpigmen hanya bila A_ dan B_ ada sekaligus: 9/16 pada F2, ¼ pada uji silang dengan aabb, dan ½ pada silang balik dengan induk homozigot dominan untuk satu gen."
+  },
+  {
+   "id": "bio.interaksi_gen.komplementasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.komplementasi"
+   ],
+   "stem": "Tiga galur mutan resesif murni (X, Y, Z) dengan fenotipe yang sama diuji berpasangan. Hasil F1: X × Y normal; X × Z mutan; Y × Z normal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Galur Y dan Z berada pada kelompok komplementasi yang sama.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "Y × Z menghasilkan F1 normal, sehingga keduanya berada pada gen berbeda.",
+     "true_version": "Y dan Z berada pada kelompok komplementasi yang berbeda.",
+     "misconception": "Dua mutan dengan fenotipe sama selalu terletak pada satu gen."
+    },
+    {
+     "text": "X dan Z bermutasi pada dua gen berbeda yang terpaut rapat, itulah sebabnya F1 tetap mutan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "Gagal berkomplementasi menunjukkan alel pada gen yang sama, bukan keterpautan.",
+     "true_version": "F1 mutan berarti X dan Z bermutasi pada gen yang sama.",
+     "misconception": "Kegagalan komplementasi terjadi karena gen terpaut."
+    },
+    {
+     "text": "Ketiga mutasi berada pada tiga gen yang berbeda.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "X dan Z tidak berkomplementasi sehingga keduanya berada pada gen yang sama.",
+     "true_version": "Hanya ada dua kelompok komplementasi: X dengan Z, dan Y.",
+     "misconception": "Setiap galur mutan berarti satu gen berbeda."
+    },
+    {
+     "text": "Mutasi galur X dan mutasi galur Y berada pada gen yang berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.komplementasi",
+     "why": "F1 normal menunjukkan komplementasi."
+    }
+   ],
+   "explanation": "Dalam uji komplementasi, F1 normal berarti gen berbeda dan F1 mutan berarti gen sama. Dengan hasil berpasangan, galur dapat dikelompokkan: yang tidak berkomplementasi berada dalam satu kelompok gen."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_resesif_ganda.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_resesif_ganda"
+   ],
+   "stem": "Pigmen dibuat lewat jalur: prekursor → (enzim E1, gen A) → zat antara → (enzim E2, gen B) → pigmen. Alel resesif a dan b menghasilkan enzim tidak berfungsi. Tanaman AaBb disilangkan sesamanya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "F2 berpigmen : tidak berpigmen = 9 : 7.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Pigmen hanya pada A_B_ (9/16)."
+    },
+    {
+     "text": "Tanaman aaBb tidak berpigmen karena zat antara tidak terbentuk.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "E1 tidak aktif sehingga jalur terputus di langkah pertama."
+    },
+    {
+     "text": "Tanaman AaBB berpigmen, sebab satu alel dominan tiap gen sudah cukup.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Satu alel A dan satu alel B menghasilkan kedua enzim."
+    },
+    {
+     "text": "Tanaman AAbb tidak berpigmen walau E1 berfungsi penuh.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Tanpa E2, zat antara tidak berubah menjadi pigmen."
+    }
+   ],
+   "explanation": "Pada jalur berurutan, gangguan di langkah mana pun menghentikan pembentukan produk akhir. Pigmen memerlukan satu alel dominan di tiap gen, sehingga kelas mutan mencakup semua genotipe yang aa atau bb."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_resesif_ganda.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_resesif_ganda"
+   ],
+   "stem": "Dua gen duplikat A dan B masing-masing menghasilkan enzim yang sama yang dapat mengubah prekursor menjadi pigmen. Tanaman berpigmen jika memiliki setidaknya satu alel dominan dari A atau B. Tanaman AaBb disilangkan sesamanya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perbandingan F2 berpigmen : tidak berpigmen = 15 : 1.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Hanya aabb yang kehilangan kedua enzim (1/16)."
+    },
+    {
+     "text": "Tanaman aaBb tidak berpigmen karena homozigot resesif pada gen A.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Alel B tetap menghasilkan enzim, sehingga berpigmen.",
+     "true_version": "Tanaman aaBb berpigmen karena gen B masih berfungsi.",
+     "misconception": "Satu gen homozigot resesif sudah menghilangkan pigmen."
+    },
+    {
+     "text": "Tanaman agar berpigmen harus memiliki alel dominan A dan B sekaligus.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Itu syarat pada jalur berurutan (9:7); pada gen duplikat satu sudah cukup.",
+     "true_version": "Pada gen duplikat, satu alel dominan dari A atau B sudah cukup untuk berpigmen.",
+     "misconception": "Dua gen selalu harus fungsional bersama."
+    },
+    {
+     "text": "Uji silang AaBb × aabb menghasilkan ¾ keturunan berpigmen.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Hanya aabb (¼) yang tidak berpigmen."
+    }
+   ],
+   "explanation": "Pada gen duplikat, fungsi gen yang satu dapat digantikan oleh yang lain, sehingga mutan hanya muncul jika kedua gen sama-sama aa dan bb."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_resesif_ganda.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_resesif_ganda"
+   ],
+   "stem": "Dua dihibrid AaBb × AaBb diamati pada dua kasus: kasus I menghasilkan F2 berpola 9 : 7, kasus II menghasilkan 15 : 1.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pola kasus I sesuai dengan dua gen yang bekerja pada langkah berurutan dan keduanya harus fungsional.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Gangguan di salah satu langkah menghentikan jalur."
+    },
+    {
+     "text": "Pada kasus II, tanaman aaBb berpigmen.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Satu alel dominan di salah satu gen sudah cukup."
+    },
+    {
+     "text": "Pola kasus II sesuai dengan dua enzim berurutan yang enzim keduanya baru bekerja setelah enzim pertama berfungsi.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Itu ciri pola 9:7. Pola 15:1 menunjukkan dua gen dengan fungsi redundan.",
+     "true_version": "Pola 15:1 menunjukkan dua gen dengan fungsi yang sama (duplikat).",
+     "misconception": "Semua modifikasi dihibrid berasal dari jalur berurutan."
+    },
+    {
+     "text": "Dari 320 individu F2 kasus I, diharapkan 20 individu tidak berpigmen.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+     "why": "Kelas mutan kasus I sebesar 7/16: 320 × 7/16 = 140.",
+     "true_version": "Dari 320 F2 kasus I, diharapkan 140 individu tidak berpigmen.",
+     "misconception": "Kelas mutan selalu sebesar 1/16."
+    }
+   ],
+   "explanation": "Bandingkan kelas mutan: pada 9:7 meliputi semua genotipe yang aa atau bb (7/16); pada 15:1 hanya aabb (1/16). Jalur berurutan memberi 9:7, gen duplikat memberi 15:1."
+  },
+  {
+   "id": "bio.interaksi_gen.golongan_bombay.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.golongan_bombay"
+   ],
+   "stem": "Seorang ibu bergolongan darah A (genotipe IAi Hh) dan ayah bergolongan B (IBi Hh). Gen H dan gen ABO tidak terpaut; hh menghasilkan fenotipe Bombay.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang anak mereka bergolongan AB adalah 3/16.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "IAIB (1/4) × H_ (3/4) = 3/16."
+    },
+    {
+     "text": "Peluang anak bergolongan A adalah 1/4.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "IAi (1/4) harus disertai H_ (3/4): 3/16.",
+     "true_version": "Peluang anak bergolongan A adalah 3/16.",
+     "misconception": "Gen ABO sendiri menentukan golongan."
+    },
+    {
+     "text": "Peluang anak mereka bergenotipe hh (Bombay) adalah 1/4.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "Hh × Hh memberi hh = 1/4."
+    },
+    {
+     "text": "Peluang anak bergolongan darah O (tampak O) hanya 1/4, yaitu anak bergenotipe ii.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "Golongan O tampak terjadi bila ii (H_) atau hh: 3/16 + 4/16 = 7/16.",
+     "true_version": "Peluang anak bergolongan O (tampak) adalah 7/16, termasuk anak hh.",
+     "misconception": "Golongan O hanya berasal dari ii."
+    }
+   ],
+   "explanation": "Hitung dua lokus bebas: ABO (IAIB, IAi, IBi, ii masing-masing 1/4) dan H (H_ 3/4, hh 1/4). Anak hh tampak O apa pun genotipe ABO-nya."
+  },
+  {
+   "id": "bio.interaksi_gen.golongan_bombay.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.golongan_bombay"
+   ],
+   "stem": "Seorang perempuan bergenotipe IAIB hh diperiksa golongan darahnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ia tidak memiliki alel IA maupun IB sehingga tampak O.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "Ia membawa kedua alel, tetapi tidak terekspresi karena hh.",
+     "true_version": "Ia memiliki alel IA dan IB, tetapi hh menghalangi ekspresinya.",
+     "misconception": "Fenotipe O berarti genotipenya ii."
+    },
+    {
+     "text": "Gen H dan gen ABO terletak pada lokus yang berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "H menentukan substansi dasar, ABO memodifikasinya."
+    },
+    {
+     "text": "Ia dapat menerima transfusi dari donor golongan O biasa dengan aman.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "Serumnya memuat anti-H yang menyerang sel O yang berantigen H.",
+     "true_version": "Ia hanya aman menerima darah dari sesama Bombay (hh).",
+     "misconception": "Golongan O adalah donor universal untuk semua orang."
+    },
+    {
+     "text": "Sel darah merahnya tampak seperti golongan O karena tanpa antigen A maupun B.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "Tanpa substansi H, antigen A dan B tidak terbentuk."
+    }
+   ],
+   "explanation": "Genotipe ABO dapat tersembunyi oleh hh. Karena itu tipe darah yang terbaca dapat berbeda dari genotipe yang sebenarnya, dan perlakuan transfusinya pun berbeda."
+  },
+  {
+   "id": "bio.interaksi_gen.golongan_bombay.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.golongan_bombay"
+   ],
+   "stem": "Seorang perempuan Bombay bergenotipe IAi hh menikah dengan laki-laki bergolongan O biasa bergenotipe ii HH.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Salah satu anak mereka dapat bersifat Bombay.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "Ayah HH sehingga semua anak membawa H dan bergenotipe Hh.",
+     "true_version": "Tidak ada anak mereka yang Bombay; semuanya Hh.",
+     "misconception": "Ibu hh pasti menurunkan anak hh."
+    },
+    {
+     "text": "Jika anak A mereka (IAi Hh) menikah dengan pasangan Hh, peluang punya anak Bombay adalah 1/2.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "Hh × Hh menghasilkan hh dengan peluang 1/4.",
+     "true_version": "Peluang anak Bombay dari Hh × Hh adalah 1/4.",
+     "misconception": "Peluang resesif selalu 1/2."
+    },
+    {
+     "text": "Peluang anak mereka bergolongan A adalah 1/2.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "Gamet ibu IAh dan ih, gamet ayah iH: separuh anak IAi Hh (A)."
+    },
+    {
+     "text": "Anak bergolongan O mereka bergenotipe ii hh.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.golongan_bombay",
+     "why": "Anak yang tampak O bergenotipe ii Hh karena menerima H dari ayah.",
+     "true_version": "Anak bergolongan O mereka bergenotipe ii Hh.",
+     "misconception": "Golongan O dari ibu Bombay berarti hh."
+    }
+   ],
+   "explanation": "Selesaikan lokus H dan ABO terpisah: anak menerima H dari ayah sehingga semuanya Hh. Golongan ditentukan oleh genotipe ABO anak."
+  },
+  {
+   "id": "bio.interaksi_gen.variegasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.variegasi"
+   ],
+   "stem": "Persilangan pada bunga pukul empat (Mirabilis jalapa) dengan cabang berdaun hijau, putih, dan variegata.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Putik cabang putih yang diserbuki polen dari cabang hijau menghasilkan keturunan hijau karena hijau dominan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Plastida diwariskan lewat sel telur dan tidak ada dominansi; keturunan putih.",
+     "true_version": "Keturunan seluruhnya putih (dan tak bertahan hidup).",
+     "misconception": "Warna hijau dominan atas putih."
+    },
+    {
+     "text": "Putik cabang variegata dapat menghasilkan keturunan hijau, putih, dan variegata.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Sel telur membawa campuran plastida normal dan mutan dalam proporsi acak."
+    },
+    {
+     "text": "Semai putih tidak bertahan hidup lama karena tidak mampu berfotosintesis.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Tanpa klorofil, cadangan makanan biji habis lalu semai mati."
+    },
+    {
+     "text": "Putik cabang hijau yang diserbuki polen dari cabang putih menghasilkan keturunan yang seluruhnya hijau.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Plastida berasal dari sel telur pada putik cabang hijau."
+    }
+   ],
+   "explanation": "Fenotipe daun mengikuti cabang tempat putik berada. Polen tidak menyumbang plastida, sehingga kebiasaan menaksir dominansi tidak berlaku."
+  },
+  {
+   "id": "bio.interaksi_gen.variegasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.variegasi"
+   ],
+   "stem": "Pengertian dasar mengenai variegasi daun Mirabilis jalapa.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Variegasi dikendalikan gen inti autosom sehingga F2 berbanding 3 : 1.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Pewarisannya melalui plastida, bukan segregasi gen inti.",
+     "true_version": "Variegasi diturunkan lewat plastida dari sel telur tanpa rasio Mendel.",
+     "misconception": "Semua sifat daun adalah gen inti."
+    },
+    {
+     "text": "Polen menyumbang sebagian besar plastida zigot sehingga cabang jantan menentukan fenotipe.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Polen hampir tidak menyumbang plastida; plastida berasal dari sel telur.",
+     "true_version": "Plastida zigot berasal hampir sepenuhnya dari sel telur.",
+     "misconception": "Kedua gamet menyumbang organel sama banyak."
+    },
+    {
+     "text": "Daun variegata dapat muncul karena jaringan memuat campuran plastida normal dan plastida mutan.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Sel-sel tertentu berisi plastida normal, yang lain mutan, membentuk belang."
+    },
+    {
+     "text": "Warna putih pada jaringan disebabkan plastida yang tidak membentuk klorofil.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Plastida mutan menghasilkan jaringan tanpa klorofil."
+    }
+   ],
+   "explanation": "Variegasi Mirabilis adalah contoh pewarisan plastida. Kunci jawabannya: letak informasi genetik (plastida) dan arah pewarisannya (maternal)."
+  },
+  {
+   "id": "bio.interaksi_gen.variegasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.variegasi"
+   ],
+   "stem": "Hasil percobaan Correns pada Mirabilis jalapa.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Cabang hijau dan putih pada satu tanaman memiliki genotipe inti berbeda karena variegasi disebabkan mutasi gen inti.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Inti sel sama; perbedaannya ada pada plastida.",
+     "true_version": "Inti sel di semua cabang sama; perbedaan warna berasal dari plastida.",
+     "misconception": "Perbedaan warna cabang berarti genotipe inti berbeda."
+    },
+    {
+     "text": "Variegasi daun dan warna bunga Mirabilis sama-sama contoh dominansi tidak penuh.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Warna bunga memang dominansi tidak penuh (gen inti), sedangkan variegasi daun diwariskan lewat plastida.",
+     "true_version": "Variegasi daun diwariskan lewat plastida, bukan dominansi tidak penuh.",
+     "misconception": "Setiap sifat intermediet pada Mirabilis berasal dari dominansi tidak penuh."
+    },
+    {
+     "text": "Persilangan resiprokal cabang hijau dengan cabang putih menghasilkan keturunan yang berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Keturunan mengikuti cabang pemilik putik."
+    },
+    {
+     "text": "Biji dari cabang variegata selalu tumbuh menjadi tanaman variegata.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.variegasi",
+     "why": "Keturunan dapat hijau, putih, atau variegata.",
+     "true_version": "Biji dari putik cabang variegata dapat menjadi hijau, putih, atau variegata.",
+     "misconception": "Fenotipe induk selalu diwariskan utuh."
+    }
+   ],
+   "explanation": "Hasil resiprokal berbeda menandakan pewarisan sitoplasma. Gen inti seluruhnya sama dalam satu tanaman, dan sifat intermediet tidak selalu berarti dominansi tidak penuh."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_hipostasis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_hipostasis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang epistasis dan hipostasis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Epistasis adalah peristiwa ketika satu alel menutupi alel pasangannya pada lokus yang sama.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Penutupan alel pasangan pada lokus yang sama adalah dominansi, bukan epistasis.",
+     "true_version": "Epistasis adalah peristiwa ketika gen pada satu lokus menutupi ekspresi gen pada lokus lain.",
+     "misconception": "Epistasis dianggap sama dengan dominansi."
+    },
+    {
+     "text": "Epistasis menyangkut interaksi antara gen-gen yang terletak pada lokus berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Epistasis terjadi antarlokus, berbeda dengan dominansi yang antaralel satu lokus."
+    },
+    {
+     "text": "Gen hipostatik adalah gen yang ekspresinya ditutupi oleh gen pada lokus lain.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Hipostatik berarti 'yang ditutupi'; penutupnya disebut gen epistatik."
+    },
+    {
+     "text": "Alel gen hipostatik yang ditutupi hilang dari genotipe sehingga tidak diwariskan ke gamet.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Alel yang tertutup hanya tidak tampak fenotipenya; ia tetap ada dan bersegregasi ke gamet.",
+     "true_version": "Alel gen hipostatik tetap ada dalam genotipe dan diwariskan ke gamet walaupun fenotipenya tidak tampak.",
+     "misconception": "Ekspresi yang tertutup dianggap berarti alelnya hilang atau tidak diwariskan."
+    }
+   ],
+   "explanation": "Epistasis adalah penutupan ekspresi suatu gen oleh gen di lokus lain. Alel yang tertutup tetap ada dan diwariskan; yang berubah hanya fenotipe yang tampak."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_hipostasis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_hipostasis"
+   ],
+   "stem": "Pada suatu organisme, genotipe aa pada lokus A menutupi ekspresi lokus B (B dominan penuh terhadap b). Kedua lokus terletak pada kromosom berbeda. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Individu aaBb hanya membentuk gamet aB karena alel b tidak terekspresi.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Segregasi tidak dipengaruhi ekspresi: aaBb membentuk gamet aB dan ab dengan peluang sama (1/2 : 1/2).",
+     "true_version": "Individu aaBb membentuk gamet aB dan ab dengan peluang sama.",
+     "misconception": "Alel yang tidak tampak dianggap tidak ikut terbagi ke gamet."
+    },
+    {
+     "text": "Pada persilangan AaBb × AaBb, 12/16 keturunan menampakkan efek alel B.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Alel B hanya tampak bila terdapat paling sedikit satu alel A: A_B_ = 3/4 × 3/4 = 9/16. Individu aaB_ (3/16) membawa B tetapi tidak menampakkannya.",
+     "true_version": "Pada persilangan AaBb × AaBb, 9/16 keturunan menampakkan efek alel B.",
+     "misconception": "Semua individu B_ dianggap menampakkan efek B, tanpa memperhitungkan penutupan oleh aa."
+    },
+    {
+     "text": "Pada persilangan AaBb × AaBb, seperempat keturunan bergenotipe aa.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Aa × Aa menghasilkan AA : Aa : aa = 1 : 2 : 1, jadi aa = 1/4."
+    },
+    {
+     "text": "Individu aaBB dan aabb berfenotipe sama.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Pada kedua genotipe, aa menutupi lokus B sehingga perbedaan B/b tidak tampak."
+    }
+   ],
+   "explanation": "Penutupan terjadi pada tingkat fenotipe. Pembentukan gamet dan peluang genotipe tetap mengikuti segregasi Mendel; yang berubah adalah pengelompokan genotipe ke dalam kelas fenotipe."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_hipostasis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_hipostasis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pengaruh epistasis pada pewarisan dua gen yang bersegregasi bebas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fenotipe gen hipostatik baru tampak bila genotipe pada lokus epistatik tidak menutupinya.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Gen hipostatik hanya terekspresi pada individu yang tidak membawa kombinasi epistatik penutup."
+    },
+    {
+     "text": "Pada F2 persilangan dihibrida, rasio genotipenya tetap 1:2:1:2:4:2:1:2:1 walaupun rasio fenotipenya menyimpang dari 9:3:3:1.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Epistasis hanya mengubah pengelompokan fenotipe; rasio genotipe ditentukan oleh segregasi bebas."
+    },
+    {
+     "text": "Epistasis dapat mengurangi jumlah kelas fenotipe F2 dibandingkan empat kelas pada persilangan dihibrida tanpa interaksi.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Penutupan membuat beberapa genotipe tampil sama sehingga kelas fenotipe menjadi lebih sedikit."
+    },
+    {
+     "text": "Gen epistatik selalu bersifat resesif.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Penutupan dapat dilakukan oleh alel dominan maupun oleh genotipe homozigot resesif.",
+     "true_version": "Gen epistatik dapat berupa alel dominan maupun genotipe homozigot resesif.",
+     "misconception": "Epistatik dianggap identik dengan resesif."
+    }
+   ],
+   "explanation": "Epistasis menggeser rasio fenotipe, bukan rasio genotipe. Penutup dapat dominan atau resesif, dan gen yang ditutupi tetap ada dan bersegregasi."
+  },
+  {
+   "id": "bio.interaksi_gen.epistasis_hipostasis.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.epistasis_hipostasis"
+   ],
+   "stem": "Pada suatu tumbuhan, alel D pada lokus D menutupi ekspresi lokus E (D epistatik dominan; E dominan penuh terhadap e). Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fenotipe individu DdEE ditentukan oleh lokus E karena E bersifat dominan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Individu D_ menampakkan efek D sehingga lokus E ditutupi; sifat dominan E tidak mengubah hal itu.",
+     "true_version": "Fenotipe individu DdEE ditentukan oleh lokus D, karena alel D menutupi lokus E.",
+     "misconception": "Alel dominan di lokus hipostatik dianggap selalu menentukan fenotipe."
+    },
+    {
+     "text": "Individu ddEe dan ddee berfenotipe sama karena keduanya homozigot resesif untuk lokus D.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Karena dd tidak menutupi, lokus E terekspresi: ddEe menampakkan efek E, ddee menampakkan efek ee; fenotipenya berbeda.",
+     "true_version": "Individu ddEe dan ddee berfenotipe berbeda.",
+     "misconception": "Homozigot resesif pada lokus epistatik dianggap membuat semua genotipe lokus lain tampak sama."
+    },
+    {
+     "text": "Individu DDEE dan ddEE berfenotipe sama karena keduanya membawa EE.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "DDEE menampakkan efek D, sedangkan ddEE tidak ditutupi sehingga menampakkan efek E; fenotipenya berbeda.",
+     "true_version": "Individu DDEE dan ddEE berfenotipe berbeda.",
+     "misconception": "Genotipe pada lokus hipostatik dianggap cukup menentukan fenotipe tanpa melihat lokus epistatik."
+    },
+    {
+     "text": "Individu DdEe dan DDee berfenotipe sama.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.epistasis_hipostasis",
+     "why": "Keduanya membawa alel D sehingga lokus E ditutupi pada keduanya."
+    }
+   ],
+   "explanation": "Pada epistasis dominan, adanya satu alel D sudah menutupi lokus E. Hanya pada individu dd lokus E terekspresi, sehingga E dan e dapat dibedakan."
+  },
+  {
+   "id": "bio.interaksi_gen.dominansi_vs_epistasis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.dominansi_vs_epistasis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Alel resesif tidak pernah dapat menutupi ekspresi gen lain.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Genotipe homozigot resesif pada satu lokus dapat menutupi lokus lain (epistasis resesif).",
+     "true_version": "Genotipe homozigot resesif pada suatu lokus dapat menutupi ekspresi gen di lokus lain.",
+     "misconception": "Sifat resesif dianggap selalu 'kalah' atau tertutup."
+    },
+    {
+     "text": "Interaksi epistasis dapat membuat rasio fenotipe F2 dihibrida menyimpang dari 9:3:3:1.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Penutupan antarlokus menggabungkan beberapa kelas fenotipe, misalnya menjadi 9:3:4."
+    },
+    {
+     "text": "Dominansi merupakan hubungan antara dua alel yang berada pada lokus yang sama.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Dominan/resesif menggambarkan hubungan antaralel satu lokus."
+    },
+    {
+     "text": "Gen epistatik dan gen hipostatik merupakan dua alel dari satu lokus yang sama.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Epistatik dan hipostatik adalah gen pada lokus berbeda.",
+     "true_version": "Gen epistatik dan gen hipostatik terletak pada lokus yang berbeda.",
+     "misconception": "Epistasis dikira hubungan antaralel pada satu lokus."
+    }
+   ],
+   "explanation": "Dominansi adalah urusan antaralel satu lokus; epistasis adalah urusan antarlokus. Istilah dominan/resesif dan epistatik/hipostatik tidak boleh dipertukarkan."
+  },
+  {
+   "id": "bio.interaksi_gen.dominansi_vs_epistasis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.dominansi_vs_epistasis"
+   ],
+   "stem": "Pada suatu hewan, alel A dominan penuh terhadap a, alel B dominan penuh terhadap b, dan genotipe aa menutupi ekspresi lokus B. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hubungan antara alel B dan alel b pada lokus yang sama disebut epistasis.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Hubungan antara B dan b dalam satu lokus adalah dominansi.",
+     "true_version": "Hubungan antara B dan b pada lokus yang sama adalah dominansi.",
+     "misconception": "Setiap interaksi alel yang menutupi dianggap epistasis."
+    },
+    {
+     "text": "Individu aaBb berfenotipe sama dengan AaBb karena alel B dominan terhadap b.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Pada aaBb lokus B ditutupi oleh aa, sedangkan pada AaBb efek B tampak; fenotipenya berbeda.",
+     "true_version": "Individu aaBb dan AaBb berfenotipe berbeda, karena aa menutupi lokus B.",
+     "misconception": "Alel dominan dianggap selalu tampak walaupun lokusnya ditutupi gen lain."
+    },
+    {
+     "text": "Individu Aabb dan AAbb berfenotipe sama.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Keduanya A_ sehingga lokus B tidak ditutupi, dan keduanya bb; dominansi A membuat Aa tampak seperti AA."
+    },
+    {
+     "text": "Hubungan antara alel A dan a merupakan dominansi, sedangkan pengaruh aa terhadap lokus B merupakan epistasis.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Yang pertama terjadi dalam satu lokus, yang kedua antarlokus."
+    }
+   ],
+   "explanation": "Pada satu sistem dapat sekaligus terjadi dominansi (dalam tiap lokus) dan epistasis (antarlokus). Menentukan jenis hubungannya berarti melihat apakah yang berinteraksi satu lokus atau dua lokus."
+  },
+  {
+   "id": "bio.interaksi_gen.dominansi_vs_epistasis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.dominansi_vs_epistasis"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Epistasis hanya dapat terjadi bila sekurang-kurangnya dua lokus ikut menentukan sifat yang sama.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Penutupan hanya mungkin bila ada lokus lain yang ditutupi."
+    },
+    {
+     "text": "Rasio fenotipe 1:2:1 pada F2 persilangan monohibrida menunjukkan terjadinya epistasis.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Satu lokus hanya melibatkan hubungan antaralel; rasio 1:2:1 muncul pada dominansi tak sempurna atau kodominan.",
+     "true_version": "Rasio fenotipe 1:2:1 pada F2 monohibrida menunjukkan dominansi tak sempurna atau kodominan, bukan epistasis.",
+     "misconception": "Rasio yang menyimpang dari 3:1 pada monohibrida dikira epistasis."
+    },
+    {
+     "text": "Gen-gen yang berinteraksi epistasis tidak harus terpaut; keduanya dapat terletak pada kromosom berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Epistasis adalah interaksi ekspresi, bukan soal letak kromosom."
+    },
+    {
+     "text": "Persilangan Aa × Aa dengan dominansi penuh menghasilkan keturunan berfenotipe 3:1 tanpa melibatkan epistasis.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+     "why": "Epistasis memerlukan dua lokus; satu lokus hanya menunjukkan dominansi."
+    }
+   ],
+   "explanation": "Epistasis selalu melibatkan sedikitnya dua lokus. Penyimpangan rasio pada persilangan monohibrida berasal dari jenis dominansi, bukan epistasis."
+  },
+  {
+   "id": "bio.interaksi_gen.warna_kulit_poligenik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.warna_kulit_poligenik"
+   ],
+   "stem": "Warna kulit dimodelkan ditentukan oleh dua gen aditif (A/a dan B/b) pada kromosom berbeda; tiap alel huruf besar menambah pigmen dengan efek sama. Dua individu AaBb dikawinkan. Tentukan benar (B) atau salah (S) setiap pernyataan tentang keturunannya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Keturunan terbagi menjadi lima kelas fenotipe menurut jumlah alel huruf besar.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "Jumlah alel huruf besar dapat 0, 1, 2, 3, atau 4, jadi 2n+1 = 5 kelas."
+    },
+    {
+     "text": "Kelas fenotipe dengan dua alel huruf besar berjumlah 3/16 dari keturunan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "Genotipe dengan dua alel huruf besar: AAbb (1/16), aaBB (1/16), AaBb (4/16), total 6/16 = 3/8.",
+     "true_version": "Kelas dengan dua alel huruf besar berjumlah 6/16 = 3/8 dari keturunan.",
+     "misconception": "Rasio 9:3:3:1 dipakai begitu saja untuk menghitung kelas aditif."
+    },
+    {
+     "text": "Individu AAbb dan aaBB berfenotipe berbeda karena alel huruf besarnya berada pada lokus berbeda.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "Pada gen aditif, hanya jumlah alel huruf besar yang menentukan; keduanya memiliki dua alel dan tampak sama.",
+     "true_version": "Individu AAbb dan aaBB berfenotipe sama karena sama-sama membawa dua alel huruf besar.",
+     "misconception": "Lokus dari alel aktif dianggap memengaruhi fenotipe."
+    },
+    {
+     "text": "Peluang memperoleh keturunan berkulit paling gelap (AABB) sama dengan peluang berkulit paling terang (aabb), yaitu 1/16 masing-masing.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "AABB = 1/4 × 1/4 = 1/16 dan aabb = 1/16."
+    }
+   ],
+   "explanation": "Pada gen aditif fenotipe ditentukan oleh jumlah alel aktif, bukan oleh lokus atau dominansi. Frekuensi kelas diperoleh dari koefisien (1:4:6:4:1) per 16."
+  },
+  {
+   "id": "bio.interaksi_gen.warna_kulit_poligenik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.warna_kulit_poligenik"
+   ],
+   "stem": "Pada gandum, warna biji dikendalikan tiga gen aditif (A/a, B/b, C/c) pada kromosom berbeda; tiap alel huruf besar menambah pigmen merah dengan efek sama. Dua individu AaBbCc dikawinkan. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Individu dengan tepat satu alel huruf besar berjumlah 1/64 dari keturunan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "Kelas dengan satu alel huruf besar adalah 6/64 = 3/32; hanya kelas ekstrem (0 atau 6 alel) yang 1/64.",
+     "true_version": "Individu dengan tepat satu alel huruf besar berjumlah 6/64 = 3/32 dari keturunan.",
+     "misconception": "Semua kelas dikira sama kecil dengan kelas ekstrem."
+    },
+    {
+     "text": "Kelas dengan tiga alel huruf besar berjumlah 20/64 dari keturunan.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "Koefisien baris ke-6 segitiga Pascal 1, 6, 15, 20, 15, 6, 1; kelas tengah 20, dan 20/64 = 5/16."
+    },
+    {
+     "text": "Keturunan terbagi menjadi tujuh kelas fenotipe.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "Jumlah alel huruf besar 0 sampai 6, jadi 2n+1 = 7 kelas."
+    },
+    {
+     "text": "Jumlah kelas fenotipe sama dengan jumlah kelas genotipe, yaitu 27.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "Ada 3³ = 27 genotipe, tetapi genotipe dengan jumlah alel huruf besar sama berfenotipe sama sehingga hanya ada 7 kelas fenotipe.",
+     "true_version": "Terdapat 27 genotipe, tetapi hanya 7 kelas fenotipe.",
+     "misconception": "Kelas fenotipe dikira sama banyak dengan kelas genotipe."
+    }
+   ],
+   "explanation": "Untuk n gen aditif, kelas fenotipe ditentukan oleh jumlah alel aktif (0 sampai 2n) dengan frekuensi sesuai koefisien segitiga Pascal baris ke-2n dibagi 4ⁿ."
+  },
+  {
+   "id": "bio.interaksi_gen.warna_kulit_poligenik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.warna_kulit_poligenik"
+   ],
+   "stem": "Gandum berbiji merah tua (AABBCC) dikawinkan dengan gandum berbiji putih (aabbcc). Warna biji ditentukan tiga gen aditif pada kromosom berbeda. F1 disilangkan sesama F1 untuk memperoleh F2. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "F1 bergenotipe AaBbCc dengan warna biji intermediat.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "F1 menerima tiga alel huruf besar dari induk merah tua, sehingga warnanya di tengah antara kedua induk."
+    },
+    {
+     "text": "Pada F2, biji putih (aabbcc) dan biji merah tua (AABBCC) masing-masing sebesar 1/64.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "Peluang masing-masing (1/4)³ = 1/64."
+    },
+    {
+     "text": "Sebaran warna biji F2 dari kelas terang ke kelas gelap bersifat bertahap dan simetris, dengan kelas terbanyak di tengah.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "Koefisien 1:6:15:20:15:6:1 simetris dengan puncak pada kelas tiga alel aktif."
+    },
+    {
+     "text": "Hanya 1/64 keturunan F2 yang sama warnanya dengan F1.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+     "why": "F1 memiliki tiga alel huruf besar; kelas tiga alel pada F2 sebesar 20/64 = 5/16.",
+     "true_version": "Sebesar 20/64 = 5/16 keturunan F2 sama warnanya dengan F1.",
+     "misconception": "Keturunan yang menyerupai F1 dikira seekstrem keturunan yang menyerupai induk."
+    }
+   ],
+   "explanation": "Pada sifat aditif, F1 berada di tengah dan F2 menyebar ke seluruh rentang. Kelas ekstrem (menyerupai induk) kecil (1/4ⁿ), sedangkan kelas di tengah paling besar."
+  },
+  {
+   "id": "bio.interaksi_gen.kembar_studi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.kembar_studi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kembar identik dan kembar fraternal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kembar fraternal rata-rata berbagi sekitar separuh alel yang bervariasi, seperti saudara kandung biasa.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Mereka berasal dari dua zigot berbeda, sehingga kemiripan genetiknya setara saudara kandung."
+    },
+    {
+     "text": "Kembar identik berasal dari dua sel telur yang dibuahi secara bersamaan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Kembar yang berasal dari dua sel telur dan dua sperma adalah kembar fraternal.",
+     "true_version": "Kembar identik berasal dari satu sel telur yang dibuahi satu sperma, lalu embrionya terbelah.",
+     "misconception": "Kembar identik dan fraternal dikira sama proses terbentuknya."
+    },
+    {
+     "text": "Kembar fraternal selalu berjenis kelamin berbeda.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Kembar fraternal berasal dari dua zigot terpisah, jadi jenis kelaminnya dapat sama atau berbeda.",
+     "true_version": "Kembar fraternal dapat berjenis kelamin sama atau berbeda.",
+     "misconception": "Kembar fraternal dikira selalu laki-laki dan perempuan."
+    },
+    {
+     "text": "Kembar identik berasal dari satu zigot yang membelah menjadi dua embrio.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Itulah arti monozigot: satu zigot, genom sama."
+    }
+   ],
+   "explanation": "Kembar identik (monozigot) berbagi hampir seluruh genom, kembar fraternal (dizigot) rata-rata separuh. Perbedaan tingkat kemiripan inilah yang dimanfaatkan dalam studi kembar."
+  },
+  {
+   "id": "bio.interaksi_gen.kembar_studi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.kembar_studi"
+   ],
+   "stem": "Dalam studi kembar, konkordansi suatu sifat adalah persentase pasangan kembar yang kedua anggotanya memiliki sifat itu. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Konkordansi kembar identik yang jauh lebih tinggi daripada kembar fraternal menunjukkan adanya pengaruh genetik pada sifat itu.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Genom kembar identik lebih mirip, sedangkan lingkungan keluarganya kira-kira sama; selisih konkordansi karena gen."
+    },
+    {
+     "text": "Konkordansi kembar identik yang kurang dari 100% menunjukkan faktor nongenetik ikut berperan.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Genom kembar identik hampir sama, sehingga perbedaan sifat berasal dari lingkungan atau faktor nongenetik lain."
+    },
+    {
+     "text": "Konkordansi kembar identik sebesar 80% berarti 80% variasi sifat itu disebabkan oleh gen.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Konkordansi adalah persentase pasangan yang sama-sama memiliki sifat, bukan proporsi variasi akibat gen.",
+     "true_version": "Konkordansi 80% hanya berarti 80% pasangan kembar identik sama-sama memiliki sifat itu; ia bukan ukuran proporsi variasi genetik.",
+     "misconception": "Konkordansi dianggap sama dengan heritabilitas."
+    },
+    {
+     "text": "Kembar fraternal cocok dijadikan pembanding karena lingkungan keluarganya kira-kira sama dengan kembar identik.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Perbandingan identik dan fraternal membuat perbedaan genetik tampak sementara lingkungan dibuat setara."
+    }
+   ],
+   "explanation": "Selisih konkordansi identik dan fraternal menunjukkan peran gen, dan konkordansi identik di bawah 100% menunjukkan peran lingkungan. Konkordansi bukan angka heritabilitas."
+  },
+  {
+   "id": "bio.interaksi_gen.kembar_studi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.kembar_studi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penggunaan kembar untuk memisahkan pengaruh gen dan lingkungan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perbedaan sifat antara dua kembar identik pasti disebabkan oleh perbedaan alel yang diwarisi dari orang tua.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Kembar identik mewarisi alel yang sama; perbedaannya berasal dari lingkungan atau faktor lain, misalnya perbedaan epigenetik atau mutasi somatik.",
+     "true_version": "Perbedaan sifat antara kembar identik berasal dari lingkungan atau faktor lain, bukan dari perbedaan alel warisan.",
+     "misconception": "Kembar identik dikira dapat mewarisi alel yang berbeda."
+    },
+    {
+     "text": "Kembar identik yang dibesarkan terpisah berguna karena genomnya sama sedangkan lingkungannya berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Kemiripan yang tetap ada walau dibesarkan terpisah lebih mungkin berasal dari gen."
+    },
+    {
+     "text": "Kembar fraternal dipakai sebagai pembanding karena genomnya identik seperti kembar identik.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Genom kembar fraternal tidak identik; mereka rata-rata berbagi sekitar separuh alel yang bervariasi.",
+     "true_version": "Kembar fraternal dipakai sebagai pembanding karena genomnya berbeda dari kembar identik, hanya berbagi sekitar separuh alel yang bervariasi.",
+     "misconception": "Kembar fraternal dikira memiliki genom yang sama."
+    },
+    {
+     "text": "Kemiripan kembar identik yang dibesarkan bersama membuktikan bahwa sifat itu murni genetik.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.kembar_studi",
+     "why": "Kembar yang dibesarkan bersama juga berbagi lingkungan, sehingga kemiripannya bisa berasal dari gen maupun lingkungan.",
+     "true_version": "Kemiripan kembar identik yang dibesarkan bersama dapat berasal dari gen maupun lingkungan bersama.",
+     "misconception": "Kemiripan dianggap otomatis berarti genetik."
+    }
+   ],
+   "explanation": "Kembar identik berbagi genom, sehingga perbedaan di antara mereka mencerminkan lingkungan. Kembar fraternal dan kembar identik yang dibesarkan terpisah memberi pembanding untuk memisahkan pengaruh gen dan lingkungan."
+  },
+  {
+   "id": "bio.interaksi_gen.imprinting_genomik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.imprinting_genomik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang imprinting genomik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada gen terimprint, alel yang sama dapat berekspresi berbeda tergantung diwariskan dari ayah atau dari ibu.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Itulah inti imprinting: ekspresi bergantung asal induk."
+    },
+    {
+     "text": "Imprinting tidak mengubah urutan nukleotida gen; pembungkaman terjadi lewat penandaan epigenetik seperti metilasi DNA.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Imprinting adalah mekanisme epigenetik, bukan mutasi."
+    },
+    {
+     "text": "Pada gen terimprint, alel dari ayah dan alel dari ibu selalu aktif sama kuat.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Pada gen terimprint hanya satu salinan (menurut asal induk) yang aktif; satu lainnya dibungkam.",
+     "true_version": "Pada gen terimprint hanya satu salinan yang aktif, bergantung asalnya dari ayah atau ibu.",
+     "misconception": "Gen terimprint dianggap berekspresi dari kedua alel seperti gen biasa."
+    },
+    {
+     "text": "Tanda imprinting diwariskan tanpa pernah dihapus dari generasi ke generasi.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Tanda imprinting dihapus di jaringan germinal lalu dipasang ulang sesuai jenis kelamin individu yang membentuk gamet.",
+     "true_version": "Tanda imprinting dihapus di jaringan germinal dan dipasang ulang sesuai jenis kelamin individu.",
+     "misconception": "Tanda epigenetik dianggap permanen dan tak pernah diatur ulang."
+    }
+   ],
+   "explanation": "Imprinting adalah penandaan epigenetik yang menentukan alel mana (ayah atau ibu) yang aktif. Tanda itu diatur ulang setiap generasi pada pembentukan gamet."
+  },
+  {
+   "id": "bio.interaksi_gen.imprinting_genomik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.imprinting_genomik"
+   ],
+   "stem": "Sindrom Prader–Willi dan sindrom Angelman terkait dengan daerah kromosom 15q11–q13. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Anak yang menerima kedua kromosom 15 dari ibu dan tidak dari ayah pasti normal karena jumlah kromosomnya tetap dua.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Disomi uniparental asal ibu berarti tidak ada salinan aktif asal ayah, sehingga dapat timbul sindrom Prader–Willi.",
+     "true_version": "Anak yang menerima kedua kromosom 15 dari ibu tidak memiliki salinan asal ayah dan dapat mengalami sindrom Prader–Willi.",
+     "misconception": "Jumlah kromosom normal dianggap cukup, tanpa memperhatikan asal induk."
+    },
+    {
+     "text": "Sindrom Angelman dapat timbul karena hilangnya fungsi gen UBE3A asal ibu.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "UBE3A aktif pada salinan asal ibu di jaringan otak tertentu; tanpa itu timbul Angelman."
+    },
+    {
+     "text": "Sindrom Prader–Willi dapat timbul karena hilangnya salinan aktif daerah 15q11–q13 yang berasal dari ayah.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Pada daerah ini gen-gen tertentu hanya aktif pada salinan asal ayah."
+    },
+    {
+     "text": "Sindrom Prader–Willi dan sindrom Angelman disebabkan oleh perubahan pada kromosom yang berbeda.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Keduanya melibatkan daerah yang sama, 15q11–q13; perbedaannya terletak pada asal salinan yang hilang.",
+     "true_version": "Kedua sindrom melibatkan daerah 15q11–q13 yang sama; perbedaannya adalah asal salinan yang hilang.",
+     "misconception": "Dua sindrom berbeda dikira berasal dari lokus berbeda."
+    }
+   ],
+   "explanation": "Pada daerah terimprint, salinan ayah dan ibu tidak setara. Kehilangan salinan ayah menimbulkan Prader–Willi, kehilangan salinan ibu menimbulkan Angelman, termasuk pada disomi uniparental."
+  },
+  {
+   "id": "bio.interaksi_gen.imprinting_genomik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.imprinting_genomik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang imprinting genomik dan pewarisannya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Imprinting terjadi karena mutasi basa pada gen yang dipengaruhi jenis kelamin induk.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Imprinting adalah penandaan epigenetik (misalnya metilasi) tanpa perubahan urutan DNA.",
+     "true_version": "Imprinting terjadi lewat penandaan epigenetik tanpa mengubah urutan DNA.",
+     "misconception": "Perbedaan ekspresi dianggap pasti disebabkan mutasi."
+    },
+    {
+     "text": "Pada semua gen terimprint, alel asal ayah selalu aktif dan alel asal ibu selalu dibungkam.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Ada gen yang aktif hanya dari ayah dan ada yang aktif hanya dari ibu, bergantung gennya.",
+     "true_version": "Pada sebagian gen terimprint alel ayah aktif, pada gen lain alel ibu yang aktif.",
+     "misconception": "Arah pembungkaman dianggap sama untuk semua gen."
+    },
+    {
+     "text": "Imprinting terjadi pada seluruh gen manusia sehingga setiap gen hanya diekspresikan dari satu alel.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Hanya sebagian kecil gen yang terimprint; sebagian besar gen diekspresikan dari kedua alel.",
+     "true_version": "Imprinting hanya terjadi pada sebagian kecil gen manusia.",
+     "misconception": "Imprinting dikira berlaku untuk semua gen."
+    },
+    {
+     "text": "Pada gen terimprint, individu heterozigot dapat berfenotipe berbeda tergantung alel mutan berasal dari ayah atau dari ibu.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.imprinting_genomik",
+     "why": "Hanya salinan yang aktif yang menentukan fenotipe, dan keaktifan bergantung asal induk."
+    }
+   ],
+   "explanation": "Imprinting hanya memengaruhi gen tertentu, bekerja lewat tanda epigenetik, dan membuat asal induk menentukan alel mana yang aktif."
+  },
+  {
+   "id": "bio.interaksi_gen.norma_reaksi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.norma_reaksi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang norma reaksi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Norma reaksi adalah kisaran fenotipe yang dihasilkan satu genotipe pada berbagai lingkungan.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Itulah definisi norma reaksi."
+    },
+    {
+     "text": "Dua genotipe berbeda dapat memiliki norma reaksi yang berbeda untuk sifat yang sama.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Kisaran dan arah respons terhadap lingkungan dapat berbeda antargenotipe."
+    },
+    {
+     "text": "Norma reaksi suatu genotipe ditentukan seluruhnya oleh lingkungan, bukan oleh genotipe.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Genotipe menentukan kisaran fenotipe yang mungkin; lingkungan menentukan titik mana dalam kisaran itu yang muncul.",
+     "true_version": "Genotipe menentukan kisaran fenotipe yang mungkin, lingkungan menentukan fenotipe yang muncul dalam kisaran itu.",
+     "misconception": "Fenotipe dikira hasil lingkungan saja."
+    },
+    {
+     "text": "Norma reaksi menggambarkan keragaman fenotipe berbagai genotipe dalam satu lingkungan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Norma reaksi menyangkut satu genotipe di berbagai lingkungan, bukan banyak genotipe di satu lingkungan.",
+     "true_version": "Norma reaksi menggambarkan kisaran fenotipe satu genotipe di berbagai lingkungan.",
+     "misconception": "Norma reaksi dikira sama dengan variasi antarindividu dalam populasi."
+    }
+   ],
+   "explanation": "Norma reaksi menggambarkan peta respons satu genotipe terhadap lingkungan. Genotipe menetapkan kisarannya, lingkungan memilih fenotipe yang tampil."
+  },
+  {
+   "id": "bio.interaksi_gen.norma_reaksi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.norma_reaksi"
+   ],
+   "stem": "Sejumlah tanaman klon (genotipe sama) ditanam di tiga ketinggian tempat dan mencapai tinggi yang berbeda-beda. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Lingkungan di ketinggian berbeda mengubah alel-alel pada klon sehingga genotipenya berubah.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Lingkungan memengaruhi ekspresi gen; urutan alel pada klon tidak berubah karena itu.",
+     "true_version": "Lingkungan memengaruhi ekspresi genotipe klon, bukan mengubah alel-alelnya.",
+     "misconception": "Respons terhadap lingkungan dikira perubahan genotipe."
+    },
+    {
+     "text": "Dua tanaman yang sama tinggi pada satu lingkungan pasti bergenotipe sama.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Genotipe berbeda dapat tampak sama pada satu lingkungan namun berbeda pada lingkungan lain karena norma reaksinya berbeda.",
+     "true_version": "Dua tanaman yang sama tinggi pada satu lingkungan dapat bergenotipe berbeda.",
+     "misconception": "Fenotipe yang sama dikira selalu berarti genotipe yang sama."
+    },
+    {
+     "text": "Kisaran tinggi klon-klon itu pada ketiga lingkungan menggambarkan norma reaksi genotipe tersebut.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Norma reaksi diperoleh dengan menumbuhkan satu genotipe pada banyak lingkungan."
+    },
+    {
+     "text": "Perbedaan tinggi antarklon di tempat berbeda mencerminkan pengaruh lingkungan karena genotipenya sama.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Genotipe sama sehingga perbedaan fenotipe berasal dari lingkungan."
+    }
+   ],
+   "explanation": "Genotipe sama dapat menghasilkan fenotipe berbeda pada lingkungan berbeda, sedangkan genotipe berbeda dapat tampak sama pada satu lingkungan. Perubahan itu terjadi pada ekspresi, bukan pada urutan alel."
+  },
+  {
+   "id": "bio.interaksi_gen.norma_reaksi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.norma_reaksi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang lebar norma reaksi dan pewarisannya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perubahan fenotipe akibat lingkungan dalam kisaran norma reaksi, misalnya otot yang membesar karena latihan, diwariskan kepada anak.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Perubahan yang diperoleh karena lingkungan tidak mengubah alel pada gamet sehingga tidak diwariskan.",
+     "true_version": "Perubahan fenotipe akibat lingkungan dalam kisaran norma reaksi tidak diwariskan kepada anak.",
+     "misconception": "Sifat yang diperoleh selama hidup dikira dapat diwariskan."
+    },
+    {
+     "text": "Golongan darah ABO praktis tidak berubah oleh lingkungan sehingga norma reaksinya sempit.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Genotipe ABO hampir sepenuhnya menentukan fenotipe golongan darah."
+    },
+    {
+     "text": "Yang diwariskan adalah genotipe beserta kisaran responsnya, bukan fenotipe yang sudah jadi.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Orang tua menurunkan alel; fenotipe anak muncul dari alel itu dan lingkungannya."
+    },
+    {
+     "text": "Tinggi badan manusia dipengaruhi gizi sehingga norma reaksinya lebih lebar daripada golongan darah ABO.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.norma_reaksi",
+     "why": "Gizi dan lingkungan lain menggeser tinggi dalam kisaran tertentu."
+    }
+   ],
+   "explanation": "Lebar norma reaksi berbeda-beda antarsifat. Yang diwariskan hanyalah genotipe (dan kisaran responsnya); perubahan akibat lingkungan selama hidup tidak diwariskan."
+  },
+  {
+   "id": "bio.interaksi_gen.qtl.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.qtl"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang QTL.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "QTL adalah daerah pada genom yang berasosiasi dengan variasi sifat kuantitatif dan dapat dideteksi dengan penanda molekuler.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "Itulah definisi QTL: lokus (daerah) yang menerangkan sebagian variasi sifat kuantitatif."
+    },
+    {
+     "text": "Satu daerah QTL dapat mencakup satu gen atau beberapa gen yang berpautan erat.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "Daerah QTL hasil pemetaan masih berupa interval kromosom yang dapat memuat lebih dari satu gen."
+    },
+    {
+     "text": "QTL adalah satu gen tunggal berefek besar yang urutan DNA-nya sudah diketahui sejak awal pemetaan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "QTL awalnya hanya berupa daerah kromosom; gen penyebabnya belum tentu diketahui dan efek tiap QTL umumnya kecil.",
+     "true_version": "QTL adalah daerah genom yang dapat memuat satu atau beberapa gen, dan efek tiap QTL umumnya kecil.",
+     "misconception": "QTL disamakan dengan satu gen yang sudah teridentifikasi."
+    },
+    {
+     "text": "Pemetaan QTL dipakai untuk sifat kualitatif seperti golongan darah ABO, bukan untuk sifat berbentuk kontinu.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "QTL justru dipakai untuk sifat kuantitatif yang bervariasi kontinu; golongan darah ABO dipetakan sebagai gen tunggal.",
+     "true_version": "Pemetaan QTL dipakai untuk sifat kuantitatif yang bervariasi kontinu, seperti tinggi atau bobot.",
+     "misconception": "Pemetaan QTL dianggap hanya untuk sifat kategorikal."
+    }
+   ],
+   "explanation": "QTL adalah konsep untuk sifat kuantitatif: yang dipetakan adalah daerah genom yang menerangkan sebagian variasi, bukan otomatis satu gen yang sudah dikenal."
+  },
+  {
+   "id": "bio.interaksi_gen.qtl.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.qtl"
+   ],
+   "stem": "Sebuah penelitian memetakan QTL bobot biji pada keturunan silangan dua galur padi. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penanda molekuler yang berasosiasi kuat dengan bobot biji pasti merupakan gen penyebab bobot biji itu.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "Penanda berpaut dengan gen penyebab; ia berada dekat gen itu, tetapi tidak harus gen itu sendiri.",
+     "true_version": "Penanda yang berasosiasi hanya menunjukkan bahwa gen penyebab terletak di dekatnya pada kromosom.",
+     "misconception": "Asosiasi dianggap sama dengan penyebab langsung."
+    },
+    {
+     "text": "Skor LOD 3 berarti pautan hanya 3 kali lebih mungkin daripada tidak ada pautan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "LOD adalah logaritma basis 10 dari perbandingan peluang, sehingga LOD 3 berarti perbandingan 10³ = 1.000 : 1.",
+     "true_version": "Skor LOD 3 berarti pautan 1.000 kali lebih mungkin daripada tidak ada pautan.",
+     "misconception": "Skor LOD dibaca sebagai perbandingan peluang langsung, bukan logaritmanya."
+    },
+    {
+     "text": "Jika sebuah QTL menerangkan 15% variasi fenotipe, berarti 15% individu keturunan membawa sifat tersebut.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "Persentase itu menyatakan bagian variasi fenotipe dalam populasi yang berkaitan dengan QTL, bukan jumlah individu.",
+     "true_version": "QTL itu menerangkan 15% dari variasi fenotipe dalam populasi.",
+     "misconception": "Persentase variasi diartikan sebagai persentase individu."
+    },
+    {
+     "text": "Pemetaan dilakukan dengan membandingkan fenotipe keturunan dengan genotipe penanda molekuler seperti SNP.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "QTL terdeteksi bila genotipe penanda tertentu berasosiasi secara statistik dengan bobot biji yang lebih tinggi atau lebih rendah."
+    }
+   ],
+   "explanation": "Pemetaan QTL mengaitkan fenotipe dengan penanda berpaut; hasilnya berupa daerah kromosom dan kekuatan dukungan statistik, bukan penunjukan gen penyebab secara langsung."
+  },
+  {
+   "id": "bio.interaksi_gen.qtl.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.qtl"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sifat yang dikendalikan oleh banyak QTL.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat yang dipengaruhi banyak QTL berefek kecil cenderung menunjukkan sebaran fenotipe kontinu mendekati kurva lonceng.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "Banyak lokus kecil ditambah pengaruh lingkungan menghasilkan variasi kontinu."
+    },
+    {
+     "text": "QTL yang terdeteksi pada satu populasi silangan belum tentu terdeteksi pada populasi silangan lain untuk sifat yang sama.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "Populasi lain dapat memiliki alel yang sama pada lokus itu, sehingga lokus tersebut tidak bervariasi dan tidak terdeteksi."
+    },
+    {
+     "text": "Keberhasilan memetakan QTL membuktikan bahwa lingkungan tidak berpengaruh pada sifat kuantitatif itu.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "Sebagian variasi tetap berasal dari lingkungan; QTL hanya menerangkan bagian genetik dari variasi.",
+     "true_version": "Pemetaan QTL hanya menerangkan bagian genetik variasi; lingkungan tetap berperan pada sifat kuantitatif.",
+     "misconception": "Adanya QTL dianggap berarti sifat ditentukan genetik sepenuhnya."
+    },
+    {
+     "text": "Efek suatu QTL dapat berbeda ketika sifat diukur pada lingkungan yang berbeda.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.qtl",
+     "why": "Interaksi QTL dengan lingkungan memang ditemukan, sehingga hasil pemetaan perlu diuji pada beberapa lingkungan."
+    }
+   ],
+   "explanation": "Sifat kuantitatif dibentuk oleh banyak lokus berefek kecil dan lingkungan; hasil pemetaan QTL bergantung pada populasi dan kondisi pengukuran."
+  },
+  {
+   "id": "bio.interaksi_gen.heritabilitas_hitung.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.heritabilitas_hitung"
+   ],
+   "stem": "Rata-rata tinggi populasi tanaman adalah 60 cm. Induk terpilih rata-rata 70 cm, dan heritabilitas arti sempit sifat ini 0,4. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Respons seleksi (R) bernilai 28 cm.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "R dihitung dari selisih (S), bukan dari rata-rata induk terpilih: 0,4 × 10 = 4 cm; 28 berasal dari 0,4 × 70.",
+     "true_version": "Respons seleksi bernilai 0,4 × 10 = 4 cm.",
+     "misconception": "Rata-rata induk terpilih langsung dikalikan dengan h², bukan selisihnya terhadap populasi."
+    },
+    {
+     "text": "Rata-rata keturunan yang diharapkan adalah 64 cm.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "R = 0,4 × 10 = 4 cm; rata-rata keturunan = 60 + 4 = 64 cm."
+    },
+    {
+     "text": "Diferensial seleksi (S) bernilai 10 cm.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "S = rata-rata induk terpilih − rata-rata populasi = 70 − 60 = 10 cm."
+    },
+    {
+     "text": "Bila heritabilitas sifat ini 1,0, rata-rata keturunan sama dengan rata-rata populasi awal, yaitu 60 cm.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "Bila h² = 1 maka R = S = 10 cm, sehingga keturunan rata-rata 70 cm; keturunan kembali ke 60 cm bila h² = 0.",
+     "true_version": "Bila h² = 1, rata-rata keturunan sama dengan rata-rata induk terpilih, yaitu 70 cm.",
+     "misconception": "Heritabilitas tinggi dianggap menghilangkan respons seleksi."
+    }
+   ],
+   "explanation": "Hitung S sebagai selisih rata-rata induk terpilih dan populasi, lalu R = h² × S, dan tambahkan R pada rata-rata populasi."
+  },
+  {
+   "id": "bio.interaksi_gen.heritabilitas_hitung.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.heritabilitas_hitung"
+   ],
+   "stem": "Pada suatu populasi, rata-rata tinggi tanaman 150 cm. Induk terpilih rata-rata 170 cm, dan rata-rata keturunannya 158 cm. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Diferensial seleksi (S) bernilai 8 cm.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "S = 170 − 150 = 20 cm; 8 cm adalah respons seleksi.",
+     "true_version": "Diferensial seleksi bernilai 20 cm.",
+     "misconception": "S dan R tertukar."
+    },
+    {
+     "text": "Karena rata-rata keturunan lebih rendah daripada rata-rata induk terpilih, sifat ini sama sekali tidak diwariskan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "Keturunan naik 8 cm dari rata-rata populasi, jadi sebagian variasi diwariskan; h² = 0,4, bukan 0.",
+     "true_version": "Keturunan lebih rendah daripada induk terpilih karena h² kurang dari 1, tetapi tetap lebih tinggi daripada rata-rata populasi.",
+     "misconception": "Keturunan yang lebih rendah daripada induk dianggap tanda tidak ada pewarisan."
+    },
+    {
+     "text": "Heritabilitas arti sempit sifat ini adalah 0,4.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "S = 170 − 150 = 20 cm; R = 158 − 150 = 8 cm; h² = R/S = 8/20 = 0,4."
+    },
+    {
+     "text": "Respons seleksi (R) bernilai 12 cm.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "R = rata-rata keturunan − rata-rata populasi = 158 − 150 = 8 cm; 12 cm adalah selisih induk terpilih dan keturunan.",
+     "true_version": "Respons seleksi bernilai 8 cm.",
+     "misconception": "R dihitung sebagai selisih antara induk terpilih dan keturunan."
+    }
+   ],
+   "explanation": "Heritabilitas dapat dihitung terbalik dari data seleksi: h² = R/S, dengan R dan S masing-masing selisih terhadap rata-rata populasi."
+  },
+  {
+   "id": "bio.interaksi_gen.heritabilitas_hitung.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.heritabilitas_hitung"
+   ],
+   "stem": "Rata-rata bobot telur suatu populasi ayam 50 g dan h² sifat ini 0,6. Peternak ingin rata-rata bobot telur keturunan 56 g. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila induk yang dipilih hanya berbobot rata-rata 55 g (h² tetap 0,6), keturunan rata-rata 55 g.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "S = 5 g, R = 0,6 × 5 = 3 g, jadi rata-rata keturunan 53 g, bukan 55 g.",
+     "true_version": "Bila induk terpilih rata-rata 55 g, keturunan rata-rata 50 + 0,6 × 5 = 53 g.",
+     "misconception": "Keturunan dianggap menyamai induk terpilih meskipun h² kurang dari 1."
+    },
+    {
+     "text": "Respons seleksi yang diinginkan adalah 6 g.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "R = 56 − 50 = 6 g."
+    },
+    {
+     "text": "Induk yang dipilih harus berbobot telur rata-rata 60 g.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "S = R/h² = 6/0,6 = 10 g, sehingga rata-rata induk terpilih = 50 + 10 = 60 g."
+    },
+    {
+     "text": "Bila h² sifat ini 0, seleksi induk berbobot 60 g tetap menghasilkan keturunan rata-rata 50 g.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "R = 0 × 10 = 0, sehingga keturunan rata-rata sama dengan populasi awal."
+    }
+   ],
+   "explanation": "Rumus R = h²S dapat dipakai ke dua arah: meramal keturunan dari S, atau mencari S yang diperlukan untuk R yang diinginkan."
+  },
+  {
+   "id": "bio.interaksi_gen.heritabilitas_hitung.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.interaksi_gen.heritabilitas_hitung"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang respons seleksi R = h²S.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena h² paling besar 1, respons seleksi tidak pernah melebihi diferensial seleksi.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "R = h²S dengan h² antara 0 dan 1, sehingga R paling besar sama dengan S."
+    },
+    {
+     "text": "Nilai h² yang dihitung dari R/S pada satu populasi dan lingkungan berlaku sama untuk semua populasi dan lingkungan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "h² bergantung pada variasi genetik dan lingkungan populasi tertentu, sehingga dapat berbeda di populasi atau lingkungan lain.",
+     "true_version": "Nilai h² berlaku untuk populasi dan lingkungan tempat pengukurannya dilakukan.",
+     "misconception": "Heritabilitas dianggap sifat tetap suatu karakter."
+    },
+    {
+     "text": "Sifat dengan h² = 0,3 berarti 30% fenotipe setiap individu ditentukan oleh gen dan 70% oleh lingkungan.",
+     "truth": false,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "h² menyatakan bagian variasi fenotipe antarindividu dalam populasi yang disebabkan variasi genetik, bukan porsi sifat pada satu individu.",
+     "true_version": "h² = 0,3 berarti 30% variasi fenotipe dalam populasi disebabkan oleh variasi genetik aditif.",
+     "misconception": "Heritabilitas diartikan sebagai porsi gen pada satu individu."
+    },
+    {
+     "text": "Bila h² tetap, diferensial seleksi yang dua kali lebih besar memberi respons seleksi dua kali lebih besar.",
+     "truth": true,
+     "atom": "bio.interaksi_gen.heritabilitas_hitung",
+     "why": "R sebanding dengan S pada h² yang sama."
+    }
+   ],
+   "explanation": "h² adalah ukuran variasi dalam populasi, dan respons seleksi mengikuti R = h²S dengan h² antara 0 dan 1."
+  }
+ ]
+}

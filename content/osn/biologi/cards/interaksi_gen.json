@@ -1,0 +1,166 @@
+{
+ "cards": [
+  {
+   "atom": "bio.interaksi_gen.epistasis_resesif",
+   "title": "Epistasis resesif: 9 : 3 : 4",
+   "body": "Pada epistasis resesif, genotipe homozigot resesif di satu lokus menutupi ekspresi gen di lokus lain. Contoh tikus: C_ berpigmen, cc albino (putih) apa pun alel A/a; A_ agouti, aa hitam. Persilangan AaCc × AaCc memberi F2 9 agouti (A_C_) : 3 hitam (aaC_) : 4 albino (A_cc + aacc, yaitu 3 + 1). Contoh lain: labrador, ee kuning menutupi B_ hitam dan bb cokelat, sehingga 9 hitam : 3 cokelat : 4 kuning. Cara cepat: tulis 9 : 3 : 3 : 1, lalu gabungkan dua kelas terakhir (3 + 1 = 4) yang tertutup gen epistasis.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.epistasis_dominan",
+   "title": "Epistasis dominan: 12 : 3 : 1",
+   "body": "Pada epistasis dominan, satu alel dominan di lokus epistasis sudah cukup menutupi gen di lokus lain. Contoh warna buah labu (Cucurbita pepo): W_ putih (W menutupi gen Y/y), wwY_ kuning, wwyy hijau. Persilangan WwYy × WwYy memberi F2 12 putih : 3 kuning : 1 hijau. Angka 12 berasal dari 9 (W_Y_) + 3 (W_yy), dua kelas yang sama-sama memiliki alel W. Cara cepat: dari 9 : 3 : 3 : 1 gabungkan dua kelas pertama (9 + 3 = 12), lalu sisanya 3 dan 1.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.komplementer",
+   "title": "Gen komplementer: 9 : 7",
+   "body": "Gen komplementer adalah dua gen non-alel yang saling melengkapi: fenotipe tertentu hanya muncul bila alel dominan dari kedua gen hadir bersama. Contoh warna bunga Lathyrus odoratus: C_P_ ungu; C_pp, ccP_, dan ccpp putih. Persilangan CcPp × CcPp memberi F2 9 ungu : 7 putih, dengan 7 = 3 + 3 + 1. Dua galur putih murni (CCpp × ccPP) dapat menghasilkan F1 ungu semua, karena masing-masing induk menyumbang satu alel dominan yang melengkapi.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.duplikat",
+   "title": "Gen duplikat: 15 : 1",
+   "body": "Pada gen duplikat (polimeri dominan), dua gen non-alel mengendalikan sifat yang sama dan masing-masing alel dominannya sudah cukup menghasilkan fenotipe dominan. Contoh bentuk buah Capsella bursa-pastoris: A_B_, A_bb, dan aaB_ buah segitiga; hanya aabb buah oval. Persilangan AaBb × AaBb memberi F2 15 segitiga : 1 oval (9 + 3 + 3 = 15). Fenotipe resesif hanya muncul bila kedua lokus homozigot resesif, sehingga peluangnya 1/16.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.kriptomeri",
+   "title": "Kriptomeri: 9 : 3 : 4",
+   "body": "Kriptomeri (kriptos = tersembunyi): pengaruh satu gen tersembunyi dan baru tampak bila gen lain hadir. Contoh warna bunga Linaria maroccana: A_ membentuk pigmen antosianin (aa tanpa pigmen, putih); B_ membuat sel basa sehingga pigmen tampak ungu, bb membuat sel asam sehingga tampak merah. Jadi A_B_ ungu, A_bb merah, aaB_ dan aabb putih. Persilangan AaBb × AaBb memberi F2 9 ungu : 3 merah : 4 putih. Pengaruh gen B/b tersembunyi pada tanaman aa.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.interaksi_jengger",
+   "title": "Interaksi gen: bentuk jengger ayam",
+   "body": "Bentuk jengger ayam ditentukan dua gen yang berinteraksi (Bateson & Punnett): R_pp rose (mawar), rrP_ pea (biji), R_P_ walnut (sumpel), rrpp single (tunggal). Interaksi: bila R dan P bersama, muncul bentuk baru (walnut) yang tidak sama dengan salah satu induknya. Persilangan RrPp × RrPp memberi F2 9 walnut : 3 rose : 3 pea : 1 single, sehingga rasio 9 : 3 : 3 : 1 tetap seperti persilangan dihibrid biasa, tetapi setiap kelas ditentukan oleh kombinasi dua gen dan walnut adalah bentuk baru. Walnut hasil kombinasi R dan P; single hanya bila rrpp.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.epistasis_inhibitor",
+   "title": "Gen penghambat: 13 : 3",
+   "body": "Pada gen penghambat (epistasis dominan–resesif), alel dominan satu gen menghambat ekspresi gen lain. Contoh warna bulu ayam: C_ menghasilkan pigmen, cc tanpa pigmen; I_ menghambat pigmen sehingga ayam putih. Fenotipe berwarna hanya pada ii dan C_. Persilangan CcIi × CcIi memberi F2 13 putih (9 I_C_ + 3 I_cc + 1 iicc) : 3 berwarna (iiC_). Contoh: Leghorn putih CCII × Wyandotte putih ccii memberi F1 putih CcIi; F2 13 putih : 3 berwarna.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.identifikasi_rasio",
+   "title": "Membaca jenis interaksi dari rasio F2",
+   "body": "Dua gen heterozigot (AaBb × AaBb) menghasilkan 16 kombinasi (4 gamet × 4 gamet). Tanpa interaksi rasio fenotipe F2 adalah 9:3:3:1. Interaksi menggabungkan kelas-kelas itu: 9:3:4 = epistasis resesif (aa menutupi B/b); 12:3:1 = epistasis dominan (A_ menutupi B/b); 9:7 = gen komplementer (A_ dan B_ harus ada bersama); 15:1 = gen duplikat (satu alel dominan dari salah satu gen sudah cukup). Contoh: 320 keturunan F2 berfenotipe 180 : 60 : 80 berarti 9:3:4 (320 : 16 = 20 per bagian). Pada uji silang AaBb × aabb (total 4 bagian): 9:7 → 1:3; 15:1 → 3:1; 9:3:4 → 1:1:2; 12:3:1 → 2:1:1.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.jalur_biokimia",
+   "title": "Epistasis dan jalur biokimia",
+   "body": "Gen mengkode enzim, dan enzim bekerja berurutan dalam satu jalur: bahan dasar → (enzim A) → zat antara → (enzim B) → hasil akhir. Alel dominan umumnya mengkode enzim yang berfungsi; alel resesif biasanya kehilangan fungsi. Bila langkah awal terblokir (aa), zat antara tidak terbentuk sehingga enzim B tidak mendapat substrat dan gen B tidak dapat terlihat: gen A epistatik terhadap gen B. Contoh: bahan dasar tak berwarna → (A) → pigmen cokelat → (B) → pigmen hitam. A_B_ hitam, A_bb cokelat (zat cokelat menumpuk), aa__ putih. Dari AaBb × AaBb: 9 hitam : 3 cokelat : 4 putih.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.poligenik",
+   "title": "Pewarisan poligenik (kuantitatif)",
+   "body": "Sifat poligenik dikendalikan banyak gen yang pengaruh tiap gennya kecil dan aditif (dijumlahkan). Fenotipenya kontinu (diukur, bukan digolongkan tegas), misalnya tinggi badan atau warna kulit, dan pada populasi besar sebarannya mengikuti kurva lonceng (normal). Lingkungan ikut memengaruhi. Contoh: tiga gen aditif untuk warna kulit, tiap alel kapital (A, B, C) menambah pigmen sama banyak. AABBCC paling gelap, aabbcc paling terang, AaBbCc sedang. Persilangan AABBCC × aabbcc menghasilkan F1 AaBbCc yang intermediet; pada F2 muncul seluruh rentang warna, termasuk kedua ekstrem.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.poligenik_hitung",
+   "title": "Menghitung kelas fenotipe poligenik",
+   "body": "Bila n gen aditif (tiap gen dua alel, tiap alel kapital menambah efek sama) dan F1 heterozigot di semua gen, jumlah alel kapital pada F2 berkisar dari 0 sampai 2n, sehingga ada 2n + 1 kelas fenotipe. Perbandingan kelas diberikan koefisien baris ke-2n segitiga Pascal; totalnya 4ⁿ. n = 1: 1:2:1 (total 4); n = 2: 1:4:6:4:1 (total 16); n = 3: 1:6:15:20:15:6:1 (total 64). Tiap ekstrem berpeluang (1/4)ⁿ: untuk n = 3 sebesar 1/64. Contoh: kelas tengah n = 3 adalah 20/64 = 5/16.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.heritabilitas",
+   "title": "Heritabilitas",
+   "body": "Heritabilitas (arti luas, H²) adalah proporsi variasi fenotipe dalam suatu populasi yang disebabkan oleh variasi genetik: H² = Vg / Vp, dengan Vp = Vg + Ve (Ve = variasi lingkungan), nilainya 0 sampai 1. H² menggambarkan populasi tertentu pada lingkungan tertentu, bukan seorang individu, dan bukan 'persentase sifat yang diturunkan'. Contoh: Vg = 12 dan Ve = 8 maka Vp = 20 dan H² = 0,6. Bila lingkungan diseragamkan (Ve kecil), H² naik; bila semua individu identik secara genetik (klon, Vg = 0), H² = 0. H² tinggi tidak berarti sifat tidak dapat diubah lingkungan.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.lingkungan_fenotipe",
+   "title": "Lingkungan memengaruhi fenotipe",
+   "body": "Fenotipe adalah hasil genotipe dan lingkungan. Genotipe yang sama dapat menghasilkan fenotipe berbeda. Kucing siam membawa alel enzim pembentuk pigmen yang peka suhu: enzim aktif hanya di bagian tubuh yang lebih dingin, sehingga telinga, hidung, kaki, dan ekor gelap sedangkan badan lebih terang. Pada Hydrangea macrophylla, warna bunga bergantung pada keasaman tanah: tanah asam cenderung menghasilkan bunga biru, tanah netral sampai basa bunga merah muda, walau genotipenya sama. Perubahan akibat lingkungan ini tidak mengubah genotipe dan tidak diwariskan.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.pewarisan_sitoplasma",
+   "title": "Pewarisan maternal: DNA mitokondria dan kloroplas",
+   "body": "Mitokondria dan kloroplas punya DNA sendiri (mtDNA dan cpDNA). Pada kebanyakan eukariota, zigot menerima organel ini hampir seluruhnya dari sitoplasma sel telur, sedangkan sperma atau polen menyumbang sangat sedikit atau tidak sama sekali. Akibatnya sifat yang dikendalikan DNA organel diturunkan dari induk betina ke semua anaknya dan tidak mengikuti segregasi Mendel. Persilangan resiprokal memberi hasil berbeda: keturunan menyerupai induk betina. Satu sel dapat memuat campuran DNA organel normal dan mutan (heteroplasmi); proporsinya bisa berbeda antar-anak. Contoh: ayah dengan mutasi mtDNA tidak menurunkannya, ibu dengan mutasi menurunkannya kepada anak laki-laki maupun perempuan.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.efek_maternal",
+   "title": "Efek gen maternal: fenotipe mengikuti genotipe ibu",
+   "body": "Pada efek maternal, fenotipe anak ditentukan oleh genotipe induk betina, bukan genotipe anak sendiri. Gennya berada di inti dan diwariskan secara Mendel, tetapi mRNA atau protein dari gen ibu ditimbun dalam sel telur dan mengarahkan perkembangan awal. Contoh klasik: arah putaran cangkang siput Lymnaea peregra. Putaran ke kanan (dekstral, D) dominan terhadap ke kiri (sinistral, d). Betina dd × jantan DD menghasilkan F1 Dd yang semuanya sinistral (mengikuti ibu dd). F1 yang kawin sesamanya menghasilkan F2 (1 DD : 2 Dd : 1 dd) yang semuanya dekstral, karena ibunya Dd. Rasio 3:1 baru tampak pada generasi berikutnya.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.komplementasi",
+   "title": "Uji komplementasi",
+   "body": "Uji komplementasi menentukan apakah dua mutan resesif yang fenotipenya sama bermutasi pada gen yang sama atau berbeda. Kedua galur homozigot disilangkan. Jika F1 berfenotipe normal (tipe liar), kedua mutasi berada pada gen berbeda: F1 AaBb menerima satu alel normal tiap gen dari salah satu induk, sehingga kedua gen saling melengkapi (aaBB × AAbb → AaBb). Jika F1 tetap mutan, kedua mutasi berada pada gen yang sama (alel di satu lokus) dan tidak berkomplementasi (aa × aa'). Uji ini hanya berlaku untuk mutasi resesif dan tidak memberi informasi letak gen pada kromosom. Bila F1 normal disilangkan sesamanya, F2 dapat berpola 9:7.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.epistasis_resesif_ganda",
+   "title": "9:7 atau 15:1? Lihat jalurnya",
+   "body": "Keduanya dihibrid AaBb × AaBb dengan 16 kombinasi; bedanya ada pada jalur biokimia. 9:7 (komplementer): dua enzim bekerja berurutan (prekursor → zat antara → pigmen). Pigmen terbentuk hanya bila A_ dan B_ ada; semua genotipe lain (aaB_, A_bb, aabb) mutan, jadi 9 : 7. 15:1 (duplikat): dua gen mengatur langkah yang sama sehingga fungsinya redundan. Satu alel dominan dari lokus mana pun cukup; hanya aabb yang mutan, jadi 15 : 1. Cara membedakan: apakah kedua gen harus fungsional sekaligus (9:7), atau salah satu sudah cukup (15:1)?",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.golongan_bombay",
+   "title": "Fenotipe Bombay (hh)",
+   "body": "Golongan darah ABO bergantung pada gen lain, yaitu gen H (FUT1, lokus terpisah dari gen ABO). Gen H membuat substansi H, yaitu bahan dasar tempat enzim IA atau IB menambahkan gula pembentuk antigen A atau B. Orang hh tidak dapat membuat substansi H, sehingga antigen A dan B tidak terbentuk walau genotipe ABO-nya IA atau IB. Sel darah merahnya tampak seperti golongan O (tetapi tanpa antigen H), dan serumnya memuat anti-A, anti-B, dan anti-H. Ini epistasis resesif: hh menutupi ABO. Contoh: IAIB hh tampak O, tetapi dapat menurunkan IA atau IB kepada anaknya. Pasien Bombay hanya aman menerima darah dari sesama hh.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.variegasi",
+   "title": "Variegasi daun pada Mirabilis jalapa",
+   "body": "Pada bunga pukul empat (Mirabilis jalapa) ada cabang berdaun hijau, putih, dan belang (variegata). Warna ditentukan oleh plastida: plastida mutan tidak membentuk klorofil sehingga jaringan tampak putih. Plastida diwariskan lewat sel telur, jadi fenotipe biji mengikuti cabang tempat putik berada, siapa pun pemberi polennya. Putik cabang hijau menghasilkan keturunan hijau, putik cabang putih menghasilkan semai putih (mati karena tak bisa berfotosintesis), dan putik cabang variegata menghasilkan campuran hijau, putih, dan variegata dengan perbandingan yang tidak tetap. Ini pewarisan sitoplasma pertama yang dilaporkan (Correns, 1909).",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.epistasis_hipostasis",
+   "title": "Epistasis dan hipostasis",
+   "body": "Epistasis adalah peristiwa ketika gen pada satu lokus menutupi (menyembunyikan) ekspresi gen pada lokus lain. Gen yang menutupi disebut epistatik, gen yang ditutupi disebut hipostatik. Penutupan ini terjadi antargen yang letaknya berbeda, bukan antaralel satu lokus. Gen epistatik dapat berupa alel dominan maupun genotipe homozigot resesif. Gen hipostatik tidak hilang: alelnya tetap ada dalam genotipe dan tetap bersegregasi ke gamet; hanya fenotipenya yang tidak tampak. Akibatnya rasio genotipe F2 tetap 1:2:1:2:4:2:1:2:1, tetapi rasio fenotipenya menyimpang dari 9:3:3:1. Contoh: bila genotipe aa menutupi lokus B, maka aaBB, aaBb, dan aabb tampak sama.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.dominansi_vs_epistasis",
+   "title": "Dominansi vs epistasis",
+   "body": "Dominansi adalah hubungan antara dua alel pada lokus yang sama: alel dominan menentukan fenotipe heterozigot (Aa tampak seperti AA). Epistasis adalah hubungan antara gen pada lokus berbeda: genotipe pada satu lokus menutupi ekspresi lokus lain. Kata 'dominan' dan 'resesif' menggambarkan hubungan antaralel; kata 'epistatik' dan 'hipostatik' menggambarkan hubungan antarlokus. Karena itu gen epistatik bisa saja genotipe resesif (aa). Dominansi sudah terlihat pada persilangan monohibrida (3:1), sedangkan epistasis baru terlihat pada persilangan dua lokus yang menyimpang dari 9:3:3:1, misalnya 9:3:4.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.warna_kulit_poligenik",
+   "title": "Warna kulit dan biji gandum: gen aditif",
+   "body": "Pada sifat poligenik aditif, tiap alel 'aktif' (huruf besar) menambah pigmen dengan sumbangan yang sama dan tidak ada dominansi. Fenotipe ditentukan oleh jumlah alel aktif. Untuk n gen berpasangan alel, ada 2n alel dan 2n+1 kelas fenotipe. Pada F2 dari F1 heterozigot semua gen, frekuensi kelas mengikuti koefisien segitiga Pascal baris ke-2n dibagi 4ⁿ. Dua gen: 1:4:6:4:1 (dibagi 16). Tiga gen (misalnya warna biji gandum): 1:6:15:20:15:6:1 (dibagi 64). Hanya 1/4ⁿ keturunan yang sama ekstrem dengan induk tertentu (masing-masing ekstrem 1/4ⁿ; kedua ekstrem bersama 2/4ⁿ).",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.kembar_studi",
+   "title": "Studi kembar",
+   "body": "Kembar identik (monozigot) berasal dari satu zigot yang membelah menjadi dua embrio, sehingga genomnya hampir sama persis. Kembar fraternal (dizigot) berasal dari dua sel telur yang dibuahi dua sperma; mereka rata-rata berbagi sekitar separuh alel yang bervariasi, seperti saudara kandung biasa. Konkordansi adalah persentase pasangan kembar yang keduanya memiliki sifat tertentu. Bila konkordansi kembar identik jauh lebih tinggi daripada kembar fraternal (lingkungan keluarga keduanya kira-kira sama), gen ikut berperan. Konkordansi identik di bawah 100% menunjukkan faktor nongenetik juga berperan. Kembar identik yang dibesarkan terpisah juga dipakai untuk menilai pengaruh lingkungan.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.imprinting_genomik",
+   "title": "Imprinting genomik",
+   "body": "Pada imprinting genomik, ekspresi suatu alel bergantung pada asalnya: dari ayah atau dari ibu. Untuk gen terimprint, hanya satu salinan yang aktif, sedangkan salinan lainnya dibungkam, biasanya lewat metilasi DNA (tanpa mengubah urutan nukleotida). Tanda ini dihapus di jaringan germinal lalu dipasang ulang sesuai jenis kelamin individu. Contoh pada manusia ialah daerah kromosom 15q11–q13. Bila salinan asal ayah hilang (delesi ayah, atau dua kromosom 15 dari ibu), timbul sindrom Prader–Willi. Bila salinan asal ibu hilang (delesi ibu, mutasi gen UBE3A ibu, atau dua kromosom 15 dari ayah), timbul sindrom Angelman.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.norma_reaksi",
+   "title": "Norma reaksi",
+   "body": "Norma reaksi adalah rentang fenotipe yang dapat dihasilkan oleh satu genotipe bila berkembang di berbagai lingkungan. Yang diwariskan bukan fenotipe jadi, melainkan genotipe beserta kisaran responsnya. Genotipe berbeda dapat memiliki norma reaksi berbeda: pada sifat tertentu kisarannya sempit (misalnya golongan darah ABO yang praktis tidak berubah oleh lingkungan), pada sifat lain lebar (misalnya tinggi atau berat badan yang dipengaruhi gizi). Dua individu bergenotipe sama dapat berbeda fenotipe bila lingkungannya berbeda, dan dua genotipe berbeda dapat tampak sama pada satu lingkungan.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.qtl",
+   "title": "QTL: lokus sifat kuantitatif",
+   "body": "QTL (quantitative trait locus) adalah daerah pada genom yang berasosiasi dengan variasi suatu sifat kuantitatif, misalnya tinggi tanaman atau bobot biji. Satu QTL dapat mencakup satu gen atau beberapa gen yang berpautan erat, dan efeknya biasanya kecil. Pemetaan QTL dilakukan dengan menyilangkan dua galur yang berbeda sifatnya, mengukur fenotipe keturunannya (F2 atau galur inbrida), lalu mencari penanda molekuler (SNP, mikrosatelit) yang berasosiasi secara statistik dengan fenotipe tinggi atau rendah. Kekuatan pautan dinyatakan dengan skor LOD (log10 perbandingan peluang); LOD 3 berarti pautan 1.000 kali lebih mungkin daripada tanpa pautan. Penanda hanya berpaut dengan gen penyebab, bukan pasti gen itu sendiri.",
+   "picture": null
+  },
+  {
+   "atom": "bio.interaksi_gen.heritabilitas_hitung",
+   "title": "Respons seleksi: R = h²S",
+   "body": "Heritabilitas arti sempit (h²) dapat dipakai untuk meramal hasil seleksi buatan. Diferensial seleksi S = rata-rata induk terpilih − rata-rata populasi. Respons seleksi R = rata-rata keturunan − rata-rata populasi. Hubungannya: R = h² × S, sehingga h² = R/S. Contoh: rata-rata populasi 50 g, induk terpilih rata-rata 60 g, h² = 0,5. S = 10 g, R = 0,5 × 10 = 5 g, maka rata-rata keturunan = 50 + 5 = 55 g. Karena h² berkisar 0–1, R tidak pernah melebihi S: bila h² = 1 keturunan sama dengan induk terpilih, bila h² = 0 keturunan kembali ke rata-rata populasi.",
+   "picture": null
+  }
+ ]
+}
