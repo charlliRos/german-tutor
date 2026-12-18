@@ -1,0 +1,2428 @@
+{
+ "items": [
+  {
+   "id": "bio.genetika_populasi.lungkang_gen.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.lungkang_gen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang lungkang gen dan frekuensi alel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel A sama dengan frekuensi individu homozigot AA.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Frekuensi alel dihitung dari semua salinan alel, termasuk salinan A pada individu heterozigot Aa.",
+     "true_version": "Frekuensi alel A dihitung dari seluruh salinan A, yaitu dua per individu AA dan satu per individu Aa, dibagi jumlah seluruh salinan alel.",
+     "misconception": "Frekuensi alel dianggap sama dengan frekuensi genotipe homozigotnya."
+    },
+    {
+     "text": "Pada satu lokus, jumlah frekuensi semua alelnya dalam populasi sama dengan 1.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Setiap salinan alel di lokus itu termasuk salah satu alel, sehingga proporsinya menjumlah ke 1."
+    },
+    {
+     "text": "Lungkang gen adalah seluruh alel dari semua gen pada semua individu yang berbiak dalam suatu populasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Inilah definisi lungkang gen: gabungan seluruh alel populasi yang akan diwariskan."
+    },
+    {
+     "text": "Lungkang gen hanya berisi alel dominan, karena alel resesif tersembunyi sehingga tidak ikut diwariskan.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Alel resesif pada heterozigot tetap ada dan diturunkan ke gamet; ia tidak hilang hanya karena tidak tampak.",
+     "true_version": "Lungkang gen berisi alel dominan maupun resesif, termasuk yang tersembunyi pada heterozigot.",
+     "misconception": "Alel resesif dianggap tidak termasuk lungkang gen karena tidak tampak pada fenotipe."
+    }
+   ],
+   "explanation": "Lungkang gen dihitung dari semua salinan alel dalam populasi, tanpa memandang dominan atau resesif. Frekuensi alel dan frekuensi genotipe adalah dua besaran yang berbeda."
+  },
+  {
+   "id": "bio.genetika_populasi.lungkang_gen.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.lungkang_gen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang cara menghitung frekuensi dalam populasi diploid.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika 64 dari 100 individu berfenotipe dominan, frekuensi alel dominannya 0,64.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "0,64 adalah frekuensi fenotipe dominan (AA dan Aa); frekuensi alel dihitung dari salinan alel.",
+     "true_version": "Frekuensi fenotipe dominan 0,64 tidak sama dengan frekuensi alel dominan; frekuensi alel dihitung dari jumlah salinan alel.",
+     "misconception": "Frekuensi fenotipe dominan dianggap sama dengan frekuensi alel dominan."
+    },
+    {
+     "text": "Alel dominan tidak selalu merupakan alel yang paling umum dalam populasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Dominansi menggambarkan ekspresi alel pada heterozigot, bukan seberapa sering alel itu ada; contohnya alel resesif i untuk golongan darah O sangat umum."
+    },
+    {
+     "text": "Populasi diploid berisi 500 individu memiliki 1.000 salinan alel untuk satu lokus autosom.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Setiap individu diploid membawa 2 salinan, sehingga 500 × 2 = 1.000."
+    },
+    {
+     "text": "Frekuensi genotipe Aa sama dengan jumlah individu Aa dibagi jumlah seluruh individu dalam populasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Frekuensi genotipe dihitung per individu, bukan per salinan alel."
+    }
+   ],
+   "explanation": "Frekuensi genotipe dihitung dari jumlah individu, frekuensi alel dari jumlah salinan alel. Sifat dominan tidak menentukan seberapa umum suatu alel."
+  },
+  {
+   "id": "bio.genetika_populasi.lungkang_gen.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.lungkang_gen"
+   ],
+   "stem": "Suatu populasi seluruhnya terdiri atas individu bergenotipe Aa. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi genotipe Aa dalam populasi itu adalah 0,5, sama dengan frekuensi alel A.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Seluruh individu bergenotipe Aa, sehingga frekuensi genotipe Aa = 1, sedangkan frekuensi alel A = 0,5.",
+     "true_version": "Frekuensi genotipe Aa dalam populasi itu adalah 1.",
+     "misconception": "Frekuensi genotipe dikira sama dengan frekuensi alelnya."
+    },
+    {
+     "text": "Setiap populasi lain yang frekuensi alel A-nya 0,5 pasti juga seluruhnya bergenotipe Aa.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Frekuensi alel yang sama dapat dihasilkan oleh susunan genotipe berbeda, misalnya 0,25 AA : 0,5 Aa : 0,25 aa, atau 0,5 AA : 0 Aa : 0,5 aa.",
+     "true_version": "Frekuensi alel A = 0,5 dapat muncul dari banyak susunan genotipe yang berbeda.",
+     "misconception": "Frekuensi alel dianggap menentukan satu-satunya susunan genotipe."
+    },
+    {
+     "text": "Frekuensi alel A dalam populasi itu adalah 0,5.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Setiap individu membawa satu A dan satu a, sehingga A adalah setengah dari seluruh salinan alel."
+    },
+    {
+     "text": "Frekuensi alel a sama dengan frekuensi genotipe aa.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.lungkang_gen",
+     "why": "Frekuensi alel a = 0,5 sedangkan genotipe aa tidak ada (frekuensi 0); a ada pada heterozigot.",
+     "true_version": "Frekuensi alel a adalah 0,5 walaupun frekuensi genotipe aa adalah 0.",
+     "misconception": "Alel resesif dianggap hanya ada pada individu homozigot resesif."
+    }
+   ],
+   "explanation": "Frekuensi alel dan frekuensi genotipe tidak identik. Frekuensi alel yang sama dapat berasal dari komposisi genotipe yang berbeda."
+  },
+  {
+   "id": "bio.genetika_populasi.frekuensi_alel_hitung.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.frekuensi_alel_hitung"
+   ],
+   "stem": "Suatu populasi terdiri atas 100 individu: 36 bergenotipe AA, 48 Aa, dan 16 aa. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel a adalah 0,16, sama dengan frekuensi genotipe aa.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "Salinan a = 2 × 16 + 48 = 80 dari 200 salinan, sehingga frekuensinya 0,4; 0,16 hanya frekuensi genotipe aa.",
+     "true_version": "Frekuensi alel a adalah 80/200 = 0,4.",
+     "misconception": "Frekuensi alel resesif dikira sama dengan frekuensi homozigot resesif."
+    },
+    {
+     "text": "Frekuensi genotipe Aa adalah 0,48.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "48 individu Aa dibagi 100 individu = 0,48."
+    },
+    {
+     "text": "Jumlah seluruh salinan alel pada lokus itu adalah 100, sama dengan jumlah individu.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "Individu diploid membawa dua salinan, sehingga total salinan = 2 × 100 = 200.",
+     "true_version": "Jumlah seluruh salinan alel adalah 200.",
+     "misconception": "Satu individu dikira hanya memiliki satu alel pada lokus tersebut."
+    },
+    {
+     "text": "Jumlah salinan alel A dalam populasi itu adalah 120.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "2 × 36 (dari AA) + 48 (dari Aa) = 120 salinan A."
+    }
+   ],
+   "explanation": "Frekuensi alel dihitung dari salinan alel: individu homozigot menyumbang dua salinan sejenis, heterozigot menyumbang satu salinan tiap alel, dan penyebutnya dua kali jumlah individu."
+  },
+  {
+   "id": "bio.genetika_populasi.frekuensi_alel_hitung.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.frekuensi_alel_hitung"
+   ],
+   "stem": "Suatu populasi terdiri atas 250 individu: 90 bergenotipe BB, 120 Bb, dan 40 bb. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi genotipe BB adalah 0,36.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "90 ÷ 250 = 0,36."
+    },
+    {
+     "text": "Jumlah seluruh salinan alel B dan b pada lokus itu adalah 500.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "250 individu diploid × 2 salinan = 500 salinan."
+    },
+    {
+     "text": "Jumlah salinan alel B adalah 300.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "2 × 90 (dari BB) + 120 (dari Bb) = 300 salinan B."
+    },
+    {
+     "text": "Frekuensi alel b adalah 0,16, sama dengan frekuensi genotipe bb.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "Salinan b = 2 × 40 + 120 = 200 dari 500, sehingga frekuensinya 0,4; 0,16 hanya frekuensi genotipe bb.",
+     "true_version": "Frekuensi alel b adalah 200/500 = 0,4.",
+     "misconception": "Frekuensi alel resesif dikira sama dengan frekuensi homozigot resesif."
+    }
+   ],
+   "explanation": "Jumlah salinan alel diperoleh dengan menggandakan homozigot dan menambahkan heterozigot; frekuensi alel selalu dibagi dengan jumlah total salinan, bukan jumlah individu."
+  },
+  {
+   "id": "bio.genetika_populasi.frekuensi_alel_hitung.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.frekuensi_alel_hitung"
+   ],
+   "stem": "Pada golongan darah MN (kodominan), suatu populasi 1.000 orang terdiri atas 320 bergenotipe MM, 480 MN, dan 200 NN. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel N adalah 0,68, yaitu frekuensi NN ditambah seluruh frekuensi MN.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "Individu MN hanya menyumbang satu N dari dua alelnya, jadi frekuensi N = 0,2 + ½ × 0,48 = 0,44.",
+     "true_version": "Frekuensi alel N = frekuensi NN + ½ frekuensi MN = 0,44.",
+     "misconception": "Setiap individu heterozigot dihitung penuh sebagai pembawa dua alel yang sama."
+    },
+    {
+     "text": "Frekuensi alel M sama dengan frekuensi alel N, karena MN adalah genotipe yang paling banyak.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "Genotipe terbanyak tidak membuat kedua alel sama sering; M = 0,32 + ½ × 0,48 = 0,56 sedangkan N = 0,44.",
+     "true_version": "Frekuensi alel M (0,56) lebih besar daripada N (0,44) walaupun MN genotipe terbanyak.",
+     "misconception": "Genotipe heterozigot terbanyak dikira menyamakan frekuensi kedua alel."
+    },
+    {
+     "text": "Frekuensi genotipe NN adalah 0,2.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "200 ÷ 1.000 = 0,2."
+    },
+    {
+     "text": "Jumlah seluruh salinan alel M dan N dalam populasi itu adalah 2.000.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+     "why": "1.000 orang × 2 salinan = 2.000 salinan."
+    }
+   ],
+   "explanation": "Pada lokus kodominan, setiap genotipe dapat dikenali sehingga perhitungan alel langsung: homozigot menyumbang dua salinan, heterozigot satu salinan untuk masing-masing alel."
+  },
+  {
+   "id": "bio.genetika_populasi.hardy_weinberg.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hardy_weinberg"
+   ],
+   "stem": "Suatu populasi berada dalam kesetimbangan Hardy–Weinberg dengan frekuensi alel A (p) = 0,7 dan alel a (q) = 0,3. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi genotipe aa dalam populasi itu adalah 0,3, sama dengan q.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "Frekuensi homozigot resesif adalah q² = 0,3² = 0,09.",
+     "true_version": "Frekuensi genotipe aa = q² = 0,09.",
+     "misconception": "Frekuensi homozigot dikira sama dengan frekuensi alelnya."
+    },
+    {
+     "text": "Untuk lokus dua alel, p² + 2pq + q² = 1 karena sama dengan (p + q)² dan p + q = 1.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "Ekspansi (p + q)² adalah p² + 2pq + q², dan 1² = 1."
+    },
+    {
+     "text": "Frekuensi individu berfenotipe dominan dalam populasi itu adalah 0,49, yaitu hanya individu AA.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "Individu Aa juga berfenotipe dominan; frekuensinya p² + 2pq = 0,49 + 0,42 = 0,91.",
+     "true_version": "Frekuensi fenotipe dominan (AA dan Aa) = 0,91.",
+     "misconception": "Heterozigot tidak dihitung sebagai berfenotipe dominan."
+    },
+    {
+     "text": "Frekuensi genotipe Aa dalam populasi itu adalah 0,42.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "2pq = 2 × 0,7 × 0,3 = 0,42."
+    }
+   ],
+   "explanation": "Frekuensi genotipe HW diperoleh dari ekspansi (p + q)². Fenotipe dominan mencakup AA dan Aa, sehingga frekuensinya p² + 2pq."
+  },
+  {
+   "id": "bio.genetika_populasi.hardy_weinberg.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hardy_weinberg"
+   ],
+   "stem": "Pada populasi dua alel A dan a dalam kesetimbangan Hardy–Weinberg, p adalah frekuensi A dan q frekuensi a. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jika p = 0,3, frekuensi genotipe Aa adalah 0,21.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "Heterozigot = 2pq = 2 × 0,3 × 0,7 = 0,42; 0,21 hanya pq, tanpa angka 2.",
+     "true_version": "Jika p = 0,3 maka q = 0,7 dan frekuensi Aa = 2pq = 0,42.",
+     "misconception": "Faktor 2 pada 2pq dilupakan."
+    },
+    {
+     "text": "Jika q = 0,8, frekuensi genotipe aa adalah 0,64.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "q² = 0,8 × 0,8 = 0,64."
+    },
+    {
+     "text": "Jika p = 0,5, frekuensi genotipe AA adalah 0,5.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "Frekuensi AA = p² = 0,25, bukan p.",
+     "true_version": "Jika p = 0,5, frekuensi AA = p² = 0,25.",
+     "misconception": "Frekuensi homozigot dikira sama dengan frekuensi alelnya."
+    },
+    {
+     "text": "Jika frekuensi genotipe aa adalah 0,04, frekuensi alel a adalah 0,02.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "q = √q² = √0,04 = 0,2; membagi dua tidak sama dengan menarik akar.",
+     "true_version": "Jika aa = 0,04 maka q = √0,04 = 0,2.",
+     "misconception": "Frekuensi alel diperoleh dengan membagi frekuensi homozigot dengan 2."
+    }
+   ],
+   "explanation": "Dari frekuensi alel ke genotipe: kuadratkan untuk homozigot, 2pq untuk heterozigot. Dari homozigot resesif ke alel: tarik akar kuadrat."
+  },
+  {
+   "id": "bio.genetika_populasi.hardy_weinberg.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hardy_weinberg"
+   ],
+   "stem": "Pada populasi dua alel A dan a dalam kesetimbangan Hardy–Weinberg, frekuensi alel a (q) = 0,1. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi genotipe aa adalah 0,01.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "q² = 0,1 × 0,1 = 0,01; jumlah 0,81 + 0,18 + 0,01 = 1."
+    },
+    {
+     "text": "Frekuensi genotipe Aa adalah 0,18.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "2pq = 2 × 0,9 × 0,1 = 0,18."
+    },
+    {
+     "text": "Dalam kesetimbangan HW, frekuensi genotipe AA selalu sama dengan frekuensi alel A.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "Frekuensi AA = p², yang hanya sama dengan p bila p = 0 atau 1; pada p = 0,9, AA = 0,81.",
+     "true_version": "Frekuensi AA = p², yaitu kuadrat frekuensi alel A.",
+     "misconception": "Frekuensi homozigot dikira sama dengan frekuensi alelnya."
+    },
+    {
+     "text": "Frekuensi alel A adalah 0,9 dan frekuensi genotipe AA adalah 0,81.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hardy_weinberg",
+     "why": "p = 1 − 0,1 = 0,9; p² = 0,81."
+    }
+   ],
+   "explanation": "Dari satu frekuensi alel, seluruh frekuensi genotipe HW dapat dihitung, dan ketiganya selalu menjumlah ke 1."
+  },
+  {
+   "id": "bio.genetika_populasi.syarat_hw.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.syarat_hw"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang syarat kesetimbangan Hardy–Weinberg.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Populasi dalam kesetimbangan HW tidak memiliki variasi genetik karena semua individunya homozigot.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Kesetimbangan HW justru memuat homozigot dan heterozigot dengan rasio p² : 2pq : q²; yang konstan adalah frekuensinya.",
+     "true_version": "Populasi dalam kesetimbangan HW dapat memiliki variasi alel dan heterozigot; yang tidak berubah adalah frekuensinya.",
+     "misconception": "Kesetimbangan dikira berarti tidak ada variasi."
+    },
+    {
+     "text": "Populasi harus berukuran besar agar fluktuasi acak frekuensi alel antargenerasi dapat diabaikan.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Pada populasi kecil, kebetulan dalam pengambilan gamet dapat menggeser frekuensi alel (hanyutan genetik)."
+    },
+    {
+     "text": "Kesetimbangan HW tetap terjaga walaupun individu heterozigot memiliki peluang hidup lebih tinggi daripada homozigot.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Perbedaan peluang hidup adalah seleksi alam, yang mengubah frekuensi alel dari generasi ke generasi.",
+     "true_version": "Bila genotipe berbeda peluang hidupnya, terjadi seleksi dan syarat HW tidak terpenuhi.",
+     "misconception": "Seleksi dianggap tidak memengaruhi kesetimbangan."
+    },
+    {
+     "text": "Kawin acak berarti pasangan dipilih tanpa memandang genotipe pada lokus yang ditinjau.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Dengan kawin acak, gamet bergabung sesuai peluang frekuensi alel."
+    }
+   ],
+   "explanation": "Kesetimbangan HW berarti frekuensi alel tidak berubah dan genotipe berada pada rasio p² : 2pq : q², bukan berarti tanpa variasi."
+  },
+  {
+   "id": "bio.genetika_populasi.syarat_hw.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.syarat_hw"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang faktor yang mengganggu kesetimbangan Hardy–Weinberg.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Aliran gen dari populasi lain yang frekuensi alelnya berbeda dapat mengubah frekuensi alel populasi penerima.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Individu pendatang membawa proporsi alel yang berbeda sehingga lungkang gen populasi penerima berubah."
+    },
+    {
+     "text": "Perkawinan yang cenderung terjadi antarindividu bergenotipe sama pada lokus yang ditinjau mengubah frekuensi genotipe dari rasio HW.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Kawin tidak acak menambah proporsi homozigot dibanding p² dan q²."
+    },
+    {
+     "text": "Mutasi hanya mengubah frekuensi genotipe, tidak pernah mengubah frekuensi alel.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Mutasi mengubah satu alel menjadi alel lain sehingga frekuensi kedua alel bergeser.",
+     "true_version": "Mutasi mengubah frekuensi alel karena satu alel berubah menjadi alel lain.",
+     "misconception": "Mutasi dikira tidak berdampak pada frekuensi alel."
+    },
+    {
+     "text": "Hanyutan genetik pada populasi kecil dapat mengubah frekuensi alel secara acak dari generasi ke generasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Sampel gamet yang kecil tidak mewakili frekuensi alel generasi sebelumnya secara tepat."
+    }
+   ],
+   "explanation": "Mutasi, migrasi, seleksi, dan hanyutan mengubah frekuensi alel, sedangkan kawin tidak acak mengubah frekuensi genotipe."
+  },
+  {
+   "id": "bio.genetika_populasi.syarat_hw.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.syarat_hw"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penerapan model Hardy–Weinberg.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Populasi dengan kawin acak, tanpa mutasi, migrasi, dan seleksi tetap berada dalam kesetimbangan HW walaupun jumlah individunya hanya belasan.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Pada populasi sangat kecil, hanyutan genetik mengubah frekuensi alel secara acak sehingga syarat populasi besar dilanggar.",
+     "true_version": "Populasi kecil mengalami hanyutan genetik, sehingga syarat HW tidak terpenuhi.",
+     "misconception": "Kawin acak dikira cukup untuk menjamin kesetimbangan."
+    },
+    {
+     "text": "Pada populasi yang memenuhi semua syarat HW, frekuensi alel tidak berubah dari generasi ke generasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Tanpa mutasi, migrasi, seleksi dan hanyutan, proporsi alel di gamet sama dengan proporsi pada generasi sebelumnya."
+    },
+    {
+     "text": "Populasi alami hampir tidak pernah memenuhi semua syarat HW sehingga model HW tidak berguna.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Model HW dipakai sebagai pembanding: penyimpangan dari rasio HW menunjukkan adanya faktor yang bekerja.",
+     "true_version": "Model HW berguna sebagai pembanding, walaupun populasi alami jarang memenuhi semua syaratnya.",
+     "misconception": "Model dianggap harus cocok sempurna agar berguna."
+    },
+    {
+     "text": "Kawin acak berarti perkawinan hanya terjadi antara individu yang genotipenya berbeda.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.syarat_hw",
+     "why": "Kawin acak tidak membedakan genotipe; pasangan bergenotipe sama maupun berbeda terbentuk sesuai peluang frekuensinya.",
+     "true_version": "Kawin acak berarti pasangan terbentuk sesuai peluang, tanpa memandang genotipe.",
+     "misconception": "Acak dikira berarti selalu mencari pasangan yang berbeda."
+    }
+   ],
+   "explanation": "HW adalah model awal. Syarat-syaratnya hampir tidak pernah terpenuhi seluruhnya, tetapi justru dari penyimpangan itu faktor evolusi dapat dikenali."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_resesif.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_resesif"
+   ],
+   "stem": "Suatu penyakit resesif autosom diderita 4% penduduk (frekuensi aa = 0,04) dalam populasi yang berada dalam kesetimbangan Hardy–Weinberg. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel resesif penyebab penyakit itu adalah 0,2.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "q = √0,04 = 0,2."
+    },
+    {
+     "text": "Frekuensi pembawa (heterozigot) adalah 0,08, yaitu 2 × 0,04.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "Pembawa = 2pq = 2 × 0,8 × 0,2 = 0,32; 2 × 0,04 mengganti q dengan q².",
+     "true_version": "Frekuensi pembawa = 2pq = 0,32.",
+     "misconception": "Pembawa dihitung sebagai dua kali frekuensi penderita."
+    },
+    {
+     "text": "Frekuensi orang yang tidak menderita penyakit itu adalah 0,96.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "1 − 0,04 = 0,96 (genotipe AA dan Aa)."
+    },
+    {
+     "text": "Frekuensi genotipe homozigot dominan AA adalah 0,8, sama dengan frekuensi alel dominan.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "AA = p² = 0,8² = 0,64.",
+     "true_version": "Frekuensi AA = p² = 0,64.",
+     "misconception": "Frekuensi homozigot dikira sama dengan frekuensi alelnya."
+    }
+   ],
+   "explanation": "Mulai dari q² (penderita), tarik akar untuk q, lalu p = 1 − q dan pembawa 2pq. Kelompok sehat terdiri atas AA dan Aa."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_resesif.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_resesif"
+   ],
+   "stem": "Suatu penyakit resesif autosom diderita 1 dari 10.000 orang (frekuensi aa = 0,0001) dalam populasi yang berada dalam kesetimbangan Hardy–Weinberg. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sebagian besar salinan alel resesif penyebab penyakit itu berada pada penderita.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "Per orang rata-rata populasi, salinan alel resesif pada penderita 2q² = 0,0002, sedangkan pada pembawa 2pq ≈ 0,0198 (satu salinan tiap pembawa); sekitar 99% salinan (tepatnya p = 0,99 dari seluruh salinan) ada pada pembawa yang sehat.",
+     "true_version": "Sebagian besar salinan alel resesif langka berada pada pembawa heterozigot.",
+     "misconception": "Alel resesif dikira terutama ada pada orang yang menunjukkan fenotipenya."
+    },
+    {
+     "text": "Dalam populasi 1.000.000 orang, jumlah penderita diperkirakan sekitar 100.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "0,0001 × 1.000.000 = 100 penderita."
+    },
+    {
+     "text": "Frekuensi alel resesif penyebab penyakit itu adalah 0,01.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "q = √0,0001 = 0,01."
+    },
+    {
+     "text": "Frekuensi pembawa kira-kira 1 dari 5.000 orang.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "Pembawa = 2pq = 2 × 0,99 × 0,01 ≈ 0,0198, yaitu sekitar 1 dari 50, bukan 1 dari 5.000.",
+     "true_version": "Frekuensi pembawa ≈ 0,0198, sekitar 1 dari 50 orang.",
+     "misconception": "Pembawa dihitung sebagai 2q² sehingga hanya sedikit lebih banyak dari penderita."
+    }
+   ],
+   "explanation": "Untuk penyakit resesif langka, pembawa jauh lebih banyak daripada penderita, dan alel resesif tersembunyi terutama pada heterozigot."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_resesif.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_resesif"
+   ],
+   "stem": "Pada populasi dalam kesetimbangan Hardy–Weinberg, 84% individu berfenotipe dominan (A_), sehingga 16% berfenotipe resesif. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi genotipe aa dalam populasi itu adalah 0,16.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "Fenotipe resesif hanya dimiliki genotipe aa, sehingga q² = 0,16."
+    },
+    {
+     "text": "Frekuensi genotipe homozigot dominan AA adalah 0,84.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "0,84 adalah gabungan AA dan Aa; dengan q = 0,4 dan p = 0,6, AA = p² = 0,36.",
+     "true_version": "Frekuensi AA = 0,36, sedangkan 0,84 adalah frekuensi fenotipe dominan (AA dan Aa).",
+     "misconception": "Fenotipe dominan dikira hanya homozigot dominan."
+    },
+    {
+     "text": "Frekuensi individu heterozigot dihitung sebagai 2 × 0,16 = 0,32.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "Heterozigot = 2pq = 2 × 0,6 × 0,4 = 0,48; 0,32 mengganti q dengan q².",
+     "true_version": "Frekuensi heterozigot = 2pq = 0,48.",
+     "misconception": "Heterozigot dihitung sebagai dua kali frekuensi homozigot resesif."
+    },
+    {
+     "text": "Frekuensi alel a adalah 0,16, sama dengan frekuensi fenotipe resesif.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_resesif",
+     "why": "Frekuensi fenotipe resesif adalah q²; frekuensi alel q = √0,16 = 0,4.",
+     "true_version": "Frekuensi alel a = √0,16 = 0,4.",
+     "misconception": "Frekuensi alel resesif dikira sama dengan frekuensi fenotipe resesif."
+    }
+   ],
+   "explanation": "Kunci perhitungannya: frekuensi fenotipe resesif adalah q², bukan q. Setelah q diperoleh, p dan 2pq mengikuti."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_tertaut_x.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_tertaut_x"
+   ],
+   "stem": "Hemofilia disebabkan alel resesif tertaut X. Dalam populasi yang berada dalam kesetimbangan Hardy–Weinberg, frekuensi alel hemofilia q = 0,1. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi perempuan penderita hemofilia dalam populasi itu juga 0,1, sama dengan laki-laki.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "Perempuan terkena hanya bila XᵃXᵃ, frekuensinya q² = 0,01.",
+     "true_version": "Frekuensi perempuan penderita = q² = 0,01.",
+     "misconception": "Frekuensi penderita perempuan dikira sama dengan laki-laki."
+    },
+    {
+     "text": "Frekuensi laki-laki penderita hemofilia dalam populasi itu adalah 0,1.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "Laki-laki hemizigot, sehingga frekuensi penderita = q = 0,1."
+    },
+    {
+     "text": "Frekuensi perempuan pembawa (heterozigot) adalah 0,18.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "2pq = 2 × 0,9 × 0,1 = 0,18."
+    },
+    {
+     "text": "Frekuensi perempuan normal homozigot (XᴴXᴴ) adalah 0,9, sama dengan frekuensi alel normal.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "XᴴXᴴ = p² = 0,9² = 0,81.",
+     "true_version": "Frekuensi perempuan XᴴXᴴ = p² = 0,81.",
+     "misconception": "Frekuensi homozigot dikira sama dengan frekuensi alelnya."
+    }
+   ],
+   "explanation": "Untuk gen tertaut X: laki-laki terkena = q, perempuan terkena = q², perempuan pembawa = 2pq."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_tertaut_x.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_tertaut_x"
+   ],
+   "stem": "Dalam suatu populasi yang berada dalam kesetimbangan Hardy–Weinberg, frekuensi perempuan buta warna merah-hijau (resesif tertaut X) adalah 0,0064. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel buta warna dalam populasi itu adalah 0,0064, sama dengan frekuensi perempuan buta warna.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "0,0064 adalah q²; frekuensi alelnya q = √0,0064 = 0,08.",
+     "true_version": "Frekuensi alel buta warna q = 0,08.",
+     "misconception": "Frekuensi perempuan terkena dikira sama dengan frekuensi alelnya."
+    },
+    {
+     "text": "Frekuensi perempuan normal homozigot adalah 0,8464.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "p² = 0,92² = 0,8464."
+    },
+    {
+     "text": "Frekuensi laki-laki buta warna dalam populasi itu adalah 0,08.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "q² = 0,0064 → q = 0,08, dan frekuensi laki-laki terkena = q = 0,08."
+    },
+    {
+     "text": "Frekuensi perempuan pembawa buta warna adalah 0,1472.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "p = 0,92; 2pq = 2 × 0,92 × 0,08 = 0,1472."
+    }
+   ],
+   "explanation": "Dari frekuensi perempuan terkena (q²) diperoleh q, yang sekaligus frekuensi laki-laki terkena; p dan 2pq mengikuti."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_tertaut_x.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_tertaut_x"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang Hardy–Weinberg untuk alel resesif tertaut X.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi perempuan pembawa alel resesif tertaut X sama dengan frekuensi laki-laki terkena, yaitu q.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "Laki-laki terkena = q, tetapi perempuan pembawa = 2pq.",
+     "true_version": "Frekuensi perempuan pembawa adalah 2pq, bukan q.",
+     "misconception": "Pembawa perempuan dikira sama banyaknya dengan laki-laki terkena."
+    },
+    {
+     "text": "Jika frekuensi alel resesif q = 0,2, frekuensi laki-laki terkena adalah 0,2 dan frekuensi perempuan terkena adalah 0,04.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "Laki-laki hemizigot sehingga terkena = q; perempuan harus XᵃXᵃ sehingga terkena = q²."
+    },
+    {
+     "text": "Laki-laki yang membawa satu alel resesif tertaut X disebut pembawa karena tidak menunjukkan fenotipenya.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "Laki-laki hemizigot: alel resesif pada satu-satunya X selalu muncul, sehingga tidak ada laki-laki pembawa heterozigot.",
+     "true_version": "Laki-laki yang membawa alel resesif tertaut X pasti menunjukkan fenotipenya.",
+     "misconception": "Laki-laki dikira dapat heterozigot dan menyembunyikan alel resesif."
+    },
+    {
+     "text": "Dalam penghitungan frekuensi alel tertaut X, setiap perempuan menyumbang dua salinan alel dan setiap laki-laki satu salinan.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_tertaut_x",
+     "why": "Perempuan XX membawa dua salinan, laki-laki XY hanya satu salinan gen tertaut X."
+    }
+   ],
+   "explanation": "Hemizigositas laki-laki membuat frekuensi fenotipenya sama dengan frekuensi alel; pada perempuan berlaku HW biasa."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_alel_ganda.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_alel_ganda"
+   ],
+   "stem": "Dalam suatu populasi besar dengan kawin acak, frekuensi alel IA = 0,3, IB = 0,2 dan i = 0,5. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi golongan darah AB adalah 0,06.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "Genotipe IAIB dapat terbentuk dari dua cara (IA dari ayah, IB dari ibu atau sebaliknya), sehingga frekuensinya 2pq = 2 × 0,3 × 0,2 = 0,12.",
+     "true_version": "Frekuensi golongan darah AB adalah 2pq = 0,12.",
+     "misconception": "Frekuensi heterozigot dihitung sebagai p × q, faktor 2 dilupakan."
+    },
+    {
+     "text": "Frekuensi golongan darah A adalah 0,09.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "Golongan A mencakup IAIA dan IAi: p² + 2pr = 0,09 + 0,30 = 0,39.",
+     "true_version": "Frekuensi golongan darah A adalah p² + 2pr = 0,39.",
+     "misconception": "Golongan A dianggap hanya genotipe IAIA sehingga heterozigot IAi tidak dihitung."
+    },
+    {
+     "text": "Frekuensi golongan darah O dalam populasi ini adalah 0,25.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "Golongan O hanya genotipe ii, sehingga frekuensinya r² = 0,5² = 0,25."
+    },
+    {
+     "text": "Jumlah frekuensi ketiga alel tersebut sama dengan 1.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "0,3 + 0,2 + 0,5 = 1."
+    }
+   ],
+   "explanation": "Pada tiga alel, setiap fenotipe harus dihitung dari semua genotipe yang menghasilkannya, dan genotipe heterozigot selalu memakai faktor 2."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_alel_ganda.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_alel_ganda"
+   ],
+   "stem": "Dalam populasi yang memenuhi kesetimbangan Hardy–Weinberg, frekuensi golongan darah O = 0,09 dan golongan A = 0,40. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel i adalah 0,3.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "Golongan O adalah ii = r² = 0,09, sehingga r = 0,3."
+    },
+    {
+     "text": "Frekuensi alel IA adalah √0,40 ≈ 0,63.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "Golongan A mencakup IAIA dan IAi, jadi 0,40 = p² + 2pr, bukan p². Akar frekuensi A tidak memberi p.",
+     "true_version": "Frekuensi alel IA adalah √(A + O) − r = 0,7 − 0,3 = 0,4.",
+     "misconception": "Frekuensi alel IA diperoleh dengan menarik akar frekuensi fenotipe A, seperti q dari q² pada kasus resesif dua alel."
+    },
+    {
+     "text": "Frekuensi golongan darah B adalah 0,27.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "q = 1 − 0,4 − 0,3 = 0,3; B = q² + 2qr = 0,09 + 0,18 = 0,27."
+    },
+    {
+     "text": "Frekuensi alel IA adalah 0,4.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "A + O = (p + r)² = 0,49, jadi p + r = 0,7 dan p = 0,7 − 0,3 = 0,4."
+    }
+   ],
+   "explanation": "Alel resesif i dapat dicari langsung dari golongan O (r²). Untuk IA gunakan A + O = (p + r)², karena gabungan A dan O hanya terdiri atas genotipe yang tidak mengandung IB."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_alel_ganda.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_alel_ganda"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sistem golongan darah ABO pada populasi yang memenuhi kesetimbangan Hardy–Weinberg.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel i akan menurun dari generasi ke generasi karena IA dan IB bersifat dominan terhadap i.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "Dalam kesetimbangan HW frekuensi alel tidak berubah; dominansi tidak mengubah frekuensi alel.",
+     "true_version": "Dominansi tidak mempengaruhi frekuensi alel; tanpa gaya evolusi, p, q dan r tetap.",
+     "misconception": "Alel dominan dianggap otomatis bertambah banyak dan alel resesif berkurang."
+    },
+    {
+     "text": "Frekuensi golongan darah B sama dengan q², dengan q frekuensi alel IB.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "Golongan B mencakup IBIB dan IBi, sehingga frekuensinya q² + 2qr.",
+     "true_version": "Frekuensi golongan darah B adalah q² + 2qr.",
+     "misconception": "Fenotipe B dianggap hanya berasal dari genotipe homozigot IBIB."
+    },
+    {
+     "text": "Frekuensi golongan darah O sama dengan frekuensi alel i.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "Golongan O adalah genotipe ii yang frekuensinya r², bukan r.",
+     "true_version": "Frekuensi golongan darah O adalah r², sedangkan frekuensi alel i adalah r.",
+     "misconception": "Frekuensi fenotipe dianggap sama dengan frekuensi alelnya."
+    },
+    {
+     "text": "Pada satu lokus dengan tiga alel terdapat enam genotipe diploid yang mungkin.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_alel_ganda",
+     "why": "IAIA, IAi, IBIB, IBi, IAIB, dan ii."
+    }
+   ],
+   "explanation": "Dominansi hanya menentukan fenotipe, bukan frekuensi alel. Frekuensi fenotipe diperoleh dengan menjumlahkan genotipe yang bersangkutan."
+  },
+  {
+   "id": "bio.genetika_populasi.uji_hw.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.uji_hw"
+   ],
+   "stem": "Sampel 200 individu pada satu lokus dua alel menghasilkan AA = 90, Aa = 80 dan aa = 30. Nilai kritis χ² pada taraf 5%: db 1 = 3,84; db 2 = 5,99. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Nilai χ² hitung (sekitar 2,92) melebihi nilai kritis yang tepat sehingga populasi menyimpang dari HW.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "Harapan: AA 84,5; Aa 91; aa 24,5 sehingga χ² ≈ 0,36 + 1,33 + 1,23 ≈ 2,92, lebih kecil dari 3,84 (db 1); hipotesis nol tidak ditolak.",
+     "true_version": "Karena χ² ≈ 2,92 < 3,84, populasi tidak menyimpang nyata dari HW.",
+     "misconception": "Nilai χ² yang tidak nol dianggap berarti ada penyimpangan nyata."
+    },
+    {
+     "text": "Jumlah harapan genotipe Aa menurut HW adalah 91 individu.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "2pq × N = 2 × 0,65 × 0,35 × 200 = 91."
+    },
+    {
+     "text": "Frekuensi alel A dalam sampel adalah 0,65.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "p = (2 × 90 + 80) / 400 = 260/400 = 0,65."
+    },
+    {
+     "text": "Uji ini memakai db = 2 karena ada tiga kelas genotipe.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "Satu db hilang karena frekuensi alel diestimasi dari data; db = 3 − 2 = 1.",
+     "true_version": "Derajat bebas uji ini adalah 3 − 2 = 1.",
+     "misconception": "Db dihitung seperti pada uji rasio Mendel, yaitu jumlah kelas dikurangi 1."
+    }
+   ],
+   "explanation": "Estimasi p dari data, hitung harapan, lalu χ² = Σ(O − E)²/E dan bandingkan dengan nilai kritis pada db yang benar (jumlah kelas genotipe − jumlah alel)."
+  },
+  {
+   "id": "bio.genetika_populasi.uji_hw.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.uji_hw"
+   ],
+   "stem": "Sampel 100 individu pada satu lokus dua alel: AA = 50, Aa = 20, aa = 30. Nilai kritis χ² (taraf 5%, db 1) = 3,84. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jumlah heterozigot teramati (20) jauh di bawah harapan HW (48).",
+     "truth": true,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "p = (100 + 20)/200 = 0,6; harapan Aa = 2 × 0,6 × 0,4 × 100 = 48."
+    },
+    {
+     "text": "Nilai χ² hitung sekitar 34, jauh melebihi 3,84, sehingga hipotesis nol ditolak.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "Harapan 36 : 48 : 16; χ² = 196/36 + 784/48 + 196/16 ≈ 5,44 + 16,33 + 12,25 ≈ 34,0."
+    },
+    {
+     "text": "Frekuensi alel A adalah 0,5 karena 50 dari 100 individu bergenotipe AA.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "Alel A juga ada pada heterozigot: p = (2 × 50 + 20)/200 = 0,6.",
+     "true_version": "Frekuensi alel A = (2 × 50 + 20)/200 = 0,6.",
+     "misconception": "Frekuensi alel dihitung hanya dari genotipe homozigot, sedangkan alel pada heterozigot diabaikan."
+    },
+    {
+     "text": "Kekurangan heterozigot seperti ini dapat sejalan dengan adanya perkawinan sekerabat dalam populasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "Perkawinan sekerabat menaikkan homozigot dan menurunkan heterozigot dibanding harapan HW."
+    }
+   ],
+   "explanation": "Frekuensi alel dihitung dari semua alel dalam sampel, termasuk yang ada pada heterozigot. Nilai χ² yang besar menunjukkan penyimpangan dari HW."
+  },
+  {
+   "id": "bio.genetika_populasi.uji_hw.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.uji_hw"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang uji chi-kuadrat untuk kesetimbangan Hardy–Weinberg pada satu lokus dua alel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hipotesis nol uji ini adalah bahwa frekuensi genotipe populasi sesuai dengan p², 2pq dan q².",
+     "truth": true,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "Uji ini membandingkan pengamatan dengan harapan HW."
+    },
+    {
+     "text": "Bila χ² hitung lebih kecil dari nilai kritis, terbukti bahwa populasi pasti memenuhi semua syarat HW.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "Hipotesis nol hanya tidak dapat ditolak; itu bukan bukti bahwa syarat seperti tanpa seleksi atau mutasi terpenuhi.",
+     "true_version": "Bila χ² tidak melebihi nilai kritis, data tidak menunjukkan penyimpangan nyata dari HW.",
+     "misconception": "Gagal menolak hipotesis nol dianggap sebagai pembuktian hipotesis nol."
+    },
+    {
+     "text": "Uji ini dapat dihitung dari proporsi genotipe (misalnya 0,45; 0,40; 0,15) dan hasilnya sama dengan bila memakai jumlah individu.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "χ² bergantung pada ukuran sampel; proporsi harus diubah ke jumlah individu (dikalikan N).",
+     "true_version": "Rumus χ² harus memakai jumlah individu pengamatan dan harapan, bukan proporsi.",
+     "misconception": "Bentuk proporsi dianggap setara dengan bentuk jumlah."
+    },
+    {
+     "text": "Frekuensi alel yang dipakai untuk menghitung harapan diestimasi dari data sampel itu sendiri, sehingga db berkurang satu.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.uji_hw",
+     "why": "Estimasi p dari data memakai satu db: db = 3 − 2 = 1."
+    }
+   ],
+   "explanation": "χ² dihitung dari jumlah individu dengan db = kelas genotipe − jumlah alel. Hasil yang tidak signifikan hanya berarti tidak ada penyimpangan nyata yang terdeteksi."
+  },
+  {
+   "id": "bio.genetika_populasi.inbreeding.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.inbreeding"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang perkawinan sekerabat (inbreeding) pada populasi yang cukup besar.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perkawinan sekerabat meningkatkan frekuensi homozigot dan menurunkan frekuensi heterozigot.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Kerabat lebih mungkin membawa alel yang sama dari leluhur bersama."
+    },
+    {
+     "text": "Perkawinan sekerabat menimbulkan alel-alel baru melalui mutasi.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Mutasi terjadi pada replikasi DNA, bukan karena kerabat kawin.",
+     "true_version": "Perkawinan sekerabat tidak menimbulkan alel baru; hanya mengubah proporsi genotipe.",
+     "misconception": "Perkawinan sekerabat dianggap sumber alel baru."
+    },
+    {
+     "text": "Perkawinan sekerabat tidak mengubah frekuensi alel dalam lungkang gen.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Yang berubah hanya cara alel berpasangan dalam genotipe."
+    },
+    {
+     "text": "Perkawinan sekerabat meningkatkan frekuensi alel resesif yang merugikan.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Frekuensi alel tidak berubah; yang naik adalah kemunculan genotipe homozigot resesif.",
+     "true_version": "Frekuensi alel resesif tetap, tetapi homozigot resesif menjadi lebih sering.",
+     "misconception": "Naiknya jumlah individu bersifat resesif dianggap berarti naiknya frekuensi alelnya."
+    }
+   ],
+   "explanation": "Inbreeding hanya menata ulang alel yang sudah ada ke dalam genotipe homozigot; frekuensi alel tidak bergeser."
+  },
+  {
+   "id": "bio.genetika_populasi.inbreeding.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.inbreeding"
+   ],
+   "stem": "Sebuah populasi tanaman pada awalnya semua bergenotipe Aa dan hanya bereproduksi lewat penyerbukan sendiri (tiap generasi tiap tanaman menyerbuk dirinya). Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada generasi kedua, frekuensi Aa adalah 25%, sedangkan AA dan aa masing-masing 37,5%.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Aa generasi 1 (50%) menghasilkan separuh heterozigot = 25%; AA = 25% + 50% × 1/4 = 37,5%."
+    },
+    {
+     "text": "Pada generasi pertama, frekuensi Aa adalah 50%.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Aa × Aa menghasilkan 1 AA : 2 Aa : 1 aa."
+    },
+    {
+     "text": "Pada generasi ketiga semua heterozigot sudah habis (frekuensi Aa = 0).",
+     "truth": false,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Heterozigot hanya dibelah dua tiap generasi: generasi 3 masih 12,5%.",
+     "true_version": "Pada generasi ketiga frekuensi Aa adalah 12,5%.",
+     "misconception": "Penyerbukan sendiri dianggap langsung menghapus semua heterozigot dalam beberapa generasi."
+    },
+    {
+     "text": "Frekuensi alel A tetap 0,5 pada semua generasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "AA dan aa selalu sama besar, sedangkan alel tidak bertambah atau berkurang."
+    }
+   ],
+   "explanation": "Pada penyerbukan sendiri, frekuensi heterozigot berkurang separuh tiap generasi (50%, 25%, 12,5% …), tetapi tidak langsung nol; frekuensi alel tidak berubah."
+  },
+  {
+   "id": "bio.genetika_populasi.inbreeding.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.inbreeding"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang akibat perkawinan sekerabat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Heterozigot hanya dapat berkurang bila ada seleksi terhadap heterozigot.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Inbreeding sendiri mengurangi heterozigot tanpa seleksi.",
+     "true_version": "Heterozigot dapat berkurang oleh inbreeding walau tidak ada seleksi.",
+     "misconception": "Perubahan proporsi genotipe dianggap selalu akibat seleksi."
+    },
+    {
+     "text": "Karena frekuensi alel tidak berubah, perkawinan sekerabat tidak mengubah frekuensi fenotipe resesif dalam populasi.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Frekuensi aa naik, sehingga fenotipe resesif lebih banyak.",
+     "true_version": "Frekuensi alel tetap, tetapi frekuensi fenotipe resesif naik karena homozigot resesif bertambah.",
+     "misconception": "Fenotipe dianggap hanya ditentukan oleh frekuensi alel, bukan oleh pasangan alel dalam genotipe."
+    },
+    {
+     "text": "Anak dari perkawinan kerabat dekat lebih sering menderita penyakit akibat alel resesif langka.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Kerabat lebih mungkin sama-sama membawa alel resesif yang sama dari leluhur, sehingga anaknya lebih mungkin homozigot resesif."
+    },
+    {
+     "text": "Populasi yang kawin sekerabat dapat memiliki frekuensi alel yang sama seperti sebelumnya, tetapi proporsi genotipenya menyimpang dari p², 2pq dan q².",
+     "truth": true,
+     "atom": "bio.genetika_populasi.inbreeding",
+     "why": "Inbreeding mengubah proporsi genotipe, bukan frekuensi alel."
+    }
+   ],
+   "explanation": "Inbreeding mengubah penataan alel dalam genotipe: homozigot naik, heterozigot turun, sehingga sifat resesif lebih sering muncul walau frekuensi alel sama."
+  },
+  {
+   "id": "bio.genetika_populasi.seleksi_hw.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.seleksi_hw"
+   ],
+   "stem": "Dalam populasi yang memenuhi kesetimbangan HW, frekuensi alel a adalah 0,4. Genotipe aa mati sebelum dewasa sehingga tidak bereproduksi. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sebelum seleksi, frekuensi genotipe AA : Aa : aa adalah 0,36 : 0,48 : 0,16.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "p = 0,6; q = 0,4 sehingga 0,36 : 0,48 : 0,16."
+    },
+    {
+     "text": "Di antara individu yang bereproduksi, frekuensi alel a sekitar 0,29.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "Penyintas = 0,84; alel a hanya pada Aa: (0,48/2)/0,84 = 0,24/0,84 ≈ 0,29."
+    },
+    {
+     "text": "Frekuensi alel a pada generasi berikutnya turun menjadi 0,24 (0,4 − 0,16).",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "Yang hilang bukan q² dari q; alel a dalam heterozigot tetap diturunkan: q' = 0,24/0,84 ≈ 0,29.",
+     "true_version": "Frekuensi alel a turun menjadi sekitar 0,29.",
+     "misconception": "Penurunan frekuensi alel dianggap sama dengan frekuensi genotipe aa yang dihapus."
+    },
+    {
+     "text": "Seleksi penuh melawan aa menghapus alel a seluruhnya dalam satu generasi.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "Alel a masih ada pada heterozigot Aa yang bereproduksi.",
+     "true_version": "Seleksi melawan aa hanya menurunkan frekuensi alel a sebagian; alel tetap ada pada heterozigot.",
+     "misconception": "Alel resesif dianggap hanya berada pada individu resesif."
+    }
+   ],
+   "explanation": "Alel resesif 'bersembunyi' pada heterozigot, sehingga seleksi melawan homozigot resesif menurunkan q dengan q' = q/(1 + q), bukan sampai nol."
+  },
+  {
+   "id": "bio.genetika_populasi.seleksi_hw.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.seleksi_hw"
+   ],
+   "stem": "Alel resesif a berfrekuensi q = 0,5 pada generasi awal. Setiap generasi, genotipe aa tidak bereproduksi dan perkawinan berlangsung acak dalam populasi yang sangat besar. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi genotipe aa pada zigot generasi pertama sekitar 0,11.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "q'² = (1/3)² ≈ 0,11."
+    },
+    {
+     "text": "Karena q turun sekitar 0,17 pada generasi pertama, q turun sekitar 0,17 lagi sehingga pada generasi kedua q ≈ 0,17.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "q generasi kedua = 0,33/1,33 = 0,25; penurunan makin kecil karena makin banyak a tersembunyi di heterozigot.",
+     "true_version": "Pada generasi kedua q = 0,25; penurunan q makin kecil tiap generasi.",
+     "misconception": "Penurunan frekuensi alel dianggap linear (sama besar tiap generasi)."
+    },
+    {
+     "text": "Dalam model ini frekuensi alel a mendekati nol tetapi tidak pernah tepat nol dalam jumlah generasi yang berhingga.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "q setelah n generasi = q₀/(1 + n·q₀), selalu lebih besar dari 0."
+    },
+    {
+     "text": "Pada generasi pertama frekuensi alel a menjadi sekitar 0,33.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "q' = q/(1 + q) = 0,5/1,5 = 1/3."
+    }
+   ],
+   "explanation": "Penurunan q melambat karena sebagian besar alel a yang tersisa berada pada heterozigot dan terlindung dari seleksi."
+  },
+  {
+   "id": "bio.genetika_populasi.seleksi_hw.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.seleksi_hw"
+   ],
+   "stem": "Dalam populasi HW, q = 0,4. Genotipe aa memiliki kebugaran relatif 0,5 (AA dan Aa = 1) dan perkawinan berlangsung acak. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penurunan q akibat seleksi parsial ini lebih besar daripada bila aa sepenuhnya letal.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "Seleksi letal menurunkan q dari 0,4 menjadi 0,29; seleksi parsial hanya ke 0,35.",
+     "true_version": "Seleksi parsial menurunkan q lebih sedikit daripada seleksi letal.",
+     "misconception": "Seleksi dianggap sama kuat pada semua tingkat kebugaran."
+    },
+    {
+     "text": "Frekuensi alel a pada generasi berikutnya sekitar 0,35.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "q' = (0,24 + 0,08)/0,92 ≈ 0,348."
+    },
+    {
+     "text": "Kebugaran rata-rata populasi sebelum perkawinan berikutnya adalah 0,92.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "w̄ = 0,36 + 0,48 + 0,16 × 0,5 = 0,92."
+    },
+    {
+     "text": "Karena seleksi melawan aa, frekuensi alel A pada generasi berikutnya ikut turun.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_hw",
+     "why": "p' = 1 − q' ≈ 0,65 > 0,6, jadi frekuensi A naik.",
+     "true_version": "Frekuensi alel A naik karena q turun dan p = 1 − q.",
+     "misconception": "Seleksi melawan satu genotipe dianggap menurunkan kedua alelnya."
+    }
+   ],
+   "explanation": "Untuk seleksi parsial, q' = q(1 − sq)/(1 − sq²) = 0,32/0,92 ≈ 0,35. Penurunan q makin besar bila seleksi makin kuat, dan p naik sebesar q turun."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_satu_generasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_satu_generasi"
+   ],
+   "stem": "Sebuah populasi besar memiliki frekuensi genotipe awal AA = 0,6; Aa = 0,2; aa = 0,2. Populasi lalu kawin acak tanpa mutasi, migrasi dan seleksi. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada generasi berikutnya frekuensi genotipe Aa adalah 0,42.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "2pq = 2 × 0,7 × 0,3 = 0,42."
+    },
+    {
+     "text": "Proporsi genotipe HW baru tercapai setelah beberapa generasi kawin acak.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "Untuk satu lokus autosom, satu generasi kawin acak sudah cukup.",
+     "true_version": "Satu generasi kawin acak sudah menghasilkan proporsi HW.",
+     "misconception": "Pemulihan HW dianggap berlangsung bertahap seperti pada lokus yang terpaut."
+    },
+    {
+     "text": "Frekuensi genotipe aa pada generasi berikutnya tetap 0,2 karena alel tidak berubah.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "Frekuensi genotipe ditentukan oleh frekuensi alel: aa = q² = 0,3² = 0,09.",
+     "true_version": "Frekuensi aa pada generasi berikutnya adalah q² = 0,09.",
+     "misconception": "Frekuensi alel yang tetap dianggap berarti frekuensi genotipe juga tetap."
+    },
+    {
+     "text": "Frekuensi alel A pada populasi awal adalah 0,7.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "p = 0,6 + ½ × 0,2 = 0,7."
+    }
+   ],
+   "explanation": "Frekuensi alel tidak berubah, dan satu generasi kawin acak membentuk genotipe menurut p², 2pq, q² dari frekuensi alel itu."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_satu_generasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_satu_generasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pemulihan proporsi Hardy–Weinberg pada satu lokus autosom.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila frekuensi genotipe awal menyimpang dari HW, satu generasi kawin acak (tanpa mutasi, migrasi dan seleksi) menghasilkan proporsi HW.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "Zigot terbentuk dari gabungan acak gamet dengan frekuensi alel yang sama."
+    },
+    {
+     "text": "Frekuensi alel pada populasi tidak berubah selama pemulihan proporsi HW itu.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "Kawin acak hanya menggabungkan alel; tidak menambah atau menghapusnya."
+    },
+    {
+     "text": "Setelah proporsi HW tercapai, generasi demi generasi berikutnya mempertahankan proporsi yang sama selama syarat HW tetap terpenuhi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "Frekuensi alel tetap, sehingga p², 2pq, q² juga tetap."
+    },
+    {
+     "text": "Bila proporsi genotipe pengamatan cocok dengan p², 2pq dan q², terbukti populasi itu sudah kawin acak selama banyak generasi.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "Satu generasi kawin acak sudah cukup menghasilkan proporsi tersebut; kecocokan tidak menunjukkan lamanya.",
+     "true_version": "Kecocokan dengan HW hanya menunjukkan proporsi sesuai; satu generasi kawin acak sudah cukup membentuknya.",
+     "misconception": "Proporsi HW dianggap terbentuk perlahan sehingga mencerminkan riwayat panjang."
+    }
+   ],
+   "explanation": "Proporsi HW terbentuk begitu kawin acak berlangsung satu generasi; frekuensi alel tidak berubah, dan proporsi itu stabil selama syarat HW terpenuhi."
+  },
+  {
+   "id": "bio.genetika_populasi.hw_satu_generasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.hw_satu_generasi"
+   ],
+   "stem": "Populasi besar: AA = 0,10; Aa = 0,80; aa = 0,10, lalu kawin acak tanpa mutasi, migrasi dan seleksi. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel A pada populasi awal adalah 0,5.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "p = 0,10 + ½ × 0,80 = 0,50."
+    },
+    {
+     "text": "Frekuensi genotipe pada generasi kedua sama dengan pada generasi pertama (0,25 : 0,50 : 0,25).",
+     "truth": true,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "Setelah proporsi HW tercapai pada generasi pertama, proporsi itu bertahan."
+    },
+    {
+     "text": "Frekuensi genotipe AA pada generasi berikutnya tetap 0,10 seperti pada induk.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "AA = p² = 0,5² = 0,25.",
+     "true_version": "Frekuensi AA pada generasi berikutnya adalah p² = 0,25.",
+     "misconception": "Proporsi homozigot dianggap diwariskan tanpa berubah."
+    },
+    {
+     "text": "Karena heterozigot berkurang dari 0,80 menjadi 0,50, frekuensi alel a pada generasi pertama menjadi 0,45.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.hw_satu_generasi",
+     "why": "Frekuensi alel tidak berubah: q = 0,10 + ½ × 0,80 = 0,50 pada awal maupun akhir.",
+     "true_version": "Frekuensi alel a tetap 0,5; yang berubah hanya proporsi genotipe.",
+     "misconception": "Perubahan proporsi genotipe dianggap berarti perubahan frekuensi alel."
+    }
+   ],
+   "explanation": "Kawin acak mengubah proporsi genotipe menjadi p², 2pq, q² tanpa mengubah frekuensi alel."
+  },
+  {
+   "id": "bio.genetika_populasi.heterozigot_maks.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.heterozigot_maks"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang frekuensi heterozigot (2pq) pada populasi HW dengan dua alel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi heterozigot maksimum adalah 0,5, tercapai bila p = q = 0,5.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "2pq = 2 × 0,5 × 0,5 = 0,5; untuk p lain nilainya lebih kecil."
+    },
+    {
+     "text": "Frekuensi heterozigot pada p = 0,2 lebih kecil daripada pada p = 0,8.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "Rumus 2pq simetris: p = 0,2 dan p = 0,8 sama-sama memberi 0,32.",
+     "true_version": "Frekuensi heterozigot pada p = 0,2 sama dengan pada p = 0,8 (0,32).",
+     "misconception": "Alel dominan atau alel yang lebih umum dianggap menentukan besar heterozigot, bukan pasangan p dan q."
+    },
+    {
+     "text": "Pada p = q = 0,5, frekuensi heterozigot sama dengan frekuensi homozigot AA.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "AA = 0,25, sedangkan Aa = 0,5 (dua kali lipat).",
+     "true_version": "Pada p = q = 0,5: AA = 0,25; Aa = 0,5; aa = 0,25.",
+     "misconception": "Pada p = q dianggap semua genotipe sama frekuensinya."
+    },
+    {
+     "text": "Bila frekuensi suatu alel 0,9 dan alel lainnya 0,1, frekuensi heterozigot adalah 0,18.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "2 × 0,9 × 0,1 = 0,18."
+    }
+   ],
+   "explanation": "H = 2pq paling besar saat kedua alel sama banyak dan simetris terhadap p ↔ q."
+  },
+  {
+   "id": "bio.genetika_populasi.heterozigot_maks.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.heterozigot_maks"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang populasi dengan dua alel yang memenuhi kesetimbangan Hardy–Weinberg.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila frekuensi alel a adalah 0,7, frekuensi heterozigot adalah 0,21.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "0,21 = p × q; faktor 2 terlupa. 2pq = 2 × 0,3 × 0,7 = 0,42.",
+     "true_version": "Bila q = 0,7 maka frekuensi heterozigot = 2 × 0,3 × 0,7 = 0,42.",
+     "misconception": "Frekuensi heterozigot dihitung sebagai p × q (faktor 2 hilang)."
+    },
+    {
+     "text": "Frekuensi heterozigot 0,32 dapat dihasilkan oleh dua pasangan nilai frekuensi alel, yaitu 0,2 dan 0,8 atau 0,8 dan 0,2.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "2pq = 0,32 → pq = 0,16; p = 0,2 dan q = 0,8 (atau sebaliknya)."
+    },
+    {
+     "text": "Bila p = q = 0,5, frekuensi AA dan aa masing-masing 0,25.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "p² = q² = 0,25."
+    },
+    {
+     "text": "Tidak ada populasi HW dua alel yang frekuensi heterozigotnya 0,6.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "Nilai maksimum 2pq adalah 0,5."
+    }
+   ],
+   "explanation": "Nilai 2pq selalu ≤ 0,5 dan simetris terhadap p dan q; pada p = 0,5, AA = aa = 0,25 dan Aa = 0,5."
+  },
+  {
+   "id": "bio.genetika_populasi.heterozigot_maks.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.heterozigot_maks"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan berikut tentang heterozigot pada populasi HW dengan dua alel.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi heterozigot dengan p = 0,5 lebih besar daripada dengan p = 0,9.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "0,5 berbanding 0,18."
+    },
+    {
+     "text": "Frekuensi heterozigot maksimum terjadi ketika kedua genotipe homozigot sama besar.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "Itu terjadi pada p = q = 0,5, dengan AA = aa = 0,25."
+    },
+    {
+     "text": "Bila q naik dari 0,5 menjadi 0,6 (p turun menjadi 0,4), frekuensi heterozigot naik.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "2 × 0,4 × 0,6 = 0,48, lebih kecil dari 0,5; menjauh dari p = 0,5 menurunkan heterozigot.",
+     "true_version": "Bila q berubah dari 0,5 ke 0,6 frekuensi heterozigot turun dari 0,5 menjadi 0,48.",
+     "misconception": "Naiknya frekuensi suatu alel dianggap otomatis menambah variasi."
+    },
+    {
+     "text": "Pada populasi HW dua alel, heterozigot selalu menjadi genotipe yang paling sering.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.heterozigot_maks",
+     "why": "Pada p = 0,7: AA = 0,49 sedangkan Aa = 0,42.",
+     "true_version": "Heterozigot adalah genotipe tersering hanya bila frekuensi kedua alel cukup seimbang; pada p = 0,7 yang tersering adalah AA.",
+     "misconception": "Heterozigot dianggap selalu lebih banyak karena ada dua cara terbentuknya (faktor 2)."
+    }
+   ],
+   "explanation": "Heterozigot mencapai 0,5 hanya pada p = q = 0,5; di tempat lain nilainya lebih kecil dan tidak selalu paling umum."
+  },
+  {
+   "id": "bio.genetika_populasi.polimorfisme.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.polimorfisme"
+   ],
+   "stem": "Pada suatu populasi besar, lokus gen X memiliki dua alel: A (frekuensi 0,7) dan a (frekuensi 0,3). Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Lokus lain Y pada populasi yang sama, yang semua individunya bergenotipe AA, tetap dihitung polimorfik karena setiap individu diploid membawa dua salinan alel.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "Polimorfik ditentukan oleh jumlah alel yang berbeda dalam populasi, bukan jumlah salinan per individu. Bila hanya satu alel, lokus monomorfik.",
+     "true_version": "Lokus yang semua individunya homozigot AA bersifat monomorfik, dengan heterozigositas 0.",
+     "misconception": "Dua salinan alel per individu dianggap sama dengan dua alel yang berbeda."
+    },
+    {
+     "text": "Pada setiap populasi dengan frekuensi alel 0,7 dan 0,3, heterozigositas teramati pasti sama dengan 0,42.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "Nilai 0,42 hanya harapan bila kawin acak. Pada populasi dengan perkawinan sekerabat, heterozigot teramati lebih rendah walau frekuensi alel sama.",
+     "true_version": "Heterozigositas teramati sama dengan 0,42 hanya bila populasi dalam kesetimbangan HW; pada populasi sekerabat nilainya lebih rendah.",
+     "misconception": "Heterozigositas teramati dianggap ditentukan frekuensi alel saja, tanpa memperhatikan pola perkawinan."
+    },
+    {
+     "text": "Lokus X bersifat polimorfik karena dua alelnya sama-sama ditemukan dalam populasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "Polimorfisme berarti dua alel atau lebih ada dalam populasi dengan frekuensi yang berarti; 0,3 jelas bukan alel yang sangat langka."
+    },
+    {
+     "text": "Heterozigositas harapan (kesetimbangan HW) lokus X adalah 0,42.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "2pq = 2 × 0,7 × 0,3 = 0,42."
+    }
+   ],
+   "explanation": "Polimorfisme dinilai dari adanya beberapa alel di populasi, sedangkan heterozigositas mengukur proporsi heterozigot. Nilai harapan 2pq berlaku bila kawin acak."
+  },
+  {
+   "id": "bio.genetika_populasi.polimorfisme.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.polimorfisme"
+   ],
+   "stem": "Lima lokus diperiksa pada satu populasi kawin acak. Heterozigositas harapan (2pq) masing-masing lokus: 0,40; 0,00; 0,25; 0,10; dan 0,25. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Heterozigositas rata-rata kelima lokus adalah 0,20.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "(0,40 + 0 + 0,25 + 0,10 + 0,25) / 5 = 1,00 / 5 = 0,20."
+    },
+    {
+     "text": "Heterozigositas rata-rata 0,20 berarti 20% individu dalam populasi heterozigot di semua lima lokus sekaligus.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "Heterozigositas rata-rata adalah proporsi lokus heterozigot per individu (rata-rata), bukan proporsi individu yang heterozigot di semua lokus. Heterozigot di kelima lokus jauh lebih jarang.",
+     "true_version": "Heterozigositas rata-rata 0,20 berarti rata-rata sekitar 20% lokus seorang individu berada dalam keadaan heterozigot.",
+     "misconception": "Rata-rata lintas lokus dikira proporsi individu yang heterozigot di seluruh lokus."
+    },
+    {
+     "text": "Lokus berheterozigositas 0,00 hanya menunjukkan bahwa lokus itu monomorfik; populasinya masih bisa bervariasi pada lokus lain.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "Variasi populasi dihitung dari banyak lokus; satu lokus monomorfik tidak meniadakan variasi di lokus lain."
+    },
+    {
+     "text": "Proporsi lokus polimorfik pada sampel lima lokus ini adalah 0,8, karena empat lokus bernilai di atas 0.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "Lokus berheterozigositas harapan 0 hanya punya satu alel (monomorfik); empat dari lima lokus polimorfik, 4/5 = 0,8."
+    }
+   ],
+   "explanation": "Heterozigositas rata-rata merangkum banyak lokus, jadi satu lokus monomorfik hanya menurunkan rata-ratanya. Nilai itu adalah proporsi lokus heterozigot per individu, bukan proporsi individu."
+  },
+  {
+   "id": "bio.genetika_populasi.polimorfisme.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.polimorfisme"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang polimorfisme genetik dan heterozigositas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Makin banyak lokus yang polimorfik dalam genom, makin kecil heterozigositas rata-rata populasi.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "Lokus polimorfik menyumbang heterozigositas lebih besar daripada lokus monomorfik (nol), sehingga rata-rata naik.",
+     "true_version": "Makin banyak lokus yang polimorfik, makin besar heterozigositas rata-rata populasi.",
+     "misconception": "Keragaman yang tinggi dikira menurunkan heterozigositas."
+    },
+    {
+     "text": "Polimorfisme hanya dapat dideteksi dari sifat yang tampak (fenotipe); varian pada tingkat protein atau DNA yang tidak mengubah penampilan tidak terhitung.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "Polimorfisme juga dideteksi pada tingkat protein (misalnya elektroforesis enzim) dan urutan DNA, walau fenotipenya tidak berbeda.",
+     "true_version": "Polimorfisme dapat dideteksi pada fenotipe, protein, maupun urutan DNA, termasuk varian yang tidak mengubah penampilan.",
+     "misconception": "Polimorfisme dianggap harus terlihat secara fenotipe."
+    },
+    {
+     "text": "Polimorfisme genetik berarti suatu lokus memiliki dua alel atau lebih yang sama-sama ditemukan dalam populasi, misalnya alel A, B, dan O pada golongan darah ABO.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "Itulah definisi polimorfisme; ABO adalah contoh klasik."
+    },
+    {
+     "text": "Polimorfisme genetik hanya mencakup alel penyebab penyakit; alel normal tidak termasuk polimorfisme.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.polimorfisme",
+     "why": "Polimorfisme mencakup semua varian alel yang ditemukan bersama dalam populasi; kebanyakan netral atau tidak berhubungan dengan penyakit.",
+     "true_version": "Polimorfisme adalah adanya dua alel atau lebih pada suatu lokus dalam populasi, baik berupa varian normal maupun alel penyebab penyakit.",
+     "misconception": "Polimorfisme disamakan dengan mutasi yang menyebabkan kelainan."
+    }
+   ],
+   "explanation": "Polimorfisme adalah keberadaan beberapa alel di populasi (tidak harus merugikan), dan lebih banyak lokus polimorfik berarti heterozigositas rata-rata lebih tinggi."
+  },
+  {
+   "id": "bio.genetika_populasi.populasi_terpisah.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.populasi_terpisah"
+   ],
+   "stem": "Populasi 1 terdiri atas 600 individu diploid dengan frekuensi alel A = 0,9. Populasi 2 terdiri atas 400 individu diploid dengan frekuensi alel A = 0,4. Masing-masing populasi dalam kesetimbangan HW. Seluruh individu lalu digabung menjadi satu populasi. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Segera setelah penggabungan (sebelum kawin acak), proporsi genotipe populasi gabungan sudah memenuhi HW sebab kedua populasi asalnya masing-masing HW.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Genotipe gabungan: AA 0,55; Aa 0,30; aa 0,15, sedangkan HW dari p = 0,7 menghasilkan 0,49; 0,42; 0,09. Heterozigot kurang, jadi belum HW.",
+     "true_version": "Segera setelah penggabungan proporsi genotipe belum HW; kesetimbangan HW baru dicapai setelah satu generasi kawin acak.",
+     "misconception": "HW dua populasi asal dianggap otomatis berlaku pada campuran keduanya."
+    },
+    {
+     "text": "Frekuensi alel A pada populasi gabungan pasti terletak di antara 0,4 dan 0,9.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Rata-rata berbobot selalu berada di antara nilai terkecil dan terbesar yang dirata-ratakan."
+    },
+    {
+     "text": "Frekuensi alel A populasi gabungan adalah 0,65, yaitu rata-rata dari 0,9 dan 0,4.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Rata-rata harus berbobot jumlah individu; populasi 1 lebih besar sehingga p gabungan lebih dekat ke 0,9.",
+     "true_version": "Frekuensi alel A populasi gabungan adalah rata-rata berbobot, yaitu 0,70.",
+     "misconception": "Frekuensi alel dirata-ratakan sederhana tanpa memperhitungkan ukuran populasi."
+    },
+    {
+     "text": "Frekuensi alel A populasi gabungan adalah 0,70.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "p = (600 × 0,9 + 400 × 0,4) / 1.000 = (540 + 160) / 1.000 = 0,70."
+    }
+   ],
+   "explanation": "Frekuensi alel gabungan adalah rata-rata berbobot jumlah individu, bukan rata-rata sederhana. Proporsi genotipe campuran baru pulih ke HW setelah kawin acak."
+  },
+  {
+   "id": "bio.genetika_populasi.populasi_terpisah.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.populasi_terpisah"
+   ],
+   "stem": "Sebuah pulau dihuni 800 individu diploid dengan frekuensi alel A = 0,2. Datang 200 individu diploid dari daratan dengan frekuensi alel A = 0,7, yang kemudian bergabung dan kawin dengan penduduk pulau. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel A pada populasi pulau setelah pendatang bergabung adalah 0,30.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "p = (800 × 0,2 + 200 × 0,7) / 1.000 = (160 + 140) / 1.000 = 0,30."
+    },
+    {
+     "text": "Seandainya yang datang 400 individu (frekuensi A = 0,7) ke pulau yang dihuni 600 individu (frekuensi A = 0,2), frekuensi A setelah bergabung menjadi 0,40.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "p = (600 × 0,2 + 400 × 0,7) / 1.000 = (120 + 280) / 1.000 = 0,40."
+    },
+    {
+     "text": "Perubahan frekuensi alel penduduk akibat migrasi makin besar bila proporsi pendatang makin besar dan frekuensi alel pendatang makin berbeda dari frekuensi penduduk.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Perubahan p = m × (pₘ − p): bergantung pada proporsi pendatang m dan selisih frekuensi."
+    },
+    {
+     "text": "Bila 200 pendatang itu memiliki frekuensi A yang sama dengan penduduk pulau (0,2), frekuensi A pulau tetap berubah karena jumlah individu bertambah.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Pertambahan jumlah individu tidak mengubah frekuensi alel bila frekuensi alel pendatang sama; p tetap 0,2.",
+     "true_version": "Bila pendatang memiliki frekuensi alel yang sama dengan penduduk, frekuensi alel pulau tetap 0,2.",
+     "misconception": "Migrasi dikira selalu mengubah frekuensi alel, hanya karena ukuran populasi bertambah."
+    }
+   ],
+   "explanation": "Migrasi mengubah frekuensi alel sebesar proporsi pendatang dikali selisih frekuensi alel pendatang dan penduduk; tanpa selisih, tidak ada perubahan."
+  },
+  {
+   "id": "bio.genetika_populasi.populasi_terpisah.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.populasi_terpisah"
+   ],
+   "stem": "Populasi X (100 individu) terdiri atas 36 AA, 48 Aa, dan 16 aa. Populasi Y (300 individu) terdiri atas 12 AA, 96 Aa, dan 192 aa. Kedua populasi digabung menjadi satu kelompok 400 individu. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Alel A pada kelompok gabungan lebih banyak berasal dari populasi X karena frekuensi A di X (0,6) lebih tinggi daripada di Y (0,2).",
+     "truth": false,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Populasi X dan Y masing-masing menyumbang 120 salinan A; populasi Y lebih besar sehingga frekuensinya lebih rendah tetapi jumlah salinan sama.",
+     "true_version": "Kedua populasi menyumbang jumlah salinan A yang sama (masing-masing 120).",
+     "misconception": "Frekuensi tinggi dianggap otomatis berarti kontribusi jumlah lebih banyak, tanpa memperhitungkan ukuran populasi."
+    },
+    {
+     "text": "Frekuensi genotipe aa pada kelompok gabungan adalah 0,40, yaitu rata-rata dari 0,16 (di X) dan 0,64 (di Y).",
+     "truth": false,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Frekuensi genotipe juga dirata-ratakan berbobot jumlah individu: (16 + 192) / 400 = 0,52.",
+     "true_version": "Frekuensi aa kelompok gabungan adalah 0,52 (208 dari 400 individu).",
+     "misconception": "Frekuensi genotipe dirata-ratakan sederhana tanpa bobot jumlah individu."
+    },
+    {
+     "text": "Frekuensi genotipe Aa teramati pada kelompok gabungan (0,36) lebih rendah daripada 2pq yang dihitung dari frekuensi alel gabungan (0,42).",
+     "truth": true,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Aa = (48 + 96) / 400 = 0,36, sedangkan 2 × 0,3 × 0,7 = 0,42; jadi kelompok gabungan belum HW."
+    },
+    {
+     "text": "Frekuensi alel A pada kelompok gabungan adalah 0,30.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Salinan A: X = 2 × 36 + 48 = 120; Y = 2 × 12 + 96 = 120; total 240 dari 800 salinan alel = 0,30."
+    }
+   ],
+   "explanation": "Hitung dari jumlah salinan alel, bukan dari rata-rata sederhana. Frekuensi genotipe gabungan juga berbobot jumlah individu, dan campuran dua populasi HW belum tentu HW."
+  },
+  {
+   "id": "bio.genetika_populasi.populasi_terpisah.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.populasi_terpisah"
+   ],
+   "stem": "Sebuah pulau menerima migran dari daratan setiap generasi, dengan m = 0,1 (10% alel pada generasi berikutnya berasal dari daratan, 90% dari pulau sendiri). Frekuensi alel A daratan tetap 0,8; frekuensi A pulau awalnya 0,2. Abaikan seleksi, mutasi, dan pergeseran genetik. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Selisih frekuensi A antara daratan dan pulau mengecil menjadi 90% dari nilai sebelumnya pada setiap generasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Selisih awal 0,6 menjadi 0,54 (0,8 − 0,26), dan seterusnya dikali (1 − m) = 0,9."
+    },
+    {
+     "text": "Bila migrasi dari daratan berhenti setelah dua generasi, frekuensi A pulau berangsur kembali ke 0,2.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Tanpa kekuatan evolusi lain, frekuensi alel tetap pada nilai terakhirnya (0,314); tidak ada gaya yang mengembalikannya.",
+     "true_version": "Bila migrasi berhenti, frekuensi A pulau tetap pada nilai terakhir.",
+     "misconception": "Efek migrasi dianggap sementara dan otomatis pulih."
+    },
+    {
+     "text": "Setelah satu generasi, frekuensi A pulau menjadi 0,26.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "p₁ = 0,9 × 0,2 + 0,1 × 0,8 = 0,18 + 0,08 = 0,26."
+    },
+    {
+     "text": "Setelah dua generasi frekuensi A pulau adalah 0,32, karena naik 0,06 setiap generasi.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.populasi_terpisah",
+     "why": "Kenaikan tiap generasi mengecil karena selisihnya mengecil: p₂ = 0,9 × 0,26 + 0,08 = 0,314.",
+     "true_version": "Setelah dua generasi frekuensi A pulau adalah 0,314; kenaikan per generasi makin kecil.",
+     "misconception": "Perubahan per generasi dianggap tetap (linear)."
+    }
+   ],
+   "explanation": "Dengan migrasi tetap, frekuensi alel populasi penerima mendekati frekuensi sumber secara bertahap (selisih berkurang menurut faktor 1 − m), dan perubahan itu tidak berbalik sendiri."
+  },
+  {
+   "id": "bio.genetika_populasi.fiksasi_waktu.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.fiksasi_waktu"
+   ],
+   "stem": "Dalam populasi diploid berukuran tetap N = 500, tanpa seleksi, migrasi, dan mutasi lebih lanjut, muncul satu alel netral baru dalam satu salinan (akibat mutasi). Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena alel itu netral, frekuensinya tetap 0,001 dari generasi ke generasi sampai selamanya.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Pergeseran genetik membuat frekuensi alel acak naik-turun; pada populasi terbatas alel akhirnya hilang atau berfiksasi.",
+     "true_version": "Frekuensi alel netral berubah acak oleh pergeseran genetik dan pada akhirnya alel hilang atau berfiksasi.",
+     "misconception": "Netral dikira berarti frekuensi tidak berubah."
+    },
+    {
+     "text": "Peluang alel netral baru itu akhirnya berfiksasi adalah 0,001.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Frekuensi awalnya 1/(2N) = 1/1.000 = 0,001, dan peluang fiksasi alel netral sama dengan frekuensinya."
+    },
+    {
+     "text": "Pada populasi diploid N = 50, satu salinan alel netral baru memiliki peluang fiksasi 0,01, sepuluh kali lebih besar daripada pada N = 500.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "1/(2 × 50) = 0,01; populasi kecil membuat satu salinan memiliki frekuensi awal lebih besar."
+    },
+    {
+     "text": "Bila alel itu kebetulan telah menyebar hingga berfrekuensi 0,2, peluang fiksasinya masih 0,001 karena ditentukan oleh frekuensi saat alel itu muncul.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Peluang fiksasi alel netral sama dengan frekuensinya sekarang; pada 0,2 peluangnya 0,2.",
+     "true_version": "Peluang fiksasi alel netral sama dengan frekuensinya saat ini (0,2 pada contoh ini).",
+     "misconception": "Peluang fiksasi dianggap terkunci pada frekuensi awal."
+    }
+   ],
+   "explanation": "Pada alel netral, peluang fiksasi sama dengan frekuensi saat itu. Mutan baru berfrekuensi 1/(2N), jadi hampir pasti hilang."
+  },
+  {
+   "id": "bio.genetika_populasi.fiksasi_waktu.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.fiksasi_waktu"
+   ],
+   "stem": "Tinjau alel netral pada populasi diploid dengan ukuran efektif Nₑ, tanpa seleksi, migrasi, dan mutasi lebih lanjut. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Alel netral baru yang kebetulan berfiksasi memerlukan waktu rata-rata sekitar 4Nₑ generasi, sehingga makin lama pada populasi yang lebih besar.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Waktu fiksasi netral berbanding lurus dengan ukuran efektif populasi."
+    },
+    {
+     "text": "Alel netral berfrekuensi 0,5 memerlukan waktu yang kira-kira sama untuk berfiksasi pada populasi Nₑ = 100 dan Nₑ = 10.000.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Pergeseran genetik jauh lebih lemah pada populasi besar, sehingga waktunya jauh lebih lama (sebanding dengan Nₑ).",
+     "true_version": "Waktu fiksasi alel netral sebanding dengan ukuran efektif populasi, jadi jauh lebih lama pada Nₑ = 10.000.",
+     "misconception": "Waktu fiksasi dianggap tidak bergantung pada ukuran populasi."
+    },
+    {
+     "text": "Alel netral yang sudah berfrekuensi 0,2 lebih mungkin berfiksasi daripada hilang, karena sudah tergolong umum.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Peluang fiksasi sama dengan frekuensi, yaitu 0,2, sedangkan peluang hilang 0,8.",
+     "true_version": "Alel netral berfrekuensi 0,2 berpeluang 0,2 untuk berfiksasi dan 0,8 untuk hilang.",
+     "misconception": "Frekuensi yang cukup umum dianggap menjamin kemenangan alel."
+    },
+    {
+     "text": "Alel netral baru biasanya bertahan sangat lama dalam populasi sebelum akhirnya hilang.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Sebagian besar alel netral baru hilang dalam waktu singkat (kira-kira 2 ln(2N) generasi), jauh lebih cepat daripada waktu fiksasi.",
+     "true_version": "Sebagian besar alel netral baru hilang dalam waktu yang relatif singkat.",
+     "misconception": "Tidak adanya seleksi dikira membuat alel bertahan lama."
+    }
+   ],
+   "explanation": "Alel netral bergeser acak: hampir semua mutan baru hilang cepat, sedangkan yang berfiksasi memerlukan waktu sebanding ukuran populasi."
+  },
+  {
+   "id": "bio.genetika_populasi.fiksasi_waktu.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.fiksasi_waktu"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang nasib alel netral dalam populasi diploid yang terbatas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Laju substitusi alel netral per generasi sama dengan laju mutasi netral per gamet (μ) dan tidak bergantung pada ukuran populasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Populasi besar menghasilkan lebih banyak mutan baru (2Nμ), tetapi peluang fiksasi tiap mutan lebih kecil (1/2N); keduanya saling meniadakan."
+    },
+    {
+     "text": "Pada lokus netral, heterozigositas menurun lebih cepat akibat pergeseran genetik di populasi kecil daripada di populasi besar.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Penurunan per generasi sekitar 1/(2Nₑ), jadi makin cepat pada Nₑ kecil."
+    },
+    {
+     "text": "Tanpa seleksi alam, tidak ada alel yang dapat mencapai fiksasi; fiksasi hanya terjadi pada alel yang menguntungkan.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Pergeseran genetik saja sudah membuat alel netral hilang atau berfiksasi pada populasi terbatas.",
+     "true_version": "Alel netral dapat berfiksasi lewat pergeseran genetik tanpa seleksi.",
+     "misconception": "Fiksasi dikira selalu membutuhkan seleksi."
+    },
+    {
+     "text": "Alel netral berfrekuensi 0,5 lebih mungkin berfiksasi pada populasi kecil (N = 50) daripada pada populasi besar (N = 5.000) karena pergeseran genetik lebih kuat di sana.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.fiksasi_waktu",
+     "why": "Peluang fiksasi sama dengan frekuensi, yaitu 0,5, pada kedua populasi; pergeseran yang lebih kuat hanya mempercepat hasilnya.",
+     "true_version": "Peluang fiksasi alel netral berfrekuensi 0,5 adalah 0,5 pada kedua populasi; di populasi kecil hasilnya tercapai lebih cepat.",
+     "misconception": "Kekuatan pergeseran genetik dikira mengubah peluang, bukan kecepatan."
+    }
+   ],
+   "explanation": "Fiksasi dan hilangnya alel netral ditentukan oleh pergeseran genetik: ukuran populasi memengaruhi kecepatannya, bukan peluang bagi alel yang sudah memiliki frekuensi tertentu."
+  },
+  {
+   "id": "bio.genetika_populasi.seleksi_alel_resesif.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.seleksi_alel_resesif"
+   ],
+   "stem": "Alel resesif a bersifat letal pada homozigot (aa mati sebelum bereproduksi), sedangkan AA dan Aa bertahan. Populasi besar, kawin acak, dan frekuensi awal q = 0,10 (p = 0,90). Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Per generasi, seleksi melawan aa letal menurunkan frekuensi a lebih besar ketika a langka (q = 0,01) daripada ketika a umum (q = 0,5).",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "Penurunan per generasi q²/(1 + q): ≈ 0,0001 pada q = 0,01 dan ≈ 0,167 pada q = 0,5; seleksi melemah saat a langka.",
+     "true_version": "Per generasi, seleksi menurunkan q lebih kecil ketika a langka daripada ketika a umum.",
+     "misconception": "Seleksi dikira makin efektif bila alel makin langka."
+    },
+    {
+     "text": "Pada generasi awal, sekitar 90% dari seluruh salinan alel a berada pada individu heterozigot Aa sehingga terlindung dari seleksi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "Salinan a per individu: Aa = 0,18; aa = 2 × 0,01 = 0,02; bagian pada Aa = 0,18 / 0,20 = 0,90 (sama dengan p)."
+    },
+    {
+     "text": "Setelah 10 generasi seleksi, frekuensi alel a sekitar 0,05.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "q setelah t generasi = q₀/(1 + t·q₀) = 0,10 / (1 + 1) = 0,05."
+    },
+    {
+     "text": "Setelah satu generasi seleksi, frekuensi alel a turun menjadi sekitar 0,091.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "q' = q/(1 + q) = 0,10 / 1,10 ≈ 0,091."
+    }
+   ],
+   "explanation": "Alel resesif langka tersembunyi pada heterozigot, sehingga seleksi melawan homozigot resesif melemah seiring alel menjadi langka."
+  },
+  {
+   "id": "bio.genetika_populasi.seleksi_alel_resesif.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.seleksi_alel_resesif"
+   ],
+   "stem": "Alel resesif a bersifat letal pada homozigot (aa mati sebelum bereproduksi). Pada populasi besar dengan kawin acak, q = 0,01 dan p = 0,99. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada setiap generasi hanya sekitar 1% dari seluruh salinan alel a yang ikut tersingkir bersama individu aa; sisanya terlindung pada pembawa.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "Bagian salinan a pada aa sama dengan q = 0,01."
+    },
+    {
+     "text": "Untuk menurunkan q dari 0,01 menjadi 0,005, seleksi melawan aa letal memerlukan sekitar 10 generasi.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "t = 1/q − 1/q₀ = 200 − 100 = 100 generasi.",
+     "true_version": "Menurunkan q dari 0,01 menjadi 0,005 memerlukan sekitar 100 generasi.",
+     "misconception": "Penurunan alel langka dikira berlangsung cepat seperti alel umum."
+    },
+    {
+     "text": "Seandainya alel letal itu dominan (AA dan Aa mati sebelum bereproduksi), alel tersebut tetap memerlukan ratusan generasi untuk hilang seperti alel resesif.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "Pada alel dominan letal tidak ada alel yang tersembunyi: semua pembawa mati sehingga alel hilang dalam satu generasi (kecuali muncul lagi lewat mutasi).",
+     "true_version": "Alel dominan letal tersingkir hampir seketika karena semua pembawanya terkena seleksi.",
+     "misconception": "Seleksi dikira sama lambatnya terhadap alel dominan dan resesif."
+    },
+    {
+     "text": "Frekuensi pembawa (Aa) pada populasi ini sekitar 0,0198, jauh lebih besar daripada frekuensi aa.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "2pq = 2 × 0,99 × 0,01 = 0,0198, sedangkan q² = 0,0001."
+    }
+   ],
+   "explanation": "Karena sebagian besar salinan alel resesif langka berada pada heterozigot yang sehat, seleksi sangat lambat menyingkirkannya; alel dominan tidak punya perlindungan itu."
+  },
+  {
+   "id": "bio.genetika_populasi.seleksi_alel_resesif.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.seleksi_alel_resesif"
+   ],
+   "stem": "Alel resesif a bersifat letal pada homozigot (aa mati sebelum bereproduksi). Populasi sangat besar dan kawin acak; seleksi dianggap satu-satunya kekuatan evolusi. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Menurunkan frekuensi alel a dari 0,10 menjadi 0,05 memerlukan sekitar 10 generasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "t = 1/q − 1/q₀ = 20 − 10 = 10 generasi."
+    },
+    {
+     "text": "Menurunkan frekuensi alel a dari 0,01 menjadi 0,005 juga memerlukan sekitar 10 generasi, sebab sama-sama diturunkan separuh.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "Waktu yang diperlukan bergantung pada 1/q: 200 − 100 = 100 generasi, karena seleksi makin lemah saat alel langka.",
+     "true_version": "Menurunkan q dari 0,01 menjadi 0,005 memerlukan sekitar 100 generasi.",
+     "misconception": "Waktu pengurangan dikira hanya bergantung pada rasio penurunan."
+    },
+    {
+     "text": "Seleksi terhadap aa letal pada populasi sangat besar menghilangkan alel a seluruhnya dalam jumlah generasi yang terhingga.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "q = q₀/(1 + t·q₀) hanya mendekati nol dan tidak pernah tepat nol; alel tersisa pada heterozigot.",
+     "true_version": "Seleksi hanya menurunkan q mendekati nol secara asimtotik pada populasi besar; alel a tidak pernah hilang total oleh seleksi saja.",
+     "misconception": "Seleksi kuat dikira pasti menghapus alel dalam waktu terbatas."
+    },
+    {
+     "text": "Pada q = 0,01, jumlah pembawa Aa hanya sedikit lebih banyak daripada jumlah individu aa.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+     "why": "Aa ≈ 0,0198 dan aa = 0,0001, jadi pembawa sekitar 200 kali lebih banyak.",
+     "true_version": "Pada q = 0,01, pembawa Aa sekitar 200 kali lebih banyak daripada aa.",
+     "misconception": "Jumlah pembawa dan homozigot resesif dikira sebanding."
+    }
+   ],
+   "explanation": "Penurunan q melambat seiring alel menjadi langka (1/q bertambah satu per generasi), dan alel tersembunyi pada pembawa tidak pernah benar-benar hilang oleh seleksi saja."
+  },
+  {
+   "id": "bio.genetika_populasi.struktur_populasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.struktur_populasi"
+   ],
+   "stem": "Dua subpopulasi sama besar tidak saling kawin; di dalam masing-masing terjadi kawin acak. Frekuensi alel A adalah 0,9 pada subpopulasi 1 dan 0,1 pada subpopulasi 2. Seorang peneliti menggabungkan individu keduanya dalam satu sampel. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi heterozigot teramati pada sampel gabungan adalah 0,18, lebih rendah daripada harapan HW dari frekuensi alel sampel gabungan.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Tiap subpopulasi memiliki Aa = 2 × 0,9 × 0,1 = 0,18, sehingga sampel gabungan 0,18; harapan dari p gabungan lebih tinggi (efek Wahlund)."
+    },
+    {
+     "text": "Frekuensi alel A pada sampel gabungan adalah 0,5, walaupun tidak ada subpopulasi yang memiliki frekuensi itu.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Rata-rata kedua subpopulasi sama besar: (0,9 + 0,1) / 2 = 0,5."
+    },
+    {
+     "text": "Bila kedua subpopulasi kemudian kawin acak satu sama lain, keturunannya memiliki frekuensi heterozigot 0,50.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Kawin acak memulihkan HW dalam satu generasi: 2 × 0,5 × 0,5 = 0,50."
+    },
+    {
+     "text": "Kekurangan heterozigot pada sampel gabungan terjadi karena seleksi alam yang menyingkirkan individu heterozigot pada kedua subpopulasi.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Kekurangan itu hanya akibat penggabungan sampel dari subpopulasi dengan frekuensi alel berbeda; tidak diperlukan seleksi.",
+     "true_version": "Kekurangan heterozigot timbul karena sampel menggabungkan subpopulasi dengan frekuensi alel berbeda (efek Wahlund).",
+     "misconception": "Penyimpangan dari HW dianggap selalu disebabkan seleksi."
+    }
+   ],
+   "explanation": "Menggabungkan subpopulasi dengan frekuensi alel berbeda menurunkan heterozigot teramati di bawah 2pq gabungan, padahal tiap subpopulasi sendiri dalam HW."
+  },
+  {
+   "id": "bio.genetika_populasi.struktur_populasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.struktur_populasi"
+   ],
+   "stem": "Subpopulasi 1 terdiri atas 300 individu dengan frekuensi alel A = 0,8, dan subpopulasi 2 terdiri atas 100 individu dengan frekuensi A = 0,2; masing-masing dalam HW. Individu keduanya digabung dalam satu sampel. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel A pada sampel gabungan adalah 0,65.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "p = (300 × 0,8 + 100 × 0,2) / 400 = (240 + 20) / 400 = 0,65."
+    },
+    {
+     "text": "Frekuensi heterozigot teramati pada sampel gabungan adalah 0,455 (2pq dari frekuensi alel gabungan).",
+     "truth": false,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Heterozigot teramati adalah rata-rata berbobot 2pq tiap subpopulasi: keduanya 0,32, jadi 0,32. Nilai 0,455 hanya harapan HW dari p gabungan.",
+     "true_version": "Frekuensi heterozigot teramati sampel gabungan adalah 0,32, lebih rendah dari 2pq gabungan (0,455).",
+     "misconception": "Sampel gabungan dianggap otomatis mengikuti HW dari frekuensi alel gabungan."
+    },
+    {
+     "text": "Bila individu kedua subpopulasi kawin acak satu sama lain selama satu generasi, keturunannya memiliki frekuensi heterozigot 0,455.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Setelah kawin acak tercapai HW dengan p = 0,65: 2 × 0,65 × 0,35 = 0,455."
+    },
+    {
+     "text": "Kekurangan heterozigot pada sampel gabungan makin kecil bila perbedaan frekuensi alel antar-subpopulasi makin besar.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Kekurangan sama dengan 2 × varians frekuensi alel antar-subpopulasi, jadi makin besar bila perbedaannya makin besar.",
+     "true_version": "Kekurangan heterozigot makin besar bila perbedaan frekuensi alel antar-subpopulasi makin besar.",
+     "misconception": "Arah hubungan antara perbedaan frekuensi dan penyimpangan dibalik."
+    }
+   ],
+   "explanation": "Heterozigot teramati pada sampel gabungan adalah rata-rata berbobot subpopulasi dan lebih rendah daripada harapan dari frekuensi alel gabungan; kawin acak antar-subpopulasi menghilangkan kekurangan itu."
+  },
+  {
+   "id": "bio.genetika_populasi.struktur_populasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.struktur_populasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang efek Wahlund.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Efek Wahlund hanya muncul bila subpopulasi yang digabung memiliki frekuensi alel yang sama.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Bila frekuensi alelnya sama, penggabungan tidak menyimpang dari HW; efek muncul justru bila frekuensi alel berbeda.",
+     "true_version": "Efek Wahlund muncul bila subpopulasi yang digabung memiliki frekuensi alel berbeda.",
+     "misconception": "Syarat efek dibalik."
+    },
+    {
+     "text": "Pada sampel gabungan, efek Wahlund menghasilkan kelebihan heterozigot dibanding harapan HW.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Penggabungan subpopulasi menghasilkan kekurangan heterozigot (homozigot berlebih).",
+     "true_version": "Efek Wahlund menghasilkan kekurangan heterozigot dan kelebihan homozigot dibanding harapan HW.",
+     "misconception": "Arah penyimpangan dikira berupa kelebihan heterozigot."
+    },
+    {
+     "text": "Efek Wahlund mengubah frekuensi alel gabungan sehingga berbeda dari rata-rata berbobot subpopulasi penyusunnya.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Frekuensi alel gabungan tetap rata-rata berbobot; yang menyimpang hanyalah proporsi genotipe.",
+     "true_version": "Efek Wahlund tidak mengubah frekuensi alel gabungan; yang berubah adalah proporsi genotipe (heterozigot berkurang).",
+     "misconception": "Efek Wahlund dianggap mengubah frekuensi alel."
+    },
+    {
+     "text": "Efek Wahlund dapat membuat peneliti keliru menyimpulkan adanya inbreeding atau seleksi melawan heterozigot, padahal sampelnya berasal dari beberapa subpopulasi terpisah.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.struktur_populasi",
+     "why": "Kekurangan heterozigot pada sampel gabungan menyerupai tanda inbreeding atau seleksi, padahal hanya akibat struktur populasi."
+    }
+   ],
+   "explanation": "Efek Wahlund adalah kekurangan heterozigot semu akibat menggabungkan subpopulasi yang frekuensi alelnya berbeda, tanpa perubahan frekuensi alel gabungan."
+  },
+  {
+   "id": "bio.genetika_populasi.koefisien_inbreeding.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.koefisien_inbreeding"
+   ],
+   "stem": "Suatu populasi diploid dengan lokus dua alel A dan a memiliki p(A) = 0,6 dan q(a) = 0,4, serta koefisien inbreeding F = 0,25.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi heterozigot teramati lebih rendah daripada 2pq yang diharapkan menurut Hardy–Weinberg.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "Heterozigot teramati = 2pq(1 − F), selalu lebih kecil dari 2pq bila F > 0."
+    },
+    {
+     "text": "Frekuensi heterozigot Aa adalah 0,12 karena 2pq = 0,48 dikalikan F = 0,25.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "Pengali heterozigot adalah (1 − F), bukan F: 0,48 × 0,75 = 0,36.",
+     "true_version": "Frekuensi Aa = 2pq(1 − F) = 0,36.",
+     "misconception": "Heterozigositas dikali F (bukan 1 − F)."
+    },
+    {
+     "text": "Frekuensi genotipe aa tetap 0,16 karena perkawinan sekerabat tidak mengubah frekuensi genotipe.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "aa = q² + Fpq = 0,16 + 0,06 = 0,22; inbreeding menambah homozigot.",
+     "true_version": "Frekuensi genotipe aa menjadi 0,22.",
+     "misconception": "Inbreeding hanya memengaruhi pasangan kawin sehingga proporsi genotipe tetap seperti HW."
+    },
+    {
+     "text": "Frekuensi genotipe AA pada populasi ini adalah 0,42.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "AA = p² + Fpq = 0,36 + 0,25 × 0,24 = 0,42."
+    }
+   ],
+   "explanation": "Inbreeding menggeser proporsi genotipe: homozigot bertambah sebesar Fpq masing-masing, heterozigot berkurang sebesar 2Fpq, sedangkan frekuensi alel tidak berubah."
+  },
+  {
+   "id": "bio.genetika_populasi.koefisien_inbreeding.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.koefisien_inbreeding"
+   ],
+   "stem": "Perkawinan sekerabat dan koefisien inbreeding F dipakai untuk menjelaskan perubahan proporsi genotipe dalam populasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Populasi dengan p = q = 0,5 dan F = 0,2 memiliki heterozigot teramati 0,40.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "2pq = 0,5; 0,5 × (1 − 0,2) = 0,40."
+    },
+    {
+     "text": "Bila F = 0, frekuensi heterozigot sama dengan 2pq.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "Rumus Aa = 2pq(1 − F) menjadi 2pq saat F = 0 (kawin acak)."
+    },
+    {
+     "text": "Inbreeding terus-menerus menurunkan frekuensi alel resesif karena homozigot dominan bertambah.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "Homozigot dominan dan resesif sama-sama bertambah; frekuensi alel konstan.",
+     "true_version": "Inbreeding tidak mengubah frekuensi alel; kedua homozigot bertambah dan heterozigot berkurang.",
+     "misconception": "Bertambahnya homozigot dominan berarti alel resesif berkurang."
+    },
+    {
+     "text": "Bila F = 1, tidak ada heterozigot, sedangkan frekuensi alel p dan q tetap.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "Aa = 2pq × 0 = 0; AA = p dan aa = q sehingga frekuensi alel tidak berubah."
+    }
+   ],
+   "explanation": "F menyatakan seberapa jauh heterozigot teramati menyimpang dari 2pq: Ho = 2pq(1 − F). Inbreeding mengubah susunan genotipe, bukan isi lungkang gen."
+  },
+  {
+   "id": "bio.genetika_populasi.koefisien_inbreeding.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.koefisien_inbreeding"
+   ],
+   "stem": "Besar koefisien inbreeding F pada keturunan dari berbagai pola perkawinan dibandingkan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Anak dari perkawinan dua saudara kandung (sekandung) memiliki F = 1/4.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "Peluang dua alel identik karena berasal dari leluhur yang sama pada saudara kandung = 1/4."
+    },
+    {
+     "text": "Anak dari perkawinan sepupu pertama memiliki F = 1/8.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "F anak sepupu pertama = 1/16; 1/8 adalah F anak saudara tiri (setengah saudara).",
+     "true_version": "F anak sepupu pertama = 1/16.",
+     "misconception": "Sepupu pertama dianggap setara dengan saudara tiri sehingga F = 1/8."
+    },
+    {
+     "text": "Pada penyerbukan sendiri, heterozigositas turun menjadi separuh pada tiap generasi.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "Heterozigositas ∝ (1 − F) dan (1 − F') = (1 − F)/2."
+    },
+    {
+     "text": "Populasi yang mula-mula F = 0 dan melakukan penyerbukan sendiri selama dua generasi mencapai F = 0,50.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.koefisien_inbreeding",
+     "why": "F' = (1 + F)/2: generasi pertama 0,50, generasi kedua 0,75.",
+     "true_version": "Setelah dua generasi penyerbukan sendiri F = 0,75.",
+     "misconception": "F naik 0,50 hanya sekali, lalu tetap."
+    }
+   ],
+   "explanation": "F anak sepupu pertama 1/16, saudara tiri 1/8, saudara kandung 1/4. Pada penyerbukan sendiri, selisih terhadap 1 (yaitu 1 − F) separuhnya tiap generasi."
+  },
+  {
+   "id": "bio.genetika_populasi.keseimbangan_seleksi_mutasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.keseimbangan_seleksi_mutasi"
+   ],
+   "stem": "Alel resesif a bersifat letal pada keadaan homozigot (s = 1) dan terbentuk dari alel A dengan laju mutasi μ = 10⁻⁶ per generasi. Populasi berada dalam keseimbangan seleksi–mutasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi alel a pada keseimbangan adalah q̂ ≈ 0,001.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "q̂ = √(μ/s) = √(10⁻⁶) = 10⁻³."
+    },
+    {
+     "text": "Frekuensi individu aa pada keseimbangan kira-kira 10⁻⁶.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "q̂² = μ/s = 10⁻⁶."
+    },
+    {
+     "text": "Frekuensi pembawa heterozigot kira-kira 10⁻⁶, sama dengan frekuensi individu aa.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "Pembawa 2pq ≈ 2q = 0,002, jauh lebih sering daripada aa.",
+     "true_version": "Frekuensi pembawa ≈ 2 × 0,001 = 0,002.",
+     "misconception": "Pembawa dan penderita jumlahnya hampir sama."
+    },
+    {
+     "text": "Karena aa letal, seleksi akhirnya menghilangkan alel a seluruhnya dari populasi.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "Mutasi terus membentuk alel a baru dan alel a terlindung di heterozigot, sehingga q̂ > 0.",
+     "true_version": "Alel a bertahan pada frekuensi keseimbangan ≈ 0,001.",
+     "misconception": "Seleksi kuat menghilangkan alel sampai nol meskipun ada mutasi."
+    }
+   ],
+   "explanation": "Pada keseimbangan, alel a yang disingkirkan seleksi diganti oleh mutasi baru. Hasilnya q̂ = √(μ/s), frekuensi aa = μ/s, dan pembawa jauh lebih banyak daripada penderita."
+  },
+  {
+   "id": "bio.genetika_populasi.keseimbangan_seleksi_mutasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.keseimbangan_seleksi_mutasi"
+   ],
+   "stem": "Alel resesif merugikan berada pada keseimbangan seleksi–mutasi dengan q̂ ≈ √(μ/s), dengan μ laju mutasi dan s koefisien seleksi terhadap homozigot resesif.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila μ = 2 × 10⁻⁶ dan s = 0,5, q̂ = 0,002.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "μ/s = 4 × 10⁻⁶; akar kuadratnya 0,002."
+    },
+    {
+     "text": "Bila laju mutasi naik empat kali dan s tetap, q̂ ikut naik empat kali.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "q̂ sebanding dengan akar μ, sehingga naik √4 = 2 kali.",
+     "true_version": "Bila μ naik 4 kali, q̂ naik 2 kali.",
+     "misconception": "q̂ berbanding lurus dengan μ."
+    },
+    {
+     "text": "Bila s diturunkan menjadi seperempat dan μ tetap, q̂ menjadi dua kali lipat.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "√(μ/(s/4)) = √(4μ/s) = 2√(μ/s)."
+    },
+    {
+     "text": "Frekuensi homozigot resesif pada keseimbangan sama dengan μ/s.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "aa = q̂² = μ/s."
+    }
+   ],
+   "explanation": "q̂ bergantung pada akar perbandingan μ/s: mutasi lebih tinggi atau seleksi lebih lemah menaikkan q̂, tetapi hanya sebesar akarnya."
+  },
+  {
+   "id": "bio.genetika_populasi.keseimbangan_seleksi_mutasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.keseimbangan_seleksi_mutasi"
+   ],
+   "stem": "Rumus keseimbangan seleksi–mutasi dipakai untuk memperkirakan frekuensi alel merugikan yang dipertahankan oleh mutasi berulang.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila μ = 10⁻⁶ dan s = 0,01 pada alel resesif, q̂ = 0,001.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "μ/s = 10⁻⁴, jadi q̂ = 0,01.",
+     "true_version": "q̂ = √(10⁻⁶/0,01) = 0,01.",
+     "misconception": "Nilai s dapat diabaikan sehingga q̂ = √μ."
+    },
+    {
+     "text": "Pada keseimbangan alel resesif merugikan, frekuensi alel jauh lebih besar daripada laju mutasi μ.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "q̂ = √(μ/s) ≥ √μ, misalnya μ = 10⁻⁶ menghasilkan q̂ ≥ 10⁻³, seribu kali lebih besar dari μ."
+    },
+    {
+     "text": "Rumus q̂ ≈ √(μ/s) sama berlaku untuk alel dominan merugikan.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "Alel dominan terekspos seleksi pada heterozigot, sehingga disingkirkan lebih efisien: q̂ ≈ μ/s.",
+     "true_version": "Untuk alel dominan merugikan q̂ ≈ μ/s, jauh lebih kecil.",
+     "misconception": "Dominan atau resesif tidak memengaruhi bentuk rumus."
+    },
+    {
+     "text": "Keseimbangan ini dinamis: alel resesif yang hilang melalui seleksi digantikan oleh mutasi baru.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+     "why": "Pada keseimbangan, pengurangan akibat seleksi = penambahan akibat mutasi."
+    }
+   ],
+   "explanation": "Alel resesif terlindung di heterozigot sehingga q̂ = √(μ/s) relatif besar; alel dominan merugikan terlihat pada heterozigot dan hanya q̂ ≈ μ/s."
+  },
+  {
+   "id": "bio.genetika_populasi.efektif_populasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.efektif_populasi"
+   ],
+   "stem": "Sebuah populasi berbiak memiliki 10 jantan dan 90 betina yang berbiak, total 100 individu.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ukuran populasi efektif Nₑ lebih kecil daripada 100.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "Nₑ = 4 × 10 × 90/100 = 36 < 100."
+    },
+    {
+     "text": "Nₑ = 50, yaitu rata-rata jumlah jantan dan betina.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "Nₑ = 4NmNf/(Nm + Nf) = 36, bukan rata-rata aritmetik.",
+     "true_version": "Nₑ = 36.",
+     "misconception": "Nₑ adalah rata-rata Nm dan Nf."
+    },
+    {
+     "text": "Menambah 10 betina meningkatkan Nₑ lebih besar daripada menambah 10 jantan.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "Nm = 10, Nf = 100 → Nₑ ≈ 36,4; Nm = 20, Nf = 90 → Nₑ ≈ 65,5. Menambah jenis kelamin yang langka paling berpengaruh.",
+     "true_version": "Menambah 10 jantan menaikkan Nₑ lebih besar daripada menambah 10 betina.",
+     "misconception": "Menambah individu dari jenis kelamin yang sudah banyak paling meningkatkan Nₑ."
+    },
+    {
+     "text": "Bila jumlah jantan ditambah menjadi 30 dan betina tetap 90, Nₑ menjadi 90.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "Nₑ = 4 × 30 × 90/120 = 90."
+    }
+   ],
+   "explanation": "Nₑ = 4NmNf/(Nm + Nf) dibatasi oleh jenis kelamin yang lebih sedikit; menambah individu dari jenis kelamin yang lebih sedikit paling efektif menaikkan Nₑ."
+  },
+  {
+   "id": "bio.genetika_populasi.efektif_populasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.efektif_populasi"
+   ],
+   "stem": "Sebuah kebun pembiakan memiliki 1 jantan dan 99 betina yang berbiak.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Nₑ selalu setidaknya separuh dari jumlah individu berbiak.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "Pada 1 jantan dan 99 betina Nₑ ≈ 3,96, jauh di bawah 50; Nₑ sangat kecil bila rasio kelamin timpang.",
+     "true_version": "Nₑ dapat jauh lebih kecil dari separuh jumlah individu berbiak.",
+     "misconception": "Nₑ paling buruk adalah N/2."
+    },
+    {
+     "text": "Nₑ kira-kira 99, mengikuti jumlah betina yang lebih banyak.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "Nₑ dibatasi jenis kelamin yang lebih sedikit; Nₑ < 4 × 1.",
+     "true_version": "Nₑ ≈ 3,96.",
+     "misconception": "Nₑ ditentukan jenis kelamin yang lebih banyak."
+    },
+    {
+     "text": "Bila betina ditambah menjadi 199 dan jantan tetap 1, Nₑ hampir menjadi dua kali lipat.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "4 × 1 × 199/200 ≈ 3,98, hampir sama dengan Nₑ semula (≈ 3,96).",
+     "true_version": "Nₑ hampir tidak berubah (≈ 3,98).",
+     "misconception": "Nₑ sebanding dengan jumlah individu berbiak."
+    },
+    {
+     "text": "Bila jumlah jantan ditambah menjadi 2 dan betina tetap 99, Nₑ naik menjadi kira-kira 7,8.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "4 × 2 × 99/101 ≈ 7,84."
+    }
+   ],
+   "explanation": "Dengan satu jantan, Nₑ nyaris tidak lebih dari 4 berapa pun jumlah betina; menambah jantan jauh lebih berpengaruh."
+  },
+  {
+   "id": "bio.genetika_populasi.efektif_populasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.genetika_populasi.efektif_populasi"
+   ],
+   "stem": "Populasi A memiliki 20 jantan dan 80 betina berbiak; populasi B memiliki 50 jantan dan 50 betina berbiak.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Populasi dengan Nₑ lebih kecil mengalami hanyutan genetik yang lebih lemah.",
+     "truth": false,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "Hanyutan genetik berbanding terbalik dengan Nₑ.",
+     "true_version": "Nₑ lebih kecil → hanyutan genetik lebih kuat dan kehilangan heterozigositas lebih cepat.",
+     "misconception": "Hanyutan genetik tidak bergantung pada ukuran populasi."
+    },
+    {
+     "text": "Nₑ populasi A adalah 64.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "4 × 20 × 80/100 = 64."
+    },
+    {
+     "text": "Dengan jumlah individu berbiak tetap 100, Nₑ paling besar bila rasio jantan:betina 1:1.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "Nₑ = 4x(1 − x)N dengan x proporsi jantan; maksimum di x = 0,5."
+    },
+    {
+     "text": "Nₑ populasi B adalah 100.",
+     "truth": true,
+     "atom": "bio.genetika_populasi.efektif_populasi",
+     "why": "Rasio 1:1: 4 × 50 × 50/100 = 100 = Nm + Nf."
+    }
+   ],
+   "explanation": "Nₑ menyatakan ukuran populasi ideal setara dalam hal hanyutan genetik; rasio kelamin timpang menurunkannya dan memperkuat hanyutan."
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "cards": [
+  {
+   "atom": "bio.genetika_populasi.lungkang_gen",
+   "title": "Lungkang gen dan frekuensi",
+   "body": "Lungkang gen (gene pool) ialah kumpulan semua alel dari semua gen pada seluruh individu yang berbiak dalam satu populasi. Dua ukuran dipakai: frekuensi genotipe = jumlah individu bergenotipe itu ÷ jumlah seluruh individu; frekuensi alel = jumlah salinan alel itu ÷ jumlah seluruh salinan alel di lokus tersebut. Individu diploid membawa dua salinan per lokus autosom. Contoh: populasi yang seluruhnya Aa memiliki frekuensi genotipe Aa = 1, tetapi frekuensi alel A = 0,5 dan a = 0,5. Jumlah frekuensi semua alel satu lokus = 1, dan jumlah frekuensi semua genotipenya = 1.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.frekuensi_alel_hitung",
+   "title": "Menghitung frekuensi alel dari jumlah genotipe",
+   "body": "Hitung salinan alel, bukan individu. Frekuensi A = (2 × jumlah AA + jumlah Aa) ÷ (2 × jumlah individu); frekuensi a = (2 × jumlah aa + jumlah Aa) ÷ (2 × jumlah individu). Contoh: 100 individu terdiri atas 36 AA, 48 Aa, 16 aa. Salinan A = 2 × 36 + 48 = 120; salinan a = 2 × 16 + 48 = 80; total 200. Jadi p = 120/200 = 0,6 dan q = 80/200 = 0,4 (p + q = 1). Cara cepat: p = frekuensi AA + ½ frekuensi Aa. Untuk kodominan, hitungnya sama karena setiap genotipe terlihat jelas.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.hardy_weinberg",
+   "title": "Hardy–Weinberg: p + q = 1 dan p² + 2pq + q² = 1",
+   "body": "Untuk satu lokus dengan dua alel A (frekuensi p) dan a (frekuensi q): p + q = 1. Pada populasi yang memenuhi kesetimbangan Hardy–Weinberg, frekuensi genotipe adalah AA = p², Aa = 2pq, aa = q², dan p² + 2pq + q² = (p + q)² = 1. Contoh: p = 0,6, q = 0,4 memberi AA = 0,36, Aa = 0,48, aa = 0,16 (jumlah 1). Hati-hati: p² bukan p, dan 2pq memuat angka 2 karena heterozigot dapat terbentuk dari dua cara (A dari ibu, a dari ayah, atau sebaliknya).",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.syarat_hw",
+   "title": "Syarat kesetimbangan Hardy–Weinberg",
+   "body": "Rasio p² : 2pq : q² dan frekuensi alel yang tetap hanya berlaku bila lima syarat terpenuhi: (1) populasi sangat besar, sehingga hanyutan genetik (fluktuasi acak) dapat diabaikan; (2) kawin acak terhadap lokus yang ditinjau; (3) tidak ada mutasi; (4) tidak ada migrasi/aliran gen; (5) tidak ada seleksi alam, yaitu semua genotipe sama peluang hidup dan berbiaknya. Pelanggaran syarat menggeser frekuensi alel atau genotipe: mutasi, migrasi, seleksi, dan hanyutan mengubah frekuensi alel; kawin tidak acak mengubah frekuensi genotipe. HW adalah model pembanding, bukan gambaran populasi alami.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.hw_resesif",
+   "title": "Dari fenotipe resesif ke frekuensi pembawa",
+   "body": "Fenotipe resesif hanya tampil pada genotipe aa, sehingga frekuensinya = q². Dari sini: q = √(frekuensi resesif), p = 1 − q, pembawa Aa = 2pq. Contoh: penyakit resesif autosom diderita 1 dari 10.000 orang → q² = 0,0001, q = 0,01, p = 0,99, pembawa = 2 × 0,99 × 0,01 ≈ 0,0198 (sekitar 1 dari 50). Jadi pembawa jauh lebih banyak daripada penderita (±198 : 1), dan sebagian besar salinan alel resesif tersembunyi pada heterozigot. Jangan mengira q² = q atau pembawa = 2q².",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.hw_tertaut_x",
+   "title": "HW untuk gen tertaut X",
+   "body": "Laki-laki hanya punya satu kromosom X (hemizigot), sehingga fenotipenya langsung mencerminkan alelnya: frekuensi laki-laki terkena alel resesif tertaut X = q. Perempuan punya dua X, sehingga genotipenya mengikuti HW: XᴬXᴬ = p², XᴬXᵃ = 2pq, XᵃXᵃ = q². Frekuensi perempuan terkena = q². Contoh q = 0,1 (hemofilia): laki-laki terkena 0,1; perempuan terkena 0,01; perempuan pembawa 0,18. Karena q > q², penyakit resesif tertaut X lebih sering pada laki-laki.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.hw_alel_ganda",
+   "title": "HW dengan tiga alel (sistem ABO)",
+   "body": "Bila satu lokus punya tiga alel dengan frekuensi p (IA), q (IB) dan r (i), maka p + q + r = 1 dan frekuensi genotipe diberikan oleh (p + q + r)² = p² + q² + r² + 2pq + 2pr + 2qr = 1. Fenotipe: golongan A = p² + 2pr (IAIA + IAi); golongan B = q² + 2qr; golongan AB = 2pq; golongan O = r². Contoh: bila O = 0,25 maka r = 0,5. Trik: A + O = (p + r)², jadi p = √(A + O) − r. Hati-hati: frekuensi fenotipe tidak sama dengan frekuensi alel.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.uji_hw",
+   "title": "Uji chi-kuadrat untuk kesetimbangan HW",
+   "body": "Langkah: (1) hitung frekuensi alel dari data (p = (2·AA + Aa) / 2N); (2) hitung harapan genotipe: p²N, 2pqN, q²N; (3) χ² = Σ (O − E)² / E; (4) db = jumlah kelas genotipe − jumlah alel = 3 − 2 = 1 untuk satu lokus dua alel (satu db hilang karena p diestimasi dari data); (5) bandingkan dengan nilai kritis (db 1, taraf 0,05: 3,84). Bila χ² melebihi nilai kritis, hipotesis nol (populasi dalam HW) ditolak. Hitung dengan jumlah individu, bukan proporsi.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.inbreeding",
+   "title": "Inbreeding: homozigot naik, frekuensi alel tetap",
+   "body": "Perkawinan sekerabat (inbreeding), termasuk penyerbukan sendiri, adalah kawin tidak acak: pasangan lebih mirip secara genetik daripada kebetulan. Akibatnya frekuensi homozigot naik dan heterozigot turun, tetapi frekuensi alel tidak berubah karena tidak ada alel yang ditambah atau dibuang. Contoh: populasi awal semua Aa yang menyerbuk sendiri: generasi 1 AA 25%, Aa 50%, aa 25%; generasi 2 Aa 25%; tiap generasi heterozigot separuhnya. Frekuensi A tetap 0,5. Karena homozigot resesif lebih sering muncul, sifat resesif merugikan lebih sering tampak.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.seleksi_hw",
+   "title": "Seleksi melawan homozigot resesif",
+   "body": "Bila genotipe aa tidak bereproduksi (letal), hitung dulu genotipe zigot HW: p², 2pq, q². Individu yang bereproduksi: AA dan Aa. Frekuensi a di antara mereka: q' = pq / (1 − q²) = q / (1 + q). Contoh q = 0,4: AA 0,36, Aa 0,48, aa 0,16; penyintas 0,84; q' = 0,24/0,84 ≈ 0,29. Perhatikan bahwa q' bukan q − q²: alel a masih tersembunyi di heterozigot. Untuk seleksi parsial (fitness aa = 1 − s): q' = q(1 − sq)/(1 − sq²). Penurunan q melambat saat q kecil.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.hw_satu_generasi",
+   "title": "Satu generasi kawin acak memulihkan HW",
+   "body": "Untuk satu lokus autosom, satu generasi kawin acak cukup untuk menghasilkan proporsi HW (p², 2pq, q²) dari frekuensi genotipe awal apa pun, asalkan syarat HW lain terpenuhi. Frekuensi alel tidak berubah. Contoh: awal AA 0,6; Aa 0,2; aa 0,2 → p = 0,6 + 0,1 = 0,7, q = 0,3. Satu generasi kemudian: AA 0,49; Aa 0,42; aa 0,09. Generasi berikutnya sama saja. Catatan: proporsi HW yang terlihat tidak menjamin riwayat kawin acak yang panjang, dan tidak membuktikan syarat lain terpenuhi.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.heterozigot_maks",
+   "title": "Heterozigot maksimum 0,5",
+   "body": "Pada populasi HW dengan dua alel, frekuensi heterozigot H = 2pq = 2p(1 − p). Nilainya terbesar bila p = q = 0,5, yaitu H = 0,5; di titik itu AA = aa = 0,25. Semakin salah satu alel langka, H makin kecil: p = 0,9 → 0,18; p = 0,8 → 0,32; p = 0,7 → 0,42. Rumus simetris: p dan q bertukar menghasilkan H yang sama. Heterozigot tidak pernah melebihi 0,5 dan tidak selalu genotipe tersering (misalnya p = 0,7: AA 0,49 > Aa 0,42).",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.polimorfisme",
+   "title": "Polimorfisme dan heterozigositas",
+   "body": "Suatu lokus bersifat polimorfik bila dalam populasi terdapat dua alel atau lebih yang sama-sama ditemukan; lokus yang hanya punya satu alel (frekuensi 1,0) disebut monomorfik. Polimorfisme dapat dideteksi pada fenotipe, protein (elektroforesis) maupun urutan DNA, dan kebanyakan tidak berhubungan dengan penyakit. Ukuran variasi: heterozigositas, yaitu proporsi heterozigot. Harapan HW untuk lokus dua alel adalah 2pq; lokus monomorfik bernilai 0. Heterozigositas rata-rata dihitung dengan merata-ratakan nilai banyak lokus. Contoh: lima lokus dengan 2pq 0,4; 0; 0,25; 0,1; 0,25 → rata-rata 1,0 / 5 = 0,20.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.populasi_terpisah",
+   "title": "Frekuensi alel setelah populasi bercampur",
+   "body": "Bila dua populasi digabung (atau pendatang masuk ke populasi), frekuensi alel baru adalah rata-rata berbobot menurut jumlah individu (atau jumlah alel): p = (N₁p₁ + N₂p₂) / (N₁ + N₂). Jangan memakai rata-rata sederhana. Contoh: 600 individu dengan p = 0,9 digabung dengan 400 individu dengan p = 0,4 → p = (540 + 160) / 1.000 = 0,70. Nilai gabungan selalu berada di antara p₁ dan p₂. Pada migrasi berulang dengan proporsi pendatang m, p' = (1 − m)p + m·pₘ; p mendekati frekuensi sumber. Populasi hasil gabungan belum tentu langsung HW; kawin acak satu generasi memulihkannya.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.fiksasi_waktu",
+   "title": "Alel netral: peluang fiksasi sama dengan frekuensinya",
+   "body": "Pada alel netral (tanpa seleksi), pergeseran genetik pada populasi terbatas pada akhirnya membuat alel hilang (frekuensi 0) atau tetap (fiksasi, frekuensi 1). Peluang suatu alel netral berfiksasi sama dengan frekuensinya saat ini. Mutan baru hanya satu salinan, frekuensinya 1/(2N), jadi peluang fiksasinya 1/(2N): hampir pasti (1 − 1/(2N)) hilang, biasanya dalam waktu singkat. Contoh: N = 500 → peluang fiksasi 0,001. Alel yang kebetulan berfiksasi memerlukan waktu rata-rata sekitar 4N generasi, makin lama pada populasi besar. Alel netral tidak diam: frekuensinya acak.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.seleksi_alel_resesif",
+   "title": "Alel resesif langka sulit disingkirkan seleksi",
+   "body": "Seleksi melawan homozigot resesif aa tidak menyentuh heterozigot Aa. Bila alel a langka, hampir semua salinannya berada pada Aa yang fenotipenya normal: bagian salinan a pada heterozigot sama dengan p. Contoh q = 0,01: pembawa 2pq ≈ 0,0198, aa hanya 0,0001, sehingga tiap generasi hanya sekitar 1% salinan a tersingkir. Untuk aa letal total, q berubah menurut q' = q/(1 + q), atau q setelah t generasi = q₀/(1 + t·q₀). Akibatnya penurunan melambat makin q kecil: 0,10 → 0,05 butuh 10 generasi, 0,01 → 0,005 butuh sekitar 100 generasi. Seleksi melawan alel dominan merugikan jauh lebih cepat.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.struktur_populasi",
+   "title": "Efek Wahlund",
+   "body": "Bila sampel menggabungkan individu dari subpopulasi terpisah yang frekuensi alelnya berbeda, proporsi genotipe gabungan menyimpang dari HW: heterozigot kurang dan homozigot berlebih dibanding 2pq dari frekuensi alel gabungan. Padahal tiap subpopulasi sendiri dalam HW. Contoh: dua subpopulasi sama besar dengan p = 0,9 dan 0,1: heterozigot teramati 2(0,9)(0,1) = 0,18, sedangkan harapan dari p gabungan 0,5 adalah 0,50. Kekurangannya sama dengan 2 × varians p antar-subpopulasi, makin besar bila perbedaan p makin besar. Efek ini dapat disalahartikan sebagai inbreeding atau seleksi. Kawin acak antar-subpopulasi memulihkan HW.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.koefisien_inbreeding",
+   "title": "Koefisien inbreeding F",
+   "body": "F adalah peluang dua alel pada satu lokus dalam individu identik karena diturunkan dari leluhur yang sama. Dengan frekuensi alel p dan q: AA = p² + Fpq; Aa = 2pq(1 − F); aa = q² + Fpq. Jadi heterozigositas teramati = 2pq × (1 − F), sedangkan frekuensi alel tidak berubah. Contoh: p = q = 0,5 dan F = 0,2 → Aa = 0,5 × 0,8 = 0,40; AA = aa = 0,25 + 0,2 × 0,25 = 0,30. Nilai F anak: saudara kandung 1/4, sepupu pertama 1/16. Penyerbukan sendiri: F' = (1 + F)/2, heterozigositas separuhnya tiap generasi.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.keseimbangan_seleksi_mutasi",
+   "title": "Keseimbangan seleksi–mutasi",
+   "body": "Seleksi menyingkirkan alel resesif merugikan, tetapi mutasi terus membentuknya kembali. Pada keseimbangan, pengurangan karena seleksi sama dengan tambahan dari mutasi. Untuk alel resesif dengan koefisien seleksi s terhadap aa dan laju mutasi μ (A → a): q̂ ≈ √(μ/s), sehingga frekuensi aa ≈ μ/s. Contoh: μ = 10⁻⁶ dan s = 1 (letal) → q̂ = √(10⁻⁶) = 0,001; pembawa 2q ≈ 0,002, penderita q² = 10⁻⁶. Untuk alel dominan merugikan, q̂ ≈ μ/s.",
+   "picture": null
+  },
+  {
+   "atom": "bio.genetika_populasi.efektif_populasi",
+   "title": "Ukuran populasi efektif Nₑ",
+   "body": "Nₑ adalah ukuran populasi ideal yang mengalami hanyutan genetik sebesar populasi nyata. Bila jumlah jantan berbiak Nm dan betina berbiak Nf tidak sama, Nₑ = 4·Nm·Nf/(Nm + Nf). Nₑ ≤ jumlah individu berbiak dan paling besar saat Nm = Nf (Nₑ = Nm + Nf). Contoh: 10 jantan dan 90 betina → Nₑ = 4 × 10 × 90/100 = 36, jauh di bawah 100. Jenis kelamin yang lebih sedikit membatasi Nₑ.",
+   "picture": null
+  }
+ ]
+}
