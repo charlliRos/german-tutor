@@ -1,0 +1,154 @@
+{
+ "cards": [
+  {
+   "atom": "bio.pautan.pautan_gen",
+   "title": "Gen terpaut: satu kromosom, diwariskan bersama",
+   "body": "Gen-gen yang terletak pada kromosom yang sama disebut gen terpaut (linked). Karena yang dipisahkan pada meiosis I adalah kromosom utuh, alel-alel pada satu kromosom cenderung masuk ke gamet yang sama. Contoh: individu AaBb dengan A dan B terpaut pada satu kromosom (AB/ab) terutama menghasilkan gamet AB dan ab, bukan empat gamet sama banyak. Hukum pemilahan bebas Mendel hanya berlaku untuk gen pada kromosom yang berbeda (atau yang sangat berjauhan). Satu pasang kromosom homolog = satu kelompok pautan, jadi jumlah kelompok pautan = jumlah kromosom haploid; jagung (2n = 20) punya 10 kelompok pautan.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.pindah_silang",
+   "title": "Pindah silang menghasilkan gamet rekombinan",
+   "body": "Pindah silang (crossing over) adalah pertukaran segmen antara kromatid bukan saudara dari dua kromosom homolog saat profase I meiosis, ketika homolog berpasangan membentuk tetrad. Hasilnya kromosom rekombinan dengan kombinasi alel baru. Contoh: individu AB/ab; bila terjadi pindah silang di antara lokus A dan B, dari satu sel meiosis terbentuk 4 gamet: AB dan ab (parental) serta Ab dan aB (rekombinan). Pindah silang baru terdeteksi bila individu heterozigot untuk kedua gen; pada AB/AB hasilnya tetap AB.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.parental_rekombinan",
+   "title": "Mengenali kelas parental dan rekombinan",
+   "body": "Pada uji silang (AaBb × aabb) gen terpaut, hitung tiap kelas fenotipe keturunan. Dua kelas terbanyak adalah kelas parental: kombinasi alel yang sama seperti pada kromosom induk heterozigot. Dua kelas tersedikit adalah kelas rekombinan, hasil pindah silang. Contoh: A_B_ 420, A_bb 80, aaB_ 75, aabb 425 → parental A_B_ dan aabb (induk AB/ab); rekombinan A_bb dan aaB_ (80 + 75 = 155). Kelas parental ditentukan oleh jumlah terbanyak, bukan oleh kemiripan dengan induk uji; bila induk berfase trans (Ab/aB), parentalnya A_bb dan aaB_.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.frekuensi_rekombinasi",
+   "title": "Frekuensi rekombinasi dan satuan peta",
+   "body": "Frekuensi rekombinasi (RF) = jumlah keturunan rekombinan ÷ jumlah seluruh keturunan × 100%. Satu persen rekombinasi sama dengan 1 satuan peta, yaitu 1 sentimorgan (cM). Contoh: uji silang menghasilkan 800 keturunan, 120 di antaranya rekombinan → RF = 120/800 × 100% = 15%, sehingga kedua gen berjarak 15 cM. Penyebutnya adalah total, bukan hanya kelas parental. Makin besar RF, makin jauh letak kedua gen. cM adalah ukuran kemungkinan pindah silang, bukan jarak fisik dalam pasang basa.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.rf_maksimum",
+   "title": "Frekuensi rekombinasi tidak melebihi 50%",
+   "body": "Frekuensi rekombinasi dua gen tidak pernah melebihi 50%. Alasannya: satu pindah silang hanya melibatkan 2 dari 4 kromatid sebuah tetrad, jadi walaupun pindah silang terjadi di antara kedua gen pada setiap sel meiosis, hanya separuh gamet yang rekombinan. Bila gen sangat berjauhan pada satu kromosom, RF mendekati 50% dan uji silang memberi rasio 1:1:1:1, sama seperti gen pada kromosom berbeda. Jadi RF 50% tidak membuktikan gen berada pada kromosom berbeda; keduanya tampak memilah bebas.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.cis_trans",
+   "title": "Fase coupling (cis) dan repulsion (trans)",
+   "body": "Fase menyatakan bagaimana alel-alel dominan tersusun pada kromosom homolog individu heterozigot ganda. Coupling (cis), AB/ab: kedua alel dominan pada satu kromosom. Repulsion (trans), Ab/aB: alel dominan pada kromosom berbeda. Fenotipe kedua individu sama (A_B_), tetapi gamet parentalnya berbeda: cis menghasilkan AB dan ab terbanyak, trans menghasilkan Ab dan aB terbanyak. Fase ditentukan oleh tetua: AABB × aabb memberi F1 cis; AAbb × aaBB memberi F1 trans.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.gamet_terpaut",
+   "title": "Frekuensi gamet dari jarak peta dan fase",
+   "body": "Jarak peta r% memberi total gamet rekombinan r%, dibagi sama pada dua jenis rekombinan (r/2 tiap jenis); sisanya (100 − r)% parental, dibagi sama pada dua jenis parental. Contoh AB/ab, jarak 20 cM: AB = ab = 40%, Ab = aB = 10%. Bila fase trans (Ab/aB) dengan jarak sama: Ab = aB = 40%, AB = ab = 10%. Dalam uji silang dengan aabb, frekuensi gamet sama dengan proporsi keturunan: A_B_ = frekuensi gamet AB, dan seterusnya. Fase menentukan gamet mana yang parental.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.peta_tiga_titik",
+   "title": "Pemetaan tiga titik",
+   "body": "Uji silang tiga gen (heterozigot ABC/abc × abc/abc) menghasilkan 8 kelas. Dua kelas terbanyak = parental. Dua kelas tersedikit = pindah silang ganda (DCO). Gen tengah adalah gen yang alelnya berbeda antara kelas DCO dan kelas parental. Jarak tiap interval = (pindah silang tunggal di interval itu + DCO) ÷ total × 100. Contoh: parental ABC 390, abc 380; DCO ABc 6, abC 4 → C di tengah. Pindah silang tunggal A–C: aBC 42 + Abc 48; C–B: AbC 70 + aBc 60. A–C = (90 + 10)/1.000 = 10 cM; C–B = (130 + 10)/1.000 = 14 cM.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.interferensi",
+   "title": "Koinsidensi dan interferensi",
+   "body": "Pindah silang di satu daerah sering menghambat pindah silang di daerah sebelahnya. Ukurannya: koefisien koinsidensi (KK) = pindah silang ganda (DCO) teramati ÷ DCO harapan. DCO harapan = RF daerah 1 × RF daerah 2 × jumlah keturunan (seolah-olah kedua daerah bebas). Interferensi (I) = 1 − KK.\nContoh: RF A–B 10% dan B–C 20%, keturunan 1.000. DCO harapan = 0,10 × 0,20 × 1.000 = 20. Bila teramati 12, maka KK = 12/20 = 0,6 dan I = 0,4. I = 0 berarti tidak ada hambatan; I = 1 berarti tidak ada DCO sama sekali.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.morgan_drosophila",
+   "title": "Morgan dan lalat buah",
+   "body": "Sekitar 1910 Thomas Hunt Morgan memelihara lalat buah Drosophila melanogaster: siklus hidup singkat (sekitar 10–14 hari), keturunan banyak, murah, kromosom hanya 4 pasang. Ia menemukan seekor jantan bermata putih. Dikawinkan dengan betina mata merah, F1 semuanya mata merah; pada F2 mata merah : putih = 3 : 1, tetapi semua lalat mata putih berkelamin jantan. Maka gen mata putih terletak pada kromosom X. Ini bukti eksperimen pertama bahwa gen berada pada kromosom (teori kromosom pewarisan, Sutton–Boveri). Morgan menerima Nobel 1933.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.determinasi_kelamin",
+   "title": "Sistem penentuan jenis kelamin",
+   "body": "• XX–XY (mamalia, Drosophila, manusia): betina XX, jantan XY; sperma menentukan kelamin anak.\n• ZW (burung, kupu-kupu): betina ZW, jantan ZZ; sel telur menentukan kelamin anak.\n• XO (belalang): betina XX, jantan XO (satu kromosom kelamin).\n• Haplodiploid (lebah madu): betina diploid dari telur dibuahi; jantan haploid dari telur tak dibuahi.\nPada manusia gen SRY di Y memicu perkembangan testis, sehingga XXY laki-laki dan XO perempuan. Pada Drosophila yang menentukan adalah rasio X : autosom, sehingga XXY betina.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.tertaut_x",
+   "title": "Pewarisan tertaut X resesif",
+   "body": "Buta warna merah-hijau dan hemofilia disebabkan alel resesif pada kromosom X (Xᶜ). Laki-laki XY hanya punya satu X, jadi satu alel Xᶜ sudah membuatnya terkena; perempuan perlu XᶜXᶜ, sedangkan XᴺXᶜ pembawa. Ayah menurunkan Y ke anak laki-lakinya, jadi anak laki-laki tidak menerima X dari ayah; X anak laki-laki selalu dari ibu. Ayah menurunkan X-nya ke semua anak perempuan.\nContoh: ibu pembawa (XᴺXᶜ) × ayah normal (XᴺY): ½ anak laki-laki terkena, ½ anak perempuan pembawa, tidak ada anak perempuan terkena.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.tertaut_y",
+   "title": "Pewarisan tertaut Y",
+   "body": "Kromosom Y kecil dan hanya dimiliki laki-laki. Gen di bagian Y yang tidak berpasangan dengan X, misalnya SRY (pemicu perkembangan testis), diwarisi ayah → semua anak laki-lakinya, tidak pernah ke anak perempuan, dan tidak melompati generasi. Perempuan tidak membawa gen ini. Sifat ini selalu muncul pada setiap laki-laki yang memilikinya, tidak ada pembawa (hemizigot). Contoh klasik yang sering disebut: hipertrikosis telinga (rambut tumbuh di daun telinga), walau buktinya terbatas pada beberapa silsilah keluarga.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.dipengaruhi_kelamin",
+   "title": "Dipengaruhi vs terbatas jenis kelamin",
+   "body": "Keduanya umumnya autosom, bukan tertaut X.\n• Dipengaruhi jenis kelamin: sifat muncul pada kedua jenis kelamin, tetapi dominansi alel berbeda karena hormon. Contoh: kebotakan; alel botak (B) dominan pada pria, resesif pada wanita. Pria BB dan Bb botak; wanita hanya BB.\n• Terbatas jenis kelamin: sifat hanya muncul pada satu jenis kelamin, walau gennya ada pada keduanya. Contoh: produksi susu sapi, produksi telur ayam.\nContoh hitungan: Bb × Bb → anak laki-laki botak ¾, anak perempuan botak ¼.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.drosophila_tanpa_pindah_silang",
+   "title": "Jantan Drosophila tidak berpindah silang",
+   "body": "Pada Drosophila melanogaster jantan tidak terjadi pindah silang pada meiosis (pada semua kromosom, bukan hanya X dan Y); pada betina terjadi normal. Akibatnya jantan heterozigot BV/bv hanya membentuk gamet parental BV dan bv (1 : 1) sehingga uji silangnya hanya menghasilkan dua fenotipe, seolah pautan lengkap. Betina heterozigot membentuk gamet rekombinan, sehingga jarak peta dihitung dari uji silang betina heterozigot. Contoh: betina BV/bv × jantan bv/bv → 41,5% BV, 41,5% bv, 8,5% Bv, 8,5% bV (RF 17%).",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.jarak_aditif",
+   "title": "Jarak A–C langsung lebih kecil daripada jumlah jarak interval",
+   "body": "Pada tiga gen berurutan A–B–C, frekuensi rekombinasi A–C yang diukur langsung biasanya lebih kecil daripada A–B + B–C. Sebabnya pindah silang ganda: satu pindah silang di A–B dan satu di B–C membuat alel A dan C kembali ke susunan parental, sehingga gamet itu tidak terhitung sebagai rekombinan A–C, padahal terhitung pada A–B dan B–C. Setiap pindah silang ganda mengurangi jumlah itu sebesar 2 kali frekuensinya: RF(A–C) = RF(A–B) + RF(B–C) − 2 × (pindah silang ganda). Contoh: 10% + 15% = 25%; bila pindah silang ganda 1%, A–C teramati = 25% − 2% = 23%. Karena itu jarak jauh lebih akurat dihitung dengan menjumlahkan interval-interval pendek.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.hemizigot",
+   "title": "Hemizigot: satu salinan gen tertaut X pada laki-laki",
+   "body": "Laki-laki bergenotipe XY. Gen yang terletak pada bagian X yang tidak punya padanan di Y hanya hadir dalam satu salinan, sehingga laki-laki disebut hemizigot untuk gen itu. Akibatnya satu alel resesif langsung terekspresi (tidak ada alel dominan yang menutupi), dan laki-laki tidak pernah menjadi pembawa heterozigot. Laki-laki mewarisi X hanya dari ibu. Itulah sebab sifat resesif tertaut X (buta warna merah-hijau, hemofilia) lebih sering pada laki-laki: bila frekuensi alel resesif q, laki-laki penderita = q sedangkan perempuan penderita = q². Contoh: q = 0,1 menghasilkan 10% laki-laki dan 1% perempuan buta warna.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.tertaut_x_dominan",
+   "title": "Pewarisan dominan tertaut X",
+   "body": "Pada sifat dominan tertaut X (alel D) satu alel D sudah menimbulkan sifat, baik pada perempuan (XDXd) maupun laki-laki (XDY). Ciri pewarisannya: ayah penderita mewariskan XD ke semua anak perempuan (semua menderita) dan Y ke semua anak laki-laki (tidak ada penurunan dari ayah ke anak laki-laki). Ibu heterozigot menurunkan sifat ke separuh anak laki-laki maupun perempuan. Orang tua yang normal tidak punya anak penderita (kecuali mutasi baru), jadi sifat tidak melompati generasi. Perempuan penderita pada penyakit langka kira-kira dua kali lebih banyak daripada laki-laki. Contoh: rakhitis hipofosfatemik tertaut X.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.burung_zw",
+   "title": "Pewarisan tertaut Z pada ayam",
+   "body": "Pada burung, jantan bergenotipe ZZ dan betina ZW; betina adalah hemizigot untuk gen tertaut Z. Pewarnaan bulu belang (barred, B) pada ayam dominan terhadap tidak belang (b) dan terletak pada Z. Ayah menurunkan Z ke semua anak, sedangkan ibu menurunkan Z hanya ke anak jantan (anak betina menerima W). Persilangan jantan tidak belang (ZbZb) × betina belang (ZBW) menghasilkan jantan belang (ZBZb) dan betina tidak belang (ZbW): pola silang-menyilang yang membuat jenis kelamin anak ayam dapat dikenali dari warna bulu (autoseksing). Persilangan resiproknya memberi hasil yang berbeda.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.kiasma",
+   "title": "Kiasma dan pindah silang",
+   "body": "Pindah silang terjadi pada profase I meiosis (pakiten), ketika kromosom homolog sudah berpasangan (sinapsis) membentuk tetrad atau bivalen berisi empat kromatid. Pertukaran segmen berlangsung antara kromatid bukan saudara, yaitu satu kromatid dari tiap homolog. Kiasma adalah tempat persilangan kromatid yang tampak sebagai bentuk X pada diploten dan menahan homolog bersama sampai anafase I. Satu pindah silang tunggal melibatkan dua dari empat kromatid: dua kromatid menjadi rekombinan dan dua tetap parental. Pertukaran antara kromatid saudara tidak menghasilkan kombinasi alel baru karena kromatid saudara identik.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.pautan_vs_bebas",
+   "title": "Terpaut atau memilah bebas? Lihat silang uji",
+   "body": "Pada silang uji AaBb × aabb, bila A dan B memilah bebas, keturunan terbagi empat kelas sama banyak (1:1:1:1) dan frekuensi rekombinasi 50%. Bila terpaut, dua kelas parental jauh lebih banyak daripada dua kelas rekombinan. Contoh: 45 : 45 : 5 : 5 (RF 10%). Nisbah 1:1:1:1 tidak membuktikan gen berada pada kromosom berbeda, karena dua gen yang sangat berjauhan pada kromosom yang sama juga tampak memilah bebas (RF mendekati 50%).",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.kucing_kaliko",
+   "title": "Kucing kaliko: gen X dan inaktivasi X",
+   "body": "Gen warna oranye (O) dan bukan oranye/hitam (o) pada kucing terletak pada kromosom X. Betina XOXo memiliki dua alel berbeda, tetapi pada tiap sel embrio awal salah satu X dinonaktifkan secara acak (jadi badan Barr) dan keputusan itu diwariskan ke sel anak. Hasilnya bercak oranye dan hitam (tortoiseshell; kaliko bila disertai bercak putih dari gen autosom lain). Jantan normal XY hanya punya satu X sehingga oranye atau hitam, tidak berbelang. Kucing jantan kaliko jarang dan umumnya XXY.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.pindah_silang_mitosis",
+   "title": "Pindah silang mitosis dan bercak kembar",
+   "body": "Pindah silang biasanya terjadi pada meiosis, tetapi kadang juga pada sel somatik yang bermitosis (Curt Stern, Drosophila, 1936). Kejadiannya jauh lebih jarang. Pindah silang terjadi pada fase G2, antara kromatid bukan saudara dari dua homolog. Bila individu heterozigot dengan dua alel resesif dalam fase trans (y sn⁺ / y⁺ sn; urutan sentromer–y–sn) dan pindah silang terjadi antara sentromer dan penanda, kedua kromatid rekombinan dapat terpisah ke sel anak berbeda. Hasilnya satu sel anak homozigot y dan satu homozigot sn; kloninya tampak berdampingan sebagai bercak kembar (twin spot) di jaringan yang berfenotipe normal. Pada fase cis hasilnya hanya satu bercak mutan tanpa kembar yang terlihat. Efek ini disebut hilangnya heterozigositas.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.lod_score",
+   "title": "Skor LOD",
+   "body": "Pada manusia kita tidak bisa merancang uji silang, jadi keterpautan diuji dari silsilah. Skor LOD (logarithm of the odds) membandingkan peluang data bila kedua lokus terpaut dengan frekuensi rekombinasi θ terhadap peluang data bila tidak terpaut (θ = 0,5):\nLOD(θ) = log₁₀ [θ^r (1−θ)^(n−r) / 0,5^n],\ndengan n meiosis informatif dan r rekombinan. Contoh: n = 10, r = 1, θ = 0,1 → LOD ≈ 1,6. Skor LOD ≥ 3 (nisbah 1.000 : 1) diterima sebagai bukti keterpautan; ≤ −2 menyingkirkan keterpautan; di antaranya belum meyakinkan. Karena berupa logaritma, skor dari keluarga berbeda pada θ yang sama dijumlahkan. LOD maksimum terjadi di θ = r/n.",
+   "picture": null
+  },
+  {
+   "atom": "bio.pautan.tetrad_analisis",
+   "title": "Analisis tetrad terurut pada Neurospora",
+   "body": "Neurospora crassa haploid; zigot diploidnya bermeiosis lalu bermitosis sekali, menghasilkan 8 askospora yang berurutan dalam askus, mengikuti urutan pemisahan kromatid. Untuk gen A/a: pola 4:4 (AAAAaaaa atau aaaaAAAA) adalah pemisahan divisi pertama (FDS), tanpa pindah silang antara gen dan sentromer. Pola 2:2:2:2 atau 2:4:2 (mis. AAaaAAaa, AAaaaaAA) adalah pemisahan divisi kedua (SDS), tanda pindah silang antara gen dan sentromer. Hanya separuh kromatid dalam askus SDS yang rekombinan, sehingga jarak gen–sentromer (cM) = ½ × % askus SDS. Contoh: 20% SDS → 10 cM.",
+   "picture": null
+  }
+ ]
+}

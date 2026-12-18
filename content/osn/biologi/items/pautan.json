@@ -1,0 +1,3120 @@
+{
+ "items": [
+  {
+   "id": "bio.pautan.pautan_gen.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pautan_gen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang gen terpaut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dua gen yang terletak pada kromosom homolog yang sama cenderung diwariskan bersama ke gamet.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Kromosom dipisahkan sebagai satu kesatuan pada meiosis, sehingga gen di dalamnya ikut bersama."
+    },
+    {
+     "text": "Jagung (2n = 20) memiliki 10 kelompok pautan.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Jumlah kelompok pautan sama dengan jumlah kromosom pada satu set haploid, yaitu 10."
+    },
+    {
+     "text": "Gen terpaut tidak pernah terpisah satu sama lain pada keturunannya.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Gen terpaut dapat terpisah oleh pindah silang, walaupun frekuensinya rendah bila letaknya berdekatan.",
+     "true_version": "Gen terpaut cenderung diwariskan bersama, tetapi dapat terpisah oleh pindah silang.",
+     "misconception": "Pautan dianggap mutlak sehingga alel tidak pernah berpisah."
+    },
+    {
+     "text": "Hukum pemilahan bebas Mendel berlaku untuk dua gen yang terpaut erat pada satu kromosom.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Pemilahan bebas mensyaratkan gen berada pada kromosom berbeda (atau sangat berjauhan); gen terpaut erat tidak memilah bebas.",
+     "true_version": "Pemilahan bebas berlaku untuk gen pada kromosom yang berbeda, bukan untuk gen terpaut erat.",
+     "misconception": "Hukum Mendel II dianggap berlaku untuk semua pasangan gen."
+    }
+   ],
+   "explanation": "Pautan adalah akibat letak gen pada kromosom yang sama. Selama gen berdekatan, alel pada satu kromosom cenderung tetap bersama."
+  },
+  {
+   "id": "bio.pautan.pautan_gen.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pautan_gen"
+   ],
+   "stem": "Individu AaBb memiliki gen A dan B yang terpaut pada satu pasang kromosom autosom (AB/ab). Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila kedua gen terpaut erat, uji silang individu ini dengan aabb menghasilkan dua fenotipe yang jauh lebih banyak daripada dua fenotipe lainnya.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Gamet AB dan ab mendominasi, sehingga keturunan A_B_ dan aabb terbanyak."
+    },
+    {
+     "text": "Individu ini menghasilkan empat jenis gamet dengan jumlah sama, masing-masing 25%.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Hanya pada pemilahan bebas empat gamet sama banyak; pada pautan, gamet AB dan ab jauh lebih banyak.",
+     "true_version": "Individu AB/ab terpaut menghasilkan terutama gamet AB dan ab, sedangkan Ab dan aB sedikit.",
+     "misconception": "Semua individu AaBb dianggap menghasilkan empat gamet sama banyak."
+    },
+    {
+     "text": "Gen terpaut selalu terletak pada kromosom kelamin.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Pautan terjadi pada kromosom mana pun, termasuk autosom; yang menentukan adalah dua gen berada pada kromosom yang sama.",
+     "true_version": "Gen terpaut dapat berada pada autosom maupun kromosom kelamin.",
+     "misconception": "Istilah gen terpaut disamakan dengan gen tertaut kelamin."
+    },
+    {
+     "text": "Dua gen disebut terpaut bila produk keduanya saling memengaruhi fenotipe yang sama.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Pautan menyangkut letak pada kromosom, bukan hubungan fungsi antargen (interaksi gen).",
+     "true_version": "Gen terpaut adalah gen yang berada pada kromosom yang sama, tanpa harus berinteraksi fungsinya.",
+     "misconception": "Pautan dikira sama dengan interaksi gen seperti epistasis."
+    }
+   ],
+   "explanation": "Yang menentukan pautan adalah letak gen pada kromosom yang sama, bukan jenis kromosom dan bukan interaksi fungsinya. Akibatnya gamet tidak muncul dalam proporsi sama."
+  },
+  {
+   "id": "bio.pautan.pautan_gen.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pautan_gen"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pautan dan pemilahan bebas.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen pada pasangan kromosom homolog yang berbeda memilah secara bebas pada meiosis I.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Orientasi tiap pasangan homolog di bidang pembelahan tidak bergantung pada pasangan lain."
+    },
+    {
+     "text": "Pada jagung, jumlah kelompok pautan sama dengan jumlah kromosom pada satu set haploid.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Tiap kromosom adalah satu kelompok pautan; jagung tidak memiliki kromosom kelamin yang berbeda bentuk."
+    },
+    {
+     "text": "Dua gen yang terpaut dapat menghasilkan keturunan dengan kombinasi alel yang berbeda dari kedua tetuanya.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Kombinasi baru muncul bila ada pindah silang di antara kedua gen itu."
+    },
+    {
+     "text": "Makin banyak gen pada kromosom suatu spesies, makin sedikit kelompok pautannya.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_gen",
+     "why": "Jumlah kelompok pautan ditentukan oleh jumlah kromosom haploid, bukan jumlah gen.",
+     "true_version": "Jumlah kelompok pautan sama dengan jumlah kromosom haploid, berapa pun jumlah gen di dalamnya.",
+     "misconception": "Jumlah kelompok pautan dikaitkan dengan banyaknya gen."
+    }
+   ],
+   "explanation": "Kelompok pautan dihitung dari jumlah kromosom, dan hanya gen pada kromosom berbeda yang memilah bebas secara penuh."
+  },
+  {
+   "id": "bio.pautan.pindah_silang.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pindah_silang"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pindah silang.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pindah silang terjadi pada profase II ketika kromatid sudah terpisah.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Pindah silang berlangsung pada profase I, saat homolog berpasangan; pada meiosis II tidak ada pasangan homolog.",
+     "true_version": "Pindah silang terjadi pada profase I meiosis.",
+     "misconception": "Pindah silang dikira berlangsung pada tahap meiosis mana pun."
+    },
+    {
+     "text": "Pindah silang menukar segmen antara kromatid bukan saudara dari dua kromosom homolog.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Pertukaran terjadi antara kromatid dari kromosom yang berbeda (homolog), bukan antara dua kromatid satu kromosom."
+    },
+    {
+     "text": "Pindah silang terjadi antara dua kromatid saudara dari satu kromosom.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Kromatid saudara identik secara genetik, sehingga pertukaran di antaranya tidak menghasilkan kombinasi baru; pindah silang yang bermakna terjadi antar kromatid bukan saudara.",
+     "true_version": "Pindah silang terjadi antara kromatid bukan saudara dari kromosom homolog.",
+     "misconception": "Kromatid saudara dianggap pihak yang bertukar segmen."
+    },
+    {
+     "text": "Pindah silang dapat menghasilkan kromosom dengan kombinasi alel baru bila individu heterozigot untuk kedua gen yang diamati.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Pertukaran segmen menyusun ulang alel yang semula berada pada kromosom berbeda."
+    }
+   ],
+   "explanation": "Pindah silang adalah peristiwa profase I yang melibatkan kromatid bukan saudara pada kromosom homolog yang berpasangan."
+  },
+  {
+   "id": "bio.pautan.pindah_silang.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pindah_silang"
+   ],
+   "stem": "Sebuah sel meiosis berasal dari individu AB/ab dan mengalami satu pindah silang di antara lokus A dan B. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dari sel itu terbentuk empat gamet, masing-masing satu AB, Ab, aB, dan ab.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Pindah silang melibatkan dua dari empat kromatid; dua kromatid lain tetap parental."
+    },
+    {
+     "text": "Dua kromatid pada tetrad yang tidak ikut bertukar tetap berupa kromatid parental.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Hanya dua kromatid bukan saudara yang berpartisipasi dalam satu peristiwa pindah silang."
+    },
+    {
+     "text": "Segmen yang dipertukarkan berasal dari lokus yang bersesuaian pada kedua homolog, sehingga panjang kromosom tidak berubah.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Pertukaran bersifat resiprok pada posisi yang sama."
+    },
+    {
+     "text": "Pada individu AB/AB, pindah silang di antara lokus A dan B menghasilkan gamet Ab dan aB.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Kromosom homolog identik untuk kedua lokus, sehingga pertukaran segmen tetap menghasilkan gamet AB.",
+     "true_version": "Pada individu AB/AB, pindah silang tidak menghasilkan kombinasi baru; semua gamet tetap AB.",
+     "misconception": "Pindah silang dianggap selalu menghasilkan kombinasi alel baru, apa pun genotipe individunya."
+    }
+   ],
+   "explanation": "Satu pindah silang memberi 2 kromatid rekombinan dan 2 parental. Kombinasi baru hanya tampak bila ada alel berbeda di kedua kromosom homolog."
+  },
+  {
+   "id": "bio.pautan.pindah_silang.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pindah_silang"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pindah silang dan variasi genetik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pindah silang terjadi setelah homolog berpisah pada anafase I.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Pindah silang memerlukan homolog yang berpasangan, yaitu pada profase I, jauh sebelum anafase I.",
+     "true_version": "Pindah silang terjadi saat homolog berpasangan pada profase I, sebelum anafase I.",
+     "misconception": "Urutan peristiwa meiosis dikira terbalik."
+    },
+    {
+     "text": "Dua gen yang berjauhan pada satu kromosom lebih jarang dipisahkan oleh pindah silang daripada dua gen yang berdekatan.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Makin jauh dua gen, makin besar peluang ada titik pindah silang di antaranya.",
+     "true_version": "Dua gen yang berjauhan lebih sering dipisahkan oleh pindah silang daripada dua gen yang berdekatan.",
+     "misconception": "Jarak gen dianggap tidak berpengaruh, atau berpengaruh terbalik, terhadap peluang pindah silang."
+    },
+    {
+     "text": "Selain orientasi acak kromosom homolog pada meiosis I, pindah silang menambah variasi genetik gamet.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Pindah silang menyusun ulang alel dalam satu kromosom, sedangkan orientasi acak memilah kromosom utuh."
+    },
+    {
+     "text": "Pindah silang antara dua gen baru tampak pada fenotipe keturunan bila alel pada kedua kromosom homolog individu itu berbeda.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang",
+     "why": "Bila alelnya sama, pertukaran tidak mengubah kombinasi apa pun."
+    }
+   ],
+   "explanation": "Pindah silang berlangsung saat homolog berpasangan (profase I), dan peluangnya antara dua gen meningkat dengan jarak di antaranya."
+  },
+  {
+   "id": "bio.pautan.parental_rekombinan.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.parental_rekombinan"
+   ],
+   "stem": "Uji silang AaBb × aabb (gen A dan B terpaut) menghasilkan 1.000 keturunan: A_B_ = 420, A_bb = 80, aaB_ = 75, aabb = 425. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Munculnya keempat kelas fenotipe menunjukkan bahwa gen A dan B memilah bebas.",
+     "truth": false,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Pada pemilahan bebas keempat kelas hampir sama banyak (1:1:1:1); di sini dua kelas jauh lebih banyak, yang menandakan pautan.",
+     "true_version": "Munculnya empat kelas saja tidak membuktikan pemilahan bebas; pada gen terpaut kelas rekombinan juga muncul tetapi jumlahnya jauh lebih sedikit.",
+     "misconception": "Adanya empat fenotipe dianggap pasti berarti pemilahan bebas."
+    },
+    {
+     "text": "Jumlah keturunan rekombinan pada data ini adalah 155.",
+     "truth": true,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Rekombinan adalah A_bb (80) dan aaB_ (75): 80 + 75 = 155."
+    },
+    {
+     "text": "Kelas A_B_ dan aabb adalah kelas parental.",
+     "truth": true,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Keduanya kelas terbanyak, berasal dari gamet AB dan ab yang tidak mengalami pertukaran."
+    },
+    {
+     "text": "Seandainya pindah silang tidak pernah terjadi, kelas A_bb dan aaB_ tetap muncul sama banyak dengan A_B_.",
+     "truth": false,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Tanpa pindah silang tidak terbentuk gamet Ab dan aB, sehingga kelas A_bb dan aaB_ tidak muncul sama sekali.",
+     "true_version": "Tanpa pindah silang, hanya kelas parental A_B_ dan aabb yang muncul.",
+     "misconception": "Kelas rekombinan dianggap muncul tanpa pindah silang."
+    }
+   ],
+   "explanation": "Bandingkan jumlah keempat kelas: dua kelas terbanyak adalah parental, dua tersedikit rekombinan. Kelas rekombinan hanya dapat berasal dari pindah silang."
+  },
+  {
+   "id": "bio.pautan.parental_rekombinan.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.parental_rekombinan"
+   ],
+   "stem": "Uji silang Ab/aB × ab/ab (induk heterozigot berfase trans) menghasilkan 1.000 keturunan: A_bb = 460, aaB_ = 440, A_B_ = 55, aabb = 45. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kelas rekombinan pada data ini adalah A_B_ dan aabb.",
+     "truth": true,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Kelas A_B_ dan aabb tersedikit; gamet AB dan ab terbentuk hanya lewat pindah silang pada induk Ab/aB."
+    },
+    {
+     "text": "Kelas A_B_ dan aabb yang sedikit kemungkinan besar muncul akibat mutasi, bukan pindah silang.",
+     "truth": false,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Kelas rekombinan pada gen terpaut muncul karena pindah silang yang terjadi pada frekuensi tertentu, bukan mutasi.",
+     "true_version": "Kelas keturunan yang sedikit pada uji silang gen terpaut adalah hasil pindah silang.",
+     "misconception": "Kelas dengan jumlah sedikit dianggap hasil mutasi."
+    },
+    {
+     "text": "Induk heterozigot pada data ini membawa alel dominan pada kromosom yang berbeda (Ab pada satu kromosom, aB pada yang lain).",
+     "truth": true,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Kelas terbanyak A_bb dan aaB_ berasal dari gamet Ab dan aB, jadi demikianlah susunan kromosom induk."
+    },
+    {
+     "text": "Selisih kelas A_B_ (55) dan aabb (45) menandakan kesalahan penghitungan, karena kedua kelas rekombinan harus persis sama jumlahnya.",
+     "truth": false,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Kedua kelas rekombinan diharapkan hampir sama, tetapi selisih kecil wajar akibat kebetulan pengambilan sampel.",
+     "true_version": "Dua kelas rekombinan diharapkan hampir sama, dan selisih kecil wajar karena kebetulan pengambilan sampel.",
+     "misconception": "Kelas yang diharapkan sama dianggap harus identik angkanya."
+    }
+   ],
+   "explanation": "Kelas parental dikenali dari jumlahnya yang terbanyak, dan itu bergantung pada susunan alel pada kromosom induk heterozigot."
+  },
+  {
+   "id": "bio.pautan.parental_rekombinan.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.parental_rekombinan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang kelas parental dan rekombinan pada uji silang gen terpaut dengan jarak kurang dari 50 cM.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kelas parental selalu A_B_ dan aabb, apa pun susunan alel pada induk heterozigot.",
+     "truth": false,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Kelas parental ditentukan oleh susunan alel induk; bila induk Ab/aB, parentalnya A_bb dan aaB_.",
+     "true_version": "Kelas parental adalah kelas dengan kombinasi alel yang sama seperti pada kromosom induk heterozigot, sehingga dapat A_B_ dan aabb atau A_bb dan aaB_.",
+     "misconception": "Kelas parental dianggap selalu yang dominan ganda dan resesif ganda."
+    },
+    {
+     "text": "Setiap kelas parental muncul lebih banyak daripada tiap kelas rekombinan.",
+     "truth": true,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Gamet parental terbentuk dari sel tanpa pertukaran dan dari separuh kromatid sel yang berpindah silang."
+    },
+    {
+     "text": "Kelas rekombinan selalu berfenotipe berbeda dari kedua induk.",
+     "truth": false,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Pada induk Ab/aB, kelas rekombinan A_B_ dan aabb berfenotipe sama seperti induk; rekombinan dikenali dari jumlahnya yang tersedikit.",
+     "true_version": "Kelas rekombinan dikenali dari jumlahnya yang tersedikit, dan fenotipenya dapat saja sama dengan fenotipe induk.",
+     "misconception": "Rekombinan dikira selalu tampak sebagai fenotipe baru."
+    },
+    {
+     "text": "Gamet parental hanya berasal dari sel meiosis yang sama sekali tidak mengalami pindah silang.",
+     "truth": false,
+     "atom": "bio.pautan.parental_rekombinan",
+     "why": "Sel yang berpindah silang pun menghasilkan dua gamet parental di samping dua rekombinan.",
+     "true_version": "Gamet parental juga berasal dari sel yang mengalami pindah silang, karena dua dari empat kromatid tetap parental.",
+     "misconception": "Sel yang berpindah silang dianggap hanya menghasilkan gamet rekombinan."
+    }
+   ],
+   "explanation": "Kelas parental dan rekombinan dibedakan dengan jumlahnya, bukan dengan tampilan fenotipe, dan kedua jenis gamet dapat berasal dari sel yang berpindah silang."
+  },
+  {
+   "id": "bio.pautan.frekuensi_rekombinasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.frekuensi_rekombinasi"
+   ],
+   "stem": "Uji silang AaBb × aabb (gen A dan B terpaut) menghasilkan 800 keturunan: A_B_ = 344, aabb = 336, A_bb = 64, aaB_ = 56. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi rekombinasi dihitung dengan membagi jumlah rekombinan dengan jumlah parental.",
+     "truth": false,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "Penyebutnya adalah seluruh keturunan, parental ditambah rekombinan.",
+     "true_version": "Frekuensi rekombinasi = rekombinan dibagi total keturunan × 100%.",
+     "misconception": "Penyebut dikira hanya kelas parental."
+    },
+    {
+     "text": "Frekuensi rekombinasi kedua gen adalah 15%.",
+     "truth": true,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "Rekombinan = 64 + 56 = 120; 120 ÷ 800 × 100% = 15%."
+    },
+    {
+     "text": "Frekuensi rekombinasi 15% berarti kedua gen berjarak 1,5 satuan peta.",
+     "truth": false,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "Satu persen rekombinasi sama dengan satu satuan peta, jadi 15% berarti 15 cM.",
+     "true_version": "Frekuensi rekombinasi 15% berarti jarak peta 15 cM.",
+     "misconception": "Persen dikonversi ke satuan peta dengan membaginya 10."
+    },
+    {
+     "text": "Bila percobaan diulang dengan keturunan dua kali lebih banyak dan proporsi tiap kelas sama, frekuensi rekombinasinya tetap.",
+     "truth": true,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "Frekuensi adalah perbandingan, sehingga tidak berubah bila semua jumlah digandakan."
+    }
+   ],
+   "explanation": "Hitung rekombinan, bagi dengan total keturunan, lalu kalikan 100%. Hasil persen itu langsung menjadi jarak dalam cM."
+  },
+  {
+   "id": "bio.pautan.frekuensi_rekombinasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.frekuensi_rekombinasi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang frekuensi rekombinasi dan satuan peta.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dua gen dengan frekuensi rekombinasi 12% terletak lebih dekat daripada dua gen dengan frekuensi rekombinasi 20%.",
+     "truth": true,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "Makin kecil frekuensi rekombinasi, makin dekat letak gen."
+    },
+    {
+     "text": "Uji silang yang menghasilkan 1.000 keturunan dengan 90 rekombinan menunjukkan jarak 9 cM.",
+     "truth": true,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "90 ÷ 1.000 × 100% = 9%, yaitu 9 cM."
+    },
+    {
+     "text": "Jarak 12 cM berarti ada 12 gen di antara kedua gen tersebut.",
+     "truth": false,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "Satuan peta menyatakan persen gamet rekombinan, bukan banyaknya gen di antaranya.",
+     "true_version": "Jarak 12 cM berarti 12% gamet atau keturunan bersifat rekombinan.",
+     "misconception": "Satuan peta dianggap hitungan jumlah gen."
+    },
+    {
+     "text": "Bila dua gen berjarak 12 cM, dari 500 keturunan uji silang diharapkan sekitar 60 keturunan rekombinan.",
+     "truth": true,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "12% × 500 = 60."
+    }
+   ],
+   "explanation": "Satu cM sama dengan satu persen rekombinasi, sehingga angka jarak dapat langsung diubah menjadi jumlah rekombinan yang diharapkan, dan sebaliknya."
+  },
+  {
+   "id": "bio.pautan.frekuensi_rekombinasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.frekuensi_rekombinasi"
+   ],
+   "stem": "Uji silang Ab/aB × ab/ab menghasilkan 500 keturunan: A_bb = 237, aaB_ = 243, A_B_ = 11, aabb = 9. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi rekombinasi kedua gen adalah 4%, setara 4 cM.",
+     "truth": true,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "Rekombinan = A_B_ + aabb = 11 + 9 = 20; 20 ÷ 500 × 100% = 4%."
+    },
+    {
+     "text": "Pembilang frekuensi rekombinasi pada data ini adalah A_bb dan aaB_ karena kedua kelas itu terbanyak.",
+     "truth": false,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "Pembilang adalah kelas rekombinan, yaitu kelas tersedikit (A_B_ dan aabb).",
+     "true_version": "Pembilang frekuensi rekombinasi adalah jumlah kelas rekombinan, yaitu A_B_ + aabb.",
+     "misconception": "Kelas terbanyak dikira kelas yang dijumlahkan."
+    },
+    {
+     "text": "Bila dua gen berjarak 4 cM, dari 2.500 keturunan uji silang diharapkan sekitar 10 keturunan rekombinan.",
+     "truth": false,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "4% × 2.500 = 100; angka 10 berasal dari 0,4%.",
+     "true_version": "Bila dua gen berjarak 4 cM, dari 2.500 keturunan diharapkan sekitar 100 rekombinan.",
+     "misconception": "Salah menempatkan koma desimal saat mengubah persen."
+    },
+    {
+     "text": "Jarak 4 cM berarti kedua gen dipisahkan oleh 4 pasang basa DNA.",
+     "truth": false,
+     "atom": "bio.pautan.frekuensi_rekombinasi",
+     "why": "cM mengukur frekuensi rekombinasi, bukan panjang fisik dalam pasang basa.",
+     "true_version": "Jarak 4 cM berarti 4% gamet rekombinan; jarak fisiknya tidak dinyatakan dengan angka itu.",
+     "misconception": "cM dianggap satuan panjang DNA."
+    }
+   ],
+   "explanation": "Pada induk berfase trans (Ab/aB), rekombinan adalah kelas tersedikit (A_B_ dan aabb), bukan kelas terbanyak (A_bb dan aaB_). Persen rekombinasi sama dengan cM."
+  },
+  {
+   "id": "bio.pautan.rf_maksimum.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.rf_maksimum"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang batas atas frekuensi rekombinasi.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dua gen yang sangat berjauhan pada satu kromosom dapat tampak memilah bebas pada uji silang.",
+     "truth": true,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Dengan banyak pindah silang di antaranya, frekuensi rekombinasi mendekati 50% dan rasio mendekati 1:1:1:1."
+    },
+    {
+     "text": "Dua gen yang sangat berjauhan pada satu kromosom dapat memiliki frekuensi rekombinasi 70% yang teramati langsung dari uji silang.",
+     "truth": false,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Rekombinan tidak lebih dari separuh gamet; nilai teramati di atas 50% tidak diharapkan.",
+     "true_version": "Frekuensi rekombinasi teramati pada uji silang tidak melebihi 50%.",
+     "misconception": "Makin jauh gen dikira makin besar frekuensi rekombinasi tanpa batas."
+    },
+    {
+     "text": "Frekuensi rekombinasi tidak melebihi 50% karena satu pindah silang hanya melibatkan dua dari empat kromatid pada tetrad.",
+     "truth": true,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Dua kromatid lain tetap parental, sehingga rekombinan maksimal separuh gamet."
+    },
+    {
+     "text": "Gen pada kromosom yang berbeda menghasilkan frekuensi rekombinasi 50% pada uji silang.",
+     "truth": true,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Pemilahan bebas memberi empat kelas sama banyak, dan rekombinannya separuh."
+    }
+   ],
+   "explanation": "Batas 50% mengikuti dari fakta bahwa hanya dua dari empat kromatid yang rekombinan pada tiap pindah silang. Rasio 1:1:1:1 muncul baik untuk gen berbeda kromosom maupun gen yang sangat jauh."
+  },
+  {
+   "id": "bio.pautan.rf_maksimum.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.rf_maksimum"
+   ],
+   "stem": "Uji silang AaBb × aabb menghasilkan 1.000 keturunan: A_B_ = 251, A_bb = 249, aaB_ = 252, aabb = 248. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dari data ini kelas parental dan rekombinan praktis tidak dapat dibedakan.",
+     "truth": true,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Tidak ada dua kelas yang jauh lebih banyak daripada dua kelas lain."
+    },
+    {
+     "text": "Hasil ini menunjukkan gen A dan B terpaut sangat erat.",
+     "truth": false,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Pautan erat memberi dua kelas terbanyak yang mencolok, bukan empat kelas sama banyak.",
+     "true_version": "Pautan erat menghasilkan dua kelas parental yang jauh lebih banyak; empat kelas sama banyak sesuai pemilahan bebas atau gen sangat berjauhan.",
+     "misconception": "Hasil sama banyak dianggap bukti pautan."
+    },
+    {
+     "text": "Bila gen A dan B ternyata berjarak 80 cM menurut penjumlahan jarak antar segmen pendek, rekombinan teramati langsung pada uji silang ini akan mencapai 80%.",
+     "truth": false,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Rekombinan teramati tidak melebihi 50%, berapa pun jarak peta hasil penjumlahan.",
+     "true_version": "Walaupun jarak peta hasil penjumlahan dapat lebih dari 50 cM, rekombinan teramati langsung tidak melebihi 50%.",
+     "misconception": "Jarak peta dikira sama dengan persen rekombinan teramati tanpa batas."
+    },
+    {
+     "text": "Hasil ini sesuai dengan pemilahan bebas antara gen A dan gen B.",
+     "truth": true,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Keempat kelas hampir sama banyak, rasio mendekati 1:1:1:1."
+    }
+   ],
+   "explanation": "Rasio 1:1:1:1 menunjukkan pemilahan bebas atau jarak yang sangat jauh; nilai rekombinan teramati dibatasi 50%."
+  },
+  {
+   "id": "bio.pautan.rf_maksimum.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.rf_maksimum"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang frekuensi rekombinasi dan pindah silang.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila di antara dua lokus terjadi pindah silang pada setiap sel meiosis, seluruh gamet (100%) rekombinan.",
+     "truth": false,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Dua dari empat kromatid tidak ikut bertukar, sehingga hanya separuh gamet rekombinan.",
+     "true_version": "Bila pindah silang terjadi pada setiap sel meiosis di antara dua lokus, 50% gamet rekombinan.",
+     "misconception": "Sel yang berpindah silang dianggap hanya menghasilkan gamet rekombinan."
+    },
+    {
+     "text": "Frekuensi rekombinasi teramati 60% pada uji silang menandakan kedua gen sangat berjauhan sehingga rekombinannya melampaui batas biasa.",
+     "truth": false,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Nilai 60% mengisyaratkan kelas parental dan rekombinan tertukar dalam penghitungan; rekombinan sebenarnya 40%.",
+     "true_version": "Frekuensi rekombinasi 60% menandakan kelas parental dan rekombinan salah diidentifikasi; frekuensi sebenarnya 40%.",
+     "misconception": "Nilai di atas 50% dianggap sah untuk gen berjauhan."
+    },
+    {
+     "text": "Bila di antara dua lokus terjadi satu pindah silang pada 30% sel meiosis, frekuensi rekombinasi teramati 30%.",
+     "truth": false,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Tiap sel yang berpindah silang hanya memberi 50% gamet rekombinan, sehingga RF = 30% × 50% = 15%.",
+     "true_version": "Bila pindah silang terjadi pada 30% sel meiosis, frekuensi rekombinasi sekitar 15%.",
+     "misconception": "Persen sel yang berpindah silang disamakan dengan persen gamet rekombinan."
+    },
+    {
+     "text": "Bila di antara dua lokus terjadi tepat satu pindah silang pada setiap sel meiosis, frekuensi gamet rekombinan sebesar 50%.",
+     "truth": true,
+     "atom": "bio.pautan.rf_maksimum",
+     "why": "Tiap sel menghasilkan dua gamet rekombinan dan dua parental."
+    }
+   ],
+   "explanation": "Hanya separuh gamet dari sel berpindah silang yang rekombinan, sehingga RF tidak lebih dari 50%, dan nilai teramati di atasnya menandakan kesalahan identifikasi kelas."
+  },
+  {
+   "id": "bio.pautan.cis_trans.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.cis_trans"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang fase gen terpaut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Individu AB/ab dan Ab/aB berbeda fenotipe: yang satu A_B_ dan yang lain tidak.",
+     "truth": false,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Keduanya heterozigot ganda sehingga sama-sama berfenotipe A_B_; perbedaannya terletak pada gamet yang dihasilkan.",
+     "true_version": "Individu cis dan trans sama-sama berfenotipe A_B_; perbedaan hanya tampak pada keturunannya.",
+     "misconception": "Fase dianggap mengubah fenotipe individu itu sendiri."
+    },
+    {
+     "text": "Fase cis berarti alel dominan A dan B terletak pada kromosom homolog yang berbeda.",
+     "truth": false,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Cis berarti kedua alel dominan berada pada kromosom yang sama; pada kromosom berbeda adalah trans.",
+     "true_version": "Fase cis berarti A dan B berada pada kromosom yang sama (AB/ab).",
+     "misconception": "Istilah cis dan trans tertukar."
+    },
+    {
+     "text": "F1 hasil persilangan AABB × aabb dengan kedua gen terpaut berfase cis (AB/ab).",
+     "truth": true,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Satu kromosom dari tetua pertama membawa AB dan kromosom dari tetua kedua membawa ab."
+    },
+    {
+     "text": "F1 hasil persilangan AAbb × aaBB dengan kedua gen terpaut berfase trans (Ab/aB).",
+     "truth": true,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Satu kromosom membawa Ab dan homolognya aB."
+    }
+   ],
+   "explanation": "Fase ditentukan oleh susunan alel pada kromosom yang diterima dari tetua, bukan oleh fenotipe individu heterozigot itu."
+  },
+  {
+   "id": "bio.pautan.cis_trans.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.cis_trans"
+   ],
+   "stem": "Gen A dan B terpaut dengan frekuensi rekombinasi 10%. Tentukan benar (B) atau salah (S) setiap pernyataan tentang individu heterozigot ganda AaBb.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Fase individu AaBb dapat dipastikan hanya dari fenotipenya, yaitu A_B_.",
+     "truth": false,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Fenotipe cis dan trans sama; fase diketahui dari tetua atau hasil uji silangnya.",
+     "true_version": "Fase diketahui dari genotipe tetua atau dari kelas terbanyak pada uji silang, bukan dari fenotipe individu itu.",
+     "misconception": "Fenotipe dianggap cukup untuk menentukan susunan alel pada kromosom."
+    },
+    {
+     "text": "Bila berfase cis, A_B_ dan aabb menjadi dua kelas terbanyak pada uji silang.",
+     "truth": true,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Gamet parental cis adalah AB dan ab."
+    },
+    {
+     "text": "Nilai frekuensi rekombinasi kedua gen sama, yaitu 10%, baik individu berfase cis maupun trans.",
+     "truth": true,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Frekuensi rekombinasi bergantung pada jarak gen, bukan pada fase."
+    },
+    {
+     "text": "Bila berfase trans, A_bb dan aaB_ menjadi dua kelas terbanyak pada uji silang.",
+     "truth": true,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Gamet parental trans adalah Ab dan aB."
+    }
+   ],
+   "explanation": "Fase hanya menentukan kelas mana yang menjadi parental; jarak gen dan frekuensi rekombinasi tidak berubah."
+  },
+  {
+   "id": "bio.pautan.cis_trans.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.cis_trans"
+   ],
+   "stem": "Tanaman AAbb disilangkan dengan aaBB; F1-nya (A dan B terpaut) diuji silang dengan aabb dan menghasilkan 1.000 keturunan: A_bb = 440, aaB_ = 430, A_B_ = 70, aabb = 60. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jarak peta A–B adalah 87 cM.",
+     "truth": false,
+     "atom": "bio.pautan.cis_trans",
+     "why": "87% berasal dari parental (870 ÷ 1.000); rekombinannya 70 + 60 = 130, yaitu 13%.",
+     "true_version": "Jarak peta A–B adalah 13 cM.",
+     "misconception": "Parental dihitung sebagai rekombinan karena mengira A_B_ dan aabb adalah parental."
+    },
+    {
+     "text": "F1 berfase trans.",
+     "truth": true,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Tetua AAbb memberi kromosom Ab dan tetua aaBB memberi kromosom aB."
+    },
+    {
+     "text": "Kelas parental pada uji silang ini adalah A_B_ dan aabb karena F1 berfenotipe A_B_.",
+     "truth": false,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Parental ditentukan oleh kromosom yang diwarisi F1 (Ab dan aB), bukan oleh fenotipe F1; kelas parentalnya A_bb dan aaB_.",
+     "true_version": "Kelas parental adalah A_bb dan aaB_, sesuai kromosom Ab dan aB pada F1.",
+     "misconception": "Kelas parental dikira sama dengan fenotipe F1."
+    },
+    {
+     "text": "Kelas A_B_ dan aabb muncul pada F1 ini karena mutasi.",
+     "truth": false,
+     "atom": "bio.pautan.cis_trans",
+     "why": "Kelas itu rekombinan hasil pindah silang pada F1 berfase trans.",
+     "true_version": "Kelas A_B_ dan aabb pada F1 trans adalah hasil pindah silang.",
+     "misconception": "Kelas yang sedikit dianggap hasil mutasi."
+    }
+   ],
+   "explanation": "Tetua P menentukan fase F1. Dari fase itulah kelas parental dan rekombinan pada uji silang dapat ditentukan."
+  },
+  {
+   "id": "bio.pautan.gamet_terpaut.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.gamet_terpaut"
+   ],
+   "stem": "Individu AB/ab dengan jarak peta A–B 16 cM menghasilkan gamet. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi gamet AB adalah 42%.",
+     "truth": true,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Parental total 84%, terbagi dua: AB = ab = 42%."
+    },
+    {
+     "text": "Frekuensi gamet Ab adalah 16%.",
+     "truth": false,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Total rekombinan 16% dibagi dua jenis (Ab dan aB), sehingga masing-masing 8%.",
+     "true_version": "Frekuensi gamet Ab adalah 8%, begitu pula aB.",
+     "misconception": "Seluruh persen rekombinasi diberikan kepada satu jenis gamet rekombinan."
+    },
+    {
+     "text": "Bila individu itu berfase trans (Ab/aB) dengan jarak sama, frekuensi gamet AB tetap 42%.",
+     "truth": false,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Pada fase trans, AB adalah rekombinan: 8%.",
+     "true_version": "Pada fase trans (Ab/aB), frekuensi gamet AB adalah 8%, sedangkan Ab dan aB masing-masing 42%.",
+     "misconception": "Fase dianggap tidak memengaruhi frekuensi tiap gamet."
+    },
+    {
+     "text": "Total gamet rekombinan adalah 16%.",
+     "truth": true,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Jarak 16 cM berarti 16% gamet rekombinan."
+    }
+   ],
+   "explanation": "Bagi jarak peta menjadi dua jenis rekombinan, sisanya menjadi dua jenis parental; fase menentukan jenis gamet mana yang parental."
+  },
+  {
+   "id": "bio.pautan.gamet_terpaut.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.gamet_terpaut"
+   ],
+   "stem": "Individu Ab/aB dengan jarak peta A–B 30 cM diuji silang dengan aabb. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Total gamet rekombinan adalah 30%.",
+     "truth": true,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Jarak 30 cM berarti 30% gamet rekombinan."
+    },
+    {
+     "text": "Frekuensi gamet ab adalah 35%.",
+     "truth": false,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Pada fase trans, ab adalah rekombinan, yaitu 30% ÷ 2 = 15%.",
+     "true_version": "Frekuensi gamet ab adalah 15%; yang 35% adalah Ab dan aB.",
+     "misconception": "Fase dikira cis sehingga ab dianggap parental."
+    },
+    {
+     "text": "Dari 2.000 keturunan uji silang diharapkan sekitar 700 berfenotipe A_bb.",
+     "truth": true,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Gamet Ab = 35%; 35% × 2.000 = 700."
+    },
+    {
+     "text": "Individu berfase cis dengan jarak 30 cM juga menghasilkan gamet AB sebesar 15%.",
+     "truth": false,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Pada fase cis, AB adalah parental: 35%.",
+     "true_version": "Individu berfase cis dengan jarak 30 cM menghasilkan gamet AB sebesar 35%.",
+     "misconception": "Fase dianggap tidak mengubah frekuensi gamet."
+    }
+   ],
+   "explanation": "Pada fase trans parentalnya Ab dan aB (masing-masing 35%) sedangkan AB dan ab rekombinan (masing-masing 15%)."
+  },
+  {
+   "id": "bio.pautan.gamet_terpaut.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.gamet_terpaut"
+   ],
+   "stem": "Individu AB/ab menghasilkan gamet AB = 47,5%, ab = 47,5%, Ab = 2,5%, aB = 2,5%. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gamet ab sama banyak dengan gamet AB.",
+     "truth": true,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Kedua gamet parental terbentuk sama banyak, masing-masing 47,5%."
+    },
+    {
+     "text": "Gamet Ab dan aB masing-masing 5%.",
+     "truth": false,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Total rekombinan 5% dibagi dua, sehingga masing-masing 2,5%.",
+     "true_version": "Gamet Ab dan aB masing-masing 2,5%.",
+     "misconception": "Jarak peta dijadikan frekuensi tiap jenis rekombinan."
+    },
+    {
+     "text": "Jarak peta antara gen A dan B adalah 5 cM.",
+     "truth": true,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Rekombinan = 2,5% + 2,5% = 5%, sama dengan 5 cM."
+    },
+    {
+     "text": "Dari 4.000 gamet diharapkan sekitar 3.800 gamet parental.",
+     "truth": true,
+     "atom": "bio.pautan.gamet_terpaut",
+     "why": "Parental = 95%; 95% × 4.000 = 3.800."
+    }
+   ],
+   "explanation": "Total rekombinan sama dengan jarak peta, dan tiap kelompok (parental atau rekombinan) dibagi dua sama banyak."
+  },
+  {
+   "id": "bio.pautan.peta_tiga_titik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.peta_tiga_titik"
+   ],
+   "stem": "Uji silang tiga titik (heterozigot ABC/abc × abc/abc) menghasilkan 1.000 keturunan: ABC = 390, abc = 380, ABc = 6, abC = 4, aBC = 42, Abc = 48, AbC = 70, aBc = 60. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Urutan gen pada kromosom adalah A–B–C, sesuai urutan penulisan huruf pada data.",
+     "truth": false,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "Urutan ditentukan dari kelas pindah silang ganda, bukan dari urutan penulisan; hanya gen C yang bertukar, sehingga C di tengah (A–C–B).",
+     "true_version": "Urutan gen adalah A–C–B; gen C di tengah.",
+     "misconception": "Urutan penulisan huruf dikira sama dengan urutan gen pada peta."
+    },
+    {
+     "text": "Jarak antara gen A dan gen C adalah 10 cM.",
+     "truth": true,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "(aBC 42 + Abc 48 + DCO 10) ÷ 1.000 × 100 = 10%."
+    },
+    {
+     "text": "Kelas ABc dan abC adalah kelas pindah silang ganda.",
+     "truth": true,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "Keduanya kelas tersedikit; masing-masing berbeda dari parental hanya pada gen C."
+    },
+    {
+     "text": "Jarak antara gen C dan gen B adalah 13 cM.",
+     "truth": false,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "Kelas pindah silang ganda juga rekombinan pada interval C–B: (70 + 60 + 10) ÷ 1.000 = 14%.",
+     "true_version": "Jarak C–B adalah 14 cM, dihitung dari pindah silang tunggal ditambah pindah silang ganda.",
+     "misconception": "Kelas pindah silang ganda tidak dimasukkan saat menghitung jarak tiap interval."
+    }
+   ],
+   "explanation": "Gen tengah ditemukan dari kelas pindah silang ganda, dan jarak tiap interval harus menyertakan kelas pindah silang ganda."
+  },
+  {
+   "id": "bio.pautan.peta_tiga_titik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.peta_tiga_titik"
+   ],
+   "stem": "Heterozigot XYZ/xyz diuji silang dengan xyz/xyz dan menghasilkan 1.000 keturunan: XYZ = 355, xyz = 345, XyZ = 4, xYz = 6, xYZ = 80, Xyz = 70, XYz = 60, xyZ = 80. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen yang berada di tengah adalah gen yang alelnya tidak berubah pada kelas pindah silang ganda.",
+     "truth": false,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "Pada pindah silang ganda justru alel gen tengah yang bertukar terhadap parental, sementara kedua gen terluar tetap.",
+     "true_version": "Gen tengah adalah gen yang alelnya bertukar pada kelas pindah silang ganda; di sini gen Y.",
+     "misconception": "Peran gen tengah dibalik dengan gen terluar."
+    },
+    {
+     "text": "Jarak antara gen Y dan gen Z adalah 15 cM.",
+     "truth": true,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "(60 + 80 + 10) ÷ 1.000 × 100 = 15%."
+    },
+    {
+     "text": "Frekuensi rekombinasi teramati antara gen X dan gen Z adalah 29%.",
+     "truth": true,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "Rekombinan X–Z hanya pindah silang tunggal: (80 + 70 + 60 + 80) ÷ 1.000 = 29%; pindah silang ganda tampak parental untuk gen terluar. Jarak peta X–Z = 16 + 15 = 31 cM."
+    },
+    {
+     "text": "Induk heterozigot berfase cis (XYZ/xyz).",
+     "truth": true,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "Dua kelas terbanyak, XYZ dan xyz, adalah parental."
+    }
+   ],
+   "explanation": "Gen tengah (Y) ditentukan dari kelas tersedikit. Frekuensi rekombinasi teramati gen terluar dihitung dari pindah silang tunggal saja, karena pada pindah silang ganda gen terluar tetap parental; jarak peta X–Z = 16 + 15 = 31 cM."
+  },
+  {
+   "id": "bio.pautan.peta_tiga_titik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.peta_tiga_titik"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pemetaan tiga titik dengan uji silang.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Uji silang terhadap heterozigot untuk tiga gen dapat menghasilkan delapan kelas fenotipe keturunan.",
+     "truth": true,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "Tiap gen memberi dua alel, sehingga 2 × 2 × 2 = 8 kombinasi."
+    },
+    {
+     "text": "Kelas pindah silang ganda adalah dua kelas terbanyak setelah kelas parental.",
+     "truth": false,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "Pindah silang ganda memerlukan dua kejadian sekaligus sehingga kelasnya paling sedikit.",
+     "true_version": "Kelas pindah silang ganda adalah dua kelas tersedikit.",
+     "misconception": "Pindah silang tunggal dan ganda dianggap sama sering."
+    },
+    {
+     "text": "Urutan gen ditentukan dengan membandingkan kelas parental dengan kelas pindah silang tunggal yang terbanyak.",
+     "truth": false,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "Perbandingan yang tepat adalah dengan kelas pindah silang ganda; gen yang berbeda dari parental pada kelas itu adalah gen tengah.",
+     "true_version": "Urutan gen ditentukan dengan membandingkan kelas parental dan kelas pindah silang ganda (tersedikit).",
+     "misconception": "Kelas pindah silang tunggal dikira cukup untuk menentukan gen tengah."
+    },
+    {
+     "text": "Rekombinasi antara dua gen terluar dihitung dari kelas pindah silang tunggal, karena pada kelas pindah silang ganda kedua gen terluar tetap berkombinasi seperti parental.",
+     "truth": true,
+     "atom": "bio.pautan.peta_tiga_titik",
+     "why": "Pada pindah silang ganda hanya gen tengah yang bertukar."
+    }
+   ],
+   "explanation": "Delapan kelas muncul dari tiga gen heterozigot, dan kelas tersedikit (pindah silang ganda) menentukan gen tengah."
+  },
+  {
+   "id": "bio.pautan.interferensi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.interferensi"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang koefisien koinsidensi dan interferensi dalam pemetaan tiga titik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Koefisien koinsidensi adalah perbandingan jumlah pindah silang ganda yang teramati dengan jumlah yang diharapkan.",
+     "truth": true,
+     "why": "Itulah definisi KK: teramati dibagi harapan.",
+     "atom": "bio.pautan.interferensi"
+    },
+    {
+     "text": "Interferensi dihitung sebagai 1 dikurangi koefisien koinsidensi.",
+     "truth": true,
+     "why": "I = 1 − KK.",
+     "atom": "bio.pautan.interferensi"
+    },
+    {
+     "text": "Interferensi bernilai 1 bila tidak ada satu pun individu pindah silang ganda yang teramati.",
+     "truth": true,
+     "why": "Tanpa DCO teramati, KK = 0 sehingga I = 1.",
+     "atom": "bio.pautan.interferensi"
+    },
+    {
+     "text": "Interferensi bernilai 0 berarti pindah silang ganda tidak pernah terjadi.",
+     "truth": false,
+     "why": "I = 0 berarti KK = 1: DCO teramati sama dengan harapan, jadi kedua daerah tidak saling menghambat.",
+     "true_version": "Interferensi bernilai 0 berarti pindah silang ganda terjadi sebanyak yang diharapkan, tanpa saling menghambat antardaerah.",
+     "misconception": "Mengira interferensi 0 sama dengan tidak ada pindah silang ganda (tertukar dengan I = 1).",
+     "atom": "bio.pautan.interferensi"
+    }
+   ],
+   "explanation": "KK membandingkan DCO nyata dengan DCO yang akan muncul bila dua daerah bebas; interferensi mengukur seberapa besar harapan itu tertekan. Ujung skalanya: I = 0 tanpa hambatan, I = 1 hambatan penuh."
+  },
+  {
+   "id": "bio.pautan.interferensi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.interferensi"
+   ],
+   "stem": "Pada tiga gen terpaut A, B, C, jarak A–B 10 cM dan B–C 20 cM. Dari 1.000 keturunan uji silang tiga titik, teramati 12 individu pindah silang ganda. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena interferensinya positif, pindah silang di satu daerah menurunkan peluang pindah silang di daerah sebelahnya.",
+     "truth": true,
+     "why": "I > 0 berarti DCO teramati lebih sedikit daripada harapan, yaitu ada hambatan antardaerah.",
+     "atom": "bio.pautan.interferensi"
+    },
+    {
+     "text": "Pindah silang ganda yang diharapkan diperoleh dengan menjumlahkan 10% dan 20%, jadi 300 individu.",
+     "truth": false,
+     "why": "Peluang kejadian bebas dikalikan, bukan dijumlahkan: 0,10 × 0,20 = 0,02.",
+     "true_version": "Pindah silang ganda yang diharapkan = 0,10 × 0,20 × 1.000 = 20 individu.",
+     "misconception": "Menjumlahkan frekuensi dua pindah silang tunggal untuk mendapat harapan DCO.",
+     "atom": "bio.pautan.interferensi"
+    },
+    {
+     "text": "Interferensinya sebesar 0,6.",
+     "truth": false,
+     "why": "KK = 12/20 = 0,6; interferensi = 1 − 0,6 = 0,4.",
+     "true_version": "Interferensinya 0,4; angka 0,6 adalah koefisien koinsidensi.",
+     "misconception": "Menukar koefisien koinsidensi dengan interferensi.",
+     "atom": "bio.pautan.interferensi"
+    },
+    {
+     "text": "Jumlah individu pindah silang ganda yang diharapkan adalah 20.",
+     "truth": true,
+     "why": "0,10 × 0,20 × 1.000 = 20.",
+     "atom": "bio.pautan.interferensi"
+    }
+   ],
+   "explanation": "Harapan DCO berasal dari perkalian frekuensi kedua daerah; hasil bagi teramati/harapan memberi KK, lalu I = 1 − KK."
+  },
+  {
+   "id": "bio.pautan.interferensi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.interferensi"
+   ],
+   "stem": "Tiga gen terpaut: jarak P–Q 10 cM dan Q–R 15 cM. Dari 2.000 keturunan uji silang tiga titik, teramati 21 individu pindah silang ganda. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pindah silang ganda yang diharapkan adalah 21 individu, sama dengan yang teramati.",
+     "truth": false,
+     "why": "Angka 21 adalah hasil pengamatan; yang diharapkan 0,10 × 0,15 × 2.000 = 30.",
+     "true_version": "Pindah silang ganda yang diharapkan adalah 30 individu, sedangkan yang teramati 21.",
+     "misconception": "Menganggap data teramati sebagai nilai harapan.",
+     "atom": "bio.pautan.interferensi"
+    },
+    {
+     "text": "Koefisien koinsidensinya 0,3.",
+     "truth": false,
+     "why": "KK = 21/30 = 0,7, bukan 0,3.",
+     "true_version": "Koefisien koinsidensinya 0,7.",
+     "misconception": "Menukar KK dengan interferensi.",
+     "atom": "bio.pautan.interferensi"
+    },
+    {
+     "text": "Karena interferensinya positif, pindah silang ganda teramati lebih banyak daripada yang diharapkan.",
+     "truth": false,
+     "why": "I positif berarti DCO teramati lebih sedikit daripada harapan.",
+     "true_version": "Karena interferensinya positif, pindah silang ganda teramati lebih sedikit daripada yang diharapkan.",
+     "misconception": "Mengira interferensi positif berarti pindah silang saling memudahkan.",
+     "atom": "bio.pautan.interferensi"
+    },
+    {
+     "text": "Interferensinya sebesar 0,3.",
+     "truth": true,
+     "why": "Harapan = 0,10 × 0,15 × 2.000 = 30; KK = 21/30 = 0,7; I = 0,3.",
+     "atom": "bio.pautan.interferensi"
+    }
+   ],
+   "explanation": "Hitung harapan DCO dengan mengalikan kedua RF, bagi dengan hasil pengamatan untuk KK, lalu kurangkan dari 1 untuk interferensi."
+  },
+  {
+   "id": "bio.pautan.morgan_drosophila.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.morgan_drosophila"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penelitian Morgan pada lalat buah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Morgan memakai Drosophila melanogaster dalam penelitian yang mendukung teori kromosom pewarisan.",
+     "truth": true,
+     "why": "Percobaan Morgan menghubungkan pewarisan sifat dengan kromosom kelamin pada lalat buah.",
+     "atom": "bio.pautan.morgan_drosophila"
+    },
+    {
+     "text": "Mendel membuktikan secara eksperimen bahwa gen terletak pada kromosom lewat percobaan pada kacang ercis.",
+     "truth": false,
+     "why": "Mendel tidak mengetahui kromosom; bukti eksperimen bahwa gen berada pada kromosom diberikan Morgan.",
+     "true_version": "Morgan, lewat percobaan pada lalat buah, memberikan bukti eksperimen bahwa gen terletak pada kromosom.",
+     "misconception": "Mengira teori kromosom pewarisan dibuktikan oleh Mendel.",
+     "atom": "bio.pautan.morgan_drosophila"
+    },
+    {
+     "text": "Mutan mata putih yang diteliti Morgan pertama kali ditemukan pada lalat jantan dan gennya tertaut kromosom X.",
+     "truth": true,
+     "why": "Pola pewarisan mata putih mengikuti pola kromosom X.",
+     "atom": "bio.pautan.morgan_drosophila"
+    },
+    {
+     "text": "Morgan menyimpulkan gen mata putih terletak pada autosom karena F2 menunjukkan perbandingan 3 : 1.",
+     "truth": false,
+     "why": "Semua lalat mata putih F2 jantan, sehingga pewarisan sifat mengikuti jenis kelamin, yaitu gen pada kromosom X.",
+     "true_version": "Morgan menyimpulkan gen mata putih tertaut kromosom X karena semua lalat mata putih F2 berkelamin jantan.",
+     "misconception": "Menyimpulkan lokasi gen dari rasio 3 : 1 saja, tanpa melihat sebaran jenis kelamin.",
+     "atom": "bio.pautan.morgan_drosophila"
+    }
+   ],
+   "explanation": "Kunci kesimpulan Morgan adalah kaitan antara sifat mata dan jenis kelamin, bukan sekadar rasio fenotipe."
+  },
+  {
+   "id": "bio.pautan.morgan_drosophila.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.morgan_drosophila"
+   ],
+   "stem": "Morgan mengawinkan jantan mata putih dengan betina mata merah galur murni. Mata putih resesif dan gennya tertaut X. Lalat F1 dikawinkan sesamanya. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jantan F1 mewarisi alel mata putih dari ayahnya.",
+     "truth": false,
+     "why": "Jantan menerima kromosom X dari ibunya dan Y dari ayahnya, sehingga X jantan F1 berasal dari betina mata merah.",
+     "true_version": "Jantan F1 menerima X dari ibunya (alel mata merah) dan tidak menerima X dari ayahnya.",
+     "misconception": "Mengira anak laki-laki/jantan mewarisi X dari ayah.",
+     "atom": "bio.pautan.morgan_drosophila"
+    },
+    {
+     "text": "Semua lalat mata putih pada F2 adalah jantan.",
+     "truth": true,
+     "why": "Satu-satunya genotipe mata putih F2 adalah XʷY.",
+     "atom": "bio.pautan.morgan_drosophila"
+    },
+    {
+     "text": "Semua lalat F1 bermata merah.",
+     "truth": true,
+     "why": "Betina F1 XᵂXʷ bermata merah dan jantan F1 XᵂY juga merah.",
+     "atom": "bio.pautan.morgan_drosophila"
+    },
+    {
+     "text": "Pada F2, perbandingan mata merah dengan mata putih adalah 3 : 1.",
+     "truth": true,
+     "why": "Dari XᵂXᵂ, XᵂXʷ, XᵂY, XʷY: tiga merah dan satu putih.",
+     "atom": "bio.pautan.morgan_drosophila"
+    }
+   ],
+   "explanation": "Penelusuran kromosom X lewat dua generasi menjelaskan seluruh hasil percobaan, termasuk mengapa lalat mata putih hanya jantan."
+  },
+  {
+   "id": "bio.pautan.morgan_drosophila.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.morgan_drosophila"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang Morgan dan lalat buah.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Morgan menerima Hadiah Nobel karena menemukan struktur DNA.",
+     "truth": false,
+     "why": "Nobel Morgan (1933) diberikan atas peran kromosom dalam pewarisan sifat; struktur DNA ditemukan Watson dan Crick.",
+     "true_version": "Morgan menerima Hadiah Nobel atas penemuan peran kromosom dalam pewarisan sifat.",
+     "misconception": "Mencampuradukkan Morgan dengan penemu struktur DNA.",
+     "atom": "bio.pautan.morgan_drosophila"
+    },
+    {
+     "text": "Lalat buah dipilih karena memiliki 23 pasang kromosom besar yang mudah diamati.",
+     "truth": false,
+     "why": "Lalat buah hanya memiliki 4 pasang kromosom; keunggulannya siklus hidup pendek dan keturunan banyak.",
+     "true_version": "Lalat buah dipilih karena siklus hidupnya pendek, keturunannya banyak, dan jumlah kromosomnya hanya 4 pasang.",
+     "misconception": "Menyamakan jumlah kromosom lalat buah dengan manusia.",
+     "atom": "bio.pautan.morgan_drosophila"
+    },
+    {
+     "text": "Percobaan Morgan menjadi bukti eksperimen bagi teori kromosom pewarisan dari Sutton dan Boveri.",
+     "truth": true,
+     "why": "Hasilnya menghubungkan satu gen dengan satu kromosom tertentu.",
+     "atom": "bio.pautan.morgan_drosophila"
+    },
+    {
+     "text": "Peta pautan pertama dibuat Mendel dari kacang ercis.",
+     "truth": false,
+     "why": "Peta pautan pertama dibuat tahun 1913 oleh Sturtevant, murid Morgan, pada lalat buah.",
+     "true_version": "Peta pautan pertama dibuat oleh Sturtevant, murid Morgan, berdasarkan data pindah silang pada lalat buah.",
+     "misconception": "Mengira pemetaan gen berasal dari kerja Mendel.",
+     "atom": "bio.pautan.morgan_drosophila"
+    }
+   ],
+   "explanation": "Sumbangan Morgan: lalat buah sebagai organisme model dan bukti bahwa gen berada pada kromosom; pemetaan gen dikembangkan murid-muridnya."
+  },
+  {
+   "id": "bio.pautan.determinasi_kelamin.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.determinasi_kelamin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sistem penentuan jenis kelamin.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada burung, betina bergenotipe kelamin ZW dan jantan ZZ.",
+     "truth": true,
+     "why": "Burung memakai sistem ZW; betina heterogametik.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    },
+    {
+     "text": "Pada burung, jenis kelamin keturunan ditentukan oleh sperma yang membawa kromosom Z atau W.",
+     "truth": false,
+     "why": "Burung jantan ZZ hanya menghasilkan sperma Z; yang menentukan kelamin keturunan adalah sel telur yang membawa Z atau W.",
+     "true_version": "Pada burung, jenis kelamin keturunan ditentukan oleh sel telur, karena betina ZW menghasilkan telur Z atau W.",
+     "misconception": "Menerapkan pola mamalia (gamet jantan menentukan) pada burung.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    },
+    {
+     "text": "Pada mamalia, betina memiliki kromosom kelamin XX dan jantan XY.",
+     "truth": true,
+     "why": "Itulah sistem XX–XY.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    },
+    {
+     "text": "Pada belalang, jantan bergenotipe kelamin XX dan betina XO.",
+     "truth": false,
+     "why": "Belalang betina XX; jantan hanya punya satu kromosom kelamin (XO).",
+     "true_version": "Pada belalang, betina XX dan jantan XO.",
+     "misconception": "Menukar kelamin pada sistem XO.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    }
+   ],
+   "explanation": "Pada tiap sistem, tentukan kelamin yang heterogametik (menghasilkan dua macam gamet); kelamin itulah yang menentukan jenis kelamin keturunan."
+  },
+  {
+   "id": "bio.pautan.determinasi_kelamin.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.determinasi_kelamin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penentuan jenis kelamin pada lebah madu.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Lebah jantan (drone) berkembang dari telur yang tidak dibuahi dan bersifat haploid.",
+     "truth": true,
+     "why": "Itulah ciri sistem haplodiploid.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    },
+    {
+     "text": "Lebah pekerja adalah betina diploid yang berkembang dari telur yang dibuahi.",
+     "truth": true,
+     "why": "Telur dibuahi menghasilkan zigot diploid betina.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    },
+    {
+     "text": "Lebah jantan tidak memiliki ayah, tetapi memiliki kakek dari pihak ibunya.",
+     "truth": true,
+     "why": "Ia berasal dari telur tak dibuahi sang ratu, sedangkan ratu memang punya ayah.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    },
+    {
+     "text": "Jenis kelamin lebah madu ditentukan oleh kromosom X dan Y seperti pada mamalia.",
+     "truth": false,
+     "why": "Lebah memakai sistem haplodiploid: jantan haploid, betina diploid.",
+     "true_version": "Jenis kelamin lebah madu ditentukan oleh jumlah set kromosom: haploid jantan, diploid betina.",
+     "misconception": "Mengira semua serangga memakai sistem XX–XY.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    }
+   ],
+   "explanation": "Pada lebah madu yang menentukan kelamin adalah jumlah set kromosom, bukan kromosom kelamin tertentu."
+  },
+  {
+   "id": "bio.pautan.determinasi_kelamin.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.determinasi_kelamin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang penentuan kelamin pada manusia dan Drosophila.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Orang berkariotipe XXY berjenis kelamin laki-laki karena memiliki kromosom Y.",
+     "truth": true,
+     "why": "Gen SRY pada Y memicu perkembangan testis walaupun ada dua X.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    },
+    {
+     "text": "Orang berkariotipe XO (sindrom Turner) berjenis kelamin laki-laki karena hanya memiliki satu kromosom kelamin.",
+     "truth": false,
+     "why": "Tanpa Y (tanpa SRY), perkembangan berjalan sebagai perempuan.",
+     "true_version": "Orang berkariotipe XO berjenis kelamin perempuan karena tidak memiliki kromosom Y.",
+     "misconception": "Mengira jumlah kromosom kelamin tunggal berarti laki-laki, seperti pada belalang.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    },
+    {
+     "text": "Pada Drosophila, lalat XXY berjenis jantan karena memiliki kromosom Y.",
+     "truth": false,
+     "why": "Kelamin Drosophila ditentukan rasio X : autosom, sehingga XXY betina.",
+     "true_version": "Pada Drosophila, lalat XXY berjenis betina karena kelamin ditentukan oleh rasio X : autosom.",
+     "misconception": "Menyamakan Drosophila dengan manusia: Y menentukan jantan.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    },
+    {
+     "text": "Pada manusia, jenis kelamin anak ditentukan oleh sel telur karena ibu yang menyumbang kromosom kelamin.",
+     "truth": false,
+     "why": "Ibu (XX) hanya menghasilkan telur X; ayah menghasilkan sperma X atau Y yang menentukan kelamin.",
+     "true_version": "Pada manusia, jenis kelamin anak ditentukan oleh sperma yang membawa X atau Y.",
+     "misconception": "Menganggap ibu menentukan kelamin anak.",
+     "atom": "bio.pautan.determinasi_kelamin"
+    }
+   ],
+   "explanation": "Pada manusia penentu kelamin adalah ada tidaknya Y (SRY), pada Drosophila rasio X : autosom, sehingga hasil XXY dan XO berbeda."
+  },
+  {
+   "id": "bio.pautan.tertaut_x.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tertaut_x"
+   ],
+   "stem": "Buta warna merah-hijau diwariskan secara resesif tertaut X. Seorang ibu pembawa menikah dengan laki-laki bermata normal. Tentukan benar (B) atau salah (S) setiap pernyataan tentang anak-anak mereka.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setengah dari anak perempuan mereka adalah pembawa.",
+     "truth": true,
+     "why": "Anak perempuan XᴺXᴺ atau XᴺXᶜ, masing-masing ½.",
+     "atom": "bio.pautan.tertaut_x"
+    },
+    {
+     "text": "Peluang anak pertama mereka seorang laki-laki buta warna adalah 1/2.",
+     "truth": false,
+     "why": "Peluang anak laki-laki ½, dan peluang ia buta warna ½; keduanya dikalikan: ¼.",
+     "true_version": "Peluang anak pertama mereka seorang laki-laki buta warna adalah 1/4.",
+     "misconception": "Mencampur peluang di antara anak laki-laki dengan peluang di antara semua anak.",
+     "atom": "bio.pautan.tertaut_x"
+    },
+    {
+     "text": "Tidak ada anak perempuan mereka yang buta warna.",
+     "truth": true,
+     "why": "Semua anak perempuan menerima Xᴺ dari ayah.",
+     "atom": "bio.pautan.tertaut_x"
+    },
+    {
+     "text": "Peluang seorang anak laki-laki mereka buta warna adalah 1/2.",
+     "truth": true,
+     "why": "Anak laki-laki menerima X dari ibu: setengah XᶜY, setengah XᴺY.",
+     "atom": "bio.pautan.tertaut_x"
+    }
+   ],
+   "explanation": "Tulis genotipe kedua orang tua, buat gamet, lalu pisahkan perhitungan menurut jenis kelamin anak."
+  },
+  {
+   "id": "bio.pautan.tertaut_x.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tertaut_x"
+   ],
+   "stem": "Hemofilia diwariskan secara resesif tertaut X. Seorang laki-laki penderita hemofilia menikah dengan perempuan normal homozigot. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila anak perempuan mereka menikah dengan laki-laki normal, setengah anak perempuannya menderita hemofilia.",
+     "truth": false,
+     "why": "Anak perempuan XᴴXʰ × XᴴY menghasilkan anak perempuan XᴴXᴴ atau XᴴXʰ, semua berfenotipe normal.",
+     "true_version": "Dari pernikahan itu tidak ada anak perempuan yang hemofilia; setengah anak laki-lakinya yang menderita.",
+     "misconception": "Menerapkan peluang anak laki-laki pada anak perempuan.",
+     "atom": "bio.pautan.tertaut_x"
+    },
+    {
+     "text": "Semua anak perempuan mereka adalah pembawa hemofilia.",
+     "truth": true,
+     "why": "Mereka menerima Xʰ dari ayah dan Xᴴ dari ibu.",
+     "atom": "bio.pautan.tertaut_x"
+    },
+    {
+     "text": "Cucu laki-laki dari anak perempuan mereka yang menikah dengan laki-laki normal pasti normal.",
+     "truth": false,
+     "why": "Anak perempuan pembawa (XᴴXʰ) menurunkan Xʰ kepada setengah anak laki-lakinya.",
+     "true_version": "Anak perempuan pembawa yang menikah dengan laki-laki normal memiliki peluang 1/2 untuk anak laki-laki hemofilia.",
+     "misconception": "Mengira sifat resesif tertaut X langsung hilang bila pasangan normal.",
+     "atom": "bio.pautan.tertaut_x"
+    },
+    {
+     "text": "Tidak ada anak mereka, laki-laki maupun perempuan, yang menderita hemofilia.",
+     "truth": true,
+     "why": "Anak laki-laki menerima Xᴴ dari ibu; anak perempuan menerima Xᴴ dari ibu.",
+     "atom": "bio.pautan.tertaut_x"
+    }
+   ],
+   "explanation": "Ayah menurunkan X-nya hanya kepada anak perempuan; alel resesif di X tersebut baru tampak pada anak perempuan bila ibunya juga membawa alel itu."
+  },
+  {
+   "id": "bio.pautan.tertaut_x.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tertaut_x"
+   ],
+   "stem": "Hemofilia diwariskan secara resesif tertaut X. Seorang ayah penderita hemofilia dan ibu pembawa hemofilia ingin memiliki anak. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang anak pertama mereka seorang laki-laki penderita hemofilia adalah 1/2.",
+     "truth": false,
+     "why": "Peluang laki-laki ½ × peluang laki-laki itu hemofilia ½ = ¼.",
+     "true_version": "Peluang anak pertama mereka seorang laki-laki penderita hemofilia adalah 1/4.",
+     "misconception": "Mengabaikan peluang jenis kelamin anak.",
+     "atom": "bio.pautan.tertaut_x"
+    },
+    {
+     "text": "Karena hemofilia resesif, anak laki-laki hanya dapat menderita bila kedua orang tuanya penderita.",
+     "truth": false,
+     "why": "Laki-laki hemizigot: ibu pembawa saja sudah cukup untuk menurunkan Xʰ.",
+     "true_version": "Anak laki-laki dapat menderita hemofilia walaupun ibunya hanya pembawa.",
+     "misconception": "Menerapkan syarat homozigot resesif autosom pada anak laki-laki.",
+     "atom": "bio.pautan.tertaut_x"
+    },
+    {
+     "text": "Peluang seorang anak perempuan mereka menderita hemofilia adalah 1/2.",
+     "truth": true,
+     "why": "Anak perempuan menerima Xʰ dari ayah, dan Xʰ atau Xᴴ dari ibu.",
+     "atom": "bio.pautan.tertaut_x"
+    },
+    {
+     "text": "Anak laki-laki penderita hemofilia dari pasangan ini menerima alel hemofilia dari ayahnya.",
+     "truth": false,
+     "why": "Anak laki-laki menerima Y dari ayah; X (beserta alel hemofilianya) berasal dari ibu.",
+     "true_version": "Anak laki-laki penderita hemofilia dari pasangan ini menerima alel hemofilia dari ibunya.",
+     "misconception": "Mengira ayah menurunkan X kepada anak laki-lakinya.",
+     "atom": "bio.pautan.tertaut_x"
+    }
+   ],
+   "explanation": "Hitung gamet ayah (Xʰ, Y) dan ibu (Xᴴ, Xʰ); anak laki-laki ditentukan oleh X dari ibu, anak perempuan oleh X dari kedua orang tua."
+  },
+  {
+   "id": "bio.pautan.tertaut_y.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tertaut_y"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang gen yang tertaut kromosom Y.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Perempuan dapat menjadi pembawa (carrier) gen tertaut Y tanpa menampakkannya.",
+     "truth": false,
+     "why": "Perempuan tidak memiliki kromosom Y, sehingga tidak membawa gen tertaut Y.",
+     "true_version": "Perempuan tidak memiliki kromosom Y, jadi tidak membawa maupun menurunkan gen tertaut Y.",
+     "misconception": "Menyamakan pewarisan tertaut Y dengan tertaut X resesif.",
+     "atom": "bio.pautan.tertaut_y"
+    },
+    {
+     "text": "Gen tertaut Y selalu memiliki alel pasangan pada kromosom X sehingga dapat bersifat resesif.",
+     "truth": false,
+     "why": "Bagian Y yang membawa gen seperti SRY tidak berpasangan dengan X; gen terekspresi sebagai hemizigot.",
+     "true_version": "Gen pada bagian Y yang tidak berpasangan dengan X tidak punya alel pasangan, sehingga tiap alel langsung terekspresi.",
+     "misconception": "Menganggap setiap gen di Y punya alel di X.",
+     "atom": "bio.pautan.tertaut_y"
+    },
+    {
+     "text": "Seorang ayah yang membawa gen tertaut Y menurunkannya kepada semua anak laki-lakinya.",
+     "truth": true,
+     "why": "Setiap anak laki-laki menerima Y dari ayahnya.",
+     "atom": "bio.pautan.tertaut_y"
+    },
+    {
+     "text": "Gen SRY terletak pada kromosom Y dan memicu perkembangan testis pada embrio manusia.",
+     "truth": true,
+     "why": "SRY (sex-determining region Y) berada di Y.",
+     "atom": "bio.pautan.tertaut_y"
+    }
+   ],
+   "explanation": "Pewarisan tertaut Y hanya mengikuti garis ayah ke anak laki-laki."
+  },
+  {
+   "id": "bio.pautan.tertaut_y.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tertaut_y"
+   ],
+   "stem": "Hipertrikosis telinga (rambut di daun telinga) dianggap diwariskan secara tertaut Y. Seorang laki-laki bertelinga berambut menikah dengan perempuan normal. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua anak laki-lakinya bertelinga berambut.",
+     "truth": true,
+     "why": "Setiap anak laki-laki menerima Y dari ayahnya.",
+     "atom": "bio.pautan.tertaut_y"
+    },
+    {
+     "text": "Tidak ada anak perempuannya yang bertelinga berambut.",
+     "truth": true,
+     "why": "Anak perempuan tidak menerima Y.",
+     "atom": "bio.pautan.tertaut_y"
+    },
+    {
+     "text": "Semua cucu laki-lakinya dari garis anak laki-lakinya juga bertelinga berambut.",
+     "truth": true,
+     "why": "Y diturunkan terus dari ayah ke anak laki-laki.",
+     "atom": "bio.pautan.tertaut_y"
+    },
+    {
+     "text": "Cucu laki-laki dari anak perempuannya akan bertelinga berambut.",
+     "truth": false,
+     "why": "Anak perempuan tidak membawa gen itu; cucu laki-laki menerima Y dari ayahnya, bukan dari kakeknya.",
+     "true_version": "Cucu laki-laki dari anak perempuannya tidak mewarisi gen itu, karena Y mereka berasal dari ayah mereka.",
+     "misconception": "Menganggap sifat tertaut Y melompat generasi lewat perempuan.",
+     "atom": "bio.pautan.tertaut_y"
+    }
+   ],
+   "explanation": "Ikuti Y: ayah → anak laki-laki → cucu laki-laki dari anak laki-laki; garis perempuan memutus pewarisan."
+  },
+  {
+   "id": "bio.pautan.tertaut_y.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tertaut_y"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pewarisan gen tertaut Y.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen tertaut Y menunjukkan pola menyilang: diwariskan dari kakek ke cucu laki-laki melalui anak perempuan.",
+     "truth": false,
+     "why": "Pola menyilang khas sifat tertaut X; gen tertaut Y diwariskan langsung dari ayah ke anak laki-laki.",
+     "true_version": "Gen tertaut X menunjukkan pola menyilang; gen tertaut Y diwariskan langsung dari ayah ke anak laki-laki.",
+     "misconception": "Mencampur pola tertaut Y dengan tertaut X.",
+     "atom": "bio.pautan.tertaut_y"
+    },
+    {
+     "text": "Gen SRY terletak pada kromosom X dan menentukan jenis kelamin perempuan.",
+     "truth": false,
+     "why": "SRY terletak pada Y dan memicu perkembangan laki-laki.",
+     "true_version": "Gen SRY terletak pada kromosom Y dan memicu perkembangan testis.",
+     "misconception": "Salah mengingat lokasi dan fungsi SRY.",
+     "atom": "bio.pautan.tertaut_y"
+    },
+    {
+     "text": "Perempuan berkariotipe 46,XX tidak memiliki gen tertaut Y.",
+     "truth": true,
+     "why": "Mereka tidak memiliki kromosom Y.",
+     "atom": "bio.pautan.tertaut_y"
+    },
+    {
+     "text": "Gen tertaut Y bersifat resesif sehingga hanya tampak jika ibu juga membawanya.",
+     "truth": false,
+     "why": "Ibu tidak punya Y; gen tertaut Y terekspresi pada setiap laki-laki yang membawanya.",
+     "true_version": "Gen tertaut Y tampak pada setiap laki-laki yang membawanya tanpa bergantung pada ibu.",
+     "misconception": "Menerapkan syarat homozigot resesif pada gen tertaut Y.",
+     "atom": "bio.pautan.tertaut_y"
+    }
+   ],
+   "explanation": "Pewarisan tertaut Y: hanya garis ayah–anak laki-laki, ekspresi langsung, perempuan tidak terlibat."
+  },
+  {
+   "id": "bio.pautan.dipengaruhi_kelamin.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.dipengaruhi_kelamin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang sifat dipengaruhi jenis kelamin dan sifat terbatas jenis kelamin.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada manusia, alel botak bersifat dominan pada wanita dan resesif pada pria.",
+     "truth": false,
+     "why": "Alel botak dominan pada pria dan resesif pada wanita.",
+     "true_version": "Alel botak dominan pada pria dan resesif pada wanita.",
+     "misconception": "Membalik dominansi alel botak menurut jenis kelamin.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    },
+    {
+     "text": "Sifat produksi susu pada sapi hanya tampak pada betina, namun pejantan membawa gennya dan dapat mewariskannya.",
+     "truth": true,
+     "why": "Itu sifat terbatas jenis kelamin; gen ada di kedua jenis kelamin.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    },
+    {
+     "text": "Sapi jantan tidak memiliki gen produksi susu sehingga tidak mewariskannya kepada anak betinanya.",
+     "truth": false,
+     "why": "Gen berada pada kromosom yang dimiliki kedua jenis kelamin; jantan hanya tidak mengekspresikannya.",
+     "true_version": "Sapi jantan membawa gen produksi susu dan mewariskannya kepada anak betinanya, walau tidak mengekspresikannya.",
+     "misconception": "Menganggap sifat yang tidak tampak berarti gen tidak ada.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    },
+    {
+     "text": "Kebotakan pola pria dikendalikan gen pada autosom, tetapi pengaruh alelnya berbeda pada pria dan wanita.",
+     "truth": true,
+     "why": "Ekspresi bergantung hormon kelamin, bukan lokasi gen pada kromosom kelamin.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    }
+   ],
+   "explanation": "Sifat dipengaruhi kelamin tampak pada kedua jenis kelamin dengan dominansi berbeda; sifat terbatas kelamin hanya tampak pada satu jenis kelamin."
+  },
+  {
+   "id": "bio.pautan.dipengaruhi_kelamin.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.dipengaruhi_kelamin"
+   ],
+   "stem": "Alel botak (B) dominan pada pria dan resesif pada wanita; alel b menentukan rambut normal. Seorang pria botak bergenotipe Bb menikah dengan wanita tidak botak bergenotipe Bb. Tentukan benar (B) atau salah (S) setiap pernyataan tentang anak mereka.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang seorang anak perempuan mereka botak adalah 1/4.",
+     "truth": true,
+     "why": "Hanya genotipe BB yang botak pada wanita.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    },
+    {
+     "text": "Peluang seorang anak laki-laki mereka botak adalah 3/4.",
+     "truth": true,
+     "why": "Anak laki-laki BB (¼) dan Bb (½) botak.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    },
+    {
+     "text": "Seorang ibu yang tidak botak pasti bergenotipe bb.",
+     "truth": false,
+     "why": "Wanita Bb tidak botak karena B resesif pada wanita.",
+     "true_version": "Wanita tidak botak dapat bergenotipe Bb ataupun bb.",
+     "misconception": "Mengira fenotipe normal wanita berarti homozigot resesif.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    },
+    {
+     "text": "Peluang seorang anak mereka botak, tanpa melihat jenis kelaminnya, adalah 3/4.",
+     "truth": false,
+     "why": "Rata-rata dari laki-laki ¾ dan perempuan ¼ adalah ½.",
+     "true_version": "Peluang seorang anak mereka botak, tanpa melihat jenis kelamin, adalah 1/2.",
+     "misconception": "Memakai peluang anak laki-laki untuk seluruh anak.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    }
+   ],
+   "explanation": "Pisahkan perhitungan untuk anak laki-laki dan perempuan; genotipe sama dapat memberi fenotipe berbeda pada kedua jenis kelamin."
+  },
+  {
+   "id": "bio.pautan.dipengaruhi_kelamin.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.dipengaruhi_kelamin"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) setiap pernyataan tentang pembedaan sifat dipengaruhi jenis kelamin dan sifat terbatas jenis kelamin.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat dipengaruhi jenis kelamin dikendalikan oleh gen pada kromosom X.",
+     "truth": false,
+     "why": "Sifat ini dikendalikan gen autosom; perbedaan ekspresinya karena hormon.",
+     "true_version": "Sifat dipengaruhi jenis kelamin dikendalikan gen pada autosom, dengan ekspresi dipengaruhi hormon kelamin.",
+     "misconception": "Menyamakan dipengaruhi jenis kelamin dengan tertaut X.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    },
+    {
+     "text": "Pada sifat dipengaruhi jenis kelamin, hormon kelamin tidak berperan dalam ekspresi gen.",
+     "truth": false,
+     "why": "Hormon kelamin (misalnya androgen) memengaruhi dominansi atau ekspresi alel.",
+     "true_version": "Pada sifat dipengaruhi jenis kelamin, hormon kelamin menentukan seberapa kuat alel diekspresikan.",
+     "misconception": "Mengira perbedaan ekspresi berasal dari alel yang berbeda, bukan lingkungan hormonal.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    },
+    {
+     "text": "Kebotakan pola pria termasuk sifat terbatas jenis kelamin karena hanya pria yang dapat botak.",
+     "truth": false,
+     "why": "Wanita bergenotipe BB juga botak; kebotakan ini dipengaruhi jenis kelamin, bukan terbatas.",
+     "true_version": "Kebotakan pola pria termasuk sifat dipengaruhi jenis kelamin karena wanita bergenotipe BB juga botak.",
+     "misconception": "Menganggap sifat yang lebih sering pada satu kelamin berarti terbatas pada kelamin itu.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    },
+    {
+     "text": "Pada sifat terbatas jenis kelamin, gennya ada pada kedua jenis kelamin tetapi hanya terekspresi pada salah satunya.",
+     "truth": true,
+     "why": "Itu definisinya.",
+     "atom": "bio.pautan.dipengaruhi_kelamin"
+    }
+   ],
+   "explanation": "Terbatas = hanya satu jenis kelamin yang menampakkan; dipengaruhi = kedua jenis kelamin dapat menampakkan dengan dominansi berbeda."
+  },
+  {
+   "id": "bio.pautan.drosophila_tanpa_pindah_silang.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.drosophila_tanpa_pindah_silang"
+   ],
+   "stem": "Pada lalat buah, alel B (badan abu-abu) dominan terhadap b (hitam), V (sayap panjang) dominan terhadap v (vestigial); kedua gen terpaut dengan jarak 17 cM. Tentukan benar (B) atau salah (S) setiap pernyataan tentang uji silang lalat heterozigot fase cis (BV/bv) dengan lalat bv/bv.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ketiadaan pindah silang pada jantan Drosophila hanya berlaku untuk kromosom X dan Y, sedangkan autosom jantan tetap berpindah silang.",
+     "truth": false,
+     "why": "Pada jantan Drosophila tidak ada pindah silang pada seluruh kromosom, termasuk autosom.",
+     "true_version": "Pada jantan Drosophila pindah silang tidak terjadi pada seluruh kromosom, termasuk autosom.",
+     "misconception": "Mengira ketiadaan pindah silang disebabkan sifat khusus X dan Y.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    },
+    {
+     "text": "Peta genetik Drosophila paling tepat dibuat dari uji silang jantan heterozigot karena pindah silang tidak mengganggu pengamatan.",
+     "truth": false,
+     "why": "Rekombinan hanya muncul dari betina heterozigot, sehingga jarak peta dihitung dari betina.",
+     "true_version": "Jarak peta Drosophila dihitung dari uji silang betina heterozigot, karena hanya betina yang menghasilkan gamet rekombinan.",
+     "misconception": "Mengira pindah silang adalah gangguan pada pemetaan, padahal rekombinan dipakai untuk menghitung jarak.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    },
+    {
+     "text": "Bila lalat heterozigot adalah jantan, keturunannya hanya terdiri atas dua fenotipe dengan perbandingan 1 : 1.",
+     "truth": true,
+     "why": "Jantan tidak berpindah silang, jadi hanya gamet BV dan bv.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    },
+    {
+     "text": "Bila lalat heterozigot adalah betina, keturunannya terdiri atas empat fenotipe dengan kelas rekombinan paling sedikit.",
+     "truth": true,
+     "why": "Betina berpindah silang sehingga timbul gamet Bv dan bV.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    }
+   ],
+   "explanation": "Pada Drosophila, rekombinasi meiosis hanya terjadi pada betina; uji silang jantan heterozigot menunjukkan pautan lengkap."
+  },
+  {
+   "id": "bio.pautan.drosophila_tanpa_pindah_silang.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.drosophila_tanpa_pindah_silang"
+   ],
+   "stem": "Pada lalat buah, B (abu-abu) dominan terhadap b (hitam), V (sayap panjang) dominan terhadap v (vestigial). Betina BV/bv dikawinkan dengan jantan bv/bv. Dari 2.000 keturunan diperoleh 830 abu-abu panjang, 830 hitam vestigial, 170 abu-abu vestigial, dan 170 hitam panjang. Tentukan benar (B) atau salah (S) setiap pernyataan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila yang diuji jantan BV/bv dikawinkan dengan betina bv/bv, frekuensi rekombinan yang teramati juga 17%.",
+     "truth": false,
+     "why": "Jantan tidak berpindah silang; tidak ada kelas rekombinan.",
+     "true_version": "Bila yang diuji jantan BV/bv, tidak ada rekombinan; keturunannya hanya abu-abu panjang dan hitam vestigial.",
+     "misconception": "Mengira pindah silang berlangsung sama pada kedua jenis kelamin.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    },
+    {
+     "text": "Kelas abu-abu panjang dan hitam vestigial adalah kelas parental karena paling banyak.",
+     "truth": true,
+     "why": "Kelas parental adalah yang terbanyak: 830 masing-masing.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    },
+    {
+     "text": "Frekuensi rekombinasi kedua gen adalah 17%.",
+     "truth": true,
+     "why": "(170 + 170)/2.000 = 0,17.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    },
+    {
+     "text": "Hasil uji silang ini menunjukkan kedua gen memilah bebas, karena muncul empat fenotipe.",
+     "truth": false,
+     "why": "Empat fenotipe tidak dalam rasio 1 : 1 : 1 : 1, melainkan kelas parental jauh lebih banyak, sehingga gen terpaut.",
+     "true_version": "Empat fenotipe dengan kelas parental jauh lebih banyak menunjukkan kedua gen terpaut, bukan bebas.",
+     "misconception": "Menganggap munculnya empat fenotipe saja membuktikan pemilahan bebas.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    }
+   ],
+   "explanation": "Kelas parental terbanyak, rekombinan dari betina heterozigot; frekuensi rekombinasi = rekombinan / total."
+  },
+  {
+   "id": "bio.pautan.drosophila_tanpa_pindah_silang.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.drosophila_tanpa_pindah_silang"
+   ],
+   "stem": "Pada lalat buah, B (abu-abu) dominan terhadap b (hitam), V (sayap panjang) dominan terhadap v (vestigial); kedua gen terpaut dengan frekuensi rekombinasi 17%. Jantan BV/bv dikawinkan dengan betina BV/bv. Tentukan benar (B) atau salah (S) setiap pernyataan tentang keturunannya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang keturunan hitam vestigial (bv/bv) adalah 20,75%.",
+     "truth": true,
+     "why": "Sperma bv 0,5 × telur bv 0,415 = 0,2075.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    },
+    {
+     "text": "Abu-abu vestigial dan hitam panjang masing-masing 4,25%.",
+     "truth": true,
+     "why": "Sperma bv 0,5 × telur rekombinan 0,085 = 0,0425.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    },
+    {
+     "text": "Peluang keturunan abu-abu panjang adalah 56,25%, seperti hasil persilangan dihibrid dengan pemilahan bebas.",
+     "truth": false,
+     "why": "Abu-abu panjang = 0,5 + 0,5 × 0,415 = 0,7075, yaitu 70,75%, bukan 56,25% seperti pada pemilahan bebas.",
+     "true_version": "Peluang keturunan abu-abu panjang adalah 70,75%.",
+     "misconception": "Memakai rasio Mendel 9 : 3 : 3 : 1 pada gen terpaut.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    },
+    {
+     "text": "Jika jantan juga berpindah silang dengan frekuensi yang sama, peluang bv/bv tetap 20,75%.",
+     "truth": false,
+     "why": "Peluangnya menjadi 0,415 × 0,415 ≈ 17,22%.",
+     "true_version": "Jika jantan juga berpindah silang dengan frekuensi yang sama, peluang bv/bv ≈ 17,22%.",
+     "misconception": "Mengira ketiadaan pindah silang jantan tidak memengaruhi frekuensi gamet jantan.",
+     "atom": "bio.pautan.drosophila_tanpa_pindah_silang"
+    }
+   ],
+   "explanation": "Gamet jantan hanya parental (BV, bv, masing-masing 0,5), sedangkan gamet betina: BV 0,415; bv 0,415; Bv 0,085; bV 0,085. Kalikan lalu jumlahkan kelas fenotipe."
+  },
+  {
+   "id": "bio.pautan.jarak_aditif.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.jarak_aditif"
+   ],
+   "stem": "Gen A, B, dan C tertaut dengan urutan A–B–C. Frekuensi rekombinasi A–B = 10%, B–C = 15%, dan A–C yang diukur langsung = 23%.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Selisih antara 25% (10% + 15%) dan 23% disebabkan oleh pindah silang ganda yang tidak terhitung sebagai rekombinan A–C.",
+     "truth": true,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Gamet hasil pindah silang ganda terhitung pada A–B dan B–C tetapi tidak pada A–C."
+    },
+    {
+     "text": "Gamet hasil pindah silang ganda di A–B dan B–C memiliki susunan alel A dan C yang sama dengan kromosom parental.",
+     "truth": true,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Dua pertukaran mengembalikan hubungan A dan C seperti semula; hanya alel B yang berpindah."
+    },
+    {
+     "text": "Karena 23% lebih kecil daripada 10% + 15%, urutan gen tidak mungkin A–B–C.",
+     "truth": false,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Pada urutan A–B–C, jarak A–C teramati memang lebih kecil daripada jumlahnya bila ada pindah silang ganda.",
+     "true_version": "Nilai A–C teramati yang lebih kecil daripada jumlah A–B dan B–C wajar pada urutan A–B–C karena adanya pindah silang ganda.",
+     "misconception": "Jarak rekombinasi harus selalu persis menjumlah, sehingga selisih dianggap menandakan urutan gen yang salah."
+    },
+    {
+     "text": "Frekuensi pindah silang ganda yang sebenarnya sama dengan selisih tersebut, yaitu 2%.",
+     "truth": false,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Tiap pindah silang ganda dihitung dua kali dalam jumlah (di A–B dan di B–C), sehingga selisih = 2 × frekuensinya.",
+     "true_version": "Selisih 2% sama dengan dua kali frekuensi pindah silang ganda, jadi pindah silang ganda sekitar 1%.",
+     "misconception": "Selisih dianggap sama dengan frekuensi pindah silang ganda; faktor dua karena terhitung ganda terlupakan."
+    }
+   ],
+   "explanation": "Pindah silang ganda mengembalikan susunan alel luar (A dan C), sehingga tidak terhitung pada jarak A–C langsung tetapi terhitung dua kali pada jumlah dua interval: RF(A–C) = RF(A–B) + RF(B–C) − 2 × (pindah silang ganda). Dari 25% − 23% = 2% diperoleh pindah silang ganda sekitar 1%."
+  },
+  {
+   "id": "bio.pautan.jarak_aditif.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.jarak_aditif"
+   ],
+   "stem": "Gen P, Q, R berurutan P–Q–R. Jarak P–Q = 12 cM dan Q–R = 18 cM. Frekuensi pindah silang ganda yang teramati adalah 1%.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi rekombinan teramati dua gen yang berjauhan selalu persis sama dengan jumlah frekuensi rekombinan interval-interval di antaranya.",
+     "truth": false,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Hanya bila tidak ada pindah silang ganda; bila ada, nilai teramati lebih kecil daripada jumlah.",
+     "true_version": "Frekuensi rekombinan teramati dua gen berjauhan sama dengan atau lebih kecil daripada jumlah interval di antaranya.",
+     "misconception": "Jarak peta dianggap selalu aditif sempurna pada data teramati."
+    },
+    {
+     "text": "Gamet hasil pindah silang ganda di P–Q dan Q–R selalu terhitung sebagai rekombinan P–R.",
+     "truth": false,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Gamet ini membawa alel P dan R dalam susunan parental, jadi bukan rekombinan P–R.",
+     "true_version": "Gamet hasil pindah silang ganda di P–Q dan Q–R tidak terhitung sebagai rekombinan P–R.",
+     "misconception": "Setiap pindah silang dianggap menghasilkan rekombinan untuk dua gen terluar, berapa pun jumlahnya."
+    },
+    {
+     "text": "Menjumlahkan jarak P–Q dan Q–R memberi perkiraan jarak P–R yang lebih mendekati jarak sebenarnya daripada frekuensi rekombinan P–R yang diukur langsung.",
+     "truth": true,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Pengukuran langsung gen yang berjauhan terlalu kecil karena pindah silang ganda tidak terdeteksi, sedangkan interval pendek hampir tidak dipengaruhi."
+    },
+    {
+     "text": "Frekuensi rekombinan P–R yang teramati adalah 28%.",
+     "truth": true,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "12% + 18% − 2 × 1% = 28%."
+    }
+   ],
+   "explanation": "Dengan jarak 12 dan 18 serta pindah silang ganda 1%, RF teramati P–R = 12 + 18 − 2(1) = 28%. Nilai ini lebih kecil daripada jumlah karena pindah silang ganda tidak terhitung pada P–R; itu sebabnya peta disusun dari interval pendek."
+  },
+  {
+   "id": "bio.pautan.jarak_aditif.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.jarak_aditif"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tentang aditivitas jarak peta pada gen tertaut berurutan X–Y–Z.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Jumlah jarak X–Y dan Y–Z biasanya lebih besar daripada frekuensi rekombinan X–Z yang diukur langsung.",
+     "truth": true,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Selisihnya adalah 2 kali frekuensi pindah silang ganda."
+    },
+    {
+     "text": "Bila X–Y = 20% dan Y–Z = 20% dan tidak terjadi pindah silang ganda, frekuensi rekombinan X–Z teramati adalah 20%.",
+     "truth": false,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Tanpa pindah silang ganda tidak ada yang dikurangkan, jadi 20% + 20% = 40%.",
+     "true_version": "Bila tidak ada pindah silang ganda, frekuensi rekombinan X–Z teramati adalah 40%.",
+     "misconception": "Dikira nilai gen terjauh sama dengan rata-rata atau nilai satu interval."
+    },
+    {
+     "text": "Jarak dua gen yang berdekatan lebih akurat daripada jarak dua gen yang berjauhan, sebab pindah silang ganda pada interval pendek jarang terjadi.",
+     "truth": true,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Peluang dua pindah silang dalam interval pendek sangat kecil sehingga rekombinan hampir tidak kurang dihitung."
+    },
+    {
+     "text": "Gamet hasil pindah silang ganda di X–Y dan Y–Z tidak terhitung dalam rekombinan X–Z yang teramati.",
+     "truth": true,
+     "atom": "bio.pautan.jarak_aditif",
+     "why": "Gamet itu memiliki kombinasi X dan Z parental."
+    }
+   ],
+   "explanation": "Jarak yang dijumlahkan dari interval pendek lebih andal. Pada pengukuran langsung gen berjauhan, pindah silang ganda membuat nilai teramati lebih kecil; tanpa pindah silang ganda nilainya sama dengan jumlah interval."
+  },
+  {
+   "id": "bio.pautan.hemizigot.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.hemizigot"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tentang hemizigot pada manusia untuk gen yang terletak pada bagian X yang tidak punya padanan di Y.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Laki-laki yang membawa satu alel buta warna pada kromosom X-nya adalah pembawa yang tampak normal.",
+     "truth": false,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Tanpa alel kedua yang menutupi, alel resesif itu langsung terekspresi.",
+     "true_version": "Laki-laki yang membawa satu alel buta warna pada X-nya buta warna.",
+     "misconception": "Laki-laki dikira bisa menjadi pembawa heterozigot seperti perempuan."
+    },
+    {
+     "text": "Laki-laki buta warna merah-hijau memiliki ibu yang pembawa atau penderita (selain akibat mutasi baru).",
+     "truth": true,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Satu-satunya X laki-laki berasal dari ibu."
+    },
+    {
+     "text": "Laki-laki hanya memiliki satu salinan gen tertaut X sehingga disebut hemizigot.",
+     "truth": true,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Laki-laki hanya punya satu X."
+    },
+    {
+     "text": "Sifat resesif tertaut X lebih sering pada perempuan karena perempuan memiliki dua kromosom X sehingga lebih banyak alel resesif.",
+     "truth": false,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Perempuan baru bergejala bila kedua X membawa alel resesif, sehingga lebih jarang.",
+     "true_version": "Sifat resesif tertaut X lebih sering pada laki-laki karena satu alel resesif sudah cukup.",
+     "misconception": "Jumlah X yang lebih banyak dikira meningkatkan peluang sifat resesif muncul."
+    }
+   ],
+   "explanation": "Hemizigot berarti hanya ada satu salinan gen, jadi alel pada satu-satunya X langsung menentukan fenotipe laki-laki. Karena itu laki-laki tidak bisa menjadi pembawa, dan sifat resesif tertaut X lebih sering terlihat pada laki-laki."
+  },
+  {
+   "id": "bio.pautan.hemizigot.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.hemizigot"
+   ],
+   "stem": "Pada populasi dalam kesetimbangan Hardy–Weinberg, frekuensi alel buta warna resesif tertaut X (Xc) adalah 0,1 dan alel normal 0,9.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sekitar 18% perempuan dalam populasi adalah pembawa.",
+     "truth": true,
+     "atom": "bio.pautan.hemizigot",
+     "why": "2pq = 2 × 0,9 × 0,1 = 0,18."
+    },
+    {
+     "text": "Sekitar 10% laki-laki dalam populasi buta warna.",
+     "truth": true,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Laki-laki hemizigot, jadi frekuensi penderita = q = 0,1."
+    },
+    {
+     "text": "Laki-laki buta warna sekitar dua kali lebih banyak daripada perempuan buta warna karena perempuan memiliki dua kromosom X.",
+     "truth": false,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Perbandingannya q : q² = 1 : q = 10 : 1.",
+     "true_version": "Dengan q = 0,1, laki-laki buta warna sekitar sepuluh kali lebih banyak daripada perempuan buta warna.",
+     "misconception": "Rasio jumlah X (satu berbanding dua) dikira sama dengan rasio penderita."
+    },
+    {
+     "text": "Laki-laki tidak dapat bergenotipe heterozigot untuk gen tertaut X yang tidak punya alel pada Y.",
+     "truth": true,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Mereka hanya punya satu alel."
+    }
+   ],
+   "explanation": "Untuk gen tertaut X: laki-laki penderita = q, perempuan penderita = q², perempuan pembawa = 2pq. Dengan q = 0,1: 10%, 1%, dan 18%. Rasio laki-laki : perempuan penderita = q : q² = 1 : q = 10 : 1."
+  },
+  {
+   "id": "bio.pautan.hemizigot.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.hemizigot"
+   ],
+   "stem": "Seorang perempuan normal pembawa hemofilia (XHXh) menikah dengan laki-laki normal (XHY).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang anak pertama (jenis kelamin belum diketahui) menderita hemofilia adalah 1/4.",
+     "truth": true,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Hanya XhY yang menderita: 1/2 (laki-laki) × 1/2 = 1/4."
+    },
+    {
+     "text": "Semua anak laki-laki mereka normal karena ayahnya normal.",
+     "truth": false,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Anak laki-laki mendapat X dari ibu; separuhnya menerima Xh dan menderita.",
+     "true_version": "Separuh anak laki-laki mereka menderita hemofilia karena menerima Xh dari ibu.",
+     "misconception": "Fenotipe ayah dikira menentukan fenotipe anak laki-laki."
+    },
+    {
+     "text": "Setiap anak laki-laki mereka menerima kromosom Y dari ayah dan kromosom X dari ibu.",
+     "truth": true,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Anak laki-laki selalu menerima Y dari ayah."
+    },
+    {
+     "text": "Peluang seorang anak perempuan mereka menjadi pembawa hemofilia adalah 1/4.",
+     "truth": false,
+     "atom": "bio.pautan.hemizigot",
+     "why": "Anak perempuan mendapat XH dari ayah dan X dari ibu: XHXH atau XHXh dengan peluang sama, jadi 1/2 untuk pembawa.",
+     "true_version": "Peluang seorang anak perempuan mereka menjadi pembawa hemofilia adalah 1/2 (1/4 dari seluruh anak).",
+     "misconception": "Peluang pada seluruh anak tertukar dengan peluang pada anak perempuan."
+    }
+   ],
+   "explanation": "Anak laki-laki hemizigot dan alel X-nya hanya dari ibu: XH atau Xh sama besar. Dari seluruh anak: XHXH, XHXh, XHY, XhY masing-masing 1/4, jadi anak penderita 1/4, tetapi peluang anak laki-laki menderita 1/2."
+  },
+  {
+   "id": "bio.pautan.tertaut_x_dominan.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tertaut_x_dominan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tentang sifat dominan tertaut X (alel D dominan, d normal).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat dominan tertaut X sering melompati generasi karena pembawa tampak normal.",
+     "truth": false,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Pembawa tak bergejala tidak ada pada sifat dominan; sifat tidak melompati generasi.",
+     "true_version": "Sifat dominan tertaut X umumnya muncul pada tiap generasi.",
+     "misconception": "Ciri pewarisan resesif (melompati generasi, pembawa) diterapkan pada sifat dominan."
+    },
+    {
+     "text": "Jika ayah penderita (XDY) menikah dengan ibu normal (XdXd), hanya separuh anak perempuannya menderita.",
+     "truth": false,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Semua anak perempuan menerima XD dari ayah.",
+     "true_version": "Semua anak perempuan dari ayah penderita dan ibu normal menderita.",
+     "misconception": "Peluang dikira mengikuti nisbah 1:1 seperti pada ibu heterozigot."
+    },
+    {
+     "text": "Perempuan heterozigot (XDXd) hanya menjadi pembawa dan tampak normal.",
+     "truth": false,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Alel D dominan sehingga XDXd menunjukkan sifat.",
+     "true_version": "Perempuan heterozigot (XDXd) menunjukkan sifat.",
+     "misconception": "Pola resesif tertaut X diterapkan pada sifat dominan."
+    },
+    {
+     "text": "Laki-laki penderita (XDY) tidak pernah menurunkan sifat tersebut kepada anak laki-lakinya.",
+     "truth": true,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Anak laki-laki menerima Y dari ayah."
+    }
+   ],
+   "explanation": "Satu alel dominan tertaut X cukup untuk menimbulkan sifat, sehingga tidak ada pembawa tak bergejala. Ayah penderita menurunkan XD ke semua anak perempuan dan Y ke semua anak laki-laki."
+  },
+  {
+   "id": "bio.pautan.tertaut_x_dominan.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tertaut_x_dominan"
+   ],
+   "stem": "Seorang perempuan penderita heterozigot (XDXd) menikah dengan laki-laki normal (XdY) untuk sifat dominan tertaut X.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Seorang anak laki-laki yang menderita menerima alel D dari ayahnya.",
+     "truth": false,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Ayah normal (XdY); alel D hanya dari ibu.",
+     "true_version": "Anak laki-laki penderita menerima alel D dari ibunya.",
+     "misconception": "Anak laki-laki dikira menerima X dari ayah."
+    },
+    {
+     "text": "Peluang seorang anak (jenis kelamin belum diketahui) menderita adalah 1/2.",
+     "truth": true,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "XDXd 1/4 dan XDY 1/4: total 1/2."
+    },
+    {
+     "text": "Anak perempuan mereka yang menderita pasti heterozigot (XDXd).",
+     "truth": true,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Anak perempuan menerima Xd dari ayah."
+    },
+    {
+     "text": "Peluang seorang anak perempuan mereka menderita adalah 3/4.",
+     "truth": false,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Anak perempuan XDXd atau XdXd dengan peluang sama: 1/2.",
+     "true_version": "Peluang seorang anak perempuan mereka menderita adalah 1/2.",
+     "misconception": "Nisbah 3:1 pada dominansi Mendel diterapkan pada silang tertaut X."
+    }
+   ],
+   "explanation": "Gamet ibu: XD atau Xd; gamet ayah: Xd atau Y. Empat zigot (XDXd, XdXd, XDY, XdY) masing-masing 1/4. Anak laki-laki hanya menerima X dari ibu dan anak perempuan menerima Xd dari ayah."
+  },
+  {
+   "id": "bio.pautan.tertaut_x_dominan.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tertaut_x_dominan"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tentang pewarisan dominan tertaut X.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pasangan normal (XdXd × XdY) dapat memiliki anak perempuan penderita karena ibunya pembawa alel D.",
+     "truth": false,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Perempuan normal tidak membawa alel D.",
+     "true_version": "Pasangan normal tidak memiliki anak penderita, kecuali karena mutasi baru.",
+     "misconception": "Konsep pembawa pada sifat resesif diterapkan pada sifat dominan."
+    },
+    {
+     "text": "Pada sifat dominan tertaut X yang langka, jumlah perempuan penderita kira-kira dua kali jumlah laki-laki penderita.",
+     "truth": true,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Perempuan punya dua X sehingga peluang membawa alel D sekitar dua kali."
+    },
+    {
+     "text": "Seorang laki-laki penderita pasti memiliki ibu penderita, kecuali sifat itu timbul dari mutasi baru.",
+     "truth": true,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Satu-satunya X laki-laki berasal dari ibu."
+    },
+    {
+     "text": "Perempuan penderita homozigot (XDXD) yang menikah dengan laki-laki normal memiliki semua anak penderita, baik laki-laki maupun perempuan.",
+     "truth": true,
+     "atom": "bio.pautan.tertaut_x_dominan",
+     "why": "Semua anak menerima XD dari ibu."
+    }
+   ],
+   "explanation": "Pada pewarisan dominan tertaut X, alel D selalu terlihat sehingga ada penderita di setiap garis pewarisan: laki-laki penderita mewarisi dari ibu, dan orang tua normal tidak menurunkan sifat."
+  },
+  {
+   "id": "bio.pautan.burung_zw.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.burung_zw"
+   ],
+   "stem": "Pada ayam, bulu belang (B) dominan terhadap tidak belang (b), keduanya tertaut Z (jantan ZZ, betina ZW). Ayam jantan tidak belang (ZbZb) disilangkan dengan betina belang (ZBW).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua anak jantan berbulu belang.",
+     "truth": true,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Anak jantan menerima Zb dari ayah dan ZB dari ibu (ZBZb), dan B dominan."
+    },
+    {
+     "text": "Anak betina menerima alel B dari induk betinanya.",
+     "truth": false,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Anak betina menerima W dari ibu; Z-nya dari ayah.",
+     "true_version": "Anak betina menerima Z dari ayah, bukan dari induk betinanya.",
+     "misconception": "Pewarisan dianggap seperti gen autosom."
+    },
+    {
+     "text": "Semua keturunan F1 berbulu belang karena alel B dominan.",
+     "truth": false,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Anak betina ZbW tidak memiliki alel B.",
+     "true_version": "Anak jantan belang dan anak betina tidak belang.",
+     "misconception": "Dominansi dianggap menutupi pola tertaut jenis kelamin."
+    },
+    {
+     "text": "Ayam betina tidak dapat menjadi pembawa (carrier) tersembunyi alel resesif tertaut Z.",
+     "truth": true,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Betina hanya memiliki satu Z, sehingga alel resesif langsung tampak dan tidak ada genotipe heterozigot."
+    }
+   ],
+   "explanation": "Pada ayam, ibu menurunkan Z hanya ke anak jantan, sedangkan anak betina menerima Z dari ayah. Karena itu pada silang ini anak jantan belang dan anak betina tidak belang."
+  },
+  {
+   "id": "bio.pautan.burung_zw.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.burung_zw"
+   ],
+   "stem": "Ayam jantan belang heterozigot (ZBZb) disilangkan dengan betina tidak belang (ZbW). Belang (B) dominan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Anak jantan tidak belang (ZbZb) tidak mungkin muncul karena induk jantannya belang.",
+     "truth": false,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Anak jantan yang menerima Zb dari ayah dan Zb dari ibu berbulu tidak belang.",
+     "true_version": "Separuh anak jantan tidak belang (ZbZb).",
+     "misconception": "Fenotipe dominan satu induk dianggap menutup kemungkinan genotipe resesif pada anak."
+    },
+    {
+     "text": "Setiap anak betina menerima kromosom Z dari induk jantan dan kromosom W dari induk betina.",
+     "truth": true,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Pada burung, betina ZW sehingga Z anak betina dari ayah dan W dari ibu."
+    },
+    {
+     "text": "Induk jantan menghasilkan dua jenis gamet, ZB dan Zb, dengan peluang sama.",
+     "truth": true,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Jantan ZBZb membentuk gamet ZB dan Zb sama banyak."
+    },
+    {
+     "text": "Semua anak betina tidak belang karena ibunya tidak belang.",
+     "truth": false,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Anak betina menerima Z dari ayah: ZB atau Zb.",
+     "true_version": "Separuh anak betina belang dan separuh tidak belang.",
+     "misconception": "Anak betina dikira meniru fenotipe induk betina."
+    }
+   ],
+   "explanation": "Ayah ZBZb memberi Z ke semua anak, ibu ZbW memberi Zb ke anak jantan dan W ke anak betina. Hasil: ZBZb, ZbZb, ZBW, ZbW masing-masing 1/4."
+  },
+  {
+   "id": "bio.pautan.burung_zw.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.burung_zw"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tentang pewarisan tertaut Z pada ayam.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Persilangan resiprok pada gen tertaut Z selalu menghasilkan keturunan dengan fenotipe yang sama.",
+     "truth": false,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Pada gen tertaut Z hasilnya berbeda.",
+     "true_version": "Persilangan resiprok pada gen tertaut Z dapat menghasilkan fenotipe berbeda.",
+     "misconception": "Pewarisan dianggap autosom."
+    },
+    {
+     "text": "Betina belang (ZBW) × jantan belang homozigot (ZBZB) menghasilkan sebagian anak betina tidak belang.",
+     "truth": false,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Jantan ZBZB hanya menghasilkan gamet ZB dan anak betina menerima Z dari ayah, jadi semua anak betina ZBW berbulu belang.",
+     "true_version": "Betina belang × jantan belang homozigot menghasilkan semua anak belang.",
+     "misconception": "Dikira alel B pada betina hemizigot tidak diteruskan, sehingga sebagian anak betina kehilangan sifat belang."
+    },
+    {
+     "text": "Alel resesif tertaut Z lebih sering tampak pada ayam betina daripada jantan.",
+     "truth": true,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Betina hemizigot; jantan harus homozigot resesif."
+    },
+    {
+     "text": "Ayam jantan menurunkan Z hanya ke anak jantan dan betina menurunkan Z hanya ke anak betina.",
+     "truth": false,
+     "atom": "bio.pautan.burung_zw",
+     "why": "Jantan menurunkan Z ke semua anak; betina menurunkan Z hanya ke anak jantan.",
+     "true_version": "Ayam jantan menurunkan Z ke semua anak, betina menurunkan Z hanya ke anak jantan.",
+     "misconception": "Pola XY mamalia diterapkan pada burung."
+    }
+   ],
+   "explanation": "Persilangan tertaut Z berbeda dengan autosom: ayah menurunkan Z ke semua anak, ibu menurunkan Z hanya ke anak jantan. Gen resesif lebih sering tampak pada betina karena hemizigot."
+  },
+  {
+   "id": "bio.pautan.kiasma.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.kiasma"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tentang pindah silang dan kiasma pada meiosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pindah silang pada manusia hanya terjadi pada pembentukan sel telur perempuan, tidak pada spermatogenesis.",
+     "truth": false,
+     "atom": "bio.pautan.kiasma",
+     "why": "Pada manusia, pindah silang terjadi pada meiosis laki-laki maupun perempuan.",
+     "true_version": "Pindah silang terjadi pada meiosis laki-laki maupun perempuan.",
+     "misconception": "Pada Drosophila jantan tidak terjadi pindah silang, lalu digeneralisasi ke semua jantan."
+    },
+    {
+     "text": "Pindah silang terjadi antara kromatid bukan saudara dari dua kromosom homolog.",
+     "truth": true,
+     "atom": "bio.pautan.kiasma",
+     "why": "Pertukaran melibatkan satu kromatid dari tiap kromosom homolog."
+    },
+    {
+     "text": "Pindah silang terjadi pada metafase I ketika tetrad berjajar di bidang pembelahan.",
+     "truth": false,
+     "atom": "bio.pautan.kiasma",
+     "why": "Pindah silang berlangsung pada profase I (pakiten), bukan metafase I.",
+     "true_version": "Pindah silang terjadi pada profase I.",
+     "misconception": "Tahap meiosis tertukar."
+    },
+    {
+     "text": "Pindah silang terjadi antara kedua kromatid saudara dari kromosom yang sama.",
+     "truth": false,
+     "atom": "bio.pautan.kiasma",
+     "why": "Kromatid saudara identik; pertukaran tidak menghasilkan rekombinan.",
+     "true_version": "Pindah silang yang menghasilkan rekombinan terjadi antara kromatid bukan saudara.",
+     "misconception": "Kromatid saudara dikira ikut bertukar secara efektif."
+    }
+   ],
+   "explanation": "Pindah silang terjadi pada profase I, antara kromatid bukan saudara dari kromosom homolog. Pada manusia berlangsung pada kedua jenis kelamin."
+  },
+  {
+   "id": "bio.pautan.kiasma.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.kiasma"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tentang kiasma dan tetrad.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pertukaran segmen terjadi di telofase I ketika kromosom telah mencapai kutub.",
+     "truth": false,
+     "atom": "bio.pautan.kiasma",
+     "why": "Pindah silang terjadi pada profase I, jauh sebelum telofase I.",
+     "true_version": "Pindah silang terjadi pada profase I, bukan telofase I.",
+     "misconception": "Tahap meiosis tertukar."
+    },
+    {
+     "text": "Pasangan kromosom homolog berpasangan (sinapsis) sebelum pindah silang terjadi.",
+     "truth": true,
+     "atom": "bio.pautan.kiasma",
+     "why": "Pindah silang hanya dapat terjadi setelah homolog berpasangan membentuk tetrad."
+    },
+    {
+     "text": "Jumlah kiasma pada satu bivalen selalu tepat satu.",
+     "truth": false,
+     "atom": "bio.pautan.kiasma",
+     "why": "Jumlah kiasma pada satu bivalen minimal satu dan dapat lebih dari satu, terutama pada kromosom panjang.",
+     "true_version": "Satu bivalen memiliki minimal satu kiasma dan dapat lebih dari satu.",
+     "misconception": "Satu bivalen dikira hanya punya satu kiasma."
+    },
+    {
+     "text": "Satu pindah silang tunggal dalam satu tetrad menghasilkan dua kromatid rekombinan dan dua kromatid parental.",
+     "truth": true,
+     "atom": "bio.pautan.kiasma",
+     "why": "Hanya dua dari empat kromatid yang bertukar segmen."
+    }
+   ],
+   "explanation": "Sinapsis membentuk tetrad dahulu; pindah silang tunggal melibatkan dua kromatid dan hasilnya setengah rekombinan, setengah parental."
+  },
+  {
+   "id": "bio.pautan.kiasma.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.kiasma"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tentang kiasma.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kiasma terbentuk pada meiosis II saat kromatid saudara berpisah.",
+     "truth": false,
+     "atom": "bio.pautan.kiasma",
+     "why": "Kiasma terbentuk pada profase I meiosis I; pada meiosis II tidak ada pasangan homolog.",
+     "true_version": "Kiasma terbentuk pada profase I.",
+     "misconception": "Meiosis I dan II tertukar."
+    },
+    {
+     "text": "Kiasma tampak di bawah mikroskop sebagai bentuk X pada tahap diploten.",
+     "truth": true,
+     "atom": "bio.pautan.kiasma",
+     "why": "Kiasma adalah titik persilangan kromatid tempat pindah silang terjadi; tampak sebagai X."
+    },
+    {
+     "text": "Pertukaran antara kromatid saudara tidak menghasilkan kombinasi alel baru karena urutannya identik.",
+     "truth": true,
+     "atom": "bio.pautan.kiasma",
+     "why": "Kromatid saudara memiliki urutan alel yang identik."
+    },
+    {
+     "text": "Kiasma membantu menahan kromosom homolog tetap berpasangan sampai anafase I.",
+     "truth": true,
+     "atom": "bio.pautan.kiasma",
+     "why": "Kiasma menautkan homolog sehingga keduanya tidak terpisah sebelum anafase I."
+    }
+   ],
+   "explanation": "Kiasma adalah titik silang antara kromatid bukan saudara pada profase I; menjaga bivalen hingga anafase I."
+  },
+  {
+   "id": "bio.pautan.pautan_vs_bebas.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pautan_vs_bebas"
+   ],
+   "stem": "Silang uji AaBb × aabb menghasilkan 1.000 keturunan: AB 392, ab 388, Ab 108, aB 112.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kelas AB dan ab terbanyak karena AB dan ab bersifat dominan terhadap Ab dan aB.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Kelas terbanyak adalah parental karena gen terpaut diwariskan bersama, bukan karena dominansi.",
+     "true_version": "Kelas AB dan ab terbanyak karena merupakan kelas parental (gen terpaut diwariskan bersama).",
+     "misconception": "Jumlah kelas dikira ditentukan oleh dominansi."
+    },
+    {
+     "text": "Bila A dan B memilah bebas, hasil yang diharapkan adalah dua kelas besar dan dua kelas kecil.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Pemilahan bebas memberi empat kelas sama banyak; dua besar dan dua kecil adalah ciri pautan.",
+     "true_version": "Bila A dan B memilah bebas, hasil diharapkan empat kelas sama banyak (masing-masing sekitar 250).",
+     "misconception": "Nisbah silang uji gen terpaut dianggap berlaku untuk gen bebas."
+    },
+    {
+     "text": "Frekuensi rekombinasi antara A dan B adalah 22%.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "(108 + 112)/1.000 = 22%."
+    },
+    {
+     "text": "Data tersebut menunjukkan gen A dan B terpaut.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Dua kelas parental jauh lebih banyak daripada dua kelas rekombinan, bukan sama banyak."
+    }
+   ],
+   "explanation": "Dua kelas besar (parental) dan dua kecil (rekombinan) menunjukkan pautan. RF = 220/1.000 = 22%."
+  },
+  {
+   "id": "bio.pautan.pautan_vs_bebas.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pautan_vs_bebas"
+   ],
+   "stem": "Silang uji dihibrid AaBb × aabb menghasilkan empat fenotipe dengan jumlah 101, 99, 98, dan 102 (total 400).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Frekuensi rekombinasi pada data ini sekitar 25% karena tiap kelas berjumlah 25%.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Dua kelas rekombinan bersama berjumlah sekitar setengah dari total, jadi RF sekitar 50%, bukan 25%.",
+     "true_version": "Frekuensi rekombinasi pada data ini sekitar 50%.",
+     "misconception": "Persentase satu kelas dikira sama dengan RF."
+    },
+    {
+     "text": "Hasil sesuai nisbah 1:1:1:1 dan konsisten dengan pemilahan bebas.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Empat kelas mendekati 100 dari 400, yaitu 1:1:1:1."
+    },
+    {
+     "text": "Hasil ini membuktikan kedua gen terletak pada kromosom yang berbeda.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Dua gen yang sangat berjauhan pada kromosom yang sama juga memberi RF mendekati 50% dan nisbah 1:1:1:1.",
+     "true_version": "Hasil ini tidak membuktikan kromosom berbeda.",
+     "misconception": "Pemilahan bebas dikira selalu berarti kromosom berbeda."
+    },
+    {
+     "text": "Nisbah 1:1:1:1 pada silang uji berarti dihibrid hanya membentuk dua jenis gamet.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Nisbah 1:1:1:1 berarti dihibrid membentuk empat jenis gamet sama banyak.",
+     "true_version": "Nisbah 1:1:1:1 berarti empat jenis gamet sama banyak.",
+     "misconception": "Jumlah jenis gamet dikira dua, padahal pemilahan bebas menghasilkan empat jenis."
+    }
+   ],
+   "explanation": "1:1:1:1 menandakan empat gamet sama banyak, RF sekitar 50%, tidak membuktikan kromosom berbeda."
+  },
+  {
+   "id": "bio.pautan.pautan_vs_bebas.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pautan_vs_bebas"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tentang membedakan pautan dan pemilahan bebas dari silang uji.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada gen terpaut yang rapat, kelas terbanyak pada silang uji adalah kelas parental.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Gamet rekombinan hanya terbentuk dari pindah silang yang jarang, sehingga parental terbanyak."
+    },
+    {
+     "text": "Pada pemilahan bebas, silang uji menghasilkan empat fenotipe dengan frekuensi sama.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Pemilahan bebas memberi empat gamet sama banyak, sehingga empat fenotipe sama banyak."
+    },
+    {
+     "text": "Pada gen terpaut dengan frekuensi rekombinasi 10%, silang uji menghasilkan nisbah mendekati 1:1:1:1.",
+     "truth": false,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Parental 90% (45% + 45%) dan rekombinan 10% (5% + 5%), jadi 9:9:1:1.",
+     "true_version": "Pada gen terpaut dengan RF 10%, silang uji menghasilkan nisbah mendekati 45:45:5:5, yaitu 9:9:1:1.",
+     "misconception": "Gen yang terpaut dikira tetap menghasilkan empat kelas sama banyak."
+    },
+    {
+     "text": "Dua gen yang sangat berjauhan pada kromosom yang sama dapat tampak memilah bebas pada silang uji.",
+     "truth": true,
+     "atom": "bio.pautan.pautan_vs_bebas",
+     "why": "Pindah silang hampir selalu terjadi di antara keduanya sehingga RF mendekati 50%."
+    }
+   ],
+   "explanation": "Nisbah silang uji menunjukkan jarak: 1:1:1:1 pada 50%, 9:9:1:1 pada 10%."
+  },
+  {
+   "id": "bio.pautan.kucing_kaliko.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.kucing_kaliko"
+   ],
+   "stem": "Tentukan benar (B) atau salah (S) tentang kucing berbulu belang oranye-hitam (tortoiseshell/kaliko).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kucing jantan normal (XY) tidak berbulu belang oranye-hitam karena hanya memiliki satu alel untuk warna tersebut.",
+     "truth": true,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Kucing jantan hanya punya satu X sehingga hanya satu alel untuk warna oranye atau bukan oranye."
+    },
+    {
+     "text": "Dalam satu sel kulit kucing kaliko, kedua alel (oranye dan hitam) aktif bersama.",
+     "truth": false,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Salah satu X dinonaktifkan pada tiap sel, sehingga hanya satu alel yang aktif dalam satu sel.",
+     "true_version": "Dalam satu sel hanya satu alel yang aktif.",
+     "misconception": "Warna campuran dianggap hasil ekspresi dua alel dalam sel yang sama."
+    },
+    {
+     "text": "Kucing betina kaliko dapat dihasilkan oleh induk betina oranye (XOXO) dan jantan oranye (XOY).",
+     "truth": false,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Dua induk oranye hanya menghasilkan anak XOXO atau XOY, semuanya oranye.",
+     "true_version": "Anak betina belang oranye-hitam memerlukan satu alel O dan satu alel o, sehingga salah satu induk harus membawa o.",
+     "misconception": "Warna campuran dikira tidak memerlukan alel o."
+    },
+    {
+     "text": "Kucing jantan kaliko yang langka umumnya berkariotipe XXY.",
+     "truth": true,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Jantan XXY memiliki dua X sehingga dapat mengalami inaktivasi X dan memiliki dua alel berbeda."
+    }
+   ],
+   "explanation": "Pola belang butuh dua alel berbeda dan satu X nonaktif acak per sel, sehingga hampir selalu betina."
+  },
+  {
+   "id": "bio.pautan.kucing_kaliko.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.kucing_kaliko"
+   ],
+   "stem": "Seekor kucing betina oranye (XOXO) kawin dengan jantan hitam (XoY).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bercak hitam pada anak betina lebih luas daripada bercak oranye karena X dari ayah selalu aktif.",
+     "truth": false,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Pemilihan X yang dinonaktifkan acak dan tidak bergantung pada asal X dari ayah atau ibu.",
+     "true_version": "Pada kucing, X yang dinonaktifkan dipilih acak, sehingga luas bercak tidak ditentukan oleh asal X.",
+     "misconception": "X dari ayah dikira selalu aktif sehingga warna ayah mendominasi."
+    },
+    {
+     "text": "Semua anak betina berwarna belang oranye-hitam.",
+     "truth": true,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Anak betina XOXo membawa alel oranye dan hitam, sehingga belang."
+    },
+    {
+     "text": "Anak jantan berwarna hitam seperti ayahnya karena ayah memberi kromosom X kepada anak jantan.",
+     "truth": false,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Anak jantan menerima Y dari ayah dan X dari ibu (XOY), sehingga berwarna oranye.",
+     "true_version": "Anak jantan berwarna oranye.",
+     "misconception": "Anak jantan dikira menerima X ayah."
+    },
+    {
+     "text": "Pola bercak pada tiap anak betina dapat berbeda karena inaktivasi X terjadi acak.",
+     "truth": true,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Setiap sel memilih X yang dinonaktifkan secara acak sehingga pola bercak berbeda antar individu."
+    }
+   ],
+   "explanation": "Anak betina XOXo belang, anak jantan XOY oranye; bercak ditentukan oleh inaktivasi acak."
+  },
+  {
+   "id": "bio.pautan.kucing_kaliko.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.kucing_kaliko"
+   ],
+   "stem": "Kucing betina belang oranye-hitam (XOXo) kawin dengan jantan hitam (XoY).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Peluang anak pertama (jenis kelamin belum diketahui) berwarna oranye adalah 1/2.",
+     "truth": false,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Hanya XOY yang oranye: 1/4 dari seluruh anak (1/2 dari anak jantan).",
+     "true_version": "Peluang anak pertama berwarna oranye adalah 1/4.",
+     "misconception": "Peluang pada anak jantan tertukar dengan peluang pada seluruh anak."
+    },
+    {
+     "text": "Anak jantan dapat berbulu belang oranye-hitam karena ibunya belang.",
+     "truth": false,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Anak jantan XOY atau XoY memiliki satu X sehingga tidak belang.",
+     "true_version": "Anak jantan berkariotipe normal berwarna oranye atau hitam, tidak belang.",
+     "misconception": "Pola belang induk dikira diwariskan langsung ke anak jantan."
+    },
+    {
+     "text": "Di antara anak betina, kucing belang oranye-hitam dan kucing hitam memiliki peluang sama.",
+     "truth": true,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Anak betina XOXo (belang) dan XoXo (hitam) sama-sama 1/2 dari anak betina."
+    },
+    {
+     "text": "Alel oranye pada anak jantan oranye berasal dari ayah.",
+     "truth": false,
+     "atom": "bio.pautan.kucing_kaliko",
+     "why": "Anak jantan menerima Y dari ayah; X-nya, termasuk XO, berasal dari ibu.",
+     "true_version": "Alel oranye anak jantan berasal dari ibu.",
+     "misconception": "Anak jantan dikira menerima X dari ayah."
+    }
+   ],
+   "explanation": "Ibu XOXo, ayah XoY: XOXo, XoXo, XOY, XoY masing-masing 1/4."
+  },
+  {
+   "id": "bio.pautan.pindah_silang_mitosis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pindah_silang_mitosis"
+   ],
+   "stem": "Pindah silang mitosis pada sel somatik individu heterozigot, seperti yang diteliti Curt Stern pada Drosophila.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pindah silang mitosis pada individu heterozigot dapat menghasilkan sel anak yang homozigot untuk lokus yang semula heterozigot.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Inilah hilangnya heterozigositas akibat pertukaran segmen distal."
+    },
+    {
+     "text": "Pindah silang mitosis hanya terjadi antara kromatid saudara dari kromosom yang sama.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Perubahan genotipe sel anak mensyaratkan pertukaran antara kromatid bukan saudara dari homolog.",
+     "true_version": "Pindah silang mitosis yang mengubah genotipe terjadi antara kromatid bukan saudara dari kromosom homolog.",
+     "misconception": "Dikira pertukaran kromatid saudara sudah cukup untuk menghasilkan sel homozigot."
+    },
+    {
+     "text": "Karena terjadi pada sel somatik, alel rekombinan yang dihasilkan tidak diwariskan kepada keturunan lewat gamet.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Sel somatik tidak membentuk gamet, sehingga hasilnya terbatas pada klon sel itu."
+    },
+    {
+     "text": "Pindah silang mitosis sama sering terjadinya dengan pindah silang meiosis karena keduanya melibatkan kromatid bukan saudara.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Pada mitosis kejadiannya sangat jarang.",
+     "true_version": "Pindah silang mitosis jauh lebih jarang daripada pindah silang meiosis.",
+     "misconception": "Karena mekanismenya mirip, frekuensinya dianggap sama."
+    }
+   ],
+   "explanation": "Pindah silang mitosis adalah peristiwa langka pada sel somatik, melibatkan kromatid bukan saudara dari homolog, dan dapat membuat sel anak homozigot dari induk heterozigot; karena somatik, hasilnya tidak masuk gamet."
+  },
+  {
+   "id": "bio.pautan.pindah_silang_mitosis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pindah_silang_mitosis"
+   ],
+   "stem": "Betina Drosophila heterozigot pada kromosom X: satu X membawa y (kuning, resesif) dan sn⁺, X lainnya membawa y⁺ dan sn (singed, resesif). Urutan lokus: sentromer–y–sn. Pada sel epidermis terjadi pindah silang mitosis pada fase G2 antara sentromer dan lokus y.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila kedua kromatid rekombinan terpisah ke sel anak yang berbeda, terbentuk satu sel anak homozigot y dan satu sel anak homozigot sn, sehingga muncul bercak kembar kuning dan singed berdampingan.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Pola pemisahan ini menghasilkan dua klon homozigot yang berbeda."
+    },
+    {
+     "text": "Betina heterozigot itu tampak berfenotipe normal, karena y dan sn resesif; bercak mutan baru tampak setelah sel menjadi homozigot.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Alel resesif tersembunyi selama sel masih heterozigot."
+    },
+    {
+     "text": "Bercak singed tunggal tanpa pasangan kuning hanya dapat muncul dari mutasi baru.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Pindah silang di antara y dan sn pada fase trans memberi klon homozigot sn tanpa pasangan kuning.",
+     "true_version": "Bercak singed tunggal juga dapat muncul dari pindah silang mitosis antara lokus y dan sn.",
+     "misconception": "Setiap bercak mutan tunggal dianggap pasti berasal dari mutasi."
+    },
+    {
+     "text": "Bila kedua alel resesif berada pada fase cis (y sn pada satu X, y⁺ sn⁺ pada X lainnya), pindah silang yang sama tetap menghasilkan bercak kembar kuning dan singed.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Pada fase cis, satu sel anak homozigot y sn dan sisternya homozigot tipe liar, yang tidak tampak.",
+     "true_version": "Pada fase cis, pindah silang yang sama menghasilkan satu bercak yang kuning sekaligus singed, berdampingan dengan jaringan normal.",
+     "misconception": "Dikira fase alel tidak memengaruhi hasil pindah silang mitosis."
+    }
+   ],
+   "explanation": "Bercak kembar hanya muncul bila penanda resesif dalam fase trans dan pindah silang terjadi di antara sentromer dan penanda dengan pemisahan kromatid yang tepat."
+  },
+  {
+   "id": "bio.pautan.pindah_silang_mitosis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pindah_silang_mitosis"
+   ],
+   "stem": "Mengenai mekanisme dan makna pindah silang mitosis.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pindah silang mitosis dapat berperan dalam hilangnya heterozigositas pada sel tumor, misalnya salinan fungsional gen penekan tumor digantikan salinan mutan sehingga sel homozigot mutan.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Ini mekanisme klasik hilangnya alel normal, mis. pada retinoblastoma."
+    },
+    {
+     "text": "Bila kedua kromatid rekombinan hasil pindah silang mitosis terbawa ke sel anak yang sama, selalu terbentuk bercak kembar.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Pemisahan seperti itu membuat kedua sel anak tetap heterozigot seperti induknya.",
+     "true_version": "Bila kedua kromatid rekombinan terbawa ke sel anak yang sama, kedua sel anak tetap heterozigot dan tidak tampak bercak kembar.",
+     "misconception": "Dikira setiap pindah silang mitosis otomatis menghasilkan sel homozigot."
+    },
+    {
+     "text": "Bercak kembar muncul dari pindah silang yang terjadi pada fase G1, sebelum DNA direplikasi.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Sebelum replikasi, setiap homolog hanya satu kromatid; pertukarannya tidak dapat menghasilkan sel anak homozigot.",
+     "true_version": "Bercak kembar muncul dari pindah silang pada fase G2, setelah DNA direplikasi, ketika tiap homolog terdiri atas dua kromatid.",
+     "misconception": "Dikira pindah silang sebelum replikasi sudah cukup menghasilkan klon homozigot."
+    },
+    {
+     "text": "Pindah silang mitosis hanya mungkin terjadi pada Drosophila, sebab pada organisme lain kromosom homolog tidak pernah berdekatan pada sel somatik.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Peristiwa ini tercatat pada jamur seperti Aspergillus dan Saccharomyces serta pada sel somatik manusia.",
+     "true_version": "Pindah silang mitosis terjadi pada banyak organisme, termasuk jamur dan sel somatik manusia.",
+     "misconception": "Dikira temuan Stern pada lalat hanya berlaku khusus untuk lalat."
+    }
+   ],
+   "explanation": "Pindah silang mitosis terjadi di banyak organisme dan baru menghasilkan sel homozigot bila terjadi pada G2 dengan pemisahan kromatid yang tepat; ia berkaitan dengan hilangnya heterozigositas pada tumor."
+  },
+  {
+   "id": "bio.pautan.pindah_silang_mitosis.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.pindah_silang_mitosis"
+   ],
+   "stem": "Tentang hasil pindah silang mitosis pada betina Drosophila heterozigot trans y sn⁺ / y⁺ sn (urutan sentromer–y–sn).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pindah silang mitosis yang terjadi di sebelah distal kedua lokus penanda tidak menghasilkan bercak mutan, sebab kedua penanda tetap heterozigot.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Pertukaran hanya menukar ujung kromosom di luar penanda."
+    },
+    {
+     "text": "Pada fase trans, pindah silang mitosis yang tepat dapat menghasilkan dua klon sel bersebelahan, masing-masing homozigot untuk satu alel resesif berbeda.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Itulah bercak kembar."
+    },
+    {
+     "text": "Bercak kembar terbentuk karena nondisjunction kromosom pada mitosis.",
+     "truth": false,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Nondisjunction menghasilkan aneuploidi, bukan klon homozigot yang berdampingan.",
+     "true_version": "Bercak kembar terbentuk karena pindah silang mitosis diikuti pemisahan kromatid pola tertentu, bukan karena nondisjunction.",
+     "misconception": "Setiap perubahan fenotipe sel somatik dikira akibat salah pisah kromosom."
+    },
+    {
+     "text": "Lokus yang lebih jauh dari sentromer lebih sering menjadi homozigot lewat pindah silang mitosis daripada lokus yang dekat sentromer.",
+     "truth": true,
+     "atom": "bio.pautan.pindah_silang_mitosis",
+     "why": "Semakin panjang daerah antara sentromer dan lokus, semakin besar peluang pertukaran di daerah itu."
+    }
+   ],
+   "explanation": "Hilangnya heterozigositas lewat pindah silang bergantung pada posisi pertukaran relatif terhadap sentromer dan penanda serta cara kromatid dipisahkan."
+  },
+  {
+   "id": "bio.pautan.lod_score.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.lod_score"
+   ],
+   "stem": "Skor LOD (logarithm of the odds) dipakai untuk menguji keterpautan dua lokus pada silsilah manusia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Skor LOD sebesar 3 berarti peluang keterpautan hanya 3 kali lebih besar daripada peluang tidak terpaut.",
+     "truth": false,
+     "atom": "bio.pautan.lod_score",
+     "why": "Karena logaritma basis 10, skor 3 berarti nisbah 10³ = 1.000 : 1.",
+     "true_version": "Skor LOD 3 berarti nisbah peluang 1.000 : 1 untuk terpaut dibanding tidak terpaut.",
+     "misconception": "Skor LOD dianggap langsung berupa nisbah peluang, bukan logaritmanya."
+    },
+    {
+     "text": "Skor LOD dari beberapa keluarga tidak boleh dijumlahkan karena jumlah anak tiap keluarga berbeda.",
+     "truth": false,
+     "atom": "bio.pautan.lod_score",
+     "why": "Peluang antarkeluarga dikalikan, sehingga logaritmanya dijumlahkan pada θ yang sama.",
+     "true_version": "Skor LOD dari keluarga yang berbeda pada θ yang sama dijumlahkan.",
+     "misconception": "Dikira ukuran keluarga yang berbeda melarang penggabungan skor."
+    },
+    {
+     "text": "Skor LOD adalah logaritma basis 10 dari perbandingan peluang data pada frekuensi rekombinasi θ tertentu terhadap peluang data bila kedua lokus tidak terpaut (θ = 0,5).",
+     "truth": true,
+     "atom": "bio.pautan.lod_score",
+     "why": "Itu definisi skor LOD."
+    },
+    {
+     "text": "Skor LOD sebesar −2 atau lebih rendah pada suatu θ lazim dipakai sebagai dasar menyingkirkan keterpautan pada nilai θ tersebut.",
+     "truth": true,
+     "atom": "bio.pautan.lod_score",
+     "why": "Ambang konvensional penyingkiran adalah −2."
+    }
+   ],
+   "explanation": "LOD adalah logaritma nisbah peluang: ambang +3 untuk menerima keterpautan, −2 untuk menyingkirkannya, dan skor antarkeluarga dijumlahkan."
+  },
+  {
+   "id": "bio.pautan.lod_score.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.lod_score"
+   ],
+   "stem": "Dalam suatu silsilah terdapat 20 meiosis informatif (fase diketahui) dengan 2 rekombinan, sehingga θ dugaan = 0,10. Skor LOD = r·log₁₀θ + (n−r)·log₁₀(1−θ) + n·log₁₀2.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada θ = 0,10 skor LOD data ini sekitar 3,2, melampaui ambang 3.",
+     "truth": true,
+     "atom": "bio.pautan.lod_score",
+     "why": "2(−1) + 18(−0,0458) + 20(0,3010) ≈ 3,20."
+    },
+    {
+     "text": "Pada θ = 0,30 skor LOD data ini sekitar 2,2, lebih rendah daripada pada θ = 0,10.",
+     "truth": true,
+     "atom": "bio.pautan.lod_score",
+     "why": "2(−0,5229) + 18(−0,1549) + 6,0206 ≈ 2,19."
+    },
+    {
+     "text": "Pada θ = 0,5 skor LOD data ini bernilai 1, karena peluang tiap meiosis adalah ½.",
+     "truth": false,
+     "atom": "bio.pautan.lod_score",
+     "why": "Pada θ = 0,5 pembilang sama dengan penyebut, sehingga nisbahnya 1 dan log 1 = 0.",
+     "true_version": "Pada θ = 0,5 skor LOD selalu 0, berapa pun datanya.",
+     "misconception": "Dikira nilai ½ dimasukkan langsung sebagai skor."
+    },
+    {
+     "text": "Skor LOD 3,2 berarti peluang kedua lokus terpaut adalah 3,2%.",
+     "truth": false,
+     "atom": "bio.pautan.lod_score",
+     "why": "Skor LOD adalah logaritma nisbah peluang (10³·² ≈ 1.600), bukan persentase.",
+     "true_version": "Skor LOD 3,2 setara nisbah peluang sekitar 1.600 : 1 untuk terpaut dibanding tidak terpaut.",
+     "misconception": "Skor LOD dianggap persentase peluang."
+    }
+   ],
+   "explanation": "Hitung LOD pada tiap θ dengan rumus; LOD bernilai nol pada θ = 0,5 dan terbesar di θ = r/n."
+  },
+  {
+   "id": "bio.pautan.lod_score.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.lod_score"
+   ],
+   "stem": "Dua keluarga diuji untuk keterpautan antara gen penyakit dan penanda DNA. Pada θ = 0,10, keluarga I memberi skor LOD 1,6 dan keluarga II memberi 1,8.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Skor LOD gabungan pada θ = 0,10 adalah 3,4.",
+     "truth": true,
+     "atom": "bio.pautan.lod_score",
+     "why": "1,6 + 1,8 = 3,4."
+    },
+    {
+     "text": "Skor gabungan diperoleh dengan mengalikan 1,6 dan 1,8 karena peluang antarkeluarga saling bebas.",
+     "truth": false,
+     "atom": "bio.pautan.lod_score",
+     "why": "Yang dikalikan adalah peluangnya; skor LOD berupa logaritma, sehingga dijumlahkan.",
+     "true_version": "Peluang antarkeluarga dikalikan, sehingga skor LOD (logaritmanya) dijumlahkan.",
+     "misconception": "Dikira kebebasan antarkeluarga berarti skor LOD dikalikan."
+    },
+    {
+     "text": "Tiap keluarga sendiri belum memenuhi ambang 3, tetapi skor gabungannya sudah melampauinya.",
+     "truth": true,
+     "atom": "bio.pautan.lod_score",
+     "why": "Skor yang sama-sama positif saling menambah."
+    },
+    {
+     "text": "Skor gabungan itu setara dengan nisbah peluang sekitar 2.500 : 1 untuk terpaut dibanding tidak terpaut.",
+     "truth": true,
+     "atom": "bio.pautan.lod_score",
+     "why": "10³·⁴ ≈ 2.512."
+    }
+   ],
+   "explanation": "Karena log perkalian peluang sama dengan jumlah log, bukti dari keluarga independen dikumpulkan dengan menjumlah skor pada θ yang sama."
+  },
+  {
+   "id": "bio.pautan.lod_score.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.lod_score"
+   ],
+   "stem": "Pada 10 meiosis informatif (fase diketahui) ditemukan 2 rekombinan antara gen penyakit dan penanda, sehingga θ dugaan = 0,2.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Skor LOD maksimum dicapai pada θ = 0,5 karena pada nilai itu peluang data tertinggi.",
+     "truth": false,
+     "atom": "bio.pautan.lod_score",
+     "why": "Skor maksimum di θ = r/n = 0,2; di θ = 0,5 skor tepat 0.",
+     "true_version": "Skor LOD maksimum dicapai pada θ = r/n, yaitu 0,2 untuk data ini.",
+     "misconception": "Dikira tidak terpaut memberi dukungan data terbesar."
+    },
+    {
+     "text": "Karena skor LOD di bawah 3, data ini membuktikan kedua lokus tidak terpaut.",
+     "truth": false,
+     "atom": "bio.pautan.lod_score",
+     "why": "Skor di antara −2 dan 3 tidak meyakinkan ke arah mana pun.",
+     "true_version": "Skor antara −2 dan 3 belum meyakinkan; keterpautan tidak terbukti dan juga tidak tersingkirkan.",
+     "misconception": "Dikira gagal melampaui +3 sama dengan bukti tidak terpaut."
+    },
+    {
+     "text": "Bila keluarga lain dengan θ sama ditambahkan, skor LOD gabungan justru turun.",
+     "truth": false,
+     "atom": "bio.pautan.lod_score",
+     "why": "Keluarga dengan θ dugaan di bawah 0,5 memberi skor positif sehingga jumlahnya naik.",
+     "true_version": "Menambah keluarga yang menunjukkan θ rendah yang sama menambah skor LOD gabungan.",
+     "misconception": "Dikira menambah data selalu memperkecil skor."
+    },
+    {
+     "text": "Skor LOD maksimum data ini sekitar 0,84, di bawah ambang 3, sehingga keterpautan belum terbukti.",
+     "truth": true,
+     "atom": "bio.pautan.lod_score",
+     "why": "2(−0,699) + 8(−0,0969) + 10(0,3010) ≈ 0,84."
+    }
+   ],
+   "explanation": "Skor di antara −2 dan 3 berarti data belum cukup, bukan bukti tak terpaut; skor tertinggi ada di θ = r/n."
+  },
+  {
+   "id": "bio.pautan.tetrad_analisis.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tetrad_analisis"
+   ],
+   "stem": "Pada Neurospora crassa (haploid), zigot diploid bermeiosis lalu bermitosis sekali sehingga terbentuk 8 askospora berurutan dalam askus. Gen A/a diamati dari persilangan A × a.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Askus bersusun AAaaAAaa menunjukkan pemisahan divisi kedua, yang menandakan terjadi pindah silang antara gen A dan sentromer.",
+     "truth": true,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Pindah silang itu membuat kromatid saudara berbeda alel, baru terpisah di meiosis II."
+    },
+    {
+     "text": "Askus bersusun AAAAaaaa menunjukkan alel A dan a sudah terpisah pada divisi meiosis pertama.",
+     "truth": true,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Pola 4:4 adalah pemisahan divisi pertama (FDS)."
+    },
+    {
+     "text": "Delapan askospora terbentuk karena satu meiosis menghasilkan delapan sel haploid.",
+     "truth": false,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Meiosis menghasilkan 4 sel haploid; mitosis sesudahnya menggandakannya menjadi 8.",
+     "true_version": "Meiosis menghasilkan empat sel haploid, yang lalu bermitosis menjadi delapan askospora.",
+     "misconception": "Dikira semua askospora langsung berasal dari meiosis."
+    },
+    {
+     "text": "Dua askospora yang bersebelahan dan berasal dari mitosis yang sama identik secara genetik.",
+     "truth": true,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Mitosis menyalin tiap produk meiosis menjadi dua askospora."
+    }
+   ],
+   "explanation": "Urutan askospora dalam askus mencerminkan urutan pemisahan kromatid, sehingga pola FDS dan SDS dapat dibedakan."
+  },
+  {
+   "id": "bio.pautan.tetrad_analisis.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tetrad_analisis"
+   ],
+   "stem": "Dari 200 askus Neurospora hasil persilangan A × a, 164 askus berpola 4:4 (FDS) dan 36 askus berpola SDS.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua askus, baik FDS maupun SDS, berisi 4 askospora A dan 4 askospora a.",
+     "truth": true,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Heterozigot A/a meiosis menghasilkan dua alel dalam jumlah sama pada semua askus."
+    },
+    {
+     "text": "Persentase askus SDS adalah 36/200 = 18%.",
+     "truth": true,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "36 dibagi 200 = 0,18."
+    },
+    {
+     "text": "Jarak gen A ke sentromer adalah 18 cM, sama dengan persentase askus SDS.",
+     "truth": false,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Hanya separuh kromatid dalam askus SDS yang rekombinan, sehingga jaraknya setengah persentase SDS.",
+     "true_version": "Jarak gen–sentromer = ½ × persentase SDS = 9 cM.",
+     "misconception": "Setiap askus SDS dianggap sepenuhnya rekombinan."
+    },
+    {
+     "text": "Bila gen sangat jauh dari sentromer, persentase askus SDS mendekati maksimum sekitar dua pertiga (67%).",
+     "truth": true,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Pada pemilahan bebas antara gen dan sentromer, 2/3 askus menunjukkan SDS."
+    }
+   ],
+   "explanation": "Jarak gen–sentromer dihitung dari ½ × %SDS karena hanya separuh kromatid askus SDS yang rekombinan."
+  },
+  {
+   "id": "bio.pautan.tetrad_analisis.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tetrad_analisis"
+   ],
+   "stem": "Pada Neurospora, gen p berjarak 10 cM dari sentromer dan gen q berjarak 15 cM dari sentromer (hasil analisis tetrad terurut).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kedua gen dipastikan berada pada lengan yang sama karena sama-sama kurang dari 50 cM dari sentromer.",
+     "truth": false,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Jarak ke sentromer saja tidak menentukan sisi lengan.",
+     "true_version": "Jarak ke sentromer tidak menentukan lengan; perlu data jarak p–q untuk memastikannya.",
+     "misconception": "Dikira gen yang sama-sama dekat sentromer pasti seberkas lengan."
+    },
+    {
+     "text": "Bila p dan q berada pada lengan kromosom yang sama, jarak p–q sekitar 5 cM.",
+     "truth": true,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "15 − 10 = 5."
+    },
+    {
+     "text": "Bila p dan q berada di lengan yang berseberangan dengan sentromer di antaranya, jarak p–q sekitar 25 cM.",
+     "truth": true,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "10 + 15 = 25."
+    },
+    {
+     "text": "Persentase askus SDS untuk gen q adalah 15%.",
+     "truth": false,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Persentase SDS dua kali jarak gen–sentromer.",
+     "true_version": "Persentase askus SDS gen q adalah 2 × 15 = 30%.",
+     "misconception": "Jarak peta dianggap sama dengan persentase SDS."
+    }
+   ],
+   "explanation": "Dengan sentromer sebagai titik acuan, dua gen yang jaraknya diketahui dari sentromer dapat dipetakan relatif satu sama lain, tetapi sisi lengan memerlukan data tambahan."
+  },
+  {
+   "id": "bio.pautan.tetrad_analisis.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.pautan.tetrad_analisis"
+   ],
+   "stem": "Seorang peneliti menganalisis 100 askus Neurospora dari persilangan A × a yang askosporanya tersusun berurutan.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Askus bersusun AAaaaaAA dan aaAAAAaa sama-sama digolongkan pemisahan divisi kedua (SDS).",
+     "truth": true,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Keduanya memperlihatkan alel baru terpisah pada meiosis II (pola 2:4:2)."
+    },
+    {
+     "text": "Ditemukannya askus berpola 4:4 di antara 100 askus itu berarti gen A berimpit dengan sentromer.",
+     "truth": false,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Gen berjarak sedang dari sentromer tetap menghasilkan banyak askus 4:4.",
+     "true_version": "Askus 4:4 wajar ditemukan walau gen berjarak dari sentromer; gen berimpit hanya bila hampir semua askus 4:4.",
+     "misconception": "Dikira satu pola FDS sudah menentukan jarak nol."
+    },
+    {
+     "text": "Analisis tetrad terurut dapat memetakan gen terhadap sentromer karena urutan askospora dalam askus tidak berkaitan dengan urutan pemisahan kromatid.",
+     "truth": false,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Justru urutan askospora mengikuti pemisahan kromatid.",
+     "true_version": "Urutan askospora dalam askus mengikuti urutan pemisahan kromatid, sehingga sentromer dapat dijadikan titik acuan.",
+     "misconception": "Dikira askospora tersusun acak dalam askus."
+    },
+    {
+     "text": "Bila 30 dari 100 askus berpola SDS, maka 30% askospora seluruhnya bersifat rekombinan terhadap sentromer.",
+     "truth": false,
+     "atom": "bio.pautan.tetrad_analisis",
+     "why": "Hanya 4 dari 8 askospora dalam askus SDS yang rekombinan, jadi 15% askospora.",
+     "true_version": "Bila 30% askus SDS, sekitar 15% askospora rekombinan terhadap sentromer.",
+     "misconception": "Seluruh askospora dalam askus SDS dianggap rekombinan."
+    }
+   ],
+   "explanation": "Pola 4:4 tidak menetapkan jarak nol, dan hanya setengah askospora dari askus SDS yang rekombinan terhadap sentromer."
+  }
+ ]
+}
