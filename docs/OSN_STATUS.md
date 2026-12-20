@@ -7,7 +7,7 @@ Everything listed under "Done" is live in the app. Nothing is half-merged in the
 
 | | Topics in the plan | Done and live | Not written |
 |---|---|---|---|
-| Biologi | 44 | 36 | 8 |
+| Biologi | 44 | 39 | 5 |
 | Kimia | 41 | 41 | 0 |
 
 A topic is "live" when it has study cards, practice questions, and a review file saying a second AI
@@ -17,11 +17,11 @@ newly released topics.
 
 ## Done (live, in release order)
 
-**Biologi (36):** biomolekul, struktur_sel, membran, enzim, respirasi_sel, siklus_sel, dna_protein,
+**Biologi (39):** biomolekul, struktur_sel, membran, enzim, respirasi_sel, siklus_sel, dna_protein,
 regulasi_gen, sinyal_sel, bioteknologi, mikroba_virus, jaringan_tumbuhan, fotosintesis, transpor_tumbuhan,
 reproduksi_tumbuhan, hormon_tumbuhan, jaringan_hewan, pencernaan,
 respirasi_hewan, sirkulasi, imunitas, ekskresi, saraf, indra, hormon_hewan, gerak, reproduksi_hewan,
-perkembangan_hewan, mendel, interaksi_gen, pautan, genetika_manusia, genetika_populasi, evolusi_mekanisme, sejarah_kehidupan, ekologi_populasi.
+perkembangan_hewan, mendel, interaksi_gen, pautan, genetika_manusia, genetika_populasi, evolusi_mekanisme, sejarah_kehidupan, ekologi_populasi, ekologi_komunitas, ekosistem, biosfer.
 
 **Kimia (41):** dasar, atom, kuantum, konfigurasi, periodik, ikatan, lewis, vsepr, orbital_molekul,
 antarmolekul, stoikiometri, larutan, gas, termokimia, kinetika, kesetimbangan, termodinamika, asam_basa, buffer_hidrolisis, titrasi, kelarutan, redoks, elektrokimia, kompleks, analisis, hidrogen_blok_s, blok_p, transisi, organik_dasar, isomer, reaktivitas_organik, hidrokarbon, aromatik, substitusi_eliminasi, alkohol_eter, karbonil, asam_karboksilat, sintesis, polimer, biomolekul, spektroskopi.
@@ -34,8 +34,8 @@ Release commits are in `git log` (search "OSN content:"). Counts per release are
 
 **Kimia:** all 41 topics are live.
 
-**Biologi, in the order we would do them (8):**
-ekologi_komunitas, ekosistem, biosfer, etologi, sistematika, protista_jamur,
+**Biologi, in the order we would do them (5):**
+etologi, sistematika, protista_jamur,
 keanekaragaman_tumbuhan, keanekaragaman_hewan.
 
 The live list of what is left is always `python tools/osn_pipeline.py todo kimia` (or `biologi`).
