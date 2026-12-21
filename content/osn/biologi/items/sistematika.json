@@ -1,0 +1,2502 @@
+{
+ "items": [
+  {
+   "id": "bio.sistematika.taksonomi_hierarki.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.taksonomi_hierarki"
+   ],
+   "stem": "Kucing rumah diklasifikasikan ke dalam takson berikut (urutan sengaja diacak): Felis, Mammalia, Felidae, Animalia, Carnivora, Chordata, Felis catus.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ordo Carnivora memuat famili Felidae, sehingga Carnivora adalah takson yang lebih luas daripada Felidae.",
+     "truth": true,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Ordo berada di atas famili dalam hierarki."
+    },
+    {
+     "text": "Semua spesies dalam genus Felis juga termasuk dalam famili Felidae.",
+     "truth": true,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Takson rendah selalu bersarang di dalam takson yang lebih tinggi."
+    },
+    {
+     "text": "Kelas Mammalia berada di bawah ordo Carnivora karena Carnivora adalah kelompok yang lebih luas.",
+     "truth": false,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Urutan dibalik: kelas berada di atas ordo.",
+     "true_version": "Kelas Mammalia berada di atas ordo Carnivora; Carnivora adalah salah satu ordo dalam kelas Mammalia.",
+     "misconception": "Mengira ordo lebih tinggi daripada kelas."
+    },
+    {
+     "text": "Makin tinggi tingkat takson, makin banyak ciri yang dimiliki bersama oleh seluruh anggotanya.",
+     "truth": false,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Takson tinggi lebih inklusif sehingga ciri bersamanya sedikit dan umum.",
+     "true_version": "Makin tinggi tingkat takson, makin sedikit ciri bersama anggotanya; ciri bersama makin banyak pada takson yang makin rendah.",
+     "misconception": "Mengira takson yang lebih besar berarti anggotanya lebih mirip."
+    }
+   ],
+   "explanation": "Hierarki Linnaeus bersarang: setiap takson berada di dalam takson di atasnya. Takson yang lebih rendah lebih spesifik, anggotanya sedikit, dan ciri bersamanya lebih banyak."
+  },
+  {
+   "id": "bio.sistematika.taksonomi_hierarki.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.taksonomi_hierarki"
+   ],
+   "stem": "Seorang siswa mempelajari kategori dalam sistem klasifikasi bertingkat.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Takson di bawah kingdom dan di atas kelas disebut filum pada hewan dan divisi pada tumbuhan menurut penamaan tradisional.",
+     "truth": true,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Filum dan divisi adalah tingkat yang setara."
+    },
+    {
+     "text": "Domain adalah tingkat takson tertinggi dalam sistem tiga domain.",
+     "truth": true,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Domain berada di atas kingdom."
+    },
+    {
+     "text": "Satu ordo dapat memuat lebih dari satu famili.",
+     "truth": true,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Ordo adalah kategori yang lebih luas daripada famili."
+    },
+    {
+     "text": "Famili adalah takson yang berada di bawah genus.",
+     "truth": false,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Famili berada di atas genus.",
+     "true_version": "Famili berada di atas genus; satu famili dapat memuat beberapa genus.",
+     "misconception": "Keliru mengurutkan famili dan genus."
+    }
+   ],
+   "explanation": "Urutan standar adalah domain, kingdom, filum/divisi, kelas, ordo, famili, genus, spesies. Perhatikan pasangan filum (hewan) dan divisi (tumbuhan) yang setingkat."
+  },
+  {
+   "id": "bio.sistematika.taksonomi_hierarki.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.taksonomi_hierarki"
+   ],
+   "stem": "Tiga mamalia diklasifikasikan sebagai berikut. Panthera leo: famili Felidae, ordo Carnivora. Canis lupus: famili Canidae, ordo Carnivora. Equus caballus: famili Equidae, ordo Perissodactyla. Ketiganya berada dalam kelas Mammalia.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Canis lupus dan Equus caballus berada dalam kelas yang berbeda karena famili dan ordonya berbeda.",
+     "truth": false,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Famili/ordo berbeda tidak berarti kelas berbeda; keduanya Mammalia.",
+     "true_version": "Canis lupus dan Equus caballus berbeda famili dan ordo, tetapi berada dalam kelas yang sama (Mammalia).",
+     "misconception": "Mengira perbedaan takson rendah berarti berbeda sampai takson tinggi."
+    },
+    {
+     "text": "Panthera leo dan Canis lupus berbagi takson ordo yang sama.",
+     "truth": true,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Keduanya Carnivora."
+    },
+    {
+     "text": "Ketiga spesies tersebut berada dalam filum Chordata.",
+     "truth": true,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Semua mamalia adalah Chordata, yang berada di atas kelas."
+    },
+    {
+     "text": "Panthera leo dan Equus caballus berada dalam famili yang sama karena keduanya mamalia berukuran besar.",
+     "truth": false,
+     "atom": "bio.sistematika.taksonomi_hierarki",
+     "why": "Famili mereka berbeda (Felidae dan Equidae).",
+     "true_version": "Panthera leo (Felidae) dan Equus caballus (Equidae) berbeda famili.",
+     "misconception": "Menyamakan kesamaan umum (kelas) dengan kesamaan famili."
+    }
+   ],
+   "explanation": "Dua takson berbagi semua tingkat di atas titik di mana klasifikasinya bertemu. Perbedaan di tingkat rendah tidak menghapus kesamaan di tingkat tinggi."
+  },
+  {
+   "id": "bio.sistematika.binomial_nomenklatur.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.binomial_nomenklatur"
+   ],
+   "stem": "Sebuah naskah ilmiah akan menulis nama kucing rumah, Felis catus.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada naskah tulisan tangan, nama ilmiah ditandai dengan menggarisbawahi genus dan epitet spesifik secara terpisah.",
+     "truth": true,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Garis bawah menggantikan huruf miring pada tulisan tangan."
+    },
+    {
+     "text": "Setelah nama lengkap disebut sekali, genus dapat disingkat menjadi huruf awal kapital diikuti titik, misalnya F. catus.",
+     "truth": true,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Singkatan genus lazim dipakai dalam teks."
+    },
+    {
+     "text": "Penulisan yang benar menggunakan huruf kapital pada awal kedua kata, yaitu Felis Catus.",
+     "truth": false,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Hanya genus yang berkapital.",
+     "true_version": "Hanya huruf awal genus yang kapital: Felis catus.",
+     "misconception": "Mengira kedua kata nama spesies berkapital seperti nama diri."
+    },
+    {
+     "text": "Kata kedua, catus, sudah cukup sebagai nama spesies tanpa menyebut genus.",
+     "truth": false,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Nama spesies adalah gabungan genus dan epitet.",
+     "true_version": "Nama spesies terdiri atas genus dan epitet spesifik; epitet saja tidak cukup.",
+     "misconception": "Mengira nama spesies hanya satu kata."
+    }
+   ],
+   "explanation": "Nama spesies selalu gabungan genus (kapital) dan epitet spesifik (huruf kecil), dicetak miring atau digarisbawahi."
+  },
+  {
+   "id": "bio.sistematika.binomial_nomenklatur.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.binomial_nomenklatur"
+   ],
+   "stem": "Seorang siswa menyusun catatan tentang tata nama ilmiah, dengan contoh padi (Oryza sativa).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam nama Oryza sativa, Oryza adalah nama genus dan sativa adalah epitet spesifik.",
+     "truth": true,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Kata pertama genus, kata kedua epitet."
+    },
+    {
+     "text": "Epitet spesifik tidak boleh dipakai lagi pada genus lain, sehingga tidak ada dua spesies berepitet sama.",
+     "truth": false,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Yang harus unik adalah kombinasi genus dan epitet.",
+     "true_version": "Epitet yang sama boleh dipakai pada genus berbeda, misalnya vulgaris pada Phaseolus vulgaris dan Proteus vulgaris; yang unik adalah gabungan keduanya.",
+     "misconception": "Mengira epitet harus unik sendiri."
+    },
+    {
+     "text": "Nama ilmiah ditulis dalam bahasa setempat agar dimengerti, sehingga berbeda di tiap negara.",
+     "truth": false,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Nama ilmiah memakai bahasa Latin dan berlaku universal.",
+     "true_version": "Nama ilmiah memakai bahasa Latin (atau dilatinkan) dan sama di seluruh dunia.",
+     "misconception": "Menyamakan nama ilmiah dengan nama lokal."
+    },
+    {
+     "text": "Sistem tata nama binomial dikembangkan oleh Carolus Linnaeus.",
+     "truth": true,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Linnaeus mempopulerkan sistem dua kata."
+    }
+   ],
+   "explanation": "Kekuatan tata nama binomial adalah satu nama universal dalam bahasa Latin untuk tiap spesies; keunikan ada pada gabungan dua kata."
+  },
+  {
+   "id": "bio.sistematika.binomial_nomenklatur.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.binomial_nomenklatur"
+   ],
+   "stem": "Tiga spesies kucing besar: Panthera leo, Panthera tigris, dan Panthera pardus.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ketiga spesies berada dalam genus yang sama.",
+     "truth": true,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Kata pertama sama."
+    },
+    {
+     "text": "Setelah genus disebut lengkap sekali, ketiganya dapat ditulis P. leo, P. tigris, dan P. pardus.",
+     "truth": true,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Genus boleh disingkat."
+    },
+    {
+     "text": "Kata leo saja tidak cukup untuk menamai suatu spesies tanpa menyebut genusnya.",
+     "truth": true,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Nama spesies adalah gabungan genus dan epitet."
+    },
+    {
+     "text": "Karena ketiganya memiliki nama genus yang sama, mereka adalah satu spesies.",
+     "truth": false,
+     "atom": "bio.sistematika.binomial_nomenklatur",
+     "why": "Epitet berbeda berarti spesies berbeda.",
+     "true_version": "Satu genus dapat memuat banyak spesies; epitet yang berbeda menandai spesies yang berbeda.",
+     "misconception": "Mengira genus yang sama berarti spesies yang sama."
+    }
+   ],
+   "explanation": "Genus mengelompokkan spesies yang berkerabat dekat; epitet spesifik yang membedakan spesies di dalam genus."
+  },
+  {
+   "id": "bio.sistematika.tiga_domain.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.tiga_domain"
+   ],
+   "stem": "Sistem tiga domain disusun dari analisis kekerabatan makhluk hidup.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Domain Eukarya hanya terdiri atas hewan dan tumbuhan.",
+     "truth": false,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Fungi dan protista juga Eukarya.",
+     "true_version": "Eukarya mencakup hewan, tumbuhan, fungi, dan protista.",
+     "misconception": "Menyempitkan Eukarya menjadi dua kingdom."
+    },
+    {
+     "text": "Bakteri memiliki inti sel sejati sedangkan Archaea tidak.",
+     "truth": false,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Bakteri tidak memiliki inti sejati.",
+     "true_version": "Bacteria adalah prokariot dan tidak memiliki inti sejati.",
+     "misconception": "Mengira bakteri bersel eukariot."
+    },
+    {
+     "text": "Bacteria dan Archaea sama-sama tidak memiliki inti sel yang dibatasi membran.",
+     "truth": true,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Keduanya prokariot."
+    },
+    {
+     "text": "Pembagian tiga domain terutama didasarkan pada perbandingan molekuler, misalnya urutan RNA ribosom.",
+     "truth": true,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Woese memakai rRNA subunit kecil."
+    }
+   ],
+   "explanation": "Tiga domain ditentukan dari data molekuler, bukan dari ada tidaknya inti sel saja. Prokariot terbagi dua domain, sedangkan semua eukariot berada di satu domain."
+  },
+  {
+   "id": "bio.sistematika.tiga_domain.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.tiga_domain"
+   ],
+   "stem": "Sebuah pohon filogenetik tiga domain digambarkan dengan satu akar. Dari akar itu cabang pertama menuju Bacteria, dan cabang lainnya kemudian bercabang lagi menjadi Archaea dan Eukarya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bacteria adalah cabang yang memisah paling akhir dari leluhur bersama.",
+     "truth": false,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Bacteria memisah lebih dahulu.",
+     "true_version": "Bacteria adalah cabang yang memisah paling awal dari akar, sebelum Archaea dan Eukarya berpisah.",
+     "misconception": "Mengira prokariot yang sama bentuknya bercabang bersamaan."
+    },
+    {
+     "text": "Ketiga domain berasal dari satu leluhur bersama.",
+     "truth": true,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Semuanya bertemu di akar."
+    },
+    {
+     "text": "Archaea modern merupakan leluhur langsung seluruh Bacteria.",
+     "truth": false,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Dua cabang yang hidup sekarang bukan leluhur satu sama lain; keduanya turun dari leluhur bersama.",
+     "true_version": "Bacteria dan Archaea sama-sama keturunan leluhur bersama; tidak ada yang merupakan leluhur yang lain.",
+     "misconception": "Mengira cabang pada pohon adalah leluhur cabang lain."
+    },
+    {
+     "text": "Archaea dan Eukarya berbagi leluhur bersama yang tidak dimiliki Bacteria.",
+     "truth": true,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Mereka bercabang dari nodus yang sama setelah Bacteria terpisah."
+    }
+   ],
+   "explanation": "Pada pohon ini kekerabatan ditentukan oleh nodus: Archaea dan Eukarya berbagi nodus yang tidak melibatkan Bacteria."
+  },
+  {
+   "id": "bio.sistematika.tiga_domain.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.tiga_domain"
+   ],
+   "stem": "Tabel ciri molekuler: Bacteria memiliki RNA polimerase sederhana, tidak memiliki histon, dan memulai translasi dengan formilmetionin. Archaea memiliki RNA polimerase kompleks, memiliki histon, dan memulai translasi dengan metionin. Eukarya memiliki RNA polimerase kompleks, memiliki histon, dan memulai translasi dengan metionin. Ketiganya memiliki ribosom, tetapi Archaea dan Bacteria berbentuk sel mirip (kecil, tanpa inti).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Histon hanya ada pada Bacteria dan Archaea, tidak pada Eukarya.",
+     "truth": false,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Eukarya memiliki histon.",
+     "true_version": "Histon dimiliki Eukarya dan banyak Archaea, tidak oleh Bacteria.",
+     "misconception": "Mengira histon ciri prokariot."
+    },
+    {
+     "text": "Karena ukuran dan bentuk selnya mirip bakteri, Archaea lebih dekat kekerabatannya dengan Bacteria daripada dengan Eukarya.",
+     "truth": false,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Kemiripan morfologi tidak mencerminkan kekerabatan; data molekuler menunjukkan sebaliknya.",
+     "true_version": "Walau morfologi sel mirip bakteri, data molekuler menunjukkan Archaea lebih dekat ke Eukarya.",
+     "misconception": "Menilai kekerabatan dari bentuk sel."
+    },
+    {
+     "text": "Pada Archaea dan Bacteria, translasi sama-sama dimulai dengan formilmetionin.",
+     "truth": false,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Archaea memakai metionin.",
+     "true_version": "Bacteria memulai translasi dengan formilmetionin, sedangkan Archaea dan Eukarya dengan metionin.",
+     "misconception": "Menganggap semua prokariot identik secara molekuler."
+    },
+    {
+     "text": "Kemiripan RNA polimerase, histon, dan metionin awal mendukung kekerabatan Archaea dengan Eukarya.",
+     "truth": true,
+     "atom": "bio.sistematika.tiga_domain",
+     "why": "Ciri bersama turunan menunjukkan leluhur terbaru yang sama."
+    }
+   ],
+   "explanation": "Kekerabatan dinilai dari ciri turunan bersama, terutama molekuler. Kemiripan bentuk sel prokariot tidak menjadikan Archaea dan Bacteria bersaudara dekat."
+  },
+  {
+   "id": "bio.sistematika.archaea.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.archaea"
+   ],
+   "stem": "Perbandingan ciri sel Archaea dengan Bacteria.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penisilin, yang menghambat pembentukan peptidoglikan, tidak bekerja pada dinding Archaea karena Archaea tidak memiliki peptidoglikan.",
+     "truth": true,
+     "atom": "bio.sistematika.archaea",
+     "why": "Targetnya tidak ada."
+    },
+    {
+     "text": "Lipid membran Archaea disusun dari asam lemak lurus tak bercabang.",
+     "truth": false,
+     "atom": "bio.sistematika.archaea",
+     "why": "Lipidnya berupa isoprenoid bercabang.",
+     "true_version": "Lipid membran Archaea tersusun atas rantai isoprenoid bercabang yang terikat eter.",
+     "misconception": "Menyamakan lipid Archaea dengan lipid sel lain."
+    },
+    {
+     "text": "Membran Archaea memiliki ikatan eter antara gliserol dan rantai hidrokarbon, sedangkan Bacteria memiliki ikatan ester.",
+     "truth": true,
+     "atom": "bio.sistematika.archaea",
+     "why": "Lipid eter adalah ciri khas Archaea."
+    },
+    {
+     "text": "Dinding sel Archaea tersusun atas peptidoglikan seperti pada bakteri.",
+     "truth": false,
+     "atom": "bio.sistematika.archaea",
+     "why": "Archaea tidak memiliki peptidoglikan.",
+     "true_version": "Dinding sel Archaea tidak mengandung peptidoglikan.",
+     "misconception": "Menyamakan dinding semua prokariot."
+    }
+   ],
+   "explanation": "Ikatan eter pada lipid membran dan ketiadaan peptidoglikan adalah ciri pembeda Archaea terhadap Bacteria."
+  },
+  {
+   "id": "bio.sistematika.archaea.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.archaea"
+   ],
+   "stem": "Tiga mikroba prokariot dengan habitat berbeda. M hidup di lumpur rawa tanpa oksigen dan menghasilkan metana dari CO2 dan H2. N tumbuh baik di danau dengan kadar garam sangat tinggi. O hidup di mata air panas bersuhu sekitar 85 °C. Ketiganya termasuk Archaea.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Semua anggota Archaea hidup di lingkungan ekstrem.",
+     "truth": false,
+     "atom": "bio.sistematika.archaea",
+     "why": "Archaea juga ditemukan di tanah dan laut biasa.",
+     "true_version": "Banyak Archaea ditemukan di tanah, laut, dan saluran cerna pada kondisi tidak ekstrem; ekstremofil hanyalah sebagian.",
+     "misconception": "Mengira Archaea identik dengan ekstremofil."
+    },
+    {
+     "text": "M tergolong metanogen.",
+     "truth": true,
+     "atom": "bio.sistematika.archaea",
+     "why": "Penghasil metana dari CO2 dan H2 pada kondisi anaerob."
+    },
+    {
+     "text": "N tergolong halofil ekstrem.",
+     "truth": true,
+     "atom": "bio.sistematika.archaea",
+     "why": "Tumbuh pada salinitas sangat tinggi."
+    },
+    {
+     "text": "O tergolong termofil ekstrem atau hipertermofil.",
+     "truth": true,
+     "atom": "bio.sistematika.archaea",
+     "why": "Hidup pada suhu sangat tinggi."
+    }
+   ],
+   "explanation": "Archaea dikenal sebagai metanogen, halofil, dan termofil, tetapi juga hidup di lingkungan biasa."
+  },
+  {
+   "id": "bio.sistematika.archaea.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.archaea"
+   ],
+   "stem": "Seorang peneliti mengisolasi prokariot dari rawa. Selnya tidak memiliki inti, tidak memiliki peptidoglikan, dan lipid membrannya berikatan eter. Biakannya tumbuh tanpa oksigen dan melepaskan metana.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ketiadaan inti sel menunjukkan bahwa isolat ini pasti Bacteria.",
+     "truth": false,
+     "atom": "bio.sistematika.archaea",
+     "why": "Archaea juga prokariot.",
+     "true_version": "Archaea dan Bacteria sama-sama tidak berinti; ciri membran dan dinding yang membedakan.",
+     "misconception": "Mengira semua prokariot adalah bakteri."
+    },
+    {
+     "text": "Metana dihasilkan melalui fotosintesis oksigenik.",
+     "truth": false,
+     "atom": "bio.sistematika.archaea",
+     "why": "Metana dihasilkan oleh metanogenesis anaerob.",
+     "true_version": "Metana dihasilkan lewat metanogenesis pada kondisi anaerob oleh Archaea metanogen.",
+     "misconception": "Mengaitkan metana dengan fotosintesis."
+    },
+    {
+     "text": "Ciri lipid eter dan ketiadaan peptidoglikan konsisten dengan klasifikasi isolat ini sebagai Archaea.",
+     "truth": true,
+     "atom": "bio.sistematika.archaea",
+     "why": "Keduanya ciri Archaea."
+    },
+    {
+     "text": "Metanogenesis dilakukan oleh semua bakteri anaerob.",
+     "truth": false,
+     "atom": "bio.sistematika.archaea",
+     "why": "Metanogenesis hanya dilakukan oleh Archaea.",
+     "true_version": "Metanogenesis hanya dilakukan oleh Archaea tertentu, bukan oleh semua prokariot anaerob.",
+     "misconception": "Menyamakan semua prokariot anaerob."
+    }
+   ],
+   "explanation": "Metanogenesis, lipid eter, dan tanpa peptidoglikan adalah penanda Archaea; ketiadaan inti hanya menunjukkan prokariot."
+  },
+  {
+   "id": "bio.sistematika.kunci_determinasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.kunci_determinasi"
+   ],
+   "stem": "Kunci determinasi hewan: 1a. Tubuh bercangkang, lanjut ke 2. 1b. Tubuh tanpa cangkang, lanjut ke 3. 2a. Cangkang satu keping berbentuk spiral: siput. 2b. Cangkang dua keping: kerang. 3a. Memiliki kaki, lanjut ke 4. 3b. Tidak memiliki kaki: cacing. 4a. Kaki enam: belalang. 4b. Kaki delapan: laba-laba.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kerang diperoleh melalui langkah 1a lalu 2b.",
+     "truth": true,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "Bercangkang, cangkang dua keping."
+    },
+    {
+     "text": "Laba-laba diperoleh melalui langkah 1b, 3b, dan 4b.",
+     "truth": false,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "3b menuju cacing; laba-laba melalui 3a.",
+     "true_version": "Laba-laba diperoleh melalui langkah 1b, 3a, dan 4b.",
+     "misconception": "Salah memilih pilihan pada pasangan 3."
+    },
+    {
+     "text": "Pada kunci dikotom, setiap langkah dapat memiliki tiga pilihan jika cirinya bervariasi.",
+     "truth": false,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "Dikotom berarti dua pilihan.",
+     "true_version": "Kunci dikotom selalu menyajikan dua pilihan yang saling berlawanan pada tiap langkah.",
+     "misconception": "Menyamakan dikotom dengan pilihan ganda."
+    },
+    {
+     "text": "Hewan tanpa cangkang yang berkaki enam diidentifikasi sebagai belalang.",
+     "truth": true,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "1b, 3a, 4a."
+    }
+   ],
+   "explanation": "Ikuti kunci dari 1 dan pada tiap langkah pilih satu dari dua pernyataan yang saling meniadakan sampai tiba pada nama takson."
+  },
+  {
+   "id": "bio.sistematika.kunci_determinasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.kunci_determinasi"
+   ],
+   "stem": "Kunci determinasi hewan: 1a. Tubuh bercangkang, lanjut ke 2. 1b. Tubuh tanpa cangkang, lanjut ke 3. 2a. Cangkang satu keping berbentuk spiral: siput. 2b. Cangkang dua keping: kerang. 3a. Memiliki kaki, lanjut ke 4. 3b. Tidak memiliki kaki: cacing. 4a. Kaki enam: belalang. 4b. Kaki delapan: laba-laba. Sebuah spesimen hewan tidak bercangkang dan memiliki delapan kaki.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Langkah 1 dapat dilewati sehingga identifikasi cukup dimulai dari langkah 4.",
+     "truth": false,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "Kunci diikuti berurutan dari awal.",
+     "true_version": "Kunci harus ditelusuri berurutan dari langkah pertama.",
+     "misconception": "Mengira langkah boleh dilompati."
+    },
+    {
+     "text": "Spesimen udang berkaki sepuluh yang tidak bercangkang akan teridentifikasi dengan benar oleh kunci ini.",
+     "truth": false,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "Kunci hanya mencakup takson di dalamnya.",
+     "true_version": "Kunci hanya valid untuk takson yang tercakup; spesimen di luar cakupan tidak akan teridentifikasi dengan benar.",
+     "misconception": "Mengira kunci berlaku untuk semua hewan."
+    },
+    {
+     "text": "Spesimen itu teridentifikasi sebagai laba-laba melalui langkah 1b, 3a, dan 4b.",
+     "truth": true,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "Tidak bercangkang, berkaki, delapan kaki."
+    },
+    {
+     "text": "Spesimen itu harus melewati langkah 2 sebelum identifikasi.",
+     "truth": false,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "1b langsung ke 3.",
+     "true_version": "Spesimen tidak bercangkang berlanjut dari 1b ke langkah 3, tanpa melalui langkah 2.",
+     "misconception": "Mengira semua nomor harus dilalui."
+    }
+   ],
+   "explanation": "Kunci hanya mengenali takson yang disusun di dalamnya, dan harus ditelusuri berurutan dari langkah 1."
+  },
+  {
+   "id": "bio.sistematika.kunci_determinasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.kunci_determinasi"
+   ],
+   "stem": "Seorang siswa menyusun pernyataan tentang kunci determinasi dikotom.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dua pernyataan dalam satu pasang saling meniadakan.",
+     "truth": true,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "Satu spesimen hanya cocok dengan salah satunya."
+    },
+    {
+     "text": "Kunci determinasi dipakai untuk mengidentifikasi organisme yang sudah dikenal dan dideskripsikan.",
+     "truth": true,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "Fungsinya identifikasi."
+    },
+    {
+     "text": "Ciri yang dipakai sebaiknya jelas dan dapat diamati, misalnya jumlah kaki, bukan sifat relatif.",
+     "truth": true,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "Ciri relatif menimbulkan keraguan."
+    },
+    {
+     "text": "Urutan percabangan kunci mencerminkan hubungan kekerabatan evolusi organisme.",
+     "truth": false,
+     "atom": "bio.sistematika.kunci_determinasi",
+     "why": "Kunci adalah alat bantu buatan.",
+     "true_version": "Kunci determinasi adalah alat identifikasi buatan; urutannya tidak menggambarkan kekerabatan evolusi.",
+     "misconception": "Menyamakan kunci dengan pohon filogenetik."
+    }
+   ],
+   "explanation": "Kunci determinasi adalah alat bantu identifikasi dengan ciri tegas; ia tidak dirancang menyatakan filogeni."
+  },
+  {
+   "id": "bio.sistematika.pohon_filogenetik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.pohon_filogenetik"
+   ],
+   "stem": "Sebuah pohon berakar ditulis dengan tanda kurung bersarang: (((P,Q),R),(S,T)). Tiap pasang kurung adalah satu nodus; takson di dalam satu kurung berbagi leluhur bersama yang tidak dimiliki takson di luarnya.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "P dan Q adalah kelompok saudara.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "Mereka berada dalam satu kurung terdalam."
+    },
+    {
+     "text": "R dan S adalah kelompok saudara karena penulisannya bersebelahan.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "R bersaudara dengan klad (P,Q); S dengan T.",
+     "true_version": "R bersaudara dengan kelompok (P,Q), dan S bersaudara dengan T; letak bersebelahan tidak menentukan.",
+     "misconception": "Menilai kekerabatan dari letak berdekatan."
+    },
+    {
+     "text": "R berkerabat lebih dekat dengan P daripada dengan T.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "R dan P berbagi nodus yang lebih baru daripada nodus yang menyatukan T."
+    },
+    {
+     "text": "S berkerabat lebih dekat dengan P daripada dengan T.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "S bersaudara dengan T.",
+     "true_version": "S berkerabat lebih dekat dengan T daripada dengan P, karena S dan T berbagi nodus yang lebih baru.",
+     "misconception": "Mengira posisi di kiri/kanan menentukan kedekatan."
+    }
+   ],
+   "explanation": "Kedekatan dibaca dari nodus bersama yang paling baru, bukan dari urutan ujung cabang."
+  },
+  {
+   "id": "bio.sistematika.pohon_filogenetik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.pohon_filogenetik"
+   ],
+   "stem": "Hubungan lima hewan ditulis dengan tanda kurung bersarang (setiap kurung satu nodus): (Hiu,(Katak,(Manusia,(Kadal,Ayam)))).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Hiu bersifat lebih primitif karena cabangnya paling dekat dengan akar, sehingga hiu belum berevolusi sejak leluhur bersama.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "Semua takson modern telah berevolusi selama waktu yang sama.",
+     "true_version": "Semua takson di ujung pohon telah berevolusi sama lamanya sejak leluhur bersama; letak dekat akar tidak berarti primitif.",
+     "misconception": "Mengira cabang dekat akar adalah leluhur yang tidak berubah."
+    },
+    {
+     "text": "Manusia dan ayam berbagi leluhur bersama yang tidak dimiliki katak.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "Nodus manusia–(kadal,ayam) tidak mencakup katak."
+    },
+    {
+     "text": "Karena kadal dan ayam bersaudara, ayam adalah keturunan kadal modern.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "Saudara bukan leluhur-keturunan.",
+     "true_version": "Kadal dan ayam adalah kelompok saudara yang berbagi leluhur bersama; satu bukan keturunan yang lain.",
+     "misconception": "Mengira sesama ujung cabang saling menurunkan."
+    },
+    {
+     "text": "Kadal berkerabat lebih dekat dengan ayam daripada dengan manusia.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "Kadal dan ayam berbagi nodus yang lebih baru."
+    }
+   ],
+   "explanation": "Nodus menyatakan leluhur bersama, bukan takson modern. Takson di ujung pohon adalah sama-sama modern."
+  },
+  {
+   "id": "bio.sistematika.pohon_filogenetik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.pohon_filogenetik"
+   ],
+   "stem": "Dua pohon ditulis dengan tanda kurung bersarang. Pohon 1: ((A,B),(C,D)). Pohon 2: ((D,C),(B,A)). Tiap kurung adalah satu nodus.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pada Pohon 2, B berkerabat lebih dekat dengan C karena letaknya bersebelahan.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "B bersaudara dengan A.",
+     "true_version": "Pada kedua pohon B bersaudara dengan A; letak berdekatan tidak menentukan kekerabatan.",
+     "misconception": "Menilai kekerabatan dari urutan penulisan."
+    },
+    {
+     "text": "Pada kedua pohon, C dan D adalah kelompok saudara.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "Keduanya berada dalam satu kurung."
+    },
+    {
+     "text": "Kedua pohon menyatakan hubungan kekerabatan yang sama.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "Memutar cabang di sebuah nodus tidak mengubah topologi."
+    },
+    {
+     "text": "Pada Pohon 1, A di sisi kiri menandakan A adalah cabang paling tua.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_filogenetik",
+     "why": "Urutan kiri-kanan tidak menyatakan umur.",
+     "true_version": "Urutan kiri-kanan ujung cabang tidak memiliki arti; yang bermakna adalah pola nodus.",
+     "misconception": "Mengira urutan penulisan ujung-ujung pohon menunjukkan urutan kemunculan."
+    }
+   ],
+   "explanation": "Putaran cabang di nodus tidak mengubah hubungan; baca nodus, bukan urutan ujung."
+  },
+  {
+   "id": "bio.sistematika.monofiletik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.monofiletik"
+   ],
+   "stem": "Hubungan hewan ditulis dengan tanda kurung bersarang (tiap kurung satu nodus): (Katak,(Manusia,(Kadal,(Buaya,Burung)))).",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Manusia dan burung membentuk klad karena sama-sama berdarah panas.",
+     "truth": false,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Leluhur bersama mereka juga leluhur kadal dan buaya yang tidak termasuk kelompok, sehingga bukan klad.",
+     "true_version": "Manusia dan burung tidak membentuk klad; leluhur bersamanya juga mencakup kadal dan buaya, sehingga kelompok itu bukan monofiletik.",
+     "misconception": "Mengira ciri sama menjadikan satu klad."
+    },
+    {
+     "text": "Kelompok yang terdiri atas buaya dan burung adalah monofiletik.",
+     "truth": true,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Mereka bersaudara dan mencakup semua keturunan leluhur bersama mereka."
+    },
+    {
+     "text": "Kelompok yang terdiri atas kadal, buaya, dan burung adalah monofiletik.",
+     "truth": true,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Mencakup semua keturunan satu nodus."
+    },
+    {
+     "text": "Kelompok yang terdiri atas kadal dan buaya (tanpa burung) adalah monofiletik.",
+     "truth": false,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Leluhur bersama kadal dan buaya juga leluhur burung; burung tidak disertakan sehingga bukan monofiletik.",
+     "true_version": "Kelompok kadal + buaya tanpa burung adalah parafiletik (bukan monofiletik) karena tidak memuat semua keturunan leluhur bersamanya.",
+     "misconception": "Menganggap 'reptil' tradisional monofiletik."
+    }
+   ],
+   "explanation": "Uji monofiletik: tunjuk leluhur bersama anggota kelompok, lalu periksa apakah semua keturunannya ada di kelompok itu."
+  },
+  {
+   "id": "bio.sistematika.monofiletik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.monofiletik"
+   ],
+   "stem": "Siswa membahas jenis kelompok dalam kladistik.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kelompok monofiletik mencakup satu leluhur bersama dan seluruh keturunannya.",
+     "truth": true,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Definisi monofiletik."
+    },
+    {
+     "text": "Kelompok polifiletik tidak memuat leluhur bersama terbaru dari anggotanya.",
+     "truth": true,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Anggotanya berasal dari garis berbeda."
+    },
+    {
+     "text": "Klad adalah istilah lain untuk kelompok monofiletik.",
+     "truth": true,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Keduanya sama."
+    },
+    {
+     "text": "Kelompok parafiletik mencakup satu leluhur bersama beserta seluruh keturunannya.",
+     "truth": false,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Itu monofiletik; parafiletik tidak mencakup semua keturunan.",
+     "true_version": "Kelompok parafiletik mencakup leluhur bersama tetapi tidak semua keturunannya.",
+     "misconception": "Menyamakan parafiletik dengan monofiletik."
+    }
+   ],
+   "explanation": "Tiga istilah dibedakan oleh hubungan kelompok dengan leluhur bersama dan seluruh keturunannya."
+  },
+  {
+   "id": "bio.sistematika.monofiletik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.monofiletik"
+   ],
+   "stem": "Beberapa kelompok tradisional: 'reptil' (kadal, ular, buaya, kura-kura, tidak termasuk burung) dan 'hewan bersayap' (burung, kelelawar, kupu-kupu). Sayap burung, kelelawar, dan kupu-kupu muncul secara terpisah, sedangkan buaya lebih dekat dengan burung daripada dengan kadal.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "'Reptil' tradisional tanpa burung adalah kelompok parafiletik.",
+     "truth": true,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Burung keturunan leluhur bersama reptil tetapi tidak dimasukkan."
+    },
+    {
+     "text": "'Hewan bersayap' adalah kelompok monofiletik karena semua anggotanya memiliki sayap.",
+     "truth": false,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Sayap muncul terpisah; leluhur bersamanya tidak bersayap dan banyak keturunannya tidak termasuk.",
+     "true_version": "'Hewan bersayap' polifiletik; kesamaan sayap berasal dari evolusi terpisah.",
+     "misconception": "Mengira ciri yang sama menandakan satu klad."
+    },
+    {
+     "text": "Kelompok monofiletik harus beranggotakan hewan yang bentuknya mirip.",
+     "truth": false,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Monofiletik ditentukan oleh leluhur, bukan kemiripan bentuk.",
+     "true_version": "Kelompok monofiletik ditentukan oleh leluhur bersama dan seluruh keturunannya, meski bentuk anggotanya sangat beragam.",
+     "misconception": "Menyamakan klad dengan kemiripan penampilan."
+    },
+    {
+     "text": "Dalam sistematika filogenetik, kelompok parafiletik dan polifiletik diterima sebagai takson.",
+     "truth": false,
+     "atom": "bio.sistematika.monofiletik",
+     "why": "Hanya monofiletik yang diterima.",
+     "true_version": "Dalam sistematika filogenetik hanya kelompok monofiletik yang dipakai sebagai takson.",
+     "misconception": "Menganggap kelompok tradisional tetap sah."
+    }
+   ],
+   "explanation": "Kelompok tradisional kadang parafiletik atau polifiletik; kladistik hanya mengakui klad."
+  },
+  {
+   "id": "bio.sistematika.kladistik.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.kladistik"
+   ],
+   "stem": "Kladistik menyusun hubungan kekerabatan berdasarkan sifat turunan. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Simplesiomorfi, yaitu sifat leluhur yang dimiliki bersama, sudah cukup untuk membuktikan bahwa dua takson bersaudara.",
+     "truth": false,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Sifat leluhur juga ada pada takson di luar klad, sehingga tidak membedakan klad dari bukan klad.",
+     "true_version": "Simplesiomorfi tidak dapat membuktikan kekerabatan dekat, karena sifat itu sudah dimiliki leluhur yang lebih tua dan juga ada di luar klad.",
+     "misconception": "Dua takson yang memiliki sifat yang sama selalu lebih dekat kekerabatannya, tanpa melihat apakah sifat itu leluhur atau turunan."
+    },
+    {
+     "text": "Sifat apomorfi adalah sifat yang keadaannya sama dengan keadaan pada leluhur.",
+     "truth": false,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Apomorfi berarti keadaan turunan (berubah); keadaan leluhur disebut plesiomorfi.",
+     "true_version": "Sifat apomorfi adalah keadaan turunan yang berubah dari keadaan leluhur.",
+     "misconception": "Awalan 'apo-' berarti sifat asli leluhur."
+    },
+    {
+     "text": "Sinapomorfi adalah sifat turunan yang dimiliki bersama oleh anggota suatu klad dan menjadi bukti bahwa klad itu ada.",
+     "truth": true,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Sinapomorfi = apomorfi bersama; inilah dasar pengelompokan dalam kladistik."
+    },
+    {
+     "text": "Satu sifat yang sama dapat berstatus sinapomorfi pada satu tingkat pohon dan simplesiomorfi pada tingkat pohon yang lebih dalam.",
+     "truth": true,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Contoh rambut: sinapomorfi bagi mamalia terhadap non-mamalia, tetapi simplesiomorfi saat membandingkan sesama mamalia."
+    }
+   ],
+   "explanation": "Kladistik hanya menghitung kesamaan sifat turunan. Status leluhur atau turunan ditentukan dengan membandingkan ke kelompok luar, dan status itu bergantung pada tingkat pohon yang ditinjau."
+  },
+  {
+   "id": "bio.sistematika.kladistik.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.kladistik"
+   ],
+   "stem": "Lima takson dibandingkan dengan Lamprey sebagai kelompok luar. Keadaan sifat pada Lamprey dianggap keadaan leluhur. Sifat 1, rahang: ada pada Salmon, Katak, Kadal, dan Kucing; tidak ada pada Lamprey. Sifat 2, empat tungkai: ada pada Katak, Kadal, dan Kucing; tidak ada pada Salmon dan Lamprey. Sifat 3, rambut: hanya ada pada Kucing. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena Salmon tidak memiliki empat tungkai, Salmon tidak termasuk kelompok yang memiliki rahang bersama Katak, Kadal, dan Kucing.",
+     "truth": false,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Rahang adalah turunan yang dimiliki Salmon, Katak, Kadal, dan Kucing; tidak adanya tungkai pada Salmon adalah keadaan leluhur, bukan alasan mengeluarkannya.",
+     "true_version": "Sifat rahang mengelompokkan Salmon bersama Katak, Kadal, dan Kucing; ketiadaan tungkai pada Salmon hanyalah keadaan leluhur.",
+     "misconception": "Takson yang tidak memiliki salah satu sifat turunan harus dikeluarkan dari kelompok yang memiliki sifat turunan lain."
+    },
+    {
+     "text": "Sifat 2 (empat tungkai) adalah sinapomorfi yang mendukung klad Katak, Kadal, dan Kucing.",
+     "truth": true,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Keadaan turunan (ada) dimiliki bersama oleh tiga takson itu saja; Lamprey dan Salmon menunjukkan keadaan leluhur (tidak ada)."
+    },
+    {
+     "text": "Karena Lamprey tidak berahang, Lamprey adalah nenek moyang langsung keempat takson lain.",
+     "truth": false,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Kelompok luar hanyalah pembanding untuk keadaan leluhur; ia adalah kerabat jauh yang hidup sekarang, bukan leluhur takson lain.",
+     "true_version": "Lamprey adalah kelompok luar, yaitu kerabat jauh yang dipakai sebagai pembanding keadaan leluhur, bukan nenek moyang takson lain.",
+     "misconception": "Kelompok luar sama dengan leluhur kelompok yang dikaji."
+    },
+    {
+     "text": "Sifat 3 (rambut) hanya dimiliki satu takson sehingga tidak dapat membantu menentukan takson mana yang bersaudara dalam data ini.",
+     "truth": true,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Sifat turunan yang hanya ada pada satu takson (autapomorfi) tidak mengelompokkan apa pun."
+    }
+   ],
+   "explanation": "Dengan kelompok luar, keadaan leluhur tiap sifat diketahui. Hanya sifat turunan yang dimiliki dua takson atau lebih yang mengelompokkan; sifat milik satu takson tidak memberi informasi."
+  },
+  {
+   "id": "bio.sistematika.kladistik.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.kladistik"
+   ],
+   "stem": "Seorang peneliti ingin menentukan keadaan leluhur dan keadaan turunan dari suatu sifat pada kelompok dalam (kelompok yang dikaji). Ia membandingkannya dengan kelompok luar. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kelompok luar dipilih dari takson yang kekerabatannya cukup dekat tetapi diketahui berada di luar kelompok dalam.",
+     "truth": true,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Terlalu jauh membuat sifat sulit dibandingkan; berada di dalam membuat pembanding tidak independen."
+    },
+    {
+     "text": "Keadaan sifat yang sama pada kelompok luar dan sebagian anggota kelompok dalam dianggap keadaan leluhur.",
+     "truth": true,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Keadaan yang tersebar di luar kelompok dalam kemungkinan besar sudah ada pada leluhur bersama."
+    },
+    {
+     "text": "Kelompok luar harus merupakan salah satu anggota kelompok dalam agar dapat dipakai sebagai pembanding.",
+     "truth": false,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Kelompok luar justru berada di luar kelompok dalam; itu sebabnya ia dapat menunjukkan keadaan leluhur.",
+     "true_version": "Kelompok luar harus berada di luar kelompok dalam.",
+     "misconception": "Kelompok luar adalah anggota kelompok yang dikaji."
+    },
+    {
+     "text": "Memakai lebih dari satu kelompok luar dapat memperkuat dugaan tentang keadaan leluhur suatu sifat.",
+     "truth": true,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Bila beberapa kelompok luar menunjukkan keadaan yang sama, dugaan keadaan leluhur lebih kuat."
+    }
+   ],
+   "explanation": "Polaritas sifat (leluhur atau turunan) tidak diketahui dari kelompok dalam saja. Perbandingan dengan kelompok luar memberi petunjuk keadaan leluhur."
+  },
+  {
+   "id": "bio.sistematika.kladistik.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.kladistik"
+   ],
+   "stem": "Sebuah pohon menunjukkan kelompok luar O dan tiga takson A, B, C dengan susunan (O, ((A, B), C)); A dan B bersaudara. Keadaan leluhur tiap sifat adalah keadaan pada O. Sifat 1 adalah turunan dan ada pada A, B, dan C. Sifat 2 adalah turunan dan ada pada A dan B saja. Sifat 3 adalah turunan dan hanya ada pada A. Sifat 4 adalah turunan dan hanya ada pada C. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat 2 adalah simplesiomorfi bagi klad A dan B.",
+     "truth": false,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Sifat 2 turunan dan dimiliki hanya oleh A dan B; itu justru sinapomorfi klad A+B.",
+     "true_version": "Sifat 2 adalah sinapomorfi klad A dan B.",
+     "misconception": "Sifat yang dimiliki sedikit takson pastilah sifat leluhur."
+    },
+    {
+     "text": "Sifat 1 adalah sinapomorfi bagi klad yang terdiri dari A, B, dan C.",
+     "truth": true,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Keadaan turunan dimiliki ketiga takson itu dan tidak ada pada kelompok luar O."
+    },
+    {
+     "text": "Sifat 3 adalah sinapomorfi yang mendukung pengelompokan A bersama B.",
+     "truth": false,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Sifat 3 hanya ada pada A sehingga tidak mengelompokkan A dengan takson lain.",
+     "true_version": "Sifat 3 hanya dimiliki A sehingga tidak mendukung pengelompokan A dengan B.",
+     "misconception": "Sifat turunan pada satu takson selalu menjadi bukti kekerabatannya dengan takson lain."
+    },
+    {
+     "text": "Sifat 4 membuktikan bahwa C paling dekat kekerabatannya dengan kelompok luar O.",
+     "truth": false,
+     "atom": "bio.sistematika.kladistik",
+     "why": "Sifat 4 turunan dan hanya ada pada C; sifat itu tidak menghubungkan C dengan O.",
+     "true_version": "Sifat 4 hanya dimiliki C sehingga tidak menunjukkan kedekatan C dengan O.",
+     "misconception": "Takson dengan sifat unik adalah kerabat terdekat kelompok luar."
+    }
+   ],
+   "explanation": "Pengelompokan hanya didukung oleh sifat turunan yang dimiliki dua takson atau lebih. Sifat pada satu takson tidak mengelompokkan, dan sifat yang dimiliki semua kelompok dalam mendukung klad yang mencakup semuanya."
+  },
+  {
+   "id": "bio.sistematika.parsimoni.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.parsimoni"
+   ],
+   "stem": "Prinsip parsimoni dipakai untuk memilih satu pohon dari beberapa pohon kandidat yang disusun dari data sifat. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Parsimoni memilih pohon yang memerlukan perubahan sifat paling banyak, karena pohon itu memuat paling banyak informasi evolusi.",
+     "truth": false,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Perubahan tambahan berarti penjelasan yang lebih rumit; parsimoni memilih yang paling sederhana.",
+     "true_version": "Parsimoni memilih pohon dengan perubahan sifat paling sedikit.",
+     "misconception": "Penjelasan yang lebih rumit lebih lengkap sehingga lebih baik."
+    },
+    {
+     "text": "Pohon yang paling parsimoni adalah pohon yang memerlukan jumlah perubahan sifat paling sedikit untuk menjelaskan semua data.",
+     "truth": true,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Itulah definisi parsimoni maksimum."
+    },
+    {
+     "text": "Pohon parsimoni pasti sama dengan sejarah evolusi yang sebenarnya.",
+     "truth": false,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Homoplasi dapat membuat penjelasan paling hemat tetap keliru.",
+     "true_version": "Pohon parsimoni adalah hipotesis terbaik menurut kriteria langkah paling sedikit, tetapi tidak dijamin benar.",
+     "misconception": "Hasil analisis parsimoni adalah fakta evolusi."
+    },
+    {
+     "text": "Panjang suatu pohon diperoleh dengan menjumlahkan perubahan keadaan sifat pada semua cabang untuk semua sifat.",
+     "truth": true,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Semua langkah dari semua sifat dijumlahkan menjadi panjang pohon."
+    }
+   ],
+   "explanation": "Parsimoni menganggap penjelasan dengan perubahan paling sedikit sebagai yang paling masuk akal, tetapi hasilnya tetap sebuah hipotesis."
+  },
+  {
+   "id": "bio.sistematika.parsimoni.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.parsimoni"
+   ],
+   "stem": "Empat takson A, B, C, D dibandingkan pada empat sifat dengan dua keadaan (0 dan 1). Sifat 1: A=1, B=1, C=0, D=0. Sifat 2: A=1, B=0, C=1, D=0. Sifat 3: A=0, B=0, C=1, D=1. Sifat 4: A=1, B=0, C=0, D=0. Tiga pohon tak berakar dibandingkan; masing-masing mengelompokkan takson berpasangan: pohon X (A,B) dengan (C,D); pohon Y (A,C) dengan (B,D); pohon Z (A,D) dengan (B,C). Langkah dihitung sehemat mungkin untuk setiap sifat. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pohon X memerlukan 5 langkah untuk seluruh sifat.",
+     "truth": true,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Sifat 1: 1; sifat 2: 2; sifat 3: 1; sifat 4: 1; total 5."
+    },
+    {
+     "text": "Sifat 4 memerlukan 1 langkah pada ketiga pohon sehingga tidak membantu memilih di antara pohon-pohon itu.",
+     "truth": true,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Sifat yang hanya berbeda pada satu takson selalu 1 langkah."
+    },
+    {
+     "text": "Pohon Y memerlukan 5 langkah untuk seluruh sifat.",
+     "truth": false,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Pada pohon Y: sifat 1 = 2, sifat 2 = 1, sifat 3 = 2, sifat 4 = 1; total 6.",
+     "true_version": "Pohon Y memerlukan 6 langkah.",
+     "misconception": "Hanya sifat yang cocok dengan pohon yang dihitung, sifat lain tidak memerlukan langkah."
+    },
+    {
+     "text": "Pohon Z adalah pohon yang paling parsimoni di antara ketiganya.",
+     "truth": false,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Pohon Z memerlukan 7 langkah, paling banyak; pohon X (5 langkah) paling parsimoni.",
+     "true_version": "Pohon X, dengan 5 langkah, adalah yang paling parsimoni; pohon Z memerlukan 7 langkah.",
+     "misconception": "Pohon yang disebut terakhir atau yang paling berbeda dari pohon lain adalah yang terbaik."
+    }
+   ],
+   "explanation": "Hitung langkah tiap sifat pada tiap pohon, lalu jumlahkan. Sifat yang membedakan pohon adalah sifat 1, 2, dan 3; sifat 4 selalu menyumbang 1 langkah."
+  },
+  {
+   "id": "bio.sistematika.parsimoni.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.parsimoni"
+   ],
+   "stem": "Analisis parsimoni terhadap satu matriks sifat menghasilkan tiga pohon: X dengan 8 langkah, Y dengan 10 langkah, dan Z dengan 8 langkah. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena X dan Z memerlukan jumlah langkah yang sama, keduanya pasti keliru.",
+     "truth": false,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Sama-sama paling hemat berarti keduanya sama-sama pohon parsimoni; data belum dapat memilih salah satunya.",
+     "true_version": "X dan Z sama-sama pohon parsimoni; berdasarkan parsimoni saja keduanya sama baiknya.",
+     "misconception": "Dua pohon yang sama panjangnya saling meniadakan."
+    },
+    {
+     "text": "Bila satu sifat baru yang bervariasi ditambahkan ke matriks, jumlah langkah setiap pohon tidak dapat berkurang.",
+     "truth": true,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Sifat tambahan hanya menambah langkah (nol atau lebih) pada tiap pohon."
+    },
+    {
+     "text": "Pohon Y tidak dipilih sebagai pohon parsimoni karena memerlukan lebih banyak langkah daripada X dan Z.",
+     "truth": true,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Parsimoni memilih jumlah langkah terkecil."
+    },
+    {
+     "text": "Pohon Y memerlukan dua perubahan sifat lebih banyak daripada pohon X.",
+     "truth": true,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "10 − 8 = 2 langkah tambahan."
+    }
+   ],
+   "explanation": "Pohon dengan langkah paling sedikit menang. Bila ada pohon seri, kriteria parsimoni saja tidak dapat memilih di antaranya."
+  },
+  {
+   "id": "bio.sistematika.parsimoni.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.parsimoni"
+   ],
+   "stem": "Kelompok luar O (keadaan leluhur 0 untuk semua sifat) dan tiga takson A, B, C dibandingkan pada lima sifat. Sifat 1: A=1, B=1, C=1. Sifat 2: A=1, B=1, C=0. Sifat 3: A=1, B=0, C=1. Sifat 4: A=0, B=1, C=0. Sifat 5: A=1, B=1, C=0. Pohon T1 berakar: (O, ((A, B), C)). Pohon T2 berakar: (O, ((A, C), B)). Langkah dihitung sehemat mungkin. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat 3 memerlukan lebih sedikit langkah pada T2 daripada pada T1.",
+     "truth": true,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Pada T2 sifat 3 = 1 langkah; pada T1 = 2 langkah."
+    },
+    {
+     "text": "T2 lebih parsimoni daripada T1.",
+     "truth": false,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "T2: 1+2+1+1+2 = 7 langkah, lebih banyak daripada T1 (6).",
+     "true_version": "T1, dengan 6 langkah, lebih parsimoni daripada T2 yang memerlukan 7 langkah.",
+     "misconception": "Pohon yang mengelompokkan A dengan C selalu lebih baik karena sifat 3 mendukungnya."
+    },
+    {
+     "text": "Pohon T1 memerlukan 6 langkah.",
+     "truth": true,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "T1: sifat 1 = 1, sifat 2 = 1, sifat 3 = 2, sifat 4 = 1, sifat 5 = 1; total 6."
+    },
+    {
+     "text": "Sifat 4 memerlukan 1 langkah pada kedua pohon sehingga tidak membedakan T1 dari T2.",
+     "truth": true,
+     "atom": "bio.sistematika.parsimoni",
+     "why": "Sifat 4 hanya berubah pada B, 1 langkah pada kedua pohon."
+    }
+   ],
+   "explanation": "Satu sifat dapat mendukung satu pohon, tetapi yang menentukan adalah jumlah langkah seluruh sifat. Di sini sifat 2 dan 5 mendukung T1 dan lebih berat daripada sifat 3."
+  },
+  {
+   "id": "bio.sistematika.matriks_sifat.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.matriks_sifat"
+   ],
+   "stem": "Kelompok luar O memiliki keadaan 0 pada semua sifat. Empat takson W, X, Y, Z dibandingkan (1 = turunan). Sifat 1: W=1, X=1, Y=1, Z=0. Sifat 2: W=1, X=1, Y=0, Z=0. Sifat 3: W=1, X=0, Y=0, Z=0. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat 3 mengelompokkan W dengan X sebagai kerabat terdekat.",
+     "truth": false,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Sifat 3 hanya ada pada W; pengelompokan W dengan X berasal dari sifat 2.",
+     "true_version": "Sifat 3 hanya dimiliki W, jadi tidak mengelompokkan W dengan takson mana pun.",
+     "misconception": "Setiap sifat turunan pasti menambah satu kelompok."
+    },
+    {
+     "text": "Sifat 1 adalah sinapomorfi klad yang terdiri dari W, X, dan Y.",
+     "truth": true,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Keadaan turunan dimiliki ketiganya dan tidak dimiliki Z maupun O."
+    },
+    {
+     "text": "Pada kladogram, Z bercabang paling awal di antara empat takson tersebut.",
+     "truth": true,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Z tidak memiliki sifat turunan apa pun sehingga ia berada di luar klad W+X+Y."
+    },
+    {
+     "text": "Sifat 2 mendukung klad yang beranggotakan W dan X.",
+     "truth": true,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Sifat turunan yang dimiliki W dan X saja."
+    }
+   ],
+   "explanation": "Sifat yang bersarang (1 meliputi 2, 2 meliputi 3) menghasilkan klad yang bersarang: Z, lalu Y, lalu W dan X."
+  },
+  {
+   "id": "bio.sistematika.matriks_sifat.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.matriks_sifat"
+   ],
+   "stem": "Kelompok luar O memiliki keadaan 0 pada semua sifat. Takson A, B, C, D dibandingkan (1 = turunan). Sifat 1: A=1, B=1, C=0, D=0. Sifat 2: A=0, B=1, C=1, D=0. Sifat 3: A=1, B=1, C=1, D=0. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena setiap sifat mendukung suatu kelompok, semua sifat dapat dipasang pada satu pohon tanpa langkah tambahan.",
+     "truth": false,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Sifat 1 dan 2 bertentangan sehingga ada langkah ekstra pada pohon mana pun.",
+     "true_version": "Sifat 1 dan 2 saling bertentangan sehingga pohon mana pun memerlukan langkah tambahan.",
+     "misconception": "Setiap matriks sifat pasti dapat dijelaskan tanpa homoplasi."
+    },
+    {
+     "text": "Sifat 1 dan sifat 2 tidak dapat sama-sama menjadi klad pada satu pohon tanpa langkah tambahan, karena kelompoknya tumpang tindih sebagian.",
+     "truth": true,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "A+B dan B+C berbagi B tetapi tidak bersarang; salah satu pasti memerlukan homoplasi."
+    },
+    {
+     "text": "Bila dua sifat saling bertentangan, sifat yang mendukung kelompok lebih kecil dihapus dari analisis.",
+     "truth": false,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Kedua sifat tetap dipakai; pohon dipilih dengan menghitung total langkah.",
+     "true_version": "Semua sifat tetap dipakai, dan pohon dipilih yang memerlukan langkah total paling sedikit.",
+     "misconception": "Data yang bertentangan dianggap kesalahan dan dibuang."
+    },
+    {
+     "text": "Sifat 3 mendukung klad yang terdiri dari A, B, dan C terhadap D.",
+     "truth": true,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Keadaan turunan dimiliki A, B, C dan tidak dimiliki D."
+    }
+   ],
+   "explanation": "Sifat yang tumpang tindih sebagian menandakan homoplasi pada setidaknya salah satunya. Pohon dipilih dengan menghitung total langkah, bukan membuang data."
+  },
+  {
+   "id": "bio.sistematika.matriks_sifat.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.matriks_sifat"
+   ],
+   "stem": "Seorang siswa menyusun kladogram dari sebuah tabel sifat dan menimbang beberapa langkah kerja berikut. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Langkah awal adalah menentukan keadaan leluhur tiap sifat memakai kelompok luar, lalu menandai sifat turunan.",
+     "truth": true,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Tanpa polaritas sifat, sifat turunan dan leluhur tidak dapat dibedakan."
+    },
+    {
+     "text": "Panjang garis cabang pada kladogram menunjukkan lamanya waktu sejak percabangan.",
+     "truth": false,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Pada kladogram hanya urutan percabangan yang bermakna, bukan panjang garis.",
+     "true_version": "Pada kladogram, panjang garis tidak menunjukkan waktu; yang bermakna adalah pola percabangan.",
+     "misconception": "Semua pohon evolusi memiliki skala waktu."
+    },
+    {
+     "text": "Takson yang memiliki sifat turunan paling banyak diletakkan pada percabangan paling awal (pangkal pohon).",
+     "truth": false,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Takson dengan sedikit sifat turunan bercabang lebih awal; yang paling banyak sifat turunan biasanya berada di dalam pohon.",
+     "true_version": "Takson dengan sedikit sifat turunan bercabang lebih awal.",
+     "misconception": "Banyaknya sifat berarti dekat dengan leluhur."
+    },
+    {
+     "text": "Sifat turunan yang dimiliki oleh satu takson saja tidak membantu menentukan percabangan.",
+     "truth": true,
+     "atom": "bio.sistematika.matriks_sifat",
+     "why": "Sifat itu tidak mengelompokkan takson."
+    }
+   ],
+   "explanation": "Kladogram dibaca dari pola percabangan, yang ditentukan oleh sifat turunan bersama setelah keadaan leluhur ditetapkan."
+  },
+  {
+   "id": "bio.sistematika.homoplasi.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.homoplasi"
+   ],
+   "stem": "Para ahli membedakan kemiripan karena homologi dari kemiripan karena homoplasi. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Sifat homoplasi merupakan sinapomorfi yang andal untuk menyusun klad.",
+     "truth": false,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Homoplasi menyesatkan karena sifat itu tampak seperti sinapomorfi padahal tidak berasal dari leluhur bersama.",
+     "true_version": "Sifat homoplasi dapat menyesatkan penyusunan klad.",
+     "misconception": "Sifat yang sama pada dua takson selalu bukti kekerabatan."
+    },
+    {
+     "text": "Hilangnya suatu sifat secara terpisah pada dua garis keturunan menghasilkan kemiripan yang bersifat homoplasi.",
+     "truth": true,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Dua takson sama-sama tidak memiliki sifat itu tanpa mewarisinya dari leluhur bersama yang kehilangan sifat tersebut."
+    },
+    {
+     "text": "Homoplasi adalah kemiripan sifat yang diwarisi dari leluhur bersama terdekat.",
+     "truth": false,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Itu definisi homologi; homoplasi justru kemiripan tanpa warisan seperti itu.",
+     "true_version": "Kemiripan karena warisan dari leluhur bersama disebut homologi; homoplasi tidak diwarisi demikian.",
+     "misconception": "Homoplasi dan homologi adalah istilah yang sama."
+    },
+    {
+     "text": "Konvergensi, yaitu berkembangnya sifat serupa secara terpisah pada garis keturunan yang berbeda, menghasilkan homoplasi.",
+     "truth": true,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Sifat serupa tanpa leluhur bersama yang memilikinya adalah homoplasi."
+    }
+   ],
+   "explanation": "Homoplasi adalah kemiripan yang tidak berasal dari satu leluhur bersama; sebab utamanya konvergensi, reversi, dan hilangnya sifat secara terpisah."
+  },
+  {
+   "id": "bio.sistematika.homoplasi.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.homoplasi"
+   ],
+   "stem": "Lumba-lumba (mamalia) dan hiu (ikan bertulang rawan) sama-sama memiliki tubuh ramping dengan sirip punggung dan sirip ekor, dan keduanya hidup di laut. Lumba-lumba memiliki kelenjar susu dan bernapas dengan paru-paru; kucing, mamalia darat, juga memiliki kelenjar susu. Hiu bernapas dengan insang. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Kemiripan fungsi saja tidak cukup untuk menyimpulkan bahwa dua struktur homolog.",
+     "truth": true,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Struktur dengan fungsi sama dapat berevolusi secara terpisah."
+    },
+    {
+     "text": "Kemiripan bentuk tubuh menunjukkan bahwa lumba-lumba lebih dekat kekerabatannya dengan hiu daripada dengan kucing.",
+     "truth": false,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Sifat homoplasi tidak menunjukkan kekerabatan; sifat turunan bersama (kelenjar susu) menempatkan lumba-lumba dengan kucing.",
+     "true_version": "Lumba-lumba lebih dekat dengan kucing daripada hiu; bentuk tubuh serupa adalah konvergensi.",
+     "misconception": "Penampilan yang mirip berarti kerabat dekat."
+    },
+    {
+     "text": "Kelenjar susu yang dimiliki lumba-lumba dan kucing adalah sinapomorfi mamalia.",
+     "truth": true,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Sifat turunan yang dimiliki bersama oleh klad mamalia."
+    },
+    {
+     "text": "Kemiripan bentuk tubuh ramping dan sirip pada lumba-lumba dan hiu adalah homoplasi akibat konvergensi.",
+     "truth": true,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Bentuk itu muncul terpisah pada garis keturunan yang berbeda karena tekanan seleksi serupa di air."
+    }
+   ],
+   "explanation": "Kekerabatan ditentukan oleh sinapomorfi, bukan oleh kemiripan bentuk yang muncul karena lingkungan serupa."
+  },
+  {
+   "id": "bio.sistematika.homoplasi.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.homoplasi"
+   ],
+   "stem": "Dua spesies ikan gua, G1 dan G2, tidak memiliki mata yang berfungsi. Pohon yang disusun dari banyak gen menunjukkan G1 bersaudara dengan spesies S1 yang bermata, G2 bersaudara dengan spesies S2 yang bermata, dan S1 serta S2 berada pada klad berbeda. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pohon yang disusun dari gen tidak dapat dipakai untuk menilai apakah suatu sifat morfologi, seperti mata, bersifat homoplasi.",
+     "truth": false,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Pohon dari data independen (gen) dapat dipakai untuk memetakan sifat morfologi dan menguji apakah sifat itu muncul berulang.",
+     "true_version": "Pohon dari gen dapat dipakai sebagai kerangka untuk menilai apakah sifat morfologi muncul berulang.",
+     "misconception": "Sifat morfologi hanya dapat dinilai dari data morfologi."
+    },
+    {
+     "text": "Ketiadaan mata pada G1 dan G2 kemungkinan merupakan homoplasi.",
+     "truth": true,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Pohon gen tidak menempatkan G1 dan G2 sebagai kerabat dekat, sehingga hilangnya mata terjadi terpisah."
+    },
+    {
+     "text": "Pada pohon gen ini, hilangnya mata memerlukan sedikitnya dua langkah perubahan, bukan satu.",
+     "truth": true,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Tidak ada satu cabang yang hanya memuat G1 dan G2 tanpa S1 dan S2 yang bermata."
+    },
+    {
+     "text": "Hilangnya suatu sifat hanya dapat terjadi satu kali selama evolusi.",
+     "truth": false,
+     "atom": "bio.sistematika.homoplasi",
+     "why": "Sifat yang hilang dapat hilang berulang kali pada garis keturunan yang terpisah.",
+     "true_version": "Hilangnya suatu sifat dapat terjadi berulang kali secara bebas pada garis keturunan berbeda.",
+     "misconception": "Kehilangan sifat adalah peristiwa unik yang tidak berulang."
+    }
+   ],
+   "explanation": "Kehilangan sifat juga dapat berulang. Pohon dari data lain (misalnya gen) membantu mengenali kemiripan yang berasal dari homoplasi."
+  },
+  {
+   "id": "bio.sistematika.artifisial_alami.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.artifisial_alami"
+   ],
+   "stem": "Tiga pendekatan klasifikasi dibandingkan. Dalam soal ini: klasifikasi artifisial mengelompokkan berdasarkan satu atau beberapa sifat yang mudah diamati, tanpa memperhatikan kekerabatan; klasifikasi alami berdasarkan kesamaan banyak sifat (morfologi, anatomi) secara menyeluruh; klasifikasi filogenetik berdasarkan sejarah evolusi (garis keturunan). Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pengelompokan 'hewan terbang' yang memuat kelelawar, burung, dan lebah adalah klasifikasi alami.",
+     "truth": false,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Kelompok itu hanya berdasarkan satu sifat (kemampuan terbang) dan memuat takson yang tidak sekerabat, jadi artifisial.",
+     "true_version": "Pengelompokan 'hewan terbang' adalah klasifikasi artifisial.",
+     "misconception": "Sifat yang mudah diamati menghasilkan kelompok alami."
+    },
+    {
+     "text": "Klasifikasi artifisial dapat mengelompokkan organisme menurut habitat atau kebiasaan hidup tanpa memperhatikan kekerabatan.",
+     "truth": true,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Itu ciri khas klasifikasi artifisial."
+    },
+    {
+     "text": "Klasifikasi filogenetik mengelompokkan organisme menurut sejarah evolusi dan menghasilkan kelompok yang monofiletik.",
+     "truth": true,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Takson dibentuk dari leluhur bersama beserta semua keturunannya."
+    },
+    {
+     "text": "Klasifikasi alami menurut definisi di atas didasarkan pada banyaknya fosil yang ditemukan.",
+     "truth": false,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Klasifikasi alami didasarkan pada kesamaan banyak sifat, bukan fosil.",
+     "true_version": "Klasifikasi alami didasarkan pada kesamaan banyak sifat secara menyeluruh.",
+     "misconception": "Klasifikasi alami berarti klasifikasi dari bukti fosil."
+    }
+   ],
+   "explanation": "Artifisial: sedikit sifat yang praktis. Alami: banyak sifat. Filogenetik: garis keturunan."
+  },
+  {
+   "id": "bio.sistematika.artifisial_alami.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.artifisial_alami"
+   ],
+   "stem": "Beberapa cara pengelompokan diberikan. Dalam soal ini: klasifikasi artifisial mengelompokkan berdasarkan satu atau beberapa sifat yang mudah diamati, tanpa memperhatikan kekerabatan; klasifikasi alami berdasarkan kesamaan banyak sifat (morfologi, anatomi) secara menyeluruh; klasifikasi filogenetik berdasarkan sejarah evolusi (garis keturunan). Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Pengelompokan tumbuhan menjadi pohon, perdu, dan herba menurut tinggi dan sifat batangnya adalah klasifikasi artifisial.",
+     "truth": true,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Hanya memakai sifat bentuk hidup; tumbuhan berkerabat jauh dapat berada dalam satu kelompok."
+    },
+    {
+     "text": "Pengelompokan hewan menjadi 'hewan air' dan 'hewan darat' menurut tempat hidup adalah klasifikasi artifisial.",
+     "truth": true,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Habitat bukan ukuran kekerabatan."
+    },
+    {
+     "text": "Kelompok 'hewan terbang' (kelelawar, burung, lebah) tidak mencerminkan kekerabatan dekat anggotanya.",
+     "truth": true,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Terbang muncul terpisah pada ketiganya."
+    },
+    {
+     "text": "Pengelompokan mamalia berdasarkan kelenjar susu, rambut, dan tiga tulang pendengaran di telinga tengah yang sama adalah klasifikasi artifisial.",
+     "truth": false,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Kelompok itu memakai banyak sifat penting dan cocok dengan kekerabatan; ini contoh klasifikasi alami.",
+     "true_version": "Pengelompokan berdasarkan banyak sifat bersama seperti itu adalah klasifikasi alami.",
+     "misconception": "Setiap pengelompokan menurut sifat tertentu adalah artifisial."
+    }
+   ],
+   "explanation": "Pengelompokan berdasarkan kegunaan, habitat, atau kebiasaan umumnya artifisial; pengelompokan berdasarkan banyak sifat struktural lebih mencerminkan kekerabatan."
+  },
+  {
+   "id": "bio.sistematika.artifisial_alami.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.artifisial_alami"
+   ],
+   "stem": "Sebuah pohon filogenetik menunjukkan susunan (Kucing, ((Kadal, Ular), (Buaya, Burung))): Kadal dan Ular bersaudara, Buaya dan Burung bersaudara, dan Kucing berada di luar keempatnya. Dalam soal ini: klasifikasi artifisial mengelompokkan berdasarkan satu atau beberapa sifat yang mudah diamati, tanpa memperhatikan kekerabatan; klasifikasi alami berdasarkan kesamaan banyak sifat (morfologi, anatomi) secara menyeluruh; klasifikasi filogenetik berdasarkan sejarah evolusi (garis keturunan). Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Klasifikasi filogenetik berdasarkan pohon itu menempatkan Buaya dan Burung dalam satu kelompok.",
+     "truth": true,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Buaya dan Burung adalah kelompok saudara."
+    },
+    {
+     "text": "Pengelompokan berdasarkan kemiripan penampilan keseluruhan selalu menghasilkan kelompok yang sama dengan klasifikasi filogenetik.",
+     "truth": false,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Penampilan dapat mirip karena konvergensi atau sifat leluhur, sehingga hasilnya dapat berbeda dari pohon.",
+     "true_version": "Pengelompokan berdasarkan penampilan dapat berbeda dari klasifikasi filogenetik.",
+     "misconception": "Banyak kemiripan sifat selalu berarti kekerabatan yang sama."
+    },
+    {
+     "text": "Kucing dikelompokkan lebih dekat dengan Kadal daripada dengan Burung karena sama-sama berkaki empat.",
+     "truth": false,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Pada pohon, Kucing berada di luar kelompok Kadal+Ular+Buaya+Burung, sama jauhnya dari semuanya; berkaki empat adalah sifat leluhur.",
+     "true_version": "Pada pohon itu, Kucing sama jauhnya dari Kadal dan dari Burung.",
+     "misconception": "Sifat umum seperti berkaki empat menentukan kekerabatan."
+    },
+    {
+     "text": "Klasifikasi filogenetik dapat direvisi bila ditemukan bukti kekerabatan baru.",
+     "truth": true,
+     "atom": "bio.sistematika.artifisial_alami",
+     "why": "Takson mengikuti hipotesis pohon yang dapat berubah."
+    }
+   ],
+   "explanation": "Klasifikasi filogenetik mengikuti pohon; kemiripan penampilan keseluruhan tidak selalu sejalan dengan pohon."
+  },
+  {
+   "id": "bio.sistematika.monera_pembagian.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.monera_pembagian"
+   ],
+   "stem": "Bakteri diklasifikasikan menurut bentuk sel dan menurut hasil pewarnaan Gram. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bakteri Gram positif tampak ungu setelah pewarnaan Gram karena peptidoglikannya yang tebal menahan kristal violet.",
+     "truth": true,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Dinding tebal mempertahankan zat warna utama."
+    },
+    {
+     "text": "Bakteri Gram negatif tidak memiliki peptidoglikan sama sekali.",
+     "truth": false,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Peptidoglikan ada tetapi tipis, terletak di antara membran dalam dan membran luar.",
+     "true_version": "Bakteri Gram negatif memiliki lapisan peptidoglikan yang tipis dan membran luar.",
+     "misconception": "Gram negatif berarti tanpa peptidoglikan."
+    },
+    {
+     "text": "Bakteri berbentuk batang disebut basil.",
+     "truth": true,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Kokus = bulat, basil = batang, spirilum = spiral."
+    },
+    {
+     "text": "Bakteri berbentuk seperti koma disebut spirilum.",
+     "truth": false,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Bentuk koma disebut vibrio; spirilum berbentuk spiral kaku.",
+     "true_version": "Bakteri berbentuk koma disebut vibrio.",
+     "misconception": "Semua bakteri melengkung disebut spirilum."
+    }
+   ],
+   "explanation": "Bentuk sel (kokus, basil, spirilum, vibrio) dan sifat dinding sel (Gram) adalah dua dasar pengelompokan bakteri."
+  },
+  {
+   "id": "bio.sistematika.monera_pembagian.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.monera_pembagian"
+   ],
+   "stem": "Tiga isolat bakteri diamati dengan mikroskop setelah pewarnaan Gram. Isolat 1: sel bulat yang bergerombol seperti buah anggur, berwarna ungu. Isolat 2: sel berbentuk batang, berwarna merah muda. Isolat 3: sel berbentuk spiral kaku, berwarna merah muda. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Isolat 1 tampak ungu karena memiliki membran luar yang menahan kristal violet.",
+     "truth": false,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Warna ungu berasal dari peptidoglikan tebal; membran luar adalah ciri bakteri Gram negatif.",
+     "true_version": "Isolat 1 tampak ungu karena dinding peptidoglikannya tebal; membran luar ada pada bakteri Gram negatif.",
+     "misconception": "Membran luar menyebabkan sel Gram positif."
+    },
+    {
+     "text": "Isolat 1 adalah kokus Gram positif.",
+     "truth": true,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Bulat = kokus; ungu = Gram positif."
+    },
+    {
+     "text": "Isolat 2 adalah basil Gram negatif.",
+     "truth": true,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Batang = basil; merah muda = Gram negatif."
+    },
+    {
+     "text": "Isolat 3 adalah basil karena selnya memanjang.",
+     "truth": false,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Sel spiral kaku disebut spirilum; basil berbentuk batang lurus.",
+     "true_version": "Isolat 3 adalah spirilum Gram negatif.",
+     "misconception": "Semua sel memanjang adalah basil."
+    }
+   ],
+   "explanation": "Baca dua sifat secara terpisah: bentuk sel (kokus, basil, spirilum) dan warna Gram (ungu = positif, merah muda = negatif)."
+  },
+  {
+   "id": "bio.sistematika.monera_pembagian.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.monera_pembagian"
+   ],
+   "stem": "Beberapa pernyataan tentang pengelompokan bakteri dengan pewarnaan Gram dan bentuk sel diajukan. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Membran luar bakteri Gram negatif dapat menghambat masuknya sebagian antibiotik.",
+     "truth": true,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Itu sebabnya Gram negatif sering lebih sulit diobati dengan beberapa antibiotik."
+    },
+    {
+     "text": "Semua bakteri berbentuk basil adalah Gram negatif.",
+     "truth": false,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Bentuk dan hasil Gram tidak berhubungan; ada basil Gram positif, misalnya Bacillus.",
+     "true_version": "Bentuk sel dan hasil pewarnaan Gram tidak saling menentukan; ada basil Gram positif dan basil Gram negatif.",
+     "misconception": "Bentuk sel menentukan hasil pewarnaan Gram."
+    },
+    {
+     "text": "Dinding sel bakteri Gram positif mengandung asam teikoat selain peptidoglikan yang tebal.",
+     "truth": true,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Asam teikoat khas dinding Gram positif."
+    },
+    {
+     "text": "Pada pewarnaan Gram, safranin memberi warna merah muda pada bakteri Gram negatif.",
+     "truth": true,
+     "atom": "bio.sistematika.monera_pembagian",
+     "why": "Setelah kristal violet terlepas, safranin diserap sel Gram negatif."
+    }
+   ],
+   "explanation": "Hasil Gram bergantung pada struktur dinding sel (tebal atau tipis dengan membran luar), bukan pada bentuk sel."
+  },
+  {
+   "id": "bio.sistematika.lima_kingdom.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.lima_kingdom"
+   ],
+   "stem": "Sistem lima kingdom diusulkan oleh Whittaker. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Dalam sistem lima kingdom, semua prokariot dimasukkan ke dalam satu kingdom, yaitu Monera.",
+     "truth": true,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Bakteri dan sejenisnya berada dalam Monera."
+    },
+    {
+     "text": "Cara memperoleh makanan (fotosintesis, absorpsi, ingesti) menjadi salah satu dasar pemisahan Plantae, Fungi, dan Animalia.",
+     "truth": true,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Plantae: fotosintesis; Fungi: absorpsi; Animalia: ingesti."
+    },
+    {
+     "text": "Whittaker memasukkan jamur ke dalam Plantae karena jamur memiliki dinding sel dan tidak bergerak.",
+     "truth": false,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Fungi diberi kingdom sendiri karena heterotrof dengan absorpsi dan dinding sel kitin.",
+     "true_version": "Jamur ditempatkan dalam kingdom Fungi tersendiri.",
+     "misconception": "Jamur adalah tumbuhan yang tidak berklorofil."
+    },
+    {
+     "text": "Kingdom Protista memuat semua organisme uniseluler, termasuk bakteri.",
+     "truth": false,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Bakteri prokariot ada di Monera; Protista adalah eukariot.",
+     "true_version": "Protista adalah eukariot, sedangkan bakteri (prokariot) berada di Monera.",
+     "misconception": "Semua organisme bersel satu termasuk Protista."
+    }
+   ],
+   "explanation": "Lima kingdom: Monera, Protista, Fungi, Plantae, Animalia, dibedakan terutama menurut tipe sel, jumlah sel, dan cara makan."
+  },
+  {
+   "id": "bio.sistematika.lima_kingdom.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.lima_kingdom"
+   ],
+   "stem": "Pengetahuan tentang kekerabatan makhluk hidup berubah sejak sistem lima kingdom diusulkan pada 1969. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penelitian RNA ribosom menunjukkan bahwa prokariot dalam Monera terdiri atas dua garis keturunan yang sangat berbeda, yaitu Bacteria dan Archaea.",
+     "truth": true,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Temuan Woese memisahkan Archaea dari Bacteria."
+    },
+    {
+     "text": "Sistem tiga domain diusulkan sebelum sistem lima kingdom Whittaker.",
+     "truth": false,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Lima kingdom diusulkan 1969; tiga domain muncul kemudian (1990).",
+     "true_version": "Sistem tiga domain muncul setelah sistem lima kingdom.",
+     "misconception": "Sistem yang lebih rinci selalu lebih tua."
+    },
+    {
+     "text": "Dalam sistem tiga domain, kingdom Fungi, Plantae, dan Animalia termasuk dalam domain Eukarya.",
+     "truth": true,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Ketiganya eukariot."
+    },
+    {
+     "text": "Kingdom Monera tetap dipertahankan dalam klasifikasi modern karena merupakan kelompok monofiletik.",
+     "truth": false,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Monera memuat dua garis keturunan yang sangat berbeda sehingga tidak monofiletik dan ditinggalkan.",
+     "true_version": "Monera ditinggalkan karena memuat Bacteria dan Archaea, dua garis keturunan yang sangat berbeda.",
+     "misconception": "Semua prokariot sekerabat sehingga satu kingdom."
+    }
+   ],
+   "explanation": "Data molekuler mengubah klasifikasi tingkat tinggi: Monera dipecah, dan lima kingdom dilengkapi dengan tiga domain."
+  },
+  {
+   "id": "bio.sistematika.lima_kingdom.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.lima_kingdom"
+   ],
+   "stem": "Organisme berikut ditempatkan menurut sistem lima kingdom Whittaker. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Ragi, jamur uniseluler berdinding kitin yang menyerap nutrien, ditempatkan dalam kingdom Fungi.",
+     "truth": true,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Penentu utama adalah cara makan dan dinding sel; jumlah sel bukan penentu utama."
+    },
+    {
+     "text": "Escherichia coli, prokariot uniseluler, ditempatkan dalam kingdom Monera.",
+     "truth": true,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Prokariot = Monera."
+    },
+    {
+     "text": "Amoeba, eukariot uniseluler, ditempatkan dalam kingdom Monera karena uniseluler.",
+     "truth": false,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Amoeba punya inti sel sehingga eukariot dan masuk Protista.",
+     "true_version": "Amoeba adalah eukariot uniseluler sehingga termasuk Protista.",
+     "misconception": "Semua organisme uniseluler adalah Monera."
+    },
+    {
+     "text": "Cacing pita, hewan parasit multiseluler, ditempatkan dalam kingdom Protista karena parasit.",
+     "truth": false,
+     "atom": "bio.sistematika.lima_kingdom",
+     "why": "Cacing pita multiseluler dan heterotrof sehingga termasuk Animalia; parasit tidak menentukan kingdom.",
+     "true_version": "Cacing pita adalah hewan multiseluler sehingga termasuk Animalia.",
+     "misconception": "Gaya hidup parasit menentukan kingdom."
+    }
+   ],
+   "explanation": "Tempat tiap organisme ditentukan oleh tipe sel, jumlah sel, dan cara memperoleh makanan."
+  },
+  {
+   "id": "bio.sistematika.pohon_molekuler.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.pohon_molekuler"
+   ],
+   "stem": "Empat takson A, B, C, D memiliki matriks jarak urutan berikut: A–B = 4; A–C = 10; A–D = 10; B–C = 10; B–D = 10; C–D = 6. Pohon disusun dengan UPGMA. Dalam UPGMA, tinggi simpul penggabung sama dengan setengah jarak antara dua kelompok yang digabung, dan jarak antara dua kelompok dihitung sebagai rata-rata semua jarak antar anggotanya. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "A dan B adalah pasangan yang pertama kali digabungkan.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Jarak terkecil dalam matriks adalah A–B = 4."
+    },
+    {
+     "text": "Akar pohon berada pada tinggi 10.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Jarak (A,B)–(C,D) = 10 (rata-rata empat jarak yang semuanya 10); tinggi akar adalah setengahnya, yaitu 5.",
+     "true_version": "Akar berada pada tinggi 5, setengah dari jarak 10 antara kedua kelompok.",
+     "misconception": "Tinggi simpul sama dengan jarak antar kelompok, bukan setengahnya."
+    },
+    {
+     "text": "Setelah A dan B digabung, langkah kedua menggabungkan kelompok (A,B) dengan C.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Jarak (A,B)–C = (10 + 10) / 2 = 10, sedangkan C–D = 6 lebih kecil, sehingga C dan D digabung lebih dulu.",
+     "true_version": "Langkah kedua menggabungkan C dan D, bukan (A,B) dengan C.",
+     "misconception": "Penggabungan berikutnya selalu menempel pada kelompok yang baru terbentuk."
+    },
+    {
+     "text": "Simpul yang menggabungkan A dan B berada pada tinggi 2.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Tinggi simpul = 4 / 2 = 2."
+    }
+   ],
+   "explanation": "UPGMA selalu menggabungkan pasangan dengan jarak terkecil, lalu memperbarui jarak dengan rata-rata dan menempatkan simpul pada setengah jarak."
+  },
+  {
+   "id": "bio.sistematika.pohon_molekuler.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.pohon_molekuler"
+   ],
+   "stem": "Empat takson P, Q, R, S memiliki matriks jarak: P–Q = 6; P–R = 14; P–S = 18; Q–R = 10; Q–S = 18; R–S = 8. Pohon disusun dengan UPGMA. Dalam UPGMA, tinggi simpul penggabung sama dengan setengah jarak antara dua kelompok yang digabung, dan jarak antara dua kelompok dihitung sebagai rata-rata semua jarak antar anggotanya. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Setelah P dan Q digabung, langkah berikutnya menggabungkan kelompok (P,Q) dengan R.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Jarak R–S = 8 lebih kecil daripada 12 (dan daripada jarak (P,Q)–S = 18), sehingga R dan S digabung lebih dulu.",
+     "true_version": "Langkah berikutnya menggabungkan R dan S.",
+     "misconception": "Pasangan baru harus melibatkan kelompok yang baru saja terbentuk."
+    },
+    {
+     "text": "Simpul pertama menggabungkan P dan Q pada tinggi 3.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "P–Q = 6 adalah jarak terkecil; tinggi = 6 / 2 = 3."
+    },
+    {
+     "text": "Setelah P dan Q digabung, jarak kelompok (P,Q) ke R adalah 12.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "(14 + 10) / 2 = 12."
+    },
+    {
+     "text": "Akar pohon berada pada tinggi 7,5.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Jarak (P,Q)–(R,S) = (14 + 18 + 10 + 18) / 4 = 15; tinggi akar = 15 / 2 = 7,5."
+    }
+   ],
+   "explanation": "Setiap kali dua kelompok digabung, matriks diperkecil dan jarak ke kelompok baru dihitung ulang sebagai rata-rata semua pasangan anggota."
+  },
+  {
+   "id": "bio.sistematika.pohon_molekuler.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.pohon_molekuler"
+   ],
+   "stem": "Perhatikan sifat metode UPGMA untuk menyusun pohon filogenetik dari urutan molekuler. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "UPGMA mengasumsikan laju evolusi yang sama pada semua garis keturunan (jam molekuler).",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Asumsi ini membuat semua ujung pohon berjarak sama dari akar."
+    },
+    {
+     "text": "Pohon yang dihasilkan UPGMA adalah pohon berakar.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Penggabungan terakhir menghasilkan satu simpul akar."
+    },
+    {
+     "text": "UPGMA menilai setiap situs urutan satu per satu dan memilih pohon yang membutuhkan perubahan paling sedikit.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Itu cara parsimoni. UPGMA lebih dulu meringkas urutan menjadi matriks jarak, lalu menyusun pohon dari matriks itu.",
+     "true_version": "UPGMA bekerja dari matriks jarak, bukan dari penilaian tiap situs.",
+     "misconception": "UPGMA sama dengan parsimoni."
+    },
+    {
+     "text": "Dalam UPGMA, jarak antara dua kelompok dihitung dari jarak terkecil antara satu anggota kelompok pertama dan satu anggota kelompok kedua.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "UPGMA memakai rata-rata semua jarak antar anggota, bukan jarak terkecil.",
+     "true_version": "Jarak antar kelompok dihitung sebagai rata-rata semua jarak antar anggotanya.",
+     "misconception": "Jarak kelompok ditentukan oleh pasangan terdekat saja."
+    }
+   ],
+   "explanation": "UPGMA adalah metode berbasis jarak yang menghasilkan pohon berakar dengan memakai rata-rata jarak dan asumsi laju evolusi yang seragam."
+  },
+  {
+   "id": "bio.sistematika.pohon_molekuler.04",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.pohon_molekuler"
+   ],
+   "stem": "Tiga takson memiliki potongan urutan DNA 10 basa berikut (disejajarkan, tanpa celah). S1: ATGCCGTAAC; S2: ATGTCGTAGC; S3: TTGCCGAAAA. Jarak p adalah proporsi situs yang basanya berbeda (jumlah situs berbeda dibagi 10). Pohon disusun dengan UPGMA, dengan tinggi simpul = setengah jarak antar kelompok yang digabung. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Akar pohon berada pada tinggi 0,2.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Jarak (S1,S2)–S3 = 0,4, sehingga tinggi akar = 0,4 / 2 = 0,2."
+    },
+    {
+     "text": "S2 dan S3 adalah pasangan yang pertama kali digabungkan.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "S2 dan S3 berbeda pada 5 situs (jarak 0,5), yang terbesar. Jarak terkecil adalah S1–S2 = 0,2 (situs 4 dan 9).",
+     "true_version": "Pasangan pertama adalah S1 dan S2 (jarak 0,2).",
+     "misconception": "Pasangan yang digabung adalah yang paling berbeda atau yang urutannya terakhir."
+    },
+    {
+     "text": "Jarak p antara S1 dan S3 adalah 0,3.",
+     "truth": true,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "S1 dan S3 berbeda pada situs 1, 7, dan 10: 3 / 10 = 0,3."
+    },
+    {
+     "text": "Jarak antara S3 dan kelompok (S1,S2) adalah 0,8.",
+     "truth": false,
+     "atom": "bio.sistematika.pohon_molekuler",
+     "why": "Jarak dihitung sebagai rata-rata, bukan jumlah: (0,3 + 0,5) / 2 = 0,4.",
+     "true_version": "Jarak S3 ke kelompok (S1,S2) adalah 0,4.",
+     "misconception": "Jarak ke kelompok diperoleh dengan menjumlahkan jarak anggotanya."
+    }
+   ],
+   "explanation": "Hitung dahulu jarak p setiap pasangan (S1–S2 = 0,2; S1–S3 = 0,3; S2–S3 = 0,5), gabungkan pasangan terkecil, lalu rata-ratakan jarak ke S3."
+  },
+  {
+   "id": "bio.sistematika.spesimen_tipe.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.spesimen_tipe"
+   ],
+   "stem": "Pada tahun 1990 seorang peneliti menerbitkan deskripsi spesies katak baru bernama Rana alfa. Ia menunjuk satu individu jantan sebagai spesimen acuan penamaan, dan menyebut empat individu lain dari lokasi yang sama dalam deskripsi itu. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Individu jantan yang ditunjuk sebagai spesimen acuan penamaan itu disebut holotipe.",
+     "truth": true,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Holotipe adalah satu spesimen yang ditunjuk penulis sebagai pembawa nama."
+    },
+    {
+     "text": "Keempat individu lain yang disebut dalam deskripsi asli itu disebut paratipe.",
+     "truth": true,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Paratipe adalah spesimen yang dirujuk dalam deskripsi asli selain holotipe."
+    },
+    {
+     "text": "Individu yang dipilih sebagai holotipe harus yang paling rata-rata atau paling khas di antara semua anggota spesies.",
+     "truth": false,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Holotipe hanya pembawa nama; tidak harus khas atau mewakili rata-rata variasi spesies.",
+     "true_version": "Holotipe tidak harus paling khas; ia hanya menjadi acuan tetap bagi nama itu.",
+     "misconception": "Holotipe adalah individu yang paling tipikal untuk spesies."
+    },
+    {
+     "text": "Holotipe sebaiknya disimpan di lembaga koleksi seperti museum agar peneliti lain dapat memeriksanya.",
+     "truth": true,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Spesimen tipe harus dapat diakses untuk verifikasi nama."
+    }
+   ],
+   "explanation": "Nama spesies terikat pada spesimen tipe; holotipe adalah satu spesimen acuan, paratipe spesimen pendukung, dan holotipe tidak harus yang paling khas."
+  },
+  {
+   "id": "bio.sistematika.spesimen_tipe.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.spesimen_tipe"
+   ],
+   "stem": "Sebuah nama untuk kumbang diterbitkan secara sah pada tahun 1910 beserta holotipenya. Pada tahun 1925 peneliti lain, yang tidak mengetahui terbitan itu, menerbitkan nama berbeda secara sah untuk kumbang dengan holotipe tersendiri. Penelaahan kemudian menunjukkan bahwa kedua holotipe berasal dari satu spesies yang sama. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Karena masing-masing nama punya holotipe sendiri, kedua nama tetap sah dan boleh dipakai bergantian.",
+     "truth": false,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Dua holotipe dari spesies yang sama tidak membuat dua nama sama-sama berlaku; satu takson hanya memiliki satu nama sah.",
+     "true_version": "Satu takson hanya memakai satu nama sah; nama yang lebih muda menjadi sinonim junior.",
+     "misconception": "Setiap nama yang punya holotipe otomatis tetap berlaku."
+    },
+    {
+     "text": "Nama yang paling sering dipakai dalam literatur selalu mengalahkan nama yang lebih tua.",
+     "truth": false,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Aturan dasarnya adalah prioritas; pemakaian yang luas tidak otomatis mengalahkan nama tertua.",
+     "true_version": "Aturan dasarnya adalah prioritas nama tertua yang sah, bukan keumuman pemakaian.",
+     "misconception": "Nama yang populer pasti berlaku."
+    },
+    {
+     "text": "Seandainya terbitan tahun 1910 ternyata tidak memenuhi syarat sah, nama tahun 1925 dapat menjadi nama yang berlaku.",
+     "truth": true,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Prioritas hanya berlaku bagi nama yang diterbitkan secara sah."
+    },
+    {
+     "text": "Menurut prinsip prioritas, nama yang diterbitkan tahun 1910 yang berlaku.",
+     "truth": true,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Dari dua nama sah untuk takson yang sama, nama tertua yang dipakai."
+    }
+   ],
+   "explanation": "Prioritas memberi tempat bagi nama sah tertua; nama yang lebih muda untuk takson yang sama menjadi sinonim junior."
+  },
+  {
+   "id": "bio.sistematika.spesimen_tipe.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.spesimen_tipe"
+   ],
+   "stem": "Beberapa istilah dipakai untuk spesimen yang menjadi acuan penamaan suatu spesies. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Neotipe ditetapkan bila seluruh bahan tipe asli hilang atau rusak.",
+     "truth": true,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Neotipe menggantikan bahan tipe yang tidak ada lagi."
+    },
+    {
+     "text": "Sintipe adalah satu spesimen tunggal yang ditunjuk penulis sebagai pembawa nama.",
+     "truth": false,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Sintipe adalah deret spesimen yang semuanya setara sebagai bahan tipe ketika penulis tidak menunjuk holotipe.",
+     "true_version": "Sintipe adalah kumpulan beberapa spesimen setara bila holotipe tidak ditunjuk.",
+     "misconception": "Sintipe sama dengan holotipe."
+    },
+    {
+     "text": "Lektotipe adalah spesimen yang kemudian dipilih dari antara sintipe sebagai pembawa nama.",
+     "truth": true,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Lektotipe dipilih dari sintipe untuk menetapkan satu spesimen acuan."
+    },
+    {
+     "text": "Bila holotipe hilang, salah satu paratipe otomatis menjadi holotipe baru.",
+     "truth": false,
+     "atom": "bio.sistematika.spesimen_tipe",
+     "why": "Paratipe tidak otomatis menggantikan holotipe; bila holotipe hilang, penggantinya ditetapkan sebagai neotipe (lektotipe hanya dipilih dari sintipe).",
+     "true_version": "Bila holotipe hilang, spesimen pengganti ditetapkan sebagai neotipe; paratipe tidak otomatis menjadi holotipe.",
+     "misconception": "Paratipe adalah cadangan holotipe."
+    }
+   ],
+   "explanation": "Holotipe, sintipe, lektotipe, dan neotipe masing-masing punya kedudukan tertentu; paratipe bukan pembawa nama."
+  },
+  {
+   "id": "bio.sistematika.nama_takson.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.nama_takson"
+   ],
+   "stem": "Perhatikan empat nama takson berikut: Canidae, Solanaceae, Rosales, dan Felidae. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Canidae adalah nama famili hewan.",
+     "truth": true,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Akhiran -idae menandai famili hewan."
+    },
+    {
+     "text": "Rosales adalah nama ordo tumbuhan.",
+     "truth": true,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Akhiran -ales menandai ordo tumbuhan."
+    },
+    {
+     "text": "Felidae adalah nama famili tumbuhan.",
+     "truth": false,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Felidae berakhiran -idae sehingga famili hewan (kucing); famili tumbuhan berakhiran -aceae.",
+     "true_version": "Felidae adalah famili hewan; famili tumbuhan berakhiran -aceae.",
+     "misconception": "Semua nama famili, hewan maupun tumbuhan, dapat dikenali dari akhiran yang sama."
+    },
+    {
+     "text": "Solanaceae adalah nama famili tumbuhan.",
+     "truth": true,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Akhiran -aceae menandai famili tumbuhan."
+    }
+   ],
+   "explanation": "-idae untuk famili hewan, -aceae untuk famili tumbuhan, dan -ales untuk ordo tumbuhan."
+  },
+  {
+   "id": "bio.sistematika.nama_takson.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.nama_takson"
+   ],
+   "stem": "Nama famili dibentuk dari pangkal nama genus tipenya ditambah akhiran baku. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Famili hewan dengan genus tipe Felis bernama Felaceae.",
+     "truth": false,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Famili hewan memakai akhiran -idae, bukan -aceae, sehingga namanya Felidae.",
+     "true_version": "Famili hewan dengan genus tipe Felis bernama Felidae.",
+     "misconception": "Akhiran -aceae dipakai untuk semua famili."
+    },
+    {
+     "text": "Akhiran -ales dipakai untuk nama famili tumbuhan.",
+     "truth": false,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Akhiran -ales untuk ordo tumbuhan; famili tumbuhan berakhiran -aceae.",
+     "true_version": "Akhiran -ales untuk ordo tumbuhan, sedangkan famili tumbuhan berakhiran -aceae.",
+     "misconception": "Ordo dan famili tumbuhan memakai akhiran yang sama."
+    },
+    {
+     "text": "Famili tumbuhan dengan genus tipe Rosa bernama Rosaceae.",
+     "truth": true,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Pangkal Ros- ditambah -aceae."
+    },
+    {
+     "text": "Famili hewan dengan genus tipe Canis bernama Canidae.",
+     "truth": true,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Pangkal Can- ditambah -idae."
+    }
+   ],
+   "explanation": "Pangkal nama genus tipe ditambah akhiran baku sesuai tingkat takson dan kelompok organismenya."
+  },
+  {
+   "id": "bio.sistematika.nama_takson.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.nama_takson"
+   ],
+   "stem": "Pelajari aturan penulisan dan penamaan takson berikut. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Poaceae dan Gramineae sama-sama diterima sebagai nama famili rumput.",
+     "truth": true,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Beberapa famili tumbuhan punya nama alternatif lama yang masih sah."
+    },
+    {
+     "text": "Nama famili hewan dan famili tumbuhan sama-sama berakhiran -aceae.",
+     "truth": false,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Famili hewan berakhiran -idae; famili tumbuhan berakhiran -aceae.",
+     "true_version": "Famili hewan berakhiran -idae, famili tumbuhan berakhiran -aceae.",
+     "misconception": "Satu akhiran dipakai untuk semua famili."
+    },
+    {
+     "text": "Ordo hewan selalu berakhiran -ales seperti ordo tumbuhan.",
+     "truth": false,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Akhiran ordo hewan tidak dibakukan; contohnya Carnivora, Rodentia, dan Primates.",
+     "true_version": "Akhiran ordo hewan tidak dibakukan (Carnivora, Rodentia, Primates); -ales untuk ordo tumbuhan.",
+     "misconception": "Ordo hewan dan tumbuhan memakai akhiran yang sama."
+    },
+    {
+     "text": "Nama famili ditulis dengan huruf awal kapital dan lazimnya tidak dicetak miring, berbeda dengan nama genus dan spesies.",
+     "truth": true,
+     "atom": "bio.sistematika.nama_takson",
+     "why": "Hanya nama genus dan spesies yang dicetak miring."
+    }
+   ],
+   "explanation": "Akhiran takson mengikuti aturan tata nama hewan dan tumbuhan yang berbeda."
+  },
+  {
+   "id": "bio.sistematika.ml_bayes.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.ml_bayes"
+   ],
+   "stem": "Seorang mahasiswa membandingkan metode penyusunan pohon filogenetik dari data urutan DNA. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Likelihood maksimum tidak memerlukan model substitusi nukleotida.",
+     "truth": false,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "ML menghitung peluang data berdasarkan model substitusi, mis. laju perubahan antar basa.",
+     "true_version": "ML memerlukan model substitusi yang eksplisit.",
+     "misconception": "ML hanya menghitung perubahan seperti parsimoni, tanpa model."
+    },
+    {
+     "text": "Nilai likelihood sebuah pohon adalah peluang bahwa pohon itu benar.",
+     "truth": false,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "Likelihood adalah peluang data diberikan pohon dan model, bukan peluang pohon benar; peluang pohon diberikan data baru diperoleh dalam kerangka Bayes.",
+     "true_version": "Likelihood adalah peluang data diberikan pohon (dan model), bukan peluang pohon itu benar.",
+     "misconception": "Likelihood sama dengan peluang hipotesis benar."
+    },
+    {
+     "text": "Likelihood maksimum memilih pohon yang membuat data urutan yang diamati paling mungkin terjadi menurut model evolusi yang dipakai.",
+     "truth": true,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "Itu definisi pendekatan ML: memaksimalkan P(data | pohon, model)."
+    },
+    {
+     "text": "Model yang dipakai pada ML dapat memberi laju berbeda untuk jenis substitusi, misalnya transisi dan transversi.",
+     "truth": true,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "Model seperti HKY atau GTR membedakan laju jenis substitusi."
+    }
+   ],
+   "explanation": "ML menilai pohon dengan P(data | pohon, model); hasilnya bergantung pada model substitusi, dan likelihood bukan peluang pohon benar."
+  },
+  {
+   "id": "bio.sistematika.ml_bayes.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.ml_bayes"
+   ],
+   "stem": "Sebuah studi memakai inferensi Bayes untuk menyusun pohon filogenetik dan melaporkan peluang posterior untuk tiap klad. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Penjelajahan ruang pohon yang sangat besar biasanya dilakukan dengan MCMC.",
+     "truth": true,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "MCMC mengambil sampel pohon sesuai peluang posteriornya."
+    },
+    {
+     "text": "Peluang posterior 0,98 untuk suatu klad berarti klad itu muncul pada 98% alignment hasil pengundian situs dengan pengembalian.",
+     "truth": false,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "Itu penjelasan nilai bootstrap. Peluang posterior adalah peluang klad menurut data, model, dan prior.",
+     "true_version": "Peluang posterior klad adalah peluang klad itu menurut data, model, dan prior; pengundian situs adalah bootstrap.",
+     "misconception": "Peluang posterior sama dengan nilai bootstrap."
+    },
+    {
+     "text": "Peluang posterior pohon diperoleh dengan menggabungkan likelihood data dan peluang prior.",
+     "truth": true,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "Teorema Bayes: posterior sebanding dengan likelihood dikali prior."
+    },
+    {
+     "text": "Peluang posterior suatu klad menyatakan peluang klad itu benar menurut data, model evolusi, dan prior yang dipakai.",
+     "truth": true,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "Ini tafsir peluang posterior dalam inferensi Bayes."
+    }
+   ],
+   "explanation": "Inferensi Bayes menghasilkan peluang posterior yang bergantung pada data, model, dan prior, dan dijelajahi dengan MCMC."
+  },
+  {
+   "id": "bio.sistematika.ml_bayes.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.ml_bayes"
+   ],
+   "stem": "Seorang peneliti melakukan analisis bootstrap pada alignment 1.000 situs dan membuat 100 pohon replikat. Klad (X,Y) muncul pada 92 pohon replikat, sedangkan klad (X,Y,Z) muncul pada 58 pohon replikat. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Klad (X,Y,Z) mendapat dukungan bootstrap lebih kuat daripada klad (X,Y) karena memuat lebih banyak takson.",
+     "truth": false,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "Dukungan diukur oleh nilai bootstrap, 58% untuk (X,Y,Z) dan 92% untuk (X,Y); jumlah takson tidak menentukannya.",
+     "true_version": "Dukungan ditentukan oleh nilai bootstrap: (X,Y) 92% lebih kuat daripada (X,Y,Z) 58%.",
+     "misconception": "Klad yang lebih besar didukung lebih kuat."
+    },
+    {
+     "text": "Nilai 92% berarti peluang klad (X,Y) benar-benar monofiletik di alam adalah 92%.",
+     "truth": false,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "Nilai bootstrap mengukur konsistensi dukungan data terhadap klad, bukan peluang klad itu benar.",
+     "true_version": "Nilai bootstrap adalah persen replikat yang memuat klad, bukan peluang klad benar.",
+     "misconception": "Bootstrap adalah peluang kebenaran klad."
+    },
+    {
+     "text": "Setiap pohon replikat dibangun dari alignment asli yang dikurangi satu situs, tanpa pengembalian.",
+     "truth": false,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "Replikat bootstrap dibuat dengan mengundi situs dengan pengembalian hingga ukuran sama dengan alignment asli.",
+     "true_version": "Setiap replikat berupa alignment baru berukuran sama (1.000 situs) hasil pengundian situs dengan pengembalian.",
+     "misconception": "Bootstrap berarti membuang sebagian situs."
+    },
+    {
+     "text": "Nilai bootstrap klad (X,Y) adalah 92%.",
+     "truth": true,
+     "atom": "bio.sistematika.ml_bayes",
+     "why": "Nilai bootstrap = persen pohon replikat yang memuat klad: 92 dari 100."
+    }
+   ],
+   "explanation": "Nilai bootstrap suatu klad adalah persentase pohon replikat yang memuatnya, dan ukurannya adalah dukungan, bukan peluang kebenaran."
+  },
+  {
+   "id": "bio.sistematika.gen_ortolog.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.gen_ortolog"
+   ],
+   "stem": "Manusia dan tikus masing-masing memiliki gen globin α dan gen globin β. Kedua gen itu muncul dari duplikasi sebuah gen globin leluhur pada leluhur mamalia, sebelum garis manusia dan tikus berpisah. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen globin α manusia dan gen globin β tikus adalah ortolog.",
+     "truth": false,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Keduanya terpisah oleh duplikasi gen (yang mendahului spesiasi), sehingga paralog.",
+     "true_version": "Gen globin α manusia dan β tikus adalah paralog.",
+     "misconception": "Gen yang berada pada dua spesies berbeda pasti ortolog."
+    },
+    {
+     "text": "Gen globin α manusia dan gen globin α tikus adalah ortolog.",
+     "truth": true,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Keduanya berpisah akibat spesiasi manusia–tikus."
+    },
+    {
+     "text": "Gen globin α manusia dan gen globin β manusia adalah paralog.",
+     "truth": true,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Keduanya berasal dari duplikasi gen."
+    },
+    {
+     "text": "Gen paralog selalu memiliki urutan yang lebih mirip daripada gen ortolog.",
+     "truth": false,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Tingkat kemiripan tidak menentukan status; ortolog atau paralog ditentukan oleh peristiwa yang memisahkannya (spesiasi atau duplikasi).",
+     "true_version": "Status ortolog atau paralog ditentukan oleh peristiwa pemisah (spesiasi atau duplikasi), bukan tingkat kemiripan.",
+     "misconception": "Paralog pasti paling mirip karena berasal dari gen yang sama."
+    }
+   ],
+   "explanation": "Ortolog dipisahkan oleh spesiasi, paralog oleh duplikasi gen; status itu tidak ditentukan oleh letak gen atau tingkat kemiripan."
+  },
+  {
+   "id": "bio.sistematika.gen_ortolog.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.gen_ortolog"
+   ],
+   "stem": "Spesies A dan spesies B masing-masing memiliki dua salinan sebuah gen: a1 dan a2 pada A, b1 dan b2 pada B. Pohon gen menunjukkan dua klad, (a1,b1) dan (a2,b2). Duplikasi gen terjadi pada leluhur bersama A dan B, sebelum A dan B berpisah. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Bila salinan a2 hilang dari genom spesies A, gen a1 tetap ortolog dengan gen b1.",
+     "truth": true,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Hubungan ortolog ditentukan oleh asal-usul, bukan oleh ada atau tidaknya salinan lain."
+    },
+    {
+     "text": "Percabangan yang menyatukan a1 dan b1 pada pohon gen menandai spesiasi spesies A dan B.",
+     "truth": true,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Pasangan (a1,b1) berpisah akibat spesiasi sehingga ortolog."
+    },
+    {
+     "text": "Gen a1 dan b2 adalah ortolog.",
+     "truth": false,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "a1 dan b2 berpisah pada peristiwa duplikasi di leluhur bersama, sehingga paralog.",
+     "true_version": "Gen a1 dan b2 adalah paralog.",
+     "misconception": "Gen yang sama-sama ada pada spesies A dan B pasti ortolog."
+    },
+    {
+     "text": "Gen a1 dan a2 adalah paralog.",
+     "truth": true,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Keduanya berada dalam satu genom dan berasal dari duplikasi gen."
+    }
+   ],
+   "explanation": "Hubungan antar gen dibaca dari peristiwa pada simpul pemisahnya di pohon gen: spesiasi memberi ortolog, duplikasi memberi paralog."
+  },
+  {
+   "id": "bio.sistematika.gen_ortolog.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.gen_ortolog"
+   ],
+   "stem": "Seorang peneliti menyusun pohon spesies dan mempelajari evolusi fungsi gen. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Gen ortolog pada dua spesies pasti memiliki fungsi yang identik.",
+     "truth": false,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Ortolog sering mempertahankan fungsi mirip, tetapi tidak pasti identik; fungsi dapat menyimpang.",
+     "true_version": "Ortolog cenderung mempertahankan fungsi mirip, tetapi tidak pasti identik.",
+     "misconception": "Asal-usul yang sama menjamin fungsi sama."
+    },
+    {
+     "text": "Gen ortolog berasal dari peristiwa duplikasi gen.",
+     "truth": false,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Ortolog berpisah akibat spesiasi; duplikasi menghasilkan paralog.",
+     "true_version": "Ortolog berpisah akibat spesiasi, sedangkan paralog akibat duplikasi gen.",
+     "misconception": "Ortolog dan paralog dipisahkan oleh peristiwa yang sama."
+    },
+    {
+     "text": "Salinan paralog dapat memperoleh fungsi baru setelah duplikasi gen.",
+     "truth": true,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Salah satu salinan bebas berubah karena salinan lain mempertahankan fungsi lama."
+    },
+    {
+     "text": "Pohon spesies sebaiknya disusun dari gen ortolog.",
+     "truth": true,
+     "atom": "bio.sistematika.gen_ortolog",
+     "why": "Hanya ortolog yang berpisah mengikuti spesiasi sehingga mencerminkan hubungan spesies."
+    }
+   ],
+   "explanation": "Ortolog dipakai untuk menyusun pohon spesies, sedangkan paralog dapat berkembang menjadi fungsi baru."
+  },
+  {
+   "id": "bio.sistematika.filogeni_eukariot.01",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.filogeni_eukariot"
+   ],
+   "stem": "Pakailah skema empat supergrup eukariot: Excavata, SAR (Stramenopila, Alveolata, Rhizaria), Archaeplastida, dan Unikonta/Amorphea. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Euglena termasuk Excavata.",
+     "truth": true,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Euglena (Euglenozoa) adalah anggota Excavata."
+    },
+    {
+     "text": "Jamur lebih dekat kekerabatannya dengan tumbuhan daripada dengan hewan.",
+     "truth": false,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Jamur dan hewan sama-sama Opisthokonta (Unikonta/Amorphea); tumbuhan termasuk Archaeplastida.",
+     "true_version": "Jamur lebih dekat dengan hewan (Opisthokonta) daripada dengan tumbuhan.",
+     "misconception": "Jamur dahulu digolongkan dengan tumbuhan sehingga kerabat terdekatnya tumbuhan."
+    },
+    {
+     "text": "Plasmodium, penyebab malaria, termasuk SAR (Alveolata).",
+     "truth": true,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Plasmodium adalah apikompleksa, anggota Alveolata."
+    },
+    {
+     "text": "Alga cokelat seperti Sargassum termasuk Archaeplastida karena multiseluler dan berfotosintesis seperti tumbuhan.",
+     "truth": false,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Alga cokelat adalah Stramenopila (SAR); kemiripannya dengan tumbuhan akibat konvergensi.",
+     "true_version": "Alga cokelat termasuk Stramenopila dalam SAR, bukan Archaeplastida.",
+     "misconception": "Organisme berfotosintesis yang tampak seperti tumbuhan pasti kerabat tumbuhan."
+    }
+   ],
+   "explanation": "Penempatan pada supergrup mengikuti kekerabatan evolusi, bukan kemiripan bentuk atau cara hidup."
+  },
+  {
+   "id": "bio.sistematika.filogeni_eukariot.02",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.filogeni_eukariot"
+   ],
+   "stem": "Pakailah skema empat supergrup eukariot: Excavata, SAR (Stramenopila, Alveolata, Rhizaria), Archaeplastida, dan Unikonta/Amorphea. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Paramecium termasuk Excavata.",
+     "truth": false,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Paramecium adalah ciliata (Alveolata) sehingga termasuk SAR.",
+     "true_version": "Paramecium termasuk Alveolata dalam SAR.",
+     "misconception": "Semua protista bersel tunggal berbulu getar termasuk satu kelompok dengan protista berflagela."
+    },
+    {
+     "text": "Foraminifera dan radiolaria termasuk Rhizaria dalam SAR.",
+     "truth": true,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Keduanya adalah protista bercangkang berpseudopodia anggota Rhizaria."
+    },
+    {
+     "text": "Koanoflagelata termasuk Opisthokonta dan merupakan kerabat terdekat hewan.",
+     "truth": true,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Opisthokonta mencakup koanoflagelata, hewan, dan jamur."
+    },
+    {
+     "text": "Archaeplastida mencakup alga merah, alga hijau, dan tumbuhan darat.",
+     "truth": true,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Ketiganya memiliki plastida dari endosimbiosis primer."
+    }
+   ],
+   "explanation": "Foraminifera dan radiolaria termasuk Rhizaria, koanoflagelata kerabat hewan, dan Archaeplastida mencakup garis alga hijau dan tumbuhan."
+  },
+  {
+   "id": "bio.sistematika.filogeni_eukariot.03",
+   "kind": "bs",
+   "atoms": [
+    "bio.sistematika.filogeni_eukariot"
+   ],
+   "stem": "Pakailah skema empat supergrup eukariot: Excavata, SAR (Stramenopila, Alveolata, Rhizaria), Archaeplastida, dan Unikonta/Amorphea. Tentukan benar (B) atau salah (S) setiap pernyataan berikut.",
+   "exam_only": false,
+   "statements": [
+    {
+     "text": "Oomiset (jamur air) termasuk Fungi dan Unikonta karena tumbuh sebagai hifa.",
+     "truth": false,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Oomiset adalah Stramenopila (SAR); hifa mirip jamur akibat konvergensi.",
+     "true_version": "Oomiset adalah Stramenopila dalam SAR, bukan Fungi.",
+     "misconception": "Organisme berhifa pasti jamur."
+    },
+    {
+     "text": "Amoebozoa, misalnya Dictyostelium, termasuk Unikonta/Amorphea.",
+     "truth": true,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Amoebozoa adalah saudara Opisthokonta dalam Unikonta/Amorphea."
+    },
+    {
+     "text": "Giardia dan Trypanosoma termasuk SAR.",
+     "truth": false,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Giardia dan Trypanosoma adalah anggota Excavata.",
+     "true_version": "Giardia dan Trypanosoma termasuk Excavata.",
+     "misconception": "Protista parasit digolongkan dalam satu supergrup sama dengan Plasmodium."
+    },
+    {
+     "text": "Alga merah termasuk SAR.",
+     "truth": false,
+     "atom": "bio.sistematika.filogeni_eukariot",
+     "why": "Alga merah termasuk Archaeplastida.",
+     "true_version": "Alga merah termasuk Archaeplastida.",
+     "misconception": "Semua alga adalah anggota SAR."
+    }
+   ],
+   "explanation": "Banyak organisme yang tampak seperti jamur atau alga sebenarnya anggota supergrup berbeda."
+  }
+ ]
+}
