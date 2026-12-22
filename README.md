@@ -135,6 +135,8 @@ It needs Python 3.10 or newer (`python3 --version`; if it's missing, get it from
 gtutor --profile Anna    # skip the name chooser
 gtutor --no-audio        # no speech or microphone
 gtutor update            # get the latest words, books and fixes
+gtutor --latest           # update, then start (without internet it just starts)
+gtutor --osn-preview     # teachers: open the OSN classes before release, saves nothing
 gtutor report            # every kid's progress on one screen (for parents)
 gtutor host              # duel: wait for the other player (same Wi-Fi)
 gtutor join 192.168.1.23 # duel: join the host at that address

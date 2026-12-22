@@ -12,6 +12,9 @@ from . import srs
 from .config import PROFILES_DIR
 
 
+_WINDOWS_DEVICES = {"con", "prn", "aux", "nul", *(f"com{n}" for n in range(1, 10)), *(f"lpt{n}" for n in range(1, 10))}
+
+
 class Profile:
     def __init__(self, path: Path, data: dict):
         self.path = path
@@ -115,6 +118,8 @@ class Profile:
         if legacy.exists() and cls.load(legacy).name.casefold() == name.casefold():
             return cls.load(legacy)  # created before file names kept letters like ü
         slug = re.sub(r"[^\w-]+", "_", name).strip("_").lower() or "student"
+        if slug in _WINDOWS_DEVICES:  # "Con", "Nul" ...: on Windows con.json is the console, not a file
+            slug += "_kid"
         n = 1
         while True:
             path = PROFILES_DIR / (f"{slug}.json" if n == 1 else f"{slug}_{n}.json")

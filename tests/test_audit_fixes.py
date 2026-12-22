@@ -227,3 +227,17 @@ class Endings(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WindowsDeviceNames(unittest.TestCase):
+    def test_a_kid_called_con_does_not_get_a_device_file_name(self):
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        from app import profile as profile_module
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(profile_module, "PROFILES_DIR", Path(folder)):
+            for name in ("Con", "NUL", "com1", "Anna"):
+                kid = profile_module.Profile.open_or_create(name)
+                self.assertNotIn(kid.path.stem, profile_module._WINDOWS_DEVICES, name)
+                self.assertEqual(kid.name, name)
+            self.assertEqual(profile_module.Profile.open_or_create("Con").path.stem, "con_kid")

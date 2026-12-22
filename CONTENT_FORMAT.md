@@ -3,6 +3,9 @@
 All content lives in `content/` as UTF-8 JSON. The app never needs internet to use it.
 Run `python tools/validate_content.py` after every edit.
 
+This file describes the German class and the OSN classes (last section). The Chinese class has its own content and
+tools: see [content/zh/README.md](content/zh/README.md) and run `python tools/validate_zh.py` after every edit.
+
 ## Vocabulary — `content/vocab/*.json`
 
 Each file is a JSON object:
