@@ -1,13 +1,15 @@
 # Recommendations not built yet
 
-Everything recommended for gtutor that isn't built yet, in one place (as of 2026-09-26). For each: why, what to
+Everything recommended for gtutor that isn't built yet, in one place (written 2026-09-26, checked again 2026-12-22). For each: why, what to
 build, and **where it belongs**, in the app or on the family learning platform's server (the Rust Open Learning
 Runtime, see [OLR_INTEGRATION.md](OLR_INTEGRATION.md)). Once gtutor is integrated and online, every kid's answers
 are in one place, so anything that compares kids or items across computers belongs on the server.
 
 Already built, for reference: the learning design's 10 steps ([LEARNING_DESIGN.md](LEARNING_DESIGN.md)), exam
 practice A2/B1 with pictures, voices, worked examples, speaking and writing checks, the Smart App Control work,
-graded readers, smarter English matching and the claims review (`tools/review_claims.py`).
+graded readers, smarter English matching and the claims review (`tools/review_claims.py`). Built since then and
+not listed below: the Chinese class (HSK 1 to 6), the OSN Biologi and Kimia classes, a second lesson on the same day,
+Wi-Fi sharing, and the paste lock.
 
 Contents: 1 Study intent (goofing vs. serious effort) · 2 Item analysis (questions that are the problem) · 3 Open
 items from the 2026-09-25 review · 4 Smaller open items · 5 Not verified on a real device yet.
@@ -151,7 +153,7 @@ fixed; these are still open (all app-side):
 
 **Compatibility**
 - `setup.bat` still stops completely if one download fails; `setup.sh` no longer does.
-- `setup.bat` doesn't check for 64-bit Python 3.9+.
+- `setup.bat` and `setup.sh` check for Python 3.10+ (the real minimum: the picture library needs it), but not for 64-bit.
 - ChromeOS / hotspot addresses (100.64.0.0/10) are refused by the Wi-Fi code.
 - When input isn't a real terminal (PowerShell ISE, Git Bash), paste blocking is silently off: warn.
 
@@ -159,7 +161,7 @@ fixed; these are still open (all app-side):
 - Kids on the Wi-Fi aren't authenticated: anyone on the same network could pretend to be one of them (documented in
   the README). Fix: pair once with a shared code and sign messages.
 - "Only the local network" accepts any private address, not just this network: accept only the own subnet.
-- Downloads (voice, speech model) aren't checked against a SHA-256.
+- The voice downloads are checked against a SHA-256 (`tools/download_voice.py`); the speech model download isn't.
 - Libraries aren't pinned to exact versions with hashes; updates trust GitHub completely (no signed commits).
 - The translation journal is kept forever: document it, or cap it.
 - The voice name from config.json isn't checked before it becomes a file path.

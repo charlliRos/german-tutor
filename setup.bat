@@ -3,6 +3,10 @@ rem One-time setup on Windows: virtual environment, libraries, German voice, "gt
 cd /d "%~dp0"
 set PY=python
 where py >nul 2>nul && set PY=py -3
+%PY% -c "import sys; sys.exit(sys.version_info < (3, 10))" || (
+    echo Python 3.10 or newer is needed. Install it with: winget install Python.Python.3.12
+    goto :error
+)
 if not exist .venv\Scripts\python.exe (
     %PY% -m venv .venv || goto :error
 )

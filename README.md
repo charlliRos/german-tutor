@@ -4,7 +4,7 @@ An offline German tutor for the terminal (Windows, Linux and macOS), made for te
 Fritz the Dackel and Pip the robin say hello when it starts.
 
 **Every day:**
-1. **Warm-up (scored).** About 10,000 words and phrases: the most common German of everyday conversation (including slang, with rude words marked as such), everyday things, STEM and "official German" (offices, forms, taxes, permits): English→German or German→English, with the German read out loud. For words you've met before, some questions use the word's example sentence instead: **fill the gap** with the right form, or **listen and type** the sentence. Sometimes you say the word into the microphone and hear your recording next to the correct pronunciation; an offline **speech check** shows what it heard, and a word it didn't hear is typed instead. The warm-up **starts with 10 words and grows about half a word per practice day, to 200 words after a year**. It mixes new words, words that are due (spaced repetition) and extra practice on weaker words. Words that are due always come first; new words (at most 15 a day) only fill the room left, so old words never pile up unreviewed. Missed words come back at the end, again and again, until you get them right. Then come **irregular verbs from the books** (ging, ist gegangen): once a verb turns up in a paragraph you've read, it's practised with the gap in its book sentence, on the same repetition schedule as the words. Then **der, die or das?** for the nouns you've started (with the ending rule when there is one: -ung is always die), and a few **grammar** questions made from real sentences: the missing article (mit d___ Bus → dem, with the case rule), the missing adjective ending (einen neu___ Laptop → en), and putting the words in order. Misses come back until they're right. Run it again any time for extra practice.
+1. **Warm-up (scored).** About 10,000 words and phrases: the most common German of everyday conversation (including slang, with rude words marked as such), everyday things, STEM and "official German" (offices, forms, taxes, permits): English→German or German→English, with the German read out loud. For words you've met before, some questions use the word's example sentence instead: **fill the gap** with the right form, or **listen and type** the sentence. Sometimes you say the word into the microphone and hear your recording next to the correct pronunciation; an offline **speech check** shows what it heard, and a word it didn't hear is typed instead. The warm-up **starts with 45 questions and grows about half a question per practice day, to 200 after about 10 months**. It mixes new words, words that are due (spaced repetition) and extra practice on weaker words. Words that are due always come first; new words (5 on the first day, one more every 3 practice days, at most 10 a day) only fill the room left, so old words never pile up unreviewed. Missed words come back at the end, again and again, until you get them right. Then come **irregular verbs from the books** (ging, ist gegangen): once a verb turns up in a paragraph you've read, it's practised with the gap in its book sentence, on the same repetition schedule as the words. Then **der, die or das?** for the nouns you've started (with the ending rule when there is one: -ung is always die), and a few **grammar** questions made from real sentences: the missing article (mit d___ Bus → dem, with the case rule), the missing adjective ending (einen neu___ Laptop → en), and putting the words in order. Misses come back until they're right. Run it again any time for extra practice.
 2. **Reading (not scored), built on repetition.** The next 2 paragraphs of a German classic (`units_per_day` in `config.json`), read aloud, in 3 rounds: translate it to English, see what it means (explained in English, with key words), read it into the mic, then translate it back to German. Your answer is shown next to the reference so you can grade yourself. After the new paragraph comes a **look back**: every paragraph returns in each of the next 2 sessions (session 3 repeats sessions 1 and 2) and again 1, 3, 7, 16 and 35 days after you learned it, each time with a different exercise: read it out loud, translate 3 of its sentences in a row either way, listen to one of its sentences and type what you hear, or shadow it (hear a sentence, say it straight after, and hear yourself next to the voice, a few sentences in a row) (each word is marked right, small slip or wrong). "Needs work" means it comes back next session. The paragraph's key words also come back in the next warm-up, new ones and ones you already know, and their word cards show the sentence from the book they came from. Long books go from key scene to key scene, with short English "Meanwhile in the story…" recaps, all the way to the ending. To start a book again, use "Choose a book".
 
 3. **Exam practice (the third part of the daily lesson, and menu 9).** Like the real exam, each reading and listening part starts with a solved example, and conversations have different voices (made from the one German voice, higher or lower: nothing extra to download). **Speaking** has the real tasks too: task cards, the computer plays the partner, the kid answers into the microphone, and the speech check shows what it heard, whether it was enough and had the key words, then plays a good answer. **Writing** gets an examiner-style check (an estimate): length, the task's points, greeting and closing, linking words, capital letters, possible spelling mistakes. Where the real exam uses pictures, so does the app: drawn right in the terminal, in real pixels in Windows Terminal and other modern terminals, as coloured blocks elsewhere (`"pictures"` in `config.json`; menu 7 checks that pictures show). Each day's lesson ends with one exam part at the kid's goal level: one that's due again first, then ones not tried yet, then the weakest. Practice exams in the format of the **Goethe-Zertifikat A2 and B1** (B1 is what most jobs in Germany ask for; A2 is the step before). Reading and listening are marked by the app, with an explanation for every mistake and the transcript of each recording; writing is checked against a model answer and the task's points. Every text was written for this app (and checked by a second AI); each exam links the official free practice papers for the real thing. The parent report shows the best score per module against the 60% pass mark.
@@ -16,20 +16,21 @@ Fritz the Dackel and Pip the robin say hello when it starts.
 - **Words that keep slipping** (missed 4 times) switch to their example sentence as the cue, and the kid writes their own memory hook, shown on every later miss. After 8 misses a word takes a 30-day break.
 - **Speaking turns are from memory:** the English is shown, the kid says the German, then sees and hears it.
 - **Capital letters count:** "der hund" is almost right; German nouns take a capital.
-- **Books open when they're readable:** reading only helps when about 95% of the words are known, so each book shows how many of its words the kid knows. New kids start with three graded readers written for the app (A1, A2, B1). The classics open as the vocabulary grows (Borchert at about 2,500 words), and before a paragraph with too many new words, the app shows the words you'll need first. A book can still be opened on purpose.
+- **Books open when they're readable:** reading only helps when about 95% of the words are known, so each book shows how many of its words the kid knows. New kids start with graded readers written for the app (A1, A2 and B1, two of them short modern stories set in Köln and Leipzig). The classics open as the vocabulary grows (Borchert at about 2,500 words), and before a paragraph with too many new words, the app shows the words you'll need first. A book can still be opened on purpose.
 - **Prove it:** after a confident self-grade, sometimes one sentence of the text must be typed back in German, and the app checks it.
 - **Skill graph:** 46 grammar points (A1 to B2) with prerequisites, word sets by level and topic, and the exam tasks. My progress and the parent report show "Ready for A2/B1" and the grammar to work on next, and the report explains any skill that's stuck (for example "adjective endings at 52% because the dative articles aren't solid yet"). Grammar questions lean towards what's being learned; exam mistakes send their words back into the daily practice.
 
 No AI at runtime. After setup it needs no internet. Speech is generated offline with [Piper](https://github.com/OHF-Voice/piper1-gpl); the speech check uses the offline [Vosk](https://alphacephei.com/vosk/) small German model (~45 MB, downloaded by setup and `gtutor update`). A look back that is read aloud or shadowed only counts when the speech check heard it; the parent report shows how many speaking turns were heard.
 
-## Chinese class (in development)
+## Chinese class
 
 Choose **2** on the first screen. Simplified characters, HSK words of levels 1 to 6 (an example sentence for every word; grammar, stories and exams for every level): a daily lesson (8 new words plus
 reviews: meaning, character, pinyin typed with tone numbers like `ni3 hao3`, listening, measure words), tone
 practice, grammar, stories, exam practice, word cards, progress, writing and speaking practice. There are 91 grammar points; each of the six levels
 also has 5 short stories, one serial reader of 8 chapters and three practice exams of 30 questions. The exams are in the HSK style but are
 not official papers: no pictures, no handwriting. Grammar already studied is reviewed with 2 questions at the end of
-the daily lesson. Each word has an example sentence, used on its card and in fill-the-gap and listening questions.
+the daily lesson. A kid who finishes the day's lesson and wants more can start another one the same day: it brings a new
+batch of words and other known words, and nothing asked earlier that day comes back (the days in a row and the review schedule don't change). Each word has an example sentence, used on its card and in fill-the-gap and listening questions.
 Once a kid knows 40 words the daily lesson also brings a story, which comes back after 1, 3, 7, 16 and 35 days (read
 again or heard), and from 150 words five practice-exam questions. Words are played from real recordings; sentences are read by the computer voice. **Speaking practice** (menu 9) uses the words already learned
 and their sentences: the kid hears one, says it, and hears their recording next to the real one. The computer checks
@@ -45,6 +46,23 @@ switches keyboards. Menu 8 first asks the kid to type 中文, and only then are 
 (heard, with its English) or a sentence you hear, in the menu and in the daily lesson. Answers must be characters;
 punctuation doesn't count, and a different character with the same sound counts as almost. Pasting is blocked, also
 for typed pinyin: on Windows the clipboard is locked while an answer is being typed.
+
+## OSN Biologi and OSN Kimia (in Indonesian)
+
+Choose **3** (Biologi) or **4** (Kimia) on the first screen. Preparation for the Olimpiade Sains Nasional (OSN-K, with the
+provincial OSN-P topics as a stretch): everything the student sees is in Bahasa Indonesia, and Fritz and Pip talk Indonesian
+here too. Biologi has 44 topics and Kimia 41, each with study cards (kartu belajar) and practice questions: multiple choice,
+true/false statements (B/S) and the other formats of the OSN-K exam. A day (about 40 minutes) has four parts: reviews of
+topics studied before, new topics (cards first, then a few short questions), questions in the OSN-K format, and the day's misses
+again. A kid who finishes can start a second lesson the same day: other atoms and other questions, nothing repeated. The menu
+also has practice exams (full OSN-K format, timed), a card browser, a progress screen with the misconceptions the kid keeps
+falling for, and a placement test that skips topics the kid already knows. The review schedule is the same spaced repetition as
+German, kept apart: OSN answers never touch the German word boxes.
+
+A topic only appears once every card and question has been fact-checked by a second AI (a topic without a review file stays
+hidden): the live list and how it was made are in [docs/OSN_STATUS.md](docs/OSN_STATUS.md), the file format is in
+[CONTENT_FORMAT.md](CONTENT_FORMAT.md), and `python tools/validate_osn.py biologi` (or `kimia`) checks it. Nothing was read
+by a subject teacher yet. `gtutor update` brings new topics. `gtutor --osn-preview` opens the classes for teachers without saving anything.
 
 ## Analytics (internal use)
 
@@ -107,9 +125,9 @@ cd german-tutor
 gtutor            # in a new Terminal window; or ./run.sh
 ```
 
-It needs Python 3.9 or newer (`python3 --version`; if it's missing, get it from [python.org](https://www.python.org/downloads/)). The first time the microphone is used, macOS asks whether Terminal may use it: click OK.
+It needs Python 3.10 or newer (`python3 --version`; if it's missing, get it from [python.org](https://www.python.org/downloads/)). The first time the microphone is used, macOS asks whether Terminal may use it: click OK.
 
-**Any computer:** needs 64-bit Python 3.9 or newer. On Windows on ARM, install the x64 Python. On a Raspberry Pi, use the 64-bit Raspberry Pi OS.
+**Any computer:** needs 64-bit Python 3.10 or newer. On Windows on ARM, install the x64 Python. On a Raspberry Pi, use the 64-bit Raspberry Pi OS.
 
 ### Options
 
@@ -218,6 +236,6 @@ Edit `config.json`: warm-up size (`warmup_start`, `warmup_max`, `warmup_growth`,
 
 Texts are public domain (the author died more than 70 years ago). Spelling is modernised, wording unchanged. Translations were written for this app.
 
-The classics include the Grimm fairy tales (1857 edition) and Hebel's calendar stories, taken from de.wikisource.org. The graded readers (60 paragraphs each at A1, A2 and B1) and the newest word entries (about 1,550 words) were written with AI help and have not been checked by a native speaker.
+The classics include the Grimm fairy tales (1857 edition) and Hebel's calendar stories, taken from de.wikisource.org. The graded readers (60 paragraphs each at A1, A2 and B1, 24 each in the two short ones) and the newest word entries (about 1,550 words) were written with AI help and have not been checked by a native speaker.
 
 Word frequencies (which everyday words come first): [FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave, from OpenSubtitles 2018, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); the top 15,000 are in `tools/data/`. The word entries themselves (meanings, examples, notes) were written for this app. The everyday word list includes slang, rude and offensive words so the kids understand real-world German; each is marked with how strong it is.

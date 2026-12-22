@@ -5,8 +5,6 @@ from __future__ import annotations
 
 from dataclasses import asdict, is_dataclass
 
-from rich.markup import escape
-
 from .. import attempts, telemetry, ui
 from . import quiz
 from .words import load

@@ -191,7 +191,7 @@ class Audio:
             self.sysvoice = sysvoice.open_voice(self.settings.get("voice_lang", "de"))
         except Exception as exc:
             self.problems.append(f"{piper_problem or 'The system voice was chosen in config.json.'} No {self.language} system "
-                                 f"voice either ({exc}). To get sound, {sysvoice.install_hint(self.settings.get("voice_lang", "de"))}, then restart the "
+                                 f"voice either ({exc}). To get sound, {sysvoice.install_hint(self.settings.get('voice_lang', 'de'))}, then restart the "
                                  "app. Everything else works without sound.")
             return
         if piper_problem:

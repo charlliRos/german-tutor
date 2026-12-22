@@ -1,6 +1,6 @@
-# OSN classes: where we stopped
+# OSN classes: status
 
-Written 2026-12-05, when the owner decided there was enough material and asked to stop.
+Started 2026-12-05 (when the owner paused the work) and finished 2026-12-22, when the last Biologi topic was released.
 Everything listed under "Done" is live in the app. Nothing is half-merged in the repo.
 
 ## In short
@@ -59,9 +59,11 @@ scratch folder paths; `assemble.py` and `check_parts.py` need a scratch folder s
 Tested in a real terminal via tmux (2026-12-05): menus, exam list, pictures render as colour blocks.
 Still open if wanted: better feedback after a part; a screenshot-based check of B1 and writing parts.
 
-## How to restart the OSN loop
+## How to add or redo a topic
 
-The helper files were in a temporary folder that will be gone. Copies are in `tools/osn_workflow/`:
+Every planned topic is live, so this is only for new topics or a redo. The full playbook, written for the
+loop that finished the work, is `tools/osn_workflow/LOOP.md` (including how to resume agents that stop on a
+usage limit). The helper files are in `tools/osn_workflow/`:
 `WRITER_BRIEF.md`, `CHECKER_BRIEF.md`, `make_inputs.py`, `blind.py`. They still mention the old
 temporary folder (`S=...scratchpad`, `P=...scratchpad/pilot`) and `/tmp/gtenv/bin/python`: make a new
 scratch folder with `write/` and `pilot/` inside, point those paths at it, and recreate the Python

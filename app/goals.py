@@ -64,7 +64,7 @@ def choose(ctx) -> None:
     for row in range(0, len(cells), 4):
         grid.add_row(*cells[row:row + 4])
     console.print(grid)
-    answer = ui.ask(f"Numbers, e.g. 1 3 6 (Enter = no favourites):", wait_for_quiet=False)
+    answer = ui.ask("Numbers, e.g. 1 3 6 (Enter = no favourites):", wait_for_quiet=False)
     picked = []
     for token in answer.replace(",", " ").split():
         if token.isdecimal() and 1 <= int(token) <= len(TOPICS) and TOPICS[int(token) - 1] not in picked:

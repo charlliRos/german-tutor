@@ -1,5 +1,5 @@
 """Split a writer file into <name>.blind.json (no keys) and keep the original as the key file."""
-import json, sys, copy
+import json, sys
 KEYS = {"truth", "answer", "why", "explanation", "true_version", "misconception", "steps"}
 def strip(x):
     if isinstance(x, dict):
