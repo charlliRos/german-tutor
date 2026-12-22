@@ -154,7 +154,7 @@ gtutor report                 # all kids
 gtutor report --profile Anna  # one kid
 ```
 
-It starts with a one-line overview per kid. Then, for each kid: when they last practised, practice days and time in the last 7 and 30 days, a 4-week calendar, words learned, reading position, how often cheating was caught (last 30 days), the 10 words they still miss most, and their last 5 translations next to the reference (with the grade they gave themselves). Practice time counts the time between answers; one long pause counts as at most 5 minutes. The report only reads the profiles.
+It starts with a one-line overview per kid. Then, for each kid: when they last practised, practice days and time in the last 7 and 30 days, a 4-week calendar, words learned, reading position, how often cheating was caught (last 30 days), the 10 words they still miss most, and their last 5 translations next to the reference (with the grade they gave themselves). Practice time counts the time between answers; one long pause counts as at most 5 minutes. The report only reads the profiles. A kid who has started the Chinese class also gets a **Chinese** section (words started and learned per HSK level, lessons and days in a row in the last 7 days, stories and grammar done, best exam scores, anything marked "this looks wrong"), and a kid in OSN Biologi or Kimia gets a section per class (OSN-K atoms learned, the last 3 practice exams against the 70% target, minutes a day for 7 days).
 
 ### Duel (two computers, same Wi-Fi)
 
@@ -232,7 +232,7 @@ Edit `config.json`: warm-up size (`warmup_start`, `warmup_max`, `warmup_growth`,
 - After adding or changing German text or pictures, also run `python tools/phoneme_cache.py` (prepared pronunciations) and `python tools/render_pictures.py` (ready-made pictures); the tests remind you.
 - Always run `python tools/validate_content.py` afterwards.
 - For the family learning platform: `python tools/export_olr.py` writes everything in its format ([docs/OLR_INTEGRATION.md](docs/OLR_INTEGRATION.md)). The typed-answer checker is specified in [docs/TEXT_SCORER_SPEC.md](docs/TEXT_SCORER_SPEC.md).
-- Tests: `python -m unittest discover -s tests -t .`
+- Tests: `python -m unittest discover -s tests -t .` (also run on every push by GitHub Actions, `.github/workflows/tests.yml`, on Python 3.10 and 3.12; 3.10 is the oldest the app supports).
 
 Texts are public domain (the author died more than 70 years ago). Spelling is modernised, wording unchanged. Translations were written for this app.
 
