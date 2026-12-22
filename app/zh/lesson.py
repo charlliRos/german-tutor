@@ -12,7 +12,8 @@ from datetime import date
 from rich.markup import escape
 from rich.panel import Panel
 
-from .. import attempts, config, speaking, srs, ui
+from .. import attempts, config, sfx, speaking, srs, ui
+from ..mascot import celebration
 from ..answers import ALMOST, CORRECT, WRONG
 from . import flags, hanzi, pinyin, recordings
 from .words import Word
@@ -344,6 +345,25 @@ def _answer(ctx: ZhContext, word: Word, kind: str, outcome: str, first: bool, co
     ctx.profile.save()
 
 
+CHEERS = [  # (Chinese, English): the Chinese class's party page, with Fritz & Pip as in the German class
+    ("做得好！", "Great work today!"),
+    ("太棒了！", "You were wonderful!"),
+    ("真厉害！", "That was impressive!"),
+    ("加油，你做到了！", "You did it!"),
+    ("今天学完了！", "Today's lesson is done!"),
+]
+
+
+def celebrate(ctx: ZhContext) -> None:
+    """The party page after the whole daily lesson (words, grammar, story and exam practice) is done."""
+    ui.clear()
+    days = streak(ctx.profile, ctx.today)
+    facts = [f"{ui.icon('fire')} {ui.plural(days, 'day')} in a row"] if days else []
+    ui.console.print(celebration(getattr(ctx.profile, "name", ""), facts, width=ui.console.width, cheers=CHEERS))
+    sfx.play(ctx.audio, "right")
+    ui.keys({"": "see today's results"})
+
+
 def run_lesson(ctx: ZhContext) -> None:
     bonus = bool(day_counts(ctx).get("done"))  # today's lesson is finished: a second one gives other words
     if bonus:
@@ -400,6 +420,7 @@ def run_lesson(ctx: ZhContext) -> None:
     from . import daily, grammar  # they build on this module
     grammar.review(ctx)
     daily.extras(ctx)
+    celebrate(ctx)
     ui.console.print(f"[good]Lesson done![/] {counts['right']} of {counts['answered']} right the first time. "
                      f"Days in a row: {streak(ctx.profile, ctx.today)}")
     ui.keys({"": "back to the menu"})

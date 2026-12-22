@@ -102,6 +102,20 @@ class Lesson(unittest.TestCase):
                 mock.patch.object(lesson, "show_card"), mock.patch.object(ui, "keys", return_value=""):
             lesson.run_lesson(self.ctx)
 
+    def test_a_finished_lesson_ends_with_the_fritz_and_pip_party_page(self):
+        self.play(lambda word, kind: CORRECT)
+        printed = ui.console.file.getvalue()
+        self.assertIn("proud of you", printed)
+        self.assertTrue(any(zh in printed and en in printed for zh, en in lesson.CHEERS))
+        self.assertIn("1 day in a row", printed)
+
+    def test_a_lesson_quit_half_way_has_no_party_page(self):
+        with mock.patch.object(lesson, "ask", side_effect=ui.QuitSession), mock.patch.object(lesson, "show_card"), \
+                mock.patch.object(ui, "keys", return_value=""):
+            with self.assertRaises(ui.QuitSession):
+                lesson.run_lesson(self.ctx)
+        self.assertNotIn("proud of you", ui.console.file.getvalue())
+
     def test_first_lesson_teaches_new_words_and_finishes_the_day(self):
         self.play(lambda word, kind: CORRECT)
         state = lesson.state(self.profile)

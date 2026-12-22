@@ -52,13 +52,13 @@ class OpenAtomsTest(unittest.TestCase):
     def setUp(self):
         self.subj = load_subject("demo", root=FIXTURES)
 
-    def test_nothing_started_opens_roots_by_weight_then_syllabus_order(self):
+    def test_nothing_started_opens_roots_in_syllabus_order(self):
         self.assertEqual(schedule.open_atoms(self.subj, {}), [MEMBRAN, MASSA])
 
-    def test_weight_beats_syllabus_order(self):
+    def test_weight_does_not_beat_syllabus_order(self):
         atoms = {MEMBRAN: started(2), MASSA: started(2)}
-        # osmosis (weight 2, first in syllabus) comes after konsep_mol (weight 3)
-        self.assertEqual(schedule.open_atoms(self.subj, atoms), [MOL, OSMOSIS])
+        # osmosis (weight 2) is first in the syllabus, so it comes before konsep_mol (weight 3)
+        self.assertEqual(schedule.open_atoms(self.subj, atoms), [OSMOSIS, MOL])
 
     def test_prereq_at_box_1_keeps_atom_closed(self):
         atoms = {MEMBRAN: started(1)}

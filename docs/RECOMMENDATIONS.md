@@ -162,7 +162,7 @@ fixed; these are still open (all app-side):
 - Kids on the Wi-Fi aren't authenticated: anyone on the same network could pretend to be one of them (documented in
   the README). Fix: pair once with a shared code and sign messages.
 - "Only the local network" accepts any private address, not just this network: accept only the own subnet.
-- The voice downloads are checked against a SHA-256 (`tools/download_voice.py`); the speech model download isn't.
+- The voice and speech model downloads (German and Chinese) are checked against pinned SHA-256 values (`tools/download_voice.py`).
 - Libraries aren't pinned to exact versions with hashes; updates trust GitHub completely (no signed commits).
 - The translation journal is kept forever: document it, or cap it.
 - The voice name from config.json isn't checked before it becomes a file path.
