@@ -38,8 +38,9 @@ class Rendering(unittest.TestCase):
         bad = self.svg.with_name("bad.svg")
         bad.write_text("<svg", encoding="utf-8")
         self.assertIsNone(pictures.render(str(bad), 10))
-        console = Console(file=open(tempfile.mktemp(), "w"), force_terminal=True)
-        self.assertFalse(pictures.show_row(console, {"pictures": "blocks"}, [("a", bad)]))
+        with tempfile.TemporaryFile("w") as sink:
+            console = Console(file=sink, force_terminal=True)
+            self.assertFalse(pictures.show_row(console, {"pictures": "blocks"}, [("a", bad)]))
 
     def test_mode(self):
         self.assertEqual(pictures.mode({"pictures": "off"}), "off")

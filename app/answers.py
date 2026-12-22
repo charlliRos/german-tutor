@@ -9,6 +9,7 @@ from __future__ import annotations
 import re
 import unicodedata
 from dataclasses import dataclass
+from functools import lru_cache
 
 CORRECT, ALMOST, WRONG = "correct", "almost", "wrong"
 
@@ -30,7 +31,12 @@ class Check:
 
 
 def normalize(text: str, keep_case: bool = False) -> str:
-    text = unicodedata.normalize("NFC", text or "")
+    return _normalize(text or "", keep_case)
+
+
+@lru_cache(maxsize=250_000)  # loading the word bank normalises the same strings over and over: ~4 s without this
+def _normalize(text: str, keep_case: bool) -> str:
+    text = unicodedata.normalize("NFC", text)
     text = text if keep_case else text.lower()
     text = re.sub(r"\([^)]*\)", " ", text)  # drop "(something)" hints
     text = text.translate(_CASED_UMLAUTS if keep_case else _UMLAUTS)

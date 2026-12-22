@@ -5,6 +5,7 @@ import argparse
 import os
 import random
 import sys
+import threading
 from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date
@@ -584,6 +585,27 @@ def menu(ctx: Context) -> None:
         ctx.profile.save()
 
 
+class _Background:
+    """Runs fn on another thread right away; result() waits for it. A daemon thread: quitting never waits."""
+
+    def __init__(self, fn: Callable):
+        self._value, self._error = None, None
+        self._thread = threading.Thread(target=self._run, args=(fn,), daemon=True)
+        self._thread.start()
+
+    def _run(self, fn: Callable) -> None:
+        try:
+            self._value = fn()
+        except BaseException as exc:  # handed to whoever asks for the result
+            self._error = exc
+
+    def result(self):
+        self._thread.join()
+        if self._error is not None:
+            raise self._error
+        return self._value
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="gtutor", description="Offline German tutor")
     parser.add_argument("--profile", help="student name (skips the chooser)")
@@ -613,10 +635,7 @@ def main(argv: list[str] | None = None) -> int:
         return run_report(args.profile)
 
     settings = load_settings()
-    content = load_content()
-    if content.problems:
-        console.print(f"[warn]{len(content.problems)} content problem(s). "
-                      "Run tools/validate_content.py for details.[/]")
+    loading = _Background(load_content)  # the German word bank takes a few seconds: it loads while the kid chooses
     profile = ctx = analytics = None
     chosen = "gtutor"
     unlock = ui.lock_console()
@@ -625,6 +644,7 @@ def main(argv: list[str] | None = None) -> int:
             chosen = choose_class(args.osn_preview)
         if chosen == "chinese":
             profile = choose_profile(args.profile, texts=ZH_PROFILE_TEXTS)
+            content = loading.result()
             analytics = telemetry.begin(profile, settings)
             if profile.is_new:
                 profile.data["osn_first"] = True  # the German course still welcomes this kid later
@@ -652,6 +672,10 @@ def main(argv: list[str] | None = None) -> int:
             osn_menu.run(chosen, profile, settings, preview)
             return 0
         profile = choose_profile(args.profile)
+        content = loading.result()
+        if content.problems:
+            console.print(f"[warn]{len(content.problems)} content problem(s). "
+                          "Run tools/validate_content.py for details.[/]")
         analytics = telemetry.begin(profile, settings)
         with console.status("Waking up Fritz (loading the German voice)…"):
             audio = Audio(settings, enabled=not args.no_audio)

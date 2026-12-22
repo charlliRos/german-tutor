@@ -144,8 +144,9 @@ fixed; these are still open (all app-side):
 **Performance** (nothing urgent)
 - The voice and speech checker load after the name is typed (~3 s until the first word): load them in the
   background while the name is chosen.
-- The content load takes ~0.8 s each start: cache it.
-- The profile is rewritten with indentation after every answer: write it compactly (~6× faster, 32% smaller).
+- The German content load takes ~3 s each start (measured 2026-12-22, was 4.4 s before caching `normalize`): it now loads
+  in the background while the kid picks a class and a name, and is skipped for OSN. Caching the result on disk would
+  remove the rest.
 - Looking up words with the same English meaning scans all 8,400 words (52 ms after a wrong answer): index it once.
 - Wi-Fi announcements can reach 14 KB: send challenges only when they change.
 - The speech cache is never emptied in a session: cap it.
