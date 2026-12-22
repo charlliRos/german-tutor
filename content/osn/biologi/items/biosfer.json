@@ -76,7 +76,7 @@
      "atom": "bio.biosfer.iklim_bioma"
     }
    ],
-   "explanation": "Data iklim dibaca per bulan: jumlahkan curah hujan dan perhatikan pola bulan basah dan bulan keringnya."
+   "explanation": "Baca data iklim per bulan: jumlahkan curah hujan setahun dan lihat berapa bulan basah dan kering. Kedua hal ini, bersama suhu, dipakai untuk menentukan bioma yang cocok."
   },
   {
    "id": "bio.biosfer.iklim_bioma.03",
@@ -118,7 +118,7 @@
      "atom": "bio.biosfer.iklim_bioma"
     }
    ],
-   "explanation": "Ketinggian menurunkan suhu sehingga bioma dapat berganti bertingkat walau lintangnya tetap."
+   "explanation": "Hitung suhu di tiap ketinggian dengan penurunan suhu per 100 m yang diberikan, lalu pikirkan apa artinya suhu itu bagi vegetasi. Hindari kata \"pasti\" tanpa data pendukung."
   },
   {
    "id": "bio.biosfer.bioma_darat.01",
@@ -158,7 +158,7 @@
      "atom": "bio.biosfer.bioma_darat"
     }
    ],
-   "explanation": "Kenali bioma dari kombinasi vegetasi dominan dan iklim: taiga konifer, tundra tanpa pohon tinggi, gurun sangat kering, hutan gugur meranggas karena dingin."
+   "explanation": "Ciri khas tiap bioma: taiga = konifer dan musim dingin panjang; gurun = curah hujan sangat rendah (di bawah sekitar 250 mm per tahun); tundra = permafrost dengan lumut, rumput, dan semak pendek, bukan pohon tinggi; hutan gugur beriklim sedang = daun gugur menjelang musim dingin, bukan karena kemarau tropis. Periksa tiap pernyataan terhadap ciri khas itu."
   },
   {
    "id": "bio.biosfer.bioma_darat.02",
@@ -196,7 +196,7 @@
      "atom": "bio.biosfer.bioma_darat"
     }
    ],
-   "explanation": "Keanekaragaman dan kesuburan tidak selalu sejalan dengan lebatnya vegetasi; tiap bioma punya faktor pembatas khas."
+   "explanation": "Tiap bioma punya faktor pembatas khas (suhu, air, hara, api) yang membentuk vegetasi dan keanekaragamannya. Tanyakan faktor apa yang dominan pada bioma yang dibahas."
   },
   {
    "id": "bio.biosfer.bioma_darat.03",
@@ -314,7 +314,7 @@
      "atom": "bio.biosfer.ekosistem_perairan"
     }
    ],
-   "explanation": "Zona fotik/afotik ditentukan oleh cahaya, bukan oleh dasar; bentik adalah dasarnya."
+   "explanation": "Bedakan zona menurut cahaya (fotik/afotik) dari zona menurut posisi (permukaan, kolom air, dasar). Satu perairan dapat dinilai dengan kedua cara sekaligus."
   },
   {
    "id": "bio.biosfer.ekosistem_perairan.03",
@@ -356,7 +356,7 @@
      "atom": "bio.biosfer.ekosistem_perairan"
     }
    ],
-   "explanation": "Gunakan kedalaman cahaya efektif sebagai batas: di atasnya fotik (limnetik), di bawahnya profundal."
+   "explanation": "Bandingkan kedalaman tiap titik dengan kedalaman cahaya efektif pada data. Letak titik terhadap batas itu menentukan zona dan proses yang mungkin terjadi di sana."
   },
   {
    "id": "bio.biosfer.stratifikasi_danau.01",
@@ -396,7 +396,7 @@
      "atom": "bio.biosfer.stratifikasi_danau"
     }
    ],
-   "explanation": "Tiga lapisan: epilimnion hangat, termoklin (perubahan tajam), hipolimnion dingin."
+   "explanation": "Baca profil suhu terhadap kedalaman: lapisan danau dibedakan oleh cara suhu berubah menurut kedalaman. Cari di kedalaman berapa perubahannya paling tajam."
   },
   {
    "id": "bio.biosfer.stratifikasi_danau.02",
@@ -474,7 +474,7 @@
      "atom": "bio.biosfer.stratifikasi_danau"
     }
    ],
-   "explanation": "Stratifikasi memutus pasokan oksigen ke dasar; pembalikan memulihkannya."
+   "explanation": "Bandingkan sumber dan pemakaian oksigen di tiap lapisan danau: dari mana oksigen masuk, dan apa yang mengonsumsinya. Perhatikan juga apa yang mengubah kondisi itu antarmusim."
   },
   {
    "id": "bio.biosfer.terumbu_mangrove.01",
@@ -514,7 +514,7 @@
      "atom": "bio.biosfer.terumbu_mangrove"
     }
    ],
-   "explanation": "Kunci: simbiosis dengan alga fotosintetik; kehilangan alga menyebabkan pemutihan."
+   "explanation": "Nilai tiap pernyataan dengan sifat hidup karang dan hubungannya dengan organisme lain. Pikirkan apa yang dibutuhkan karang pembentuk terumbu dan apa akibatnya bila kebutuhan itu terganggu."
   },
   {
    "id": "bio.biosfer.terumbu_mangrove.02",
@@ -552,7 +552,7 @@
      "atom": "bio.biosfer.terumbu_mangrove"
     }
    ],
-   "explanation": "Mangrove dan lamun menstabilkan sedimen dan menjadi daerah asuhan."
+   "explanation": "Kaitkan ciri tiap tumbuhan pesisir dengan lingkungan tempat tumbuhnya dan fungsinya bagi ekosistem sekitarnya. Perhatikan kata \"hanya\" pada pernyataan."
   },
   {
    "id": "bio.biosfer.terumbu_mangrove.03",
@@ -594,7 +594,7 @@
      "atom": "bio.biosfer.terumbu_mangrove"
     }
    ],
-   "explanation": "Pemutihan dipicu suhu yang melewati ambang cukup lama; karang yang memutih bisa pulih."
+   "explanation": "Bandingkan kenaikan suhu tiap perairan dengan ambang pemutihan pada data, lalu pikirkan apa yang terjadi pada karang dan organisme lain di sana."
   },
   {
    "id": "bio.biosfer.ekosistem_indonesia.01",
@@ -792,7 +792,7 @@
      "atom": "bio.biosfer.wallacea"
     }
    ],
-   "explanation": "Fauna berbeda karena riwayat geologi: paparan Sunda, paparan Sahul, dan Wallacea yang terisolasi."
+   "explanation": "Bandingkan fauna tiap wilayah dengan sejarah geologi dan letak garis-garis biogeografi pada peta. Tanyakan wilayah mana yang dahulu tersambung dengan daratan besar dan mana yang tidak."
   },
   {
    "id": "bio.biosfer.wallacea.03",
@@ -872,7 +872,7 @@
      "atom": "bio.biosfer.tingkat_keanekaragaman"
     }
    ],
-   "explanation": "Gen: dalam satu spesies; spesies: antarjenis; ekosistem: antar-komunitas dan lingkungan."
+   "explanation": "Tentukan dulu apa yang dibandingkan pada tiap pernyataan: individu satu jenis, jenis yang berbeda, atau lingkungan hidup yang berbeda."
   },
   {
    "id": "bio.biosfer.tingkat_keanekaragaman.02",
@@ -910,7 +910,7 @@
      "atom": "bio.biosfer.tingkat_keanekaragaman"
     }
    ],
-   "explanation": "Setiap tingkat memiliki cakupan sendiri; ras dan varietas adalah variasi gen dalam satu spesies."
+   "explanation": "Pikirkan cakupan masing-masing tingkat keanekaragaman hayati: gen, spesies, dan ekosistem. Tanyakan tingkat mana yang cocok dengan contoh pada tiap pernyataan."
   },
   {
    "id": "bio.biosfer.tingkat_keanekaragaman.03",
@@ -950,7 +950,7 @@
      "atom": "bio.biosfer.tingkat_keanekaragaman"
     }
    ],
-   "explanation": "Cocokkan tiap angka dengan tingkatnya: ekosistem, spesies, dan gen."
+   "explanation": "Perhatikan apa yang sebenarnya dihitung oleh tiap angka pada data: varietas, spesies, atau ekosistem. Jangan menyamakan satuan yang berbeda."
   },
   {
    "id": "bio.biosfer.endemik.01",
@@ -990,7 +990,7 @@
      "atom": "bio.biosfer.endemik"
     }
    ],
-   "explanation": "Endemik adalah istilah sebaran: hanya ada di satu wilayah. Istilah ini tidak menentukan golongan hewan maupun status keterancaman, tetapi sebaran sempit menambah kerentanan."
+   "explanation": "Endemik adalah istilah tentang sebaran. Nilai tiap pernyataan dengan definisi itu, bedakan dari klasifikasi hewan dan dari status IUCN, lalu pikirkan apa dampak sebaran yang sempit."
   },
   {
    "id": "bio.biosfer.endemik.02",
@@ -1028,7 +1028,7 @@
      "atom": "bio.biosfer.endemik"
     }
    ],
-   "explanation": "Pada hewan endemik Sulawesi, kenali golongan taksonominya: anoa kerabat sapi dan kerbau, babirusa kerabat babi. Taring adalah gigi, tanduk adalah tonjolan tulang."
+   "explanation": "Babirusa termasuk suku Suidae (kerabat babi) dan \"tanduk\" melengkungnya sebenarnya taring atas (gigi), sedangkan anoa adalah bovid kecil; keduanya endemik Sulawesi sehingga tidak ada secara alami di Jawa. Jangan menentukan kekerabatan dari bentuk yang mirip; lihat ciri dan takson sebenarnya."
   },
   {
    "id": "bio.biosfer.endemik.03",
@@ -1070,7 +1070,7 @@
      "atom": "bio.biosfer.endemik"
     }
    ],
-   "explanation": "Endemik, status IUCN, dan penangkaran adalah tiga hal berbeda. Spesies endemik dapat dibiakkan ex situ, dan status kritis menunjukkan risiko, bukan kepunahan."
+   "explanation": "Endemik (sebaran), status IUCN (risiko punah), dan penangkaran (cara konservasi) adalah tiga hal yang berbeda. Nilai tiap pernyataan dengan memisahkan ketiganya."
   },
   {
    "id": "bio.biosfer.ancaman.01",
@@ -1152,7 +1152,7 @@
      "atom": "bio.biosfer.ancaman"
     }
    ],
-   "explanation": "Tiap ancaman memiliki cakupan luas: eksploitasi tidak hanya untuk konsumsi, perubahan iklim tidak hanya di kutub, dan hukum saja tidak menghapus ancaman habitat."
+   "explanation": "Ancaman tidak terbatas pada satu bentuk: eksploitasi berlebih mencakup perburuan untuk perdagangan, penebangan, dan penangkapan ikan melebihi daya pulih; status dilindungi tidak menghentikan kerusakan habitat bila penegakan lemah; perubahan iklim berdampak di semua wilayah; dan pencemaran dapat meracuni individu tanpa mengubah bentuk habitat. Waspadai kata \"hanya\" dan \"tidak lagi\" yang membatasi pernyataan secara berlebihan."
   },
   {
    "id": "bio.biosfer.ancaman.03",
@@ -1190,7 +1190,7 @@
      "atom": "bio.biosfer.ancaman"
     }
    ],
-   "explanation": "Hilangnya habitat dapat dihitung dari laju tetap, dan dampaknya pada populasi sudah muncul selama habitat menyusut, bukan hanya saat habitat habis."
+   "explanation": "Pada laju kehilangan tetap, hitung luas tersisa pada tiap waktu dengan perkalian sederhana. Lalu pikirkan apa dampak berkurangnya luas bagi populasi spesies yang bergantung padanya."
   },
   {
    "id": "bio.biosfer.fragmentasi.01",
@@ -1230,7 +1230,7 @@
      "atom": "bio.biosfer.fragmentasi"
     }
    ],
-   "explanation": "Fragmentasi berdampak lebih dari sekadar pengurangan luas: isolasi, aliran gen yang menurun, dan efek tepi."
+   "explanation": "Hitung luas dari data soal, lalu nilai pernyataan lain dengan definisi fragmentasi habitat. Pikirkan apa yang berubah bagi populasi dan bagi tiap bagian petak."
   },
   {
    "id": "bio.biosfer.fragmentasi.02",
@@ -1268,7 +1268,7 @@
      "atom": "bio.biosfer.fragmentasi"
     }
    ],
-   "explanation": "Koridor menghubungkan petak habitat, tetapi rancangannya harus sesuai spesies target. Manfaatnya meluas ke tumbuhan lewat penyerbuk dan penyebar biji."
+   "explanation": "Koridor adalah jalur habitat yang menghubungkan petak terpisah. Nilai tiap pernyataan dengan tujuan koridor dan pikirkan siapa saja yang diuntungkan serta syarat keberhasilannya."
   },
   {
    "id": "bio.biosfer.fragmentasi.03",
@@ -1308,7 +1308,7 @@
      "atom": "bio.biosfer.fragmentasi"
     }
    ],
-   "explanation": "Membagi habitat menjadi petak kecil menambah panjang tepi tanpa mengubah luas total, sehingga porsi area tepi (dan efek tepi) membesar."
+   "explanation": "Hitung keliling dan luas sebelum dan sesudah habitat dipecah, lalu bandingkan rasionya. Gunakan hasil hitungan itu untuk menilai dampaknya pada spesies."
   },
   {
    "id": "bio.biosfer.invasif.01",
@@ -1348,7 +1348,7 @@
      "atom": "bio.biosfer.invasif"
     }
    ],
-   "explanation": "Invasif = non-asli + menyebar + merugikan, dan penyebarannya dibantu hilangnya pengendali alami."
+   "explanation": "Tentukan status invasif dari asal spesies di wilayah itu dan dampaknya di sana. Pikirkan juga apa yang mengendalikan populasinya di habitat asal dan di tempat baru."
   },
   {
    "id": "bio.biosfer.invasif.02",
@@ -1386,7 +1386,7 @@
      "atom": "bio.biosfer.invasif"
     }
    ],
-   "explanation": "Spesies invasif ditentukan oleh status non-asli dan dampak merugikan. Pengendalian dengan spesies asing lain berisiko."
+   "explanation": "Nilai tiap pernyataan dengan definisi spesies invasif dan data soal tentang keong mas dan sawah. Perhatikan kata \"pasti\" dan \"aman\" pada pernyataan."
   },
   {
    "id": "bio.biosfer.invasif.03",
@@ -1426,7 +1426,7 @@
      "atom": "bio.biosfer.invasif"
     }
    ],
-   "explanation": "Status invasif bergantung pada wilayah: spesies yang sama invasif di tempat baru, tetapi asli di habitat asalnya. Endemik dan invasif berlawanan."
+   "explanation": "Bandingkan asal ikan X di tiap danau dengan definisi spesies invasif dan endemik. Status ini bergantung pada wilayah yang ditinjau."
   },
   {
    "id": "bio.biosfer.iucn.01",
@@ -1466,7 +1466,7 @@
      "atom": "bio.biosfer.iucn"
     }
    ],
-   "explanation": "Pahami tingkat kategori IUCN: tiga kategori terancam (VU, EN, CR), serta perbedaan EW (masih ada di penangkaran) dan EX."
+   "explanation": "Nilai tiap pernyataan dengan urutan kategori IUCN Red List dan definisi tiap kategori pada kartu. Baca definisi dengan teliti, terutama kata \"di mana pun\"."
   },
   {
    "id": "bio.biosfer.iucn.02",
@@ -1504,7 +1504,7 @@
      "atom": "bio.biosfer.iucn"
     }
    ],
-   "explanation": "Urutkan kategori (VU < EN < CR) dan bedakan kelompok terancam dari kategori kritis saja."
+   "explanation": "Gunakan status ketiga spesies pada soal dan urutan kategori IUCN pada kartu untuk membandingkan risiko punahnya. Bedakan \"terancam\" dari kategori tertentu."
   },
   {
    "id": "bio.biosfer.iucn.03",
@@ -1544,7 +1544,7 @@
      "atom": "bio.biosfer.iucn"
     }
    ],
-   "explanation": "IUCN menilai risiko (ilmiah, tidak mengikat); CITES mengatur perdagangan internasional (perjanjian hukum). Keduanya terkait tetapi terpisah."
+   "explanation": "Bandingkan tujuan, dasar, dan kekuatan hukum Daftar Merah IUCN dengan CITES. Tanyakan apa yang diatur masing-masing, dan apakah keduanya otomatis saling menentukan."
   },
   {
    "id": "bio.biosfer.in_ex_situ.01",
@@ -1584,7 +1584,7 @@
      "atom": "bio.biosfer.in_ex_situ"
     }
    ],
-   "explanation": "Penentu in situ vs ex situ adalah lokasi relatif terhadap habitat alami spesies, bukan negara. Ex situ melengkapi in situ."
+   "explanation": "Tentukan jenis konservasinya dari lokasi perlindungan terhadap habitat alami spesies itu. Lalu pikirkan apa yang dapat dan tidak dapat dilakukan masing-masing pendekatan."
   },
   {
    "id": "bio.biosfer.in_ex_situ.02",
@@ -1622,7 +1622,7 @@
      "atom": "bio.biosfer.in_ex_situ"
     }
    ],
-   "explanation": "Cagar alam lebih ketat daripada taman nasional, tetapi keduanya in situ dan menjaga ekosistem beserta interaksinya."
+   "explanation": "Bandingkan tujuan pengelolaan cagar alam dan taman nasional, lalu tentukan jenis konservasinya dari lokasi perlindungan. Pikirkan proses ekologi apa yang tetap terjaga."
   },
   {
    "id": "bio.biosfer.in_ex_situ.03",
@@ -1664,7 +1664,7 @@
      "atom": "bio.biosfer.in_ex_situ"
     }
    ],
-   "explanation": "Ex situ mencakup bank biji dan penangkaran, tetapi masing-masing punya batasan: viabilitas biji, biji rekalsitran, dan persiapan satwa untuk dilepas."
+   "explanation": "Tentukan jenis konservasinya dari lokasi perlindungan, lalu pikirkan syarat dan batas tiap upaya. Waspadai kata \"otomatis\", \"semua\", dan \"tanpa batas\"."
   },
   {
    "id": "bio.biosfer.restorasi.01",
@@ -1704,7 +1704,7 @@
      "atom": "bio.biosfer.restorasi"
     }
    ],
-   "explanation": "Restorasi menargetkan pemulihan ekosistem utuh (spesies asli, keanekaragaman, fungsi) dan butuh waktu serta pemantauan."
+   "explanation": "Nilai tiap pernyataan dengan tujuan restorasi ekologi dan ukuran keberhasilannya pada kartu. Tanyakan apakah tindakan itu memulihkan ekosistem atau hanya menanam pohon."
   },
   {
    "id": "bio.biosfer.restorasi.02",
@@ -1744,7 +1744,7 @@
      "atom": "bio.biosfer.restorasi"
     }
    ],
-   "explanation": "Bioremediasi menguraikan pencemar lewat metabolisme organisme, dan hasilnya dipengaruhi kondisi lingkungan serta ketersediaan hara."
+   "explanation": "Nilai tiap pernyataan dengan definisi bioremediasi dan dengan apa yang dibutuhkan organisme pengurai agar bekerja. Pikirkan nasib molekul pencemar dan pengaruh lingkungan."
   },
   {
    "id": "bio.biosfer.restorasi.03",
@@ -1782,7 +1782,7 @@
      "atom": "bio.biosfer.restorasi"
     }
    ],
-   "explanation": "Fitoremediasi memindahkan logam dari tanah ke jaringan tumbuhan; logam tidak terurai, sehingga biomassa harus dikelola."
+   "explanation": "Nilai tiap pernyataan dengan definisi fitoremediasi dan sifat unsur logam. Pikirkan ke mana logam itu pergi dan apa yang harus dilakukan setelah tumbuhan dipanen."
   },
   {
    "id": "bio.biosfer.zona_intertidal.01",
@@ -1860,7 +1860,7 @@
      "atom": "bio.biosfer.zona_intertidal"
     }
    ],
-   "explanation": "Kunci: muara adalah zona campuran air tawar dan laut. Salinitasnya tidak tetap tetapi berubah mengikuti pasang surut dan debit sungai, sehingga penghuninya harus eurihalin; hara dari sungai membuatnya produktif."
+   "explanation": "Kunci: muara adalah zona pertemuan air tawar dan air laut. Baca angka salinitas tiap stasiun pada pasang dan surut, lalu tanyakan jenis organisme dan fungsi ekologis apa yang cocok dengan kondisi itu."
   },
   {
    "id": "bio.biosfer.zona_intertidal.03",
@@ -1902,7 +1902,7 @@
      "atom": "bio.biosfer.zona_intertidal"
     }
    ],
-   "explanation": "Kunci: zona intertidal ditentukan oleh batas pasang tertinggi dan surut terendah, bukan oleh kedalaman. Kolam pasang surut terpisah dari laut ketika muka air turun di bawah tepinya, dan kondisi fisiknya (suhu, salinitas) dapat berubah cepat."
+   "explanation": "Kunci: bandingkan ketinggian muka laut dengan tepi kolam pada tiap jam. Ingat bahwa batas zona intertidal ditentukan oleh pasang dan surut, lalu pikirkan kondisi fisik kolam saat terpisah dari laut."
   },
   {
    "id": "bio.biosfer.air_tawar_laut.01",
@@ -2064,7 +2064,7 @@
      "atom": "bio.biosfer.fauna_indonesia"
     }
    ],
-   "explanation": "Kunci: golongan fauna ditentukan oleh asal-usul dan sejarah daratan tempat ia berkembang. Fauna Asiatis berkerabat dengan Asia, fauna Australis berkerabat dengan Australia, dan jenis yang tidak terbang tidak mudah menyeberangi laut."
+   "explanation": "Kunci: golongan fauna ditentukan oleh asal-usul dan sejarah daratan tempat ia berkembang. Fauna Asiatis berkerabat dengan Asia, fauna Australis berkerabat dengan Australia, dan satwa darat tidak mudah menyeberangi laut dalam."
   },
   {
    "id": "bio.biosfer.fauna_indonesia.02",
@@ -2182,7 +2182,7 @@
      "atom": "bio.biosfer.perubahan_iklim_dampak"
     }
    ],
-   "explanation": "Kunci: pemanasan memindahkan zona suhu cocok ke atas. Spesies di dekat puncak tidak dapat terus naik sehingga ruang hidupnya menyempit dan risiko kepunahan lokalnya meningkat."
+   "explanation": "Kunci: ubah kenaikan suhu menjadi pergeseran ketinggian dengan gradien 0,6 °C per 100 m, lalu bandingkan zona yang bergeser dengan batas fisik puncak gunung."
   },
   {
    "id": "bio.biosfer.perubahan_iklim_dampak.02",
@@ -2264,7 +2264,7 @@
      "atom": "bio.biosfer.perubahan_iklim_dampak"
     }
    ],
-   "explanation": "Kunci: spesies mengikuti suhu yang cocok sehingga sebarannya bergeser ke arah kutub. Pergeseran ini diukur dari perubahan tepi dan titik tengah sebaran, dan menunjukkan adanya tekanan iklim, bukan ketiadaannya."
+   "explanation": "Kunci: spesies mengikuti suhu yang cocok. Hitung pergeseran dari perubahan tepi dan titik tengah rentang, lalu ubah menjadi jarak per tahun."
   },
   {
    "id": "bio.biosfer.gambut_deforestasi.01",
@@ -2342,7 +2342,7 @@
      "atom": "bio.biosfer.gambut_deforestasi"
     }
    ],
-   "explanation": "Kunci: hitung laju dengan membagi luas awal dengan laju tahunan, dan ingat bahwa hilangnya hutan bukan hanya soal habitat, tetapi juga pelepasan karbon yang tersimpan."
+   "explanation": "Kunci: hitung sisa dan waktu habis dari luas awal dan laju tahunan, lalu pikirkan apa saja yang ikut berubah ketika hutan hilang, bukan hanya luas habitat."
   },
   {
    "id": "bio.biosfer.gambut_deforestasi.03",
@@ -2424,7 +2424,7 @@
      "atom": "bio.biosfer.spesies_payung"
     }
    ],
-   "explanation": "Kunci: spesies payung bekerja melalui kebutuhan habitatnya yang luas dan utuh. Ia berguna untuk menentukan luas kawasan, tetapi bukan jaminan mutlak bagi setiap jenis lain."
+   "explanation": "Kunci: spesies payung bekerja melalui kebutuhan habitatnya yang luas dan utuh, sedangkan daya tarik publik adalah ciri peran lain. Pikirkan apa yang terjadi bila habitat itu terpecah atau jenis lain punya kebutuhan khusus."
   },
   {
    "id": "bio.biosfer.spesies_payung.02",
@@ -2622,7 +2622,7 @@
      "atom": "bio.biosfer.hotspot"
     }
    ],
-   "explanation": "Kunci: persentase kehilangan dihitung terhadap vegetasi primer awal, bukan luas wilayah. Hotspot adalah prioritas karena kekayaan endemiknya terancam namun masih dapat diselamatkan."
+   "explanation": "Kunci: hitung persentase kehilangan dari vegetasi primer awal dan bandingkan kedua angka dengan kriteria hotspot, lalu pikirkan apa arti status itu bagi konservasi."
   },
   {
    "id": "bio.biosfer.populasi_minimum.01",
@@ -2902,7 +2902,7 @@
      "misconception": "El Niño selalu membawa hujan ke Indonesia."
     }
    ],
-   "explanation": "El Niño menggeser air hangat dan pusat konveksi ke timur, melemahkan pasokan nutrien di Pasifik timur dan mengeringkan Indonesia."
+   "explanation": "Kunci: bandingkan kondisi normal dengan tahun El Niño: ke mana air hangat dan pusat pembentukan awan bergeser, dan apa akibatnya bagi pasokan nutrien serta hujan di tiap wilayah."
   },
   {
    "id": "bio.biosfer.upwelling.04",
@@ -2942,7 +2942,7 @@
      "why": "Kondisi El Niño memperkuat muson tenggara dan angin yang mendorong upwelling di perairan selatan Indonesia."
     }
    ],
-   "explanation": "Penurunan suhu permukaan bersama kenaikan klorofil-a merupakan tanda khas upwelling, dan pada tahun El Niño upwelling di perairan selatan Indonesia cenderung menguat."
+   "explanation": "Kunci: bacalah suhu permukaan dan klorofil-a bersama-sama sebagai petunjuk proses di bawah permukaan, lalu pikirkan pengaruh musim dan tahun El Niño pada proses itu."
   }
  ]
 }
