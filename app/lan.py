@@ -42,12 +42,16 @@ def parse(data: bytes):
         return None
 
 
+# ChromeOS and some phone hotspots hand out 100.64.0.0/10 (carrier-grade NAT space), which is not "private" to Python
+_SHARED_ADDRESS_SPACE = ipaddress.ip_network("100.64.0.0/10")
+
+
 def local_address(ip: str) -> bool:
     try:
         addr = ipaddress.ip_address(ip)
     except ValueError:
         return False
-    return addr.is_private or addr.is_loopback or addr.is_link_local
+    return addr.is_private or addr.is_loopback or addr.is_link_local or addr in _SHARED_ADDRESS_SPACE
 
 
 def my_ip() -> str:

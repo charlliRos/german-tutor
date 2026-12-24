@@ -414,6 +414,7 @@ def mark_words(answer: str, sentence: str) -> tuple[Text, float]:
         counted += 1
         right += {"good": 1.0, "almost": 0.5, "bad": 0.0}[st]
         text.append(word, style={"good": "good", "almost": "almost", "bad": "bad"}[st])
+        text.append({"good": "", "almost": " ~", "bad": " ✗"}[st])  # a text mark too, for kids who can't tell the colours apart
         text.append(" ")
     return text, (right / counted if counted else 1.0)
 

@@ -96,6 +96,8 @@ class Connection(unittest.TestCase):
             lan.join("8.8.8.8")
         self.assertIn("local network", str(internet.exception))
         self.assertTrue(lan.local_address("192.168.1.23") and lan.local_address("10.0.0.5"))
+        self.assertTrue(lan.local_address("100.64.1.5"))  # ChromeOS / hotspot shared address space
+        self.assertFalse(lan.local_address("100.128.0.1"))
         self.assertFalse(lan.local_address("8.8.8.8") or lan.local_address("not an ip"))
 
     def test_the_result_is_shown_even_if_goodbye_comes_right_after(self):

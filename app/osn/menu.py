@@ -170,7 +170,8 @@ def welcome(ctx) -> None:
         "  • Topik baru: kartu belajar dulu, lalu beberapa soal singkat.\n"
         "  • Soal seperti ujian OSN-K.\n"
         "Tekan [key]q[/] kapan saja untuk berhenti. Kemajuanmu disimpan, dan di hari yang sama "
-        "kamu bisa melanjutkan dari situ.\n\n"
+        "kamu bisa melanjutkan dari situ.\n"
+        "Sudah selesai tapi masih mau belajar? Pelajaran kedua di hari yang sama memberi topik dan soal baru.\n\n"
         "[bold]Di menu:[/]\n"
         + "".join(f"  [key]{key}[/] {escape(label)}: {escape(WELCOME_MENU[key])}\n" for key, label in MENU.items()).rstrip("\n"))
     text.append_text(body)

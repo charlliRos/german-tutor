@@ -127,8 +127,6 @@ The review covered UI, performance, learning, security and compatibility. Most l
 fixed; these are still open (all app-side):
 
 **UI**
-- Dictation marks right / small slip / wrong by colour only: add a text mark per word, for colour-blind kids and
-  no-colour terminals (`app/reading.py` `mark_words`).
 - Key options run into one long line that wraps at 80 columns: one option per line when there are many.
 - In "Choose a book", `s` restarts a book without asking; everywhere else `s` is harmless. Use another key and
   ask "Sure?".
@@ -155,7 +153,6 @@ fixed; these are still open (all app-side):
 **Compatibility**
 - `setup.bat` still stops completely if one download fails; `setup.sh` no longer does.
 - `setup.bat` and `setup.sh` check for Python 3.10+ (the real minimum: the picture library needs it), but not for 64-bit.
-- ChromeOS / hotspot addresses (100.64.0.0/10) are refused by the Wi-Fi code.
 - When input isn't a real terminal (PowerShell ISE, Git Bash), paste blocking is silently off: warn.
 
 **Security**

@@ -243,6 +243,7 @@ class ListenAndType(unittest.TestCase):
     def test_marks_words_right_slipped_and_missing(self):
         text, score = reading.mark_words("Der Hunt bellt", "Der Hund bellt laut.")
         self.assertEqual(score, (1 + 0.5 + 1 + 0) / 4)
+        self.assertEqual(text.plain, "Der Hund ~ bellt laut. ✗ ")  # a text mark as well as the colour
         self.assertEqual(reading.mark_words("der hund bellt laut", "Der Hund bellt laut.")[1], 1.0)
         self.assertEqual(reading.mark_words("Muede", "Müde!")[1], 1.0)  # ue for ü is fine
         self.assertEqual(reading.mark_words("Nun (da Sie es sagen) bitte ich.", "Nun (da Sie es sagen) bitte ich.")[1], 1.0)
