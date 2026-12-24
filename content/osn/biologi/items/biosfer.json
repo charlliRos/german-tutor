@@ -76,7 +76,7 @@
      "atom": "bio.biosfer.iklim_bioma"
     }
    ],
-   "explanation": "Baca data iklim per bulan: jumlahkan curah hujan setahun dan lihat berapa bulan basah dan kering. Kedua hal ini, bersama suhu, dipakai untuk menentukan bioma yang cocok."
+   "explanation": "Jumlahkan curah hujan dulu: 6 bulan × 200 mm = 1.200 mm, ditambah 6 bulan × 25 mm = 150 mm, jadi 1.350 mm per tahun. Itu di bawah sekitar 2.000 mm yang khas hutan hujan tropis, dan ada musim kering yang jelas, sehingga stasiun ini bukan hutan hujan. Karena suhu tetap 27 °C, yang membedakan bioma tropis adalah jumlah dan pola hujan. Enam bulan basah dan enam bulan kering sesuai dengan sabana, yaitu padang rumput dengan pohon tersebar."
   },
   {
    "id": "bio.biosfer.iklim_bioma.03",
@@ -118,7 +118,7 @@
      "atom": "bio.biosfer.iklim_bioma"
     }
    ],
-   "explanation": "Hitung suhu di tiap ketinggian dengan penurunan suhu per 100 m yang diberikan, lalu pikirkan apa artinya suhu itu bagi vegetasi. Hindari kata \"pasti\" tanpa data pendukung."
+   "explanation": "Pakai penurunan suhu per ketinggian: 3.000 m = 30 × 100 m, sehingga suhu turun 30 × 0,6 = 18 °C. Suhu di 3.000 m adalah 27 − 18 = 9 °C. Jebakannya menurunkan 30 °C (lupa mengalikan 0,6) sehingga mendapat −3 °C. Suhu yang makin rendah mengubah vegetasi menurut ketinggian: pohon makin rendah dan akhirnya muncul bioma yang lebih dingin. Puncak gunung tropis dingin dan sering berkabut, jadi tidak otomatis menjadi gurun."
   },
   {
    "id": "bio.biosfer.bioma_darat.01",
@@ -158,7 +158,7 @@
      "atom": "bio.biosfer.bioma_darat"
     }
    ],
-   "explanation": "Ciri khas tiap bioma: taiga = konifer dan musim dingin panjang; gurun = curah hujan sangat rendah (di bawah sekitar 250 mm per tahun); tundra = permafrost dengan lumut, rumput, dan semak pendek, bukan pohon tinggi; hutan gugur beriklim sedang = daun gugur menjelang musim dingin, bukan karena kemarau tropis. Periksa tiap pernyataan terhadap ciri khas itu."
+   "explanation": "Setiap bioma dikenali dari kombinasi iklim dan vegetasi khasnya. Taiga: konifer berdaun jarum dengan musim dingin panjang. Gurun: curah hujan di bawah sekitar 250 mm per tahun. Tundra: tanah beku permanen (permafrost) menahan akar, sehingga yang tumbuh hanya lumut, rumput, dan semak pendek, bukan pohon tinggi yang rapat. Hutan gugur beriklim sedang menggugurkan daun menjelang musim dingin, bukan karena kemarau tropis. Cocokkan tiap pernyataan dengan ciri penentu ini."
   },
   {
    "id": "bio.biosfer.bioma_darat.02",
@@ -196,7 +196,7 @@
      "atom": "bio.biosfer.bioma_darat"
     }
    ],
-   "explanation": "Tiap bioma punya faktor pembatas khas (suhu, air, hara, api) yang membentuk vegetasi dan keanekaragamannya. Tanyakan faktor apa yang dominan pada bioma yang dibahas."
+   "explanation": "Vegetasi tiap bioma dibentuk oleh faktor pembatas utamanya. Di tundra, permafrost menghalangi akar dalam sehingga tidak ada pohon tinggi. Di sabana, musim kemarau jelas dan kebakaran periodik menguntungkan rumput yang cepat pulih, sedangkan bibit pohon sering mati. Taiga didominasi sedikit spesies konifer, jadi keragaman pohonnya jauh di bawah hutan hujan tropis. Tanah hutan hujan miskin hara karena hara tersimpan di biomassa dan segera diserap ulang, sehingga humus tipis."
   },
   {
    "id": "bio.biosfer.bioma_darat.03",
@@ -314,7 +314,7 @@
      "atom": "bio.biosfer.ekosistem_perairan"
     }
    ],
-   "explanation": "Bedakan zona menurut cahaya (fotik/afotik) dari zona menurut posisi (permukaan, kolom air, dasar). Satu perairan dapat dinilai dengan kedua cara sekaligus."
+   "explanation": "Ada dua cara membagi perairan yang tidak boleh tertukar. Berdasarkan cahaya: zona fotik (cukup cahaya untuk fotosintesis, di sini sampai sekitar 200 m) dan zona afotik (di bawahnya, gelap). Berdasarkan posisi: permukaan, kolom air, dan dasar (bentik). Karena batas fotik di sini 200 m, angka 1.000 m jelas salah. Fotosintesis hanya terjadi di zona fotik, sehingga hewan afotik bergantung pada bahan organik yang jatuh dari atas. Dasar (bentik) dapat fotik bila dangkal dan afotik bila dalam."
   },
   {
    "id": "bio.biosfer.ekosistem_perairan.03",
@@ -356,7 +356,7 @@
      "atom": "bio.biosfer.ekosistem_perairan"
     }
    ],
-   "explanation": "Bandingkan kedalaman tiap titik dengan kedalaman cahaya efektif pada data. Letak titik terhadap batas itu menentukan zona dan proses yang mungkin terjadi di sana."
+   "explanation": "Langkah kuncinya: bandingkan kedalaman tiap titik dengan batas cahaya efektif pada data, yaitu 5 m. Di atas 5 m (misalnya 3 m) zona fotik, sehingga bukan afotik. Di bawah 5 m (misalnya 8 m) cahaya tidak cukup, jadi fitoplankton tidak dapat berfotosintesis di sana. Zona bentik adalah dasar perairan di semua kedalaman, termasuk tepi dangkal 3 m. Profundal berada di bagian dalam, di bawah batas cahaya, bukan dekat permukaan di atas zona limnetik."
   },
   {
    "id": "bio.biosfer.stratifikasi_danau.01",
@@ -396,7 +396,7 @@
      "atom": "bio.biosfer.stratifikasi_danau"
     }
    ],
-   "explanation": "Baca profil suhu terhadap kedalaman: lapisan danau dibedakan oleh cara suhu berubah menurut kedalaman. Cari di kedalaman berapa perubahannya paling tajam."
+   "explanation": "Baca profil suhunya lapis demi lapis. 0–5 m: 24 °C seragam (epilimnion, hangat). 5–10 m: turun cepat dari 24 °C ke 8 °C, inilah termoklin, yaitu zona perubahan suhu paling tajam. Dari 10 m sampai dasar: 5–4 °C, dingin dan hampir seragam (hipolimnion). Hipolimnion adalah lapisan bawah, bukan paling atas. Air dingin lebih padat dan berada di bawah air hangat, sehingga pada musim panas kedua lapisan tidak bercampur."
   },
   {
    "id": "bio.biosfer.stratifikasi_danau.02",
@@ -474,7 +474,7 @@
      "atom": "bio.biosfer.stratifikasi_danau"
     }
    ],
-   "explanation": "Bandingkan sumber dan pemakaian oksigen di tiap lapisan danau: dari mana oksigen masuk, dan apa yang mengonsumsinya. Perhatikan juga apa yang mengubah kondisi itu antarmusim."
+   "explanation": "Oksigen di hipolimnion rendah (0,5 mg/L) karena dua hal bersamaan: lapisan itu terpisah dari permukaan oleh termoklin sehingga tidak ada pasokan dari udara, dan bahan organik yang tenggelam diuraikan di sana dengan memakai oksigen. Penyebabnya bukan suhu dingin, karena air dingin justru melarutkan lebih banyak gas. Di epilimnion oksigen tinggi karena fotosintesis dan juga kontak dengan udara serta pengadukan angin. Pembalikan musim gugur mencampur air dan menambah oksigen ke dasar."
   },
   {
    "id": "bio.biosfer.terumbu_mangrove.01",
@@ -514,7 +514,7 @@
      "atom": "bio.biosfer.terumbu_mangrove"
     }
    ],
-   "explanation": "Nilai tiap pernyataan dengan sifat hidup karang dan hubungannya dengan organisme lain. Pikirkan apa yang dibutuhkan karang pembentuk terumbu dan apa akibatnya bila kebutuhan itu terganggu."
+   "explanation": "Karang pembentuk terumbu bersimbiosis mutualisme dengan zooxanthellae: alga mendapat tempat hidup, karang mendapat hasil fotosintesisnya. Karena alga butuh cahaya, terumbu tumbuh di perairan jernih dan dangkal, bukan di perairan keruh pada kedalaman lebih dari 100 m. Pemutihan terjadi karena zooxanthellae keluar dari jaringan karang (misalnya saat suhu naik), sehingga kerangka kapur putih terlihat, bukan karena kapur larut. Karang yang memutih dapat pulih bila kondisi normal kembali."
   },
   {
    "id": "bio.biosfer.terumbu_mangrove.02",
@@ -552,7 +552,7 @@
      "atom": "bio.biosfer.terumbu_mangrove"
     }
    ],
-   "explanation": "Kaitkan ciri tiap tumbuhan pesisir dengan lingkungan tempat tumbuhnya dan fungsinya bagi ekosistem sekitarnya. Perhatikan kata \"hanya\" pada pernyataan."
+   "explanation": "Ekosistem pesisir tropis dikenali dari adaptasi dan fungsinya. Mangrove tumbuh di zona pasang surut berlumpur dan berair payau, bukan di pasir kering di atas pasang tertinggi. Tanah tergenang miskin oksigen, sehingga akar napas membantu pertukaran gas. Akarnya juga melindungi dan memberi makan anak ikan dan udang, jadi mangrove menjadi tempat pembesaran. Lamun adalah tumbuhan berbunga yang berakar di dasar laut dangkal dan menahan sedimen."
   },
   {
    "id": "bio.biosfer.terumbu_mangrove.03",
@@ -594,7 +594,7 @@
      "atom": "bio.biosfer.terumbu_mangrove"
     }
    ],
-   "explanation": "Bandingkan kenaikan suhu tiap perairan dengan ambang pemutihan pada data, lalu pikirkan apa yang terjadi pada karang dan organisme lain di sana."
+   "explanation": "Hitung selisih terhadap suhu maksimum bulanan 29 °C, lalu bandingkan dengan ambang 1 °C selama beberapa minggu. Perairan A: 30,5 − 29 = 1,5 °C selama 6 minggu, melewati ambang sehingga berisiko memutih. Perairan B: 29,5 − 29 = 0,5 °C, belum mencapai ambang. Karang yang memutih belum tentu mati, karena zooxanthellae dapat kembali bila stres mereda. Lamun tidak ikut memutih karena ia tumbuhan berbunga dengan klorofil sendiri dan tidak bersimbion dengan zooxanthellae."
   },
   {
    "id": "bio.biosfer.ekosistem_indonesia.01",
@@ -792,7 +792,7 @@
      "atom": "bio.biosfer.wallacea"
     }
    ],
-   "explanation": "Bandingkan fauna tiap wilayah dengan sejarah geologi dan letak garis-garis biogeografi pada peta. Tanyakan wilayah mana yang dahulu tersambung dengan daratan besar dan mana yang tidak."
+   "explanation": "Ingat pembagian fauna Indonesia: barat (Asiatis, Paparan Sunda), timur (Australis, Paparan Sahul), dan Wallacea sebagai peralihan. Garis Wallace membatasi fauna Asiatis di sebelah barat, dan Garis Weber berada lebih ke timur. Harimau dan gajah adalah fauna Asiatis Paparan Sunda, bukan penghuni Wallacea. Wallacea dikelilingi laut dalam dan tidak pernah tersambung dengan benua, sehingga isolasi menghasilkan banyak spesies endemik. Papua masuk Paparan Sahul, berkerabat dengan Australia."
   },
   {
    "id": "bio.biosfer.wallacea.03",
@@ -872,7 +872,7 @@
      "atom": "bio.biosfer.tingkat_keanekaragaman"
     }
    ],
-   "explanation": "Tentukan dulu apa yang dibandingkan pada tiap pernyataan: individu satu jenis, jenis yang berbeda, atau lingkungan hidup yang berbeda."
+   "explanation": "Tiga tingkat keanekaragaman dibedakan dari apa yang bervariasi. Gen: variasi dalam satu spesies, seperti berbagai varietas padi atau dua ras ayam. Spesies: perbedaan antarjenis, seperti kucing, harimau, dan singa. Ekosistem: perbedaan komunitas beserta lingkungannya, seperti hutan, mangrove, sawah, dan terumbu karang. Dua varietas padi berbulir berbeda tetap satu spesies, sedangkan perbedaan kucing, harimau, dan singa adalah tingkat spesies, bukan gen."
   },
   {
    "id": "bio.biosfer.tingkat_keanekaragaman.02",
@@ -910,7 +910,7 @@
      "atom": "bio.biosfer.tingkat_keanekaragaman"
     }
    ],
-   "explanation": "Pikirkan cakupan masing-masing tingkat keanekaragaman hayati: gen, spesies, dan ekosistem. Tanyakan tingkat mana yang cocok dengan contoh pada tiap pernyataan."
+   "explanation": "Tanyakan apa yang bervariasi. Gen: variasi dalam satu spesies, sehingga dua ras ayam tetap satu spesies, bukan dua. Variasi gen yang tinggi memberi bahan seleksi sehingga populasi lebih mudah beradaptasi saat lingkungan berubah. Spesies: banyaknya jenis tumbuhan dan hewan dalam suatu kawasan (kekayaan spesies). Ekosistem: perbedaan komunitas makhluk hidup beserta lingkungan fisiknya, yaitu unsur biotik dan abiotik."
   },
   {
    "id": "bio.biosfer.tingkat_keanekaragaman.03",
@@ -950,7 +950,7 @@
      "atom": "bio.biosfer.tingkat_keanekaragaman"
     }
    ],
-   "explanation": "Perhatikan apa yang sebenarnya dihitung oleh tiap angka pada data: varietas, spesies, atau ekosistem. Jangan menyamakan satuan yang berbeda."
+   "explanation": "Cocokkan tiap angka dengan tingkatnya. Tiga ekosistem (hutan, mangrove, terumbu karang) = tingkat ekosistem. 500 spesies tercatat = tingkat spesies, bukan gen. 40 varietas padi lokal = tingkat gen, karena varietas hanyalah variasi dalam satu spesies yang sama. Jadi 40 varietas tidak berarti 40 spesies padi. Jebakan umum: menganggap setiap perbedaan yang terlihat sebagai perbedaan spesies."
   },
   {
    "id": "bio.biosfer.endemik.01",
@@ -990,7 +990,7 @@
      "atom": "bio.biosfer.endemik"
     }
    ],
-   "explanation": "Endemik adalah istilah tentang sebaran. Nilai tiap pernyataan dengan definisi itu, bedakan dari klasifikasi hewan dan dari status IUCN, lalu pikirkan apa dampak sebaran yang sempit."
+   "explanation": "Endemik adalah istilah tentang sebaran: spesies yang secara alami hanya ada di satu wilayah tertentu, seperti komodo di sebagian Nusa Tenggara Timur. Status IUCN menyatakan risiko punah, dan tidak semua endemik berstatus kritis. Klasifikasi ditentukan oleh ciri tubuh: komodo adalah kadal, jadi reptil, bukan mamalia, walau besar dan berkaki empat. Sebaran sempit membuat seluruh populasi terkumpul di area kecil, sehingga satu gangguan lokal (kebakaran, perburuan) dapat mengenai semuanya."
   },
   {
    "id": "bio.biosfer.endemik.02",
@@ -1028,7 +1028,7 @@
      "atom": "bio.biosfer.endemik"
     }
    ],
-   "explanation": "Babirusa termasuk suku Suidae (kerabat babi) dan \"tanduk\" melengkungnya sebenarnya taring atas (gigi), sedangkan anoa adalah bovid kecil; keduanya endemik Sulawesi sehingga tidak ada secara alami di Jawa. Jangan menentukan kekerabatan dari bentuk yang mirip; lihat ciri dan takson sebenarnya."
+   "explanation": "Kekerabatan ditentukan oleh ciri dan takson sebenarnya, bukan oleh bentuk yang mirip. Babirusa termasuk suku Suidae (kerabat babi); \"tanduk\" melengkung pada jantannya sebenarnya taring atas yang menembus kulit moncong. Karena itu ia bukan rusa. Anoa adalah bovid (kerbau) kerdil bertanduk lurus. Keduanya endemik Sulawesi dan pulau sekitarnya, sehingga tidak ditemukan secara alami di Jawa. Waspadai pernyataan yang menyamakan hewan hanya dari penampilan luarnya."
   },
   {
    "id": "bio.biosfer.endemik.03",
@@ -1070,7 +1070,7 @@
      "atom": "bio.biosfer.endemik"
     }
    ],
-   "explanation": "Endemik (sebaran), status IUCN (risiko punah), dan penangkaran (cara konservasi) adalah tiga hal yang berbeda. Nilai tiap pernyataan dengan memisahkan ketiganya."
+   "explanation": "Pisahkan tiga hal yang sering tertukar. Endemik = sebaran (jalak bali hanya ada di Bali barat). Status IUCN = risiko punah: Kritis (CR) berarti risiko punah di alam sangat tinggi, bukan sudah punah. Penangkaran = cara konservasi ex situ, dan keturunan jalak bali memang dikembangbiakkan lalu dilepas ke alam. Warna putih dengan ujung sayap dan ekor hitam serta kulit biru di sekitar mata adalah ciri normal spesies ini, bukan albino. Nilai tiap pernyataan dengan memisahkan ketiganya."
   },
   {
    "id": "bio.biosfer.ancaman.01",
@@ -1152,7 +1152,7 @@
      "atom": "bio.biosfer.ancaman"
     }
    ],
-   "explanation": "Ancaman tidak terbatas pada satu bentuk: eksploitasi berlebih mencakup perburuan untuk perdagangan, penebangan, dan penangkapan ikan melebihi daya pulih; status dilindungi tidak menghentikan kerusakan habitat bila penegakan lemah; perubahan iklim berdampak di semua wilayah; dan pencemaran dapat meracuni individu tanpa mengubah bentuk habitat. Waspadai kata \"hanya\" dan \"tidak lagi\" yang membatasi pernyataan secara berlebihan."
+   "explanation": "Ancaman keanekaragaman hayati punya banyak wajah, jadi pernyataan yang menyempitkannya hanya ke satu bentuk hampir selalu keliru. Eksploitasi berlebih berarti panen melebihi daya pulih populasi, apa pun tujuannya (konsumsi, hewan hias, obat, kayu, ikan). Status dilindungi di atas kertas tidak menghentikan pembukaan habitat bila penegakan lemah, dan perubahan iklim memengaruhi semua wilayah. Pencemaran meracuni individu langsung, bahkan saat bentuk habitat tampak utuh."
   },
   {
    "id": "bio.biosfer.ancaman.03",
@@ -1190,7 +1190,7 @@
      "atom": "bio.biosfer.ancaman"
     }
    ],
-   "explanation": "Pada laju kehilangan tetap, hitung luas tersisa pada tiap waktu dengan perkalian sederhana. Lalu pikirkan apa dampak berkurangnya luas bagi populasi spesies yang bergantung padanya."
+   "explanation": "Laju tetap berarti kehilangan per tahun selalu sama, jadi kalikan laju dengan waktu. Setelah 10 tahun hilang 50 × 10 = 500 ha, sisa 1.000 − 500 = 500 ha. Persentase laju diambil terhadap luas awal: 50 ÷ 1.000 = 5% per tahun. Jebakannya ada pada 20 tahun: 50 × 20 = 1.000 ha, yaitu seluruh hutan, sehingga sisanya nol dan bukan 500 ha. Karena ruang dan makanan ikut menyusut, spesies yang hanya hidup di hutan itu kehilangan daya tampung."
   },
   {
    "id": "bio.biosfer.fragmentasi.01",
@@ -1230,7 +1230,7 @@
      "atom": "bio.biosfer.fragmentasi"
     }
    ],
-   "explanation": "Hitung luas dari data soal, lalu nilai pernyataan lain dengan definisi fragmentasi habitat. Pikirkan apa yang berubah bagi populasi dan bagi tiap bagian petak."
+   "explanation": "Hitung dulu dari data: empat petak × 500 ha = 2.000 ha, sehingga hilang 3.000 − 2.000 = 1.000 ha. Fragmentasi bukan hanya soal luas. Walau luas total sama, pemecahan memisahkan populasi menjadi kecil dan terisolasi sehingga aliran gen berkurang, serta menambah panjang tepi. Efek tepi paling kuat di pinggir petak, sedangkan bagian tengah (interior) paling terlindung. Maka pernyataan bahwa pemecahan tidak berpengaruh, atau bahwa bagian tengah paling terpengaruh, keliru."
   },
   {
    "id": "bio.biosfer.fragmentasi.02",
@@ -1268,7 +1268,7 @@
      "atom": "bio.biosfer.fragmentasi"
     }
    ],
-   "explanation": "Koridor adalah jalur habitat yang menghubungkan petak terpisah. Nilai tiap pernyataan dengan tujuan koridor dan pikirkan siapa saja yang diuntungkan serta syarat keberhasilannya."
+   "explanation": "Koridor adalah jalur habitat yang menghubungkan petak terpisah. Tujuannya memungkinkan individu berpindah sehingga gen dari dua populasi bercampur dan petak yang kosong dapat dihuni kembali. Keberhasilannya bergantung pada kebutuhan spesies: yang peka terhadap tepi atau gangguan perlu koridor lebih lebar dengan vegetasi alami. Tumbuhan juga diuntungkan karena hewan yang lewat membawa serbuk sari dan biji."
   },
   {
    "id": "bio.biosfer.fragmentasi.03",
@@ -1308,7 +1308,7 @@
      "atom": "bio.biosfer.fragmentasi"
     }
    ],
-   "explanation": "Hitung keliling dan luas sebelum dan sesudah habitat dipecah, lalu bandingkan rasionya. Gunakan hasil hitungan itu untuk menilai dampaknya pada spesies."
+   "explanation": "Hitung sebelum dan sesudah. Awal: satu persegi sisi 2 km, keliling 4 × 2 = 8 km, luas 4 km², rasio 8 ÷ 4 = 2 km per km². Sesudah: empat persegi sisi 1 km, tiap petak berkeliling 4 km (total 16 km) dan luas total tetap 4 km², jadi rasio 16 ÷ 4 = 4 km per km². Rasio satu petak 1 km² juga 4 ÷ 1 = 4, bukan 8. Tepi yang makin panjang berarti interior makin sempit, sehingga spesies interior yang peka terhadap tepi dirugikan."
   },
   {
    "id": "bio.biosfer.invasif.01",
@@ -1348,7 +1348,7 @@
      "atom": "bio.biosfer.invasif"
     }
    ],
-   "explanation": "Tentukan status invasif dari asal spesies di wilayah itu dan dampaknya di sana. Pikirkan juga apa yang mengendalikan populasinya di habitat asal dan di tempat baru."
+   "explanation": "Spesies invasif harus memenuhi dua syarat: non-asli di wilayah itu, dan menyebar pesat sambil merugikan. Eceng gondok berasal dari Amerika Selatan, sehingga memenuhi keduanya di Indonesia. Pengendali alaminya umumnya tidak ikut terbawa, itu sebabnya ia berkembang tanpa kendali. Tutupan di permukaan menghambat difusi oksigen dan cahaya, dan penguraian tumbuhan mati memakai oksigen, sehingga ikan terganggu. Spesies asli yang melimpah bukan invasif."
   },
   {
    "id": "bio.biosfer.invasif.02",
@@ -1386,7 +1386,7 @@
      "atom": "bio.biosfer.invasif"
     }
    ],
-   "explanation": "Nilai tiap pernyataan dengan definisi spesies invasif dan data soal tentang keong mas dan sawah. Perhatikan kata \"pasti\" dan \"aman\" pada pernyataan."
+   "explanation": "Status invasif ditentukan oleh sifat non-asli dan dampak merugikan, bukan oleh cara masuknya. Keong mas masuk sebagai hewan akuarium dan komoditas pangan, tetapi tetap invasif karena merusak bibit padi dan berkembang pesat. Pengendalian manual, yaitu mengambil keong dan telur merah mudanya, dapat dilakukan. Memasukkan pemangsa asing sebagai pengendali berisiko: ia dapat menyerang spesies asli dan menjadi masalah invasif baru, sehingga tidak dapat disebut cara yang pasti aman."
   },
   {
    "id": "bio.biosfer.invasif.03",
@@ -1426,7 +1426,7 @@
      "atom": "bio.biosfer.invasif"
     }
    ],
-   "explanation": "Bandingkan asal ikan X di tiap danau dengan definisi spesies invasif dan endemik. Status ini bergantung pada wilayah yang ditinjau."
+   "explanation": "Invasif atau tidaknya suatu spesies bergantung pada tempat, bukan pada sifat bawaannya. Di Danau B, ikan X non-asli, populasinya naik 20 kali lipat, dan telurnya memakan spesies asli, jadi ia invasif dan penurunan dua ikan asli mengurangi keanekaragaman danau. Di Danau A, X adalah spesies asli yang terkendali oleh pemangsa dan penyakit setempat, jadi bukan invasif. X juga bukan endemik Danau B, sebab endemik berarti asli dan hanya ada di wilayah itu."
   },
   {
    "id": "bio.biosfer.iucn.01",
@@ -1466,7 +1466,7 @@
      "atom": "bio.biosfer.iucn"
     }
    ],
-   "explanation": "Nilai tiap pernyataan dengan urutan kategori IUCN Red List dan definisi tiap kategori pada kartu. Baca definisi dengan teliti, terutama kata \"di mana pun\"."
+   "explanation": "Hafalkan urutan dan definisi IUCN. Kelompok terancam punah terdiri atas tiga kategori dengan risiko meningkat: Rentan (VU), Genting (EN), Kritis (CR), sehingga VU termasuk terancam. Dua kategori terakhir berbeda tegas: Punah di Alam (EW) berarti individu hanya tersisa di penangkaran, budidaya, atau di luar sebaran aslinya, bukan tidak ada sama sekali. Punah (EX) dinyatakan bila tidak ada keraguan yang wajar bahwa individu terakhirnya telah mati."
   },
   {
    "id": "bio.biosfer.iucn.02",
@@ -1504,7 +1504,7 @@
      "atom": "bio.biosfer.iucn"
     }
    ],
-   "explanation": "Gunakan status ketiga spesies pada soal dan urutan kategori IUCN pada kartu untuk membandingkan risiko punahnya. Bedakan \"terancam\" dari kategori tertentu."
+   "explanation": "Urutkan dulu data dengan tangga risiko: Rentan (VU) < Genting (EN) < Kritis (CR). Harimau sumatra CR, komodo EN, babirusa sulawesi VU, sehingga harimau risikonya tertinggi dan komodo lebih tinggi daripada babirusa. Jebakannya menyamakan \"terancam punah\" dengan \"kritis\": kelompok terancam mencakup ketiga kategori itu, dan hanya harimau yang CR. Status juga tidak tetap, karena dinilai ulang berkala berdasarkan data populasi terbaru."
   },
   {
    "id": "bio.biosfer.iucn.03",
@@ -1544,7 +1544,7 @@
      "atom": "bio.biosfer.iucn"
     }
    ],
-   "explanation": "Bandingkan tujuan, dasar, dan kekuatan hukum Daftar Merah IUCN dengan CITES. Tanyakan apa yang diatur masing-masing, dan apakah keduanya otomatis saling menentukan."
+   "explanation": "Bedakan lembaga dan fungsinya. Daftar Merah IUCN adalah penilaian ilmiah status risiko punah dan tidak mengikat secara hukum. CITES adalah perjanjian yang mengatur perdagangan internasional spesies, bukan pengelolaan kawasan habitat. Karena dasar dan tujuannya berbeda, status Rentan atau Genting tidak otomatis membuat spesies masuk Appendix I. Appendix I pada dasarnya melarang perdagangan komersial internasional, tetapi pemanfaatan nonkomersial seperti penelitian dapat dilakukan dengan izin."
   },
   {
    "id": "bio.biosfer.in_ex_situ.01",
@@ -1584,7 +1584,7 @@
      "atom": "bio.biosfer.in_ex_situ"
     }
    ],
-   "explanation": "Tentukan jenis konservasinya dari lokasi perlindungan terhadap habitat alami spesies itu. Lalu pikirkan apa yang dapat dan tidak dapat dilakukan masing-masing pendekatan."
+   "explanation": "Kuncinya definisi: in situ = dilindungi di habitat alaminya; ex situ = di luar habitat alaminya. Badak jawa di Taman Nasional Ujung Kulon adalah in situ. Kebun Raya Bogor dan bank biji adalah ex situ, karena tumbuhan ditanam atau biji disimpan di luar habitat aslinya, walau masih di Indonesia. Ex situ tidak dapat menggantikan in situ sepenuhnya: ia hanya menjaga sebagian keragaman gen dan tidak mempertahankan interaksi ekologi alami."
   },
   {
    "id": "bio.biosfer.in_ex_situ.02",
@@ -1622,7 +1622,7 @@
      "atom": "bio.biosfer.in_ex_situ"
     }
    ],
-   "explanation": "Bandingkan tujuan pengelolaan cagar alam dan taman nasional, lalu tentukan jenis konservasinya dari lokasi perlindungan. Pikirkan proses ekologi apa yang tetap terjaga."
+   "explanation": "Cagar alam dan taman nasional sama-sama konservasi in situ karena melindungi spesies dan ekosistem di habitat alaminya, sehingga penyerbukan dan rantai makanan tetap berjalan. Bedanya ada pada pemanfaatan. Taman nasional memakai sistem zonasi: zona inti dilindungi paling ketat, sedangkan zona pemanfaatan boleh untuk wisata dan pendidikan. Cagar alam dibatasi untuk penelitian dan pendidikan, sehingga wisata massal di seluruh areanya tidak diperbolehkan."
   },
   {
    "id": "bio.biosfer.in_ex_situ.03",
@@ -1664,7 +1664,7 @@
      "atom": "bio.biosfer.in_ex_situ"
     }
    ],
-   "explanation": "Tentukan jenis konservasinya dari lokasi perlindungan, lalu pikirkan syarat dan batas tiap upaya. Waspadai kata \"otomatis\", \"semua\", dan \"tanpa batas\"."
+   "explanation": "Bank biji dan penangkaran sama-sama upaya ex situ karena menjaga spesies di luar habitat alaminya. Tetapi ex situ punya batas. Biji tidak bertahan selamanya karena viabilitasnya menurun, sehingga daya kecambah harus diuji dan biji diremajakan secara berkala. Tidak semua biji dapat dikeringkan: biji rekalsitran seperti kakao dan karet mati bila dikeringkan. Hewan penangkaran perlu dipersiapkan (mencari makan, menghindari pemangsa, kesehatan) sebelum dilepas ke alam."
   },
   {
    "id": "bio.biosfer.restorasi.01",
@@ -1704,7 +1704,7 @@
      "atom": "bio.biosfer.restorasi"
     }
    ],
-   "explanation": "Nilai tiap pernyataan dengan tujuan restorasi ekologi dan ukuran keberhasilannya pada kartu. Tanyakan apakah tindakan itu memulihkan ekosistem atau hanya menanam pohon."
+   "explanation": "Restorasi ekologi bertujuan membantu ekosistem rusak pulih mendekati kondisi alaminya, yaitu strukturnya, keanekaragamannya, dan fungsinya. Karena itu satu jenis pohon cepat tumbuh (monokultur) belum memulihkan ekosistem, sebab keanekaragaman dan interaksi alami tidak kembali. Spesies asli setempat dipilih karena sudah beradaptasi dengan iklim dan tanah serta menjadi pakan dan tempat hidup satwa lokal. Pohon yang hidup belum berarti selesai: pemulihan butuh puluhan tahun dan pemantauan."
   },
   {
    "id": "bio.biosfer.restorasi.02",
@@ -1744,7 +1744,7 @@
      "atom": "bio.biosfer.restorasi"
     }
    ],
-   "explanation": "Nilai tiap pernyataan dengan definisi bioremediasi dan dengan apa yang dibutuhkan organisme pengurai agar bekerja. Pikirkan nasib molekul pencemar dan pengaruh lingkungan."
+   "explanation": "Ini bioremediasi: organisme dipakai untuk menguraikan pencemar. Bakteri tidak memindahkan minyak, melainkan menguraikan molekul hidrokarbon secara metabolik menjadi CO₂, air, dan biomassa. Aktivitas mikroba bergantung pada kondisi lingkungan seperti suhu, kelembapan, pH, dan oksigen, sehingga kondisi itu perlu dikendalikan. Pupuk nitrogen dan fosfor ditambahkan karena kekurangan hara membatasi pertumbuhan bakteri di tanah tercemar."
   },
   {
    "id": "bio.biosfer.restorasi.03",
@@ -1782,7 +1782,7 @@
      "atom": "bio.biosfer.restorasi"
     }
    ],
-   "explanation": "Nilai tiap pernyataan dengan definisi fitoremediasi dan sifat unsur logam. Pikirkan ke mana logam itu pergi dan apa yang harus dilakukan setelah tumbuhan dipanen."
+   "explanation": "Ini fitoremediasi, yaitu bioremediasi yang memakai tumbuhan. Bedakan pencemar yang dapat diuraikan dan yang tidak: timbal adalah unsur logam yang tidak dapat diuraikan, sehingga tumbuhan hanya menyerap dan menimbunnya di jaringan. Karena itu tumbuhan harus dipanen dan dikelola agar timbal tidak kembali ke tanah atau masuk rantai makanan. Dibanding menggali dan memindahkan tanah, fitoremediasi umumnya lebih murah dan kurang merusak struktur tanah, tetapi berjalan lebih lambat."
   },
   {
    "id": "bio.biosfer.zona_intertidal.01",
@@ -1860,7 +1860,7 @@
      "atom": "bio.biosfer.zona_intertidal"
     }
    ],
-   "explanation": "Kunci: muara adalah zona pertemuan air tawar dan air laut. Baca angka salinitas tiap stasiun pada pasang dan surut, lalu tanyakan jenis organisme dan fungsi ekologis apa yang cocok dengan kondisi itu."
+   "explanation": "Baca data salinitas sebagai gradien dari sungai (0 ‰) ke laut (33 ‰). Stasiun 2 bergerak antara 2 ‰ saat surut dan 8 ‰ saat pasang, karena pasang mendesak air laut ke hulu. Perubahan besar ini hanya tertahan oleh organisme eurihalin. Ikan laut stenohalin yang hanya tahan sekitar 33 ‰ tidak dapat menetap di sana. Muara tetap produktif karena menerima hara dari sungai, dan menjadi daerah asuhan bagi larva udang dan ikan muda."
   },
   {
    "id": "bio.biosfer.zona_intertidal.03",
@@ -1902,7 +1902,7 @@
      "atom": "bio.biosfer.zona_intertidal"
     }
    ],
-   "explanation": "Kunci: bandingkan ketinggian muka laut dengan tepi kolam pada tiap jam. Ingat bahwa batas zona intertidal ditentukan oleh pasang dan surut, lalu pikirkan kondisi fisik kolam saat terpisah dari laut."
+   "explanation": "Zona intertidal ada di antara batas surut terendah dan pasang tertinggi, di sini 0,0 m sampai +2,0 m. Zona ini dangkal dan menerima cahaya penuh, jadi bukan afotik. Perhatikan juga kolam batu: tepinya +1,2 m, sedangkan pukul 12.00 muka laut hanya 0,0 m, sehingga kolam terpisah dari laut walau berada di zona intertidal. Siang terik menguapkan air, menaikkan konsentrasi garam, sehingga salinitas kolam naik dan tidak lagi sama dengan laut."
   },
   {
    "id": "bio.biosfer.air_tawar_laut.01",
@@ -2064,7 +2064,7 @@
      "atom": "bio.biosfer.fauna_indonesia"
     }
    ],
-   "explanation": "Kunci: golongan fauna ditentukan oleh asal-usul dan sejarah daratan tempat ia berkembang. Fauna Asiatis berkerabat dengan Asia, fauna Australis berkerabat dengan Australia, dan satwa darat tidak mudah menyeberangi laut dalam."
+   "explanation": "Golongan fauna ditentukan oleh asal-usul biogeografinya, bukan oleh habitat atau kemampuan terbang. Sumatra berada di Paparan Sunda (kaitan Asia), sehingga harimau, gajah, badak, dan orangutan tergolong fauna Asiatis. Papua berada di Paparan Sahul (kaitan Australia), sehingga marsupial seperti kanguru pohon dan kuskus tergolong fauna Australis, walau hidup di hutan hujan tropis seperti Sumatra. Kasuari tidak dapat terbang, jadi tidak menyeberangi laut dalam menuju Sumatra."
   },
   {
    "id": "bio.biosfer.fauna_indonesia.02",
@@ -2182,7 +2182,7 @@
      "atom": "bio.biosfer.perubahan_iklim_dampak"
     }
    ],
-   "explanation": "Kunci: ubah kenaikan suhu menjadi pergeseran ketinggian dengan gradien 0,6 °C per 100 m, lalu bandingkan zona yang bergeser dengan batas fisik puncak gunung."
+   "explanation": "Ubah pemanasan menjadi pergeseran ketinggian: 1,2 °C ÷ 0,6 °C per 100 m = 2 × 100 m = 200 m ke atas, karena zona suhu cocok berpindah ke tempat lebih tinggi. Rentang 1.800–2.400 m menjadi 2.000–2.600 m, tetapi puncak hanya 2.500 m, sehingga rentang yang tersedia 2.500 − 2.000 = 500 m, menyempit dari 600 m. Inilah masalah spesies pegunungan: tidak ada tempat lebih tinggi untuk pindah, maka rentang dapat menyempit dan akhirnya hilang."
   },
   {
    "id": "bio.biosfer.perubahan_iklim_dampak.02",
@@ -2264,7 +2264,7 @@
      "atom": "bio.biosfer.perubahan_iklim_dampak"
     }
    ],
-   "explanation": "Kunci: spesies mengikuti suhu yang cocok. Hitung pergeseran dari perubahan tepi dan titik tengah rentang, lalu ubah menjadi jarak per tahun."
+   "explanation": "Hitung per tepi sebaran. Tahun 1980: 48–55° LU, lebar 7°. Tahun 2020: 50–57° LU, lebar tetap 7° karena kedua tepi bergeser 2°. Titik tengah naik dari 51,5° ke 53,5° LU, jadi bergeser 2° ke utara. Jarak 2° × 111 km ≈ 222 km dalam 40 tahun, sekitar 5,5 km per tahun, bukan 0,5. Pergeseran ke utara tidak berarti bebas tekanan: hilangnya tepi selatan menunjukkan spesies mengejar suhu yang cocok saat iklim menghangat."
   },
   {
    "id": "bio.biosfer.gambut_deforestasi.01",
@@ -2342,7 +2342,7 @@
      "atom": "bio.biosfer.gambut_deforestasi"
     }
    ],
-   "explanation": "Kunci: hitung sisa dan waktu habis dari luas awal dan laju tahunan, lalu pikirkan apa saja yang ikut berubah ketika hutan hilang, bukan hanya luas habitat."
+   "explanation": "Gunakan laju tetap dengan perkalian dan pembagian. Setelah 10 tahun hilang 10 × 40.000 = 400.000 ha, sisa 2.000.000 − 400.000 = 1.600.000 ha, yaitu 80% dari luas awal. Waktu habis = 2.000.000 ÷ 40.000 = 50 tahun. Laju relatif = 40.000 ÷ 2.000.000 = 0,02 = 2% per tahun. Deforestasi tidak hanya mengurangi habitat: karbon yang tersimpan dalam biomassa dan tanah dilepas sebagai CO₂ saat hutan ditebang atau dibakar."
   },
   {
    "id": "bio.biosfer.gambut_deforestasi.03",
@@ -2424,7 +2424,7 @@
      "atom": "bio.biosfer.spesies_payung"
     }
    ],
-   "explanation": "Kunci: spesies payung bekerja melalui kebutuhan habitatnya yang luas dan utuh, sedangkan daya tarik publik adalah ciri peran lain. Pikirkan apa yang terjadi bila habitat itu terpecah atau jenis lain punya kebutuhan khusus."
+   "explanation": "Spesies payung adalah spesies dengan kebutuhan habitat luas yang bila dilindungi ikut melindungi banyak jenis lain, seperti harimau sumatra dengan wilayah jelajah luas. Ini berbeda dari spesies bendera, yang dipilih karena menarik simpati publik. Perlindungannya bergantung pada hutan yang utuh: bila kawasan dipecah menjadi petak kecil, peran payung melemah. Namun tidak semua jenis otomatis aman: amfibi rawa kecil mungkin tidak tercakup habitat harimau, sehingga perlu pemantauan khusus."
   },
   {
    "id": "bio.biosfer.spesies_payung.02",
@@ -2622,7 +2622,7 @@
      "atom": "bio.biosfer.hotspot"
     }
    ],
-   "explanation": "Kunci: hitung persentase kehilangan dari vegetasi primer awal dan bandingkan kedua angka dengan kriteria hotspot, lalu pikirkan apa arti status itu bagi konservasi."
+   "explanation": "Persentase kehilangan harus dihitung terhadap vegetasi primer awal, bukan luas pulau. Kehilangan = 80.000 − 20.000 = 60.000 km², dan 60.000 ÷ 80.000 = 0,75 = 75%. Membaginya dengan 100.000 km² menghasilkan 60% yang keliru. Bandingkan dengan kedua kriteria: 3.000 jenis endemik ≥ 1.500 dan kehilangan 75% ≥ 70%, jadi pulau ini memenuhi syarat hotspot. Status itu bukan tanda konservasi sia-sia, melainkan prioritas karena sisa habitatnya masih menyimpan banyak jenis endemik yang dapat diselamatkan."
   },
   {
    "id": "bio.biosfer.populasi_minimum.01",
@@ -2902,7 +2902,7 @@
      "misconception": "El Niño selalu membawa hujan ke Indonesia."
     }
    ],
-   "explanation": "Kunci: bandingkan kondisi normal dengan tahun El Niño: ke mana air hangat dan pusat pembentukan awan bergeser, dan apa akibatnya bagi pasokan nutrien serta hujan di tiap wilayah."
+   "explanation": "Mulai dari kondisi normal: angin pasat mendorong air hangat ke barat dan upwelling membawa air dingin kaya nutrien ke pantai Peru. Saat El Niño, pasat melemah dan air hangat menebal ke timur. Suhu permukaan Pasifik tengah-timur naik di atas rata-rata, termoklin lebih dalam, dan air yang naik tetap hangat serta miskin nutrien. Fitoplankton berkurang sehingga tangkapan ikan teri menurun. Air hangat dan awan hujan bergeser ke timur, sehingga Indonesia cenderung lebih kering, bukan lebih basah."
   },
   {
    "id": "bio.biosfer.upwelling.04",
@@ -2942,7 +2942,7 @@
      "why": "Kondisi El Niño memperkuat muson tenggara dan angin yang mendorong upwelling di perairan selatan Indonesia."
     }
    ],
-   "explanation": "Kunci: bacalah suhu permukaan dan klorofil-a bersama-sama sebagai petunjuk proses di bawah permukaan, lalu pikirkan pengaruh musim dan tahun El Niño pada proses itu."
+   "explanation": "Klorofil-a adalah pigmen fitoplankton, jadi kenaikannya menunjukkan biomassa fitoplankton bertambah, bukan menurun. Suhu permukaan turun bersamaan dengan klorofil-a naik: pola khas upwelling, saat air dalam yang dingin dan kaya nutrien naik dan memicu pertumbuhan fitoplankton. Penyebabnya bukan berkurangnya sinar matahari, karena musim timur justru kering dan cerah. Pada tahun El Niño, muson tenggara dan angin pendorong upwelling cenderung lebih kuat daripada tahun normal."
   }
  ]
 }
