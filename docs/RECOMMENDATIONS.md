@@ -1,6 +1,6 @@
 # Recommendations not built yet
 
-Everything recommended for gtutor that isn't built yet, in one place (written 2026-09-26, checked again 2026-12-22). For each: why, what to
+Everything recommended for gtutor that isn't built yet, in one place (written 2026-09-26, checked again 2026-12-24, when the project was wrapped up). For each: why, what to
 build, and **where it belongs**, in the app or on the family learning platform's server (the Rust Open Learning
 Runtime, see [OLR_INTEGRATION.md](OLR_INTEGRATION.md)). Once gtutor is integrated and online, every kid's answers
 are in one place, so anything that compares kids or items across computers belongs on the server.
@@ -9,7 +9,7 @@ Already built, for reference: the learning design's 10 steps ([LEARNING_DESIGN.m
 practice A2/B1 with pictures, voices, worked examples, speaking and writing checks, the Smart App Control work,
 graded readers, smarter English matching and the claims review (`tools/review_claims.py`). Built since then and
 not listed below: the Chinese class (HSK 1 to 6), the OSN Biologi and Kimia classes, a second lesson on the same day,
-Wi-Fi sharing, and the paste lock.
+Wi-Fi sharing (with an optional family code), the paste lock, discrimination cards for leeches, gap cards from writing model answers, irregular English plurals, hash-pinned libraries and a content cache.
 
 Contents: 1 Study intent (goofing vs. serious effort) · 2 Item analysis (questions that are the problem) · 3 Open
 items from the 2026-09-25 review · 4 Smaller open items · 5 Not verified on a real device yet.

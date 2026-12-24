@@ -493,7 +493,7 @@ class OsnRouteTest(unittest.TestCase):
                 mock.patch.object(main, "load_content_cached", return_value=types.SimpleNamespace(problems=[])), \
                 mock.patch.object(main.ui, "lock_console", return_value=lambda: None), \
                 mock.patch.object(main.telemetry, "begin", return_value=None) as begin, \
-                mock.patch.object(main, "Audio") as audio, \
+                mock.patch.object(main, "Audio"), \
                 mock.patch("app.osn.menu.run", osn_run or mock.Mock()) as run, console.capture() as out:
             main.main(argv)
         self.out = out.get()

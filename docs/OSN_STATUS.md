@@ -38,6 +38,11 @@ Release commits are in `git log` (search "OSN content:"). Counts per release are
 
 The live list of what is left is always `python tools/osn_pipeline.py todo kimia` (or `biologi`).
 
+Changes after the release (2026-12-22 to 2026-12-24):
+- New students now work through the syllabus in order (`schedule.open_atoms` no longer sorts by topic weight first; before, day one jumped across topics).
+- The 45 Biologi biosfer items whose explanation gave the answers away were rewritten as full walk-throughs and checked again by independent sonnet checkers; their review records are in `content/osn/biologi/review/biosfer.json`.
+- The welcome page mentions the second lesson on the same day.
+
 Other open items:
 - Done 2026-12-05: thousands dots added to quantities in released text (years left as they are); the oxygen second electron affinity is now noted as "+744 to +798 depending on the book" in both periodik and termokimia.
 - OSN-K is first priority, OSN-P is the stretch goal; both are in every topic's chunking already.

@@ -183,6 +183,8 @@ treated as half as strong until it is reviewed.
 
 ### 3.4 Leeches
 
+*Status 2026-12-24: built. The sentence cue and memory hook (`app/warmup.py`), the discrimination card (`warmup.discrimination_quiz`, the partner from `warmup.confusable`) and parking. The "3 phrases from the model answer become gap cards" of section 4 are `app/phrasecards.py`.*
+
 A word is a **leech** when its log shows ≥ 4 wrongs in total or 3 lapses from box ≥ 2 (derived, not stored).
 
 | Leech count on the item | What changes |

@@ -13,7 +13,8 @@ Fritz the Dackel and Pip the robin say hello when it starts.
 
 **Made to stick.** The plan behind all this is in [docs/LEARNING_DESIGN.md](docs/LEARNING_DESIGN.md); what's recommended but not built yet is in [docs/RECOMMENDATIONS.md](docs/RECOMMENDATIONS.md). In short:
 - **Placement:** a kid who already knows some German finds their level in about ten minutes (offered at the start, and in My progress → p). Words from the bands they clearly know are checked once over two weeks instead of taught from scratch.
-- **Words that keep slipping** (missed 4 times) switch to their example sentence as the cue, and the kid writes their own memory hook, shown on every later miss. After 8 misses a word takes a 30-day break.
+- **Words that keep slipping** (missed 4 times) switch to their example sentence as the cue, and the kid writes their own memory hook, shown on every later miss. Sometimes such a word is paired with the word it gets mixed up with ("which one means *to borrow*?"). After 8 misses a word takes a 30-day break. Short words with several meanings (*mal*, *doch*, *nur*) are always asked inside their example sentence.
+- **Phrases from your own writing:** after a writing task in exam practice, three sentences of the model answer come back as fill-the-gap cards the next day and three days later.
 - **Speaking turns are from memory:** the English is shown, the kid says the German, then sees and hears it.
 - **Capital letters count:** "der hund" is almost right; German nouns take a capital.
 - **Books open when they're readable:** reading only helps when about 95% of the words are known, so each book shows how many of its words the kid knows. New kids start with graded readers written for the app (A1, A2 and B1, two of them short modern stories set in Köln and Leipzig). The classics open as the vocabulary grows (Borchert at about 2,500 words), and before a paragraph with too many new words, the app shows the words you'll need first. A book can still be opened on purpose.
@@ -201,6 +202,7 @@ The checker is forgiving (typos, umlauts, British/American spelling, "don't" = "
 The app never stops because a part is missing: it says what's wrong at the top of the menu and carries on without it.
 
 - **Smart App Control (or a school's app policy) is fine: keep it on.** It blocks a few rare, unsigned files the app uses; the app works around each one. The voice speaks from prepared pronunciations (the voice itself runs on Microsoft's signed engine), pictures come from ready-made PNGs, and the speech check uses Windows' own German speech recognition when the German speech pack is installed. If the voice still can't start, the app uses the computer's own German voice instead. If there's none yet: *Settings → Time & language → Speech → Add voices → Deutsch*, then restart the app. (On a Mac: *System Settings → Accessibility → Spoken Content*; on Linux: `sudo apt install espeak-ng`.) The same policy may block the speech checker; speaking turns then just aren't checked. To get everything back on your own computer, Smart App Control can be switched off in *Windows Security → App & browser control* (note: Windows can't switch it on again without a reset); on a school computer, ask IT to allow the app's folder.
+- **Technical details of sound problems** (a voice that can't start, a stopped microphone) are in `data/problems.log`; the screen only says it in plain words.
 - **No sound or microphone:** menu 7 tests speakers, microphone and pictures; `config.json` has `output_device` / `input_device`.
 - **Pictures look like strange letters:** menu 7 switches that computer to simpler pictures.
 - **"Oops, something went wrong":** progress is saved. The details are in `data/crash.log`; send that file to whoever set up the app.
@@ -211,7 +213,7 @@ To get the latest app, words and books, type:
 ```
 gtutor update
 ```
-It downloads the changes from GitHub, installs new libraries and downloads the voice and speech checker if they are missing. It never touches progress, and your own `config.json` edits are kept. (If the menu says the speech checker isn't downloaded yet, run `gtutor update` once more.)
+It downloads the changes from GitHub, installs new libraries (the exact, hash-checked versions in `requirements.lock`) and downloads the voice and speech checker if they are missing. It never touches progress, and your own `config.json` edits are kept. (If the menu says the speech checker isn't downloaded yet, run `gtutor update` once more.)
 
 Or update and start in one go (handy for the kids' shortcut; without internet it just starts the version you have):
 ```
@@ -222,7 +224,7 @@ If you installed from a ZIP (no git), download the new ZIP instead, unzip it ove
 
 ## Settings
 
-Edit `config.json`: warm-up size (`warmup_start`, `warmup_max`, `warmup_growth`, `new_word_share`), the mix of everyday / STEM / official words (`bank_shares`), paragraphs per day, look backs per session (`paragraph_reviews_per_session`), key words from reading per day (`reading_words_per_day`), der/die/das cards per day (`genders_per_day`), grammar questions per day (`grammar_per_day`), how often a question uses the example sentence (`sentence_tasks`), the speech check on/off (`speech_check`), finding the other kids on the Wi-Fi (`share_on_wifi`: `"ask"`, `true` or `false`), how often to speak, speech speed, sound effects on/off (`sound_effects`), how many seconds before the next question starts by itself after a right / wrong answer (`auto_next`), microphone/speaker device. To list audio devices: `.venv\Scripts\python -m sounddevice`.
+Edit `config.json`: warm-up size (`warmup_start`, `warmup_max`, `warmup_growth`, `new_word_share`), the mix of everyday / STEM / official words (`bank_shares`), paragraphs per day, look backs per session (`paragraph_reviews_per_session`), key words from reading per day (`reading_words_per_day`), der/die/das cards per day (`genders_per_day`), grammar questions per day (`grammar_per_day`), how often a question uses the example sentence (`sentence_tasks`), the speech check on/off (`speech_check`), finding the other kids on the Wi-Fi (`share_on_wifi`: `"ask"`, `true` or `false`; `wifi_code` to sign the messages with a family code), `show_content_problems` (say at start how many content problems there are, for the teacher), how often to speak, speech speed, sound effects on/off (`sound_effects`), how many seconds before the next question starts by itself after a right / wrong answer (`auto_next`), microphone/speaker device. To list audio devices: `.venv\Scripts\python -m sounddevice`.
 
 ## Adding content (for the parent)
 
@@ -234,6 +236,8 @@ Edit `config.json`: warm-up size (`warmup_start`, `warmup_max`, `warmup_growth`,
 - After adding or changing German text or pictures, also run `python tools/phoneme_cache.py` (prepared pronunciations) and `python tools/render_pictures.py` (ready-made pictures); the tests remind you.
 - Always run `python tools/validate_content.py` afterwards.
 - For the family learning platform: `python tools/export_olr.py` writes everything in its format ([docs/OLR_INTEGRATION.md](docs/OLR_INTEGRATION.md)). The typed-answer checker is specified in [docs/TEXT_SCORER_SPEC.md](docs/TEXT_SCORER_SPEC.md).
+- How the code is laid out: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+- Libraries: `requirements.txt` has the allowed ranges; `requirements.lock` has the exact versions with hashes (setup and `gtutor update` use it first). Remake it after changing the ranges: `uvx uv pip compile requirements.txt --generate-hashes --universal --python-version 3.10 -o requirements.lock`.
 - Tests: `python -m unittest discover -s tests -t .` (also run on every push by GitHub Actions, `.github/workflows/tests.yml`, on Python 3.10 and 3.12; 3.10 is the oldest the app supports).
 
 Texts are public domain (the author died more than 70 years ago). Spelling is modernised, wording unchanged. Translations were written for this app.

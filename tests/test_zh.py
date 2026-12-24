@@ -850,7 +850,7 @@ class GrammarFlow(unittest.TestCase):
         points = [p for p in quiz.content("grammar") if p["level"] == 1]
         for p in points[:-1]:
             grammar.states(self.ctx)[p["id"]] = {"box": 1, "due": "2099-01-01"}
-        with mock.patch.object(ui, "keys", side_effect=["1", "", ""]) as keys, \
+        with mock.patch.object(ui, "keys", side_effect=["1", "", ""]), \
                 mock.patch.object(grammar, "explain"), \
                 mock.patch.object(grammar, "practise", side_effect=lambda ctx, p: grammar.states(ctx).setdefault(
                     p["id"], {"box": 1, "due": "2099-01-01"})):

@@ -610,7 +610,7 @@ class _Background:
         return self._value
 
 
-def main(argv: list[str] | None = None) -> int:
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(prog="gtutor", description="Offline German tutor")
     parser.add_argument("--profile", help="student name (skips the chooser)")
     parser.add_argument("--no-audio", action="store_true", help="run without speech or microphone")
@@ -627,6 +627,90 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.command == "join" and not args.address:
         parser.error("join needs the host's address, e.g. gtutor join 192.168.1.23")
+    return args
+
+
+@dataclass
+class _Run:
+    """What one run of the app has open, so that main() can close it all the same way however the class ended."""
+    chosen: str = "gtutor"
+    profile: Profile | None = None
+    ctx: Context | None = None
+    analytics: object = None
+
+
+def _mark_osn_first(profile: Profile) -> None:
+    if profile.is_new:
+        profile.data["osn_first"] = True  # the German course still welcomes this kid later
+        profile.save()
+
+
+def _run_chinese(args, settings: dict, loading: _Background, run: _Run) -> None:
+    voice = _Background(lambda: Audio(zh_settings(settings), enabled=not args.no_audio))  # while the name is typed
+    run.profile = profile = choose_profile(args.profile, texts=ZH_PROFILE_TEXTS)
+    content = loading.result()
+    run.analytics = telemetry.begin(profile, settings)
+    _mark_osn_first(profile)
+    with console.status("Loading the Chinese voice…"):
+        audio = voice.result()
+    ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
+    run.ctx = ctx = Context(settings, content, profile, audio, random.Random(), date.today(), clock=date.today)
+    start_sharing(ctx, chinese=True)
+
+    def tell_others() -> None:
+        ctx.today = date.today()
+        share(ctx, "learning Chinese")
+
+    zh_menu.run(profile, settings, audio, after=tell_others)
+
+
+def _run_osn(args, settings: dict, run: _Run) -> None:
+    """An OSN class: no German voice, welcome, placement, goals or Wi-Fi sharing."""
+    preview = args.osn_preview
+    run.profile = profile = choose_profile(args.profile, texts=OSN_PROFILE_TEXTS, save_new=not preview)
+    if not preview:  # a teacher preview writes nothing: no analytics either
+        run.analytics = telemetry.begin(profile, settings)
+        _mark_osn_first(profile)
+    osn_menu.run(run.chosen, profile, settings, preview)
+
+
+def _run_german(args, settings: dict, loading: _Background, run: _Run) -> None:
+    voice = _Background(lambda: Audio(settings, enabled=not args.no_audio))  # loads while the name is typed
+    run.profile = profile = choose_profile(args.profile)
+    content = loading.result()
+    if content.problems and settings.get("show_content_problems"):  # for the teacher; kids don't need it
+        console.print(f"[warn]{len(content.problems)} content problem(s). "
+                      "Run tools/validate_content.py for details.[/]")
+    run.analytics = telemetry.begin(profile, settings)
+    with console.status("Waking up Fritz (loading the German voice)…"):
+        audio = voice.result()
+    ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
+    run.ctx = ctx = Context(settings, content, profile, audio, random.Random(), date.today(), clock=date.today)
+    start_sharing(ctx)
+    if args.command == "host":
+        duel.run_host(ctx, args.port)
+    elif args.command == "join":
+        duel.run_join(ctx, args.address, args.port)
+    else:
+        menu(ctx)
+
+
+def _close(args, run: _Run) -> None:
+    """Keep what was heard and saved, whichever way the class ended."""
+    osn = run.chosen in OSN_SUBJECTS.values()
+    if run.ctx is not None and run.ctx.presence:
+        # Keep what was heard (other kids, their results, challenges) even when quitting straight away.
+        friends, addresses, challenges = run.ctx.presence.keep()
+        run.ctx.profile.data.update(friends=friends, friend_addresses=addresses, challenges=challenges)
+        run.ctx.presence.stop()
+    if run.profile and not (osn and args.osn_preview):  # an OSN preview saves nothing
+        run.profile.save()
+    if run.analytics:
+        run.analytics.end()
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = parse_args(argv)
     if args.command == "update":
         from .update import run_update
         return run_update()
@@ -644,79 +728,28 @@ def main(argv: list[str] | None = None) -> int:
         console.print("[warn]This isn't a normal terminal window, so blocking pasted answers won't work here and some "
                       "keys may act oddly. For the real thing, open Windows Terminal (or PowerShell) and type gtutor.[/]")
     loading = _Background(load_content_cached)  # the German word bank takes a few seconds: it loads while the kid chooses
-    profile = ctx = analytics = None
-    chosen = "gtutor"
+    run = _Run()
     unlock = ui.lock_console()
     try:
         if not args.profile and not args.command:
-            chosen = choose_class(args.osn_preview)
-        if chosen == "chinese":
-            voice = _Background(lambda: Audio(zh_settings(settings), enabled=not args.no_audio))  # while the name is typed
-            profile = choose_profile(args.profile, texts=ZH_PROFILE_TEXTS)
-            content = loading.result()
-            analytics = telemetry.begin(profile, settings)
-            if profile.is_new:
-                profile.data["osn_first"] = True  # the German course still welcomes this kid later
-                profile.save()
-            with console.status("Loading the Chinese voice…"):
-                audio = voice.result()
-            ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
-            ctx = Context(settings, content, profile, audio, random.Random(), date.today(), clock=date.today)
-            start_sharing(ctx, chinese=True)
-
-            def tell_others() -> None:
-                ctx.today = date.today()
-                share(ctx, "learning Chinese")
-
-            zh_menu.run(profile, settings, audio, after=tell_others)
-            return 0
-        if chosen != "gtutor":  # an OSN class: no German voice, welcome, placement, goals or Wi-Fi sharing
-            preview = args.osn_preview
-            profile = choose_profile(args.profile, texts=OSN_PROFILE_TEXTS, save_new=not preview)
-            if not preview:  # a teacher preview writes nothing: no analytics either
-                analytics = telemetry.begin(profile, settings)
-                if profile.is_new:
-                    profile.data["osn_first"] = True  # the German course still welcomes this kid later
-                    profile.save()
-            osn_menu.run(chosen, profile, settings, preview)
-            return 0
-        voice = _Background(lambda: Audio(settings, enabled=not args.no_audio))  # loads while the name is typed
-        profile = choose_profile(args.profile)
-        content = loading.result()
-        if content.problems and settings.get("show_content_problems"):  # for the teacher; kids don't need it
-            console.print(f"[warn]{len(content.problems)} content problem(s). "
-                          "Run tools/validate_content.py for details.[/]")
-        analytics = telemetry.begin(profile, settings)
-        with console.status("Waking up Fritz (loading the German voice)…"):
-            audio = voice.result()
-        ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
-        ctx = Context(settings, content, profile, audio, random.Random(), date.today(), clock=date.today)
-        start_sharing(ctx)
-        if args.command == "host":
-            duel.run_host(ctx, args.port)
-        elif args.command == "join":
-            duel.run_join(ctx, args.address, args.port)
+            run.chosen = choose_class(args.osn_preview)
+        if run.chosen == "chinese":
+            _run_chinese(args, settings, loading, run)
+        elif run.chosen != "gtutor":
+            _run_osn(args, settings, run)
         else:
-            menu(ctx)
+            _run_german(args, settings, loading, run)
     except (KeyboardInterrupt, QuitSession):
         pass
     except Exception:  # a bug or a broken computer part: keep the progress, tell the kid calmly, log the details
-        crash_note(indonesian=chosen in OSN_SUBJECTS.values())
+        crash_note(indonesian=run.chosen in OSN_SUBJECTS.values())
     finally:
         unlock()
-        if ctx is not None and ctx.presence:
-            # Keep what was heard (other kids, their results, challenges) even when quitting straight away.
-            friends, addresses, challenges = ctx.presence.keep()
-            ctx.profile.data.update(friends=friends, friend_addresses=addresses, challenges=challenges)
-            ctx.presence.stop()
-        if profile and not (chosen in OSN_SUBJECTS.values() and args.osn_preview):  # an OSN preview saves nothing
-            profile.save()
-        if analytics:
-            analytics.end()
-        if chosen in OSN_SUBJECTS.values():
+        _close(args, run)
+        if run.chosen in OSN_SUBJECTS.values():
             console.print("\n[bold cyan]Sampai jumpa![/]")
-        elif chosen == "chinese":  # also when the menu ends normally (the return above skips what follows)
+        elif run.chosen == "chinese":
             console.print("\n[bold cyan]再见![/] [green]Bye![/]")
-    if chosen == "gtutor":
-        console.print("\n[bold cyan]Tschüss![/] [green]Bye![/]")
+        else:
+            console.print("\n[bold cyan]Tschüss![/] [green]Bye![/]")
     return 0
