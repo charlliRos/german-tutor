@@ -10,6 +10,7 @@ import time
 
 import numpy as np
 
+from . import problemlog, ui
 from .config import VOICES_DIR
 
 CACHE_LIMIT = 600     # spoken texts kept in memory at once
@@ -119,7 +120,7 @@ class Audio:
         try:
             import sounddevice as sd
         except Exception as exc:  # PortAudio missing on Linux raises OSError
-            self.problems.append(f"Sound library unavailable ({exc}). Linux: install PortAudio "
+            self.problems.append(f"Sound library unavailable ({problemlog.note(exc)}). Linux: install PortAudio "
                                  "(sudo apt install libportaudio2 / dnf install portaudio / pacman -S portaudio)")
             return
         try:
@@ -166,13 +167,13 @@ class Audio:
             self._synthesis_config = SynthesisConfig
         except Exception as exc:
             self.voice = None
-            return BLOCKED_VOICE if blocked(exc) else f"The offline {self.language} voice can't run here ({exc})."
+            return BLOCKED_VOICE if blocked(exc) else f"The offline {self.language} voice can't run here ({problemlog.note(exc)})."
         try:
             self.synthesize(self.test_word, 1.0)  # the pronunciation helper only loads now: a blocked file fails here
             return ""
         except Exception as exc:
             self._cache.clear()
-            problem = BLOCKED_VOICE if blocked(exc) else f"The offline {self.language} voice can't run here ({exc})."
+            problem = BLOCKED_VOICE if blocked(exc) else f"The offline {self.language} voice can't run here ({problemlog.note(exc)})."
         # The pronunciation helper is blocked, but the voice itself (Microsoft-signed onnxruntime) runs: use the
         # prepared pronunciations (app/phonemes.py) instead of the helper.
         from .phonemes import PhonemeCache
@@ -193,7 +194,7 @@ class Audio:
             self.sysvoice = sysvoice.open_voice(self.settings.get("voice_lang", "de"))
         except Exception as exc:
             self.problems.append(f"{piper_problem or 'The system voice was chosen in config.json.'} No {self.language} system "
-                                 f"voice either ({exc}). To get sound, {sysvoice.install_hint(self.settings.get('voice_lang', 'de'))}, then restart the "
+                                 f"voice either ({problemlog.note(exc)}). To get sound, {sysvoice.install_hint(self.settings.get('voice_lang', 'de'))}, then restart the "
                                  "app. Everything else works without sound.")
             return
         if piper_problem:
@@ -240,7 +241,7 @@ class Audio:
     def _speech_failed(self, exc: Exception) -> None:
         self.voice = self.sysvoice = None
         self.problems.append(BLOCKED_VOICE if blocked(exc) else
-                             f"The voice stopped working ({exc}), so the app carries on without sound.")
+                             f"The voice stopped working ({problemlog.note(exc)}), so the app carries on without sound.")
 
     def say_lines(self, lines: list[tuple[str, str]], stop_when=None) -> bool:
         """A conversation: (voice, text) turns, each speaker in their own voice, played as one recording."""
@@ -286,12 +287,13 @@ class Audio:
                 # Some devices only accept their native sample rate.
                 native = int(sd.query_devices(device, kind="output")["default_samplerate"])
                 sd.play(_resample(audio, rate, native), native, device=device)
-            return self._wait(stop_when)
+            with ui.echo_off():
+                return self._wait(stop_when)
         except KeyboardInterrupt:
             raise
         except Exception as exc:  # headphones unplugged, device gone, driver error: carry on without sound
             self.sd = None
-            self.problems.append(f"The speakers stopped working ({exc}), so the app carries on without sound. "
+            self.problems.append(f"The speakers stopped working ({problemlog.note(exc)}), so the app carries on without sound. "
                                  "Restart the app to try again.")
             return False
 
@@ -300,7 +302,7 @@ class Audio:
 
     def _mic_failed(self, exc: Exception) -> tuple[np.ndarray, int]:
         self.has_mic = False
-        self.problems.append(f"The microphone stopped working ({exc}), so you'll say things out loud without "
+        self.problems.append(f"The microphone stopped working ({problemlog.note(exc)}), so you'll say things out loud without "
                              "recording. Restart the app to try again.")
         return np.zeros(0, dtype=np.float32), 16000
 

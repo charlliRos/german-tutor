@@ -15,6 +15,21 @@ from .content import load_content
 from .ui import console
 
 
+def _requirements_hash() -> str:
+    return _file_hash("requirements.txt") + _file_hash("requirements.lock")
+
+
+def _install_libraries():
+    """Install the exact, hash-checked versions in requirements.lock; if that can't be done on this computer, the
+    ranges in requirements.txt."""
+    if (ROOT / "requirements.lock").exists():
+        locked = subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--require-hashes", "-r",
+                                 "requirements.lock"], cwd=ROOT)
+        if locked.returncode == 0:
+            return locked
+    return subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements.txt"], cwd=ROOT)
+
+
 def _git(*args: str) -> subprocess.CompletedProcess:
     return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8")
 
@@ -50,7 +65,7 @@ def run_update() -> int:
         return 1
 
     before = _git("rev-parse", "HEAD").stdout.strip()
-    requirements_before = _file_hash("requirements.txt")
+    requirements_before = _requirements_hash()
     with console.status("Checking GitHub for updates…"):
         pull = _git("pull", "--ff-only", "--autostash")
     if pull.returncode != 0:
@@ -74,9 +89,9 @@ def run_update() -> int:
     else:
         changes = _git("log", "--format=  • %s", f"{before}..{after}").stdout.rstrip()
         console.print(f"[green]Updated![/] What's new:\n{changes}")
-        if _file_hash("requirements.txt") != requirements_before:
+        if _requirements_hash() != requirements_before:
             console.print("Installing new libraries…")
-            pip = subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements.txt"], cwd=ROOT)
+            pip = _install_libraries()
             if pip.returncode != 0:
                 console.print("[red]Installing libraries failed.[/] Run setup.bat (or ./setup.sh) to repair.")
                 return 1

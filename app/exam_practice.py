@@ -13,7 +13,7 @@ from rich.text import Text
 
 from datetime import timedelta
 
-from . import attempts, pictures, resume, sfx, srs, ui, writing_check
+from . import attempts, phrasecards, pictures, resume, sfx, srs, ui, writing_check
 from .answers import normalize
 from .exams import SKILLS, Exam, ExamItem, Part, choices, is_right, item_id, load_exams, passed
 from .speaking import hear, hear_lines
@@ -714,5 +714,8 @@ def writing(ctx, exam: Exam, part: Part) -> None:
     if stopped:
         raise stopped
     _save(ctx, exam, part, covered, len(part.points))
+    if text and not pasted and part.model_de:  # three phrases of the model answer come back as gap cards
+        phrasecards.add_from_model(ctx.profile, ctx.today, part.model_de, f"{exam.level}/{part.id}")
+        ctx.profile.save()
     console.print(f"[good]{covered} of {len(part.points)} points covered.[/]" if text and not pasted else "")
     ui.keys({"": "done"})

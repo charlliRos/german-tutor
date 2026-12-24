@@ -193,6 +193,7 @@ class Presence:
         self.status = "on the menu"
         self.in_chinese = False  # duels are in the German class: news says where to find them
         self.today: dict = {}
+        self._my_ip = ""
         self.invite: dict | None = None     # my open challenge: {"id", "to", "until"}
         self.reply: dict | None = None      # my answer to someone's challenge: {"id", "accept"}
         self.peers: dict[str, dict] = {}    # id -> latest announcement (+ "ip", "seen")
@@ -220,6 +221,7 @@ class Presence:
         except OSError as exc:
             return f"Can't look for other players on the Wi-Fi ({exc.strerror or exc})."
         self.sock = sock
+        self._my_ip = lan.my_ip()  # announcements from another private address block can't be from this Wi-Fi
         threading.Thread(target=self._listen, daemon=True).start()
         threading.Thread(target=self._announce_loop, daemon=True).start()
         return ""
@@ -341,7 +343,7 @@ class Presence:
     def _announce(self) -> None:
         if not self.sock or (self._stop.is_set() and self.status != "offline"):
             return
-        data = json.dumps(self.message(), ensure_ascii=False).encode("utf-8")
+        data = json.dumps(lan.sign(self.message()), ensure_ascii=False).encode("utf-8")
         with self._lock:
             targets = ["255.255.255.255", *self.addresses]
         for target in targets:  # broadcast, and straight to the computers met before
@@ -364,7 +366,7 @@ class Presence:
                 continue
             except OSError:
                 return
-            if lan.local_address(ip):
+            if lan.local_address(ip) and (not self._my_ip or lan.same_block(ip, self._my_ip)):
                 try:
                     self.receive(data, ip)
                 except Exception:  # one strange announcement must never stop the listening
@@ -373,7 +375,7 @@ class Presence:
     def receive(self, data: bytes, ip: str) -> None:
         """Take in one announcement (anything malformed is ignored)."""
         m = lan.parse(data)
-        if not isinstance(m, dict) or m.get("app") != APP or m.get("v") != VERSION:
+        if not isinstance(m, dict) or m.get("app") != APP or m.get("v") != VERSION or not lan.verified(m):
             return
         peer_id, name = m.get("id"), lan.clean_text(m.get("name"), 30)
         if not isinstance(peer_id, str) or not 0 < len(peer_id) <= 40 or peer_id == self.id or not name:

@@ -8,7 +8,7 @@ python3 -c 'import sys; sys.exit(sys.version_info < (3, 10))' || { echo "Python 
 python3 -c 'import sys; sys.exit(sys.maxsize <= 2**32)' || { echo "This is a 32-bit Python. The app needs a 64-bit one."; exit 1; }
 [ -x .venv/bin/python ] || python3 -m venv .venv
 .venv/bin/python -m pip install --upgrade pip
-.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m pip install --require-hashes -r requirements.lock || .venv/bin/python -m pip install -r requirements.txt
 # The voice and the speech checker can be downloaded later (gtutor update): the app works without them.
 .venv/bin/python tools/download_voice.py || echo "Couldn't download the German voice now: run 'gtutor update' later."
 .venv/bin/python tools/download_voice.py zh_CN-huayan-medium || echo "Couldn't download the Chinese voice now: run 'gtutor update' later."

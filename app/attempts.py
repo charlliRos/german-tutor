@@ -253,7 +253,7 @@ COMPETENCIES = {
 }
 
 WORD_TASKS = {"en2de": "vocabulary.production", "de2en": "vocabulary.recognition", "gap": "vocabulary.in_context",
-              "dictation": "listening.dictation", "say": "speaking.pronunciation"}
+              "dictation": "listening.dictation", "discrimination": "vocabulary.recognition", "say": "speaking.pronunciation"}
 GRAMMAR_KINDS = {"article": "grammar.case_articles", "ending": "grammar.adjective_endings",
                  "order": "grammar.word_order"}
 TRANSLATION = {"de2en": "reading.translation_de_en", "en2de": "writing.translation_en_de"}

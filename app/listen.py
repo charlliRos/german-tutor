@@ -13,6 +13,7 @@ import re
 import numpy as np
 
 from .answers import normalize
+from . import problemlog
 from .config import VOICES_DIR
 
 MODEL_NAME = "vosk-model-small-de-0.15"
@@ -80,7 +81,7 @@ def load() -> tuple[Listener | None, str]:
             text = str(exc).lower()
             problem = ("Windows blocked the speech checker (Smart App Control or a school's app policy)."
                        if "application control" in text or "blocked" in text else
-                       f"The speech checker couldn't start ({exc}). Run: gtutor update")
+                       f"The speech checker couldn't start ({problemlog.note(exc)}). Run: gtutor update")
     if os.name == "nt":
         try:
             from .sysrecognize import WindowsRecognizer

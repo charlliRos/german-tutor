@@ -15,7 +15,7 @@ if not exist .venv\Scripts\python.exe (
     %PY% -m venv .venv || goto :error
 )
 .venv\Scripts\python -m pip install --upgrade pip || goto :error
-.venv\Scripts\python -m pip install -r requirements.txt || goto :error
+.venv\Scripts\python -m pip install --require-hashes -r requirements.lock || .venv\Scripts\python -m pip install -r requirements.txt || goto :error
 rem The voices and the speech checker can be downloaded later (gtutor update): the app works without them.
 .venv\Scripts\python tools\download_voice.py || echo Couldn't download the German voice now: run "gtutor update" later.
 .venv\Scripts\python tools\download_voice.py zh_CN-huayan-medium || echo Couldn't download the Chinese voice now: run "gtutor update" later.

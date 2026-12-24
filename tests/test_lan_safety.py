@@ -135,3 +135,39 @@ class SharingIsOptIn(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FamilyCode(unittest.TestCase):
+    def tearDown(self):
+        lan.set_code("")
+
+    def test_without_a_code_everything_is_accepted_and_nothing_signed(self):
+        self.assertEqual(lan.sign({"a": 1}), {"a": 1})
+        self.assertTrue(lan.verified({"a": 1}))
+
+    def test_with_a_code_only_signed_messages_pass(self):
+        lan.set_code("blue-fox-42")
+        signed = lan.sign({"app": "x", "name": "Dorje", "days": {"2026-01-01": {"n": 1}}})
+        self.assertTrue(lan.verified(signed))
+        self.assertTrue(lan.verified(lan.parse(json.dumps(signed).encode())))  # after the trip over the wire
+        self.assertFalse(lan.verified({"app": "x", "name": "Dorje"}))
+        self.assertFalse(lan.verified({**signed, "name": "Tenzin"}))
+        lan.set_code("another")
+        self.assertFalse(lan.verified(signed))
+
+    def test_a_peer_with_the_wrong_code_is_ignored_by_presence(self):
+        p = presence.Presence("Dorje")
+        q = presence.Presence("Tenzin")
+        lan.set_code("red")
+        data = json.dumps(lan.sign(q.message())).encode()
+        p.receive(data, "192.168.1.5")
+        self.assertIn(q.id, p.peers)
+        lan.set_code("green")
+        p2 = presence.Presence("Dorje")
+        p2.receive(data, "192.168.1.5")
+        self.assertNotIn(q.id, p2.peers)
+
+    def test_same_private_block(self):
+        self.assertTrue(lan.same_block("192.168.1.9", "192.168.0.4"))
+        self.assertFalse(lan.same_block("10.0.0.9", "192.168.0.4"))
+        self.assertTrue(lan.same_block("127.0.0.1", "192.168.0.4"))

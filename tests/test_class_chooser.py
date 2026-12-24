@@ -59,7 +59,7 @@ class MainSkipsChooserTest(unittest.TestCase):
         with mock.patch.object(main, "choose_class") as chooser, \
                 mock.patch.object(main, "choose_profile", side_effect=QuitSession), \
                 mock.patch.object(main, "load_settings", return_value={}), \
-                mock.patch.object(main, "load_content", return_value=types.SimpleNamespace(problems=[])), \
+                mock.patch.object(main, "load_content_cached", return_value=types.SimpleNamespace(problems=[])), \
                 mock.patch.object(main.ui, "lock_console", return_value=lambda: None):
             main.main(argv)
         return chooser

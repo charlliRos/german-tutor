@@ -8,7 +8,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from .answers import english_forms, normalize, real_english, real_german
-from .config import BOOKS_DIR, VERBS_DIR, VOCAB_DIR
+from .config import BOOKS_DIR, CONTENT_CACHE, VERBS_DIR, VOCAB_DIR
 
 
 @dataclass
@@ -172,6 +172,42 @@ def is_duplicate(seen: dict[str, list[set[str]]], de: str, en: list[str]) -> boo
         return True
     seen.setdefault(key, []).append(meanings)
     return False
+
+
+def _content_key(*dirs: Path) -> str:
+    """Changes whenever a content file (or this program) does: names, sizes and modification times."""
+    import hashlib
+    h = hashlib.sha256(str(Path(__file__).stat().st_mtime_ns).encode())
+    for d in dirs:
+        for path in sorted(d.rglob("*.json")):
+            st = path.stat()
+            h.update(f"{path.relative_to(d.parent)}:{st.st_size}:{st.st_mtime_ns}".encode())
+    return h.hexdigest()
+
+
+def load_content_cached(cache: Path | None = None) -> Content:
+    """load_content, but the loaded result is kept in data/content.cache (about 3 s saved on every start). The cache
+    is dropped and rebuilt when any content file changed; a damaged or missing cache just means a normal load."""
+    import pickle
+    cache = cache or CONTENT_CACHE
+    key = _content_key(VOCAB_DIR, BOOKS_DIR, VERBS_DIR)
+    try:
+        with cache.open("rb") as f:
+            stored_key, content = pickle.load(f)
+        if stored_key == key and isinstance(content, Content):
+            return content
+    except Exception:
+        pass
+    content = load_content()
+    try:
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        tmp = cache.with_suffix(".tmp")
+        with tmp.open("wb") as f:
+            pickle.dump((key, content), f, protocol=5)
+        tmp.replace(cache)
+    except Exception:
+        pass
+    return content
 
 
 def load_content(vocab_dir: Path = VOCAB_DIR, books_dir: Path = BOOKS_DIR, verbs_dir: Path = VERBS_DIR) -> Content:

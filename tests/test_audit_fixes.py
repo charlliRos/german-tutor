@@ -281,3 +281,60 @@ class BacklogFixes(unittest.TestCase):
         s = {"box": 1, "due": None}
         srs.apply_practice(s, "wrong", date(2026, 1, 10))
         self.assertEqual(s["box"], 1)
+
+
+class WordPairs(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.ctx = make_ctx(tmp.name)
+        words = {w.id: w for w in (
+            Word(id="a", bank="daily", de="leihen", en=["to borrow", "to lend"], pos="verb", rank=10),
+            Word(id="b", bank="daily", de="borgen", en=["to borrow"], pos="verb", rank=20),
+            Word(id="c", bank="daily", de="mal", en=["just", "once"], pos="adv", rank=30,
+                 example_de="Komm mal her.", example_en="Come here."),
+            Word(id="d", bank="daily", de="Tisch", en=["table"], pos="noun", rank=40),
+            Word(id="e", bank="daily", de="Fisch", en=["fish"], pos="noun", rank=50))}
+        self.ctx.content.words.clear()
+        self.ctx.content.words.update(words)
+        self.w = words
+
+    def test_confusable_is_a_word_with_the_same_english_meaning_else_a_look_alike(self):
+        from app import warmup
+        self.assertEqual(warmup.confusable(self.ctx, self.w["a"]).id, "b")
+        self.assertIsNone(warmup.confusable(self.ctx, self.w["d"]))  # Tisch/Fisch: first letters differ
+
+    def test_the_discrimination_card_grades_the_pick(self):
+        from app import warmup
+        self.ctx.rng.seed(3)
+        shown = []
+        with mock.patch("app.ui.keys", lambda options: shown.append(options) or next(k for k, v in options.items() if v == "leihen")), \
+                mock.patch.object(warmup, "_result", lambda ctx, word, answer, check, *a: check.outcome), console.capture():
+            self.assertEqual(warmup.discrimination_quiz(self.ctx, self.w["a"], self.w["b"]), "correct")
+        with mock.patch("app.ui.keys", lambda options: next(k for k, v in options.items() if v == "borgen")), \
+                mock.patch.object(warmup, "_result", lambda ctx, word, answer, check, *a: check.outcome), console.capture():
+            self.assertEqual(warmup.discrimination_quiz(self.ctx, self.w["a"], self.w["b"]), "wrong")
+
+    def test_a_short_particle_with_two_meanings_is_asked_in_its_sentence(self):
+        from app import warmup
+        self.assertTrue(warmup.ambiguous_prompt(self.w["c"]))
+        self.assertFalse(warmup.ambiguous_prompt(self.w["d"]))
+
+
+class ContentCache(unittest.TestCase):
+    def test_second_load_comes_from_the_cache_and_a_changed_file_drops_it(self):
+        from pathlib import Path
+        from app import content
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = Path(tmp) / "content.cache"
+            first = content.load_content_cached(cache)
+            self.assertTrue(cache.exists())
+            with mock.patch.object(content, "load_content", side_effect=AssertionError("loaded again")):
+                again = content.load_content_cached(cache)
+            self.assertEqual(len(again.words), len(first.words))
+            with mock.patch.object(content, "_content_key", return_value="changed"), \
+                    mock.patch.object(content, "load_content", return_value=first) as load:
+                content.load_content_cached(cache)
+            load.assert_called_once()
+            cache.write_bytes(b"not a pickle")
+            self.assertEqual(len(content.load_content_cached(cache).words), len(first.words))  # damaged: a normal load

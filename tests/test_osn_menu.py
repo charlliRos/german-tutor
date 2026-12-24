@@ -341,7 +341,7 @@ class ChooserReleaseTest(unittest.TestCase):
                     mock.patch.object(main.ui, "clear"), \
                     mock.patch.object(main, "choose_profile", return_value=profile), \
                     mock.patch.object(main, "load_settings", return_value={}), \
-                    mock.patch.object(main, "load_content", return_value=types.SimpleNamespace(problems=[])), \
+                    mock.patch.object(main, "load_content_cached", return_value=types.SimpleNamespace(problems=[])), \
                     mock.patch.object(main.ui, "lock_console", return_value=lambda: None), \
                     mock.patch.object(main.telemetry, "begin", return_value=None), \
                     mock.patch.object(main, "Audio") as audio, \
@@ -359,7 +359,7 @@ class MainRoutingTest(unittest.TestCase):
         with mock.patch.object(main, "choose_class", return_value=chosen) as chooser, \
                 mock.patch.object(main, "choose_profile", return_value=profile), \
                 mock.patch.object(main, "load_settings", return_value={}), \
-                mock.patch.object(main, "load_content", return_value=types.SimpleNamespace(problems=[])), \
+                mock.patch.object(main, "load_content_cached", return_value=types.SimpleNamespace(problems=[])), \
                 mock.patch.object(main.ui, "lock_console", return_value=lambda: None), \
                 mock.patch.object(main.telemetry, "begin", return_value=None), \
                 mock.patch.object(main, "Audio") as audio, \
@@ -490,7 +490,7 @@ class OsnRouteTest(unittest.TestCase):
                 mock.patch.object(main, "choose_class", return_value=chosen), \
                 mock.patch.object(main.ui, "ask", side_effect=lambda *a, **k: typed.pop(0)), \
                 mock.patch.object(main, "load_settings", return_value={}), \
-                mock.patch.object(main, "load_content", return_value=types.SimpleNamespace(problems=[])), \
+                mock.patch.object(main, "load_content_cached", return_value=types.SimpleNamespace(problems=[])), \
                 mock.patch.object(main.ui, "lock_console", return_value=lambda: None), \
                 mock.patch.object(main.telemetry, "begin", return_value=None) as begin, \
                 mock.patch.object(main, "Audio") as audio, \

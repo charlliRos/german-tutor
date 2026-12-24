@@ -1,6 +1,7 @@
 """Small terminal helpers on top of rich: theme, prompts, key choices, layout."""
 from __future__ import annotations
 
+import contextlib
 import os
 import sys
 import time
@@ -109,6 +110,31 @@ def flush_input() -> None:
             termios.tcflush(sys.stdin, termios.TCIFLUSH)
     except Exception:
         pass
+
+
+@contextlib.contextmanager
+def echo_off():
+    """On Linux and macOS the terminal prints keys typed while audio plays (and they are thrown away after): switch
+    the echo off for the moment. Windows doesn't echo, so nothing to do there."""
+    saved = None
+    if os.name != "nt" and sys.stdin and sys.stdin.isatty():
+        try:
+            import termios
+            saved = termios.tcgetattr(sys.stdin)
+            quiet = termios.tcgetattr(sys.stdin)
+            quiet[3] &= ~termios.ECHO
+            termios.tcsetattr(sys.stdin, termios.TCSADRAIN, quiet)
+        except Exception:
+            saved = None
+    try:
+        yield
+    finally:
+        if saved is not None:
+            try:
+                import termios
+                termios.tcsetattr(sys.stdin, termios.TCSADRAIN, saved)
+            except Exception:
+                pass
 
 
 def key_pressed() -> bool:

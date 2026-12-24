@@ -5,6 +5,7 @@ It can be run again any time: later rounds that day are extra practice on words 
 """
 from __future__ import annotations
 
+import difflib
 from dataclasses import dataclass, field
 
 from rich.panel import Panel
@@ -262,12 +263,53 @@ def read_aloud(ctx, word: Word) -> bool:
     return speak_and_compare(ctx, word.de, must_say=True, reveal=True)
 
 
+def confusable(ctx, word: Word) -> Word | None:
+    """The bank word most likely to be mixed up with this one: one with a shared English meaning (leihen / borgen),
+    else one spelled almost the same (the same kind of word, nearly the same length and letters)."""
+    same = [w for w in words_sharing_english(ctx.content, word) if w.pos == word.pos and w.bank == word.bank
+            and normalize(w.de) != normalize(word.de)]
+    if same:
+        return min(same, key=lambda w: (w.rank, w.id))
+    me = normalize(word.de)
+    near = [w for w in ctx.content.words.values()
+            if w.pos == word.pos and w.bank == word.bank and w.id != word.id and abs(len(w.de) - len(word.de)) <= 2
+            and normalize(w.de)[:1] == me[:1] and difflib.SequenceMatcher(a=me, b=normalize(w.de)).ratio() >= 0.8]
+    return min(near, key=lambda w: (w.rank, w.id)) if near else None
+
+
+def discrimination_quiz(ctx, word: Word, other: Word, second_chance: bool = False) -> str:
+    """A leech paired with the word it is mixed up with: both shown, which one means this? (learning design 3.4)"""
+    ui.todo("type", what="Two words that are easy to mix up: pick the one that fits.")
+    options = [word, other]
+    ctx.rng.shuffle(options)
+    console.print(Panel(Text(", ".join(word.en[:2]), style="bold green"), title="Which one means this?",
+                        subtitle=POS_HINTS.get(word.pos, "") or None, border_style="magenta", padding=(1, 2)))
+    picked = ui.keys({"1": options[0].de, "2": options[1].de, ui.DONT_KNOW: "I don't know"})
+    answer = "" if picked == ui.DONT_KNOW else options[int(picked) - 1].de
+    if not answer:
+        check = Check(WRONG, overridable=False)
+    elif normalize(answer) == normalize(word.de):
+        check = Check(CORRECT)
+    else:
+        check = Check(WRONG, f"It's {word.de}; {other.de} means {', '.join(other.en[:2])}.", overridable=False)
+    return _result(ctx, word, answer, check, second_chance, word.de, "discrimination")
+
+
+def ambiguous_prompt(word: Word) -> bool:
+    """A short particle or adverb (mal, doch, nur, da) has no clear one-word English prompt ("just, once"): it is
+    always asked in its example sentence, once the kid has met it."""
+    return (len(word.de) <= 4 and " " not in word.de and word.pos in ("adv", "other", "prep", "conj", "pron")
+            and len(word.en) >= 2 and bool(word.example_de))
+
+
 def ask_word(ctx, word: Word, kind: str, second_chance: bool = False) -> str:
     """A question about a word: usually a quiz either way; for words already met, sometimes the gap in its
     example sentence or listening to that sentence (settings: sentence_tasks). A leech (missed again and
     again) gets the sentence cue: a different way in works better than the same bare word."""
     state = ctx.profile.data["vocab"].get(word.id, {})
-    if kind != "new" and srs.is_leech(state) and (gap := sentences.find_gap(word)):
+    if kind != "new" and srs.is_leech(state) and ctx.rng.random() < 0.5 and (other := confusable(ctx, word)):
+        return discrimination_quiz(ctx, word, other, second_chance)
+    if kind != "new" and (srs.is_leech(state) or ambiguous_prompt(word)) and (gap := sentences.find_gap(word)):
         return gap_quiz(ctx, word, gap, second_chance)
     if kind != "new" and word.example_de:
         shares = {**DEFAULTS["sentence_tasks"], **ctx.settings.get("sentence_tasks", {})}

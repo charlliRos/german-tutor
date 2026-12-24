@@ -14,10 +14,10 @@ from rich.panel import Panel
 from rich.table import Table
 from rich.text import Text
 
-from . import duel, exam_practice, goals, lan, placement, presence, resume, sfx, srs, telemetry, ui
+from . import duel, exam_practice, goals, lan, phrasecards, placement, presence, resume, sfx, srs, telemetry, ui
 from .audio import Audio
 from .config import load_settings
-from .content import Content, load_content, words_in_reach
+from .content import Content, load_content_cached, words_in_reach
 from .mascot import banner, celebration
 from .osn import content as osn_content, menu as osn_menu
 from .zh import menu as zh_menu
@@ -536,6 +536,7 @@ def menu(ctx: Context) -> None:
                     resume.set_part(ctx, "lesson", "warmup")
                     ctx.profile.save()
                     ctx.step = "Today 1/3 · "
+                    phrasecards.run_due(ctx)  # gap cards from yesterday's writing, if there are any
                     warm = run_warmup(ctx)
                     share(ctx)  # the warm-up is done: the others hear it before the reading starts
                 elif step == "warmup" and resume.part(ctx, "extras") is not None:
@@ -638,10 +639,11 @@ def main(argv: list[str] | None = None) -> int:
         return run_report(args.profile)
 
     settings = load_settings()
+    lan.set_code(settings.get("wifi_code"))
     if not (sys.stdin and sys.stdin.isatty()):  # PowerShell ISE, Git Bash's old console, a pipe: no key-by-key input
         console.print("[warn]This isn't a normal terminal window, so blocking pasted answers won't work here and some "
                       "keys may act oddly. For the real thing, open Windows Terminal (or PowerShell) and type gtutor.[/]")
-    loading = _Background(load_content)  # the German word bank takes a few seconds: it loads while the kid chooses
+    loading = _Background(load_content_cached)  # the German word bank takes a few seconds: it loads while the kid chooses
     profile = ctx = analytics = None
     chosen = "gtutor"
     unlock = ui.lock_console()
@@ -649,6 +651,7 @@ def main(argv: list[str] | None = None) -> int:
         if not args.profile and not args.command:
             chosen = choose_class(args.osn_preview)
         if chosen == "chinese":
+            voice = _Background(lambda: Audio(zh_settings(settings), enabled=not args.no_audio))  # while the name is typed
             profile = choose_profile(args.profile, texts=ZH_PROFILE_TEXTS)
             content = loading.result()
             analytics = telemetry.begin(profile, settings)
@@ -656,7 +659,7 @@ def main(argv: list[str] | None = None) -> int:
                 profile.data["osn_first"] = True  # the German course still welcomes this kid later
                 profile.save()
             with console.status("Loading the Chinese voice…"):
-                audio = Audio(zh_settings(settings), enabled=not args.no_audio)
+                audio = voice.result()
             ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
             ctx = Context(settings, content, profile, audio, random.Random(), date.today(), clock=date.today)
             start_sharing(ctx, chinese=True)
@@ -677,6 +680,7 @@ def main(argv: list[str] | None = None) -> int:
                     profile.save()
             osn_menu.run(chosen, profile, settings, preview)
             return 0
+        voice = _Background(lambda: Audio(settings, enabled=not args.no_audio))  # loads while the name is typed
         profile = choose_profile(args.profile)
         content = loading.result()
         if content.problems and settings.get("show_content_problems"):  # for the teacher; kids don't need it
@@ -684,7 +688,7 @@ def main(argv: list[str] | None = None) -> int:
                           "Run tools/validate_content.py for details.[/]")
         analytics = telemetry.begin(profile, settings)
         with console.status("Waking up Fritz (loading the German voice)…"):
-            audio = Audio(settings, enabled=not args.no_audio)
+            audio = voice.result()
         ui.BUZZ[0] = lambda: sfx.play(audio, "buzz", wait=False)
         ctx = Context(settings, content, profile, audio, random.Random(), date.today(), clock=date.today)
         start_sharing(ctx)

@@ -126,34 +126,18 @@ until then.
 The review covered UI, performance, learning, security and compatibility. Most learning and security findings are
 fixed; these are still open (all app-side):
 
-**UI**
-- A few errors (the offline voice can't run, the speech checker can't start) still show the raw technical text in brackets; show a plain sentence and log the details.
-- On Linux, typing during audio is echoed and then thrown away.
-
 **Performance** (nothing urgent)
-- The voice and speech checker load after the name is typed (~3 s until the first word). Not loaded earlier because the voice depends on the class chosen (German or Chinese).
-- The German content load takes ~3 s each start (measured 2026-12-22, was 4.4 s before caching `normalize`): it now loads
-  in the background while the kid picks a class and a name, and is skipped for OSN. Caching the result on disk would
-  remove the rest.
+- The German content load (~3 s) is kept in `data/content.cache` and rebuilt whenever a content file changes (start-up now ~0.2 s for it).
 - Wi-Fi announcements can reach 14 KB. Kept on purpose: the whole state is sent again and again so a lost packet never matters (it fits one UDP packet).
 
 **Security**
-- Kids on the Wi-Fi aren't authenticated: anyone on the same network could pretend to be one of them (documented in
-  the README). Fix: pair once with a shared code and sign messages.
-- "Only the local network" accepts any private address, not just this network: accept only the own subnet.
+- Done 2026-12-24: a family code (`wifi_code` in `config.json`) signs every Wi-Fi message, so nobody else on the Wi-Fi can pose as a kid when it is set (it is off by default, so existing setups keep working; it does not stop replaying a recorded message). Announcements from another private address block are ignored. `requirements.lock` pins the libraries with hashes (setup and update use it first, with `requirements.txt` as the fallback). Still open: updates trust GitHub completely (no signed commits).
 - The voice and speech model downloads (German and Chinese) are checked against pinned SHA-256 values (`tools/download_voice.py`).
-- Libraries aren't pinned to exact versions with hashes; updates trust GitHub completely (no signed commits).
-
-**Learning**
-- Short English prompts for small words are ambiguous ("just, once" for *mal*): use the example sentence with a gap.
 
 ---
 
 ## 4. Smaller open items
 
-- Two parts of the learning design aren't built: the **discrimination card** for words that get confused with
-  each other (leech ladder step 2), and turning phrases from a writing task's model answer into **gap cards** for
-  the next days.
 - English matching doesn't know irregular plurals (child / children). Kept: `tests/vectors/text_scorer.json` pins it as a stated limit shared with the other scorer implementations; change both together.
 - A **code-signing certificate** (about €25–70 a year) would let the offline speech checker (Vosk) run under
   Smart App Control too; today the Windows speech recognizer is the fallback. Declined for now (free fixes chosen).

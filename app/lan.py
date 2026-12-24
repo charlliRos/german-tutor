@@ -5,6 +5,8 @@ network addresses (192.168.x.x, 10.x.x.x, …): this is for two kids side by sid
 """
 from __future__ import annotations
 
+import hashlib
+import hmac
 import ipaddress
 import json
 import queue
@@ -46,12 +48,60 @@ def parse(data: bytes):
 _SHARED_ADDRESS_SPACE = ipaddress.ip_network("100.64.0.0/10")
 
 
+# Pairing: with a family code (`wifi_code` in config.json, the same on every computer) each message carries a
+# signature made with it, and messages without a right signature are ignored. Nobody else on the Wi-Fi can then
+# pretend to be a kid. With no code (the standard) messages are open, as before.
+_CODE = [b""]
+
+
+def set_code(code) -> None:
+    _CODE[0] = str(code or "").strip().encode("utf-8")
+
+
+def _signature(message: dict) -> str:
+    body = json.dumps({k: v for k, v in message.items() if k != "sig"}, sort_keys=True, ensure_ascii=False,
+                      separators=(",", ":")).encode("utf-8")
+    return hmac.new(_CODE[0], body, hashlib.sha256).hexdigest()[:32]
+
+
+def sign(message: dict) -> dict:
+    """The message with its signature added (unchanged when no family code is set)."""
+    return {**message, "sig": _signature(message)} if _CODE[0] else message
+
+
+def verified(message: dict) -> bool:
+    """True if no family code is set, or the message is signed with it."""
+    if not _CODE[0]:
+        return True
+    sig = message.get("sig")
+    return isinstance(sig, str) and hmac.compare_digest(sig, _signature(message))
+
+
 def local_address(ip: str) -> bool:
     try:
         addr = ipaddress.ip_address(ip)
     except ValueError:
         return False
     return addr.is_private or addr.is_loopback or addr.is_link_local or addr in _SHARED_ADDRESS_SPACE
+
+
+_BLOCKS = [ipaddress.ip_network(n) for n in ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "100.64.0.0/10",
+                                              "169.254.0.0/16", "127.0.0.0/8")]
+
+
+def _block(ip: str):
+    try:
+        addr = ipaddress.ip_address(ip)
+    except ValueError:
+        return None
+    return next((b for b in _BLOCKS if addr in b), None)
+
+
+def same_block(ip: str, mine: str) -> bool:
+    """True if `ip` is in the same private address block as `mine` (10.x, 172.16-31.x, 192.168.x, ...), or is this
+    computer itself. A computer from another block can't be on this Wi-Fi."""
+    other = _block(ip)
+    return other is not None and (other == _block(mine) or other == _block("127.0.0.1"))
 
 
 def my_ip() -> str:
@@ -87,7 +137,7 @@ class Connection:
 
     def send(self, message: dict) -> bool:
         """False if the connection is gone (the reader reports why)."""
-        data = (json.dumps(message, ensure_ascii=False) + "\n").encode("utf-8")
+        data = (json.dumps(sign(message), ensure_ascii=False) + "\n").encode("utf-8")
         try:
             with self._send_lock:
                 self.sock.sendall(data)
@@ -134,7 +184,7 @@ class Connection:
         if not line.strip():
             return
         message = parse(line)
-        if not isinstance(message, dict) or not isinstance(message.get("type"), str):
+        if not isinstance(message, dict) or not isinstance(message.get("type"), str) or not verified(message):
             self.bad_messages += 1
             return
         self.last_heard = time.monotonic()

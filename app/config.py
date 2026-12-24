@@ -14,6 +14,7 @@ BOOKS_DIR = CONTENT_DIR / "books"
 VERBS_DIR = CONTENT_DIR / "verbs"
 OSN_DIR = CONTENT_DIR / "osn"
 VOICES_DIR = ROOT / "voices"
+CONTENT_CACHE = ROOT / "data" / "content.cache"  # the loaded word bank and books (app/content.py)
 PROFILES_DIR = Path(os.environ.get("GTUTOR_PROFILES") or ROOT / "data" / "profiles")  # tests use their own folder
 CONFIG_FILE = ROOT / "config.json"
 
@@ -57,6 +58,7 @@ DEFAULTS = {
     "share_on_wifi": "ask",
     "word_record_seconds": 3,
     "voice": "de_DE-thorsten-medium",
+    "wifi_code": "",  # a family code, the same on every computer: only messages signed with it are accepted
     "show_content_problems": False,  # True: say at start how many content problems there are (for the teacher)
     "zh_voice": "zh_CN-huayan-medium",
     "zh_speed": 1.15,
