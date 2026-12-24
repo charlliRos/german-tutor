@@ -216,12 +216,12 @@ class RecordTest(ProfileCase):
         self.assertEqual(event["schedule"], "practice")
         self.assertEqual(event["counted"], CORRECT)
 
-    def test_practice_miss_still_drops_the_box(self):
+    def test_practice_miss_drops_the_box_by_one(self):
         item = self._item_with(OSMOSIS)
         st = schedule.state(self.profile, "demo")
         st["atoms"][OSMOSIS] = started(3, TODAY + timedelta(days=3))
         schedule.record(self.profile, self.subj, item, {OSMOSIS: WRONG}, TODAY, "osn.miss", "", practice=True)
-        self.assertEqual(st["atoms"][OSMOSIS]["box"], 1)
+        self.assertEqual(st["atoms"][OSMOSIS]["box"], 2)
 
     def test_rebuild_ignores_osn_lines(self):
         german_day = TODAY

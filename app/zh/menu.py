@@ -184,6 +184,7 @@ def banner(ctx: lesson.ZhContext) -> Panel:
         due, new = lesson.plan(ctx)
         more = lesson.extra_practice(ctx, due, new)
     problems = "".join(f"\n[warn]{escape(p)}[/]" for p in ctx.audio.problems)
+    problems += "".join(f"\n[hint]Wi-Fi sharing is off: {escape(p)}[/]" for p in getattr(ctx.audio, "sharing_problems", []))
     return Panel(f"[bold]中文 Chinese class[/]\n{escape(ctx.profile.name)} · days in a row: "
                  f"{lesson.streak(ctx.profile, ctx.today)}\nToday: {len(due)} to review, {len(new)} new"
                  f"{f', {len(more)} to strengthen' if more else ''}{problems}\n\n"

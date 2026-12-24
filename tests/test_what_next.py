@@ -8,7 +8,7 @@ from app import attempts, exam_practice, exams, grammar, srs
 from app.content import Content, Word
 from app.ui import console
 from tests.test_exams import RAW
-from tests.test_flows import TODAY, make_ctx
+from tests.test_flows import make_ctx
 
 
 class ExamFeedback(unittest.TestCase):
@@ -37,7 +37,7 @@ class ExamFeedback(unittest.TestCase):
         out = self.run_part(["a", "r"])  # both wrong
         self.assertIn("come back in your next warm-up", out)
         tag = self.ctx.profile.data["vocab"]["tag"]
-        self.assertEqual((tag["box"], tag["due"]), (2, "2026-09-18"))       # known word (box 4): down two boxes, back tomorrow
+        self.assertEqual((tag["box"], tag["due"]), (3, "2026-09-18"))       # known word (box 4): down one box (it was not due), back tomorrow
         self.assertEqual(self.ctx.profile.data["reading_words"][:2], ["frei", "fest"])  # new words first in line
         self.assertEqual(attempts.rebuild(attempts.read(self.ctx.profile))["vocab"], self.ctx.profile.data["vocab"])
 

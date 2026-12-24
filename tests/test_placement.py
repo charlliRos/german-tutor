@@ -9,7 +9,7 @@ from app import attempts, placement, srs
 from app.answers import CORRECT, WRONG
 from app.content import Content, Word
 from app.ui import console
-from tests.test_flows import TODAY, make_ctx
+from tests.test_flows import make_ctx
 
 
 def ctx_with_bank(tmp):

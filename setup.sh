@@ -5,6 +5,7 @@
 set -e
 cd "$(dirname "$0")"
 python3 -c 'import sys; sys.exit(sys.version_info < (3, 10))' || { echo "Python 3.10 or newer is needed ($(python3 --version 2>&1)). Install a newer Python and run ./setup.sh again."; exit 1; }
+python3 -c 'import sys; sys.exit(sys.maxsize <= 2**32)' || { echo "This is a 32-bit Python. The app needs a 64-bit one."; exit 1; }
 [ -x .venv/bin/python ] || python3 -m venv .venv
 .venv/bin/python -m pip install --upgrade pip
 .venv/bin/python -m pip install -r requirements.txt

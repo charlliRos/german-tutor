@@ -199,7 +199,7 @@ def card(ctx, key: str, heading: str, repeat: bool = False) -> str:
         sfx.play(ctx.audio, {CORRECT: "right", ALMOST: "almost", WRONG: "wrong"}[check.outcome])
     with ui.graded(check.outcome):
         forms = Text.assemble((verb.inf, "de.word"), "  –  ", (verb.past, "de.word"), "  –  ", (verb.perfect, "de.word"))
-        console.print(Panel(forms, title="The forms", border_style="green" if check.outcome == CORRECT else "red",
+        console.print(Panel(forms, title="The forms", border_style={CORRECT: "green", ALMOST: "yellow"}.get(check.outcome, "red"),
                             padding=(0, 2)))
         if hit:
             console.print(Text.assemble(("in the book: ", "hint"), (trim_around(hit.sentence, hit.form), "italic cyan")))

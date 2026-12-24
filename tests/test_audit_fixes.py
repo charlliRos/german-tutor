@@ -241,3 +241,43 @@ class WindowsDeviceNames(unittest.TestCase):
                 self.assertNotIn(kid.path.stem, profile_module._WINDOWS_DEVICES, name)
                 self.assertEqual(kid.name, name)
             self.assertEqual(profile_module.Profile.open_or_create("Con").path.stem, "con_kid")
+
+
+class BacklogFixes(unittest.TestCase):
+    def test_voice_names_that_are_not_names_fall_back_to_the_default(self):
+        import json, tempfile
+        from pathlib import Path
+        from unittest import mock
+        from app import config
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg = Path(tmp) / "config.json"
+            cfg.write_text(json.dumps({"voice": "../../evil", "zh_voice": "zh_CN-huayan-medium"}), encoding="utf-8")
+            with mock.patch.object(config, "CONFIG_FILE", cfg):
+                settings = config.load_settings()
+        self.assertEqual(settings["voice"], config.DEFAULTS["voice"])
+        self.assertEqual(settings["zh_voice"], "zh_CN-huayan-medium")
+
+    def test_the_journal_is_cut_back_and_read_from_its_end(self):
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        from app import profile as profile_module
+        with tempfile.TemporaryDirectory() as tmp:
+            p = profile_module.Profile(Path(tmp) / "Kid.json", {})
+            with mock.patch.object(profile_module, "JOURNAL_MAX_BYTES", 2000), mock.patch.object(profile_module, "JOURNAL_KEEP", 5):
+                for n in range(60):
+                    p.add_journal({"n": n, "text": "x" * 50})
+            entries = p.read_journal(None)
+            self.assertLess(len(entries), 60)
+            self.assertEqual(entries[-1]["n"], 59)
+            self.assertEqual([e["n"] for e in p.read_journal(3)], [57, 58, 59])
+
+    def test_a_practice_miss_lowers_the_box_by_one(self):
+        from datetime import date
+        from app import srs
+        s = {"box": 4, "due": "2026-02-01"}
+        srs.apply_practice(s, "wrong", date(2026, 1, 10))
+        self.assertEqual((s["box"], s["due"]), (3, "2026-01-11"))
+        s = {"box": 1, "due": None}
+        srs.apply_practice(s, "wrong", date(2026, 1, 10))
+        self.assertEqual(s["box"], 1)

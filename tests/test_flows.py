@@ -453,14 +453,21 @@ class IrregularVerbs(unittest.TestCase):
 
 
 class RestartBook(unittest.TestCase):
-    def test_start_a_half_read_book_again(self):
+    def _choose(self, answers):
         with tempfile.TemporaryDirectory() as tmp:
             ctx = make_ctx(tmp)
             ctx.profile.book_state("b")["next"] = 2
-            with mock.patch("app.ui.ask", lambda prompt: "1"), mock.patch("app.ui.keys", lambda options: "s"), \
+            given = iter(answers)
+            with mock.patch("app.ui.ask", lambda prompt: "1"), mock.patch("app.ui.keys", lambda options: next(given)), \
                     console.capture():
                 reading.choose_book(ctx)
-            self.assertEqual(ctx.profile.book_state("b")["next"], 1)
+            return ctx.profile.book_state("b")["next"]
+
+    def test_start_a_half_read_book_again_after_asking_sure(self):
+        self.assertEqual(self._choose(["r", "y"]), 1)
+
+    def test_not_sure_keeps_the_place(self):
+        self.assertEqual(self._choose(["r", ""]), 2)
 
 
 class ReadingWordsInWarmup(unittest.TestCase):

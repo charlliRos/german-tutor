@@ -226,6 +226,7 @@ class Round:
                             on_idle=self._idle)
             if answer:
                 return "" if answer == ui.DONT_KNOW else answer
+            console.print(f"[hint]Type an answer, or {ui.DONT_KNOW} if you don't know it.[/]")
 
     def feedback(self, question: dict, outcome: str, gained: int) -> None:
         word = question["word"]

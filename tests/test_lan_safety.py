@@ -4,7 +4,7 @@ import json
 import unittest
 from unittest import mock
 
-from app import duel, lan, presence, ui
+from app import duel, lan, presence
 from app.ui import console
 from tests.test_presence import TODAY, packet, summary
 

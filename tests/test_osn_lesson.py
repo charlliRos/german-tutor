@@ -6,9 +6,9 @@ from datetime import date, timedelta
 from pathlib import Path
 from unittest import mock
 
-from app import attempts, telemetry
+from app import attempts
 from app.answers import CORRECT, WRONG
-from app.osn import ask, lesson, schedule
+from app.osn import lesson, schedule
 from app.osn.ask import Result
 from app.osn.content import load_subject
 from app.profile import Profile

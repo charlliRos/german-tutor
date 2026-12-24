@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 import os
 from pathlib import Path
@@ -56,6 +57,7 @@ DEFAULTS = {
     "share_on_wifi": "ask",
     "word_record_seconds": 3,
     "voice": "de_DE-thorsten-medium",
+    "show_content_problems": False,  # True: say at start how many content problems there are (for the teacher)
     "zh_voice": "zh_CN-huayan-medium",
     "zh_speed": 1.15,
     "zh_new_words": 8,           # new Chinese words a day to begin with; one more every 3 days practised ...
@@ -90,4 +92,8 @@ def load_settings() -> dict:
             print(f"config.json has a mistake{where} ({exc}). Using the standard settings for now.", file=sys.stderr)
             user = {}
         settings.update({k: v for k, v in user.items() if not k.startswith("_")})
+    for key in ("voice", "zh_voice"):  # a voice name becomes a file name: letters, digits, _ and - only
+        if not isinstance(settings.get(key), str) or not re.fullmatch(r"[A-Za-z0-9_-]+", settings[key]):
+            print(f"config.json: '{key}' isn't a voice name ({settings.get(key)!r}). Using {DEFAULTS[key]}.", file=sys.stderr)
+            settings[key] = DEFAULTS[key]
     return settings

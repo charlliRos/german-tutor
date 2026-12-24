@@ -59,14 +59,18 @@ def mark_practised(state: dict, today: date) -> None:
 
 
 def apply_practice(state: dict, outcome: str, today: date) -> None:
-    """Extra practice beyond what's due: a miss brings the word back sooner, a hit doesn't skip ahead."""
-    if outcome == WRONG:
-        apply_result(state, WRONG, today)
-        return
+    """Extra practice beyond what's due: a miss brings the word back sooner (one box lower, not back to the start,
+    since the word wasn't even due), a hit doesn't skip ahead."""
     for key, value in new_state().items():
         state.setdefault(key, value)
     state["seen"] += 1
     state["last"] = today.isoformat()
+    if outcome == WRONG:
+        state["box"] = max(state["box"] - 1, 1)
+        state["wrong"] += 1
+        state["misses"] = state.get("misses", state["wrong"] - 1) + 1
+        state["due"] = (today + timedelta(days=1)).isoformat()
+        return
     state["right"] += outcome == CORRECT
 
 

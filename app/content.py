@@ -542,7 +542,15 @@ def story_sentence(de: str, text: str, pos: str = "other", plural: str = "") -> 
 
 
 def words_sharing_english(content: Content, word: Word) -> list[Word]:
-    """Other bank words with an overlapping English meaning (wissen/kennen for 'to know')."""
-    mine = set().union(*(english_forms(e) for e in word.en))
-    return [w for w in content.words.values()
-            if w.id != word.id and mine & set().union(*(english_forms(e) for e in w.en))]
+    """Other bank words with an overlapping English meaning (wissen/kennen for 'to know'). Looked up in an index
+    built on the first call (scanning all the words each time took ~50 ms)."""
+    index = content.__dict__.get("_english_index")
+    if index is None or index[0] != len(content.words):
+        by_form: dict[str, list[str]] = {}
+        for w in content.words.values():
+            for form in set().union(*(english_forms(e) for e in w.en)):
+                by_form.setdefault(form, []).append(w.id)
+        index = content.__dict__["_english_index"] = (len(content.words), by_form)
+    ids = {wid for form in set().union(*(english_forms(e) for e in word.en)) for wid in index[1].get(form, ())}
+    ids.discard(word.id)
+    return [w for wid, w in content.words.items() if wid in ids]

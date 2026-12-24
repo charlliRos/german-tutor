@@ -10,7 +10,7 @@ from rich.console import Console
 
 from app.osn import milestones, schedule
 from app.osn.content import load_subject
-from app.ui import QuitSession, console
+from app.ui import QuitSession
 
 from tests.test_osn_exam import ALL_RIGHT, ExamCase
 from tests.test_osn_lesson import FIXTURES, Answerer, LessonCase

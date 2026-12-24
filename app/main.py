@@ -99,7 +99,7 @@ def start_sharing(ctx: Context, chinese: bool = False) -> None:
                           ctx.profile.data.get("challenges", {}))
     problem = ctx.presence.start()
     if problem:
-        ctx.audio.problems.append(problem)
+        ctx.audio.sharing_problems = [problem]  # shown apart from the sound problems
         ctx.presence = None
     else:
         share(ctx, "learning Chinese" if chinese else "on the menu")
@@ -293,6 +293,7 @@ def welcome(ctx: Context) -> None:
         "[bold]2.[/] The coloured tag at the top of each screen tells you what to do:\n   "
         + " ".join(f"[bold white on {colour}] {kind.upper()} [/]" for kind, colour in ui.TODO.items()) + "\n"
         "   Type your answers. No ä ö ü ß on your keyboard? Type ae oe ue ss.\n"
+        f"   Don't know an answer? Type {ui.DONT_KNOW}: you'll see it, and the word comes back later.\n"
         f"[bold]3.[/] Sometimes it's a {icon('mic')} speaking turn: you hear yourself next to the right pronunciation.\n"
         "[bold]4.[/] Press [key]q[/] any time to stop. Your progress is always saved."),
         title="How it works", border_style="magenta", padding=(1, 2)))
@@ -511,6 +512,8 @@ def menu(ctx: Context) -> None:
         console.print(banner(ctx.profile.name, facts(ctx), width=console.width))
         for problem in ctx.audio.problems:
             console.print(f"[warn]• {problem}[/]")
+        for problem in getattr(ctx.audio, "sharing_problems", []):
+            console.print(f"[hint]Wi-Fi sharing is off: {ui.escape(problem)}[/]")
         console.print()
         for key, label in MENU.items():
             console.print(f"  [key]{key}[/]  {label}")
@@ -577,7 +580,7 @@ def menu(ctx: Context) -> None:
                 numbers = [k for k in MENU if k.isdigit()]
                 message = (f"[warn]'{ui.escape(choice)}' isn't an option. "
                            f"Pick {numbers[0]}–{numbers[-1]}, or q to quit.[/]")
-        except QuitSession:
+        except (QuitSession, KeyboardInterrupt):  # Ctrl+C in the middle of an activity stops just that activity
             message = "[hint]Stopped. Your progress is saved.[/]"
         finally:
             if choice in ("1", "2", "3"):
@@ -635,6 +638,9 @@ def main(argv: list[str] | None = None) -> int:
         return run_report(args.profile)
 
     settings = load_settings()
+    if not (sys.stdin and sys.stdin.isatty()):  # PowerShell ISE, Git Bash's old console, a pipe: no key-by-key input
+        console.print("[warn]This isn't a normal terminal window, so blocking pasted answers won't work here and some "
+                      "keys may act oddly. For the real thing, open Windows Terminal (or PowerShell) and type gtutor.[/]")
     loading = _Background(load_content)  # the German word bank takes a few seconds: it loads while the kid chooses
     profile = ctx = analytics = None
     chosen = "gtutor"
@@ -673,7 +679,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         profile = choose_profile(args.profile)
         content = loading.result()
-        if content.problems:
+        if content.problems and settings.get("show_content_problems"):  # for the teacher; kids don't need it
             console.print(f"[warn]{len(content.problems)} content problem(s). "
                           "Run tools/validate_content.py for details.[/]")
         analytics = telemetry.begin(profile, settings)

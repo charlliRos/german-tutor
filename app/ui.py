@@ -677,12 +677,17 @@ def timed_keys(options: dict[str, str], seconds: float) -> str:
 def keys(options: dict[str, str], hint: str | None = None, quit_hint: str = QUIT_HINT,
          not_option: str | None = None) -> str:
     """Show e.g. '[Enter] next  [r] hear again' (or `hint`, as markup) and return the chosen key ('' is Enter).
+    Many options that would wrap at the window's edge are shown one per line.
     quit_hint (markup) and not_option (plain text, shown for any key that isn't offered) let another language
     replace the English texts."""
-    hint = hint or "   ".join(f"[key]{escape('[' + ('Enter' if k == '' else k) + ']')}[/] {escape(label)}"
-                               for k, label in options.items())
+    long = False
+    if hint is None:
+        parts = [f"[key]{escape('[' + ('Enter' if k == '' else k) + ']')}[/] {escape(label)}" for k, label in options.items()]
+        plain = "   ".join(f"[{'Enter' if k == '' else k}] {label}" for k, label in options.items())
+        long = len(plain) + (len(quit_hint) if "q" not in options else 0) > console.width - 4  # it would wrap mid-option
+        hint = ("\n" if long else "   ").join(parts)
     if "q" not in options:
-        hint += "   " + quit_hint
+        hint += ("\n" if long else "   ") + quit_hint
     while True:
         console.print(hint)
         raw = unicodedata.normalize("NFKC", _read(">")).strip().lower()  # a Chinese keyboard's wide keys
@@ -709,11 +714,14 @@ def claim_line(then: str = "then it counts; the word comes back once more to be 
 
 def title(heading: str, sub: str = "") -> None:
     """A rule line; the subtitle is dropped rather than letting the heading get cut off."""
+    from rich.cells import cell_len  # Chinese characters take two columns each
     room = console.width - 8
-    if len(heading) + len(sub) + 2 > room:
+    if cell_len(heading) + cell_len(sub) + 2 > room:
         sub = ""
-    if len(heading) > room:
-        heading = heading[: room - 1] + "…"
+    if cell_len(heading) > room:
+        while cell_len(heading) > room - 1:
+            heading = heading[:-1]
+        heading += "…"
     console.rule(f"[bold]{escape(heading)}[/]" + (f"  [hint]{escape(sub)}[/]" if sub else ""))
 
 

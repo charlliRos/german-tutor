@@ -12,6 +12,7 @@ import numpy as np
 
 from .config import VOICES_DIR
 
+CACHE_LIMIT = 600     # spoken texts kept in memory at once
 SENTENCE_PAUSE = 0.25  # seconds of silence between synthesized sentences
 TURN_PAUSE = 0.45      # between two speakers in a conversation
 # More speakers from the one German voice, at normal speed: the speech is made this much slower, then played
@@ -78,6 +79,7 @@ class Audio:
         self.settings = settings
         self.sd = None
         self.voice = None
+        self.sharing_problems: list[str] = []  # why Wi-Fi sharing is off (set by main.start_sharing)
         self.sysvoice = None  # the computer's own voice, when the Piper voice can't run (app/sysvoice.py)
         self.has_mic = False
         self.last_peak = 0.0  # loudness of the last raw recording, before volume boost
@@ -208,6 +210,8 @@ class Audio:
     def synthesize(self, text: str, length_scale: float, voice: str = "") -> tuple[np.ndarray, int]:
         factor = VOICES.get(voice, 1.0)
         key = (text, length_scale, voice)
+        while len(self._cache) >= CACHE_LIMIT and key not in self._cache:
+            del self._cache[next(iter(self._cache))]  # the oldest first: a long session doesn't grow without end
         if key not in self._cache and self.voice is None and self.sysvoice is not None:
             audio, rate = self.sysvoice.speak(clean_for_speech(text), 1.0 / (length_scale * factor))
             self._cache[key] = (audio, int(rate * factor))

@@ -11,7 +11,6 @@ from app import attempts, claims, report
 from app.answers import CORRECT, WRONG, check_english
 from app.content import Content, Word
 from app.profile import Profile
-from app.ui import console
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import review_claims  # noqa: E402

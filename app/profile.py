@@ -12,6 +12,8 @@ from . import srs
 from .config import PROFILES_DIR
 
 
+JOURNAL_MAX_BYTES = 2_000_000  # the translation journal is cut back to its newest JOURNAL_KEEP entries
+JOURNAL_KEEP = 1500
 _WINDOWS_DEVICES = {"con", "prn", "aux", "nul", *(f"com{n}" for n in range(1, 10)), *(f"lpt{n}" for n in range(1, 10))}
 
 
@@ -225,15 +227,35 @@ class Profile:
         self.journal_path.parent.mkdir(parents=True, exist_ok=True)
         with self.journal_path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+        try:
+            big = self.journal_path.stat().st_size > JOURNAL_MAX_BYTES
+        except OSError:
+            big = False
+        if big:  # keep the newest entries only, so the file doesn't grow for years
+            kept = self.read_journal(JOURNAL_KEEP)
+            tmp = self.journal_path.with_suffix(".tmp")
+            tmp.write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in kept), encoding="utf-8")
+            tmp.replace(self.journal_path)
 
     def read_journal(self, limit: int | None = 10) -> list[dict]:
+        """The newest `limit` entries (all of them for None). Only the end of the file is read for a small limit."""
         if not self.journal_path.exists():
             return []
-        with self.journal_path.open(encoding="utf-8") as f:
-            entries = []
-            for line in f:
-                try:
-                    entries.append(json.loads(line))
-                except ValueError:
-                    pass  # a half-written line (e.g. the computer turned off mid-save)
+        if limit is None:
+            data = self.journal_path.read_bytes()
+        else:
+            with self.journal_path.open("rb") as f:
+                f.seek(0, 2)
+                size = f.tell()
+                want = max(64 * 1024, limit * 4096)
+                f.seek(max(0, size - want))
+                data = f.read()
+                if size > want:  # the first line is cut in the middle: drop it
+                    data = data.partition(b"\n")[2]
+        entries = []
+        for line in data.decode("utf-8", errors="replace").splitlines():
+            try:
+                entries.append(json.loads(line))
+            except ValueError:
+                pass  # a half-written line (e.g. the computer turned off mid-save)
         return entries if limit is None else entries[-limit:]

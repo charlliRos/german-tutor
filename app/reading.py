@@ -95,8 +95,9 @@ def choose_book(ctx) -> str:
         elif book.parts_read(state["next"]):
             console.print(f"You've read {book.parts_read(state['next'])} of {book.parts} paragraphs "
                           f"of {book.short_title}.")
-            if ui.keys({"": "carry on where I stopped", "s": "start again from the beginning"}) == "s":
-                state["next"] = 1
+            if ui.keys({"": "carry on where I stopped", "r": "start again from the beginning"}) == "r":
+                if ui.keys({"": "no, carry on where I stopped", "y": "yes, start again from the beginning"}) == "y":
+                    state["next"] = 1
         ctx.profile.data["current_book"] = book.id
         ctx.profile.save()
         return f"[good]Now reading: {ui.escape(book.short_title)}[/]"

@@ -270,7 +270,7 @@ class SpacedRepetition(unittest.TestCase):
         srs.apply_practice(s, CORRECT, self.today)
         self.assertEqual((s["box"], s["due"]), (3, "2026-02-01"))
         srs.apply_practice(s, WRONG, self.today)
-        self.assertEqual((s["box"], s["due"]), (1, "2026-01-11"))
+        self.assertEqual((s["box"], s["due"]), (2, "2026-01-11"))
 
     def test_small_bank_gets_its_share_and_empty_banks_are_topped_up(self):
         words = {f"d{i}": Word(f"d{i}", "daily", f"w{i}", ["x"], "verb", rank=i) for i in range(20)}

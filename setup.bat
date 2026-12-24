@@ -7,14 +7,19 @@ where py >nul 2>nul && set PY=py -3
     echo Python 3.10 or newer is needed. Install it with: winget install Python.Python.3.12
     goto :error
 )
+%PY% -c "import sys; sys.exit(sys.maxsize <= 2**32)" || (
+    echo This is a 32-bit Python. The app needs the 64-bit one. Install it with: winget install Python.Python.3.12
+    goto :error
+)
 if not exist .venv\Scripts\python.exe (
     %PY% -m venv .venv || goto :error
 )
 .venv\Scripts\python -m pip install --upgrade pip || goto :error
 .venv\Scripts\python -m pip install -r requirements.txt || goto :error
-.venv\Scripts\python tools\download_voice.py || goto :error
-.venv\Scripts\python tools\download_voice.py zh_CN-huayan-medium || echo The Chinese voice can be downloaded later: gtutor update
-.venv\Scripts\python tools\download_speech_model.py || goto :error
+rem The voices and the speech checker can be downloaded later (gtutor update): the app works without them.
+.venv\Scripts\python tools\download_voice.py || echo Couldn't download the German voice now: run "gtutor update" later.
+.venv\Scripts\python tools\download_voice.py zh_CN-huayan-medium || echo Couldn't download the Chinese voice now: run "gtutor update" later.
+.venv\Scripts\python tools\download_speech_model.py || echo Couldn't download the speech checker now: run "gtutor update" later.
 
 rem Put bin\ on the user PATH so "gtutor" starts the app from any terminal.
 rem Read and write the raw registry value, so entries like %%USERPROFILE%%\... stay unexpanded.

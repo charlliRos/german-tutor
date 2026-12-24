@@ -127,33 +127,15 @@ The review covered UI, performance, learning, security and compatibility. Most l
 fixed; these are still open (all app-side):
 
 **UI**
-- Key options run into one long line that wraps at 80 columns: one option per line when there are many.
-- In "Choose a book", `s` restarts a book without asking; everywhere else `s` is harmless. Use another key and
-  ask "Sure?".
-- A Wi-Fi sharing problem is shown among the sound problems on every menu screen: keep it apart.
-- Some errors still show raw technical text; show a plain sentence and log the details.
-- "N content problems, run tools/validate_content.py" is shown to kids at start: show it only in the report.
-- Ctrl+C outside a prompt can close the whole app instead of just the activity.
-- The welcome doesn't mention `?` = don't know.
+- A few errors (the offline voice can't run, the speech checker can't start) still show the raw technical text in brackets; show a plain sentence and log the details.
 - On Linux, typing during audio is echoed and then thrown away.
-- Small: an "almost" verb answer shows a red panel; titles measure width with `len()`; an empty duel answer gives no
-  hint; no plain/screen-reader mode (spinners, cleared scroll-back).
 
 **Performance** (nothing urgent)
-- The voice and speech checker load after the name is typed (~3 s until the first word): load them in the
-  background while the name is chosen.
+- The voice and speech checker load after the name is typed (~3 s until the first word). Not loaded earlier because the voice depends on the class chosen (German or Chinese).
 - The German content load takes ~3 s each start (measured 2026-12-22, was 4.4 s before caching `normalize`): it now loads
   in the background while the kid picks a class and a name, and is skipped for OSN. Caching the result on disk would
   remove the rest.
-- Looking up words with the same English meaning scans all 8,400 words (52 ms after a wrong answer): index it once.
-- Wi-Fi announcements can reach 14 KB: send challenges only when they change.
-- The speech cache is never emptied in a session: cap it.
-- Reading the journal reads the whole file: read only its end.
-
-**Compatibility**
-- `setup.bat` still stops completely if one download fails; `setup.sh` no longer does.
-- `setup.bat` and `setup.sh` check for Python 3.10+ (the real minimum: the picture library needs it), but not for 64-bit.
-- When input isn't a real terminal (PowerShell ISE, Git Bash), paste blocking is silently off: warn.
+- Wi-Fi announcements can reach 14 KB. Kept on purpose: the whole state is sent again and again so a lost packet never matters (it fits one UDP packet).
 
 **Security**
 - Kids on the Wi-Fi aren't authenticated: anyone on the same network could pretend to be one of them (documented in
@@ -161,11 +143,8 @@ fixed; these are still open (all app-side):
 - "Only the local network" accepts any private address, not just this network: accept only the own subnet.
 - The voice and speech model downloads (German and Chinese) are checked against pinned SHA-256 values (`tools/download_voice.py`).
 - Libraries aren't pinned to exact versions with hashes; updates trust GitHub completely (no signed commits).
-- The translation journal is kept forever: document it, or cap it.
-- The voice name from config.json isn't checked before it becomes a file path.
 
 **Learning**
-- Extra practice on a word that isn't due resets it to box 1 on a miss: lower it one box instead.
 - Short English prompts for small words are ambiguous ("just, once" for *mal*): use the example sentence with a gap.
 
 ---
@@ -175,7 +154,7 @@ fixed; these are still open (all app-side):
 - Two parts of the learning design aren't built: the **discrimination card** for words that get confused with
   each other (leech ladder step 2), and turning phrases from a writing task's model answer into **gap cards** for
   the next days.
-- English matching doesn't know irregular plurals (child / children).
+- English matching doesn't know irregular plurals (child / children). Kept: `tests/vectors/text_scorer.json` pins it as a stated limit shared with the other scorer implementations; change both together.
 - A **code-signing certificate** (about €25–70 a year) would let the offline speech checker (Vosk) run under
   Smart App Control too; today the Windows speech recognizer is the fallback. Declined for now (free fixes chosen).
 - The app needs Python and numpy to start at all; if a policy ever blocked numpy, it couldn't run.

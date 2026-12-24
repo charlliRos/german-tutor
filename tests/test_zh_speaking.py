@@ -1,5 +1,4 @@
 """Chinese speaking practice: the words are checked, the tones are not, and nothing moves in the review schedule."""
-import contextlib
 import copy
 import io
 import random

@@ -11,7 +11,7 @@ from unittest import mock
 
 from app import attempts, main
 from app.answers import CORRECT, WRONG
-from app.osn import content, exam, lesson, menu, placement, schedule
+from app.osn import exam, lesson, menu, placement, schedule
 from app.osn.ask import Result
 from app.osn.content import load_subject
 from app.profile import Profile
