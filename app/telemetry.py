@@ -21,9 +21,10 @@ import time
 import urllib.error
 import urllib.request
 import uuid
-from datetime import date, datetime, timezone
+from datetime import date
 from pathlib import Path
 
+from .attempts import _now  # one clock stamp for both logs
 from .config import ROOT
 
 SETTINGS_FILE = ROOT / "analytics.json"            # this computer's own settings (never committed)
@@ -54,10 +55,6 @@ def server_settings() -> tuple[str, str] | None:
     url = os.environ.get("GTUTOR_ANALYTICS_URL") or own.get("url") or shipped.get("url") or ""
     key = os.environ.get("GTUTOR_ANALYTICS_KEY") or own.get("key") or shipped.get("key") or ""
     return (str(url).rstrip("/"), str(key)) if url and key else None
-
-
-def _now() -> str:
-    return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
 def _app_version() -> str:

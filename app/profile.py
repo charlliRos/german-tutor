@@ -17,6 +17,17 @@ JOURNAL_KEEP = 1500
 _WINDOWS_DEVICES = {"con", "prn", "aux", "nul", *(f"com{n}" for n in range(1, 10)), *(f"lpt{n}" for n in range(1, 10))}
 
 
+def day_streak(days: set[str], today: date, open_today: bool = True) -> int:
+    """Days in a row ending today, or (open_today) ending yesterday when today isn't done yet. The one place every
+    streak (German, Chinese, OSN) is counted."""
+    d = today if today.isoformat() in days or not open_today else today - timedelta(days=1)
+    n = 0
+    while d.isoformat() in days:
+        n += 1
+        d -= timedelta(days=1)
+    return n
+
+
 class Profile:
     def __init__(self, path: Path, data: dict):
         self.path = path
@@ -201,13 +212,7 @@ class Profile:
 
     def streak(self, today: date) -> int:
         """Consecutive practice days up to today (or yesterday, if today hasn't been practised yet)."""
-        days = {d for d, c in self.data["days"].items() if self.practised(c)}
-        d = today if today.isoformat() in days else today - timedelta(days=1)
-        n = 0
-        while d.isoformat() in days:
-            n += 1
-            d -= timedelta(days=1)
-        return n
+        return day_streak({d for d, c in self.data["days"].items() if self.practised(c)}, today)
 
     def chinese_days(self) -> set[str]:
         """Days with a finished Chinese lesson (kept apart from the German days)."""
@@ -216,12 +221,7 @@ class Profile:
 
     def chinese_streak(self, today: date) -> int:
         """Days in a row with a finished Chinese lesson (today may still be open)."""
-        days = self.chinese_days()
-        d = today if today.isoformat() in days else today - timedelta(days=1)
-        n = 0
-        while d.isoformat() in days:
-            n, d = n + 1, d - timedelta(days=1)
-        return n
+        return day_streak(self.chinese_days(), today)
 
     def add_journal(self, entry: dict) -> None:
         self.journal_path.parent.mkdir(parents=True, exist_ok=True)

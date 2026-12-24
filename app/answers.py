@@ -153,7 +153,14 @@ def _canon(text: str) -> str:
     return " ".join(out)
 
 
+_IRREGULAR_SINGULAR = {"children": "child", "men": "man", "women": "woman", "people": "person", "feet": "foot",
+                       "teeth": "tooth", "mice": "mouse", "geese": "goose", "lives": "life", "wives": "wife",
+                       "knives": "knife", "leaves": "leaf", "halves": "half", "wolves": "wolf", "shelves": "shelf"}
+
+
 def _singular(word: str) -> str:
+    if word in _IRREGULAR_SINGULAR:
+        return _IRREGULAR_SINGULAR[word]
     if word.endswith("ies") and len(word) > 4:
         return word[:-3] + "y"
     if word.endswith(("ches", "shes", "sses", "xes")):

@@ -6,7 +6,7 @@ dependencies. **The test vectors in [`tests/vectors/text_scorer.json`](../tests/
 contract.** An implementation is correct when it passes all of them. `tests/test_text_scorer_vectors.py` runs
 them against this app.
 
-Scorer version: `gtutor.answers/5` (the `grader` field in the answer log). Bump it when a verdict changes.
+Scorer version: `gtutor.answers/6` (the `grader` field in the answer log). Bump it when a verdict changes.
 Version 2 (2026-09-25): a German noun typed in lower case is `almost`, no longer `correct`.
 Version 3 (2026-09-26): English answers accept British/American spelling and contractions, and get
 `almost` for the other number, one or two extra words, or another word order (step 3b, 4–5).
@@ -15,6 +15,7 @@ one is a right meaning (step 3b, 4a).
 Version 5 (2026-09-29): German capitals are judged as in de-tutor and DARES text_tolerant/1 (owner's decision):
 any capital difference from the item, other than a capital or small first letter or ALL CAPS, is `almost`
 ("DIE Brücke", "DAS CAFé", "die Email" for "die E-Mail"); before, only a noun typed small was (step 3a, 2).
+Version 6 (2026-12-24): the common irregular plurals (child / children, man / men, …) count as the other number: `almost`, like dogs / dog.
 
 ## Verdicts
 
@@ -113,7 +114,7 @@ nouns: without its article) is in `real`, the verdict is `wrong` with the messag
    unless the answer without its prefix is in `real`.
 6. **Near misses** → `almost`, unless the answer adds a negation (not, no, never …) that the meaning doesn't
    have, or contains "or"/"and" (listed guesses): the same words with a regular singular/plural difference
-   (dogs for dog; irregular plurals like child/children are not recognised); all the expected words plus one or
+   (dogs for dog; and the common irregular pairs child/children, man/men, woman/women, person/people, foot/feet, tooth/teeth, mouse/mice, goose/geese, life/lives, wife/wives, knife/knives, leaf/leaves, half/halves, wolf/wolves, shelf/shelves); all the expected words plus one or
    two more; the same two or more words in another order.
 7. Otherwise → `wrong`.
 

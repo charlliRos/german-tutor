@@ -16,11 +16,12 @@ The caller decides what is saved: in the teacher preview osn is a copy and nothi
 from __future__ import annotations
 
 import random
-from datetime import date, timedelta
+from datetime import date
 
 from rich.markup import escape
 
 from .. import srs, ui
+from ..profile import day_streak
 from ..mascot import celebration
 from .content import Subject
 
@@ -47,11 +48,7 @@ def finish_lesson(osn: dict, today: date) -> None:
 
 def streak(osn: dict, today: date) -> int:
     """Days in a row with a finished lesson, ending today (0 if today's isn't finished)."""
-    days = set(osn.get("lesson_days") or [])
-    n = 0
-    while (today - timedelta(days=n)).isoformat() in days:
-        n += 1
-    return n
+    return day_streak(set(osn.get("lesson_days") or []), today, open_today=False)
 
 
 def bare_name(subject: Subject) -> str:

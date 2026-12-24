@@ -138,7 +138,6 @@ fixed; these are still open (all app-side):
 
 ## 4. Smaller open items
 
-- English matching doesn't know irregular plurals (child / children). Kept: `tests/vectors/text_scorer.json` pins it as a stated limit shared with the other scorer implementations; change both together.
 - A **code-signing certificate** (about €25–70 a year) would let the offline speech checker (Vosk) run under
   Smart App Control too; today the Windows speech recognizer is the fallback. Declined for now (free fixes chosen).
 - The app needs Python and numpy to start at all; if a policy ever blocked numpy, it couldn't run.
