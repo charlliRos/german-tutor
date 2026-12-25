@@ -5,7 +5,9 @@ from the German course. Only the first answer of a day moves a word's box.
 """
 from __future__ import annotations
 
+import time
 from collections.abc import Callable
+from contextlib import contextmanager
 from dataclasses import dataclass, field
 from datetime import date
 
@@ -21,6 +23,9 @@ from .words import Word
 NEW_PER_DAY = 8     # new words on the first days (config "zh_new_words")
 NEW_MAX = 12        # ... one more every 3 days practised, up to this many (config "zh_new_words_max")
 FOLLOW_UPS = 2      # a new word is asked again this many times in other ways, later in the same lesson
+MAX_ROUNDS = 10     # most times the lesson goes through its words to fill the day's minutes
+IDLE_CAP = 120      # seconds: a longer wait at one question is time away, not practice
+PART_CAP = 600      # ... the same for a whole grammar review, story or exam part
 MAX_TRIES = 5   # a missed word comes back at most this often in one lesson
 CHOICES = 4
 GRADER = "zh-v1"
@@ -36,6 +41,7 @@ class ZhContext:
     audio: object = None
     clock: Callable[[], date] | None = None  # the day a finished lesson counts for (None: today)
     last: dict = field(default_factory=dict)  # extra facts about the last answer, for its log line
+    timer: Callable[[], float] = time.monotonic  # seconds, to measure the lesson
 
 
 def state(profile) -> dict:
@@ -364,6 +370,43 @@ def celebrate(ctx: ZhContext) -> None:
     ui.keys({"": "see today's results"})
 
 
+@contextmanager
+def timed(ctx: ZhContext, counts: dict, cap: int = IDLE_CAP):
+    """Add the time spent inside to the day's practice seconds."""
+    began = ctx.timer()
+    try:
+        yield
+    finally:
+        counts["seconds"] = counts.get("seconds", 0) + round(min(ctx.timer() - began, cap))
+
+
+def fill_time(ctx: ZhContext, words: list[Word], counts: dict) -> None:
+    """The lesson's words again until the day's minutes are used (roughly: the question on screen is finished),
+    so the lesson is as long with many words as with few. Each round has another order, and each word is asked in
+    another way than the time before. Practice only: the first answer of the day has already moved the box."""
+    goal = 60 * srs.session_minutes({**config.DEFAULTS, **ctx.settings}, ctx.profile.data, ctx.today)
+    before: dict[str, str] = {}
+    for n in range(2, int(ctx.settings.get("zh_lesson_max_rounds", MAX_ROUNDS)) + 1):
+        order = list(words)
+        ctx.rng.shuffle(order)
+        for word in order:
+            if counts.get("seconds", 0) >= goal:
+                return
+            box = state(ctx.profile)["words"].get(word.id, {}).get("box", 0)
+            kinds = kinds_for(ctx, word, max(box, 2))
+            kind = ctx.rng.choice([k for k in kinds if k != before.get(word.id)] or kinds)
+            before[word.id] = kind
+            heading = f"Practice round {n} · {int(counts.get('seconds', 0) // 60)} of about {goal // 60} minutes"
+            try:
+                with timed(ctx, counts):
+                    outcome = ask(ctx, word, kind, heading)
+            except ui.QuitSession as stop:
+                if hasattr(stop, "outcome"):
+                    _answer(ctx, word, kind, stop.outcome, False, "zh.lesson")
+                raise
+            _answer(ctx, word, kind, outcome, False, "zh.lesson")
+
+
 def run_lesson(ctx: ZhContext) -> None:
     bonus = bool(day_counts(ctx).get("done"))  # today's lesson is finished: a second one gives other words
     if bonus:
@@ -374,6 +417,7 @@ def run_lesson(ctx: ZhContext) -> None:
     ctx.rng.shuffle(due)
     practice_ids = {w.id for w in more}
     queue = [(w, False, None) for w in due + more] + [(w, True, None) for w in new]
+    words = due + more + new
     if not queue:
         ui.console.print("[good]Nothing is due. Come back tomorrow![/]")
         if bonus:  # nothing left that was not asked today: no second helping of stories and exams
@@ -381,18 +425,21 @@ def run_lesson(ctx: ZhContext) -> None:
             return
     tries: dict[str, int] = {}
     done = 0
+    today = day_counts(ctx)
     while queue:
         word, is_new, forced = queue.pop(0)
         heading = f"Question {done + 1} of {done + 1 + len(queue)}"
         first = word.id not in tries
         if is_new and first:
-            show_card(ctx, word, heading)
+            with timed(ctx, today):
+                show_card(ctx, word, heading)
             day_counts(ctx)["new"] += 1
         box = state(ctx.profile)["words"].get(word.id, {}).get("box", 0)
         kind = forced or kind_for(ctx, word, box)
         stopped = None
         try:
-            outcome = ask(ctx, word, kind, heading)
+            with timed(ctx, today):
+                outcome = ask(ctx, word, kind, heading)
         except ui.QuitSession as stop:
             if not hasattr(stop, "outcome"):
                 if is_new and first:
@@ -418,8 +465,12 @@ def run_lesson(ctx: ZhContext) -> None:
     day_counts(ctx)["done"] = True
     ctx.profile.save()
     from . import daily, grammar  # they build on this module
-    grammar.review(ctx)
-    daily.extras(ctx)
+    with timed(ctx, today, PART_CAP):
+        grammar.review(ctx)
+    with timed(ctx, today, PART_CAP):
+        daily.extras(ctx)
+    if not bonus:  # a second lesson is a voluntary extra and stays short
+        fill_time(ctx, words, today)  # the day is already marked done: quitting here keeps it
     celebrate(ctx)
     ui.console.print(f"[good]Lesson done![/] {counts['right']} of {counts['answered']} right the first time. "
                      f"Days in a row: {streak(ctx.profile, ctx.today)}")

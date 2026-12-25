@@ -81,7 +81,7 @@ class Lesson(unittest.TestCase):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         self.profile = Profile(Path(folder.name) / "kid.json", {"name": "Kid", "days": {}, "words": {}})
-        self.ctx = lesson.ZhContext({"zh_new_words": 3}, words.load(), self.profile, random.Random(1), TODAY,
+        self.ctx = lesson.ZhContext({"zh_new_words": 3, "zh_lesson_max_rounds": 1}, words.load(), self.profile, random.Random(1), TODAY,
                                     audio=types.SimpleNamespace(can_speak=False, can_record=False))
         quiet = mock.patch.object(ui, "console", Console(file=io.StringIO(), theme=ui.THEME))
         quiet.start()
@@ -174,6 +174,65 @@ class Lesson(unittest.TestCase):
             self.assertEqual(len(found), 1 + lesson.FOLLOW_UPS)
             self.assertEqual(len(set(found)), len(found))  # three different ways
         self.assertTrue(all(s["box"] == 1 and s["right"] == 1 for s in lesson.state(self.profile)["words"].values()))
+
+    def clock(self, seconds_per_question):
+        """A lesson clock that moves only when a question is answered; returns the answer function."""
+        now, asked = [0.0], []
+        self.ctx.timer = lambda: now[0]
+        del self.ctx.settings["zh_lesson_max_rounds"]  # the shipped value
+
+        def answer(word, kind):
+            now[0] += seconds_per_question
+            asked.append((word.id, kind))
+            return CORRECT
+        return asked, answer
+
+    def test_practice_goes_on_until_the_days_minutes_are_used(self):
+        asked, answer = self.clock(100)
+        self.play(answer)
+        self.assertEqual(len(asked), 24)  # 40 minutes; the word round alone is 9
+        for word_id in {i for i, _ in asked}:
+            later = [k for i, k in asked if i == word_id][3:]
+            self.assertTrue(all(a != b for a, b in zip(later, later[1:])), later)  # never the same way twice running
+        state = lesson.state(self.profile)
+        self.assertTrue(all(s["box"] == 1 and s["right"] == 1 for s in state["words"].values()))  # practice only
+        self.assertEqual(state["days"][TODAY.isoformat()]["answered"], 3)
+
+    def test_the_lesson_takes_the_same_time_however_many_words_are_known(self):
+        later = (TODAY + timedelta(days=1)).isoformat()
+        for known in (60, 600):
+            self.profile.data.pop("zh", None)
+            for w in self.ctx.words[:known]:
+                lesson.state(self.profile)["words"][w.id] = {**srs.new_state(), "box": 3, "due": later}
+            for n in range(1, 301):
+                lesson.state(self.profile)["days"][(TODAY - timedelta(days=n)).isoformat()] = {"done": True}
+            asked, answer = self.clock(8)
+            self.ctx.settings["zh_lesson_max_rounds"] = lesson.MAX_ROUNDS
+            with mock.patch.object(daily, "extras"):  # stories and exams ask for typing
+                self.play(answer)
+            self.assertEqual(len(asked), 40 * 60 // 8, known)
+
+    def test_a_few_words_are_not_repeated_without_end(self):
+        asked, answer = self.clock(1)
+        self.play(answer)
+        self.assertEqual(len(asked), 9 + 3 * (lesson.MAX_ROUNDS - 1))
+
+    def test_time_away_from_the_keyboard_is_not_practice(self):
+        asked, answer = self.clock(3600)
+        self.play(answer)
+        self.assertEqual(lesson.state(self.profile)["days"][TODAY.isoformat()]["seconds"], 20 * lesson.IDLE_CAP)
+
+    def test_quitting_in_the_extra_practice_keeps_the_day(self):
+        asked, answer = self.clock(1)
+
+        def quitting(word, kind):
+            if len(asked) >= 9:
+                raise ui.QuitSession
+            return answer(word, kind)
+
+        with self.assertRaises(ui.QuitSession):
+            self.play(quitting)
+        self.assertEqual(lesson.streak(self.profile, TODAY), 1)
 
     def test_new_words_a_day_grow_every_three_days_up_to_the_limit(self):
         self.ctx.settings.update(zh_new_words=8, zh_new_words_max=10)

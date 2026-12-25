@@ -30,7 +30,9 @@ reviews: meaning, character, pinyin typed with tone numbers like `ni3 hao3`, lis
 practice, grammar, stories, exam practice, word cards, progress, writing and speaking practice. There are 91 grammar points; each of the six levels
 also has 5 short stories, one serial reader of 8 chapters and three practice exams of 30 questions. The exams are in the HSK style but are
 not official papers: no pictures, no handwriting. Grammar already studied is reviewed with 2 questions at the end of
-the daily lesson. A kid who finishes the day's lesson and wants more can start another one the same day: it brings a new
+the daily lesson. Then the day's words are practised again, asked in different ways, until the lesson has taken about the
+day's minutes (`session_minutes`, 40), however many words the kid knows; with only a few words it ends sooner (at most
+`zh_lesson_max_rounds` times through). Only the first answer of the day moves a word's review date. A kid who finishes the day's lesson and wants more can start another one the same day: it brings a new
 batch of words and other known words, and nothing asked earlier that day comes back (the days in a row and the review schedule don't change). Each word has an example sentence, used on its card and in fill-the-gap and listening questions.
 Once a kid knows 40 words the daily lesson also brings a story, which comes back after 1, 3, 7, 16 and 35 days (read
 again or heard), and from 150 words five practice-exam questions. Words are played from real recordings; sentences are read by the computer voice. **Speaking practice** (menu 9) uses the words already learned
