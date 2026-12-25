@@ -99,6 +99,18 @@ def review(ctx) -> None:
         ask(ctx, point, item, f"Grammar review {n} of {min(IN_LESSON, len(pool))}")
 
 
+def todays_point(ctx) -> None:
+    """One point in the daily lesson: one that is due, else the next new one, from the lowest level up to one
+    above the level of the words."""
+    from . import daily  # it builds on the lesson, which builds on this module
+    top = daily.level(ctx) + 1
+    point = next_point(ctx, sorted((p for p in quiz.content("grammar") if p["level"] <= top), key=lambda p: p["level"]))
+    if point:
+        explain(ctx, point)
+        practise(ctx, point)
+        ui.keys({"": "next"})
+
+
 def run(ctx) -> None:
     points = quiz.content("grammar")
     level = quiz.level_menu(ctx, "Grammar", points, states(ctx), "studied")

@@ -9,7 +9,7 @@ import time
 from collections.abc import Callable
 from contextlib import contextmanager
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, timedelta
 
 from rich.markup import escape
 from rich.panel import Panel
@@ -20,10 +20,13 @@ from ..answers import ALMOST, CORRECT, WRONG
 from . import flags, hanzi, pinyin, recordings
 from .words import Word
 
+KNOWN_WORDS = 200   # first words of the list a kid already knows on starting (config "zh_known_words")
+KNOWN_BOX = 2
+KNOWN_SPREAD = 20   # their first reviews are spread over this many days
 NEW_PER_DAY = 8     # new words on the first days (config "zh_new_words")
 NEW_MAX = 12        # ... one more every 3 days practised, up to this many (config "zh_new_words_max")
 FOLLOW_UPS = 2      # a new word is asked again this many times in other ways, later in the same lesson
-MAX_ROUNDS = 10     # most times the lesson goes through its words to fill the day's minutes
+MAX_ROUNDS = 3      # most times the lesson goes through its words (config "zh_lesson_max_rounds")
 IDLE_CAP = 120      # seconds: a longer wait at one question is time away, not practice
 PART_CAP = 600      # ... the same for a whole grammar review, story or exam part
 MAX_TRIES = 5   # a missed word comes back at most this often in one lesson
@@ -58,6 +61,20 @@ def streak(profile, today: date) -> int:
 
 def day_counts(ctx: ZhContext) -> dict:
     return state(ctx.profile)["days"].setdefault(ctx.today.isoformat(), {"new": 0, "answered": 0, "right": 0})
+
+
+def start_known(ctx: ZhContext) -> None:
+    """Once for each kid: the first words of the list count as known already (the kids are past the beginning).
+    They are reviewed like any other known word, so one that isn't known after all drops back and is practised.
+    Words the kid had started keep their own state."""
+    zh = state(ctx.profile)
+    if "known" in zh:
+        return
+    zh["known"] = int(ctx.settings.get("zh_known_words", KNOWN_WORDS))
+    for i, word in enumerate(ctx.words[:zh["known"]]):
+        due = ctx.today + timedelta(days=i % KNOWN_SPREAD)
+        zh["words"].setdefault(word.id, {**srs.new_state(), "box": KNOWN_BOX, "due": due.isoformat()})
+    ctx.profile.save()
 
 
 def follow_up_kinds(ctx: ZhContext, word: Word) -> list[str]:
@@ -380,10 +397,11 @@ def timed(ctx: ZhContext, counts: dict, cap: int = IDLE_CAP):
         counts["seconds"] = counts.get("seconds", 0) + round(min(ctx.timer() - began, cap))
 
 
-def fill_time(ctx: ZhContext, words: list[Word], counts: dict) -> None:
-    """The lesson's words again until the day's minutes are used (roughly: the question on screen is finished),
-    so the lesson is as long with many words as with few. Each round has another order, and each word is asked in
-    another way than the time before. Practice only: the first answer of the day has already moved the box."""
+def practise_again(ctx: ZhContext, words: list[Word], counts: dict) -> None:
+    """The lesson's words again, for a lesson of about the day's minutes: it stops after MAX_ROUNDS times through,
+    or sooner once those minutes are used, so it doesn't grow with the words known. Each round has another order,
+    and each word is asked in another way than the time before. Practice only: the first answer of the day has
+    already moved the box."""
     goal = 60 * srs.session_minutes({**config.DEFAULTS, **ctx.settings}, ctx.profile.data, ctx.today)
     before: dict[str, str] = {}
     for n in range(2, int(ctx.settings.get("zh_lesson_max_rounds", MAX_ROUNDS)) + 1):
@@ -396,7 +414,7 @@ def fill_time(ctx: ZhContext, words: list[Word], counts: dict) -> None:
             kinds = kinds_for(ctx, word, max(box, 2))
             kind = ctx.rng.choice([k for k in kinds if k != before.get(word.id)] or kinds)
             before[word.id] = kind
-            heading = f"Practice round {n} · {int(counts.get('seconds', 0) // 60)} of about {goal // 60} minutes"
+            heading = f"Practice round {n}"
             try:
                 with timed(ctx, counts):
                     outcome = ask(ctx, word, kind, heading)
@@ -467,10 +485,13 @@ def run_lesson(ctx: ZhContext) -> None:
     from . import daily, grammar  # they build on this module
     with timed(ctx, today, PART_CAP):
         grammar.review(ctx)
+    if not bonus:
+        with timed(ctx, today, PART_CAP):
+            grammar.todays_point(ctx)
     with timed(ctx, today, PART_CAP):
         daily.extras(ctx)
     if not bonus:  # a second lesson is a voluntary extra and stays short
-        fill_time(ctx, words, today)  # the day is already marked done: quitting here keeps it
+        practise_again(ctx, words, today)  # the day is already marked done: quitting here keeps it
     celebrate(ctx)
     ui.console.print(f"[good]Lesson done![/] {counts['right']} of {counts['answered']} right the first time. "
                      f"Days in a row: {streak(ctx.profile, ctx.today)}")

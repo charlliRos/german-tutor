@@ -62,7 +62,8 @@ DEFAULTS = {
     "show_content_problems": False,  # True: say at start how many content problems there are (for the teacher)
     "zh_voice": "zh_CN-huayan-medium",
     "zh_speed": 1.15,
-    "zh_lesson_max_rounds": 10,  # the Chinese lesson repeats its words until session_minutes, at most this often
+    "zh_lesson_max_rounds": 3,   # most times the Chinese lesson goes through its words (stops at session_minutes)
+    "zh_known_words": 200,       # a kid starts the Chinese class with this many first words counted as known
     "zh_new_words": 8,           # new Chinese words a day to begin with; one more every 3 days practised ...
     "zh_new_words_max": 12,      # ... up to this many
     # "auto": the offline Piper voice, or the computer's own German voice if Piper can't run here (e.g. Windows

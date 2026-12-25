@@ -99,7 +99,8 @@ class Lesson(unittest.TestCase):
         def quiz(ctx, word, kind, heading):
             return answer(word, kind)
         with mock.patch.object(lesson, "ask", side_effect=quiz), \
-                mock.patch.object(lesson, "show_card"), mock.patch.object(ui, "keys", return_value=""):
+                mock.patch.object(lesson, "show_card"), mock.patch.object(ui, "keys", return_value=""), \
+                mock.patch.object(grammar, "todays_point"):  # it asks for typing
             lesson.run_lesson(self.ctx)
 
     def test_a_finished_lesson_ends_with_the_fritz_and_pip_party_page(self):
@@ -179,7 +180,7 @@ class Lesson(unittest.TestCase):
         """A lesson clock that moves only when a question is answered; returns the answer function."""
         now, asked = [0.0], []
         self.ctx.timer = lambda: now[0]
-        del self.ctx.settings["zh_lesson_max_rounds"]  # the shipped value
+        self.ctx.settings.pop("zh_lesson_max_rounds", None)  # the shipped value
 
         def answer(word, kind):
             now[0] += seconds_per_question
@@ -187,10 +188,11 @@ class Lesson(unittest.TestCase):
             return CORRECT
         return asked, answer
 
-    def test_practice_goes_on_until_the_days_minutes_are_used(self):
+    def test_the_words_come_round_again_until_the_days_minutes_are_used(self):
         asked, answer = self.clock(100)
+        self.ctx.settings["session_minutes"] = 20
         self.play(answer)
-        self.assertEqual(len(asked), 24)  # 40 minutes; the word round alone is 9
+        self.assertEqual(len(asked), 12)  # 20 minutes; the word round alone is 9
         for word_id in {i for i, _ in asked}:
             later = [k for i, k in asked if i == word_id][3:]
             self.assertTrue(all(a != b for a, b in zip(later, later[1:])), later)  # never the same way twice running
@@ -198,29 +200,31 @@ class Lesson(unittest.TestCase):
         self.assertTrue(all(s["box"] == 1 and s["right"] == 1 for s in state["words"].values()))  # practice only
         self.assertEqual(state["days"][TODAY.isoformat()]["answered"], 3)
 
-    def test_the_lesson_takes_the_same_time_however_many_words_are_known(self):
+    def test_the_lesson_does_not_grow_with_the_words_known(self):
         later = (TODAY + timedelta(days=1)).isoformat()
-        for known in (60, 600):
+        for known in (200, 1500):
             self.profile.data.pop("zh", None)
             for w in self.ctx.words[:known]:
                 lesson.state(self.profile)["words"][w.id] = {**srs.new_state(), "box": 3, "due": later}
             for n in range(1, 301):
                 lesson.state(self.profile)["days"][(TODAY - timedelta(days=n)).isoformat()] = {"done": True}
-            asked, answer = self.clock(8)
-            self.ctx.settings["zh_lesson_max_rounds"] = lesson.MAX_ROUNDS
+            asked, answer = self.clock(10)
             with mock.patch.object(daily, "extras"):  # stories and exams ask for typing
                 self.play(answer)
-            self.assertEqual(len(asked), 40 * 60 // 8, known)
+            self.assertLessEqual(len(asked), 40 * 60 // 10, known)
 
-    def test_a_few_words_are_not_repeated_without_end(self):
+    def test_the_words_are_gone_through_at_most_three_times(self):
         asked, answer = self.clock(1)
         self.play(answer)
         self.assertEqual(len(asked), 9 + 3 * (lesson.MAX_ROUNDS - 1))
+        asked.clear()
+        self.play(answer)  # a second lesson is short
+        self.assertEqual(len(asked), 9)
 
     def test_time_away_from_the_keyboard_is_not_practice(self):
         asked, answer = self.clock(3600)
         self.play(answer)
-        self.assertEqual(lesson.state(self.profile)["days"][TODAY.isoformat()]["seconds"], 20 * lesson.IDLE_CAP)
+        self.assertEqual(lesson.state(self.profile)["days"][TODAY.isoformat()]["seconds"], 15 * lesson.IDLE_CAP)
 
     def test_quitting_in_the_extra_practice_keeps_the_day(self):
         asked, answer = self.clock(1)
@@ -517,7 +521,7 @@ class Menu(unittest.TestCase):
 
     def test_progress_and_leaving(self):
         _, printed = self.run_menu(["7", "", ""])
-        self.assertIn("HSK 1: 0 started", printed)
+        self.assertIn("HSK 1: 200 started", printed)
         self.assertIn("8 new", printed)
 
     def test_word_cards(self):
@@ -655,6 +659,14 @@ class Study(unittest.TestCase):
             grammar.states(self.ctx)[point["id"]] = {}
             grammar.review(self.ctx)
         self.assertEqual([c.args[1]["id"] for c in ask.call_args_list], [point["id"]] * grammar.IN_LESSON)
+
+    def test_the_daily_lesson_teaches_one_grammar_point_after_another(self):
+        with mock.patch.object(grammar, "explain") as explain, mock.patch.object(grammar, "ask", return_value=True), \
+                mock.patch.object(ui, "keys", return_value=""):
+            grammar.todays_point(self.ctx)
+            grammar.todays_point(self.ctx)
+        taught = [c.args[1] for c in explain.call_args_list]
+        self.assertEqual([p["id"] for p in taught], [p["id"] for p in quiz.content("grammar")[:2]])
 
     def test_put_in_order(self):
         with mock.patch.object(ui, "ask", side_effect=["1 1", "?"]):

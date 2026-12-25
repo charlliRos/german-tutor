@@ -196,6 +196,7 @@ def run(profile, settings: dict, audio, today: date | None = None, after=lambda:
     """The menu until the kid leaves. after(): called after each activity (to tell the others on the Wi-Fi)."""
     ctx = lesson.ZhContext(settings, words.load(), profile, random.Random(), today or date.today(), audio=audio,
                            clock=None if today else date.today)
+    lesson.start_known(ctx)
     message = ""
     while True:
         ctx.today = today or date.today()  # the last activity may have run past midnight
