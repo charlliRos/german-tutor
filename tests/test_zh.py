@@ -135,11 +135,11 @@ class Lesson(unittest.TestCase):
         self.assertEqual(len(asked), 12)  # per word: the first question, the miss again, two follow-ups
         self.assertTrue(all(s["box"] == 1 and s["wrong"] == 1 for s in lesson.state(self.profile)["words"].values()))
 
-    def test_the_lesson_is_as_long_as_the_german_warm_up(self):
-        from app import srs
-        self.assertEqual(lesson.lesson_size(self.ctx), srs.warmup_size(
-            {**config.DEFAULTS}, srs.session_minutes(config.DEFAULTS, {}, TODAY), srs.DEFAULT_SECONDS, 0))
-        self.assertGreaterEqual(lesson.lesson_size(self.ctx), 45)
+    def test_a_lesson_has_the_same_number_of_words_every_day(self):
+        self.assertEqual(lesson.lesson_size(self.ctx), 90)
+        for n in range(1, 301):
+            lesson.state(self.profile)["days"][(TODAY - timedelta(days=n)).isoformat()] = {"done": True}
+        self.assertEqual(lesson.lesson_size(self.ctx), 90)
 
     def test_known_words_that_are_not_due_fill_the_lesson_and_keep_their_box(self):
         states = lesson.state(self.profile)["words"]

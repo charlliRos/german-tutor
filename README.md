@@ -30,7 +30,7 @@ count as known from the start, `zh_known_words` in `config.json`; then 8 new wor
 reviews: meaning, character, pinyin typed with tone numbers like `ni3 hao3`, listening, measure words), tone
 practice, grammar, stories, exam practice, word cards, progress, writing and speaking practice. There are 91 grammar points; each of the six levels
 also has 5 short stories, one serial reader of 8 chapters and three practice exams of 30 questions. The exams are in the HSK style but are
-not official papers: no pictures, no handwriting. The daily lesson is made for about 40 minutes: after the words it reviews grammar already studied,
+not official papers: no pictures, no handwriting. The daily lesson is made for about 40 minutes: after its 90 words (`zh_lesson_words`) it reviews grammar already studied,
 teaches one grammar point, brings a story and exam questions, and practises the day's words again in other ways (at
 most `zh_lesson_max_rounds` times through, and no longer once `session_minutes` are used, so it doesn't grow with the
 words known). Only the first answer of the day moves a word's review date. A kid who finishes the day's lesson and wants more can start another one the same day: it brings a new

@@ -23,6 +23,7 @@ from .words import Word
 KNOWN_WORDS = 200   # first words of the list a kid already knows on starting (config "zh_known_words")
 KNOWN_BOX = 2
 KNOWN_SPREAD = 20   # their first reviews are spread over this many days
+LESSON_WORDS = 90   # words in a daily lesson (config "zh_lesson_words")
 NEW_PER_DAY = 8     # new words on the first days (config "zh_new_words")
 NEW_MAX = 12        # ... one more every 3 days practised, up to this many (config "zh_new_words_max")
 FOLLOW_UPS = 2      # a new word is asked again this many times in other ways, later in the same lesson
@@ -89,13 +90,8 @@ def follow_up_kinds(ctx: ZhContext, word: Word) -> list[str]:
 
 
 def lesson_size(ctx: ZhContext) -> int:
-    """Words in today's lesson: what fits in the day's minutes at this kid's pace, growing slowly with the days
-    practised: the same rule as the German warm-up (srs.warmup_size), so the two classes are about as long."""
-    settings = {**config.DEFAULTS, **ctx.settings}
-    today = ctx.today.isoformat()
-    practised = sum(1 for d, c in state(ctx.profile)["days"].items() if d < today and c.get("done"))
-    return srs.warmup_size(settings, srs.session_minutes(settings, ctx.profile.data, ctx.today),
-                           attempts.seconds_per_item(ctx.profile, context_prefix="zh.lesson"), practised)
+    """Words in a lesson. The same every day, so the lesson doesn't grow with the words known."""
+    return int(ctx.settings.get("zh_lesson_words", LESSON_WORDS))
 
 
 def new_per_day(ctx: ZhContext) -> int:

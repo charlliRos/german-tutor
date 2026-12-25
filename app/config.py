@@ -22,9 +22,9 @@ DEFAULTS = {
     # Minutes a day (warm-up + reading): the warm-up holds as many questions as fit at the kid's own pace,
     # due words first; the rest waits for tomorrow. A kid's profile can have its own "session_minutes".
     "session_minutes": {"weekday": 40, "weekend": 40},
-    "warmup_start": 45,          # questions in the first warm-up (and never fewer)
-    "warmup_max": 200,           # most questions in a warm-up
-    "warmup_growth": 0.52,       # more questions per day practised (45 -> 200 in about 10 months of daily practice)
+    "warmup_start": 60,          # questions in the first warm-up (and never fewer)
+    "warmup_max": 100,           # most questions in a warm-up (keeps a lesson near 40 minutes)
+    "warmup_growth": 0.52,       # more questions per day practised (60 -> 100 in about 3 months of daily practice)
     "new_word_share": 0.25,      # part of the day's first warm-up that is new words
     "min_new_words": 3,          # at least this many new words per day, when the due reviews leave room
     "new_word_max": 10,          # at most this many new words per day (more are forgotten before they stick)
@@ -46,7 +46,7 @@ DEFAULTS = {
     "verbs_per_day": 2,          # new irregular verbs (past + perfect) from the books, in the first warm-up
     "reading_words_per_day": 16,  # key words of read paragraphs added to the day's first warm-up (new or known)
     "genders_per_day": 5,        # most new der/die/das cards per day (nouns already started), plus the due ones
-    "grammar_per_day": 6,        # grammar questions from real sentences in the day's first warm-up
+    "grammar_per_day": 12,       # grammar questions from real sentences in the day's first warm-up
     # Some warm-up questions about words already met use the word's example sentence instead:
     # fill the gap, or listen and type the sentence (shares of those questions; 0 = never).
     "sentence_tasks": {"gap": 0.2, "dictation": 0.1},
@@ -64,6 +64,7 @@ DEFAULTS = {
     "zh_speed": 1.15,
     "zh_lesson_max_rounds": 3,   # most times the Chinese lesson goes through its words (stops at session_minutes)
     "zh_known_words": 200,       # a kid starts the Chinese class with this many first words counted as known
+    "zh_lesson_words": 90,       # words in a Chinese daily lesson, however many the kid knows
     "zh_new_words": 8,           # new Chinese words a day to begin with; one more every 3 days practised ...
     "zh_new_words_max": 12,      # ... up to this many
     # "auto": the offline Piper voice, or the computer's own German voice if Piper can't run here (e.g. Windows

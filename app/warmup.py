@@ -1,6 +1,6 @@
 """Vocabulary warm-up: new-word cards, then a graded quiz with spaced repetition.
 
-The daily warm-up grows from `warmup_start` words to `warmup_max` over about a year of practice.
+The daily warm-up grows from `warmup_start` words to `warmup_max` over about three months of practice.
 It can be run again any time: later rounds that day are extra practice on words already started.
 """
 from __future__ import annotations
