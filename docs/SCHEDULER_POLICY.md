@@ -44,7 +44,7 @@ to the app, and to let a leech ask for another question type.
 | `session_minutes` | weekday 25, weekend 40 (per-learner override allowed) |
 | `warmup_share` | 0.6 of the minutes go to reviews and new items; the rest to reading and one exam part |
 | `seconds_per_item` | the median gap between answers in the learner's last 200 warm-up answers (gaps 2–120 s); 20 s until 20 gaps are known |
-| `warmup_min` / `warmup_max` | 10 / 100 items |
+| `warmup_min` / `warmup_max` | 10 / 120 items |
 
 Items today = the time budget ÷ seconds per item, within min and max. Order:
 1. **Due items first**, most overdue first, lower box first. Due items that don't fit **wait** (they keep
