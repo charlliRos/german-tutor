@@ -1,6 +1,6 @@
 """Vocabulary warm-up: new-word cards, then a graded quiz with spaced repetition.
 
-The daily warm-up grows from `warmup_start` words to `warmup_max` over about four months of practice.
+The daily warm-up grows from `warmup_start` words to `warmup_max` over about two months of practice.
 It can be run again any time: later rounds that day are extra practice on words already started.
 """
 from __future__ import annotations
@@ -567,6 +567,9 @@ def run_warmup(ctx) -> WarmupResult | None:
         resume.finishing_day(ctx)
     ctx.profile.count(ctx.today, warmups=1)
     ctx.profile.save()
+    if not_yet:  # bookmarked before the extras: stopping in them must not forget the missed words
+        resume.set_part(ctx, "repeats", {"words": [w.id for w in not_yet]})
+        ctx.profile.save()
     run_extras(ctx, result, first_today)
     repeat_missed(ctx, result, not_yet)
     return result

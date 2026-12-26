@@ -147,6 +147,15 @@ class ResumeRepeats(unittest.TestCase):
         self.assertIsNone(resume.today(self.ctx))
 
 
+    def test_stopping_in_the_extras_keeps_the_missed_words(self):
+        missed = []
+        with mock.patch("app.warmup.quiz", lambda ctx, word, *a, **k: missed.append(word.id) or WRONG), \
+                mock.patch("app.warmup.run_extras", side_effect=QuitSession), console.capture(), \
+                self.assertRaises(QuitSession):
+            warmup.run_warmup(self.ctx)
+        self.assertEqual(sorted(resume.part(self.ctx, "repeats")["words"]), sorted(set(missed)))
+
+
 class DueCardLimit(unittest.TestCase):
     """Verb and der/die/das reviews have a daily limit, so the lesson doesn't grow with the words known."""
 

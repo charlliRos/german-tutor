@@ -22,9 +22,9 @@ DEFAULTS = {
     # Minutes a day (warm-up + reading): the warm-up holds as many questions as fit at the kid's own pace,
     # due words first; the rest waits for tomorrow. A kid's profile can have its own "session_minutes".
     "session_minutes": {"weekday": 40, "weekend": 40},
-    "warmup_start": 60,          # questions in the first warm-up (and never fewer)
+    "warmup_start": 90,          # questions in the first warm-up (and never fewer)
     "warmup_max": 120,           # most questions in a warm-up (keeps a lesson near 40 minutes)
-    "warmup_growth": 0.52,       # more questions per day practised (60 -> 120 in about 4 months of daily practice)
+    "warmup_growth": 0.52,       # more questions per day practised (90 -> 120 in about 2 months of daily practice)
     "new_word_share": 0.25,      # part of the day's first warm-up that is new words
     "min_new_words": 3,          # at least this many new words per day, when the due reviews leave room
     "new_word_max": 10,          # at most this many new words per day (more are forgotten before they stick)
