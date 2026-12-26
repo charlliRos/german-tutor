@@ -393,35 +393,57 @@ def timed(ctx: ZhContext, counts: dict, cap: int = IDLE_CAP):
         counts["seconds"] = counts.get("seconds", 0) + round(min(ctx.timer() - began, cap))
 
 
-def practise_again(ctx: ZhContext, words: list[Word], counts: dict) -> None:
+def practise_again(ctx: ZhContext, mark: dict, words: dict[str, Word], counts: dict) -> None:
     """The lesson's words again, for a lesson of about the day's minutes: it stops after MAX_ROUNDS times through,
     or sooner once those minutes are used, so it doesn't grow with the words known. Each round has another order,
     and each word is asked in another way than the time before. Practice only: the first answer of the day has
     already moved the box."""
     goal = 60 * srs.session_minutes({**config.DEFAULTS, **ctx.settings}, ctx.profile.data, ctx.today)
-    before: dict[str, str] = {}
-    for n in range(2, int(ctx.settings.get("zh_lesson_max_rounds", MAX_ROUNDS)) + 1):
-        order = list(words)
-        ctx.rng.shuffle(order)
-        for word in order:
-            if counts.get("seconds", 0) >= goal:
+    repeats = mark.setdefault("repeats", {"round": 1, "left": [], "before": {}})
+    before = repeats["before"]
+    while counts.get("seconds", 0) < goal:
+        if not repeats["left"]:
+            if repeats["round"] >= int(ctx.settings.get("zh_lesson_max_rounds", MAX_ROUNDS)):
                 return
-            box = state(ctx.profile)["words"].get(word.id, {}).get("box", 0)
-            kinds = kinds_for(ctx, word, max(box, 2))
-            kind = ctx.rng.choice([k for k in kinds if k != before.get(word.id)] or kinds)
-            before[word.id] = kind
-            heading = f"Practice round {n}"
-            try:
-                with timed(ctx, counts):
-                    outcome = ask(ctx, word, kind, heading)
-            except ui.QuitSession as stop:
-                if hasattr(stop, "outcome"):
-                    _answer(ctx, word, kind, stop.outcome, False, "zh.lesson")
+            repeats["round"] += 1
+            repeats["left"] = [i for i in mark["words"] if i in words]
+            if not repeats["left"]:
+                return
+            ctx.rng.shuffle(repeats["left"])
+        word = words.get(repeats["left"][0])
+        if word is None:  # no longer in the word list
+            repeats["left"].pop(0)
+            continue
+        box = state(ctx.profile)["words"].get(word.id, {}).get("box", 0)
+        kinds = kinds_for(ctx, word, max(box, 2))
+        kind = ctx.rng.choice([k for k in kinds if k != before.get(word.id)] or kinds)
+        stopped = None
+        try:
+            with timed(ctx, counts):
+                outcome = ask(ctx, word, kind, f"Practice round {repeats['round']}")
+        except ui.QuitSession as stop:
+            if not hasattr(stop, "outcome"):
+                ctx.profile.save()
                 raise
-            _answer(ctx, word, kind, outcome, False, "zh.lesson")
+            stopped, outcome = stop, stop.outcome
+        repeats["left"].pop(0)
+        before[word.id] = kind
+        _answer(ctx, word, kind, outcome, False, "zh.lesson")  # saves the bookmark too
+        if stopped:
+            raise stopped
 
 
-def run_lesson(ctx: ZhContext) -> None:
+def bookmark(ctx: ZhContext) -> dict | None:
+    """Today's unfinished lesson, to carry on where the kid stopped. Another day's is dropped."""
+    mark = state(ctx.profile).get("resume")
+    if mark and mark.get("date") != ctx.today.isoformat():
+        state(ctx.profile).pop("resume")
+        return None
+    return mark
+
+
+def new_lesson(ctx: ZhContext) -> dict | None:
+    """Plan a lesson and bookmark it. None: there is nothing to give."""
     bonus = bool(day_counts(ctx).get("done"))  # today's lesson is finished: a second one gives other words
     if bonus:
         due, more, new = bonus_plan(ctx)
@@ -429,20 +451,29 @@ def run_lesson(ctx: ZhContext) -> None:
         due, new = plan(ctx)
         more = extra_practice(ctx, due, new)
     ctx.rng.shuffle(due)
-    practice_ids = {w.id for w in more}
-    queue = [(w, False, None) for w in due + more] + [(w, True, None) for w in new]
-    words = due + more + new
+    queue = [[w.id, False, None] for w in due + more] + [[w.id, True, None] for w in new]
     if not queue:
         ui.console.print("[good]Nothing is due. Come back tomorrow![/]")
         if bonus:  # nothing left that was not asked today: no second helping of stories and exams
             ui.keys({"": "back to the menu"})
-            return
-    tries: dict[str, int] = {}
-    done = 0
-    today = day_counts(ctx)
+            return None
+    mark = {"date": ctx.today.isoformat(), "bonus": bonus, "stage": "words", "queue": queue,
+            "words": [w.id for w in due + more + new], "practice": [w.id for w in more], "tries": {}, "done": 0}
+    state(ctx.profile)["resume"] = mark
+    return mark
+
+
+def word_round(ctx: ZhContext, mark: dict, words: dict[str, Word], today: dict) -> None:
+    """The day's words. The bookmark is up to date before every save, so nothing is asked twice and nothing is
+    lost when the kid stops or closes the window."""
+    queue, tries = mark["queue"], mark["tries"]
     while queue:
-        word, is_new, forced = queue.pop(0)
-        heading = f"Question {done + 1} of {done + 1 + len(queue)}"
+        wid, is_new, forced = queue[0]
+        word = words.get(wid)
+        if word is None:  # no longer in the word list
+            queue.pop(0)
+            continue
+        heading = f"Question {mark['done'] + 1} of {mark['done'] + len(queue)}"
         first = word.id not in tries
         if is_new and first:
             with timed(ctx, today):
@@ -461,33 +492,59 @@ def run_lesson(ctx: ZhContext) -> None:
                 ctx.profile.save()
                 raise
             stopped, outcome = stop, stop.outcome
+        queue.pop(0)
         if not forced:
             tries[word.id] = tries.get(word.id, 0) + 1
         if is_new and first:  # the same word again later, asked in other ways
             for n, k in enumerate(follow_up_kinds(ctx, word)):
-                queue.insert(min(len(queue), 4 + 5 * n), (word, False, k))
-        _answer(ctx, word, kind, outcome, first, "zh.lesson", word.id in practice_ids)
+                queue.insert(min(len(queue), 4 + 5 * n), [word.id, False, k])
+        if outcome != CORRECT and tries[word.id] < MAX_TRIES:
+            queue.insert(min(len(queue), 3), [word.id, False, None])
+        else:
+            mark["done"] += 1
+        _answer(ctx, word, kind, outcome, first, "zh.lesson", word.id in mark["practice"])  # saves the bookmark too
         if stopped:
             raise stopped
-        if outcome != CORRECT and tries[word.id] < MAX_TRIES:
-            queue.insert(min(len(queue), 3), (word, False, None))
-        else:
-            done += 1
-    counts = day_counts(ctx)
-    if ctx.clock:
-        ctx.today = ctx.clock()  # a lesson finished after midnight counts for the new day
-    day_counts(ctx)["done"] = True
-    ctx.profile.save()
+
+
+def run_lesson(ctx: ZhContext) -> None:
+    mark = bookmark(ctx) or new_lesson(ctx)
+    if mark is None:
+        return
     from . import daily, grammar  # they build on this module
-    with timed(ctx, today, PART_CAP):
-        grammar.review(ctx)
-    if not bonus:
+    words = {w.id: w for w in ctx.words}
+    today = day_counts(ctx)
+
+    def reach(stage: str) -> None:
+        mark["stage"] = stage
+        ctx.profile.save()
+
+    if mark["stage"] == "words":
+        word_round(ctx, mark, words, today)
+        if ctx.clock:
+            ctx.today = ctx.clock()  # a lesson finished after midnight counts for the new day
+        mark["date"] = ctx.today.isoformat()
+        day_counts(ctx)["done"] = True
+        reach("review")
+    if mark["stage"] == "review":
         with timed(ctx, today, PART_CAP):
-            grammar.todays_point(ctx)
-    with timed(ctx, today, PART_CAP):
-        daily.extras(ctx)
-    if not bonus:  # a second lesson is a voluntary extra and stays short
-        practise_again(ctx, words, today)  # the day is already marked done: quitting here keeps it
+            grammar.review(ctx)
+        reach("point")
+    if mark["stage"] == "point":
+        if not mark["bonus"]:
+            with timed(ctx, today, PART_CAP):
+                grammar.todays_point(ctx)
+        reach("story")
+    for part, after in (("story", "exam"), ("exam", "repeats")):
+        if mark["stage"] == part:
+            with timed(ctx, today, PART_CAP):
+                daily.extras(ctx, part)
+            reach(after)
+    if not mark["bonus"]:  # a second lesson is a voluntary extra and stays short
+        practise_again(ctx, mark, words, today)  # the day is already marked done: quitting here keeps it
+    state(ctx.profile).pop("resume", None)
+    ctx.profile.save()
+    counts = day_counts(ctx)
     celebrate(ctx)
     ui.console.print(f"[good]Lesson done![/] {counts['right']} of {counts['answered']} right the first time. "
                      f"Days in a row: {streak(ctx.profile, ctx.today)}")

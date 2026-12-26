@@ -238,6 +238,79 @@ class Lesson(unittest.TestCase):
             self.play(quitting)
         self.assertEqual(lesson.streak(self.profile, TODAY), 1)
 
+    def quit_after(self, n, on_result_screen=False):
+        """An answer function that stops the lesson after n answers; returns (words asked, function)."""
+        asked = []
+
+        def answer(word, kind):
+            if len(asked) >= n:
+                stop = ui.QuitSession()
+                if on_result_screen:
+                    stop.outcome = CORRECT
+                    asked.append(word.id)
+                raise stop
+            asked.append(word.id)
+            return CORRECT
+        return asked, answer
+
+    def whole_lesson(self):
+        asked = []
+        self.play(lambda word, kind: asked.append(word.id) or CORRECT)
+        return asked
+
+    def test_a_lesson_stopped_in_the_words_carries_on_where_it_was(self):
+        for on_result_screen in (False, True):
+            self.profile.data.pop("zh", None)
+            asked, answer = self.quit_after(4, on_result_screen)
+            with self.assertRaises(ui.QuitSession):
+                self.play(answer)
+            rest = self.whole_lesson()
+            self.assertEqual(len(asked) + len(rest), 9, on_result_screen)  # nothing is asked twice
+            self.assertEqual(lesson.day_counts(self.ctx)["new"], 3)
+            self.assertEqual(lesson.day_counts(self.ctx)["answered"], 3)
+            self.assertTrue(all(s["box"] == 1 for s in lesson.state(self.profile)["words"].values()))
+            self.assertNotIn("resume", lesson.state(self.profile))
+
+    def test_a_missed_answer_still_comes_back_after_stopping_on_its_result(self):
+        def answer(word, kind):
+            stop = ui.QuitSession()
+            stop.outcome = WRONG
+            raise stop
+
+        with self.assertRaises(ui.QuitSession):
+            self.play(answer)
+        self.assertEqual(len(self.whole_lesson()), 9)  # the missed one again, its follow-ups and the other two words
+
+    def test_a_lesson_stopped_after_the_words_carries_on_with_the_practice(self):
+        self.ctx.settings["zh_lesson_max_rounds"] = 3
+        asked, answer = self.quit_after(11)
+        with self.assertRaises(ui.QuitSession):
+            self.play(answer)
+        self.assertEqual(len(self.whole_lesson()), 15 - 11)  # the same lesson, not a second one
+        self.assertEqual(len(self.whole_lesson()), 9)  # now a second one
+
+    def test_a_finished_part_is_not_done_again(self):
+        with mock.patch.object(daily, "extras", side_effect=[None, ui.QuitSession, None]) as extras:
+            with self.assertRaises(ui.QuitSession):
+                self.whole_lesson()
+            self.assertEqual(self.whole_lesson(), [])
+        self.assertEqual([c.args[1] for c in extras.call_args_list], ["story", "exam", "exam"])
+
+    def test_yesterdays_unfinished_lesson_is_forgotten(self):
+        asked, answer = self.quit_after(4)
+        with self.assertRaises(ui.QuitSession):
+            self.play(answer)
+        self.ctx.today = TODAY + timedelta(days=1)
+        self.assertGreaterEqual(len(self.whole_lesson()), 9)
+
+    def test_the_menu_offers_to_carry_on(self):
+        asked, answer = self.quit_after(4)
+        with self.assertRaises(ui.QuitSession):
+            self.play(answer)
+        self.ctx.audio.problems = []
+        ui.console.print(menu.banner(self.ctx))
+        self.assertIn("carry on", ui.console.file.getvalue())
+
     def test_new_words_a_day_grow_every_three_days_up_to_the_limit(self):
         self.ctx.settings.update(zh_new_words=8, zh_new_words_max=10)
         days = lesson.state(self.profile)["days"]
@@ -736,7 +809,8 @@ class DailyParts(unittest.TestCase):
     def test_beginners_get_only_the_words(self):
         self.know(daily.STORY_FROM - 1)
         with mock.patch.object(stories, "run_story") as story, mock.patch.object(daily, "exam_part") as part:
-            daily.extras(self.ctx)
+            daily.extras(self.ctx, "story")
+            daily.extras(self.ctx, "exam")
         self.assertFalse(story.called or part.called)
 
     def test_a_story_is_new_first_and_comes_back_later(self):

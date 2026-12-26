@@ -115,9 +115,10 @@ def exam_part(ctx) -> None:
         flags.keys(ctx, {"": "next"}, f"exam.{part}", f"zh.{e['id']}.{part}.{i}", q)
 
 
-def extras(ctx) -> None:
+def extras(ctx, part: str) -> None:
+    """The lesson's "story" or "exam" part, once the kid knows enough words for it."""
     started = len(lesson.state(ctx.profile)["words"])
-    if started >= STORY_FROM:
+    if part == "story" and started >= STORY_FROM:
         story_part(ctx)
-    if started >= EXAM_FROM:
+    if part == "exam" and started >= EXAM_FROM:
         exam_part(ctx)

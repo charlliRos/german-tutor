@@ -178,16 +178,20 @@ def _record_writing(ctx: lesson.ZhContext, word: Word, kind: str, outcome: str) 
 
 
 def banner(ctx: lesson.ZhContext) -> Panel:
-    if lesson.day_counts(ctx).get("done"):  # a second lesson today gives other words
+    unfinished = lesson.bookmark(ctx)
+    if not unfinished and lesson.day_counts(ctx).get("done"):  # a second lesson today gives other words
         due, more, new = lesson.bonus_plan(ctx)
     else:
         due, new = lesson.plan(ctx)
         more = lesson.extra_practice(ctx, due, new)
     problems = "".join(f"\n[warn]{escape(p)}[/]" for p in ctx.audio.problems)
     problems += "".join(f"\n[hint]Wi-Fi sharing is off: {escape(p)}[/]" for p in getattr(ctx.audio, "sharing_problems", []))
+    today = (f"Today: {len(due)} to review, {len(new)} new"
+             f"{f', {len(more)} to strengthen' if more else ''}")
+    if unfinished:
+        today = "Today: carry on your lesson where you stopped"
     return Panel(f"[bold]中文 Chinese class[/]\n{escape(ctx.profile.name)} · days in a row: "
-                 f"{lesson.streak(ctx.profile, ctx.today)}\nToday: {len(due)} to review, {len(new)} new"
-                 f"{f', {len(more)} to strengthen' if more else ''}{problems}\n\n"
+                 f"{lesson.streak(ctx.profile, ctx.today)}\n{today}{problems}\n\n"
                  + "\n".join(f"  [key]{k}[/] {v}" for k, v in MENU.items()),
                  border_style="red", padding=(1, 2), expand=False)
 

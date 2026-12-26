@@ -33,7 +33,8 @@ also has 5 short stories, one serial reader of 8 chapters and three practice exa
 not official papers: no pictures, no handwriting. The daily lesson is made for about 40 minutes: after its 90 words (`zh_lesson_words`) it reviews grammar already studied,
 teaches one grammar point, brings a story and exam questions, and practises the day's words again in other ways (at
 most `zh_lesson_max_rounds` times through, and no longer once `session_minutes` are used, so it doesn't grow with the
-words known). Only the first answer of the day moves a word's review date. A kid who finishes the day's lesson and wants more can start another one the same day: it brings a new
+words known). Only the first answer of the day moves a word's review date. A kid who stops or closes the
+window carries on where they were when they open the lesson again the same day. A kid who finishes the day's lesson and wants more can start another one the same day: it brings a new
 batch of words and other known words, and nothing asked earlier that day comes back (the days in a row and the review schedule don't change). Each word has an example sentence, used on its card and in fill-the-gap and listening questions.
 Once a kid knows 40 words the daily lesson also brings a story, which comes back after 1, 3, 7, 16 and 35 days (read
 again or heard), and from 150 words five practice-exam questions. Words are played from real recordings; sentences are read by the computer voice. **Speaking practice** (menu 9) uses the words already learned
