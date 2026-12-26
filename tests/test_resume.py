@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from unittest import mock
 
-from app import config, genders, reading, resume, warmup
+from app import config, genders, reading, resume, verbs, warmup
 from app.answers import CORRECT, WRONG
 from app.ui import QuitSession, console
 from tests.test_flows import make_ctx
@@ -163,6 +163,22 @@ class DueCardLimit(unittest.TestCase):
         self.assertEqual(due, sorted(due, key=lambda w: ctx.profile.data["genders"][w]["due"]))
         del ctx.settings["due_cards_max"]
         self.assertEqual(config.DEFAULTS["due_cards_max"], 30)
+
+
+class ShippedSettings(unittest.TestCase):
+    """The tests make their own settings, so the shipped ones are checked here."""
+
+    def test_no_setting_is_swallowed_by_a_comment(self):
+        self.assertNotIn("\\n    \"", (config.ROOT / "app" / "config.py").read_text(encoding="utf-8"))
+        self.assertEqual(config.DEFAULTS["genders_per_day"], 5)
+
+    def test_the_german_drills_plan_with_the_shipped_settings(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        ctx = make_ctx(tmp.name)
+        ctx.settings = config.load_settings()
+        genders.plan(ctx, True)
+        verbs.plan(ctx, True)
 
 
 class ResumeParagraph(unittest.TestCase):
