@@ -3,8 +3,8 @@ import tempfile
 import unittest
 from unittest import mock
 
-from app import reading, resume, warmup
-from app.answers import CORRECT
+from app import config, genders, reading, resume, warmup
+from app.answers import CORRECT, WRONG
 from app.ui import QuitSession, console
 from tests.test_flows import make_ctx
 
@@ -109,6 +109,60 @@ class ResumeExtras(unittest.TestCase):
         self.assertEqual(len(self.genders_asked(warmup.run_warmup)), 5)
         self.assertIsNone(resume.today(self.ctx))
         self.assertEqual(self.genders_asked(warmup.run_warmup), [])
+
+
+class ResumeRepeats(unittest.TestCase):
+    """Stopping while the missed words are repeated at the end: the ones still owed come back."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.ctx = make_ctx(tmp.name)
+        for target, value in (("app.ui.clear", lambda: None), ("app.ui.keys", lambda *a, **k: ""),
+                              ("app.ui.pause", lambda *a, **k: None), ("app.warmup.show_card", lambda *a: None)):
+            patcher = mock.patch(target, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def test_the_words_still_owed_are_repeated_on_the_next_start(self):
+        missed, repeated = [], []
+
+        def quiz(ctx, word, direction, second_chance=False):
+            if not second_chance:
+                missed.append(word.id)
+                return WRONG
+            if len(repeated) == 2:
+                raise QuitSession
+            repeated.append(word.id)
+            return CORRECT
+
+        with mock.patch("app.warmup.quiz", quiz), console.capture(), self.assertRaises(QuitSession):
+            warmup.run_warmup(self.ctx)
+        self.assertEqual(len(resume.part(self.ctx, "repeats")["words"]), len(missed) - 2)
+        rest = []
+        with mock.patch("app.warmup.quiz", lambda ctx, word, *a, **k: rest.append(word.id) or CORRECT), \
+                console.capture():
+            warmup.finish_extras(self.ctx)
+        self.assertEqual(sorted(rest + repeated), sorted(missed))
+        self.assertIsNone(resume.today(self.ctx))
+
+
+class DueCardLimit(unittest.TestCase):
+    """Verb and der/die/das reviews have a daily limit, so the lesson doesn't grow with the words known."""
+
+    def test_only_the_most_overdue_cards_are_taken(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        ctx = make_ctx(tmp.name, genders_per_day=0, verbs_per_day=0)
+        ids = list(ctx.content.words)
+        ctx.profile.data["genders"].update(
+            {wid: {"box": 1, "due": f"2000-01-{n % 28 + 1:02d}"} for n, wid in enumerate(ids)})
+        ctx.settings["due_cards_max"] = 3
+        due = genders.plan(ctx, True)
+        self.assertEqual(len(due), 3)
+        self.assertEqual(due, sorted(due, key=lambda w: ctx.profile.data["genders"][w]["due"]))
+        del ctx.settings["due_cards_max"]
+        self.assertEqual(config.DEFAULTS["due_cards_max"], 30)
 
 
 class ResumeParagraph(unittest.TestCase):

@@ -45,7 +45,7 @@ DEFAULTS = {
     "paragraph_reviews_per_session": 6,  # most earlier paragraphs to look back at in one session (oldest first)
     "verbs_per_day": 2,          # new irregular verbs (past + perfect) from the books, in the first warm-up
     "reading_words_per_day": 16,  # key words of read paragraphs added to the day's first warm-up (new or known)
-    "genders_per_day": 5,        # most new der/die/das cards per day (nouns already started), plus the due ones
+    "due_cards_max": 30,         # most verb cards, and most der/die/das cards, to review in a day\n    "genders_per_day": 5,        # most new der/die/das cards per day (nouns already started), plus the due ones
     "grammar_per_day": 12,       # grammar questions from real sentences in the day's first warm-up
     # Some warm-up questions about words already met use the word's example sentence instead:
     # fill the gap, or listen and type the sentence (shares of those questions; 0 = never).

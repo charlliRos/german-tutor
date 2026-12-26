@@ -539,9 +539,10 @@ def menu(ctx: Context) -> None:
                     phrasecards.run_due(ctx)  # gap cards from yesterday's writing, if there are any
                     warm = run_warmup(ctx)
                     share(ctx)  # the warm-up is done: the others hear it before the reading starts
-                elif step == "warmup" and resume.part(ctx, "extras") is not None:
+                elif step == "warmup" and (resume.part(ctx, "extras") is not None
+                                           or resume.part(ctx, "repeats") is not None):
                     ctx.step = "Today 1/3 · "
-                    finish_extras(ctx)  # stopped in the verbs, der/die/das or grammar: the rest of them
+                    finish_extras(ctx)  # stopped in the verbs, der/die/das, grammar or repeats: the rest of them
                 if step != "exam":
                     resume.set_part(ctx, "lesson", "reading")
                     ctx.profile.save()

@@ -414,7 +414,7 @@ class IrregularVerbs(unittest.TestCase):
                 ctx.rng = random.Random(0)
                 result = verbs.run_verbs(ctx, True)
                 verbs.repeat_verbs(ctx, result.missed)
-            self.assertEqual((result.right, result.total, result.missed), (1, 2, ["gehen|past"]))
+            self.assertEqual((result.right, result.total, result.missed), (1, 2, []))  # the miss stuck in the repeats
             self.assertEqual(next(typed, "all used"), "all used")  # the missed card came back once more
             self.assertIn("Er _____ nach Hause.", cap.get())
             self.assertEqual(ctx.profile.data["verbs"]["gehen|perfect"]["box"], 1)

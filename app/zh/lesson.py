@@ -513,7 +513,7 @@ def run_lesson(ctx: ZhContext) -> None:
         return
     from . import daily, grammar  # they build on this module
     words = {w.id: w for w in ctx.words}
-    today = day_counts(ctx)
+    today = lesson_counts = day_counts(ctx)  # lesson_counts: what this lesson's words are counted in
 
     def reach(stage: str) -> None:
         mark["stage"] = stage
@@ -523,6 +523,9 @@ def run_lesson(ctx: ZhContext) -> None:
         word_round(ctx, mark, words, today)
         if ctx.clock:
             ctx.today = ctx.clock()  # a lesson finished after midnight counts for the new day
+        if today is not day_counts(ctx):  # the time already spent comes along
+            day_counts(ctx)["seconds"] = today.get("seconds", 0)
+            lesson_counts, today = today, day_counts(ctx)
         mark["date"] = ctx.today.isoformat()
         day_counts(ctx)["done"] = True
         reach("review")
@@ -544,8 +547,7 @@ def run_lesson(ctx: ZhContext) -> None:
         practise_again(ctx, mark, words, today)  # the day is already marked done: quitting here keeps it
     state(ctx.profile).pop("resume", None)
     ctx.profile.save()
-    counts = day_counts(ctx)
     celebrate(ctx)
-    ui.console.print(f"[good]Lesson done![/] {counts['right']} of {counts['answered']} right the first time. "
+    ui.console.print(f"[good]Lesson done![/] {lesson_counts['right']} of {lesson_counts['answered']} right the first time. "
                      f"Days in a row: {streak(ctx.profile, ctx.today)}")
     ui.keys({"": "back to the menu"})

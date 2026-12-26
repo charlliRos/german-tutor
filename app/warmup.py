@@ -6,7 +6,7 @@ It can be run again any time: later rounds that day are extra practice on words 
 from __future__ import annotations
 
 import difflib
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 
 from rich.panel import Panel
 from rich.table import Table
@@ -568,10 +568,7 @@ def run_warmup(ctx) -> WarmupResult | None:
     ctx.profile.count(ctx.today, warmups=1)
     ctx.profile.save()
     run_extras(ctx, result, first_today)
-    repeat_until_right(ctx, not_yet)
-    verbs.repeat_verbs(ctx, result.verbs.missed)
-    genders.repeat_genders(ctx, result.genders.missed)
-    grammar.repeat_grammar(ctx, result.grammar.missed)
+    repeat_missed(ctx, result, not_yet)
     return result
 
 
@@ -593,10 +590,39 @@ def run_extras(ctx, result: WarmupResult, first_today: bool) -> None:
 def finish_extras(ctx) -> None:
     """Back the same day after stopping in the first warm-up's extras: just the rest of them."""
     result = WarmupResult(extra_practice=True)
-    run_extras(ctx, result, False)
-    verbs.repeat_verbs(ctx, result.verbs.missed)
-    genders.repeat_genders(ctx, result.genders.missed)
-    grammar.repeat_grammar(ctx, result.grammar.missed)
+    if resume.part(ctx, "extras") is not None:
+        run_extras(ctx, result, False)
+    repeat_missed(ctx, result, [])
+
+
+def repeat_missed(ctx, result: WarmupResult, words: list[Word]) -> None:
+    """Everything missed, again until it sticks. What is still owed is bookmarked, with anything left over from
+    a lesson stopped during the repeats."""
+    before = resume.part(ctx, "repeats") or {}
+    owed = {"words": [w.id for w in words], "verbs": list(result.verbs.missed),
+            "genders": list(result.genders.missed), "grammar": [asdict(i) for i in result.grammar.missed]}
+    for kind, items in owed.items():
+        items[:0] = [i for i in before.get(kind, []) if i not in items]
+    if not any(owed.values()):
+        return
+    resume.set_part(ctx, "repeats", owed)
+    ctx.profile.save()
+    words = [ctx.content.words[w] for w in owed["words"] if w in ctx.content.words]
+    verb_keys = [k for k in owed["verbs"] if k.split("|")[0] in ctx.content.verbs]
+    nouns = [w for w in owed["genders"] if w in ctx.content.words]
+    items = [grammar.Item(**d) for d in owed["grammar"]]
+    for kind, left, again, stored in (("words", words, repeat_until_right, lambda w: w.id),
+                                      ("verbs", verb_keys, verbs.repeat_verbs, str),
+                                      ("genders", nouns, genders.repeat_genders, str),
+                                      ("grammar", items, grammar.repeat_grammar, asdict)):
+        try:
+            again(ctx, left)  # takes off what sticks
+        finally:
+            owed[kind] = [stored(i) for i in left]
+            ctx.profile.save()
+        owed[kind] = []  # the rounds are over: anything still missed comes back on its schedule
+    resume.clear(ctx, "repeats")
+    ctx.profile.save()
 
 
 def repeat_until_right(ctx, words: list[Word]) -> None:
@@ -617,4 +643,4 @@ def repeat_until_right(ctx, words: list[Word]) -> None:
             ui.pause(auto_seconds(ctx, "right"), skippable=True)
         return outcome in (AUTO_NEXT, CORRECT, ALMOST, ONCE_MORE)  # a claim counts here too (it's logged for review)
 
-    repeats.run(ctx, list(words), ask, lambda w: f"{w.de} = {', '.join(w.en[:2])}")
+    repeats.run(ctx, words, ask, lambda w: f"{w.de} = {', '.join(w.en[:2])}")

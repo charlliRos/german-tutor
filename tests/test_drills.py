@@ -90,7 +90,7 @@ class Genders(unittest.TestCase):
             with Typed("der", "3", "2", "das"):
                 result = genders.run_genders(ctx, first_today=True)
                 genders.repeat_genders(ctx, result.missed)
-            self.assertEqual((result.total, result.right, len(result.missed)), (2, 1, 1))
+            self.assertEqual((result.total, result.right, len(result.missed)), (2, 1, 0))  # the miss stuck in the repeats
             self.assertEqual(ctx.profile.day(TODAY)["genders"], 2)
             self.assertEqual(set(ctx.profile.data["genders"]), {"w0", "w1"})
 

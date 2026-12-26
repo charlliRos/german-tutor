@@ -60,6 +60,7 @@ def plan(ctx, first_today: bool) -> list[str]:
     today = ctx.today.isoformat()
     due = sorted((k for k, s in states.items() if s.get("box", 0) >= 1 and s.get("due") and s["due"] <= today
                   and k.split("|")[0] in ctx.content.verbs), key=lambda k: states[k]["due"])
+    due = due[:int(ctx.settings.get("due_cards_max", 30))]  # most overdue first: the rest waits
     new = []
     if first_today:  # a verb with a card missing (e.g. they stopped halfway) gets just that card
         fresh = [inf for inf in unlocked(ctx) if any(f"{inf}|{kind}" not in states for kind in KINDS)]
@@ -307,4 +308,4 @@ def repeat_verbs(ctx, not_yet: list[str]) -> None:
         verb = ctx.content.verbs[key.split("|")[0]]
         return f"{verb.inf} – {verb.past} – {verb.perfect}"
 
-    repeats.run(ctx, list(not_yet), ask, describe)
+    repeats.run(ctx, not_yet, ask, describe)

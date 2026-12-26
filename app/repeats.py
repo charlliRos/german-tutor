@@ -44,7 +44,9 @@ def show_first(ctx, title: str, shown, say: str | None = None) -> None:
 def run(ctx, items: list, ask: Callable[[object, int, int, int], bool], describe: Callable[[object], str]) -> list:
     """Repeat rounds for `items`. ask(item, round_no, i, n) shows one item and says whether it stuck;
     describe(item) is its answer as one line, for the closing screen. Returns the items still missed
-    when a limit ended the rounds (empty: everything stuck)."""
+    when a limit ended the rounds (empty: everything stuck). What sticks is taken off the list given, so a
+    caller that keeps it (a bookmark) has what is still owed."""
+    owed = items
     items = list(items)
     round_no = 0
     while items:
@@ -62,6 +64,8 @@ def run(ctx, items: list, ask: Callable[[object, int, int, int], bool], describe
             ctx.repeat_seconds = seconds_used(ctx) + time.monotonic() - began
             if not stuck:
                 missed.append(item)
+            elif item in owed:
+                owed.remove(item)
         items = missed
     if items:
         _closing_screen(ctx, items, describe)

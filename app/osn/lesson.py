@@ -29,6 +29,8 @@ MAX_TRIES = 5       # a missed atom comes back at most this often in one lesson 
 RECENT = 50         # recent OSN answers adapt() looks at
 PARTS = ("review", "new", "exam", "misses")
 KEEP_DAYS = 60      # state["days"] entries older than this are dropped when a lesson starts
+IDLE_CAP = 300      # seconds: a longer wait at one question is time away (calculations can be slow)
+MIN_EXAM = 5        # exam-format questions a lesson has even when its minutes are used
 OSN_SECONDS = 60    # seconds per OSN question (with its feedback) until the attempt log knows this kid's pace
 
 
@@ -45,7 +47,7 @@ class OsnContext:
 
 def _blank_day() -> dict:
     return {"cap": None, "reviewed": [], "new": [], "taught": [], "checks": {}, "exam": [], "misses": [],
-            "graded": [], "check_items": {}, "finished": [], "answered": 0, "right": 0}
+            "graded": [], "check_items": {}, "finished": [], "answered": 0, "right": 0, "seconds": 0}
 
 
 class _Lesson:
@@ -62,6 +64,7 @@ class _Lesson:
         minutes = srs.session_minutes(ctx.settings, ctx.profile.data, ctx.today)
         pace = attempts.seconds_per_item(ctx.profile, context_prefix="osn.", default=OSN_SECONDS)
         self.per_part = max(1, int(minutes * 60 * PART_SHARE / pace))
+        self.goal = minutes * 60
         self.answered = self.right = 0
         self.started_at = time.monotonic()
 
@@ -90,6 +93,7 @@ class _Lesson:
         self.day.setdefault("cap0", self.day["cap"] or 0)
         self.day["cap"] = len(self.day["new"]) + self.day["cap0"]
         self.day["finished"] = []
+        self.day["seconds"] = 0
         self.save()
 
     def plan_cap(self) -> int:
@@ -145,6 +149,7 @@ class _Lesson:
             if handled:
                 return
             handled.append(result)
+            self.day["seconds"] += round(min(time.monotonic() - began, IDLE_CAP))
             self.answered += 1
             self.right += bool(result.right)
             self.day["answered"] += 1
@@ -157,6 +162,7 @@ class _Lesson:
                 done(result)
             self.save()
 
+        began = time.monotonic()
         result = ask.ask_item(item, self.subj, self.ctx.rng, faded=faded, settings=self.ctx.settings,
                               on_result=on_result)
         on_result(result)  # in case ask_item returned without calling it
@@ -205,9 +211,11 @@ class _Lesson:
     # ---- parts -----------------------------------------------------------------------------------------
 
     def reviews(self) -> None:
-        """Due atoms, most overdue first, one question each, as many as fit the review share of the day."""
+        """Due atoms, most overdue first, one question each, as many as fit the review share of the day. With no
+        new atoms today (catching up, or none left), their time goes to reviews too."""
         skipped: set[str] = set()
-        while len(self.day["reviewed"]) < self.per_part * self.rounds():
+        share = 1 if self.day["cap"] else 2
+        while len(self.day["reviewed"]) < self.per_part * self.rounds() * share:
             due = [a for a in schedule.due_atoms(self.atoms, self.ctx.today, self.ctx.rng)
                    if a in self.subj.atoms and a not in self.day["reviewed"] and a not in skipped]
             if not due:
@@ -266,8 +274,10 @@ class _Lesson:
         ui.console.print(f"[note]Materi baru:[/] [bold]{escape(atom.title)}[/]")
         card = self.subj.cards.get(atom_id)
         if card:
+            began = time.monotonic()
             ask.show_card(card, self.ctx.settings)
             ask.keys({"": "lanjut"})
+            self.day["seconds"] += round(min(time.monotonic() - began, IDLE_CAP))
         if atom.kind != "skill":
             return
         calc = self.item_for(atom_id, set(), kinds=("calc",))
@@ -282,6 +292,8 @@ class _Lesson:
         kinds = self.subj.exam_format.kinds or None
         asked_today = set(self.day["reviewed"]) | set(self.day["new"])
         while len(self.day["exam"]) < self.per_part * self.rounds():
+            if self.day["seconds"] >= self.goal and len(self.day["exam"]) >= MIN_EXAM * self.rounds():
+                return  # a long lesson already
             todo = [a for a, s in self.atoms.items()
                     if a in self.subj.atoms and s.get("box", 0) >= 1 and a not in asked_today and a not in self.day["exam"]]
             if not todo:
@@ -334,6 +346,9 @@ class _Lesson:
                 if part not in self.day["finished"]:
                     steps[part]()
                     self.finish(part)
+                if part == "new":  # the main part: the day counts, as in the German and Chinese lessons
+                    milestones.finish_lesson(self.st, self.lesson_day())
+                    self.save()
         except ui.QuitSession:
             self.save()
             self.log(done=False)
@@ -350,10 +365,13 @@ class _Lesson:
         self.celebrate()
         return self.summary()
 
+    def lesson_day(self) -> date:
+        return self.ctx.clock() if self.ctx.clock else self.ctx.today  # left open overnight: the finishing day
+
     def celebrate(self) -> None:
         """The lesson ran to the end: today counts for the streak; Fritz & Pip cheer for each milestone newly
         reached (one page). Preview: shown, nothing saved (self.st is a copy)."""
-        day = self.ctx.clock() if self.ctx.clock else self.ctx.today  # left open overnight: the finishing day
+        day = self.lesson_day()
         milestones.finish_lesson(self.st, day)
         lines = milestones.reached(self.subj, self.st, day)
         self.save()

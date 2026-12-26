@@ -77,6 +77,7 @@ def plan(ctx, first_today: bool) -> list[str]:
     due = sorted((wid for wid, s in states.items()
                   if wid in words and s.get("box", 0) >= 1 and s.get("due") and s["due"] <= today),
                  key=lambda wid: states[wid]["due"])
+    due = due[:int(ctx.settings.get("due_cards_max", 30))]  # most overdue first: the rest waits
     new = []
     if first_today:
         started = [w for wid, s in vocab.items() if s.get("box", 0) >= 1 and wid not in states
@@ -178,4 +179,4 @@ def repeat_genders(ctx, not_yet: list[str]) -> None:
                                                             padding=(1, 2)), word.de)
         return log(ctx, word, "genders.repeat", card(ctx, word, title, repeat=True)) == CORRECT
 
-    repeats.run(ctx, list(not_yet), ask, lambda wid: ctx.content.words[wid].de)
+    repeats.run(ctx, not_yet, ask, lambda wid: ctx.content.words[wid].de)

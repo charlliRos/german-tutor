@@ -318,4 +318,4 @@ def repeat_grammar(ctx, not_yet: list[Item]) -> None:
                                                             padding=(1, 2)), item.sentence)
         return log(ctx, item, "grammar.repeat", question(ctx, item, title, repeat=True)) == CORRECT
 
-    repeats.run(ctx, list(not_yet), ask, lambda item: item.sentence)
+    repeats.run(ctx, not_yet, ask, lambda item: item.sentence)

@@ -368,6 +368,32 @@ class QuitTest(LessonCase):
         self.assertEqual(len(self.logged("osn.review")), 2)
 
 
+class LengthTest(LessonCase):
+    def test_with_no_new_atoms_the_reviews_get_their_time(self):
+        self.seed(membran=(2, TODAY), massa=(2, TODAY), mol=(2, TODAY))
+        self.run_lesson(Answerer(), settings={"session_minutes": 2}, cap=0)
+        self.assertEqual(len(self.logged("osn.review")), 2)
+
+    def test_the_exam_set_stops_once_the_days_minutes_are_used(self):
+        later = TODAY + timedelta(days=10)
+        self.seed(membran=(2, TODAY), osmosis=(2, later), massa=(2, later), mol=(2, later))
+        now = [0.0]
+
+        def slow(*args, **kwargs):
+            now[0] += 1000  # counted as 5 minutes: time away isn't practice
+            return Answerer()(*args, **kwargs)
+
+        with mock.patch.object(lesson, "MIN_EXAM", 1), mock.patch.object(lesson.time, "monotonic", lambda: now[0]):
+            self.run_lesson(slow, settings={"session_minutes": 8}, cap=0)
+        self.assertEqual(len(self.logged("osn.exam")), 1)
+
+    def test_the_day_counts_once_the_reviews_and_new_atoms_are_done(self):
+        self.seed(membran=(2, TODAY), osmosis=(2, TODAY + timedelta(days=10)))
+        with self.assertRaises(QuitSession):
+            self.run_lesson(Answerer(quit_at=2), cap=0)  # stopped in the exam set
+        self.assertIn(TODAY.isoformat(), schedule.state(self.profile, self.subj)["lesson_days"])
+
+
 class ExamSetTest(LessonCase):
     def test_quit_on_an_exam_question_asks_it_again_on_continue(self):
         later = TODAY + timedelta(days=10)

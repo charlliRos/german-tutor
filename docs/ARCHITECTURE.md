@@ -56,3 +56,11 @@ runs the four validators). The scorer is pinned by `tests/vectors/text_scorer.js
 [README.md](../README.md) (install, use, parents) · [CONTENT_FORMAT.md](../CONTENT_FORMAT.md) (how to add words, books,
 OSN and Chinese content) · [LEARNING_DESIGN.md](LEARNING_DESIGN.md) · [RECOMMENDATIONS.md](RECOMMENDATIONS.md) ·
 [SCHEDULER_POLICY.md](SCHEDULER_POLICY.md) · [OLR_INTEGRATION.md](OLR_INTEGRATION.md).
+
+## Rules every daily lesson follows (German, Chinese, OSN)
+
+- About 40 minutes (`session_minutes`): a planned size, not a quota. Quitting early is fine.
+- The length does not grow with the words known: every review part has a daily limit.
+- Stopping or closing the window loses nothing: opening the lesson again the same day carries on.
+- The day counts once the main part is done (German warm-up words, Chinese words, OSN reviews and new atoms).
+- A second lesson the same day brings other material.

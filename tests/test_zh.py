@@ -296,6 +296,19 @@ class Lesson(unittest.TestCase):
             self.assertEqual(self.whole_lesson(), [])
         self.assertEqual([c.args[1] for c in extras.call_args_list], ["story", "exam", "exam"])
 
+    def test_a_lesson_that_runs_past_midnight_keeps_its_counts_and_time(self):
+        self.ctx.clock = lambda: TODAY + timedelta(days=1)
+        now = [0.0]
+        self.ctx.timer = lambda: now[0]
+
+        def answer(word, kind):
+            now[0] += 10
+            return CORRECT
+
+        self.play(answer)
+        self.assertIn("3 of 3 right", ui.console.file.getvalue())
+        self.assertEqual(lesson.state(self.profile)["days"][(TODAY + timedelta(days=1)).isoformat()]["seconds"], 90)
+
     def test_yesterdays_unfinished_lesson_is_forgotten(self):
         asked, answer = self.quit_after(4)
         with self.assertRaises(ui.QuitSession):
