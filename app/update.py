@@ -39,6 +39,11 @@ def _file_hash(name: str) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest() if path.exists() else ""
 
 
+def _libraries_pending():
+    """Left behind while new libraries aren't installed, so the next update tries again."""
+    return ROOT / "data" / "libraries.pending"
+
+
 def version() -> str:
     """The installed version (git commit), '' when it isn't a git copy."""
     return _git("rev-parse", "HEAD").stdout.strip() if shutil.which("git") and (ROOT / ".git").exists() else ""
@@ -89,12 +94,16 @@ def run_update() -> int:
     else:
         changes = _git("log", "--format=  • %s", f"{before}..{after}").stdout.rstrip()
         console.print(f"[green]Updated![/] What's new:\n{changes}")
-        if _requirements_hash() != requirements_before:
-            console.print("Installing new libraries…")
-            pip = _install_libraries()
-            if pip.returncode != 0:
-                console.print("[red]Installing libraries failed.[/] Run setup.bat (or ./setup.sh) to repair.")
-                return 1
+    pending = _libraries_pending()
+    if _requirements_hash() != requirements_before:
+        pending.parent.mkdir(parents=True, exist_ok=True)
+        pending.touch()
+    if pending.exists():
+        console.print("Installing new libraries…")
+        if _install_libraries().returncode != 0:
+            console.print("[red]Installing libraries failed.[/] Run setup.bat (or ./setup.sh) to repair.")
+            return 1
+        pending.unlink(missing_ok=True)
     # Also when already up to date: an older updater may have pulled a version that needs a new download.
     _download_missing()
     if before != after:

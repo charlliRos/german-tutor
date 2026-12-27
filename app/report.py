@@ -318,12 +318,18 @@ def readiness_bar(value: float, width: int = 20) -> str:
     return full * filled + empty * (width - filled)
 
 
-def skill_lines(profile: Profile, content: Content, today: date) -> list[str]:
-    """Readiness for the kid's goal level, and "why stuck" for every skill that doesn't move (skill graph)."""
+def skill_states(profile: Profile, content: Content, today: date) -> tuple:
+    """(skill graph, how well the kid knows each node), from the boxes and the whole answer log."""
     from . import attempts, graph
     from .exams import load_exams
     nodes = graph.build(content, load_exams()[0])
-    states = graph.mastery(nodes, profile.data["vocab"], attempts.read(profile), today)
+    return nodes, graph.mastery(nodes, profile.data["vocab"], attempts.read(profile), today)
+
+
+def skill_lines(profile: Profile, content: Content, today: date, skills: tuple | None = None) -> list[str]:
+    """Readiness for the kid's goal level, and "why stuck" for every skill that doesn't move (skill graph)."""
+    from . import graph
+    nodes, states = skills or skill_states(profile, content, today)
     level = goal_level(profile)
     ready = graph.readiness(nodes, states, level)
     parts = " · ".join(f"{label} {round(100 * ready[key])}%" if ready[key] is not None else f"{label} not enough data yet"

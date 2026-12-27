@@ -2,8 +2,10 @@
 from __future__ import annotations
 
 import json
+import gc
 import re
 from functools import cached_property, lru_cache
+from contextlib import contextmanager
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -177,12 +179,26 @@ def is_duplicate(seen: dict[str, list[set[str]]], de: str, en: list[str]) -> boo
 def _content_key(*dirs: Path) -> str:
     """Changes whenever a content file (or this program) does: names, sizes and modification times."""
     import hashlib
-    h = hashlib.sha256(str(Path(__file__).stat().st_mtime_ns).encode())
+    program = (Path(__file__), Path(__file__).with_name("answers.py"))  # answers.py decides which words are duplicates
+    h = hashlib.sha256(str([p.stat().st_mtime_ns for p in program]).encode())
     for d in dirs:
         for path in sorted(d.rglob("*.json")):
             st = path.stat()
             h.update(f"{path.relative_to(d.parent)}:{st.st_size}:{st.st_mtime_ns}".encode())
     return h.hexdigest()
+
+
+@contextmanager
+def no_collection():
+    """While building big tables (the word bank, its index) Python's clean-up of unused objects runs again and
+    again and finds nothing: without it loading is up to twice as fast."""
+    was_on = gc.isenabled()
+    gc.disable()
+    try:
+        yield
+    finally:
+        if was_on:
+            gc.enable()
 
 
 def load_content_cached(cache: Path | None = None) -> Content:
@@ -192,7 +208,7 @@ def load_content_cached(cache: Path | None = None) -> Content:
     cache = cache or CONTENT_CACHE
     key = _content_key(VOCAB_DIR, BOOKS_DIR, VERBS_DIR)
     try:
-        with cache.open("rb") as f:
+        with cache.open("rb") as f, no_collection():
             stored_key, content = pickle.load(f)
         if stored_key == key and isinstance(content, Content):
             return content
@@ -210,6 +226,7 @@ def load_content_cached(cache: Path | None = None) -> Content:
     return content
 
 
+@no_collection()
 def load_content(vocab_dir: Path = VOCAB_DIR, books_dir: Path = BOOKS_DIR, verbs_dir: Path = VERBS_DIR) -> Content:
     content = Content()
     seen_meanings: dict[str, list[set[str]]] = {}

@@ -17,7 +17,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from .answers import normalize
-from .content import _NOT_THE_WORD, _NOUN_ENDINGS, _OTHER_ENDINGS, _VERB_ENDINGS, Book, person_forms
+from .content import (_NOT_THE_WORD, _NOUN_ENDINGS, _OTHER_ENDINGS, _VERB_ENDINGS, Book, no_collection,
+                      person_forms)
 
 OPEN, TEACH = 0.95, 0.90
 KNOWN_BOX = 2
@@ -120,6 +121,7 @@ def _index(content) -> dict[str, frozenset[str]]:
     return _cached(content)[1]
 
 
+@no_collection()
 def _build_index(content) -> dict[str, frozenset[str]]:
     index: dict[str, set[str]] = {}
     for w in content.words.values():

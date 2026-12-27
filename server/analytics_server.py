@@ -18,6 +18,7 @@ import argparse
 import hashlib
 import hmac
 import json
+import math
 import os
 import sqlite3
 import threading
@@ -28,6 +29,7 @@ from urllib.parse import parse_qs, urlparse
 
 MAX_BODY = 8_000_000      # bytes in one upload
 MAX_EVENTS = 2000         # events in one upload
+SOCKET_SECONDS = 30       # a connection that sends nothing this long is dropped
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS events (
@@ -63,8 +65,8 @@ def fraction(score: dict | None) -> float | None:
         if kind in ("polytomous", "estimated"):
             top = float(score.get("max") or 0)
             raw = float(score.get("points", score.get("raw", 0)))
-            return max(0.0, min(1.0, raw / top)) if top > 0 else None
-    except (TypeError, ValueError):
+            return max(0.0, min(1.0, raw / top)) if top > 0 and math.isfinite(top) and math.isfinite(raw) else None
+    except (TypeError, ValueError, OverflowError):
         return None
     return None
 
@@ -75,13 +77,22 @@ def uid_of(event: dict) -> str:
     return "h-" + hashlib.sha256(json.dumps(event, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:32]
 
 
+def iso_day(value) -> str | None:
+    """"2026-12-27" from an event, or None: the dashboard does sums with days, so nothing else gets in."""
+    try:
+        return date.fromisoformat(value).isoformat()
+    except (TypeError, ValueError):
+        return None
+
+
 def row_of(event: dict, source: str, learner: str, install: str, received: str) -> tuple:
     text = lambda key: (str(event[key])[:200] if event.get(key) not in (None, "") else None)
     seconds = event.get("seconds")
-    return (uid_of(event), learner, source, str(event.get("type", "?"))[:40], text("at"), text("date") or text("day"),
-            text("context"), text("competency"), text("task"), text("item"), fraction(event.get("score")),
-            float(seconds) if isinstance(seconds, (int, float)) and not isinstance(seconds, bool) else None,
-            install, json.dumps(event, ensure_ascii=False), received)
+    number = isinstance(seconds, (int, float)) and not isinstance(seconds, bool) and 0 <= seconds < 10 ** 9
+    payload = json.dumps(event, ensure_ascii=False, allow_nan=False)  # NaN / Infinity aren't JSON
+    return (uid_of(event), learner, source, str(event.get("type", "?"))[:40], text("at"),
+            iso_day(event.get("date") or event.get("day")), text("context"), text("competency"), text("task"),
+            text("item"), fraction(event.get("score")), float(seconds) if number else None, install, payload, received)
 
 
 class Store:
@@ -102,8 +113,21 @@ class Store:
         if learner.endswith("_upload"):
             return 0  # a ghost profile of older apps (the upload bookmark listed as a kid): accepted, not stored
         received = datetime.now(timezone.utc).isoformat(timespec="seconds")
-        rows = [row_of(e, source, learner, install, received) for e in events if isinstance(e, dict)]
+        rows = []
+        for event in events:
+            if not isinstance(event, dict):
+                continue
+            try:  # one event nothing can store is skipped: refusing the batch would make the app resend it for ever
+                row = row_of(event, source, learner, install, received)
+                for value in row:
+                    if isinstance(value, str):
+                        value.encode("utf-8")  # half of a surrogate pair can't be stored
+            except (ValueError, TypeError, OverflowError, RecursionError):
+                continue
+            rows.append(row)
         with self.lock, self.db:
+            # SQLite refuses very deeply nested JSON, and one such row would break every summary.
+            rows = [r for r in rows if self.db.execute("SELECT json_valid(?)", (r[13],)).fetchone()[0]]
             before = self.db.total_changes
             self.db.executemany("INSERT OR IGNORE INTO events VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", rows)
             return self.db.total_changes - before
@@ -119,7 +143,7 @@ class Store:
         today = date.today()  # "day" is each learner's local date: run the server in their time zone (TZ=...)
         iso = lambda n: (today - timedelta(days=n)).isoformat()  # noqa: E731
         rows = self.query(
-            f"""SELECT learner, MAX(day) AS last_day,
+            f"""SELECT learner, MAX(date(day)) AS last_day,
                    ROUND(100.0 * AVG(fraction) FILTER (WHERE day > ?), 1) AS this_week,
                    ROUND(100.0 * AVG(fraction) FILTER (WHERE day <= ? AND day > ?), 1) AS week_before
                 FROM events WHERE {attempts} GROUP BY learner""", (iso(7), iso(7), iso(14)))
@@ -246,6 +270,7 @@ def make_handler(store: Store, api_key: str, upload_key: str = ""):
 
     class Handler(BaseHTTPRequestHandler):
         server_version = "gtutor-analytics"
+        timeout = SOCKET_SECONDS
 
         def log_message(self, fmt, *args):  # quiet: no learner data in the logs
             pass
@@ -290,8 +315,10 @@ def make_handler(store: Store, api_key: str, upload_key: str = ""):
                 if not isinstance(body, dict):
                     raise ValueError("object expected")
                 new = store.ingest(body)
-            except (ValueError, UnicodeDecodeError) as e:
+            except (ValueError, UnicodeDecodeError, OverflowError) as e:
                 return self._json(400, {"error": str(e)})
+            except RecursionError:
+                return self._json(400, {"error": "too deeply nested"})
             self._json(200, {"ok": True, "new": new})
 
     return Handler

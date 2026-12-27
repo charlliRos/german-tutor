@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import shutil
+import time
 import os
 import re
 from datetime import date, timedelta
@@ -161,7 +162,14 @@ class Profile:
             json.dump(self.data, f, ensure_ascii=False, separators=(",", ":"))  # compact: 6x faster than indented, and it runs after every answer
             f.flush()
             os.fsync(f.fileno())  # on disk before it replaces the old file, so a power cut can't leave it empty
-        os.replace(tmp, self.path)
+        for wait in (0.1, 0.3, None):
+            try:
+                os.replace(tmp, self.path)
+                break
+            except PermissionError:  # Windows: a virus scanner or cloud sync holds the file for a moment
+                if wait is None:
+                    raise
+                time.sleep(wait)
         if os.name == "posix":  # a kid's results are for the family, not for other users of the computer
             try:
                 os.chmod(self.path, 0o600)

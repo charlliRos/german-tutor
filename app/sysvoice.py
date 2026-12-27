@@ -11,6 +11,7 @@ No extra download for the app itself.
 """
 from __future__ import annotations
 
+import atexit
 import base64
 import os
 import shutil
@@ -58,6 +59,13 @@ try {
 """
 
 
+def temp_folder(prefix: str) -> Path:
+    """A folder for sound files that goes away when the app closes, so none pile up in the temp folder."""
+    folder = Path(tempfile.mkdtemp(prefix=prefix))
+    atexit.register(shutil.rmtree, folder, ignore_errors=True)
+    return folder
+
+
 LANGUAGES = {"de": ("German", "Deutsch"), "zh": ("Chinese", "中文")}
 # what each system calls the voice wanted; a bare "zh" could give a Cantonese or Taiwanese one
 WINDOWS_LOCALE = {"zh": "zh-CN"}
@@ -84,7 +92,7 @@ class WindowsVoice:
             self.close()
             raise RuntimeError(f"no {LANGUAGES[language][0]} Windows voice is installed" if first == "NOVOICE" else first or "no answer")
         self.name = first[6:]
-        self._dir = Path(tempfile.mkdtemp(prefix="gtutor-voice-"))
+        self._dir = temp_folder("gtutor-voice-")
         self._n = 0
 
     def speak(self, text: str, speed: float) -> tuple[np.ndarray, int]:
@@ -131,7 +139,7 @@ class _CommandVoice:
     name = ""
 
     def __init__(self) -> None:
-        self._dir = Path(tempfile.mkdtemp(prefix="gtutor-voice-"))
+        self._dir = temp_folder("gtutor-voice-")
         self._n = 0
 
     def command(self, text: str, speed: float, path: Path) -> list[str]:

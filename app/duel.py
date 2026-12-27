@@ -399,7 +399,7 @@ def run_host(ctx, port: int = lan.PORT, invite: dict | None = None) -> None:
 def run_join(ctx, ip: str, port: int = lan.PORT) -> None:
     conn = None
     try:
-        with console.status(f"Connecting to {ip}…"):
+        with console.status(f"Connecting to {ui.escape(ip)}…"):
             conn = lan.join(ip.strip(), port)
         conn.start_pings()
         conn.send({"type": "hello", "name": ctx.profile.name, "version": lan.PROTOCOL, "started": sorted(_started(ctx))})

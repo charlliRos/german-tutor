@@ -612,7 +612,7 @@ def repeat_missed(ctx, result: WarmupResult, words: list[Word]) -> None:
     ctx.profile.save()
     words = [ctx.content.words[w] for w in owed["words"] if w in ctx.content.words]
     verb_keys = [k for k in owed["verbs"] if k.split("|")[0] in ctx.content.verbs]
-    nouns = [w for w in owed["genders"] if w in ctx.content.words]
+    nouns = [w for w in owed["genders"] if w in ctx.content.words and genders.eligible(ctx.content.words[w])]
     items = [grammar.Item(**d) for d in owed["grammar"]]
     for kind, left, again, stored in (("words", words, repeat_until_right, lambda w: w.id),
                                       ("verbs", verb_keys, verbs.repeat_verbs, str),

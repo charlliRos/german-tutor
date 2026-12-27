@@ -22,7 +22,7 @@ from .mascot import banner, celebration
 from .osn import content as osn_content, menu as osn_menu
 from .zh import menu as zh_menu
 from .profile import Profile
-from .report import goal_level, print_translation, run_report, skill_lines
+from .report import goal_level, print_translation, run_report, skill_lines, skill_states
 from .reading import choose_book, run_reading
 from .speaking import speak_and_compare
 from .ui import QuitSession, console, icon
@@ -353,10 +353,9 @@ def finish_screen(ctx: Context, warm: WarmupResult | None, paragraphs: int | Non
     ui.keys({"": "back to the menu"})
 
 
-def _next_grammar(ctx: Context, count: int = 3) -> list[str]:
-    from . import attempts, graph
-    nodes = graph.build(ctx.content)
-    states = graph.mastery(nodes, ctx.profile.data["vocab"], attempts.read(ctx.profile), ctx.today)
+def _next_grammar(ctx: Context, skills: tuple, count: int = 3) -> list[str]:
+    from . import graph
+    nodes, states = skills
     return [nodes[n].title for n in graph.frontier(nodes, states, goal_level(ctx.profile))[:count]]
 
 
@@ -408,9 +407,10 @@ def show_progress(ctx: Context) -> None:
                      str(v.get("right", 0)), str(v.get("almost", 0)), str(v.get("new", 0)), str(v.get("units", 0)),
                      "–" if seconds is None else ("<1" if 0 < seconds < 30 else str(round(seconds / 60))))
     console.print(days)
-    for line in skill_lines(ctx.profile, ctx.content, ctx.today)[:1]:
+    skills = skill_states(ctx.profile, ctx.content, ctx.today)  # worked out once: it takes a moment
+    for line in skill_lines(ctx.profile, ctx.content, ctx.today, skills)[:1]:
         console.print(line)
-    next_up = _next_grammar(ctx)
+    next_up = _next_grammar(ctx, skills)
     if next_up:
         console.print(f"[hint]Grammar to work on next: {ui.escape(', '.join(next_up))}[/]")
     target = ctx.profile.data.get("target")

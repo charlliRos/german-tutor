@@ -132,9 +132,9 @@ def item_strength(state: dict, today: date) -> float:
     return strength
 
 
-def _matches(event: dict, rules: list[dict]) -> bool:
-    return any(event.get("competency") == r.get("competency")
-               and fnmatch.fnmatch(str(event.get("subcompetency", "")), r.get("subcompetency", "*"))
+def _matches(competency, subcompetency: str, rules: list[dict]) -> bool:
+    return any(competency == r.get("competency")
+               and fnmatch.fnmatch(subcompetency, r.get("subcompetency", "*"))
                for r in rules)
 
 
@@ -157,7 +157,12 @@ def _score_value(score: dict) -> float | None:
 
 def mastery(nodes: dict[str, Node], vocab: dict, events: list[dict], today: date) -> dict[str, NodeState]:
     out: dict[str, NodeState] = {}
-    answers = [e for e in events if e.get("type") == "attempt"]
+    # Grouped by what was practised, so each rule is tried once per kind of answer and not on every answer: after
+    # some months there are tens of thousands, and "My progress" took seconds.
+    answers: dict[tuple, list[tuple[int, dict]]] = {}
+    for i, e in enumerate(events):
+        if e.get("type") == "attempt":
+            answers.setdefault((e.get("competency"), str(e.get("subcompetency", ""))), []).append((i, e))
     for nid, node in nodes.items():
         st = NodeState()
         if node.kind == "vocab":
@@ -175,7 +180,8 @@ def mastery(nodes: dict[str, Node], vocab: dict, events: list[dict], today: date
             elif started:
                 st.state = "practising"
         else:
-            mine = [e for e in answers if node.scored_from and _matches(e, node.scored_from)]
+            groups = [group for key, group in answers.items() if _matches(*key, node.scored_from)]
+            mine = [e for _, e in sorted(pair for group in groups for pair in group)]  # oldest first again
             machine = [v for e in mine if (v := _score_value(e.get("score", {}))) is not None]
             claimed = [e["score"]["raw"] / max(e["score"].get("max", 1), 1) for e in mine
                        if e.get("score", {}).get("kind") == "estimated"]

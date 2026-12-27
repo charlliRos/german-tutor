@@ -82,6 +82,19 @@ def weekday(iso: str) -> str:
         return iso
 
 
+def _is_day(value) -> bool:
+    from datetime import date
+    try:
+        return date.fromisoformat(value).isoformat() == value
+    except (TypeError, ValueError):
+        return False
+
+
+def _port(value) -> int:
+    """A port from another computer, or the usual one if it can't be a port."""
+    return value if type(value) is int and 0 < value < 65536 else lan.PORT
+
+
 def _clean_day(raw) -> dict | None:
     """A day's results from another computer: known numbers only, else None."""
     if not isinstance(raw, dict):
@@ -113,7 +126,7 @@ def _clean_challenge(raw) -> dict | None:
         return None
     sender, to = lan.clean_text(raw["from"], 30), lan.clean_text(raw["to"], 30)
     clean = clean_questions(raw.get("questions"), full=False)
-    if not sender or not to or not isinstance(created, str) or clean is None:
+    if not sender or not to or not isinstance(created, str) or not _is_day(created[:10]) or clean is None:
         return None
     answers = raw.get("answers") if isinstance(raw.get("answers"), dict) else {}
     kept = {}
@@ -382,7 +395,7 @@ class Presence:
             return
         days = m.get("days") if isinstance(m.get("days"), dict) else {}
         days = {d: day for d, raw in list(days.items())[:HISTORY_DAYS + 1]
-                if isinstance(d, str) and len(d) == 10 and (day := _clean_day(raw))}
+                if _is_day(d) and (day := _clean_day(raw))}
         streak = m.get("streak") if isinstance(m.get("streak"), int) and not isinstance(m.get("streak"), bool) else 0
         with self._lock:
             if ip not in self.addresses and not ip.startswith("127."):
@@ -397,15 +410,14 @@ class Presence:
                 del self.peers[min(self.peers, key=lambda p: self.peers[p]["seen"])]  # the quietest makes room
             self.peers[peer_id] = {"name": name, "status": lan.clean_text(m.get("status", ""), 40),
                                    "today": days.get(self.today.get("date"), {}),
-                                   "ip": ip, "duel_port": m.get("duel_port", lan.PORT), "seen": time.monotonic(),
+                                   "ip": ip, "duel_port": _port(m.get("duel_port")), "seen": time.monotonic(),
                                    "reply": m.get("reply") if isinstance(m.get("reply"), dict) else None}
             invite = m.get("invite") if isinstance(m.get("invite"), dict) else None
             if invite and invite.get("to") == self.id and isinstance(invite.get("id"), str) \
                     and len(invite["id"]) <= 40 and len(self.invites) < MAX_INVITES \
                     and invite["id"] not in self.invites and invite["id"] not in self._answered:
-                port = m.get("duel_port")
                 self.invites[invite["id"]] = {"from": peer_id, "name": name, "ip": ip,
-                                              "port": port if isinstance(port, int) else lan.PORT,
+                                              "port": _port(m.get("duel_port")),
                                               "until": time.time() + INVITE_SECONDS}
                 self.news.append(f"{name} challenges you to a duel! Go to {self._menu_8()} to accept.")
 

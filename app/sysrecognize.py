@@ -10,11 +10,12 @@ from __future__ import annotations
 import base64
 import os
 import subprocess
-import tempfile
 import wave
 from pathlib import Path
 
 import numpy as np
+
+from .sysvoice import temp_folder
 
 SCRIPT = r"""
 $ErrorActionPreference = 'Stop'
@@ -62,7 +63,7 @@ class WindowsRecognizer:
             self.close()
             raise RuntimeError("no German Windows speech recognition is installed" if first == "NOREC"
                                else first or "no answer")
-        self._dir = Path(tempfile.mkdtemp(prefix="gtutor-listen-"))
+        self._dir = temp_folder("gtutor-listen-")
         self._n = 0
 
     def transcribe(self, audio: np.ndarray, rate: int, expect: str = "") -> str:

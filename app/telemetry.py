@@ -12,6 +12,7 @@ waits for the network: uploads run in a background thread, and every failure is 
 """
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import platform
@@ -118,13 +119,16 @@ class Uploader:
 
     def _load_offsets(self) -> dict:
         try:
-            return json.loads(_offsets_path(self.profile).read_text(encoding="utf-8"))
+            saved = json.loads(_offsets_path(self.profile).read_text(encoding="utf-8"))
         except (OSError, ValueError):
             return {}
+        if not isinstance(saved, dict):
+            return {}
+        return {k: v for k, v in saved.items() if type(v) is int and v >= 0}
 
     def _save_offsets(self, offsets: dict) -> None:
         path = _offsets_path(self.profile)
-        tmp = path.with_suffix(".tmp")
+        tmp = path.with_suffix(f".{os.getpid()}.tmp")  # two windows never write the same temp file
         tmp.write_text(json.dumps(offsets), encoding="utf-8")
         os.replace(tmp, path)
 
@@ -143,11 +147,18 @@ class Uploader:
         try:
             with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
                 return response.status == 200
-        except (urllib.error.URLError, OSError, ValueError):
+        except (urllib.error.URLError, http.client.HTTPException, OSError, ValueError):
             return False
 
     def flush(self) -> bool:
-        """Upload everything not sent yet. True when nothing is left waiting (or there was nothing)."""
+        """Upload everything not sent yet. True when nothing is left waiting (or there was nothing). Never raises:
+        it runs in the background, where an error would end the uploading without a word."""
+        try:
+            return self._flush()
+        except Exception:
+            return False
+
+    def _flush(self) -> bool:
         with self.lock:
             offsets = self._load_offsets()
             for source, path in self._sources():

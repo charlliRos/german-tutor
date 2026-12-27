@@ -85,6 +85,28 @@ DEFAULTS = {
 }
 
 
+def _number(value) -> bool:
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def _same_kind(key: str, value) -> bool:
+    """Whether a value from config.json is the kind of thing the standard one is."""
+    standard = DEFAULTS[key]
+    if key == "session_minutes":  # one number, or {"weekday": …, "weekend": …}
+        return _number(value) or isinstance(value, dict) and all(_number(v) for v in value.values())
+    if key == "share_on_wifi":
+        return value in (True, False, "ask")
+    if standard is None:  # a sound device: a number or a name
+        return True
+    if isinstance(standard, bool):
+        return isinstance(value, bool)
+    if _number(standard):
+        return _number(value)
+    if isinstance(standard, dict):
+        return isinstance(value, dict) and all(_number(v) for v in value.values())
+    return isinstance(value, type(standard))
+
+
 def load_settings() -> dict:
     settings = json.loads(json.dumps(DEFAULTS))
     if CONFIG_FILE.exists():
@@ -97,7 +119,13 @@ def load_settings() -> dict:
             where = f" near line {exc.lineno}" if isinstance(exc, json.JSONDecodeError) else ""
             print(f"config.json has a mistake{where} ({exc}). Using the standard settings for now.", file=sys.stderr)
             user = {}
-        settings.update({k: v for k, v in user.items() if not k.startswith("_")})
+        for key, value in user.items():
+            if key.startswith("_"):
+                continue
+            if key in DEFAULTS and not _same_kind(key, value):  # "30" for 30 would stop the app mid-lesson
+                print(f"config.json: '{key}' can't be {json.dumps(value)}. Using the standard setting.", file=sys.stderr)
+                continue
+            settings[key] = value
     for key in ("voice", "zh_voice"):  # a voice name becomes a file name: letters, digits, _ and - only
         if not isinstance(settings.get(key), str) or not re.fullmatch(r"[A-Za-z0-9_-]+", settings[key]):
             print(f"config.json: '{key}' isn't a voice name ({settings.get(key)!r}). Using {DEFAULTS[key]}.", file=sys.stderr)

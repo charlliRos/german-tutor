@@ -153,7 +153,7 @@ def read(profile) -> list[dict]:
     if not profile.attempts_path.exists():
         return []
     events = []
-    with profile.attempts_path.open(encoding="utf-8") as f:
+    with profile.attempts_path.open(encoding="utf-8", errors="replace") as f:  # one bad byte spoils one line
         for line in f:
             try:
                 events.append(json.loads(line))
