@@ -237,7 +237,7 @@ class Round:
             console.print(f"[almost]{icon('almost')} Almost: {ui.escape(right)}  +{gained}[/]")
         else:
             console.print(f"[bad]{icon('bad')} It's: {ui.escape(right)}[/]")
-        sfx.play(self.ctx.audio, {CORRECT: "right", ALMOST: "almost", WRONG: "wrong"}[outcome], wait=False)
+        sfx.play(self.ctx.audio, sfx.FOR_OUTCOME[outcome], wait=False)
         end = time.monotonic() + FEEDBACK_SECONDS
         while time.monotonic() < end:
             self.poll()
@@ -610,6 +610,5 @@ def show_challenges(ctx, count: int = 5) -> None:
 
 def _save(ctx) -> None:
     """Keep the challenges in the profile right away (they only live in memory until then)."""
-    friends, addresses, challenges = ctx.presence.keep()
-    ctx.profile.data.update(friends=friends, friend_addresses=addresses, challenges=challenges)
+    presence.keep_in(ctx.presence, ctx.profile.data)
     ctx.profile.save()

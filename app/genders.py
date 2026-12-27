@@ -11,7 +11,7 @@ from rich.text import Text
 from . import attempts, repeats, resume, sfx, srs, ui
 from .answers import CORRECT, WRONG, normalize
 from .speaking import hear
-from .ui import QuitSession, console, icon
+from .ui import console, icon
 from .verbs import NEXT_SECONDS, WRONG_SECONDS, VerbResult
 
 ARTICLES = ("der", "die", "das")
@@ -148,13 +148,7 @@ def run_genders(ctx, first_today: bool) -> VerbResult:
     ids = [wid for wid in resume.extras_todo(ctx, "genders", ids)
            if wid in ctx.content.words and eligible(ctx.content.words[wid])]
     for i, wid in enumerate(ids, 1):
-        stopped = None
-        try:
-            outcome = card(ctx, ctx.content.words[wid], f"der, die, das {i} of {len(ids)}")
-        except QuitSession as stop:
-            if not hasattr(stop, "outcome"):
-                raise  # stopped before answering
-            stopped, outcome = stop, stop.outcome
+        outcome, stopped = ui.ask_graded(lambda: card(ctx, ctx.content.words[wid], f"der, die, das {i} of {len(ids)}"))
         srs.apply_result(states.setdefault(wid, srs.new_state()), outcome, ctx.today)
         log(ctx, ctx.content.words[wid], "genders.due", outcome, scheduled=True)
         result.total += 1

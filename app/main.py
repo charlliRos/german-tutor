@@ -53,8 +53,7 @@ def share(ctx: Context, status: str | None = None) -> None:
             summary["minutes"] = round((ctx.profile.day(ctx.today).get("seconds", 0) + ui.clock_seconds()) / 60)
         ctx.presence.set_today(summary, presence.history(ctx.profile, ctx.today))
         # What the others told us is kept, so news can catch up next time both apps are open.
-        friends, addresses, challenges = ctx.presence.keep()
-        ctx.profile.data.update(friends=friends, friend_addresses=addresses, challenges=challenges)
+        presence.keep_in(ctx.presence, ctx.profile.data)
         if status:
             ctx.presence.set_status(status)
 
@@ -701,8 +700,7 @@ def _close(args, run: _Run) -> None:
     osn = run.chosen in OSN_SUBJECTS.values()
     if run.ctx is not None and run.ctx.presence:
         # Keep what was heard (other kids, their results, challenges) even when quitting straight away.
-        friends, addresses, challenges = run.ctx.presence.keep()
-        run.ctx.profile.data.update(friends=friends, friend_addresses=addresses, challenges=challenges)
+        presence.keep_in(run.ctx.presence, run.ctx.profile.data)
         run.ctx.presence.stop()
     if run.profile and not (osn and args.osn_preview):  # an OSN preview saves nothing
         run.profile.save()

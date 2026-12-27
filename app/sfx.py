@@ -9,6 +9,8 @@ import os
 
 import numpy as np
 
+from .answers import ALMOST, CORRECT, WRONG
+
 # (frequency Hz, seconds, pulse width) per note
 TUNES = {
     "right": [(987.77, 0.075, 0.25), (1318.51, 0.32, 0.25)],   # B5 -> E6, the classic coin "ding-ding"
@@ -18,6 +20,7 @@ TUNES = {
     "go": [(1046.50, 0.14, 0.25)],                             # C6 beep: "recording now, speak!"
 }
 VOLUME = {"right": 0.30, "almost": 0.22, "wrong": 0.28, "buzz": 0.22, "go": 0.25}
+FOR_OUTCOME = {CORRECT: "right", ALMOST: "almost", WRONG: "wrong"}  # the sound for a graded answer
 HARMONICS_UP_TO = 12000.0  # Hz
 _clips: dict[tuple[str, int], np.ndarray] = {}
 

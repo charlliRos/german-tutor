@@ -20,7 +20,7 @@ from .content import BANK_LABELS, Word, words_sharing_english
 from .sentences import Gap
 from .verbs import VerbResult
 from .speaking import hear, speak_and_compare, take_diagnostics
-from .ui import QuitSession, console, icon
+from .ui import console, icon
 
 AUTO_NEXT = "auto_next"  # quiz(): correct, and no key press needed to continue
 ONCE_MORE = "once_more"  # quiz(): "my answer was right too": counts as correct, but comes back once more today
@@ -224,10 +224,9 @@ def _result(ctx, word: Word, answer: str, check: Check, second_chance: bool, say
         console.print("[hint]Here it is:[/]")
         style = "bad"
     else:
-        style, label = {CORRECT: ("good", f"{icon('ok')} Correct!"), ALMOST: ("almost", f"{icon('almost')} Almost"),
-                        WRONG: ("bad", f"{icon('bad')} Not quite")}[check.outcome]
+        style, label = ui.verdict(check.outcome)
         console.print(f"[{style}]{label}[/] {ui.escape(check.message)}")
-        sfx.play(ctx.audio, {CORRECT: "right", ALMOST: "almost", WRONG: "wrong"}[check.outcome])
+        sfx.play(ctx.audio, sfx.FOR_OUTCOME[check.outcome])
         if guessed and not second_chance:
             console.print(f"[warn]Pasted answers don't count, so this word comes back once more. Pasting makes "
                           f"the warm-up longer; {ui.DONT_KNOW} is fine when you really don't know.[/]")
@@ -511,12 +510,8 @@ def run_warmup(ctx) -> WarmupResult | None:
         stopped = None  # a stop on the result screen: the grade is saved first
         if not spoken:
             LAST_TRY.update(skipped=False, guessed=False)
-            try:
-                outcome = auto = ask_word(ctx, word, kind)
-            except QuitSession as stop:
-                if not hasattr(stop, "outcome"):
-                    raise  # stopped before answering
-                stopped, outcome, auto = stop, stop.outcome, None
+            outcome, stopped = ui.ask_graded(lambda: ask_word(ctx, word, kind))
+            auto = None if stopped else outcome
             claimed = outcome == ONCE_MORE
             if claimed and word not in not_yet:
                 not_yet.append(word)  # an answer the app didn't know: one more go, so it can't skip a word

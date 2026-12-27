@@ -15,7 +15,7 @@ from . import attempts, repeats, resume, sfx, srs, ui
 from .answers import ALMOST, CORRECT, WRONG, Check, _distance, normalize
 from .content import Verb, VerbHit, bare_word, person_forms, trim_around
 from .speaking import hear
-from .ui import QuitSession, console, icon
+from .ui import console
 
 KINDS = {"past": "Past tense", "perfect": "Perfect tense"}
 NEXT_SECONDS = 1.5   # after a right answer, then the next question starts by itself
@@ -153,6 +153,12 @@ def past_example(inf: str) -> str:
     return ", ".join(f"{i} → er {p}" for i, p in [e for e in PAST_EXAMPLES if e[0] != inf][:2])
 
 
+def forms_line(verb: Verb, english: bool = True) -> Text:
+    """gehen – ging – ist gegangen  ·  to go"""
+    return Text.assemble((verb.inf, "de.word"), "  –  ", (verb.past, "de.word"), "  –  ", (verb.perfect, "de.word"),
+                         *([("  ·  " + verb.en, "en")] if english else []))
+
+
 def card(ctx, key: str, heading: str, repeat: bool = False) -> str:
     """One question. Returns CORRECT, ALMOST, WRONG or ONCE_MORE."""
     inf, kind = key.split("|")
@@ -194,13 +200,11 @@ def card(ctx, key: str, heading: str, repeat: bool = False) -> str:
     if not answer:
         console.print(f"[hint]Here it is: {ui.escape(expected)}[/]")
     else:
-        style, label = {CORRECT: ("good", f"{icon('ok')} Correct!"), ALMOST: ("almost", f"{icon('almost')} Almost"),
-                        WRONG: ("bad", f"{icon('bad')} Not quite")}[check.outcome]
+        style, label = ui.verdict(check.outcome)
         console.print(f"[{style}]{label}[/] {ui.escape(check.message or '')}")
-        sfx.play(ctx.audio, {CORRECT: "right", ALMOST: "almost", WRONG: "wrong"}[check.outcome])
+        sfx.play(ctx.audio, sfx.FOR_OUTCOME[check.outcome])
     with ui.graded(check.outcome):
-        forms = Text.assemble((verb.inf, "de.word"), "  –  ", (verb.past, "de.word"), "  –  ", (verb.perfect, "de.word"))
-        console.print(Panel(forms, title="The forms", border_style={CORRECT: "green", ALMOST: "yellow"}.get(check.outcome, "red"),
+        console.print(Panel(forms_line(verb, english=False), title="The forms", border_style={CORRECT: "green", ALMOST: "yellow"}.get(check.outcome, "red"),
                             padding=(0, 2)))
         if hit:
             console.print(Text.assemble(("in the book: ", "hint"), (trim_around(hit.sentence, hit.form), "italic cyan")))
@@ -230,9 +234,7 @@ def teach(ctx, key: str, heading: str) -> None:
     """A card the kid has never seen: show the forms (and say them) before asking, so the first question is a
     "type what you just saw", not a guess at an irregular form nobody has shown them."""
     verb = ctx.content.verbs[key.split("|")[0]]
-    forms = Text.assemble((verb.inf, "de.word"), "  –  ", (verb.past, "de.word"), "  –  ", (verb.perfect, "de.word"),
-                          ("  ·  " + verb.en, "en"))
-    repeats.show_first(ctx, ctx.step + heading + " · new", Panel(forms, title="A new irregular verb",
+    repeats.show_first(ctx, ctx.step + heading + " · new", Panel(forms_line(verb), title="A new irregular verb",
                                                               border_style="green", padding=(1, 2)),
                        f"{verb.inf}. {verb.past}. {verb.perfect}.")
 
@@ -263,13 +265,7 @@ def run_verbs(ctx, first_today: bool) -> VerbResult:
         is_new = states.get(key, {}).get("seen", 0) == 0
         if is_new:
             teach(ctx, key, f"Verb forms {i} of {len(keys)}")
-        stopped = None
-        try:
-            outcome = card(ctx, key, f"Verb forms {i} of {len(keys)}")
-        except QuitSession as stop:
-            if not hasattr(stop, "outcome"):
-                raise  # stopped before answering
-            stopped, outcome = stop, stop.outcome
+        outcome, stopped = ui.ask_graded(lambda: card(ctx, key, f"Verb forms {i} of {len(keys)}"))
         if outcome == ONCE_MORE:
             result.missed.append(key)  # an answer the app didn't know: one more go, so it can't skip a card
             outcome = CORRECT
@@ -297,9 +293,7 @@ def repeat_verbs(ctx, not_yet: list[str]) -> None:
         title = f"Verbs again until they stick · round {round_no} · {i} of {n}"
         if round_no >= repeats.SHOW_FROM_ROUND:
             verb = ctx.content.verbs[key.split("|")[0]]
-            forms = Text.assemble((verb.inf, "de.word"), "  –  ", (verb.past, "de.word"), "  –  ",
-                                  (verb.perfect, "de.word"), ("  ·  " + verb.en, "en"))
-            repeats.show_first(ctx, ctx.step + title, Panel(forms, border_style="green", padding=(1, 2)),
+            repeats.show_first(ctx, ctx.step + title, Panel(forms_line(verb), border_style="green", padding=(1, 2)),
                                f"{verb.inf}. {verb.past}. {verb.perfect}.")
         # a small slip (almost) and a claim count here too
         return log(ctx, key, "verbs.repeat", card(ctx, key, title, repeat=True)) in (CORRECT, ALMOST, ONCE_MORE)

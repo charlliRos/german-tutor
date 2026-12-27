@@ -6,6 +6,7 @@ import os
 import sys
 import time
 import unicodedata
+from collections.abc import Callable
 from contextlib import contextmanager
 
 from rich import box
@@ -17,6 +18,7 @@ from rich.text import Text
 from rich.theme import Theme
 
 from . import clipboard
+from .answers import ALMOST, CORRECT, WRONG
 from .foul import is_foul, is_gibberish
 
 # Named styles that stay readable on dark AND light terminal backgrounds (no yellow, no dim).
@@ -79,6 +81,23 @@ def graded(outcome: str):
     except QuitSession as stop:
         stop.outcome = outcome
         raise
+
+
+def verdict(outcome: str) -> tuple[str, str]:
+    """(colour, label) for a graded answer: ("good", "✓ Correct!")."""
+    return {CORRECT: ("good", f"{icon('ok')} Correct!"), ALMOST: ("almost", f"{icon('almost')} Almost"),
+            WRONG: ("bad", f"{icon('bad')} Not quite")}[outcome]
+
+
+def ask_graded(ask: Callable[[], str]) -> tuple[str, QuitSession | None]:
+    """ask() one question. A stop after it was graded (see graded()) is handed back instead of raised, so the
+    caller saves the grade first and then raises it: (outcome, stop or None)."""
+    try:
+        return ask(), None
+    except QuitSession as stop:
+        if not hasattr(stop, "outcome"):
+            raise  # stopped before answering
+        return stop.outcome, stop
 
 
 NEWS = [None]  # main.py sets this: news from the others on the Wi-Fi, shown at the top of the next screen

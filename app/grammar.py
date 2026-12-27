@@ -19,7 +19,7 @@ from . import attempts, repeats, resume, sfx, ui
 from .answers import CORRECT, WRONG, normalize
 from .content import bare_word
 from .speaking import hear
-from .ui import QuitSession, console, icon
+from .ui import console, icon
 from .verbs import NEXT_SECONDS, WRONG_SECONDS, VerbResult
 
 DEFINITE = {"der", "die", "das", "den", "dem", "des"}
@@ -289,13 +289,7 @@ def run_grammar(ctx, first_today: bool) -> VerbResult:
     items = make_items(ctx, int(ctx.settings["grammar_per_day"]), focus_kinds(ctx))
     items = [Item(**d) for d in resume.extras_todo(ctx, "grammar", [asdict(item) for item in items])]
     for i, item in enumerate(items, 1):
-        stopped = None
-        try:
-            outcome = question(ctx, item, f"Grammar {i} of {len(items)}")
-        except QuitSession as stop:
-            if not hasattr(stop, "outcome"):
-                raise  # stopped before answering
-            stopped, outcome = stop, stop.outcome
+        outcome, stopped = ui.ask_graded(lambda: question(ctx, item, f"Grammar {i} of {len(items)}"))
         log(ctx, item, "grammar.daily", outcome)
         result.total += 1
         result.right += outcome == CORRECT

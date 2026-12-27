@@ -417,15 +417,12 @@ def practise_again(ctx: ZhContext, mark: dict, words: dict[str, Word], counts: d
         box = state(ctx.profile)["words"].get(word.id, {}).get("box", 0)
         kinds = kinds_for(ctx, word, max(box, 2))
         kind = ctx.rng.choice([k for k in kinds if k != before.get(word.id)] or kinds)
-        stopped = None
         try:
             with timed(ctx, counts):
-                outcome = ask(ctx, word, kind, f"Practice round {repeats['round']}")
-        except ui.QuitSession as stop:
-            if not hasattr(stop, "outcome"):
-                ctx.profile.save()
-                raise
-            stopped, outcome = stop, stop.outcome
+                outcome, stopped = ui.ask_graded(lambda: ask(ctx, word, kind, f"Practice round {repeats['round']}"))
+        except ui.QuitSession:
+            ctx.profile.save()
+            raise
         repeats["left"].pop(0)
         before[word.id] = kind
         _answer(ctx, word, kind, outcome, False, "zh.lesson")  # saves the bookmark too
@@ -481,17 +478,14 @@ def word_round(ctx: ZhContext, mark: dict, words: dict[str, Word], today: dict) 
             day_counts(ctx)["new"] += 1
         box = state(ctx.profile)["words"].get(word.id, {}).get("box", 0)
         kind = forced or kind_for(ctx, word, box)
-        stopped = None
         try:
             with timed(ctx, today):
-                outcome = ask(ctx, word, kind, heading)
-        except ui.QuitSession as stop:
-            if not hasattr(stop, "outcome"):
-                if is_new and first:
-                    day_counts(ctx)["new"] -= 1  # shown but never asked: it is new again next time
-                ctx.profile.save()
-                raise
-            stopped, outcome = stop, stop.outcome
+                outcome, stopped = ui.ask_graded(lambda: ask(ctx, word, kind, heading))
+        except ui.QuitSession:  # stopped before answering
+            if is_new and first:
+                day_counts(ctx)["new"] -= 1  # shown but never asked: it is new again next time
+            ctx.profile.save()
+            raise
         queue.pop(0)
         if not forced:
             tries[word.id] = tries.get(word.id, 0) + 1

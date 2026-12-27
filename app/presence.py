@@ -61,6 +61,12 @@ def history(profile, today, days: int = HISTORY_DAYS) -> dict:
             for d in sorted(german | chinese) if first <= d <= today.isoformat()}
 
 
+def keep_in(sharing: "Presence", data: dict) -> None:
+    """What the others told us, into a profile's data (saving it is up to the caller)."""
+    friends, addresses, challenges = sharing.keep()
+    data.update(friends=friends, friend_addresses=addresses, challenges=challenges)
+
+
 def date_minus(today, days: int) -> str:
     from datetime import timedelta
     return (today - timedelta(days=days)).isoformat()
