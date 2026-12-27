@@ -12,10 +12,11 @@ from datetime import date
 from pathlib import Path
 from unittest import mock
 
-from app import attempts, config, genders, presence, telemetry, update, warmup
+from app import attempts, config, genders, presence, resume, telemetry, update, warmup
+from app.answers import CORRECT, WRONG
 from app.content import Word
 from app.profile import Profile
-from app.ui import console
+from app.ui import QuitSession, console
 from server import analytics_server
 from tests.test_flows import make_ctx
 from tests.test_presence import TODAY, packet, summary
@@ -213,3 +214,71 @@ class Housekeeping(unittest.TestCase):
         for cleanup in cleanups:
             cleanup()
         self.assertFalse(folder.exists())
+
+
+class NumbersTheDashboardCannotShow(unittest.TestCase):
+    def test_a_huge_number_in_an_osn_upload_does_not_break_the_page(self):
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        store = analytics_server.Store(Path(folder.name) / "a.db")
+        session = {"type": "osn_session", "mode": "exam", "subject": "kimia", "date": "2026-12-27", "exam": "e", "max": 1}
+        for n, number in enumerate((10 ** 400, 9 * 10 ** 18, 9 * 10 ** 18)):  # too big to show, too big to add up
+            store.ingest({"learner": "K" if n == 0 else "L", "events": [{**session, "id": str(n), "minutes": number, "score": number}]})
+        json.dumps(store.summary(), allow_nan=False)  # "Infinity" is not something the browser can read
+
+
+class StoppingInTheDrills(Folder):
+    """Cards missed before a stop in verbs, der/die/das or grammar still come back."""
+
+    def setUp(self):
+        super().setUp()
+        self.ctx = make_ctx(str(self.dir), genders_per_day=5)
+        for target, value in (("app.ui.clear", lambda: None), ("app.ui.keys", lambda *a, **k: ""),
+                              ("app.ui.pause", lambda *a, **k: None), ("app.warmup.show_card", lambda *a: None),
+                              ("app.warmup.quiz", lambda *a, **k: CORRECT)):
+            patcher = mock.patch(target, value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def stop_after_two_missed_genders(self):
+        asked = []
+
+        def card(ctx, word, heading, repeat=False):
+            if len(asked) == 2:
+                raise QuitSession
+            asked.append(word.id)
+            return WRONG
+
+        with mock.patch("app.genders.card", card), console.capture(), self.assertRaises(QuitSession):
+            warmup.run_warmup(self.ctx)
+        return asked
+
+    def test_the_missed_cards_are_kept(self):
+        asked = self.stop_after_two_missed_genders()
+        self.assertEqual(sorted(resume.part(self.ctx, "repeats")["genders"]), sorted(asked))
+
+    def test_starting_the_warmup_again_does_not_drop_them(self):
+        asked = self.stop_after_two_missed_genders()
+        again = []
+        with mock.patch("app.genders.card", lambda ctx, word, heading, repeat=False:
+                        (again.append(word.id) if repeat else None) or CORRECT), \
+                mock.patch("app.warmup.quiz", lambda ctx, word, direction, second_chance=False:
+                           CORRECT if second_chance else WRONG), \
+                mock.patch("app.warmup.run_extras", side_effect=QuitSession), console.capture(), \
+                self.assertRaises(QuitSession):
+            warmup.run_warmup(self.ctx)
+        self.assertEqual(sorted(resume.part(self.ctx, "repeats")["genders"]), sorted(asked))
+
+
+class MoreThingsFromOutside(Folder):
+    def test_a_family_code_written_as_a_number_still_counts(self):
+        path = self.dir / "config.json"
+        path.write_text('{"wifi_code": 1234}', encoding="utf-8")
+        with mock.patch.object(config, "CONFIG_FILE", path):
+            self.assertEqual(config.load_settings()["wifi_code"], "1234")
+
+    def test_a_strange_upload_bookmark_file_does_not_stop_the_app(self):
+        (self.dir / "kid.json").write_text('{"name": "Kid"}', encoding="utf-8")
+        (self.dir / "kid_upload.json").write_text("5", encoding="utf-8")
+        with mock.patch("app.profile.PROFILES_DIR", self.dir):
+            self.assertEqual([p.name for p in Profile.list_all([])], ["Kid"])

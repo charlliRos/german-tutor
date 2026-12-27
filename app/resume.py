@@ -66,6 +66,13 @@ def extras_done(ctx, name: str, item) -> None:
         extras[name].remove(item)
 
 
+def owe(ctx, kind: str, item) -> None:
+    """A missed card ("verbs", "genders", "grammar") that still has to be repeated until it sticks."""
+    items = bookmark(ctx).setdefault("repeats", {}).setdefault(kind, [])
+    if item not in items:
+        items.append(item)
+
+
 def clear(ctx, name: str) -> None:
     """A part is finished: drop it (and the whole bookmark when nothing is left in it)."""
     mark = today(ctx)

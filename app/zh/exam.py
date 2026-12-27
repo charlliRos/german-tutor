@@ -43,11 +43,17 @@ def _right(part: str, q: dict, given: str) -> bool:
 def run_exam(ctx, exam: dict) -> None:
     parts = [p for p in PARTS if exam.get(p) and (p != "listening" or ctx.audio.can_speak)]
     questions = [(p, q) for p in parts for q in exam[p]]
-    given = []
-    for n, (part, q) in enumerate(questions, 1):
+    # The answers so far are saved after each question: after q, the same exam carries on later the same day.
+    mark = lesson.state(ctx.profile).get("exam_open") or {}
+    same = (mark.get("date"), mark.get("id"), mark.get("parts")) == (ctx.today.isoformat(), exam["id"], parts)
+    given = list(mark["given"]) if same else []
+    for n, (part, q) in enumerate(questions[len(given):], len(given) + 1):
         ui.clear()
         ui.title(f"{exam['title']} · {PARTS[part]}", f"Question {n} of {len(questions)}")
         given.append(_ask(ctx, part, q))
+        lesson.state(ctx.profile)["exam_open"] = {"date": ctx.today.isoformat(), "id": exam["id"], "parts": parts,
+                                                 "given": given}
+        ctx.profile.save()
     right = 0
     ui.clear()
     ui.title(f"{exam['title']}: result")
@@ -68,6 +74,7 @@ def run_exam(ctx, exam: dict) -> None:
         ui.console.print(f"[bad]{ui.icon('bad')}[/] {n}. {escape(q.get('q') or q.get('en', ''))}"
                          f"{chr(10) + escape(lines) if lines else ''}\n   It's: [bold]{escape(correct)}[/]")
     percent = round(100 * right / len(questions)) if questions else 0
+    lesson.state(ctx.profile).pop("exam_open", None)
     best = lesson.state(ctx.profile).setdefault("exams", {})
     best[exam["id"]] = max(percent, best.get(exam["id"], 0))
     ctx.profile.save()

@@ -563,7 +563,8 @@ def run_warmup(ctx) -> WarmupResult | None:
     ctx.profile.count(ctx.today, warmups=1)
     ctx.profile.save()
     if not_yet:  # bookmarked before the extras: stopping in them must not forget the missed words
-        resume.set_part(ctx, "repeats", {"words": [w.id for w in not_yet]})
+        for word in not_yet:
+            resume.owe(ctx, "words", word.id)
         ctx.profile.save()
     run_extras(ctx, result, first_today)
     repeat_missed(ctx, result, not_yet)

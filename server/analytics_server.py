@@ -136,7 +136,9 @@ class Store:
         with self.lock:
             cur = self.db.execute(sql, args)
             names = [c[0] for c in cur.description]
-            return [dict(zip(names, row)) for row in cur.fetchall()]
+            # A huge number in an upload comes back as infinity, which isn't JSON: the page couldn't read anything.
+            return [{n: None if isinstance(v, float) and not math.isfinite(v) else v for n, v in zip(names, row)}
+                    for row in cur.fetchall()]
 
     def needs_attention(self, attempts: str) -> list[dict]:
         """Learners who haven't practised for 3+ days, or whose accuracy this week is 10+ points under the week before."""
@@ -212,7 +214,7 @@ class Store:
                 """SELECT learner, json_extract(payload, '$.subject') AS subject,
                        COUNT(*) FILTER (WHERE json_extract(payload, '$.mode') = 'lesson') AS lessons,
                        COUNT(*) FILTER (WHERE json_extract(payload, '$.mode') = 'exam') AS exams,
-                       ROUND(SUM(COALESCE(json_extract(payload, '$.minutes'), 0)), 1) AS minutes,
+                       ROUND(TOTAL(json_extract(payload, '$.minutes')), 1) AS minutes,
                        COUNT(DISTINCT substr(at, 1, 10)) AS days,
                        MAX(substr(at, 1, 10)) AS last_day
                    FROM events WHERE type = 'osn_session'

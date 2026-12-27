@@ -53,6 +53,11 @@ class Profile:
         return self.path.with_name(self.path.stem + "_attempts.jsonl")
 
     @staticmethod
+    def _has_name(path: Path) -> bool:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return isinstance(data, dict) and "name" in data
+
+    @staticmethod
     def move_ghosts_aside() -> None:
         """Older versions listed the analytics bookmark `anna_upload.json` as a kid; a click made it a profile
         (and then `anna_upload_upload.json`, …) that uploaded under its own name. A profile whose name ends in
@@ -67,7 +72,7 @@ class Profile:
             stem = path.stem
             if stem.endswith("_upload") and stem[:-7] in stems:
                 try:
-                    named = "name" in json.loads(path.read_text(encoding="utf-8"))
+                    named = Profile._has_name(path)
                 except (OSError, ValueError):
                     continue
                 if named:
@@ -91,7 +96,7 @@ class Profile:
         for path in sorted(PROFILES_DIR.glob("*.json")):
             if path.stem.endswith("_upload"):  # an old analytics bookmark, not a kid (it has no "name")
                 try:
-                    if "name" not in json.loads(path.read_text(encoding="utf-8")):
+                    if not cls._has_name(path):
                         continue
                 except (OSError, ValueError):
                     continue

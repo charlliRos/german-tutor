@@ -295,6 +295,7 @@ def run_grammar(ctx, first_today: bool) -> VerbResult:
         result.right += outcome == CORRECT
         if outcome != CORRECT:
             result.missed.append(item)
+            resume.owe(ctx, "grammar", asdict(item))
         ctx.profile.count(ctx.today, grammar=1, grammar_right=int(outcome == CORRECT))
         resume.extras_done(ctx, "grammar", asdict(item))
         ctx.profile.save()

@@ -113,6 +113,8 @@ def load_settings() -> dict:
         try:
             with CONFIG_FILE.open(encoding="utf-8") as f:
                 user = json.load(f)
+            if isinstance(user, dict) and _number(user.get("wifi_code")):
+                user["wifi_code"] = str(user["wifi_code"])  # a family code of digits, typed without quotes
             if not isinstance(user, dict):
                 raise ValueError("it must be a list of settings in { }")
         except (ValueError, UnicodeDecodeError) as exc:  # a typo from hand-editing: don't lock the kid out

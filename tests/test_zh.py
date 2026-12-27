@@ -1023,3 +1023,37 @@ class AnswerLength(unittest.TestCase):
         self.assertTrue(validate_zh.check_answer_length([story], []))
         q2 = {"options": ["Yes", "Maybe not today", "No"], "answer": "Yes"}
         self.assertEqual(validate_zh.check_answer_length([{"level": 1, "questions": [q2] * 10}], []), [])
+
+
+class ResumeExam(unittest.TestCase):
+    """q in a practice exam: the answers given so far are still there later the same day."""
+
+    def test_the_exam_carries_on_with_the_next_question(self):
+        from app.zh import exam, flags
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        profile = Profile(Path(folder.name) / "kid.json", {"name": "Kid", "days": {}, "words": {}})
+        ctx = lesson.ZhContext({}, words.load(), profile, random.Random(1), TODAY,
+                               audio=types.SimpleNamespace(can_speak=False, can_record=False))
+        paper = {"id": "t", "title": "T", "level": 1,
+                 "reading": [{"lines": [{"zh": "好"}], "q": f"q{i}", "options": ["a", "b"], "answer": "a"}
+                             for i in range(3)]}
+        asked = []
+
+        def ask(ctx, part, q, stop_at=None):
+            if len(asked) == stop_at:
+                raise ui.QuitSession
+            asked.append(q["q"])
+            return "a"
+
+        with mock.patch.object(ui, "console", Console(file=io.StringIO(), theme=ui.THEME)), \
+                mock.patch.object(ui, "clear"), mock.patch.object(ui, "keys", return_value=""), \
+                mock.patch.object(flags, "mark"):
+            with mock.patch.object(exam, "_ask", lambda c, p, q: ask(c, p, q, stop_at=2)), \
+                    self.assertRaises(ui.QuitSession):
+                exam.run_exam(ctx, paper)
+            with mock.patch.object(exam, "_ask", ask):
+                exam.run_exam(ctx, paper)
+        self.assertEqual(asked, ["q0", "q1", "q2"])  # nothing asked twice
+        self.assertEqual(lesson.state(profile)["exams"]["t"], 100)  # all three count
+        self.assertNotIn("exam_open", lesson.state(profile))

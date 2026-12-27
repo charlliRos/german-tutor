@@ -280,6 +280,8 @@ def run_verbs(ctx, first_today: bool) -> VerbResult:
         if outcome != CORRECT:
             result.missed.append(key)
         ctx.profile.count(ctx.today, verbs=1, verbs_right=int(outcome == CORRECT))
+        if key in result.missed:
+            resume.owe(ctx, "verbs", key)
         resume.extras_done(ctx, "verbs", key)
         ctx.profile.save()
         if stopped:

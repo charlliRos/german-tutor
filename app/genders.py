@@ -155,6 +155,7 @@ def run_genders(ctx, first_today: bool) -> VerbResult:
         result.right += outcome == CORRECT
         if outcome != CORRECT:
             result.missed.append(wid)
+            resume.owe(ctx, "genders", wid)
         ctx.profile.count(ctx.today, genders=1, genders_right=int(outcome == CORRECT))
         resume.extras_done(ctx, "genders", wid)
         ctx.profile.save()
