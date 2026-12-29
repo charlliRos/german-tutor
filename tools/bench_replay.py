@@ -41,7 +41,7 @@ def main() -> int:
     args = parser.parse_args()
     cfg = json.loads(Path(args.script).read_text(encoding="utf-8"))
     data = Path(cfg.get("data", "bench/out")).resolve()
-    shutil.rmtree(data, ignore_errors=True)
+    shutil.rmtree(data / "profiles", ignore_errors=True)  # only what this tool writes
     os.environ["GTUTOR_PROFILES"] = str(data / "profiles")  # read by app.config at import
     if not getattr(sys, "frozen", False):
         sys.path.insert(0, str(ROOT))

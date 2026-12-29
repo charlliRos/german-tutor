@@ -7,6 +7,7 @@ Browse other voices: https://huggingface.co/rhasspy/piper-voices/tree/main/de/de
 from __future__ import annotations
 
 import hashlib
+import http.client
 import sys
 import urllib.request
 from pathlib import Path
@@ -31,6 +32,13 @@ CHECKSUMS = {
 
 def download(url: str, target: Path) -> None:
     """Download to name.part, check it is complete (and matches CHECKSUMS), only then move it into place."""
+    try:
+        _download(url, target)
+    except http.client.HTTPException as exc:  # the connection broke off: a failed download, not a crash
+        raise OSError(f"{target.name}: the download stopped ({exc!r}). Run the update again.") from exc
+
+
+def _download(url: str, target: Path) -> None:
     tmp = target.with_suffix(target.suffix + ".part")
     digest = hashlib.sha256()
     with urllib.request.urlopen(url, timeout=60) as response, tmp.open("wb") as out:

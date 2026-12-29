@@ -62,28 +62,30 @@ def main(argv: list[str] | None = None) -> int:
         Path(args.export).write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"{len(rows)} open claims written to {args.export}")
         return 0
-    if args.apply:
-        for row in json.loads(Path(args.apply).read_text(encoding="utf-8")):
-            claim = by_key.get(row.get("key"))
-            if claim and row.get("decision") in ("accept", "reject"):
-                print(f"  {claim.response!r}: {decide(claim, row['decision'], reviewed)}")
-                changed = True
-    else:
-        if not open_claims:
-            print("No answers waiting for review.")
-        for n, claim in enumerate(open_claims, 1):
-            print(f"\n{n}/{len(open_claims)}  {describe(claim, content.words, content.verbs)}")
-            print(f"   the kid's answer: {claim.response!r}   ({claim.count}x, {', '.join(sorted(claim.kids))})")
-            answer = input("   right? y = accept, n = reject, s = skip, q = stop: ").strip().lower()
-            if answer == "q":
-                break
-            if answer in ("y", "n"):
-                print(f"   {decide(claim, 'accept' if answer == 'y' else 'reject', reviewed)}")
-                changed = True
-    if changed:
-        claims.save_reviewed(reviewed)
-        from item_versions import main as update_versions
-        update_versions(["--update"])
+    try:
+        if args.apply:
+            for row in json.loads(Path(args.apply).read_text(encoding="utf-8")):
+                claim = by_key.get(row.get("key"))
+                if claim and row.get("decision") in ("accept", "reject"):
+                    print(f"  {claim.response!r}: {decide(claim, row['decision'], reviewed)}")
+                    changed = True
+        else:
+            if not open_claims:
+                print("No answers waiting for review.")
+            for n, claim in enumerate(open_claims, 1):
+                print(f"\n{n}/{len(open_claims)}  {describe(claim, content.words, content.verbs)}")
+                print(f"   the kid's answer: {claim.response!r}   ({claim.count}x, {', '.join(sorted(claim.kids))})")
+                answer = input("   right? y = accept, n = reject, s = skip, q = stop: ").strip().lower()
+                if answer == "q":
+                    break
+                if answer in ("y", "n"):
+                    print(f"   {decide(claim, 'accept' if answer == 'y' else 'reject', reviewed)}")
+                    changed = True
+    finally:  # also after Ctrl+C: accepted answers are already in the word bank
+        if changed:
+            claims.save_reviewed(reviewed)
+            from item_versions import main as update_versions
+            update_versions(["--update"])
     return 0
 
 

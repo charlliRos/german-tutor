@@ -41,6 +41,9 @@ def main(source: Path) -> int:
     # a word's readings, counted up to its own level (at least 3): adding higher levels must not change the
     # recordings lower words already have
     counts = {top: Counter(w["hanzi"] for w in words if w["level"] <= top) for top in {max(3, w["level"]) for w in words}}
+    if not (source / "64k").is_dir():  # before anything is deleted
+        print(f"{source} has no 64k/ folder: give the folder where audio-cmn was cloned. Nothing changed.")
+        return 1
     target = ZH / "audio"
     shutil.rmtree(target, ignore_errors=True)
     target.mkdir()

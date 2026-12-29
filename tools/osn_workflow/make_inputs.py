@@ -32,6 +32,7 @@ def main(subject, topic):
     groups = [(str(i + 1), g) for i, g in enumerate(chunks([a for a in atoms if a["level"] == "K"]))]
     p = chunks([a for a in atoms if a["level"] != "K"])
     groups += [("P" if len(p) == 1 else f"P{i + 1}", g) for i, g in enumerate(p)]
+    W.mkdir(exist_ok=True)
     for name, g in groups:
         mine = {a["id"] for a in g}
         others = "; ".join(f'{a["id"]}: {a["title"]}' for a in atoms if a["id"] not in mine)

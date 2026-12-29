@@ -53,6 +53,8 @@ def main() -> None:
     parser.add_argument("--title", required=True)
     parser.add_argument("--author", required=True)
     args = parser.parse_args()
+    if Path(args.output).exists():
+        parser.error(f"{args.output} already exists (it may be translated by now): choose another name")
 
     text = modernise(Path(args.input).read_text(encoding="utf-8"))
     units = [{"n": i, "de": de, "en": "", "explain_en": "", "words": []}

@@ -4,6 +4,7 @@ It lets the app check that a word or text was really said out loud. Usage: pytho
 """
 from __future__ import annotations
 
+import shutil
 import sys
 import zipfile
 from pathlib import Path
@@ -24,8 +25,13 @@ def _fetch(name: str, folder: Path) -> None:
     VOICES_DIR.mkdir(exist_ok=True)
     archive = VOICES_DIR / f"{name}.zip"
     download(URL.format(name), archive)
+    # Unpacked next to its place and moved there only when whole: a half-unpacked folder would look installed.
+    unpacked = VOICES_DIR / f"{name}.unpack"
+    shutil.rmtree(unpacked, ignore_errors=True)
     with zipfile.ZipFile(archive) as z:
-        z.extractall(VOICES_DIR)
+        z.extractall(unpacked)
+    (unpacked / name).replace(folder)
+    shutil.rmtree(unpacked)
     archive.unlink()
     print(f"  {name}: ready")
 

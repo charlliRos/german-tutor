@@ -20,7 +20,7 @@ Interpreter: /tmp/gtenv/bin/python. Scratchpad S = the session scratchpad (write
 6. Blind split: `python tools/osn_workflow/blind.py <pilot file>` (4 parts of the merged topic), then 4 checker agents
    (sonnet) with tools/osn_workflow/CHECKER_BRIEF.md. All items answered blind first; keys must match.
 7. Apply every "fix" (edit the items/cards files), re-merge if needed, then record verdicts:
-   `osn_pipeline.py review <subject> <topic> <verdicts.json>` (all ok after fixes; a fix that changes text needs a re-check
+   `osn_pipeline.py review <subject> <topic> <verdicts.json>` (finish.py records what the check files say; a fix that changes text needs a re-check
    of that item by a fresh checker).
 8. Validate: `tools/validate_osn.py kimia` and `biologi`, `tools/validate_content.py` (0 errors), `python tools/phoneme_cache.py`
    only if speakable German content changed, then full tests `/tmp/gtenv/bin/python -m unittest discover tests` (all OK).

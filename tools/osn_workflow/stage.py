@@ -22,7 +22,7 @@ run("tools/osn_pipeline.py", "merge", subject, topic, str(allf))
 bal = pilot / f"{topic}-bal.json"
 run("tools/osn_balance_bs.py", subject, topic, str(bal)); run("tools/osn_pipeline.py", "merge", subject, topic, str(bal))
 ks = [n for n in groups if not n.startswith("P")]; ps = [n for n in groups if n.startswith("P")]
-for p in ps: groups[ks[-1]] |= groups.pop(p)
+for p in ps if ks else []: groups[ks[-1]] |= groups.pop(p)
 repo_c = json.load(open(f"content/osn/{subject}/cards/{topic}.json"))["cards"]
 r = json.load(open(f"content/osn/{subject}/items/{topic}.json")); repo_i = r["items"] if isinstance(r, dict) else r
 for n, (name, atoms) in enumerate(sorted(groups.items()), 1):

@@ -86,9 +86,17 @@ def check_choice(where: str, q: dict) -> list[str]:
 
 def check_order(where: str, q: dict) -> list[str]:
     chunks, answers = q.get("chunks", []), q.get("answers", [])
-    if not answers or any(sorted("".join(chunks)) != sorted(a) for a in answers):
+    if not answers or not all(_built_from(a.rstrip("。？！.?!"), tuple(chunks)) for a in answers):
         return [f"{where}: every accepted order must use exactly the chunks"]
     return []
+
+
+def _built_from(answer: str, chunks: tuple) -> bool:
+    """Whether the answer is the chunks, each once and whole, in some order: the kid can only move whole chunks."""
+    if not chunks:
+        return not answer
+    return any(answer.startswith(c) and _built_from(answer[len(c):], chunks[:i] + chunks[i + 1:])
+               for i, c in enumerate(chunks))
 
 
 def check_grammar(points: list[dict]) -> list[str]:
