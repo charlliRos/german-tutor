@@ -57,8 +57,10 @@ class ContentTools(Folder):
     def test_a_word_order_answer_must_be_made_of_the_tiles(self):
         q = {"chunks": ["起来", "大家", "都", "笑了"], "answers": ["大家都笑起来了"]}
         self.assertTrue(validate_zh.check_order("x", q))
-        self.assertFalse(validate_zh.check_order("x", {"chunks": ["起来了", "大家", "都", "笑"],
-                                                        "answers": ["大家都笑起来了。"]}))
+        good = {"chunks": ["起来了", "大家", "都", "笑"], "answers": ["大家都笑起来了"]}
+        self.assertFalse(validate_zh.check_order("x", good))
+        # the app compares exactly: a full stop the tiles don't have could never be typed
+        self.assertTrue(validate_zh.check_order("x", {**good, "answers": ["大家都笑起来了。"]}))
 
     def test_a_wrong_recordings_folder_deletes_nothing(self):
         (self.dir / "audio").mkdir()

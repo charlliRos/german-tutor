@@ -86,7 +86,7 @@ def check_choice(where: str, q: dict) -> list[str]:
 
 def check_order(where: str, q: dict) -> list[str]:
     chunks, answers = q.get("chunks", []), q.get("answers", [])
-    if not answers or not all(_built_from(a.rstrip("。？！.?!"), tuple(chunks)) for a in answers):
+    if not answers or not all(_built_from(a, tuple(chunks)) for a in answers):
         return [f"{where}: every accepted order must use exactly the chunks"]
     return []
 
