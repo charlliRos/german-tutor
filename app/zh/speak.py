@@ -48,14 +48,12 @@ def _say(ctx, word, text: str, said: str, english: str, play, sentence: bool) ->
                             subcompetency=f"hsk{word.level}", context="zh.speaking", task="say",
                             score={"kind": "dichotomous", "correct": ok}, grader="unchecked",
                             mic_peak=round(float(ctx.audio.last_peak or 0.0), 2))
-        while True:
-            choice = ui.keys({"": "next", "r": "play again", "a": "try again"})
-            if choice != "r":
-                break
+        def both(recording=recording):
             if recording is not None:
                 ctx.audio.play(*recording, stop_when=ui.key_pressed)
             play()
-        if choice != "a":
+
+        if speaking.keys_with_sound({"": "next", "a": "try again"}, speaking.replay(both, "play again")) != "a":
             return
 
 

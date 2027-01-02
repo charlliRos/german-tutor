@@ -122,6 +122,14 @@ class ChineseLesson(unittest.TestCase):
             menu.tone_practice(self.ctx)
         self.assertEqual(heard.call_count, 3)
 
+    def test_tone_practice_takes_a_chinese_keyboards_r(self):
+        self.ctx.audio.sd = object()
+        with mock.patch.object(lesson, "hear") as heard, mock.patch.object(menu, "tone_pool", return_value=[self.word]), \
+                mock.patch.object(menu.hanzi, "ask_pinyin", side_effect=["\uff52", "1"]), self.press("", ""):
+            menu.tone_practice(self.ctx)
+        self.assertEqual(heard.call_count, 2)
+        self.assertIn("1 of 1 right", ui.console.file.getvalue())
+
 
 class ChineseStudy(unittest.TestCase):
     def setUp(self):

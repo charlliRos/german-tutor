@@ -45,11 +45,11 @@ def tone_practice(ctx: lesson.ZhContext) -> None:
         ui.console.print(f"[hint]{CHART}[/]")
         count = len(word.pinyin.split())
         example = "3" if count == 1 else " ".join(["3", "4", "1", "2"][:count])
-        while True:
+        prompt = f"Which tones? Type {count} number(s), like {example} (r = hear again):"
+        typed = ""
+        while not typed:  # Enter on its own (or a refused paste) plays it again too
             lesson.hear(ctx, word)
-            typed = hanzi.ask_pinyin(f"Which tones? Type {count} number(s), like {example} (r = hear again):")
-            if typed and typed.lower() != "r":
-                break
+            typed = speaking.ask_with_sound(lambda: hanzi.ask_pinyin(prompt), lambda w=word: lesson.hear(ctx, w))
         said = "".join(c for c in typed if c in "12345")
         ok = said in pinyin.tone_answers(word.pinyin, word.hanzi)
         right += ok
