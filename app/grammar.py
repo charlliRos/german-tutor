@@ -18,7 +18,7 @@ from rich.text import Text
 from . import attempts, repeats, resume, sfx, ui
 from .answers import CORRECT, WRONG, normalize
 from .content import bare_word
-from .speaking import hear
+from .speaking import hear, keys_with_sound, replay
 from .ui import console, icon
 from .verbs import NEXT_SECONDS, WRONG_SECONDS, VerbResult
 
@@ -264,7 +264,8 @@ def question(ctx, item: Item, heading: str, repeat: bool = False) -> str:
         if answer:  # e.g. another correct word order: the kid may claim it (logged next to the check's verdict)
             options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
             ui.claim_line()
-        if ui.timed_keys(options, WRONG_SECONDS) == ui.CLAIM_KEY:
+        again = (lambda: hear(ctx, item.sentence, slow=False)) if ctx.audio.can_speak else None
+        if keys_with_sound(options, replay(again), auto=WRONG_SECONDS) == ui.CLAIM_KEY:
             console.print("[good]OK, counted as correct.[/]")
             sfx.play(ctx.audio, "right")
             return CORRECT

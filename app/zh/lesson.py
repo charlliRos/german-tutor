@@ -17,7 +17,7 @@ from rich.panel import Panel
 from .. import attempts, config, sfx, speaking, srs, ui
 from ..mascot import celebration
 from ..answers import ALMOST, CORRECT, WRONG
-from . import flags, hanzi, pinyin, recordings
+from . import flags, hanzi, pinyin, quiz, recordings
 from .words import Word
 
 KNOWN_WORDS = 200   # first words of the list a kid already knows on starting (config "zh_known_words")
@@ -205,6 +205,19 @@ def hear(ctx: ZhContext, word: Word) -> None:
     ui.drop_enters()
 
 
+def word_sound(ctx: ZhContext, word: Word):
+    """What plays the word again, or None without sound."""
+    if can_listen(ctx, word) or ctx.audio is not None and ctx.audio.can_speak:
+        return lambda: hear(ctx, word)
+    return None
+
+
+def example_sound(ctx: ZhContext, word: Word) -> dict:
+    """The e key for a screen that shows the word's example sentence."""
+    play = quiz.sound(ctx, word.example[0]) if word.example else None
+    return {"e": ("hear the example", play)} if play else {}
+
+
 def details(word: Word) -> str:
     lines = [f"[bold]{escape(word.hanzi)}[/]   [key]{escape(pinyin.marks(word.pinyin))}[/]   [hint]{escape(word.pinyin)}[/]",
              escape(word.en)]
@@ -216,13 +229,8 @@ def details(word: Word) -> str:
     return "\n".join(lines)
 
 
-def _pick(options: list[str]) -> str:
-    for i, option in enumerate(options, 1):
-        ui.console.print(f"  [key]{i}[/] {escape(option)}")
-    numbers = {str(i): o for i, o in enumerate(options, 1)}
-    key = ui.keys({**{n: "" for n in numbers}, "?": ""},
-                  hint=f"[hint]Type 1–{len(options)}, or ? if you don't know.[/]")
-    return numbers.get(key, "")
+def _pick(options: list[str], play=None) -> str:
+    return quiz.pick(options, play=play)
 
 
 def _type_pinyin() -> str:
@@ -236,6 +244,7 @@ def _type_pinyin() -> str:
 def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
     """Ask, show whether it was right, and return CORRECT, ALMOST (only a tone wrong) or WRONG."""
     ctx.last = {}
+    asked = None  # what r plays on the result screen when the question was a sentence; otherwise the word
     ui.clear()
     ui.title(heading)
     shown = f"[bold]{escape(word.hanzi)}[/]"
@@ -243,7 +252,7 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
         ui.console.print(Panel(f"{shown}   {escape(pinyin.marks(word.pinyin))}", expand=False, padding=(1, 3)))
         hear(ctx, word)
         ui.console.print("What does it mean?")
-        outcome = CORRECT if _pick(choices(ctx, word, "en")) == word.en else WRONG
+        outcome = CORRECT if _pick(choices(ctx, word, "en"), word_sound(ctx, word)) == word.en else WRONG
     elif kind == "recall":
         ui.console.print(f"Which one means [bold]{escape(word.en)}[/]?")
         outcome = CORRECT if _pick(choices(ctx, word, "hanzi")) == word.hanzi else WRONG
@@ -259,12 +268,13 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
         ctx.rng.shuffle(options)
         ui.console.print("Listen to the sentence. What does it mean?")
         speaking.hear(ctx, sentence)
-        outcome = CORRECT if _pick(options) == english else WRONG
+        asked = quiz.sound(ctx, sentence)
+        outcome = CORRECT if _pick(options, asked) == english else WRONG
     elif kind == "write":
         play = (lambda: hear(ctx, word)) if can_listen(ctx, word) else None
         ui.console.print(f"Write it in characters: [bold]{escape(word.en)}[/]")
         if play:
-            ui.console.print(f"[hint]Enter = hear it again · {ui.DONT_KNOW} = don't know[/]")
+            ui.console.print(f"[hint]r or Enter = hear it again · {ui.DONT_KNOW} = don't know[/]")
             play()
         else:
             ui.console.print(f"[key]{escape(pinyin.marks(word.pinyin))}[/]")
@@ -274,8 +284,9 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
     elif kind == "dictation":
         sentence, _, english = word.example
         ui.console.print(f"Listen, and write the sentence in characters.\n[hint]{escape(english)}[/]")
-        ui.console.print(f"[hint]Enter = hear it again · {ui.DONT_KNOW} = don't know[/]")
+        ui.console.print(f"[hint]r or Enter = hear it again · {ui.DONT_KNOW} = don't know[/]")
         speaking.hear(ctx, sentence)
+        asked = quiz.sound(ctx, sentence)
         typed = hanzi.read(lambda: speaking.hear(ctx, sentence))
         ctx.last = {"task": kind, "response": typed}
         outcome = hanzi.grade_sentence(typed, sentence)
@@ -286,12 +297,14 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
         ctx.rng.shuffle(options)
         outcome = CORRECT if _pick(options) in word.measure else WRONG
     else:
+        again = None
         if kind == "listen":
-            ui.console.print("Listen, and type what you hear.")
+            ui.console.print("Listen, and type what you hear.  [hint]r = hear it again[/]")
             hear(ctx, word)
+            again = word_sound(ctx, word)
         else:
             ui.console.print(Panel(f"{shown}\n[hint]{escape(word.en)}[/]", expand=False, padding=(1, 3)))
-        outcome = pinyin.check(_type_pinyin(), word.pinyin)
+        outcome = pinyin.check(speaking.ask_with_sound(_type_pinyin, again), word.pinyin)
 
     message = {CORRECT: f"[good]{ui.icon('ok')} Right![/]",
                ALMOST: f"[warn]{ui.icon('almost')} Right sounds, but check the tones.[/]",
@@ -311,7 +324,10 @@ def ask(ctx: ZhContext, word: Word, kind: str, heading: str) -> str:
             if written:
                 options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
                 ui.claim_line("then it counts")
-            if flags.keys(ctx, options, f"lesson.{kind}", word.id, word) == ui.CLAIM_KEY:
+            sounds = speaking.replay(asked or word_sound(ctx, word))
+            if kind != "sentence" and kind != "dictation":  # there r already plays a sentence
+                sounds |= example_sound(ctx, word)
+            if flags.keys(ctx, options, f"lesson.{kind}", word.id, word, sounds) == ui.CLAIM_KEY:
                 ctx.last.update(claimed_correct=True, machine_verdict=outcome)
                 outcome = CORRECT
     return outcome
@@ -324,18 +340,15 @@ def show_card(ctx: ZhContext, word: Word, heading: str) -> None:
     ui.console.print(Panel(details(word), expand=False, padding=(1, 3), border_style="cyan"))
     hear(ctx, word)
     options = {"": "next"}
-    if can_listen(ctx, word) or ctx.audio.can_speak:
-        options["r"] = "hear it again"
     if ctx.audio.can_record:
         options["s"] = "say it and compare"
     options[flags.KEY] = flags.LABEL
+    sounds = speaking.replay(word_sound(ctx, word)) | example_sound(ctx, word)
     while True:
-        choice = ui.keys(options)
+        choice = speaking.keys_with_sound(options, sounds)
         if choice == flags.KEY:
             flags.mark(ctx, "card", word.id, word)
             del options[flags.KEY]
-        elif choice == "r":
-            hear(ctx, word)
         elif choice == "s":
             recording = speaking.record_for(ctx, speaking.record_seconds_for(ctx, word.hanzi))
             if recording is not None:

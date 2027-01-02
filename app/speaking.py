@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import time
+import unicodedata
 
 from . import ui
 from .audio import QUIET_PEAK
@@ -55,6 +56,37 @@ def hear(ctx, text: str, slow: bool = True, voice: str = "") -> None:
     except KeyboardInterrupt:
         console.print("[hint](stopped)[/]")
     ui.drop_enters()  # an answer typed while the word was playing is kept
+
+
+# "Hear it again": every screen that reads something out offers it with these, in every class. The key is r; German
+# exam listening uses 0 (r is an answer there) and Chinese character typing also takes Enter (hanzi.read).
+REPLAY = "r"
+
+
+def replay(play, label: str = "hear it again") -> dict:
+    """The r entry of a screen's sounds; none when there is nothing to play (play is None)."""
+    return {REPLAY: (label, play)} if play else {}
+
+
+def keys_with_sound(options: dict[str, str], sounds: dict, ask=None, auto: float = 0) -> str:
+    """A key menu (ui.keys, or `ask`) with keys that play a sound and offer the menu again.
+    sounds: {key: (label, play)}. auto: go on by itself after this many seconds, the first time only."""
+    shown = {**options, **{key: label for key, (label, _) in sounds.items()}}
+    while True:
+        choice = ui.timed_keys(shown, auto) if auto else (ask or ui.keys)(shown)
+        auto = 0  # after a sound, wait for the kid
+        if choice not in sounds:
+            return choice
+        sounds[choice][1]()
+
+
+def ask_with_sound(read, play) -> str:
+    """A typed answer (read()) where r on its own plays the sound again instead. play None: r is just an answer."""
+    while True:
+        answer = read()
+        if not play or unicodedata.normalize("NFKC", answer).strip().lower() != REPLAY:  # a Chinese keyboard's wide r
+            return answer
+        play()
 
 
 def record_for(ctx, seconds: float):

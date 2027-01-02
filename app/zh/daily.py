@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from datetime import timedelta
 
-from .. import attempts, ui
+from .. import attempts, speaking, ui
 from ..answers import CORRECT, WRONG
 from . import exam, flags, lesson, quiz, stories
 
@@ -56,17 +56,15 @@ def hear_back(ctx, story: dict) -> None:
         quiz.say(ctx, s["zh"])
         others = [o["en"] for o in sentences if o["en"] != s["en"]]
         options = quiz.shuffled(ctx, ctx.rng.sample(others, min(3, len(others))) + [s["en"]])
-        given = quiz.pick(options, {"r": "hear it again"})
-        while given == "r":
-            quiz.say(ctx, s["zh"])
-            given = quiz.pick(options, {"r": "hear it again"})
+        again = quiz.sound(ctx, s["zh"])
+        given = quiz.pick(options, play=again)
         quiz.verdict(given == s["en"])
         ui.console.print(f"[bold]{s['zh']}[/]  {s['en']}")
         attempts.record(ctx.profile, ctx.today, item=f"zh.{story['id']}.heard", item_version=attempts.version(s),
                         competency="zh.listening", subcompetency=f"hsk{story['level']}", context="zh.lookback",
                         score=attempts.graded(CORRECT if given == s["en"] else WRONG), grader=lesson.GRADER,
                         response=given)
-        flags.keys(ctx, {"": "next"}, "story.lookback", f"zh.{story['id']}.heard", s)
+        flags.keys(ctx, {"": "next"}, "story.lookback", f"zh.{story['id']}.heard", s, speaking.replay(again))
 
 
 def story_part(ctx) -> None:
@@ -112,7 +110,10 @@ def exam_part(ctx) -> None:
                         competency=f"zh.exam.{part}", subcompetency=f"hsk{e['level']}", context="zh.lesson",
                         score=attempts.graded(CORRECT if ok else WRONG), grader=lesson.GRADER, response=given)
         ctx.profile.save()
-        flags.keys(ctx, {"": "next"}, f"exam.{part}", f"zh.{e['id']}.{part}.{i}", q)
+        again = None
+        if part == "listening" and ctx.audio.can_speak:
+            again = lambda q=q: [quiz.say(ctx, line["zh"]) for line in q["lines"]]
+        flags.keys(ctx, {"": "next"}, f"exam.{part}", f"zh.{e['id']}.{part}.{i}", q, speaking.replay(again))
 
 
 def extras(ctx, part: str) -> None:

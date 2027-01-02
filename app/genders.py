@@ -10,7 +10,7 @@ from rich.text import Text
 
 from . import attempts, repeats, resume, sfx, srs, ui
 from .answers import CORRECT, WRONG, normalize
-from .speaking import hear
+from .speaking import hear, keys_with_sound, replay
 from .ui import console, icon
 from .verbs import NEXT_SECONDS, WRONG_SECONDS, VerbResult
 
@@ -123,7 +123,8 @@ def card(ctx, word, heading: str, repeat: bool = False) -> str:
             console.print("[hint]Next one in a moment… (Enter = go now)[/]")
             ui.pause(NEXT_SECONDS, skippable=True)
         else:
-            ui.timed_keys({"": "next"}, WRONG_SECONDS)
+            again = (lambda: hear(ctx, word.de)) if ctx.audio.can_speak else None
+            keys_with_sound({"": "next"}, replay(again), auto=WRONG_SECONDS)
         return CORRECT if right else WRONG
 
 

@@ -8,7 +8,7 @@ from datetime import date
 from rich.markup import escape
 from rich.panel import Panel
 
-from .. import attempts, srs, ui
+from .. import attempts, speaking, srs, ui
 from ..answers import CORRECT, WRONG
 from . import exam, flags, grammar, hanzi, lesson, pinyin, quiz, recordings, speak, stories, words
 from .words import Word
@@ -61,8 +61,7 @@ def tone_practice(ctx: lesson.ZhContext) -> None:
         attempts.record(ctx.profile, ctx.today, item=word.id, item_version=attempts.version(word.pinyin, word.en),
                         competency="zh.tones", subcompetency=f"hsk{word.level}", context="zh.tones",
                         score=attempts.graded(CORRECT if ok else WRONG), grader=lesson.GRADER, response=typed)
-        if flags.keys(ctx, {"": "next", "r": "hear it again"}, "tones", word.id, word) == "r":
-            lesson.hear(ctx, word)
+        flags.keys(ctx, {"": "next"}, "tones", word.id, word, speaking.replay(lambda w=word: lesson.hear(ctx, w)))
     ui.console.print(f"[good]{right} of {len(asked)} right.[/]")
     ui.keys({"": "back to the menu"})
 

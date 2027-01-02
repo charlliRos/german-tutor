@@ -14,7 +14,7 @@ from rich.text import Text
 from . import attempts, repeats, resume, sfx, srs, ui
 from .answers import ALMOST, CORRECT, WRONG, Check, _distance, normalize
 from .content import Verb, VerbHit, bare_word, person_forms, trim_around
-from .speaking import hear
+from .speaking import hear, keys_with_sound, replay
 from .ui import console
 
 KINDS = {"past": "Past tense", "perfect": "Perfect tense"}
@@ -217,12 +217,9 @@ def card(ctx, key: str, heading: str, repeat: bool = False) -> str:
             if answer and check.overridable:
                 options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
                 ui.claim_line()
-            if ctx.audio.can_speak:
-                options["r"] = "hear the forms again"
-            choice = ui.timed_keys(options, WRONG_SECONDS)  # goes on by itself; a key stops the clock
-            while choice == "r":
-                hear(ctx, f"{verb.inf}. {verb.past}. {verb.perfect}.")
-                choice = ui.keys(options)
+            again = (lambda: hear(ctx, f"{verb.inf}. {verb.past}. {verb.perfect}.")) if ctx.audio.can_speak else None
+            # goes on by itself; a key stops the clock
+            choice = keys_with_sound(options, replay(again, "hear the forms again"), auto=WRONG_SECONDS)
             if choice == "o":
                 console.print("[good]OK, counted as correct.[/] [hint]It comes back once more at the end.[/]")
                 sfx.play(ctx.audio, "right")

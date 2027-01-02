@@ -5,7 +5,7 @@ from __future__ import annotations
 from rich.markup import escape
 from rich.panel import Panel
 
-from .. import attempts, srs, ui
+from .. import attempts, speaking, srs, ui
 from ..answers import CORRECT, WRONG
 from . import flags, lesson, pinyin, quiz
 
@@ -63,7 +63,8 @@ def ask(ctx, point: dict, item: dict, heading: str) -> bool:
         options[ui.CLAIM_KEY] = ui.CLAIM_LABEL
         ui.claim_line("then it counts")
     claim = {}
-    if flags.keys(ctx, options, "grammar", f"zh.{point['id']}", item) == ui.CLAIM_KEY:
+    sounds = speaking.replay(quiz.sound(ctx, full))
+    if flags.keys(ctx, options, "grammar", f"zh.{point['id']}", item, sounds) == ui.CLAIM_KEY:
         ok = True
         claim = {"claimed_correct": True, "machine_verdict": WRONG, "task": "grammar"}
     attempts.record(ctx.profile, ctx.today, item=f"zh.{point['id']}", item_version=attempts.version(item),

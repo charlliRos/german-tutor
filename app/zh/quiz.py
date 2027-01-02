@@ -25,14 +25,22 @@ def shuffled(ctx, options: list[str]) -> list[str]:
     return out
 
 
-def pick(options: list[str], extra: dict[str, str] | None = None) -> str:
-    """The chosen option, '' for "don't know", or a key of `extra` (e.g. replay)."""
+def sound(ctx, text: str):
+    """What plays a sentence again, or None without a voice."""
+    return (lambda: say(ctx, text)) if ctx.audio is not None and ctx.audio.can_speak else None
+
+
+def pick(options: list[str], extra: dict[str, str] | None = None, play=None) -> str:
+    """The chosen option, '' for "don't know", or a key of `extra`. With `play`, r hears the question again."""
     for i, option in enumerate(options, 1):
         ui.console.print(f"  [key]{i}[/] {escape(option)}")
     numbers = {str(i): o for i, o in enumerate(options, 1)}
-    hint = "".join(f"   [key]{k}[/] {escape(v)}" for k, v in (extra or {}).items())
-    key = ui.keys({**{n: "" for n in numbers}, **(extra or {}), "?": ""},
-                  hint=f"[hint]Type 1–{len(options)}, or ? if you don't know.[/]{hint}")
+    sounds = speaking.replay(play)
+    labels = {**(extra or {}), **{k: label for k, (label, _) in sounds.items()}}
+    hint = "".join(f"   [key]{k}[/] {escape(v)}" for k, v in labels.items())
+    key = speaking.keys_with_sound(
+        {**{n: "" for n in numbers}, **(extra or {}), "?": ""}, sounds,
+        ask=lambda shown: ui.keys(shown, hint=f"[hint]Type 1–{len(options)}, or ? if you don't know.[/]{hint}"))
     return numbers.get(key, key if key in (extra or {}) else "")
 
 

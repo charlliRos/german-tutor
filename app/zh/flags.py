@@ -5,7 +5,7 @@ from __future__ import annotations
 
 from dataclasses import asdict, is_dataclass
 
-from .. import attempts, telemetry, ui
+from .. import attempts, speaking, telemetry, ui
 from . import quiz
 from .words import load
 
@@ -39,13 +39,14 @@ def mark(ctx, where: str, item: str, thing) -> None:
     ui.console.print("[good]Marked, thank you.[/]")
 
 
-def keys(ctx, options: dict[str, str], where: str, item: str, thing) -> str:
-    """ui.keys with the flag key added. Flagging doesn't answer or move on: the same choice is offered again."""
-    choice = ui.keys({**options, KEY: LABEL})
+def keys(ctx, options: dict[str, str], where: str, item: str, thing, sounds: dict | None = None) -> str:
+    """ui.keys with the flag key added. Flagging doesn't answer or move on: the same choice is offered again.
+    sounds: keys that replay something (speaking.keys_with_sound)."""
+    choice = speaking.keys_with_sound({**options, KEY: LABEL}, sounds or {})
     if choice != KEY:
         return choice
     mark(ctx, where, item, thing)
-    return ui.keys(options)
+    return speaking.keys_with_sound(options, sounds or {})
 
 
 def _current() -> set[str]:

@@ -88,8 +88,8 @@ def ask_pinyin(prompt: str) -> str:
 
 
 def read(replay=None) -> str:
-    """The typed characters, or '' for "don't know". With `replay`, Enter on its own plays the sound again (a
-    letter like r would become a character on a Chinese keyboard). Pinyin letters are not graded, only pointed out."""
+    """The typed characters, or '' for "don't know". With `replay`, r plays the sound again as everywhere else, and
+    so does Enter on its own (easier on a Chinese keyboard). Pinyin letters are not graded, only pointed out."""
     while True:
         line = ask("Characters:")
         if line is None:
@@ -99,7 +99,7 @@ def read(replay=None) -> str:
             raise ui.QuitSession
         if typed == ui.DONT_KNOW:
             return ""
-        if replay and not typed:
+        if replay and typed.lower() in ("", "r"):
             replay()
         elif has_characters(typed):
             return strip(typed)

@@ -16,7 +16,7 @@ from datetime import timedelta
 from . import attempts, phrasecards, pictures, resume, sfx, srs, ui, writing_check
 from .answers import normalize
 from .exams import SKILLS, Exam, ExamItem, Part, choices, is_right, item_id, load_exams, passed
-from .speaking import hear, hear_lines
+from .speaking import hear, hear_lines, keys_with_sound, replay
 from .ui import QuitSession, console, icon
 
 GRADER = "gtutor.exams/1"
@@ -628,11 +628,9 @@ def speaking(ctx, exam: Exam, part: Part) -> None:
         while True:
             points = _speaking_try(ctx, exam, part, task, checking)
             best = max(best, points)
-            options = {"": "next task", "r": "hear the good answer again"} | ({"a": "try again"} if checking else {})
-            choice = ui.timed_keys(options, 6)
-            while choice == "r":
-                hear(ctx, task.model_de, slow=False)
-                choice = ui.keys(options)
+            options = {"": "next task"} | ({"a": "try again"} if checking else {})
+            again = replay(lambda t=task: hear(ctx, t.model_de, slow=False), "hear the good answer again")
+            choice = keys_with_sound(options, again, auto=6)
             if choice != "a":
                 break
             ui.clear()

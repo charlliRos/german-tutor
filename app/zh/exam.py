@@ -31,7 +31,7 @@ def _ask(ctx, part: str, q: dict) -> str:
             for line in q["lines"]:
                 quiz.say(ctx, line["zh"])
             plays += 1
-        given = quiz.pick(options, {"r": "hear it again"} if plays < PLAYS else None)
+        given = quiz.pick(options, {"r": f"hear it again ({PLAYS - plays} left)"} if plays < PLAYS else None)
         if given != "r":
             return given
 

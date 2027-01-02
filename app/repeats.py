@@ -32,13 +32,14 @@ def time_is_up(ctx) -> bool:
 
 def show_first(ctx, title: str, shown, say: str | None = None) -> None:
     """From round SHOW_FROM_ROUND: the answer is shown (and read aloud) before the item is asked."""
-    from .speaking import hear
+    from .speaking import hear, keys_with_sound, replay
     ui.clear()
     ui.title(title, "look at it once more, then type it")
     console.print(shown)
     if say:
         hear(ctx, say)
-    ui.keys({"": "I've got it"})
+    again = (lambda: hear(ctx, say)) if say and ctx.audio.can_speak else None
+    keys_with_sound({"": "I've got it"}, replay(again))
 
 
 def run(ctx, items: list, ask: Callable[[object, int, int, int], bool], describe: Callable[[object], str]) -> list:

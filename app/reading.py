@@ -18,7 +18,7 @@ from . import attempts, coverage, resume, sfx, ui
 from .answers import normalize
 from .config import DEFAULTS
 from .content import Book, Unit, balance_quotes, sentences
-from .speaking import hear, speak_and_compare, take_diagnostics
+from .speaking import ask_with_sound, hear, keys_with_sound, replay, speak_and_compare, take_diagnostics
 from .ui import QuitSession, console, icon
 
 SELF_GRADES = {"1": "needs work", "2": "mostly right", "3": "nailed it"}
@@ -104,15 +104,11 @@ def choose_book(ctx) -> str:
 
 
 def _replay_until_enter(ctx, text: str, enter_label: str) -> None:
-    options = {"": enter_label}
+    sounds = {}
     if ctx.audio.can_speak:
-        options["r"] = "hear the German again"
-        options["s"] = "read it out loud myself"
-    while (choice := ui.keys(options)) != "":
-        if choice == "r":
-            hear(ctx, text, slow=False)
-        else:
-            speak_and_compare(ctx, text, long_text=True)
+        sounds = {**replay(lambda: hear(ctx, text, slow=False), "hear the German again"),
+                  "s": ("read it out loud myself", lambda: speak_and_compare(ctx, text, long_text=True))}
+    keys_with_sound({"": enter_label}, sounds)
 
 
 def _explain(unit: Unit) -> None:
@@ -125,14 +121,8 @@ def _explain(unit: Unit) -> None:
 
 def _self_grade(ctx, german_text: str | None) -> str:
     console.print("How did you do? Compare honestly. This is for you, not a score.")
-    options = dict(SELF_GRADES)
-    if german_text and ctx.audio.can_speak:
-        options["r"] = "hear the German"
-    while True:
-        choice = ui.keys(options)
-        if choice != "r":
-            return SELF_GRADES[choice]
-        hear(ctx, german_text, slow=False)
+    again = (lambda: hear(ctx, german_text, slow=False)) if german_text and ctx.audio.can_speak else None
+    return SELF_GRADES[keys_with_sound(dict(SELF_GRADES), replay(again, "hear the German"))]
 
 
 def _not_a_try(pastes_before: int, answer: str, reference: str, source: str = "") -> str:
@@ -445,8 +435,8 @@ def _dictation(ctx, book: Book, unit: Unit, heading: str) -> tuple[bool, str]:
     console.print(ui.umlaut_tip())
     hear(ctx, sentence)
     pastes = ui.paste_count()
-    while (answer := ui.ask_answer("Type it (r = hear again, ? = show me):")).lower() == "r":
-        hear(ctx, sentence)
+    answer = ask_with_sound(lambda: ui.ask_answer("Type it (r = hear again, ? = show me):"),
+                            lambda: hear(ctx, sentence))
     caught = _not_a_try(pastes, answer, sentence)
     if caught:
         _caught(ctx, caught)
@@ -472,8 +462,7 @@ def _dictation(ctx, book: Book, unit: Unit, heading: str) -> tuple[bool, str]:
                     if answer and not caught else attempts.no_response(caught or "skipped"),
                     grader=attempts.DICTATION_GRADER, source=sentence)
     hear(ctx, sentence, slow=False)
-    while _last_keys({"": "next", "r": "hear it again"}) == "r":
-        hear(ctx, sentence, slow=False)
+    keys_with_sound({"": "next"}, replay(lambda: hear(ctx, sentence, slow=False)), ask=_last_keys)
     return ok, caught
 
 

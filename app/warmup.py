@@ -19,7 +19,7 @@ from .config import DEFAULTS
 from .content import BANK_LABELS, Word, words_sharing_english
 from .sentences import Gap
 from .verbs import VerbResult
-from .speaking import hear, speak_and_compare, take_diagnostics
+from .speaking import ask_with_sound, hear, keys_with_sound, replay, speak_and_compare, take_diagnostics
 from .ui import console, icon
 
 AUTO_NEXT = "auto_next"  # quiz(): correct, and no key press needed to continue
@@ -92,25 +92,15 @@ def auto_seconds(ctx, kind: str) -> float:
 def _listen_options(ctx, word: Word, options: dict[str, str], auto: float = 0) -> str:
     """Show options (plus replay ones when audio works); handle replays; return the other choice.
     auto: go on by itself after this many seconds, unless a key is pressed first."""
+    sounds = {}
     if ctx.audio.can_speak:
-        options = {**options, "r": "hear again", "s": "say it myself"}
+        sounds = {**replay(lambda: hear(ctx, word.de)),
+                  "s": ("say it myself", lambda: speak_and_compare(ctx, word.de))}
         if word.example_de:
-            options["e"] = "hear the example"
+            sounds["e"] = ("hear the example", lambda: hear(ctx, word.example_de, slow=False))
         if word.story_de and word.story_de != word.example_de:
-            options["b"] = "hear the book sentence"
-    while True:
-        choice = ui.timed_keys(options, auto) if auto else ui.keys(options)
-        auto = 0  # after a replay, wait for the kid
-        if choice == "r":
-            hear(ctx, word.de)
-        elif choice == "s":
-            speak_and_compare(ctx, word.de)
-        elif choice == "e":
-            hear(ctx, word.example_de, slow=False)
-        elif choice == "b":
-            hear(ctx, word.story_de.strip("… "), slow=False)
-        else:
-            return choice
+            sounds["b"] = ("hear the book sentence", lambda: hear(ctx, word.story_de.strip("… "), slow=False))
+    return keys_with_sound(options, sounds, auto=auto)
 
 
 def show_card(ctx, word: Word, i: int, total: int) -> None:
@@ -153,7 +143,9 @@ def quiz(ctx, word: Word, direction: str, second_chance: bool = False) -> str:
         ui.todo("type", what="Type what it means in English.")
         console.print(ui.german(word.de, "German → English", word=True))
         hear(ctx, word.de)
-        answer = ui.ask_answer("English:")
+        again = (lambda: hear(ctx, word.de)) if ctx.audio.can_speak else None
+        prompt = "English (r = hear again):" if again else "English:"
+        answer = ask_with_sound(lambda: ui.ask_answer(prompt), again)
         check = check_english(answer, word, ctx.content.real_en)
     if ui.paste_count() > pastes:
         check = PASTED
@@ -189,8 +181,8 @@ def dictation_quiz(ctx, word: Word, second_chance: bool = False) -> str:
     console.print(Text.assemble(("It has the word for ", "hint"), (f"„{word.en[0]}“", "en"), (" in it.", "hint")))
     console.print(ui.umlaut_tip())
     hear(ctx, sentence, slow=False)
-    while (answer := ui.ask_answer("Type it (r = hear again, ? = show me):")).lower() == "r":
-        hear(ctx, sentence, slow=False)
+    answer = ask_with_sound(lambda: ui.ask_answer("Type it (r = hear again, ? = show me):"),
+                            lambda: hear(ctx, sentence, slow=False))
     gap = sentences.find_gap(word)
     if ui.paste_count() > pastes:
         check = PASTED
